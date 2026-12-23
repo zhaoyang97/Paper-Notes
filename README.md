@@ -17,14 +17,14 @@
 
 **5分钟读懂一篇顶会论文，一个仓库读懂最新 AI 进展。**
 - 📖 **25000+** 篇 AI · LLM · NLP · CV 顶会论文解读
-- 🏛️ 覆盖 ACL · CVPR · ICLR · AAAI · NeurIPS · ICCV · ICML · ECCV 等会议
-- 🔬 横跨 LLM Reasoning · VLM · Agent · RLHF · RAG · AIGC · Robotics · Auto Driving 等 62 个研究方向
+- 🏛️ 覆盖 [ACL](https://papernotes.org/ACL2026/) · [CVPR](https://papernotes.org/CVPR2026/) · [ICLR](https://papernotes.org/ICLR2027/) · [AAAI](https://papernotes.org/AAAI2027/) · [NeurIPS](https://papernotes.org/NeurIPS2026/) · [ICCV](https://papernotes.org/ICCV2025/) · [ICML](https://papernotes.org/ICML2026/) · [ECCV](https://papernotes.org/ECCV2026/) 等会议
+- 🔬 横跨 [LLM Reasoning](https://papernotes.org/topics/llm_reasoning/) · [VLM](https://papernotes.org/topics/multimodal_vlm/) · [Agent](https://papernotes.org/topics/llm_agent/) · [RLHF](https://papernotes.org/topics/llm_alignment/) · [RAG](https://papernotes.org/topics/information_retrieval/) · [AIGC](https://papernotes.org/topics/generation_multimodal/) · [Robotics](https://papernotes.org/topics/robotics/) · [Auto Driving](https://papernotes.org/topics/autonomous_driving/) 等 50 个研究方向
 - 🔄 持续更新中
 
 ## 🌐 在线阅读
 
-- **主站入口**：[https://papernotes.org/](https://papernotes.org/)（热门会议：[CVPR 2026](https://papernotes.org/CVPR2026/) · [NeurIPS 2026](https://papernotes.org/NeurIPS2026/) · [ICLR 2026](https://papernotes.org/ICLR2026/)）
-- **跨会议各研究方向精选 Top100 论文解读**：[https://papernotes.org/topics/](https://papernotes.org/topics/)（热门方向：[LLM](https://papernotes.org/topics/llm/) · [多模态 VLM](https://papernotes.org/topics/multimodal_vlm/) · [视觉感知](https://papernotes.org/topics/vision_perception/) · [自动驾驶](https://papernotes.org/topics/autonomous_driving/)）
+- **主站入口**：[https://papernotes.org/](https://papernotes.org/)
+- **跨会议各研究方向精选 Top100 论文解读**：[https://papernotes.org/topics/](https://papernotes.org/topics/)
 
 **示例笔记预览**：
 - **[NeurIPS 2026 Best Paper]** [Nemotron-Cascade: Scaling Cascaded Reinforcement Learning for General-Purpose Reasoning Models](https://papernotes.org/NeurIPS2026/llm_reasoning/nemotron_cascade_scaling_cascaded_reinforcement_learning_for_general_purpose_rea/)
