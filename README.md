@@ -60,6 +60,7 @@
 
 | 会议 | 笔记数 | 完整论文清单 |
 |------|-------:|:-------------|
+| [ICLR 2027](https://papernotes.org/ICLR2027/) | 665 | [ICLR2027-Papers.md →](https://github.com/zhaoyang97/papers-with-notes/blob/main/ICLR2027-Papers.md) |
 | [AAAI 2027](https://papernotes.org/AAAI2027/) | 271 | [AAAI2027-Papers.md →](https://github.com/zhaoyang97/papers-with-notes/blob/main/AAAI2027-Papers.md) |
 | [NeurIPS 2026](https://papernotes.org/NeurIPS2026/) | 949 | [NeurIPS2026-Papers.md →](https://github.com/zhaoyang97/papers-with-notes/blob/main/NeurIPS2026-Papers.md) |
 | [EMNLP 2026](https://papernotes.org/EMNLP2026/) | 257 | [EMNLP2026-Papers.md →](https://github.com/zhaoyang97/papers-with-notes/blob/main/EMNLP2026-Papers.md) |
