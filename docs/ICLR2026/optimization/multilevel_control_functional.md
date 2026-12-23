@@ -14,6 +14,9 @@ tags:
   - "变分推断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/multilevel_control_functional/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/multilevel_control_functional/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multilevel Control Functional
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 蒙特卡洛 / 方差缩减 / 贝叶斯推断  
 **关键词**: 控制变量、控制泛函、多层蒙特卡洛、多保真度、Stein 方法、变分推断  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/multilevel_control_functional/](https://papernotes.org/ICLR2026/optimization/multilevel_control_functional/)  
 
 ## 一句话总结
 本文提出**多层控制泛函（MLCF）**，把非参数 Stein 控制变量（control functionals）嫁接到多层蒙特卡洛（MLMC）的望远镜求和上，在每一层用控制泛函进一步压低相邻保真度模型差值的方差，从而在被积函数与密度光滑、维度不太高时获得比 MLMC 更快的收敛率，并给出了最优样本分配与变分推断扩展。

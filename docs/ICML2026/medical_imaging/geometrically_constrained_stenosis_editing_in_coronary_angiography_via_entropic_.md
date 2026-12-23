@@ -13,13 +13,17 @@ tags:
   - "路径级几何监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/medical_imaging/geometrically_constrained_stenosis_editing_in_coronary_angiography_via_entropic_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/geometrically_constrained_stenosis_editing_in_coronary_angiography_via_entropic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OT-Bridge Editor: Geometrically Constrained Stenosis Editing in Coronary Angiography via Entropic Optimal Transport
 
 **会议**: ICML 2026  
 **arXiv**: [2605.08851](https://arxiv.org/abs/2605.08851)  
 **代码**: 论文未公开发布  
 **领域**: 医学图像 / 扩散模型 / 数据增广  
-**关键词**: 冠脉造影, 狭窄编辑, Schrödinger Bridge, 熵正则化最优传输, 路径级几何监督
+**关键词**: 冠脉造影, 狭窄编辑, Schrödinger Bridge, 熵正则化最优传输, 路径级几何监督  
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/geometrically_constrained_stenosis_editing_in_coronary_angiography_via_entropic_/](https://papernotes.org/ICML2026/medical_imaging/geometrically_constrained_stenosis_editing_in_coronary_angiography_via_entropic_/)  
 
 ## 一句话总结
 OT-Bridge Editor 把"在冠脉造影上编辑一段血管狭窄"重写为"在血管-结构复合域里的约束熵 OT 问题"，用 Schrödinger Bridge 沿路径加几何投影监督，做到像素级形状/位置可控的合成造影，在 ARCADE 公开集上把下游狭窄检测 mAP@0.5 相对提升 27.8%。

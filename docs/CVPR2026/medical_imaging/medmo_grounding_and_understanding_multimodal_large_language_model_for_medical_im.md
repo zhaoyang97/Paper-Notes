@@ -13,13 +13,17 @@ tags:
   - "可验证奖励强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/medmo_grounding_and_understanding_multimodal_large_language_model_for_medical_im/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/medmo_grounding_and_understanding_multimodal_large_language_model_for_medical_im/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedMO: Grounding and Understanding Multimodal Large Language Model for Medical Images
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Deria_MedMO_Grounding_and_Understanding_Multimodal_Large_Language_Model_for_Medical_CVPR_2026_paper.html)  
 **代码**: https://github.com/genmilab/MedMO （有）  
 **领域**: 医学图像 / 多模态VLM  
-**关键词**: 医学多模态大模型, 视觉定位, 多阶段后训练, 边界框奖励, 可验证奖励强化学习
+**关键词**: 医学多模态大模型, 视觉定位, 多阶段后训练, 边界框奖励, 可验证奖励强化学习  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/medmo_grounding_and_understanding_multimodal_large_language_model_for_medical_im/](https://papernotes.org/CVPR2026/medical_imaging/medmo_grounding_and_understanding_multimodal_large_language_model_for_medical_im/)  
 
 ## 一句话总结
 MedMO 以 Qwen3-VL 为底座、用 26M+ 跨模态医学数据走"通用医学 SFT → 高分辨率定位 SFT → 指令微调 → 带边界框奖励的 GRPO 强化学习"四阶段后训练，把医学影像的理解（VQA / QA / 报告生成）和细粒度空间定位（bbox 接地）统一进一个开源 VLM，在多类临床任务上超过现有开源医学 MLLM。

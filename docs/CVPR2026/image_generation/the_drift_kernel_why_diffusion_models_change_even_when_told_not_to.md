@@ -13,13 +13,17 @@ tags:
   - "扩散稳定性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/the_drift_kernel_why_diffusion_models_change_even_when_told_not_to/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/the_drift_kernel_why_diffusion_models_change_even_when_told_not_to/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Drift Kernel: Why Diffusion Models Change Even When Told Not To
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ram_The_Drift_Kernel_Why_Diffusion_Models_Change_Even_When_Told_CVPR_2026_paper.html)  
 **代码**: 有（NoOp-Bench，作者承诺随论文释出）  
 **领域**: 扩散模型  
-**关键词**: No-Op Drift、Drift Kernel、身份保持、解码器雅可比、扩散稳定性
+**关键词**: No-Op Drift、Drift Kernel、身份保持、解码器雅可比、扩散稳定性  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/the_drift_kernel_why_diffusion_models_change_even_when_told_not_to/](https://papernotes.org/CVPR2026/image_generation/the_drift_kernel_why_diffusion_models_change_even_when_told_not_to/)  
 
 ## 一句话总结
 当你让扩散模型「什么都别改」时它仍会悄悄改动输入，本文把这种「空操作漂移」量化成一个随噪声强度 $\sigma$ 二次增长的 **Drift Kernel** $K_M(\sigma)\approx k_M\sigma^2+c_M$，并从解码器雅可比的一阶 Taylor 展开给出理论根因、在 12 万对图像上实测验证，证明漂移是解码器结构属性而非 prompt 措辞问题。

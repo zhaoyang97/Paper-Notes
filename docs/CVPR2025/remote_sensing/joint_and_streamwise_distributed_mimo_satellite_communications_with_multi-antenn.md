@@ -13,13 +13,17 @@ tags:
   - "非相干传输"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/remote_sensing/joint_and_streamwise_distributed_mimo_satellite_communications_with_multi-antenn/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/remote_sensing/joint_and_streamwise_distributed_mimo_satellite_communications_with_multi-antenn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Joint and Streamwise Distributed MIMO Satellite Communications with Multi-Antenna Ground Users
 
 **会议**: CVPR2025  
 **arXiv**: [2603.12914](https://arxiv.org/abs/2603.12914)  
 **代码**: 无  
 **领域**: 遥感  
-**关键词**: LEO卫星通信, 分布式MIMO, 多流传输, 波束赋形, 非相干传输
+**关键词**: LEO卫星通信, 分布式MIMO, 多流传输, 波束赋形, 非相干传输  
+**网页版**: [https://papernotes.org/CVPR2025/remote_sensing/joint_and_streamwise_distributed_mimo_satellite_communications_with_multi-antenn/](https://papernotes.org/CVPR2025/remote_sensing/joint_and_streamwise_distributed_mimo_satellite_communications_with_multi-antenn/)  
 
 ## 一句话总结
 

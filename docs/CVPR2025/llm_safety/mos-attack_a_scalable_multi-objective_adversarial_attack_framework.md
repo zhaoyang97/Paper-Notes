@@ -13,13 +13,17 @@ tags:
   - "鲁棒性评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_safety/mos-attack_a_scalable_multi-objective_adversarial_attack_framework/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/mos-attack_a_scalable_multi-objective_adversarial_attack_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MOS-Attack: A Scalable Multi-Objective Adversarial Attack Framework
 
 **会议**: CVPR 2025  
 **arXiv**: [2501.07251](https://arxiv.org/abs/2501.07251)  
 **代码**: [GitHub](https://github.com/pgg3/MOS-Attack)  
 **领域**: 安全  
-**关键词**: 对抗攻击, 多目标优化, 损失函数协同, 集合优化, 鲁棒性评估
+**关键词**: 对抗攻击, 多目标优化, 损失函数协同, 集合优化, 鲁棒性评估  
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/mos-attack_a_scalable_multi-objective_adversarial_attack_framework/](https://papernotes.org/CVPR2025/llm_safety/mos-attack_a_scalable_multi-objective_adversarial_attack_framework/)  
 
 ## 一句话总结
 

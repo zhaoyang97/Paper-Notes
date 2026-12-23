@@ -14,6 +14,9 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/improving_and_accelerating_offline_rl_in_large_discrete_action_spaces_with_struc/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/improving_and_accelerating_offline_rl_in_large_discrete_action_spaces_with_struc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving and Accelerating Offline RL in Large Discrete Action Spaces with Structured Policy Initialization
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/matthewlanders/SPIN](https://github.com/matthewlanders/SPIN)  
 **领域**: 强化学习 / 离线 RL / 大规模离散动作空间  
 **关键词**: 离线 RL, 组合动作空间, 结构化策略, 表示预训练, 掩码自监督, Transformer 策略  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/improving_and_accelerating_offline_rl_in_large_discrete_action_spaces_with_struc/](https://papernotes.org/ICLR2026/reinforcement_learning/improving_and_accelerating_offline_rl_in_large_discrete_action_spaces_with_struc/)  
 
 ## 一句话总结
 SPIN 把"学动作结构"与"学控制"两件事拆开——先用类 BERT 的掩码自监督预训练一个动作结构模型（ASM）来刻画合法联合动作所在的低维流形，再冻结这套表示、只训轻量策略头，从而在指数级离散组合动作空间的离线 RL 上把平均回报最多提升 39%、收敛速度最多加快 12.8 倍。

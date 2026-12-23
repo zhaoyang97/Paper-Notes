@@ -13,13 +13,17 @@ tags:
   - "线性传播"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/task_vectors_learned_not_extracted_performance_gains_and_mechanistic_insights/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/task_vectors_learned_not_extracted_performance_gains_and_mechanistic_insights/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task Vectors, Learned Not Extracted: Performance Gains and Mechanistic Insights
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RGEbVZgf4E](https://openreview.net/forum?id=RGEbVZgf4E)  
 **代码**: https://github.com/HLYang2001/Learned_TV  
 **领域**: 机制可解释性 / In-Context Learning  
-**关键词**: 任务向量, In-Context Learning, 机制可解释性, OV 电路, 线性传播
+**关键词**: 任务向量, In-Context Learning, 机制可解释性, OV 电路, 线性传播  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/task_vectors_learned_not_extracted_performance_gains_and_mechanistic_insights/](https://papernotes.org/ICLR2026/interpretability/task_vectors_learned_not_extracted_performance_gains_and_mechanistic_insights/)  
 
 ## 一句话总结
 本文不再从模型表征里"提取"任务向量（Task Vector, TV），而是用梯度下降**直接训练**一个注入向量（Learned Task Vector, LTV），在分类与生成任务上全面超越提取式 TV 且能注入到任意层/位置；同时系统拆解了 TV 起效的机制——低层主要经由注意力头的 OV 电路（少数 key heads 起决定作用），高层则以"旋转 + 拉伸"的近线性方式传播。

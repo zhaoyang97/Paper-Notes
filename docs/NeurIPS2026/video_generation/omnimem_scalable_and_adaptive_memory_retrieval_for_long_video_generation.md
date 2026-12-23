@@ -13,6 +13,9 @@ tags:
   - "稀疏注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/video_generation/omnimem_scalable_and_adaptive_memory_retrieval_for_long_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/omnimem_scalable_and_adaptive_memory_retrieval_for_long_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniMem: Scalable and Adaptive Memory Retrieval for Long Video Generation
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [https://arxiv.org/abs/2605.30519](https://arxiv.org/abs/2605.30519)  
 **代码**: [https://wuyushuwys.github.io/OmniMem](https://wuyushuwys.github.io/OmniMem)  
 **领域**: 视频生成  
-**关键词**: 长视频生成, 自回归视频生成, 显式记忆检索, 局部偏置消除, 稀疏注意力
+**关键词**: 长视频生成, 自回归视频生成, 显式记忆检索, 局部偏置消除, 稀疏注意力  
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/omnimem_scalable_and_adaptive_memory_retrieval_for_long_video_generation/](https://papernotes.org/NeurIPS2026/video_generation/omnimem_scalable_and_adaptive_memory_retrieval_for_long_video_generation/)  
 
 ## 一句话总结
 针对基于 Diffusion Transformer（DiT）的块级自回归长视频生成面临的局部偏置与记忆膨胀（Union Explosion）瓶颈，OmniMem 提出了显式全范围记忆检索框架，通过自适应窗口排除、查询共享检索与逐头离散访问，在仅增加 1.7% 显存的开销下使长视频动态度大幅提升 52.3%。

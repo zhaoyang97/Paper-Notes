@@ -13,13 +13,17 @@ tags:
   - "一致性正则"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/graph_learning/unsat_core_prediction_through_polarity-aware_representation_learning_over_clause/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/unsat_core_prediction_through_polarity-aware_representation_learning_over_clause/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unsat Core Prediction through Polarity-Aware Representation Learning over Clause-Literal Hypergraphs
 
 **会议**: ICML 2026  
 **arXiv**: [2605.04819](https://arxiv.org/abs/2605.04819)  
 **代码**: 无  
 **领域**: 图学习 / 神经符号推理 / SAT 求解  
-**关键词**: SAT、unsat core、超图神经网络、极性不变–等变分解、一致性正则
+**关键词**: SAT、unsat core、超图神经网络、极性不变–等变分解、一致性正则  
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/unsat_core_prediction_through_polarity-aware_representation_learning_over_clause/](https://papernotes.org/ICML2026/graph_learning/unsat_core_prediction_through_polarity-aware_representation_learning_over_clause/)  
 
 ## 一句话总结
 本文把 CNF 公式建模成「子句–文字超图 + 子句关联图」，并在变量级把表示拆成极性不变与极性等变两部分，再用极性翻转一致性正则训练，把 unsat-core 变量预测精度显著拉高一档。

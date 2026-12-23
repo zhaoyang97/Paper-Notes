@@ -13,13 +13,17 @@ tags:
   - "可塑性损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/implicit_bias_and_loss_of_plasticity_in_matrix_completion_depth_promotes_low-ran/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/implicit_bias_and_loss_of_plasticity_in_matrix_completion_depth_promotes_low-ran/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Implicit Bias and Loss of Plasticity in Matrix Completion: Depth Promotes Low-Rank
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.04703](https://arxiv.org/abs/2603.04703)  
 **代码**: 无  
 **领域**: LLM预训练  
-**关键词**: 矩阵补全, 深度矩阵分解, 隐式偏差, 低秩偏好, 可塑性损失
+**关键词**: 矩阵补全, 深度矩阵分解, 隐式偏差, 低秩偏好, 可塑性损失  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/implicit_bias_and_loss_of_plasticity_in_matrix_completion_depth_promotes_low-ran/](https://papernotes.org/ICLR2026/llm_pretraining/implicit_bias_and_loss_of_plasticity_in_matrix_completion_depth_promotes_low-ran/)  
 
 ## 一句话总结
 

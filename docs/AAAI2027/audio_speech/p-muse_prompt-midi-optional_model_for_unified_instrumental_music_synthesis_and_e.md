@@ -13,12 +13,16 @@ tags:
   - "无分类器引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/audio_speech/p-muse_prompt-midi-optional_model_for_unified_instrumental_music_synthesis_and_e/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/audio_speech/p-muse_prompt-midi-optional_model_for_unified_instrumental_music_synthesis_and_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # P-MUSE: Prompt-MIDI-Optional Model for Unified Instrumental Music Synthesis and Editing
 
 **会议**: AAAI 2027（录用为作者自报，未独立核验）  
 **arXiv**: [2608.01920](https://arxiv.org/abs/2608.01920)  
 **领域**: 音频/语音  
 **关键词**: MIDI 到音乐、乐器音色、局部音频编辑、流匹配、无分类器引导  
+**网页版**: [https://papernotes.org/AAAI2027/audio_speech/p-muse_prompt-midi-optional_model_for_unified_instrumental_music_synthesis_and_e/](https://papernotes.org/AAAI2027/audio_speech/p-muse_prompt-midi-optional_model_for_unified_instrumental_music_synthesis_and_e/)  
 
 ## 一句话总结
 

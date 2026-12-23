@@ -13,13 +13,17 @@ tags:
   - "解耦训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/decoupled_training_with_local_reinforcement_fine-tuning_in_federated_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/decoupled_training_with_local_reinforcement_fine-tuning_in_federated_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoupled Training with Local Reinforcement Fine-Tuning in Federated Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2605.27900](https://arxiv.org/abs/2605.27900)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 联邦学习, CLIP, LoRA, GRPO, 解耦训练
+**关键词**: 联邦学习, CLIP, LoRA, GRPO, 解耦训练  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/decoupled_training_with_local_reinforcement_fine-tuning_in_federated_learning/](https://papernotes.org/ICML2026/llm_safety/decoupled_training_with_local_reinforcement_fine-tuning_in_federated_learning/)  
 
 ## 一句话总结
 FedDTL 把 CLIP 的图像编码器留在客户端、文本编码器搬到服务器做"全局语义锚"，再用 SFT 暖启 + GRPO 风格 RL 的两阶段本地微调，在异构和 full-data 联邦场景下同时缓解客户端间优化不一致与客户端内过拟合。

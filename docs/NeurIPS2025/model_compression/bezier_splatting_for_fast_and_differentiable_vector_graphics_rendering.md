@@ -13,13 +13,17 @@ tags:
   - "图像优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/bezier_splatting_for_fast_and_differentiable_vector_graphics_rendering/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/bezier_splatting_for_fast_and_differentiable_vector_graphics_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bézier Splatting for Fast and Differentiable Vector Graphics Rendering
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.16424](https://arxiv.org/abs/2503.16424)  
 **代码**: [https://xiliu8006.github.io/Bezier_splatting_project](https://xiliu8006.github.io/Bezier_splatting_project)  
 **领域**: 矢量图形渲染  
-**关键词**: 可微渲染, Bézier曲线, Gaussian Splatting, 矢量化, 图像优化
+**关键词**: 可微渲染, Bézier曲线, Gaussian Splatting, 矢量化, 图像优化  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/bezier_splatting_for_fast_and_differentiable_vector_graphics_rendering/](https://papernotes.org/NeurIPS2025/model_compression/bezier_splatting_for_fast_and_differentiable_vector_graphics_rendering/)  
 
 ## 一句话总结
 Bézier Splatting 将 Gaussian Splatting 框架与 Bézier 曲线结合，沿曲线均匀采样 2D Gaussian 点，通过 α-blending 渲染实现可微矢量图形，前向 30× / 反向 150× 加速（相比 DiffVG），同时保持或超越 LIVE 等方法的图像质量。

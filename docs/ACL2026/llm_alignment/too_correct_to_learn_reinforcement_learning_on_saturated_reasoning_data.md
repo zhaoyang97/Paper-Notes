@@ -13,13 +13,17 @@ tags:
   - "模式坍缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_alignment/too_correct_to_learn_reinforcement_learning_on_saturated_reasoning_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/too_correct_to_learn_reinforcement_learning_on_saturated_reasoning_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Too Correct to Learn: Reinforcement Learning on Saturated Reasoning Data
 
 **会议**: ACL2026  
 **arXiv**: [2604.18493](https://arxiv.org/abs/2604.18493)  
 **代码**: 待确认  
 **领域**: LLM对齐 / LLM推理强化学习  
-**关键词**: 饱和推理数据, GRPO, CUTS, 探索多样性, 模式坍缩
+**关键词**: 饱和推理数据, GRPO, CUTS, 探索多样性, 模式坍缩  
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/too_correct_to_learn_reinforcement_learning_on_saturated_reasoning_data/](https://papernotes.org/ACL2026/llm_alignment/too_correct_to_learn_reinforcement_learning_on_saturated_reasoning_data/)  
 
 ## 一句话总结
 这篇论文指出强推理模型在“太容易、几乎全对”的训练集上做 GRPO 会因为组内奖励方差消失而停止学习，并提出 Mixed-CUTS 用受限 Top-K 均匀采样混合标准 rollout，重新制造有意义的探索差异，在 Qwen3-4B 上把 AIME25 Pass@1 相比标准 GRPO 提高 15.1%。

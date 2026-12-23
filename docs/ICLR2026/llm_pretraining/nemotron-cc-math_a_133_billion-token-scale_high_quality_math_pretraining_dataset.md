@@ -13,6 +13,9 @@ tags:
   - "数据清洗"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/nemotron-cc-math_a_133_billion-token-scale_high_quality_math_pretraining_dataset/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/nemotron-cc-math_a_133_billion-token-scale_high_quality_math_pretraining_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nemotron-CC-Math: A 133 Billion-Token-Scale High Quality Math Pretraining Dataset
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [NVIDIA-NeMo/Curator (tutorials/math)](https://github.com/NVIDIA-NeMo/Curator/tree/main/tutorials/math) · [数据集](https://huggingface.co/datasets/nvidia/Nemotron-CC-Math-v1)  
 **领域**: LLM 预训练数据 / 数学语料构建  
 **关键词**: 数学预训练语料, Common Crawl, HTML 抽取, LaTeX 标准化, 数据清洗  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/nemotron-cc-math_a_133_billion-token-scale_high_quality_math_pretraining_dataset/](https://papernotes.org/ICLR2026/llm_pretraining/nemotron-cc-math_a_133_billion-token-scale_high_quality_math_pretraining_dataset/)  
 
 ## 一句话总结
 用「lynx 布局渲染 + 轻量 LLM 清洗」的领域无关流水线，从 Common Crawl 中可靠抽取并标准化数学/代码内容，构建出迄今最高质量的开源数学预训练语料 Nemotron-CC-Math（133B token），在数学、代码、通用知识任务上全面超越 FineMath、MegaMath、OpenWebMath。

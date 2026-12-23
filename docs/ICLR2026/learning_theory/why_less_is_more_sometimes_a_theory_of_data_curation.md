@@ -14,13 +14,17 @@ tags:
   - "随机矩阵理论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/why_less_is_more_sometimes_a_theory_of_data_curation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/why_less_is_more_sometimes_a_theory_of_data_curation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Less is More (Sometimes): A Theory of Data Curation
 
 **会议**: ICLR 2026  
 **论文**: [OpenReview](https://openreview.net/forum?id=why_less_is_more_sometimes_a_theory_of_data_curation)（⚠️ 链接以原文为准）  
 **代码**: 无  
 **领域**: 学习理论 / 数据筛选 / 高维统计  
-**关键词**: 数据筛选, 缩放定律, 相变分析, 模型崩溃, 随机矩阵理论
+**关键词**: 数据筛选, 缩放定律, 相变分析, 模型崩溃, 随机矩阵理论  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/why_less_is_more_sometimes_a_theory_of_data_curation/](https://papernotes.org/ICLR2026/learning_theory/why_less_is_more_sometimes_a_theory_of_data_curation/)  
 
 ## 一句话总结
 本文用高维二分类 + 随机矩阵理论，给"保留难样本 / 保留易样本 / 全量训练"这几种数据筛选策略推出了**精确的测试误差缩放曲线**，并证明"less is more"（小而精的数据更好）只在「数据充足 + 生成器足够强」这一个象限里成立，从理论上统一解释了 LIMO / s1 等方法为何有效、又为何在最难题上反而"more is more"。

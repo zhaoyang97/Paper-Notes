@@ -13,6 +13,9 @@ tags:
   - "在线模型切换"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_efficiency/oserve_accelerating_llm_serving_via_spatial-temporal_workload_orchestration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/oserve_accelerating_llm_serving_via_spatial-temporal_workload_orchestration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OServe: Accelerating LLM Serving via Spatial-Temporal Workload Orchestration
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: LLM 效率 / 推理服务系统  
 **关键词**: LLM 推理服务, 异构部署, 流网络调度, 工作负载预测, 在线模型切换  
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/oserve_accelerating_llm_serving_via_spatial-temporal_workload_orchestration/](https://papernotes.org/ICML2026/llm_efficiency/oserve_accelerating_llm_serving_via_spatial-temporal_workload_orchestration/)  
 
 ## 一句话总结
 OServe 把 LLM 服务的「资源分配 + 并行策略 + 请求路由」联合建模为流网络上的双层最大流问题，配合 LSTM 工作负载预测和基于 GPU 互联的 ad hoc 模型切换，应对真实流量在空间（不同请求类型）和时间（成分随时刻变化）两个维度的异质性，端到端 P99 延迟和吞吐相比 vLLM 平均提升 1.5×、最大 2×。

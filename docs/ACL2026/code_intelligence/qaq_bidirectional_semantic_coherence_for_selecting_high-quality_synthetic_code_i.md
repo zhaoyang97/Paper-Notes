@@ -13,13 +13,17 @@ tags:
   - "模型分歧"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/code_intelligence/qaq_bidirectional_semantic_coherence_for_selecting_high-quality_synthetic_code_i/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/qaq_bidirectional_semantic_coherence_for_selecting_high-quality_synthetic_code_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QAQ: Bidirectional Semantic Coherence for Selecting High-Quality Synthetic Code Instructions
 
 **会议**: ACL2026  
 **arXiv**: [2603.12165](https://arxiv.org/abs/2603.12165)  
 **代码**: 未开源  
 **领域**: 代码智能 / 合成数据筛选  
-**关键词**: 合成代码指令, 数据选择, 反向互信息, 困难样本, 模型分歧
+**关键词**: 合成代码指令, 数据选择, 反向互信息, 困难样本, 模型分歧  
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/qaq_bidirectional_semantic_coherence_for_selecting_high-quality_synthetic_code_i/](https://papernotes.org/ACL2026/code_intelligence/qaq_bidirectional_semantic_coherence_for_selecting_high-quality_synthetic_code_i/)  
 
 ## 一句话总结
 QAQ 从“答案能否反推出问题”的反向语义一致性出发，用分层 RMI 与强弱模型分歧筛选合成代码指令，只用 25% WarriorCoder 数据就接近全量训练，并显著优于 IFD 等传统数据选择指标。

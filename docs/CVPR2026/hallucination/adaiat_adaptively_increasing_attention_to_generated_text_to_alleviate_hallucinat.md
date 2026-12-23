@@ -13,13 +13,17 @@ tags:
   - "免训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/hallucination/adaiat_adaptively_increasing_attention_to_generated_text_to_alleviate_hallucinat/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/adaiat_adaptively_increasing_attention_to_generated_text_to_alleviate_hallucinat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaIAT: Adaptively Increasing Attention to Generated Text to Alleviate Hallucinations in LVLM
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhong_AdaIAT_Adaptively_Increasing_Attention_to_Generated_Text_to_Alleviate_Hallucinations_CVPR_2026_paper.html)  
 **代码**: https://github.com/XianguiKang/AdaIAT.git  
 **领域**: 多模态VLM / 幻觉缓解  
-**关键词**: LVLM幻觉, 注意力干预, 自适应解码, 生成文本注意力, 免训练
+**关键词**: LVLM幻觉, 注意力干预, 自适应解码, 生成文本注意力, 免训练  
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/adaiat_adaptively_increasing_attention_to_generated_text_to_alleviate_hallucinat/](https://papernotes.org/CVPR2026/hallucination/adaiat_adaptively_increasing_attention_to_generated_text_to_alleviate_hallucinat/)  
 
 ## 一句话总结
 针对"放大图像注意力虽能压幻觉、却让模型重复啰嗦"的痛点，本文发现真实物体 token 比幻觉 token 对**已生成文本** $T_p$ 的注意力更高，于是改为增大对 $T_p$ 的注意力（IAT），并进一步用逐层阈值控制"何时干预"、用逐头放大矩阵控制"放大多少"（AdaIAT），在 LLaVA-1.5/Janus-Pro/Qwen2.5-VL 上把幻觉率（CS/CI）显著降低的同时几乎不损失文本多样性。

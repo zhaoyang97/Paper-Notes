@@ -13,12 +13,16 @@ tags:
   - "生物标记物发现"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/infosem_a_deep_generative_model_with_informative_priors_for_gene_regulatory_netw/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/infosem_a_deep_generative_model_with_informative_priors_for_gene_regulatory_netw/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfoSEM: A Deep Generative Model with Informative Priors for Gene Regulatory Network Inference
 
 **会议**: ICML2025  
 **arXiv**: [2503.04483](https://arxiv.org/abs/2503.04483)  
 **领域**: 图像生成  
-**关键词**: 基因调控网络, 无监督生成模型, 文本嵌入先验, 变分推断, 生物标记物发现
+**关键词**: 基因调控网络, 无监督生成模型, 文本嵌入先验, 变分推断, 生物标记物发现  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/infosem_a_deep_generative_model_with_informative_priors_for_gene_regulatory_netw/](https://papernotes.org/ICML2025/image_generation/infosem_a_deep_generative_model_with_informative_priors_for_gene_regulatory_netw/)  
 
 ## 一句话总结
 提出InfoSEM——无监督生成框架利用文本基因嵌入作为信息先验推断基因调控网络(GRN)：无需GT标签即超越监督方法38.5%，有标签作为额外先验时再提11.1%，同时发现现有监督方法学到的是基因特定偏差而非真正的调控机制。

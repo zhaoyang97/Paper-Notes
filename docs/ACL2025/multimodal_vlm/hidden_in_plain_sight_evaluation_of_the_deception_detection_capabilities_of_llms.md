@@ -13,13 +13,17 @@ tags:
   - "推理策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/hidden_in_plain_sight_evaluation_of_the_deception_detection_capabilities_of_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/hidden_in_plain_sight_evaluation_of_the_deception_detection_capabilities_of_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hidden in Plain Sight: Evaluation of the Deception Detection Capabilities of LLMs in Multimodal Settings
 
 **会议**: ACL 2025  
 **arXiv**: [2506.09424](https://arxiv.org/abs/2506.09424)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 欺骗检测, 大语言模型, 多模态, 零样本/少样本, 推理策略
+**关键词**: 欺骗检测, 大语言模型, 多模态, 零样本/少样本, 推理策略  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/hidden_in_plain_sight_evaluation_of_the_deception_detection_capabilities_of_llms/](https://papernotes.org/ACL2025/multimodal_vlm/hidden_in_plain_sight_evaluation_of_the_deception_detection_capabilities_of_llms/)  
 
 ## 一句话总结
 

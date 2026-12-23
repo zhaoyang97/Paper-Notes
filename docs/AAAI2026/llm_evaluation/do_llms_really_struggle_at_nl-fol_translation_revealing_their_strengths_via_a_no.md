@@ -14,13 +14,17 @@ tags:
   - "语义理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_evaluation/do_llms_really_struggle_at_nl-fol_translation_revealing_their_strengths_via_a_no/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_evaluation/do_llms_really_struggle_at_nl-fol_translation_revealing_their_strengths_via_a_no/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do LLMs Really Struggle at NL-FOL Translation? Revealing Their Strengths via a Novel Benchmarking Strategy
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.11816](https://arxiv.org/abs/2511.11816)  
 **代码**: [dslab-uniud/NL-FOL-LT](https://github.com/dslab-uniud/NL-FOL-LT)  
 **领域**: 自然语言处理 / 形式化逻辑推理  
-**关键词**: NL-FOL翻译, 自动形式化, 一阶逻辑, LLM评估, benchmark, 语义理解
+**关键词**: NL-FOL翻译, 自动形式化, 一阶逻辑, LLM评估, benchmark, 语义理解  
+**网页版**: [https://papernotes.org/AAAI2026/llm_evaluation/do_llms_really_struggle_at_nl-fol_translation_revealing_their_strengths_via_a_no/](https://papernotes.org/AAAI2026/llm_evaluation/do_llms_really_struggle_at_nl-fol_translation_revealing_their_strengths_via_a_no/)  
 
 ## 一句话总结
 

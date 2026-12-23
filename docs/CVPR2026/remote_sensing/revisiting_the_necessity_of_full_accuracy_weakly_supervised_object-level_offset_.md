@@ -13,13 +13,17 @@ tags:
   - "域适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/revisiting_the_necessity_of_full_accuracy_weakly_supervised_object-level_offset_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/revisiting_the_necessity_of_full_accuracy_weakly_supervised_object-level_offset_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting the Necessity of Full Accuracy: Weakly Supervised Object-Level Offset Correction for Misaligned Building Labels
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Revisiting_the_Necessity_of_Full_Accuracy_Weakly_Supervised_Object-Level_Offset_CVPR_2026_paper.html)  
 **代码**: https://github.com/dayunyan/OMAF-Building-Alignment  
 **领域**: 遥感 / 语义分割  
-**关键词**: 建筑物提取, 标签错位校正, 弱监督, 实例级偏移, 域适应
+**关键词**: 建筑物提取, 标签错位校正, 弱监督, 实例级偏移, 域适应  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/revisiting_the_necessity_of_full_accuracy_weakly_supervised_object-level_offset_/](https://papernotes.org/CVPR2026/remote_sensing/revisiting_the_necessity_of_full_accuracy_weakly_supervised_object-level_offset_/)  
 
 ## 一句话总结
 针对 Google Earth 图像缺乏正射校正导致的建筑物足迹标签与屋顶位置错位问题，本文提出 OMAF 框架：先用边缘+方差约束的可微自对齐估出实例级偏移，再用极少量人工先验做贝叶斯置信度筛选，最后训练一个偏移回归网络把噪声伪标签蒸馏成干净的校正标签，使各类分割模型的 mIoU 最高提升 40.6%。

@@ -13,13 +13,17 @@ tags:
   - "step-level GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/computerrl_scaling_end-to-end_online_reinforcement_learning_for_computer_use_age/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/computerrl_scaling_end-to-end_online_reinforcement_learning_for_computer_use_age/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ComputerRL: Scaling End-to-End Online Reinforcement Learning for Computer Use Agents
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=oEVfNf0w4B](https://openreview.net/forum?id=oEVfNf0w4B)  
 **代码**: https://github.com/THUDM/ComputerRL  
 **领域**: 强化学习 / 计算机使用智能体 / GUI Agent  
-**关键词**: 端到端在线 RL、API-GUI、桌面智能体、熵坍缩、step-level GRPO
+**关键词**: 端到端在线 RL、API-GUI、桌面智能体、熵坍缩、step-level GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/computerrl_scaling_end-to-end_online_reinforcement_learning_for_computer_use_age/](https://papernotes.org/ICLR2026/reinforcement_learning/computerrl_scaling_end-to-end_online_reinforcement_learning_for_computer_use_age/)  
 
 ## 一句话总结
 ComputerRL 提出一个面向桌面计算机使用智能体的端到端在线 RL 框架：用 API-GUI 范式把程序化 API 调用和人类式 GUI 操作统一进同一动作空间，搭起可并发上千个虚拟桌面的分布式异步 RL 基础设施，再用 Entropulse（RL 与 SFT 交替）对抗长训练中的熵坍缩，最终让 9B 的 GLM-ComputerRL 在 OSWorld 上拿到 48.9% 的成功率，超过 OpenAI CUA o3、UI-TARS-1.5、Claude 4 等更大的闭源/开源智能体。

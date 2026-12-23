@@ -13,13 +13,17 @@ tags:
   - "Lipschitz连续"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/video_generation/accelerating_training_of_autoregressive_video_generation_models_via_local_optimi/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/video_generation/accelerating_training_of_autoregressive_video_generation_models_via_local_optimi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerating Training of Autoregressive Video Generation Models via Local Optimization with Representation Continuity
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.07402](https://arxiv.org/abs/2604.07402)  
 **代码**: 无  
 **领域**: 视频生成  
-**关键词**: 自回归视频生成, 训练加速, 局部优化, 表示连续性, Lipschitz连续
+**关键词**: 自回归视频生成, 训练加速, 局部优化, 表示连续性, Lipschitz连续  
+**网页版**: [https://papernotes.org/ACL2026/video_generation/accelerating_training_of_autoregressive_video_generation_models_via_local_optimi/](https://papernotes.org/ACL2026/video_generation/accelerating_training_of_autoregressive_video_generation_models_via_local_optimi/)  
 
 ## 一句话总结
 提出 Local Optimization + Representation Continuity (ReCo) 训练策略，通过在局部窗口内优化并约束隐状态的平滑过渡，实现自回归视频生成模型训练速度提升 2 倍且不牺牲生成质量。

@@ -13,13 +13,17 @@ tags:
   - "可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/audio_speech/sparse_autoencoders_for_interpretable_emotion_control_in_text-to-speech/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/sparse_autoencoders_for_interpretable_emotion_control_in_text-to-speech/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparse Autoencoders for Interpretable Emotion Control in Text-to-Speech
 
 **会议**: ICML 2026  
 **arXiv**: [2606.01479](https://arxiv.org/abs/2606.01479)  
 **代码**: 有 (GitHub-Demo 链接)  
 **领域**: 音频/语音 (TTS 可控生成 + 可解释性)  
-**关键词**: 稀疏自编码器, 情感可控 TTS, 激活引导, 语义骨干, 可解释性
+**关键词**: 稀疏自编码器, 情感可控 TTS, 激活引导, 语义骨干, 可解释性  
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/sparse_autoencoders_for_interpretable_emotion_control_in_text-to-speech/](https://papernotes.org/ICML2026/audio_speech/sparse_autoencoders_for_interpretable_emotion_control_in_text-to-speech/)  
 
 ## 一句话总结
 作者在 LLM-based TTS（IndexTTS2）的语义骨干残差流上训练 Top-k 稀疏自编码器（SAE），用"句级激活率差"挑出少量与目标情感强相关的稀疏潜在特征，推理时只对这几个特征做加/减干预，就能在不动主干参数的前提下实现可解释的双向情感诱导与抑制，效果优于全局均值差引导和现有 TTS 基线。

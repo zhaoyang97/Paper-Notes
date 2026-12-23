@@ -13,13 +13,17 @@ tags:
   - "Human-in-the-Loop"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/robotics/robot-gated_interactive_imitation_learning_with_adaptive_intervention_mechanism/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/robotics/robot-gated_interactive_imitation_learning_with_adaptive_intervention_mechanism/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robot-Gated Interactive Imitation Learning with Adaptive Intervention Mechanism
 
 **会议**: ICML2025  
 **arXiv**: [2506.09176](https://arxiv.org/abs/2506.09176)  
 **代码**: [metadriverse/AIM](https://github.com/metadriverse/AIM)  
 **领域**: 模仿学习 / 交互式模仿学习  
-**关键词**: Interactive Imitation Learning, Robot-Gated Intervention, Proxy Q-function, Adaptive Mechanism, Human-in-the-Loop
+**关键词**: Interactive Imitation Learning, Robot-Gated Intervention, Proxy Q-function, Adaptive Mechanism, Human-in-the-Loop  
+**网页版**: [https://papernotes.org/ICML2025/robotics/robot-gated_interactive_imitation_learning_with_adaptive_intervention_mechanism/](https://papernotes.org/ICML2025/robotics/robot-gated_interactive_imitation_learning_with_adaptive_intervention_mechanism/)  
 
 ## 一句话总结
 

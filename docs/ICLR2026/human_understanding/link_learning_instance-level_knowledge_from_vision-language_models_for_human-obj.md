@@ -14,6 +14,9 @@ tags:
   - "几何编码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/link_learning_instance-level_knowledge_from_vision-language_models_for_human-obj/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/link_learning_instance-level_knowledge_from_vision-language_models_for_human-obj/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LINK: Learning Instance-level Knowledge from Vision-Language Models for Human-Object Interaction Detection
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 人体理解 / Human-Object Interaction Detection  
 **关键词**: HOI 检测, 视觉-语言模型, 知识蒸馏, 零样本, 开放词表, 几何编码  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/link_learning_instance-level_knowledge_from_vision-language_models_for_human-obj/](https://papernotes.org/ICLR2026/human_understanding/link_learning_instance-level_knowledge_from_vision-language_models_for_human-obj/)  
 
 ## 一句话总结
 LINK 用一个"几何编码器 + VLM 链接解码器"的即插即用两阶段 HOI 检测框架，再叠加一套师生范式的渐进式学习策略，把稀疏的 HOI 标注补成覆盖所有人-物对的稠密监督，从而在全监督、零样本、开放词表三种设定上同时拿到 SOTA。

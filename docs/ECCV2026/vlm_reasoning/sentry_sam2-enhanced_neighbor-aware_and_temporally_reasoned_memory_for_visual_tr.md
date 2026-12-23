@@ -13,6 +13,9 @@ tags:
   - "零样本跟踪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/vlm_reasoning/sentry_sam2-enhanced_neighbor-aware_and_temporally_reasoned_memory_for_visual_tr/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_reasoning/sentry_sam2-enhanced_neighbor-aware_and_temporally_reasoned_memory_for_visual_tr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SENTRY: SAM2-Enhanced Neighbor-Aware and Temporally Reasoned Memory for Visual Tracking
 
 **会议**: ECCV 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [Project Page](https://hamadya.github.io/SENTRY/)  
 **代码**: 有 ([https://github.com/hamadya/SENTRY](https://github.com/hamadya/SENTRY))  
 **领域**: 视频理解  
-**关键词**: 视觉目标跟踪, SAM2, 记忆机制, 时序一致性, 零样本跟踪
+**关键词**: 视觉目标跟踪, SAM2, 记忆机制, 时序一致性, 零样本跟踪  
+**网页版**: [https://papernotes.org/ECCV2026/vlm_reasoning/sentry_sam2-enhanced_neighbor-aware_and_temporally_reasoned_memory_for_visual_tr/](https://papernotes.org/ECCV2026/vlm_reasoning/sentry_sam2-enhanced_neighbor-aware_and_temporally_reasoned_memory_for_visual_tr/)  
 
 ## 一句话总结
 SENTRY是一个免训练、即插即用的"写前精炼"(refine-before-write)模块，在SAM2系列跟踪器写入记忆前用短时域循环一致性验证每个候选掩码的时序合理性，替代原有基于置信度的记忆更新机制，集成到五个强基线后在九个benchmark上一致提点，在LaSOT/LaSOText/GOT-10k/VOT20/VOT22/DiDi上达到零样本新SOTA，且SAM2-L版本在A100上仍保持32.8 FPS的实时速度。

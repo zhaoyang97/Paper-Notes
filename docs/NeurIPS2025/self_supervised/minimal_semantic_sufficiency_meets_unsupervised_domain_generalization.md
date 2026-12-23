@@ -13,13 +13,17 @@ tags:
   - "Fourier增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/self_supervised/minimal_semantic_sufficiency_meets_unsupervised_domain_generalization/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/minimal_semantic_sufficiency_meets_unsupervised_domain_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Minimal Semantic Sufficiency Meets Unsupervised Domain Generalization
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.15791](https://arxiv.org/abs/2509.15791)  
 **代码**: 待确认  
 **领域**: 自监督学习 / 域泛化  
-**关键词**: 无监督域泛化, 信息解纠缠, 语义充分性, 最小化, Fourier增强
+**关键词**: 无监督域泛化, 信息解纠缠, 语义充分性, 最小化, Fourier增强  
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/minimal_semantic_sufficiency_meets_unsupervised_domain_generalization/](https://papernotes.org/NeurIPS2025/self_supervised/minimal_semantic_sufficiency_meets_unsupervised_domain_generalization/)  
 
 ## 一句话总结
 MS-UDG 在无类别标签和域标签的条件下，通过信息解纠缠模块（IDM）将表征分解为语义和变异成分，配合最小语义充分性优化模块（SROM）最大化语义信息同时最小化变异干扰，在 PACS 上达 72.89% 准确率（+1.5% vs CycleMAE），理论证明最小充分语义表征最小化下游贝叶斯错误率。

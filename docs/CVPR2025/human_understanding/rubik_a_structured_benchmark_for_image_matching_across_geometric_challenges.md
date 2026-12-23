@@ -13,13 +13,17 @@ tags:
   - "nuScenes"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/rubik_a_structured_benchmark_for_image_matching_across_geometric_challenges/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/rubik_a_structured_benchmark_for_image_matching_across_geometric_challenges/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RUBIK: A Structured Benchmark for Image Matching across Geometric Challenges
 
 **会议**: CVPR 2025  
 **arXiv**: [2502.19955](https://arxiv.org/abs/2502.19955)  
 **代码**: 无（benchmark即将公开）  
 **领域**: 人体/场景理解  
-**关键词**: 图像匹配, 相机位姿估计, 基准测试, 几何难度, nuScenes
+**关键词**: 图像匹配, 相机位姿估计, 基准测试, 几何难度, nuScenes  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/rubik_a_structured_benchmark_for_image_matching_across_geometric_challenges/](https://papernotes.org/CVPR2025/human_understanding/rubik_a_structured_benchmark_for_image_matching_across_geometric_challenges/)  
 
 ## 一句话总结
 

@@ -14,6 +14,9 @@ tags:
   - "机器人操控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/bootstrap_dynamic-aware_3d_visual_representation_for_scalable_robot_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/bootstrap_dynamic-aware_3d_visual_representation_for_scalable_robot_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AFRO: Bootstrap Dynamic-Aware 3D Visual Representation for Scalable Robot Learning
 
 **会议**: CVPR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [项目主页](https://kolakivy.github.io/AFRO/)  
 **领域**: 图像分割  
 **关键词**: 3D表征学习, 动态感知, 逆动力学模型, 前向动力学模型, 扩散Transformer, 机器人操控  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/bootstrap_dynamic-aware_3d_visual_representation_for_scalable_robot_learning/](https://papernotes.org/CVPR2026/segmentation/bootstrap_dynamic-aware_3d_visual_representation_for_scalable_robot_learning/)  
 
 ## 一句话总结
 提出AFRO自监督3D视觉预训练框架，通过逆动力学模型（IDM）推断潜在动作、扩散Transformer前向动力学模型（FDM）预测未来特征、逆一致性约束保证时序对称性，在RH20T大规模数据上预训练后，MetaWorld 14任务平均成功率76.0%（vs DynaMo-3D 64.9%、PointMAE 63.9%），4个real-world任务也取得最优。

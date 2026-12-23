@@ -13,13 +13,17 @@ tags:
   - "Kaggle"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/coda-bench_can_code_agents_handle_data-intensive_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/coda-bench_can_code_agents_handle_data-intensive_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoDA-Bench: Can Code Agents Handle Data-Intensive Tasks?
 
 **会议**: ICML2026  
 **arXiv**: [2606.15300](https://arxiv.org/abs/2606.15300)  
 **代码**: https://github.com/ruc-datalab/CoDA-Bench （数据 https://huggingface.co/datasets/RUC-DataLab/CoDA-Bench ，主页 https://coda-bench.github.io/）  
 **领域**: LLM Agent / 代码智能体 / 评测基准  
-**关键词**: 代码智能体, 数据密集环境, 评测基准, 数据发现, Kaggle
+**关键词**: 代码智能体, 数据密集环境, 评测基准, 数据发现, Kaggle  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/coda-bench_can_code_agents_handle_data-intensive_tasks/](https://papernotes.org/ICML2026/llm_agent/coda-bench_can_code_agents_handle_data-intensive_tasks/)  
 
 ## 一句话总结
 CoDA-Bench 是第一个把"代码智能"和"数据智能"放在同一个数据密集 Linux 沙盒里联合评测的基准——智能体被丢进平均含 980 个文件的 Kaggle 生态环境里，必须先从一堆语义相似的干扰文件中自己找到对的数据、再写代码算出答案；结果连最强的 Mini-SWE-Agent (GPT-5.5) 也只有 61.1% 执行准确率，暴露出当前代码智能体严重缺乏自主数据发现能力。

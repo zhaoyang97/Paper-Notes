@@ -13,13 +13,17 @@ tags:
   - "世界知识一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/ref4d-videobench_four-dimensional_reference-based_evaluation_of_text-to-video_ge/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/ref4d-videobench_four-dimensional_reference-based_evaluation_of_text-to-video_ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ref4D-VideoBench: Four-Dimensional Reference-Based Evaluation of Text-to-Video Generative Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wei_Ref4D-VideoBench_Four-Dimensional_Reference-Based_Evaluation_of_Text-to-Video_Generative_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/TAILab-W/Ref4D-VideoBench  
 **领域**: 视频生成评测 / Benchmark  
-**关键词**: 文生视频评测, 参考视频, 多维度基准, 事件图对齐, 世界知识一致性
+**关键词**: 文生视频评测, 参考视频, 多维度基准, 事件图对齐, 世界知识一致性  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/ref4d-videobench_four-dimensional_reference-based_evaluation_of_text-to-video_ge/](https://papernotes.org/CVPR2026/video_generation/ref4d-videobench_four-dimensional_reference-based_evaluation_of_text-to-video_ge/)  
 
 ## 一句话总结
 针对现有文生视频（T2V）评测大多"无参考、只看 prompt"导致样本级失败无法归因的问题，本文提出 Ref4D-VideoBench：用 600 段真实参考视频作为结构化时空证据，沿语义对齐 / 运动一致 / 事件时序 / 世界知识四个维度设计 12 个可解释原子指标，在 8 个 T2V 模型上比无参考基线与人类评分的相关性高出一大截（如世界知识维 SRCC 0.847 vs 基线 ≤0.42）。

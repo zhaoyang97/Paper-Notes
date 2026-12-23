@@ -13,13 +13,17 @@ tags:
   - "security-by-design"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_agent/llm_agent_communication_protocol_lacp_requires_urgent_standardization_a_telecom-/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/llm_agent_communication_protocol_lacp_requires_urgent_standardization_a_telecom-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM Agent Communication Protocol (LACP) Requires Urgent Standardization: A Telecom-Inspired Protocol is Necessary
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.13821](https://arxiv.org/abs/2510.13821)  
 **代码**: 待确认  
 **领域**: LLM Agent  
-**关键词**: multi-agent communication, protocol standardization, agent interoperability, telecom-inspired design, security-by-design
+**关键词**: multi-agent communication, protocol standardization, agent interoperability, telecom-inspired design, security-by-design  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/llm_agent_communication_protocol_lacp_requires_urgent_standardization_a_telecom-/](https://papernotes.org/NeurIPS2025/llm_agent/llm_agent_communication_protocol_lacp_requires_urgent_standardization_a_telecom-/)  
 
 ## 一句话总结
 这篇 position paper 指出当前 LLM Agent 通信的碎片化生态类似早期网络的"协议战争"，提出受电信标准化启发的三层协议 LACP（语义层、事务层、传输层），强调安全内建、事务完整性和语义互操作性对多智能体系统至关重要。

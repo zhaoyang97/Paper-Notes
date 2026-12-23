@@ -13,13 +13,17 @@ tags:
   - "光照感知掩码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/learning_latent_proxies_for_controllable_single-image_relighting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/learning_latent_proxies_for_controllable_single-image_relighting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Latent Proxies for Controllable Single-Image Relighting
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.15555](https://arxiv.org/abs/2603.15555)  
 **代码**: 无  
 **领域**: 图像重光照 / 扩散模型  
-**关键词**: 单图重光照, PBR 先验, 潜在代理编码器, DPO 后训练, 光照感知掩码
+**关键词**: 单图重光照, PBR 先验, 潜在代理编码器, DPO 后训练, 光照感知掩码  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/learning_latent_proxies_for_controllable_single-image_relighting/](https://papernotes.org/CVPR2026/image_generation/learning_latent_proxies_for_controllable_single-image_relighting/)  
 
 ## 一句话总结
 

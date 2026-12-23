@@ -13,6 +13,9 @@ tags:
   - "端到端"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/captionformer_unified_segmentation_tracking_and_captioning_for_spatio-temporal_o/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/captionformer_unified_segmentation_tracking_and_captioning_for_spatio-temporal_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CaptionFormer: Unified Segmentation, Tracking, and Captioning for Spatio-Temporal Objects
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://www.gabriel.fiastre.fr/captionformer/  
 **领域**: 视频理解  
 **关键词**: 密集视频物体描述, 视频实例分割, 多目标跟踪, VLM合成数据, 端到端  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/captionformer_unified_segmentation_tracking_and_captioning_for_spatio-temporal_o/](https://papernotes.org/CVPR2026/video_understanding/captionformer_unified_segmentation_tracking_and_captioning_for_spatio-temporal_o/)  
 
 ## 一句话总结
 针对密集视频物体描述（DVOC）缺少 object 级标注数据的痛点，本文用 VLM（Gemini 2.0 Flash）在画了 bounding box 的视频上自动生成 object 级字幕，把 LVIS/LV-VIS 扩成首个带 (mask, box, category, caption) 四元组的 DVOC 训练集（LVISCap / LV-VISCap），并训练 CaptionFormer——首个端到端联合「分割+检测+跟踪+描述」每条物体轨迹的模型，在 VidSTG/VLN/BenSMOT 三个 benchmark 上刷新 SOTA。

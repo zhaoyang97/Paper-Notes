@@ -14,13 +14,17 @@ tags:
   - "ROI 提示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/picosam3_real-time_in-sensor_region-of-interest_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/picosam3_real-time_in-sensor_region-of-interest_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PicoSAM3: Real-Time In-Sensor Region-of-Interest Segmentation
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.11917](https://arxiv.org/abs/2603.11917)  
 **代码**: [GitHub](https://github.com/pbonazzi/picosam3)  
 **领域**: 分割 / 边缘部署  
-**关键词**: 传感器内计算, SAM 蒸馏, INT8 量化, 轻量分割, Sony IMX500, ROI 提示
+**关键词**: 传感器内计算, SAM 蒸馏, INT8 量化, 轻量分割, Sony IMX500, ROI 提示  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/picosam3_real-time_in-sensor_region-of-interest_segmentation/](https://papernotes.org/CVPR2025/segmentation/picosam3_real-time_in-sensor_region-of-interest_segmentation/)  
 
 ## 一句话总结
 PicoSAM3 是一个 1.3M 参数的超轻量可提示分割模型，通过 ROI 隐式提示编码、密集 CNN 架构（无 Transformer）、SAM3 知识蒸馏和 INT8 量化，在 COCO 上达 65.45% mIoU，并实现在 Sony IMX500 视觉传感器上 11.82ms 实时推理。

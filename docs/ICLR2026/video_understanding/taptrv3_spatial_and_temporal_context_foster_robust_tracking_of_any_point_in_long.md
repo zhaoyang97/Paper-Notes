@@ -13,13 +13,17 @@ tags:
   - "可见性建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/taptrv3_spatial_and_temporal_context_foster_robust_tracking_of_any_point_in_long/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/taptrv3_spatial_and_temporal_context_foster_robust_tracking_of_any_point_in_long/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TAPTRv3: Spatial and Temporal Context Foster Robust Tracking of Any Point in Long Video
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=N3WAcxTX6J](https://openreview.net/forum?id=N3WAcxTX6J)  
 **代码**: 待发布  
 **领域**: 视频理解 / 点跟踪  
-**关键词**: 长视频点跟踪、Tracking Any Point、空间上下文、长时注意力、可见性建模
+**关键词**: 长视频点跟踪、Tracking Any Point、空间上下文、长时注意力、可见性建模  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/taptrv3_spatial_and_temporal_context_foster_robust_tracking_of_any_point_in_long/](https://papernotes.org/ICLR2026/video_understanding/taptrv3_spatial_and_temporal_context_foster_robust_tracking_of_any_point_in_long/)  
 
 ## 一句话总结
 TAPTRv3 面向长视频中的任意点跟踪，在 TAPTRv2 的 DETR-like 点查询框架上引入空间上下文交叉注意力、可见性感知长时注意力和 scene cut 触发式全局匹配，使模型在长序列、遮挡和镜头切换下显著减少特征漂移并刷新多项 TAP benchmark 结果。

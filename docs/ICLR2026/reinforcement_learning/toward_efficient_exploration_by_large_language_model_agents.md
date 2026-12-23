@@ -13,12 +13,16 @@ tags:
   - "LLM 智能体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/toward_efficient_exploration_by_large_language_model_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/toward_efficient_exploration_by_large_language_model_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Efficient Exploration by Large Language Model Agents
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=M3vwnscpL2](https://openreview.net/forum?id=M3vwnscpL2)  
 **领域**: 强化学习 / LLM Agent  
-**关键词**: 高效探索, 后验采样, Thompson 采样, PSRL, LLM 智能体
+**关键词**: 高效探索, 后验采样, Thompson 采样, PSRL, LLM 智能体  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/toward_efficient_exploration_by_large_language_model_agents/](https://papernotes.org/ICLR2026/reinforcement_learning/toward_efficient_exploration_by_large_language_model_agents/)  
 
 ## 一句话总结
 与其设计新的 LLM 智能体架构去隐式地"涌现"探索能力，本文主张直接用 LLM 显式实现一个已被理论证明探索高效的经典 RL 算法——后验采样强化学习（PSRL），把它的三个核心步骤分别外包给三个 LLM，在 bandit、tabular MDP 以及 Wordle/组合锁这类纯自然语言任务上都拿到了远超主流 LLM 智能体基线的累积遗憾曲线。

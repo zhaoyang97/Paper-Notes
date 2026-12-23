@@ -13,13 +13,17 @@ tags:
   - "无训练框架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/a_multi-agent_perception-action_alliance_for_efficient_long_video_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/a_multi-agent_perception-action_alliance_for_efficient_long_video_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Multi-Agent Perception-Action Alliance for Efficient Long Video Reasoning
 
 **会议**: CVPR2026  
 **arXiv**: [2603.14052](https://arxiv.org/abs/2603.14052)  
 **代码**: [git-disl/A4VL](https://github.com/git-disl/A4VL)  
 **领域**: 视频理解  
-**关键词**: 长视频推理, 多智能体协作, 视频问答, 感知-行动探索, 无训练框架
+**关键词**: 长视频推理, 多智能体协作, 视频问答, 感知-行动探索, 无训练框架  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/a_multi-agent_perception-action_alliance_for_efficient_long_video_reasoning/](https://papernotes.org/CVPR2026/vlm_reasoning/a_multi-agent_perception-action_alliance_for_efficient_long_video_reasoning/)  
 
 ## 一句话总结
 

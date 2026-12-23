@@ -14,6 +14,9 @@ tags:
   - "算法基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/code_intelligence/algoveri_an_aligned_benchmark_for_verified_code_generation_on_classical_algorith/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/code_intelligence/algoveri_an_aligned_benchmark_for_verified_code_generation_on_classical_algorith/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AlgoVeri: An Aligned Benchmark for Verified Code Generation on Classical Algorithms
 
 **会议**: ICML 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: https://github.com/haoyuzhao123/algoveri  
 **领域**: 代码智能 / 形式化验证 / Verified Code Generation  
 **关键词**: verified code generation、形式化验证、Dafny、Verus、Lean、算法基准  
+**网页版**: [https://papernotes.org/ICML2026/code_intelligence/algoveri_an_aligned_benchmark_for_verified_code_generation_on_classical_algorith/](https://papernotes.org/ICML2026/code_intelligence/algoveri_an_aligned_benchmark_for_verified_code_generation_on_classical_algorith/)  
 
 ## 一句话总结
 AlgoVeri 构建了一个跨 Dafny、Verus、Lean 严格对齐的经典算法 verified code generation 基准，显示当前 LLM 在复杂全局不变量、系统级约束和显式证明搜索上仍有巨大缺口，尤其是 Lean 与 Verus 的成功率远低于 Dafny。

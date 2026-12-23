@@ -13,13 +13,17 @@ tags:
   - "dense captioning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/dynrefer_delving_into_region-level_multimodal_tasks_via_dynamic_resolution/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/dynrefer_delving_into_region-level_multimodal_tasks_via_dynamic_resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DynRefer: Delving into Region-level Multimodal Tasks via Dynamic Resolution
 
 **会议**: CVPR 2025  
 **arXiv**: [2405.16071](https://arxiv.org/abs/2405.16071)  
 **代码**: [https://github.com/callsys/DynRefer](https://github.com/callsys/DynRefer)  
 **领域**: 多模态VLM  
-**关键词**: 区域级理解、动态分辨率、多视图融合、人眼注视仿生、dense captioning
+**关键词**: 区域级理解、动态分辨率、多视图融合、人眼注视仿生、dense captioning  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/dynrefer_delving_into_region-level_multimodal_tasks_via_dynamic_resolution/](https://papernotes.org/CVPR2025/multimodal_vlm/dynrefer_delving_into_region-level_multimodal_tasks_via_dynamic_resolution/)  
 
 ## 一句话总结
 模拟人眼"注视+扫视"的动态分辨率机制，围绕目标区域构建多层嵌套视图并在训练时随机采样、推理时根据任务或图像先验选择性组合，以 4.2B 参数在区域描述、属性检测、密集描述等任务上全面超越 7B+ 模型。

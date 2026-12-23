@@ -13,13 +13,17 @@ tags:
   - "网页导航"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_agent/guicourse_from_general_vision_language_model_to_versatile_gui_agent/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/guicourse_from_general_vision_language_model_to_versatile_gui_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GUICourse: From General Vision Language Model to Versatile GUI Agent
 
 **会议**: ACL 2025  
 **arXiv**: [2406.11317](https://arxiv.org/abs/2406.11317)  
 **代码**: [https://github.com/RUCBM/GUICourse](https://github.com/RUCBM/GUICourse)  
 **领域**: LLM Agent  
-**关键词**: GUI Agent, Vision Language Model, OCR与定位, 数据驱动, 网页导航
+**关键词**: GUI Agent, Vision Language Model, OCR与定位, 数据驱动, 网页导航  
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/guicourse_from_general_vision_language_model_to_versatile_gui_agent/](https://papernotes.org/ACL2025/llm_agent/guicourse_from_general_vision_language_model_to_versatile_gui_agent/)  
 
 ## 一句话总结
 本文提出GUICourse——一套用于从通用视觉语言模型（VLM）训练多功能GUI代理的数据集系列（GUIEnv/GUIAct/GUIChat），通过两阶段训练流程先增强OCR和定位能力、再注入GUI知识，使得3.1B参数的小模型也能在网页和手机GUI导航任务上取得有效表现。

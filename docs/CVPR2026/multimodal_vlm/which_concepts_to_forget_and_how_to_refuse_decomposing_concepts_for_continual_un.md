@@ -13,13 +13,17 @@ tags:
   - "选择性知识删除"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/which_concepts_to_forget_and_how_to_refuse_decomposing_concepts_for_continual_un/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/which_concepts_to_forget_and_how_to_refuse_decomposing_concepts_for_continual_un/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Which Concepts to Forget and How to Refuse? Decomposing Concepts for Continual Unlearning in Large Vision-Language Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.21484](https://arxiv.org/abs/2603.21484)  
 **代码**: 无  
 **领域**: 多模态VLM / 机器遗忘  
-**关键词**: 持续遗忘, 大视觉语言模型, 概念分解, 拒绝专家混合, 选择性知识删除
+**关键词**: 持续遗忘, 大视觉语言模型, 概念分解, 拒绝专家混合, 选择性知识删除  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/which_concepts_to_forget_and_how_to_refuse_decomposing_concepts_for_continual_un/](https://papernotes.org/CVPR2026/multimodal_vlm/which_concepts_to_forget_and_how_to_refuse_decomposing_concepts_for_continual_un/)  
 
 ## 一句话总结
 本文提出CORE(COncept-aware REfuser)，一个面向大视觉语言模型(LVLM)持续遗忘的框架：通过将待删除的视觉-语言对分解为细粒度的视觉属性和文本意图概念，使用概念调制器识别需要拒绝的概念组合，再通过混合拒绝专家(refusers)生成概念对齐的拒绝回复，在16个连续遗忘任务上实现了90.67% CRR和88.02% AR的最佳遗忘-保留权衡。

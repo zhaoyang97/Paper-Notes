@@ -13,6 +13,9 @@ tags:
   - "隐状态表征"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/hista_and_numca_estimate_state_value_effectively_for_llm_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/hista_and_numca_estimate_state_value_effectively_for_llm_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hista and Numca: Estimate State Value Effectively for LLM Reinforcement Learning
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/VOXXXX1874/Hista  
 **领域**: 强化学习 / LLM 后训练 / 信用分配  
 **关键词**: LLM RL, GRPO, 状态价值估计, Hindsight, 隐状态表征  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/hista_and_numca_estimate_state_value_effectively_for_llm_reinforcement_learning/](https://papernotes.org/ICML2026/reinforcement_learning/hista_and_numca_estimate_state_value_effectively_for_llm_reinforcement_learning/)  
 
 ## 一句话总结
 本文先用一个新建的 State Value Estimation Benchmark (SVEB) 实证 PPO critic 在 LLM RL 里几乎完全退化为 GRPO 的组均奖励 baseline，再提出两种以"无须额外 rollout、几乎零额外算力"为目标的状态价值估计方法 —— Numca 用数字 milestone 把数学推理重写为目标条件 RL 做信用分配，Hista 用 LLM 末层隐状态 + MinDistance 做概率加权奖励平均 —— 在五大类 SVEB 子集都把 MAE 降到 GRPO/PPO 之下，并让 DAPO/CSIPO 等强算法在多个数学基准上拿到一致提升。

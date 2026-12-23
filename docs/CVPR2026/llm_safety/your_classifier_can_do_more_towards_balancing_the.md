@@ -13,13 +13,17 @@ tags:
   - "generation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/your_classifier_can_do_more_towards_balancing_the/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/your_classifier_can_do_more_towards_balancing_the/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Your Classifier Can Do More: Towards Balancing the Gaps in Classification, Robustness, and Generation
 
 **会议**: CVPR 2026  
 **arXiv**: [2505.19459](https://arxiv.org/abs/2505.19459)  
 **代码**: [GitHub](https://github.com/yujkc/EB-JDAT)  
 **领域**: 安全  
-**关键词**: adversarial training, energy-based model, JEM, robustness, generation
+**关键词**: adversarial training, energy-based model, JEM, robustness, generation  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/your_classifier_can_do_more_towards_balancing_the/](https://papernotes.org/CVPR2026/llm_safety/your_classifier_can_do_more_towards_balancing_the/)  
 
 ## 一句话总结
 

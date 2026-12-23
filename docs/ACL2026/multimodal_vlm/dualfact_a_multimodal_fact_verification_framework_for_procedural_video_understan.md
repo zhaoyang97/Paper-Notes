@@ -13,13 +13,17 @@ tags:
   - "Hallucination/Saliency/Omission"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/dualfact_a_multimodal_fact_verification_framework_for_procedural_video_understan/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/dualfact_a_multimodal_fact_verification_framework_for_procedural_video_understan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DualFact: A Multimodal Fact Verification Framework for Procedural Video Understanding
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.25584](https://arxiv.org/abs/2604.25584)  
 **代码**: https://github.com/OguzCennet/DualFact （有）  
 **领域**: 视频理解 / 事实核查 / 评测  
-**关键词**: 程序化视频字幕、双层事实、隐式参数补全、多模态 NLI、Hallucination/Saliency/Omission
+**关键词**: 程序化视频字幕、双层事实、隐式参数补全、多模态 NLI、Hallucination/Saliency/Omission  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/dualfact_a_multimodal_fact_verification_framework_for_procedural_video_understan/](https://papernotes.org/ACL2026/multimodal_vlm/dualfact_a_multimodal_fact_verification_framework_for_procedural_video_understan/)  
 
 ## 一句话总结
 作者把"做饭、家具制作"这类程序化视频字幕的事实评测拆成**双层事实**——conceptual facts（抽象角色，如 Action/Ingredient/Tool/Location）+ contextual facts（视频中可观察的 predicate–argument 关系，如 stir(soup, pot)），配套构建 YouCook3-Fact / CraftBench-Fact 两个标注隐式参数补全 (VIA) 与对比性事实的基准，并提出 MultiFactScore 用多模态/文本 NLI 在角色级别分别核查事实，进而把错误细分为 Hallucination / Saliency / Omission；实验发现 SOTA MLLM 字幕"流畅但事实残缺"，单看字幕会高估 Hallucination 一半左右，只有 video-grounded 评测才能区分 saliency 与真 hallucination。

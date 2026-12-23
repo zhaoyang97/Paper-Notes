@@ -13,13 +13,17 @@ tags:
   - "可解释AI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/provably_explaining_neural_additive_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/provably_explaining_neural_additive_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Provably Explaining Neural Additive Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.17530](https://arxiv.org/abs/2602.17530)  
 **代码**: 无  
 **领域**: 可解释性 / 形式化验证  
-**关键词**: Neural Additive Models, 可证明解释, 基数最小解释, 形式化验证, 可解释AI
+**关键词**: Neural Additive Models, 可证明解释, 基数最小解释, 形式化验证, 可解释AI  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/provably_explaining_neural_additive_models/](https://papernotes.org/ICLR2026/interpretability/provably_explaining_neural_additive_models/)  
 
 ## 一句话总结
 

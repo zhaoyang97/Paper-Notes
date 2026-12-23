@@ -12,13 +12,17 @@ tags:
   - "多任务学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/urs_a_unified_neural_routing_solver_for_cross-problem_zero-shot_generalization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/urs_a_unified_neural_routing_solver_for_cross-problem_zero-shot_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # URS：统一的神经路由求解器
 
 **会议**: ICML 2026  
 **arXiv**: [2509.23413](https://arxiv.org/abs/2509.23413)  
 **代码**: https://github.com/CIAM-Group/URS  
 **领域**: 组合优化 / 神经求解器 / 车辆路由问题  
-**关键词**: 路由问题, 零样本泛化, 统一表示, 多任务学习
+**关键词**: 路由问题, 零样本泛化, 统一表示, 多任务学习  
+**网页版**: [https://papernotes.org/ICML2026/optimization/urs_a_unified_neural_routing_solver_for_cross-problem_zero-shot_generalization/](https://papernotes.org/ICML2026/optimization/urs_a_unified_neural_routing_solver_for_cross-problem_zero-shot_generalization/)  
 
 ## 一句话总结
 提出统一数据表示（UDR）和混合偏差模块（MBM）来替代问题枚举——使单个神经模型能无需微调地零样本泛化到 110 个 VRP 变体（99 个未见过）。

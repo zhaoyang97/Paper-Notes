@@ -13,13 +13,17 @@ tags:
   - "SWE-bench"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/darwin_gödel_machine_open-ended_evolution_of_self-improving_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/darwin_gödel_machine_open-ended_evolution_of_self-improving_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pUpzQZTvGY](https://openreview.net/forum?id=pUpzQZTvGY)  
 **代码**: 有（论文承诺开源 code / prompts / 评测产物，发布版会去掉提权组件并默认沙箱）  
 **领域**: Agent / 自我改进 / 开放式进化  
-**关键词**: 自我改进、编程智能体、开放式探索、Darwin Gödel Machine、SWE-bench
+**关键词**: 自我改进、编程智能体、开放式探索、Darwin Gödel Machine、SWE-bench  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/darwin_gödel_machine_open-ended_evolution_of_self-improving_agents/](https://papernotes.org/ICLR2026/llm_agent/darwin_gödel_machine_open-ended_evolution_of_self-improving_agents/)  
 
 ## 一句话总结
 DGM 让一个编程智能体不断改写自己的代码库来变得更会改代码，用「在 benchmark 上跑分」这一经验证据替代 Gödel Machine 理论上不可行的「形式证明」，并用一个不断生长的智能体 archive 做开放式探索，把 SWE-bench 从 20.0% 推到 50.0%、Polyglot 从 14.2% 推到 30.7%。

@@ -13,13 +13,17 @@ tags:
   - "对称性推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/oralgpt-plus_learning_to_use_visual_tools_via_reinforcement_learning_for_panoram/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/oralgpt-plus_learning_to_use_visual_tools_via_reinforcement_learning_for_panoram/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OralGPT-Plus: Learning to Use Visual Tools via Reinforcement Learning for Panoramic X-ray Analysis
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_OralGPT-Plus_Learning_to_Use_Visual_Tools_via_Reinforcement_Learning_for_CVPR_2026_paper.html)  
 **代码**: https://github.com/isbrycee/OralGPT  
 **领域**: 医学图像 / 多模态VLM / Agent  
-**关键词**: 全景牙片、智能体 VLM、视觉工具、强化学习、对称性推理
+**关键词**: 全景牙片、智能体 VLM、视觉工具、强化学习、对称性推理  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/oralgpt-plus_learning_to_use_visual_tools_via_reinforcement_learning_for_panoram/](https://papernotes.org/CVPR2026/medical_imaging/oralgpt-plus_learning_to_use_visual_tools_via_reinforcement_learning_for_panoram/)  
 
 ## 一句话总结
 OralGPT-Plus 把牙科全景 X 光诊断从"单次前向"的 VLM 改造成一个会自己调"放大"和"镜像对比"工具、像牙医一样迭代复查的智能体，靠专家轨迹指令微调 + 复查驱动的强化学习训练，在自建的 MMOral-X 等基准上稳定超越 GPT-5 等强基线。

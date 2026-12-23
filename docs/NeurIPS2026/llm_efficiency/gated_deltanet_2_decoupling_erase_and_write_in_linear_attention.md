@@ -12,13 +12,17 @@ tags:
 date: 2026-10-30
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_efficiency/gated_deltanet_2_decoupling_erase_and_write_in_linear_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/gated_deltanet_2_decoupling_erase_and_write_in_linear_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gated DeltaNet-2: Decoupling Erase and Write in Linear Attention
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.22791](https://arxiv.org/abs/2605.22791)  
 **代码**: [https://github.com/NVlabs/GatedDeltaNet-2](https://github.com/NVlabs/GatedDeltaNet-2)  
 **领域**: LLM效率  
-**关键词**: 线性注意力, Delta-rule, 快速权重记忆, 通道解耦门控, 分块并行算法
+**关键词**: 线性注意力, Delta-rule, 快速权重记忆, 通道解耦门控, 分块并行算法  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/gated_deltanet_2_decoupling_erase_and_write_in_linear_attention/](https://papernotes.org/NeurIPS2026/llm_efficiency/gated_deltanet_2_decoupling_erase_and_write_in_linear_attention/)  
 
 ## 一句话总结
 针对 Delta-rule 循环线性注意力中 Key 侧擦除与 Value 侧写入共用单一标量门控的结构约束，Gated DeltaNet-2 引入通道级擦除门 $\bm{b}_t$ 与写入门 $\mathbf{w}_t$ 彻底解耦二者，并推导了吸收通道衰减的非对称 WY 分块并行训练算法与门控感知反向传播，在多键值长文本检索和语言建模上全面超越 Mamba-2、KDA 与 Mamba-3。

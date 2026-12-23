@@ -13,6 +13,9 @@ tags:
   - "Hallucination"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/hscr_hierarchical_self-contrastive_rewarding_for_aligning_medical_vision_languag/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/hscr_hierarchical_self-contrastive_rewarding_for_aligning_medical_vision_languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HSCR: Hierarchical Self-Contrastive Rewarding for Aligning Medical Vision Language Models
 
 **会议**: ACL2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/jiangsongtao/HSCR)  
 **领域**: Multimodal VLM / 医学视觉语言模型对齐  
 **关键词**: Medical VLM, Preference Optimization, Self-Contrastive Rewarding, Modality Alignment, Hallucination  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/hscr_hierarchical_self-contrastive_rewarding_for_aligning_medical_vision_languag/](https://papernotes.org/ACL2025/multimodal_vlm/hscr_hierarchical_self-contrastive_rewarding_for_aligning_medical_vision_languag/)  
 
 ## 一句话总结
 

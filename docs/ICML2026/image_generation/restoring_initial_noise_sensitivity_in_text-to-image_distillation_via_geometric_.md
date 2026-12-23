@@ -13,13 +13,17 @@ tags:
   - "T2I"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/restoring_initial_noise_sensitivity_in_text-to-image_distillation_via_geometric_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/restoring_initial_noise_sensitivity_in_text-to-image_distillation_via_geometric_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Restoring Initial Noise Sensitivity in Text-to-Image Distillation via Geometric Alignment
 
 **会议**: ICML 2026  
 **arXiv**: [2606.01651](https://arxiv.org/abs/2606.01651)  
 **代码**: https://github.com/Hannah1102/GAD (有)  
 **领域**: 扩散模型 / 文生图蒸馏  
-**关键词**: 扩散蒸馏, 初始噪声敏感性, Jacobian-Vector Product, 几何对齐, T2I
+**关键词**: 扩散蒸馏, 初始噪声敏感性, Jacobian-Vector Product, 几何对齐, T2I  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/restoring_initial_noise_sensitivity_in_text-to-image_distillation_via_geometric_/](https://papernotes.org/ICML2026/image_generation/restoring_initial_noise_sensitivity_in_text-to-image_distillation_via_geometric_/)  
 
 ## 一句话总结
 本文指出现有 T2I 扩散蒸馏只做"逐点输出对齐"导致学生模型对初始噪声的敏感性塌缩，提出 GAD：用一对扰动输入下的 JVP（雅可比向量积）有限差分近似，强制学生匹配教师对噪声扰动的方向性响应，从而在不损失保真度的前提下恢复布局可控性与生成多样性。

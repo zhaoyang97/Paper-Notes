@@ -13,13 +13,17 @@ tags:
   - "嵌入即数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/tessera_temporal_embeddings_of_surface_spectra_for_earth_representation_and_anal/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/tessera_temporal_embeddings_of_surface_spectra_for_earth_representation_and_anal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TESSERA: Temporal Embeddings of Surface Spectra for Earth Representation and Analysis
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Feng_TESSERA_Temporal_Embeddings_of_Surface_Spectra_for_Earth_Representation_and_CVPR_2026_paper.html)  
 **代码**: https://github.com/ucam-eo/tessera  
 **领域**: 遥感 / 地球观测基础模型  
-**关键词**: 地球观测、像素级基础模型、时间采样不变性、Barlow Twins、嵌入即数据
+**关键词**: 地球观测、像素级基础模型、时间采样不变性、Barlow Twins、嵌入即数据  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/tessera_temporal_embeddings_of_surface_spectra_for_earth_representation_and_anal/](https://papernotes.org/CVPR2026/remote_sensing/tessera_temporal_embeddings_of_surface_spectra_for_earth_representation_and_anal/)  
 
 ## 一句话总结
 TESSERA 把每个 10m 地表像素的多年 Sentinel-1/2 时间序列编码成一个 128 维 int8 嵌入向量，靠"对随机时间采样保持不变"的自监督目标学到鲁棒的物候表征，发布成覆盖全球的"嵌入即数据"产品，下游只需挂一个轻量 MLP/UNet 头就能在分类、分割、回归任务上达到 SOTA，且在极低标注下优势巨大。

@@ -13,13 +13,17 @@ tags:
   - "自适应聚类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/feddag_clustered_federated_learning_via_global_data_and_gradient_integration_for/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/feddag_clustered_federated_learning_via_global_data_and_gradient_integration_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedDAG: Clustered Federated Learning via Global Data and Gradient Integration for Heterogeneous Environments
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.23504](https://arxiv.org/abs/2602.23504)  
 **代码**: [https://tinyurl.com/2rbkb3zu](https://tinyurl.com/2rbkb3zu)  
 **领域**: 优化 / 联邦学习  
-**关键词**: 聚类联邦学习, 数据异构性, 双编码器架构, 跨集群知识共享, 自适应聚类
+**关键词**: 聚类联邦学习, 数据异构性, 双编码器架构, 跨集群知识共享, 自适应聚类  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/feddag_clustered_federated_learning_via_global_data_and_gradient_integration_for/](https://papernotes.org/ICLR2026/optimization/feddag_clustered_federated_learning_via_global_data_and_gradient_integration_for/)  
 
 ## 一句话总结
 提出 FedDAG 聚类联邦学习框架，通过融合数据和梯度信息进行加权类别级相似度计算来实现更准确的客户端聚类，并通过双编码器架构实现跨集群特征迁移，在多种异构性设置下一致超越现有基线。

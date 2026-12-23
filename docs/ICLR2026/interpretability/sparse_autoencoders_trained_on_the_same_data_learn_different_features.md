@@ -12,13 +12,17 @@ tags:
   - "匈牙利匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/sparse_autoencoders_trained_on_the_same_data_learn_different_features/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/sparse_autoencoders_trained_on_the_same_data_learn_different_features/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparse Autoencoders Trained on the Same Data Learn Different Features
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EjInprGpk9](https://openreview.net/forum?id=EjInprGpk9)  
 **代码**: 有（论文 Code Availability 提供 Hungarian 对齐与分析脚本，及全部 SAE checkpoint）  
 **领域**: 可解释性 / 稀疏自编码器 / 机制可解释性  
-**关键词**: 稀疏自编码器, 随机种子, 特征稳定性, 匈牙利匹配, 可解释性
+**关键词**: 稀疏自编码器, 随机种子, 特征稳定性, 匈牙利匹配, 可解释性  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/sparse_autoencoders_trained_on_the_same_data_learn_different_features/](https://papernotes.org/ICLR2026/interpretability/sparse_autoencoders_trained_on_the_same_data_learn_different_features/)  
 
 ## 一句话总结
 这是一篇分析型论文：作者用匈牙利算法对齐「只有初始化随机种子不同、看到的数据完全相同」的多个稀疏自编码器（SAE），发现它们学到的特征只有一部分重叠（Llama 3 8B 上仅 30%），且越大的模型/SAE 重叠越低、TopK 比 ReLU 更不稳定，从而论证 SAE 找到的特征是「一种实用的激活空间分解」而非模型「真正使用的、唯一客观的特征清单」。

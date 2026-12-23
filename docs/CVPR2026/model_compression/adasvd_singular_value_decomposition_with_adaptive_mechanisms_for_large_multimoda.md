@@ -13,6 +13,9 @@ tags:
   - "大多模态模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/adasvd_singular_value_decomposition_with_adaptive_mechanisms_for_large_multimoda/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/adasvd_singular_value_decomposition_with_adaptive_mechanisms_for_large_multimoda/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaSVD: Singular Value Decomposition with Adaptive Mechanisms for Large Multimodal Models
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待开源（作者承诺公开 code 与 models）  
 **领域**: 模型压缩  
 **关键词**: SVD 压缩, 低秩分解, 截断误差补偿, 自适应压缩率, 大多模态模型  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/adasvd_singular_value_decomposition_with_adaptive_mechanisms_for_large_multimoda/](https://papernotes.org/CVPR2026/model_compression/adasvd_singular_value_decomposition_with_adaptive_mechanisms_for_large_multimoda/)  
 
 ## 一句话总结
 AdaSVD 用「交替最小二乘补偿被截断的奇异矩阵」+「按层重要性自适应分配压缩率」两招，把基于 SVD 的大多模态模型压缩在高压缩率（60%+）下的精度损失大幅压下来，在 LLaMA2/OPT/Mistral/Vicuna 上全面超过 SVD-LLM。

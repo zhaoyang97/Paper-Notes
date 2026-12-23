@@ -13,13 +13,17 @@ tags:
   - "MoE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/dnd_boosting_large_language_models_with_dynamic_nested_depth/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/dnd_boosting_large_language_models_with_dynamic_nested_depth/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DND: Boosting Large Language Models with Dynamic Nested Depth
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.11001](https://arxiv.org/abs/2510.11001)  
 **代码**: 无  
 **领域**: LLM效率 / 自适应计算  
-**关键词**: 动态深度, 自适应token选择, 大语言模型, 后训练增强, MoE
+**关键词**: 动态深度, 自适应token选择, 大语言模型, 后训练增强, MoE  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/dnd_boosting_large_language_models_with_dynamic_nested_depth/](https://papernotes.org/ICLR2026/llm_efficiency/dnd_boosting_large_language_models_with_dynamic_nested_depth/)  
 
 ## 一句话总结
 DND在Transformer层末端通过路由器选出关键token，将其回送同一层进行额外处理（嵌套深度），配合路由控制损失和阈值控制方案实现精确稳定的token选择，以极少的参数增加（<0.1M）在Qwen3-1.7B和Qwen3-30B-A3B上分别获得1.88%和0.87%的平均性能提升。

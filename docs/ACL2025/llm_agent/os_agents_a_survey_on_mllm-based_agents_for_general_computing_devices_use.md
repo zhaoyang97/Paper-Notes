@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_agent/os_agents_a_survey_on_mllm-based_agents_for_general_computing_devices_use/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/os_agents_a_survey_on_mllm-based_agents_for_general_computing_devices_use/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OS Agents: A Survey on MLLM-based Agents for General Computing Devices Use
 
 **会议**: ACL 2025  
 **arXiv**: [2508.04482](https://arxiv.org/abs/2508.04482)  
 **代码**: [https://github.com/OS-Agent-Survey](https://github.com/OS-Agent-Survey) (开源社区维护)  
 **领域**: LLM Agent  
-**关键词**: OS Agent, GUI automation, multimodal LLM, agent framework, reinforcement learning
+**关键词**: OS Agent, GUI automation, multimodal LLM, agent framework, reinforcement learning  
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/os_agents_a_survey_on_mllm-based_agents_for_general_computing_devices_use/](https://papernotes.org/ACL2025/llm_agent/os_agents_a_survey_on_mllm-based_agents_for_general_computing_devices_use/)  
 
 ## 一句话总结
 全面综述了基于多模态大语言模型的操作系统 Agent（OS Agents），系统梳理了其基础概念（环境/观察/动作空间）、核心能力（理解/规划/动作落地）、构建方法（基础模型+Agent框架）和评估体系，涵盖 30+ 基础模型和 20+ Agent 框架的分类对比。

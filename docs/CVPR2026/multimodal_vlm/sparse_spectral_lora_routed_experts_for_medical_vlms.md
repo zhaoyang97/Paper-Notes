@@ -13,13 +13,17 @@ tags:
   - "灾难性遗忘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/sparse_spectral_lora_routed_experts_for_medical_vlms/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/sparse_spectral_lora_routed_experts_for_medical_vlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparse Spectral LoRA: Routed Experts for Medical VLMs
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nejatimanzari_Sparse_Spectral_LoRA_Routed_Experts_for_Medical_VLMs_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 医学VLM、LoRA-MoE、SVD谱初始化、缩放因子、灾难性遗忘
+**关键词**: 医学VLM、LoRA-MoE、SVD谱初始化、缩放因子、灾难性遗忘  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/sparse_spectral_lora_routed_experts_for_medical_vlms/](https://papernotes.org/CVPR2026/multimodal_vlm/sparse_spectral_lora_routed_experts_for_medical_vlms/)  
 
 ## 一句话总结
 本文提出 MedQwen，把预训练权重的 SVD 谱段切成互不重叠的专家、用 top-k 路由按输入选谱先验，再配一套有理论依据的残差补偿与缩放规则把低秩 MoE 的训练动力学对齐到全秩全量微调，在 23 个医学数据集上逼近全量微调（参数少 339×），并把序列训练的灾难性遗忘从 >20–50% 压到约 5%。

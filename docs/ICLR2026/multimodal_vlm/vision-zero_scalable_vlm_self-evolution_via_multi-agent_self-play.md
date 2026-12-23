@@ -13,13 +13,17 @@ tags:
   - "无标注训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/vision-zero_scalable_vlm_self-evolution_via_multi-agent_self-play/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/vision-zero_scalable_vlm_self-evolution_via_multi-agent_self-play/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision-Zero: Scalable VLM Self-Evolution via Multi-Agent Self-Play
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=s00SNXREV6](https://openreview.net/forum?id=s00SNXREV6)  
 **代码**: https://github.com/wangqinsi1/Vision-Zero  
 **领域**: 多模态VLM  
-**关键词**: VLM自进化, 多智能体自博弈, 社交推理游戏, RLVR, 无标注训练
+**关键词**: VLM自进化, 多智能体自博弈, 社交推理游戏, RLVR, 无标注训练  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/vision-zero_scalable_vlm_self-evolution_via_multi-agent_self-play/](https://papernotes.org/ICLR2026/multimodal_vlm/vision-zero_scalable_vlm_self-evolution_via_multi-agent_self-play/)  
 
 ## 一句话总结
 把"谁是卧底"搬进视觉世界——给平民真实图、给卧底空白图，让 VLM 通过多角色对抗博弈自动生成训练数据，再用 Self-Play 与 RLVR 交替优化（Iterative-SPO），在完全无标注的前提下让 Qwen2.5-VL-7B 在推理、图表、视觉中心三大类任务上同时超过用昂贵人工标注训练的 SOTA。

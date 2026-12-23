@@ -13,13 +13,17 @@ tags:
   - "布局规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/global-local_tree_search_in_vlms_for_3d_indoor_scene_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/global-local_tree_search_in_vlms_for_3d_indoor_scene_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Global-Local Tree Search in VLMs for 3D Indoor Scene Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.18476](https://arxiv.org/abs/2503.18476)  
 **代码**: [https://github.com/dw-dengwei/TreeSearchGen](https://github.com/dw-dengwei/TreeSearchGen)  
 **领域**: 多模态VLM  
-**关键词**: 3D场景生成, 视觉语言模型, 树搜索, 室内场景, 布局规划
+**关键词**: 3D场景生成, 视觉语言模型, 树搜索, 室内场景, 布局规划  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/global-local_tree_search_in_vlms_for_3d_indoor_scene_generation/](https://papernotes.org/CVPR2025/multimodal_vlm/global-local_tree_search_in_vlms_for_3d_indoor_scene_generation/)  
 
 ## 一句话总结
 提出全局-局部树搜索算法，利用VLM的空间推理能力，通过层次化场景表示和emoji网格的视觉提示，实现高质量3D室内场景布局生成，在用户研究中平均排名第一。

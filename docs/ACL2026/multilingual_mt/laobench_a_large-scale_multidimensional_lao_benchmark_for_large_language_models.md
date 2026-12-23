@@ -13,13 +13,17 @@ tags:
   - "专家+Agent 协同构建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/laobench_a_large-scale_multidimensional_lao_benchmark_for_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/laobench_a_large-scale_multidimensional_lao_benchmark_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LaoBench: A Large-Scale Multidimensional Lao Benchmark for Large Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2511.11334](https://arxiv.org/abs/2511.11334)  
 **代码**: https://huggingface.co/datasets/BAAI/LaoBench  
 **领域**: 多语言评测 / 低资源语言 / 东南亚语 / 数据集  
-**关键词**: 老挝语、低资源 NLP、文化推理、黑盒评测、专家+Agent 协同构建
+**关键词**: 老挝语、低资源 NLP、文化推理、黑盒评测、专家+Agent 协同构建  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/laobench_a_large-scale_multidimensional_lao_benchmark_for_large_language_models/](https://papernotes.org/ACL2026/multilingual_mt/laobench_a_large-scale_multidimensional_lao_benchmark_for_large_language_models/)  
 
 ## 一句话总结
 LaoBench 是首个大规模、多维度的老挝语 LLM 评测基准，包含 17000+ 条专家精选样本，覆盖文化-知识应用 / 老挝 K12 课纲 / 老-中-英三语翻译三大维度，并独创"开源 7k + 黑盒 10k + 开放式 500"三段式设计——其中 10k 黑盒子集通过受控服务发分数防污染，主流闭源模型（GPT-5-High、Gemini-2.5-Pro 等）仍落后人类专家 ~10-20 个百分点，老挝语文化推理与翻译保真度依然是远未解决的难题。

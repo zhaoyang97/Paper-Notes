@@ -13,13 +13,17 @@ tags:
   - "Pareto优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/beyond_simple_graphs_neural_multi-objective_routing_on_multigraphs/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/beyond_simple_graphs_neural_multi-objective_routing_on_multigraphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Simple Graphs: Neural Multi-Objective Routing on Multigraphs
 
 **会议**: ICLR 2026  
 **arXiv**: [2506.22095](https://arxiv.org/abs/2506.22095)  
 **代码**: [https://github.com/filiprydin/GMS](https://github.com/filiprydin/GMS)  
 **领域**: 组合优化 / 图神经网络 / 车辆路径规划  
-**关键词**: 多目标路由, 多重图, 图神经网络, 自回归构造, Pareto优化
+**关键词**: 多目标路由, 多重图, 图神经网络, 自回归构造, Pareto优化  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/beyond_simple_graphs_neural_multi-objective_routing_on_multigraphs/](https://papernotes.org/ICLR2026/graph_learning/beyond_simple_graphs_neural_multi-objective_routing_on_multigraphs/)  
 
 ## 一句话总结
 首次提出针对多重图（multigraph）的神经组合优化路由方法 GMS，包含直接在多重图上边级自回归构造的 GMS-EB 和先学习剪枝再节点级路由的双头 GMS-DH 两个变体，在非对称多目标 TSP 和 CVRP 上实现了接近精确求解器 LKH 的性能且速度快数十倍。

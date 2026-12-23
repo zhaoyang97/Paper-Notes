@@ -13,13 +13,17 @@ tags:
   - "跨被试解码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/semvideo_reconstructs_what_you_watch_from_brain_activity_via_hierarchical_semant/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/semvideo_reconstructs_what_you_watch_from_brain_activity_via_hierarchical_semant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SemVideo: Reconstructs What You Watch from Brain Activity via Hierarchical Semantic Guidance
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_SemVideo_Reconstructs_What_You_Watch_from_Brain_Activity_via_Hierarchical_CVPR_2026_paper.html)  
 **代码**: https://github.com/yang-minghan/SemVideo  
 **领域**: 视频生成  
-**关键词**: fMRI 视频重建, 脑活动解码, 分层语义引导, 文本到视频扩散, 跨被试解码
+**关键词**: fMRI 视频重建, 脑活动解码, 分层语义引导, 文本到视频扩散, 跨被试解码  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/semvideo_reconstructs_what_you_watch_from_brain_activity_via_hierarchical_semant/](https://papernotes.org/CVPR2026/video_generation/semvideo_reconstructs_what_you_watch_from_brain_activity_via_hierarchical_semant/)  
 
 ## 一句话总结
 SemVideo 先用多模态大模型把视频刺激拆成"锚点描述/运动叙事/整体摘要"三级语义，再从 fMRI 信号分层解码出这些语义、用三路注意力重建运动潜变量，最后让文本到视频扩散模型在这套分层语义引导下生成视频，从而显著改善脑活动到视频重建中的"外观不一致"和"运动不连贯"两大顽疾。

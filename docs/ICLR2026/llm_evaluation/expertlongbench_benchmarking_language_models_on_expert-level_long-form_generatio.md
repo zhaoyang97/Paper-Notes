@@ -13,6 +13,9 @@ tags:
   - "LLM-as-a-judge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/expertlongbench_benchmarking_language_models_on_expert-level_long-form_generatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/expertlongbench_benchmarking_language_models_on_expert-level_long-form_generatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExpertLongBench: Benchmarking Language Models on Expert-Level Long-Form Generation Tasks with Structured Checklists
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码/Leaderboard**: [https://huggingface.co/spaces/launch/ExpertLongBench](https://huggingface.co/spaces/launch/ExpertLongBench)  
 **领域**: LLM 评测 / Benchmark / 长文本生成  
 **关键词**: expert-level evaluation, long-form generation, checklist-based evaluation, rubric, LLM-as-a-judge  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/expertlongbench_benchmarking_language_models_on_expert-level_long-form_generatio/](https://papernotes.org/ICLR2026/llm_evaluation/expertlongbench_benchmarking_language_models_on_expert-level_long-form_generatio/)  
 
 ## 一句话总结
 提出 EXPERTLONGBENCH（9 个领域 11 个专家级长文本生成任务）与 CLEAR 评测框架——用专家设计的 rubric 把模型输出和参考答案都拆成可逐项核对的 checklist，发现即便最强的 Gemini-2.5-Pro 平均 F1 也仅 33.4，专家级长文本生成对当前 LLM 仍是巨大鸿沟。

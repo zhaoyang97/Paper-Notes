@@ -12,6 +12,9 @@ tags:
   - "潜在扩散"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/gem_generating_lidar_world_model_via_deformable_mamba/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/gem_generating_lidar_world_model_via_deformable_mamba/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GEM: Generating LiDAR World Model via Deformable Mamba
 
 **会议**: CVPR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: https://github.com/wuyang98/GEM  
 **领域**: 自动驾驶 / LiDAR 世界模型 / 扩散模型  
 **关键词**: LiDAR 世界模型, Deformable Mamba, 动静态解耦, 潜在扩散, 自动驾驶  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/gem_generating_lidar_world_model_via_deformable_mamba/](https://papernotes.org/CVPR2026/autonomous_driving/gem_generating_lidar_world_model_via_deformable_mamba/)  
 
 ## 一句话总结
 GEM 把 LiDAR 扫描序列和 Mamba 的逐步扫描机制对齐，用一个 Mamba 场景 tokenizer 把无序点云压成有序 latent，再无监督地把动态物体和静态环境解耦、用三路可变形 Mamba 分别建模，最终在 nuScenes/KITTI 上的 1s/3s 未来预测全面刷新 SOTA（1s 上 Chamfer Distance 比次优方法降 81%），并额外支持自动 rollout 和 BEV 可控 "what-if" 生成。

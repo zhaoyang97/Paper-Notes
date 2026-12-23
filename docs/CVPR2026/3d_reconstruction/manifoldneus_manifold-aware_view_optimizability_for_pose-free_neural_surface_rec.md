@@ -13,13 +13,17 @@ tags:
   - "SDF"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/manifoldneus_manifold-aware_view_optimizability_for_pose-free_neural_surface_rec/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/manifoldneus_manifold-aware_view_optimizability_for_pose-free_neural_surface_rec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ManifoldNeuS: Manifold-aware View Optimizability for Pose-Free Neural Surface Reconstruction
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_ManifoldNeuS_Manifold-aware_View_Optimizability_for_Pose-Free_Neural_Surface_Reconstruction_CVPR_2026_paper.html)  
 **代码**: 无（论文未公开链接）  
 **领域**: 重建与渲染  
-**关键词**: 位姿无关重建、NeuS、视角可优化性、流形嵌入、SDF
+**关键词**: 位姿无关重建、NeuS、视角可优化性、流形嵌入、SDF  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/manifoldneus_manifold-aware_view_optimizability_for_pose-free_neural_surface_rec/](https://papernotes.org/CVPR2026/3d_reconstruction/manifoldneus_manifold-aware_view_optimizability_for_pose-free_neural_surface_rec/)  
 
 ## 一句话总结
 ManifoldNeuS 指出无位姿神经表面重建里"均匀对待所有视角"会导致 easy-view bias（容易优化的视角主导梯度、关键但难优化的视角被边缘化），提出在视角流形上联合度量"即时拟合度 + 长期覆盖增益"的可优化性分数 MaVOS，并用它驱动动态视角调度、门控位置编码、反分数损失加权三件套，在 DTU 上把位姿误差从 COLMAP-free baseline 的上百度降到 0.6° 量级、重建质量逼近用 COLMAP 真值位姿训练的 NeuS。

@@ -14,13 +14,17 @@ tags:
   - "概念抑制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/crisp_persistent_concept_unlearning_via_sparse_autoencoders/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/crisp_persistent_concept_unlearning_via_sparse_autoencoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CRISP: Persistent Concept Unlearning via Sparse Autoencoders
 
 **会议**: ACL 2026  
 **arXiv**: [2508.13650](https://arxiv.org/abs/2508.13650)  
 **代码**: https://github.com/technion-cs-nlp/CRISP  
 **领域**: LLM 安全 / Unlearning / 可解释性 / SAE  
-**关键词**: SAE, 持久遗忘, WMDP, 对比特征选择, LoRA, 概念抑制
+**关键词**: SAE, 持久遗忘, WMDP, 对比特征选择, LoRA, 概念抑制  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/crisp_persistent_concept_unlearning_via_sparse_autoencoders/](https://papernotes.org/ACL2026/llm_safety/crisp_persistent_concept_unlearning_via_sparse_autoencoders/)  
 
 ## 一句话总结
 针对 SAE-based unlearning 大多只在推理时干预、参数仍含敏感知识的问题，CRISP 通过对比 target/retain 语料自动挑出"只在 target 上强激活"的 SAE 特征，再用 LoRA + 三段式损失（unlearn + retain + coherence）把这些特征的激活值"焊死"为零，从而在 WMDP-Bio/Cyber 上同时刷新 unlearn-retain-fluency 三轴 Pareto 前沿，比 ELM 高 27-34 分，比 RMU 高 5-8 分。

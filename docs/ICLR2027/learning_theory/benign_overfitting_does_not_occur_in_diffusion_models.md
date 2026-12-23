@@ -13,13 +13,17 @@ tags:
   - "隐式正则化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/learning_theory/benign_overfitting_does_not_occur_in_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/benign_overfitting_does_not_occur_in_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benign Overfitting Does Not Occur in Diffusion Models
 
 **会议**: ICLR 2027  
 **arXiv**: [2607.02671](https://arxiv.org/abs/2607.02671)  
 **OpenReview**: [https://openreview.net/forum?id=CogAa0mqHD](https://openreview.net/forum?id=CogAa0mqHD)  
 **领域**: 学习理论  
-**关键词**: 扩散模型, 良性过拟合, 双下降, 得分匹配, 隐式正则化
+**关键词**: 扩散模型, 良性过拟合, 双下降, 得分匹配, 隐式正则化  
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/benign_overfitting_does_not_occur_in_diffusion_models/](https://papernotes.org/ICLR2027/learning_theory/benign_overfitting_does_not_occur_in_diffusion_models/)  
 
 ## 一句话总结
 本文从一般性统计下界、线性随机特征网络渐近分析以及高维图像生成实验三个层面证明，扩散模型中不存在良性过拟合与双下降现象，测试误差随模型复杂度呈经典 U 形曲线，且实际训练依赖得分函数的时间平滑性与早停提供的隐式正则化来避免过拟合与训练样本记忆。

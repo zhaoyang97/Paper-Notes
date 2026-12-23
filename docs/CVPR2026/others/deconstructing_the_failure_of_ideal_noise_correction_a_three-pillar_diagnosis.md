@@ -12,13 +12,17 @@ tags:
   - "信息论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/deconstructing_the_failure_of_ideal_noise_correction_a_three-pillar_diagnosis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/deconstructing_the_failure_of_ideal_noise_correction_a_three-pillar_diagnosis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deconstructing the Failure of Ideal Noise Correction: A Three-Pillar Diagnosis
 
 **会议**: CVPR2026  
 **arXiv**: [2603.12997](https://arxiv.org/abs/2603.12997)  
 **代码**: 待确认  
 **领域**: 其他  
-**关键词**: 噪声标签学习, 噪声转移矩阵, 前向校正, 统计一致性, 信息论
+**关键词**: 噪声标签学习, 噪声转移矩阵, 前向校正, 统计一致性, 信息论  
+**网页版**: [https://papernotes.org/CVPR2026/others/deconstructing_the_failure_of_ideal_noise_correction_a_three-pillar_diagnosis/](https://papernotes.org/CVPR2026/others/deconstructing_the_failure_of_ideal_noise_correction_a_three-pillar_diagnosis/)  
 
 ## 一句话总结
 

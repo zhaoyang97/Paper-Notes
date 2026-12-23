@@ -12,13 +12,17 @@ tags:
   - "代数几何"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/learning_on_a_razors_edge_identifiability_and_singularity_of_polynomial_neural_n/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/learning_on_a_razors_edge_identifiability_and_singularity_of_polynomial_neural_n/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning on a Razor's Edge: Identifiability and Singularity of Polynomial Neural Networks
 
 **会议**: ICLR 2026  
 **arXiv**: [2505.11846](https://arxiv.org/abs/2505.11846)  
 **代码**: 无  
 **领域**: 深度学习理论 / 代数几何  
-**关键词**: 可辨识性, 神经流形奇异点, 多项式神经网络, 稀疏偏差, 代数几何
+**关键词**: 可辨识性, 神经流形奇异点, 多项式神经网络, 稀疏偏差, 代数几何  
+**网页版**: [https://papernotes.org/ICLR2026/others/learning_on_a_razors_edge_identifiability_and_singularity_of_polynomial_neural_n/](https://papernotes.org/ICLR2026/others/learning_on_a_razors_edge_identifiability_and_singularity_of_polynomial_neural_n/)  
 
 ## 一句话总结
 

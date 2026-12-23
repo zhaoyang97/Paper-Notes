@@ -13,13 +13,17 @@ tags:
   - "量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/code_intelligence/river-llm_large_language_model_seamless_exit_based_on_kv_share/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/river-llm_large_language_model_seamless_exit_based_on_kv_share/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # River-LLM: Large Language Model Seamless Exit Based on KV Share
 
 **会议**: ACL 2026  
 **arXiv**: [2604.18396](https://arxiv.org/abs/2604.18396)  
 **代码**: 无  
 **领域**: 代码智能  
-**关键词**: 早退机制, KV缓存, 动态推理, 模型加速, 量化
+**关键词**: 早退机制, KV缓存, 动态推理, 模型加速, 量化  
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/river-llm_large_language_model_seamless_exit_based_on_kv_share/](https://papernotes.org/ACL2026/code_intelligence/river-llm_large_language_model_seamless_exit_based_on_kv_share/)  
 
 ## 一句话总结
 本文提出 River-LLM，一个无需训练的框架，通过构建轻量级 KV 共享退出通道（Exit River）解决了 decoder-only 架构中 Early Exit 的 KV Cache 缺失问题，利用状态转换相似度引导退出决策，实现 1.71×-2.16× 的实际推理加速且保持近无损生成质量。

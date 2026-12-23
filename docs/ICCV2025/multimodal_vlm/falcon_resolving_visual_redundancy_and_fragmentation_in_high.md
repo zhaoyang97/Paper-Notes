@@ -13,13 +13,17 @@ tags:
   - "高分辨率MLLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/falcon_resolving_visual_redundancy_and_fragmentation_in_high/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/falcon_resolving_visual_redundancy_and_fragmentation_in_high/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FALCON: Resolving Visual Redundancy and Fragmentation in High-resolution Multimodal Large Language Models via Visual Registers
 
 **会议**: ICCV 2025  
 **arXiv**: [2501.16297](https://arxiv.org/abs/2501.16297)  
 **代码**: [有](https://github.com/JiuTian-VL/JiuTian-FALCON)  
 **领域**: Multimodal VLM / High-resolution Understanding  
-**关键词**: 视觉寄存器, Token压缩, 视觉冗余, 视觉碎片化, 高分辨率MLLM
+**关键词**: 视觉寄存器, Token压缩, 视觉冗余, 视觉碎片化, 高分辨率MLLM  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/falcon_resolving_visual_redundancy_and_fragmentation_in_high/](https://papernotes.org/ICCV2025/multimodal_vlm/falcon_resolving_visual_redundancy_and_fragmentation_in_high/)  
 
 ## 一句话总结
 

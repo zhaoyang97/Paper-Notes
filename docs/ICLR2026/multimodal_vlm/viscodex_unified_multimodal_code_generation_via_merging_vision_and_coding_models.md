@@ -13,13 +13,17 @@ tags:
   - "视觉到代码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/viscodex_unified_multimodal_code_generation_via_merging_vision_and_coding_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/viscodex_unified_multimodal_code_generation_via_merging_vision_and_coding_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisCodex: Unified Multimodal Code Generation via Merging Vision and Coding Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hUXzPauNEM](https://openreview.net/forum?id=hUXzPauNEM)  
 **代码**: https://github.com/JackLingjie/VisCodex  
 **领域**: 多模态VLM  
-**关键词**: 多模态代码生成, 模型合并, 任务向量, 指令微调数据, 视觉到代码
+**关键词**: 多模态代码生成, 模型合并, 任务向量, 指令微调数据, 视觉到代码  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/viscodex_unified_multimodal_code_generation_via_merging_vision_and_coding_models/](https://papernotes.org/ICLR2026/multimodal_vlm/viscodex_unified_multimodal_code_generation_via_merging_vision_and_coding_models/)  
 
 ## 一句话总结
 VisCodex 用「任务向量」把一个强代码 LLM 算术地合并进一个视觉语言模型的语言骨干里（视觉编码器和投影层保持不动），再配上自建的 598k 多模态代码数据集 MCD 做监督微调，让 MLLM 同时保住视觉理解又获得强代码能力，在 UI→代码、图表→代码等任务上达到开源 SOTA、逼近 GPT-4o。

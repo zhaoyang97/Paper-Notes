@@ -13,13 +13,17 @@ tags:
   - "功能组件"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_agent/agentswift_efficient_llm_agent_design_via_value-guided_hierarchical_search/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/agentswift_efficient_llm_agent_design_via_value-guided_hierarchical_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentSwift: Efficient LLM Agent Design via Value-guided Hierarchical Search
 
 **会议**: AAAI 2026  
 **arXiv**: [2506.06017](https://arxiv.org/abs/2506.06017)  
 **代码**: [https://github.com/Ericccc02/AgentSwift](https://github.com/Ericccc02/AgentSwift)  
 **领域**: Agent  
-**关键词**: 自动化Agent设计, MCTS, Value Model, 层次搜索空间, 功能组件
+**关键词**: 自动化Agent设计, MCTS, Value Model, 层次搜索空间, 功能组件  
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/agentswift_efficient_llm_agent_design_via_value-guided_hierarchical_search/](https://papernotes.org/AAAI2026/llm_agent/agentswift_efficient_llm_agent_design_via_value-guided_hierarchical_search/)  
 
 ## 一句话总结
 提出AgentSwift框架，通过层次化搜索空间（同时优化agentic workflow和功能组件）、轻量级value model预测agent性能、以及不确定性引导的MCTS搜索策略，自动发现高性能LLM agent设计，在7个基准上平均提升8.34%。

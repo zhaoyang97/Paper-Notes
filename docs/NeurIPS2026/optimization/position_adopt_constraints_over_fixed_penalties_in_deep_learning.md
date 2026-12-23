@@ -13,13 +13,17 @@ tags:
   - "超参数调优"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/optimization/position_adopt_constraints_over_fixed_penalties_in_deep_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/position_adopt_constraints_over_fixed_penalties_in_deep_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Adopt Constraints Over Fixed Penalties in Deep Learning
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2505.20628](https://arxiv.org/abs/2505.20628)  
 **代码**: [https://github.com/merajhashemi/constraints-vs-penalties](https://github.com/merajhashemi/constraints-vs-penalties)  
 **领域**: 优化算法  
-**关键词**: 约束优化、固定惩罚标量化、拉格朗日乘子、非凸深度学习、超参数调优
+**关键词**: 约束优化、固定惩罚标量化、拉格朗日乘子、非凸深度学习、超参数调优  
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/position_adopt_constraints_over_fixed_penalties_in_deep_learning/](https://papernotes.org/NeurIPS2026/optimization/position_adopt_constraints_over_fixed_penalties_in_deep_learning/)  
 
 ## 一句话总结
 针对深度学习中常将不可妥协的硬性指标弱化为固定加权惩罚项的普遍做法，本文从非凸几何失效、超参调优黑洞与约束合规性降级三大维度论证了该范式的根本缺陷，倡导从原生约束优化问题出发，并采用一阶原对偶拉格朗日及分级决策方法实现可审计、低开销的端到端训练。

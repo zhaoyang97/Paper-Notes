@@ -13,13 +13,17 @@ tags:
   - "随机优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/nonlinearly_preconditioned_gradient_methods_momentum_and_stochastic_analysis/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/nonlinearly_preconditioned_gradient_methods_momentum_and_stochastic_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nonlinearly Preconditioned Gradient Methods: Momentum and Stochastic Analysis
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.11312](https://arxiv.org/abs/2510.11312)  
 **代码**: [GitHub](https://github.com/JanQ/nonlin-prec-mom-stoch)  
 **领域**: 其他  
-**关键词**: 非线性预条件, 梯度裁剪, 各向异性光滑性, 重球法动量, 随机优化
+**关键词**: 非线性预条件, 梯度裁剪, 各向异性光滑性, 重球法动量, 随机优化  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/nonlinearly_preconditioned_gradient_methods_momentum_and_stochastic_analysis/](https://papernotes.org/NeurIPS2025/optimization/nonlinearly_preconditioned_gradient_methods_momentum_and_stochastic_analysis/)  
 
 ## 一句话总结
 

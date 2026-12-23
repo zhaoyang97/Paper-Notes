@@ -13,13 +13,17 @@ tags:
   - "行车记录仪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/sensor2sensor_cross-embodiment_sensor_conversion_for_autonomous_driving/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/sensor2sensor_cross-embodiment_sensor_conversion_for_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sensor2Sensor: Cross-Embodiment Sensor Conversion for Autonomous Driving
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.22809](https://arxiv.org/abs/2605.22809)  
 **代码**: 无（Waymo，未开源）  
 **领域**: 自动驾驶 / 生成式世界模型 / 扩散模型  
-**关键词**: 跨具身传感器转换、4D 高斯泼溅、多模态扩散、LiDAR 生成、行车记录仪
+**关键词**: 跨具身传感器转换、4D 高斯泼溅、多模态扩散、LiDAR 生成、行车记录仪  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/sensor2sensor_cross-embodiment_sensor_conversion_for_autonomous_driving/](https://papernotes.org/CVPR2026/autonomous_driving/sensor2sensor_cross-embodiment_sensor_conversion_for_autonomous_driving/)  
 
 ## 一句话总结
 针对自动驾驶缺乏长尾数据的痛点，本文用 4DGS 把真实 AV 日志反渲染成"行车记录仪风格"视频从而**自造配对数据**，再训练一个条件扩散模型把单目行车记录仪视频转换成目标车辆的完整多视角相机 + LiDAR 传感器套件，FID 6.47、Chamfer 距离比 X-Drive 降 13.4%，并能把互联网上的事故/夜间长尾视频"翻译"成可用的多模态 AV 日志。

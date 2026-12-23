@@ -13,13 +13,17 @@ tags:
   - "安全对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/safenlidb_a_privacy-preserving_safety_alignment_framework_for_llm-based_natural_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/safenlidb_a_privacy-preserving_safety_alignment_framework_for_llm-based_natural_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SafeNlidb: A Privacy-Preserving Safety Alignment Framework for LLM-based Natural Language Database Interfaces
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.06778](https://arxiv.org/abs/2511.06778)  
 **代码**: [GitHub](https://github.com/tom68-ll/SAFENLIDB)  
 **领域**: LLM Alignment / 数据隐私  
-**关键词**: 数据库安全, 隐私泄露, 推理攻击, 偏好优化, 安全对齐
+**关键词**: 数据库安全, 隐私泄露, 推理攻击, 偏好优化, 安全对齐  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/safenlidb_a_privacy-preserving_safety_alignment_framework_for_llm-based_natural_/](https://papernotes.org/AAAI2026/llm_safety/safenlidb_a_privacy-preserving_safety_alignment_framework_for_llm-based_natural_/)  
 
 ## 一句话总结
 

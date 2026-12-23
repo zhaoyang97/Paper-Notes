@@ -13,13 +13,17 @@ tags:
   - "训练无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/hallucination/finding_the_correct_visual_evidence_without_forgetting_mitigating_hallucination_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/hallucination/finding_the_correct_visual_evidence_without_forgetting_mitigating_hallucination_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Finding the Correct Visual Evidence Without Forgetting: Mitigating Hallucination in LVLMs via Inter-Layer Visual Attention Discrepancy
 
 **会议**: ICML 2026  
 **arXiv**: [2605.20965](https://arxiv.org/abs/2605.20965)  
 **代码**: https://github.com/ytx-ML/ILVAD (有)  
 **领域**: 幻觉检测  
-**关键词**: 幻觉缓解, 视觉注意力, 层间差异, 显著性图, 训练无关
+**关键词**: 幻觉缓解, 视觉注意力, 层间差异, 显著性图, 训练无关  
+**网页版**: [https://papernotes.org/ICML2026/hallucination/finding_the_correct_visual_evidence_without_forgetting_mitigating_hallucination_/](https://papernotes.org/ICML2026/hallucination/finding_the_correct_visual_evidence_without_forgetting_mitigating_hallucination_/)  
 
 ## 一句话总结
 本文发现 LVLM 幻觉源于对正确视觉证据的"关注不足 + 生成中遗忘"，并观察到注意力对视觉证据存在显著的层间差异（ILVAD），据此提出一个 train-free / plug-and-play 的方法：用层间差分构造视觉证据显著性图，再在生成过程中持续加权视觉证据 token 和"扎根于证据"的文本 token，在 5 个 LVLM × 5 个幻觉/综合 benchmark 上一致降低幻觉。

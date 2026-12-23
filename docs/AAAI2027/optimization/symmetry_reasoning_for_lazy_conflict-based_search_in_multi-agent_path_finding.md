@@ -12,12 +12,16 @@ tags:
   - "约束规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/optimization/symmetry_reasoning_for_lazy_conflict-based_search_in_multi-agent_path_finding/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/optimization/symmetry_reasoning_for_lazy_conflict-based_search_in_multi-agent_path_finding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Symmetry Reasoning for Lazy Conflict-Based Search in Multi-Agent Path Finding
 
 **会议**: AAAI 2027（录用为作者自报，未独立核验）  
 **arXiv**: [2612.10429](https://arxiv.org/abs/2612.10429)  
 **领域**: 优化/理论  
 **关键词**: 多智能体路径规划、惰性子句生成、对称性推理、约束规划  
+**网页版**: [https://papernotes.org/AAAI2027/optimization/symmetry_reasoning_for_lazy_conflict-based_search_in_multi-agent_path_finding/](https://papernotes.org/AAAI2027/optimization/symmetry_reasoning_for_lazy_conflict-based_search_in_multi-agent_path_finding/)  
 
 ## 一句话总结
 

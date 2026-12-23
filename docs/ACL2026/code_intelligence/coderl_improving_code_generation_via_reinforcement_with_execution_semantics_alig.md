@@ -13,13 +13,17 @@ tags:
   - "程序执行轨迹"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/code_intelligence/coderl_improving_code_generation_via_reinforcement_with_execution_semantics_alig/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/coderl_improving_code_generation_via_reinforcement_with_execution_semantics_alig/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CodeRL+: Improving Code Generation via Reinforcement with Execution Semantics Alignment
 
 **会议**: ACL 2026  
 **arXiv**: [2510.18471](https://arxiv.org/abs/2510.18471)  
 **代码**: [https://github.com/jiangxxxue/CODERLPLUS](https://github.com/jiangxxxue/CODERLPLUS)  
 **领域**: 代码生成 / 强化学习  
-**关键词**: 代码生成, 执行语义对齐, RLVR, GRPO, 程序执行轨迹
+**关键词**: 代码生成, 执行语义对齐, RLVR, GRPO, 程序执行轨迹  
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/coderl_improving_code_generation_via_reinforcement_with_execution_semantics_alig/](https://papernotes.org/ACL2026/code_intelligence/coderl_improving_code_generation_via_reinforcement_with_execution_semantics_alig/)  
 
 ## 一句话总结
 

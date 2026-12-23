@@ -13,13 +13,17 @@ tags:
   - "推理能力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/is_chain-of-thought_reasoning_of_llms_a_mirage_a_data_distribution_lens/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/is_chain-of-thought_reasoning_of_llms_a_mirage_a_data_distribution_lens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is Chain-of-Thought Reasoning of LLMs a Mirage? A Data Distribution Lens
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.01191](https://arxiv.org/abs/2508.01191)  
 **代码**: [GitHub](https://github.com/ChengshuaiZhao0/DataAlchemy)  
 **领域**: LLM推理  
-**关键词**: Chain-of-Thought, 数据分布, 分布漂移, DataAlchemy, 推理能力
+**关键词**: Chain-of-Thought, 数据分布, 分布漂移, DataAlchemy, 推理能力  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/is_chain-of-thought_reasoning_of_llms_a_mirage_a_data_distribution_lens/](https://papernotes.org/NeurIPS2025/llm_reasoning/is_chain-of-thought_reasoning_of_llms_a_mirage_a_data_distribution_lens/)  
 
 ## 一句话总结
 通过构建完全可控的抽象环境DataAlchemy，本文揭示CoT推理是一种幻觉——其有效性完全由训练数据分布主导，在分布外场景表现极其脆弱。

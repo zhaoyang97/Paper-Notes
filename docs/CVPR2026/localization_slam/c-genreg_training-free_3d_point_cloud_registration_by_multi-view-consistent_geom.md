@@ -13,13 +13,17 @@ tags:
   - "概率融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/c-genreg_training-free_3d_point_cloud_registration_by_multi-view-consistent_geom/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/c-genreg_training-free_3d_point_cloud_registration_by_multi-view-consistent_geom/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # C-GenReg: Training-Free 3D Point Cloud Registration by Multi-View-Consistent Geometry-to-Image Generation with Probabilistic Modalities Fusion
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.16680](https://arxiv.org/abs/2604.16680)  
 **代码**: https://github.com/yuvalH9/CGenReg （有）  
 **领域**: 几何匹配与定位  
-**关键词**: 点云配准, 训练无关, World Foundation Model, 视觉基础模型, 概率融合
+**关键词**: 点云配准, 训练无关, World Foundation Model, 视觉基础模型, 概率融合  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/c-genreg_training-free_3d_point_cloud_registration_by_multi-view-consistent_geom/](https://papernotes.org/CVPR2026/localization_slam/c-genreg_training-free_3d_point_cloud_registration_by_multi-view-consistent_geom/)  
 
 ## 一句话总结
 C-GenReg 用一个预训练的 World Foundation Model（Cosmos-Transfer）把输入点云的几何渲染成「多视角一致的 RGB 视图」，再交给为稠密匹配预训练的 VFM（MASt3R）提对应，并用一套 Noisy-AND 概率融合把图像分支和原始几何分支的对应后验合并起来——全程零训练、即插即用，首次让生成式配准框架成功跑在真实室外 LiDAR 上。

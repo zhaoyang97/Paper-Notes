@@ -14,13 +14,17 @@ tags:
   - "区间分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_reasoning/no_soundness_in_the_real_world_on_the_challenges_of_the_verification_of_deployed/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_reasoning/no_soundness_in_the_real_world_on_the_challenges_of_the_verification_of_deployed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # No Soundness in the Real World: On the Challenges of the Verification of Deployed Neural Networks
 
 **会议**: ICML 2025  
 **arXiv**: [2506.01054](https://arxiv.org/abs/2506.01054)  
 **代码**: [https://github.com/szasza1/no_soundness](https://github.com/szasza1/no_soundness)  
 **领域**: 音频语音  
-**关键词**: 神经网络验证, 浮点运算, soundness, 部署环境, 对抗性后门, 区间分析
+**关键词**: 神经网络验证, 浮点运算, soundness, 部署环境, 对抗性后门, 区间分析  
+**网页版**: [https://papernotes.org/ICML2025/llm_reasoning/no_soundness_in_the_real_world_on_the_challenges_of_the_verification_of_deployed/](https://papernotes.org/ICML2025/llm_reasoning/no_soundness_in_the_real_world_on_the_challenges_of_the_verification_of_deployed/)  
 
 ## 一句话总结
 

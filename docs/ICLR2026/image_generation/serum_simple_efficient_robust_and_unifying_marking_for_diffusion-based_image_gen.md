@@ -13,13 +13,17 @@ tags:
   - "多用户"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/serum_simple_efficient_robust_and_unifying_marking_for_diffusion-based_image_gen/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/serum_simple_efficient_robust_and_unifying_marking_for_diffusion-based_image_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SERUM: Simple, Efficient, Robust, and Unifying Marking for Diffusion-based Image Generation
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.13396](https://arxiv.org/abs/2603.13396)  
 **代码**: [GitHub](https://github.com/Hubizon/SERUM)  
 **领域**: 图像生成  
-**关键词**: 扩散模型水印, 轻量检测器, 噪声注入, 鲁棒性, 多用户
+**关键词**: 扩散模型水印, 轻量检测器, 噪声注入, 鲁棒性, 多用户  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/serum_simple_efficient_robust_and_unifying_marking_for_diffusion-based_image_gen/](https://papernotes.org/ICLR2026/image_generation/serum_simple_efficient_robust_and_unifying_marking_for_diffusion-based_image_gen/)  
 
 ## 一句话总结
 提出SERUM水印方法，将唯一水印噪声添加到扩散模型初始噪声中，训练轻量检测器直接从生成图像识别水印（无需昂贵的DDIM反演），在多种攻击下达到最高检测率，且注入/检测极快，支持多用户场景。

@@ -13,13 +13,17 @@ tags:
   - "图对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/adaptive_bregman_alternating_projections_for_feasible_gromov-wasserstein_learnin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/adaptive_bregman_alternating_projections_for_feasible_gromov-wasserstein_learnin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Bregman Alternating Projections for Feasible Gromov-Wasserstein Learning
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.04264](https://arxiv.org/abs/2610.04264)  
 **OpenReview**: [https://openreview.net/forum?id=mYWME88DoS](https://openreview.net/forum?id=mYWME88DoS)  
 **领域**: 优化/理论  
-**关键词**: Gromov-Wasserstein, Bregman 交替投影, Sinkhorn 缩放, 非凸优化, 图对齐
+**关键词**: Gromov-Wasserstein, Bregman 交替投影, Sinkhorn 缩放, 非凸优化, 图对齐  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/adaptive_bregman_alternating_projections_for_feasible_gromov-wasserstein_learnin/](https://papernotes.org/ICLR2027/optimization/adaptive_bregman_alternating_projections_for_feasible_gromov-wasserstein_learnin/)  
 
 ## 一句话总结
 针对固定惩罚 KL-BAPG 求解 Gromov-Wasserstein（GW）问题时遗留 $O(1/\rho)$ 边际不可行间隙且仅保证松弛问题平稳性的局限，本文提出结合有限固定惩罚预热与对数投影直径护栏回溯的 Adaptive KL-BAPG（A-KL-BAPG），在不引入内层投影子问题的前提下证明渐近可行性、$O(1/\log N)$ 修正残差率与原 GW 问题的平稳聚点存在性，并在图对齐与异构域适配任务上大幅压低可行性与平稳性残差。

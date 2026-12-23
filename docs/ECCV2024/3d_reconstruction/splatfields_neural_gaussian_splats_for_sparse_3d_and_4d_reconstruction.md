@@ -13,13 +13,17 @@ tags:
   - "动态重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_reconstruction/splatfields_neural_gaussian_splats_for_sparse_3d_and_4d_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/splatfields_neural_gaussian_splats_for_sparse_3d_and_4d_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SplatFields: Neural Gaussian Splats for Sparse 3D and 4D Reconstruction
 
 **会议**: ECCV 2024  
 **arXiv**: [2409.11211](https://arxiv.org/abs/2409.11211)  
 **代码**: [https://github.com/markomih/SplatFields](https://github.com/markomih/SplatFields)  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯溅射, 稀疏视图重建, 隐式神经场正则化, 空间自相关, 动态重建
+**关键词**: 3D高斯溅射, 稀疏视图重建, 隐式神经场正则化, 空间自相关, 动态重建  
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/splatfields_neural_gaussian_splats_for_sparse_3d_and_4d_reconstruction/](https://papernotes.org/ECCV2024/3d_reconstruction/splatfields_neural_gaussian_splats_for_sparse_3d_and_4d_reconstruction/)  
 
 ## 一句话总结
 

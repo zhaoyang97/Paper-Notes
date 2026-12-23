@@ -13,13 +13,17 @@ tags:
   - "基尼系数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/aligned_agents_biased_swarm_measuring_bias_amplification_in_multi-agent_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/aligned_agents_biased_swarm_measuring_bias_amplification_in_multi-agent_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligned Agents, Biased Swarm: Measuring Bias Amplification in Multi-Agent Systems
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=mo7u21GoQv](https://openreview.net/forum?id=mo7u21GoQv)  
 **代码**: https://github.com/weizhihao1/MAS-Bias  
 **领域**: LLM Agent  
-**关键词**: 多智能体系统, 偏见放大, 回声室效应, Discrim-Eval-Open, 基尼系数
+**关键词**: 多智能体系统, 偏见放大, 回声室效应, Discrim-Eval-Open, 基尼系数  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/aligned_agents_biased_swarm_measuring_bias_amplification_in_multi-agent_systems/](https://papernotes.org/ICLR2026/llm_agent/aligned_agents_biased_swarm_measuring_bias_amplification_in_multi-agent_systems/)  
 
 ## 一句话总结
 这篇论文用一个强制三选一的开放式偏见基准 Discrim-Eval-Open，把多智能体系统（MAS）建模成有向无环图、用基尼系数追踪偏见在层间的"放大率"，系统性地证明了一个反直觉结论：人们以为多智能体协作会"稀释"偏见，实际上各种角色分工、复杂拓扑、加深迭代反而把单体模型里微小的随机偏好放大成系统性的人群歧视，甚至一句客观中性的外部信息就能触发剧烈极化。

@@ -13,13 +13,17 @@ tags:
   - "知识产权保护"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/tokentrace_multi-concept_attribution_through_watermarked_token_recovery/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/tokentrace_multi-concept_attribution_through_watermarked_token_recovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TokenTrace: Multi-Concept Attribution through Watermarked Token Recovery
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_TokenTrace_Multi-Concept_Attribution_through_Watermarked_Token_Recovery_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 主动水印, 多概念归因, 扩散模型, 语义域水印, 知识产权保护
+**关键词**: 主动水印, 多概念归因, 扩散模型, 语义域水印, 知识产权保护  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/tokentrace_multi-concept_attribution_through_watermarked_token_recovery/](https://papernotes.org/CVPR2026/llm_safety/tokentrace_multi-concept_attribution_through_watermarked_token_recovery/)  
 
 ## 一句话总结
 TokenTrace 把概念的秘密签名**同时注入文本提示嵌入和初始隐噪声**（双重条件），再用一个**带查询的检索模块**——给定生成图 + "我想查哪个概念"的文本 query——把对应概念的秘密单独解码出来，从而在一张图里同时混入多个概念（物体 + 画风）时仍能逐个独立归因，在单概念和多概念归因任务上都显著超过 ProMark / CustomMark。

@@ -13,13 +13,17 @@ tags:
   - "CFG替代"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/spatiotemporal_skip_guidance_for_enhanced_video_diffusion_sampling/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/spatiotemporal_skip_guidance_for_enhanced_video_diffusion_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatiotemporal Skip Guidance for Enhanced Video Diffusion Sampling
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.18664](https://arxiv.org/abs/2411.18664)  
 **代码**: [https://github.com/junhahyung/STGuidance](https://github.com/junhahyung/STGuidance)  
 **领域**: 扩散模型 / 视频生成  
-**关键词**: 视频扩散模型, 采样引导, 层跳过, 无训练, CFG替代
+**关键词**: 视频扩散模型, 采样引导, 层跳过, 无训练, CFG替代  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/spatiotemporal_skip_guidance_for_enhanced_video_diffusion_sampling/](https://papernotes.org/CVPR2025/video_generation/spatiotemporal_skip_guidance_for_enhanced_video_diffusion_sampling/)  
 
 ## 一句话总结
 STG（Spatiotemporal Skip Guidance）提出通过选择性跳过 Transformer 的时空层来构造隐式弱模型，作为原模型的退化版本进行自扰动引导，无需额外训练即可提升视频扩散模型的生成质量，同时保持样本多样性和运动动态性，克服了 CFG 在视频生成中导致多样性和动态性下降的根本缺陷。

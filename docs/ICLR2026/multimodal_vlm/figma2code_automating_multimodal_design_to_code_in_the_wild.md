@@ -14,6 +14,9 @@ tags:
   - "Figma 元数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/figma2code_automating_multimodal_design_to_code_in_the_wild/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/figma2code_automating_multimodal_design_to_code_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Figma2Code: Automating Multimodal Design to Code in the Wild
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: GitHub + Hugging Face（论文中提供，地址待确认）  
 **领域**: 多模态 / Design-to-Code / UI 代码生成  
 **关键词**: Figma2Code, 多模态设计转代码, MLLM, UI 代码生成, Benchmark, Figma 元数据  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/figma2code_automating_multimodal_design_to_code_in_the_wild/](https://papernotes.org/ICLR2026/multimodal_vlm/figma2code_automating_multimodal_design_to_code_in_the_wild/)  
 
 ## 一句话总结
 本文提出 **Figma2Code** 这一新任务和数据集，把"设计转代码"从只看截图的图像单模态，推进到包含 Figma 元数据 + 设计资产 + 截图的真实多模态场景，并配套一套同时衡量**视觉保真度、布局响应性、代码可维护性**的评测框架，系统揭示了当前 MLLM 在保真度与代码质量之间难以两全的核心矛盾。

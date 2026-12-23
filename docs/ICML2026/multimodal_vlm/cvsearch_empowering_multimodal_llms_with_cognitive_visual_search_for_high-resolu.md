@@ -13,13 +13,17 @@ tags:
   - "自底向上搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/cvsearch_empowering_multimodal_llms_with_cognitive_visual_search_for_high-resolu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/cvsearch_empowering_multimodal_llms_with_cognitive_visual_search_for_high-resolu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CVSearch: Empowering Multimodal LLMs with Cognitive Visual Search for High-Resolution Image Perception
 
 **会议**: ICML2026  
 **arXiv**: [2605.23655](https://arxiv.org/abs/2605.23655)  
 **代码**: https://github.com/ICML26-CVSearch (论文声明已开源)  
 **领域**: 多模态VLM  
-**关键词**: 高分辨率感知, 视觉搜索, 训练自由框架, 语义自适应分块, 自底向上搜索
+**关键词**: 高分辨率感知, 视觉搜索, 训练自由框架, 语义自适应分块, 自底向上搜索  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/cvsearch_empowering_multimodal_llms_with_cognitive_visual_search_for_high-resolu/](https://papernotes.org/ICML2026/multimodal_vlm/cvsearch_empowering_multimodal_llms_with_cognitive_visual_search_for_high-resolu/)  
 
 ## 一句话总结
 CVSearch 提出一个无需训练的"评估-再搜索"认知框架：先用视觉专家（SAM 3）做快速定位，专家失败时再触发语义引导的自适应分块 + 自底向上搜索作为兜底，在 V*Bench、HR-Bench 等高分辨率基准上同时拿到精度与效率的 SOTA。

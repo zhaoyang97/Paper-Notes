@@ -13,12 +13,16 @@ tags:
   - "分层检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/trajwiki_source-grounded_memory_trajectories_for_long-horizon_planning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/trajwiki_source-grounded_memory_trajectories_for_long-horizon_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TrajWiki: Source-Grounded Memory Trajectories for Long-Horizon Dialogue Agents
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2608.00967](https://arxiv.org/abs/2608.00967)  
 **领域**: 对话系统  
-**关键词**: 长期对话智能体, 记忆演化轨迹, Memory Wiki, 可溯源检索, 细粒度断言生命周期
+**关键词**: 长期对话智能体, 记忆演化轨迹, Memory Wiki, 可溯源检索, 细粒度断言生命周期  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/trajwiki_source-grounded_memory_trajectories_for_long-horizon_planning/](https://papernotes.org/NeurIPS2026/llm_agent/trajwiki_source-grounded_memory_trajectories_for_long-horizon_planning/)  
 
 ## 一句话总结
 针对长期多轮对话智能体记忆缺乏溯源性、易发生覆盖丢失以及扁平检索碎片化的问题，提出记忆框架 TrajWiki，将对话历史建模为带断言级演化操作的不可变快照轨迹，并聚合为互联的持久化 Memory Wiki 页面以实现分层高效检索与强溯源回答生成。

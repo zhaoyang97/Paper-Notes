@@ -13,13 +13,17 @@ tags:
   - "硬件加速推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/patch_learnable_tile-level_hybrid_sparsity_for_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/patch_learnable_tile-level_hybrid_sparsity_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PATCH: Learnable Tile-Level Hybrid Sparsity for LLMs
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2509.23410](https://arxiv.org/abs/2509.23410)  
 **代码**: [https://github.com/Paramathic/patch](https://github.com/Paramathic/patch)  
 **领域**: 模型压缩  
-**关键词**: 大语言模型剪枝, 混合稀疏度, 块级稀疏, 2:4半结构化稀疏, 硬件加速推理
+**关键词**: 大语言模型剪枝, 混合稀疏度, 块级稀疏, 2:4半结构化稀疏, 硬件加速推理  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/patch_learnable_tile-level_hybrid_sparsity_for_llms/](https://papernotes.org/NeurIPS2026/model_compression/patch_learnable_tile-level_hybrid_sparsity_for_llms/)  
 
 ## 一句话总结
 PATCH 提出了一种块级混合稀疏框架，在冻结模型权重的前提下将权重矩阵划分为硬件友好的分块，通过 Gumbel-Softmax 可微学习为每个分块自适应分配密集或 2:4 稀疏模式，实现了 0% 至 50% 连续可控的全局稀疏率与实测 1.18×–1.38× 的端到端推理加速。

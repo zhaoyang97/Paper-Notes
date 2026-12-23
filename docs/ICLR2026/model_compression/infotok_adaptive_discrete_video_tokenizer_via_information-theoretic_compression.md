@@ -14,6 +14,9 @@ tags:
   - "source coding theorem"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/infotok_adaptive_discrete_video_tokenizer_via_information-theoretic_compression/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/infotok_adaptive_discrete_video_tokenizer_via_information-theoretic_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfoTok: Adaptive Discrete Video Tokenizer via Information-Theoretic Compression
 
 **会议**: ICLR 2026 (Oral)  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://research.nvidia.com/labs/dir/infotok/](https://research.nvidia.com/labs/dir/infotok/)  
 **领域**: 视频离散 tokenizer / 自适应压缩  
 **关键词**: video tokenizer, adaptive compression, information theory, ELBO, discrete tokenization, source coding theorem  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/infotok_adaptive_discrete_video_tokenizer_via_information-theoretic_compression/](https://papernotes.org/ICLR2026/model_compression/infotok_adaptive_discrete_video_tokenizer_via_information-theoretic_compression/)  
 
 ## 一句话总结
 InfoTok 把 Shannon 信源编码定理引入视频离散 tokenization，用 ELBO 估计每段视频的信息量来自适应分配 token 数，证明了固定/数据无关的 tokenizer 在表示长度上是有偏次优的，并在同等重建质量下把 token 量省下约 20%~50%、压缩率比启发式自适应方法（ElasticTok）高 2.3×、推理额外开销少 11×。

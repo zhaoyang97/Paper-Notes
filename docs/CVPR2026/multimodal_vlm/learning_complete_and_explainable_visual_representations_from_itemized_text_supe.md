@@ -13,13 +13,17 @@ tags:
   - "可解释表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/learning_complete_and_explainable_visual_representations_from_itemized_text_supe/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/learning_complete_and_explainable_visual_representations_from_itemized_text_supe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning complete and explainable visual representations from itemized text supervision
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lyu_Learning_complete_and_explainable_visual_representations_from_itemized_text_supervision_CVPR_2026_paper.html)  
 **代码**: https://github.com/MLNeurosurg/ItemizedCLIP  
 **领域**: 多模态VLM / 可解释性  
-**关键词**: 条目化文本监督, CLIP, 跨注意力, 医学影像, 可解释表示
+**关键词**: 条目化文本监督, CLIP, 跨注意力, 医学影像, 可解释表示  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/learning_complete_and_explainable_visual_representations_from_itemized_text_supe/](https://papernotes.org/CVPR2026/multimodal_vlm/learning_complete_and_explainable_visual_representations_from_itemized_text_supe/)  
 
 ## 一句话总结
 针对医学影像、遥感等"一张图配多条互不重叠的独立文字描述（itemized text）"的监督场景，本文提出 ItemizedCLIP，用一个掩码跨注意力模块生成"按文本条目调制"的视觉表征，并配套四个 SigLIP 式目标，强制做到"条目独立"和"表征完整"，在四个真实医学/遥感域 + 一个合成域上零样本性能与细粒度可解释性都大幅超过 CLIP 系基线。

@@ -12,13 +12,17 @@ tags:
   - "域适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/others/doodle_your_keypoints_sketch-based_few-shot_keypoint_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/others/doodle_your_keypoints_sketch-based_few-shot_keypoint_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Doodle Your Keypoints: Sketch-Based Few-Shot Keypoint Detection
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.07994](https://arxiv.org/abs/2507.07994)  
 **代码**: [https://subhajitmaity.me/DYKp](https://subhajitmaity.me/DYKp)  
 **领域**: Keypoint Detection / Few-Shot Learning  
-**关键词**: 关键点检测, 少样本学习, 草图, 跨模态, 域适应
+**关键词**: 关键点检测, 少样本学习, 草图, 跨模态, 域适应  
+**网页版**: [https://papernotes.org/ICCV2025/others/doodle_your_keypoints_sketch-based_few-shot_keypoint_detection/](https://papernotes.org/ICCV2025/others/doodle_your_keypoints_sketch-based_few-shot_keypoint_detection/)  
 
 ## 一句话总结
 

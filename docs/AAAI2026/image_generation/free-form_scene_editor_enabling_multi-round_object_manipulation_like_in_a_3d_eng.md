@@ -13,13 +13,17 @@ tags:
   - "物体操控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/free-form_scene_editor_enabling_multi-round_object_manipulation_like_in_a_3d_eng/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/free-form_scene_editor_enabling_multi-round_object_manipulation_like_in_a_3d_eng/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Free-Form Scene Editor: Enabling Multi-Round Object Manipulation like in a 3D Engine
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.13713](https://arxiv.org/abs/2511.13713)  
 **代码**: [https://github.com/FudanCVL/FFSE](https://github.com/FudanCVL/FFSE)  
 **领域**: 图像生成  
-**关键词**: 3D感知图像编辑, 多轮编辑, 自回归生成, 扩散模型, 物体操控
+**关键词**: 3D感知图像编辑, 多轮编辑, 自回归生成, 扩散模型, 物体操控  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/free-form_scene_editor_enabling_multi-round_object_manipulation_like_in_a_3d_eng/](https://papernotes.org/AAAI2026/image_generation/free-form_scene_editor_enabling_multi-round_object_manipulation_like_in_a_3d_eng/)  
 
 ## 一句话总结
 提出FFSE——一个基于视频扩散模型的自回归3D感知图像编辑框架，配合混合数据集3DObjectEditor（真实+合成），能像3D引擎一样在真实图像上执行多轮物体平移/缩放/旋转操作，同时生成逼真的阴影/反射/遮挡等背景效果并保持跨轮编辑一致性，在单轮和多轮编辑中均大幅超越现有方法。

@@ -13,13 +13,17 @@ tags:
   - "JPEG鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/co-spy_combining_semantic_and_pixel_features_to_detect_synthetic_images_by_ai/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/co-spy_combining_semantic_and_pixel_features_to_detect_synthetic_images_by_ai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Co-Spy: Combining Semantic and Pixel Features to Detect Synthetic Images by AI
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.18286](https://arxiv.org/abs/2503.18286)  
 **代码**: [https://github.com/Megum1/Co-Spy](https://github.com/Megum1/Co-Spy)  
 **领域**: 图像生成  
-**关键词**: AI生成图像检测、语义-伪影融合、VAE伪影、CLIP分类、JPEG鲁棒性
+**关键词**: AI生成图像检测、语义-伪影融合、VAE伪影、CLIP分类、JPEG鲁棒性  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/co-spy_combining_semantic_and_pixel_features_to_detect_synthetic_images_by_ai/](https://papernotes.org/CVPR2025/image_generation/co-spy_combining_semantic_and_pixel_features_to_detect_synthetic_images_by_ai/)  
 
 ## 一句话总结
 提出 Co-Spy 融合 VAE 重建伪影特征和 CLIP 语义特征两条互补检测路径——VAE 伪影跨模型泛化但怕 JPEG 压缩，CLIP 语义抗 JPEG 但泛化差——自适应调节器根据输入动态分配两路权重，在 22 个生成模型上建立新 SOTA。

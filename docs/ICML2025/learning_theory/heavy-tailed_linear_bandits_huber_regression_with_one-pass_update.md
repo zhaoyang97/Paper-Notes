@@ -13,13 +13,17 @@ tags:
   - "one-pass algorithm"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/learning_theory/heavy-tailed_linear_bandits_huber_regression_with_one-pass_update/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/learning_theory/heavy-tailed_linear_bandits_huber_regression_with_one-pass_update/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Heavy-Tailed Linear Bandits: Huber Regression with One-Pass Update
 
 **会议**: ICML2025  
 **arXiv**: [2503.00419](https://arxiv.org/abs/2503.00419)  
 **代码**: 无  
 **领域**: 其他/bandits  
-**关键词**: heavy-tailed bandits, Huber regression, online mirror descent, linear bandits, one-pass algorithm
+**关键词**: heavy-tailed bandits, Huber regression, online mirror descent, linear bandits, one-pass algorithm  
+**网页版**: [https://papernotes.org/ICML2025/learning_theory/heavy-tailed_linear_bandits_huber_regression_with_one-pass_update/](https://papernotes.org/ICML2025/learning_theory/heavy-tailed_linear_bandits_huber_regression_with_one-pass_update/)  
 
 ## 一句话总结
 

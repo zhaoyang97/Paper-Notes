@@ -13,13 +13,17 @@ tags:
   - "评估时效性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/social_computing/raising_the_bar_investigating_the_values_of_large_language_models_via_generative/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/social_computing/raising_the_bar_investigating_the_values_of_large_language_models_via_generative/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Raising the Bar: Investigating the Values of Large Language Models via Generative Evolving Testing
 
 **会议**: ICML 2025  
 **arXiv**: [2406.14230](https://arxiv.org/abs/2406.14230)  
 **代码**: 无  
 **领域**: 社会计算  
-**关键词**: 价值对齐评估, 自适应测试, 项目反应理论, 自动出题, 评估时效性
+**关键词**: 价值对齐评估, 自适应测试, 项目反应理论, 自动出题, 评估时效性  
+**网页版**: [https://papernotes.org/ICML2025/social_computing/raising_the_bar_investigating_the_values_of_large_language_models_via_generative/](https://papernotes.org/ICML2025/social_computing/raising_the_bar_investigating_the_values_of_large_language_models_via_generative/)  
 
 ## 一句话总结
 

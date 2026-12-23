@@ -13,13 +13,17 @@ tags:
   - "情感计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/video_understanding/emovid_a_multimodal_emotion_video_dataset_for_emotion-centric_video_understandin/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/video_understanding/emovid_a_multimodal_emotion_video_dataset_for_emotion-centric_video_understandin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EmoVid: A Multimodal Emotion Video Dataset for Emotion-Centric Video Understanding and Generation
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.11002](https://arxiv.org/abs/2511.11002)  
 **代码**: [https://zane-zyqiu.github.io/EmoVid](https://zane-zyqiu.github.io/EmoVid) (Project Page)  
 **领域**: Video Understanding  
-**关键词**: 情感视频数据集, 视频生成, 情绪标注, 文本到视频, 情感计算
+**关键词**: 情感视频数据集, 视频生成, 情绪标注, 文本到视频, 情感计算  
+**网页版**: [https://papernotes.org/AAAI2026/video_understanding/emovid_a_multimodal_emotion_video_dataset_for_emotion-centric_video_understandin/](https://papernotes.org/AAAI2026/video_understanding/emovid_a_multimodal_emotion_video_dataset_for_emotion-centric_video_understandin/)  
 
 ## 一句话总结
 提出 EmoVid，首个面向艺术化/非写实内容的大规模多模态情绪视频数据集（22,758 个视频片段），覆盖动画、电影和表情贴纸三种类型，并通过微调 Wan2.1 模型展示了情绪条件化视频生成的有效性，在情绪准确率指标上显著优于基线。

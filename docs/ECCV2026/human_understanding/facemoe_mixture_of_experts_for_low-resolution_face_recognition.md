@@ -13,13 +13,17 @@ tags:
   - "分辨率感知特征提取"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/human_understanding/facemoe_mixture_of_experts_for_low-resolution_face_recognition/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/facemoe_mixture_of_experts_for_low-resolution_face_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FaceMoE: Mixture of Experts for Low-Resolution Face Recognition
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.32040](https://arxiv.org/abs/2606.32040)  
 **代码**: [https://github.com/Kartik-3004/FaceMoE](https://github.com/Kartik-3004/FaceMoE)  
 **领域**: 人体理解 / 人脸识别  
-**关键词**: 低分辨率人脸识别, 混合专家模型, Transformer, 灾难性遗忘, 分辨率感知特征提取
+**关键词**: 低分辨率人脸识别, 混合专家模型, Transformer, 灾难性遗忘, 分辨率感知特征提取  
+**网页版**: [https://papernotes.org/ECCV2026/human_understanding/facemoe_mixture_of_experts_for_low-resolution_face_recognition/](https://papernotes.org/ECCV2026/human_understanding/facemoe_mixture_of_experts_for_low-resolution_face_recognition/)  
 
 ## 一句话总结
 FaceMoE 将 Transformer 中单一 FFN 替换为多个稀疏激活的 MoE 专家加 Top-k 路由器，使不同专家自动特化于人脸不同语义区域（高频纹理/低频平滑/关键点），实现分辨率感知的特征提取；在 BRIAR、IJB-S、TinyFace 三个低分辨率基准上全面超越 SOTA，同时几乎不损失 HR 预训练性能。

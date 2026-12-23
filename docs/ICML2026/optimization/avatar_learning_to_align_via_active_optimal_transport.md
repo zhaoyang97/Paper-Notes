@@ -13,6 +13,9 @@ tags:
   - "共轭梯度法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/avatar_learning_to_align_via_active_optimal_transport/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/avatar_learning_to_align_via_active_optimal_transport/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AvAtar: Learning to Align via Active Optimal Transport
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 优化/理论  
 **关键词**: 最优传输, 主动学习, 对齐, 梯度传播, 共轭梯度法  
+**网页版**: [https://papernotes.org/ICML2026/optimization/avatar_learning_to_align_via_active_optimal_transport/](https://papernotes.org/ICML2026/optimization/avatar_learning_to_align_via_active_optimal_transport/)  
 
 ## 一句话总结
 

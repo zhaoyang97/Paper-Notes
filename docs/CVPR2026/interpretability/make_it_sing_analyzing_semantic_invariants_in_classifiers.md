@@ -13,13 +13,17 @@ tags:
   - "语义泄漏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/interpretability/make_it_sing_analyzing_semantic_invariants_in_classifiers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/make_it_sing_analyzing_semantic_invariants_in_classifiers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Make it SING: Analyzing Semantic Invariants in Classifiers
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yadid_Make_it_SING_Analyzing_Semantic_Invariants_in_Classifiers_CVPR_2026_paper.html)  
 **代码**: https://tinyurl.com/githubSING  
 **领域**: 可解释性  
-**关键词**: 零空间几何, 不变性, SVD, CLIP翻译器, 语义泄漏
+**关键词**: 零空间几何, 不变性, SVD, CLIP翻译器, 语义泄漏  
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/make_it_sing_analyzing_semantic_invariants_in_classifiers/](https://papernotes.org/CVPR2026/interpretability/make_it_sing_analyzing_semantic_invariants_in_classifiers/)  
 
 ## 一句话总结
 SING 把分类器线性头零空间里那些「改了输入却不改 logits」的不变方向，通过一个线性翻译器投到 CLIP 视觉-语言空间，再用两个角度指标（AS/IS）量化这些不变量到底携带了什么语义，从而能在模型、类别、单图三个层级上诊断「语义信息是否泄漏进不变子空间」，并发现 DinoViT 比 ResNet50 等更不容易把类相关语义泄漏到零空间。

@@ -13,13 +13,17 @@ tags:
   - "个性化生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/memory-efficient_fine-tuning_diffusion_transformers_via_dynamic_patch_sampling_a/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/memory-efficient_fine-tuning_diffusion_transformers_via_dynamic_patch_sampling_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memory-Efficient Fine-Tuning Diffusion Transformers via Dynamic Patch Sampling and Block Skipping
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.20755](https://arxiv.org/abs/2603.20755)  
 **代码**: 无  
 **领域**: 扩散模型 / 高效微调  
-**关键词**: 扩散Transformer, 高效微调, 动态补丁采样, 块跳过, 个性化生成
+**关键词**: 扩散Transformer, 高效微调, 动态补丁采样, 块跳过, 个性化生成  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/memory-efficient_fine-tuning_diffusion_transformers_via_dynamic_patch_sampling_a/](https://papernotes.org/CVPR2026/image_generation/memory-efficient_fine-tuning_diffusion_transformers_via_dynamic_patch_sampling_a/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "运动规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/dlwm_dual_latent_world_models_enable_holistic_gaussian-centric_pre-training_in_a/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/dlwm_dual_latent_world_models_enable_holistic_gaussian-centric_pre-training_in_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DLWM: Dual Latent World Models enable Holistic Gaussian-centric Pre-training in Autonomous Driving
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.00969](https://arxiv.org/abs/2604.00969)  
 **代码**: 有  
 **领域**: 自动驾驶 / 3D场景理解  
-**关键词**: 世界模型, 3D高斯, 自监督预训练, 占据预测, 运动规划
+**关键词**: 世界模型, 3D高斯, 自监督预训练, 占据预测, 运动规划  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/dlwm_dual_latent_world_models_enable_holistic_gaussian-centric_pre-training_in_a/](https://papernotes.org/CVPR2026/autonomous_driving/dlwm_dual_latent_world_models_enable_holistic_gaussian-centric_pre-training_in_a/)  
 
 ## 一句话总结
 提出DLWM，面向自动驾驶的双潜在世界模型全局高斯中心预训练范式——Stage1自监督学习3D高斯场景表示（渲染多视图语义+深度图），Stage2训练双潜在世界模型：高斯流引导的模型用于下游占据感知/预测(+1.02/+2.68 mIoU)，自车轨迹引导的模型用于运动规划(-16% L2误差)，解决了高斯查询跨帧无法直接监督的排列等价性挑战。

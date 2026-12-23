@@ -14,6 +14,9 @@ tags:
   - "Information Bottleneck"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/gaprune_gradient-alignment_pruning_for_domain-aware_embeddings/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/gaprune_gradient-alignment_pruning_for_domain-aware_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GAPrune: Gradient-Alignment Pruning for Domain-Aware Embeddings
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/yixuantt/GAPrune](https://github.com/yixuantt/GAPrune)  
 **领域**: 模型压缩 / 领域自适应嵌入模型剪枝  
 **关键词**: 模型剪枝, 嵌入模型, 领域自适应, Fisher 信息, 梯度对齐, Information Bottleneck  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/gaprune_gradient-alignment_pruning_for_domain-aware_embeddings/](https://papernotes.org/ICLR2026/model_compression/gaprune_gradient-alignment_pruning_for_domain-aware_embeddings/)  
 
 ## 一句话总结
 GAPrune 用 Fisher 信息衡量参数的领域重要性、用通用-领域梯度的余弦相似度衡量参数的跨域对齐性，把两者融进一个 Domain-Alignment Importance (DAI) 评分里做一次性剪枝，使压缩后的嵌入模型在金融/化学领域基准上既保住通用语言能力又强化领域专长。

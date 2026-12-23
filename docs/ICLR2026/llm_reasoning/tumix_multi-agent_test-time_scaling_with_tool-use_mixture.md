@@ -14,12 +14,16 @@ tags:
   - "LLM-as-Judge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/tumix_multi-agent_test-time_scaling_with_tool-use_mixture/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/tumix_multi-agent_test-time_scaling_with_tool-use_mixture/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TUMIX: Multi-Agent Test-Time Scaling with Tool-Use Mixture
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HBm3MFtszH](https://openreview.net/forum?id=HBm3MFtszH)  
 **领域**: LLM推理 / 多智能体 / Test-Time Scaling  
-**关键词**: 工具增强、测试时扩展、多智能体集成、Code Interpreter、Web Search、LLM-as-Judge
+**关键词**: 工具增强、测试时扩展、多智能体集成、Code Interpreter、Web Search、LLM-as-Judge  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/tumix_multi-agent_test-time_scaling_with_tool-use_mixture/](https://papernotes.org/ICLR2026/llm_reasoning/tumix_multi-agent_test-time_scaling_with_tool-use_mixture/)  
 
 ## 一句话总结
 TUMIX 让同一个 LLM 派生出 15 个工具使用策略各不相同的智能体（纯文本 / 写代码 / 搜索 / 代码+搜索等），让它们并行作答并跨轮共享、相互精炼答案，再用 LLM-as-Judge 自适应早停 + 多数投票挑出最终答案；在 HLE / GPQA / AIME 上以几乎相同的推理成本，平均比最强的工具增强测试时扩展基线高出 3.55%。

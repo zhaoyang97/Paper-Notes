@@ -13,13 +13,17 @@ tags:
   - "视觉语言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/cross-modal_masked_compositional_concept_modeling_for_enhancing_visio-linguistic/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/cross-modal_masked_compositional_concept_modeling_for_enhancing_visio-linguistic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Modal Masked Compositional Concept Modeling for Enhancing Visio-Linguistic Compositionality
 
 **会议**: ACL 2026  
 **arXiv**: [2606.13288](https://arxiv.org/abs/2606.13288)  
 **代码**: https://github.com/hiker-lw/MACCO  
 **领域**: 多模态VLM / 表示学习  
-**关键词**: 组合理解, CLIP, 掩码建模, 跨模态对齐, 视觉语言
+**关键词**: 组合理解, CLIP, 掩码建模, 跨模态对齐, 视觉语言  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/cross-modal_masked_compositional_concept_modeling_for_enhancing_visio-linguistic/](https://papernotes.org/ACL2026/multimodal_vlm/cross-modal_masked_compositional_concept_modeling_for_enhancing_visio-linguistic/)  
 
 ## 一句话总结
 MACCO 让 CLIP 在一个模态里遮住"关系/属性"这类组合概念、再用另一模态的完整信息把它重建出来，配上两个辅助对齐损失，在不造硬负样本的情况下显著提升了 VLM 的组合理解能力。

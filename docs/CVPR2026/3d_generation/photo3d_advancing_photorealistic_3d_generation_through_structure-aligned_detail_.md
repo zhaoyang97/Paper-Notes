@@ -13,13 +13,17 @@ tags:
   - "结构对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/photo3d_advancing_photorealistic_3d_generation_through_structure-aligned_detail_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/photo3d_advancing_photorealistic_3d_generation_through_structure-aligned_detail_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Photo3D: Advancing Photorealistic 3D Generation through Structure-Aligned Detail Enhancement
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liang_Photo3D_Advancing_Photorealistic_3D_Generation_through_Structure-Aligned_Detail_Enhancement_CVPR_2026_paper.html)  
 **代码**: [项目页](https://liangsanzhu.github.io/photo3d-page/)  
 **领域**: 3D生成与编辑  
-**关键词**: 3D生成, 照片级真实感, 多视图数据集, 细节增强, 结构对齐
+**关键词**: 3D生成, 照片级真实感, 多视图数据集, 细节增强, 结构对齐  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/photo3d_advancing_photorealistic_3d_generation_through_structure-aligned_detail_/](https://papernotes.org/CVPR2026/3d_generation/photo3d_advancing_photorealistic_3d_generation_through_structure-aligned_detail_/)  
 
 ## 一句话总结
 Photo3D 用 GPT-4o-Image 把 3D 渲染图增强成"结构对齐、细节逼真"的多视图，构建出配对 3D 几何的 Photo3D-MV 数据集，再用一套 CLIP 感知适配 + DINOv3 语义结构匹配的"宽松细节增强损失"做监督，在不破坏 3D-native 几何的前提下给三类主流 3D 生成范式注入照片级外观，刷到照片真实感 SOTA。

@@ -13,12 +13,16 @@ tags:
   - "任务重要性加权"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/rethinking_layer-wise_model_merging_through_chain_of_merges/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/rethinking_layer-wise_model_merging_through_chain_of_merges/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Layer-wise Model Merging through Chain of Merges
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2508.21421](https://arxiv.org/abs/2508.21421)  
 **领域**: 模型压缩 / Model Compression  
-**关键词**: 模型合并, 合并协变量偏移, 链式蒸馏, 激活归一化, 任务重要性加权
+**关键词**: 模型合并, 合并协变量偏移, 链式蒸馏, 激活归一化, 任务重要性加权  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/rethinking_layer-wise_model_merging_through_chain_of_merges/](https://papernotes.org/NeurIPS2026/model_compression/rethinking_layer-wise_model_merging_through_chain_of_merges/)  
 
 ## 一句话总结
 针对传统层级模型合并忽略层间依赖所引发的合并协变量偏移（MCS）问题，本文提出 Chain of Merges (CoM)，通过逐层前向更新激活统计量并结合特征相关性加权与归一化，实现了闭式解下的高一致性模型无损融合。

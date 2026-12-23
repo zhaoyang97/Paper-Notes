@@ -13,13 +13,17 @@ tags:
   - "免训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/transprune_token_transition_pruning_for_efficient_large_vision-language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/transprune_token_transition_pruning_for_efficient_large_vision-language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TransPrune: Token Transition Pruning for Efficient Large Vision-Language Model
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_TransPrune_Token_Transition_Pruning_for_Efficient_Large_Vision-Language_Model_CVPR_2026_paper.html)  
 **代码**: https://github.com/liaolea/TransPrune  
 **领域**: 多模态VLM / 模型压缩  
-**关键词**: 视觉token剪枝, 大视觉语言模型, token transition, 推理加速, 免训练
+**关键词**: 视觉token剪枝, 大视觉语言模型, token transition, 推理加速, 免训练  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/transprune_token_transition_pruning_for_efficient_large_vision-language_model/](https://papernotes.org/CVPR2026/vlm_efficiency/transprune_token_transition_pruning_for_efficient_large_vision-language_model/)  
 
 ## 一句话总结
 TransPrune 提出用「token 在模型内部传播时表示发生的变化」（token transition）来判断视觉 token 是否重要，组合两个互补信号——只看 token 自身幅度/方向变化的 TTV 和看指令对图像注意力的 IGA——做免训练的渐进式剪枝，在 LLaVA-1.5/Next、Qwen2.5-VL 上把推理 TFLOPs 砍掉一半还几乎不掉点。

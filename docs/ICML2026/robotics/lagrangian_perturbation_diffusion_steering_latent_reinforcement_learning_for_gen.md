@@ -13,13 +13,17 @@ tags:
   - "模式坍缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/lagrangian_perturbation_diffusion_steering_latent_reinforcement_learning_for_gen/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/lagrangian_perturbation_diffusion_steering_latent_reinforcement_learning_for_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lagrangian Perturbation Diffusion Steering: Latent Reinforcement Learning for Generative Policies
 
 **会议**: ICML 2026  
 **arXiv**: [2606.01151](https://arxiv.org/abs/2606.01151)  
 **代码**: https://sites.google.com/view/lp-ds/home (project page)  
 **领域**: 强化学习 / 生成式策略 / 信任域方法  
-**关键词**: 扩散策略、潜空间 RL、信任域、Lagrangian、模式坍缩
+**关键词**: 扩散策略、潜空间 RL、信任域、Lagrangian、模式坍缩  
+**网页版**: [https://papernotes.org/ICML2026/robotics/lagrangian_perturbation_diffusion_steering_latent_reinforcement_learning_for_gen/](https://papernotes.org/ICML2026/robotics/lagrangian_perturbation_diffusion_steering_latent_reinforcement_learning_for_gen/)  
 
 ## 一句话总结
 LP-DS 把冻结的扩散/流匹配策略当成黑盒解码器 $\Phi(s,w)$，只在它的初始噪声 $w=\epsilon+\Delta_\theta(s)$ 上学一个状态条件残差，用 Lagrangian 信任域 $\mathbb{E}_s[\|\Delta_\theta(s)\|_2^2]\le\delta$ 把扰动幅度卡住，从而在保留多模态先验的前提下做样本高效的在线 RL 微调，在 RoboMimic / Gym / Adroit / LIBERO 上比 DSRL 与 DPPO 更稳，回报最多 +25%。

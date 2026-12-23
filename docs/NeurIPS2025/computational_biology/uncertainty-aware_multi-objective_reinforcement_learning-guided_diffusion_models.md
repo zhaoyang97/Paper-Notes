@@ -14,13 +14,17 @@ tags:
   - "药物发现"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/computational_biology/uncertainty-aware_multi-objective_reinforcement_learning-guided_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/uncertainty-aware_multi-objective_reinforcement_learning-guided_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncertainty-Aware Multi-Objective Reinforcement Learning-Guided Diffusion Models for 3D De Novo Molecular Design
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21153](https://arxiv.org/abs/2510.21153)  
 **代码**: [Kyle4490/RL-Diffusion](https://github.com/Kyle4490/RL-Diffusion)  
 **领域**: 计算生物  
-**关键词**: 扩散模型, 强化学习, 多目标优化, 不确定性量化, 3D 分子生成, 药物发现
+**关键词**: 扩散模型, 强化学习, 多目标优化, 不确定性量化, 3D 分子生成, 药物发现  
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/uncertainty-aware_multi-objective_reinforcement_learning-guided_diffusion_models/](https://papernotes.org/NeurIPS2025/computational_biology/uncertainty-aware_multi-objective_reinforcement_learning-guided_diffusion_models/)  
 
 ## 一句话总结
 提出不确定性感知的多目标强化学习框架，引导 3D 分子扩散模型（EDM）同时优化药物相关性（QED）、合成可及性（SAS）和结合亲和力（binding affinity），通过代理模型的预测不确定性动态塑造奖励函数，在三个基准数据集上一致超越基线，并通过分子动力学模拟和 ADMET 验证候选分子的药物潜力。

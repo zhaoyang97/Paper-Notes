@@ -13,13 +13,17 @@ tags:
   - "恢复模型集成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_restoration/fire_fixed-points_of_restoration_priors_for_solving_inverse_problems/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/fire_fixed-points_of_restoration_priors_for_solving_inverse_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FiRe: Fixed-points of Restoration Priors for Solving Inverse Problems
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.18970](https://arxiv.org/abs/2411.18970)  
 **代码**: [https://github.com/matthieutrs/fire](https://github.com/matthieutrs/fire)  
 **领域**: 图像复原  
-**关键词**: 逆问题、Plug-and-Play、图像先验、不动点、恢复模型集成
+**关键词**: 逆问题、Plug-and-Play、图像先验、不动点、恢复模型集成  
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/fire_fixed-points_of_restoration_priors_for_solving_inverse_problems/](https://papernotes.org/CVPR2025/image_restoration/fire_fixed-points_of_restoration_priors_for_solving_inverse_problems/)  
 
 ## 一句话总结
 

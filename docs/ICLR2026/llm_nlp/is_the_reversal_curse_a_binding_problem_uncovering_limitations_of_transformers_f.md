@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/is_the_reversal_curse_a_binding_problem_uncovering_limitations_of_transformers_f/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/is_the_reversal_curse_a_binding_problem_uncovering_limitations_of_transformers_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is the Reversal Curse a Binding Problem? Uncovering Limitations of Transformers from a Basic Generalization Failure
 
 **会议**: ICLR 2026  
 **arXiv**: [2504.01928](https://arxiv.org/abs/2504.01928)  
 **代码**: [GitHub](https://github.com/OSU-NLP-Group/reversal-curse-binding)  
 **领域**: LLM/NLP  
-**关键词**: 反转诅咒, 绑定问题, JEPA, 概念表示, Transformer局限性
+**关键词**: 反转诅咒, 绑定问题, JEPA, 概念表示, Transformer局限性  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/is_the_reversal_curse_a_binding_problem_uncovering_limitations_of_transformers_f/](https://papernotes.org/ICLR2026/llm_nlp/is_the_reversal_curse_a_binding_problem_uncovering_limitations_of_transformers_f/)  
 
 ## 一句话总结
 提出反转诅咒（Reversal Curse）是认知科学中"绑定问题"在Transformer中的表现——源于概念表示的不一致性和纠缠性，并首次设计出基于JEPA和记忆层的架构真正突破反转诅咒（非绕过）。

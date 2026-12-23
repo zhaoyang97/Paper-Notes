@@ -13,6 +13,9 @@ tags:
   - "闭式解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/osaq_outlier_self-absorption_for_accurate_low-bit_llm_quantization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/osaq_outlier_self-absorption_for_accurate_low-bit_llm_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OSAQ: Outlier Self-Absorption for Accurate Low-bit LLM Quantization
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 模型压缩 / LLM 仅权重量化  
 **关键词**: 仅权重量化, 离群值抑制, Hessian 零空间, 加性变换, 闭式解  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/osaq_outlier_self-absorption_for_accurate_low-bit_llm_quantization/](https://papernotes.org/ICML2026/model_compression/osaq_outlier_self-absorption_for_accurate_low-bit_llm_quantization/)  
 
 ## 一句话总结
 OSAQ 利用 LLM 各层 Hessian 在不同输入下保持一致的低秩零空间，将零空间向量线性组合成一个加性权重扰动 $\Delta W$，在不改变二阶任务损失的前提下把离群权重「自吸收」掉，使 2 比特仅权重量化的困惑度比朴素 GPTQ 降低 40% 以上。

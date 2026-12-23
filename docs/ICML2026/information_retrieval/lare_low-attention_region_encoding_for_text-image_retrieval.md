@@ -13,13 +13,17 @@ tags:
   - "密集场景"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/information_retrieval/lare_low-attention_region_encoding_for_text-image_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/lare_low-attention_region_encoding_for_text-image_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LARE: Low-Attention Region Encoding for Text–Image Retrieval
 
 **会议**: ICML2026  
 **arXiv**: [2606.18885](https://arxiv.org/abs/2606.18885)  
 **代码**: https://github.com/AbdulmalikDS/LARE  
 **领域**: 信息检索 / 多模态VLM  
-**关键词**: 文本-图像检索, 低注意力区域, 免训练, 注意力反转, 密集场景
+**关键词**: 文本-图像检索, 低注意力区域, 免训练, 注意力反转, 密集场景  
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/lare_low-attention_region_encoding_for_text-image_retrieval/](https://papernotes.org/ICML2026/information_retrieval/lare_low-attention_region_encoding_for_text-image_retrieval/)  
 
 ## 一句话总结
 LARE 是一个**免训练**的文本-图像检索框架：它把视觉编码器内部「低注意力」的区域单独抠出来再编码，用置信度门控的方式补进全局相似度里，从而在拥挤、含小目标/稀有目标的密集场景里把 CLIP/SigLIP 这类双编码器的检索召回明显拉高，而在常规数据集上几乎不掉点。

@@ -16,6 +16,9 @@ tags:
   - "缩放规律"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/fantastic_pretraining_optimizers_and_where_to_find_them/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/fantastic_pretraining_optimizers_and_where_to_find_them/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fantastic Pretraining Optimizers and Where to Find Them
 
 **会议**: ICLR 2026  
@@ -23,6 +26,7 @@ tags:
 **代码**: 待确认  
 **领域**: optimization  
 **关键词**: 预训练优化器, 超参数调优, AdamW, Muon, Soap, 矩阵预条件, 加速比, 缩放规律  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/fantastic_pretraining_optimizers_and_where_to_find_them/](https://papernotes.org/ICLR2026/optimization/fantastic_pretraining_optimizers_and_where_to_find_them/)  
 
 ## 一句话总结
 在统一公平的超参数调优和端到端评测协议下系统对比 11 个深度学习优化器，揭示新优化器宣称的 1.4–2× 加速大多源于"弱基线"，真实加速不超过 1.4× 且随模型规模增大衰减到 1.1×；同时确认矩阵类优化器（Muon/Soap/Kron）确实优于标量类。

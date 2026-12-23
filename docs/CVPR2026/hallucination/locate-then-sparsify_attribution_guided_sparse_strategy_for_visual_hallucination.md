@@ -13,13 +13,17 @@ tags:
   - "LVLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/hallucination/locate-then-sparsify_attribution_guided_sparse_strategy_for_visual_hallucination/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/locate-then-sparsify_attribution_guided_sparse_strategy_for_visual_hallucination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Locate-then-Sparsify: Attribution Guided Sparse Strategy for Visual Hallucination Mitigation
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.16284](https://arxiv.org/abs/2603.16284)  
 **代码**: [https://github.com/huttersadan/LTS-FS](https://github.com/huttersadan/LTS-FS)  
 **领域**: 幻觉检测  
-**关键词**: 视觉幻觉, 特征引导, 层级归因, 稀疏调整, LVLM
+**关键词**: 视觉幻觉, 特征引导, 层级归因, 稀疏调整, LVLM  
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/locate-then-sparsify_attribution_guided_sparse_strategy_for_visual_hallucination/](https://papernotes.org/CVPR2026/hallucination/locate-then-sparsify_attribution_guided_sparse_strategy_for_visual_hallucination/)  
 
 ## 一句话总结
 提出 LTS-FS（Locate-Then-Sparsify for Feature Steering）框架，通过因果干预归因方法定位幻觉相关层，并根据归因分数逐层稀疏地控制特征引导强度，在有效缓解 LVLM 幻觉的同时保持模型泛化能力。

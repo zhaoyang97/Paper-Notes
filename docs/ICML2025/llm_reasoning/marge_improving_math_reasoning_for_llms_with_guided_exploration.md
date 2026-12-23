@@ -13,13 +13,17 @@ tags:
   - "自生成数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_reasoning/marge_improving_math_reasoning_for_llms_with_guided_exploration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_reasoning/marge_improving_math_reasoning_for_llms_with_guided_exploration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MARGE: Improving Math Reasoning for LLMs with Guided Exploration
 
 **会议**: ICML 2025  
 **arXiv**: [2505.12500](https://arxiv.org/abs/2505.12500)  
 **代码**: [https://github.com/georgao35/MARGE](https://github.com/georgao35/MARGE)  
 **领域**: LLM推理 / 数学推理  
-**关键词**: 数学推理, 引导探索, 中间状态, 信用分配, 自生成数据
+**关键词**: 数学推理, 引导探索, 中间状态, 信用分配, 自生成数据  
+**网页版**: [https://papernotes.org/ICML2025/llm_reasoning/marge_improving_math_reasoning_for_llms_with_guided_exploration/](https://papernotes.org/ICML2025/llm_reasoning/marge_improving_math_reasoning_for_llms_with_guided_exploration/)  
 
 ## 一句话总结
 MARGE 提出了一种基于"命中引导探索"（hit-guided exploration）的方法来增强 LLM 的数学推理能力，通过系统地探索自生成解答中的中间推理状态，实现充分探索和更好的信用分配，无需外部标注或额外价值模型，同时提升了单次准确率和探索多样性。

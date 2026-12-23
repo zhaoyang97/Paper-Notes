@@ -12,13 +12,17 @@ tags:
   - "性能保留校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/global_information_thresholding_for_sufficient_and_necessary_circuits/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/global_information_thresholding_for_sufficient_and_necessary_circuits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Global Information Thresholding for Sufficient and Necessary Circuits
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cho_Global_Information_Thresholding_for_Sufficient_and_Necessary_Circuits_CVPR_2026_paper.html)  
 **代码**: 无（论文未提供）  
 **领域**: 机制可解释性 / AI 安全  
-**关键词**: 机制可解释性, 电路发现, 充分性与必要性, 全局阈值, 性能保留校准
+**关键词**: 机制可解释性, 电路发现, 充分性与必要性, 全局阈值, 性能保留校准  
+**网页版**: [https://papernotes.org/CVPR2026/others/global_information_thresholding_for_sufficient_and_necessary_circuits/](https://papernotes.org/CVPR2026/others/global_information_thresholding_for_sufficient_and_necessary_circuits/)  
 
 ## 一句话总结
 针对自动电路发现普遍依赖"手工固定预算"（fixed top-k）这一痛点，本文不再事先定电路大小，而是先给边打分（带符号的 integrated gradients）、再用一个"保留多少原模型行为"的目标去自动搜出单一全局阈值 $\tau$，让电路大小成为"保留行为"的结果而非超参；在 MIB 基准上 CPR/CMD 整体最优或次优，并在 GPT-2 IOI 上同时改善了充分性与必要性诊断。

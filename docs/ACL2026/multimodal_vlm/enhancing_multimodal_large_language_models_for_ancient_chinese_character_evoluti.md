@@ -13,13 +13,17 @@ tags:
   - "课程学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/enhancing_multimodal_large_language_models_for_ancient_chinese_character_evoluti/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/enhancing_multimodal_large_language_models_for_ancient_chinese_character_evoluti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Multimodal Large Language Models for Ancient Chinese Character Evolution Analysis via Glyph-Driven Fine-Tuning
 
 **会议**: ACL 2026  
 **arXiv**: [2604.11299](https://arxiv.org/abs/2604.11299)  
 **代码**: [https://github.com/songruiecho/GEVO](https://github.com/songruiecho/GEVO)  
 **领域**: 多模态VLM / 数字人文  
-**关键词**: 古文字演变、多模态大模型、字形对比微调、甲骨文、课程学习
+**关键词**: 古文字演变、多模态大模型、字形对比微调、甲骨文、课程学习  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/enhancing_multimodal_large_language_models_for_ancient_chinese_character_evoluti/](https://papernotes.org/ACL2026/multimodal_vlm/enhancing_multimodal_large_language_models_for_ancient_chinese_character_evoluti/)  
 
 ## 一句话总结
 本文构建了一个包含11个任务、13万+实例的古汉字演变分析基准，评估了19个MLLM后发现现有模型在字形级识别和演变推理上能力有限，并提出字形驱动对比微调框架GEVO，在2B模型上实现全任务提升。

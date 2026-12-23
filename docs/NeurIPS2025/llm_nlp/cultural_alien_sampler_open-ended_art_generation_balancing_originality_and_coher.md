@@ -13,13 +13,17 @@ tags:
   - "GPT-2微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_nlp/cultural_alien_sampler_open-ended_art_generation_balancing_originality_and_coher/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/cultural_alien_sampler_open-ended_art_generation_balancing_originality_and_coher/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cultural Alien Sampler: Open-ended Art Generation Balancing Originality and Coherence
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20849](https://arxiv.org/abs/2510.20849)  
 **代码**: 待确认  
 **领域**: LLM/NLP  
-**关键词**: 创意生成, 概念组合, 文化去偏, 开放式艺术, GPT-2微调
+**关键词**: 创意生成, 概念组合, 文化去偏, 开放式艺术, GPT-2微调  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/cultural_alien_sampler_open-ended_art_generation_balancing_originality_and_coher/](https://papernotes.org/NeurIPS2025/llm_nlp/cultural_alien_sampler_open-ended_art_generation_balancing_originality_and_coher/)  
 
 ## 一句话总结
 提出Cultural Alien Sampler (CAS)——用两个GPT-2模型分别建模"概念一致性"和"文化典型性"，通过选择高一致性但低文化典型性的概念组合来生成原创且和谐的艺术创意，在人类评估中接近艺术专业学生水平并远超GPT-4o。

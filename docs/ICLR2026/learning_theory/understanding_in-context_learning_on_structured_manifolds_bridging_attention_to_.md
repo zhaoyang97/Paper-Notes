@@ -14,12 +14,16 @@ tags:
   - "泛化误差界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/understanding_in-context_learning_on_structured_manifolds_bridging_attention_to_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/understanding_in-context_learning_on_structured_manifolds_bridging_attention_to_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding In-Context Learning on Structured Manifolds: Bridging Attention to Kernel Methods
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WbRULwqsIy](https://openreview.net/forum?id=WbRULwqsIy)  
 **领域**: 学习理论 / In-Context Learning 理论  
-**关键词**: 上下文学习, 核方法, 注意力机制, 流形回归, 泛化误差界
+**关键词**: 上下文学习, 核方法, 注意力机制, 流形回归, 泛化误差界  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/understanding_in-context_learning_on_structured_manifolds_bridging_attention_to_/](https://papernotes.org/ICLR2026/learning_theory/understanding_in-context_learning_on_structured_manifolds_bridging_attention_to_/)  
 
 ## 一句话总结
 本文首次为流形上 Hölder 函数回归的上下文学习（ICL）建立理论：证明 transformer 的注意力机制本质上在做高斯核回归（Nadaraya–Watson 估计），并据此推出泛化误差界，揭示误差的衰减率只依赖数据的**内在维度** $d$ 而非环境维度 $D$。

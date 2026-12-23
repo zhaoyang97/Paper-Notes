@@ -14,13 +14,17 @@ tags:
   - "拒绝语义"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_alignment/hiddendetect_detecting_jailbreak_attacks_against_multimodal_large_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/hiddendetect_detecting_jailbreak_attacks_against_multimodal_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiddenDetect: Detecting Jailbreak Attacks against Large Vision-Language Models via Monitoring Hidden States
 
 **会议**: ACL 2025  
 **arXiv**: [2502.14744](https://arxiv.org/abs/2502.14744)  
 **代码**: [GitHub](https://github.com/leigest519/HiddenDetect)  
 **领域**: LLM对齐  
-**关键词**: 越狱攻击检测, 多模态安全, 隐藏状态分析, LVLM, 免训练防御, 拒绝语义
+**关键词**: 越狱攻击检测, 多模态安全, 隐藏状态分析, LVLM, 免训练防御, 拒绝语义  
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/hiddendetect_detecting_jailbreak_attacks_against_multimodal_large_language_model/](https://papernotes.org/ACL2025/llm_alignment/hiddendetect_detecting_jailbreak_attacks_against_multimodal_large_language_model/)  
 
 ## 一句话总结
 

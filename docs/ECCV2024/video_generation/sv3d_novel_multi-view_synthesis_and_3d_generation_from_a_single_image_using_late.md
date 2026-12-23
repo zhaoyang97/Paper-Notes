@@ -13,13 +13,17 @@ tags:
   - "相机可控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/video_generation/sv3d_novel_multi-view_synthesis_and_3d_generation_from_a_single_image_using_late/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/video_generation/sv3d_novel_multi-view_synthesis_and_3d_generation_from_a_single_image_using_late/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SV3D: Novel Multi-view Synthesis and 3D Generation from a Single Image using Latent Video Diffusion
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.12008](https://arxiv.org/abs/2403.12008)  
 **代码**: 有 (项目页面)  
 **领域**: 视频生成  
-**关键词**: 多视图合成, 3D生成, 视频扩散模型, 单图3D重建, 相机可控
+**关键词**: 多视图合成, 3D生成, 视频扩散模型, 单图3D重建, 相机可控  
+**网页版**: [https://papernotes.org/ECCV2024/video_generation/sv3d_novel_multi-view_synthesis_and_3d_generation_from_a_single_image_using_late/](https://papernotes.org/ECCV2024/video_generation/sv3d_novel_multi-view_synthesis_and_3d_generation_from_a_single_image_using_late/)  
 
 ## 一句话总结
 

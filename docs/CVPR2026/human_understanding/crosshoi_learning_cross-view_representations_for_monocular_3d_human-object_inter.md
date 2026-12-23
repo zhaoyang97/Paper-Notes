@@ -13,13 +13,17 @@ tags:
   - "遮挡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/crosshoi_learning_cross-view_representations_for_monocular_3d_human-object_inter/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/crosshoi_learning_cross-view_representations_for_monocular_3d_human-object_inter/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CrossHOI: Learning Cross-View Representations for Monocular 3D Human-Object Interaction Reconstruction
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Geng_CrossHOI_Learning_Cross-View_Representations_for_Monocular_3D_Human-Object_Interaction_Reconstruction_CVPR_2026_paper.html)  
 **代码**: https://github.com/peigeng99/CrossHOI.git  
 **领域**: 人体理解  
-**关键词**: 单目HOI重建, 人-物交互, 跨视角特征, 接触估计, 遮挡
+**关键词**: 单目HOI重建, 人-物交互, 跨视角特征, 接触估计, 遮挡  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/crosshoi_learning_cross-view_representations_for_monocular_3d_human-object_inter/](https://papernotes.org/CVPR2026/human_understanding/crosshoi_learning_cross-view_representations_for_monocular_3d_human-object_inter/)  
 
 ## 一句话总结
 CrossHOI 从单张图像出发"想象"出另一个视角的图像特征，用这套生成的跨视角特征去补全人-物相互遮挡区域的几何信息，从而在单目 3D 人-物交互（HOI）重建中同时提升网格重建精度和接触区域估计，在 BEHAVE / InterCap 上刷新 SOTA，遮挡场景下提升尤为明显。

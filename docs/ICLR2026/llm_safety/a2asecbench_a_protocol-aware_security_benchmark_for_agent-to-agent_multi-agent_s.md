@@ -13,13 +13,17 @@ tags:
   - "协议感知攻击"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/a2asecbench_a_protocol-aware_security_benchmark_for_agent-to-agent_multi-agent_s/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/a2asecbench_a_protocol-aware_security_benchmark_for_agent-to-agent_multi-agent_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A2ASecBench: A Protocol-Aware Security Benchmark for Agent-to-Agent Multi-Agent Systems
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LfdFnakqGJ](https://openreview.net/forum?id=LfdFnakqGJ)  
 **代码**: https://safo-lab.github.io/A2ASecBench/  
 **领域**: 多智能体安全 / Agent / 安全 Benchmark  
-**关键词**: A2A 协议, 多智能体系统, 安全评测, 威胁建模, 协议感知攻击
+**关键词**: A2A 协议, 多智能体系统, 安全评测, 威胁建模, 协议感知攻击  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/a2asecbench_a_protocol-aware_security_benchmark_for_agent-to-agent_multi-agent_s/](https://papernotes.org/ICLR2026/llm_safety/a2asecbench_a_protocol-aware_security_benchmark_for_agent-to-agent_multi-agent_s/)  
 
 ## 一句话总结
 这篇论文首次系统地评估了 Agent-to-Agent（A2A）协议驱动的多智能体系统的安全性：作者提出一套覆盖"供应链操纵"和"协议逻辑弱点"两大类、共 6 种协议感知攻击的威胁分类法，并据此构建首个 A2A 专用安全 benchmark——A2ASecBench，用动态适配器把攻击迁移到不同 agent 栈与下游任务、用"安全-效用联合评测"同时量化危害性与有用性，在官方 A2A demo 的旅行/医疗/金融三个高风险场景里发现多数攻击的攻击成功率（ASR）高达 100%，且能迁移到 LangGraph、ANP 等其他生态。

@@ -13,13 +13,17 @@ tags:
   - "长上下文推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/protokv_long-context_knowledges_are_already_well-organized_before_your_query/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/protokv_long-context_knowledges_are_already_well-organized_before_your_query/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProtoKV：长上下文的知识在你查询之前就已组织好了
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kXhPkDaFbJ](https://openreview.net/forum?id=kXhPkDaFbJ)  
 **代码**: https://github.com/yyy0959/ProtoKV  
 **领域**: LLM效率 / KV Cache 压缩  
-**关键词**: KV Cache 压缩, 语义锚点, 局部偏离, 语义原型, 长上下文推理
+**关键词**: KV Cache 压缩, 语义锚点, 局部偏离, 语义原型, 长上下文推理  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/protokv_long-context_knowledges_are_already_well-organized_before_your_query/](https://papernotes.org/ICLR2026/llm_efficiency/protokv_long-context_knowledges_are_already_well-organized_before_your_query/)  
 
 ## 一句话总结
 ProtoKV 发现 LLM 在 prefilling 阶段就已自发把 token 分成「位置决定型」和「语义锚点型」两类，并据此分别构造语义原型、按原型把 token 聚成簇再整簇保留/丢弃，从而在相同显存预算下把 LongBench 平均精度比 SOTA 提高 2.11%，同时计算开销与 SnapKV 相当。

@@ -13,13 +13,17 @@ tags:
   - "端到端优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/chairo_contextual_hierarchical_analogical_induction_and_reasoning_optimization_f/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/chairo_contextual_hierarchical_analogical_induction_and_reasoning_optimization_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChAIRO: Contextual Hierarchical Analogical Induction and Reasoning Optimization for LLMs
 
 **会议**: ACL 2026  
 **arXiv**: [2604.10502](https://arxiv.org/abs/2604.10502)  
 **代码**: 无  
 **领域**: 信息检索  
-**关键词**: 内容审核, 规则归纳, 类比推理, 层次化推理链, 端到端优化
+**关键词**: 内容审核, 规则归纳, 类比推理, 层次化推理链, 端到端优化  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/chairo_contextual_hierarchical_analogical_induction_and_reasoning_optimization_f/](https://papernotes.org/ACL2026/llm_reasoning/chairo_contextual_hierarchical_analogical_induction_and_reasoning_optimization_f/)  
 
 ## 一句话总结
 提出 ChAIRO，一个上下文层次化类比归纳与推理优化框架，通过三阶段 pipeline（类比案例生成→规则归纳→规则注入微调）让 LLM 在内容审核中自主生成类比案例并归纳显式审核规则，比单实例规则生成提升 F1 4.5%，比静态 RAG 提升 2.3%。

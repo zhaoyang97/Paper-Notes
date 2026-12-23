@@ -13,13 +13,17 @@ tags:
   - "即插即用损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/edit-aware_raw_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/edit-aware_raw_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Edit-aware RAW Reconstruction
 
 **会议**: CVPR2026  
 **arXiv**: [2512.05859](https://arxiv.org/abs/2512.05859)  
 **代码**: 待确认  
 **领域**: 图像恢复 / ISP / RAW 重建  
-**关键词**: RAW 重建, 可微 ISP, 编辑感知损失, 照片后期, 即插即用损失
+**关键词**: RAW 重建, 可微 ISP, 编辑感知损失, 照片后期, 即插即用损失  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/edit-aware_raw_reconstruction/](https://papernotes.org/CVPR2026/image_restoration/edit-aware_raw_reconstruction/)  
 
 ## 一句话总结
 针对"RAW 重建的真实目的是后期编辑、而现有方法只优化逐像素 RAW 保真度"的错配，本文提出一个即插即用的 **edit-aware loss**——用一个可微、模块化、参数随机采样的简化 ISP 把真值 RAW 与重建 RAW 都渲染到 sRGB 再算误差，使重建结果在各种渲染风格/编辑下更鲁棒，在多种编辑条件下 sRGB PSNR 提升最高 1.5–2 dB。

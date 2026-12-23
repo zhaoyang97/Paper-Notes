@@ -14,6 +14,9 @@ tags:
   - "增量稳定性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/action_chunking_and_data_augmentation_yield_exponential_improvements_in_behavior/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/action_chunking_and_data_augmentation_yield_exponential_improvements_in_behavior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Action Chunking and Exploratory Data Collection Yield Exponential Improvements in Behavior Cloning for Continuous Control
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 机器人 / 模仿学习理论  
 **关键词**: 模仿学习, 行为克隆, 复合误差, 动作分块, 噪声注入, 增量稳定性  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/action_chunking_and_data_augmentation_yield_exponential_improvements_in_behavior/](https://papernotes.org/ICLR2026/robotics/action_chunking_and_data_augmentation_yield_exponential_improvements_in_behavior/)  
 
 ## 一句话总结
 本文用控制理论中的"增量稳定性"为模仿学习两大经验技巧——动作分块（action chunking）与专家噪声注入式数据增强——给出了首个理论保证，证明它们能在不同情形下把连续控制行为克隆中随时间指数级累积的复合误差压成"水平无关（horizon-free）"。

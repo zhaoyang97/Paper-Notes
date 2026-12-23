@@ -12,6 +12,9 @@ tags:
   - "根因解释"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/time_series/trace_training-free_visual_anomaly_detection_and_root-cause_explanation_for_mult/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/time_series/trace_training-free_visual_anomaly_detection_and_root-cause_explanation_for_mult/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRACE: Training-Free Visual Anomaly Detection and Root-Cause Explanation for Multivariate Time Series
 
 **会议**: AAAI2027（录用仅作者自报，未独立核实）  
@@ -19,6 +22,7 @@ tags:
 **代码**: [https://github.com/dfki-av/TRACE](https://github.com/dfki-av/TRACE)  
 **领域**: 时间序列  
 **关键词**: 多变量时间序列、异常检测、轨迹渲染、正常参考检索、根因解释  
+**网页版**: [https://papernotes.org/AAAI2027/time_series/trace_training-free_visual_anomaly_detection_and_root-cause_explanation_for_mult/](https://papernotes.org/AAAI2027/time_series/trace_training-free_visual_anomaly_detection_and_root-cause_explanation_for_mult/)  
 
 ## 一句话总结
 

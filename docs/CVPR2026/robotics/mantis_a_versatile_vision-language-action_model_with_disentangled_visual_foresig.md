@@ -13,13 +13,17 @@ tags:
   - "渐进式训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/mantis_a_versatile_vision-language-action_model_with_disentangled_visual_foresig/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/mantis_a_versatile_vision-language-action_model_with_disentangled_visual_foresig/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mantis: A Versatile Vision-Language-Action Model with Disentangled Visual Foresight
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Mantis_A_Versatile_Vision-Language-Action_Model_with_Disentangled_Visual_Foresight_CVPR_2026_paper.html)  
 **代码**: https://github.com/SJTU-DENG-Lab/Mantis  
 **领域**: 机器人 / VLA 模型  
-**关键词**: 视觉-语言-动作模型, 视觉前瞻, 潜在动作, DiT, 渐进式训练
+**关键词**: 视觉-语言-动作模型, 视觉前瞻, 潜在动作, DiT, 渐进式训练  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/mantis_a_versatile_vision-language-action_model_with_disentangled_visual_foresig/](https://papernotes.org/CVPR2026/robotics/mantis_a_versatile_vision-language-action_model_with_disentangled_visual_foresig/)  
 
 ## 一句话总结
 Mantis 把"预测未来画面"这件事从 VLA 主干上解耦出去——用一组潜在动作查询 + 独立的扩散 Transformer（DiT）头去生成下一帧，让主干只需吐出一段紧凑的帧间动态作为动作监督信号，从而既保住了视觉前瞻的好处，又腾出主干容量保留语言理解与推理能力，在 LIBERO 上拿到 96.7% 成功率，真实机器人上指令跟随和泛化都超过 π0.5。

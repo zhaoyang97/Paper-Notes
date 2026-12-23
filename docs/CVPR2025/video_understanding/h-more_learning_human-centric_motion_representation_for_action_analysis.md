@@ -13,13 +13,17 @@ tags:
   - "动作识别"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_understanding/h-more_learning_human-centric_motion_representation_for_action_analysis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/h-more_learning_human-centric_motion_representation_for_action_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # H-MoRe: Learning Human-centric Motion Representation for Action Analysis
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.10676](https://arxiv.org/abs/2504.10676)  
 **代码**: [https://github.com/haku-huang/h-more](https://github.com/haku-huang/h-more)  
 **领域**: 视频理解  
-**关键词**: 人体运动表示, 光流, 自监督学习, 步态识别, 动作识别
+**关键词**: 人体运动表示, 光流, 自监督学习, 步态识别, 动作识别  
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/h-more_learning_human-centric_motion_representation_for_action_analysis/](https://papernotes.org/CVPR2025/video_understanding/h-more_learning_human-centric_motion_representation_for_action_analysis/)  
 
 ## 一句话总结
 

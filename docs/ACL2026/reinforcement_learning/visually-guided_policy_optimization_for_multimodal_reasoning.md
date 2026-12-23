@@ -12,13 +12,17 @@ tags:
   - "视觉遗忘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/reinforcement_learning/visually-guided_policy_optimization_for_multimodal_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/visually-guided_policy_optimization_for_multimodal_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visually-Guided Policy Optimization for Multimodal Reasoning
 
 **会议**: ACL2026  
 **arXiv**: [2604.09349](https://arxiv.org/abs/2604.09349)  
 **代码**: https://github.com/wzb-bupt/VGPO  
 **领域**: 强化学习  
-**关键词**: 多模态推理, 强化学习, GRPO, 视觉注意力, 视觉遗忘
+**关键词**: 多模态推理, 强化学习, GRPO, 视觉注意力, 视觉遗忘  
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/visually-guided_policy_optimization_for_multimodal_reasoning/](https://papernotes.org/ACL2026/reinforcement_learning/visually-guided_policy_optimization_for_multimodal_reasoning/)  
 
 ## 一句话总结
 VGPO 在 RLVR 训练中用隐藏状态相似度定位视觉相关 token，再通过后段视觉补偿和轨迹内/轨迹间优势重加权强化视觉关注，使 Qwen2.5-VL-7B 在数学多模态推理和视觉依赖任务上超过 GRPO/DAPO 及已有视觉增强 RL 方法。

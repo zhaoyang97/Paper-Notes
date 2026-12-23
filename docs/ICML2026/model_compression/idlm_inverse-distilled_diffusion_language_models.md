@@ -13,13 +13,17 @@ tags:
   - "MDLM/Duo"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/idlm_inverse-distilled_diffusion_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/idlm_inverse-distilled_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IDLM: Inverse-distilled Diffusion Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2602.19066](https://arxiv.org/abs/2602.19066)  
 **代码**: https://david-cripto.com/idlm (有)  
 **领域**: LLM预训练 / 扩散语言模型 / 蒸馏加速  
-**关键词**: 扩散语言模型, 反向蒸馏, 离散扩散, 少步采样, MDLM/Duo
+**关键词**: 扩散语言模型, 反向蒸馏, 离散扩散, 少步采样, MDLM/Duo  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/idlm_inverse-distilled_diffusion_language_models/](https://papernotes.org/ICML2026/model_compression/idlm_inverse-distilled_diffusion_language_models/)  
 
 ## 一句话总结
 本文把连续扩散的"反向蒸馏 (Inverse Distillation)"扩展到离散文本扩散模型，通过证明 IDLM 损失在 SEDD/MDLM/Duo 下的唯一最优解就是真实数据分布，再配合 simplex 松弛与 Gaussian 重参数化解决离散反传不稳定问题，把 1024 步教师 DLM 压到 16 步甚至 4 步而保持 GenPPL/Entropy 与 MAUVE 几乎不掉。

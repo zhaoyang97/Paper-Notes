@@ -13,13 +13,17 @@ tags:
   - "少样本学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_restoration/a_flag_decomposition_for_hierarchical_datasets/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/a_flag_decomposition_for_hierarchical_datasets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Flag Decomposition for Hierarchical Datasets
 
 **会议**: CVPR 2025  
 **arXiv**: [2502.07782](https://arxiv.org/abs/2502.07782)  
 **代码**: [https://github.com/nmank/FD](https://github.com/nmank/FD)  
 **领域**: 图像恢复 / 子空间学习  
-**关键词**: Flag流形, 层次数据, 矩阵分解, 去噪, 少样本学习
+**关键词**: Flag流形, 层次数据, 矩阵分解, 去噪, 少样本学习  
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/a_flag_decomposition_for_hierarchical_datasets/](https://papernotes.org/CVPR2025/image_restoration/a_flag_decomposition_for_hierarchical_datasets/)  
 
 ## 一句话总结
 本文提出Flag Decomposition (FD)，一种将层次结构数据分解为保持层级关系的flag流形表示（Stiefel坐标）的算法，在去噪、聚类和少样本学习任务中展示了相比SVD等标准方法的优势。

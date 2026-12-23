@@ -13,13 +13,17 @@ tags:
   - "多模态辅助"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/do_visual_imaginations_improve_vision-and-language_navigation_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/do_visual_imaginations_improve_vision-and-language_navigation_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Visual Imaginations Improve Vision-and-Language Navigation Agents?
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.16394](https://arxiv.org/abs/2503.16394)  
 **代码**: 待确认  
 **领域**: Image Generation / Agent / VLN  
-**关键词**: 视觉导航、视觉想象、扩散模型、地标生成、多模态辅助
+**关键词**: 视觉导航、视觉想象、扩散模型、地标生成、多模态辅助  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/do_visual_imaginations_improve_vision-and-language_navigation_agents/](https://papernotes.org/CVPR2025/image_generation/do_visual_imaginations_improve_vision-and-language_navigation_agents/)  
 
 ## 一句话总结
 本文用 SDXL 为 VLN 指令中的视觉地标生成合成图像作为"想象"，通过 ViT 编码后拼接到文本指令 embedding 中输入 VLN agent，配合余弦相似度对齐损失，在 R2R 和 REVERIE 上一致提升导航成功率约 1%，初步验证了视觉想象作为语言与视觉之间桥梁的价值。

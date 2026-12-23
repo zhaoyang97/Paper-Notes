@@ -13,13 +13,17 @@ tags:
   - "可控生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/product_of_experts_for_visual_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/product_of_experts_for_visual_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Product of Experts for Visual Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dTYbqgvZmc](https://openreview.net/forum?id=dTYbqgvZmc)  
 **代码**: [项目页](https://product-of-experts.github.io/)  
 **领域**: 扩散模型 / 可控视觉生成 / 推理时模型组合  
-**关键词**: 专家乘积、退火 MCMC、序贯蒙特卡洛、异构模型组合、可控生成
+**关键词**: 专家乘积、退火 MCMC、序贯蒙特卡洛、异构模型组合、可控生成  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/product_of_experts_for_visual_generation/](https://papernotes.org/ICLR2026/image_generation/product_of_experts_for_visual_generation/)  
 
 ## 一句话总结
 本文把可控图像/视频生成统一成「多个异构专家模型的乘积分布采样」问题——生成模型当先验、判别模型（VLM）当软约束、物理仿真器当硬约束，再用「退火 MCMC + SMC 重采样」在推理时无需重训地从这个乘积分布里采样，从而比单一大模型获得更强的可控性与保真度。

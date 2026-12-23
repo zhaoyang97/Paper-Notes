@@ -13,12 +13,16 @@ tags:
   - "块扩散"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/code_intelligence/free_draft-and-verification_toward_lossless_parallel_decoding_for_diffusion_larg/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/free_draft-and-verification_toward_lossless_parallel_decoding_for_diffusion_larg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Free Draft-and-Verification: Toward Lossless Parallel Decoding for Diffusion Large Language Models
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.00294](https://arxiv.org/abs/2510.00294)  
 **领域**: 代码智能  
 **关键词**: 扩散大语言模型, 并行解码, 投机解码, 无损加速, 块扩散  
+**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/free_draft-and-verification_toward_lossless_parallel_decoding_for_diffusion_larg/](https://papernotes.org/NeurIPS2026/code_intelligence/free_draft-and-verification_toward_lossless_parallel_decoding_for_diffusion_larg/)  
 
 ## 一句话总结
 针对扩散大语言模型（DLLM）单步单 token 解码速度慢且传统并行解码导致质量严重下降的矛盾，FreeDave 提出一种免训练、免额外模型的自验证并行解码机制，理论证明能以最少前向步数严格还原标准解码轨迹，在数学推理与代码生成上实现最高 2.83 倍无损推理加速。

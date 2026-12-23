@@ -13,13 +13,17 @@ tags:
   - "图重布线"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/graph_learning/over-squashing_in_spatiotemporal_graph_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/over-squashing_in_spatiotemporal_graph_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Over-squashing in Spatiotemporal Graph Neural Networks
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.15507](https://arxiv.org/abs/2506.15507)  
 **代码**: 待确认  
 **领域**: 图学习 / 时空图神经网络 / 理论分析  
-**关键词**: 过挤压, 时空GNN, 因果卷积, 信息传播, 图重布线
+**关键词**: 过挤压, 时空GNN, 因果卷积, 信息传播, 图重布线  
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/over-squashing_in_spatiotemporal_graph_neural_networks/](https://papernotes.org/NeurIPS2025/graph_learning/over-squashing_in_spatiotemporal_graph_neural_networks/)  
 
 ## 一句话总结
 首次形式化时空图神经网络(STGNN)中的 over-squashing 问题，揭示了因果卷积中反直觉的"时间远处偏好"现象（最早时间步对最终表示影响最大），并证明 time-and-space 和 time-then-space 架构在信息瓶颈上等价，为使用计算高效的 TTS 架构提供理论支持。

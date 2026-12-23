@@ -13,13 +13,17 @@ tags:
   - "因果效应估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/causal_inference/outcome-aware_spectral_feature_learning_for_instrumental_variable_regression/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/causal_inference/outcome-aware_spectral_feature_learning_for_instrumental_variable_regression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Outcome-Aware Spectral Feature Learning for Instrumental Variable Regression
 
 **会议**: ICML 2026  
 **arXiv**: [2512.00919](https://arxiv.org/abs/2512.00919)  
 **代码**: 无  
 **领域**: 因果推断 / 工具变量回归 / 非参数 IV / 谱方法  
-**关键词**: 工具变量回归, 谱特征学习, 增广算子, 对比损失, 因果效应估计
+**关键词**: 工具变量回归, 谱特征学习, 增广算子, 对比损失, 因果效应估计  
+**网页版**: [https://papernotes.org/ICML2026/causal_inference/outcome-aware_spectral_feature_learning_for_instrumental_variable_regression/](https://papernotes.org/ICML2026/causal_inference/outcome-aware_spectral_feature_learning_for_instrumental_variable_regression/)  
 
 ## 一句话总结
 针对非参数工具变量（NPIV）回归中 SpecIV 学到的谱特征"只看 X-Z 关系、不看结果 Y"的盲点，本文提出 Augmented Spectral Feature Learning：在 SpecIV 的对比损失里加上一项 Y 投影到 Z 特征上的回归损失，等价于对一个把 Y 信息拼进去的"增广算子" $\mathcal{T}_\delta = [\mathcal{T} \mid \delta r_0]$ 做截断 SVD，从而在结构函数 $h_0$ 与 $\mathcal{T}$ 顶端奇异函数对齐很差的"坏"情形下也能用极低秩特征恢复因果效应。

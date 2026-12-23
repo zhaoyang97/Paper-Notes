@@ -13,13 +13,17 @@ tags:
   - "MLLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/vlm_reasoning/imagination_helps_visual_reasoning_but_not_yet_in_latent_space/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/imagination_helps_visual_reasoning_but_not_yet_in_latent_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Imagination Helps Visual Reasoning, But Not Yet in Latent Space
 
 **会议**: ICML2026  
 **arXiv**: [2602.22766](https://arxiv.org/abs/2602.22766)  
 **代码**: 已开源（论文标注 open-sourced）  
 **领域**: 多模态VLM推理 / 视觉推理  
-**关键词**: 潜在视觉推理, 因果中介分析, 视觉想象, 文本空间推理, MLLM
+**关键词**: 潜在视觉推理, 因果中介分析, 视觉想象, 文本空间推理, MLLM  
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/imagination_helps_visual_reasoning_but_not_yet_in_latent_space/](https://papernotes.org/ICML2026/vlm_reasoning/imagination_helps_visual_reasoning_but_not_yet_in_latent_space/)  
 
 ## 一句话总结
 本文用因果中介分析把「潜在视觉推理（用 MLLM 隐状态当 latent token 来做视觉想象）」拆成 $X\to Z\to Y$ 的因果链，实证发现 latent token 既不随输入变化（输入-潜在断连）也几乎不影响答案（潜在-答案断连），从而质疑其必要性，并提出把视觉想象显式写成文本的简单替代法 CapImagine，在视觉感知基准上反超复杂的潜在空间方法。

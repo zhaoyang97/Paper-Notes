@@ -13,13 +13,17 @@ tags:
   - "代码基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/code_intelligence/codewiki_evaluating_ai39s_ability_to_generate_holistic_documentation_for_large-s/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/codewiki_evaluating_ai39s_ability_to_generate_holistic_documentation_for_large-s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CodeWiki: Evaluating AI's Ability to Generate Holistic Documentation for Large-Scale Codebases
 
 **会议**: ACL 2026  
 **arXiv**: [2510.24428](https://arxiv.org/abs/2510.24428)  
 **代码**: [GitHub](https://github.com/FSoft-AI4Code/CodeWiki)  
 **领域**: 代码智能  
-**关键词**: 代码文档生成, 仓库级理解, 多智能体系统, 层次化分解, 代码基准
+**关键词**: 代码文档生成, 仓库级理解, 多智能体系统, 层次化分解, 代码基准  
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/codewiki_evaluating_ai39s_ability_to_generate_holistic_documentation_for_large-s/](https://papernotes.org/ACL2026/code_intelligence/codewiki_evaluating_ai39s_ability_to_generate_holistic_documentation_for_large-s/)  
 
 ## 一句话总结
 

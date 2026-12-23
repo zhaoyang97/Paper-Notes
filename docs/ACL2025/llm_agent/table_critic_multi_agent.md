@@ -13,13 +13,17 @@ tags:
   - "iterative refinement"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_agent/table_critic_multi_agent/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/table_critic_multi_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Table-Critic: A Multi-Agent Framework for Collaborative Criticism and Refinement in Table Reasoning
 
 **会议**: ACL 2025  
 **arXiv**: [2502.11799](https://arxiv.org/abs/2502.11799)  
 **代码**: [https://github.com/Peiying-Yu/Table-Critic](https://github.com/Peiying-Yu/Table-Critic)  
 **领域**: LLM Agent  
-**关键词**: table reasoning, multi-agent framework, self-evolving template tree, collaborative criticism, iterative refinement
+**关键词**: table reasoning, multi-agent framework, self-evolving template tree, collaborative criticism, iterative refinement  
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/table_critic_multi_agent/](https://papernotes.org/ACL2025/llm_agent/table_critic_multi_agent/)  
 
 ## 一句话总结
 提出 Table-Critic 多智能体框架，通过 Judge-Critic-Refiner-Curator 四个专门化 Agent 的协作批评与迭代精化，配合自进化模板树累积批评知识，在 WikiTQ 和 TabFact 上分别实现 73.7% 和 91.7% 的准确率，大幅超越现有方法。

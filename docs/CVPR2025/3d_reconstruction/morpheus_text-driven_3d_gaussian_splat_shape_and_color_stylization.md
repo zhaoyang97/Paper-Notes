@@ -14,13 +14,17 @@ tags:
   - "ControlNet"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/morpheus_text-driven_3d_gaussian_splat_shape_and_color_stylization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/morpheus_text-driven_3d_gaussian_splat_shape_and_color_stylization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Morpheus: Text-Driven 3D Gaussian Splat Shape and Color Stylization
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.02009](https://arxiv.org/abs/2503.02009)  
 **代码**: [项目主页](https://nianticlabs.github.io/morpheus/)  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯溅射, 风格化, RGBD扩散模型, 形状编辑, 多视角一致性, ControlNet
+**关键词**: 3D高斯溅射, 风格化, RGBD扩散模型, 形状编辑, 多视角一致性, ControlNet  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/morpheus_text-driven_3d_gaussian_splat_shape_and_color_stylization/](https://papernotes.org/CVPR2025/3d_reconstruction/morpheus_text-driven_3d_gaussian_splat_shape_and_color_stylization/)  
 
 ## 一句话总结
 

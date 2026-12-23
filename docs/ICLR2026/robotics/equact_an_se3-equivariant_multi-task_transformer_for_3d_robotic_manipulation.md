@@ -13,13 +13,17 @@ tags:
   - "语言条件"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/equact_an_se3-equivariant_multi-task_transformer_for_3d_robotic_manipulation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/equact_an_se3-equivariant_multi-task_transformer_for_3d_robotic_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EquAct: An SE(3)-Equivariant Multi-Task Transformer for 3D Robotic Manipulation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=d1wuA8oIH0](https://openreview.net/forum?id=d1wuA8oIH0)  
 **代码**: [github.com/ZXP-S-works/EquAct](https://github.com/ZXP-S-works/EquAct)  
 **领域**: robotics（机器人操作 / 等变策略学习）  
-**关键词**: SE(3)-等变, 多任务策略, 关键帧动作, 球谐傅里叶特征, 语言条件
+**关键词**: SE(3)-等变, 多任务策略, 关键帧动作, 球谐傅里叶特征, 语言条件  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/equact_an_se3-equivariant_multi-task_transformer_for_3d_robotic_manipulation/](https://papernotes.org/ICLR2026/robotics/equact_an_se3-equivariant_multi-task_transformer_for_3d_robotic_manipulation/)  
 
 ## 一句话总结
 EquAct 提出首个在单一统一模型里同时做到连续 SE(3) 等变（旋转+平移）的多任务、语言条件关键帧操作策略，通过等变点 Transformer U-Net + 球谐傅里叶特征 + SE(3)-不变的 iFiLM 语言调制层，在 18 个 RLBench 任务（含 SE(3) 扰动）和 4 个真机任务上达到 SOTA。

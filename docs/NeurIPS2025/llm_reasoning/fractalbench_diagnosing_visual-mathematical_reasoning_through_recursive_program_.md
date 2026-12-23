@@ -13,13 +13,17 @@ tags:
   - "递归抽象"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/fractalbench_diagnosing_visual-mathematical_reasoning_through_recursive_program_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/fractalbench_diagnosing_visual-mathematical_reasoning_through_recursive_program_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FractalBench: Diagnosing Visual-Mathematical Reasoning Through Recursive Program Synthesis
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.06522](https://arxiv.org/abs/2511.06522)  
 **代码**: [https://github.com/NaiveNeuron/FractalBench](https://github.com/NaiveNeuron/FractalBench)  
 **领域**: 代码智能  
-**关键词**: 分形, 视觉数学推理, 程序合成, MLLM评测, 递归抽象
+**关键词**: 分形, 视觉数学推理, 程序合成, MLLM评测, 递归抽象  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/fractalbench_diagnosing_visual-mathematical_reasoning_through_recursive_program_/](https://papernotes.org/NeurIPS2025/llm_reasoning/fractalbench_diagnosing_visual-mathematical_reasoning_through_recursive_program_/)  
 
 ## 一句话总结
 提出 FractalBench，一个通过分形图像程序合成诊断 MLLM 视觉-数学推理能力的 benchmark：12 种经典分形、610 张测试图、4 个 MLLM，揭示 76% 的代码能执行但仅 4% 视觉正确，暴露了模型在递归抽象能力上的根本缺陷。

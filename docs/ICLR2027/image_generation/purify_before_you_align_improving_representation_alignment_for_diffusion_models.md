@@ -13,6 +13,9 @@ tags:
   - "常数读出诊断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_generation/purify_before_you_align_improving_representation_alignment_for_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/purify_before_you_align_improving_representation_alignment_for_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Purify Before You Align: Improving Representation Alignment for Diffusion Models
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=xOhoguIa2K](https://openreview.net/forum?id=xOhoguIa2K)  
 **代码**: [https://github.com/yingheng-wang/LAP](https://github.com/yingheng-wang/LAP)  
 **领域**: 图像生成  
-**关键词**: 扩散模型, 表示对齐, 局部外观提纯, 变分信息下界, 常数读出诊断
+**关键词**: 扩散模型, 表示对齐, 局部外观提纯, 变分信息下界, 常数读出诊断  
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/purify_before_you_align_improving_representation_alignment_for_diffusion_models/](https://papernotes.org/ICLR2027/image_generation/purify_before_you_align_improving_representation_alignment_for_diffusion_models/)  
 
 ## 一句话总结
 本文提出局部外观提纯（LAP），通过从预训练教师特征中减去可由干净潜变量局部外观预测的分量并仅对齐残差，显著提升了 MAE、AIMv2、CLIP 等编码器的扩散模型表示对齐效果（ImageNet-256 上 SiT-B/2 的 MAE 对齐 FID 从 53.1 降至 42.3），同时给出可在训练前预测提纯收益的闭式常数读出指标 $C_0$。

@@ -12,13 +12,17 @@ tags:
   - "Reliability"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/object_detection/automated_model_evaluation_for_object_detection_via_prediction_consistency_and_r/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/automated_model_evaluation_for_object_detection_via_prediction_consistency_and_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automated Model Evaluation for Object Detection via Prediction Consistency and Reliability
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.12082](https://arxiv.org/abs/2508.12082)  
 **代码**: [GitHub](https://github.com/YonseiML/autoeval-det)  
 **领域**: 目标检测 / 模型评估  
-**关键词**: Automated Model Evaluation, object detection, NMS, Prediction Consistency, Reliability
+**关键词**: Automated Model Evaluation, object detection, NMS, Prediction Consistency, Reliability  
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/automated_model_evaluation_for_object_detection_via_prediction_consistency_and_r/](https://papernotes.org/ICCV2025/object_detection/automated_model_evaluation_for_object_detection_via_prediction_consistency_and_r/)  
 
 ## 一句话总结
 本文提出PCR（Prediction Consistency and Reliability），一种无需人工标注即可估计目标检测模型性能的自动化评估方法，通过分析NMS前后边界框的空间一致性和置信度可靠性来估计mAP，并构建了基于图像腐蚀的元数据集以实现更现实和可扩展的评估。

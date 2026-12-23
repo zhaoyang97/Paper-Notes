@@ -13,13 +13,17 @@ tags:
   - "场景交互"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/mimo_controllable_character_video_synthesis_with_spatial_decomposed_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/mimo_controllable_character_video_synthesis_with_spatial_decomposed_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIMO: Controllable Character Video Synthesis with Spatial Decomposed Modeling
 
 **会议**: CVPR 2025  
 **arXiv**: [2409.16160](https://arxiv.org/abs/2409.16160)  
 **代码**: [https://menyifang.github.io/projects/MIMO/index.html](https://menyifang.github.io/projects/MIMO/index.html)  
 **领域**: 视频生成 / 3D视觉  
-**关键词**: 角色视频合成, 空间分解建模, 扩散模型, 人体动作迁移, 场景交互
+**关键词**: 角色视频合成, 空间分解建模, 扩散模型, 人体动作迁移, 场景交互  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/mimo_controllable_character_video_synthesis_with_spatial_decomposed_modeling/](https://papernotes.org/CVPR2025/video_generation/mimo_controllable_character_video_synthesis_with_spatial_decomposed_modeling/)  
 
 ## 一句话总结
 MIMO 提出一种基于空间分解建模的角色视频合成框架，将 2D 视频按 3D 深度分层为人物、场景和遮挡物三个空间组件，通过解耦编码和组合解码实现了对角色身份、3D 运动和交互场景的灵活控制，在复杂运动和场景交互上显著超越先前方法。

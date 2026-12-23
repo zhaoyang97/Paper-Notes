@@ -13,6 +13,9 @@ tags:
   - "学习暖启动"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/provably_data-driven_lagrangian_relaxation_for_mixed_integer_linear_programming/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/provably_data-driven_lagrangian_relaxation_for_mixed_integer_linear_programming/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Provably Data-Driven Lagrangian Relaxation for Mixed Integer Linear Programming
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 论文未公布  
 **领域**: 数学优化 / Learn-to-Optimize / 数据驱动算法设计  
 **关键词**: Lagrangian relaxation, MILP, 泛化界, minimax 下界, 学习暖启动  
+**网页版**: [https://papernotes.org/ICML2026/optimization/provably_data-driven_lagrangian_relaxation_for_mixed_integer_linear_programming/](https://papernotes.org/ICML2026/optimization/provably_data-driven_lagrangian_relaxation_for_mixed_integer_linear_programming/)  
 
 ## 一句话总结
 本文给"学预测 Lagrangian 乘子加速 MILP"这一经验路线第一次配上了严格的统计学习理论：导出 $\mathcal{O}(s^{1.5}/\sqrt{N})$ 的 ERM 泛化上界 + $\Omega(s/\sqrt{N})$ 的 minimax 下界 + 用 SGA 平均算法构造性达到 $\Theta(s/\sqrt{N})$ 最优率，并证明转成"学暖启动初值"后样本复杂度可以提升到 $\Theta(s/N)$。

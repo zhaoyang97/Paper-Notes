@@ -13,6 +13,9 @@ tags:
   - "PolyNeXt"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/segmentation/activation-free_backbones_for_image_recognition_polynomial_alternatives_within_m/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/segmentation/activation-free_backbones_for_image_recognition_polynomial_alternatives_within_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Activation-Free Backbones for Image Recognition: Polynomial Alternatives within MetaFormer-Style Vision Models
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/jjwang8/PolyNeXt  
 **领域**: 视觉骨干 / 图像识别 / 语义分割迁移  
 **关键词**: 激活函数替代、多项式网络、Hadamard乘积、MetaFormer、PolyNeXt  
+**网页版**: [https://papernotes.org/ICML2026/segmentation/activation-free_backbones_for_image_recognition_polynomial_alternatives_within_m/](https://papernotes.org/ICML2026/segmentation/activation-free_backbones_for_image_recognition_polynomial_alternatives_within_m/)  
 
 ## 一句话总结
 本文用 Hadamard 乘积构造 PolyMLP、PolyConv 和 PolyAttn，替代 MLP、卷积和注意力中的点激活/softmax，在 MetaFormer 风格骨干中无需常规激活函数也能在 ImageNet、鲁棒性和 ADE20K 分割上达到或超过激活式模型。

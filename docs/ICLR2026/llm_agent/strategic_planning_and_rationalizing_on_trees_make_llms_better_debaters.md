@@ -12,13 +12,17 @@ tags:
   - "说服力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/strategic_planning_and_rationalizing_on_trees_make_llms_better_debaters/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/strategic_planning_and_rationalizing_on_trees_make_llms_better_debaters/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Strategic Planning and Rationalizing on Trees Make LLMs Better Debaters
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=E1hbqtHrvg](https://openreview.net/forum?id=E1hbqtHrvg)  
 **代码**: https://github.com/LeiLiLab/TreeDebater  
 **领域**: LLM Agent  
-**关键词**: 竞技辩论、树结构规划、多智能体、时间预算、说服力
+**关键词**: 竞技辩论、树结构规划、多智能体、时间预算、说服力  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/strategic_planning_and_rationalizing_on_trees_make_llms_better_debaters/](https://papernotes.org/ICLR2026/llm_agent/strategic_planning_and_rationalizing_on_trees_make_llms_better_debaters/)  
 
 ## 一句话总结
 本文提出 TreeDebater，用「排练树（Rehearsal Tree）」预演对手的攻防、用「辩论流程树（Debate Flow Tree）」追踪辩论态势，再配合模拟观众反馈和语音时长控制器，让 LLM 在严格限时的竞技辩论中学会把宝贵的发言时间分配给最有冲击力的动作，人类评测下相比此前 SOTA 多智能体辩论系统在分阶段说服力上 +15.6%、整场观点转移胜率 +10%。

@@ -13,13 +13,17 @@ tags:
   - "提示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/pet-dino_unifying_visual_cues_into_grounding_dino_with_prompt-enriched_training/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/pet-dino_unifying_visual_cues_into_grounding_dino_with_prompt-enriched_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PET-DINO: Unifying Visual Cues into Grounding DINO with Prompt-Enriched Training
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.00503](https://arxiv.org/abs/2604.00503)  
 **代码**: [https://fuweifuvtoo.github.io/pet-dino](https://fuweifuvtoo.github.io/pet-dino)  
 **领域**: 目标检测 / 开放集检测  
-**关键词**: 开放集目标检测, 视觉提示, Grounding DINO, 训练策略, 提示学习
+**关键词**: 开放集目标检测, 视觉提示, Grounding DINO, 训练策略, 提示学习  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/pet-dino_unifying_visual_cues_into_grounding_dino_with_prompt-enriched_training/](https://papernotes.org/CVPR2026/object_detection/pet-dino_unifying_visual_cues_into_grounding_dino_with_prompt-enriched_training/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "推荐系统"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/exploring_large_action_sets_with_hyperspherical_embeddings_using_von_mises-fishe/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/exploring_large_action_sets_with_hyperspherical_embeddings_using_von_mises-fishe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Large Action Sets with Hyperspherical Embeddings using von Mises-Fisher Sampling
 
 **会议**: ICML2025  
 **arXiv**: [2507.00518](https://arxiv.org/abs/2507.00518)  
 **代码**: [deezer/vMF-exploration](https://github.com/deezer/vMF-exploration)  
 **领域**: 强化学习  
-**关键词**: 大动作空间探索, von Mises-Fisher 分布, 超球面嵌入, Boltzmann 探索, 推荐系统
+**关键词**: 大动作空间探索, von Mises-Fisher 分布, 超球面嵌入, Boltzmann 探索, 推荐系统  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/exploring_large_action_sets_with_hyperspherical_embeddings_using_von_mises-fishe/](https://papernotes.org/ICML2025/reinforcement_learning/exploring_large_action_sets_with_hyperspherical_embeddings_using_von_mises-fishe/)  
 
 ## 一句话总结
 

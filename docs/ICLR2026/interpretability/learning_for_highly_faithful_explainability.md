@@ -13,6 +13,9 @@ tags:
   - "动态联合优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/learning_for_highly_faithful_explainability/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/learning_for_highly_faithful_explainability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning for Highly Faithful Explainability
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 已开源（论文 GitHub Repository）  
 **领域**: 可解释 AI / 忠实性解释  
 **关键词**: Learning to Explain, 摊销解释器, 忠实性, 自监督, 动态联合优化  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/learning_for_highly_faithful_explainability/](https://papernotes.org/ICLR2026/interpretability/learning_for_highly_faithful_explainability/)  
 
 ## 一句话总结
 本文提出 DeepFaith：从十种忠实性指标里推导出一个无需对目标模型/任务做假设的自监督目标，再用「去重 + 忠实性过滤」把多个先验解释方法聚合成高质量监督信号，最后用动态加权把两者联合优化，训练出一个一次前向就能给出比所有先验方法更忠实解释的摊销解释器。

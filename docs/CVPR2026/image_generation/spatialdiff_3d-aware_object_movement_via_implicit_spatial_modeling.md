@@ -13,13 +13,17 @@ tags:
   - "潜空间深度监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/spatialdiff_3d-aware_object_movement_via_implicit_spatial_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/spatialdiff_3d-aware_object_movement_via_implicit_spatial_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpatialDiff: 3D-Aware Object Movement via Implicit Spatial Modeling
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_SpatialDiff_3D-Aware_Object_Movement_via_Implicit_Spatial_Modeling_CVPR_2026_paper.html)  
 **代码**: 未公开  
 **领域**: 图像生成 / 扩散模型 / 指令图像编辑  
-**关键词**: 指令图像编辑, 物体移动, 隐式3D先验, 扩散Transformer, 潜空间深度监督
+**关键词**: 指令图像编辑, 物体移动, 隐式3D先验, 扩散Transformer, 潜空间深度监督  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/spatialdiff_3d-aware_object_movement_via_implicit_spatial_modeling/](https://papernotes.org/CVPR2026/image_generation/spatialdiff_3d-aware_object_movement_via_implicit_spatial_modeling/)  
 
 ## 一句话总结
 SpatialDiff 在不做显式 3D 重建的前提下，用一个 3D 几何编码器把单图的隐式空间先验注入扩散 Transformer，并辅以潜空间深度监督，从而让指令驱动的图像编辑能在带遮挡、跨深度层的复杂场景里把物体"挪到对的位置"。

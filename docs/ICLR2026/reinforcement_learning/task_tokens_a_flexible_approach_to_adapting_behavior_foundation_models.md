@@ -13,13 +13,17 @@ tags:
   - "PPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/task_tokens_a_flexible_approach_to_adapting_behavior_foundation_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/task_tokens_a_flexible_approach_to_adapting_behavior_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task Tokens: A Flexible Approach to Adapting Behavior Foundation Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6T3wJQhvc3](https://openreview.net/forum?id=6T3wJQhvc3)  
 **代码**: 见补充材料（项目页 sites.google.com/view/task-tokens）  
 **领域**: 强化学习  
-**关键词**: 行为基础模型、参数高效适配、人形控制、Task Token、PPO
+**关键词**: 行为基础模型、参数高效适配、人形控制、Task Token、PPO  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/task_tokens_a_flexible_approach_to_adapting_behavior_foundation_models/](https://papernotes.org/ICLR2026/reinforcement_learning/task_tokens_a_flexible_approach_to_adapting_behavior_foundation_models/)  
 
 ## 一句话总结
 针对"目标条件型行为基础模型"（GC-BFM，如 MaskedMimic）调下游任务时要么靠繁琐的 prompt 工程、要么全量微调会损坏先验的困境，本文提出 **Task Tokens**：冻结整个 BFM，只用强化学习训练一个轻量"任务编码器"，让它产出一个塞进 transformer token 序列的可学习 token，从而把 BFM 适配到新任务上——每个任务只需约 200K 可训练参数（比基线少 ×125）、收敛快 ×6，且在改变重力/摩擦的 OOD 场景下比全量微调更鲁棒、动作更像人。

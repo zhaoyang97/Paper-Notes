@@ -12,13 +12,17 @@ tags:
   - "视图空间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/graph_learning/view_space_learning_representation_across_arbitrary_graphs/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/view_space_learning_representation_across_arbitrary_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # View Space：跨任意图的表示学习
 
 **会议**: ICML 2026  
 **arXiv**: [2512.11561](https://arxiv.org/abs/2512.11561)  
 **代码**: 待确认  
 **领域**: 图学习 / 图神经网络 / 跨域迁移  
-**关键词**: 图表示学习, 特征异构性, 完全归纳学习, 视图空间
+**关键词**: 图表示学习, 特征异构性, 完全归纳学习, 视图空间  
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/view_space_learning_representation_across_arbitrary_graphs/](https://papernotes.org/ICML2026/graph_learning/view_space_learning_representation_across_arbitrary_graphs/)  
 
 ## 一句话总结
 本文提出视图空间概念，通过将图从 2 维（节点-特征）升到 3 维（节点-特征-视图），实现对任意特征维度和语义图的统一表示——首次让图模型像 NLP/CV 基础模型那样无需微调即可跨域推理，在 27 个下游任务上平均超越 GraphAny 8.93%。

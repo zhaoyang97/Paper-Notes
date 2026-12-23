@@ -13,13 +13,17 @@ tags:
   - "compute efficiency"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/rethinking_optimal_verification_granularity_for_compute-efficient_test-time_scal/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/rethinking_optimal_verification_granularity_for_compute-efficient_test-time_scal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Optimal Verification Granularity for Compute-Efficient Test-Time Scaling
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.11730](https://arxiv.org/abs/2505.11730)  
 **代码**: [https://github.com/hmarkc/VG-Search](https://github.com/hmarkc/VG-Search)  
 **领域**: LLM推理 / 测试时计算  
-**关键词**: 测试时缩放, verification granularity, 束搜索, 过程奖励模型, compute efficiency
+**关键词**: 测试时缩放, verification granularity, 束搜索, 过程奖励模型, compute efficiency  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/rethinking_optimal_verification_granularity_for_compute-efficient_test-time_scal/](https://papernotes.org/NeurIPS2025/llm_reasoning/rethinking_optimal_verification_granularity_for_compute-efficient_test-time_scal/)  
 
 ## 一句话总结
 提出 Variable Granularity Search (VG-Search)，通过可调的验证粒度参数 $g$ 统一 Beam Search 和 Best-of-N，发现传统每步验证是次优的，自适应调整 $g$ 可在提升准确率3%+的同时减少52%+的计算量。

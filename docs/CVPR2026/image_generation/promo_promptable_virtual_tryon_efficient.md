@@ -13,6 +13,9 @@ tags:
   - "穿搭风格控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/promo_promptable_virtual_tryon_efficient/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/promo_promptable_virtual_tryon_efficient/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PROMO: Promptable Outfitting for Efficient High-Fidelity Virtual Try-On
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（小红书团队）  
 **领域**: 图像生成 / 虚拟试穿  
 **关键词**: 虚拟试穿, Flow Matching DiT, 多条件生成, 时序自参考, 穿搭风格控制  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/promo_promptable_virtual_tryon_efficient/](https://papernotes.org/CVPR2026/image_generation/promo_promptable_virtual_tryon_efficient/)  
 
 ## 一句话总结
 PROMO基于FLUX Flow Matching DiT骨干，通过潜空间多模态条件拼接、时序自参考KV缓存、3D-RoPE分组条件、以及fine-tuned VLM风格提示系统，在去除传统参考网络的前提下实现了高保真且高效的多件服装虚拟试穿，推理速度比无加速版快2.4倍，在VITON-HD和DressCode上超越现有VTON和通用图像编辑方法。

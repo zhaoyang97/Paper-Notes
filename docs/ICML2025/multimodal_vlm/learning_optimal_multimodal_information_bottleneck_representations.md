@@ -13,13 +13,17 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/multimodal_vlm/learning_optimal_multimodal_information_bottleneck_representations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/learning_optimal_multimodal_information_bottleneck_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Optimal Multimodal Information Bottleneck Representations
 
 **会议**: ICML2025  
 **arXiv**: [2505.19996](https://arxiv.org/abs/2505.19996)  
 **代码**: 未公开  
 **领域**: 多模态VLM  
-**关键词**: 多模态学习, 信息瓶颈, 变分推断, regularization bound, cross-attention fusion
+**关键词**: 多模态学习, 信息瓶颈, 变分推断, regularization bound, cross-attention fusion  
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/learning_optimal_multimodal_information_bottleneck_representations/](https://papernotes.org/ICML2025/multimodal_vlm/learning_optimal_multimodal_information_bottleneck_representations/)  
 
 ## 一句话总结
 提出 OMIB 框架，通过理论推导正则化参数 β 的上界并动态调整各模态权重 r，保证多模态信息瓶颈表示的最优性（包含全部任务相关信息、排除冗余信息）。

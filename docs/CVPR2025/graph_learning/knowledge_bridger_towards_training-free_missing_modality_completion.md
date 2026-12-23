@@ -13,13 +13,17 @@ tags:
   - "OOD泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/graph_learning/knowledge_bridger_towards_training-free_missing_modality_completion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/graph_learning/knowledge_bridger_towards_training-free_missing_modality_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Knowledge Bridger: Towards Training-Free Missing Modality Completion
 
 **会议**: CVPR 2025  
 **arXiv**: [2502.19834](https://arxiv.org/abs/2502.19834)  
 **代码**: [https://github.com/Guanzhou-Ke/Knowledge-Bridger](https://github.com/Guanzhou-Ke/Knowledge-Bridger)  
 **领域**: 医学图像 / 多模态学习  
-**关键词**: 缺失模态补全, 知识图谱, 免训练, 大型多模态模型, OOD泛化
+**关键词**: 缺失模态补全, 知识图谱, 免训练, 大型多模态模型, OOD泛化  
+**网页版**: [https://papernotes.org/CVPR2025/graph_learning/knowledge_bridger_towards_training-free_missing_modality_completion/](https://papernotes.org/CVPR2025/graph_learning/knowledge_bridger_towards_training-free_missing_modality_completion/)  
 
 ## 一句话总结
 本文提出 Knowledge Bridger，一个免训练的缺失模态补全框架，通过利用大型多模态模型（LMM）自动挖掘多模态知识、构建知识图谱来指导缺失模态的生成与排序，在通用场景和医学OOD场景下均超越了现有方法。

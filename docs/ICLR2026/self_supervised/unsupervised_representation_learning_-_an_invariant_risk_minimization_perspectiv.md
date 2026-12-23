@@ -13,13 +13,17 @@ tags:
   - "环境迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/unsupervised_representation_learning_-_an_invariant_risk_minimization_perspectiv/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/unsupervised_representation_learning_-_an_invariant_risk_minimization_perspectiv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unsupervised Representation Learning - An Invariant Risk Minimization Perspective
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MTWFfKw3sd](https://openreview.net/forum?id=MTWFfKw3sd)  
 **代码**: https://github.com/Yotamnor/UIRM  
 **领域**: 自监督/表示学习 / 因果推断 / 分布外泛化  
-**关键词**: 不变风险最小化, 无监督表示学习, 因果生成模型, 变分自编码器, 环境迁移
+**关键词**: 不变风险最小化, 无监督表示学习, 因果生成模型, 变分自编码器, 环境迁移  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/unsupervised_representation_learning_-_an_invariant_risk_minimization_perspectiv/](https://papernotes.org/ICLR2026/self_supervised/unsupervised_representation_learning_-_an_invariant_risk_minimization_perspectiv/)  
 
 ## 一句话总结
 本文把原本依赖标签的不变风险最小化（IRM）推广到无标签场景，把"不变性"重新定义为"特征分布跨环境对齐"，并给出线性高斯下的 PICA 和深度生成式的 VIAE 两种方法，在合成数据、改造版 MNIST 和 CelebA 上实现了不依赖标签的不变结构提取与跨环境泛化。

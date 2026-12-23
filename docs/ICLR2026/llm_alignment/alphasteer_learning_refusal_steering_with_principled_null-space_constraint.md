@@ -13,13 +13,17 @@ tags:
   - "safety-utility trade-off"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/alphasteer_learning_refusal_steering_with_principled_null-space_constraint/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/alphasteer_learning_refusal_steering_with_principled_null-space_constraint/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AlphaSteer: Learning Refusal Steering with Principled Null-Space Constraint
 
 **会议**: ICLR 2026  
 **arXiv**: [2506.07022](https://arxiv.org/abs/2506.07022)  
 **代码**: [https://github.com/AlphaLab-USTC/AlphaSteer](https://github.com/AlphaLab-USTC/AlphaSteer)  
 **领域**: LLM对齐  
-**关键词**: activation steering, refusal direction, null-space projection, jailbreak defense, safety-utility trade-off
+**关键词**: activation steering, refusal direction, null-space projection, jailbreak defense, safety-utility trade-off  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/alphasteer_learning_refusal_steering_with_principled_null-space_constraint/](https://papernotes.org/ICLR2026/llm_alignment/alphasteer_learning_refusal_steering_with_principled_null-space_constraint/)  
 
 ## 一句话总结
 提出 AlphaSteer，通过学习一个受零空间约束的变换矩阵来动态构造 steering 向量，对良性输入产生近零向量（保持效用），对恶意输入重建拒绝方向向量（增强安全），在理论上保证了安全与效用的解耦。

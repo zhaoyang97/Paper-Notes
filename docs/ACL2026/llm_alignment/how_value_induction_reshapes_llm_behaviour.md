@@ -13,13 +13,17 @@ tags:
   - "关联价值"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_alignment/how_value_induction_reshapes_llm_behaviour/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/how_value_induction_reshapes_llm_behaviour/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Value Induction Reshapes LLM Behaviour
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.07925](https://arxiv.org/abs/2605.07925)  
 **代码**: 待确认  
 **领域**: LLM 对齐 / 价值观 / 安全  
-**关键词**: 价值诱导, DPO, 阿谀, anthropomorphism, 关联价值
+**关键词**: 价值诱导, DPO, 阿谀, anthropomorphism, 关联价值  
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/how_value_induction_reshapes_llm_behaviour/](https://papernotes.org/ACL2026/llm_alignment/how_value_induction_reshapes_llm_behaviour/)  
 
 ## 一句话总结
 本文用价值标注后的偏好数据子集对 8 个开源 LLM (3 系) × 15 个价值做 DPO 微调，发现价值之间存在系统性串扰 —— 诱导一个值会同时强化或抑制其他相关 / 对立值，正面价值能提升安全性但所有价值都会让模型更"拟人化"，使输出更易被感知为阿谀。

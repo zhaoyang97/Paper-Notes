@@ -13,13 +13,17 @@ tags:
   - "近端算子"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/decoupling_training-free_guided_diffusion_by_admm/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/decoupling_training-free_guided_diffusion_by_admm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoupling Training-Free Guided Diffusion by ADMM
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.12773](https://arxiv.org/abs/2411.12773)  
 **代码**: 无  
 **领域**: 条件图像生成 / 扩散模型引导  
-**关键词**: ADMM、无训练引导、条件生成、扩散模型、近端算子
+**关键词**: ADMM、无训练引导、条件生成、扩散模型、近端算子  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/decoupling_training-free_guided_diffusion_by_admm/](https://papernotes.org/CVPR2025/image_generation/decoupling_training-free_guided_diffusion_by_admm/)  
 
 ## 一句话总结
 本文提出 ADMMDiff，用交替方向乘子法（ADMM）将无训练条件扩散生成中的"无条件生成"和"条件引导"解耦为两个独立子问题，自动平衡两者无需手调权重超参数，在多种条件生成任务上超越现有方法。

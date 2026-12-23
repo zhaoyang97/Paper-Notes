@@ -13,6 +13,9 @@ tags:
   - "自涌现特化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_efficiency/emo_pretraining_mixture_of_experts_for_emergent_modularity/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/emo_pretraining_mixture_of_experts_for_emergent_modularity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Emo: Pretraining Mixture of Experts for Emergent Modularity
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=YavQQZ3cUM](https://openreview.net/forum?id=YavQQZ3cUM)  
 **代码**: [https://github.com/allenai/EMO](https://github.com/allenai/EMO)  
 **领域**: LLM效率  
-**关键词**: 混合专家模型, 模块化架构, 文档级路由约束, 内存受限推理, 自涌现特化
+**关键词**: 混合专家模型, 模块化架构, 文档级路由约束, 内存受限推理, 自涌现特化  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/emo_pretraining_mixture_of_experts_for_emergent_modularity/](https://papernotes.org/NeurIPS2026/llm_efficiency/emo_pretraining_mixture_of_experts_for_emergent_modularity/)  
 
 ## 一句话总结
 Emo 提出一种无须预定义人工领域标签的自监督 MoE 预训练目标，利用文档边界约束各 token 共享专家池，使得模型在全量容量相当的同时自发涌现高阶语义模块化，仅激活 12.5%–25% 专家即可无损部署于特定领域。

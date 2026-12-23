@@ -13,13 +13,17 @@ tags:
   - "routing"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/model_compression/moqae_mixed_precision_kv_cache/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/moqae_mixed_precision_kv_cache/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoQAE: Mixed-Precision Quantization for Long-Context LLM Inference via Mixture of Quantization-Aware Experts
 
 **会议**: ACL 2025  
 **arXiv**: [2506.07533](https://arxiv.org/abs/2506.07533)  
 **代码**: 无  
 **领域**: 模型压缩 / LLM效率  
-**关键词**: KV cache quantization, mixed-precision, MoE, long-context inference, routing
+**关键词**: KV cache quantization, mixed-precision, MoE, long-context inference, routing  
+**网页版**: [https://papernotes.org/ACL2025/model_compression/moqae_mixed_precision_kv_cache/](https://papernotes.org/ACL2025/model_compression/moqae_mixed_precision_kv_cache/)  
 
 ## 一句话总结
 MoQAE 创造性地将不同量化比特宽度配置视为 MoE 中的"专家"，通过轻量路由器学习每个 chunk 的最优量化策略，结合路由冻结和路由共享机制，在几乎不损失精度的情况下大幅减少长上下文推理的 KV cache 内存。

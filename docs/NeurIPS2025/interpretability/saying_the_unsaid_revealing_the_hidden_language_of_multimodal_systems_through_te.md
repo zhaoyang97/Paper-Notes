@@ -13,13 +13,17 @@ tags:
   - "测试时探测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/saying_the_unsaid_revealing_the_hidden_language_of_multimodal_systems_through_te/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/saying_the_unsaid_revealing_the_hidden_language_of_multimodal_systems_through_te/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Saying the Unsaid: Revealing the Hidden Language of Multimodal Systems Through Telephone Games
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.10690](https://arxiv.org/abs/2511.10690)  
 **代码**: 无  
 **领域**: 可解释性  
-**关键词**: 隐含语言, 电话游戏, 概念连接, 多模态可解释性, 测试时探测
+**关键词**: 隐含语言, 电话游戏, 概念连接, 多模态可解释性, 测试时探测  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/saying_the_unsaid_revealing_the_hidden_language_of_multimodal_systems_through_te/](https://papernotes.org/NeurIPS2025/interpretability/saying_the_unsaid_revealing_the_hidden_language_of_multimodal_systems_through_te/)  
 
 ## 一句话总结
 通过多轮"电话游戏"（图像→文本→图像循环）利用多模态系统的偏好偏差，量化系统隐含空间中概念间的连接强度（即"隐含语言"），贡献Telescope数据集（10,000+概念对），建立可在测试时扩展的多模态系统"世界地图"。

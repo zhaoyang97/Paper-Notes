@@ -14,13 +14,17 @@ tags:
   - "Mean Teacher"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/rewis3d_reconstruction_improves_weakly-supervised_semantic_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/rewis3d_reconstruction_improves_weakly-supervised_semantic_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rewis3d: Reconstruction Improves Weakly-Supervised Semantic Segmentation
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.06374](https://arxiv.org/abs/2603.06374)  
 **代码**: 待公开  
 **领域**: 语义分割  
-**关键词**: 弱监督语义分割, 3D重建, 跨模态一致性, 点标注, 涂鸦标注, Mean Teacher
+**关键词**: 弱监督语义分割, 3D重建, 跨模态一致性, 点标注, 涂鸦标注, Mean Teacher  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/rewis3d_reconstruction_improves_weakly-supervised_semantic_segmentation/](https://papernotes.org/CVPR2025/segmentation/rewis3d_reconstruction_improves_weakly-supervised_semantic_segmentation/)  
 
 ## 一句话总结
 Rewis3d 利用前馈 3D 重建（MapAnything）从 2D 视频中获取 3D 点云作为辅助监督信号，通过双 Student-Teacher 架构和加权跨模态一致性 (CMC) 损失，在仅使用稀疏标注（点/涂鸦/粗标记）的情况下将弱监督 2D 语义分割性能提升 2-7% mIoU，推理时仍为纯 2D。

@@ -12,6 +12,9 @@ tags:
   - "LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/erm_prompt_optimization_memory/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/erm_prompt_optimization_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient and Accurate Prompt Optimization: the Benefit of Memory in Exemplar-Guided Reflection
 
 **会议**: ACL 2025  
@@ -19,6 +22,7 @@ tags:
 **代码**: 无  
 **领域**: LLM/NLP  
 **关键词**: prompt optimization, feedback memory, exemplar retrieval, automatic prompt engineering, LLM  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/erm_prompt_optimization_memory/](https://papernotes.org/ACL2025/llm_nlp/erm_prompt_optimization_memory/)  
 
 ## 一句话总结
 提出 ERM 方法，通过指导性元提示生成带详细解题过程的 exemplar 来增强 feedback 质量，并引入 Feedback Memory 和 Exemplar Factory 两种长期记忆机制来高效存储和复用历史反馈与示例，在多个任务上以约一半的优化步数超越了 SOTA prompt 优化方法。

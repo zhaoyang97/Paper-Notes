@@ -13,13 +13,17 @@ tags:
   - "MLE-Bench"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/can_we_predict_before_executing_machine_learning_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/can_we_predict_before_executing_machine_learning_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can We Predict Before Executing Machine Learning Agents?
 
 **会议**: ACL 2026  
 **arXiv**: [2601.05930](https://arxiv.org/abs/2601.05930)  
 **代码**: https://github.com/zjunlp/predict-before-execute  
 **领域**: LLM Agent / 评测  
-**关键词**: ML Agent, World Model, Predict-then-Verify, AutoML, MLE-Bench
+**关键词**: ML Agent, World Model, Predict-then-Verify, AutoML, MLE-Bench  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/can_we_predict_before_executing_machine_learning_agents/](https://papernotes.org/ACL2026/llm_evaluation/can_we_predict_before_executing_machine_learning_agents/)  
 
 ## 一句话总结
 本文证明 LLM 可作为隐式 "world model"，仅凭 task 描述 + verified data report + 两份代码，就能预测 ML 解的优劣（DeepSeek-V3.2-Thinking 61.5% 准确率）；据此构造 ForeAgent，把 AIDE 的 Generate-Execute-Feedback 循环改成 Predict-then-Verify 循环，在 MLE-Bench 上获得 6× 加速 + 3.2× 搜索空间 + +6% Beat Ratio。

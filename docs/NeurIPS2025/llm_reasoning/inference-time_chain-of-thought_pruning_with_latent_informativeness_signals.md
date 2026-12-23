@@ -13,13 +13,17 @@ tags:
   - "reasoning efficiency"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/inference-time_chain-of-thought_pruning_with_latent_informativeness_signals/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/inference-time_chain-of-thought_pruning_with_latent_informativeness_signals/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inference-Time Chain-of-Thought Pruning with Latent Informativeness Signals
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.00699](https://arxiv.org/abs/2511.00699)  
 **代码**: 未开源  
 **领域**: LLM推理  
-**关键词**: inference-time scaling, chain-of-thought pruning, KL divergence, Best-of-N, reasoning efficiency
+**关键词**: inference-time scaling, chain-of-thought pruning, KL divergence, Best-of-N, reasoning efficiency  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/inference-time_chain-of-thought_pruning_with_latent_informativeness_signals/](https://papernotes.org/NeurIPS2025/llm_reasoning/inference-time_chain-of-thought_pruning_with_latent_informativeness_signals/)  
 
 ## 一句话总结
 提出 KAPPA (KL-Adjusted Pruned Path Algorithm)，利用 KL 散度、置信度和熵三个无需额外训练的信号对 Best-of-N 采样的推理分支进行渐进式剪枝，在保持准确率的同时实现最高 60% 峰值内存和 90% token 生成量的削减。

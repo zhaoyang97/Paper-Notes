@@ -13,6 +13,9 @@ tags:
   - "伪标签"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/paf_perturbation-aware_filtering_for_open-set_semi-supervised_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/paf_perturbation-aware_filtering_for_open-set_semi-supervised_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PAF: Perturbation-Aware Filtering for Open-Set Semi-Supervised Learning
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/njustkmg/CVPR26-PAF  
 **领域**: 自监督 / 半监督学习  
 **关键词**: 开集半监督, OOD 检测, 表征不稳定性, 一致性正则, 伪标签  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/paf_perturbation-aware_filtering_for_open-set_semi-supervised_learning/](https://papernotes.org/CVPR2026/self_supervised/paf_perturbation-aware_filtering_for_open-set_semi-supervised_learning/)  
 
 ## 一句话总结
 PAF 把"OOD 样本在语义保持扰动下表征更不稳定"这一现象提炼成一个表征级过滤信号，用 Otsu 自适应阈值动态剔除无标注数据里的开集（OOD）样本，再配合一个两阶段训练框架，在 MNIST/CIFAR/TinyImageNet 等开集半监督基准上同时把可见类分类精度和 OOD 检测 AUC 刷到了 SOTA。

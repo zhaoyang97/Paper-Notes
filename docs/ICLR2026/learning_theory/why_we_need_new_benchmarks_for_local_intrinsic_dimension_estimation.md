@@ -15,13 +15,17 @@ tags:
   - "压力测试"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/why_we_need_new_benchmarks_for_local_intrinsic_dimension_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/why_we_need_new_benchmarks_for_local_intrinsic_dimension_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why We Need New Benchmarks for Local Intrinsic Dimension Estimation
 
 **会议**: ICLR 2026  
 **论文**: [OpenReview / ICLR 2026 Conference Paper](https://openreview.net/)（⚠️ 具体链接以原文为准）  
 **代码**: https://github.com/DominikFilipiak/LID-Benchmarks (有)  
 **领域**: 学习理论 / 流形学习 / 局部内在维度估计 / Benchmark  
-**关键词**: 局部内在维度(LID)、流形几何、benchmark、跨架构评估、压力测试
+**关键词**: 局部内在维度(LID)、流形几何、benchmark、跨架构评估、压力测试  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/why_we_need_new_benchmarks_for_local_intrinsic_dimension_estimation/](https://papernotes.org/ICLR2026/learning_theory/why_we_need_new_benchmarks_for_local_intrinsic_dimension_estimation/)  
 
 ## 一句话总结
 这篇论文指出：现在所有神经网络 LID 估计器都在"过于简单的合成数据 + 真实但 LID 未知的数据"两类老 benchmark 上自评，掩盖了真实性能；作者提出一套有原则的 benchmark 构造工具箱（把同一个流形映射到多种域表示、设计针对流形关键性质的更难变体、用已知 LID 变化量的可控变换做压力测试），并系统证明：在简单流形上的高精度"根本不迁移"，几乎所有 SOTA 方法在针对性压力测试下都暴露出清晰的失败模式。

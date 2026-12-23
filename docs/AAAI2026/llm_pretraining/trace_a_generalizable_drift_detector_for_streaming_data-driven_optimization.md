@@ -13,13 +13,17 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_pretraining/trace_a_generalizable_drift_detector_for_streaming_data-driven_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_pretraining/trace_a_generalizable_drift_detector_for_streaming_data-driven_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRACE: A Generalizable Drift Detector for Streaming Data-Driven Optimization
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.07082](https://arxiv.org/abs/2512.07082)  
 **代码**: [https://github.com/YTALIEN/TRACE](https://github.com/YTALIEN/TRACE)  
 **领域**: LLM评测  
-**关键词**: 概念漂移检测, 流数据优化, 注意力机制, 迁移学习, 即插即用
+**关键词**: 概念漂移检测, 流数据优化, 注意力机制, 迁移学习, 即插即用  
+**网页版**: [https://papernotes.org/AAAI2026/llm_pretraining/trace_a_generalizable_drift_detector_for_streaming_data-driven_optimization/](https://papernotes.org/AAAI2026/llm_pretraining/trace_a_generalizable_drift_detector_for_streaming_data-driven_optimization/)  
 
 ## 一句话总结
 

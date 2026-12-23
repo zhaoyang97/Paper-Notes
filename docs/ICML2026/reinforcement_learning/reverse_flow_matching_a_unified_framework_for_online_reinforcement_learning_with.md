@@ -13,13 +13,17 @@ tags:
   - "控制变量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/reverse_flow_matching_a_unified_framework_for_online_reinforcement_learning_with/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/reverse_flow_matching_a_unified_framework_for_online_reinforcement_learning_with/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reverse Flow Matching: A Unified Framework for Online Reinforcement Learning with Diffusion and Flow Policies
 
 **会议**: ICML 2026  
 **arXiv**: [2601.08136](https://arxiv.org/abs/2601.08136)  
 **代码**: 见论文（附录 E 提供伪代码）  
 **领域**: 强化学习 / 扩散模型 / 流匹配  
-**关键词**: 反向流匹配, Boltzmann分布, 后验均值估计, Langevin Stein算子, 控制变量
+**关键词**: 反向流匹配, Boltzmann分布, 后验均值估计, Langevin Stein算子, 控制变量  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/reverse_flow_matching_a_unified_framework_for_online_reinforcement_learning_with/](https://papernotes.org/ICML2026/reinforcement_learning/reverse_flow_matching_a_unified_framework_for_online_reinforcement_learning_with/)  
 
 ## 一句话总结
 针对「在线 RL 里没有目标策略的直接样本」这个核心难题，本文提出反向流匹配（RFM）：把训练扩散/流策略去拟合 Boltzmann 分布，转化成一个「给定中间噪声样本、估计后验均值」的问题，再用 Langevin Stein 算子构造零均值控制变量把现有的「噪声期望」与「梯度期望」两类方法统一成同一族估计器，从而第一次让流策略（而不止扩散策略）也能采样 Boltzmann 分布，并在连续控制基准上比扩散策略基线更稳更好。

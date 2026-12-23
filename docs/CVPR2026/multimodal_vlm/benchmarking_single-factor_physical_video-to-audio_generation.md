@@ -13,13 +13,17 @@ tags:
   - "声学指标"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/benchmarking_single-factor_physical_video-to-audio_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/benchmarking_single-factor_physical_video-to-audio_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking Single-Factor Physical Video-to-Audio Generation
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.30339](https://arxiv.org/abs/2605.30339)  
 **代码**: https://research.nvidia.com/labs/cosmos-lab/flatsounds/ (项目主页)  
 **领域**: 多模态 / 音频生成 / Benchmark  
-**关键词**: 视频到音频生成, 物理正确性, 反事实评测, 时间对齐, 声学指标
+**关键词**: 视频到音频生成, 物理正确性, 反事实评测, 时间对齐, 声学指标  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/benchmarking_single-factor_physical_video-to-audio_generation/](https://papernotes.org/CVPR2026/multimodal_vlm/benchmarking_single-factor_physical_video-to-audio_generation/)  
 
 ## 一句话总结
 本文提出 FlatSounds——一个用"单因素反事实干预 + 单视频模式测试"审计视频到音频（V2A）模型**物理推理能力**的基准，揭示出当前 SOTA 模型其实是从文字 caption 里"抄"物理与语义、而非从像素学到物理，且 caption 越强、时间对齐越差。

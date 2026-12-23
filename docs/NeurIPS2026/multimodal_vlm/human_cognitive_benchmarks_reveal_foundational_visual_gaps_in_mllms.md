@@ -13,13 +13,17 @@ tags:
   - "空间推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/human_cognitive_benchmarks_reveal_foundational_visual_gaps_in_mllms/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/human_cognitive_benchmarks_reveal_foundational_visual_gaps_in_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Human Cognitive Benchmarks Reveal Foundational Visual Gaps in MLLMs
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2502.16435](https://arxiv.org/abs/2502.16435)  
 **代码**: [https://github.com/jwxwang/VisFactor](https://github.com/jwxwang/VisFactor)  
 **领域**: 多模态 VLM  
-**关键词**: 多模态大语言模型、认知心理学、视觉认知基准、参数化数据生成、空间推理
+**关键词**: 多模态大语言模型、认知心理学、视觉认知基准、参数化数据生成、空间推理  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/human_cognitive_benchmarks_reveal_foundational_visual_gaps_in_mllms/](https://papernotes.org/NeurIPS2026/multimodal_vlm/human_cognitive_benchmarks_reveal_foundational_visual_gaps_in_mllms/)  
 
 ## 一句话总结
 基于认知心理学因子参照认知测验（FRCT），构建涵盖4大认知领域、20个纯视觉子测验的评测基准 VisFactor 及可控难度的参数化生成算法，揭示前沿 MLLM 缺乏底层视觉认知基石且存在“中等得分异常”的本质缺陷。

@@ -13,13 +13,17 @@ tags:
   - "物体跟踪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/kv-tracker_real-time_pose_tracking_with_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/kv-tracker_real-time_pose_tracking_with_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KV-Tracker: Real-Time Pose Tracking with Transformers
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Taher_KV-Tracker_Real-Time_Pose_Tracking_with_Transformers_CVPR_2026_paper.html)  
 **代码**: 项目页 https://marwan99.github.io/kv_tracker/（未明确开源代码）  
 **领域**: 几何匹配与定位  
-**关键词**: 多视图几何, 实时位姿跟踪, KV-cache, 在线重建, 物体跟踪
+**关键词**: 多视图几何, 实时位姿跟踪, KV-cache, 在线重建, 物体跟踪  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/kv-tracker_real-time_pose_tracking_with_transformers/](https://papernotes.org/CVPR2026/localization_slam/kv-tracker_real-time_pose_tracking_with_transformers/)  
 
 ## 一句话总结
 KV-Tracker 把离线多视图几何大模型（π3）改造成实时系统：把建图阶段关键帧在全局注意力里算出的 Key-Value 对缓存下来当作场景表示，跟踪时只用单帧 query 去 attend 这份缓存，把每帧推理从 $O((NM)^2)$ 降到 $O(M^2(N{+}1))$，在 TUM/7-Scenes/ARCTIC/OnePose 上以约 27 FPS 实现无漂移的 6-DoF 相机与零先验物体跟踪。

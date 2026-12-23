@@ -13,13 +13,17 @@ tags:
   - "PKU-SafeRLHF"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/safedpo_preference_optimization_safety/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/safedpo_preference_optimization_safety/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SafeDPO: A Simple Approach to Direct Preference Optimization with Enhanced Safety
 
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2505.20065](https://arxiv.org/abs/2505.20065)  
 **代码**: 无  
 **领域**: AI Safety / LLM对齐  
-**关键词**: safety alignment, DPO, constrained optimization, safety margin, PKU-SafeRLHF
+**关键词**: safety alignment, DPO, constrained optimization, safety margin, PKU-SafeRLHF  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/safedpo_preference_optimization_safety/](https://papernotes.org/ICLR2026/llm_alignment/safedpo_preference_optimization_safety/)  
 
 ## 一句话总结
 重新审视安全约束 RLHF 目标并证明其存在闭式最优策略，据此推导出等价的可处理目标 SafeDPO，仅需在标准 DPO 上加入安全感知数据变换和安全 margin 项（1 个额外超参数），无需奖励/代价模型，在 PKU-SafeRLHF-30K 上实现 96.87% 无害率且保持竞争力的有用性，训练速度比 SafeRLHF 快 25×。

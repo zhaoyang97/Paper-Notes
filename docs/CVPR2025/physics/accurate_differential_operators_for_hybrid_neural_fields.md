@@ -13,13 +13,17 @@ tags:
   - "SDF"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/physics/accurate_differential_operators_for_hybrid_neural_fields/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/physics/accurate_differential_operators_for_hybrid_neural_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accurate Differential Operators for Hybrid Neural Fields
 
 **会议**: CVPR 2025  
 **arXiv**: [2312.05984](https://arxiv.org/abs/2312.05984)  
 **代码**: [https://justachetan.github.io/hnf-derivatives/](https://justachetan.github.io/hnf-derivatives/)  
 **领域**: 科学计算 / 3D视觉  
-**关键词**: 混合神经场, 微分算子, 局部多项式拟合, 高频噪声, SDF
+**关键词**: 混合神经场, 微分算子, 局部多项式拟合, 高频噪声, SDF  
+**网页版**: [https://papernotes.org/CVPR2025/physics/accurate_differential_operators_for_hybrid_neural_fields/](https://papernotes.org/CVPR2025/physics/accurate_differential_operators_for_hybrid_neural_fields/)  
 
 ## 一句话总结
 

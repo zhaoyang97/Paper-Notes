@@ -14,13 +14,17 @@ tags:
   - "双重稳健"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/privacy-protected_causal_survival_analysis_under_distribution_shift/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/privacy-protected_causal_survival_analysis_under_distribution_shift/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Privacy-Protected Causal Survival Analysis Under Distribution Shift
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aTxnsFFO7t](https://openreview.net/forum?id=aTxnsFFO7t)  
 **代码**: https://github.com/yiliu1998/FuseSurv  
 **领域**: 因果推断 / 生存分析 / 联邦学习  
-**关键词**: 因果生存分析, 数据融合, 联邦学习, 分布偏移, 半参数效率, 双重稳健
+**关键词**: 因果生存分析, 数据融合, 联邦学习, 分布偏移, 半参数效率, 双重稳健  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/privacy-protected_causal_survival_analysis_under_distribution_shift/](https://papernotes.org/ICLR2026/causal_inference/privacy-protected_causal_survival_analysis_under_distribution_shift/)  
 
 ## 一句话总结
 针对"多中心生存数据不能直接汇集（隐私约束）、各站点分布又不一致"这一难题，本文用影响函数理论为每个外部源站点构造一个锚定到目标站点的局部估计量，再用带 $\ell_1$ 惩罚的凸优化自适应地给各源站点加权（对齐的源加权、有偏的源权重压到 0），全程只传摘要统计量，得到一个双重稳健、且只要有一个源一致就严格更高效的目标人群生存函数估计。

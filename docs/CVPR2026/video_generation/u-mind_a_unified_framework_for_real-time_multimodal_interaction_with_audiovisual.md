@@ -13,13 +13,17 @@ tags:
   - "思维链推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/u-mind_a_unified_framework_for_real-time_multimodal_interaction_with_audiovisual/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/u-mind_a_unified_framework_for_real-time_multimodal_interaction_with_audiovisual/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # U-Mind: A Unified Framework for Real-Time Multimodal Interaction with Audiovisual Generation
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.23739](https://arxiv.org/abs/2602.23739)  
 **代码**: 无  
 **领域**: 视频生成  
-**关键词**: 多模态交互, 实时生成, 数字人, 语音-动作同步, 思维链推理
+**关键词**: 多模态交互, 实时生成, 数字人, 语音-动作同步, 思维链推理  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/u-mind_a_unified_framework_for_real-time_multimodal_interaction_with_audiovisual/](https://papernotes.org/CVPR2026/video_generation/u-mind_a_unified_framework_for_real-time_multimodal_interaction_with_audiovisual/)  
 
 ## 一句话总结
 提出 U-Mind，首个统一实时全栈多模态交互系统，支持高层推理对话和指令跟随，在单一交互循环中联合生成文本、语音、动作，并渲染为逼真视频，通过排练驱动学习和文本优先解码策略兼顾推理保持与跨模态对齐。

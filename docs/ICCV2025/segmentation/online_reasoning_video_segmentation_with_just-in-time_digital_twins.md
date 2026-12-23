@@ -13,13 +13,17 @@ tags:
   - "在线处理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/segmentation/online_reasoning_video_segmentation_with_just-in-time_digital_twins/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/online_reasoning_video_segmentation_with_just-in-time_digital_twins/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Reasoning Video Segmentation with Just-in-Time Digital Twins
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.21056](https://arxiv.org/abs/2503.21056)  
 **代码**: 无  
 **领域**: 视频分割 / 推理分割  
-**关键词**: 推理分割, 数字孪生, 视频理解, 多智能体框架, 在线处理
+**关键词**: 推理分割, 数字孪生, 视频理解, 多智能体框架, 在线处理  
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/online_reasoning_video_segmentation_with_just-in-time_digital_twins/](https://papernotes.org/ICCV2025/segmentation/online_reasoning_video_segmentation_with_just-in-time_digital_twins/)  
 
 ## 一句话总结
 

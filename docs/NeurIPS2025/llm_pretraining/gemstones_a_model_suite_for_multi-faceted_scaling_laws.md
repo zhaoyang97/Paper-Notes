@@ -13,13 +13,17 @@ tags:
   - "凸包拟合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_pretraining/gemstones_a_model_suite_for_multi-faceted_scaling_laws/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/gemstones_a_model_suite_for_multi-faceted_scaling_laws/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gemstones: A Model Suite for Multi-Faceted Scaling Laws
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.06857](https://arxiv.org/abs/2502.06857)  
 **代码**: [GitHub](https://github.com/mcleish7/gemstone-scaling-laws)  
 **领域**: 缩放律 / 模型架构  
-**关键词**: 缩放律, 宽度-深度比, 计算最优性, 模型设计, 凸包拟合
+**关键词**: 缩放律, 宽度-深度比, 计算最优性, 模型设计, 凸包拟合  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/gemstones_a_model_suite_for_multi-faceted_scaling_laws/](https://papernotes.org/NeurIPS2025/llm_pretraining/gemstones_a_model_suite_for_multi-faceted_scaling_laws/)  
 
 ## 一句话总结
 

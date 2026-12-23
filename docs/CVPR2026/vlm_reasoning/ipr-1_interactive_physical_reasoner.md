@@ -13,13 +13,17 @@ tags:
   - "PhysCode"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/ipr-1_interactive_physical_reasoner/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/ipr-1_interactive_physical_reasoner/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IPR-1: Interactive Physical Reasoner
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.15407](https://arxiv.org/abs/2511.15407)  
 **代码**: 项目主页 https://mybearyzhang.github.io/ipr-1 （未见公开代码库）  
 **领域**: 多模态VLM / 物理推理 / 世界模型  
-**关键词**: 交互式物理推理、世界模型、VLM agent、潜在动作空间、PhysCode
+**关键词**: 交互式物理推理、世界模型、VLM agent、潜在动作空间、PhysCode  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/ipr-1_interactive_physical_reasoner/](https://papernotes.org/CVPR2026/vlm_reasoning/ipr-1_interactive_physical_reasoner/)  
 
 ## 一句话总结
 IPR 让一个 8B 的 VLM 在 1000+ 款异构游戏里通过"世界模型想象 rollout 打分 → 强化 VLM 策略"的闭环学习物理与因果，并用一套物理中心的潜在动作码 PhysCode 把"语义意图"和"视觉动力学"对齐成预测与推理共享的动作空间，整体竞争力（平均排名）超过 GPT-5。

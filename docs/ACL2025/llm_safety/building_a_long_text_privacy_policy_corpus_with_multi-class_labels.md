@@ -13,13 +13,17 @@ tags:
   - "语料库构建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_safety/building_a_long_text_privacy_policy_corpus_with_multi-class_labels/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/building_a_long_text_privacy_policy_corpus_with_multi-class_labels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Building a Long Text Privacy Policy Corpus with Multi-Class Labels
 
 **会议**: ACL 2025  
 **链接**: [ACL Anthology](https://aclanthology.org/2025.acl-long.401/)
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 隐私政策, 法律文本, 多类标注, 长文本分类, 语料库构建
+**关键词**: 隐私政策, 法律文本, 多类标注, 长文本分类, 语料库构建  
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/building_a_long_text_privacy_policy_corpus_with_multi-class_labels/](https://papernotes.org/ACL2025/llm_safety/building_a_long_text_privacy_policy_corpus_with_multi-class_labels/)  
 
 ## 一句话总结
 

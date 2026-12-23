@@ -13,6 +13,9 @@ tags:
   - "training-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/demystifying_supervision_data_generalization_in_multimodal_lms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/demystifying_supervision_data_generalization_in_multimodal_lms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DataProphet: Demystifying Supervision Data Generalization in Multimodal LLMs
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://dataprophet26.github.io/](https://dataprophet26.github.io/)  
 **领域**: 多模态 / 数据选择 / MLLM 指令微调  
 **关键词**: 数据影响预测, 训练数据选择, 多模态困惑度, 跨域迁移, training-free  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/demystifying_supervision_data_generalization_in_multimodal_lms/](https://papernotes.org/ICLR2026/multimodal_vlm/demystifying_supervision_data_generalization_in_multimodal_lms/)  
 
 ## 一句话总结
 本文系统揭示了「直觉上相似的训练数据更有帮助」这一常识在多模态 LLM 上并不可靠，并提出无需训练的指标 DataProphet，用多模态困惑度、跨域相似度与问题多样性三因子的乘积，在训练前就能高精度预测某个监督数据集对目标 benchmark 的影响排名（Kendall's τ 达 86%），进而指导数据选择，效果超过需要训练的 SoTA 方法甚至接近 oracle。

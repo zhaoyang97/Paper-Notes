@@ -14,13 +14,17 @@ tags:
   - "几何跟踪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/learning_theory/pure_exploration_beyond_reward_feedback_the_role_of_post-action_context/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/pure_exploration_beyond_reward_feedback_the_role_of_post-action_context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pure Exploration Beyond Reward Feedback: The Role of Post-Action Context
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2502.03061](https://arxiv.org/abs/2502.03061)  
 **代码**: [https://github.com/ban-epfl/BAI-with-Post-Action-Context](https://github.com/ban-epfl/BAI-with-Post-Action-Context)  
 **领域**: 学习理论 / Learning Theory  
-**关键词**: 最佳臂识别, 纯探索, 多臂老虎机, 行动后上下文, 几何跟踪
+**关键词**: 最佳臂识别, 纯探索, 多臂老虎机, 行动后上下文, 几何跟踪  
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/pure_exploration_beyond_reward_feedback_the_role_of_post-action_context/](https://papernotes.org/NeurIPS2026/learning_theory/pure_exploration_beyond_reward_feedback_the_role_of_post-action_context/)  
 
 ## 一句话总结
 本文首次研究了具有行动后上下文（Post-Action Context）的固定置信度最佳臂识别问题，推导了分隔符与非分隔符两类因果结构下的样本复杂度实例相关下界，并提出了直接跟踪上下文几何空间的 G-tracking 及拓展 Track-and-Stop 算法，渐近达到最优样本复杂度。

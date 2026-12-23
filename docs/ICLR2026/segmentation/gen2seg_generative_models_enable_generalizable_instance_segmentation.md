@@ -14,6 +14,9 @@ tags:
   - "类别无关分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/segmentation/gen2seg_generative_models_enable_generalizable_instance_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/gen2seg_generative_models_enable_generalizable_instance_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # gen2seg: Generative Models Enable Generalizable Instance Segmentation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [reachomk.github.io/gen2seg](https://reachomk.github.io/gen2seg)  
 **领域**: 实例分割 / 生成模型迁移  
 **关键词**: 实例分割, 生成先验, Stable Diffusion, MAE, 零样本泛化, 类别无关分割  
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/gen2seg_generative_models_enable_generalizable_instance_segmentation/](https://papernotes.org/ICLR2026/segmentation/gen2seg_generative_models_enable_generalizable_instance_segmentation/)  
 
 ## 一句话总结
 把 Stable Diffusion / MAE 当作"实例上色器"微调，仅用室内家具和车两类窄域合成 mask 监督，就能零样本泛化到人、动物、艺术画、X 光等从未见过 mask 的物体类型与风格，性能逼近甚至在细结构上超过用 10 亿 mask 监督的 SAM。

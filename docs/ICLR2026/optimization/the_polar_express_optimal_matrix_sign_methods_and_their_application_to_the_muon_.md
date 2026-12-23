@@ -13,6 +13,9 @@ tags:
   - "低精度训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/the_polar_express_optimal_matrix_sign_methods_and_their_application_to_the_muon_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/the_polar_express_optimal_matrix_sign_methods_and_their_application_to_the_muon_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Polar Express: Optimal Matrix Sign Methods and their Application to the Muon Algorithm
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/NoahAmsel/PolarExpress  
 **领域**: 优化 / 矩阵符号函数 / Muon 优化器  
 **关键词**: 矩阵符号函数, 极分解, Muon优化器, Minimax多项式, 低精度训练  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/the_polar_express_optimal_matrix_sign_methods_and_their_application_to_the_muon_/](https://papernotes.org/ICLR2026/optimization/the_polar_express_optimal_matrix_sign_methods_and_their_application_to_the_muon_/)  
 
 ## 一句话总结
 Polar Express 把 Muon 中的极分解近似从启发式 Newton-Schulz 系数搜索，改成每轮求解最坏误差最优的奇多项式组合，在保持纯矩阵乘法和 bfloat16 友好的前提下，让 GPT-2 训练中的 Muon 更新方向更快、更稳地逼近有效的极因子。

@@ -14,13 +14,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_evaluation/blink-twice_you_see_but_do_you_observe_a_reasoning_benchmark_on_visual_perceptio/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/blink-twice_you_see_but_do_you_observe_a_reasoning_benchmark_on_visual_perceptio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BLINK-Twice: You See But Do You Observe? A Reasoning Benchmark on Visual Perception
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.09361](https://arxiv.org/abs/2510.09361)  
 **代码**: [GitHub](https://github.com/PicoTrex/BLINK-Twice)  
 **领域**: LLM评测  
-**关键词**: 视觉推理, VLM评估, 感知vs推理, 自然对抗样本, 推理链评估, benchmark
+**关键词**: 视觉推理, VLM评估, 感知vs推理, 自然对抗样本, 推理链评估, benchmark  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/blink-twice_you_see_but_do_you_observe_a_reasoning_benchmark_on_visual_perceptio/](https://papernotes.org/NeurIPS2025/llm_evaluation/blink-twice_you_see_but_do_you_observe_a_reasoning_benchmark_on_visual_perceptio/)  
 
 ## 一句话总结
 提出视觉中心推理 benchmark BLINK-Twice（345 张视觉挑战图 + 103 个对抗样本 + 896 个 VQA + 1725 个推理步骤标注），通过 7 类视觉错觉场景评估 MLLM "看到但未观察到"的推理能力，发现最强模型 Gemini-2.5 Pro 的 G-Acc 仅 26.9%，多轮图像观察和主动视觉交互是提升方向。

@@ -7,12 +7,16 @@ tags:
   - "ACL 2025"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/tuna_temporal_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/tuna_temporal_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tuna: Comprehensive Fine-grained Temporal Understanding Evaluation on Dense Dynamic Videos
 
 **会议**: ACL 2025  
 **arXiv**: [2505.20124](https://arxiv.org/abs/2505.20124)  
 **代码**: [https://friedrichor.github.io/projects/TUNA](https://friedrichor.github.io/projects/TUNA)  
-**作者**: Fanheng Kong, Jingyuan Zhang, Hongzhi Zhang 等（东北大学 + 快手）
+**作者**: Fanheng Kong, Jingyuan Zhang, Hongzhi Zhang 等（东北大学 + 快手）  
+**网页版**: [https://papernotes.org/ACL2025/others/tuna_temporal_understanding/](https://papernotes.org/ACL2025/others/tuna_temporal_understanding/)  
 
 ## 一句话总结
 

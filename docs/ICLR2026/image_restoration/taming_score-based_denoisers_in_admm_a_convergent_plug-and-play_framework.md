@@ -13,13 +13,17 @@ tags:
   - "收敛性分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/taming_score-based_denoisers_in_admm_a_convergent_plug-and-play_framework/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/taming_score-based_denoisers_in_admm_a_convergent_plug-and-play_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taming Score-Based Denoisers in ADMM: A Convergent Plug-and-Play Framework
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BiXwSIIMIq](https://openreview.net/forum?id=BiXwSIIMIq)  
 **代码**: https://github.com/rajeshshrestha/ACDC.git  
 **领域**: 图像恢复 / 逆问题 / 扩散模型先验  
-**关键词**: 即插即用、ADMM、score-based 去噪、流形失配、收敛性分析
+**关键词**: 即插即用、ADMM、score-based 去噪、流形失配、收敛性分析  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/taming_score-based_denoisers_in_admm_a_convergent_plug-and-play_framework/](https://papernotes.org/ICLR2026/image_restoration/taming_score-based_denoisers_in_admm_a_convergent_plug-and-play_framework/)  
 
 ## 一句话总结
 本文提出 ADMM-PnP + AC-DC 三阶段去噪器，先用「加噪自校正 + Langevin 方向校正」把 ADMM 迭代点拉回 score 函数训练过的噪声流形，再做 score 去噪，从而把扩散先验稳定地嵌进带对偶变量的 ADMM，并首次给出该组合的不动点收敛性证明，在多类图像逆问题上一致优于 DPS/DiffPIR/DDRM 等基线。

@@ -15,13 +15,17 @@ tags:
   - "分布漂移鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/bi-lipschitz_autoencoder_with_injectivity_guarantee/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/bi-lipschitz_autoencoder_with_injectivity_guarantee/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bi-Lipschitz Autoencoder With Injectivity Guarantee
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=rl2dPJEk8b](https://openreview.net/forum?id=rl2dPJEk8b)  
 **代码**: https://github.com/qipengz/BLAE  
 **领域**: 表示学习 / 流形学习 / 学习理论  
-**关键词**: 自编码器, 单射性, 双 Lipschitz, 流形保结构, 分布漂移鲁棒性
+**关键词**: 自编码器, 单射性, 双 Lipschitz, 流形保结构, 分布漂移鲁棒性  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/bi-lipschitz_autoencoder_with_injectivity_guarantee/](https://papernotes.org/ICLR2026/learning_theory/bi-lipschitz_autoencoder_with_injectivity_guarantee/)  
 
 ## 一句话总结
 本文把"编码器非单射"指认为正则化自编码器训练陷入坏局部最优的根因，提出用 $(\delta,\epsilon)$-分离判据构造单射正则、再用作用在解码器雅可比奇异值上的双 Lipschitz 正则替换过于刚性的等距约束，得到的 BLAE 在多个流形数据集上既能高保真保留几何结构，又对采样稀疏和分布漂移鲁棒。

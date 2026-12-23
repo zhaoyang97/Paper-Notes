@@ -13,13 +13,17 @@ tags:
   - "退化识别"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/mmdir_multimodal_instruction-driven_framework_for_mixed-degradation_document_ima/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/mmdir_multimodal_instruction-driven_framework_for_mixed-degradation_document_ima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMDIR: Multimodal Instruction-Driven Framework for Mixed-Degradation Document Image Restoration
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_MMDIR_Multimodal_Instruction-Driven_Framework_for_Mixed-Degradation_Document_Image_Restoration_CVPR_2026_paper.html)  
 **代码**: https://github.com/xiaomore/MMDIR  
 **领域**: 图像恢复 / 文档图像复原  
-**关键词**: 文档图像复原, 混合退化, 指令驱动, 多模态大模型, 退化识别
+**关键词**: 文档图像复原, 混合退化, 指令驱动, 多模态大模型, 退化识别  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/mmdir_multimodal_instruction-driven_framework_for_mixed-degradation_document_ima/](https://papernotes.org/CVPR2026/image_restoration/mmdir_multimodal_instruction-driven_framework_for_mixed-degradation_document_ima/)  
 
 ## 一句话总结
 MMDIR 把"用文字指令问模型这张文档图里有没有/有哪些退化"这件事塞进文档复原流程：一张退化文档图配一条文本指令，经视觉编码器和 LLM 联合处理后，LLM 先输出"哪几种退化存在"的诊断文本，再用这段语义特征去引导视觉解码器做有针对性的复原，从而在不依赖退化先验、不为每种退化单独训模型的前提下，统一处理模糊、阴影、文字水印、印章四类**混合且不确定**的退化。

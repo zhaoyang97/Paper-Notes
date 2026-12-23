@@ -13,13 +13,17 @@ tags:
   - "Deep Image Prior"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/distributional_consistency_loss_beyond_pointwise_data_terms_in_inverse_problems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/distributional_consistency_loss_beyond_pointwise_data_terms_in_inverse_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distributional Consistency Loss: Beyond Pointwise Data Terms in Inverse Problems
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.13972](https://arxiv.org/abs/2510.13972)  
 **代码**: [有](https://github.com/GeorgeWebber/Distributional-Consistency-Loss)  
 **领域**: 医学图像  
-**关键词**: 逆问题, 数据保真项, 分布一致性, PET重建, Deep Image Prior
+**关键词**: 逆问题, 数据保真项, 分布一致性, PET重建, Deep Image Prior  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/distributional_consistency_loss_beyond_pointwise_data_terms_in_inverse_problems/](https://papernotes.org/ICLR2026/medical_imaging/distributional_consistency_loss_beyond_pointwise_data_terms_in_inverse_problems/)  
 
 ## 一句话总结
 

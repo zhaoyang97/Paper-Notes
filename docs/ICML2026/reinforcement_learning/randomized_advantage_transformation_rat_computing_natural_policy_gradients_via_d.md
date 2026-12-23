@@ -13,6 +13,9 @@ tags:
   - "on-policy RL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/randomized_advantage_transformation_rat_computing_natural_policy_gradients_via_d/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/randomized_advantage_transformation_rat_computing_natural_policy_gradients_via_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Randomized Advantage Transformation (RAT): Computing Natural Policy Gradients via Direct Backpropagation
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/agent-lab/ICML2026-RAT  
 **领域**: 强化学习  
 **关键词**: 自然策略梯度, Woodbury 公式, Kaczmarz 迭代, 优势变换, on-policy RL  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/randomized_advantage_transformation_rat_computing_natural_policy_gradients_via_d/](https://papernotes.org/ICML2026/reinforcement_learning/randomized_advantage_transformation_rat_computing_natural_policy_gradients_via_d/)  
 
 ## 一句话总结
 通过 Woodbury 恒等式把 Tikhonov 正则化的自然策略梯度改写为"带有变换后优势的普通策略梯度"，再用随机分块 Kaczmarz 迭代在 mini-batch 上求解这个优势变换，从而完全绕开 Fisher 矩阵的显式构造、共轭梯度内循环以及 KFAC 那类架构相关的曲率近似——只用一次标准反向传播就能拿到自然策略梯度，并在 MuJoCo 与 Procgen 上匹配或超过 TRPO/ACKTR/KFAC 的表现。

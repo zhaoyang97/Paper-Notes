@@ -13,13 +13,17 @@ tags:
   - "隐式图网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/graph_learning/multi-attractor_gnns_set-valued_expressivity_beyond_unique_equilibria/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/graph_learning/multi-attractor_gnns_set-valued_expressivity_beyond_unique_equilibria/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Attractor GNNs: Set-Valued Expressivity Beyond Unique Equilibria
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.35274](https://arxiv.org/abs/2609.35274)  
 **OpenReview**: [https://openreview.net/forum?id=qbVaigPfEP](https://openreview.net/forum?id=qbVaigPfEP)  
 **领域**: 图学习  
-**关键词**: 图神经网络, 多吸引子动力学, 集合值表达能力, 置换等变性, 隐式图网络
+**关键词**: 图神经网络, 多吸引子动力学, 集合值表达能力, 置换等变性, 隐式图网络  
+**网页版**: [https://papernotes.org/ICLR2027/graph_learning/multi-attractor_gnns_set-valued_expressivity_beyond_unique_equilibria/](https://papernotes.org/ICLR2027/graph_learning/multi-attractor_gnns_set-valued_expressivity_beyond_unique_equilibria/)  
 
 ## 一句话总结
 本文证明单个权重共享的循环消息传递图神经网络（MP-GNN）可通过多吸引子景观表示置换等变的集合值解映射，揭示全局收缩的唯一平衡态模型必然以正概率错过所有有效解，并在 Ising 基态、蛋白质图模块检测与化学反应网络多稳态三项科学任务上验证了无标签能量/残差训练的高收敛率与多解发现能力。

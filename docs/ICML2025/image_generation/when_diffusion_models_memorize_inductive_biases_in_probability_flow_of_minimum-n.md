@@ -15,13 +15,17 @@ tags:
   - "得分流"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/when_diffusion_models_memorize_inductive_biases_in_probability_flow_of_minimum-n/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/when_diffusion_models_memorize_inductive_biases_in_probability_flow_of_minimum-n/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Diffusion Models Memorize: Inductive Biases in Probability Flow of Minimum-Norm Shallow Neural Nets
 
 **会议**: ICML2025  
 **arXiv**: [2506.19031](https://arxiv.org/abs/2506.19031)  
 **代码**: 待确认  
 **领域**: 图像生成  
-**关键词**: 扩散模型, 记忆化, 概率流ODE, 最小范数, 浅层ReLU网络, 归纳偏置, 得分流
+**关键词**: 扩散模型, 记忆化, 概率流ODE, 最小范数, 浅层ReLU网络, 归纳偏置, 得分流  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/when_diffusion_models_memorize_inductive_biases_in_probability_flow_of_minimum-n/](https://papernotes.org/ICML2025/image_generation/when_diffusion_models_memorize_inductive_biases_in_probability_flow_of_minimum-n/)  
 
 ## 一句话总结
 从理论上分析了最小 $\ell^2$ 范数浅层 ReLU 去噪器驱动的扩散模型概率流的收敛行为，证明概率流可以收敛到训练样本（记忆化）、训练样本之和（"虚拟点"）或超盒边界上的流形点（泛化），且扩散时间调度器的"早停"效应决定了收敛目标。

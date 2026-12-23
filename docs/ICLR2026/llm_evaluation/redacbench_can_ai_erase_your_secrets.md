@@ -13,13 +13,17 @@ tags:
   - "隐私基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/redacbench_can_ai_erase_your_secrets/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/redacbench_can_ai_erase_your_secrets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RedacBench: Can AI Erase Your Secrets?
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wf73W2xatC](https://openreview.net/forum?id=wf73W2xatC)  
 **代码**: 待确认（提供 web playground：https://hyunjunian.github.io/redaction-playground/）  
 **领域**: LLM评测 / 隐私安全 / 数据脱敏  
-**关键词**: 文本脱敏、命题级评估、安全-效用权衡、策略条件化、隐私基准
+**关键词**: 文本脱敏、命题级评估、安全-效用权衡、策略条件化、隐私基准  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/redacbench_can_ai_erase_your_secrets/](https://papernotes.org/ICLR2026/llm_evaluation/redacbench_can_ai_erase_your_secrets/)  
 
 ## 一句话总结
 本文提出 RedacBench——一个用「策略条件 + 命题级标注」来评测 LLM 文本脱敏（redaction）能力的综合基准，用 514 篇人工撰写文本、187 条安全策略和 8,053 条标注命题，同时量化「删干净敏感信息」的安全性与「保住非敏感信息」的效用，并系统评测了 11 个主流模型 × 3 类脱敏策略，发现越强的模型安全性越高但效用越难保住，二者存在明显权衡。

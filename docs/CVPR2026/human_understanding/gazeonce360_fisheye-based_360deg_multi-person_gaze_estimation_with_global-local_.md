@@ -13,13 +13,17 @@ tags:
   - "合成数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/gazeonce360_fisheye-based_360deg_multi-person_gaze_estimation_with_global-local_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/gazeonce360_fisheye-based_360deg_multi-person_gaze_estimation_with_global-local_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GazeOnce360: Fisheye-Based 360° Multi-Person Gaze Estimation with Global-Local Feature Fusion
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cai_GazeOnce360_Fisheye-Based_360deg_Multi-Person_Gaze_Estimation_with_Global-Local_Feature_Fusion_CVPR_2026_paper.html)  
 **代码**: [项目主页](https://caizhuojiang.github.io/GazeOnce360/)  
 **领域**: 人体理解 / 视线估计  
-**关键词**: 多人视线估计, 鱼眼相机, 旋转卷积, 双分辨率融合, 合成数据集
+**关键词**: 多人视线估计, 鱼眼相机, 旋转卷积, 双分辨率融合, 合成数据集  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/gazeonce360_fisheye-based_360deg_multi-person_gaze_estimation_with_global-local_/](https://papernotes.org/CVPR2026/human_understanding/gazeonce360_fisheye-based_360deg_multi-person_gaze_estimation_with_global-local_/)  
 
 ## 一句话总结
 用一台朝上放在桌面的鱼眼相机一次性拍下 360° 全场景，GazeOnce360 用旋转卷积 + 眼部关键点监督 + 全局/局部双分辨率交叉注意力，端到端地同时检测并回归多人的 3D 视线方向，在自建合成数据集 MPSGaze360 上把视线误差从多阶段管线的 18.96° 降到 10.39°、速度提升约 4 倍。

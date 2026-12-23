@@ -13,13 +13,17 @@ tags:
   - "神经形态计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/cannistraci-hebb_training_on_ultra-sparse_spiking_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/cannistraci-hebb_training_on_ultra-sparse_spiking_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cannistraci-Hebb Training on Ultra-Sparse Spiking Neural Networks
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=qDLVgr8ESB](https://openreview.net/forum?id=qDLVgr8ESB)  
 **代码**: https://github.com/HuaGuaiGuai/CH-SNN  
 **领域**: 模型压缩 / 稀疏训练 / 脉冲神经网络  
-**关键词**: 动态稀疏训练、脉冲神经网络、Cannistraci-Hebb 理论、结构连接稀疏、神经形态计算
+**关键词**: 动态稀疏训练、脉冲神经网络、Cannistraci-Hebb 理论、结构连接稀疏、神经形态计算  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/cannistraci-hebb_training_on_ultra-sparse_spiking_neural_networks/](https://papernotes.org/ICLR2026/model_compression/cannistraci-hebb_training_on_ultra-sparse_spiking_neural_networks/)  
 
 ## 一句话总结
 CH-SNN 把脑科学里的 Cannistraci-Hebb 链路预测理论搬进脉冲神经网络（SNN）的稀疏训练，用「相关性拓扑初始化 + 脉冲感知权重初始化 + 混合打分剪枝 + CH3-L3 拓扑重生」四阶段流程，在所有线性层做到 97.75% 的结构稀疏度还比全连接网络高 0.16% 精度，部署到边缘神经形态芯片上更是 98.84% 稀疏度、突触操作减少 97.5×、能耗平均降 55×。

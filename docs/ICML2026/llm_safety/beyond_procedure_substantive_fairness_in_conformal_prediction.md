@@ -13,6 +13,9 @@ tags:
   - "LLM评估器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/beyond_procedure_substantive_fairness_in_conformal_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/beyond_procedure_substantive_fairness_in_conformal_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Procedure: Substantive Fairness in Conformal Prediction
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/layer6ai-labs/llm-in-the-loop-conformal-fairness  
 **领域**: 安全  
 **关键词**: 保形预测, 实质公平性, 预测集大小差异, 标签聚类, LLM评估器  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/beyond_procedure_substantive_fairness_in_conformal_prediction/](https://papernotes.org/ICML2026/llm_safety/beyond_procedure_substantive_fairness_in_conformal_prediction/)  
 
 ## 一句话总结
 本文超越保形预测（CP）的过程公平性视角，从下游决策的实质公平性出发，理论证明并实验验证了**等化预测集大小**（而非等化覆盖率）才是与实质公平强相关的程序指标，并提出基于 LLM-in-the-loop 的可扩展评估框架和标签聚类 CP 方法来有效平衡效用与公平。

@@ -13,13 +13,17 @@ tags:
   - "光度稳定"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/thermal_is_always_wild_characterizing_and_addressing_challenges_in_thermal-only_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/thermal_is_always_wild_characterizing_and_addressing_challenges_in_thermal-only_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thermal is Always Wild: Characterizing and Addressing Challenges in Thermal-Only Novel View Synthesis
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Aydin_Thermal_is_Always_Wild_Characterizing_and_Addressing_Challenges_in_Thermal-Only_CVPR_2026_paper.html)  
 **代码**: [项目主页 nubivlab.github.io/wild_thermal](https://nubivlab.github.io/wild_thermal)  
 **领域**: 重建与渲染  
-**关键词**: 热成像, 新视角合成, 3D高斯泼溅, in-the-wild外观建模, 光度稳定
+**关键词**: 热成像, 新视角合成, 3D高斯泼溅, in-the-wild外观建模, 光度稳定  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/thermal_is_always_wild_characterizing_and_addressing_challenges_in_thermal-only_/](https://papernotes.org/CVPR2026/3d_reconstruction/thermal_is_always_wild_characterizing_and_addressing_challenges_in_thermal-only_/)  
 
 ## 一句话总结
 针对"只用热成像、没有 RGB 引导"的新视角合成（NVS）这个老大难问题，本文先系统刻画了便宜微测辐射热计（microbolometer）传感器带来的三类退化——超低动态范围、帧间光度抖动 + 缓慢辐射漂移、纹理匮乏，再据此设计了一条轻量"可逆光度稳定 + 热成像专用 3DGS"流水线：前端用可逆的直方图对齐 + 双直方图均衡把动态范围撑开并消除漂移，后端把每个高斯简化成单通道标量发射、再用「每高斯 + 每帧」双嵌入吸收残余抖动，在六个纯热成像数据集上无需逐数据集调参就拿到 SOTA（平均 PSNR 从 baseline 3DGS 的 22.25 dB 提到 26.14 dB）。

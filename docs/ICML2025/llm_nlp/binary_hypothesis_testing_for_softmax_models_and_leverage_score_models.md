@@ -14,13 +14,17 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_nlp/binary_hypothesis_testing_for_softmax_models_and_leverage_score_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/binary_hypothesis_testing_for_softmax_models_and_leverage_score_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Binary Hypothesis Testing for Softmax Models and Leverage Score Models
 
 **会议**: ICML 2025  
 **arXiv**: [2405.06003](https://arxiv.org/abs/2405.06003)  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: 二元假设检验, Softmax模型, Leverage Score, 样本复杂度, 理论分析, Attention机制
+**关键词**: 二元假设检验, Softmax模型, Leverage Score, 样本复杂度, 理论分析, Attention机制  
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/binary_hypothesis_testing_for_softmax_models_and_leverage_score_models/](https://papernotes.org/ICML2025/llm_nlp/binary_hypothesis_testing_for_softmax_models_and_leverage_score_models/)  
 
 ## 一句话总结
 

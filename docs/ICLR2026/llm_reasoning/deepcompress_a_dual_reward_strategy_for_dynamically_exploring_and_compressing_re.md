@@ -13,6 +13,9 @@ tags:
   - "数学推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/deepcompress_a_dual_reward_strategy_for_dynamically_exploring_and_compressing_re/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/deepcompress_a_dual_reward_strategy_for_dynamically_exploring_and_compressing_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepCompress: A Dual Reward Strategy for Dynamically Exploring and Compressing Reasoning Chains
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Skytliang/DeepCompress  
 **领域**: LLM推理  
 **关键词**: 推理链压缩, 大推理模型, 强化学习, 长度奖励, 数学推理  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/deepcompress_a_dual_reward_strategy_for_dynamically_exploring_and_compressing_re/](https://papernotes.org/ICLR2026/llm_reasoning/deepcompress_a_dual_reward_strategy_for_dynamically_exploring_and_compressing_re/)  
 
 ## 一句话总结
 DeepCompress 用“简单题压缩、难题探索”的双长度奖励改造大推理模型的 RL 训练，让模型在数学和科学推理上同时提升准确率并显著减少平均推理 token。

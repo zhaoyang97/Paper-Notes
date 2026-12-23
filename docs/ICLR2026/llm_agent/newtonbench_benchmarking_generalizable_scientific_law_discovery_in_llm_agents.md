@@ -13,13 +13,17 @@ tags:
   - "交互式探索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/newtonbench_benchmarking_generalizable_scientific_law_discovery_in_llm_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/newtonbench_benchmarking_generalizable_scientific_law_discovery_in_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NewtonBench: Benchmarking Generalizable Scientific Law Discovery in LLM Agents
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.07172](https://arxiv.org/abs/2510.07172)  
 **代码**: 有  
 **领域**: LLM Agent  
-**关键词**: 科学发现, benchmark, 反事实物理法则, 符号回归, 交互式探索
+**关键词**: 科学发现, benchmark, 反事实物理法则, 符号回归, 交互式探索  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/newtonbench_benchmarking_generalizable_scientific_law_discovery_in_llm_agents/](https://papernotes.org/ICLR2026/llm_agent/newtonbench_benchmarking_generalizable_scientific_law_discovery_in_llm_agents/)  
 
 ## 一句话总结
 提出NewtonBench，一个包含12个物理领域324个任务的LLM科学法则发现基准，通过"反事实法则平移"生成可防止记忆化的新颖任务，要求智能体通过交互式实验探索发现隐藏的物理方程，发现GPT-5最佳（75.9%符号准确率）但在复杂系统中急剧退化（40.3%），且代码工具对强模型反而有负面效果。

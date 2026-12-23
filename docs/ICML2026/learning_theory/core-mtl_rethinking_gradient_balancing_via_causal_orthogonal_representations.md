@@ -13,13 +13,17 @@ tags:
   - "反事实增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/core-mtl_rethinking_gradient_balancing_via_causal_orthogonal_representations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/core-mtl_rethinking_gradient_balancing_via_causal_orthogonal_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CORE-MTL: Rethinking Gradient Balancing via Causal Orthogonal Representations
 
 **会议**: ICML 2026  
 **arXiv**: [2606.02221](https://arxiv.org/abs/2606.02221)  
 **代码**: https://github.com/Hope-Rita/CORE-MTL  
 **领域**: 优化 / 多任务学习 / 因果表示学习  
-**关键词**: 多任务学习, 梯度冲突, 因果解耦, OOD 泛化, 反事实增强
+**关键词**: 多任务学习, 梯度冲突, 因果解耦, OOD 泛化, 反事实增强  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/core-mtl_rethinking_gradient_balancing_via_causal_orthogonal_representations/](https://papernotes.org/ICML2026/learning_theory/core-mtl_rethinking_gradient_balancing_via_causal_orthogonal_representations/)  
 
 ## 一句话总结
 作者把多任务学习里"负迁移"的根因从"梯度冲突"重新归到"共享表征里语义和噪声纠缠"，提出 CORE-MTL：双流编码器把表征拆成语义 $\hat{Z}_s$ 和残差 $\hat{Z}_r$，用 CKA 独立性约束 + 反事实风格替换 + 反演渲染重构来落地"因果正交"，理论上给出比梯度平衡更紧的 OOD 上界，实验上在 NYUv2/Cityscapes 的 ID 与 GTA5→Cityscapes、Cityscapes-C 的 OOD 设定上同时压过 PCGrad/GradNorm/STCH/FairGrad 等十种 baseline。

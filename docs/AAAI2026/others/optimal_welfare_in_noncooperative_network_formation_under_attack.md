@@ -13,6 +13,9 @@ tags:
   - "Price of Anarchy"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/optimal_welfare_in_noncooperative_network_formation_under_attack/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/optimal_welfare_in_noncooperative_network_formation_under_attack/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimal Welfare in Noncooperative Network Formation under Attack
 
 **会议**: AAAI 2026  
@@ -20,7 +23,8 @@ tags:
 **作者**: Natan Doubez, Pascal Lenzner, Marcus Wunderlich
 **代码**: 未公开  
 **领域**: others (博弈论/网络形成)  
-**关键词**: 网络形成博弈, Nash均衡, 社会福利, 攻击与免疫, 博弈论, Price of Anarchy
+**关键词**: 网络形成博弈, Nash均衡, 社会福利, 攻击与免疫, 博弈论, Price of Anarchy  
+**网页版**: [https://papernotes.org/AAAI2026/others/optimal_welfare_in_noncooperative_network_formation_under_attack/](https://papernotes.org/AAAI2026/others/optimal_welfare_in_noncooperative_network_formation_under_attack/)  
 
 ## 一句话总结
 

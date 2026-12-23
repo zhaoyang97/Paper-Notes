@@ -14,13 +14,17 @@ tags:
   - "training-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_reasoning/visref_visual_refocusing_test_time_scaling/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_reasoning/visref_visual_refocusing_test_time_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisRef: Visual Refocusing while Thinking Improves Test-Time Scaling in Multi-Modal Large Reasoning Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.00207](https://arxiv.org/abs/2603.00207)  
 **代码**: 无  
 **领域**: LLM推理  
-**关键词**: visual refocusing, test-time scaling, multimodal reasoning, DPP, visual token selection, training-free
+**关键词**: visual refocusing, test-time scaling, multimodal reasoning, DPP, visual token selection, training-free  
+**网页版**: [https://papernotes.org/CVPR2026/llm_reasoning/visref_visual_refocusing_test_time_scaling/](https://papernotes.org/CVPR2026/llm_reasoning/visref_visual_refocusing_test_time_scaling/)  
 
 ## 一句话总结
 

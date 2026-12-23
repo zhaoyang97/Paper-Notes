@@ -13,13 +13,17 @@ tags:
   - "指令感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/instruction-grounded_visual_projectors_for_continual_learning_of_generative_visi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/instruction-grounded_visual_projectors_for_continual_learning_of_generative_visi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Instruction-Grounded Visual Projectors for Continual Learning of Generative Vision-Language Models
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.00260](https://arxiv.org/abs/2508.00260)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 持续学习, 视觉-语言模型, Mixture-of-Experts, 视觉投影器, 指令感知
+**关键词**: 持续学习, 视觉-语言模型, Mixture-of-Experts, 视觉投影器, 指令感知  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/instruction-grounded_visual_projectors_for_continual_learning_of_generative_visi/](https://papernotes.org/ICCV2025/multimodal_vlm/instruction-grounded_visual_projectors_for_continual_learning_of_generative_visi/)  
 
 ## 一句话总结
 

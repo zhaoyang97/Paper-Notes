@@ -13,13 +13,17 @@ tags:
   - "维度无关性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/learning_dynamics_of_zeroth-order_optimization_a_kernel_perspective/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/learning_dynamics_of_zeroth-order_optimization_a_kernel_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Dynamics of Zeroth-Order Optimization: A Kernel Perspective
 
 **会议**: ICML 2026  
 **arXiv**: [2605.03373](https://arxiv.org/abs/2605.03373)  
 **代码**: 未提及  
 **领域**: 优化理论 / LLM 微调 / 学习动力学  
-**关键词**: 零阶优化, eNTK, Johnson-Lindenstrauss, 微扰数, 维度无关性
+**关键词**: 零阶优化, eNTK, Johnson-Lindenstrauss, 微扰数, 维度无关性  
+**网页版**: [https://papernotes.org/ICML2026/optimization/learning_dynamics_of_zeroth-order_optimization_a_kernel_perspective/](https://papernotes.org/ICML2026/optimization/learning_dynamics_of_zeroth-order_optimization_a_kernel_perspective/)  
 
 ## 一句话总结
 本文用 empirical NTK 作为统一视角，证明 zeroth-order SGD 引出的 eNTK 等价于把 first-order eNTK 投影到由微扰张成的随机子空间，从而通过 Johnson-Lindenstrauss 引理解释为何 ZO 方法在十亿参数 LLM 上仍然 work：误差只取决于输出维度 $V$ 和微扰数 $P$，与模型维度 $d$ 无关。

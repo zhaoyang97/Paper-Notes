@@ -14,6 +14,9 @@ tags:
   - "长尾学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/muon_outperforms_adam_in_tail-end_associative_memory_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/muon_outperforms_adam_in_tail-end_associative_memory_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Muon Outperforms Adam in Tail-End Associative Memory Learning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: optimization  
 **关键词**: Muon优化器, Adam, 联想记忆, 重尾分布, 奇异谱各向同性, 长尾学习  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/muon_outperforms_adam_in_tail-end_associative_memory_learning/](https://papernotes.org/ICLR2026/optimization/muon_outperforms_adam_in_tail-end_associative_memory_learning/)  
 
 ## 一句话总结
 本文从"联想记忆"视角揭示 Muon 比 Adam 快的机制：Muon 的更新规则把梯度奇异值归一化，正好匹配联想记忆的外积叠加结构，因而能在重尾数据上对低频"尾部"知识做更均衡的学习。

@@ -13,13 +13,17 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/positional_bias_in_multimodal_embedding_models_do_they_favor_the_beginning_the_m/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/positional_bias_in_multimodal_embedding_models_do_they_favor_the_beginning_the_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Positional Bias in Multimodal Embedding Models: Do They Favor the Beginning, the Middle, or the End?
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.11216](https://arxiv.org/abs/2511.11216)  
 **代码**: [https://github.com/tiiuae/PosBias/](https://github.com/tiiuae/PosBias/)  
 **领域**: 信息检索  
-**关键词**: 位置偏差, CLIP, 多模态表示学习, 图文检索, 注意力机制
+**关键词**: 位置偏差, CLIP, 多模态表示学习, 图文检索, 注意力机制  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/positional_bias_in_multimodal_embedding_models_do_they_favor_the_beginning_the_m/](https://papernotes.org/AAAI2026/multimodal_vlm/positional_bias_in_multimodal_embedding_models_do_they_favor_the_beginning_the_m/)  
 
 ## 一句话总结
 本文首次系统研究多模态表示模型中的位置偏差现象，发现文本编码器倾向于偏好输入开头，而图像编码器在开头和结尾均表现偏好，并通过大量控制实验揭示该偏差源于位置编码方案、训练损失、上下文重要性和图文对训练的多因素共同作用。

@@ -13,6 +13,9 @@ tags:
   - "推理时适配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/hyperparameter_trajectory_inference_with_conditional_lagrangian_optimal_transpor/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/hyperparameter_trajectory_inference_with_conditional_lagrangian_optimal_transpor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hyperparameter Trajectory Inference with Conditional Lagrangian Optimal Transport
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/harrya32/hyperparameter-trajectory-inference  
 **领域**: 优化 / 最优传输 / 超参数轨迹推断  
 **关键词**: 超参数轨迹推断、条件最优传输、Lagrangian dynamics、神经最优传输、推理时适配  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/hyperparameter_trajectory_inference_with_conditional_lagrangian_optimal_transpor/](https://papernotes.org/ICLR2026/optimization/hyperparameter_trajectory_inference_with_conditional_lagrangian_optimal_transpor/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "协作奖励塑形"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/reinforcement_learning/maporl_multi-agent_post-co-training_for_collaborative_large_language_models_with/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/reinforcement_learning/maporl_multi-agent_post-co-training_for_collaborative_large_language_models_with/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAPoRL: Multi-Agent Post-Co-Training for Collaborative Large Language Models with Reinforcement Learning
 
 **会议**: ACL 2025  
@@ -21,7 +24,8 @@ tags:
 **作者**: Chanwoo Park, Seungju Han, Xingzhi Guo, Asuman Ozdaglar, Kaiqing Zhang, Joo-Kyung Kim  
 **机构**: MIT, Stanford, Amazon, UMD  
 **领域**: 强化学习 / 多智能体协作  
-**关键词**: 多智能体RL, LLM协作, 后训练, 多轮辩论, 协作奖励塑形
+**关键词**: 多智能体RL, LLM协作, 后训练, 多轮辩论, 协作奖励塑形  
+**网页版**: [https://papernotes.org/ACL2025/reinforcement_learning/maporl_multi-agent_post-co-training_for_collaborative_large_language_models_with/](https://papernotes.org/ACL2025/reinforcement_learning/maporl_multi-agent_post-co-training_for_collaborative_large_language_models_with/)  
 
 ## 一句话总结
 

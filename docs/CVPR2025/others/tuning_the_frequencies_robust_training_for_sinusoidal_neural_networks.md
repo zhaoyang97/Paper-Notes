@@ -12,13 +12,17 @@ tags:
   - "傅里叶级数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/others/tuning_the_frequencies_robust_training_for_sinusoidal_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/others/tuning_the_frequencies_robust_training_for_sinusoidal_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tuning the Frequencies: Robust Training for Sinusoidal Neural Networks
 
 **会议**: CVPR 2025  
 **arXiv**: [2407.21121](https://arxiv.org/abs/2407.21121)  
 **代码**: 无  
 **领域**: 信号与通信  
-**关键词**: 隐式神经表示, 正弦网络, 频率控制, 带限, 傅里叶级数
+**关键词**: 隐式神经表示, 正弦网络, 频率控制, 带限, 傅里叶级数  
+**网页版**: [https://papernotes.org/CVPR2025/others/tuning_the_frequencies_robust_training_for_sinusoidal_neural_networks/](https://papernotes.org/CVPR2025/others/tuning_the_frequencies_robust_training_for_sinusoidal_neural_networks/)  
 
 ## 一句话总结
 提出 TUNER，一种基于 Bessel 函数振幅-相位展开理论的正弦 MLP 训练方案，通过将隐藏神经元展开为输入频率整数组合的傅里叶级数实现鲁棒的频率初始化和训练中带限控制，显著提升隐式神经表示的收敛稳定性和重建质量。

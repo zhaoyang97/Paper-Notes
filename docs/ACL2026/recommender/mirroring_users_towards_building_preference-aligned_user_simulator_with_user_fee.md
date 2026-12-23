@@ -12,13 +12,17 @@ tags:
   - "决策过程蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/recommender/mirroring_users_towards_building_preference-aligned_user_simulator_with_user_fee/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/recommender/mirroring_users_towards_building_preference-aligned_user_simulator_with_user_fee/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mirroring Users: Towards Building Preference-aligned User Simulator with User Feedback in Recommendation
 
 **会议**: ACL 2026  
 **arXiv**: [2508.18142](https://arxiv.org/abs/2508.18142)  
 **代码**: https://github.com/Joinn99/UserMirrorer  
 **领域**: 用户仿真 / 推荐系统 / RLHF / LLM 数据蒸馏  
-**关键词**: 用户模拟器、推荐系统、不确定性分解、DPO 偏好对齐、决策过程蒸馏
+**关键词**: 用户模拟器、推荐系统、不确定性分解、DPO 偏好对齐、决策过程蒸馏  
+**网页版**: [https://papernotes.org/ACL2026/recommender/mirroring_users_towards_building_preference-aligned_user_simulator_with_user_fee/](https://papernotes.org/ACL2026/recommender/mirroring_users_towards_building_preference-aligned_user_simulator_with_user_fee/)  
 
 ## 一句话总结
 作者把推荐系统里的"用户反馈日志"重写成一个 LLM 能理解的"用户记忆 + 曝光列表"统一仿真场景，再用 EKB 消费者决策模型生成显式的 chain-of-thought 决策过程作为"clarification"，通过不确定性分解 + 拒绝采样蒸馏出 10K 高质量 SFT/DPO 数据，让 3B 的 Llama 用户模拟器在 8 个领域的真实用户行为预测上超过 GPT-5 和 Gemini-2.5-Flash。

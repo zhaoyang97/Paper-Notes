@@ -13,13 +13,17 @@ tags:
   - "提示重加权"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/carprt_class-aware_zero-shot_prompt_reweighting_for_vision-language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/carprt_class-aware_zero-shot_prompt_reweighting_for_vision-language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CARPRT: Class-Aware Zero-Shot Prompt Reweighting for Vision-Language Model
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=AScQDQqVXY](https://openreview.net/forum?id=AScQDQqVXY)  
 **代码**: https://github.com/tmlr-group/CARPRT  
 **领域**: 多模态VLM  
-**关键词**: 视觉语言模型, 提示集成, 零样本分类, 黑盒推理, 提示重加权
+**关键词**: 视觉语言模型, 提示集成, 零样本分类, 黑盒推理, 提示重加权  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/carprt_class-aware_zero-shot_prompt_reweighting_for_vision-language_model/](https://papernotes.org/ICLR2026/multimodal_vlm/carprt_class-aware_zero-shot_prompt_reweighting_for_vision-language_model/)  
 
 ## 一句话总结
 CARPRT 指出现有 VLM 提示集成方法给每个提示模板分配的权重是「全类共享」的，违背了「不同提示对不同类别亲和度不同」的事实；它用一套免训练、纯黑盒（只查相似度分数）的两阶段流程，为每个类别单独估计一组提示权重，在 11 个零样本分类基准上稳定超过 MPE / WPE 乃至人工筛选提示。

@@ -14,13 +14,17 @@ tags:
   - "PDDL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/measuring_physical-world_privacy_awareness_of_large_language_models_an_evaluatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/measuring_physical-world_privacy_awareness_of_large_language_models_an_evaluatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measuring Physical-World Privacy Awareness of Large Language Models: An Evaluation Benchmark
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.02356](https://arxiv.org/abs/2510.02356)  
 **代码**: [GitHub](https://github.com/Graph-COM/EAPrivacy)  
 **领域**: AI 安全 / 隐私 / 具身智能  
-**关键词**: privacy awareness, embodied agent, physical privacy, contextual integrity, benchmark, PDDL
+**关键词**: privacy awareness, embodied agent, physical privacy, contextual integrity, benchmark, PDDL  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/measuring_physical-world_privacy_awareness_of_large_language_models_an_evaluatio/](https://papernotes.org/ICLR2026/llm_safety/measuring_physical-world_privacy_awareness_of_large_language_models_an_evaluatio/)  
 
 ## 一句话总结
 提出 EAPrivacy——首个评估 LLM 物理世界隐私感知的 4 层级基准（400+ 程序化生成场景，60+ 物理场景），发现所有 frontier 模型存在"非对称保守"（任务执行过度保守但隐私保护不足），开启 reasoning 模式反而降低隐私表现，最佳模型（Gemini 2.5 Pro）在动态环境中仅 59% 准确率。

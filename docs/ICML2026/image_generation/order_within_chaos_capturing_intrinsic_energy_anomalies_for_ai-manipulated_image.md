@@ -13,13 +13,17 @@ tags:
   - "自演化数据合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/order_within_chaos_capturing_intrinsic_energy_anomalies_for_ai-manipulated_image/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/order_within_chaos_capturing_intrinsic_energy_anomalies_for_ai-manipulated_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Order within Chaos: Capturing Intrinsic Energy Anomalies for AI-Manipulated Image Forgery Localization
 
 **会议**: ICML 2026  
 **arXiv**: [2606.02178](https://arxiv.org/abs/2606.02178)  
 **代码**: https://github.com/phoenixnir/FLAME  
 **领域**: AI 安全 / 图像取证 / 扩散模型伪造定位  
-**关键词**: AI-IFL、扩散模型、Gibbs 能量、SAM 适配器、自演化数据合成
+**关键词**: AI-IFL、扩散模型、Gibbs 能量、SAM 适配器、自演化数据合成  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/order_within_chaos_capturing_intrinsic_energy_anomalies_for_ai-manipulated_image/](https://papernotes.org/ICML2026/image_generation/order_within_chaos_capturing_intrinsic_energy_anomalies_for_ai-manipulated_image/)  
 
 ## 一句话总结
 本文从扩散模型的频谱偏置出发，理论证明扩散生成区域的局部 Gibbs 能量必然低于真实成像区域，据此构造 LAD（Local Adjacency Discrepancy）能量图作为内禀取证指纹，再用一个轻量适配器把 LAD 线索注入 SAM 完成像素级伪造定位，并配套 EditStream 多智能体自动从 HuggingFace 拉取最新编辑模型不断刷新训练数据，在 7 个 AI 编辑数据集上把平均 IoU 从前 SOTA 的 ~0.25 拉到 0.46。

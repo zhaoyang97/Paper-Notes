@@ -13,13 +13,17 @@ tags:
   - "AMCE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/minimax_learning_of_interpretable_factored_stochastic_policies_from_conjoint_dat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/minimax_learning_of_interpretable_factored_stochastic_policies_from_conjoint_dat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MiniMax Learning of Interpretable Factored Stochastic Policies from Conjoint Data, with Uncertainty Quantification
 
 **会议**: ICML 2026  
 **arXiv**: [2504.19043](https://arxiv.org/abs/2504.19043)  
 **代码**: 待确认  
 **领域**: 可解释性 / 离线策略学习 / 联合实验 / 极小极大博弈  
-**关键词**: conjoint analysis, factored stochastic policy, minimax, Delta method, AMCE
+**关键词**: conjoint analysis, factored stochastic policy, minimax, Delta method, AMCE  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/minimax_learning_of_interpretable_factored_stochastic_policies_from_conjoint_dat/](https://papernotes.org/ICML2026/interpretability/minimax_learning_of_interpretable_factored_stochastic_policies_from_conjoint_dat/)  
 
 ## 一句话总结
 本文把传统社会科学里的联合实验 (conjoint analysis) 从"估计 AMCE 边际效应"重新表述为"在指数级因子动作空间上学习可解释的乘积型 Categorical 随机策略"，给出二阶交互模型下带 $L_2$ 信赖域的闭式解、可微分通解、以及含政党初选制度的两人 minimax 扩展，并通过 Delta 方法把结果模型的不确定性传播到策略概率和价值上，在 2016 美国总统联合实验上首次让对抗均衡的"票房份额"落回历史区间。

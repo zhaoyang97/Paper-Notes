@@ -13,13 +13,17 @@ tags:
   - "动画制作流程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/image_referenced_sketch_colorization_based_on_animation_creation_workflow/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/image_referenced_sketch_colorization_based_on_animation_creation_workflow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Image Referenced Sketch Colorization Based on Animation Creation Workflow
 
 **会议**: CVPR 2025  
 **arXiv**: [2502.19937](https://arxiv.org/abs/2502.19937)  
 **代码**: [https://github.com/tellurion-kanata/colorizeDiffusion](https://github.com/tellurion-kanata/colorizeDiffusion)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 草图上色, 扩散模型, 分割交叉注意力, LoRA, 动画制作流程
+**关键词**: 草图上色, 扩散模型, 分割交叉注意力, LoRA, 动画制作流程  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/image_referenced_sketch_colorization_based_on_animation_creation_workflow/](https://papernotes.org/CVPR2025/image_generation/image_referenced_sketch_colorization_based_on_animation_creation_workflow/)  
 
 ## 一句话总结
 本文模仿真实动画制作流程，提出一种基于扩散模型的图像参考草图上色框架，通过分割交叉注意力（Split Cross-Attention）配合可切换LoRA机制分别处理前景和背景的上色，消除了空间纠缠伪影（spatial entanglement），在4.8M图像上训练后在定性、定量和用户研究中均优于现有方法。

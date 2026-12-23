@@ -16,6 +16,9 @@ tags:
   - "LLM 推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/fate_a_formal_benchmark_series_for_frontier_algebra_of_multiple_difficulty_level/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/fate_a_formal_benchmark_series_for_frontier_algebra_of_multiple_difficulty_level/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FATE: A Formal Benchmark Series for Frontier Algebra of Multiple Difficulty Levels
 
 **会议**: ICLR 2026  
@@ -23,6 +26,7 @@ tags:
 **代码**: [https://github.com/frenzymath/FATE](https://github.com/frenzymath/FATE)（评测代码 [FATE-Eval](https://github.com/frenzymath/FATE-Eval)）  
 **领域**: 形式化定理证明 / 数学推理 Benchmark  
 **关键词**: 形式化证明, Lean, Mathlib, 抽象代数, 交换代数, 难度分级, 自动形式化, LLM 推理  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/fate_a_formal_benchmark_series_for_frontier_algebra_of_multiple_difficulty_level/](https://papernotes.org/ICLR2026/llm_reasoning/fate_a_formal_benchmark_series_for_frontier_algebra_of_multiple_difficulty_level/)  
 
 ## 一句话总结
 FATE 是一套面向**研究级抽象与交换代数**的 Lean 形式化证明基准，用 FATE-M/H/X 三级难度（从本科习题到超越博士资格考）把当前顶尖证明模型逼到墙角——最好的模型在 FATE-H 仅 3%、FATE-X 为 0%，并通过"自然语言推理 + 形式化"两阶段拆解，指出真正的瓶颈不是数学能力而是**把正确的自然语言证明翻译成精确 Lean 代码**这一步。

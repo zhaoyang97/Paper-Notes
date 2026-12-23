@@ -13,13 +13,17 @@ tags:
   - "时序对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_restoration/towards_real-world_event-guided_low-light_video_enhancement_and_deblurring/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/towards_real-world_event-guided_low-light_video_enhancement_and_deblurring/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Real-world Event-guided Low-light Video Enhancement and Deblurring
 
 **会议**: ECCV 2024  
 **arXiv**: [2408.14916](https://arxiv.org/abs/2408.14916)  
 **代码**: [https://github.com/intelpro/ELEDNet](https://github.com/intelpro/ELEDNet)  
 **领域**: 图像修复 / 低光视频增强与去模糊  
-**关键词**: 事件相机, 低光增强, 运动去模糊, 跨模态融合, 时序对齐
+**关键词**: 事件相机, 低光增强, 运动去模糊, 跨模态融合, 时序对齐  
+**网页版**: [https://papernotes.org/ECCV2024/image_restoration/towards_real-world_event-guided_low-light_video_enhancement_and_deblurring/](https://papernotes.org/ECCV2024/image_restoration/towards_real-world_event-guided_low-light_video_enhancement_and_deblurring/)  
 
 ## 一句话总结
 

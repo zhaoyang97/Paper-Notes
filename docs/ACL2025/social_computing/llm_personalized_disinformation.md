@@ -13,13 +13,17 @@ tags:
   - "文本检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/social_computing/llm_personalized_disinformation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/llm_personalized_disinformation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluation of LLM Vulnerabilities to Being Misused for Personalized Disinformation Generation
 
 **会议**: ACL 2025  
 **arXiv**: [2412.13666](https://arxiv.org/abs/2412.13666)  
 **代码**: [GitHub](https://github.com/kinit-sk/personalized-disinfo)（数据集，需申请）  
 **领域**: 社会计算  
-**关键词**: disinformation, personalization, LLM safety, safety filter, machine-generated text detection
+**关键词**: disinformation, personalization, LLM safety, safety filter, machine-generated text detection  
+**网页版**: [https://papernotes.org/ACL2025/social_computing/llm_personalized_disinformation/](https://papernotes.org/ACL2025/social_computing/llm_personalized_disinformation/)  
 
 ## 一句话总结
 系统评估了 6 个主流 LLM 生成个性化虚假信息的能力，发现大多数 LLM 能生成高质量个性化虚假新闻，且个性化请求反而降低了安全过滤器的触发率（相当于一种 jailbreak），同时轻微降低了机器生成文本的可检测性。

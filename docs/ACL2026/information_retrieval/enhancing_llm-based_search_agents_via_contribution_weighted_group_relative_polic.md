@@ -13,13 +13,17 @@ tags:
   - "信用分配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/enhancing_llm-based_search_agents_via_contribution_weighted_group_relative_polic/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/enhancing_llm-based_search_agents_via_contribution_weighted_group_relative_polic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing LLM-based Search Agents via Contribution Weighted Group Relative Policy Optimization
 
 **会议**: ACL 2026  
 **arXiv**: [2604.14267](https://arxiv.org/abs/2604.14267)  
 **代码**: [GitHub](https://github.com/zsxmwjz/CW-GRPO)  
 **领域**: 信息检索  
-**关键词**: 搜索代理, GRPO, 贡献加权, 过程监督, 信用分配
+**关键词**: 搜索代理, GRPO, 贡献加权, 过程监督, 信用分配  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/enhancing_llm-based_search_agents_via_contribution_weighted_group_relative_polic/](https://papernotes.org/ACL2026/information_retrieval/enhancing_llm-based_search_agents_via_contribution_weighted_group_relative_polic/)  
 
 ## 一句话总结
 CW-GRPO 将过程监督重新定义为"优势重分配"：用 LLM 判断器评估每轮搜索的检索有用性和推理正确性，计算贡献分数来缩放基于结果的优势，实现轮级别信用分配而不引入不稳定的价值函数，在 Qwen3-8B 上超越标准 GRPO 5.0%。

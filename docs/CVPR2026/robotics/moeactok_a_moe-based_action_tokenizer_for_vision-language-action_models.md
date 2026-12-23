@@ -13,13 +13,17 @@ tags:
   - "技能解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/moeactok_a_moe-based_action_tokenizer_for_vision-language-action_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/moeactok_a_moe-based_action_tokenizer_for_vision-language-action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoEActok: A MoE-based Action Tokenizer for Vision-Language-Action Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_MoEActok_A_MoE-based_Action_Tokenizer_for_Vision-Language-Action_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/cpaaax/MoEActok (有)  
 **领域**: 机器人 / 具身智能（VLA 动作 tokenizer）  
-**关键词**: VLA、动作离散化、混合专家、VQ-VAE、技能解耦
+**关键词**: VLA、动作离散化、混合专家、VQ-VAE、技能解耦  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/moeactok_a_moe-based_action_tokenizer_for_vision-language-action_models/](https://papernotes.org/CVPR2026/robotics/moeactok_a_moe-based_action_tokenizer_for_vision-language-action_models/)  
 
 ## 一句话总结
 MoEActok 把单一动作 tokenizer 拆成「按技能聚类的多专家 VQ-VAE」，让每个专家只负责一类动作技能（移动 / 抓取等），再配合「先预测技能类别、再生成动作 token」的粗到细训练范式，在 RoboTwin、Simpler-Env 仿真和真机零样本迁移上都显著超过 Binning / FAST / VQ-BET / VQ-VLA 等现有离散化方法。

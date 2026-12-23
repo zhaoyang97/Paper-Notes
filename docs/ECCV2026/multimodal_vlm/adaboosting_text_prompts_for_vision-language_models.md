@@ -13,13 +13,17 @@ tags:
   - "提示集成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/multimodal_vlm/adaboosting_text_prompts_for_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/adaboosting_text_prompts_for_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaBoosting Text Prompts for Vision-Language Models
 
 **会议**: ECCV 2026  
 **arXiv**: [2607.00684](https://arxiv.org/abs/2607.00684)  
 **代码**: [https://sung0503.github.io/TPB](https://sung0503.github.io/TPB)  
 **领域**: 多模态VLM  
-**关键词**: 文本提示增强, AdaBoost, 少样本分类, 跨模型迁移, 提示集成
+**关键词**: 文本提示增强, AdaBoost, 少样本分类, 跨模型迁移, 提示集成  
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/adaboosting_text_prompts_for_vision-language_models/](https://papernotes.org/ECCV2026/multimodal_vlm/adaboosting_text_prompts_for_vision-language_models/)  
 
 ## 一句话总结
 本文提出 Text Prompt Boosting (TPB)，将 AdaBoost 框架引入 VLM 的文本提示构造中——把每个类别的提示词集合视为一个弱分类器，通过迭代重加权困难样本、逐轮构造新的提示弱分类器并集成为强分类器，从而在少样本场景下实现样本数驱动的性能持续提升（shot scalability），且该自然语言提示集成可在异构 VLM 间直接重嵌入迁移，保持跨模型迁移后的性能增益。

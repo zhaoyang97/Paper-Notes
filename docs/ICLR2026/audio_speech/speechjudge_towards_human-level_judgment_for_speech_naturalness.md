@@ -13,13 +13,17 @@ tags:
   - "AudioLLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/speechjudge_towards_human-level_judgment_for_speech_naturalness/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/speechjudge_towards_human-level_judgment_for_speech_naturalness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpeechJudge: Towards Human-Level Judgment for Speech Naturalness
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=I9ED9VWZq6](https://openreview.net/forum?id=I9ED9VWZq6)  
 **代码**: https://github.com/AmphionTeam/SpeechJudge  
 **领域**: 语音合成 / 奖励模型 / 人类偏好对齐  
-**关键词**: 语音自然度、人类偏好数据集、生成式奖励模型、GRPO、AudioLLM
+**关键词**: 语音自然度、人类偏好数据集、生成式奖励模型、GRPO、AudioLLM  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/speechjudge_towards_human-level_judgment_for_speech_naturalness/](https://papernotes.org/ICLR2026/audio_speech/speechjudge_towards_human-level_judgment_for_speech_naturalness/)  
 
 ## 一句话总结
 为了给语音合成补上"大规模自然度人类偏好语料"这块缺失的拼图，本文一次性放出数据集（99K 偏好对）、评测基准（1000 条高一致性样本）和奖励模型三件套，并用"SFT 冷启动 + GRPO 强化"两阶段把 Qwen2.5-Omni-7B 训成生成式奖励模型 SpeechJudge-GRM，在判别语音哪个更自然这个任务上达到 77.2%（推理时投票后 79.4%）准确率，显著超过经典 Bradley-Terry 奖励模型（72.7%）。

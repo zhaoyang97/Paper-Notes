@@ -14,6 +14,9 @@ tags:
   - "聚类定位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/discover_segment_and_select_a_progressive_mechanism_for_zero-shot_camouflaged_ob/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/discover_segment_and_select_a_progressive_mechanism_for_zero-shot_camouflaged_ob/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DSS: Discover, Segment, and Select for Zero-shot Camouflaged Object Segmentation
 
 **会议**: CVPR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 零样本伪装目标分割  
 **关键词**: [零样本分割, 伪装目标检测, SAM, MLLM, 无训练pipeline, 聚类定位]  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/discover_segment_and_select_a_progressive_mechanism_for_zero-shot_camouflaged_ob/](https://papernotes.org/CVPR2026/segmentation/discover_segment_and_select_a_progressive_mechanism_for_zero-shot_camouflaged_ob/)  
 
 ## 一句话总结
 提出DSS三阶段渐进式pipeline(Discover→Segment→Select)，通过自监督视觉编码器+Leiden聚类发现前景(FOD)、SAM生成候选mask、启发式评分+MLLM成对比较选择最优mask，实现零样本无训练的伪装目标分割，尤其在多实例场景上显著优于现有方法。

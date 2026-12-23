@@ -13,13 +13,17 @@ tags:
   - "自排斥随机游走"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/optimization/beyond_self-repellent_kernels_history-driven_target_towards_efficient_nonlinear_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/beyond_self-repellent_kernels_history-driven_target_towards_efficient_nonlinear_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Self-Repellent Kernels: History-Driven Target Towards Efficient Nonlinear MCMC on General Graphs
 
 **会议**: ICML 2025 (Oral)  
 **arXiv**: [2505.18300](https://arxiv.org/abs/2505.18300)  
 **代码**: 无  
 **领域**: 优化  
-**关键词**: MCMC, 图采样, 非线性马尔可夫链, 随机逼近, 自排斥随机游走
+**关键词**: MCMC, 图采样, 非线性马尔可夫链, 随机逼近, 自排斥随机游走  
+**网页版**: [https://papernotes.org/ICML2025/optimization/beyond_self-repellent_kernels_history-driven_target_towards_efficient_nonlinear_/](https://papernotes.org/ICML2025/optimization/beyond_self-repellent_kernels_history-driven_target_towards_efficient_nonlinear_/)  
 
 ## 一句话总结
 

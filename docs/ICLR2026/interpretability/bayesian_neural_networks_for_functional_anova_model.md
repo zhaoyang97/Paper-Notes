@@ -14,6 +14,9 @@ tags:
   - "后验一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/bayesian_neural_networks_for_functional_anova_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/bayesian_neural_networks_for_functional_anova_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bayesian Neural Networks for Functional ANOVA Model
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 补充材料中提供  
 **领域**: 可解释机器学习 / functional ANOVA / 贝叶斯神经网络  
 **关键词**: Functional ANOVA, Tensor Product Neural Network, Bayesian Neural Network, 高阶交互, MCMC, 后验一致性  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/bayesian_neural_networks_for_functional_anova_model/](https://papernotes.org/ICLR2026/interpretability/bayesian_neural_networks_for_functional_anova_model/)  
 
 ## 一句话总结
 把 functional ANOVA 模型里"要估哪些分量"这件事本身当成可学习参数，用一个带 stepwise proposal 的 MCMC 算法在高维输入下自动搜索并估计高阶交互分量，避免了 ANOVA-TPNN 必须预先枚举全部分量、分量数随阶数指数爆炸的算力瓶颈。

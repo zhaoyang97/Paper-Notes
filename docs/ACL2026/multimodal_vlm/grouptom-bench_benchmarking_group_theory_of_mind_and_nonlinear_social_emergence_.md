@@ -13,6 +13,9 @@ tags:
   - "结构性约束"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/grouptom-bench_benchmarking_group_theory_of_mind_and_nonlinear_social_emergence_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/grouptom-bench_benchmarking_group_theory_of_mind_and_nonlinear_social_emergence_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GroupToM-Bench: Benchmarking Group Theory of Mind and Nonlinear Social Emergence in MLLMs
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未在缓存中找到  
 **领域**: 多模态VLM / 社会认知评测 / Theory of Mind  
 **关键词**: 群体心智理论, 多模态评测, 社会世界模型, 非线性涌现, 结构性约束  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/grouptom-bench_benchmarking_group_theory_of_mind_and_nonlinear_social_emergence_/](https://papernotes.org/ACL2026/multimodal_vlm/grouptom-bench_benchmarking_group_theory_of_mind_and_nonlinear_social_emergence_/)  
 
 ## 一句话总结
 这篇论文提出 GroupToM-Bench，用 240 个专家设计的多模态群体互动场景和 7 层认知审计框架评测 MLLM 是否能从个体信念/欲望/意图推理到群体张力、结构约束和非线性集体结果，结果显示当前模型普遍存在明显的 group cognitive gap。

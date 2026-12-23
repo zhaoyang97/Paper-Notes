@@ -13,6 +13,9 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/scaling_synthetic_task_generation_for_agents_via_exploration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/scaling_synthetic_task_generation_for_agents_via_exploration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Synthetic Task Generation for Agents via Exploration
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无公开代码  
 **领域**: LLM Agent / UI Agent / 合成任务生成  
 **关键词**: 合成任务生成, UI Agent, 环境探索, 多模态大模型, 强化学习  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/scaling_synthetic_task_generation_for_agents_via_exploration/](https://papernotes.org/ICLR2026/llm_agent/scaling_synthetic_task_generation_for_agents_via_exploration/)  
 
 ## 一句话总结
 AUTOPLAY 通过让多模态大模型先主动探索 Android 与 Ubuntu UI 环境、再基于探索轨迹和任务 guideline 生成可执行任务，自动构建大规模 UI agent 训练数据，并在 SFT 与 RL 后显著提升移动端和桌面端 agent 的任务成功率。

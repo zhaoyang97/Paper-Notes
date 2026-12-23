@@ -13,13 +13,17 @@ tags:
   - "同质性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/relatron_automating_relational_machine_learning_over_relational_databases/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/relatron_automating_relational_machine_learning_over_relational_databases/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Relatron: Automating Relational Machine Learning over Relational Databases
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.22552](https://arxiv.org/abs/2602.22552)  
 **代码**: [https://github.com/amazon-science/Automating-Relational-Machine-Learning](https://github.com/amazon-science/Automating-Relational-Machine-Learning)  
 **领域**: 图学习 / AutoML  
-**关键词**: 关系数据库, 图神经网络, 深度特征合成, 架构选择, 同质性
+**关键词**: 关系数据库, 图神经网络, 深度特征合成, 架构选择, 同质性  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/relatron_automating_relational_machine_learning_over_relational_databases/](https://papernotes.org/ICLR2026/graph_learning/relatron_automating_relational_machine_learning_over_relational_databases/)  
 
 ## 一句话总结
 系统比较关系深度学习（RDL/GNN）和深度特征合成（DFS）在关系数据库预测任务上的性能，发现两者各有优势且高度任务依赖，提出 Relatron——基于任务嵌入的元选择器，通过 RDB 任务同质性和亲和力嵌入实现自动架构选择，在联合架构-超参搜索中提升达 18.5%。

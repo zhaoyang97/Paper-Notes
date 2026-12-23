@@ -13,13 +13,17 @@ tags:
   - "零样本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/color_alignment_in_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/color_alignment_in_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Color Alignment in Diffusion
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.06746](https://arxiv.org/abs/2503.06746)  
 **代码**: 无（未提及）  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 颜色对齐, 扩散模型, 细粒度控制, 颜色条件生成, 零样本
+**关键词**: 颜色对齐, 扩散模型, 细粒度控制, 颜色条件生成, 零样本  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/color_alignment_in_diffusion/](https://papernotes.org/CVPR2025/image_generation/color_alignment_in_diffusion/)  
 
 ## 一句话总结
 提出颜色对齐扩散方法，通过将中间采样或预测结果投影到条件颜色空间（最近邻颜色映射），使扩散模型在保持结构生成自由度的同时严格遵循给定的颜色分布（颜色值+比例），支持重训练、微调和零样本三种设置。

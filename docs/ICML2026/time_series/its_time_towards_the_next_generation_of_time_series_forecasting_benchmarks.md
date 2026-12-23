@@ -13,13 +13,17 @@ tags:
   - "模式级别评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/its_time_towards_the_next_generation_of_time_series_forecasting_benchmarks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/its_time_towards_the_next_generation_of_time_series_forecasting_benchmarks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # It's TIME: Towards the Next Generation of Time Series Forecasting Benchmarks
 
 **会议**: ICML 2026  
 **arXiv**: [2602.12147](https://arxiv.org/abs/2602.12147)  
 **代码**: 待确认  
 **领域**: 时间序列 / 基准设计  
-**关键词**: 时间序列预测, 基础模型, 零样本评估, 基准设计, 模式级别评估
+**关键词**: 时间序列预测, 基础模型, 零样本评估, 基准设计, 模式级别评估  
+**网页版**: [https://papernotes.org/ICML2026/time_series/its_time_towards_the_next_generation_of_time_series_forecasting_benchmarks/](https://papernotes.org/ICML2026/time_series/its_time_towards_the_next_generation_of_time_series_forecasting_benchmarks/)  
 
 ## 一句话总结
 TIME 是面向**时间序列基础模型（TSFM）**的下一代基准——通过**人工标注 + LLM 驱动的数据清洗**、**上下文对齐的任务设计**、**模式级别的评估视角**，克服现有基准的数据重用、质量问题、任务配置不当和评估粒度低等四大痛点；50 个全新数据集 × 98 任务 × 12 TSFM 评估。

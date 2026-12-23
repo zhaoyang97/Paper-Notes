@@ -13,13 +13,17 @@ tags:
   - "RLVR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/synthesizing_high-quality_visual_question_answering_from_medical_documents_with_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/synthesizing_high-quality_visual_question_answering_from_medical_documents_with_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedVLSynther：用「生成器–验证器」LMM 从医学文献合成高质量视觉问答
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ULMWcNduE3](https://openreview.net/forum?id=ULMWcNduE3)  
 **代码**: https://github.com/UCSC-VLAA/MedVLSynther  
 **领域**: 医学图像 / 多模态VLM / 数据合成  
-**关键词**: 医学VQA, 数据合成, 生成器-验证器, 评分手册(rubric), RLVR
+**关键词**: 医学VQA, 数据合成, 生成器-验证器, 评分手册(rubric), RLVR  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/synthesizing_high-quality_visual_question_answering_from_medical_documents_with_/](https://papernotes.org/ICLR2026/medical_imaging/synthesizing_high-quality_visual_question_answering_from_medical_documents_with_/)  
 
 ## 一句话总结
 本文提出 MedVLSynther——一个「规则手册(rubric)驱动 + 上下文感知」的生成器–验证器框架，直接从开放的 PubMed 医学文献（图、图注、正文引用段）合成多选题式医学 VQA，经多阶段自动验证后产出 13,087 道高质量题目（MedSynVQA），用它配合可验证奖励的强化学习训练开源 LMM，在 6 个医学 VQA benchmark 上平均准确率达到 55.85（3B）/58.15（7B），超过多个强医学 LMM 基线。

@@ -13,13 +13,17 @@ tags:
   - "实时编解码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/real-time_neural_video_compression_with_unified_intra_and_inter_coding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/real-time_neural_video_compression_with_unified_intra_and_inter_coding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Real-Time Neural Video Compression with Unified Intra and Inter Coding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xiang_Real-Time_Neural_Video_Compression_with_Unified_Intra_and_Inter_Coding_CVPR_2026_paper.html)  
 **代码**: https://github.com/ihuixiang/UIIC  
 **领域**: 图像与视频恢复  
-**关键词**: 神经视频压缩, 帧内/帧间统一编码, 双帧压缩, 误差传播, 实时编解码
+**关键词**: 神经视频压缩, 帧内/帧间统一编码, 双帧压缩, 误差传播, 实时编解码  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/real-time_neural_video_compression_with_unified_intra_and_inter_coding/](https://papernotes.org/CVPR2026/model_compression/real-time_neural_video_compression_with_unified_intra_and_inter_coding/)  
 
 ## 一句话总结
 针对实时神经视频压缩（如 DCVC-RT）在场景切换/新内容处帧内编码能力弱、必须靠"周期刷新"硬切导致质量骤降、比特率突刺和帧间误差累积的问题，本文用"单模型统一帧内/帧间编码 + 同时压缩两帧 + 混合参考训练"，让模型按参考可靠性自适应在帧内/帧间间切换，在 DCVC-RT 基础上平均省码率 12.1%（BD-rate），且保持实时编解码、模型更小、无需刷新机制。

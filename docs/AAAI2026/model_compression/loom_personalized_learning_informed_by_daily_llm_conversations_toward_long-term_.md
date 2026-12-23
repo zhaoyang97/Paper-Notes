@@ -13,13 +13,17 @@ tags:
   - "自适应课程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/model_compression/loom_personalized_learning_informed_by_daily_llm_conversations_toward_long-term_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/loom_personalized_learning_informed_by_daily_llm_conversations_toward_long-term_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LOOM: Personalized Learning Informed by Daily LLM Conversations Toward Long-Term Mastery via a Dynamic Learner Memory Graph
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.21037](https://arxiv.org/abs/2511.21037)  
 **代码**: [github](https://anonymous.4open.science/r/LoomDemo)  
 **领域**: 视频理解 / 个性化学习  
-**关键词**: 个性化学习, LLM对话, 学习者记忆图, 智能体管线, 自适应课程
+**关键词**: 个性化学习, LLM对话, 学习者记忆图, 智能体管线, 自适应课程  
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/loom_personalized_learning_informed_by_daily_llm_conversations_toward_long-term_/](https://papernotes.org/AAAI2026/model_compression/loom_personalized_learning_informed_by_daily_llm_conversations_toward_long-term_/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "可分解性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/correlated_policy_optimization_in_multi-agent_subteams/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/correlated_policy_optimization_in_multi-agent_subteams/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Correlated Policy Optimization in Multi-Agent Subteams
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Tke3BVwUz6](https://openreview.net/forum?id=Tke3BVwUz6)  
 **代码**: 待确认  
 **领域**: 强化学习 / 多智能体协作 / 策略梯度理论  
-**关键词**: 多智能体 RL、贝叶斯网络策略、子团队、策略梯度收敛、可分解性
+**关键词**: 多智能体 RL、贝叶斯网络策略、子团队、策略梯度收敛、可分解性  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/correlated_policy_optimization_in_multi-agent_subteams/](https://papernotes.org/ICLR2026/reinforcement_learning/correlated_policy_optimization_in_multi-agent_subteams/)  
 
 ## 一句话总结
 把合作多智能体里的联合策略用一个 DAG（贝叶斯网络）来分解，让智能体在"子团队"内部完全关联、跨团队相互独立；在奖励/转移可分解的条件下证明正则化策略梯度能收敛到近优策略，并给出一个按"依赖分数 + 边预算"动态拼子团队的启发式，套进 MAPPO/MADDPG 后在多个 benchmark 上打过标准 baseline。

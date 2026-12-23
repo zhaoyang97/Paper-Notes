@@ -13,13 +13,17 @@ tags:
   - "流匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/align-then-steer_adapting_the_vision-language_action_models_through_unified_late/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/align-then-steer_adapting_the_vision-language_action_models_through_unified_late/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Align-Then-stEer: Adapting the Vision-Language Action Models through Unified Latent Guidance
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=T3i7Ifeatk](https://openreview.net/forum?id=T3i7Ifeatk)  
 **代码**: https://github.com/TeleHuman/Align-Then-Steer  
 **领域**: 机器人 / VLA / 跨具身策略适配  
-**关键词**: [VLA适配, 跨具身, 动作潜空间, 扩散策略, 流匹配]
+**关键词**: [VLA适配, 跨具身, 动作潜空间, 扩散策略, 流匹配]  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/align-then-steer_adapting_the_vision-language_action_models_through_unified_late/](https://papernotes.org/ICLR2026/robotics/align-then-steer_adapting_the_vision-language_action_models_through_unified_late/)  
 
 ## 一句话总结
 ATE 先把预训练机器人动作和目标机器人动作对齐到同一个结构化潜空间，再用潜空间距离产生的梯度指导扩散式或流匹配式 VLA 微调，从而在有限演示数据下更快适配新具身和新任务。

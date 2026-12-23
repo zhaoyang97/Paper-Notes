@@ -13,13 +13,17 @@ tags:
   - "鞍点线性化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_pretraining/focus_and_dilution_the_multi-stage_learning_process_of_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/focus_and_dilution_the_multi-stage_learning_process_of_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Focus and Dilution: The Multi-stage Learning Process of Attention
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.01199](https://arxiv.org/abs/2605.01199)  
 **代码**: 无  
 **领域**: LLM 预训练 / Transformer 训练动力学  
-**关键词**: 注意力训练动力学、聚焦-稀释循环、凝聚现象、马尔可夫数据、鞍点线性化
+**关键词**: 注意力训练动力学、聚焦-稀释循环、凝聚现象、马尔可夫数据、鞍点线性化  
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/focus_and_dilution_the_multi-stage_learning_process_of_attention/](https://papernotes.org/ICML2026/llm_pretraining/focus_and_dilution_the_multi-stage_learning_process_of_attention/)  
 
 ## 一句话总结
 本文在单层 Transformer 学习马尔可夫数据的简化场景下，通过围绕一系列临界点做分阶段线性化的梯度流分析，揭示并严格刻画了注意力训练中反复出现的「聚焦—稀释」循环，并在 WikiText 与 TinyStories 上观察到一致的现象。

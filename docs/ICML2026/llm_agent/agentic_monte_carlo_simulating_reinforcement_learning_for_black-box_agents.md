@@ -13,13 +13,17 @@ tags:
   - "测试时计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/agentic_monte_carlo_simulating_reinforcement_learning_for_black-box_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/agentic_monte_carlo_simulating_reinforcement_learning_for_black-box_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agentic Monte Carlo: Simulating Reinforcement Learning for Black-Box Agents
 
 **会议**: ICML2026  
 **arXiv**: [2606.05296](https://arxiv.org/abs/2606.05296)  
 **代码**: https://github.com/layer6ai-labs/Agentic-Monte-Carlo  
 **领域**: Agent / 强化学习 / LLM  
-**关键词**: 黑盒 Agent, 序贯蒙特卡洛, 控制即推断, 价值函数, 测试时计算
+**关键词**: 黑盒 Agent, 序贯蒙特卡洛, 控制即推断, 价值函数, 测试时计算  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/agentic_monte_carlo_simulating_reinforcement_learning_for_black-box_agents/](https://papernotes.org/ICML2026/llm_agent/agentic_monte_carlo_simulating_reinforcement_learning_for_black-box_agents/)  
 
 ## 一句话总结
 把"对黑盒 LLM Agent 做 RL"重写成"从最优策略后验里采样"，用序贯蒙特卡洛（SMC）配一个轻量价值函数在测试时引导冻结的黑盒模型，不碰任何参数就实现 RL 式优化，在 AgentGym 三个环境上既超过 prompting 基线、又在放大测试时计算后反超需要全参数权限的 GRPO。

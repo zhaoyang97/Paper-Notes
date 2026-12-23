@@ -13,13 +13,17 @@ tags:
   - "数学推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/questa_expanding_reasoning_capacity_in_llms_via_question_augmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/questa_expanding_reasoning_capacity_in_llms_via_question_augmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QuestA: Expanding Reasoning Capacity in LLMs via Question Augmentation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3MifB0f7qR](https://openreview.net/forum?id=3MifB0f7qR)  
 **代码**: https://github.com/foreverlasting1202/QuestA  
 **领域**: LLM推理 / 强化学习  
-**关键词**: RLVR, 问题增强, 部分解提示, 课程学习, 数学推理
+**关键词**: RLVR, 问题增强, 部分解提示, 课程学习, 数学推理  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/questa_expanding_reasoning_capacity_in_llms_via_question_augmentation/](https://papernotes.org/ICLR2026/reinforcement_learning/questa_expanding_reasoning_capacity_in_llms_via_question_augmentation/)  
 
 ## 一句话总结
 针对 RLVR 在难题上奖励稀疏、学不动的问题，QuestA 在训练时给难题前面拼上「部分解」作为提示来降低难度、稠密化奖励信号，再配合提示比例从 50% 降到 25% 的课程，让 1.5B 小模型在 AIME24/25、HMMT25 等数学竞赛基准上刷出新 SOTA（AIME24 72.5%、AIME25 62.3%）。

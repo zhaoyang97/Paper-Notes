@@ -13,6 +13,9 @@ tags:
   - "HSTU"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/recommender/massive_memorization_with_hundreds_of_trillions_of_parameters_for_sequential_tra/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/massive_memorization_with_hundreds_of_trillions_of_parameters_for_sequential_tra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Massive Memorization with Hundreds of Trillions of Parameters for Sequential Transducer Generative Recommenders
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 推荐系统 / 序列建模 / 工业级部署  
 **关键词**: 终身用户序列、序列摘要、线性注意力、Embedding 缓存、HSTU  
+**网页版**: [https://papernotes.org/ICLR2026/recommender/massive_memorization_with_hundreds_of_trillions_of_parameters_for_sequential_tra/](https://papernotes.org/ICLR2026/recommender/massive_memorization_with_hundreds_of_trillions_of_parameters_for_sequential_tra/)  
 
 ## 一句话总结
 VISTA 把候选物品对超长用户历史的 target attention 拆成「先把上百万长度的历史压成几百个摘要 token 并缓存」+「下游只对缓存 token 做轻量注意力」两阶段，让训练/推理成本固定，已在 Meta 服务数十亿用户的推荐平台上线。

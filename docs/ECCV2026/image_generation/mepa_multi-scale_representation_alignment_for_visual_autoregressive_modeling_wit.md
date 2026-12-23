@@ -12,13 +12,17 @@ tags:
   - "语义引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/mepa_multi-scale_representation_alignment_for_visual_autoregressive_modeling_wit/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/mepa_multi-scale_representation_alignment_for_visual_autoregressive_modeling_wit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MEPA: Multi-Scale Representation Alignment for Visual Autoregressive Modeling with Mixture of Experts
 
 **会议**: ECCV 2026  
 **arXiv**: [2607.00371](https://arxiv.org/abs/2607.00371)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: 视觉自回归建模、混合专家模型、多尺度表示对齐、语义引导、图像生成
+**关键词**: 视觉自回归建模、混合专家模型、多尺度表示对齐、语义引导、图像生成  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/mepa_multi-scale_representation_alignment_for_visual_autoregressive_modeling_wit/](https://papernotes.org/ECCV2026/image_generation/mepa_multi-scale_representation_alignment_for_visual_autoregressive_modeling_wit/)  
 
 ## 一句话总结
 MEPA 针对 VAR（Visual AutoRegressive）模型中共享架构导致的多尺度表示学习冲突和早期尺度语义错误传播问题，提出尺度感知的 Token 路由混合专家（STMoE）解耦不同尺度的模型容量，并结合自监督视觉特征（DINOv3）对早期尺度的残差聚合表示做语义对齐，在 ImageNet 256x256 上用一半训练轮数即超越 VAR 基线，FID 降低 0.63-0.69。

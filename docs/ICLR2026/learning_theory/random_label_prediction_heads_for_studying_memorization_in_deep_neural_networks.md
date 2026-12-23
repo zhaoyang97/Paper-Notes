@@ -14,13 +14,17 @@ tags:
   - "探针"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/random_label_prediction_heads_for_studying_memorization_in_deep_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/random_label_prediction_heads_for_studying_memorization_in_deep_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Random Label Prediction Heads for Studying Memorization in Deep Neural Networks
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qBknFL81JO](https://openreview.net/forum?id=qBknFL81JO)  
 **代码**: https://github.com/MarlonBecker/RandomLabelHeads  
 **领域**: 学习理论 / 泛化与记忆  
-**关键词**: 记忆化, Rademacher 复杂度, 泛化, 正则化, 探针
+**关键词**: 记忆化, Rademacher 复杂度, 泛化, 正则化, 探针  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/random_label_prediction_heads_for_studying_memorization_in_deep_neural_networks/](https://papernotes.org/ICLR2026/learning_theory/random_label_prediction_heads_for_studying_memorization_in_deep_neural_networks/)  
 
 ## 一句话总结
 给网络在原任务头旁边并联一个"随机标签预测头"（RLP-head），用它预测每个样本被随机分配的标签，再把这个头的随机标签准确率当作 Rademacher 复杂度的经验代理来度量记忆化，并据此设计一个抑制记忆化的正则项——结果发现"减少记忆化"在采样充分的数据集上提升泛化、在欠采样数据集上反而损害泛化，直接挑战了"过拟合等于记忆化"的传统假设。

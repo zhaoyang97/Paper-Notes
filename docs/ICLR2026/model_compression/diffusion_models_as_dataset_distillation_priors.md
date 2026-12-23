@@ -13,6 +13,9 @@ tags:
   - "引导采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/diffusion_models_as_dataset_distillation_priors/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/diffusion_models_as_dataset_distillation_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Models as Dataset Distillation Priors
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [项目主页](https://suduo94.github.io/Diffusion-As-Priors)  
 **代码**: https://suduo94.github.io/Diffusion-As-Priors （项目页）  
 **领域**: 模型压缩 / 数据集蒸馏 / 扩散模型  
-**关键词**: 数据集蒸馏, 扩散先验, Mercer 核, 代表性, 引导采样
+**关键词**: 数据集蒸馏, 扩散先验, Mercer 核, 代表性, 引导采样  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/diffusion_models_as_dataset_distillation_priors/](https://papernotes.org/ICLR2026/model_compression/diffusion_models_as_dataset_distillation_priors/)  
 
 ## 一句话总结
 本文把"代表性"形式化为合成样本与真实样本在扩散模型特征空间里的 Mercer 核距离，并以能量引导的形式注入反向扩散过程，从而**免训练**地让预训练扩散模型同时输出多样性、泛化性、代表性兼备的蒸馏数据集，在 ImageNet-1K 及子集上超过一众 SOTA 生成式蒸馏方法。

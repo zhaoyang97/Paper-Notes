@@ -12,13 +12,17 @@ tags:
   - "训练无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/tooltree_efficient_llm_tool_planning_via_dual-feedback_monte_carlo_tree_search_a/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/tooltree_efficient_llm_tool_planning_via_dual-feedback_monte_carlo_tree_search_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ToolTree: Efficient LLM Agent Tool Planning via Dual-Feedback Monte Carlo Tree Search and Bidirectional Pruning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Ef5O9gNNLE](https://openreview.net/forum?id=Ef5O9gNNLE)  
 **代码**: https://github.com/SYang2000/ICLR_2026_ToolTree  
 **领域**: Agent / 工具规划  
-**关键词**: 工具规划, 蒙特卡洛树搜索, 双向剪枝, LLM Agent, 训练无关
+**关键词**: 工具规划, 蒙特卡洛树搜索, 双向剪枝, LLM Agent, 训练无关  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/tooltree_efficient_llm_tool_planning_via_dual-feedback_monte_carlo_tree_search_a/](https://papernotes.org/ICLR2026/llm_agent/tooltree_efficient_llm_tool_planning_via_dual-feedback_monte_carlo_tree_search_a/)  
 
 ## 一句话总结
 ToolTree 把 LLM agent 的多工具调用建模成一棵蒙特卡洛树搜索（MCTS），用「执行前预评估 + 执行后实测评估」两个 LLM 打分信号同时引导选择和剪枝，在固定算力预算下让 agent 既有前瞻又能基于真实反馈回退，4 个工具规划 benchmark 上平均比 SOTA 搜索范式高约 10%、且效率最高。

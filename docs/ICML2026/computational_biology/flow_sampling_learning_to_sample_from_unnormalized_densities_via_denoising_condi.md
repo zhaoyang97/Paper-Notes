@@ -13,13 +13,17 @@ tags:
   - "分子构象"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/flow_sampling_learning_to_sample_from_unnormalized_densities_via_denoising_condi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/flow_sampling_learning_to_sample_from_unnormalized_densities_via_denoising_condi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow Sampling: Learning to Sample from Unnormalized Densities via Denoising Conditional Processes
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.03984](https://arxiv.org/abs/2605.03984)  
 **代码**: 未公开  
 **领域**: 扩散模型 / 采样 / 分子构象生成  
-**关键词**: 扩散采样, 流匹配, 摊销采样, 黎曼流形, 分子构象
+**关键词**: 扩散采样, 流匹配, 摊销采样, 黎曼流形, 分子构象  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/flow_sampling_learning_to_sample_from_unnormalized_densities_via_denoising_condi/](https://papernotes.org/ICML2026/computational_biology/flow_sampling_learning_to_sample_from_unnormalized_densities_via_denoising_condi/)  
 
 ## 一句话总结
 本文提出 Flow Sampling，把流匹配/扩散模型从"数据驱动"反转为"噪声驱动"——以源噪声样本为条件构造去噪扩散漂移，在 interpolant 上用 detached 模型采得 $X_1$ 的能量梯度做回归目标，从而学到无数据情况下的高效扩散采样器，并自然推广到常曲率黎曼流形。

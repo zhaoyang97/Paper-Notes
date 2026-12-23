@@ -13,13 +13,17 @@ tags:
   - "多目标优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/msmo-absa_multi-scale_and_multi-objective_optimization_for_cross-lingual_aspect-/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/msmo-absa_multi-scale_and_multi-objective_optimization_for_cross-lingual_aspect-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MSMO-ABSA: Multi-Scale and Multi-Objective Optimization for Cross-Lingual Aspect-Based Sentiment Analysis
 
 **会议**: ACL 2026  
 **arXiv**: [2502.13718](https://arxiv.org/abs/2502.13718)  
 **代码**: https://github.com/swaggy66/MSMO  
 **领域**: 多语言/翻译  
-**关键词**: Cross-lingual ABSA, 对抗训练, 一致性训练, 代码切换, 多目标优化
+**关键词**: Cross-lingual ABSA, 对抗训练, 一致性训练, 代码切换, 多目标优化  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/msmo-absa_multi-scale_and_multi-objective_optimization_for_cross-lingual_aspect-/](https://papernotes.org/ACL2026/multilingual_mt/msmo-absa_multi-scale_and_multi-objective_optimization_for_cross-lingual_aspect-/)  
 
 ## 一句话总结
 针对跨语言 aspect-based 情感分析提出 MSMO 框架——句级用 Wasserstein 对抗训练 + 代码切换数据做语言判别器对齐，aspect 级用双向 KL 一致性训练对齐同情感 aspect 的预测分布，再叠加多教师知识蒸馏，在 SemEval-2016 4 个目标语言 + mBERT/XLM-R 上稳定刷出新 SOTA，并显著超过 GPT-4o / Qwen2.5-7B-LoRA 等 LLM 方案。

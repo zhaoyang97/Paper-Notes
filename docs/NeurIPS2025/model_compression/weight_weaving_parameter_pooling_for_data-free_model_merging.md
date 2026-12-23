@@ -13,13 +13,17 @@ tags:
   - "任务向量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/weight_weaving_parameter_pooling_for_data-free_model_merging/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/weight_weaving_parameter_pooling_for_data-free_model_merging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Weight Weaving: Parameter Pooling for Data-Free Model Merging
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.13921](https://arxiv.org/abs/2510.13921)  
 **代码**: [https://github.com/VirtualSpaceman/weight_weaving](https://github.com/VirtualSpaceman/weight_weaving)  
 **领域**: 其他  
-**关键词**: 模型合并, 无数据, 缩放因子, 参数池化, 任务向量
+**关键词**: 模型合并, 无数据, 缩放因子, 参数池化, 任务向量  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/weight_weaving_parameter_pooling_for_data-free_model_merging/](https://papernotes.org/NeurIPS2025/model_compression/weight_weaving_parameter_pooling_for_data-free_model_merging/)  
 
 ## 一句话总结
 本文提出Weight Weaving，一种即插即用的无数据模型合并增强方法，通过在缩放因子搜索空间上对模型参数进行池化操作（如平均、随机选择），消除了对评估数据的依赖，在多任务学习、持续学习和域泛化三个场景中平均准确率最高提升15.9个百分点。

@@ -14,13 +14,17 @@ tags:
   - "linear bandits"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/optimistic_task_inference_behavior_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/optimistic_task_inference_behavior_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimistic Task Inference for Behavior Foundation Models
 
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2510.20264](https://arxiv.org/abs/2510.20264)  
 **代码**: [GitHub](https://github.com/ThomasRupf/opti-bfm)  
 **领域**: 强化学习 / 基础模型 / Zero-shot RL  
-**关键词**: behavior foundation models, task inference, zero-shot RL, successor features, UCB, linear bandits
+**关键词**: behavior foundation models, task inference, zero-shot RL, successor features, UCB, linear bandits  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/optimistic_task_inference_behavior_models/](https://papernotes.org/ICLR2026/reinforcement_learning/optimistic_task_inference_behavior_models/)  
 
 ## 一句话总结
 提出 OpTI-BFM——在 Behavior Foundation Model 测试时，不需要完整奖励函数或标注数据集，而是通过与环境交互仅 5 个 episode 即可推断任务并恢复 Oracle 性能，核心是利用 successor features 的线性结构将任务推断归约为线性 bandit 问题并用 UCB 策略乐观探索，提供正式的 regret bound。

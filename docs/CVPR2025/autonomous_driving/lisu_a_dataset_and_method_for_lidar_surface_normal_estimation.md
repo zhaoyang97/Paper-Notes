@@ -13,13 +13,17 @@ tags:
   - "域自适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/lisu_a_dataset_and_method_for_lidar_surface_normal_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/lisu_a_dataset_and_method_for_lidar_surface_normal_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiSu: A Dataset and Method for LiDAR Surface Normal Estimation
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.08601](https://arxiv.org/abs/2503.08601)  
 **代码**: 无  
 **领域**: 自动驾驶 / 3D视觉  
-**关键词**: 点云法向量估计, LiDAR, 合成数据集, 时空正则化, 域自适应
+**关键词**: 点云法向量估计, LiDAR, 合成数据集, 时空正则化, 域自适应  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/lisu_a_dataset_and_method_for_lidar_surface_normal_estimation/](https://papernotes.org/CVPR2025/autonomous_driving/lisu_a_dataset_and_method_for_lidar_surface_normal_estimation/)  
 
 ## 一句话总结
 本文提出首个大规模合成LiDAR点云表面法向量数据集LiSu，并设计时空正则化方法增强法向量估计精度，在自训练中有效抑制伪标签噪声，实现从合成到真实数据的鲁棒域自适应。

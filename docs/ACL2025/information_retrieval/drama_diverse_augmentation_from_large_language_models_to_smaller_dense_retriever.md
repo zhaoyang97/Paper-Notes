@@ -13,13 +13,17 @@ tags:
   - "多语言检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/drama_diverse_augmentation_from_large_language_models_to_smaller_dense_retriever/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/drama_diverse_augmentation_from_large_language_models_to_smaller_dense_retriever/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Drama: Diverse Augmentation from Large Language Models to Smaller Dense Retrievers
 
 **会议**: ACL 2025  
 **arXiv**: [2502.18460](https://arxiv.org/abs/2502.18460)  
 **代码**: [https://github.com/facebookresearch/dpr-scale/tree/main/drama](https://github.com/facebookresearch/dpr-scale/tree/main/drama)  
 **领域**: 信息检索 / 文本嵌入  
-**关键词**: 稠密检索, 数据增强, 模型剪枝, LLM蒸馏, 多语言检索
+**关键词**: 稠密检索, 数据增强, 模型剪枝, LLM蒸馏, 多语言检索  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/drama_diverse_augmentation_from_large_language_models_to_smaller_dense_retriever/](https://papernotes.org/ACL2025/information_retrieval/drama_diverse_augmentation_from_large_language_models_to_smaller_dense_retriever/)  
 
 ## 一句话总结
 

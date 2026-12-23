@@ -13,13 +13,17 @@ tags:
   - "RLVR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/single-stream_policy_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/single-stream_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Single-stream Policy Optimization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=b61UW62K7W](https://openreview.net/forum?id=b61UW62K7W)  
 **代码**: https://github.com/verl-project/verl-recipe/tree/main/spo  
 **领域**: 强化学习 / LLM 推理 / 策略优化  
-**关键词**: 策略梯度, GRPO, 基线估计, 贝叶斯价值跟踪, RLVR
+**关键词**: 策略梯度, GRPO, 基线估计, 贝叶斯价值跟踪, RLVR  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/single-stream_policy_optimization/](https://papernotes.org/ICLR2026/reinforcement_learning/single-stream_policy_optimization/)  
 
 ## 一句话总结
 SPO（Single-stream Policy Optimization）把 GRPO 那套"每个 prompt 采一组、组内算相对优势"的做法彻底丢掉，回归经典单流策略梯度：用一个轻量的 KL 自适应贝叶斯价值跟踪器给每个 prompt 维护一个持久化的成功率基线、在整个 batch 上做全局优势归一化，并顺手用这个基线做优先级采样的自适应课程；在 Qwen3-8B 上五个数学竞赛 benchmark 的 maj@32 平均比 GRPO 高 +3.4 pp，同时因为"无组"设计在变长的 agentic 场景里拿到 4.35× 吞吐加速。

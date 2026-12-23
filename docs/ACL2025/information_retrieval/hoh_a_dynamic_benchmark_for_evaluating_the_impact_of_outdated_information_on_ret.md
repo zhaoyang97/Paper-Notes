@@ -13,13 +13,17 @@ tags:
   - "知识更新"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/hoh_a_dynamic_benchmark_for_evaluating_the_impact_of_outdated_information_on_ret/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/hoh_a_dynamic_benchmark_for_evaluating_the_impact_of_outdated_information_on_ret/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HoH: A Dynamic Benchmark for Evaluating the Impact of Outdated Information on Retrieval-Augmented Generation
 
 **会议**: ACL 2025  
 **arXiv**: [2503.04800](https://arxiv.org/abs/2503.04800)  
 **代码**: [GitHub](https://github.com/0russwest0/HoH)  
 **领域**: NLP / RAG  
-**关键词**: RAG, 过时信息, 动态基准, 时间敏感QA, 知识更新
+**关键词**: RAG, 过时信息, 动态基准, 时间敏感QA, 知识更新  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/hoh_a_dynamic_benchmark_for_evaluating_the_impact_of_outdated_information_on_ret/](https://papernotes.org/ACL2025/information_retrieval/hoh_a_dynamic_benchmark_for_evaluating_the_impact_of_outdated_information_on_ret/)  
 
 ## 一句话总结
 

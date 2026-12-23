@@ -13,13 +13,17 @@ tags:
   - "标准化文档"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/hierarchical_retrieval_with_evidence_curation_for_open-domain_financial_question/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/hierarchical_retrieval_with_evidence_curation_for_open-domain_financial_question/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Retrieval with Evidence Curation for Open-Domain Financial QA
 
 **会议**: ACL 2025  
 **arXiv**: [2505.20368](https://arxiv.org/abs/2505.20368)  
 **代码**: [GitHub](https://github.com/deep-over/LOFin-bench-HiREC)  
 **领域**: NLP理解  
-**关键词**: 金融问答, 分层检索, 证据策展, RAG, 标准化文档
+**关键词**: 金融问答, 分层检索, 证据策展, RAG, 标准化文档  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/hierarchical_retrieval_with_evidence_curation_for_open-domain_financial_question/](https://papernotes.org/ACL2025/llm_nlp/hierarchical_retrieval_with_evidence_curation_for_open-domain_financial_question/)  
 
 ## 一句话总结
 

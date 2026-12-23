@@ -13,13 +13,17 @@ tags:
   - "机械可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/chessformer_a_unified_architecture_for_chess_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/chessformer_a_unified_architecture_for_chess_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chessformer: A Unified Architecture for Chess Modeling
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=2ltBRzEHyd](https://openreview.net/forum?id=2ltBRzEHyd)  
 **代码**: https://github.com/CSSLab/maia3  
 **领域**: 强化学习 / 博弈建模 / 表示学习  
-**关键词**: 国际象棋、Transformer 架构、位置编码、人类行为建模、机械可解释性
+**关键词**: 国际象棋、Transformer 架构、位置编码、人类行为建模、机械可解释性  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/chessformer_a_unified_architecture_for_chess_modeling/](https://papernotes.org/ICLR2026/reinforcement_learning/chessformer_a_unified_architecture_for_chess_modeling/)  
 
 ## 一句话总结
 把棋盘 64 个格子当作 token、再给自注意力加一套随局面动态生成的"几何注意力偏置"(GAB)，Chessformer 用一套统一架构同时把"引擎棋力""人类走子预测""可解释性"三个长期割裂的目标推到 SOTA——79M 参数的 MAIA-3 以不到对手四分之一的体量把人类走子匹配率提到 57.1%，而装进 Leela Chess Zero 的版本涨了 100+ Elo 并在多个顶级机器对弈赛上击败 Stockfish。

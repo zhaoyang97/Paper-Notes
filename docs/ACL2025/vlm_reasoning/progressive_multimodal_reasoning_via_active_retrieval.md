@@ -13,13 +13,17 @@ tags:
   - "检索增强生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/vlm_reasoning/progressive_multimodal_reasoning_via_active_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/vlm_reasoning/progressive_multimodal_reasoning_via_active_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Progressive Multimodal Reasoning via Active Retrieval
 
 **会议**: ACL 2025  
 **arXiv**: [2412.14835](https://arxiv.org/abs/2412.14835)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 多模态推理, 蒙特卡洛树搜索, 主动检索, 过程奖励模型, 检索增强生成
+**关键词**: 多模态推理, 蒙特卡洛树搜索, 主动检索, 过程奖励模型, 检索增强生成  
+**网页版**: [https://papernotes.org/ACL2025/vlm_reasoning/progressive_multimodal_reasoning_via_active_retrieval/](https://papernotes.org/ACL2025/vlm_reasoning/progressive_multimodal_reasoning_via_active_retrieval/)  
 
 ## 一句话总结
 本文提出AR-MCTS框架，将主动检索（Active Retrieval）与蒙特卡洛树搜索（MCTS）结合，在多步多模态推理的每一步动态检索关键知识来替代传统beam search采样，自动生成逐步推理标注以渐进式对齐过程奖励模型（PRM），在MathVista、We-Math和GAOKAO-MM上显著提升了多种MLLM的推理性能。

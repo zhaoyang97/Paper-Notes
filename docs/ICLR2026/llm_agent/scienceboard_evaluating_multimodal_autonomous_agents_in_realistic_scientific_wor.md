@@ -13,6 +13,9 @@ tags:
   - "科学发现"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/scienceboard_evaluating_multimodal_autonomous_agents_in_realistic_scientific_wor/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/scienceboard_evaluating_multimodal_autonomous_agents_in_realistic_scientific_wor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ScienceBoard: Evaluating Multimodal Autonomous Agents in Realistic Scientific Workflows
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: ScienceBoard Homepage  
 **领域**: LLM Agent / 多模态自主智能体评测  
 **关键词**: 科学工作流, 电脑使用智能体, GUI/CLI交互, 多模态评测, 科学发现  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/scienceboard_evaluating_multimodal_autonomous_agents_in_realistic_scientific_wor/](https://papernotes.org/ICLR2026/llm_agent/scienceboard_evaluating_multimodal_autonomous_agents_in_realistic_scientific_wor/)  
 
 ## 一句话总结
 ScienceBoard 构建了一个集成真实科学软件的 Ubuntu 虚拟机环境和 169 个跨学科任务，用状态级执行评测检验多模态电脑使用智能体在真实科学工作流中的能力，结果显示最强模型总体成功率仍远低于人类。

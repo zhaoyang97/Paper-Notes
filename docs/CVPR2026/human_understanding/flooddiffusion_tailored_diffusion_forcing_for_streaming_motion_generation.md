@@ -13,6 +13,9 @@ tags:
   - "因果 VAE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/flooddiffusion_tailored_diffusion_forcing_for_streaming_motion_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/flooddiffusion_tailored_diffusion_forcing_for_streaming_motion_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FloodDiffusion: Tailored Diffusion Forcing for Streaming Motion Generation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://shandaai.github.io/FloodDiffusion/ （项目页，已开源模型/代码/权重）  
 **领域**: 人体动作生成 / 扩散模型  
 **关键词**: 流式动作生成, diffusion forcing, 文本驱动动作, 实时生成, 因果 VAE  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/flooddiffusion_tailored_diffusion_forcing_for_streaming_motion_generation/](https://papernotes.org/CVPR2026/human_understanding/flooddiffusion_tailored_diffusion_forcing_for_streaming_motion_generation/)  
 
 ## 一句话总结
 FloodDiffusion 把视频领域的 diffusion forcing 改造（tailor）到文本驱动的流式人体动作生成上，通过"下三角时间调度 + 活动窗双向注意力 + 帧级时变文本条件"三处关键修改，首次让 diffusion forcing 框架在 HumanML3D 上做到 FID=0.057，达到流式 SOTA 并逼近非流式方法。

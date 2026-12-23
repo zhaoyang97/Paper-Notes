@@ -13,6 +13,9 @@ tags:
   - "组合优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/fast_markov_random_field_optimisation_for_topologically_noisy_3d_shape_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/fast_markov_random_field_optimisation_for_topologically_noisy_3d_shape_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast Markov Random Field Optimisation for Topologically Noisy 3D Shape Matching
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/paul0noah/sm-mrf  
 **领域**: 几何匹配与定位  
 **关键词**: 非刚性形状匹配, 马尔可夫随机场, α-expansion, 拓扑噪声, 组合优化  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/fast_markov_random_field_optimisation_for_topologically_noisy_3d_shape_matching/](https://papernotes.org/CVPR2026/localization_slam/fast_markov_random_field_optimisation_for_topologically_noisy_3d_shape_matching/)  
 
 ## 一句话总结
 把非刚性 3D 形状匹配重新写成一个三角形多标签 MRF 问题，用一个只在目标形状上度量测地距离的成对代价（pseudometric）保证邻域平滑，再用一个为本文标签空间定制的 α-expansion 变体在线性时间内求解，从而在拓扑噪声（亏格变化）场景下同时做到准、稳、快。

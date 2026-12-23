@@ -14,13 +14,17 @@ tags:
   - "tokenizer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/exposing_numeracy_gaps_a_benchmark_to_evaluate_fundamental_numerical_abilities_i/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/exposing_numeracy_gaps_a_benchmark_to_evaluate_fundamental_numerical_abilities_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exposing Numeracy Gaps: A Benchmark to Evaluate Fundamental Numerical Abilities in Large Language Models
 
 **会议**: ACL2025  
 **arXiv**: [2502.11075](https://arxiv.org/abs/2502.11075)  
 **代码**: [TreeAI-Lab/NumericBench](https://github.com/TreeAI-Lab/NumericBench)  
 **领域**: LLM评测  
-**关键词**: numerical reasoning, benchmark, arithmetic, number understanding, LLM evaluation, tokenizer
+**关键词**: numerical reasoning, benchmark, arithmetic, number understanding, LLM evaluation, tokenizer  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/exposing_numeracy_gaps_a_benchmark_to_evaluate_fundamental_numerical_abilities_i/](https://papernotes.org/ACL2025/llm_evaluation/exposing_numeracy_gaps_a_benchmark_to_evaluate_fundamental_numerical_abilities_i/)  
 
 ## 一句话总结
 提出 NumericBench 综合基准，通过 6 类数据集评估 LLM 的 6 种基本数值能力（数字识别、算术运算、上下文检索、比较、汇总、逻辑推理），发现包括 GPT-4o、DeepSeek-V3 在内的 SOTA 模型在简单数值任务上仍表现极差，并深入分析了 5 种根因。

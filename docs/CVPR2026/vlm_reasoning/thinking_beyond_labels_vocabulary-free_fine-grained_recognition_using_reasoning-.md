@@ -13,13 +13,17 @@ tags:
   - "CLIP 模态耦合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/thinking_beyond_labels_vocabulary-free_fine-grained_recognition_using_reasoning-/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/thinking_beyond_labels_vocabulary-free_fine-grained_recognition_using_reasoning-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thinking Beyond Labels: Vocabulary-Free Fine-Grained Recognition using Reasoning-Augmented LMMs
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Demidov_Thinking_Beyond_Labels_Vocabulary-Free_Fine-Grained_Recognition_using_Reasoning-Augmented_LMMs_CVPR_2026_paper.html)  
 **代码**: https://github.com/demidovd98/FiNDR  
 **领域**: 多模态VLM  
-**关键词**: 无词表细粒度识别、推理增强 LMM、动态类名发现、开放世界识别、CLIP 模态耦合
+**关键词**: 无词表细粒度识别、推理增强 LMM、动态类名发现、开放世界识别、CLIP 模态耦合  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/thinking_beyond_labels_vocabulary-free_fine-grained_recognition_using_reasoning-/](https://papernotes.org/CVPR2026/vlm_reasoning/thinking_beyond_labels_vocabulary-free_fine-grained_recognition_using_reasoning-/)  
 
 ## 一句话总结
 FiNDR 用一个带推理能力的大型多模态模型（LMM）直接为无标签图像"想出"细粒度类名，再用 CLIP 做视觉过滤和模态耦合构造分类器，在 5 个细粒度数据集上把无词表识别推到 SOTA（平均 cACC +9.5%），甚至反超了"用真实类名"的零样本上界。

@@ -15,6 +15,9 @@ tags:
   - "参数化建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/inference_compute_optimal_video_vlm/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/inference_compute_optimal_video_vlm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inference Compute-Optimal Video Vision Language Models
 
 **会议**: ACL 2025 (Long Paper)  
@@ -22,7 +25,8 @@ tags:
 **代码**: [github/vvlm_inference_scaling](https://github.com/tt6746690/vvlm_inference_scaling)  
 **领域**: 多模态VLM  
 **关键词**: 推理计算优化, 视频VLM, 缩放定律, 帧数, 视觉token数, 模型大小, 参数化建模  
-**作者**: Peiqi Wang (MIT), ShengYun Peng (Georgia Tech), Xuewen Zhang, Hanchao Yu, Yibo Yang, Fujun Liu, Qifan Wang (Meta), Lifu Huang (UC Davis)
+**作者**: Peiqi Wang (MIT), ShengYun Peng (Georgia Tech), Xuewen Zhang, Hanchao Yu, Yibo Yang, Fujun Liu, Qifan Wang (Meta), Lifu Huang (UC Davis)  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/inference_compute_optimal_video_vlm/](https://papernotes.org/ACL2025/multimodal_vlm/inference_compute_optimal_video_vlm/)  
 
 ## 一句话总结
 

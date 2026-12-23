@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/omnivinci_enhancing_architecture_and_data_for_omni-modal_understanding_llm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/omnivinci_enhancing_architecture_and_data_for_omni-modal_understanding_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniVinci: Enhancing Architecture and Data for Omni-Modal Understanding LLM
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DZeic3NpHy](https://openreview.net/forum?id=DZeic3NpHy)  
 **代码**: 有（NVIDIA 开源，含模型权重与项目主页）  
 **领域**: 多模态VLM  
-**关键词**: 全模态LLM, 视音对齐, 时序编码, 数据合成, 对比学习
+**关键词**: 全模态LLM, 视音对齐, 时序编码, 数据合成, 对比学习  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/omnivinci_enhancing_architecture_and_data_for_omni-modal_understanding_llm/](https://papernotes.org/ICLR2026/multimodal_vlm/omnivinci_enhancing_architecture_and_data_for_omni-modal_understanding_llm/)  
 
 ## 一句话总结
 OmniVinci 用三个针对"视觉-音频对齐"的架构改进（OmniAlignNet 语义对齐、时序分组、约束式旋转时间编码）外加一条能合成 2400 万条对话的数据流水线，仅用 0.2T token 就训练出一个能同时理解视频、声音、语音和文本的开源全模态 LLM，在多个跨模态/音频/视觉榜单上超过 Qwen2.5-Omni（训练 token 只用了它的 1/6）。

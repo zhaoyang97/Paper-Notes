@@ -13,13 +13,17 @@ tags:
   - "温度稳健性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/p-less_sampling_a_robust_hyperparameter-free_approach_for_llm_decoding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/p-less_sampling_a_robust_hyperparameter-free_approach_for_llm_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # p-less Sampling: A Robust Hyperparameter-Free Approach for LLM Decoding
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ItFuNJQGH4](https://openreview.net/forum?id=ItFuNJQGH4)  
 **代码**: 已开源（论文中以脚注给出，未在缓存正文中给出具体地址）  
 **领域**: LLM 其他  
-**关键词**: 截断采样, 无超参数解码, 信息论, 碰撞熵, 温度稳健性
+**关键词**: 截断采样, 无超参数解码, 信息论, 碰撞熵, 温度稳健性  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/p-less_sampling_a_robust_hyperparameter-free_approach_for_llm_decoding/](https://papernotes.org/ICLR2026/llm_nlp/p-less_sampling_a_robust_hyperparameter-free_approach_for_llm_decoding/)  
 
 ## 一句话总结
 本文提出 p-less 采样：一种**完全没有超参数**的截断式解码方法，每一步用整个 token 分布的"碰撞概率" $\sum_v P_\theta(v)^2$ 当作动态截断阈值，在数学、逻辑推理和创意写作上都优于 top-p / min-p 等方法，并且在高温下几乎不退化、推理还更快。

@@ -13,13 +13,17 @@ tags:
   - "机器人操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_agent/gaudp_reinventing_multi-agent_collaboration_through_gaussian-image_synergy_in_di/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/gaudp_reinventing_multi-agent_collaboration_through_gaussian-image_synergy_in_di/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GauDP: Reinventing Multi-Agent Collaboration through Gaussian-Image Synergy in Diffusion Policies
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.00998](https://arxiv.org/abs/2511.00998)  
 **代码**: [有](https://ziyeeee.github.io/gaudp.io/)  
 **领域**: LLM Agent  
-**关键词**: 3D Gaussian Splatting, 多智能体协作, 扩散策略, 模仿学习, 机器人操作
+**关键词**: 3D Gaussian Splatting, 多智能体协作, 扩散策略, 模仿学习, 机器人操作  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/gaudp_reinventing_multi-agent_collaboration_through_gaussian-image_synergy_in_di/](https://papernotes.org/NeurIPS2025/llm_agent/gaudp_reinventing_multi-agent_collaboration_through_gaussian-image_synergy_in_di/)  
 
 ## 一句话总结
 

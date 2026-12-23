@@ -13,13 +13,17 @@ tags:
   - "度量学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/object_detection/paano_patch-based_representation_learning_for_time-series_anomaly_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/paano_patch-based_representation_learning_for_time-series_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PAANO: Patch-Based Representation Learning for Time-Series Anomaly Detection
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.01359](https://arxiv.org/abs/2602.01359)  
 **代码**: [有](https://github.com/jinnnju/PaAno)  
 **领域**: 时间序列  
-**关键词**: 时间序列异常检测, Patch表示学习, 轻量级CNN, 记忆库, 度量学习
+**关键词**: 时间序列异常检测, Patch表示学习, 轻量级CNN, 记忆库, 度量学习  
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/paano_patch-based_representation_learning_for_time-series_anomaly_detection/](https://papernotes.org/ICLR2026/object_detection/paano_patch-based_representation_learning_for_time-series_anomaly_detection/)  
 
 ## 一句话总结
 

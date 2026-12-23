@@ -13,13 +13,17 @@ tags:
   - "逐样本对照"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/when_llms_get_significantly_worse_a_statistical_approach_to_detect_model_degrada/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/when_llms_get_significantly_worse_a_statistical_approach_to_detect_model_degrada/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When LLMs Get Significantly Worse: A Statistical Approach to Detect Model Degradations
 
 **会议**: ICLR 2026  
 **论文**: Published as a conference paper at ICLR 2026（Amazon）  
 **代码**: https://github.com/amazon-science/LLM-Accuracy-Stats (有)  
 **领域**: LLM 评测 / 模型压缩 / 统计假设检验  
-**关键词**: 模型退化检测, McNemar 检验, 量化, 假设检验, 逐样本对照
+**关键词**: 模型退化检测, McNemar 检验, 量化, 假设检验, 逐样本对照  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/when_llms_get_significantly_worse_a_statistical_approach_to_detect_model_degrada/](https://papernotes.org/ICLR2026/llm_evaluation/when_llms_get_significantly_worse_a_statistical_approach_to_detect_model_degrada/)  
 
 ## 一句话总结
 针对"量化/稀疏化后的 LLM 到底有没有真的变差，还是只是评测噪声"这个问题，本文把它形式化为一个统计假设检验，提出**精确单边 McNemar 检验**——不看任务级聚合准确率，而是逐样本对照两个模型的对错，从而能以受控的假阳率把哪怕 0.3% 的准确率下降也判定为"真退化"。

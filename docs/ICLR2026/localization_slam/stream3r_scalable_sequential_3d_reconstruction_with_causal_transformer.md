@@ -13,6 +13,9 @@ tags:
   - "动态场景"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/localization_slam/stream3r_scalable_sequential_3d_reconstruction_with_causal_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/localization_slam/stream3r_scalable_sequential_3d_reconstruction_with_causal_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STream3R: Scalable Sequential 3D Reconstruction with Causal Transformer
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [项目主页](https://nirvanalan.github.io/projects/stream3r)  
 **代码**: https://github.com/(见项目主页)  
 **领域**: 几何匹配与定位  
-**关键词**: 流式3D重建, 因果Transformer, 点图回归, KVCache, 动态场景
+**关键词**: 流式3D重建, 因果Transformer, 点图回归, KVCache, 动态场景  
+**网页版**: [https://papernotes.org/ICLR2026/localization_slam/stream3r_scalable_sequential_3d_reconstruction_with_causal_transformer/](https://papernotes.org/ICLR2026/localization_slam/stream3r_scalable_sequential_3d_reconstruction_with_causal_transformer/)  
 
 ## 一句话总结
 STREAM3R 把稠密 3D 重建重新表述成「decoder-only Transformer 的逐帧因果注意力」问题——每来一张新图就让它对历史帧缓存做因果 cross-attention 并回归点图，从而像 LLM 一样用 KVCache / 滑窗注意力做在线增量重建，在静态和动态场景的深度估计与 3D 重建上都优于或持平现有流式方法，且推理更快。

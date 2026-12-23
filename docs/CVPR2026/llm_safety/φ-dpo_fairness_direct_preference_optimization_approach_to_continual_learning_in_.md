@@ -14,13 +14,17 @@ tags:
   - "focal loss"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/φ-dpo_fairness_direct_preference_optimization_approach_to_continual_learning_in_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/φ-dpo_fairness_direct_preference_optimization_approach_to_continual_learning_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # $\varphi$-DPO: Fairness Direct Preference Optimization Approach to Continual Learning in Large Multimodal Models
 
 **会议**: CVPR2026  
 **arXiv**: [2602.22601](https://arxiv.org/abs/2602.22601)  
 **代码**: 待确认  
 **领域**:安全  
-**关键词**: 持续学习, DPO, 公平性, 灾难性遗忘, large multimodal model, focal loss
+**关键词**: 持续学习, DPO, 公平性, 灾难性遗忘, large multimodal model, focal loss  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/φ-dpo_fairness_direct_preference_optimization_approach_to_continual_learning_in_/](https://papernotes.org/CVPR2026/llm_safety/φ-dpo_fairness_direct_preference_optimization_approach_to_continual_learning_in_/)  
 
 ## 一句话总结
 提出 $\varphi$-DPO，将 DPO 作为持续学习范式（以前一步模型为参考策略），并引入受 focal loss 启发的公平性调制因子 $(1-p)^\gamma$ 来平衡不同数据组间的梯度贡献，在理论上证明 $\gamma \to \infty$ 时梯度偏差趋于零，在 CoIN 和 MLLM-CL 基准上达到 SOTA。

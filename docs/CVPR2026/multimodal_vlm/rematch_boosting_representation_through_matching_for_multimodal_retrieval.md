@@ -13,6 +13,9 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/rematch_boosting_representation_through_matching_for_multimodal_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/rematch_boosting_representation_through_matching_for_multimodal_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReMatch: Boosting Representation through Matching for Multimodal Retrieval
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/FireRedTeam/ReMatch  
 **领域**: 多模态VLM  
 **关键词**: 多模态检索, MLLM embedding, 生成式匹配, 可学习 token, 对比学习  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/rematch_boosting_representation_through_matching_for_multimodal_retrieval/](https://papernotes.org/CVPR2026/multimodal_vlm/rematch_boosting_representation_through_matching_for_multimodal_retrieval/)  
 
 ## 一句话总结
 ReMatch 把多模态大模型（MLLM）当 embedding 模型微调时，额外挂上一个「聊天式 Yes/No 匹配」任务和「多可学习 token」表示，让生成能力反过来给检索 embedding 提供逐样本判别信号，在 MMEB 上刷新 SOTA，且推理几乎不增加成本。

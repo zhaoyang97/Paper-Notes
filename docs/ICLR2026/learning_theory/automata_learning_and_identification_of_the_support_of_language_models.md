@@ -15,6 +15,9 @@ tags:
   - "语言模型可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/automata_learning_and_identification_of_the_support_of_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/automata_learning_and_identification_of_the_support_of_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automata Learning and Identification of the Support of Language Models
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: 学习理论 / 自动机学习  
 **关键词**: DFA 学习, Next Symbol Prediction, 支撑集识别, L* 算法, PAC 学习, 语言模型可解释性  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/automata_learning_and_identification_of_the_support_of_language_models/](https://papernotes.org/ICLR2026/learning_theory/automata_learning_and_identification_of_the_support_of_language_models/)  
 
 ## 一句话总结
 本文在"下一符号预测 (NSP)"监督下系统刻画了正则语言的可学习性，证明 NSP 标签虽能保证可辨识却无法绕过计算困难，并提出 L*_nsp 算法——借助语言模型作为"教师"高效抽取出近似刻画其生成支撑集的 DFA。

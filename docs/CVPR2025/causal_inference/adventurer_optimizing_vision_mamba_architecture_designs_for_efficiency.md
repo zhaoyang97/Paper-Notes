@@ -13,13 +13,17 @@ tags:
   - "高效视觉架构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/causal_inference/adventurer_optimizing_vision_mamba_architecture_designs_for_efficiency/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/causal_inference/adventurer_optimizing_vision_mamba_architecture_designs_for_efficiency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adventurer: Optimizing Vision Mamba Architecture Designs for Efficiency
 
 **会议**: CVPR 2025  
 **arXiv**: [2410.07599](https://arxiv.org/abs/2410.07599)  
 **代码**: [https://github.com/wangf3014/Adventurer](https://github.com/wangf3014/Adventurer)  
 **领域**: 模型架构 / 视觉骨干网络  
-**关键词**: Vision Mamba, 因果图像建模, 线性复杂度, 状态空间模型, 高效视觉架构
+**关键词**: Vision Mamba, 因果图像建模, 线性复杂度, 状态空间模型, 高效视觉架构  
+**网页版**: [https://papernotes.org/CVPR2025/causal_inference/adventurer_optimizing_vision_mamba_architecture_designs_for_efficiency/](https://papernotes.org/CVPR2025/causal_inference/adventurer_optimizing_vision_mamba_architecture_designs_for_efficiency/)  
 
 ## 一句话总结
 提出 Adventurer 系列视觉模型，通过"头部平均池化 token"和"层间翻转"两个简单设计将图像输入适配到单向因果扫描框架中，使 Mamba 架构在视觉任务上实现 4-6 倍于现有 Vision Mamba 的训练速度，同时保持与 ViT 相当甚至更优的精度。

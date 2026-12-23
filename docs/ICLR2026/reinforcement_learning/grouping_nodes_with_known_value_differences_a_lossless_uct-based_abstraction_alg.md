@@ -14,6 +14,9 @@ tags:
   - "样本效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/grouping_nodes_with_known_value_differences_a_lossless_uct-based_abstraction_alg/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/grouping_nodes_with_known_value_differences_a_lossless_uct-based_abstraction_alg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grouping Nodes with Known Value Differences: A Lossless UCT-based Abstraction Algorithm
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 已开源（论文中 Schmöcker, 2025，C++ 实现）  
 **领域**: 强化学习 / MCTS 规划  
 **关键词**: Monte Carlo Tree Search, UCT, 状态抽象, OGA-UCT, 确定性 MDP, 样本效率  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/grouping_nodes_with_known_value_differences_a_lossless_uct-based_abstraction_alg/](https://papernotes.org/ICLR2026/reinforcement_learning/grouping_nodes_with_known_value_differences_a_lossless_uct-based_abstraction_alg/)  
 
 ## 一句话总结
 本文提出 KVDA-UCT，把 MCTS 抽象从"只合并价值相等的节点"放松为"只要价值差可被推断就合并"，在不引入任何新参数、不损失精确性的前提下，比当前最优的 OGA-UCT 发现显著更多的抽象，从而提升确定性环境下的样本效率。

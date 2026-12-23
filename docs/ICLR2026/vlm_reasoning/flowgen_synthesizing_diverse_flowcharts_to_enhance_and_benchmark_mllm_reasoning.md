@@ -13,6 +13,9 @@ tags:
   - "跨渲染器泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/flowgen_synthesizing_diverse_flowcharts_to_enhance_and_benchmark_mllm_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/flowgen_synthesizing_diverse_flowcharts_to_enhance_and_benchmark_mllm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowGen: Synthesizing Diverse Flowcharts to Enhance and Benchmark MLLM Reasoning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/nju-websoft/FlowGen](https://github.com/nju-websoft/FlowGen)  
 **领域**: 多模态推理 / 视觉文档理解 / 数据合成  
 **关键词**: 流程图理解, 可控数据合成, MLLM, 结构化解析, 跨渲染器泛化  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/flowgen_synthesizing_diverse_flowcharts_to_enhance_and_benchmark_mllm_reasoning/](https://papernotes.org/ICLR2026/vlm_reasoning/flowgen_synthesizing_diverse_flowcharts_to_enhance_and_benchmark_mllm_reasoning/)  
 
 ## 一句话总结
 提出一个可控的流程图合成器 FlowGen，通过七个结构参数 + 四种渲染后端按需"造图"，既能合成海量训练数据把开源 MLLM 的流程图解析能力大幅提升（甚至逼近闭源模型），又能生成一个让 GPT-4o 都做不到 25% F1 的硬核 benchmark。

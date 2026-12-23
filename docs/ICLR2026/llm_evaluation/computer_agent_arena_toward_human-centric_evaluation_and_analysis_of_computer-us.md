@@ -14,6 +14,9 @@ tags:
   - "OSWorld"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/computer_agent_arena_toward_human-centric_evaluation_and_analysis_of_computer-us/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/computer_agent_arena_toward_human-centric_evaluation_and_analysis_of_computer-us/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Computer Agent Arena: Toward Human-Centric Evaluation and Analysis of Computer-Use Agents
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/xlang-ai/computer-agent-arena](https://github.com/xlang-ai/computer-agent-arena)  
 **领域**: LLM 评测 / Computer-Use Agent  
 **关键词**: 计算机使用智能体, 人类偏好评测, Elo 排行榜, Bradley-Terry, 错误分析, OSWorld  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/computer_agent_arena_toward_human-centric_evaluation_and_analysis_of_computer-us/](https://papernotes.org/ICLR2026/llm_evaluation/computer_agent_arena_toward_human-centric_evaluation_and_analysis_of_computer-us/)  
 
 ## 一句话总结
 把 Chatbot Arena 的"真人盲投 + Elo 排名"范式搬到计算机使用智能体（CUA）上：让两个匿名 CUA 在云端真实桌面环境里并行执行真人提的任务，用户对轨迹做成对偏好投票，从而暴露静态基准（如 OSWorld）测不出来的排名翻转和行为级错误。

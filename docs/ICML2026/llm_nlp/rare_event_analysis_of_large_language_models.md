@@ -13,13 +13,17 @@ tags:
   - "LLM 安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/rare_event_analysis_of_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/rare_event_analysis_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rare Event Analysis of Large Language Models
 
 **会议**: ICML2026 Oral Spotlight  
 **arXiv**: [2602.06791](https://arxiv.org/abs/2602.06791)  
 **代码**: 有（论文附录给出最小实现）  
 **领域**: LLM 分析 / 稀有事件采样 / 统计物理方法  
-**关键词**: 稀有事件分析, 重要性采样, MBAR, Transition Path Sampling, LLM 安全
+**关键词**: 稀有事件分析, 重要性采样, MBAR, Transition Path Sampling, LLM 安全  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/rare_event_analysis_of_large_language_models/](https://papernotes.org/ICML2026/llm_nlp/rare_event_analysis_of_large_language_models/)  
 
 ## 一句话总结
 本文把统计物理里成熟的稀有事件分析（REA）方法搬到 LLM 上，用「指数倾斜分布 + Transition Path Sampling + MBAR」三件套，在 TinyStories 上以可承受的算力估出比直接采样小好几个数量级的稀有完成概率，并通过 EDA 找出便宜的运行时代理（连续 token 重复数）来预筛高 ARI 异常输出。

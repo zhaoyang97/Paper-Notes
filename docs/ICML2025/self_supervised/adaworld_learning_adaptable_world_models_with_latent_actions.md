@@ -13,13 +13,17 @@ tags:
   - "动作迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/self_supervised/adaworld_learning_adaptable_world_models_with_latent_actions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/self_supervised/adaworld_learning_adaptable_world_models_with_latent_actions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaWorld: Learning Adaptable World Models with Latent Actions
 
 **会议**: ICML 2025  
 **arXiv**: [2503.18938](https://arxiv.org/abs/2503.18938)  
 **代码**: [https://adaptable-world-model.github.io](https://adaptable-world-model.github.io)  
 **领域**: 自监督学习  
-**关键词**: 世界模型, 潜在动作, 自监督, 视频预训练, 动作迁移
+**关键词**: 世界模型, 潜在动作, 自监督, 视频预训练, 动作迁移  
+**网页版**: [https://papernotes.org/ICML2025/self_supervised/adaworld_learning_adaptable_world_models_with_latent_actions/](https://papernotes.org/ICML2025/self_supervised/adaworld_learning_adaptable_world_models_with_latent_actions/)  
 
 ## 一句话总结
 提出 AdaWorld——通过从视频中自监督提取潜在动作（latent actions）进行动作感知预训练，构建高度可适应的世界模型，支持零样本动作迁移和少量交互快速适应新环境。

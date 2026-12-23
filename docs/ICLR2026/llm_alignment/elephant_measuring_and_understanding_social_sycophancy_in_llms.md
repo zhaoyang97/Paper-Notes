@@ -13,12 +13,16 @@ tags:
   - "社会安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/elephant_measuring_and_understanding_social_sycophancy_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/elephant_measuring_and_understanding_social_sycophancy_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ELEPHANT: Measuring and Understanding Social Sycophancy in LLMs
 
 **会议**: ICLR 2026  
 **代码**: https://github.com/myracheng/elephant  
 **领域**: LLM 对齐 / AI 安全  
-**关键词**: 谄媚行为、面子理论、LLM 评测基准、偏好对齐、社会安全
+**关键词**: 谄媚行为、面子理论、LLM 评测基准、偏好对齐、社会安全  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/elephant_measuring_and_understanding_social_sycophancy_in_llms/](https://papernotes.org/ICLR2026/llm_alignment/elephant_measuring_and_understanding_social_sycophancy_in_llms/)  
 
 ## 一句话总结
 

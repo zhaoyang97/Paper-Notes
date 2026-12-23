@@ -12,13 +12,17 @@ tags:
   - "材料科学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/microevoeval_a_systematic_evaluation_framework_for_image-based_microstructure_ev/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/microevoeval_a_systematic_evaluation_framework_for_image-based_microstructure_ev/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MicroEvoEval: A Systematic Evaluation Framework for Image-Based Microstructure Evolution Prediction
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.08955](https://arxiv.org/abs/2511.08955)  
 **代码**: [GitHub](https://github.com/ArcueidCroft/MircoEvoEval)  
 **领域**: LLM评测  
-**关键词**: 微观结构演化, 时空预测, 基准评估, 深度学习替代模型, 材料科学
+**关键词**: 微观结构演化, 时空预测, 基准评估, 深度学习替代模型, 材料科学  
+**网页版**: [https://papernotes.org/AAAI2026/others/microevoeval_a_systematic_evaluation_framework_for_image-based_microstructure_ev/](https://papernotes.org/AAAI2026/others/microevoeval_a_systematic_evaluation_framework_for_image-based_microstructure_ev/)  
 
 ## 一句话总结
 提出 MicroEvoEval，首个面向图像级微观结构演化预测的标准化基准：涵盖 4 个代表性物理任务（平面波、晶粒生长、旋节分解、枝晶凝固）、14 个模型（5 个领域特定 + 9 个通用时空架构）、多维度评估（数值精度 + 物理保真度 + 计算效率），发现现代通用架构（如 VMamba）在长期稳定性和物理保真度上优于领域特定模型，且计算效率高一个数量级。

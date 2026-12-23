@@ -13,13 +13,17 @@ tags:
   - "在线自我提升"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/translating_flow_to_policy_via_hindsight_online_imitation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/translating_flow_to_policy_via_hindsight_online_imitation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Translating Flow to Policy via Hindsight Online Imitation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dQ6d5bgXtM](https://openreview.net/forum?id=dQ6d5bgXtM)  
 **项目页**: [https://dwjshift.github.io/HinFlow](https://dwjshift.github.io/HinFlow)  
 **领域**: 机器人 / 具身智能  
-**关键词**: 分层机器人、点流规划、模仿学习、后见之明重标注、在线自我提升
+**关键词**: 分层机器人、点流规划、模仿学习、后见之明重标注、在线自我提升  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/translating_flow_to_policy_via_hindsight_online_imitation/](https://papernotes.org/ICLR2026/robotics/translating_flow_to_policy_via_hindsight_online_imitation/)  
 
 ## 一句话总结
 HinFlow 让机器人在点流（point flow）高层规划器的引导下自己跟环境交互，把每条 rollout 里**实际走出来的 flow** 反过来当成目标重新标注，喂给目标条件模仿策略做在线训练，从而在仅有 1~5 条专家示范的情况下把成功率拉到 84%，比最强基线高 1.45×。

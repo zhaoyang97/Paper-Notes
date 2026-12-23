@@ -13,13 +13,17 @@ tags:
   - "evidential deep learning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/remote_sensing/perceive_act_and_correct_confidence_is_not_enough_for_hyperspectral_classificati/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/remote_sensing/perceive_act_and_correct_confidence_is_not_enough_for_hyperspectral_classificati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Perceive, Act and Correct: Confidence Is Not Enough for Hyperspectral Classification
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.10068](https://arxiv.org/abs/2511.10068)  
 **代码**: 待确认  
 **领域**: 遥感 / 高光谱分类  
-**关键词**: hyperspectral, semi-supervised, uncertainty, pseudo-label, evidential deep learning
+**关键词**: hyperspectral, semi-supervised, uncertainty, pseudo-label, evidential deep learning  
+**网页版**: [https://papernotes.org/AAAI2026/remote_sensing/perceive_act_and_correct_confidence_is_not_enough_for_hyperspectral_classificati/](https://papernotes.org/AAAI2026/remote_sensing/perceive_act_and_correct_confidence_is_not_enough_for_hyperspectral_classificati/)  
 
 ## 一句话总结
 

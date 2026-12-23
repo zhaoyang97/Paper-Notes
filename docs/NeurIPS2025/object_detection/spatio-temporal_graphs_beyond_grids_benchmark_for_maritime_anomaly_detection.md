@@ -13,13 +13,17 @@ tags:
   - "AIS数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/object_detection/spatio-temporal_graphs_beyond_grids_benchmark_for_maritime_anomaly_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/object_detection/spatio-temporal_graphs_beyond_grids_benchmark_for_maritime_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatio-Temporal Graphs Beyond Grids: Benchmark for Maritime Anomaly Detection
 
 **会议**: NeurIPS 2025 (Workshop: AI for Science)  
 **arXiv**: [2512.20086](https://arxiv.org/abs/2512.20086)  
 **代码**: 无  
 **领域**: 自动驾驶  
-**关键词**: 海事异常检测, 时空图, 非网格环境, LLM智能体, AIS数据
+**关键词**: 海事异常检测, 时空图, 非网格环境, LLM智能体, AIS数据  
+**网页版**: [https://papernotes.org/NeurIPS2025/object_detection/spatio-temporal_graphs_beyond_grids_benchmark_for_maritime_anomaly_detection/](https://papernotes.org/NeurIPS2025/object_detection/spatio-temporal_graphs_beyond_grids_benchmark_for_maritime_anomaly_detection/)  
 
 ## 一句话总结
 提出首个面向非网格时空系统（海事领域）的图异常检测基准数据集，将OMTAD数据集扩展为支持节点/边/图三级异常检测的基准，并计划使用LLM智能体进行轨迹合成和异常注入。

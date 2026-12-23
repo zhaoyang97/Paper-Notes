@@ -13,6 +13,9 @@ tags:
   - "室内/城市场景"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/3d_reconstruction/atlasgs_atlanta-world_guided_surface_reconstruction_with_implicit_structured_gau/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/atlasgs_atlanta-world_guided_surface_reconstruction_with_implicit_structured_gau/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AtlasGS: Atlanta-world Guided Surface Reconstruction with Implicit Structured Gaussians
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 重建与渲染  
 **关键词**: 3D Gaussian Splatting, 表面重建, Atlanta-world 假设, 隐式表示, 室内/城市场景  
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/atlasgs_atlanta-world_guided_surface_reconstruction_with_implicit_structured_gau/](https://papernotes.org/NeurIPS2025/3d_reconstruction/atlasgs_atlanta-world_guided_surface_reconstruction_with_implicit_structured_gau/)  
 
 ## 一句话总结
 

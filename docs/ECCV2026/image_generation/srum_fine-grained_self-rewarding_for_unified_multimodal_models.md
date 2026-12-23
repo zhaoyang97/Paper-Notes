@@ -13,6 +13,9 @@ tags:
   - "后训练对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/srum_fine-grained_self-rewarding_for_unified_multimodal_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/srum_fine-grained_self-rewarding_for_unified_multimodal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SRUM: Fine-Grained Self-Rewarding for Unified Multimodal Models
 
 **会议**: ECCV2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 图像生成  
 **关键词**: 统一多模态模型, 自奖励, 文本到图像生成, 全局-局部奖励, 后训练对齐  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/srum_fine-grained_self-rewarding_for_unified_multimodal_models/](https://papernotes.org/ECCV2026/image_generation/srum_fine-grained_self-rewarding_for_unified_multimodal_models/)  
 
 ## 一句话总结
 SRUM 提出一种自奖励后训练框架，让统一多模态模型（UMM）的理解模块扮演内部评估器，通过全局-局部双奖励系统为生成模块提供细粒度纠正信号，显著提升复杂文本到图像生成的质量。

@@ -13,13 +13,17 @@ tags:
   - "生态有效性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/toward_culturally_grounded_natural_language_processing/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/toward_culturally_grounded_natural_language_processing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Culturally Grounded Natural Language Processing
 
 **会议**: ACL2026  
 **arXiv**: [2603.26013](https://arxiv.org/abs/2603.26013)  
 **代码**: 无  
 **领域**: 多语 NLP / 文化对齐  
-**关键词**: 文化扎根NLP, 多语评测, 文化对齐, 社区验证, 生态有效性
+**关键词**: 文化扎根NLP, 多语评测, 文化对齐, 社区验证, 生态有效性  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/toward_culturally_grounded_natural_language_processing/](https://papernotes.org/ACL2026/multilingual_mt/toward_culturally_grounded_natural_language_processing/)  
 
 ## 一句话总结
 这篇综述型论文综合 50 余篇多语与文化 NLP 工作，指出“语言覆盖率”不等于“文化能力”，并提出以 communicative ecologies 为中心的分层评估协议和研究议程。

@@ -13,6 +13,9 @@ tags:
   - "视觉语言动作模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/robotics/cogwam_aligning_semantic_cognition_with_world_action_modeling_via_event-driven_i/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/cogwam_aligning_semantic_cognition_with_world_action_modeling_via_event-driven_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CogWAM: Aligning Semantic Cognition with World Action Modeling via Event-Driven Interfaces
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=iLWD9TsyMO](https://openreview.net/forum?id=iLWD9TsyMO)  
 **代码**: [https://github.com/HorizonRobotics/CogWAM](https://github.com/HorizonRobotics/CogWAM)  
 **领域**: 机器人/具身智能  
-**关键词**: 世界动作模型, 事件驱动语义状态, 长程机器人操作, 混合 Transformer, 视觉语言动作模型
+**关键词**: 世界动作模型, 事件驱动语义状态, 长程机器人操作, 混合 Transformer, 视觉语言动作模型  
+**网页版**: [https://papernotes.org/ICLR2027/robotics/cogwam_aligning_semantic_cognition_with_world_action_modeling_via_event-driven_i/](https://papernotes.org/ICLR2027/robotics/cogwam_aligning_semantic_cognition_with_world_action_modeling_via_event-driven_i/)  
 
 ## 一句话总结
 本文提出 CogWAM，通过事件驱动的持久语义状态与进度条件化的 WORLD/ACTION 双查询接口显式对齐高层任务认知与底层世界动作建模，在无需额外机器人动作预训练的情况下于 RoboDojo 取得 15.56/11.70% Score/SR、在 BiCoord 取得 58.0/43.8% SSR/SR，并在真机双臂闭环操作中将语义状态重生成次数降低 16.4 倍。

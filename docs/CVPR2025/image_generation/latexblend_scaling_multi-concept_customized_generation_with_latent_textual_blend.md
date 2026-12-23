@@ -13,13 +13,17 @@ tags:
   - "去噪偏差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/latexblend_scaling_multi-concept_customized_generation_with_latent_textual_blend/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/latexblend_scaling_multi-concept_customized_generation_with_latent_textual_blend/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LaTexBlend: Scaling Multi-concept Customized Generation with Latent Textual Blending
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.06956](https://arxiv.org/abs/2503.06956)  
 **代码**: 有 (Project Page)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 多概念定制生成, 文本到图像, 潜在文本空间, 概念融合, 去噪偏差
+**关键词**: 多概念定制生成, 文本到图像, 潜在文本空间, 概念融合, 去噪偏差  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/latexblend_scaling_multi-concept_customized_generation_with_latent_textual_blend/](https://papernotes.org/CVPR2025/image_generation/latexblend_scaling_multi-concept_customized_generation_with_latent_textual_blend/)  
 
 ## 一句话总结
 LaTexBlend 通过在文本编码器后的潜在文本空间（Latent Textual Space）中表示和融合多个定制概念，实现了高保真、高效率的多概念定制图像生成，微调复杂度线性增长且推理无额外开销。

@@ -14,13 +14,17 @@ tags:
   - "均匀采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/when_scores_learn_geometry_rate_separations_under_the_manifold_hypothesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/when_scores_learn_geometry_rate_separations_under_the_manifold_hypothesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Scores Learn Geometry: Rate Separations under the Manifold Hypothesis
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.24912](https://arxiv.org/abs/2509.24912)  
 **代码**: 无  
 **领域**: 扩散模型理论  
-**关键词**: Score Learning, 流形假设, 几何学习, 分布学习, 率分离, 均匀采样
+**关键词**: Score Learning, 流形假设, 几何学习, 分布学习, 率分离, 均匀采样  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/when_scores_learn_geometry_rate_separations_under_the_manifold_hypothesis/](https://papernotes.org/ICLR2026/image_generation/when_scores_learn_geometry_rate_separations_under_the_manifold_hypothesis/)  
 
 ## 一句话总结
 在流形假设下揭示score学习中几何信息与分布信息的尺度分离现象——流形几何信息强度为 $\Theta(\sigma^{-2})$，比分布信息强 $O(\sigma^{-2})$ 倍，由此证明扩散模型的成功主要来自学习数据流形而非完整分布，并提出一行代码修改即可生成流形上的均匀分布。

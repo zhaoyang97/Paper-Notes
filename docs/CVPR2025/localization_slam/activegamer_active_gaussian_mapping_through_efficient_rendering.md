@@ -13,13 +13,17 @@ tags:
   - "SLAM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/localization_slam/activegamer_active_gaussian_mapping_through_efficient_rendering/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/activegamer_active_gaussian_mapping_through_efficient_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ActiveGAMER: Active GAussian Mapping through Efficient Rendering
 
 **会议**: CVPR 2025  
 **arXiv**: [2501.06897](https://arxiv.org/abs/2501.06897)  
 **代码**: 无  
 **领域**: 几何匹配与定位  
-**关键词**: 3D Gaussian Splatting, 主动建图, Next-Best-View, 实时渲染, SLAM
+**关键词**: 3D Gaussian Splatting, 主动建图, Next-Best-View, 实时渲染, SLAM  
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/activegamer_active_gaussian_mapping_through_efficient_rendering/](https://papernotes.org/CVPR2025/localization_slam/activegamer_active_gaussian_mapping_through_efficient_rendering/)  
 
 ## 一句话总结
 

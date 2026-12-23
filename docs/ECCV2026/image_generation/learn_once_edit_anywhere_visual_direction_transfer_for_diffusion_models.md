@@ -13,6 +13,9 @@ tags:
   - "零样本编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/learn_once_edit_anywhere_visual_direction_transfer_for_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/learn_once_edit_anywhere_visual_direction_transfer_for_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learn Once, Edit Anywhere: Visual Direction Transfer for Diffusion Models
 
 **会议**: ECCV 2026  
@@ -20,7 +23,8 @@ tags:
 **项目页**: [vidit-edit.github.io](http://vidit-edit.github.io)  
 **代码**: 无  
 **领域**: 扩散模型 / 图像编辑  
-**关键词**: 扩散模型, 图像编辑, 视觉方向迁移, 解耦编辑, 零样本编辑
+**关键词**: 扩散模型, 图像编辑, 视觉方向迁移, 解耦编辑, 零样本编辑  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/learn_once_edit_anywhere_visual_direction_transfer_for_diffusion_models/](https://papernotes.org/ECCV2026/image_generation/learn_once_edit_anywhere_visual_direction_transfer_for_diffusion_models/)  
 
 ## 一句话总结
 ViDiT 提出一种"学一次，到处编"的框架：从少量图像编辑对（before/after）中优化一个连续的潜在方向 d，将该方向注入扩散模型的 CFG 推理过程，实现对任意图像零样本、解耦、强度可控的细粒度属性编辑，无需微调基座模型也无需逐图像优化。

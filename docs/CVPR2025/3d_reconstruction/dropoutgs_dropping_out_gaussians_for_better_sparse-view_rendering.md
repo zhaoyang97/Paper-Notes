@@ -13,13 +13,17 @@ tags:
   - "过拟合缓解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/dropoutgs_dropping_out_gaussians_for_better_sparse-view_rendering/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/dropoutgs_dropping_out_gaussians_for_better_sparse-view_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DropoutGS: Dropping Out Gaussians for Better Sparse-view Rendering
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.09491](https://arxiv.org/abs/2504.09491)  
 **代码**: [https://xuyx55.github.io/DropoutGS/](https://xuyx55.github.io/DropoutGS/)  
 **领域**: 重建与渲染  
-**关键词**: 稀疏视角渲染, 3D高斯泼溅, Dropout正则化, 边缘引导分裂, 过拟合缓解
+**关键词**: 稀疏视角渲染, 3D高斯泼溅, Dropout正则化, 边缘引导分裂, 过拟合缓解  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/dropoutgs_dropping_out_gaussians_for_better_sparse-view_rendering/](https://papernotes.org/CVPR2025/3d_reconstruction/dropoutgs_dropping_out_gaussians_for_better_sparse-view_rendering/)  
 
 ## 一句话总结
 DropoutGS 通过随机 Dropout 正则化（RDR）缓解稀疏视角 3DGS 的过拟合问题，再用边缘引导分裂策略（ESS）补偿低复杂度模型丢失的高频细节，作为即插即用模块可与多种 3DGS 方法结合，在 LLFF、DTU、Blender 上达到 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "随机插值"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/stable_velocity_a_variance_perspective_on_flow_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/stable_velocity_a_variance_perspective_on_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stable Velocity: A Variance Perspective on Flow Matching
 
 **会议**: ICML 2026  
 **arXiv**: [2602.05435](https://arxiv.org/abs/2602.05435)  
 **代码**: https://github.com/linYDTHU/StableVelocity  
 **领域**: 图像生成 / Flow Matching / 扩散模型  
-**关键词**: flow matching, 方差缩减, 表征对齐, 采样加速, 随机插值
+**关键词**: flow matching, 方差缩减, 表征对齐, 采样加速, 随机插值  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/stable_velocity_a_variance_perspective_on_flow_matching/](https://papernotes.org/ICML2026/image_generation/stable_velocity_a_variance_perspective_on_flow_matching/)  
 
 ## 一句话总结
 本文从"条件速度方差"这一被忽视的视角重新审视 flow matching，发现训练轨迹天然分裂为靠近先验的高方差区和靠近数据的低方差区，并据此提出统一框架 Stable Velocity，含一个无偏的多样本方差缩减损失 StableVM、一个只在低方差区启用 REPA 的 VA-REPA，以及一个利用低方差区闭式解的无微调采样加速器 StableVS，在 ImageNet 256 与 SD3.5/Flux/Qwen-Image/Wan2.2 上取得训练效率提升与 >2× 采样加速。

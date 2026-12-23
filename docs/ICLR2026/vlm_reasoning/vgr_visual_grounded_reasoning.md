@@ -13,13 +13,17 @@ tags:
   - "SFT 数据构建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/vgr_visual_grounded_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/vgr_visual_grounded_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VGR: Visual Grounded Reasoning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kDhAiaGzrn](https://openreview.net/forum?id=kDhAiaGzrn)  
 **代码**: https://huggingface.co/BytedanceDouyinContent/VGR (数据公开)  
 **领域**: 多模态VLM / LLM推理  
-**关键词**: 多模态推理, 视觉接地, 视觉记忆回放, 思维链, SFT 数据构建
+**关键词**: 多模态推理, 视觉接地, 视觉记忆回放, 思维链, SFT 数据构建  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/vgr_visual_grounded_reasoning/](https://papernotes.org/ICLR2026/vlm_reasoning/vgr_visual_grounded_reasoning/)  
 
 ## 一句话总结
 VGR 让多模态大模型在思考过程中像人一样"回放视觉记忆"——推理时自主框出关键区域并把该区域的高分辨率视觉 token 取回来续接思考，配合一套带 grounding 信号的 VGR-SFT 数据，在仅用 LLaVA-NeXT 30% 视觉 token 的前提下，于 ChartQA、AI2D、MMStar 等细粒度图像理解任务上大幅超过基线。

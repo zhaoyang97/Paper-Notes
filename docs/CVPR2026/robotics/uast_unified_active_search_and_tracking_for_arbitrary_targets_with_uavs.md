@@ -13,13 +13,17 @@ tags:
   - "端到端控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/uast_unified_active_search_and_tracking_for_arbitrary_targets_with_uavs/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/uast_unified_active_search_and_tracking_for_arbitrary_targets_with_uavs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UAST: Unified Active Search and Tracking for Arbitrary Targets with UAVs
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qin_UAST_Unified_Active_Search_and_Tracking_for_Arbitrary_Targets_with_CVPR_2026_paper.html)  
 **代码**: https://github.com/qinliangql/UAST  
 **领域**: 机器人 / 具身智能（无人机主动跟踪与搜索）  
-**关键词**: 无人机, 主动跟踪, 主动搜索, 无地图导航, 端到端控制
+**关键词**: 无人机, 主动跟踪, 主动搜索, 无地图导航, 端到端控制  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/uast_unified_active_search_and_tracking_for_arbitrary_targets_with_uavs/](https://papernotes.org/CVPR2026/robotics/uast_unified_active_search_and_tracking_for_arbitrary_targets_with_uavs/)  
 
 ## 一句话总结
 UAST 用一套只吃 RGB-D 的无地图框架，把"主动搜索任意目标"和"持续跟踪"统一进同一条感知-控制管线：双分支感知 + 规则化点搜索策略在「可见追踪 / 短时遮挡补偿 / 丢失探索」三种状态间自适应切换，轻量控制网络直接吐出动力学可行轨迹，在仿真和真机上把长程高速跟踪成功率较 SOTA 提升 50%+、搜索速度快约 3 倍。

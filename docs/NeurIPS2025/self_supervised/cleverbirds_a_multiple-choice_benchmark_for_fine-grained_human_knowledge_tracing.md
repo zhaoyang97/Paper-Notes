@@ -14,13 +14,17 @@ tags:
   - "鸟类识别"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/self_supervised/cleverbirds_a_multiple-choice_benchmark_for_fine-grained_human_knowledge_tracing/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/cleverbirds_a_multiple-choice_benchmark_for_fine-grained_human_knowledge_tracing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CleverBirds: A Multiple-Choice Benchmark for Fine-grained Human Knowledge Tracing
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.08512](https://arxiv.org/abs/2511.08512)  
 **代码**: [https://cleverbirds-benchmark.github.io](https://cleverbirds-benchmark.github.io)  
 **领域**: 视频理解  
-**关键词**: 知识追踪, 细粒度识别, 基准数据集, 视觉学习, 人类认知建模, 鸟类识别
+**关键词**: 知识追踪, 细粒度识别, 基准数据集, 视觉学习, 人类认知建模, 鸟类识别  
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/cleverbirds_a_multiple-choice_benchmark_for_fine-grained_human_knowledge_tracing/](https://papernotes.org/NeurIPS2025/self_supervised/cleverbirds_a_multiple-choice_benchmark_for_fine-grained_human_knowledge_tracing/)  
 
 ## 一句话总结
 

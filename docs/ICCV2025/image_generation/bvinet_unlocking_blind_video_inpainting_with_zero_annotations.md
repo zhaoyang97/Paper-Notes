@@ -13,13 +13,17 @@ tags:
   - "consistency loss"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/bvinet_unlocking_blind_video_inpainting_with_zero_annotations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/bvinet_unlocking_blind_video_inpainting_with_zero_annotations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BVINet: Unlocking Blind Video Inpainting with Zero Annotations
 
 **会议**: ICCV 2025  
 **arXiv**: [2502.01181](https://arxiv.org/abs/2502.01181)  
 **代码**: 无  
 **领域**: 图像生成 / 视频修复  
-**关键词**: blind video inpainting, mask prediction, wavelet sparse transformer, video completion, consistency loss
+**关键词**: blind video inpainting, mask prediction, wavelet sparse transformer, video completion, consistency loss  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/bvinet_unlocking_blind_video_inpainting_with_zero_annotations/](https://papernotes.org/ICCV2025/image_generation/bvinet_unlocking_blind_video_inpainting_with_zero_annotations/)  
 
 ## 一句话总结
 

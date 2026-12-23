@@ -13,13 +13,17 @@ tags:
   - "零样本分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/driftscope_measuring_the_hidden_effects_of_diffusion_model_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/driftscope_measuring_the_hidden_effects_of_diffusion_model_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DriftScope: Measuring The Hidden Effects of Diffusion Model Adaptation
 
 **会议**: ECCV 2026  
 **arXiv**: [2607.00183](https://arxiv.org/abs/2607.00183)  
 **代码**: 无（项目页 [https://hyping111.github.io/DriftScope/](https://hyping111.github.io/DriftScope/)）  
 **领域**: 扩散模型 / 模型诊断  
-**关键词**: 扩散模型适配、概念漂移、跨注意力分歧、模型差分、零样本分类
+**关键词**: 扩散模型适配、概念漂移、跨注意力分歧、模型差分、零样本分类  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/driftscope_measuring_the_hidden_effects_of_diffusion_model_adaptation/](https://papernotes.org/ECCV2026/image_generation/driftscope_measuring_the_hidden_effects_of_diffusion_model_adaptation/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "长上下文记忆"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/short_window_attention_enables_long-term_memorization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/short_window_attention_enables_long-term_memorization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Short Window Attention Enables Long-Term Memorization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=btgVfhudI1](https://openreview.net/forum?id=btgVfhudI1)  
 **代码**: 待确认  
 **领域**: LLM效率 / 长上下文 / 混合架构  
-**关键词**: 滑动窗口注意力, xLSTM, 线性 RNN, 混合架构, 长上下文记忆
+**关键词**: 滑动窗口注意力, xLSTM, 线性 RNN, 混合架构, 长上下文记忆  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/short_window_attention_enables_long-term_memorization/](https://papernotes.org/ICLR2026/llm_efficiency/short_window_attention_enables_long-term_memorization/)  
 
 ## 一句话总结
 本文用「滑动窗口注意力 + xLSTM 线性 RNN」交替的混合架构 SWAX 研究短/长程记忆的分工，发现一个反直觉结论——**滑动窗口越短，长上下文检索反而越好**（因为短窗口逼着线性 RNN 去学长程依赖），并据此提出随机窗口训练（每个 batch 随机用 128 或 2048 的窗口），让模型在短上下文和长上下文任务上同时拿到最优。

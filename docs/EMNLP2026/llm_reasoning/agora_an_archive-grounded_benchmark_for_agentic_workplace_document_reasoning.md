@@ -14,6 +14,9 @@ tags:
   - "确定性评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/agora_an_archive-grounded_benchmark_for_agentic_workplace_document_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/agora_an_archive-grounded_benchmark_for_agentic_workplace_document_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AGORA: An Archive-Grounded Benchmark for Agentic Workplace Document Reasoning
 
 **会议**: EMNLP 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/KYLN24/Agora](https://github.com/KYLN24/Agora)  
 **领域**: LLM 推理  
 **关键词**: 智能体推理, 档案落地基准, 跨文档推理, 办公文档理解, 确定性评估  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/agora_an_archive-grounded_benchmark_for_agentic_workplace_document_reasoning/](https://papernotes.org/EMNLP2026/llm_reasoning/agora_an_archive-grounded_benchmark_for_agentic_workplace_document_reasoning/)  
 
 ## 一句话总结
 AGORA 提出了首个覆盖 8 大专业领域、包含 9,664 份真实文档与 3.72 亿 Token 的档案落地（archive-grounded）智能体文档推理基准，设计了 362 道强依赖主动文件探索、口径与单位对齐、跨表多跳数值计算的确定性问答任务，评测表明最前沿大模型最高仅获 59.4% 准确率。

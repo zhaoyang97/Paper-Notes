@@ -13,13 +13,17 @@ tags:
   - "查询复杂度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/near-optimal_quantum_algorithms_for_computing_coarse_correlated_equilibria_of_ge/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/near-optimal_quantum_algorithms_for_computing_coarse_correlated_equilibria_of_ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Near-Optimal Quantum Algorithms for Computing (Coarse) Correlated Equilibria of General-Sum Games
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.16782](https://arxiv.org/abs/2510.16782)  
 **代码**: 无  
 **领域**: 强化学习  
-**关键词**: 量子算法, 博弈论, 相关均衡, 乘性权重更新, 查询复杂度
+**关键词**: 量子算法, 博弈论, 相关均衡, 乘性权重更新, 查询复杂度  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/near-optimal_quantum_algorithms_for_computing_coarse_correlated_equilibria_of_ge/](https://papernotes.org/NeurIPS2025/reinforcement_learning/near-optimal_quantum_algorithms_for_computing_coarse_correlated_equilibria_of_ge/)  
 
 ## 一句话总结
 首次研究计算多玩家一般和博弈的相关均衡（CE）和粗相关均衡（CCE）的量子算法，通过量子化多尺度 MWU 方法和统一 QRAM 方案，实现 $\tilde{O}(m\sqrt{n})$ 的近最优查询复杂度（在玩家数 m 和动作数 n 上），并证明了匹配的量子下界。

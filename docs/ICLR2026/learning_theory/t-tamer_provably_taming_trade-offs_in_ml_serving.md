@@ -15,12 +15,16 @@ tags:
   - "最优停止"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/t-tamer_provably_taming_trade-offs_in_ml_serving/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/t-tamer_provably_taming_trade-offs_in_ml_serving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T-Tamer: Provably Taming Trade-offs in ML Serving
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JFY9MZtWTu](https://openreview.net/forum?id=JFY9MZtWTu)  
 **领域**: 学习理论 / 模型服务 / LLM效率  
-**关键词**: 级联推理, 早退出, 代价探索, 动态索引, 最优停止
+**关键词**: 级联推理, 早退出, 代价探索, 动态索引, 最优停止  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/t-tamer_provably_taming_trade-offs_in_ml_serving/](https://papernotes.org/ICLR2026/learning_theory/t-tamer_provably_taming_trade-offs_in_ml_serving/)  
 
 ## 一句话总结
 把级联/早退出推理中"何时退出、调用哪个子模型"的取舍统一抽象成 DAG 上的代价探索问题，证明了"召回（可回头选用更早查过的模型）"是获得可证明最优解的充要条件——无召回策略连常数近似比都做不到，而带召回的动态索引策略能在多项式时间内取得在线最优。

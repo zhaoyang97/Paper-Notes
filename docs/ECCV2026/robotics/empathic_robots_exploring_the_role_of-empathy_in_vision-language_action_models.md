@@ -13,6 +13,9 @@ tags:
   - "测试时适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/robotics/empathic_robots_exploring_the_role_of-empathy_in_vision-language_action_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/robotics/empathic_robots_exploring_the_role_of-empathy_in_vision-language_action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MuSix: Multi-scale Mixture of World Models for Embodied Agents in Evolving Environments
 
 **会议**: ECCV 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 机器人 / 具身智能  
 **关键词**: 世界模型, 专家混合, 具身智能, 尺度感知路由, 测试时适应  
+**网页版**: [https://papernotes.org/ECCV2026/robotics/empathic_robots_exploring_the_role_of-empathy_in_vision-language_action_models/](https://papernotes.org/ECCV2026/robotics/empathic_robots_exploring_the_role_of-empathy_in_vision-language_action_models/)  
 
 ## 一句话总结
 提出 MuSix 框架，通过建构水平理论（CLT）启发的经验距离驱动两阶段尺度感知路由，显式解耦世界模型的"尺度确定"与"模型选择"；同时引入尺度依赖的遗忘率和门控跨尺度知识传递，让低层即时知识快速刷新、高层抽象知识持续稳定，实现具身智能体在动态环境中的多尺度自适应演化。

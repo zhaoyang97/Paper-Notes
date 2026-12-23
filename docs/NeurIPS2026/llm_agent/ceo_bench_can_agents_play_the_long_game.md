@@ -13,12 +13,16 @@ tags:
   - "部分可观测马尔可夫决策过程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/ceo_bench_can_agents_play_the_long_game/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/ceo_bench_can_agents_play_the_long_game/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CEO-Bench: Can Agents Play the Long Game?
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.18543](https://arxiv.org/abs/2606.18543)  
 **领域**: LLM Agent  
 **关键词**: 大语言模型智能体, 长程规划, 商业模拟基准, 运筹决策, 部分可观测马尔可夫决策过程  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/ceo_bench_can_agents_play_the_long_game/](https://papernotes.org/NeurIPS2026/llm_agent/ceo_bench_can_agents_play_the_long_game/)  
 
 ## 一句话总结
 CEO-Bench 构建了一个长达 500 天的初创软件企业模拟环境（NovaMind），通过 34 种工具与 19 张业务 SQL 数据表评测大语言模型智能体在部分可观测、延迟反馈与动态竞争环境下的长程战略规划与跨领域协同决策能力。

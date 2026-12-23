@@ -13,13 +13,17 @@ tags:
   - "课程学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/learn_from_a_rationalist_distilling_intermediate_interpretable_rationales/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/learn_from_a_rationalist_distilling_intermediate_interpretable_rationales/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learn from A Rationalist: Distilling Intermediate Interpretable Rationales
 
 **会议**: ICML 2026  
 **arXiv**: [2601.22531](https://arxiv.org/abs/2601.22531)  
 **代码**: https://github.com/JiayiDai/REKD (有)  
 **领域**: 可解释性 / 知识蒸馏 / Rationale Extraction  
-**关键词**: 理由提取, 知识蒸馏, Gumbel-Softmax, 温度退火, 课程学习
+**关键词**: 理由提取, 知识蒸馏, Gumbel-Softmax, 温度退火, 课程学习  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/learn_from_a_rationalist_distilling_intermediate_interpretable_rationales/](https://papernotes.org/ICML2026/interpretability/learn_from_a_rationalist_distilling_intermediate_interpretable_rationales/)  
 
 ## 一句话总结
 本文提出 REKD —— 把知识蒸馏引入"选-预测"式 rationale extraction 框架，让小模型学生同时模仿教师的特征选择分布和最终预测分布，并把蒸馏温度与 Gumbel-Softmax 退火调度绑死，从而隐式形成"先学软分布、后学硬选择"的课程，使 ViT-Tiny 在 CIFAR-10 的 RE 准确率从 0.797 拉到 0.936。

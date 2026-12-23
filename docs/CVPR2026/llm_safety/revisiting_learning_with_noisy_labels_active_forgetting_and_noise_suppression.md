@@ -13,13 +13,17 @@ tags:
   - "鲁棒训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/revisiting_learning_with_noisy_labels_active_forgetting_and_noise_suppression/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/revisiting_learning_with_noisy_labels_active_forgetting_and_noise_suppression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Learning with Noisy Labels: Active Forgetting and Noise Suppression
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sheng_Revisiting_Learning_with_Noisy_Labels_Active_Forgetting_and_Noise_Suppression_CVPR_2026_paper.html)  
 **代码**: https://github.com/NUST-Machine-Intelligence-Laboratory/FINE  
 **领域**: 噪声标签学习 / 鲁棒训练 / 损失正则  
-**关键词**: 噪声标签学习, 机器遗忘, 负学习, 即插即用正则项, 鲁棒训练
+**关键词**: 噪声标签学习, 机器遗忘, 负学习, 即插即用正则项, 鲁棒训练  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/revisiting_learning_with_noisy_labels_active_forgetting_and_noise_suppression/](https://papernotes.org/CVPR2026/llm_safety/revisiting_learning_with_noisy_labels_active_forgetting_and_noise_suppression/)  
 
 ## 一句话总结
 针对噪声标签学习长期依赖"挑干净样本"导致的过拟合瓶颈，本文提出即插即用框架 FINE：用基于机器遗忘的负交叉熵损失"主动遗忘"早期已吸收的噪声知识，再用基于负学习的互补标签损失"抑制"后期对噪声的过拟合，挂在 SED / ACT 等现有 SOTA 上即可稳定提升鲁棒性与泛化。

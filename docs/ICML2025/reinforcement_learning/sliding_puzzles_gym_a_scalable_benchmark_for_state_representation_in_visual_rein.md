@@ -13,6 +13,9 @@ tags:
   - "Generalization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/sliding_puzzles_gym_a_scalable_benchmark_for_state_representation_in_visual_rein/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/sliding_puzzles_gym_a_scalable_benchmark_for_state_representation_in_visual_rein/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sliding Puzzles Gym: A Scalable Benchmark for State Representation in Visual Reinforcement Learning
 
 **会议**: ICML 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [bryanoliveira/sliding-puzzles-gym](https://github.com/bryanoliveira/sliding-puzzles-gym)  
 **领域**: 视觉强化学习 / 表征学习基准  
 **关键词**: Visual RL, Benchmark, Representation Learning, Sliding Puzzle, Generalization  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/sliding_puzzles_gym_a_scalable_benchmark_for_state_representation_in_visual_rein/](https://papernotes.org/ICML2025/reinforcement_learning/sliding_puzzles_gym_a_scalable_benchmark_for_state_representation_in_visual_rein/)  
 
 ## 一句话总结
 

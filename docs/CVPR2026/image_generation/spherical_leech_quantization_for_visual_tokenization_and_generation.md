@@ -13,13 +13,17 @@ tags:
   - "超大码本自回归生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/spherical_leech_quantization_for_visual_tokenization_and_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/spherical_leech_quantization_for_visual_tokenization_and_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spherical Leech Quantization for Visual Tokenization and Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_Spherical_Leech_Quantization_for_Visual_Tokenization_and_Generation_CVPR_2026_paper.html)  
 **项目页**: http://cs.stanford.edu/~yzz/npq/  
 **领域**: 图像生成 / 视觉 tokenizer / 向量量化  
-**关键词**: 非参数量化, 格码, Leech 格, 视觉 tokenizer, 超大码本自回归生成
+**关键词**: 非参数量化, 格码, Leech 格, 视觉 tokenizer, 超大码本自回归生成  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/spherical_leech_quantization_for_visual_tokenization_and_generation/](https://papernotes.org/CVPR2026/image_generation/spherical_leech_quantization_for_visual_tokenization_and_generation/)  
 
 ## 一句话总结
 本文把 LFQ / FSQ / BSQ 等无查表（non-parametric）量化统一成「格码（lattice code）」语言，指出熵正则项本质是在做格点重定位，进而用「最密超球堆叠」原则导出基于 24 维 Leech 格的球面量化 $\Lambda_{24}$-SQ，把视觉码本规模一举推到约 20 万，既不需要任何熵/commitment 正则就能训 tokenizer，又首次让离散视觉自回归模型在 ImageNet-1k 上用约 20 万码本达到接近 oracle 的 1.82 gFID。

@@ -13,13 +13,17 @@ tags:
   - "近似正确"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_nlp/h-ddx_a_hierarchical_evaluation_framework_for_differential_diagnosis/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_nlp/h-ddx_a_hierarchical_evaluation_framework_for_differential_diagnosis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # H-DDx: A Hierarchical Evaluation Framework for Differential Diagnosis
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.03700](https://arxiv.org/abs/2510.03700)  
 **代码**: 待确认  
 **领域**: 医学AI / LLM评估  
-**关键词**: 鉴别诊断, ICD-10层级, 层级F1, LLM医疗评估, 近似正确
+**关键词**: 鉴别诊断, ICD-10层级, 层级F1, LLM医疗评估, 近似正确  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_nlp/h-ddx_a_hierarchical_evaluation_framework_for_differential_diagnosis/](https://papernotes.org/NeurIPS2025/medical_nlp/h-ddx_a_hierarchical_evaluation_framework_for_differential_diagnosis/)  
 
 ## 一句话总结
 H-DDx 提出基于 ICD-10 分类层级的鉴别诊断评估框架——将预测和真实诊断扩展到祖先节点后计算层级 F1（HDF1），奖励"临床相关的近似正确"而非仅精确匹配，评估 22 个 LLM 后发现领域特化模型（MediPhi）在 HDF1 上从第 20 名升至第 2 名（Top-5 指标完全遮蔽其优势）。

@@ -13,13 +13,17 @@ tags:
   - "MLLM评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/x-pcr_a_benchmark_for_cross-modality_progressive_clinical_reasoning_in_ophthalmi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/x-pcr_a_benchmark_for_cross-modality_progressive_clinical_reasoning_in_ophthalmi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # X-PCR: A Benchmark for Cross-modality Progressive Clinical Reasoning in Ophthalmic Diagnosis
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_X-PCR_A_Benchmark_for_Cross-modality_Progressive_Clinical_Reasoning_in_Ophthalmic_CVPR_2026_paper.html)  
 **代码**: https://github.com/CVI-SZU/X-PCR  
 **领域**: 医学图像 / 多模态VLM  
-**关键词**: 眼科诊断, 渐进式临床推理, 跨模态对齐, 医学VQA, MLLM评测
+**关键词**: 眼科诊断, 渐进式临床推理, 跨模态对齐, 医学VQA, MLLM评测  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/x-pcr_a_benchmark_for_cross-modality_progressive_clinical_reasoning_in_ophthalmi/](https://papernotes.org/CVPR2026/medical_imaging/x-pcr_a_benchmark_for_cross-modality_progressive_clinical_reasoning_in_ophthalmi/)  
 
 ## 一句话总结
 X-PCR 把眼科诊断拆成"图像质量评估→解剖定位→病灶刻画→疾病诊断→严重度分级→临床决策"六个**带因果依赖**的推理阶段，并跨 6 种眼科成像模态做语义对齐，构建出含 26,415 张图、177,868 条专家校验 VQA 的 benchmark；对 21 个 MLLM 的评测显示它们在链式推理（最强 GPT-5 的全链完成率仅 24.47%）和跨模态整合上离专科医生差得很远。

@@ -13,13 +13,17 @@ tags:
   - "information flow"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_evaluation/dsas_a_universal_plug-and-play_framework_for_attention_optimization_in_multi-doc/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/dsas_a_universal_plug-and-play_framework_for_attention_optimization_in_multi-doc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DSAS: A Universal Plug-and-Play Framework for Attention Optimization in Multi-Document Question Answering
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.12251](https://arxiv.org/abs/2510.12251)  
 **代码**: 无  
 **领域**: 视频理解  
-**关键词**: Multi-doc QA, attention sharpening, lost-in-the-middle, plug-and-play, information flow
+**关键词**: Multi-doc QA, attention sharpening, lost-in-the-middle, plug-and-play, information flow  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/dsas_a_universal_plug-and-play_framework_for_attention_optimization_in_multi-doc/](https://papernotes.org/NeurIPS2025/llm_evaluation/dsas_a_universal_plug-and-play_framework_for_attention_optimization_in_multi-doc/)  
 
 ## 一句话总结
 提出Dual-Stage Adaptive Sharpening (DSAS)，一个无需训练的即插即用注意力优化框架，通过Contextual Gate Weighting (CGW)增强关键段落对问题和目标位置的注意力、通过Reciprocal Attention Suppression (RAS)抑制关键与无关段落间的信息交换，在多文档QA上平均F1提升达4.2%。

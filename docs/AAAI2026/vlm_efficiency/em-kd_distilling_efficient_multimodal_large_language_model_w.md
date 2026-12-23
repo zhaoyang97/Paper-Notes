@@ -13,6 +13,9 @@ tags:
   - "跨模态对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/vlm_efficiency/em-kd_distilling_efficient_multimodal_large_language_model_w/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/vlm_efficiency/em-kd_distilling_efficient_multimodal_large_language_model_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EM-KD: Distilling Efficient Multimodal Large Language Model with Unbalanced Vision Tokens
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 多模态VLM / 模型压缩  
 **关键词**: 知识蒸馏, 高效MLLM, 视觉token压缩, Hungarian匹配, 跨模态对齐  
+**网页版**: [https://papernotes.org/AAAI2026/vlm_efficiency/em-kd_distilling_efficient_multimodal_large_language_model_w/](https://papernotes.org/AAAI2026/vlm_efficiency/em-kd_distilling_efficient_multimodal_large_language_model_w/)  
 
 ## 一句话总结
 提出EM-KD框架，通过Hungarian算法解决teacher-student间视觉token数量不平衡问题，结合视觉语义蒸馏(VSD)和视觉-语言亲和力蒸馏(VLAD)将vanilla teacher的知识迁移到高效student MLLM，在11个benchmark上以144 token/patch达到50.4均分，超越576 token的LLaVA-NeXT(49.4)同时推理速度提升近2倍。

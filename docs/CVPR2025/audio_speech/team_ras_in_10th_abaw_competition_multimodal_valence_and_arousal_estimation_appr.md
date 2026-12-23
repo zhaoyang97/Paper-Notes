@@ -13,13 +13,17 @@ tags:
   - "ABAW"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/audio_speech/team_ras_in_10th_abaw_competition_multimodal_valence_and_arousal_estimation_appr/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/audio_speech/team_ras_in_10th_abaw_competition_multimodal_valence_and_arousal_estimation_appr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Team RAS in 10th ABAW Competition: Multimodal Valence and Arousal Estimation Approach
 
 **会议**: CVPR2025  
 **arXiv**: [2603.13056](https://arxiv.org/abs/2603.13056)  
 **代码**: [GitHub](https://github.com/SMIL-SPCRAS/CVPRW-26)  
 **领域**: 音频语音  
-**关键词**: valence-arousal estimation, multimodal fusion, mixture of experts, affective computing, ABAW
+**关键词**: valence-arousal estimation, multimodal fusion, mixture of experts, affective computing, ABAW  
+**网页版**: [https://papernotes.org/CVPR2025/audio_speech/team_ras_in_10th_abaw_competition_multimodal_valence_and_arousal_estimation_appr/](https://papernotes.org/CVPR2025/audio_speech/team_ras_in_10th_abaw_competition_multimodal_valence_and_arousal_estimation_appr/)  
 
 ## 一句话总结
 

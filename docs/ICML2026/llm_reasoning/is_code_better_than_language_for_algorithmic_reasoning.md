@@ -13,13 +13,17 @@ tags:
   - "表征 vs 执行"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/is_code_better_than_language_for_algorithmic_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/is_code_better_than_language_for_algorithmic_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is Code Better Than Language for Algorithmic Reasoning?
 
 **会议**: ICML2026  
 **arXiv**: [2606.15589](https://arxiv.org/abs/2606.15589)  
 **代码**: https://github.com/TerryTong-Git/ToolProj  
 **领域**: LLM推理 / 神经符号 / 工具使用  
-**关键词**: 算法推理, 工具使用, 代码生成, 决策论, 表征 vs 执行
+**关键词**: 算法推理, 工具使用, 代码生成, 决策论, 表征 vs 执行  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/is_code_better_than_language_for_algorithmic_reasoning/](https://papernotes.org/ICML2026/llm_reasoning/is_code_better_than_language_for_algorithmic_reasoning/)  
 
 ## 一句话总结
 作者用一个"三条路线"框架把工具增强 LLM 的两个被混淆的因素——推理表征（代码 vs 自然语言）和执行机制（LLM 模拟 vs 真实解释器）——干净地拆开，发现在 40 个可验证算法任务上，代码本身几乎不带来增益（+0.15pp），真正把准确率从 17% 抬到 49% 的是"可靠的外部执行"（+31.47pp），并用一个线性决策论模型证明了"代码表征不劣于自然语言"。

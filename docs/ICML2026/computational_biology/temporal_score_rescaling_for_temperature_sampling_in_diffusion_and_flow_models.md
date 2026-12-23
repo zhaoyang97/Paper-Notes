@@ -13,6 +13,9 @@ tags:
   - "training-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/temporal_score_rescaling_for_temperature_sampling_in_diffusion_and_flow_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/temporal_score_rescaling_for_temperature_sampling_in_diffusion_and_flow_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Score Rescaling for Temperature Sampling in Diffusion and Flow Models
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://temporalscorerescaling.github.io  
 **领域**: 计算生物  
 **关键词**: temperature sampling, score rescaling, diffusion, flow matching, training-free  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/temporal_score_rescaling_for_temperature_sampling_in_diffusion_and_flow_models/](https://papernotes.org/ICML2026/computational_biology/temporal_score_rescaling_for_temperature_sampling_in_diffusion_and_flow_models/)  
 
 ## 一句话总结
 通过对预训练扩散/流模型的 score 输出乘以一个仅依赖时间步、变量 $k$ 与 $\sigma$ 的解析重标缩因子 $r_t$，即可在推理阶段把采样分布"局部"地变得更尖或更平，而无需任何微调，对 DDIM 等确定性采样器也完全兼容。

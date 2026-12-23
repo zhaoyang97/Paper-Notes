@@ -13,13 +13,17 @@ tags:
   - "连续潜空间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/molingo_motion-language_alignment_for_text-to-motion_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/molingo_motion-language_alignment_for_text-to-motion_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoLingo: Motion-Language Alignment for Text-to-Human Motion Generation
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.13840](https://arxiv.org/abs/2512.13840)  
 **代码**: [https://hynann.github.io/molingo/MoLingo.html](https://hynann.github.io/molingo/MoLingo.html)  
 **领域**: 人体理解  
-**关键词**: 文本驱动动作生成, 语义对齐潜空间, 交叉注意力条件注入, 自回归扩散, 连续潜空间
+**关键词**: 文本驱动动作生成, 语义对齐潜空间, 交叉注意力条件注入, 自回归扩散, 连续潜空间  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/molingo_motion-language_alignment_for_text-to-motion_generation/](https://papernotes.org/CVPR2026/human_understanding/molingo_motion-language_alignment_for_text-to-motion_generation/)  
 
 ## 一句话总结
 

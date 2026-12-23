@@ -13,13 +13,17 @@ tags:
   - "Mamba"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/towards_an_incremental_unified_multimodal_anomaly_detection_augmenting_multimoda/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/towards_an_incremental_unified_multimodal_anomaly_detection_augmenting_multimoda/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards an Incremental Unified Multimodal Anomaly Detection: Augmenting Multimodal Denoising From an Information Bottleneck Perspective
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Long_Towards_an_Incremental_Unified_Multimodal_Anomaly_Detection_Augmenting_Multimodal_Denoising_CVPR_2026_paper.html)  
 **代码**: https://github.com/longkaifang/IB-IUMAD （有）  
 **领域**: 多模态异常检测 / 增量学习  
-**关键词**: 工业异常检测, 多模态融合, 增量学习, 信息瓶颈, Mamba
+**关键词**: 工业异常检测, 多模态融合, 增量学习, 信息瓶颈, Mamba  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/towards_an_incremental_unified_multimodal_anomaly_detection_augmenting_multimoda/](https://papernotes.org/CVPR2026/object_detection/towards_an_incremental_unified_multimodal_anomaly_detection_augmenting_multimoda/)  
 
 ## 一句话总结
 本文提出 IB-IUMAD，把工业多模态异常检测（RGB+深度）做成「一个模型增量学新物体」的统一框架，用 Mamba 解码器解耦物体间的虚假特征耦合、用信息瓶颈融合模块滤掉融合特征里的冗余信息，从而显著缓解增量学习里的灾难性遗忘，在 MVTec 3D-AD 和 Eyecandies 上一致超过 SOTA。

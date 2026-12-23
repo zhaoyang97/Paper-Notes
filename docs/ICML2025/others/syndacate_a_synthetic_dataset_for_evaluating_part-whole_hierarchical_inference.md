@@ -12,13 +12,17 @@ tags:
   - "归纳偏置"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/syndacate_a_synthetic_dataset_for_evaluating_part-whole_hierarchical_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/syndacate_a_synthetic_dataset_for_evaluating_part-whole_hierarchical_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SynDaCaTE: A Synthetic Dataset for Evaluating Part-Whole Hierarchical Inference
 
 **会议**: ICML 2025 (MOSS Workshop)  
 **arXiv**: [2506.17558](https://arxiv.org/abs/2506.17558)  
 **代码**: [GitHub](https://github.com/jakelevi1996/syndacate-public)  
 **领域**: 计算机视觉 / 归纳偏置  
-**关键词**: 胶囊网络, 部分-整体层次, 合成数据集, SetTransformer, 归纳偏置
+**关键词**: 胶囊网络, 部分-整体层次, 合成数据集, SetTransformer, 归纳偏置  
+**网页版**: [https://papernotes.org/ICML2025/others/syndacate_a_synthetic_dataset_for_evaluating_part-whole_hierarchical_inference/](https://papernotes.org/ICML2025/others/syndacate_a_synthetic_dataset_for_evaluating_part-whole_hierarchical_inference/)  
 
 ## 一句话总结
 提出SynDaCaTE合成数据集和Mereological Inference框架，将部分-整体层次推断分解为Image-to-Parts和Parts-to-Wholes两个可独立评估的子任务，通过精心设计的控制实验证明CapsNet的瓶颈在于从图像提取部件而非从部件推断整体，同时发现置换等变的SetTransformer在部件到整体推断中显著优于所有基线（超过10倍精度优势）。

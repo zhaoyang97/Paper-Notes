@@ -7,6 +7,9 @@ tags:
   - "图像生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/detecting_generated_images_by_fitting_natural_image_distributions/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/detecting_generated_images_by_fitting_natural_image_distributions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detecting Generated Images by Fitting Natural Image Distributions
 
 ## 基本信息
@@ -15,6 +18,7 @@ tags:
 - **作者**: Yonggang Zhang, Jun Nie, Xinmei Tian, Mingming Gong, Kun Zhang, Bo Han
 - **机构**: HKUST, HKBU, USTC, University of Melbourne, CMU, MBZUAI
 - **代码**: https://github.com/tmlr-group/ConV
+- **网页版**: [https://papernotes.org/NeurIPS2025/image_generation/detecting_generated_images_by_fitting_natural_image_distributions/](https://papernotes.org/NeurIPS2025/image_generation/detecting_generated_images_by_fitting_natural_image_distributions/)
 
 ## 一句话总结
 提出一致性验证框架 ConV，利用自然图像流形与生成图像之间的几何差异，通过两个梯度正交的函数实现无需训练的生成图像检测，并引入 Normalizing Flow 增强版 F-ConV 进一步放大流形偏差。

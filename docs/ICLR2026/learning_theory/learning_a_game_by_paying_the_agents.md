@@ -17,6 +17,9 @@ tags:
   - "相关均衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/learning_a_game_by_paying_the_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/learning_a_game_by_paying_the_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning a Game by Paying the Agents
 
 **会议**: ICLR 2026  
@@ -24,6 +27,7 @@ tags:
 **代码**: 待确认（纯理论论文，无代码）  
 **领域**: 学习理论 / 算法博弈论  
 **关键词**: 逆博弈论, 效用学习, 无悔学习, 支付机制, 信号设计, 引导无悔学习者, 零和博弈, 相关均衡  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/learning_a_game_by_paying_the_agents/](https://papernotes.org/ICLR2026/learning_theory/learning_a_game_by_paying_the_agents/)  
 
 ## 一句话总结
 一个 principal 在重复博弈中只观察无悔学习 agent 的行为、并通过"发钱 + 发信号"主动干预，就能在多项式轮数内把所有 agent 的效用函数（在策略等价意义下）学到任意精度 ε，并据此首次实现"不知道 agent 效用也能把任意无悔学习者引导到最优均衡"。

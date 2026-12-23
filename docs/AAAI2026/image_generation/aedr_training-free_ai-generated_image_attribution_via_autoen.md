@@ -13,6 +13,9 @@ tags:
   - "核密度估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/aedr_training-free_ai-generated_image_attribution_via_autoen/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/aedr_training-free_ai-generated_image_attribution_via_autoen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AEDR: Training-Free AI-Generated Image Attribution via Autoencoder Double-Reconstruction
 
 **会议**: AAAI 2026 Oral  
@@ -20,6 +23,7 @@ tags:
 **代码**: [有](https://github.com/wangchao0708/AEDR)  
 **领域**: 图像生成  
 **关键词**: 图像归因, 自编码器重建, 免训练, 潜在扩散模型, 核密度估计  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/aedr_training-free_ai-generated_image_attribution_via_autoen/](https://papernotes.org/AAAI2026/image_generation/aedr_training-free_ai-generated_image_attribution_via_autoen/)  
 
 ## 一句话总结
 

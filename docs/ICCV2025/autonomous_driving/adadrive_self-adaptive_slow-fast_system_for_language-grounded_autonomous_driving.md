@@ -12,13 +12,17 @@ tags:
   - "高效推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/adadrive_self-adaptive_slow-fast_system_for_language-grounded_autonomous_driving/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/adadrive_self-adaptive_slow-fast_system_for_language-grounded_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaDrive: Self-Adaptive Slow-Fast System for Language-Grounded Autonomous Driving
 
 **会议**: ICCV 2025  
 **arXiv**: [2511.06253](https://arxiv.org/abs/2511.06253)  
 **代码**: [https://github.com/ReaFly/AdaDrive](https://github.com/ReaFly/AdaDrive)  
 **领域**: 自动驾驶  
-**关键词**: 大语言模型, 自动驾驶, 自适应慢快系统, 语言引导驾驶, 高效推理
+**关键词**: 大语言模型, 自动驾驶, 自适应慢快系统, 语言引导驾驶, 高效推理  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/adadrive_self-adaptive_slow-fast_system_for_language-grounded_autonomous_driving/](https://papernotes.org/ICCV2025/autonomous_driving/adadrive_self-adaptive_slow-fast_system_for_language-grounded_autonomous_driving/)  
 
 ## 一句话总结
 AdaDrive提出了首个自适应慢-快架构的LLM增强自动驾驶框架，通过两个自适应连接器动态决定"何时激活LLM"（Connector-W）和"LLM贡献多少"（Connector-H），在语言引导驾驶基准上实现了SOTA性能（驾驶分数80.9%），同时将推理延迟降低至189ms、显存降至6.79GB。

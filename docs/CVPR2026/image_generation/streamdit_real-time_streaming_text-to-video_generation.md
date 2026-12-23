@@ -13,13 +13,17 @@ tags:
   - "Flow Matching"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/streamdit_real-time_streaming_text-to-video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/streamdit_real-time_streaming_text-to-video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StreamDiT: Real-Time Streaming Text-to-Video Generation
 
 **会议**: CVPR 2026  
 **arXiv**: [2507.03745](https://arxiv.org/abs/2507.03745)  
 **代码**: [https://cumulo-autumn.github.io/StreamDiT/](https://cumulo-autumn.github.io/StreamDiT/) (项目页)  
 **领域**: 扩散模型 / 视频生成  
-**关键词**: 流式视频生成, 扩散Transformer, 实时推理, 采样蒸馏, Flow Matching
+**关键词**: 流式视频生成, 扩散Transformer, 实时推理, 采样蒸馏, Flow Matching  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/streamdit_real-time_streaming_text-to-video_generation/](https://papernotes.org/CVPR2026/image_generation/streamdit_real-time_streaming_text-to-video_generation/)  
 
 ## 一句话总结
 StreamDiT 提出了一套完整的流式视频生成方案（包括训练、建模和蒸馏），通过在 Flow Matching 中引入带渐进去噪的移动缓冲区和混合分区训练策略，结合时变 DiT 架构和窗口注意力，以及定制化的多步蒸馏方法，使 4B 参数模型在单 GPU 上达到 512p@16FPS 的实时流式视频生成。

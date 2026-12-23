@@ -13,13 +13,17 @@ tags:
   - "Reference-based Metric"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/interpretability/cleme2_gec_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/interpretability/cleme2_gec_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLEME2.0: Towards Interpretable Evaluation by Disentangling Edits for Grammatical Error Correction
 
 **会议**: ACL 2025 (Long Paper)  
 **arXiv**: [2407.00934](https://arxiv.org/abs/2407.00934)  
 **代码**: [https://github.com/THUKElab/CLEME](https://github.com/THUKElab/CLEME)  
 **领域**: 自然语言处理 / 语法纠错评估  
-**关键词**: Grammatical Error Correction, evaluation metric, interpretability, Edit Disentangling, Reference-based Metric
+**关键词**: Grammatical Error Correction, evaluation metric, interpretability, Edit Disentangling, Reference-based Metric  
+**网页版**: [https://papernotes.org/ACL2025/interpretability/cleme2_gec_evaluation/](https://papernotes.org/ACL2025/interpretability/cleme2_gec_evaluation/)  
 
 ## 一句话总结
 本文提出 CLEME2.0，一种可解释的 GEC 参考评估指标，通过将编辑解耦为四类（正确纠正 TP、错误纠正 FPne、欠纠正 FN、过纠正 FPun）并结合编辑加权技术，在 GJG15 和 SEEDA 两个人工评判数据集上达到了与人工判断最高相关性的 SOTA 结果。

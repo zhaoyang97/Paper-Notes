@@ -13,6 +13,9 @@ tags:
   - "端到端训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/audio_speech/audiostory_generating_long-form_narrative_audio_with_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/audio_speech/audiostory_generating_long-form_narrative_audio_with_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AudioStory: Generating Long-Form Narrative Audio with Large Language Models
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/TencentARC/AudioStory  
 **领域**: 音频/语音生成  
 **关键词**: 长篇叙事音频、LLM+扩散、桥接 token、交错推理生成、端到端训练  
+**网页版**: [https://papernotes.org/CVPR2026/audio_speech/audiostory_generating_long-form_narrative_audio_with_large_language_models/](https://papernotes.org/CVPR2026/audio_speech/audiostory_generating_long-form_narrative_audio_with_large_language_models/)  
 
 ## 一句话总结
 AudioStory 把 LLM 的叙事推理和 DiT 扩散音频生成器拼成一个端到端框架，先让 LLM 把复杂指令拆成带时间戳的子事件、再逐段生成短音频拼成长篇叙事音频，靠"语义 token + 残差 token"两路解耦桥接保证段内对齐与跨段连贯，能稳定生成最长 150 秒的多场景音频故事。

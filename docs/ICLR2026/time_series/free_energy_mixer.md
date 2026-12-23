@@ -13,13 +13,17 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/free_energy_mixer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/free_energy_mixer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Free Energy Mixer
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.07160](https://arxiv.org/abs/2602.07160)  
 **代码**: 有（论文中链接）  
 **领域**: 时间序列 / LLM效率  
-**关键词**: 注意力机制, 自由能, 通道级选择, log-sum-exp, 即插即用
+**关键词**: 注意力机制, 自由能, 通道级选择, log-sum-exp, 即插即用  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/free_energy_mixer/](https://papernotes.org/ICLR2026/time_series/free_energy_mixer/)  
 
 ## 一句话总结
 提出 Free Energy Mixer (FEM)，通过将注意力的值读取重新定义为自由能（log-sum-exp）优化问题，实现了逐通道的值感知后验选择，克服了标准注意力"无损存储但有损读取"的固有瓶颈，可即插即用替换 softmax/线性注意力/RNN/SSM，在 NLP、视觉和时间序列任务上一致提升。

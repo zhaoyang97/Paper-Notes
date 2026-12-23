@@ -13,13 +13,17 @@ tags:
   - "无监督抽取"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/text_summarization_via_global_structure_awareness/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/text_summarization_via_global_structure_awareness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text Summarization via Global Structure Awareness
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uNaXiGL5uo](https://openreview.net/forum?id=uNaXiGL5uo)  
 **代码**: 无  
 **领域**: LLM 其他  
-**关键词**: 文本摘要, 拓扑数据分析, 持续同调, 长文档压缩, 无监督抽取
+**关键词**: 文本摘要, 拓扑数据分析, 持续同调, 长文档压缩, 无监督抽取  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/text_summarization_via_global_structure_awareness/](https://papernotes.org/ICLR2026/llm_nlp/text_summarization_via_global_structure_awareness/)  
 
 ## 一句话总结
 GloSA-sum 首次把拓扑数据分析（TDA）引入文本摘要：用持续同调一次性算出文档的语义骨架与逻辑环路存进"保护池"，再用轻量代理指标迭代删句，在不丢核心逻辑链的前提下做到压缩既快又准，并能给下游 LLM 任务缩短上下文。

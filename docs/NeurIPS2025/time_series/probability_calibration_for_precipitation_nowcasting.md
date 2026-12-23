@@ -13,13 +13,17 @@ tags:
   - "神经天气模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/time_series/probability_calibration_for_precipitation_nowcasting/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/probability_calibration_for_precipitation_nowcasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probability Calibration for Precipitation Nowcasting
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.00594](https://arxiv.org/abs/2510.00594)  
 **代码**: 无  
 **领域**: 时间序列 / 气象预报  
-**关键词**: 概率校准, 降水临近预报, 选择性缩放, 校准误差, 神经天气模型
+**关键词**: 概率校准, 降水临近预报, 选择性缩放, 校准误差, 神经天气模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/probability_calibration_for_precipitation_nowcasting/](https://papernotes.org/NeurIPS2025/time_series/probability_calibration_for_precipitation_nowcasting/)  
 
 ## 一句话总结
 

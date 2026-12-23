@@ -13,6 +13,9 @@ tags:
   - "闭环自适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/naviagent_graph-driven_bilevel_planning_for_scalable_tool_orchestration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/naviagent_graph-driven_bilevel_planning_for_scalable_tool_orchestration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NaviAgent: Graph-Driven Bilevel Planning for Scalable Tool Orchestration
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: LLM Agent / 工具编排 / 图表示学习  
 **关键词**: 函数调用、工具图、双层规划、异质图 Transformer、闭环自适应  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/naviagent_graph-driven_bilevel_planning_for_scalable_tool_orchestration/](https://papernotes.org/ICML2026/llm_agent/naviagent_graph-driven_bilevel_planning_for_scalable_tool_orchestration/)  
 
 ## 一句话总结
 NaviAgent 把 LLM 工具调用拆成"高层四选一决策 + 低层图上路径搜索"两层，由一个用 HGT 训练的 Tool World Navigation Model（TWNM）显式建模工具之间的结构与行为依赖，在 ToolBench/API-Bank 与 50 个真实 RapidAPI 上把任务成功率（TSR）相对最强基线整体提升 4.3–18.2 个点，同时显著减少调用步数。

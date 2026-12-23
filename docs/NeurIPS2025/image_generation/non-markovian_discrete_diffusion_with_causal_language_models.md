@@ -13,13 +13,17 @@ tags:
   - "自回归"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/non-markovian_discrete_diffusion_with_causal_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/non-markovian_discrete_diffusion_with_causal_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Non-Markovian Discrete Diffusion with Causal Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.09767](https://arxiv.org/abs/2502.09767)  
 **代码**: [https://github.com/](https://github.com/) (未提供)  
 **领域**: 图像/文本生成 (Discrete Diffusion)  
-**关键词**: 离散扩散模型, 非马尔可夫, 因果语言模型, 序列生成, 自回归
+**关键词**: 离散扩散模型, 非马尔可夫, 因果语言模型, 序列生成, 自回归  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/non-markovian_discrete_diffusion_with_causal_language_models/](https://papernotes.org/NeurIPS2025/image_generation/non-markovian_discrete_diffusion_with_causal_language_models/)  
 
 ## 一句话总结
 

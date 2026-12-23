@@ -13,13 +13,17 @@ tags:
   - "即插即用模块"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_pretraining/script_a_subcharacter_compositional_representation_injection_module_for_korean_p/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_pretraining/script_a_subcharacter_compositional_representation_injection_module_for_korean_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCRIPT: A Subcharacter Compositional Representation Injection Module for Korean Pre-Trained Language Models
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.12377](https://arxiv.org/abs/2604.12377)  
 **代码**: [GitHub](https://github.com/SungHo3268/SCRIPT)  
 **领域**: LLM 预训练 / 韩语NLP  
-**关键词**: 子字符组合表示, 韩语预训练模型, Hangul结构建模, 形态音韵变化, 即插即用模块
+**关键词**: 子字符组合表示, 韩语预训练模型, Hangul结构建模, 形态音韵变化, 即插即用模块  
+**网页版**: [https://papernotes.org/ACL2026/llm_pretraining/script_a_subcharacter_compositional_representation_injection_module_for_korean_p/](https://papernotes.org/ACL2026/llm_pretraining/script_a_subcharacter_compositional_representation_injection_module_for_korean_p/)  
 
 ## 一句话总结
 

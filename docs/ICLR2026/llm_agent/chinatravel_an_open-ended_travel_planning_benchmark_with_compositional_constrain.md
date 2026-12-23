@@ -13,6 +13,9 @@ tags:
   - "Neuro-Symbolic"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/chinatravel_an_open-ended_travel_planning_benchmark_with_compositional_constrain/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/chinatravel_an_open-ended_travel_planning_benchmark_with_compositional_constrain/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 <!-- 笔记 -->
 # ChinaTravel: An Open-Ended Travel Planning Benchmark with Compositional Constraint Validation for Language Agents
 
@@ -21,6 +24,7 @@ tags:
 **代码**: 有（Project Page / Codebase / Dataset 均开放，南京大学 LAMDA + 华为诺亚）  
 **领域**: LLM Agent / 旅行规划 Benchmark / 神经符号规划  
 **关键词**: Language Agent, Travel Planning, Compositional Constraint, Domain-Specific Language, Neuro-Symbolic  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/chinatravel_an_open-ended_travel_planning_benchmark_with_compositional_constrain/](https://papernotes.org/ICLR2026/llm_agent/chinatravel_an_open-ended_travel_planning_benchmark_with_compositional_constrain/)  
 
 ## 一句话总结
 ChinaTravel 用一套可组合的领域专用语言（DSL）把"开放式自然语言旅行需求"自动翻译成可验证的逻辑约束与偏好目标，配上 1154 名真实用户的中文查询，构建出首个真正开放、需要上下文落地与未见约束组合泛化的多日多 POI 旅行规划基准，并实证神经符号 agent 在约束满足率上比纯 LLM 高出 10 倍（37.0% vs 2.60%）却仍远未解决。

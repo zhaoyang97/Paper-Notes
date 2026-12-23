@@ -13,6 +13,9 @@ tags:
   - "隐式体素脚手架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/unisplat_unified_spatio-temporal_fusion_via_3d_latent_scaffolds_for_dynamic_driv/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/unisplat_unified_spatio-temporal_fusion_via_3d_latent_scaffolds_for_dynamic_driv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniSplat: Unified Spatio-Temporal Fusion via 3D Latent Scaffolds for Dynamic Driving Scene Reconstruction
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [Project Page](https://chenshi3.github.io/unisplat.github.io/)  
 **代码**: https://chenshi3.github.io/unisplat.github.io/ (有，已开源)  
 **领域**: 自动驾驶 / 3D视觉  
-**关键词**: 前馈式重建, 3D高斯泼溅, 时空融合, 动态场景, 隐式体素脚手架
+**关键词**: 前馈式重建, 3D高斯泼溅, 时空融合, 动态场景, 隐式体素脚手架  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/unisplat_unified_spatio-temporal_fusion_via_3d_latent_scaffolds_for_dynamic_driv/](https://papernotes.org/ICLR2026/autonomous_driving/unisplat_unified_spatio-temporal_fusion_via_3d_latent_scaffolds_for_dynamic_driv/)  
 
 ## 一句话总结
 UniSplat 在一个统一的「3D 隐式脚手架」（稀疏体素网格）上同时完成多视角空间融合与多帧时间融合，再用点-体素双分支解码器生成带动态属性的高斯，并维护一份静态高斯记忆库，从而在 Waymo / nuScenes 这类稀疏环视、强动态的驾驶场景下做到前馈式 SOTA 的新视角合成，甚至能补全相机视野之外的盲区。

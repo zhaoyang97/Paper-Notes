@@ -13,13 +13,17 @@ tags:
   - "特征归因"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/revitalizing_black-box_interpretability_actionable_interpretability_for_llms_via/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/revitalizing_black-box_interpretability_actionable_interpretability_for_llms_via/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revitalizing Black-Box Interpretability: Actionable Interpretability for LLMs via Proxy Models
 
 **会议**: ACL 2026  
 **arXiv**: [2505.12509](https://arxiv.org/abs/2505.12509)  
 **代码**: [https://github.com/outerform/Large-Model-Explanation-Benchmark](https://github.com/outerform/Large-Model-Explanation-Benchmark)  
 **领域**: 可解释性 / LLM 优化  
-**关键词**: 模型无关解释, 代理模型, 黑盒可解释性, Prompt 压缩, 特征归因
+**关键词**: 模型无关解释, 代理模型, 黑盒可解释性, Prompt 压缩, 特征归因  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/revitalizing_black-box_interpretability_actionable_interpretability_for_llms_via/](https://papernotes.org/ACL2026/interpretability/revitalizing_black-box_interpretability_actionable_interpretability_for_llms_via/)  
 
 ## 一句话总结
 

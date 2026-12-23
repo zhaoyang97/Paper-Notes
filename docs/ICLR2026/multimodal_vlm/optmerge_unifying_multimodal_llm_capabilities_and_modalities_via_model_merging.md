@@ -13,13 +13,17 @@ tags:
   - "Omni 模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/optmerge_unifying_multimodal_llm_capabilities_and_modalities_via_model_merging/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/optmerge_unifying_multimodal_llm_capabilities_and_modalities_via_model_merging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OptMerge: Unifying Multimodal LLM Capabilities and Modalities via Model Merging
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Me0n0iESJY](https://openreview.net/forum?id=Me0n0iESJY)  
 **代码**: 有（论文声明 code 与 checkpoints 全部公开）  
 **领域**: 多模态VLM / 模型合并  
-**关键词**: 模型合并, 多模态大模型, 任务向量, 低秩去噪, Omni 模型
+**关键词**: 模型合并, 多模态大模型, 任务向量, 低秩去噪, Omni 模型  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/optmerge_unifying_multimodal_llm_capabilities_and_modalities_via_model_merging/](https://papernotes.org/ICLR2026/multimodal_vlm/optmerge_unifying_multimodal_llm_capabilities_and_modalities_via_model_merging/)  
 
 ## 一句话总结
 这篇论文为多模态大模型（MLLM）建立了第一个能力维度 + 模态维度都划分清楚的模型合并基准，并提出 OptMerge——通过 SVD 低秩去噪 + 鲁棒的任务向量优化，把多个专家 MLLM 无数据地合并成统一模型，平均涨点 2.48%，甚至能超过混合数据训练。

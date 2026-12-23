@@ -13,13 +13,17 @@ tags:
   - "RAG"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/context-fidelity_boosting_enhancing_faithful_generation_through_watermark-inspir/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/context-fidelity_boosting_enhancing_faithful_generation_through_watermark-inspir/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Context-Fidelity Boosting: Enhancing Faithful Generation through Watermark-Inspired Decoding
 
 **会议**: ACL 2026  
 **arXiv**: [2604.22335](https://arxiv.org/abs/2604.22335)  
 **代码**: <https://github.com/weixuzhang/CFB>  
 **领域**: LLM 安全 / 忠实生成 / 解码策略  
-**关键词**: faithfulness hallucination、logit shaping、watermark、context-aware decoding、RAG
+**关键词**: faithfulness hallucination、logit shaping、watermark、context-aware decoding、RAG  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/context-fidelity_boosting_enhancing_faithful_generation_through_watermark-inspir/](https://papernotes.org/ACL2026/llm_safety/context-fidelity_boosting_enhancing_faithful_generation_through_watermark-inspir/)  
 
 ## 一句话总结
 CFB 把文本 watermark 用的 logit 加性偏置技术反向利用——在解码每步给"被输入上下文支持"的 token 加 bonus，提出 static / context-aware（用 JSD 自适应缩放）/ token-aware（用注意力 + 语义相关性再分配）三层渐进策略，在多模型多任务的摘要和 QA 上稳定提升 faithfulness 指标，且几乎无解码开销。

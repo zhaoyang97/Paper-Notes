@@ -13,13 +13,17 @@ tags:
   - "桌面级预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/segmentation/affmae_scalable_vision_pre-training_for_high-resolution_microscopy_segmentation_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/segmentation/affmae_scalable_vision_pre-training_for_high-resolution_microscopy_segmentation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AFFMAE: Scalable Vision Pre-Training for High-Resolution Microscopy Segmentation on Desktop Hardware
 
 **会议**: ECCV2026  
 **arXiv**: [2602.16249](https://arxiv.org/abs/2602.16249)  
 **代码**: [https://github.com/najafian-lab/affmae](https://github.com/najafian-lab/affmae)  
 **领域**: 语义分割  
-**关键词**: 掩码自编码器, 层次化视觉Transformer, 显微图像分割, 自适应令牌合并, 桌面级预训练
+**关键词**: 掩码自编码器, 层次化视觉Transformer, 显微图像分割, 自适应令牌合并, 桌面级预训练  
+**网页版**: [https://papernotes.org/ECCV2026/segmentation/affmae_scalable_vision_pre-training_for_high-resolution_microscopy_segmentation_/](https://papernotes.org/ECCV2026/segmentation/affmae_scalable_vision_pre-training_for_high-resolution_microscopy_segmentation_/)  
 
 ## 一句话总结
 AFFMAE 将 AutoFocusFormer 的自适应离网（off-grid）令牌合并机制融入 MAE 框架，在保持仅编码可见令牌的高效不对称设计的同时，实现了层次化骨干的掩码友好预训练，使得高分辨率显微图像分割预训练可在单张消费级 GPU 上完成，以同等参数量匹配 ViT-MAE 分割精度，预训练吞吐提升 2 倍、高分辨率微调吞吐最高提升 5 倍。

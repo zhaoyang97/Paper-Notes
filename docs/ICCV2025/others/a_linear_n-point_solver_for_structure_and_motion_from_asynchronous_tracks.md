@@ -12,13 +12,17 @@ tags:
   - "滚动快门"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/others/a_linear_n-point_solver_for_structure_and_motion_from_asynchronous_tracks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/others/a_linear_n-point_solver_for_structure_and_motion_from_asynchronous_tracks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Linear N-Point Solver for Structure and Motion from Asynchronous Tracks
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.22733](https://arxiv.org/abs/2507.22733)  
 **代码**: [GitHub](https://github.com/suhang99/AsyncTrack-Motion-Solver)  
 **领域**: 几何计算机视觉  
-**关键词**: 运动估计, 异步特征轨迹, 线性求解器, 事件相机, 滚动快门
+**关键词**: 运动估计, 异步特征轨迹, 线性求解器, 事件相机, 滚动快门  
+**网页版**: [https://papernotes.org/ICCV2025/others/a_linear_n-point_solver_for_structure_and_motion_from_asynchronous_tracks/](https://papernotes.org/ICCV2025/others/a_linear_n-point_solver_for_structure_and_motion_from_asynchronous_tracks/)  
 
 ## 一句话总结
 本文提出了一种统一的线性 N-point 求解器，能够从具有任意时间戳的 2D 点对应中恢复相机线速度和 3D 点结构，适用于全局快门、滚动快门和事件相机等多种传感器模式。

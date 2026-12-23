@@ -13,6 +13,9 @@ tags:
   - "视觉 grounding"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/human-mme_a_holistic_evaluation_benchmark_for_human-centric_multimodal_large_lan/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/human-mme_a_holistic_evaluation_benchmark_for_human-centric_multimodal_large_lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Human-MME: A Holistic Evaluation Benchmark for Human-Centric Multimodal Large Language Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/Yuan-Hou/Human-MME](https://github.com/Yuan-Hou/Human-MME)  
 **领域**: 多模态大模型 / 评测基准 (Human-Centric MLLM Benchmark)  
 **关键词**: MLLM 评测、以人为中心理解、细粒度感知、因果推理、视觉 grounding  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/human-mme_a_holistic_evaluation_benchmark_for_human-centric_multimodal_large_lan/](https://papernotes.org/ICLR2026/multimodal_vlm/human-mme_a_holistic_evaluation_benchmark_for_human-centric_multimodal_large_lan/)  
 
 ## 一句话总结
 Human-MME 是首个面向「以人为中心场景」的综合性 MLLM 评测基准，用一条五步自动标注 + 专家人工校验的流水线，构建了覆盖 43 个细分场景、8 个由「细粒度感知→高维因果推理」递进的维度、近 2 万真实图文问答对，并在 20 个 SOTA 多模态大模型上系统暴露了它们在人体细粒度 grounding 和高阶推理上的短板。

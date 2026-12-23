@@ -13,13 +13,17 @@ tags:
   - "EER"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/rtcfake_speech_deepfake_detection_in_real-time_communication/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/rtcfake_speech_deepfake_detection_in_real-time_communication/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RTCFake: Speech Deepfake Detection in Real-Time Communication
 
 **会议**: ACL2026  
 **arXiv**: [2604.23742](https://arxiv.org/abs/2604.23742)  
 **代码**: https://huggingface.co/datasets/JunXueTech/RTCFake  
 **领域**: AI安全 / 语音伪造检测 / 实时通信安全  
-**关键词**: 语音深度伪造检测, 实时通信, 跨平台泛化, 音素一致性, EER
+**关键词**: 语音深度伪造检测, 实时通信, 跨平台泛化, 音素一致性, EER  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/rtcfake_speech_deepfake_detection_in_real-time_communication/](https://papernotes.org/ACL2026/audio_speech/rtcfake_speech_deepfake_detection_in_real-time_communication/)  
 
 ## 一句话总结
 RTCFake 构建了约 600 小时面向真实实时通信平台的语音伪造检测数据集，并提出音素引导一致性学习 PCL，使 XLSR+AASIST 在离线、在线、跨平台和未见噪声场景下的平均 EER 从混合训练的 7.33% 降到 5.81%。

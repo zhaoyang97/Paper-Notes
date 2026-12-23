@@ -13,13 +13,17 @@ tags:
   - "显存高效训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/achieving_low-bit_muon_through_subspace_preservation_and_grid_quantization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/achieving_low-bit_muon_through_subspace_preservation_and_grid_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Achieving low-bit Muon through subspace preservation and grid quantization
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=g2l9bg9DWx](https://openreview.net/forum?id=g2l9bg9DWx)  
 **代码**: https://github.com/wuhuaijin/lowbit-Muon  
 **领域**: 模型压缩 / 优化器量化 / 高效训练  
-**关键词**: Muon 优化器, 低比特量化, 奇异子空间保持, 网格量化, 显存高效训练
+**关键词**: Muon 优化器, 低比特量化, 奇异子空间保持, 网格量化, 显存高效训练  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/achieving_low-bit_muon_through_subspace_preservation_and_grid_quantization/](https://papernotes.org/ICLR2026/model_compression/achieving_low-bit_muon_through_subspace_preservation_and_grid_quantization/)  
 
 ## 一句话总结
 本文首次研究 Muon 优化器状态的 4-bit 压缩，发现 Newton-Schulz 正交化会把量化误差主要放大在动量矩阵的 top 奇异子空间上，于是提出 4-bit-Muon-GRASP：用 8-bit 温和保留 top 子空间、4-bit 压残差子空间，并用沿行列双向归一化的网格量化抑制双维度离群值，在 LLaMA 130M~1.1B 预训练与 Qwen2.5-7B 微调上几乎无损精度，训练显存最多降 28%。

@@ -13,13 +13,17 @@ tags:
   - "音视频大模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/hallucination/mad_modality-adaptive_decoding_for_mitigating_cross-modal_hallucinations_in_mult/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/mad_modality-adaptive_decoding_for_mitigating_cross-modal_hallucinations_in_mult/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAD: Modality-Adaptive Decoding for Mitigating Cross-Modal Hallucinations in Multimodal Large Language Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chung_MAD_Modality-Adaptive_Decoding_for_Mitigating_Cross-Modal_Hallucinations_in_Multimodal_Large_CVPR_2026_paper.html)  
 **代码**: https://github.com/top-yun/MAD  
 **领域**: 多模态VLM / 幻觉检测 / 对比解码  
-**关键词**: 跨模态幻觉, 对比解码, 训练免调, 模态自评, 音视频大模型
+**关键词**: 跨模态幻觉, 对比解码, 训练免调, 模态自评, 音视频大模型  
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/mad_modality-adaptive_decoding_for_mitigating_cross-modal_hallucinations_in_mult/](https://papernotes.org/CVPR2026/hallucination/mad_modality-adaptive_decoding_for_mitigating_cross-modal_hallucinations_in_mult/)  
 
 ## 一句话总结
 针对音视频大模型里"一个模态错误地影响另一个模态生成"的跨模态幻觉，提出训练免调的模态自适应解码 MAD：先让模型自己回答"这个问题需要哪个模态"提取模态权重，再用这些权重去自适应加权四路对比解码分支，从而压住无关模态的干扰，在 CMM/AVHBench 上比 AVCD 等基线整体准确率提升数个百分点。

@@ -13,6 +13,9 @@ tags:
   - "byte-level LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/you_can_learn_tokenization_end-to-end_with_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/you_can_learn_tokenization_end-to-end_with_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # You Can Learn Tokenization End-to-End with Reinforcement Learning
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/SamD770/bitter-lesson-tokenization  
 **领域**: LLM 预训练 / 端到端 tokenization / byte-level language modeling  
 **关键词**: 端到端分词, score function estimator, REINFORCE, autoregressive U-Net, byte-level LLM  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/you_can_learn_tokenization_end-to-end_with_reinforcement_learning/](https://papernotes.org/ICML2026/reinforcement_learning/you_can_learn_tokenization_end-to-end_with_reinforcement_learning/)  
 
 ## 一句话总结
 本文把 byte-level LLM 中“哪里画 token 边界”建模成离散随机决策，用带 early-exit relative reward、time discounting 和 batch-relative advantage 的 score function estimator 端到端学习 tokenization，在 147M 自然语言模型和 90M 代码模型上优于直通估计器并接近 BPE-guided downsampling。

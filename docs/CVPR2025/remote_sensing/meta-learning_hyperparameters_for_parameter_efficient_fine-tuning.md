@@ -13,13 +13,17 @@ tags:
   - "遥感图像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/remote_sensing/meta-learning_hyperparameters_for_parameter_efficient_fine-tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/remote_sensing/meta-learning_hyperparameters_for_parameter_efficient_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Meta-Learning Hyperparameters for Parameter Efficient Fine-Tuning
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.01759](https://arxiv.org/abs/2603.01759)  
 **代码**: [https://github.com/doem97/metalora](https://github.com/doem97/metalora)  
 **领域**: 遥感 / 模型微调  
-**关键词**: 参数高效微调, 元学习, LoRA, 长尾分布, 遥感图像
+**关键词**: 参数高效微调, 元学习, LoRA, 长尾分布, 遥感图像  
+**网页版**: [https://papernotes.org/CVPR2025/remote_sensing/meta-learning_hyperparameters_for_parameter_efficient_fine-tuning/](https://papernotes.org/CVPR2025/remote_sensing/meta-learning_hyperparameters_for_parameter_efficient_fine-tuning/)  
 
 ## 一句话总结
 MetaPEFT提出了一种元学习框架，将PEFT中的离散位置选择和连续缩放因子统一为可微分的调制器（modulator），通过双层优化自动搜索最优的PEFT超参数配置，在遥感和自然图像的长尾分布适应任务上取得SOTA。

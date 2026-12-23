@@ -14,13 +14,17 @@ tags:
   - "安全性保证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/multi-task_linear_regression_without_eigenvalue_lower_bounds_adaptivity_robustne/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/multi-task_linear_regression_without_eigenvalue_lower_bounds_adaptivity_robustne/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-task Linear Regression without Eigenvalue Lower Bounds: Adaptivity, Robustness and Safety
 
 **会议**: ICML 2026  
 **arXiv**: [2605.17126](https://arxiv.org/abs/2605.17126)  
 **代码**: https://github.com/seokjinkim0428/Multi-task-Linear-Regression  
 **领域**: 统计学习理论 / 多任务学习 / 鲁棒回归  
-**关键词**: 多任务线性回归、矩阵加权正则、最小特征值、平衡度、离群任务、安全性保证
+**关键词**: 多任务线性回归、矩阵加权正则、最小特征值、平衡度、离群任务、安全性保证  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/multi-task_linear_regression_without_eigenvalue_lower_bounds_adaptivity_robustne/](https://papernotes.org/ICML2026/learning_theory/multi-task_linear_regression_without_eigenvalue_lower_bounds_adaptivity_robustne/)  
 
 ## 一句话总结
 本文提出一种以 $\|\theta_j-\beta\|_{\bm\Sigma_j}$（矩阵加权范数）为正则项的鲁棒多任务线性回归估计器，用一个相对的"平衡度常数" $B$ 取代了既往工作中刚硬的"每个任务二阶矩最小特征值 $\Omega(1)$"假设，在病态/低秩/带离群任务的高维场景下同时给出最小最大率（minimax）、自适应、和回退到独立任务学习（ITL）的安全保证。

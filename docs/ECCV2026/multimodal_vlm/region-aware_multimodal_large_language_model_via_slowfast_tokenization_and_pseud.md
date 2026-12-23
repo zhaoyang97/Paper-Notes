@@ -13,13 +13,17 @@ tags:
   - "多模态大语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/multimodal_vlm/region-aware_multimodal_large_language_model_via_slowfast_tokenization_and_pseud/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/region-aware_multimodal_large_language_model_via_slowfast_tokenization_and_pseud/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedRegion-CT: Region-Aware Multimodal Large Language Model via SlowFast Tokenization and Pseudo-Mask Guidance for 3D CT Report Generation
 
 **会议**: ECCV 2026  
 **arXiv**: [2506.23102](https://arxiv.org/abs/2506.23102)  
 **代码**: [https://github.com/babbu3682/MedRegion-CT](https://github.com/babbu3682/MedRegion-CT)  
 **领域**: 多模态VLM  
-**关键词**: CT报告生成, 区域感知视觉编码, SlowFast表征, 掩码引导, 多模态大语言模型
+**关键词**: CT报告生成, 区域感知视觉编码, SlowFast表征, 掩码引导, 多模态大语言模型  
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/region-aware_multimodal_large_language_model_via_slowfast_tokenization_and_pseud/](https://papernotes.org/ECCV2026/multimodal_vlm/region-aware_multimodal_large_language_model_via_slowfast_tokenization_and_pseud/)  
 
 ## 一句话总结
 MedRegion-CT 提出一套区域感知的 3D CT 报告生成框架，通过区域 SlowFast Tokenizer、掩码驱动视觉提取器和病灶属性文本编码三个模块，将放射科医生的层级化诊断流程显式建模到 MLLM 中，在结构化胸部 CT 报告生成基准上达到 SOTA。

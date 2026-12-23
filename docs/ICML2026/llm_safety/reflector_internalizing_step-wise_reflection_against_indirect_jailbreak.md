@@ -13,6 +13,9 @@ tags:
   - "双奖励 GDPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/reflector_internalizing_step-wise_reflection_against_indirect_jailbreak/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/reflector_internalizing_step-wise_reflection_against_indirect_jailbreak/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REFLECTOR：把"边走边自省"内化进生成轨迹以抵御间接越狱
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/mjc-ma-01/self-reflection-llm.git (有)  
 **领域**: 安全  
 **关键词**: 间接越狱、轨迹级安全、自反思、SFT+RL 两阶段、双奖励 GDPO  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/reflector_internalizing_step-wise_reflection_against_indirect_jailbreak/](https://papernotes.org/ICML2026/llm_safety/reflector_internalizing_step-wise_reflection_against_indirect_jailbreak/)  
 
 ## 一句话总结
 针对会在长生成中后段才"暴露"的间接越狱攻击，作者用教师模型合成 `<|reflect|>/<|explore|>` 标注的反思轨迹做 SFT 冷启，再用安全奖励 + 反思有效性奖励的双奖 GDPO 把"search-and-recovery"行为内化到策略里，把 DRA 等四类间接攻击的防御成功率从 ~10% 拉到 ~90%+，并且 GSM8K 反涨 5.65%。

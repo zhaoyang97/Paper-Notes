@@ -13,6 +13,9 @@ tags:
   - "医疗AI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/medical_nlp/reflectool_clinical_agent/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/reflectool_clinical_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReflecTool: Towards Reflection-Aware Tool-Augmented Clinical Agents
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/BlueZeros/ReflecTool](https://github.com/BlueZeros/ReflecTool)  
 **领域**: 医疗NLP  
 **关键词**: 工具增强Agent, 临床智能体, 反思学习, 长期记忆, 医疗AI  
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/reflectool_clinical_agent/](https://papernotes.org/ACL2025/medical_nlp/reflectool_clinical_agent/)  
 
 ## 一句话总结
 ReflecTool 提出了一个反思感知的工具增强临床 Agent 框架，通过优化阶段积累成功轨迹和工具级经验，推理阶段检索相似案例并用验证器改进工具使用，在涵盖 18 个任务的 ClinicalAgent Bench 上超越纯 LLM 10+ 分、超越已有 Agent 方法 3 分。

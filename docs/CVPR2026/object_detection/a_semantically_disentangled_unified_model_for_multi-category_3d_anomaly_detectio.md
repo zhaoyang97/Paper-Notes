@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/a_semantically_disentangled_unified_model_for_multi-category_3d_anomaly_detectio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/a_semantically_disentangled_unified_model_for_multi-category_3d_anomaly_detectio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Semantically Disentangled Unified Model for Multi-category 3D Anomaly Detection
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.25159](https://arxiv.org/abs/2603.25159)  
 **代码**: [项目页](https://spoiuy3.github.io/SeDiR/)  
 **领域**:目标检测  
-**关键词**: 3D异常检测, 统一模型, 语义解纠缠, 类别间纠缠, 对比学习
+**关键词**: 3D异常检测, 统一模型, 语义解纠缠, 类别间纠缠, 对比学习  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/a_semantically_disentangled_unified_model_for_multi-category_3d_anomaly_detectio/](https://papernotes.org/CVPR2026/object_detection/a_semantically_disentangled_unified_model_for_multi-category_3d_anomaly_detectio/)  
 
 ## 一句话总结
 提出 SeDiR 框架，通过粗到细全局标记化（CFGT）、类别条件对比学习（C3L）和几何引导解码器（GGD）三个模块实现语义解纠缠的统一3D异常检测，解决跨类别特征纠缠（ICE）问题，在 Real3D-AD 和 Anomaly-ShapeNet 上分别超出SOTA 2.8% 和 9.1% AUROC。

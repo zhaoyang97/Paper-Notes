@@ -13,13 +13,17 @@ tags:
   - "Reasoning-Process"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/code_intelligence/recode_reinforcing_code_generation_with_reasoning-process_rewards/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/recode_reinforcing_code_generation_with_reasoning-process_rewards/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReCode: Reinforcing Code Generation with Reasoning-Process Rewards
 
 **会议**: ACL 2026  
 **arXiv**: [2508.05170](https://arxiv.org/abs/2508.05170)  
 **代码**: https://github.com/ZJU-CTAG/ReCode  
 **领域**: 代码智能 / 强化学习 / 推理过程奖励  
-**关键词**: 代码生成、过程奖励、GRPO、奖励模型、Reasoning-Process
+**关键词**: 代码生成、过程奖励、GRPO、奖励模型、Reasoning-Process  
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/recode_reinforcing_code_generation_with_reasoning-process_rewards/](https://papernotes.org/ACL2026/code_intelligence/recode_reinforcing_code_generation_with_reasoning-process_rewards/)  
 
 ## 一句话总结
 ReCode 通过 CRPL 训练能评价代码推理过程质量的奖励模型，并用 CG-GRPO 只在代码执行正确时激活过程奖励，从而在避免 reward hacking 的同时提升代码生成模型的 Pass@1。

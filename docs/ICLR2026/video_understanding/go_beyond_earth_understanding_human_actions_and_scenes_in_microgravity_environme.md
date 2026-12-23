@@ -13,6 +13,9 @@ tags:
   - "域偏移基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/go_beyond_earth_understanding_human_actions_and_scenes_in_microgravity_environme/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/go_beyond_earth_understanding_human_actions_and_scenes_in_microgravity_environme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Go Beyond Earth: Understanding Human Actions and Scenes in Microgravity Environments
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/lei-qi-233/MicroG-4M](https://github.com/lei-qi-233/MicroG-4M)  
 **领域**: 视频理解 / 数据集与基准  
 **关键词**: 微重力, 视频理解, 动作识别, 视频描述, 视觉问答, 域偏移基准  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/go_beyond_earth_understanding_human_actions_and_scenes_in_microgravity_environme/](https://papernotes.org/ICLR2026/video_understanding/go_beyond_earth_understanding_human_actions_and_scenes_in_microgravity_environme/)  
 
 ## 一句话总结
 本文提出 **MicroG-4M**——首个面向微重力（太空失重）环境下人类活动时空与语义理解的视频基准，包含 4,759 个真实/电影片段、13,261 条动作标注、1,238 条描述与 7,000+ 问答对，覆盖细粒度动作识别、视频描述、视觉问答三大任务，并用一套基准 MicroG-Bench 系统量化了地面训练模型在太空场景下的显著性能崩塌。

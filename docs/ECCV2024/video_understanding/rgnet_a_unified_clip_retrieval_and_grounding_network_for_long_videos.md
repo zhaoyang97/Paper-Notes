@@ -13,13 +13,17 @@ tags:
   - "moment localization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/video_understanding/rgnet_a_unified_clip_retrieval_and_grounding_network_for_long_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/rgnet_a_unified_clip_retrieval_and_grounding_network_for_long_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RGNet: A Unified Clip Retrieval and Grounding Network for Long Videos
 
 **会议**: ECCV 2024  
 **arXiv**: [2312.06729](https://arxiv.org/abs/2312.06729)  
 **代码**: [https://github.com/Tanveer81/RGNet](https://github.com/Tanveer81/RGNet)  
 **领域**: 视频理解 / 时序定位  
-**关键词**: long video temporal grounding, clip retrieval, unified network, sparse attention, moment localization
+**关键词**: long video temporal grounding, clip retrieval, unified network, sparse attention, moment localization  
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/rgnet_a_unified_clip_retrieval_and_grounding_network_for_long_videos/](https://papernotes.org/ECCV2024/video_understanding/rgnet_a_unified_clip_retrieval_and_grounding_network_for_long_videos/)  
 
 ## 一句话总结
 提出 RGNet 将长视频时序定位的片段检索和时序定位两个阶段深度统一到单一网络中，通过 RG-Encoder 的稀疏注意力和对比片段采样实现端到端优化，在 MAD 和 Ego4D 上取得 SOTA。

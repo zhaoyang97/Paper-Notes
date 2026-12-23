@@ -13,13 +13,17 @@ tags:
   - "RL 对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/expand_and_prune_maximizing_trajectory_diversity_for_effective_grpo_in_generativ/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/expand_and_prune_maximizing_trajectory_diversity_for_effective_grpo_in_generativ/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Expand and Prune: Maximizing Trajectory Diversity for Effective GRPO in Generative Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ge_Expand_and_Prune_Maximizing_Trajectory_Diversity_for_Effective_GRPO_in_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 图像生成 / 扩散模型 / 对齐RLHF  
-**关键词**: GRPO, 文本生成图像, 轨迹剪枝, 奖励方差, RL 对齐
+**关键词**: GRPO, 文本生成图像, 轨迹剪枝, 奖励方差, RL 对齐  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/expand_and_prune_maximizing_trajectory_diversity_for_effective_grpo_in_generativ/](https://papernotes.org/CVPR2026/image_generation/expand_and_prune_maximizing_trajectory_diversity_for_effective_grpo_in_generativ/)  
 
 ## 一句话总结
 针对 GRPO 对齐生成模型时"大 group 才有效、但大 group 算不起"的两难，本文发现采样轨迹普遍向组均值奖励塌缩（reward clustering）导致优势信号失效，提出 Pro-GRPO：在去噪过程中用单步 ODE 预览提前估出每条轨迹的代理奖励，按"最大方差"准则动态剪枝早停，配合"先扩展再修剪"（Expand-and-Prune）的调度，在不付出大 group 计算代价的前提下最大化轨迹多样性，于扩散与流匹配两类 T2I 模型上同时取得更好的对齐效果和 1.26~1.41× 加速。

@@ -13,13 +13,17 @@ tags:
   - "生成式深度估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/more_than_generation_unifying_generation_and_depth_estimation_via_text-to-image_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/more_than_generation_unifying_generation_and_depth_estimation_via_text-to-image_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # More Than Generation: Unifying Generation and Depth Estimation via Text-to-Image Diffusion Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.23574](https://arxiv.org/abs/2510.23574)  
 **代码**: [GitHub](https://github.com/H-EmbodVis/MERGE)  
 **领域**: 3D视觉  
-**关键词**: 深度估计, 文本到图像扩散模型, 参数高效微调, 统一模型, 生成式深度估计
+**关键词**: 深度估计, 文本到图像扩散模型, 参数高效微调, 统一模型, 生成式深度估计  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/more_than_generation_unifying_generation_and_depth_estimation_via_text-to-image_/](https://papernotes.org/NeurIPS2025/image_generation/more_than_generation_unifying_generation_and_depth_estimation_via_text-to-image_/)  
 
 ## 一句话总结
 

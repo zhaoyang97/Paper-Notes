@@ -13,13 +13,17 @@ tags:
   - "课程式策略优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/code_intelligence/chipseek_optimizing_verilog_generation_via_eda-integrated_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/chipseek_optimizing_verilog_generation_via_eda-integrated_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChipSeek: Optimizing Verilog Generation via EDA-Integrated Reinforcement Learning
 
 **会议**: ACL 2026  
 **arXiv**: [2507.04736](https://arxiv.org/abs/2507.04736)  
 **代码**: [https://github.com/rong-hash/chipseek](https://github.com/rong-hash/chipseek)  
 **领域**: 强化学习  
-**关键词**: Verilog生成, EDA集成, 分层奖励, PPA优化, 课程式策略优化
+**关键词**: Verilog生成, EDA集成, 分层奖励, PPA优化, 课程式策略优化  
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/chipseek_optimizing_verilog_generation_via_eda-integrated_reinforcement_learning/](https://papernotes.org/ACL2026/code_intelligence/chipseek_optimizing_verilog_generation_via_eda-integrated_reinforcement_learning/)  
 
 ## 一句话总结
 

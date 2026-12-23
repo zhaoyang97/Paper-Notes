@@ -13,13 +13,17 @@ tags:
   - "LLM evaluation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/from_tools_to_teammates_evaluating_llms_in_multi-session_coding_interactions/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/from_tools_to_teammates_evaluating_llms_in_multi-session_coding_interactions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Tools to Teammates: Evaluating LLMs in Multi-Session Coding Interactions
 
 **会议**: ACL 2025  
 **arXiv**: [2502.13791](https://arxiv.org/abs/2502.13791)  
 **代码**: [https://github.com/Cohere-Labs-Community/MemoryCode](https://github.com/Cohere-Labs-Community/MemoryCode)  
 **领域**: LLM评测  
-**关键词**: multi-session dialogue, long-term memory, coding instructions, prospective memory, LLM evaluation
+**关键词**: multi-session dialogue, long-term memory, coding instructions, prospective memory, LLM evaluation  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/from_tools_to_teammates_evaluating_llms_in_multi-session_coding_interactions/](https://papernotes.org/ACL2025/llm_evaluation/from_tools_to_teammates_evaluating_llms_in_multi-session_coding_interactions/)  
 
 ## 一句话总结
 提出 MemoryCode 合成多会话数据集评估 LLM 在长期交互中追踪和执行编码指令的能力，发现即使 GPT-4o 在提供完整对话历史时准确率也下降 67%，揭示了当前 LLM 在前瞻性记忆和信息整合上的根本局限。

@@ -13,13 +13,17 @@ tags:
   - "变化检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_reconstruction/cl-splats_continual_learning_of_gaussian_splatting_with_local_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/cl-splats_continual_learning_of_gaussian_splatting_with_local_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CL-Splats: Continual Learning of Gaussian Splatting with Local Optimization
 
 **会议**: ICCV 2025  
 **arXiv**: [2506.21117](https://arxiv.org/abs/2506.21117)  
 **代码**: [https://cl-splats.github.io/](https://cl-splats.github.io/)  
 **领域**: 重建与渲染  
-**关键词**: Gaussian Splatting, 持续学习, 局部优化, 场景更新, 变化检测
+**关键词**: Gaussian Splatting, 持续学习, 局部优化, 场景更新, 变化检测  
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/cl-splats_continual_learning_of_gaussian_splatting_with_local_optimization/](https://papernotes.org/ICCV2025/3d_reconstruction/cl-splats_continual_learning_of_gaussian_splatting_with_local_optimization/)  
 
 ## 一句话总结
 

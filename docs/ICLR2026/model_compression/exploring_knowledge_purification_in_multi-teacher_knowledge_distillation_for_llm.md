@@ -13,6 +13,9 @@ tags:
   - "知识冲突"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/exploring_knowledge_purification_in_multi-teacher_knowledge_distillation_for_llm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/exploring_knowledge_purification_in_multi-teacher_knowledge_distillation_for_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Knowledge Purification in Multi-Teacher Knowledge Distillation for LLMs
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 模型压缩 / 知识蒸馏  
 **关键词**: 多教师知识蒸馏, 知识净化, LLM 路由, 强化学习教师选择, 知识冲突  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/exploring_knowledge_purification_in_multi-teacher_knowledge_distillation_for_llm/](https://papernotes.org/ICLR2026/model_compression/exploring_knowledge_purification_in_multi-teacher_knowledge_distillation_for_llm/)  
 
 ## 一句话总结
 针对多教师蒸馏中"教师越多反而越差"的知识冲突问题，本文提出"知识净化"概念——把多个教师 LLM 的 rationale 合并成单条统一 rationale 再蒸馏，并系统比较了聚合、路由、RL 选择三类共五种净化方法，发现路由类方法在域内域外都最稳。

@@ -13,13 +13,17 @@ tags:
   - "双库系统"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/transductive_visual_programming_evolving_tool_libraries_from_experience_for_spat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/transductive_visual_programming_evolving_tool_libraries_from_experience_for_spat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transductive Visual Programming: Evolving Tool Libraries from Experience for Spatial Reasoning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XCW1l9qcxy](https://openreview.net/forum?id=XCW1l9qcxy)  
 **代码**: https://transductive-visualprogram.github.io/  
 **领域**: 多模态VLM / 视觉编程 / 空间推理  
-**关键词**: 视觉编程, 空间推理, 工具抽象, 自进化智能体, 双库系统
+**关键词**: 视觉编程, 空间推理, 工具抽象, 自进化智能体, 双库系统  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/transductive_visual_programming_evolving_tool_libraries_from_experience_for_spat/](https://papernotes.org/ICLR2026/vlm_reasoning/transductive_visual_programming_evolving_tool_libraries_from_experience_for_spat/)  
 
 ## 一句话总结
 TVP 让视觉编程智能体先用基础工具实打实地解题、把高质量程序攒进"经验库"，再从这些**真正跑通过**的程序里聚类抽象出可复用的高层工具放进"工具库"，形成"程序→工具→更好程序"的闭环；在 Omni3D-Bench 上比 GPT-4o 高 22%、比上一代视觉编程系统高 11%，且抽象出的工具能零样本迁移到未见过的空间推理基准。

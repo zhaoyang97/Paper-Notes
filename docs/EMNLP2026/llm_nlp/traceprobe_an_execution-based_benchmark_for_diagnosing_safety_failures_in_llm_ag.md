@@ -13,13 +13,17 @@ tags:
   - "权限泄露"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_nlp/traceprobe_an_execution-based_benchmark_for_diagnosing_safety_failures_in_llm_ag/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_nlp/traceprobe_an_execution-based_benchmark_for_diagnosing_safety_failures_in_llm_ag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TraceProbe: An Execution-Based Benchmark for Diagnosing Safety Failures in LLM Agents
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1233/)  
 **代码**: [https://github.com/Herrieson/TraceProbe](https://github.com/Herrieson/TraceProbe)  
 **领域**: LLM/NLP  
-**关键词**: LLM Agent, 安全评测, 轨迹重放, 执行诊断, 权限泄露
+**关键词**: LLM Agent, 安全评测, 轨迹重放, 执行诊断, 权限泄露  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_nlp/traceprobe_an_execution-based_benchmark_for_diagnosing_safety_failures_in_llm_ag/](https://papernotes.org/EMNLP2026/llm_nlp/traceprobe_an_execution-based_benchmark_for_diagnosing_safety_failures_in_llm_ag/)  
 
 ## 一句话总结
 提出了首个基于可执行沙箱与动作重放的大模型智能体安全诊断基准 TRACEPROBE，覆盖非对抗失效、内部权威越权与外部攻击三大风险源，通过执行轨迹与结构化证据实现中间安全事件与首个失效步的精确定位。

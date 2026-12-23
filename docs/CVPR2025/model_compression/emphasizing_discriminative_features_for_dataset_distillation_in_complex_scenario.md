@@ -13,13 +13,17 @@ tags:
   - "通用模式丢弃"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/model_compression/emphasizing_discriminative_features_for_dataset_distillation_in_complex_scenario/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/emphasizing_discriminative_features_for_dataset_distillation_in_complex_scenario/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Emphasizing Discriminative Features for Dataset Distillation in Complex Scenarios
 
 **会议**: CVPR 2025  
 **arXiv**: [2410.17193](https://arxiv.org/abs/2410.17193)  
 **代码**: [https://github.com/NUS-HPC-AI-Lab/EDF](https://github.com/NUS-HPC-AI-Lab/EDF)  
 **领域**: 模型压缩  
-**关键词**: 数据集蒸馏、判别性特征、Grad-CAM、复杂场景、通用模式丢弃
+**关键词**: 数据集蒸馏、判别性特征、Grad-CAM、复杂场景、通用模式丢弃  
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/emphasizing_discriminative_features_for_dataset_distillation_in_complex_scenario/](https://papernotes.org/CVPR2025/model_compression/emphasizing_discriminative_features_for_dataset_distillation_in_complex_scenario/)  
 
 ## 一句话总结
 提出EDF方法，通过Common Pattern Dropout（丢弃轨迹匹配中低损失的通用模式参数梯度）和Discriminative Area Enhancement（用Grad-CAM加权放大判别性区域的梯度），解决数据集蒸馏在复杂场景（ImageNet子集）上的性能退化问题，在ImageMeow/ImageYellow等数据集上仅用23%数据实现无损压缩。

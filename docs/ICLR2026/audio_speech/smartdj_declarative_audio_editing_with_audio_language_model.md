@@ -13,6 +13,9 @@ tags:
   - "原子编辑操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/smartdj_declarative_audio_editing_with_audio_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/smartdj_declarative_audio_editing_with_audio_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SmartDJ: Declarative Audio Editing with Audio Language Model
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [项目页](https://waves.seas.upenn.edu/projects/smartdj)  
 **代码**: 待确认  
 **领域**: 音频编辑 / 音频语言模型 / 扩散模型  
-**关键词**: 声明式编辑, 立体声音频, 音频语言模型, 潜在扩散, 原子编辑操作
+**关键词**: 声明式编辑, 立体声音频, 音频语言模型, 潜在扩散, 原子编辑操作  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/smartdj_declarative_audio_editing_with_audio_language_model/](https://papernotes.org/ICLR2026/audio_speech/smartdj_declarative_audio_editing_with_audio_language_model/)  
 
 ## 一句话总结
 SmartDJ 提出"声明式音频编辑"范式——用户只说想要的结果（如"把这段录音变成晴朗森林"），由音频语言模型（ALM）当规划器把高层指令拆成一串原子编辑步骤，再交给立体声潜在扩散模型（LDM）逐步执行，在感知质量、空间真实感和语义对齐上全面超过此前的音频编辑方法。

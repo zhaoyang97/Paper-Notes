@@ -13,6 +13,9 @@ tags:
   - "指令微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/atttok_marrying_attribute_tokens_with_generative_pre-trained_vision-language_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/atttok_marrying_attribute_tokens_with_generative_pre-trained_vision-language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AttTok: Marrying Attribute Tokens with Generative Pre-trained Vision-Language Models towards Medical Image Understanding
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 多模态大模型 / 医学影像理解  
 **关键词**: 医学 GPTv、属性 token、判别式表征、跨模态对齐、指令微调  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/atttok_marrying_attribute_tokens_with_generative_pre-trained_vision-language_mod/](https://papernotes.org/ICLR2026/multimodal_vlm/atttok_marrying_attribute_tokens_with_generative_pre-trained_vision-language_mod/)  
 
 ## 一句话总结
 针对医学多模态大模型把"轻度/重度 DR"等临床属性编码成几乎相同文本 token 而失去判别力的痛点，本文提出**属性 token（AttTok）**——给每个临床概念分配一个专属特殊 token，并配套构建多模态嵌入书、跨注意力适配器（ACC）与属性匹配损失（ACM），在生成式范式中显式注入判别式医学知识，在 5 个分类基准和 3 个 VQA 基准上稳定涨点。

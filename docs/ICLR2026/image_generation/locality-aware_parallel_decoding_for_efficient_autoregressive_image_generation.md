@@ -13,13 +13,17 @@ tags:
   - "高效推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/locality-aware_parallel_decoding_for_efficient_autoregressive_image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/locality-aware_parallel_decoding_for_efficient_autoregressive_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Locality-aware Parallel Decoding for Efficient Autoregressive Image Generation
 
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2507.01957](https://arxiv.org/abs/2507.01957)  
 **代码**: [GitHub](https://github.com/mit-han-lab/lpd)  
 **领域**: 自回归图像生成  
-**关键词**: 并行解码, 自回归建模, 空间局部性, 位置查询, 高效推理
+**关键词**: 并行解码, 自回归建模, 空间局部性, 位置查询, 高效推理  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/locality-aware_parallel_decoding_for_efficient_autoregressive_image_generation/](https://papernotes.org/ICLR2026/image_generation/locality-aware_parallel_decoding_for_efficient_autoregressive_image_generation/)  
 
 ## 一句话总结
 提出 Locality-aware Parallel Decoding (LPD)，通过灵活并行化自回归建模架构和局部性感知的生成顺序调度，将 256×256 图像的生成步数从 256 降至 20，实现至少 3.4× 的延迟降低。

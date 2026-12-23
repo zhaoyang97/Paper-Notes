@@ -13,13 +13,17 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/model_compression/apb_distributed_long_context/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/apb_distributed_long_context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # APB: Accelerating Distributed Long-Context Inference by Passing Compressed Context Blocks across GPUs
 
 **会议**: ACL 2025  
 **arXiv**: [2502.12085](https://arxiv.org/abs/2502.12085)  
 **代码**: [https://github.com/thunlp/APB](https://github.com/thunlp/APB)  
 **领域**: 模型压缩  
-**关键词**: long-context inference, sequence parallelism, KV cache compression, distributed inference, approximate attention
+**关键词**: long-context inference, sequence parallelism, KV cache compression, distributed inference, approximate attention  
+**网页版**: [https://papernotes.org/ACL2025/model_compression/apb_distributed_long_context/](https://papernotes.org/ACL2025/model_compression/apb_distributed_long_context/)  
 
 ## 一句话总结
 APB 提出了一种分布式长上下文推理框架，通过在序列并行框架中引入本地 KV cache 压缩和跨 GPU 传递压缩上下文块的机制，在不损失任务性能的前提下实现了相比 FlashAttn/RingAttn/StarAttn 分别高达 9.2x/4.2x/1.6x 的 prefill 加速。

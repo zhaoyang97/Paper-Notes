@@ -13,13 +13,17 @@ tags:
   - "CLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/diversity_over_uniformity_rethinking_representation_in_generated_image_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/diversity_over_uniformity_rethinking_representation_in_generated_image_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diversity over Uniformity: Rethinking Representation in Generated Image Detection
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.00717](https://arxiv.org/abs/2603.00717)  
 **代码**: [GitHub](https://github.com/Yanmou-Hui/DoU)  
 **领域**: 图像取证 / AI生成图像检测  
-**关键词**: 生成图像检测, 特征坍塌, 表征多样性, 信息瓶颈, CLIP
+**关键词**: 生成图像检测, 特征坍塌, 表征多样性, 信息瓶颈, CLIP  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/diversity_over_uniformity_rethinking_representation_in_generated_image_detection/](https://papernotes.org/CVPR2026/image_generation/diversity_over_uniformity_rethinking_representation_in_generated_image_detection/)  
 
 ## 一句话总结
 

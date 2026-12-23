@@ -13,13 +13,17 @@ tags:
   - "可见性推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/3d_reconstruction/surface-based_visibility-guided_uncertainty_for_continuous_active_3d_neural_reco/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_reconstruction/surface-based_visibility-guided_uncertainty_for_continuous_active_3d_neural_reco/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Surface-Based Visibility-Guided Uncertainty for Continuous Active 3D Neural Reconstruction
 
 **会议**: AAAI 2026  
 **arXiv**: [2405.02568](https://arxiv.org/abs/2405.02568)  
 **代码**: [https://github.com/hskAlena/Surface-Based-Visibility](https://github.com/hskAlena/Surface-Based-Visibility)  
 **领域**: 重建与渲染  
-**关键词**: 主动3D重建, 神经隐式表面, 不确定性估计, Next-Best View, 可见性推理
+**关键词**: 主动3D重建, 神经隐式表面, 不确定性估计, Next-Best View, 可见性推理  
+**网页版**: [https://papernotes.org/AAAI2026/3d_reconstruction/surface-based_visibility-guided_uncertainty_for_continuous_active_3d_neural_reco/](https://papernotes.org/AAAI2026/3d_reconstruction/surface-based_visibility-guided_uncertainty_for_continuous_active_3d_neural_reco/)  
 
 ## 一句话总结
 提出基于表面的可见性场(SBV)，通过SDF推导的表面置信度和体素网格更新机制在连续主动学习过程中准确估计不确定性的可见性，指导Next-Best View选择，在DTU/Blender/TanksAndTemples/BlendedMVS四个基准上图像渲染质量提升最高11.6%。

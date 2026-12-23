@@ -14,13 +14,17 @@ tags:
   - "LLM 级联"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/epistemic_uncertainty_quantification_to_improve_decisions_from_black-box_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/epistemic_uncertainty_quantification_to_improve_decisions_from_black-box_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Epistemic Uncertainty Quantification To Improve Decisions From Black-Box Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=JfiwaTxhI8](https://openreview.net/forum?id=JfiwaTxhI8)  
 **代码**: 待确认  
 **领域**: 学习理论 / 不确定性量化  
-**关键词**: 认知不确定性, 分组损失, 校准, 决策风险, LLM 级联
+**关键词**: 认知不确定性, 分组损失, 校准, 决策风险, LLM 级联  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/epistemic_uncertainty_quantification_to_improve_decisions_from_black-box_models/](https://papernotes.org/ICLR2026/learning_theory/epistemic_uncertainty_quantification_to_improve_decisions_from_black-box_models/)  
 
 ## 一句话总结
 本文提出一组**无分箱、渐近一致、样本高效**的估计器，用来量化黑盒模型校准之外残留的认知不确定性——分组损失（grouping loss）和逐样本超额决策风险，并用它审计 27 个开源 LLM 的置信度可靠性、构造按认知风险触发 deferral 的 LLM 级联，在更低成本下拿到更高准确率。

@@ -13,13 +13,17 @@ tags:
   - "BatchNorm正则化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/model_compression/dataset_distillation_via_the_wasserstein_metric/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/dataset_distillation_via_the_wasserstein_metric/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dataset Distillation via the Wasserstein Metric
 
 **会议**: ICCV 2025  
 **arXiv**: [2311.18531](https://arxiv.org/abs/2311.18531)  
 **代码**: [https://github.com/Liu-Hy/WMDD](https://github.com/Liu-Hy/WMDD)  
 **领域**: 数据集蒸馏 / 模型压缩  
-**关键词**: 数据集蒸馏, Wasserstein距离, 最优传输, 分布匹配, BatchNorm正则化
+**关键词**: 数据集蒸馏, Wasserstein距离, 最优传输, 分布匹配, BatchNorm正则化  
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/dataset_distillation_via_the_wasserstein_metric/](https://papernotes.org/ICCV2025/model_compression/dataset_distillation_via_the_wasserstein_metric/)  
 
 ## 一句话总结
 

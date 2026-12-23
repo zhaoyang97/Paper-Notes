@@ -13,13 +13,17 @@ tags:
   - "组合生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/model_compression/multi-object_sketch_animation_by_scene_decomposition_and_motion_planning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/multi-object_sketch_animation_by_scene_decomposition_and_motion_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Object Sketch Animation by Scene Decomposition and Motion Planning
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.19351](https://arxiv.org/abs/2503.19351)  
 **代码**: 无（计划开源）  
 **领域**: 扩散模型  
-**关键词**: 草图动画、多物体动画、LLM运动规划、Score Distillation Sampling、组合生成
+**关键词**: 草图动画、多物体动画、LLM运动规划、Score Distillation Sampling、组合生成  
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/multi-object_sketch_animation_by_scene_decomposition_and_motion_planning/](https://papernotes.org/ICCV2025/model_compression/multi-object_sketch_animation_by_scene_decomposition_and_motion_planning/)  
 
 ## 一句话总结
 

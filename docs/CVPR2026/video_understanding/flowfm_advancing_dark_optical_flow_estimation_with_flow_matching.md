@@ -13,13 +13,17 @@ tags:
   - "噪声鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/flowfm_advancing_dark_optical_flow_estimation_with_flow_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/flowfm_advancing_dark_optical_flow_estimation_with_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowFM: Advancing Dark Optical Flow Estimation with Flow Matching
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zuo_FlowFM_Advancing_Dark_Optical_Flow_Estimation_with_Flow_Matching_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 视频理解 / 光流估计  
-**关键词**: 暗光光流估计, 流匹配, 傅里叶去噪, 一步去噪, 噪声鲁棒性
+**关键词**: 暗光光流估计, 流匹配, 傅里叶去噪, 一步去噪, 噪声鲁棒性  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/flowfm_advancing_dark_optical_flow_estimation_with_flow_matching/](https://papernotes.org/CVPR2026/video_understanding/flowfm_advancing_dark_optical_flow_estimation_with_flow_matching/)  
 
 ## 一句话总结
 FlowFM 把"流匹配（flow matching）"第一次引入暗光光流估计（DOFE），用显式流场回归把"噪声→光流"建模成一条可一步走完的传输路径，再配上一个在频域增强幅度、锚定相位的傅里叶去噪解码器 IFDD，在 FCDN / VBOF 两个暗光基准上把 EPE 大幅刷低（VBOF 比次优方法降 35%），且推理只需一步、速度反而最快。

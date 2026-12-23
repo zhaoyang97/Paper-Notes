@@ -12,13 +12,17 @@ tags:
   - "课程学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/dont_just_fine-tune_the_agent_tune_the_environment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/dont_just_fine-tune_the_agent_tune_the_environment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Don't Just Fine-tune the Agent, Tune the Environment
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.10197](https://arxiv.org/abs/2510.10197)  
 **代码**: [https://github.com/inclusionAI/AWorld-RL/tree/main/EnvTuning](https://github.com/inclusionAI/AWorld-RL/tree/main/EnvTuning)  
 **领域**: 强化学习 / LLM Agent  
-**关键词**: Environment Tuning, LLM Agent, 多轮工具使用, 课程学习, 强化学习
+**关键词**: Environment Tuning, LLM Agent, 多轮工具使用, 课程学习, 强化学习  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/dont_just_fine-tune_the_agent_tune_the_environment/](https://papernotes.org/ICLR2026/reinforcement_learning/dont_just_fine-tune_the_agent_tune_the_environment/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "人体感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/human_understanding/sapiens_foundation_for_human_vision_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/sapiens_foundation_for_human_vision_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sapiens: Foundation for Human Vision Models
 
 **会议**: ECCV 2024  
 **arXiv**: [2408.12569](https://arxiv.org/abs/2408.12569)  
 **代码**: [https://github.com/facebookresearch/sapiens](https://github.com/facebookresearch/sapiens)  
 **领域**: 人体理解  
-**关键词**: 人体视觉基础模型, 自监督预训练, Vision Transformer, 高分辨率推理, 人体感知
+**关键词**: 人体视觉基础模型, 自监督预训练, Vision Transformer, 高分辨率推理, 人体感知  
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/sapiens_foundation_for_human_vision_models/](https://papernotes.org/ECCV2024/human_understanding/sapiens_foundation_for_human_vision_models/)  
 
 ## 一句话总结
 Sapiens 提出了一个以人为中心的视觉基础模型家族（0.3B-2B参数），通过在3亿张人体图像上进行 MAE 自监督预训练，原生支持1K高分辨率推理，在2D姿态估计、身体部位分割、深度估计和表面法线预测四个人体视觉任务上全面超越现有SOTA。

@@ -14,13 +14,17 @@ tags:
   - "RLHF"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_alignment/ask_a_strong_llm_judge_when_your_reward_model_is_uncertain/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/ask_a_strong_llm_judge_when_your_reward_model_is_uncertain/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ask a Strong LLM Judge when Your Reward Model is Uncertain
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20369](https://arxiv.org/abs/2510.20369)  
 **代码**: [GitHub](https://github.com/zhenghaoxu-gatech/uncertainty-router)  
 **领域**: 对齐RLHF  
-**关键词**: 奖励模型, LLM-as-judge, 不确定性量化, SNGP, 路由, RLHF
+**关键词**: 奖励模型, LLM-as-judge, 不确定性量化, SNGP, 路由, RLHF  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/ask_a_strong_llm_judge_when_your_reward_model_is_uncertain/](https://papernotes.org/NeurIPS2025/llm_alignment/ask_a_strong_llm_judge_when_your_reward_model_is_uncertain/)  
 
 ## 一句话总结
 提出基于不确定性的路由框架，用SNGP对pairwise reward model做不确定性量化，将高认知不确定性的样本路由到强LLM judge（DeepSeek-R1），在仅调用9.2%~42.5% judge的成本下显著超越随机路由的准确率，且有效改善下游在线RLHF对齐效果。

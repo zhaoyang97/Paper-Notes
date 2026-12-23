@@ -13,13 +13,17 @@ tags:
   - "顺序无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/object_detection/retain_and_adapt_auto-balanced_model_editing_for_open-vocabulary_object_detectio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/retain_and_adapt_auto-balanced_model_editing_for_open-vocabulary_object_detectio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retain and Adapt: Auto-Balanced Model Editing for Open-Vocabulary Object Detection under Domain Shifts
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4fOGZWupMM](https://openreview.net/forum?id=4fOGZWupMM)  
 **代码**: 项目页（论文提及，待确认）  
 **领域**: 开放词表目标检测 / 模型编辑 / 持续学习  
-**关键词**: 开放词表检测, 模型编辑, 跨域小样本, 自平衡, 顺序无关
+**关键词**: 开放词表检测, 模型编辑, 跨域小样本, 自平衡, 顺序无关  
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/retain_and_adapt_auto-balanced_model_editing_for_open-vocabulary_object_detectio/](https://papernotes.org/ICLR2026/object_detection/retain_and_adapt_auto-balanced_model_editing_for_open-vocabulary_object_detectio/)  
 
 ## 一句话总结
 把「模型编辑」第一次引入开放词表目标检测（OVOD），只微调 FFN 输出投影层并存下紧凑的 KV 协方差统计量，再用一个数据自适应的对角矩阵 $\Gamma$ 替代手调超参 $\lambda$，从而在「保住预训练能力」和「适应新域」之间自动找平衡——在 19 个跨域小样本任务上把新任务适配率（AGR）做到约 95–99%、同时保留约 94–98% 的 COCO 原始能力，且任务可任意顺序增删、无需重训。

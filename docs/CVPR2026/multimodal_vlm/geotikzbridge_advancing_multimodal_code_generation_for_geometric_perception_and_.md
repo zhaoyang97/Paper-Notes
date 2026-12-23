@@ -13,13 +13,17 @@ tags:
   - "图像到代码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/geotikzbridge_advancing_multimodal_code_generation_for_geometric_perception_and_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/geotikzbridge_advancing_multimodal_code_generation_for_geometric_perception_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoTikzBridge: Advancing Multimodal Code Generation for Geometric Perception and Reasoning
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.22687](https://arxiv.org/abs/2603.22687)  
 **代码**: 有（公开）  
 **领域**: 代码智能  
-**关键词**: 几何感知、TikZ代码生成、多模态推理、辅助线生成、图像到代码
+**关键词**: 几何感知、TikZ代码生成、多模态推理、辅助线生成、图像到代码  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/geotikzbridge_advancing_multimodal_code_generation_for_geometric_perception_and_/](https://papernotes.org/CVPR2026/multimodal_vlm/geotikzbridge_advancing_multimodal_code_generation_for_geometric_perception_and_/)  
 
 ## 一句话总结
 GeoTikzBridge 通过构建最大的 2.5M 图像-TikZ 代码数据集和首个辅助线指令数据集，训练出能精准重建几何图形的代码生成模型，并可作为即插即用模块增强任意 MLLM/LLM 的几何推理能力。

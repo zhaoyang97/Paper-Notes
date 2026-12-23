@@ -13,13 +13,17 @@ tags:
   - "轻量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/omnizip_learning_a_unified_and_lightweight_lossless_compressor_for_multi-modal_d/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/omnizip_learning_a_unified_and_lightweight_lossless_compressor_for_multi-modal_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniZip: Learning a Unified and Lightweight Lossless Compressor for Multi-Modal Data
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_OmniZip_Learning_a_Unified_and_Lightweight_Lossless_Compressor_for_Multi-Modal_CVPR_2026_paper.html)  
 **代码**: https://github.com/adminasmi/OmniZip-CVPR2026  
 **领域**: 多模态VLM / 无损压缩  
-**关键词**: 无损压缩, 多模态, RWKV, 混合专家(MoE), 轻量化
+**关键词**: 无损压缩, 多模态, RWKV, 混合专家(MoE), 轻量化  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/omnizip_learning_a_unified_and_lightweight_lossless_compressor_for_multi-modal_d/](https://papernotes.org/CVPR2026/vlm_efficiency/omnizip_learning_a_unified_and_lightweight_lossless_compressor_for_multi-modal_d/)  
 
 ## 一句话总结
 OmniZip 用一个仅几 M~百 M 参数的 RWKV 骨干，配上"模态统一分词 + 模态路由 MoE"，做到一个模型无损压缩图像/文本/语音/触觉/基因/数据库七种模态，比 gzip 高 42%~62% 压缩率，还能在 MacBook CPU、iPhone NPU 上跑到约 1MB/s 的近实时速度。

@@ -14,13 +14,17 @@ tags:
   - "DiT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/when_to_lock_attention_training-free_kv_control_in_video_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/when_to_lock_attention_training-free_kv_control_in_video_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When to Lock Attention: Training-Free KV Control in Video Diffusion
 
 **会议**: CVPR2025  
 **arXiv**: [2603.09657](https://arxiv.org/abs/2603.09657)  
 **代码**: 待确认  
 **领域**: 视频生成  
-**关键词**: video editing, KV cache, training-free, diffusion hallucination detection, classifier-free guidance, DiT
+**关键词**: video editing, KV cache, training-free, diffusion hallucination detection, classifier-free guidance, DiT  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/when_to_lock_attention_training-free_kv_control_in_video_diffusion/](https://papernotes.org/CVPR2025/video_generation/when_to_lock_attention_training-free_kv_control_in_video_diffusion/)  
 
 ## 一句话总结
 提出 KV-Lock，一种基于扩散幻觉检测的免训练视频编辑框架，通过动态调度 KV 缓存融合比例和 CFG 引导尺度，在保持背景一致性的同时增强前景生成质量。

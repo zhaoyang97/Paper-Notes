@@ -13,13 +13,17 @@ tags:
   - "视频问答"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/video_understanding/videolucy_deep_memory_backtracking_for_long_video_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/videolucy_deep_memory_backtracking_for_long_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoLucy: Deep Memory Backtracking for Long Video Understanding
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.12422](https://arxiv.org/abs/2510.12422)  
 **代码**: [https://videolucy.github.io](https://videolucy.github.io)  
 **领域**: 视频理解  
-**关键词**: 长视频理解, 层次化记忆, Agent系统, 记忆回溯, 视频问答
+**关键词**: 长视频理解, 层次化记忆, Agent系统, 记忆回溯, 视频问答  
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/videolucy_deep_memory_backtracking_for_long_video_understanding/](https://papernotes.org/NeurIPS2025/video_understanding/videolucy_deep_memory_backtracking_for_long_video_understanding/)  
 
 ## 一句话总结
 

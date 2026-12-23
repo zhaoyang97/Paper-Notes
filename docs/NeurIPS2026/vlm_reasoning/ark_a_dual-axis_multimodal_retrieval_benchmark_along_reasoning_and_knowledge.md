@@ -13,6 +13,9 @@ tags:
   - "检索增强生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/vlm_reasoning/ark_a_dual-axis_multimodal_retrieval_benchmark_along_reasoning_and_knowledge/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/ark_a_dual-axis_multimodal_retrieval_benchmark_along_reasoning_and_knowledge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARK: A Dual-Axis Multimodal Retrieval Benchmark along Reasoning and Knowledge
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=3BQmlx6S58](https://openreview.net/forum?id=3BQmlx6S58)  
 **代码**: [https://huggingface.co/datasets/XLearning-SCU/ARK-Bench](https://huggingface.co/datasets/XLearning-SCU/ARK-Bench)  
 **领域**: VLM Reasoning  
-**关键词**: 多模态检索, 知识与推理双轴基准, 视觉推理, 困难负样本, 检索增强生成
+**关键词**: 多模态检索, 知识与推理双轴基准, 视觉推理, 困难负样本, 检索增强生成  
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/ark_a_dual-axis_multimodal_retrieval_benchmark_along_reasoning_and_knowledge/](https://papernotes.org/NeurIPS2026/vlm_reasoning/ark_a_dual-axis_multimodal_retrieval_benchmark_along_reasoning_and_knowledge/)  
 
 ## 一句话总结
 提出了首个显式解耦知识维度与推理维度的多模态检索基准 ARK，涵盖 5 大学科领域、17 个子类、16 种异质视觉格式与 6 种推理技能，揭示了当前检索系统在细粒度视觉与空间推理上的严重性能瓶颈。

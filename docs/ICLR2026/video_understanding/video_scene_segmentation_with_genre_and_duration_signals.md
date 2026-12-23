@@ -13,13 +13,17 @@ tags:
   - "长视频理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/video_scene_segmentation_with_genre_and_duration_signals/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/video_scene_segmentation_with_genre_and_duration_signals/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video Scene Segmentation with Genre and Duration Signals
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=c8r3lzyVTS](https://openreview.net/forum?id=c8r3lzyVTS)  
 **代码**: 无  
 **领域**: 视频理解  
-**关键词**: 视频场景分割, 自监督学习, 类型先验, 镜头时长, 长视频理解
+**关键词**: 视频场景分割, 自监督学习, 类型先验, 镜头时长, 长视频理解  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/video_scene_segmentation_with_genre_and_duration_signals/](https://papernotes.org/ICLR2026/video_understanding/video_scene_segmentation_with_genre_and_duration_signals/)  
 
 ## 一句话总结
 这篇论文把电影制作端的"题材类型约定"和"镜头时长规律"两类元数据引入视频场景分割：用 IMDb 的文字类型定义作为语义先验来增强镜头表示、用偏好短镜头的时长加权采样生成更多样的伪边界、再在推理时把长镜头切片，最终在 MovieNet-SSeg / BBC 上刷到 SOTA，并发布了带场景边界标注的 MovieChat-SSeg 基准。

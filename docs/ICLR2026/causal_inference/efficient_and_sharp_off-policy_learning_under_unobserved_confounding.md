@@ -13,6 +13,9 @@ tags:
   - "鲁棒策略学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/efficient_and_sharp_off-policy_learning_under_unobserved_confounding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/efficient_and_sharp_off-policy_learning_under_unobserved_confounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient and Sharp Off-Policy Learning under Unobserved Confounding
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/konstantinhess/Efficient_sharp_policy_learning](https://github.com/konstantinhess/Efficient_sharp_policy_learning)  
 **领域**: 因果推断 / 离线策略学习 / 敏感性分析  
 **关键词**: 未观测混淆, 边际敏感性模型(MSM), 半参数效率, 锐界(sharp bound), 鲁棒策略学习  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/efficient_and_sharp_off-policy_learning_under_unobserved_confounding/](https://papernotes.org/ICLR2026/causal_inference/efficient_and_sharp_off-policy_learning_under_unobserved_confounding/)  
 
 ## 一句话总结
 本文为"存在未观测混淆"的个性化离线策略学习推导了价值函数锐界的**闭式表达 + 半参数有效估计量**，把原本不稳定的 minimax 优化化简为一次普通最小化，并证明最小化该估计量即可得到最优的混淆鲁棒策略。

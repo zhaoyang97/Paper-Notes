@@ -13,6 +13,9 @@ tags:
   - "验证机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/mle-smith_scaling_mle_tasks_with_automated_multi-agent_pipeline/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/mle-smith_scaling_mle_tasks_with_automated_multi-agent_pipeline/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MLE-Smith: Scaling MLE Tasks with Automated Multi-agent Pipeline
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 评测 / Agent 基准  
 **关键词**: MLE Agent, 自动任务生成, 多智能体流水线, 基准构建, 验证机制  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/mle-smith_scaling_mle_tasks_with_automated_multi-agent_pipeline/](https://papernotes.org/ICLR2026/llm_evaluation/mle-smith_scaling_mle_tasks_with_automated_multi-agent_pipeline/)  
 
 ## 一句话总结
 MLE-Smith 用「生成—验证—执行」三段式多智能体流水线，把原始数据集自动转化为竞赛风格的机器学习工程（MLE）任务，无需人工就能规模化产出 606 个高质量、可执行、可区分模型能力的基准任务。

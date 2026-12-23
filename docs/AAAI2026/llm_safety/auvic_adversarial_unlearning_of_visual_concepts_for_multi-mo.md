@@ -13,6 +13,9 @@ tags:
   - "隐私保护"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/auvic_adversarial_unlearning_of_visual_concepts_for_multi-mo/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/auvic_adversarial_unlearning_of_visual_concepts_for_multi-mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AUVIC: Adversarial Unlearning of Visual Concepts for Multi-modal Large Language Models
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 有（arXiv页面标注有代码链接）  
 **领域**: AI安全 / 多模态VLM / 机器遗忘  
 **关键词**: 机器遗忘, 对抗扰动, 多模态大模型, 视觉概念遗忘, 隐私保护  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/auvic_adversarial_unlearning_of_visual_concepts_for_multi-mo/](https://papernotes.org/AAAI2026/llm_safety/auvic_adversarial_unlearning_of_visual_concepts_for_multi-mo/)  
 
 ## 一句话总结
 

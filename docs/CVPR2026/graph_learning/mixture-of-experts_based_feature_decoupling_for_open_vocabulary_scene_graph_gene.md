@@ -13,13 +13,17 @@ tags:
   - "视觉-语义对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/graph_learning/mixture-of-experts_based_feature_decoupling_for_open_vocabulary_scene_graph_gene/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/graph_learning/mixture-of-experts_based_feature_decoupling_for_open_vocabulary_scene_graph_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mixture-of-Experts based Feature Decoupling for Open Vocabulary Scene Graph Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Mixture-of-Experts_based_Feature_Decoupling_for_Open_Vocabulary_Scene_Graph_Generation_CVPR_2026_paper.html)  
 **代码**: 未公开  
 **领域**: 图学习 / 场景图生成  
-**关键词**: 开放词表场景图、混合专家、特征解耦、跨注意力、视觉-语义对齐
+**关键词**: 开放词表场景图、混合专家、特征解耦、跨注意力、视觉-语义对齐  
+**网页版**: [https://papernotes.org/CVPR2026/graph_learning/mixture-of-experts_based_feature_decoupling_for_open_vocabulary_scene_graph_gene/](https://papernotes.org/CVPR2026/graph_learning/mixture-of-experts_based_feature_decoupling_for_open_vocabulary_scene_graph_gene/)  
 
 ## 一句话总结
 针对开放词表场景图生成（OVSGG）里"只套用现成 VLM 特征、缺乏判别性属性、物体与关系语义割裂"的痛点，本文提出 MoE-FD：用混合专家自适应地把物体/关系特征解耦成形状、纹理、空间等子属性，再用迭代跨注意力让节点与边互相精炼，最终在 Visual Genome 全开放词表设定下把新类 R@100 大幅刷高（OvD+R 新关系 R@20 比 ACC 高 4.24%）。

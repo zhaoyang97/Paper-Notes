@@ -13,13 +13,17 @@ tags:
   - "无训练推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/hallucination/look_carefully_adaptive_visual_reinforcements_in_multimodal_large_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/look_carefully_adaptive_visual_reinforcements_in_multimodal_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Look Carefully: Adaptive Visual Reinforcements in Multimodal Large Language Models for Hallucination Mitigation
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.24041](https://arxiv.org/abs/2602.24041)  
 **代码**: 暂未公开  
 **领域**: 幻觉检测  
-**关键词**: MLLM幻觉缓解, 视觉增强, 最优传输, token精简, 无训练推理
+**关键词**: MLLM幻觉缓解, 视觉增强, 最优传输, token精简, 无训练推理  
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/look_carefully_adaptive_visual_reinforcements_in_multimodal_large_language_model/](https://papernotes.org/ICLR2026/hallucination/look_carefully_adaptive_visual_reinforcements_in_multimodal_large_language_model/)  
 
 ## 一句话总结
 提出 AIR（Adaptive vIsual Reinforcement）框架，通过原型距离的 token 精简 + 最优传输引导的 patch 选择性增强，在推理时无训练地减少 MLLM 幻觉（LLaVA-1.5-7B CHAIR_S: 22→18.4，POPE 准确率 +5.3%），同时保持多模态通用能力。

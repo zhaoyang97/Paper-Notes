@@ -13,13 +13,17 @@ tags:
   - "点云分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_understanding/scope_scene-contextualized_incremental_few-shot_3d_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/scope_scene-contextualized_incremental_few-shot_3d_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCOPE: Scene-Contextualized Incremental Few-Shot 3D Segmentation
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.06572](https://arxiv.org/abs/2603.06572)  
 **代码**: [GitHub](https://github.com/thengane/SCOPE)  
 **领域**: 3D表示与场景理解  
-**关键词**: 增量小样本学习, 3D语义分割, 原型网络, 背景挖掘, 点云
+**关键词**: 增量小样本学习, 3D语义分割, 原型网络, 背景挖掘, 点云  
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/scope_scene-contextualized_incremental_few-shot_3d_segmentation/](https://papernotes.org/CVPR2025/3d_understanding/scope_scene-contextualized_incremental_few-shot_3d_segmentation/)  
 
 ## 一句话总结
 SCOPE 提出一个即插即用的背景引导原型富化框架，在基类训练后用类无关分割模型从背景区域挖掘伪实例建立 Instance Prototype Bank (IPB)，当新类别以少样本方式出现时，通过 Contextual Prototype Retrieval (CPR) 和 Attention-Based Prototype Enrichment (APE) 融合背景原型与少样本原型，在 ScanNet/S3DIS 上新类 IoU 提升最高 6.98%。

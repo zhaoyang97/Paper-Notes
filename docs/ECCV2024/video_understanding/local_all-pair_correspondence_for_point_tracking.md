@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/video_understanding/local_all-pair_correspondence_for_point_tracking/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/local_all-pair_correspondence_for_point_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Local All-Pair Correspondence for Point Tracking
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.15420](https://arxiv.org/abs/2407.15420)  
 **代码**: [https://github.com/KU-CVLAB/LocoTrack](https://github.com/KU-CVLAB/LocoTrack)  
 **领域**: 视频理解 / 点跟踪  
-**关键词**: 点跟踪, 4D相关性, 全对应匹配, TAP-Vid, 高效Transformer
+**关键词**: 点跟踪, 4D相关性, 全对应匹配, TAP-Vid, 高效Transformer  
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/local_all-pair_correspondence_for_point_tracking/](https://papernotes.org/ECCV2024/video_understanding/local_all-pair_correspondence_for_point_tracking/)  
 
 ## 一句话总结
 本文提出LocoTrack，通过局部4D相关性体（local 4D correlation）实现视频中任意点的全对应匹配，结合轻量级相关性编码器和长度可泛化的Transformer，在所有TAP-Vid基准测试上达到最高精度，同时比SOTA方法快近6倍。

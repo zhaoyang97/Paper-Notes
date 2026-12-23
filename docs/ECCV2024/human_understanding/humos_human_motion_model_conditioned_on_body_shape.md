@@ -13,13 +13,17 @@ tags:
   - "运动重定向"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/human_understanding/humos_human_motion_model_conditioned_on_body_shape/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/humos_human_motion_model_conditioned_on_body_shape/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HUMOS: Human Motion Model Conditioned on Body Shape
 
 **会议**: ECCV 2024  
 **arXiv**: [2409.03944](https://arxiv.org/abs/2409.03944)  
 **代码**: [GitHub](https://github.com/CarstenEpic/humos)  
 **领域**: 人体理解  
-**关键词**: 人体运动生成, 体型条件化, 循环一致性, 动态稳定性, 运动重定向
+**关键词**: 人体运动生成, 体型条件化, 循环一致性, 动态稳定性, 运动重定向  
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/humos_human_motion_model_conditioned_on_body_shape/](https://papernotes.org/ECCV2024/human_understanding/humos_human_motion_model_conditioned_on_body_shape/)  
 
 ## 一句话总结
 

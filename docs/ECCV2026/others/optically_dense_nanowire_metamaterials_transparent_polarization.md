@@ -12,13 +12,17 @@ tags:
   - "米氏散射"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 光密纳米线超材料：多重散射下的偏振保持
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.29019](https://arxiv.org/abs/2606.29019)  
 **代码**: 无  
 **领域**: 计算光学 / 物理光学  
-**关键词**: 各向异性散射, 纳米线超材料, 偏振保持, 多重散射, 米氏散射
+**关键词**: 各向异性散射, 纳米线超材料, 偏振保持, 多重散射, 米氏散射  
+**网页版**: [https://papernotes.org/ECCV2026/](https://papernotes.org/ECCV2026/)  
 
 ## 一句话总结
 本文通过实验发现，由定向排列聚合物纳米线构成的各向异性超材料在光学稠密（多重散射）条件下仍然能够保持输入线偏振的偏振态，并利用柱面米氏散射矩阵的对角化性质揭示了「偏振不旋转」的物理机制：对于圆柱散射体，平行与垂直电场分量在散射过程中独立保持相位关系，当两种偏振的散射截面相等时输出偏振精确跟踪输入偏振。

@@ -13,13 +13,17 @@ tags:
   - "Tool Use"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/lits_a_modular_framework_for_llm_tree_search/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/lits_a_modular_framework_for_llm_tree_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiTS: A Modular Framework for LLM Tree Search
 
 **会议**: ACL 2026  
 **arXiv**: [2603.00631](https://arxiv.org/abs/2603.00631)  
 **代码**: https://github.com/xinzhel/lits-llm  
 **领域**: LLM Agent / Tree Search / 推理框架  
-**关键词**: LLM Tree Search, MCTS, BFS, Agent Framework, Tool Use
+**关键词**: LLM Tree Search, MCTS, BFS, Agent Framework, Tool Use  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/lits_a_modular_framework_for_llm_tree_search/](https://papernotes.org/ACL2026/llm_agent/lits_a_modular_framework_for_llm_tree_search/)  
 
 ## 一句话总结
 LiTS 把 LLM tree search 拆成 Policy、Transition、RewardModel 和统一数据结构，用 decorator registry 让同一套搜索算法、组件和任务逻辑可以在数学推理、环境规划和工具调用之间组合复用，并通过实验指出开放文本动作空间中的 policy diversity 是树搜索瓶颈。

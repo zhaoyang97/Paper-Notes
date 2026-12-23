@@ -13,13 +13,17 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/drift-resilient_temporal_priors_for_visual_tracking/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/drift-resilient_temporal_priors_for_visual_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Drift-Resilient Temporal Priors for Visual Tracking
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.02654](https://arxiv.org/abs/2604.02654)  
 **代码**: [GitHub](https://github.com/NorahGreen/DTPTrack)  
 **领域**: Object Detection / Visual Tracking  
-**关键词**: 视觉跟踪, 模型漂移, 时序建模, Transformer, 即插即用
+**关键词**: 视觉跟踪, 模型漂移, 时序建模, Transformer, 即插即用  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/drift-resilient_temporal_priors_for_visual_tracking/](https://papernotes.org/CVPR2026/video_understanding/drift-resilient_temporal_priors_for_visual_tracking/)  
 
 ## 一句话总结
 

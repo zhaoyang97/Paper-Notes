@@ -13,13 +13,17 @@ tags:
   - "因果推断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/causal_inference/learning_subgroups_with_maximum_treatment_effects_without_causal_heuristics/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/causal_inference/learning_subgroups_with_maximum_treatment_effects_without_causal_heuristics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Subgroups with Maximum Treatment Effects without Causal Heuristics
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.20189](https://arxiv.org/abs/2511.20189)  
 **代码**: [https://github.com/ylincen/causal-subgroup](https://github.com/ylincen/causal-subgroup)  
 **领域**: 因果推理 / 子群发现  
-**关键词**: 处理效应, 子群发现, CART, 分区模型, 因果推断
+**关键词**: 处理效应, 子群发现, CART, 分区模型, 因果推断  
+**网页版**: [https://papernotes.org/AAAI2026/causal_inference/learning_subgroups_with_maximum_treatment_effects_without_causal_heuristics/](https://papernotes.org/AAAI2026/causal_inference/learning_subgroups_with_maximum_treatment_effects_without_causal_heuristics/)  
 
 ## 一句话总结
 在 SCM 框架下证明最大处理效应子群必须具有同质点效应（定理1），在分区模型假设下证明最优子群发现可化简为标准监督学习（定理2），用 CART+Gini 指数即可实现——在 77 个 ACIC-2016 半合成数据集上均值处理效应 10.54（vs 次优 7.84），51.9% 排名第一。

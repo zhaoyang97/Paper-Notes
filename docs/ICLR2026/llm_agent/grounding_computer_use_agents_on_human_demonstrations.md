@@ -14,6 +14,9 @@ tags:
   - "数据效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/grounding_computer_use_agents_on_human_demonstrations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/grounding_computer_use_agents_on_human_demonstrations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grounding Computer Use Agents on Human Demonstrations
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码 / 数据**: [https://groundcua.github.io](https://groundcua.github.io)（承诺开源数据集与模型）  
 **领域**: 计算机使用智能体 / GUI 接地 (Computer-Use Agents, GUI Grounding)  
 **关键词**: desktop grounding, computer-use agent, 人类示范, 视觉语言模型, SFT+RL, 数据效率  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/grounding_computer_use_agents_on_human_demonstrations/](https://papernotes.org/ICLR2026/llm_agent/grounding_computer_use_agents_on_human_demonstrations/)  
 
 ## 一句话总结
 用专家人类示范构建迄今最大的桌面 GUI 接地数据集 GROUNDCUA（87 应用、5.6 万截图、356 万人工标注元素），仅用十分之一的训练数据就把 GROUNDNEXT 系列模型在五个接地基准上训到 SOTA，证明"高质量密集监督"比"堆数据量"更能驱动可靠的桌面接地。

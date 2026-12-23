@@ -13,13 +13,17 @@ tags:
   - "Dirichlet分布"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/unem_unrolled_generalized_em_for_transductive_few-shot_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/unem_unrolled_generalized_em_for_transductive_few-shot_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UNEM: UNrolled Generalized EM for Transductive Few-Shot Learning
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.16739](https://arxiv.org/abs/2412.16739)  
 **代码**: [https://github.com/ZhouLong0/UNEM-Transductive](https://github.com/ZhouLong0/UNEM-Transductive)  
 **领域**: 多模态VLM  
-**关键词**: 转导式少样本学习, EM算法展开, 超参数学习, CLIP, Dirichlet分布
+**关键词**: 转导式少样本学习, EM算法展开, 超参数学习, CLIP, Dirichlet分布  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/unem_unrolled_generalized_em_for_transductive_few-shot_learning/](https://papernotes.org/CVPR2025/multimodal_vlm/unem_unrolled_generalized_em_for_transductive_few-shot_learning/)  
 
 ## 一句话总结
 提出UNEM，将广义EM（GEM）算法的每次迭代展开为神经网络的一层，通过端到端学习自动优化**类平衡超参数λ**和**温度缩放T**，在11个细粒度数据集上实现vision-language设置下平均77.8%的准确率（vs. EM-Dirichlet的73.6%），vision-only设置下提升最高达10%。

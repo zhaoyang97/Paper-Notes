@@ -13,13 +13,17 @@ tags:
   - "全流水线自动化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_agent/automl-agent_a_multi-agent_llm_framework_for_full-pipeline_automl/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_agent/automl-agent_a_multi-agent_llm_framework_for_full-pipeline_automl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoML-Agent: A Multi-Agent LLM Framework for Full-Pipeline AutoML
 
 **会议**: ICML 2025  
 **arXiv**: [2410.02958](https://arxiv.org/abs/2410.02958)  
 **代码**: [https://deepauto-ai.github.io/automl-agent](https://deepauto-ai.github.io/automl-agent)  
 **领域**: LLM Agent  
-**关键词**: AutoML, 多智能体框架, LLM Agent, 检索增强规划, 全流水线自动化
+**关键词**: AutoML, 多智能体框架, LLM Agent, 检索增强规划, 全流水线自动化  
+**网页版**: [https://papernotes.org/ICML2025/llm_agent/automl-agent_a_multi-agent_llm_framework_for_full-pipeline_automl/](https://papernotes.org/ICML2025/llm_agent/automl-agent_a_multi-agent_llm_framework_for_full-pipeline_automl/)  
 
 ## 一句话总结
 

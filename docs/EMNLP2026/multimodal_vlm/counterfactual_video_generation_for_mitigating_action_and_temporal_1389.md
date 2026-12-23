@@ -13,13 +13,17 @@ tags:
   - "直接偏好优化 (DPO)"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/multimodal_vlm/counterfactual_video_generation_for_mitigating_action_and_temporal_1389/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/counterfactual_video_generation_for_mitigating_action_and_temporal_1389/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CounterVid: Counterfactual Video Generation for Mitigating Action and Temporal Hallucinations in Video-Language Models
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1389/)  
 **代码**: [https://aimagelab.github.io/CounterVid](https://aimagelab.github.io/CounterVid)  
 **领域**: 多模态大模型  
-**关键词**: 视频语言大模型、视频幻觉、反事实生成、偏好对齐、直接偏好优化 (DPO)
+**关键词**: 视频语言大模型、视频幻觉、反事实生成、偏好对齐、直接偏好优化 (DPO)  
+**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/counterfactual_video_generation_for_mitigating_action_and_temporal_1389/](https://papernotes.org/EMNLP2026/multimodal_vlm/counterfactual_video_generation_for_mitigating_action_and_temporal_1389/)  
 
 ## 一句话总结
 针对视频语言大模型在动作识别与时序推理中过度依赖语言先验导致的动态幻觉问题，本文提出了通过语言规划与扩散模型生成保持背景一致但动作轨迹相异的反事实视频管线 CounterVid，并结合文本与视觉双向偏好构建统一的 MixDPO 对齐框架，在消除幻觉的同时大幅提升细粒度时序感知能力。

@@ -15,13 +15,17 @@ tags:
   - "The Well benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/physics/towards_a_foundation_model_for_partial_differential_equations_across_physics_dom/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/physics/towards_a_foundation_model_for_partial_differential_equations_across_physics_dom/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards a Foundation Model for Partial Differential Equations Across Physics Domains
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.21861](https://arxiv.org/abs/2511.21861)  
 **代码**: 无  
 **领域**: 科学计算  
-**关键词**: PDE, foundation model, neural operator, Mamba, FNO, multi-physics, The Well benchmark
+**关键词**: PDE, foundation model, neural operator, Mamba, FNO, multi-physics, The Well benchmark  
+**网页版**: [https://papernotes.org/AAAI2026/physics/towards_a_foundation_model_for_partial_differential_equations_across_physics_dom/](https://papernotes.org/AAAI2026/physics/towards_a_foundation_model_for_partial_differential_equations_across_physics_dom/)  
 
 ## 一句话总结
 提出 PDE-FM，一个结合空间-频谱双模态 tokenization、FiLM 物理调制和 Mamba 状态空间 backbone 的模块化 PDE foundation model，在 The Well 基准 12 个异构物理域数据集上平均降低 VRMSE 46%。

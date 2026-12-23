@@ -13,13 +13,17 @@ tags:
   - "跨层依赖"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/boa_attention-aware_post-training_quantization_without_backpropagation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/boa_attention-aware_post-training_quantization_without_backpropagation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BoA: Attention-aware Post-training Quantization without Backpropagation
 
 **会议**: ICML 2025  
 **arXiv**: [2406.13474](https://arxiv.org/abs/2406.13474)  
 **代码**: [https://github.com/SamsungLabs/BoA](https://github.com/SamsungLabs/BoA)  
 **领域**: 模型压缩  
-**关键词**: 训练后量化, 注意力感知, Hessian优化, LLM量化, 跨层依赖
+**关键词**: 训练后量化, 注意力感知, Hessian优化, LLM量化, 跨层依赖  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/boa_attention-aware_post-training_quantization_without_backpropagation/](https://papernotes.org/ICML2025/model_compression/boa_attention-aware_post-training_quantization_without_backpropagation/)  
 
 ## 一句话总结
 提出 BoA——首个在训练后量化中考虑跨层依赖性的无反向传播算法，通过构建注意力感知 Hessian 矩阵捕捉注意力模块内的层间交互，在低位宽（INT2）下显著超越现有 PTQ 方法。

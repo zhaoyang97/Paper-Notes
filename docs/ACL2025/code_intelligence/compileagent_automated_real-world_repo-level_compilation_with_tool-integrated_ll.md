@@ -13,13 +13,17 @@ tags:
   - "多Agent讨论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/code_intelligence/compileagent_automated_real-world_repo-level_compilation_with_tool-integrated_ll/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/code_intelligence/compileagent_automated_real-world_repo-level_compilation_with_tool-integrated_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CompileAgent: Automated Real-World Repo-Level Compilation with Tool-Integrated LLM-based Agent System
 
 **会议**: ACL 2025  
 **arXiv**: [2505.04254](https://arxiv.org/abs/2505.04254)  
 **代码**: 无  
 **领域**: 代码智能  
-**关键词**: 自动编译, LLM Agent, 仓库级编译, 工具集成, 多Agent讨论
+**关键词**: 自动编译, LLM Agent, 仓库级编译, 工具集成, 多Agent讨论  
+**网页版**: [https://papernotes.org/ACL2025/code_intelligence/compileagent_automated_real-world_repo-level_compilation_with_tool-integrated_ll/](https://papernotes.org/ACL2025/code_intelligence/compileagent_automated_real-world_repo-level_compilation_with_tool-integrated_ll/)  
 
 ## 一句话总结
 提出 CompileAgent，首个面向仓库级代码编译的 LLM Agent 框架，集成五种专用工具和流程化 Agent 策略，在 100 个 C/C++ 真实项目的 CompileAgentBench 上将编译成功率最高提升 71%，平均每个项目仅需 $0.22。

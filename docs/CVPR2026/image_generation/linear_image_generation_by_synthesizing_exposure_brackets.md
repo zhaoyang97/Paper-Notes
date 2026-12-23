@@ -13,13 +13,17 @@ tags:
   - "高动态范围"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/linear_image_generation_by_synthesizing_exposure_brackets/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/linear_image_generation_by_synthesizing_exposure_brackets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Linear Image Generation by Synthesizing Exposure Brackets
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dai_Linear_Image_Generation_by_Synthesizing_Exposure_Brackets_CVPR_2026_paper.html)  
 **代码**: 项目页 https://ykdai.github.io/projects/raw_gen  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 线性图像生成, 曝光括号, 流匹配, DiT, 高动态范围
+**关键词**: 线性图像生成, 曝光括号, 流匹配, DiT, 高动态范围  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/linear_image_generation_by_synthesizing_exposure_brackets/](https://papernotes.org/CVPR2026/image_generation/linear_image_generation_by_synthesizing_exposure_brackets/)  
 
 ## 一句话总结
 针对"现有生成模型只能产出被 ISP 压缩过的 sRGB 显示图、缺乏后期编辑空间"的痛点，本文提出文本到线性图像生成任务，把一张高动态范围线性图拆成 4 张不同曝光的"曝光括号"子图、用基于 Flux 的流匹配 DiT 联合生成括号序列与辐照尺度，再融合成场景指代的线性图，FID 28.29 全面超过各类改造基线。

@@ -13,13 +13,17 @@ tags:
   - "finetuning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_pretraining/chameleon_a_flexible_data-mixing_framework_for_language_model_pretraining_and_fi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_pretraining/chameleon_a_flexible_data-mixing_framework_for_language_model_pretraining_and_fi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chameleon: A Flexible Data-mixing Framework for Language Model Pretraining and Finetuning
 
 **会议**: ICML 2025  
 **arXiv**: [2505.24844](https://arxiv.org/abs/2505.24844)  
 **代码**: [GitHub - Chameleon](https://github.com/LIONS-EPFL/Chameleon)  
 **领域**: LLM预训练 / 数据混合  
-**关键词**: data mixing, domain reweighting, kernel ridge leverage scores, pretraining, finetuning
+**关键词**: data mixing, domain reweighting, kernel ridge leverage scores, pretraining, finetuning  
+**网页版**: [https://papernotes.org/ICML2025/llm_pretraining/chameleon_a_flexible_data-mixing_framework_for_language_model_pretraining_and_fi/](https://papernotes.org/ICML2025/llm_pretraining/chameleon_a_flexible_data-mixing_framework_for_language_model_pretraining_and_fi/)  
 
 ## 一句话总结
 

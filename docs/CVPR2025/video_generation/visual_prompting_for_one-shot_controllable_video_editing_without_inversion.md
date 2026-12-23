@@ -13,13 +13,17 @@ tags:
   - "Stein变分梯度下降"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/visual_prompting_for_one-shot_controllable_video_editing_without_inversion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/visual_prompting_for_one-shot_controllable_video_editing_without_inversion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Prompting for One-Shot Controllable Video Editing Without Inversion
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.14335](https://arxiv.org/abs/2504.14335)  
 **代码**: [https://vp4video-editing.github.io/](https://vp4video-editing.github.io/)  
 **领域**: 图像/视频生成 / 视频编辑  
-**关键词**: 视频编辑, 视觉提示, DDIM反演, 一致性模型, Stein变分梯度下降
+**关键词**: 视频编辑, 视觉提示, DDIM反演, 一致性模型, Stein变分梯度下降  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/visual_prompting_for_one-shot_controllable_video_editing_without_inversion/](https://papernotes.org/CVPR2025/video_generation/visual_prompting_for_one-shot_controllable_video_editing_without_inversion/)  
 
 ## 一句话总结
 

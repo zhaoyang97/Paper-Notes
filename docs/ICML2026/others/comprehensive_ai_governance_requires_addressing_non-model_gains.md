@@ -12,6 +12,9 @@ tags:
   - "多层治理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/comprehensive_ai_governance_requires_addressing_non-model_gains/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/comprehensive_ai_governance_requires_addressing_non-model_gains/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Comprehensive AI Governance Requires Addressing Non-Model Gains
 
 **会议**: ICML2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 无  
 **领域**: AI安全  
 **关键词**: AI治理, 非模型增益, 前沿AI安全, 推理扩展, 多层治理  
+**网页版**: [https://papernotes.org/ICML2026/others/comprehensive_ai_governance_requires_addressing_non-model_gains/](https://papernotes.org/ICML2026/others/comprehensive_ai_governance_requires_addressing_non-model_gains/)  
 
 ## 一句话总结
 本文是一篇立场论文，论证当前以模型为中心的AI治理范式在"非模型增益"（推理增益、系统增益、资产增益）日益重要的背景下效力递减，需要系统治理、实体治理、代理治理和云治理等多层互补方案来填补监管空白。

@@ -13,13 +13,17 @@ tags:
   - "内在维度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/distributional_autoencoders_know_the_score/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/distributional_autoencoders_know_the_score/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distributional Autoencoders Know the Score
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.11583](https://arxiv.org/abs/2502.11583)  
 **代码**: [https://github.com/andleb/DistributionalAutoencodersScore](https://github.com/andleb/DistributionalAutoencodersScore)  
 **领域**: 可解释性  
-**关键词**: 自编码器, 分布重建, score函数, 流形学习, 内在维度
+**关键词**: 自编码器, 分布重建, score函数, 流形学习, 内在维度  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/distributional_autoencoders_know_the_score/](https://papernotes.org/NeurIPS2025/interpretability/distributional_autoencoders_know_the_score/)  
 
 ## 一句话总结
 本文为 Distributional Principal Autoencoder (DPA) 提供了精确的理论保证：证明了最优编码器的等值面几何与数据分布的 score 函数之间的闭合形式关系，并证明了超出流形维度的潜在分量与数据条件独立，从而统一了分布学习与内在维度发现两个长期目标。

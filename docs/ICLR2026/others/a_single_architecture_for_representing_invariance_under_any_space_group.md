@@ -12,6 +12,9 @@ tags:
   - "零样本泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/a_single_architecture_for_representing_invariance_under_any_space_group/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/a_single_architecture_for_representing_invariance_under_any_space_group/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Single Architecture for Representing Invariance Under Any Space Group
 
 **会议**: ICLR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 无  
 **领域**: 几何深度学习 / 材料科学  
 **关键词**: 空间群, 对称性不变性, 傅里叶基, 晶体结构, 零样本泛化  
+**网页版**: [https://papernotes.org/ICLR2026/others/a_single_architecture_for_representing_invariance_under_any_space_group/](https://papernotes.org/ICLR2026/others/a_single_architecture_for_representing_invariance_under_any_space_group/)  
 
 ## 一句话总结
 设计了一种可自适应任意空间群不变性的单一架构 (Crystal Fourier Transformer)，通过解析推导群操作对傅里叶系数的约束来构造对称适配的傅里叶基，用约束的对偶图表示实现了跨 230 个空间群的参数共享和零样本泛化。

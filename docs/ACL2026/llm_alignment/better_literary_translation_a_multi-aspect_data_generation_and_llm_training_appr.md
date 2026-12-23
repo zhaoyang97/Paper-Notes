@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_alignment/better_literary_translation_a_multi-aspect_data_generation_and_llm_training_appr/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/better_literary_translation_a_multi-aspect_data_generation_and_llm_training_appr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Better Literary Translation: A Multi-Aspect Data Generation and LLM Training Approach
 
 **会议**: ACL2026  
 **arXiv**: [2606.05924](https://arxiv.org/abs/2606.05924)  
 **代码**: 无公开仓库，论文给出了数据生成与评测 prompt 细节  
 **领域**: LLM 对齐 / 文学机器翻译  
-**关键词**: 文学翻译, 多维度数据生成, 偏好优化, 奖励模型, GRPO
+**关键词**: 文学翻译, 多维度数据生成, 偏好优化, 奖励模型, GRPO  
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/better_literary_translation_a_multi-aspect_data_generation_and_llm_training_appr/](https://papernotes.org/ACL2026/llm_alignment/better_literary_translation_a_multi-aspect_data_generation_and_llm_training_appr/)  
 
 ## 一句话总结
 这篇论文把文学翻译质量拆成“表达流畅”和“文学效果”两个维度，用专门 LLM 反复生成高质量参考译文和偏好对，再用 SFT + 显式奖励模型 + GRPO 训练 LitMT，使 8B/14B 小模型在英译中文学翻译上接近甚至超过部分大模型。

@@ -14,6 +14,9 @@ tags:
   - "伪影定位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/aigc_detection/fakexplain_ai-generated_image_detection_via_human-aligned_grounded_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/fakexplain_ai-generated_image_detection_via_human-aligned_grounded_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FakeXplain: AI-Generated Image Detection via Human-Aligned Grounded Reasoning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/Gennadiyev/FakeXplain](https://github.com/Gennadiyev/FakeXplain)  
 **领域**: AIGC 检测 / 多模态可解释推理  
 **关键词**: AI生成图像检测, 视觉接地推理, MLLM, GRPO, 人类对齐标注, 伪影定位  
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/fakexplain_ai-generated_image_detection_via_human-aligned_grounded_reasoning/](https://papernotes.org/ICLR2026/aigc_detection/fakexplain_ai-generated_image_detection_via_human-aligned_grounded_reasoning/)  
 
 ## 一句话总结
 通过构建带人工标注边界框与描述的 FakeXplained 数据集，并用 SFT + 渐进式 GRPO 微调 MLLM，让模型在检测 AI 生成图像的同时，给出"哪里假、为什么假"的空间接地、人类对齐的解释，做到 98.2% 检测准确率与 36.0% IoU。

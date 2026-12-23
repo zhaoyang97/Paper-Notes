@@ -13,13 +13,17 @@ tags:
   - "ESM-2"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/reverse_distillation_consistently_scaling_protein_language_model_representations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/reverse_distillation_consistently_scaling_protein_language_model_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reverse Distillation: Consistently Scaling Protein Language Model Representations
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.07710](https://arxiv.org/abs/2603.07710)  
 **代码**: [GitHub](https://github.com/rohitsinghlab/plm_reverse_distillation)  
 **领域**: 蛋白质AI / 表示学习  
-**关键词**: 反向蒸馏, 蛋白质语言模型, 缩放行为, Matryoshka嵌套表示, ESM-2
+**关键词**: 反向蒸馏, 蛋白质语言模型, 缩放行为, Matryoshka嵌套表示, ESM-2  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/reverse_distillation_consistently_scaling_protein_language_model_representations/](https://papernotes.org/ICLR2026/computational_biology/reverse_distillation_consistently_scaling_protein_language_model_representations/)  
 
 ## 一句话总结
 

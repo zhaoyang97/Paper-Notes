@@ -14,12 +14,16 @@ tags:
   - "Embodied AI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/robotics/sketch-plan-generalize_learning_and_planning_with_neuro-symbolic_programmatic_re/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/robotics/sketch-plan-generalize_learning_and_planning_with_neuro-symbolic_programmatic_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sketch-Plan-Generalize: Learning and Planning with Neuro-Symbolic Programmatic Representations for Inductive Spatial Concepts
 
 **会议**: ICML2025  
 **arXiv**: [2404.07774](https://arxiv.org/abs/2404.07774)  
 **领域**: 神经符号学习 / 具身概念学习  
-**关键词**: Neuro-Symbolic, Program Synthesis, MCTS, Inductive Generalization, Concept Learning, Embodied AI
+**关键词**: Neuro-Symbolic, Program Synthesis, MCTS, Inductive Generalization, Concept Learning, Embodied AI  
+**网页版**: [https://papernotes.org/ICML2025/robotics/sketch-plan-generalize_learning_and_planning_with_neuro-symbolic_programmatic_re/](https://papernotes.org/ICML2025/robotics/sketch-plan-generalize_learning_and_planning_with_neuro-symbolic_programmatic_re/)  
 
 ## 一句话总结
 

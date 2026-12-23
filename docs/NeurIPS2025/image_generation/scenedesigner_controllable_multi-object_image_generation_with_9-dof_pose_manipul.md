@@ -13,13 +13,17 @@ tags:
   - "ControlNet"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/scenedesigner_controllable_multi-object_image_generation_with_9-dof_pose_manipul/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/scenedesigner_controllable_multi-object_image_generation_with_9-dof_pose_manipul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SceneDesigner: Controllable Multi-Object Image Generation with 9-DoF Pose Manipulation
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2511.16666](https://arxiv.org/abs/2511.16666)  
 **代码**: [https://henghuiding.com/SceneDesigner/](https://henghuiding.com/SceneDesigner/) (项目页面)  
 **领域**: 可控图像生成 / 3D 感知生成  
-**关键词**: 9DoF 姿态控制, CNOCS 表示, 多物体生成, 强化学习微调, ControlNet
+**关键词**: 9DoF 姿态控制, CNOCS 表示, 多物体生成, 强化学习微调, ControlNet  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/scenedesigner_controllable_multi-object_image_generation_with_9-dof_pose_manipul/](https://papernotes.org/NeurIPS2025/image_generation/scenedesigner_controllable_multi-object_image_generation_with_9-dof_pose_manipul/)  
 
 ## 一句话总结
 SceneDesigner 提出了一种基于 CNOCS 地图表示和两阶段强化学习训练的方法，首次实现了多物体 9D 姿态（位置、大小、朝向）的精确控制，在图像生成的可控性和质量上显著超越现有方法。

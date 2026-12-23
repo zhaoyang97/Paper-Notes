@@ -13,13 +13,17 @@ tags:
   - "视觉感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/widget2code_from_visual_widgets_to_ui_code_via_multimodal_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/widget2code_from_visual_widgets_to_ui_code_via_multimodal_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Widget2Code: From Visual Widgets to UI Code via Multimodal LLMs
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.19918](https://arxiv.org/abs/2512.19918)  
 **代码**: [https://djanghao.github.io/widget2code](https://djanghao.github.io/widget2code)  
 **领域**: 多模态VLM  
-**关键词**: UI代码生成, Widget重建, 多模态大模型, 领域特定语言, 视觉感知
+**关键词**: UI代码生成, Widget重建, 多模态大模型, 领域特定语言, 视觉感知  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/widget2code_from_visual_widgets_to_ui_code_via_multimodal_llms/](https://papernotes.org/CVPR2026/multimodal_vlm/widget2code_from_visual_widgets_to_ui_code_via_multimodal_llms/)  
 
 ## 一句话总结
 首次形式化 Widget-to-Code 任务，构建了首个纯图像 widget 数据集和多维评估体系，提出基于感知代理和 WidgetFactory 基础设施的模块化基线，通过组件分解、图标检索、可复用可视化模板和自适应渲染实现高保真 widget 重建。

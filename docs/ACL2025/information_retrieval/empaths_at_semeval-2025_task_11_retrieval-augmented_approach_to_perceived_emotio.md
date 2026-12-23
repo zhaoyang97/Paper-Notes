@@ -13,13 +13,17 @@ tags:
   - "多标签分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/empaths_at_semeval-2025_task_11_retrieval-augmented_approach_to_perceived_emotio/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/empaths_at_semeval-2025_task_11_retrieval-augmented_approach_to_perceived_emotio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Empaths at SemEval-2025 Task 11: Retrieval-Augmented Approach to Perceived Emotions Prediction
 
 **会议**: ACL 2025 (SemEval Workshop)  
 **arXiv**: [2506.04409](https://arxiv.org/abs/2506.04409)  
 **代码**: 无  
 **领域**: 信息检索  
-**关键词**: 情感检测, RAG, 多语言, LLM集成, 多标签分类
+**关键词**: 情感检测, RAG, 多语言, LLM集成, 多标签分类  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/empaths_at_semeval-2025_task_11_retrieval-augmented_approach_to_perceived_emotio/](https://papernotes.org/ACL2025/information_retrieval/empaths_at_semeval-2025_task_11_retrieval-augmented_approach_to_perceived_emotio/)  
 
 ## 一句话总结
 

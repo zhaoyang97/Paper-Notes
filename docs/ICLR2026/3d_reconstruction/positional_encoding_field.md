@@ -13,13 +13,17 @@ tags:
   - "深度感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/positional_encoding_field/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/positional_encoding_field/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Positional Encoding Field
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=STPO8onj9d](https://openreview.net/forum?id=STPO8onj9d)  
 **代码**: 待确认  
 **领域**: 重建与渲染  
-**关键词**: 新视角合成, 扩散Transformer, 位置编码, 旋转位置编码RoPE, 深度感知
+**关键词**: 新视角合成, 扩散Transformer, 位置编码, 旋转位置编码RoPE, 深度感知  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/positional_encoding_field/](https://papernotes.org/ICLR2026/3d_reconstruction/positional_encoding_field/)  
 
 ## 一句话总结
 本文发现 DiT 中图像 token 之间高度独立、空间连贯性几乎完全由位置编码决定，据此把 2D 位置编码扩展成一个带深度、带层级的 3D「位置编码场」（PE-Field），让扩散 Transformer 仅靠改位置编码就能在 3D 空间里重排图像内容，从而在单图新视角合成上取得 SOTA，并自然泛化到可控的空间编辑。

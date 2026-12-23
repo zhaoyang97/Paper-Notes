@@ -13,13 +13,17 @@ tags:
   - "state-blind"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/beyond_fixed_psychological_personas_state_beats_trait_but_language_models_are_st/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/beyond_fixed_psychological_personas_state_beats_trait_but_language_models_are_st/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Fixed Psychological Personas: State Beats Trait, but Language Models are State-Blind
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.15395](https://arxiv.org/abs/2601.15395)  
 **代码**: <https://huggingface.co/datasets/tonyeh/chameleon-dataset>（数据集）  
 **领域**: LLM 对齐 / 角色扮演 / RLHF / 心理学  
-**关键词**: Latent State-Trait、persona、reward model、RLHF、state-blind
+**关键词**: Latent State-Trait、persona、reward model、RLHF、state-blind  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/beyond_fixed_psychological_personas_state_beats_trait_but_language_models_are_st/](https://papernotes.org/ACL2026/llm_evaluation/beyond_fixed_psychological_personas_state_beats_trait_but_language_models_are_st/)  
 
 ## 一句话总结
 构建覆盖 1667 用户 × 多 subreddit 上下文的 Chameleon 心理画像数据集，用 ICC 分解证明 72-74% 心理变异来自「状态（情境）」而非「特质（人格）」，进一步揭示 LLM 几乎对状态视而不见、reward model 反应到状态却方向相反——RLHF 因此盲目继承了奖励模型的状态偏好。

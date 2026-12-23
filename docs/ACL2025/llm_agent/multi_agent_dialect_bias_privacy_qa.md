@@ -13,13 +13,17 @@ tags:
   - "零训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_agent/multi_agent_dialect_bias_privacy_qa/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/multi_agent_dialect_bias_privacy_qa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Multi-Agent Framework for Mitigating Dialect Biases in Privacy Policy Question-Answering Systems
 
 **会议**: ACL 2025  
 **arXiv**: [2506.02998](https://arxiv.org/abs/2506.02998)  
 **代码**: 无  
 **领域**: LLM Agent  
-**关键词**: 多智能体协作, 方言偏差, 隐私政策QA, 公平性, 零训练
+**关键词**: 多智能体协作, 方言偏差, 隐私政策QA, 公平性, 零训练  
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/multi_agent_dialect_bias_privacy_qa/](https://papernotes.org/ACL2025/llm_agent/multi_agent_dialect_bias_privacy_qa/)  
 
 ## 一句话总结
 构建 Dialect Agent（方言翻译+审查）与 Privacy Policy Agent（领域回答）的双 Agent 迭代协作框架，通过注入方言语言学知识的提示工程，在无需重训练的前提下同时提升隐私政策 QA 的整体准确率和跨方言公平性。

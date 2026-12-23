@@ -12,6 +12,9 @@ tags:
   - "生物合理性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/self_supervised/can_local_learning_match_self-supervised_backpropagation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/can_local_learning_match_self-supervised_backpropagation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Local Learning Match Self-Supervised Backpropagation?
 
 **会议**: ICML 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 待确认  
 **领域**: 自监督/表示学习  
 **关键词**: 局部学习规则, 自监督学习, 反向传播近似, CLAPP++, 生物合理性  
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/can_local_learning_match_self-supervised_backpropagation/](https://papernotes.org/ICML2026/self_supervised/can_local_learning_match_self-supervised_backpropagation/)  
 
 ## 一句话总结
 本文从理论上证明了在深度线性网络中局部自监督学习（local-SSL）可以精确实现全局反向传播自监督学习（BP-SSL）的梯度更新，并据此提出 CLAPP++ 算法（引入 2D 空间依赖和直接反馈），在 CIFAR-10/STL-10/Tiny ImageNet 上达到了与全局 BP-SSL 相当的性能，刷新了 local-SSL 的 SOTA。

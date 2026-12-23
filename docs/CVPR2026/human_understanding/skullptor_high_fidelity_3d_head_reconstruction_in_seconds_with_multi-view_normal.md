@@ -13,13 +13,17 @@ tags:
   - "稀疏视角"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/skullptor_high_fidelity_3d_head_reconstruction_in_seconds_with_multi-view_normal/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/skullptor_high_fidelity_3d_head_reconstruction_in_seconds_with_multi-view_normal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Skullptor: High Fidelity 3D Head Reconstruction in Seconds with Multi-View Normal Prediction
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Artru_Skullptor_High_Fidelity_3D_Head_Reconstruction_in_Seconds_with_Multi-View_CVPR_2026_paper.html)  
 **代码**: 项目页 https://skullptor.github.io （论文称将开源代码与模型）  
 **领域**: 人体理解  
-**关键词**: 3D头部重建, 多视角法线预测, 逆向渲染, 跨视角注意力, 稀疏视角
+**关键词**: 3D头部重建, 多视角法线预测, 逆向渲染, 跨视角注意力, 稀疏视角  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/skullptor_high_fidelity_3d_head_reconstruction_in_seconds_with_multi-view_normal/](https://papernotes.org/CVPR2026/human_understanding/skullptor_high_fidelity_3d_head_reconstruction_in_seconds_with_multi-view_normal/)  
 
 ## 一句话总结
 Skullptor 把"数据驱动的多视角法线预测"和"逆向渲染网格优化"拼成一条两阶段管线：先用带跨视角注意力的法线估计模型从不到 10 张稀疏图像预测几何一致的表面法线，再把法线当作强几何先验去优化网格，从而在 30 秒内、仅 10 个相机下重建出可媲美几十到上百视角传统摄影测量(photogrammetry)质量、且能恢复皱纹与皮肤褶皱等高频细节的 3D 人头。

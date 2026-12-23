@@ -14,12 +14,16 @@ tags:
   - "验证不可能性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/hallucination/hallucination_stations_on_some_basic_limitations_of_transformer-based_language_m/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/hallucination/hallucination_stations_on_some_basic_limitations_of_transformer-based_language_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hallucination Stations: On Some Basic Limitations of Transformer-Based Language Models
 
 **会议**: AAAI 2026  
 **arXiv**: [2507.07505](https://arxiv.org/abs/2507.07505)  
 **领域**: 幻觉检测  
-**关键词**: 幻觉, 计算复杂度, 时间层次定理, Transformer, 智能体 AI, 验证不可能性
+**关键词**: 幻觉, 计算复杂度, 时间层次定理, Transformer, 智能体 AI, 验证不可能性  
+**网页版**: [https://papernotes.org/AAAI2026/hallucination/hallucination_stations_on_some_basic_limitations_of_transformer-based_language_m/](https://papernotes.org/AAAI2026/hallucination/hallucination_stations_on_some_basic_limitations_of_transformer-based_language_m/)  
 
 ## 一句话总结
 

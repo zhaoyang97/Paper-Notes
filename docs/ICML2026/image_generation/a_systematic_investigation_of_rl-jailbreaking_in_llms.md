@@ -13,6 +13,9 @@ tags:
   - "奖励设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/a_systematic_investigation_of_rl-jailbreaking_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/a_systematic_investigation_of_rl-jailbreaking_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Systematic Investigation of RL-Jailbreaking in LLMs
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无公开代码 / 未确认  
 **领域**: LLM安全  
 **关键词**: LLM安全、自动化红队、强化学习、越狱评测、奖励设计  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/a_systematic_investigation_of_rl-jailbreaking_in_llms/](https://papernotes.org/ICML2026/image_generation/a_systematic_investigation_of_rl-jailbreaking_in_llms/)  
 
 ## 一句话总结
 这篇论文把 RL-based LLM jailbreaking 当作一个可拆解的 POMDP 系统来研究，发现奖励函数、episode 长度和训练问题数量等环境定义因素，比单纯换 RL 算法更大程度决定自动化红队成功率。

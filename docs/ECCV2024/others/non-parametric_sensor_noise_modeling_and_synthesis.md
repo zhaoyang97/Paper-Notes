@@ -12,12 +12,16 @@ tags:
   - "图像去噪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/others/non-parametric_sensor_noise_modeling_and_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/others/non-parametric_sensor_noise_modeling_and_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Non-parametric Sensor Noise Modeling and Synthesis
 
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 图像处理 / 低层视觉  
-**关键词**: 传感器噪声建模, 非参数模型, 概率质量函数, 噪声合成, 图像去噪
+**关键词**: 传感器噪声建模, 非参数模型, 概率质量函数, 噪声合成, 图像去噪  
+**网页版**: [https://papernotes.org/ECCV2024/others/non-parametric_sensor_noise_modeling_and_synthesis/](https://papernotes.org/ECCV2024/others/non-parametric_sensor_noise_modeling_and_synthesis/)  
 
 ## 一句话总结
 本文提出一种非参数传感器噪声模型，通过直接从实拍图像中为每个亮度级别构建概率质量函数(PMF)来建模真实噪声分布，无需假设特定噪声分布形式，并提出了ISO插值和在含噪图像上合成噪声的方法，在下游去噪任务上显著优于现有参数化噪声模型。

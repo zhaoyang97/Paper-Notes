@@ -13,13 +13,17 @@ tags:
   - "图过滤"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/towards_understanding_the_shape_of_representations_in_protein_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/towards_understanding_the_shape_of_representations_in_protein_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Understanding the Shape of Representations in Protein Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Dnn8SSBJaY](https://openreview.net/forum?id=Dnn8SSBJaY)  
 **代码**: https://github.com/KBeshkov/ProtGeom (有)  
 **领域**: 计算生物 / 蛋白质语言模型 / 表征几何 / 可解释性  
-**关键词**: 蛋白质语言模型, ESM2, 形状空间, SRV 表征, 图过滤
+**关键词**: 蛋白质语言模型, ESM2, 形状空间, SRV 表征, 图过滤  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/towards_understanding_the_shape_of_representations_in_protein_language_models/](https://papernotes.org/ICLR2026/computational_biology/towards_understanding_the_shape_of_representations_in_protein_language_models/)  
 
 ## 一句话总结
 本文不去解释蛋白质语言模型（PLM）如何处理单条序列，而是借用形状分析里的平方根速度（SRV）表征和图过滤工具，把"整个蛋白质空间被 PLM 怎样变形"刻画成可度量的几何对象，进而发现 ESM2 的各层表征会先膨胀后收缩，且在倒数第二层附近最忠实地编码三维结构、最擅长捕捉约 2 个和约 8 个残基的局部上下文。

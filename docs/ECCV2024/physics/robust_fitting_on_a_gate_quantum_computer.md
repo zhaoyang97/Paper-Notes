@@ -14,13 +14,17 @@ tags:
   - "Bernstein-Vazirani circuit"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/physics/robust_fitting_on_a_gate_quantum_computer/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/physics/robust_fitting_on_a_gate_quantum_computer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Fitting on a Gate Quantum Computer
 
 **会议**: ECCV2024  
 **arXiv**: [2409.02006](https://arxiv.org/abs/2409.02006)  
 **代码**: 待确认  
 **领域**: 物理学  
-**关键词**: quantum computing, robust fitting, consensus maximization, Boolean influence, gate quantum computer, Bernstein-Vazirani circuit
+**关键词**: quantum computing, robust fitting, consensus maximization, Boolean influence, gate quantum computer, Bernstein-Vazirani circuit  
+**网页版**: [https://papernotes.org/ECCV2024/physics/robust_fitting_on_a_gate_quantum_computer/](https://papernotes.org/ECCV2024/physics/robust_fitting_on_a_gate_quantum_computer/)  
 
 ## 一句话总结
 

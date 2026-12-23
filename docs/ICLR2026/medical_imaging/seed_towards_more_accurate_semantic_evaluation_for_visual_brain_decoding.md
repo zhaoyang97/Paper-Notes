@@ -7,6 +7,9 @@ tags:
   - "医学图像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/seed_towards_more_accurate_semantic_evaluation_for_visual_brain_decoding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/seed_towards_more_accurate_semantic_evaluation_for_visual_brain_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEED: Towards More Accurate Semantic Evaluation for Visual Brain Decoding
 
 ## 元信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: [https://github.com/Concarne2/SEED](https://github.com/Concarne2/SEED)
 - **领域**: 其他
 - **关键词**: brain decoding, evaluation metrics, fMRI, semantic similarity, visual attention, human evaluation
+- **网页版**: [https://papernotes.org/ICLR2026/medical_imaging/seed_towards_more_accurate_semantic_evaluation_for_visual_brain_decoding/](https://papernotes.org/ICLR2026/medical_imaging/seed_towards_more_accurate_semantic_evaluation_for_visual_brain_decoding/)
 
 ## 一句话总结
 提出 SEED（Semantic Evaluation for Visual Brain Decoding），一个结合 Object F1、Cap-Sim 和 EffNet 三个互补指标的组合评估度量，在与人类评估的对齐度上显著超越现有所有指标。

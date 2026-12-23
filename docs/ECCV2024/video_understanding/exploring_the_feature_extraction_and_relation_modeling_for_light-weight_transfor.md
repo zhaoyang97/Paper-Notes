@@ -13,12 +13,16 @@ tags:
   - "注意力分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/video_understanding/exploring_the_feature_extraction_and_relation_modeling_for_light-weight_transfor/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/exploring_the_feature_extraction_and_relation_modeling_for_light-weight_transfor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring the Feature Extraction and Relation Modeling For Light-Weight Transformer Tracking
 
 **会议**: ECCV 2024  
 **代码**: [GitHub](https://github.com/KarlesZheng/FERMT)  
 **领域**: 目标跟踪  
-**关键词**: 轻量级跟踪, Transformer, 特征提取, 关系建模, 注意力分解
+**关键词**: 轻量级跟踪, Transformer, 特征提取, 关系建模, 注意力分解  
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/exploring_the_feature_extraction_and_relation_modeling_for_light-weight_transfor/](https://papernotes.org/ECCV2024/video_understanding/exploring_the_feature_extraction_and_relation_modeling_for_light-weight_transfor/)  
 
 ## 一句话总结
 

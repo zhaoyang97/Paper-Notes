@@ -7,6 +7,9 @@ tags:
   - "模型压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/uniflow_a_unified_pixel_flow_tokenizer_for_visual_understanding_and_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/uniflow_a_unified_pixel_flow_tokenizer_for_visual_understanding_and_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniFlow: A Unified Pixel Flow Tokenizer for Visual Understanding and Generation
 
 ## 元信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: 未公开
 - **领域**: 视觉理解与生成 / 统一 Tokenizer
 - **关键词**: 统一 tokenizer, 视觉编码器, flow matching, 自蒸馏, 图像重建与生成
+- **网页版**: [https://papernotes.org/ICLR2026/model_compression/uniflow_a_unified_pixel_flow_tokenizer_for_visual_understanding_and_generation/](https://papernotes.org/ICLR2026/model_compression/uniflow_a_unified_pixel_flow_tokenizer_for_visual_understanding_and_generation/)
 
 ## 一句话总结
 

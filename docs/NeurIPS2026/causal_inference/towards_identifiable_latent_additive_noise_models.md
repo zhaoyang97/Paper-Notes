@@ -13,13 +13,17 @@ tags:
   - "后非线性模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/causal_inference/towards_identifiable_latent_additive_noise_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/causal_inference/towards_identifiable_latent_additive_noise_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Identifiable Latent Additive Noise Models
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2403.15711](https://arxiv.org/abs/2403.15711)  
 **论文**: [arXiv PDF](https://arxiv.org/pdf/2403.15711)  
 **领域**: 因果推断 / Causal Inference  
-**关键词**: 因果表征学习、可辨识性、加性噪声模型、非线性ICA、后非线性模型
+**关键词**: 因果表征学习、可辨识性、加性噪声模型、非线性ICA、后非线性模型  
+**网页版**: [https://papernotes.org/NeurIPS2026/causal_inference/towards_identifiable_latent_additive_noise_models/](https://papernotes.org/NeurIPS2026/causal_inference/towards_identifiable_latent_additive_noise_models/)  
 
 ## 一句话总结
 本文针对现有因果表征学习强函数约束与真实场景难落地的瓶颈，提出利用环境调节的因果影响变化建立潜在加性噪声模型与后非线性模型的分量级可辨识性理论，并给出了基于变分自编码器的轻量实用学习算法与人体动作因果分析实证。

@@ -13,13 +13,17 @@ tags:
   - "临床推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/medical_nlp/pattern_recognition_or_medical_knowledge_the_problem_with_multiple-choice_questi/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/pattern_recognition_or_medical_knowledge_the_problem_with_multiple-choice_questi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pattern Recognition or Medical Knowledge? The Problem with Multiple-Choice Questions in Medicine
 
 **会议**: ACL 2025  
 **arXiv**: [2406.02394](https://arxiv.org/abs/2406.02394)  
 **代码**: [glianorex-gen](https://github.com/maximegmd/glianorex-gen)  
 **领域**: 医学NLP  
-**关键词**: 医学基准测试、选择题评估、虚构知识、模式识别、临床推理
+**关键词**: 医学基准测试、选择题评估、虚构知识、模式识别、临床推理  
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/pattern_recognition_or_medical_knowledge_the_problem_with_multiple-choice_questi/](https://papernotes.org/ACL2025/medical_nlp/pattern_recognition_or_medical_knowledge_the_problem_with_multiple-choice_questi/)  
 
 ## 一句话总结
 

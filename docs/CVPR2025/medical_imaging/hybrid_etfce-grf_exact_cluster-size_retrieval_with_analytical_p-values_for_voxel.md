@@ -13,13 +13,17 @@ tags:
   - "统计推断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/medical_imaging/hybrid_etfce-grf_exact_cluster-size_retrieval_with_analytical_p-values_for_voxel/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/hybrid_etfce-grf_exact_cluster-size_retrieval_with_analytical_p-values_for_voxel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hybrid eTFCE-GRF: Exact Cluster-Size Retrieval with Analytical p-Values for Voxel-Based Morphometry
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.11344](https://arxiv.org/abs/2603.11344)  
 **代码**: pip install pytfce (PyPI)  
 **领域**: 医学图像  
-**关键词**: TFCE, 体素形态测量, 高斯随机场, 并查集, 统计推断
+**关键词**: TFCE, 体素形态测量, 高斯随机场, 并查集, 统计推断  
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/hybrid_etfce-grf_exact_cluster-size_retrieval_with_analytical_p-values_for_voxel/](https://papernotes.org/CVPR2025/medical_imaging/hybrid_etfce-grf_exact_cluster-size_retrieval_with_analytical_p-values_for_voxel/)  
 
 ## 一句话总结
 将 eTFCE 的并查集精确聚类大小查询与 pTFCE 的解析 GRF p 值推断结合，首次在单一框架中实现精确聚类检索+无需置换检验的统计推断，速度比置换 TFCE 快 1300 倍，在全脑体素形态测量中保持严格 FWER 控制。

@@ -13,13 +13,17 @@ tags:
   - "结构感知损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/screenparse_moving_beyond_sparse_grounding_with_complete_screen_parsing_supervis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/screenparse_moving_beyond_sparse_grounding_with_complete_screen_parsing_supervis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ScreenParse: Moving Beyond Sparse Grounding with Complete Screen Parsing Supervision
 
 **会议**: ICML 2026  
 **arXiv**: [2602.14276](https://arxiv.org/abs/2602.14276)  
 **代码**: https://saidgurbuz.github.io/screenparse/  
 **领域**: 多模态 VLM / GUI Agent / 数据集与基础模型  
-**关键词**: 屏幕解析、Computer-Use Agent、UI grounding、紧凑 VLM、结构感知损失
+**关键词**: 屏幕解析、Computer-Use Agent、UI grounding、紧凑 VLM、结构感知损失  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/screenparse_moving_beyond_sparse_grounding_with_complete_screen_parsing_supervis/](https://papernotes.org/ICML2026/multimodal_vlm/screenparse_moving_beyond_sparse_grounding_with_complete_screen_parsing_supervis/)  
 
 ## 一句话总结
 针对 GUI agent 普遍使用"稀疏 grounding"标注、丢失整屏结构的问题，本文用全自动 Webshot 流水线构建了 771K 截图 / 21M 元素 / 55 类的稠密屏幕解析数据集 ScreenParse，并训练出仅 316M 参数的 ScreenVLM 把整屏解析为 ScreenTag 结构序列，在密集解析与稀疏 grounding 多个 benchmark 上击败 8B 级别的基础 VLM 同时把延迟降到 $\sim 1/4$。

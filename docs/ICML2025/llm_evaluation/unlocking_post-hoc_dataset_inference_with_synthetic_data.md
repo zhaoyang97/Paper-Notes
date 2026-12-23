@@ -15,13 +15,17 @@ tags:
   - "data ownership"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_evaluation/unlocking_post-hoc_dataset_inference_with_synthetic_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_evaluation/unlocking_post-hoc_dataset_inference_with_synthetic_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlocking Post-hoc Dataset Inference with Synthetic Data
 
 **会议**: ICML2025  
 **arXiv**: [2506.15271](https://arxiv.org/abs/2506.15271)  
 **代码**: [GitHub](https://github.com/sprintml/PostHocDatasetInference)  
 **领域**: LLM评测  
-**关键词**: dataset inference, membership inference, synthetic data, copyright protection, LLM, post-hoc calibration, data ownership
+**关键词**: dataset inference, membership inference, synthetic data, copyright protection, LLM, post-hoc calibration, data ownership  
+**网页版**: [https://papernotes.org/ICML2025/llm_evaluation/unlocking_post-hoc_dataset_inference_with_synthetic_data/](https://papernotes.org/ICML2025/llm_evaluation/unlocking_post-hoc_dataset_inference_with_synthetic_data/)  
 
 ## 一句话总结
 

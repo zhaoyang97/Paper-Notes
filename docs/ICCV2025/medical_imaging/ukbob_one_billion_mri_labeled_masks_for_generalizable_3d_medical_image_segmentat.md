@@ -13,13 +13,17 @@ tags:
   - "测试时适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/medical_imaging/ukbob_one_billion_mri_labeled_masks_for_generalizable_3d_medical_image_segmentat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/medical_imaging/ukbob_one_billion_mri_labeled_masks_for_generalizable_3d_medical_image_segmentat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UKBOB: One Billion MRI Labeled Masks for Generalizable 3D Medical Image Segmentation
 
 **会议**: ICCV 2025  
 **arXiv**: [2504.06908](https://arxiv.org/abs/2504.06908)  
 **代码**: [https://emmanuelleb985.github.io/ukbob](https://emmanuelleb985.github.io/ukbob)  
 **领域**: 医学图像分割 / 基础模型 / 数据集  
-**关键词**: 医学图像分割, UK Biobank, 大规模数据集, 自动标注质量控制, 测试时适应
+**关键词**: 医学图像分割, UK Biobank, 大规模数据集, 自动标注质量控制, 测试时适应  
+**网页版**: [https://papernotes.org/ICCV2025/medical_imaging/ukbob_one_billion_mri_labeled_masks_for_generalizable_3d_medical_image_segmentat/](https://papernotes.org/ICCV2025/medical_imaging/ukbob_one_billion_mri_labeled_masks_for_generalizable_3d_medical_image_segmentat/)  
 
 ## 一句话总结
 

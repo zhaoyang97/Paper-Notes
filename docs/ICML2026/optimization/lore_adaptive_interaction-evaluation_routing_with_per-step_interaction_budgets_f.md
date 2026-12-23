@@ -13,13 +13,17 @@ tags:
   - "MIS/TSP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/lore_adaptive_interaction-evaluation_routing_with_per-step_interaction_budgets_f/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/lore_adaptive_interaction-evaluation_routing_with_per-step_interaction_budgets_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoRe: Adaptive Interaction-Evaluation Routing with Per-Step Interaction Budgets for Iterative Graph Solvers
 
 **会议**: ICML 2026  
 **arXiv**: [2605.29005](https://arxiv.org/abs/2605.29005)  
 **代码**: 待确认  
 **领域**: 组合优化 / 扩散式神经求解器 / 推理加速  
-**关键词**: 每步交互预算、动态路由、Cluster-Bath 分解、训练免修、MIS/TSP
+**关键词**: 每步交互预算、动态路由、Cluster-Bath 分解、训练免修、MIS/TSP  
+**网页版**: [https://papernotes.org/ICML2026/optimization/lore_adaptive_interaction-evaluation_routing_with_per-step_interaction_budgets_f/](https://papernotes.org/ICML2026/optimization/lore_adaptive_interaction-evaluation_routing_with_per-step_interaction_budgets_f/)  
 
 ## 一句话总结
 LoRe 把凝聚态物理里的「集团 + 浴场」分解搬到扩散式图组合优化求解器，做成训练免修的推理时包装器，在每一步只评估固定比例的高冲突边并用一个 $\mathcal{O}(N)$ 的全局召回项补偿被丢弃的部分，让 MIS 求解突破 baseline OOM 上限 $3\times$、单卡跑 $n=50\mathrm{k}$ 实例，TSP $n=1000$ 上拿到 $\sim 15\times$ 加速和 $44\times$ 显存压缩。

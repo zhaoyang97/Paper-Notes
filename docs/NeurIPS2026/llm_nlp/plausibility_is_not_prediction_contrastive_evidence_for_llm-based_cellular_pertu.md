@@ -13,13 +13,17 @@ tags:
   - "生物知识图谱"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_nlp/plausibility_is_not_prediction_contrastive_evidence_for_llm-based_cellular_pertu/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/plausibility_is_not_prediction_contrastive_evidence_for_llm-based_cellular_pertu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Plausibility Is Not Prediction: Contrastive Evidence for LLM-Based Cellular Perturbation Reasoning
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.01042](https://arxiv.org/abs/2606.01042)  
 **OpenReview**: [https://openreview.net/forum?id=TK0wNbf8IH](https://openreview.net/forum?id=TK0wNbf8IH)  
 **领域**: LLM 其他  
-**关键词**: 细胞扰动预测, 大语言模型, 差异表达, 对比证据, 生物知识图谱
+**关键词**: 细胞扰动预测, 大语言模型, 差异表达, 对比证据, 生物知识图谱  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/plausibility_is_not_prediction_contrastive_evidence_for_llm-based_cellular_pertu/](https://papernotes.org/NeurIPS2026/llm_nlp/plausibility_is_not_prediction_contrastive_evidence_for_llm-based_cellular_pertu/)  
 
 ## 一句话总结
 揭示大语言模型在细胞扰动预测中因依赖背景基因响应倾向导致“看似合理却无预测力”的严重偏差，提出基于生物知识图谱对比组织同基因正负证据的 CORE 框架，显著恢复扰动特异性辨别力。

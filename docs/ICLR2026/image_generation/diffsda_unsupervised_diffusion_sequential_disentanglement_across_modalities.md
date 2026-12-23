@@ -13,13 +13,17 @@ tags:
   - "无监督表示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/diffsda_unsupervised_diffusion_sequential_disentanglement_across_modalities/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/diffsda_unsupervised_diffusion_sequential_disentanglement_across_modalities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffSDA: Unsupervised Diffusion Sequential Disentanglement Across Modalities
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=tooDJHBSvO](https://openreview.net/forum?id=tooDJHBSvO)  
 **代码**: https://github.com/azencot-group/DiffSDA  
 **领域**: 扩散模型 / 无监督表示学习 / 序列解耦  
-**关键词**: 序列解耦, 扩散模型, 静态/动态因子, 模态无关, 无监督表示学习
+**关键词**: 序列解耦, 扩散模型, 静态/动态因子, 模态无关, 无监督表示学习  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/diffsda_unsupervised_diffusion_sequential_disentanglement_across_modalities/](https://papernotes.org/ICLR2026/image_generation/diffsda_unsupervised_diffusion_sequential_disentanglement_across_modalities/)  
 
 ## 一句话总结
 DiffSDA 用一套基于扩散模型的概率框架，把视频/音频/时序数据无监督地拆成「静态因子」和「动态因子」，只靠**单一的 score matching 损失**（而非以往 VAE/GAN 那一堆正则项）就实现解耦，并在真实高分辨率视频上首次做到高质量的换装（swap）、零样本迁移和多因子探索。

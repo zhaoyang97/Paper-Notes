@@ -13,6 +13,9 @@ tags:
   - "AI safety"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/learning_in_structured_stackelberg_games/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/learning_in_structured_stackelberg_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning in Structured Stackelberg Games
 
 **会议**: ICML 2026 Spotlight  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 多智能体 / 博弈学习 / 学习理论  
 **关键词**: Stackelberg game, online learning, Littlestone dimension, PAC learning, AI safety  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/learning_in_structured_stackelberg_games/](https://papernotes.org/ICML2026/reinforcement_learning/learning_in_structured_stackelberg_games/)  
 
 ## 一句话总结
 本文给"上下文 Stackelberg 博弈"加上一条结构性假设（context→follower type 的映射来自某个假设类 $\mathcal{H}$），并构造出两类全新的学习论维度——刻画在线悔界的 Stackelberg-Littlestone 维度 SLdim 与刻画 PAC 样本复杂度上下界的 $\gamma$-SG / $\gamma$-SN 维度——证明它们能严格胜过多类 Littlestone / Natarajan 维度，给出实例最优的在线算法 SSOA 和分布式算法 $\mathfrak L^*$。

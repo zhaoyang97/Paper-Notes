@@ -13,13 +13,17 @@ tags:
   - "批量推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_efficiency/skill-based_mixture-of-experts_adaptive_routing_for_heterogeneous_reasoning_via_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/skill-based_mixture-of-experts_adaptive_routing_for_heterogeneous_reasoning_via_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Skill-Based Mixture-of-Experts: Adaptive Routing for Heterogeneous Reasoning via Inferred Skills
 
 **会议**: ICML2026  
 **arXiv**: [2503.05641](https://arxiv.org/abs/2503.05641)  
 **代码**: https://github.com/dinobby/Skill-MoE (有)  
 **领域**: LLM效率 / Mixture-of-Experts / 多智能体推理  
-**关键词**: 符号化 MoE、技能路由、实例级专家选择、聚合器选择、批量推理
+**关键词**: 符号化 MoE、技能路由、实例级专家选择、聚合器选择、批量推理  
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/skill-based_mixture-of-experts_adaptive_routing_for_heterogeneous_reasoning_via_/](https://papernotes.org/ICML2026/llm_efficiency/skill-based_mixture-of-experts_adaptive_routing_for_heterogeneous_reasoning_via_/)  
 
 ## 一句话总结
 SKILL-MOE 提出一个无需训练、以"技能"为路由信号的符号化 MoE 框架：从每个问题里抽取所需技能、按技能-模型档案在 16 个预训练 LLM 中为每条样本动态招募 k 个专家、再用任务级最优聚合器把多条 CoT 融成最终答案；配合按专家分桶的批量推理，单卡就能跑 16 个 7-8B 模型，平均比最强多智能体基线高 8.15%。

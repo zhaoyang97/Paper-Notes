@@ -13,13 +13,17 @@ tags:
   - "数据生成平台"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/conavbench_collaborative_long-horizon_vision-language_navigation_benchmark/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/conavbench_collaborative_long-horizon_vision-language_navigation_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoNavBench: Collaborative Long-Horizon Vision-Language Navigation Benchmark
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bMrH2PFMsi](https://openreview.net/forum?id=bMrH2PFMsi)  
 **代码**: 待确认  
 **领域**: 机器人 / 具身导航 / 视觉语言导航 Benchmark  
-**关键词**: 协作导航, 视觉语言导航, 长程任务, 多机器人, 数据生成平台
+**关键词**: 协作导航, 视觉语言导航, 长程任务, 多机器人, 数据生成平台  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/conavbench_collaborative_long-horizon_vision-language_navigation_benchmark/](https://papernotes.org/ICLR2026/robotics/conavbench_collaborative_long-horizon_vision-language_navigation_benchmark/)  
 
 ## 一句话总结
 CoNavBench 是首个面向"多机器人协作"的视觉语言导航（VLN）基准，包含 4048 条单机/协作任务，并配套一个图接地的自动数据生成平台 NavCraft（双阶段智能体 + 场景图 + 效率工具库），用一个微调的 Qwen2.5-VL-3B 作为参考策略，证明协作分解能把步级任务成功率相对提升 18.11%。

@@ -13,13 +13,17 @@ tags:
   - "LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/llm_test_case_gen_bugs/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/llm_test_case_gen_bugs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM-Powered Test Case Generation for Detecting Bugs in Plausible Programs
 
 **会议**: ACL 2025  
 **arXiv**: [2404.10304](https://arxiv.org/abs/2404.10304)  
 **代码**: [https://github.com/RinCloud/TrickCatcher](https://github.com/RinCloud/TrickCatcher)  
 **领域**: LLM NLP  
-**关键词**: test case generation, bug detection, plausible programs, differential testing, LLM
+**关键词**: test case generation, bug detection, plausible programs, differential testing, LLM  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/llm_test_case_gen_bugs/](https://papernotes.org/ACL2025/llm_nlp/llm_test_case_gen_bugs/)  
 
 ## 一句话总结
 本文提出TrickCatcher，利用LLM生成程序变体和测试输入生成器，结合diversity-driven差分测试来检测通过现有测试套件但仍含隐蔽bug的"plausible programs"，在Recall/Precision/F1上分别达到SOTA的1.80×/2.65×/1.66×。

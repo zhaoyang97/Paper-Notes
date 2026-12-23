@@ -13,13 +13,17 @@ tags:
   - "Reward Fine-tuning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/segmentation/controlnet_improving_conditional_controls_with_efficient_consistency_feedback/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/controlnet_improving_conditional_controls_with_efficient_consistency_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ControlNet++: Improving Conditional Controls with Efficient Consistency Feedback
 
 **会议**: ECCV 2024  
 **arXiv**: [2404.07987](https://arxiv.org/abs/2404.07987)  
 **代码**: [GitHub](https://github.com/liming-ai/ControlNet_Plus_Plus)  
 **领域**: 可控生成 / 分割  
-**关键词**: ControlNet, 可控生成, 循环一致性, 扩散模型, Reward Fine-tuning
+**关键词**: ControlNet, 可控生成, 循环一致性, 扩散模型, Reward Fine-tuning  
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/controlnet_improving_conditional_controls_with_efficient_consistency_feedback/](https://papernotes.org/ECCV2024/segmentation/controlnet_improving_conditional_controls_with_efficient_consistency_feedback/)  
 
 ## 一句话总结
 

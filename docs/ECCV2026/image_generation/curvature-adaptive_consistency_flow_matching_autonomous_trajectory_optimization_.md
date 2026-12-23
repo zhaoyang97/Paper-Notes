@@ -13,13 +13,17 @@ tags:
   - "课程学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/curvature-adaptive_consistency_flow_matching_autonomous_trajectory_optimization_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/curvature-adaptive_consistency_flow_matching_autonomous_trajectory_optimization_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Curvature-Adaptive Consistency Flow Matching: Autonomous Trajectory Optimization via Reinforcement Learning
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.22394](https://arxiv.org/abs/2606.22394)  
 **代码**: 无  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 一致性蒸馏, 流匹配, 强化学习, 轨迹优化, 课程学习
+**关键词**: 一致性蒸馏, 流匹配, 强化学习, 轨迹优化, 课程学习  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/curvature-adaptive_consistency_flow_matching_autonomous_trajectory_optimization_/](https://papernotes.org/ECCV2026/image_generation/curvature-adaptive_consistency_flow_matching_autonomous_trajectory_optimization_/)  
 
 ## 一句话总结
 CACFM 将一致性蒸馏重新建模为动态决策过程，用轻量 RL agent 自动探测 PF-ODE 轨迹上的高曲率瓶颈段并优先训练，结合 Flow 适配的 DMD 和对抗一致性损失，在 FLUX 和 SDXL 上以 4 步推理达到 SOTA，FID 比 FLUX-schnell 低 2 个点以上。

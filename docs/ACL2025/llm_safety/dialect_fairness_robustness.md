@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_safety/dialect_fairness_robustness/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/dialect_fairness_robustness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReDial: Assessing Dialect Fairness and Robustness of Large Language Models in Reasoning Tasks
 
 **会议**: ACL 2025  
 **arXiv**: [2410.11005](https://arxiv.org/abs/2410.11005)  
 **代码**: 有  
 **领域**: AI安全 / 公平性  
-**关键词**: dialect fairness, AAVE, reasoning robustness, LLM bias, benchmark
+**关键词**: dialect fairness, AAVE, reasoning robustness, LLM bias, benchmark  
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/dialect_fairness_robustness/](https://papernotes.org/ACL2025/llm_safety/dialect_fairness_robustness/)  
 
 ## 一句话总结
 本文构建了首个高质量人工标注的标准英语-AAVE平行推理基准ReDial（1216对），系统评估LLM在方言输入下的公平性与鲁棒性，发现几乎所有主流模型在AAVE查询上性能显著下降超过10%。

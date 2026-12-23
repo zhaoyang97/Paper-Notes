@@ -13,13 +13,17 @@ tags:
   - "少样本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/latent_wasserstein_adversarial_imitation_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/latent_wasserstein_adversarial_imitation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Wasserstein Adversarial Imitation Learning
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.05440](https://arxiv.org/abs/2603.05440)  
 **代码**: [GitHub](https://github.com/JackyYang258/LWAIL)  
 **领域**: 模仿学习/强化学习  
-**关键词**: Wasserstein距离, ICVF, 动态感知嵌入, 状态观测模仿, 少样本
+**关键词**: Wasserstein距离, ICVF, 动态感知嵌入, 状态观测模仿, 少样本  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/latent_wasserstein_adversarial_imitation_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/latent_wasserstein_adversarial_imitation_learning/)  
 
 ## 一句话总结
 提出LWAIL方法，用ICVF从少量随机数据学习动态感知的潜空间表示，将Wasserstein距离的"地面度量"从欧氏距离升级为潜空间距离，仅用单条状态轨迹即可达到专家级模仿性能。

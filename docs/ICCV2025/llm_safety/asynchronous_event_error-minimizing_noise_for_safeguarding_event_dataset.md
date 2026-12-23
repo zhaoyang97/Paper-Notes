@@ -13,13 +13,17 @@ tags:
   - "异步事件流"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_safety/asynchronous_event_error-minimizing_noise_for_safeguarding_event_dataset/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/asynchronous_event_error-minimizing_noise_for_safeguarding_event_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Asynchronous Event Error-Minimizing Noise for Safeguarding Event Dataset
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.05728](https://arxiv.org/abs/2507.05728)  
 **代码**: [https://github.com/rfww/uevs](https://github.com/rfww/uevs)  
 **领域**: 数据安全 / 事件相机  
-**关键词**: 不可学习样本, 事件相机, 数据集保护, 误差最小化噪声, 异步事件流
+**关键词**: 不可学习样本, 事件相机, 数据集保护, 误差最小化噪声, 异步事件流  
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/asynchronous_event_error-minimizing_noise_for_safeguarding_event_dataset/](https://papernotes.org/ICCV2025/llm_safety/asynchronous_event_error-minimizing_noise_for_safeguarding_event_dataset/)  
 
 ## 一句话总结
 

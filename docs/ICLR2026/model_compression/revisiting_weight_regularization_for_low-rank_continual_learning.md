@@ -7,6 +7,9 @@ tags:
   - "模型压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/revisiting_weight_regularization_for_low-rank_continual_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/revisiting_weight_regularization_for_low-rank_continual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Weight Regularization for Low-Rank Continual Learning
 
 ## 基本信息
@@ -16,6 +19,7 @@ tags:
 - **代码**: [GitHub](https://github.com/yaoyz96/low-rank-cl)
 - **领域**: 持续学习 / 模型压缩
 - **关键词**: Continual Learning, EWC, LoRA, Fisher Information, Parameter-Efficient Learning
+- **网页版**: [https://papernotes.org/ICLR2026/model_compression/revisiting_weight_regularization_for_low-rank_continual_learning/](https://papernotes.org/ICLR2026/model_compression/revisiting_weight_regularization_for_low-rank_continual_learning/)
 
 ## 一句话总结
 

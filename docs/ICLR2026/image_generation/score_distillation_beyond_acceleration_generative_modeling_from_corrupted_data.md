@@ -13,6 +13,9 @@ tags:
   - "MRI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/score_distillation_beyond_acceleration_generative_modeling_from_corrupted_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/score_distillation_beyond_acceleration_generative_modeling_from_corrupted_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Score Distillation Beyond Acceleration: Generative Modeling from Corrupted Data
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 有，TianyuCodings/RSD  
 **领域**: 图像生成 / 扩散模型  
 **关键词**: 腐化数据生成建模、Score Distillation、扩散模型、图像恢复、MRI  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/score_distillation_beyond_acceleration_generative_modeling_from_corrupted_data/](https://papernotes.org/ICLR2026/image_generation/score_distillation_beyond_acceleration_generative_modeling_from_corrupted_data/)  
 
 ## 一句话总结
 这篇论文提出 Restoration Score Distillation，把只在腐化观测上训练的扩散 teacher 蒸馏成一步生成器，并发现蒸馏在腐化数据场景下不只是加速采样，还能显著把生成分布拉近干净图像分布。

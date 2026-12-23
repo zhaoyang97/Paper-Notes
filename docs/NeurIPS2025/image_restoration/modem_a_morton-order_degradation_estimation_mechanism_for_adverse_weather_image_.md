@@ -13,13 +13,17 @@ tags:
   - "Mamba"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_restoration/modem_a_morton-order_degradation_estimation_mechanism_for_adverse_weather_image_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_restoration/modem_a_morton-order_degradation_estimation_mechanism_for_adverse_weather_image_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoDEM: A Morton-Order Degradation Estimation Mechanism for Adverse Weather Image Restoration
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.17581](https://arxiv.org/abs/2505.17581)  
 **代码**: 即将开源  
 **领域**: 图像复原  
-**关键词**: Adverse Weather Restoration, State Space Model, Morton Order, Degradation Estimation, Mamba
+**关键词**: Adverse Weather Restoration, State Space Model, Morton Order, Degradation Estimation, Mamba  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_restoration/modem_a_morton-order_degradation_estimation_mechanism_for_adverse_weather_image_/](https://papernotes.org/NeurIPS2025/image_restoration/modem_a_morton-order_degradation_estimation_mechanism_for_adverse_weather_image_/)  
 
 ## 一句话总结
 

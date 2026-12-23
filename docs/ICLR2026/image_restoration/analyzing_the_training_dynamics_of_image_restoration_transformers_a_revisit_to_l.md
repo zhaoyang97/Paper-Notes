@@ -12,13 +12,17 @@ tags:
   - "特征发散"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/analyzing_the_training_dynamics_of_image_restoration_transformers_a_revisit_to_l/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/analyzing_the_training_dynamics_of_image_restoration_transformers_a_revisit_to_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Analyzing the Training Dynamics of Image Restoration Transformers: A Revisit to Layer Normalization
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=SbLj5hJXh6](https://openreview.net/forum?id=SbLj5hJXh6)  
 **代码**: https://github.com/2minkyulee/i-LN  
 **领域**: 图像恢复  
-**关键词**: 图像恢复、LayerNorm、Transformer、训练动力学、特征发散
+**关键词**: 图像恢复、LayerNorm、Transformer、训练动力学、特征发散  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/analyzing_the_training_dynamics_of_image_restoration_transformers_a_revisit_to_l/](https://papernotes.org/ICLR2026/image_restoration/analyzing_the_training_dynamics_of_image_restoration_transformers_a_revisit_to_l/)  
 
 ## 一句话总结
 作者追踪图像恢复（IR）Transformer 的训练过程，发现标准 LayerNorm 会让特征幅值发散到百万量级、通道熵急剧坍缩，根因是 LN 的"逐 token 归一化"和"输入无关缩放"与 IR 任务相冲突；据此提出 i-LN——把归一化改成跨整个空间-通道维度做、并在每个 Attention/FFN 后按输入自适应地把缩放因子加回去，作为 LN 的即插即用替换件，在 SR/去噪/去雨/去 JPEG 伪影上稳定训练并普遍涨点。

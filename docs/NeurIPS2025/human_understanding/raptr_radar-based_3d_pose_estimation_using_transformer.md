@@ -13,13 +13,17 @@ tags:
   - "可变形注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/human_understanding/raptr_radar-based_3d_pose_estimation_using_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/human_understanding/raptr_radar-based_3d_pose_estimation_using_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAPTR: Radar-Based 3D Pose Estimation Using Transformer
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.08387](https://arxiv.org/abs/2511.08387)  
 **代码**: [GitHub](https://github.com/merlresearch/radar-pose-transformer)  
 **领域**: 人体理解  
-**关键词**: 雷达感知, 3D人体姿态估计, Transformer, 弱监督, 可变形注意力
+**关键词**: 雷达感知, 3D人体姿态估计, Transformer, 弱监督, 可变形注意力  
+**网页版**: [https://papernotes.org/NeurIPS2025/human_understanding/raptr_radar-based_3d_pose_estimation_using_transformer/](https://papernotes.org/NeurIPS2025/human_understanding/raptr_radar-based_3d_pose_estimation_using_transformer/)  
 
 ## 一句话总结
 

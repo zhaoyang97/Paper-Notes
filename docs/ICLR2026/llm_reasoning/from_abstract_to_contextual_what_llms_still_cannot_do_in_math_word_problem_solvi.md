@@ -14,13 +14,17 @@ tags:
   - "AIME"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/from_abstract_to_contextual_what_llms_still_cannot_do_in_math_word_problem_solvi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/from_abstract_to_contextual_what_llms_still_cannot_do_in_math_word_problem_solvi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Abstract to Contextual: What LLMs Still Cannot Do in Mathematics
 
 **会议**: ICLR 2026  
 **arXiv**: [2601.23048](https://arxiv.org/abs/2601.23048)  
 **代码**: 未公开  
 **领域**: LLM推理  
-**关键词**: 数学推理, 上下文推理, 问题建模, benchmark, LLM 评估, AIME
+**关键词**: 数学推理, 上下文推理, 问题建模, benchmark, LLM 评估, AIME  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/from_abstract_to_contextual_what_llms_still_cannot_do_in_math_word_problem_solvi/](https://papernotes.org/ICLR2026/llm_reasoning/from_abstract_to_contextual_what_llms_still_cannot_do_in_math_word_problem_solvi/)  
 
 ## 一句话总结
 

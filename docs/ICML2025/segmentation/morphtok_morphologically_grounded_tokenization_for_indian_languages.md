@@ -16,9 +16,13 @@ tags:
   - "人类评估指标"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/segmentation/morphtok_morphologically_grounded_tokenization_for_indian_languages/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/segmentation/morphtok_morphologically_grounded_tokenization_for_indian_languages/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MorphTok: Morphologically Grounded Tokenization for Indian Languages
 
-**会议**: ICML 2025 (TokShop Workshop)
+**会议**: ICML 2025 (TokShop Workshop)  
+**网页版**: [https://papernotes.org/ICML2025/segmentation/morphtok_morphologically_grounded_tokenization_for_indian_languages/](https://papernotes.org/ICML2025/segmentation/morphtok_morphologically_grounded_tokenization_for_indian_languages/)  
 
 **arXiv**: [2504.10335](https://arxiv.org/abs/2504.10335)
 

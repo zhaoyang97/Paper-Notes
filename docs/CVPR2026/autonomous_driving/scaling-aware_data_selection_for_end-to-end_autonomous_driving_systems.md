@@ -13,13 +13,17 @@ tags:
   - "EPDMS"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/scaling-aware_data_selection_for_end-to-end_autonomous_driving_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/scaling-aware_data_selection_for_end-to-end_autonomous_driving_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling-Aware Data Selection for End-to-End Autonomous Driving Systems
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.08366](https://arxiv.org/abs/2604.08366)  
 **代码**: 无  
 **领域**: 自动驾驶  
-**关键词**: 数据选择, 神经缩放律, 数据混合优化, 端到端自动驾驶, EPDMS
+**关键词**: 数据选择, 神经缩放律, 数据混合优化, 端到端自动驾驶, EPDMS  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/scaling-aware_data_selection_for_end-to-end_autonomous_driving_systems/](https://papernotes.org/CVPR2026/autonomous_driving/scaling-aware_data_selection_for_end-to-end_autonomous_driving_systems/)  
 
 ## 一句话总结
 

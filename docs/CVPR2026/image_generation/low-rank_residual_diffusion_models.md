@@ -13,13 +13,17 @@ tags:
   - "自适应秩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/low-rank_residual_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/low-rank_residual_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Low-Rank Residual Diffusion Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tan_Low-Rank_Residual_Diffusion_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/JF-Tan/LRDM  
 **领域**: 扩散模型 / 图像恢复 / 低秩建模  
-**关键词**: 残差扩散, 低秩子空间, 图像去雨, 非对称扩散, 自适应秩
+**关键词**: 残差扩散, 低秩子空间, 图像去雨, 非对称扩散, 自适应秩  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/low-rank_residual_diffusion_models/](https://papernotes.org/CVPR2026/image_generation/low-rank_residual_diffusion_models/)  
 
 ## 一句话总结
 LRDM 发现"近域图像恢复"（去雨/去模糊/去阴影等源域与目标域已高度相似的任务）里，退化残差天然是低秩的，于是把扩散的前向过程约束在低秩残差子空间、反向过程保持全秩，并按时间步自适应调整秩，从理论上收紧变分下界、用更少采样步换来更好的恢复保真度。

@@ -13,13 +13,17 @@ tags:
   - "表示几何"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/viral_proteins_reveal_geometry_of_protein_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/viral_proteins_reveal_geometry_of_protein_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Viral Proteins Reveal Geometry of Protein Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2606.12609](https://arxiv.org/abs/2606.12609)  
 **代码**: 有（作者承诺开源，含 embedding 提取与复现脚本）  
 **领域**: 计算生物学 / 可解释性  
-**关键词**: 蛋白质语言模型, 病毒蛋白, 原生性轴, 线性探针, 表示几何
+**关键词**: 蛋白质语言模型, 病毒蛋白, 原生性轴, 线性探针, 表示几何  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/viral_proteins_reveal_geometry_of_protein_language_models/](https://papernotes.org/ICML2026/computational_biology/viral_proteins_reveal_geometry_of_protein_language_models/)  
 
 ## 一句话总结
 这篇论文以病毒蛋白为探针，发现 ESM 系列蛋白质语言模型（pLM）的嵌入空间里存在一条由掩码重建困惑度主导的"原生性轴"（PC1），它把序列从建模良好的细胞蛋白、经病毒蛋白、一直排到打乱/随机序列；同时证明嵌入里还保留着超出困惑度的"残余病毒信号"——线性探针能近天花板地区分病毒/细胞蛋白，而单靠困惑度做不到。

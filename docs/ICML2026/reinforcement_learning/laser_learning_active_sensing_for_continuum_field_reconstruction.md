@@ -13,13 +13,17 @@ tags:
   - "连续场重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/laser_learning_active_sensing_for_continuum_field_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/laser_learning_active_sensing_for_continuum_field_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LASER: Learning Active Sensing for Continuum Field Reconstruction
 
 **会议**: ICML 2026 Oral  
 **arXiv**: [2604.19355](https://arxiv.org/abs/2604.19355)  
 **代码**: 待确认  
 **领域**: 强化学习 / 世界模型 / 主动感知  
-**关键词**: 主动感知, 世界模型, GRPO, POMDP, 连续场重建
+**关键词**: 主动感知, 世界模型, GRPO, POMDP, 连续场重建  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/laser_learning_active_sensing_for_continuum_field_reconstruction/](https://papernotes.org/ICML2026/reinforcement_learning/laser_learning_active_sensing_for_continuum_field_reconstruction/)  
 
 ## 一句话总结
 把"该把稀疏传感器放哪"建模成一个 POMDP，用一套包含编码器、GRU、扩散动力学预测器和隐式神经场解码器的"连续场潜世界模型"提供 imagined 下一步潜状态作为策略条件，再用 GRPO + 动态 group 过滤 + 多步前瞻奖励训练交叉注意力策略，在 Navier-Stokes / 浅水方程 / 真实海表温度（SST）三个数据集的稀疏感知重建任务上一致打败固定布局和 offline-optimized 布局。

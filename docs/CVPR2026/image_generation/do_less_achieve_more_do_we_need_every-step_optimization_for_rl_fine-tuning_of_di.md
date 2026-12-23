@@ -13,6 +13,9 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/do_less_achieve_more_do_we_need_every-step_optimization_for_rl_fine-tuning_of_di/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/do_less_achieve_more_do_we_need_every-step_optimization_for_rl_fine-tuning_of_di/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Less, Achieve More: Do We Need Every-Step Optimization for RL Fine-tuning of Diffusion Models?
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 扩散模型 / RLHF对齐  
 **关键词**: 扩散模型RL微调, 自适应时间步, 奖励回填, 奖励黑客, 即插即用  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/do_less_achieve_more_do_we_need_every-step_optimization_for_rl_fine-tuning_of_di/](https://papernotes.org/CVPR2026/image_generation/do_less_achieve_more_do_we_need_every-step_optimization_for_rl_fine-tuning_of_di/)  
 
 ## 一句话总结
 针对扩散模型 RL 微调"把最终奖励平均回填到每一步去噪"导致的高方差与奖励黑客问题，本文提出 AdaScope——通过感知去噪过程中的语义结构演化与奖励增益趋势，自适应地只在"结构已成形、奖励仍在涨"的中段时间步上做 RL，相比 SOTA 性能提升 66% 同时计算成本砍掉 59%。

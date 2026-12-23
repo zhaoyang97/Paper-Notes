@@ -12,13 +12,17 @@ tags:
   - "自回归生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_generation/enhancing_train-free_infinite-frame_generation_for_consistent_long_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/enhancing_train-free_infinite-frame_generation_for_consistent_long_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Train-Free Infinite-Frame Generation for Consistent Long Videos
 
 **会议**: ICML 2026  
 **arXiv**: [2605.18233](https://arxiv.org/abs/2605.18233)  
 **代码**: 待确认  
 **领域**: 视频生成 / 长视频  
-**关键词**: 长视频生成, 无训练扩展, 时间一致性, 自回归生成
+**关键词**: 长视频生成, 无训练扩展, 时间一致性, 自回归生成  
+**网页版**: [https://papernotes.org/ICML2026/video_generation/enhancing_train-free_infinite-frame_generation_for_consistent_long_videos/](https://papernotes.org/ICML2026/video_generation/enhancing_train-free_infinite-frame_generation_for_consistent_long_videos/)  
 
 ## 一句话总结
 MIGA 通过**两阶段训练推理对齐**（TTA）和**双重一致性增强**（DCE：自反射 + 长距离帧指导）两个核心机制——在无需训练的前提下使基础视频模型能够生成**无限长**且**高度时间一致**的视频，VBench 综合评分相比 FIFO-Diffusion 提升 2.8%（97.82 vs 95.02）。

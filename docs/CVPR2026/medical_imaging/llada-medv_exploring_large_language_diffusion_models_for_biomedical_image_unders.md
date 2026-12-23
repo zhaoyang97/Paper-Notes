@@ -13,13 +13,17 @@ tags:
   - "响应长度可控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/llada-medv_exploring_large_language_diffusion_models_for_biomedical_image_unders/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/llada-medv_exploring_large_language_diffusion_models_for_biomedical_image_unders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLaDA-MedV: Exploring Large Language Diffusion Models for Biomedical Image Understanding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dong_LLaDA-MedV_Exploring_Large_Language_Diffusion_Models_for_Biomedical_Image_Understanding_CVPR_2026_paper.html)  
 **代码**: https://github.com/LLM-VLM-GSL/LLaDA-MedV  
 **领域**: 医学图像 / 生物医学多模态  
-**关键词**: 掩码扩散模型、生物医学 VLM、视觉指令微调、医学 VQA、响应长度可控
+**关键词**: 掩码扩散模型、生物医学 VLM、视觉指令微调、医学 VQA、响应长度可控  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/llada-medv_exploring_large_language_diffusion_models_for_biomedical_image_unders/](https://papernotes.org/CVPR2026/medical_imaging/llada-medv_exploring_large_language_diffusion_models_for_biomedical_image_unders/)  
 
 ## 一句话总结
 把通用域的掩码扩散语言模型 LLaDA 通过视觉指令微调首次搬进生物医学影像理解领域，得到第一个扩散式生物医学 VLM——在开放式医学对话上超过 LLaVA-Med，在三个 VQA benchmark 的闭式子集上刷新 SOTA，还能显式控制响应长度生成更详尽的答案。

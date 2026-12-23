@@ -13,12 +13,16 @@ tags:
   - "可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/tracing_the_traces_latent_temporal_signals_for_efficient_and_accurate_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/tracing_the_traces_latent_temporal_signals_for_efficient_and_accurate_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tracing the Traces: Latent Temporal Signals for Efficient and Accurate Reasoning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Ytlj8Ckv9n](https://openreview.net/forum?id=Ytlj8Ckv9n)  
 **领域**: LLM推理  
-**关键词**: 推理轨迹, 隐藏状态, 测试时扩展, 答案选择, 可解释性
+**关键词**: 推理轨迹, 隐藏状态, 测试时扩展, 答案选择, 可解释性  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/tracing_the_traces_latent_temporal_signals_for_efficient_and_accurate_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/tracing_the_traces_latent_temporal_signals_for_efficient_and_accurate_reasoning/)  
 
 ## 一句话总结
 本文提出 **Latent-Trajectory（LT）信号**——通过追踪推理 token 生成过程中模型隐藏状态的「时间演化轨迹」（净变化、累积变化、对齐变化三个量），无需训练就能预测一条推理轨迹是否会得到正确答案，并用它指导多样本推理的提前停止与早期路径选择，在保持甚至提升准确率的同时把 token 消耗最多降低约 70%。

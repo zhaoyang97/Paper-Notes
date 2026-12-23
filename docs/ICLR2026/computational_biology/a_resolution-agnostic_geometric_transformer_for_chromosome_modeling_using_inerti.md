@@ -13,6 +13,9 @@ tags:
   - "跨分辨率迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/a_resolution-agnostic_geometric_transformer_for_chromosome_modeling_using_inerti/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/a_resolution-agnostic_geometric_transformer_for_chromosome_modeling_using_inerti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Resolution-Agnostic Geometric Transformer for Chromosome Modeling Using Inertial Frame
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/yize1203/InertialGenome  
 **领域**: 计算生物学  
 **关键词**: 三维基因组重建, Hi-C, 染色体建模, 几何 Transformer, 跨分辨率迁移  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/a_resolution-agnostic_geometric_transformer_for_chromosome_modeling_using_inerti/](https://papernotes.org/ICLR2026/computational_biology/a_resolution-agnostic_geometric_transformer_for_chromosome_modeling_using_inerti/)  
 
 ## 一句话总结
 InertialGenome 用惯性系把初始染色体三维坐标先规范到稳定姿态，再用带 3D-RoPE 与 Nyström 结构编码的 Transformer 精修坐标，在两个单细胞 Hi-C 数据集、多个分辨率和生物功能验证上都优于传统优化方法与图神经网络基线。

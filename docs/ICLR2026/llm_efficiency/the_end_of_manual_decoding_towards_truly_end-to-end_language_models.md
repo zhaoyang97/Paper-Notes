@@ -13,13 +13,17 @@ tags:
   - "可微采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/the_end_of_manual_decoding_towards_truly_end-to-end_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/the_end_of_manual_decoding_towards_truly_end-to-end_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The End of Manual Decoding: Towards Truly End-to-End Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cPTgQDMD5p](https://openreview.net/forum?id=cPTgQDMD5p)  
 **代码**: https://github.com/Zacks917/AutoDeco  
 **领域**: LLM效率  
-**关键词**: 自适应解码, 温度预测, top-p, 端到端, 可微采样
+**关键词**: 自适应解码, 温度预测, top-p, 端到端, 可微采样  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/the_end_of_manual_decoding_towards_truly_end-to-end_language_models/](https://papernotes.org/ICLR2026/llm_efficiency/the_end_of_manual_decoding_towards_truly_end-to-end_language_models/)  
 
 ## 一句话总结
 本文提出 AutoDeco，在标准 Transformer 上挂两个轻量预测头，让模型在每一步解码时自己预测当前 token 该用的温度和 top-p，把原本靠手工调参的解码过程变成可微、可端到端训练的一部分，在 8 个 benchmark 上不仅稳超默认采样，还逼平了"在测试集上作弊调参"得到的 oracle 上界，几乎零额外延迟。

@@ -13,6 +13,9 @@ tags:
   - "MoE时空预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/object_detection/aquasentinel_next-generation_ai_system_integrating_sensor_ne/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/object_detection/aquasentinel_next-generation_ai_system_integrating_sensor_ne/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AquaSentinel: Next-Generation AI System Integrating Sensor Networks for Urban Underground Water Pipeline Anomaly Detection via Collaborative MoE-LLM Agent Architecture
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/VV123/STEPS](https://github.com/VV123/STEPS) (数据集)  
 **领域**: AI for Infrastructure / 时空图神经网络 / 异常检测  
 **关键词**: 城市管网, 泄漏检测, 稀疏传感, 物理信息AI, MoE时空预测  
+**网页版**: [https://papernotes.org/AAAI2026/object_detection/aquasentinel_next-generation_ai_system_integrating_sensor_ne/](https://papernotes.org/AAAI2026/object_detection/aquasentinel_next-generation_ai_system_integrating_sensor_ne/)  
 
 ## 一句话总结
 提出AquaSentinel，一个物理信息驱动的AI系统，通过稀疏传感器部署+物理增强虚拟传感器+MoE时空GNN集成+双阈值RTCA检测算法+因果流定位+LLM报告生成，仅用20-30%节点覆盖即可实现全网管道泄漏检测，在110个泄漏场景中达到100%检测率。

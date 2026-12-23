@@ -13,12 +13,16 @@ tags:
   - "张量展开"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/hierarchical_multi-stage_recovery_framework_for_kronecker_compressed_sensing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/hierarchical_multi-stage_recovery_framework_for_kronecker_compressed_sensing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Multi-Stage Recovery Framework for Kronecker Compressed Sensing
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=40e58sTE5F](https://openreview.net/forum?id=40e58sTE5F)  
 **领域**: 优化与稀疏恢复  
 **关键词**: Kronecker 压缩感知, 稀疏恢复, 分层稀疏, RIP 分析, 张量展开  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/hierarchical_multi-stage_recovery_framework_for_kronecker_compressed_sensing/](https://papernotes.org/ICLR2026/optimization/hierarchical_multi-stage_recovery_framework_for_kronecker_compressed_sensing/)  
 
 ## 一句话总结
 本文为 Kronecker 压缩感知（KCS）提出"分层观测"视角，指出 Kronecker 积测量矩阵的每个因子矩阵实际在不同层级上探测信号稀疏，由此设计出一个把高维恢复拆成逐层 MMV 子问题的多阶段恢复框架（MSR），能统一处理标准/分层/Kronecker 支撑三种稀疏模型，并给出统一的 $(s,N)$-RIP 理论保证；在精度持平 SOTA 的同时把运行时间降低一到三个数量级。

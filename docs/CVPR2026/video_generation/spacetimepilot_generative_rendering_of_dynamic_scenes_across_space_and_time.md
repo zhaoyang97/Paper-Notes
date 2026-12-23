@@ -13,13 +13,17 @@ tags:
   - "动画时间嵌入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/spacetimepilot_generative_rendering_of_dynamic_scenes_across_space_and_time/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/spacetimepilot_generative_rendering_of_dynamic_scenes_across_space_and_time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpaceTimePilot: Generative Rendering of Dynamic Scenes Across Space and Time
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_SpaceTimePilot_Generative_Rendering_of_Dynamic_Scenes_Across_Space_and_Time_CVPR_2026_paper.html)  
 **代码**: [项目页](https://zheninghuang.github.io/Space-Time-Pilot/)  
 **领域**: 视频生成 / 扩散模型 / 动态场景渲染  
-**关键词**: 视频扩散模型, 时空解耦, 新视角合成, 相机控制, 动画时间嵌入
+**关键词**: 视频扩散模型, 时空解耦, 新视角合成, 相机控制, 动画时间嵌入  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/spacetimepilot_generative_rendering_of_dynamic_scenes_across_space_and_time/](https://papernotes.org/CVPR2026/video_generation/spacetimepilot_generative_rendering_of_dynamic_scenes_across_space_and_time/)  
 
 ## 一句话总结
 SpaceTimePilot 是首个把"相机视角（空间）"和"运动进度（时间）"解耦开来分别控制的视频扩散模型——给一段单目视频，它能在生成过程中独立改写相机轨迹和播放节奏（子弹时间、慢动作、倒放、任意混合），从而沿任意时空轨迹重渲染这个动态场景。

@@ -14,13 +14,17 @@ tags:
   - "ESA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/eve_a_domain-specific_llm_framework_for_earth_intelligence/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/eve_a_domain-specific_llm_framework_for_earth_intelligence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EVE: A Domain-Specific LLM Framework for Earth Intelligence
 
 **会议**: ACL 2026  
 **arXiv**: [2604.13071](https://arxiv.org/abs/2604.13071)  
 **代码**: <https://github.com/eve-esa>（模型在 <https://huggingface.co/eve-esa>）  
 **领域**: 领域 LLM / 地球科学 / RAG  
-**关键词**: 地球观测、领域 LLM、RAG、幻觉检测、Mistral Small 3.2、ESA
+**关键词**: 地球观测、领域 LLM、RAG、幻觉检测、Mistral Small 3.2、ESA  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/eve_a_domain-specific_llm_framework_for_earth_intelligence/](https://papernotes.org/ACL2026/llm_nlp/eve_a_domain-specific_llm_framework_for_earth_intelligence/)  
 
 ## 一句话总结
 本文提出 EVE——欧空局 (ESA) Φ-lab 主导的首个面向 Earth Observation / Earth Sciences 的开源端到端 LLM 框架，包含 24B 领域适配的 EVE-Instruct（基于 Mistral Small 3.2 + 10.7B 合成 token 的 IFT/CPT 交替微调 + 10 个 checkpoint 融合）、首批 5693 条人工 EO 评测 benchmark、RAG + 幻觉检测 pipeline，已在 6 个月 pilot 中服务 350 位用户。

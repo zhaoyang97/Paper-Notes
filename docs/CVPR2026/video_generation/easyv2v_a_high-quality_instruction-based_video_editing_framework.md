@@ -13,13 +13,17 @@ tags:
   - "时空 mask 控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/easyv2v_a_high-quality_instruction-based_video_editing_framework/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/easyv2v_a_high-quality_instruction-based_video_editing_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EasyV2V: A High-quality Instruction-based Video Editing Framework
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mai_EasyV2V_A_High-quality_Instruction-based_Video_Editing_Framework_CVPR_2026_paper.html)  
 **代码**: [项目主页](https://snap-research.github.io/easy-v2v/)  
 **领域**: 视频生成 / 指令视频编辑 / 扩散模型  
-**关键词**: 指令视频编辑、V2V 数据引擎、序列拼接条件、LoRA 微调、时空 mask 控制
+**关键词**: 指令视频编辑、V2V 数据引擎、序列拼接条件、LoRA 微调、时空 mask 控制  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/easyv2v_a_high-quality_instruction-based_video_editing_framework/](https://papernotes.org/CVPR2026/video_generation/easyv2v_a_high-quality_instruction-based_video_editing_framework/)  
 
 ## 一句话总结
 EasyV2V 把"指令视频编辑"拆成数据、架构、控制三件事各取最省力的方案——用现成专家模型 + 图像编辑提升 + 稠密字幕视频拼出一套约 800 万规模的 V2V 配对数据，在预训练 T2V 骨干上只加几个零初始化 patch-embedding + LoRA、用序列拼接注入源视频，再用一段 mask 视频统一表达"在哪改、何时改"，最终在 EditVerse 基准上以 VLM 评分 7.73/9 超过已发表方法、并行工作乃至商业系统。

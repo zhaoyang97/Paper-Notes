@@ -13,13 +13,17 @@ tags:
   - "覆盖数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/primal-dual_policy_optimization_for_linear_cmdps_with_adversarial_losses/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/primal-dual_policy_optimization_for_linear_cmdps_with_adversarial_losses/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Primal-Dual Policy Optimization for Linear CMDPs with Adversarial Losses
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=baP3Dw7bWO](https://openreview.net/forum?id=baP3Dw7bWO)  
 **代码**: 未公开  
 **领域**: 强化学习 / 安全 RL / 约束 MDP 理论  
-**关键词**: 线性 CMDP, 对抗损失, 原始-对偶, 策略优化, 覆盖数
+**关键词**: 线性 CMDP, 对抗损失, 原始-对偶, 策略优化, 覆盖数  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/primal-dual_policy_optimization_for_linear_cmdps_with_adversarial_losses/](https://papernotes.org/ICLR2026/reinforcement_learning/primal-dual_policy_optimization_for_linear_cmdps_with_adversarial_losses/)  
 
 ## 一句话总结
 本文针对损失对抗、代价随机的有限时段线性 CMDP，提出首个能同时保证亚线性 regret 与约束违反（均为 $\tilde{O}(K^{3/4})$）的原始-对偶策略优化算法，核心是用一类全新的「加权 LogSumExp softmax 策略」配合周期性策略混合与正则化对偶更新，把策略类的覆盖数和对偶变量同时压住。

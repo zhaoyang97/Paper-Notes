@@ -13,13 +13,17 @@ tags:
   - "OLMo"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_alignment/atyaephyra_at_semeval-2025_task_4_low-rank_negative_preference_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/atyaephyra_at_semeval-2025_task_4_low-rank_negative_preference_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Atyaephyra at SemEval-2025 Task 4: Low-Rank Negative Preference Optimization
 
 **会议**: ACL 2025  
 **arXiv**: [2503.13690](https://arxiv.org/abs/2503.13690)  
 **代码**: [https://github.com/XelfXendr/peft_unlearning](https://github.com/XelfXendr/peft_unlearning)  
 **领域**: LLM对齐 / 机器遗忘  
-**关键词**: 机器遗忘, NPO, LoRA, KL正则化, OLMo
+**关键词**: 机器遗忘, NPO, LoRA, KL正则化, OLMo  
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/atyaephyra_at_semeval-2025_task_4_low-rank_negative_preference_optimization/](https://papernotes.org/ACL2025/llm_alignment/atyaephyra_at_semeval-2025_task_4_low-rank_negative_preference_optimization/)  
 
 ## 一句话总结
 在 SemEval 2025 LLM 遗忘共享任务中，将负偏好优化 (NPO) 与低秩适配 (LoRA) 结合，利用 LoRA 的结构特性零开销获取原始模型分布来计算 KL 散度正则化，显著稳定了遗忘过程并超越了任务基线。

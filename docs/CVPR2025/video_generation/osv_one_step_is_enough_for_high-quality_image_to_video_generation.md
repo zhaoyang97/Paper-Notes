@@ -13,13 +13,17 @@ tags:
   - "GAN"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/osv_one_step_is_enough_for_high-quality_image_to_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/osv_one_step_is_enough_for_high-quality_image_to_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OSV: One Step is Enough for High-Quality Image to Video Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2409.11367](https://arxiv.org/abs/2409.11367)  
 **代码**: 无  
 **领域**: 视频生成  
-**关键词**: 单步视频生成, 一致性蒸馏, 对抗训练, 视频扩散加速, GAN
+**关键词**: 单步视频生成, 一致性蒸馏, 对抗训练, 视频扩散加速, GAN  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/osv_one_step_is_enough_for_high-quality_image_to_video_generation/](https://papernotes.org/CVPR2025/video_generation/osv_one_step_is_enough_for_high-quality_image_to_video_generation/)  
 
 ## 一句话总结
 

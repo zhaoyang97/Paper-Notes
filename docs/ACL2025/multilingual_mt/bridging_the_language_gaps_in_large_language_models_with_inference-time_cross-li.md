@@ -13,13 +13,17 @@ tags:
   - "低资源语言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/bridging_the_language_gaps_in_large_language_models_with_inference-time_cross-li/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/bridging_the_language_gaps_in_large_language_models_with_inference-time_cross-li/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging the Language Gaps in Large Language Models with Inference-Time Cross-Lingual Intervention
 
 **会议**: ACL 2025  
 **arXiv**: [2410.12462](https://arxiv.org/abs/2410.12462)  
 **代码**: [https://github.com/weixuan-wang123/INCLINE](https://github.com/weixuan-wang123/INCLINE)  
 **领域**: 多语言翻译  
-**关键词**: 跨语言迁移、推理时干预、多语言LLM、表示对齐、低资源语言
+**关键词**: 跨语言迁移、推理时干预、多语言LLM、表示对齐、低资源语言  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/bridging_the_language_gaps_in_large_language_models_with_inference-time_cross-li/](https://papernotes.org/ACL2025/multilingual_mt/bridging_the_language_gaps_in_large_language_models_with_inference-time_cross-li/)  
 
 ## 一句话总结
 本文提出INCLINE（Inference-Time Cross-Lingual Intervention），一种无需微调的推理时框架，通过学习对齐矩阵将低性能语言的内部表示变换到高性能语言的表示空间，在9个基准和5个LLM上显著提升多语言性能。

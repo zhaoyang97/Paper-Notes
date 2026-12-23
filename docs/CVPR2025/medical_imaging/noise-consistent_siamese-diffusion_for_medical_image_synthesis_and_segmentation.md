@@ -13,13 +13,17 @@ tags:
   - "图像分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/medical_imaging/noise-consistent_siamese-diffusion_for_medical_image_synthesis_and_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/noise-consistent_siamese-diffusion_for_medical_image_synthesis_and_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Noise-Consistent Siamese-Diffusion for Medical Image Synthesis and Segmentation
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.06068](https://arxiv.org/abs/2505.06068)  
 **代码**: 无  
 **领域**: 医学图像 / 扩散模型  
-**关键词**: medical image synthesis, diffusion model, Siamese architecture, noise consistency, segmentation
+**关键词**: medical image synthesis, diffusion model, Siamese architecture, noise consistency, segmentation  
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/noise-consistent_siamese-diffusion_for_medical_image_synthesis_and_segmentation/](https://papernotes.org/CVPR2025/medical_imaging/noise-consistent_siamese-diffusion_for_medical_image_synthesis_and_segmentation/)  
 
 ## 一句话总结
 提出 Siamese-Diffusion 双组件模型（Mask-Diffusion + Image-Diffusion），通过噪声一致性损失使 Image-Diffusion 的预测噪声引导 Mask-Diffusion 向高形态保真度收敛，推理时仅用 Mask-Diffusion 保持多样性，在Polyps上 SANet 的 mDice 提升 3.6、mIoU 提升 4.4。

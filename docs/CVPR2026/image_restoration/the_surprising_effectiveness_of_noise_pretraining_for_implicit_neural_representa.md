@@ -13,13 +13,17 @@ tags:
   - "去噪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/the_surprising_effectiveness_of_noise_pretraining_for_implicit_neural_representa/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/the_surprising_effectiveness_of_noise_pretraining_for_implicit_neural_representa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Surprising Effectiveness of Noise Pretraining for Implicit Neural Representations
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.29034](https://arxiv.org/abs/2603.29034)  
 **代码**: 有（项目页面已公开）  
 **领域**: 图像恢复 / 隐式神经表示  
-**关键词**: 隐式神经表示、噪声预训练、参数初始化、信号拟合、去噪
+**关键词**: 隐式神经表示、噪声预训练、参数初始化、信号拟合、去噪  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/the_surprising_effectiveness_of_noise_pretraining_for_implicit_neural_representa/](https://papernotes.org/CVPR2026/image_restoration/the_surprising_effectiveness_of_noise_pretraining_for_implicit_neural_representa/)  
 
 ## 一句话总结
 

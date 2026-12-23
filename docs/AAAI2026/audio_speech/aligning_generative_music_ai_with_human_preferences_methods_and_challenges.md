@@ -13,13 +13,17 @@ tags:
   - "推理时优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/audio_speech/aligning_generative_music_ai_with_human_preferences_methods_and_challenges/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/aligning_generative_music_ai_with_human_preferences_methods_and_challenges/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning Generative Music AI with Human Preferences: Methods and Challenges
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.15038](https://arxiv.org/abs/2511.15038)  
 **代码**: 无  
 **领域**: 音频语音 / 偏好对齐  
-**关键词**: 音乐生成, 偏好对齐, RLHF, DPO, 推理时优化
+**关键词**: 音乐生成, 偏好对齐, RLHF, DPO, 推理时优化  
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/aligning_generative_music_ai_with_human_preferences_methods_and_challenges/](https://papernotes.org/AAAI2026/audio_speech/aligning_generative_music_ai_with_human_preferences_methods_and_challenges/)  
 
 ## 一句话总结
 综述/立场论文，系统梳理偏好对齐技术在音乐生成中的三条路线——MusicRL（大规模 RLHF，~30 万偏好对）、DiffRhythm+（扩散模型多偏好 DPO）、Text2midi-InferAlign（推理时树搜索，CLAP +29.4%），深入分析音乐领域独有的对齐挑战（多尺度时间连贯性、和声一致性、文化主观性、评估悖论），并给出未来路线图。

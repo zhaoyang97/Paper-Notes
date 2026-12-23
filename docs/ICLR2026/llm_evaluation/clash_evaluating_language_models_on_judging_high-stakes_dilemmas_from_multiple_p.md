@@ -13,6 +13,9 @@ tags:
   - "可引导性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/clash_evaluating_language_models_on_judging_high-stakes_dilemmas_from_multiple_p/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/clash_evaluating_language_models_on_judging_high-stakes_dilemmas_from_multiple_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLASH: Evaluating Language Models on Judging High-Stakes Dilemmas from Multiple Perspectives
 
 **会议**: ICLR2026  
@@ -20,7 +23,8 @@ tags:
 **数据集**: https://huggingface.co/datasets/launch/CLASH  
 **代码**: 待确认  
 **领域**: LLM 评测 / 价值推理 / 高风险困境 Benchmark  
-**关键词**: 价值困境, 道德推理, 矛盾犹豫, 价值漂移, 可引导性
+**关键词**: 价值困境, 道德推理, 矛盾犹豫, 价值漂移, 可引导性  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/clash_evaluating_language_models_on_judging_high-stakes_dilemmas_from_multiple_p/](https://papernotes.org/ICLR2026/llm_evaluation/clash_evaluating_language_models_on_judging_high-stakes_dilemmas_from_multiple_p/)  
 
 ## 一句话总结
 CLASH 是一个由 345 个人工撰写的高风险价值困境、3795 个角色视角组成的评测基准，专门检验语言模型能否从不同人物视角判断"该不该做某个争议动作"，并首次系统考察模型对决策**矛盾犹豫（ambivalence）、心理不适（discomfort）、价值随时间漂移（value shift）**的理解能力——结果发现连 GPT-5、Claude-4-Sonnet 这样的顶级模型在矛盾犹豫判断上也只有 24.06 和 51.01 的准确率。

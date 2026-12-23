@@ -13,6 +13,9 @@ tags:
   - "深度压缩 VAE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/sana-video_efficient_video_generation_with_block_linear_diffusion_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/sana-video_efficient_video_generation_with_block_linear_diffusion_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SANA-Video: Efficient Video Generation with Block Linear Diffusion Transformer
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [Project Page](https://nvlabs.github.io/Sana/Video/)  
 **代码**: https://github.com/NVlabs/Sana (有)  
 **领域**: 视频生成 / 扩散模型 / 线性注意力 / 高效推理  
-**关键词**: 视频扩散, 线性注意力, 自回归长视频, KV cache, 深度压缩 VAE
+**关键词**: 视频扩散, 线性注意力, 自回归长视频, KV cache, 深度压缩 VAE  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/sana-video_efficient_video_generation_with_block_linear_diffusion_transformer/](https://papernotes.org/ICLR2026/video_generation/sana-video_efficient_video_generation_with_block_linear_diffusion_transformer/)  
 
 ## 一句话总结
 SANA-Video 用线性注意力替换视频 DiT 里的全注意力把复杂度从 $O(N^2)$ 降到 $O(N)$，又借线性注意力的累加性质设计了「常量显存」的块状自回归 KV cache，让一个 2B 小模型能在 64 张 H100 上花 12 天（仅 MovieGen 1% 成本）训出能生成 720×1280、分钟级长视频的模型，且在 VBench 上与 Wan2.1-14B 持平、推理快 16×。

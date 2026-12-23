@@ -13,13 +13,17 @@ tags:
   - "非平稳"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/semantics-enhanced_retrieval-augmented_time_series_forecasting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/semantics-enhanced_retrieval-augmented_time_series_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantics-Enhanced Retrieval-Augmented Time Series Forecasting
 
 **会议**: ICML 2026  
 **arXiv**: [2606.14941](https://arxiv.org/abs/2606.14941)  
 **代码**: 待确认  
 **领域**: 时序预测 / 检索增强  
-**关键词**: 时间序列预测, 检索增强生成, 多模态检索, 语义检索, 非平稳
+**关键词**: 时间序列预测, 检索增强生成, 多模态检索, 语义检索, 非平稳  
+**网页版**: [https://papernotes.org/ICML2026/time_series/semantics-enhanced_retrieval-augmented_time_series_forecasting/](https://papernotes.org/ICML2026/time_series/semantics-enhanced_retrieval-augmented_time_series_forecasting/)  
 
 ## 一句话总结
 SERAF 给检索增强的时序预测加了一条"语义检索"通路：把每段历史时间序列自动翻译成一句结构化文字描述（季节/趋势/波动），既按数值相似度、又按文本语义相似度去历史库里捞两套"相似过去 + 对应未来"，再自适应融合，从而在非平稳序列上检索到那些"数值上不像、但本质同型"的历史模式，在七个真实数据集上整体优于纯数值检索的 SOTA。

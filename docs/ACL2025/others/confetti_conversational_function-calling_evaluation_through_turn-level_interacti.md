@@ -12,13 +12,17 @@ tags:
   - "LLM评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/confetti_conversational_function-calling_evaluation_through_turn-level_interacti/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/confetti_conversational_function-calling_evaluation_through_turn-level_interacti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CONFETTI: Conversational Function-Calling Evaluation Through Turn-Level Interactions
 
 **会议**: ACL 2025  
 **arXiv**: [2506.01859](https://arxiv.org/abs/2506.01859)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 函数调用, 对话评测基准, 多轮交互, 工具使用, LLM评估
+**关键词**: 函数调用, 对话评测基准, 多轮交互, 工具使用, LLM评估  
+**网页版**: [https://papernotes.org/ACL2025/others/confetti_conversational_function-calling_evaluation_through_turn-level_interacti/](https://papernotes.org/ACL2025/others/confetti_conversational_function-calling_evaluation_through_turn-level_interacti/)  
 
 ## 一句话总结
 

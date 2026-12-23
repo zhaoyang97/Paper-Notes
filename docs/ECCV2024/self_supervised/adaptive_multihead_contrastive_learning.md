@@ -13,13 +13,17 @@ tags:
   - "数据增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/self_supervised/adaptive_multihead_contrastive_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/self_supervised/adaptive_multihead_contrastive_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Multi-head Contrastive Learning
 
 **会议**: ECCV 2024  
 **arXiv**: [2310.05615](https://arxiv.org/abs/2310.05615)  
 **代码**: 有  
 **领域**: 目标检测  
-**关键词**: 对比学习, 多头投影, 自适应温度, 相似度建模, 数据增强
+**关键词**: 对比学习, 多头投影, 自适应温度, 相似度建模, 数据增强  
+**网页版**: [https://papernotes.org/ECCV2024/self_supervised/adaptive_multihead_contrastive_learning/](https://papernotes.org/ECCV2024/self_supervised/adaptive_multihead_contrastive_learning/)  
 
 ## 一句话总结
 本文提出AMCL（Adaptive Multi-head Contrastive Learning），通过多个投影头产生不同特征视角，配合基于MLE推导的自适应温度机制为每对样本独立加权，有效解决了多种数据增强下正负样本相似度分布重叠的问题，一致提升SimCLR、MoCo和Barlow Twins的性能。

@@ -13,13 +13,17 @@ tags:
   - "低秩分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/cora_boosting_time_series_foundation_models_for_multivariate_forecasting_through/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/cora_boosting_time_series_foundation_models_for_multivariate_forecasting_through/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoRA: Boosting Time Series Foundation Models for Multivariate Forecasting through Correlation-aware Adapter
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=JRlNrcTllN](https://openreview.net/forum?id=JRlNrcTllN)  
 **代码**: https://github.com/decisionintelligence/CoRA  
 **领域**: 时间序列 / 时序基础模型 / 多变量预测  
-**关键词**: 时序基础模型, 通道相关性, 即插即用适配器, 对比学习, 低秩分解
+**关键词**: 时序基础模型, 通道相关性, 即插即用适配器, 对比学习, 低秩分解  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/cora_boosting_time_series_foundation_models_for_multivariate_forecasting_through/](https://papernotes.org/ICLR2026/time_series/cora_boosting_time_series_foundation_models_for_multivariate_forecasting_through/)  
 
 ## 一句话总结
 CoRA 是一个轻量级即插即用适配器，让原本"通道独立"建模、忽略通道间相关性的时序基础模型（TSFM）在下游微调时同时学到动态、异质（正负）、部分（只在部分通道间存在）三类相关性，从而在仅用 5% 样本的少样本设置下显著提升 10 个真实数据集上的多变量预测精度，且推理阶段只引入线性复杂度开销。

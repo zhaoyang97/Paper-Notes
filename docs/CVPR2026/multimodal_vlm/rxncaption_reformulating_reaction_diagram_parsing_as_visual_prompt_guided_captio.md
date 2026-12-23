@@ -13,13 +13,17 @@ tags:
   - "化学AI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/rxncaption_reformulating_reaction_diagram_parsing_as_visual_prompt_guided_captio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/rxncaption_reformulating_reaction_diagram_parsing_as_visual_prompt_guided_captio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RxnCaption: Reformulating Reaction Diagram Parsing as Visual Prompt Guided Captioning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Song_RxnCaption_Reformulating_Reaction_Diagram_Parsing_as_Visual_Prompt_Guided_Captioning_CVPR_2026_paper.html)  
 **代码**: https://github.com/opendatalab/RxnCaption  
 **领域**: 多模态VLM  
-**关键词**: 化学反应图解析、视觉提示、视觉语言模型、信息抽取、化学AI
+**关键词**: 化学反应图解析、视觉提示、视觉语言模型、信息抽取、化学AI  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/rxncaption_reformulating_reaction_diagram_parsing_as_visual_prompt_guided_captio/](https://papernotes.org/CVPR2026/multimodal_vlm/rxncaption_reformulating_reaction_diagram_parsing_as_visual_prompt_guided_captio/)  
 
 ## 一句话总结
 RxnCaption 把"化学反应图解析（RxnDP）"从让大模型预测分子坐标框，重构成让大模型"看图说话"——先用专门训练的分子检测器 MolYOLO 在图上预先画好分子框和序号，再让 LVLM 只需用自然语言引用这些序号来描述反应，配合自建的 U-RxnDiagram-15k 真实数据集，在多项指标上刷到 SOTA。

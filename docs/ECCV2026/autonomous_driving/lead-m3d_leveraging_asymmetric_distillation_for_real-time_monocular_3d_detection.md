@@ -13,13 +13,17 @@ tags:
   - "YOLOv10"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/autonomous_driving/lead-m3d_leveraging_asymmetric_distillation_for_real-time_monocular_3d_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/lead-m3d_leveraging_asymmetric_distillation_for_real-time_monocular_3d_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LeAD-M3D: Leveraging Asymmetric Distillation for Real-Time Monocular 3D Detection
 
 **会议**: ECCV 2026  
 **arXiv**: [2512.05663](https://arxiv.org/abs/2512.05663)  
 **代码**: [https://deepscenario.github.io/LeAD-M3D/](https://deepscenario.github.io/LeAD-M3D/)  
 **领域**: 自动驾驶 / 3D视觉  
-**关键词**: 单目3D检测, 知识蒸馏, 实时推理, MixUp去噪, YOLOv10
+**关键词**: 单目3D检测, 知识蒸馏, 实时推理, MixUp去噪, YOLOv10  
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/lead-m3d_leveraging_asymmetric_distillation_for_real-time_monocular_3d_detection/](https://papernotes.org/ECCV2026/autonomous_driving/lead-m3d_leveraging_asymmetric_distillation_for_real-time_monocular_3d_detection/)  
 
 ## 一句话总结
 LeAD-M3D 在纯图像 YOLOv10-M3D 基线上叠加三个组件——非对称 MixUp 去噪蒸馏（A2D2）、把 3D 重叠塞进匹配打分的 CM3D、只对高置信区域跑 3D 回归头的 CGI3D——不用 LiDAR / 双目 / 几何先验，就在 KITTI、Waymo、Rope3D 上做到 SOTA 精度，同时比同精度模型快最多 3.6 倍、TensorRT 下最大模型也能跑到 60 FPS 以上。

@@ -12,13 +12,17 @@ tags:
   - "泛化性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/a_difference-in-difference_approach_to_detecting_ai-generated_images/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/a_difference-in-difference_approach_to_detecting_ai-generated_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Difference-in-Difference Approach to Detecting AI-Generated Images
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qi_A_Difference-in-Difference_Approach_to_Detecting_AI-Generated_Images_CVPR_2026_paper.html)  
 **代码**: https://github.com/Qixinyi1122lucky/DID （有）  
 **领域**: AI 生成图像检测  
-**关键词**: 重建误差、二阶差分、扩散模型、伪造检测、泛化性
+**关键词**: 重建误差、二阶差分、扩散模型、伪造检测、泛化性  
+**网页版**: [https://papernotes.org/CVPR2026/others/a_difference-in-difference_approach_to_detecting_ai-generated_images/](https://papernotes.org/CVPR2026/others/a_difference-in-difference_approach_to_detecting_ai-generated_images/)  
 
 ## 一句话总结
 针对"现代扩散模型生成的图像与真图越来越像、一阶重建误差失效"这一痛点，本文把重建做两次、用「重建误差之差」这个二阶差分来抵消重建本身引入的随机扰动、放大真假图之间的微弱信号，再把一阶与二阶误差各训一个分类器联合判定，在跨数据集/跨生成器场景下比最强基线提升约 20%–30%。

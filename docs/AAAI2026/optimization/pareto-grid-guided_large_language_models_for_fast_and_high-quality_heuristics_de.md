@@ -14,6 +14,9 @@ tags:
   - "语义多样性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/optimization/pareto-grid-guided_large_language_models_for_fast_and_high-quality_heuristics_de/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/optimization/pareto-grid-guided_large_language_models_for_fast_and_high-quality_heuristics_de/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pareto-Grid-Guided Large Language Models for Fast and High-Quality Heuristics Design in Multi-Objective Combinatorial Optimization
 
 **会议**: AAAI 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [GitHub](https://github.com/langkhachhoha/MPaGE)  
 **领域**: 组合优化 / LLM 自动启发式设计  
 **关键词**: Multi-Objective Optimization, LLM, Pareto Front Grid, SEMO, 启发式生成, 语义多样性  
+**网页版**: [https://papernotes.org/AAAI2026/optimization/pareto-grid-guided_large_language_models_for_fast_and_high-quality_heuristics_de/](https://papernotes.org/AAAI2026/optimization/pareto-grid-guided_large_language_models_for_fast_and_high-quality_heuristics_de/)  
 
 ## 一句话总结
 提出 MPaGE 框架，将 LLM 与 Pareto Front Grid 机制和语义聚类结合，自动为多目标组合优化问题生成兼顾解质量与运行效率的启发式算法，在 Bi-TSP、Tri-TSP、Bi-CVRP、Bi-KP 上 HV 和 IGD 均显著优于 EoH、MEoH 等基线。

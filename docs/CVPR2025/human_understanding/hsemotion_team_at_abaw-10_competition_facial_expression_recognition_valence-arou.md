@@ -14,13 +14,17 @@ tags:
   - "MLP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/hsemotion_team_at_abaw-10_competition_facial_expression_recognition_valence-arou/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/hsemotion_team_at_abaw-10_competition_facial_expression_recognition_valence-arou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HSEmotion Team at ABAW-10 Competition: Facial Expression Recognition, Valence-Arousal Estimation, Action Unit Detection and Fine-Grained Violence Classification
 
 **会议**: CVPR 2025 (Workshop)  
 **arXiv**: [2603.12693](https://arxiv.org/abs/2603.12693)  
 **代码**: [EmotiEffLib](https://github.com/sb-ai-lab/EmotiEffLib) / [VD](https://github.com/kdtsypliakova/ABAW-10-Violence-Detection)  
 **领域**: 人脸情感识别 / 情感计算  
-**关键词**: 面部表情识别, Valence-Arousal估计, Action Unit检测, 暴力检测, EfficientNet, MLP
+**关键词**: 面部表情识别, Valence-Arousal估计, Action Unit检测, 暴力检测, EfficientNet, MLP  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/hsemotion_team_at_abaw-10_competition_facial_expression_recognition_valence-arou/](https://papernotes.org/CVPR2025/human_understanding/hsemotion_team_at_abaw-10_competition_facial_expression_recognition_valence-arou/)  
 
 ## 一句话总结
 HSEmotion 团队在 ABAW-10 竞赛中提出了一个轻量级 pipeline：用预训练 EfficientNet 提取面部 embedding，结合 MLP + GLA（Generalized Logit Adjustment）+ 滑窗平滑，在四项任务（EXPR/VA/AU/VD）上均大幅超过官方 baseline，其中暴力检测任务使用 ConvNeXt-T + TCN 达到 0.783 macro F1。

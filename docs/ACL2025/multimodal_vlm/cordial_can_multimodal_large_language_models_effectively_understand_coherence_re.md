@@ -13,13 +13,17 @@ tags:
   - "MLLM评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/cordial_can_multimodal_large_language_models_effectively_understand_coherence_re/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/cordial_can_multimodal_large_language_models_effectively_understand_coherence_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CORDIAL: Can Multimodal Large Language Models Effectively Understand Coherence Relations?
 
 **会议**: ACL 2025  
 **arXiv**: [2502.11300](https://arxiv.org/abs/2502.11300)  
 **代码**: [aashish2000/CORDIAL](https://aashish2000.github.io/CORDIAL/)  
 **领域**: 多模态VLM  
-**关键词**: 多模态话语分析, 连贯关系, 图文关系, 语用推理, MLLM评估
+**关键词**: 多模态话语分析, 连贯关系, 图文关系, 语用推理, MLLM评估  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/cordial_can_multimodal_large_language_models_effectively_understand_coherence_re/](https://papernotes.org/ACL2025/multimodal_vlm/cordial_can_multimodal_large_language_models_effectively_understand_coherence_re/)  
 
 ## 一句话总结
 本文提出CORDIAL，首个用连贯关系（Coherence Relations）评估MLLM多模态话语分析能力的基准，涵盖灾难管理、社交媒体和在线文章3个话语领域的不同粒度连贯关系，实验发现即使Gemini 1.5 Pro和GPT-4o也无法匹配简单的CLIP分类器基线，揭示了MLLM在语用理解方面的根本不足。

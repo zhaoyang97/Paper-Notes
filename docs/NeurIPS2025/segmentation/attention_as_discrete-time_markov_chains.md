@@ -13,13 +13,17 @@ tags:
   - "图像分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/segmentation/attention_as_discrete-time_markov_chains/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/attention_as_discrete-time_markov_chains/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attention (as Discrete-Time Markov) Chains
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.17657](https://arxiv.org/abs/2507.17657)  
 **代码**: [https://yoterel.github.io/attention_chains/](https://yoterel.github.io/attention_chains/)  
 **领域**: 注意力分析 / 可视化  
-**关键词**: 注意力Markov链, TokenRank, PageRank, 多跳注意力, 图像分割
+**关键词**: 注意力Markov链, TokenRank, PageRank, 多跳注意力, 图像分割  
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/attention_as_discrete-time_markov_chains/](https://papernotes.org/NeurIPS2025/segmentation/attention_as_discrete-time_markov_chains/)  
 
 ## 一句话总结
 将 softmax 归一化后的注意力矩阵重新解读为离散时间 Markov 链（DTMC）的转移概率矩阵，提出多跳注意力（Multi-Bounce）和 TokenRank（稳态分布，类似 PageRank）来捕获间接注意力路径和全局 token 重要性，在 ImageNet 分割上达 94.29% mAP，并增强 Self-Attention Guidance 的图像生成质量。

@@ -13,13 +13,17 @@ tags:
   - "多视图一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_generation/perturb-and-revise_flexible_3d_editing_with_generative_trajectories/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/perturb-and-revise_flexible_3d_editing_with_generative_trajectories/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Perturb-and-Revise: Flexible 3D Editing with Generative Trajectories
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.05279](https://arxiv.org/abs/2412.05279)  
 **代码**: [https://susunghong.github.io/Perturb-and-Revise](https://susunghong.github.io/Perturb-and-Revise)  
 **领域**: 3D生成与编辑  
-**关键词**: 3D编辑, NeRF编辑, Score Distillation, 参数扰动, 多视图一致性
+**关键词**: 3D编辑, NeRF编辑, Score Distillation, 参数扰动, 多视图一致性  
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/perturb-and-revise_flexible_3d_editing_with_generative_trajectories/](https://papernotes.org/CVPR2025/3d_generation/perturb-and-revise_flexible_3d_editing_with_generative_trajectories/)  
 
 ## 一句话总结
 

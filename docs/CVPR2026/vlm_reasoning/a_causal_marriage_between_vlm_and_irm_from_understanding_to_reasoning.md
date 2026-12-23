@@ -13,13 +13,17 @@ tags:
   - "过程奖励强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/a_causal_marriage_between_vlm_and_irm_from_understanding_to_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/a_causal_marriage_between_vlm_and_irm_from_understanding_to_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Causal Marriage between VLM and IRM from Understanding to Reasoning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_A_Causal_Marriage_between_VLM_and_IRM_from_Understanding_to_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 多模态VLM  
-**关键词**: CLIP, 不变风险最小化(IRM), 因果表示, OOD泛化, 过程奖励强化学习
+**关键词**: CLIP, 不变风险最小化(IRM), 因果表示, OOD泛化, 过程奖励强化学习  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/a_causal_marriage_between_vlm_and_irm_from_understanding_to_reasoning/](https://papernotes.org/CVPR2026/vlm_reasoning/a_causal_marriage_between_vlm_and_irm_from_understanding_to_reasoning/)  
 
 ## 一句话总结
 本文从 token 级因果表示出发，证明"词表受限的 InfoNCE"与 IRM 的不变性准则在形式上等价，据此提出无需改架构的中训范式 CLIP-IRM 提升 OOD 理解，并把它的不变对齐分数当作过程级奖励喂给 GRPO，把 IRM 的 OOD 保证一路迁移到多模态推理。

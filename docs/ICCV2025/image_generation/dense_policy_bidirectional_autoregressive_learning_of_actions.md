@@ -13,13 +13,17 @@ tags:
   - "模仿学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/dense_policy_bidirectional_autoregressive_learning_of_actions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/dense_policy_bidirectional_autoregressive_learning_of_actions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dense Policy: Bidirectional Autoregressive Learning of Actions
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.13217](https://arxiv.org/abs/2503.13217)  
 **代码**: [https://selen-suyue.github.io/DspNet/](https://selen-suyue.github.io/DspNet/)  
 **领域**: 图像生成  
-**关键词**: 自回归策略, 双向扩展, 粗到细生成, 扩散策略, 模仿学习
+**关键词**: 自回归策略, 双向扩展, 粗到细生成, 扩散策略, 模仿学习  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/dense_policy_bidirectional_autoregressive_learning_of_actions/](https://papernotes.org/ICCV2025/image_generation/dense_policy_bidirectional_autoregressive_learning_of_actions/)  
 
 ## 一句话总结
 

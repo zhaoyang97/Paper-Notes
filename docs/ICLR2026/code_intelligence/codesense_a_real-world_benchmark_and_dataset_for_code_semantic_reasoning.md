@@ -13,13 +13,17 @@ tags:
   - "LLM 评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/codesense_a_real-world_benchmark_and_dataset_for_code_semantic_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/codesense_a_real-world_benchmark_and_dataset_for_code_semantic_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CodeSense: a Real-World Benchmark and Dataset for Code Semantic Reasoning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ehXVDJm0PS](https://openreview.net/forum?id=ehXVDJm0PS)  
 **代码**: https://codesense-bench.github.io/  
 **领域**: 代码智能 / Benchmark / 代码语义推理  
-**关键词**: 代码推理, 真实世界代码, 执行追踪, 细粒度语义, LLM 评测
+**关键词**: 代码推理, 真实世界代码, 执行追踪, 细粒度语义, LLM 评测  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/codesense_a_real-world_benchmark_and_dataset_for_code_semantic_reasoning/](https://papernotes.org/ICLR2026/code_intelligence/codesense_a_real-world_benchmark_and_dataset_for_code_semantic_reasoning/)  
 
 ## 一句话总结
 CodeSense 是第一个面向真实世界软件工程的细粒度代码语义推理 benchmark：作者从 744 个 Python/C/Java GitHub 项目里跑测试、抓执行轨迹，自动构造出语句级/代码块级/函数级的执行值与程序属性（循环、指针别名、分支）的 ground truth，共 4483 个样本，评测 14 个 SOTA LLM 后发现它们连单条真实语句的算术和 API 调用都常常算不对。

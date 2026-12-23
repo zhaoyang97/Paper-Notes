@@ -13,13 +13,17 @@ tags:
   - "Data Annotation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/autocompose_automatic_generation_of_pose_transition_descriptions_for_composed_po/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/autocompose_automatic_generation_of_pose_transition_descriptions_for_composed_po/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoComPose: Automatic Generation of Pose Transition Descriptions for Composed Pose Retrieval Using Multimodal LLMs
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.22884](https://arxiv.org/abs/2503.22884)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: Composed Pose Retrieval, MLLM, Pose Transition, Cyclic Consistency, Data Annotation
+**关键词**: Composed Pose Retrieval, MLLM, Pose Transition, Cyclic Consistency, Data Annotation  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/autocompose_automatic_generation_of_pose_transition_descriptions_for_composed_po/](https://papernotes.org/ICCV2025/multimodal_vlm/autocompose_automatic_generation_of_pose_transition_descriptions_for_composed_po/)  
 
 ## 一句话总结
 本文提出AutoComPose，首个利用多模态大语言模型（MLLM）自动生成人体姿态转换描述的框架，通过身体部位级描述生成、多样化增强和循环一致性损失，在取代昂贵的人工标注的同时实现了更优的组合姿态检索性能。

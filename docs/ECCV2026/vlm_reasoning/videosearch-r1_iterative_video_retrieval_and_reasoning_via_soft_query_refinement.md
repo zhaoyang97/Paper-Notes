@@ -13,13 +13,17 @@ tags:
   - "Agentic AI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/vlm_reasoning/videosearch-r1_iterative_video_retrieval_and_reasoning_via_soft_query_refinement/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_reasoning/videosearch-r1_iterative_video_retrieval_and_reasoning_via_soft_query_refinement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoSearch-R1: Iterative Video Retrieval and Reasoning via Soft Query Refinement
 
 **会议**: ECCV 2026  
 **arXiv**: [2607.00446](https://arxiv.org/abs/2607.00446)  
 **代码**: [https://mlvlab.github.io/VideoSearch-R1/](https://mlvlab.github.io/VideoSearch-R1/) (已开源)  
 **领域**: 多模态 VLM / 视频理解 / Agent  
-**关键词**: 视频检索、时间定位、软查询优化、GRPO、Agentic AI
+**关键词**: 视频检索、时间定位、软查询优化、GRPO、Agentic AI  
+**网页版**: [https://papernotes.org/ECCV2026/vlm_reasoning/videosearch-r1_iterative_video_retrieval_and_reasoning_via_soft_query_refinement/](https://papernotes.org/ECCV2026/vlm_reasoning/videosearch-r1_iterative_video_retrieval_and_reasoning_via_soft_query_refinement/)  
 
 ## 一句话总结
 

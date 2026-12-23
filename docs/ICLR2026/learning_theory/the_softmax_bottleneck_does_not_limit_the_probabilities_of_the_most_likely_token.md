@@ -14,13 +14,17 @@ tags:
   - "嵌入维度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/the_softmax_bottleneck_does_not_limit_the_probabilities_of_the_most_likely_token/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/the_softmax_bottleneck_does_not_limit_the_probabilities_of_the_most_likely_token/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Softmax Bottleneck Does Not Limit the Probabilities of the Most Likely Tokens
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DgJqQk6y19](https://openreview.net/forum?id=DgJqQk6y19)  
 **代码**: https://github.com/ronenbasri/The-Softmax-Bottleneck-Does-Not-Limit-the-Probabilities-of-the-Most-Likely-Tokens  
 **领域**: 学习理论 / LLM 表达能力分析  
-**关键词**: softmax 瓶颈, 输出投影矩阵, 随机矩阵, 符号秩, 嵌入维度
+**关键词**: softmax 瓶颈, 输出投影矩阵, 随机矩阵, 符号秩, 嵌入维度  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/the_softmax_bottleneck_does_not_limit_the_probabilities_of_the_most_likely_token/](https://papernotes.org/ICLR2026/learning_theory/the_softmax_bottleneck_does_not_limit_the_probabilities_of_the_most_likely_token/)  
 
 ## 一句话总结
 这篇论文从理论上重新审视"softmax 瓶颈"：它证明即使是随机初始化的输出投影矩阵，也能为相当多（GPT-2 量级约 26、实测约 95，Llama2 实测超 1000）的最高概率 token 指定任意接近真实的概率，从而质疑 softmax 瓶颈是否真的在现实场景里显著限制了 LLM 的能力。

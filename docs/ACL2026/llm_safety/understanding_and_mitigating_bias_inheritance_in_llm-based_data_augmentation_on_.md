@@ -13,13 +13,17 @@ tags:
   - "偏见缓解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/understanding_and_mitigating_bias_inheritance_in_llm-based_data_augmentation_on_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/understanding_and_mitigating_bias_inheritance_in_llm-based_data_augmentation_on_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding and Mitigating Bias Inheritance in LLM-based Data Augmentation on Downstream Tasks
 
 **会议**: ACL2026  
 **arXiv**: [2502.04419](https://arxiv.org/abs/2502.04419)  
 **代码**: https://github.com/MiaomiaoLi2/bias-inheritance  
 **领域**: LLM安全 / 公平性 / 数据增强  
-**关键词**: 偏见继承, 合成数据, 数据增强, 公平性评测, 偏见缓解
+**关键词**: 偏见继承, 合成数据, 数据增强, 公平性评测, 偏见缓解  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/understanding_and_mitigating_bias_inheritance_in_llm-based_data_augmentation_on_/](https://papernotes.org/ACL2026/llm_safety/understanding_and_mitigating_bias_inheritance_in_llm-based_data_augmentation_on_/)  
 
 ## 一句话总结
 这篇论文系统研究 LLM 生成的有偏增强数据如何在监督微调中被继承、放大并影响下游任务，并用六类偏见生成框架、十个任务和三类缓解方法揭示了“合成数据越多不一定越安全”的复杂现象。

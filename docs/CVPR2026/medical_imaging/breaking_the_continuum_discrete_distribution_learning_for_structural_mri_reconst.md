@@ -13,6 +13,9 @@ tags:
   - "双域评分"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/breaking_the_continuum_discrete_distribution_learning_for_structural_mri_reconst/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/breaking_the_continuum_discrete_distribution_learning_for_structural_mri_reconst/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking the Continuum: Discrete Distribution Learning for Structural MRI Reconstruction
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://kincin.github.io/DiCoS/ （项目页）  
 **领域**: 医学图像  
 **关键词**: MRI 重建, 离散分布学习, 多假设生成, 扩散模型, 双域评分  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/breaking_the_continuum_discrete_distribution_learning_for_structural_mri_reconst/](https://papernotes.org/CVPR2026/medical_imaging/breaking_the_continuum_discrete_distribution_learning_for_structural_mri_reconst/)  
 
 ## 一句话总结
 针对欠采样 MRI 重建，DiCoS 不再像扩散模型那样在连续流形上"一条轨迹磨到底"，而是用离散先验网络一次生成 K 个解剖学候选、用极短的微扩散循环逐个做纹理细化与数据一致性投影、再用双域平衡评分（k 空间 + 图像域）链式择优，在 fastMRI 膝/脑数据集上以远低的推理耗时取得 SOTA 重建质量（12× 加速下 PSNR 比次优高 1.4+ dB）。

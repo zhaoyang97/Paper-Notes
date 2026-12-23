@@ -13,13 +13,17 @@ tags:
   - "感知代理指标"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/visual_personalization_turing_test/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/visual_personalization_turing_test/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Personalization Turing Test
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Abdal_Visual_Personalization_Turing_Test_CVPR_2026_paper.html)  
 **代码**: https://snap-research.github.io/vptt (项目页)  
 **领域**: 扩散模型 / 个性化生成 / 评测基准  
-**关键词**: 视觉个性化、图灵测试、检索增强生成、隐私安全基准、感知代理指标
+**关键词**: 视觉个性化、图灵测试、检索增强生成、隐私安全基准、感知代理指标  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/visual_personalization_turing_test/](https://papernotes.org/CVPR2026/image_generation/visual_personalization_turing_test/)  
 
 ## 一句话总结
 本文把"视觉个性化"从"复刻身份"重新定义为"图灵测试式的不可区分"——一个模型生成的图像/视频/3D 内容如果让人类或校准过的 VLM 裁判误以为是某个特定用户本人会创作或分享的，就算通过 VPTT；并配套给出 1 万人画像的隐私安全基准 VPTT-Bench、免训练的检索增强生成引擎 VPRAG，以及与人类判断高度相关（Spearman ρ≈0.68）的纯文本代理指标 VPTT Score。

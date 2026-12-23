@@ -13,6 +13,9 @@ tags:
   - "集体决策"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/social_agents_collective_intelligence_improves_llm_predictions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/social_agents_collective_intelligence_improves_llm_predictions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Social Agents: Collective Intelligence Improves LLM Predictions
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **项目主页**: [https://behavior-in-the-wild.github.io/social-agents](https://behavior-in-the-wild.github.io/social-agents)  
 **代码**: 待确认（论文释出 persona 预测数据集）  
 **领域**: Agent / 多智能体 / 行为预测  
-**关键词**: 群体智慧, 人设智能体, 多智能体集成, 行为预测, 集体决策
+**关键词**: 群体智慧, 人设智能体, 多智能体集成, 行为预测, 集体决策  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/social_agents_collective_intelligence_improves_llm_predictions/](https://papernotes.org/ICLR2026/llm_agent/social_agents_collective_intelligence_improves_llm_predictions/)  
 
 ## 一句话总结
 本文提出 **Social Agents**，把同一个 LLM 用不同人口学/心理学画像（persona）条件化成一群"虚拟社会"中的独立评估者，让它们各自给刺激（广告/网页/视频）打分并说理由，再取均值聚合，从而把"群体智慧（Wisdom of Crowds）"搬进 LLM；在 11 个行为预测任务上，相对单 LLM baseline 在低层任务最高提升 164%、高层任务最高 24%，9 个模型平均提升 21.5%。

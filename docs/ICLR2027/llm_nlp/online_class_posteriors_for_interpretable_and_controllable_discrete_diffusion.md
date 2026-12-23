@@ -13,6 +13,9 @@ tags:
   - "可解释生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_nlp/online_class_posteriors_for_interpretable_and_controllable_discrete_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_nlp/online_class_posteriors_for_interpretable_and_controllable_discrete_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Class Posteriors for Interpretable and Controllable Discrete Diffusion
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=UKXQRoxbh5](https://openreview.net/forum?id=UKXQRoxbh5)  
 **代码**: [https://github.com/Gianni-Van-de-Velde/Online-Class-Posteriors-for-Interpretable-and-Controllable-Discrete-Diffusion](https://github.com/Gianni-Van-de-Velde/Online-Class-Posteriors-for-Interpretable-and-Controllable-Discrete-Diffusion)  
 **领域**: LLM 其他  
-**关键词**: 离散扩散模型, 在线类别后验, 逻辑引导, 无分类器引导, 可解释生成
+**关键词**: 离散扩散模型, 在线类别后验, 逻辑引导, 无分类器引导, 可解释生成  
+**网页版**: [https://papernotes.org/ICLR2027/llm_nlp/online_class_posteriors_for_interpretable_and_controllable_discrete_diffusion/](https://papernotes.org/ICLR2027/llm_nlp/online_class_posteriors_for_interpretable_and_controllable_discrete_diffusion/)  
 
 ## 一句话总结
 本文提出在离散扩散采样过程中直接结合条件与无条件模型预测来在线追踪类别后验 $p_t(c\mid x_t)$，并据此推导出离散速率函数上的 `and`/`or`/`not` 逻辑组合算子，同时形式化揭示了连续与离散无分类器引导在混合层级上的本质差异，在合成数据、MNIST、文本与抗体序列生成上均取得更优的可控性与可解释性。

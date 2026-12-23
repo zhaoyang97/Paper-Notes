@@ -13,13 +13,17 @@ tags:
   - "topology-preserving refinement"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/3did_direct_3d_inverse_design_for_aerodynamics_with_physics-aware_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/3did_direct_3d_inverse_design_for_aerodynamics_with_physics-aware_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3DID: Direct 3D Inverse Design for Aerodynamics with Physics-Aware Optimization
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.08987](https://arxiv.org/abs/2512.08987)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 3D inverse design, diffusion model, aerodynamic optimization, physics-geometry representation, topology-preserving refinement
+**关键词**: 3D inverse design, diffusion model, aerodynamic optimization, physics-geometry representation, topology-preserving refinement  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/3did_direct_3d_inverse_design_for_aerodynamics_with_physics-aware_optimization/](https://papernotes.org/NeurIPS2025/physics/3did_direct_3d_inverse_design_for_aerodynamics_with_physics-aware_optimization/)  
 
 ## 一句话总结
 提出 3DID 框架，通过学习物理-几何统一的三平面隐空间表示 + 目标梯度引导扩散采样 + 拓扑保持精炼的两阶段策略，从随机噪声开始直接在完整 3D 空间中进行逆向设计，在车辆气动外形优化上，模拟阻力（Sim-Drag）相比最优基线降低 13.6%。

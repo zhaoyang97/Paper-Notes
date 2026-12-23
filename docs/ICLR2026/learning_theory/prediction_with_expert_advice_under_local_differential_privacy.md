@@ -15,13 +15,17 @@ tags:
   - "动态环境"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/prediction_with_expert_advice_under_local_differential_privacy/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/prediction_with_expert_advice_under_local_differential_privacy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prediction with Expert Advice under Local Differential Privacy
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=B9H2705C7c](https://openreview.net/forum?id=B9H2705C7c)  
 **代码**: https://github.com/ben-jacobsen/dp-online-learning  
 **领域**: 在线学习 / 学习理论 / 差分隐私  
-**关键词**: 专家建议预测、本地差分隐私、随机游走、隐私放大、动态环境
+**关键词**: 专家建议预测、本地差分隐私、随机游走、隐私放大、动态环境  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/prediction_with_expert_advice_under_local_differential_privacy/](https://papernotes.org/ICLR2026/learning_theory/prediction_with_expert_advice_under_local_differential_privacy/)  
 
 ## 一句话总结
 本文研究本地差分隐私（LDP）约束下的「专家建议预测」在线学习问题：先指出经典随机游走算法 RW-FTPL 天然满足 LDP，再设计两个改进——RW-AdaBatch 利用「换手次数少」这一性质做自适应分批，在数据越「简单」时隐私放大越强且几乎不损失 utility；RW-Meta 用共享噪声的方式在「不额外消耗隐私预算」的前提下，从一组本身就是学习算法的数据依赖专家中做私有选择，在真实 COVID-19 医院数据上比经典基线和 SOTA 中心化 DP 算法高出 1.5–3 倍。

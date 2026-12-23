@@ -13,6 +13,9 @@ tags:
   - "几何仲裁"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/localization_slam/structrecon_robust_prior-guided_neural_mapping_under_trajectory-constrained_degr/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/localization_slam/structrecon_robust_prior-guided_neural_mapping_under_trajectory-constrained_degr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StructRecon: Robust Prior-Guided Neural Mapping under Trajectory-Constrained Degraded Geometry
 
 **会议**: AAAI 2027（录用为作者自报，未独立核验）  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/mihoutao-liu/StructRecon](https://github.com/mihoutao-liu/StructRecon)  
 **领域**: 几何匹配与定位  
 **关键词**: 在线三维建图、结构先验、三平面表示、体渲染、几何仲裁  
+**网页版**: [https://papernotes.org/AAAI2027/localization_slam/structrecon_robust_prior-guided_neural_mapping_under_trajectory-constrained_degr/](https://papernotes.org/AAAI2027/localization_slam/structrecon_robust_prior-guided_neural_mapping_under_trajectory-constrained_degr/)  
 
 ## 一句话总结
 

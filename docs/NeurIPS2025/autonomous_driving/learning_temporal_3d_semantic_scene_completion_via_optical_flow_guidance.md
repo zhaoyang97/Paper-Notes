@@ -13,6 +13,9 @@ tags:
   - "体素细化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/autonomous_driving/learning_temporal_3d_semantic_scene_completion_via_optical_flow_guidance/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/learning_temporal_3d_semantic_scene_completion_via_optical_flow_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowScene: Learning Temporal 3D Semantic Scene Completion via Optical Flow Guidance
 
 **会议**: NeurIPS 2025  
@@ -20,7 +23,8 @@ tags:
 **作者**: Meng Wang, Fan Wu, Ruihui Li, Yunchuan Qin, Zhuo Tang, Kenli Li (湖南大学)
 **代码**: [https://github.com/willemeng/FlowScene](https://github.com/willemeng/FlowScene)  
 **领域**: 自动驾驶 / 3D语义场景补全  
-**关键词**: 3D Semantic Scene Completion, 光流引导, 时序建模, 遮挡感知, 体素细化
+**关键词**: 3D Semantic Scene Completion, 光流引导, 时序建模, 遮挡感知, 体素细化  
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/learning_temporal_3d_semantic_scene_completion_via_optical_flow_guidance/](https://papernotes.org/NeurIPS2025/autonomous_driving/learning_temporal_3d_semantic_scene_completion_via_optical_flow_guidance/)  
 
 ## 一句话总结
 

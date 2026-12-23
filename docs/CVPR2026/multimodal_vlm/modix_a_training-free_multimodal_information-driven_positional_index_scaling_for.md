@@ -13,6 +13,9 @@ tags:
   - "视觉-语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/modix_a_training-free_multimodal_information-driven_positional_index_scaling_for/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/modix_a_training-free_multimodal_information-driven_positional_index_scaling_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MODIX: A Training-Free Multimodal Information-Driven Positional Index Scaling for Vision-Language Models
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 多模态VLM  
 **关键词**: 位置编码, RoPE, 训练无关, 信息论, 视觉-语言模型  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/modix_a_training-free_multimodal_information-driven_positional_index_scaling_for/](https://papernotes.org/CVPR2026/multimodal_vlm/modix_a_training-free_multimodal_information-driven_positional_index_scaling_for/)  
 
 ## 一句话总结
 MODIX 把"位置粒度"当成一种隐式资源，用协方差熵（模态内信息密度）+ 跨模态对齐（模态间交互）算出文本/视觉两种模态的信息贡献，据此**只放大视觉 token 的 RoPE 步长、保持文本步长为 1**，无需训练、不改参数、只在推理前重写一遍位置索引，就让 VLM 在多个 benchmark 上稳定涨点。

@@ -13,13 +13,17 @@ tags:
   - "隐动力学建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/time_series/gaussian_flow_dynamics_simulation-free_neural_sde_learning_beyond_one-time_margi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/time_series/gaussian_flow_dynamics_simulation-free_neural_sde_learning_beyond_one-time_margi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gaussian Flow Dynamics: Simulation-Free Neural SDE Learning Beyond One-Time Marginals
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.04390](https://arxiv.org/abs/2610.04390)  
 **OpenReview**: [https://openreview.net/forum?id=3sHJQANwy7](https://openreview.net/forum?id=3sHJQANwy7)  
 **领域**: 时间序列  
-**关键词**: 神经随机微分方程, 无仿真变分推断, 高斯流动力学, 规范匹配, 隐动力学建模
+**关键词**: 神经随机微分方程, 无仿真变分推断, 高斯流动力学, 规范匹配, 隐动力学建模  
+**网页版**: [https://papernotes.org/ICLR2027/time_series/gaussian_flow_dynamics_simulation-free_neural_sde_learning_beyond_one-time_margi/](https://papernotes.org/ICLR2027/time_series/gaussian_flow_dynamics_simulation-free_neural_sde_learning_beyond_one-time_margi/)  
 
 ## 一句话总结
 本文提出高斯流动力学（Gaussian Flow Dynamics），通过将协方差平方根分解为 Cholesky 因子与正交矩阵，将保持单时刻边际分布不变的「规范自由度」显式参数化为反对称生成元，并结合 SDE Matching 目标提出无仿真训练方法 Gauge Matching，以 $\mathcal{O}(d^2)$ 复杂度且支持状态相关噪声的方式补全后验时序结构，在共轭线性与非线性动力系统上追平或超越 $\mathcal{O}(d^3)$ 的 Helmholtz-SDE。

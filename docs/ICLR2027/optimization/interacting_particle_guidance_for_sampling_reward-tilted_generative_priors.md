@@ -13,13 +13,17 @@ tags:
   - "再生核希尔伯特空间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/interacting_particle_guidance_for_sampling_reward-tilted_generative_priors/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/interacting_particle_guidance_for_sampling_reward-tilted_generative_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interacting Particle Guidance for Sampling Reward-tilted Generative Priors
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.37227](https://arxiv.org/abs/2609.37227)  
 **OpenReview**: [https://openreview.net/forum?id=uVnBtqEgSk](https://openreview.net/forum?id=uVnBtqEgSk)  
 **领域**: 优化/理论  
-**关键词**: 交互粒子引导, 奖励倾斜先验, 扩散与流模型, Feynman-Kac PDE, 再生核希尔伯特空间
+**关键词**: 交互粒子引导, 奖励倾斜先验, 扩散与流模型, Feynman-Kac PDE, 再生核希尔伯特空间  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/interacting_particle_guidance_for_sampling_reward-tilted_generative_priors/](https://papernotes.org/ICLR2027/optimization/interacting_particle_guidance_for_sampling_reward-tilted_generative_priors/)  
 
 ## 一句话总结
 本文提出免训练的交互粒子引导（IPG）方法，通过在再生核希尔伯特空间（RKHS）中闭式求解修正漂移以抵消 Feynman-Kac PDE 中的重加权项，用无权重粒子输运替代序贯蒙特卡洛（SMC）重采样，在几乎不增加推理开销的前提下消除粒子坍缩并在高维高斯混合模型、图像修复与蛋白质结构推断任务上显著超越现有方法。

@@ -13,13 +13,17 @@ tags:
   - "Med-LVLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/medical_nlp/heterorag_a_heterogeneous_retrieval-augmented_generation_framework_for_medical_v/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/heterorag_a_heterogeneous_retrieval-augmented_generation_framework_for_medical_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HeteroRAG: A Heterogeneous Retrieval-Augmented Generation Framework for Medical Vision Language Tasks
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2508.12778](https://arxiv.org/abs/2508.12778)  
 **代码**: https://github.com/Jack-ZC8/HeteroRAG-Med  
 **领域**: 医学NLP  
-**关键词**: 异构 RAG、模态专用 CLIP、多语料查询生成、偏好微调、Med-LVLM
+**关键词**: 异构 RAG、模态专用 CLIP、多语料查询生成、偏好微调、Med-LVLM  
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/heterorag_a_heterogeneous_retrieval-augmented_generation_framework_for_medical_v/](https://papernotes.org/ACL2026/medical_nlp/heterorag_a_heterogeneous_retrieval-augmented_generation_framework_for_medical_v/)  
 
 ## 一句话总结
 HeteroRAG 构建了 270 万张图文对 + 五类语料的 MedAtlas 知识库，把医学多模态 RAG 拆成三件套——按模态分训的 ModCLIPs 拉报告、按语料定制 query 的 MQG 拉文档、用 HKPT 偏好微调对齐跨模态与多源知识——让 7B 模型在 11 个数据集上稳定击败 4-5× 参数量的开源 Med-LVLM。

@@ -13,13 +13,17 @@ tags:
   - "可控扩散"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/not_all_birds_look_the_same_identity-preserving_generation_for_birds/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/not_all_birds_look_the_same_identity-preserving_generation_for_birds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Not All Birds Look The Same: Identity-Preserving Generation For Birds
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Not_All_Birds_Look_The_Same_Identity-Preserving_Generation_For_Birds_CVPR_2026_paper.html)  
 **代码**: https://github.com/cvl-umass/nabla  
 **领域**: 扩散模型 / 身份保持生成  
-**关键词**: 身份保持生成、细粒度类别、鸟类、代理身份、可控扩散
+**关键词**: 身份保持生成、细粒度类别、鸟类、代理身份、可控扩散  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/not_all_birds_look_the_same_identity-preserving_generation_for_birds/](https://papernotes.org/CVPR2026/image_generation/not_all_birds_look_the_same_identity-preserving_generation_for_birds/)  
 
 
 ## 一句话总结

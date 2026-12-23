@@ -13,6 +13,9 @@ tags:
   - "慢思考"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_reasoning/glore_long_cot_representation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/glore_long_cot_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlocking General Long Chain-of-Thought Reasoning Capabilities of Large Language Models via Representation Engineering
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/txy77/GLoRE](https://github.com/txy77/GLoRE)  
 **领域**: LLM推理  
 **关键词**: 长思维链, 表示工程, 跨领域推理, 无训练方法, 慢思考  
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/glore_long_cot_representation/](https://papernotes.org/ACL2025/llm_reasoning/glore_long_cot_representation/)  
 
 ## 一句话总结
 从表示空间角度发现 LLM 将长 CoT 推理编码为一种与普通 CoT 明确区分的通用能力，提出 GLoRE（General Long CoT Reasoning via Representation Engineering）——通过对比推理模式注入和领域特定表示调整来解锁长 CoT 能力，无需训练即可在域内和跨域场景下超越 SFT 方法。

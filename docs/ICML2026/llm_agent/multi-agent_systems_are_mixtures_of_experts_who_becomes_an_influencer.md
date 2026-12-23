@@ -13,13 +13,17 @@ tags:
   - "影响力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/multi-agent_systems_are_mixtures_of_experts_who_becomes_an_influencer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/multi-agent_systems_are_mixtures_of_experts_who_becomes_an_influencer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Agent Systems are Mixtures of Experts: Who Becomes an Influencer?
 
 **会议**: ICML 2026  
 **arXiv**: [2605.25929](https://arxiv.org/abs/2605.25929)  
 **代码**: 待确认  
 **领域**: LLM Agent  
-**关键词**: 多智能体LLM, 意见动力学, 专家混合, 路由, 影响力
+**关键词**: 多智能体LLM, 意见动力学, 专家混合, 路由, 影响力  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/multi-agent_systems_are_mixtures_of_experts_who_becomes_an_influencer/](https://papernotes.org/ICML2026/llm_agent/multi-agent_systems_are_mixtures_of_experts_who_becomes_an_influencer/)  
 
 ## 一句话总结
 本文用社会学里的 **Friedkin-Johnsen（FJ）意见动力学**给"多个 LLM 智能体辩论"建模，证明 FJ 参数是**随输入变化**的——这等价于让多智能体系统（MAS）实现了一个**专家混合（MoE）+ 隐式路由**；进而从理论上刻画 MAS 何时能赢过单智能体和静态集成，并通过实验揭示"谁会成为意见领袖"主要由**置信度（尤其是相对置信度）**决定。

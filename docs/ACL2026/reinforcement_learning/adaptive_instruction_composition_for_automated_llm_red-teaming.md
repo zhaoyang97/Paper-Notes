@@ -13,13 +13,17 @@ tags:
   - "多样性-有效性权衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/reinforcement_learning/adaptive_instruction_composition_for_automated_llm_red-teaming/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/adaptive_instruction_composition_for_automated_llm_red-teaming/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Instruction Composition for Automated LLM Red-Teaming
 
 **会议**: ACL 2026  
 **arXiv**: [2604.21159](https://arxiv.org/abs/2604.21159)  
 **代码**: 无  
 **领域**: AI安全 / 强化学习  
-**关键词**: LLM红队测试, 自适应指令组合, 上下文赌博机, 越狱攻击, 多样性-有效性权衡
+**关键词**: LLM红队测试, 自适应指令组合, 上下文赌博机, 越狱攻击, 多样性-有效性权衡  
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/adaptive_instruction_composition_for_automated_llm_red-teaming/](https://papernotes.org/ACL2026/reinforcement_learning/adaptive_instruction_composition_for_automated_llm_red-teaming/)  
 
 ## 一句话总结
 提出 Adaptive Instruction Composition (AIC) 框架，利用 Neural Thompson Sampling 在众包有害查询和越狱策略的组合空间中自适应地选择攻击指令，同时优化攻击成功率和多样性，在 Harmbench 上大幅超越已有方法。

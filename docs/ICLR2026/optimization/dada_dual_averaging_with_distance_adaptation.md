@@ -14,6 +14,9 @@ tags:
   - "步长无调参"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/dada_dual_averaging_with_distance_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/dada_dual_averaging_with_distance_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DADA: Dual Averaging with Distance Adaptation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: optimization  
 **关键词**: 凸优化, parameter-free, dual averaging, 距离自适应, universal method, 步长无调参  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/dada_dual_averaging_with_distance_adaptation/](https://papernotes.org/ICLR2026/optimization/dada_dual_averaging_with_distance_adaptation/)  
 
 ## 一句话总结
 DADA 把"动态估计初始点到最优解距离"的技巧嫁接到经典对偶平均（Dual Averaging）框架上，得到一个**无需任何问题相关参数、对约束/无界域都成立、且能自动适应六大凸函数类**的通用一阶方法，同时把误估初始距离的代价从乘性 $\rho^2$ 降到对数级 $\log^2\rho$。

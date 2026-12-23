@@ -13,6 +13,9 @@ tags:
   - "自监督学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/learning_commute-time-preserving_world_models_for_planning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/learning_commute-time-preserving_world_models_for_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Commute-Time-Preserving World Models for Planning
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=p3geD5SoOp](https://openreview.net/forum?id=p3geD5SoOp)  
 **代码**: [https://github.com/fmi-basel/commute-time-preserving-world-models](https://github.com/fmi-basel/commute-time-preserving-world-models)  
 **领域**: 强化学习  
-**关键词**: 世界模型, 潜空间规划, 通勤时间距离, 拉普拉斯表示, 自监督学习
+**关键词**: 世界模型, 潜空间规划, 通勤时间距离, 拉普拉斯表示, 自监督学习  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/learning_commute-time-preserving_world_models_for_planning/](https://papernotes.org/ICLR2027/reinforcement_learning/learning_commute-time-preserving_world_models_for_planning/)  
 
 ## 一句话总结
 本文提出了一种基于 JEPA 架构的无重建自监督世界模型 CTWM，通过动作条件残差位移预测与协方差对数行列式（log-det）熵正则的组合，在理论上严格恢复按特征值缩放的图拉普拉斯表示，使潜空间欧氏距离直接对应环境通勤时间距离，在仅用基线 LeWM 一半参数量（9M vs. 18M）的条件下在六个连续视觉规划任务上全面持平或超越对手。

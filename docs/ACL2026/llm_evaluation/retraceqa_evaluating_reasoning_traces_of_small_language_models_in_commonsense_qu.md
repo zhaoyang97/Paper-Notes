@@ -13,13 +13,17 @@ tags:
   - "LLM-as-Judge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/retraceqa_evaluating_reasoning_traces_of_small_language_models_in_commonsense_qu/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/retraceqa_evaluating_reasoning_traces_of_small_language_models_in_commonsense_qu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReTraceQA: Evaluating Reasoning Traces of Small Language Models in Commonsense Question Answering
 
 **会议**: ACL 2026  
 **arXiv**: [2510.09351](https://arxiv.org/abs/2510.09351)  
 **代码**: [https://github.com/SapienzaNLP/ReTraceQA](https://github.com/SapienzaNLP/ReTraceQA)  
 **领域**: LLM评测/常识推理  
-**关键词**: 推理过程评估, 小语言模型, 常识推理, 过程奖励模型, LLM-as-Judge
+**关键词**: 推理过程评估, 小语言模型, 常识推理, 过程奖励模型, LLM-as-Judge  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/retraceqa_evaluating_reasoning_traces_of_small_language_models_in_commonsense_qu/](https://papernotes.org/ACL2026/llm_evaluation/retraceqa_evaluating_reasoning_traces_of_small_language_models_in_commonsense_qu/)  
 
 ## 一句话总结
 

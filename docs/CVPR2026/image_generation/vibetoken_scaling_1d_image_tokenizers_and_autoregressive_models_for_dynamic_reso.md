@@ -13,13 +13,17 @@ tags:
   - "计算高效"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/vibetoken_scaling_1d_image_tokenizers_and_autoregressive_models_for_dynamic_reso/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/vibetoken_scaling_1d_image_tokenizers_and_autoregressive_models_for_dynamic_reso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VibeToken: Scaling 1D Image Tokenizers and Autoregressive Models for Dynamic Resolution Generations
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Patel_VibeToken_Scaling_1D_Image_Tokenizers_and_Autoregressive_Models_for_Dynamic_CVPR_2026_paper.html)  
 **代码**: https://github.com/SonyResearch/VibeToken  
 **领域**: 图像生成  
-**关键词**: 1D图像tokenizer, 自回归生成, 任意分辨率, 动态token长度, 计算高效
+**关键词**: 1D图像tokenizer, 自回归生成, 任意分辨率, 动态token长度, 计算高效  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/vibetoken_scaling_1d_image_tokenizers_and_autoregressive_models_for_dynamic_reso/](https://papernotes.org/CVPR2026/image_generation/vibetoken_scaling_1d_image_tokenizers_and_autoregressive_models_for_dynamic_reso/)  
 
 ## 一句话总结
 VibeToken 提出一个"分辨率无关"的 1D Transformer tokenizer，把任意分辨率/长宽比的图像压成 32–256 个动态长度的离散 token，再配一个常数算力的自回归生成器 VibeToken-Gen，用 64 个 token 就能生成 1024×1024 图像（3.94 gFID），推理 FLOPs 比 LlamaGen 低 63 倍，把 AR 生成的算力曲线从"随分辨率二次增长"拉成一条水平线。

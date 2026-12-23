@@ -13,13 +13,17 @@ tags:
   - "Issue 质量过滤"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/code_intelligence/swe-rebench_v2_language-agnostic_swe_task_collection_at_scale/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/code_intelligence/swe-rebench_v2_language-agnostic_swe_task_collection_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SWE-rebench V2: Language-Agnostic SWE Task Collection at Scale
 
 **会议**: ICML 2026  
 **arXiv**: [2602.23866](https://arxiv.org/abs/2602.23866)  
 **代码**: HuggingFace `nebius/SWE-rebench-V2` 与 `nebius/SWE-rebench-V2-PRs`  
 **领域**: 代码智能 / SWE Agent 训练数据 / 多语言代码基准  
-**关键词**: SWE Agent、可执行训练环境、多语言、自动化数据流水线、Issue 质量过滤
+**关键词**: SWE Agent、可执行训练环境、多语言、自动化数据流水线、Issue 质量过滤  
+**网页版**: [https://papernotes.org/ICML2026/code_intelligence/swe-rebench_v2_language-agnostic_swe_task_collection_at_scale/](https://papernotes.org/ICML2026/code_intelligence/swe-rebench_v2_language-agnostic_swe_task_collection_at_scale/)  
 
 ## 一句话总结
 作者用"语言无关的统一构造流水线 + 交互式安装 Agent + 三模型集成的 Issue 清晰度过滤"，从 GitHub 上自动挖掘出 32,079 个跨 20 种语言、3,617 个仓库的可执行 SWE 任务（并附 12 万+ PR 衍生任务），每个任务都带预构建 Docker 镜像、fail-to-pass 测试以及实例级诊断元数据，为 SWE Agent 的大规模强化学习提供面向训练的、而非面向评测的稳定底料。

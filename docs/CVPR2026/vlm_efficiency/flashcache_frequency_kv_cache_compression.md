@@ -13,6 +13,9 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/flashcache_frequency_kv_cache_compression/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/flashcache_frequency_kv_cache_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlashCache: Frequency-Domain-Guided Outlier-KV-Aware Multimodal KV Cache Compression
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 多模态VLM / 模型压缩  
 **关键词**: KV Cache压缩, 频域分析, 离群KV, 动态预算分配, FlashAttention兼容  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/flashcache_frequency_kv_cache_compression/](https://papernotes.org/CVPR2026/vlm_efficiency/flashcache_frequency_kv_cache_compression/)  
 
 ## 一句话总结
 提出 FlashCache，首次从频域角度分析多模态 KV Cache 的重要性分布，发现偏离低频主成分的"离群 KV"编码了推理关键特征，通过 DCT 低通滤波识别并优先保留离群 KV + 动态逐层预算分配，在 80% KV 内存压缩下实现 1.69× 解码加速且基本不损失任务性能，天然兼容 FlashAttention。

@@ -13,13 +13,17 @@ tags:
   - "large-scale"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/human_understanding/large_motion_model_for_unified_multi-modal_motion_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/large_motion_model_for_unified_multi-modal_motion_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Large Motion Model for Unified Multi-Modal Motion Generation
 
 **会议**: ECCV 2024  
 **arXiv**: [2404.01284](https://arxiv.org/abs/2404.01284)  
 **代码**: [项目主页](https://mingyuan-zhang.github.io/projects/LMM.html)  
 **领域**: 多模态VLM  
-**关键词**: 运动生成, 多模态, 扩散模型, 统一模型, large-scale
+**关键词**: 运动生成, 多模态, 扩散模型, 统一模型, large-scale  
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/large_motion_model_for_unified_multi-modal_motion_generation/](https://papernotes.org/ECCV2024/human_understanding/large_motion_model_for_unified_multi-modal_motion_generation/)  
 
 ## 一句话总结
 

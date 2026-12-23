@@ -13,13 +13,17 @@ tags:
   - "自训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/exploring_simple_open-vocabulary_semantic_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/exploring_simple_open-vocabulary_semantic_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Simple Open-Vocabulary Semantic Segmentation
 
 **会议**: CVPR 2025  
 **arXiv**: [2401.12217](https://arxiv.org/abs/2401.12217)  
 **代码**: [https://github.com/zlai0/S-Seg](https://github.com/zlai0/S-Seg)  
 **领域**: 分割  
-**关键词**: 开放词汇分割, 伪掩码, MaskFormer, 图像-文本对, 自训练
+**关键词**: 开放词汇分割, 伪掩码, MaskFormer, 图像-文本对, 自训练  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/exploring_simple_open-vocabulary_semantic_segmentation/](https://papernotes.org/CVPR2025/segmentation/exploring_simple_open-vocabulary_semantic_segmentation/)  
 
 ## 一句话总结
 

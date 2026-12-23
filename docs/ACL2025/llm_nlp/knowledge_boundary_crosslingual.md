@@ -14,6 +14,9 @@ tags:
   - "子空间对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/knowledge_boundary_crosslingual/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/knowledge_boundary_crosslingual/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Analyzing LLMs' Knowledge Boundary Cognition Across Languages Through the Lens of Internal Representations
 
 **会议**: ACL 2025  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/DAMO-NLP-SG/LLM-Multilingual-Knowledge-Boundaries](https://github.com/DAMO-NLP-SG/LLM-Multilingual-Knowledge-Boundaries)  
 **领域**: LLM/NLP  
 **关键词**: 知识边界, 跨语言迁移, 内部表示探测, 幻觉缓解, 低资源语言, 子空间对齐  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/knowledge_boundary_crosslingual/](https://papernotes.org/ACL2025/llm_nlp/knowledge_boundary_crosslingual/)  
 
 ## 一句话总结
 

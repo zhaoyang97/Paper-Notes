@@ -13,13 +13,17 @@ tags:
   - "强化微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/do_vision-language_models_measure_up_benchmarking_visual_measurement_reading_wit/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/do_vision-language_models_measure_up_benchmarking_visual_measurement_reading_wit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Vision-Language Models Measure Up? Benchmarking Visual Measurement Reading with MeasureBench
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_Do_Vision-Language_Models_Measure_Up_Benchmarking_Visual_Measurement_Reading_with_CVPR_2026_paper.html)  
 **代码**: https://flageval-baai.github.io/MeasureBenchPage/ （项目页，含数据与合成管线）  
 **领域**: 多模态VLM  
-**关键词**: 仪表读数, 细粒度感知, VLM评测基准, 数据合成, 强化微调
+**关键词**: 仪表读数, 细粒度感知, VLM评测基准, 数据合成, 强化微调  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/do_vision-language_models_measure_up_benchmarking_visual_measurement_reading_wit/](https://papernotes.org/CVPR2026/multimodal_vlm/do_vision-language_models_measure_up_benchmarking_visual_measurement_reading_wit/)  
 
 ## 一句话总结
 MeasureBench 用 2,442 张真实+合成的测量仪器图像构建了一个"读数"基准，发现连最强的前沿 VLM 整体准确率也只有 30% 左右——它们能认出单位和仪器类型（>90%），却读不准指针/刻度对应的数值，暴露了 VLM 在细粒度空间定位上的根本短板。

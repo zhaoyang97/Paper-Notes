@@ -13,6 +13,9 @@ tags:
   - "多角色个性化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/aligning_multi-character_narrative_image_generation_with_multi-aspect_human_pref/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/aligning_multi-character_narrative_image_generation_with_multi-aspect_human_pref/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning Multi-Character Narrative Image Generation with Multi-Aspect Human Preferences
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 扩散模型 / 多角色叙事图像生成偏好对齐  
 **关键词**: 叙事图像生成, 人类偏好对齐, 评论式奖励模型, DPO, 多角色个性化  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/aligning_multi-character_narrative_image_generation_with_multi-aspect_human_pref/](https://papernotes.org/CVPR2026/image_generation/aligning_multi-character_narrative_image_generation_with_multi-aspect_human_pref/)  
 
 ## 一句话总结
 针对多角色叙事图像生成中"语义不跟随、身份混淆、画质崩坏"这三大顽疾，本文先造一个带文字评论的细粒度偏好数据集 NI-RLHF，训出一个"先写评论再打分"的可解释奖励模型 NIReward，再用它驱动 ADPO 偏好优化算法，让生成模型在 prompt following / identity consistency / visual quality 三个维度上同步对齐人类偏好。

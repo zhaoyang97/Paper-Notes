@@ -13,13 +13,17 @@ tags:
   - "OOD 鲁棒"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_evaluation/reasoning_is_not_free_robust_adaptive_cost-efficient_routing_for_llm-as-a-judge/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/reasoning_is_not_free_robust_adaptive_cost-efficient_routing_for_llm-as-a-judge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning Is Not Free: Robust Adaptive Cost-Efficient Routing for LLM-as-a-Judge
 
 **会议**: ICML 2026  
 **arXiv**: [2605.10805](https://arxiv.org/abs/2605.10805)  
 **代码**: 无  
 **领域**: LLM 评估 / 模型路由 / 分布鲁棒优化  
-**关键词**: LLM-as-a-Judge, 推理模型路由, KL 不确定集, primal-dual, OOD 鲁棒
+**关键词**: LLM-as-a-Judge, 推理模型路由, KL 不确定集, primal-dual, OOD 鲁棒  
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/reasoning_is_not_free_robust_adaptive_cost-efficient_routing_for_llm-as-a-judge/](https://papernotes.org/ICML2026/llm_evaluation/reasoning_is_not_free_robust_adaptive_cost-efficient_routing_for_llm-as-a-judge/)  
 
 ## 一句话总结
 RACER 把"对每个 query 决定要不要调用 reasoning 模式做 judge"建模为带 KL 不确定集的分布鲁棒约束优化问题，用 primal-dual 算法解出 OOD 下仍满足 cost 预算的最优路由策略，并首次给出 LLM 路由器策略的 linear convergence 理论保证。

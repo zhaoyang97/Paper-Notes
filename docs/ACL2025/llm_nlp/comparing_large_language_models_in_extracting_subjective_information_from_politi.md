@@ -13,12 +13,16 @@ tags:
   - "立场检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/comparing_large_language_models_in_extracting_subjective_information_from_politi/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/comparing_large_language_models_in_extracting_subjective_information_from_politi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Comparing Large Language Models in Extracting Subjective Information from Political News
 
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: 主观信息提取, 政治新闻分析, LLM评估, 情感分析, 立场检测
+**关键词**: 主观信息提取, 政治新闻分析, LLM评估, 情感分析, 立场检测  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/comparing_large_language_models_in_extracting_subjective_information_from_politi/](https://papernotes.org/ACL2025/llm_nlp/comparing_large_language_models_in_extracting_subjective_information_from_politi/)  
 
 ## 一句话总结
 本文系统比较了多种大语言模型在政治新闻中提取主观信息（情感倾向、立场、偏见、框架效应等）的能力，发现不同LLM在不同维度的主观信息提取上表现差异显著，并揭示了LLM自身的政治偏见对提取结果的影响。

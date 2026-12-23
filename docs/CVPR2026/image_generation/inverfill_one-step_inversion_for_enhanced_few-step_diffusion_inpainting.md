@@ -13,13 +13,17 @@ tags:
   - "blended sampling"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/inverfill_one-step_inversion_for_enhanced_few-step_diffusion_inpainting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/inverfill_one-step_inversion_for_enhanced_few-step_diffusion_inpainting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InverFill: One-Step Inversion for Enhanced Few-Step Diffusion Inpainting
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Vu_InverFill_One-Step_Inversion_for_Enhanced_Few-Step_Diffusion_Inpainting_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 少步扩散、图像修复(inpainting)、单步反演、噪声初始化、blended sampling
+**关键词**: 少步扩散、图像修复(inpainting)、单步反演、噪声初始化、blended sampling  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/inverfill_one-step_inversion_for_enhanced_few-step_diffusion_inpainting/](https://papernotes.org/CVPR2026/image_generation/inverfill_one-step_inversion_for_enhanced_few-step_diffusion_inpainting/)  
 
 ## 一句话总结
 针对"少步扩散模型做 inpainting 时随机高斯噪声初始化导致语义错位、修复区域与背景不协调"的问题，InverFill 训练一个**单步反演网络**把已知的掩码图像映射成一个"语义对齐"的噪声潜变量来替换随机噪声，再喂进现成的 blended sampling 管线，在仅 2–4 步、几乎零额外开销（+0.06s）下显著提升少步 inpainting 质量，甚至追平需要真实图像监督的专用 inpainting 模型。

@@ -14,6 +14,9 @@ tags:
   - "点云特征"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_reconstruction/catsplat_contextaware_transformer_with_spatial_guidance_for/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/catsplat_contextaware_transformer_with_spatial_guidance_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CATSplat: Context-Aware Transformer with Spatial Guidance for Generalizable 3D Gaussian Splatting from A Single-View Image
 
 **会议**: ICCV 2025  
@@ -22,6 +25,7 @@ tags:
 **作者**: Wonseok Roh, Hwanhee Jung, Jong Wook Kim 等 (Korea University, Google, Purdue University)  
 **领域**: 重建与渲染  
 **关键词**: 单视图3D重建, 3D Gaussian Splatting, 视觉语言模型, 文本引导, 空间引导, 点云特征  
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/catsplat_contextaware_transformer_with_spatial_guidance_for/](https://papernotes.org/ICCV2025/3d_reconstruction/catsplat_contextaware_transformer_with_spatial_guidance_for/)  
 
 ## 一句话总结
 提出CATSplat——单视图前馈3DGS重建的泛化Transformer框架：利用VLM文本嵌入（上下文先验）和3D点云特征（空间先验）通过双重cross-attention增强图像特征，在RE10K等数据集上在PSNR/SSIM/LPIPS全面超越Flash3D，且跨数据集泛化性优异。

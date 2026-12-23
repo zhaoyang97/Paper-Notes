@@ -13,13 +13,17 @@ tags:
   - "数字人文"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/from_traditional_taggers_to_llms_a_comparative_study_of_pos_tagging_for_medieval/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/from_traditional_taggers_to_llms_a_comparative_study_of_pos_tagging_for_medieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Traditional Taggers to LLMs: A Comparative Study of POS Tagging for Medieval Romance Languages
 
 **会议**: ACL 2026  
 **arXiv**: [2605.09147](https://arxiv.org/abs/2605.09147)  
 **代码**: <https://github.com/msch38/medieval-romance-pos>  
 **领域**: 多语言 / 历史语言 NLP / POS 标注  
-**关键词**: 中古罗曼语、词性标注、LLM 微调、跨语种迁移、数字人文
+**关键词**: 中古罗曼语、词性标注、LLM 微调、跨语种迁移、数字人文  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/from_traditional_taggers_to_llms_a_comparative_study_of_pos_tagging_for_medieval/](https://papernotes.org/ACL2026/multilingual_mt/from_traditional_taggers_to_llms_a_comparative_study_of_pos_tagging_for_medieval/)  
 
 ## 一句话总结
 作者在三种中古罗曼语（古奥克语 NAF、古加泰罗尼亚语 CAT、古法语 Chauliac）的 POS 标注任务上，把传统 tagger（UDPipe / COLaF）与开源 LLM（Gemma3-12B / Phi4-14B）放在 zero-shot、few-shot、单语微调、双语 CLTF、三语 CLTF 五种设置下做系统对比，发现 LLM 一致优于传统方法，加泰罗尼亚语充当"桥梁语种"使 CAT+FR 双语训练把古法语 Chauliac 推到 93.14% 的最高准确率。

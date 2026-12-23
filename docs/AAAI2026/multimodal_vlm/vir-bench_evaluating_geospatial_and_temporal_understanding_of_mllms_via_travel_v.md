@@ -13,13 +13,17 @@ tags:
   - "MLLM评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/vir-bench_evaluating_geospatial_and_temporal_understanding_of_mllms_via_travel_v/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/vir-bench_evaluating_geospatial_and_temporal_understanding_of_mllms_via_travel_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VIR-Bench: Evaluating Geospatial and Temporal Understanding of MLLMs via Travel Video Itinerary Reconstruction
 
 **会议**: AAAI 2026  
 **arXiv**: [2509.19002](https://arxiv.org/abs/2509.19002)  
 **代码**: [https://github.com/nlp-waseda/VIR-Bench](https://github.com/nlp-waseda/VIR-Bench)  
 **领域**: 多模态VLM  
-**关键词**: 地理空间理解, 时间推理, 旅行视频, 行程重建, MLLM评估
+**关键词**: 地理空间理解, 时间推理, 旅行视频, 行程重建, MLLM评估  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/vir-bench_evaluating_geospatial_and_temporal_understanding_of_mllms_via_travel_v/](https://papernotes.org/AAAI2026/multimodal_vlm/vir-bench_evaluating_geospatial_and_temporal_understanding_of_mllms_via_travel_v/)  
 
 ## 一句话总结
 提出VIR-Bench——一个基于200个日本旅行vlog视频的benchmark，通过行程重建任务（visiting order graph构建）评估MLLM的地理空间和时间理解能力，发现SOTA模型（包括GPT-4.1和Gemini-2.5）在POI识别和时间转移推理上仍困难重重。

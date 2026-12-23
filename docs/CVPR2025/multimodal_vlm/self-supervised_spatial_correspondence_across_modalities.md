@@ -13,13 +13,17 @@ tags:
   - "RGB-热成像匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/self-supervised_spatial_correspondence_across_modalities/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/self-supervised_spatial_correspondence_across_modalities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Supervised Spatial Correspondence Across Modalities
 
 **会议**: CVPR 2025  
 **arXiv**: [2506.03148](https://arxiv.org/abs/2506.03148)  
 **代码**: [https://ayshrv.com/cmrw](https://ayshrv.com/cmrw)  
 **领域**: 多模态VLM  
-**关键词**: 跨模态像素对应、对比随机游走、自监督学习、RGB-深度匹配、RGB-热成像匹配
+**关键词**: 跨模态像素对应、对比随机游走、自监督学习、RGB-深度匹配、RGB-热成像匹配  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/self-supervised_spatial_correspondence_across_modalities/](https://papernotes.org/CVPR2025/multimodal_vlm/self-supervised_spatial_correspondence_across_modalities/)  
 
 ## 一句话总结
 

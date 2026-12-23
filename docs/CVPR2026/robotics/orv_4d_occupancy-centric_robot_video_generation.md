@@ -13,13 +13,17 @@ tags:
   - "仿真到真实"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/orv_4d_occupancy-centric_robot_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/orv_4d_occupancy-centric_robot_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ORV: 4D Occupancy-centric Robot Video Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_ORV_4D_Occupancy-centric_Robot_Video_Generation_CVPR_2026_paper.html)  
 **代码**: 论文称接受后公开（Code, models, and data will be released upon acceptance）  
 **领域**: 机器人 / 具身世界模型  
-**关键词**: 机器人视频生成、4D语义占据、世界模型、动作条件扩散、仿真到真实
+**关键词**: 机器人视频生成、4D语义占据、世界模型、动作条件扩散、仿真到真实  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/orv_4d_occupancy-centric_robot_video_generation/](https://papernotes.org/CVPR2026/robotics/orv_4d_occupancy-centric_robot_video_generation/)  
 
 ## 一句话总结
 ORV 在预训练视频扩散模型（CogVideoX-2B）上，用「分块 7-DoF 动作条件」加「4D 语义占据渲染出的软视觉先验」共同驱动机器人操作视频生成，把稀疏控制信号和稠密像素之间的鸿沟补上，从而做到高保真、可控、跨视角一致、还能仿真到真实迁移的机器人世界模型，FVD 比 SOTA 低 18.8%，并能给视觉规划和策略学习当数据引擎。

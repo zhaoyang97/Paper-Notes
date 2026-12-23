@@ -15,6 +15,9 @@ tags:
   - "LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/natural_language_processing_in_support_of_evidence-based_medicine_a_scoping_revi/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/natural_language_processing_in_support_of_evidence-based_medicine_a_scoping_revi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Natural Language Processing in Support of Evidence-based Medicine: A Scoping Review
 
 **会议**: ACL2025  
@@ -22,7 +25,8 @@ tags:
 **代码**: [GitHub](https://github.com/bionlplab/awesome-nlp-in-ebm)  
 **机构**: Weill Cornell Medicine, Columbia University, University of Sydney
 **领域**: LLM/NLP  
-**关键词**: evidence-based medicine, NLP survey, clinical NLP, PICO extraction, clinical trial matching, systematic review, LLM
+**关键词**: evidence-based medicine, NLP survey, clinical NLP, PICO extraction, clinical trial matching, systematic review, LLM  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/natural_language_processing_in_support_of_evidence-based_medicine_a_scoping_revi/](https://papernotes.org/ACL2025/llm_nlp/natural_language_processing_in_support_of_evidence-based_medicine_a_scoping_revi/)  
 
 ## 一句话总结
 

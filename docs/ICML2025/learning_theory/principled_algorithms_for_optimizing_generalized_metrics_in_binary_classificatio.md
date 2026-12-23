@@ -13,13 +13,17 @@ tags:
   - "cost-sensitive learning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/learning_theory/principled_algorithms_for_optimizing_generalized_metrics_in_binary_classificatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/learning_theory/principled_algorithms_for_optimizing_generalized_metrics_in_binary_classificatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Principled Algorithms for Optimizing Generalized Metrics in Binary Classification
 
 **会议**: ICML 2025  
 **arXiv**: [2512.23133](https://arxiv.org/abs/2512.23133)  
 **代码**: 无  
 **领域**: 学习理论 / 分类优化  
-**关键词**: generalized metrics, F-measure, H-consistency, surrogate loss, cost-sensitive learning
+**关键词**: generalized metrics, F-measure, H-consistency, surrogate loss, cost-sensitive learning  
+**网页版**: [https://papernotes.org/ICML2025/learning_theory/principled_algorithms_for_optimizing_generalized_metrics_in_binary_classificatio/](https://papernotes.org/ICML2025/learning_theory/principled_algorithms_for_optimizing_generalized_metrics_in_binary_classificatio/)  
 
 ## 一句话总结
 本文提出了优化广义分类指标（如 $F_\beta$、Jaccard、加权准确率等）的有原则算法 METRO，基于 $H$-一致性界和代理损失理论，将指标优化重新表述为广义代价敏感学习问题，具有有限样本泛化保证。

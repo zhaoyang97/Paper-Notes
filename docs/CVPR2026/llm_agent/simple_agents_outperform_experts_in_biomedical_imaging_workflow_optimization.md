@@ -13,13 +13,17 @@ tags:
   - "AutoML"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_agent/simple_agents_outperform_experts_in_biomedical_imaging_workflow_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/simple_agents_outperform_experts_in_biomedical_imaging_workflow_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Simple Agents Outperform Experts in Biomedical Imaging Workflow Optimization
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Simple_Agents_Outperform_Experts_in_Biomedical_Imaging_Workflow_Optimization_CVPR_2026_paper.html)  
 **代码**: https://xuefei-wang.github.io/simpleagent-opt （项目页，框架已开源）  
 **领域**: LLM Agent  
-**关键词**: 代码优化智能体, 工具适配, 生物医学影像, 智能体设计空间, AutoML
+**关键词**: 代码优化智能体, 工具适配, 生物医学影像, 智能体设计空间, AutoML  
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/simple_agents_outperform_experts_in_biomedical_imaging_workflow_optimization/](https://papernotes.org/CVPR2026/llm_agent/simple_agents_outperform_experts_in_biomedical_imaging_workflow_optimization/)  
 
 ## 一句话总结
 针对科学工具"最后一公里"适配难题，本文用一个极简的"编码-执行"闭环智能体，仅凭几十张验证图就能自动生成预/后处理代码，在三条生产级生物医学影像流水线（Polaris/Cellpose/MedSAM）上稳定超过原作者手工调了数周到数月的专家代码，并系统证明：树搜索、函数库、AutoML 等复杂组件并非普遍有益。

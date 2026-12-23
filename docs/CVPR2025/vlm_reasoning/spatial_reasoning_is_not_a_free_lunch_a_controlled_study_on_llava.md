@@ -13,13 +13,17 @@ tags:
   - "LLaVA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/vlm_reasoning/spatial_reasoning_is_not_a_free_lunch_a_controlled_study_on_llava/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/vlm_reasoning/spatial_reasoning_is_not_a_free_lunch_a_controlled_study_on_llava/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatial Reasoning is Not a Free Lunch: A Controlled Study on LLaVA
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12545](https://arxiv.org/abs/2603.12545)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 空间推理, VLM, 图像编码器, 2D位置编码, LLaVA
+**关键词**: 空间推理, VLM, 图像编码器, 2D位置编码, LLaVA  
+**网页版**: [https://papernotes.org/CVPR2025/vlm_reasoning/spatial_reasoning_is_not_a_free_lunch_a_controlled_study_on_llava/](https://papernotes.org/CVPR2025/vlm_reasoning/spatial_reasoning_is_not_a_free_lunch_a_controlled_study_on_llava/)  
 
 ## 一句话总结
 

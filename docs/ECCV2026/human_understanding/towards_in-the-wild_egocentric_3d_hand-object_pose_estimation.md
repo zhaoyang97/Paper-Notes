@@ -13,13 +13,17 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/human_understanding/towards_in-the-wild_egocentric_3d_hand-object_pose_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/towards_in-the-wild_egocentric_3d_hand-object_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards in-the-wild Egocentric 3D Hand-Object Pose Estimation
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.30598](https://arxiv.org/abs/2606.30598)  
 **代码**: [https://sid2697.github.io/epic-contact](https://sid2697.github.io/epic-contact)  
 **领域**: 人体理解  
-**关键词**: 手物交互, 第一人称视角, 3D 姿态估计, 接触标注, cross-attention
+**关键词**: 手物交互, 第一人称视角, 3D 姿态估计, 接触标注, cross-attention  
+**网页版**: [https://papernotes.org/ECCV2026/human_understanding/towards_in-the-wild_egocentric_3d_hand-object_pose_estimation/](https://papernotes.org/ECCV2026/human_understanding/towards_in-the-wild_egocentric_3d_hand-object_pose_estimation/)  
 
 ## 一句话总结
 本文用「手上接触区 → 双射传到物体 → 优化拟合」的低成本标注流程造出首个野外第一人称手物接触数据集 EPIC-Contact，并提出把预训练手部先验通过 cross-attention 注入物体特征的端到端网络 HOPformer，一次前向同时回归双手与物体姿态，在 ARCTIC 上把成功率从 76.2% 提到 82.4%，在野外数据上成功率近乎翻倍、接触偏差降 75%。

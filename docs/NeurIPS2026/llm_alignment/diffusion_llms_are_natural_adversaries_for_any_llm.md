@@ -13,6 +13,9 @@ tags:
   - "条件补全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_alignment/diffusion_llms_are_natural_adversaries_for_any_llm/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_alignment/diffusion_llms_are_natural_adversaries_for_any_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion LLMs are Natural Adversaries for any LLM
 
 **会议**: NeurIPS 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/davecasp/llm-inpainting-attack](https://github.com/davecasp/llm-inpainting-attack)  
 **领域**: 大模型对齐  
 **关键词**: 扩散大模型, 对抗提示词, 越狱攻击, 摊销推理, 条件补全  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_alignment/diffusion_llms_are_natural_adversaries_for_any_llm/](https://papernotes.org/NeurIPS2026/llm_alignment/diffusion_llms_are_natural_adversaries_for_any_llm/)  
 
 ## 一句话总结
 将大模型对抗提示词搜索的离散优化难题重构为扩散大模型（DLLM）的摊销推理任务，通过在联合分布上对目标有害回复进行逆向条件补全采样，无需访问目标模型权重即可高效生成高迁移性、低困惑度的越狱提示词。

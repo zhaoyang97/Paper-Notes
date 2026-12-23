@@ -13,13 +13,17 @@ tags:
   - "码本通信"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/llm_agent/quantv2x_a_fully_quantized_multi-agent_system_for_cooperative_perception/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/llm_agent/quantv2x_a_fully_quantized_multi-agent_system_for_cooperative_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QuantV2X: A Fully Quantized Multi-Agent System for Cooperative Perception
 
 **会议**: ECCV 2026  
 **arXiv**: [2509.03704](https://arxiv.org/abs/2509.03704)  
 **代码**: [https://github.com/ucla-mobility/QuantV2X](https://github.com/ucla-mobility/QuantV2X) (有)  
 **领域**: LLM Agent  
-**关键词**: V2X协作感知, 模型量化, 多智能体系统, 后训练量化, 码本通信
+**关键词**: V2X协作感知, 模型量化, 多智能体系统, 后训练量化, 码本通信  
+**网页版**: [https://papernotes.org/ECCV2026/llm_agent/quantv2x_a_fully_quantized_multi-agent_system_for_cooperative_perception/](https://papernotes.org/ECCV2026/llm_agent/quantv2x_a_fully_quantized_multi-agent_system_for_cooperative_perception/)  
 
 ## 一句话总结
 QuantV2X 提出首个全量化多智能体 V2X 协作感知系统，通过端到端量化神经网络模型和通信消息表征，在 INT4/INT8 低比特下保持全精度模型 99.8% 的感知精度，同时将系统端到端延迟降低 3.2 倍，在 V2X-Real 数据集上 mAP30 反超全精度基线 +9.5。

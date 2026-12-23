@@ -14,13 +14,17 @@ tags:
   - "成本感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/neural_bandit_based_optimal_llm_selection_for_a_pipeline_of_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/neural_bandit_based_optimal_llm_selection_for_a_pipeline_of_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Bandit Based Optimal LLM Selection for a Pipeline of Tasks
 
 **会议**: AAAI 2026  
 **arXiv**: [2508.09958](https://arxiv.org/abs/2508.09958)  
 **代码**: 有（含自建数据集）  
 **领域**: 医学图像 / LLM 路由与选择  
-**关键词**: LLM选择, 多臂老虎机, 神经上下文bandit, 流水线任务, 医学诊断预测, 成本感知
+**关键词**: LLM选择, 多臂老虎机, 神经上下文bandit, 流水线任务, 医学诊断预测, 成本感知  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/neural_bandit_based_optimal_llm_selection_for_a_pipeline_of_tasks/](https://papernotes.org/AAAI2026/medical_imaging/neural_bandit_based_optimal_llm_selection_for_a_pipeline_of_tasks/)  
 
 ## 一句话总结
 提出 Sequential Bandits 算法，一种基于神经上下文多臂老虎机的在线学习方法，用于在任务流水线（如"摘要→诊断"）中为每个子任务选择最优 LLM，同时优化准确率和成本，在医学诊断和电信问答两个流水线任务上优于现有 bandit 基线。

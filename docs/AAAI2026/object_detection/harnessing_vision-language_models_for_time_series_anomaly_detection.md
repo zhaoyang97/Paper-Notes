@@ -13,13 +13,17 @@ tags:
   - "ViT4TS"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/object_detection/harnessing_vision-language_models_for_time_series_anomaly_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/object_detection/harnessing_vision-language_models_for_time_series_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Harnessing Vision-Language Models for Time Series Anomaly Detection
 
 **会议**: AAAI2026 Oral  
 **arXiv**: [2506.06836](https://arxiv.org/abs/2506.06836)  
 **代码**: [ZLHe0/VLM4TS](https://github.com/ZLHe0/VLM4TS)  
 **领域**: 多模态VLM  
-**关键词**: time series anomaly detection, VLM, vision transformer, zero-shot, ViT4TS
+**关键词**: time series anomaly detection, VLM, vision transformer, zero-shot, ViT4TS  
+**网页版**: [https://papernotes.org/AAAI2026/object_detection/harnessing_vision-language_models_for_time_series_anomaly_detection/](https://papernotes.org/AAAI2026/object_detection/harnessing_vision-language_models_for_time_series_anomaly_detection/)  
 
 ## 一句话总结
 提出两阶段零样本时序异常检测框架：ViT4TS 用轻量 ViT 对时序折线图做多尺度 cross-patch 匹配定位候选异常区间，VLM4TS 用 GPT-4o 结合全局时序上下文验证和精炼检测结果，在 11 个 benchmark 上 F1-max 超最优 baseline 24.6%，token 用量仅为现有 LLM 方法的 1/36。

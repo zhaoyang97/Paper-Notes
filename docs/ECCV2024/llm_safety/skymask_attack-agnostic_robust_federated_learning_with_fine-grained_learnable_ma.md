@@ -12,6 +12,9 @@ tags:
   - "Robust Aggregation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/llm_safety/skymask_attack-agnostic_robust_federated_learning_with_fine-grained_learnable_ma/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_safety/skymask_attack-agnostic_robust_federated_learning_with_fine-grained_learnable_ma/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SkyMask: Attack-Agnostic Robust Federated Learning with Fine-Grained Learnable Masks
 
 **会议**: ECCV2024  
@@ -19,7 +22,8 @@ tags:
 **代码**: [KoalaYan/SkyMask](https://github.com/KoalaYan/SkyMask)  
 **领域**: 安全  
 **关键词**: federated learning, Byzantine Attack, Learnable Mask, Robust Aggregation  
-**机构**: 上海交通大学、Stevens Institute of Technology、Queen's University Belfast、Intel
+**机构**: 上海交通大学、Stevens Institute of Technology、Queen's University Belfast、Intel  
+**网页版**: [https://papernotes.org/ECCV2024/llm_safety/skymask_attack-agnostic_robust_federated_learning_with_fine-grained_learnable_ma/](https://papernotes.org/ECCV2024/llm_safety/skymask_attack-agnostic_robust_federated_learning_with_fine-grained_learnable_ma/)  
 
 ## 一句话总结
 

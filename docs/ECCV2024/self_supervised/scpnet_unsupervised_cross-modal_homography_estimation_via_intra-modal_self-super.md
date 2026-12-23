@@ -12,13 +12,17 @@ tags:
   - "多光谱图像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/self_supervised/scpnet_unsupervised_cross-modal_homography_estimation_via_intra-modal_self-super/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/self_supervised/scpnet_unsupervised_cross-modal_homography_estimation_via_intra-modal_self-super/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCPNet: Unsupervised Cross-modal Homography Estimation via Intra-modal Self-supervised Learning
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.08148](https://arxiv.org/abs/2407.08148)  
 **代码**: [https://github.com/RM-Zhang/SCPNet](https://github.com/RM-Zhang/SCPNet)  
 **领域**: 遥感  
-**关键词**: 单应性估计, 无监督学习, 跨模态, 自监督学习, 多光谱图像
+**关键词**: 单应性估计, 无监督学习, 跨模态, 自监督学习, 多光谱图像  
+**网页版**: [https://papernotes.org/ECCV2024/self_supervised/scpnet_unsupervised_cross-modal_homography_estimation_via_intra-modal_self-super/](https://papernotes.org/ECCV2024/self_supervised/scpnet_unsupervised_cross-modal_homography_estimation_via_intra-modal_self-super/)  
 
 ## 一句话总结
 提出 SCPNet，通过模内自监督学习（intra-modal self-supervised learning）、相关性网络和一致性特征图投影三个关键组件的协同，首次在卫星-地图等大模态差距数据集上实现了有效的无监督跨模态单应性估计，MACE 比监督方法 MHN 低 14%。

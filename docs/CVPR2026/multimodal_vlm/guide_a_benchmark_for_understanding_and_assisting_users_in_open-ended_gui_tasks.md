@@ -13,13 +13,17 @@ tags:
   - "新手用户"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/guide_a_benchmark_for_understanding_and_assisting_users_in_open-ended_gui_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/guide_a_benchmark_for_understanding_and_assisting_users_in_open-ended_gui_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GUIDE: A Benchmark for Understanding and Assisting Users in Open-Ended GUI Tasks
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.25864](https://arxiv.org/abs/2603.25864)  
 **代码**: [https://guide-bench.github.io/](https://guide-bench.github.io/)  
 **领域**: 多模态VLM / 人机交互 / GUI智能体  
-**关键词**: GUI理解, 用户行为检测, 意图预测, 协助预测, 新手用户
+**关键词**: GUI理解, 用户行为检测, 意图预测, 协助预测, 新手用户  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/guide_a_benchmark_for_understanding_and_assisting_users_in_open-ended_gui_tasks/](https://papernotes.org/CVPR2026/multimodal_vlm/guide_a_benchmark_for_understanding_and_assisting_users_in_open-ended_gui_tasks/)  
 
 ## 一句话总结
 本文提出 GUIDE 基准，包含 120 个新手用户在 10 款软件上的 67.5 小时屏幕录像和出声思维标注，定义了行为状态检测、意图预测、协助预测三个分层任务，评估发现当前最强多模态模型在理解用户行为和判断协助需求上表现有限（行为检测仅 44.6% 准确率），但提供结构化用户上下文可显著提升性能（协助预测最高提升 50.2pp）。

@@ -13,13 +13,17 @@ tags:
   - "密集视觉问答"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/video_generation/diffusion_drf_free_rich_and_differentiable_reward_for_video_diffusion_fine_tunin/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/diffusion_drf_free_rich_and_differentiable_reward_for_video_diffusion_fine_tunin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion-DRF: Free, Rich, and Differentiable Reward for Video Diffusion Fine-Tuning
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.04153](https://arxiv.org/abs/2601.04153)  
 **论文**: [https://snap-research.github.io/diffusion-drf/](https://snap-research.github.io/diffusion-drf/)  
 **领域**: 视频生成  
-**关键词**: 视频扩散模型、人类偏好对齐、可微奖励流、多模态大模型、密集视觉问答
+**关键词**: 视频扩散模型、人类偏好对齐、可微奖励流、多模态大模型、密集视觉问答  
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/diffusion_drf_free_rich_and_differentiable_reward_for_video_diffusion_fine_tunin/](https://papernotes.org/NeurIPS2026/video_generation/diffusion_drf_free_rich_and_differentiable_reward_for_video_diffusion_fine_tunin/)  
 
 ## 一句话总结
 本文提出 Diffusion-DRF 微调框架，利用冻结的通用多模态大模型（VLM）作为免训练评判器，通过多维度结构化提问与自由形式密集解释构建无标注偏好、高信息密度且全程可微的反馈流，彻底规避标量奖励模型易受欺骗（Reward Hacking）与优化崩溃的问题。

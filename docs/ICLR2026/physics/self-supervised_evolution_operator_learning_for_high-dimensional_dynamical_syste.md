@@ -13,13 +13,17 @@ tags:
   - "可迁移表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/self-supervised_evolution_operator_learning_for_high-dimensional_dynamical_syste/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/self-supervised_evolution_operator_learning_for_high-dimensional_dynamical_syste/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Supervised Evolution Operator Learning for High-Dimensional Dynamical Systems
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Ku3kLJle7Q](https://openreview.net/forum?id=Ku3kLJle7Q)  
 **代码**: https://github.com/pietronvll/encoderops  
 **领域**: 动力系统 / 算子学习 / 自监督表示学习  
-**关键词**: 演化算子, Koopman/迁移算子, 谱分解, 对比学习, 可迁移表示
+**关键词**: 演化算子, Koopman/迁移算子, 谱分解, 对比学习, 可迁移表示  
+**网页版**: [https://papernotes.org/ICLR2026/physics/self-supervised_evolution_operator_learning_for_high-dimensional_dynamical_syste/](https://papernotes.org/ICLR2026/physics/self-supervised_evolution_operator_learning_for_high-dimensional_dynamical_syste/)  
 
 ## 一句话总结
 本文把"学习高维动力系统的演化算子"重写成一个**只用编码器的自监督对比学习问题**：用双线性相似度 $\langle\phi(x_t), P\phi(x_{t+1})\rangle$ 去拟合状态转移的密度比，证明它在最优预测器下等价于最小二乘算子估计与负 VAMP-2 分数，从而在蛋白质折叠、药物分子结合、全球气候 ENSO 三类大规模科学系统上自动抽出可解释的慢模态，并能跨系统迁移表示。

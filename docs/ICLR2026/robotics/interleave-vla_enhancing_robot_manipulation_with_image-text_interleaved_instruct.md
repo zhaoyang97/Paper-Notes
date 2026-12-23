@@ -13,6 +13,9 @@ tags:
   - "Open X-Embodiment"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/interleave-vla_enhancing_robot_manipulation_with_image-text_interleaved_instruct/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/interleave-vla_enhancing_robot_manipulation_with_image-text_interleaved_instruct/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interleave-VLA: Enhancing Robot Manipulation with Image-Text Interleaved Instructions
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 项目主页开源（210k episodes 数据集 + 代码）  
 **领域**: 机器人操作 / 视觉-语言-动作模型 (VLA)  
 **关键词**: Interleaved Instruction, VLA, Out-of-Domain Generalization, In-Context Visual Grounding, Open X-Embodiment  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/interleave-vla_enhancing_robot_manipulation_with_image-text_interleaved_instruct/](https://papernotes.org/ICLR2026/robotics/interleave-vla_enhancing_robot_manipulation_with_image-text_interleaved_instruct/)  
 
 ## 一句话总结
 本文提出 Interleave-VLA：一个模型无关、几乎不改架构的范式，让现有 VLA 接受"图文交错"指令（把文本里的目标物体替换成它的图像），并配套一条自动化流水线把 Open X-Embodiment 改造成 21 万条交错指令数据集，使机器人对未见物体的域外泛化提升约 2×，并涌现出对手绘草图、网图等指令的零样本理解能力。

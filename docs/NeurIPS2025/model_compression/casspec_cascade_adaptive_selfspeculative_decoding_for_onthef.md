@@ -14,13 +14,17 @@ tags:
   - "DyTC"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/casspec_cascade_adaptive_selfspeculative_decoding_for_onthef/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/casspec_cascade_adaptive_selfspeculative_decoding_for_onthef/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAS-Spec: Cascade Adaptive Self-Speculative Decoding for On-the-Fly Lossless Inference Acceleration of LLMs
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.26843](https://arxiv.org/abs/2510.26843)  
 **代码**: 已提交（开源）  
 **领域**: 模型压缩  
-**关键词**: speculative decoding, self-speculative, cascade, layer sparsity, training-free, DyTC
+**关键词**: speculative decoding, self-speculative, cascade, layer sparsity, training-free, DyTC  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/casspec_cascade_adaptive_selfspeculative_decoding_for_onthef/](https://papernotes.org/NeurIPS2025/model_compression/casspec_cascade_adaptive_selfspeculative_decoding_for_onthef/)  
 
 ## 一句话总结
 CAS-Spec 通过 Dynamically Switchable Inference Acceleration (DSIA) 策略（如不同程度的 layer sparsity）从目标模型自身构建多级 draft 模型层级，配合 Dynamic Tree Cascade (DyTC) 算法基于在线 acceptance rate 和延迟预测自适应路由 draft 模型和分配 draft 长度，在完全 training-free 的条件下实现 1.1×-2.3× 的无损推理加速，DyTC 比 cascade 和 tree baseline 分别提升 47% 和 48%。

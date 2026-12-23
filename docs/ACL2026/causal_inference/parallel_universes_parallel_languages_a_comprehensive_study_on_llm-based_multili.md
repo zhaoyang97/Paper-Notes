@@ -13,13 +13,17 @@ tags:
   - "LLM多语言能力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/causal_inference/parallel_universes_parallel_languages_a_comprehensive_study_on_llm-based_multili/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/causal_inference/parallel_universes_parallel_languages_a_comprehensive_study_on_llm-based_multili/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parallel Universes, Parallel Languages: A Comprehensive Study on LLM-based Multilingual Counterfactual Example Generation
 
 **会议**: ACL 2026  
 **arXiv**: [2601.00263](https://arxiv.org/abs/2601.00263)  
 **代码**: [GitHub](https://github.com/qiaw99/multicfe)  
 **领域**: 因果推理  
-**关键词**: 多语言反事实生成, 反事实解释, 数据增强, 跨语言一致性, LLM多语言能力
+**关键词**: 多语言反事实生成, 反事实解释, 数据增强, 跨语言一致性, LLM多语言能力  
+**网页版**: [https://papernotes.org/ACL2026/causal_inference/parallel_universes_parallel_languages_a_comprehensive_study_on_llm-based_multili/](https://papernotes.org/ACL2026/causal_inference/parallel_universes_parallel_languages_a_comprehensive_study_on_llm-based_multili/)  
 
 ## 一句话总结
 

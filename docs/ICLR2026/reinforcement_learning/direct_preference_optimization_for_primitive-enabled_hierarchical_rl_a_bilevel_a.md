@@ -13,6 +13,9 @@ tags:
   - "稀疏奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/direct_preference_optimization_for_primitive-enabled_hierarchical_rl_a_bilevel_a/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/direct_preference_optimization_for_primitive-enabled_hierarchical_rl_a_bilevel_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Direct Preference Optimization for Primitive-Enabled Hierarchical RL: A Bilevel Approach
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待发布  
 **领域**: 层级强化学习 / 偏好优化 / 机器人控制  
 **关键词**: 层级强化学习、DPO、双层优化、可行子目标、稀疏奖励  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/direct_preference_optimization_for_primitive-enabled_hierarchical_rl_a_bilevel_a/](https://papernotes.org/ICLR2026/reinforcement_learning/direct_preference_optimization_for_primitive-enabled_hierarchical_rl_a_bilevel_a/)  
 
 ## 一句话总结
 DIPPER 把 goal-conditioned 层级强化学习写成双层优化问题，用带低层价值函数正则的 DPO 训练高层子目标策略，从而同时缓解低层策略演化带来的非平稳性和高层生成不可达子目标的问题，并在稀疏奖励机器人导航与操作任务上显著优于多种 HRL / DPO / 平坦 RL 基线。

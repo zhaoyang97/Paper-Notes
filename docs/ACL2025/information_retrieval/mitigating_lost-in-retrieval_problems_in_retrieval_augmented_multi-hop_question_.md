@@ -13,13 +13,17 @@ tags:
   - "实体补全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/mitigating_lost-in-retrieval_problems_in_retrieval_augmented_multi-hop_question_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/mitigating_lost-in-retrieval_problems_in_retrieval_augmented_multi-hop_question_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Lost-in-Retrieval Problems in RAG Multi-Hop QA
 
 **会议**: ACL 2025  
 **arXiv**: [2502.14245](https://arxiv.org/abs/2502.14245)  
 **代码**: [GitHub](https://github.com/nju-websoft/ChainRAG)  
 **领域**: 信息检索  
-**关键词**: 多跳问答, RAG, 子问题重写, 句子图, 实体补全
+**关键词**: 多跳问答, RAG, 子问题重写, 句子图, 实体补全  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/mitigating_lost-in-retrieval_problems_in_retrieval_augmented_multi-hop_question_/](https://papernotes.org/ACL2025/information_retrieval/mitigating_lost-in-retrieval_problems_in_retrieval_augmented_multi-hop_question_/)  
 
 ## 一句话总结
 

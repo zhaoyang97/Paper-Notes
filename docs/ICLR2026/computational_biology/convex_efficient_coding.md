@@ -13,13 +13,17 @@ tags:
   - "半非负矩阵分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/convex_efficient_coding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/convex_efficient_coding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Convex Efficient Coding
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Se3YaqtjqE](https://openreview.net/forum?id=Se3YaqtjqE)  
 **代码**: https://github.com/WilburDoz/Convex_Efficient_Coding_ICLR_2026  
 **领域**: 计算神经科学 / 神经编码理论 / 凸优化  
-**关键词**: 高效编码、表征相似度矩阵、凸优化、可辨识性、半非负矩阵分解
+**关键词**: 高效编码、表征相似度矩阵、凸优化、可辨识性、半非负矩阵分解  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/convex_efficient_coding/](https://papernotes.org/ICLR2026/computational_biology/convex_efficient_coding/)  
 
 ## 一句话总结
 本文把一大类"神经表征优化"问题（高效编码、半非负矩阵分解、非负稀疏编码等）重写成在**表征相似度矩阵 $Q$**（神经响应两两点积构成的矩阵）上的**凸优化**，从而既保留了深度网络的灵活性又拿回了线性模型的可分析性，并用它一次性给出半非负矩阵分解的首个充要可辨识性条件、为单神经元调谐分析提供理论辩护、以及解释视网膜 ON-OFF 编码的稀疏度阈值。

@@ -13,6 +13,9 @@ tags:
   - "知识库污染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/social_computing/fact2fiction_targeted_poisoning_attack_to_agentic_fact-check/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/social_computing/fact2fiction_targeted_poisoning_attack_to_agentic_fact-check/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fact2Fiction: Targeted Poisoning Attack to Agentic Fact-checking System
 
 **会议**: AAAI 2026 Oral  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://trustworthycomp.github.io/Fact2Fiction/](https://trustworthycomp.github.io/Fact2Fiction/)  
 **领域**: AI安全 / LLM Agent / 事实核查攻击  
 **关键词**: 投毒攻击, Agent事实核查, 声明分解, 对抗性证据, 知识库污染  
+**网页版**: [https://papernotes.org/AAAI2026/social_computing/fact2fiction_targeted_poisoning_attack_to_agentic_fact-check/](https://papernotes.org/AAAI2026/social_computing/fact2fiction_targeted_poisoning_attack_to_agentic_fact-check/)  
 
 ## 一句话总结
 提出 Fact2Fiction，首个针对 Agent 化事实核查系统（如 DEFAME、InFact）的投毒攻击框架：通过 Planner Agent 模拟声明分解生成子问题，利用系统的 justification 反向工程关键推理点来制作定向恶意证据，并按重要性分配投毒预算，在仅 1% 投毒率下比 SOTA PoisonedRAG 高 8.9%-21.2% 的攻击成功率。

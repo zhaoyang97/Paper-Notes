@@ -12,6 +12,9 @@ tags:
   - "推理时计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/training_language_models_to_reason_efficiently/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/training_language_models_to_reason_efficiently/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training Language Models to Reason Efficiently
 
 **会议**: NeurIPS 2025  
@@ -19,6 +22,7 @@ tags:
 **代码**: [github.com/Zanette-Labs/efficient-reasoning](https://github.com/Zanette-Labs/efficient-reasoning)  
 **领域**: 强化学习  
 **关键词**: 高效推理, CoT压缩, 长度惩罚, 强化学习, 推理时计算  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/training_language_models_to_reason_efficiently/](https://papernotes.org/NeurIPS2025/reinforcement_learning/training_language_models_to_reason_efficiently/)  
 
 ## 一句话总结
 通过在 RL 奖励中加入长度惩罚项——正确回答的奖励乘以 $(1 - \alpha \cdot \sigma(\text{norm\_len}))$，用单一超参数 $\alpha$ 控制 token-准确率权衡曲线，仅 100 步 RL 训练即可让 7B 推理模型减少 50% token 使用量而准确率仅下降 <5%。

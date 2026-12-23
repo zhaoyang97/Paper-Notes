@@ -13,6 +13,9 @@ tags:
   - "表示对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/speediff_scalable_pixel-anchored_end-to-end_latent_diffusion_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/speediff_scalable_pixel-anchored_end-to-end_latent_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpeeDiff: Scalable Pixel-Anchored End-to-End Latent Diffusion Model
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 扩散模型 / 图像生成  
 **关键词**: 潜在扩散、端到端训练、VAE、Tweedie 公式、表示对齐  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/speediff_scalable_pixel-anchored_end-to-end_latent_diffusion_model/](https://papernotes.org/CVPR2026/image_generation/speediff_scalable_pixel-anchored_end-to-end_latent_diffusion_model/)  
 
 ## 一句话总结
 SpeeDiff 把潜在扩散模型里"先训 VAE 再冻结、再训扩散"的两阶段流程拆掉，让 VAE 和扩散模型从头联合训练且不加 stop-gradient——关键是用一个 Tweedie 像素重建（TPR）损失把扩散梯度"锚"回像素空间，防止潜空间塌缩，在 ImageNet 256×256 上无引导达到 FID 1.50，训练速度比 Vanilla SiT 快 140×、比 REPA 快 61×。

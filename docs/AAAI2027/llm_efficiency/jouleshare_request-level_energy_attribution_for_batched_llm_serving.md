@@ -13,6 +13,9 @@ tags:
   - "岭回归"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/llm_efficiency/jouleshare_request-level_energy_attribution_for_batched_llm_serving/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_efficiency/jouleshare_request-level_energy_attribution_for_batched_llm_serving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JouleShare: Request-Level Energy Attribution for Batched LLM Serving
 
 **会议**: AAAI 2027（录用仅据作者自报）  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/rocky-lq/LLM-Energy-Attribution](https://github.com/rocky-lq/LLM-Energy-Attribution)  
 **领域**: LLM效率  
 **关键词**: 请求级能耗归因、批处理推理、Shapley 值、GPU 功耗遥测、岭回归  
+**网页版**: [https://papernotes.org/AAAI2027/llm_efficiency/jouleshare_request-level_energy_attribution_for_batched_llm_serving/](https://papernotes.org/AAAI2027/llm_efficiency/jouleshare_request-level_energy_attribution_for_batched_llm_serving/)  
 
 ## 一句话总结
 

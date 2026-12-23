@@ -13,13 +13,17 @@ tags:
   - "对齐模块"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/laddersym_a_multimodal_interleaved_transformer_for_music_practice_error_detectio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/laddersym_a_multimodal_interleaved_transformer_for_music_practice_error_detectio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LadderSym: A Multimodal Interleaved Transformer for Music Practice Error Detection
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.08580](https://arxiv.org/abs/2510.08580)  
 **代码**: [GitHub](https://github.com/ben2002chou/LadderSYM)  
 **领域**: 强化学习  
-**关键词**: 音乐错误检测, 多模态融合, 交叉注意力, 符号提示, 对齐模块
+**关键词**: 音乐错误检测, 多模态融合, 交叉注意力, 符号提示, 对齐模块  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/laddersym_a_multimodal_interleaved_transformer_for_music_practice_error_detectio/](https://papernotes.org/ICLR2026/reinforcement_learning/laddersym_a_multimodal_interleaved_transformer_for_music_practice_error_detectio/)  
 
 ## 一句话总结
 提出LadderSym架构解决音乐练习错误检测任务，通过交替式跨流对齐模块（Ladder）克服晚期融合的对齐不足，并用符号乐谱提示（Sym）减少纯音频乐谱的频率歧义，在MAESTRO-E上将漏音F1从26.8%提升到56.3%。

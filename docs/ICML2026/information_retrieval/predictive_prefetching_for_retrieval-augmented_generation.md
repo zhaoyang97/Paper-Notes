@@ -13,13 +13,17 @@ tags:
   - "延迟优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/information_retrieval/predictive_prefetching_for_retrieval-augmented_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/predictive_prefetching_for_retrieval-augmented_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Predictive Prefetching for Retrieval-Augmented Generation
 
 **会议**: ICML2026  
 **arXiv**: [2605.17989](https://arxiv.org/abs/2605.17989)  
 **代码**: 待确认  
 **领域**: 信息检索  
-**关键词**: RAG, 异步检索, 预测式预取, LLM服务, 延迟优化
+**关键词**: RAG, 异步检索, 预测式预取, LLM服务, 延迟优化  
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/predictive_prefetching_for_retrieval-augmented_generation/](https://papernotes.org/ICML2026/information_retrieval/predictive_prefetching_for_retrieval-augmented_generation/)  
 
 ## 一句话总结
 通过学习 transformer 隐状态/注意力中"早于不确定性 8–16 token 出现的语义前兆"，本文用 RetrievalPredictor + ContextMonitor + QueryGenerator 三件套把 RAG 的检索从同步阻塞改造为预测式异步预取，在 HotpotQA 等基准上把端到端延迟降低 43.5%、TTFT 降低 62.4%，同时答案质量保持在同步 RAG 1% 以内。

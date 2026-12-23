@@ -13,13 +13,17 @@ tags:
   - "指令跟随"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/argus_defending_against_multimodal_indirect_prompt_injection_via_steering_instru/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/argus_defending_against_multimodal_indirect_prompt_injection_via_steering_instru/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARGUS: Defending Against Multimodal Indirect Prompt Injection via Steering Instruction-Following Behavior
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_ARGUS_Defending_Against_Multimodal_Indirect_Prompt_Injection_via_Steering_Instruction-Following_CVPR_2026_paper.html)  
 **代码**: https://github.com/ZeroNLP/ARGUS （有）  
 **领域**: 多模态VLM / AI安全  
-**关键词**: 间接提示注入, 多模态防御, 激活引导, 表示工程, 指令跟随
+**关键词**: 间接提示注入, 多模态防御, 激活引导, 表示工程, 指令跟随  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/argus_defending_against_multimodal_indirect_prompt_injection_via_steering_instru/](https://papernotes.org/CVPR2026/multimodal_vlm/argus_defending_against_multimodal_indirect_prompt_injection_via_steering_instru/)  
 
 ## 一句话总结
 ARGUS 发现"跟用户指令 vs 跟注入指令"这两种行为在 MLLM 的激活空间里是线性可分的、且存在一个"安全子空间"，于是在推理时往子空间里一个"既能防御又不掉性能"的方向做激活引导，配合注入检测 + 自适应强度 + 后置过滤三阶段，在图像/视频/音频三种模态上把攻击成功率压到近 0、同时几乎不损失模型可用性。

@@ -13,13 +13,17 @@ tags:
   - "分布偏移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/adaptive_augmentation-aware_latent_learning_for_robust_lidar_semantic_segmentati/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/adaptive_augmentation-aware_latent_learning_for_robust_lidar_semantic_segmentati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Augmentation-Aware Latent Learning for Robust LiDAR Semantic Segmentation
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.01074](https://arxiv.org/abs/2603.01074)  
 **代码**: 无  
 **领域**: 自动驾驶 / 3D 点云语义分割  
-**关键词**: LiDAR语义分割, 数据增强, 恶劣天气鲁棒性, 语义混淆, 分布偏移
+**关键词**: LiDAR语义分割, 数据增强, 恶劣天气鲁棒性, 语义混淆, 分布偏移  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/adaptive_augmentation-aware_latent_learning_for_robust_lidar_semantic_segmentati/](https://papernotes.org/ICLR2026/autonomous_driving/adaptive_augmentation-aware_latent_learning_for_robust_lidar_semantic_segmentati/)  
 
 ## 一句话总结
 

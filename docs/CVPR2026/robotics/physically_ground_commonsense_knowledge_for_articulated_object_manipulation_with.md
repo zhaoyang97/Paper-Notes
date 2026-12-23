@@ -13,13 +13,17 @@ tags:
   - "6-DoF 位姿估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/physically_ground_commonsense_knowledge_for_articulated_object_manipulation_with/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/physically_ground_commonsense_knowledge_for_articulated_object_manipulation_with/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physically Ground Commonsense Knowledge for Articulated Object Manipulation with Analytic Concepts
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wei_Physically_Ground_Commonsense_Knowledge_for_Articulated_Object_Manipulation_with_Analytic_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 机器人 / 具身智能  
-**关键词**: 铰接物体操作, 常识知识接地, 解析概念, MLLM, 6-DoF 位姿估计
+**关键词**: 铰接物体操作, 常识知识接地, 解析概念, MLLM, 6-DoF 位姿估计  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/physically_ground_commonsense_knowledge_for_articulated_object_manipulation_with/](https://papernotes.org/CVPR2026/robotics/physically_ground_commonsense_knowledge_for_articulated_object_manipulation_with/)  
 
 ## 一句话总结
 本文提出"解析概念"（analytic concepts）——一种用数学符号过程化定义、可被机器直接计算与仿真的物体结构/操作知识表示，把 MLLM 推理出的语义级常识知识接地到物理世界，再据此指导机器人完成铰接物体操作，在仿真未见类别上相对 A3VLM 提升约 27%。

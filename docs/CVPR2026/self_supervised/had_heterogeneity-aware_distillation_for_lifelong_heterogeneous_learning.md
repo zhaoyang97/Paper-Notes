@@ -13,13 +13,17 @@ tags:
   - "稠密预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/had_heterogeneity-aware_distillation_for_lifelong_heterogeneous_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/had_heterogeneity-aware_distillation_for_lifelong_heterogeneous_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HAD: Heterogeneity-Aware Distillation for Lifelong Heterogeneous Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_HAD_Heterogeneity-Aware_Distillation_for_Lifelong_Heterogeneous_Learning_CVPR_2026_paper.html)  
 **代码**: https://github.com/Deexaa/HAD  
 **领域**: 持续学习 / 终身学习 / 稠密预测  
-**关键词**: 终身学习, 灾难性遗忘, 异构任务, 自蒸馏, 稠密预测
+**关键词**: 终身学习, 灾难性遗忘, 异构任务, 自蒸馏, 稠密预测  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/had_heterogeneity-aware_distillation_for_lifelong_heterogeneous_learning/](https://papernotes.org/CVPR2026/self_supervised/had_heterogeneity-aware_distillation_for_lifelong_heterogeneous_learning/)  
 
 ## 一句话总结
 本文把终身学习从"同构任务流"推广到"异构任务流"（LHL），并落地到稠密预测场景（LHL4DP），提出免样本的异构感知蒸馏 HAD——靠冻结教师生成伪标签做自蒸馏，再用分布均衡损失（DB-HAD）和显著性引导损失（SG-HAD）两个互补项缓解伪标签的类别/数值失衡与边界信息丢失，在 CityScapes / NYUv2 / Taskonomy 上显著优于现有终身学习方法。

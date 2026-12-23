@@ -13,13 +13,17 @@ tags:
   - "原型学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/clap_unsupervised_3d_representation_learning_for_fusion_3d_perception_via_curvat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/clap_unsupervised_3d_representation_learning_for_fusion_3d_perception_via_curvat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLAP: Unsupervised 3D Representation Learning for Fusion 3D Perception via Curvature Sampling and Prototype Learning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=3qF8HeAVAO](https://openreview.net/forum?id=3qF8HeAVAO)  
 **代码**: 待确认  
 **领域**: 自动驾驶  
-**关键词**: 无监督预训练, 多模态融合, 可微渲染, 曲率采样, 原型学习
+**关键词**: 无监督预训练, 多模态融合, 可微渲染, 曲率采样, 原型学习  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/clap_unsupervised_3d_representation_learning_for_fusion_3d_perception_via_curvat/](https://papernotes.org/ICLR2026/autonomous_driving/clap_unsupervised_3d_representation_learning_for_fusion_3d_perception_via_curvat/)  
 
 ## 一句话总结
 CLAP 提出首个面向「相机+LiDAR 融合感知」的无监督联合预训练方法：用**曲率采样**只挑场景里信息量大的点/像素来扛住可微渲染的显存开销，再用**可学习原型 + EM 训练**把两个模态拉到同一特征空间挖掘互补性，在 NuScenes / Waymo 上比此前 SOTA（UniPAD）多拿一倍的下游提升。

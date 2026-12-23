@@ -13,13 +13,17 @@ tags:
   - "高效生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/language-guided_image_tokenization_for_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/language-guided_image_tokenization_for_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language-Guided Image Tokenization for Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.05796](https://arxiv.org/abs/2412.05796)  
 **代码**: [https://kaiwenzha.github.io/textok/](https://kaiwenzha.github.io/textok/) (项目页)  
 **领域**: 图像生成 / 扩散模型  
-**关键词**: 图像分词, 文本条件, 图像压缩, 扩散Transformer, 高效生成
+**关键词**: 图像分词, 文本条件, 图像压缩, 扩散Transformer, 高效生成  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/language-guided_image_tokenization_for_generation/](https://papernotes.org/CVPR2025/image_generation/language-guided_image_tokenization_for_generation/)  
 
 ## 一句话总结
 TexTok 提出在图像分词（tokenization）阶段引入文本描述作为条件，将高层语义信息卸载给文本，使图像 token 专注于编码细粒度视觉细节，从而在保持甚至提升重建质量的同时实现更高的压缩率，在 ImageNet 上取得了 SOTA 的生成 FID 分数 1.46。

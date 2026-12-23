@@ -13,13 +13,17 @@ tags:
   - "多任务评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/training_language_model_to_critique_for_better_refinement/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/training_language_model_to_critique_for_better_refinement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training Language Model to Critique for Better Refinement
 
 **会议**: ACL 2025  
 **arXiv**: [2506.22157](https://arxiv.org/abs/2506.22157)  
 **代码**: [https://github.com/publicstaticvo/critique](https://github.com/publicstaticvo/critique)  
 **领域**: LLM NLP  
-**关键词**: Critique-Refinement Loop, Critique Utility, DPO变体, 自动偏好学习, 多任务评估
+**关键词**: Critique-Refinement Loop, Critique Utility, DPO变体, 自动偏好学习, 多任务评估  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/training_language_model_to_critique_for_better_refinement/](https://papernotes.org/ACL2025/llm_nlp/training_language_model_to_critique_for_better_refinement/)  
 
 ## 一句话总结
 提出 Refinement-oriented Critique Optimization（RCO），以"批判效用"（Critique Utility, CU）——即批判导致的精炼改善比例——作为奖励信号训练 critic 模型，通过 DPO 变体的 MSE 目标函数优化，无需直接评估批判质量；在对话生成、摘要、问答、数学推理、代码生成 5 个任务上，RCO 训练的 7B/13B critic 模型在 CU 和 RQS 指标上显著超过 70B 基线模型和 DPCO 方法。

@@ -13,13 +13,17 @@ tags:
   - "RGCN"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/urbangraph_physics-informed_spatio-temporal_dynamic_heterogeneous_graphs_for_urb/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/urbangraph_physics-informed_spatio-temporal_dynamic_heterogeneous_graphs_for_urb/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UrbanGraph: Physics-Informed Spatio-Temporal Dynamic Heterogeneous Graphs for Urban Microclimate Prediction
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ckjNF94cIi](https://openreview.net/forum?id=ckjNF94cIi)  
 **代码**: 无  
 **领域**: 图学习 / 时空预测 / 物理先验  
-**关键词**: 动态异质图, 物理先验归纳偏置, 城市微气候, 因果剪枝, RGCN
+**关键词**: 动态异质图, 物理先验归纳偏置, 城市微气候, 因果剪枝, RGCN  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/urbangraph_physics-informed_spatio-temporal_dynamic_heterogeneous_graphs_for_urb/](https://papernotes.org/ICLR2026/graph_learning/urbangraph_physics-informed_spatio-temporal_dynamic_heterogeneous_graphs_for_urb/)  
 
 ## 一句话总结
 UrbanGraph 把太阳遮挡、植被蒸散、对流扩散这些**已知物理规律直接编码进图的拓扑结构**——每小时按物理方程重建一张稀疏的动态异质图，再用 RGCN+LSTM 解耦空间与时序，在城市微气候预测上达到 SOTA（R²=0.8542），同时相比隐式动态图基线 LRGCN 把 FLOPs 砍掉 73.8%、训练加速 21%。

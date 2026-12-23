@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/social_computing/rv-hate_reinforced_multi-module_voting_for_implicit_hate_speech_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/rv-hate_reinforced_multi-module_voting_for_implicit_hate_speech_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RV-HATE: Reinforced Multi-Module Voting for Implicit Hate Speech Detection
 
 **会议**: ACL2026  
 **arXiv**: [2510.10971](https://arxiv.org/abs/2510.10971)  
 **代码**: https://github.com/leeyejin1231/RV-HATE  
 **领域**: 强化学习 / 内容安全 / 隐式仇恨言论检测  
-**关键词**: 隐式仇恨言论检测, 多模块集成, PPO, 软投票, 对比学习
+**关键词**: 隐式仇恨言论检测, 多模块集成, PPO, 软投票, 对比学习  
+**网页版**: [https://papernotes.org/ACL2026/social_computing/rv-hate_reinforced_multi-module_voting_for_implicit_hate_speech_detection/](https://papernotes.org/ACL2026/social_computing/rv-hate_reinforced_multi-module_voting_for_implicit_hate_speech_detection/)  
 
 ## 一句话总结
 RV-HATE 把隐式仇恨言论检测拆成四个面向不同数据特性的 BERT 对比学习模块，再用 PPO 学习数据集特定的软投票权重，在五个 benchmark 上把平均 macro-F1 提升到 84.47%，比 SharedCon 平均高 1.8 个百分点。

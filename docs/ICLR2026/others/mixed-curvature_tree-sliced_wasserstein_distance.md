@@ -12,6 +12,9 @@ tags:
   - "测地线"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/mixed-curvature_tree-sliced_wasserstein_distance/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/mixed-curvature_tree-sliced_wasserstein_distance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mixed-Curvature Tree-Sliced Wasserstein Distance
 
 **会议**: ICLR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 随附补充材料  
 **领域**: 最优传输 / 黎曼几何表示学习  
 **关键词**: 混合曲率空间, Tree-Sliced Wasserstein, Radon 变换, 最优传输, 测地线  
+**网页版**: [https://papernotes.org/ICLR2026/others/mixed-curvature_tree-sliced_wasserstein_distance/](https://papernotes.org/ICLR2026/others/mixed-curvature_tree-sliced_wasserstein_distance/)  
 
 ## 一句话总结
 把 Tree-Sliced Wasserstein 框架搬到由欧氏/球面/双曲分量做笛卡尔积的混合曲率空间上，用「跨子空间生长的测地线树」作为投影域，得到一个既保留几何与拓扑结构、又有闭式解、可并行的分布距离 MCTSW。

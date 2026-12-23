@@ -12,13 +12,17 @@ tags:
   - "training-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/hierarchical_semantic_alignment_for_image_clustering/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/hierarchical_semantic_alignment_for_image_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAE: Hierarchical Semantic Alignment for Image Clustering
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.00904](https://arxiv.org/abs/2512.00904)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: image clustering, semantic alignment, optimal transport, caption-level semantics, training-free
+**关键词**: image clustering, semantic alignment, optimal transport, caption-level semantics, training-free  
+**网页版**: [https://papernotes.org/AAAI2026/others/hierarchical_semantic_alignment_for_image_clustering/](https://papernotes.org/AAAI2026/others/hierarchical_semantic_alignment_for_image_clustering/)  
 
 ## 一句话总结
 结合名词级（WordNet）和描述级（Flickr 图片描述）两种互补语义，通过最优传输对齐构建语义空间并自适应融合，实现 training-free 的图像聚类，在 ImageNet-1K 上准确率提升 4.2%。

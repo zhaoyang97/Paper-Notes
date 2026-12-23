@@ -13,13 +13,17 @@ tags:
   - "安全对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/doc-pp_document_policy_preservation_benchmark_for_large_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/doc-pp_document_policy_preservation_benchmark_for_large_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Doc-PP: Document Policy Preservation Benchmark for Large Vision-Language Models
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.03926](https://arxiv.org/abs/2601.03926)  
 **代码**: [项目页面](https://hwanchang00.github.io/docpp_project_page)  
 **领域**: 多模态VLM / 文档安全  
-**关键词**: 文档问答, 信息泄露, 策略保留, 多模态推理, 安全对齐
+**关键词**: 文档问答, 信息泄露, 策略保留, 多模态推理, 安全对齐  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/doc-pp_document_policy_preservation_benchmark_for_large_vision-language_models/](https://papernotes.org/ACL2026/multimodal_vlm/doc-pp_document_policy_preservation_benchmark_for_large_vision-language_models/)  
 
 ## 一句话总结
 

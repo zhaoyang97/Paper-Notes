@@ -13,6 +13,9 @@ tags:
   - "低资源适配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/from_flat_language_labels_to_typological_priors_structured_language_conditioning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/from_flat_language_labels_to_typological_priors_structured_language_conditioning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Flat Language Labels to Typological Priors: Structured Language Conditioning for Multilingual Speech-to-Speech Translation
 
 **会议**: ACL2026 Findings  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无公开代码（缓存未提供仓库）  
 **领域**: 语音翻译 / 多语言 S2ST / SpeechLLM  
 **关键词**: 语音到语音翻译, 类型学先验, 多语言条件, Dual-CTC, 低资源适配  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/from_flat_language_labels_to_typological_priors_structured_language_conditioning/](https://papernotes.org/ACL2026/audio_speech/from_flat_language_labels_to_typological_priors_structured_language_conditioning/)  
 
 ## 一句话总结
 本文提出 S2ST-Omni 2，把多语言语音翻译中的扁平 language label 改成结构化类型学先验，并在表示、声学调制和 LLM 解码三层注入这些先验，从而在 CVSS-C 上提升 BLEU、ASR-BLEU、COMET 和 BLASER 2.0，尤其改善低资源和类型差异较大的语言。

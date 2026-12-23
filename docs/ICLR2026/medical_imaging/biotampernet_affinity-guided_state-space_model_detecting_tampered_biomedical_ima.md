@@ -13,13 +13,17 @@ tags:
   - "孪生网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/biotampernet_affinity-guided_state-space_model_detecting_tampered_biomedical_ima/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/biotampernet_affinity-guided_state-space_model_detecting_tampered_biomedical_ima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BioTamperNet: Affinity-Guided State-Space Model Detecting Tampered Biomedical Images
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=TB0Pdvxpm8](https://openreview.net/forum?id=TB0Pdvxpm8)  
 **代码**: https://github.com/SoumyaroopNandi/BioTamperNet  
 **领域**: 医学图像  
-**关键词**: 生物医学图像取证, 重复区域检测, 状态空间模型, 亲和引导注意力, 孪生网络
+**关键词**: 生物医学图像取证, 重复区域检测, 状态空间模型, 亲和引导注意力, 孪生网络  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/biotampernet_affinity-guided_state-space_model_detecting_tampered_biomedical_ima/](https://papernotes.org/ICLR2026/medical_imaging/biotampernet_affinity-guided_state-space_model_detecting_tampered_biomedical_ima/)  
 
 ## 一句话总结
 BioTamperNet 用状态空间模型（SSM）近似出的"亲和引导注意力"搭起一个孪生网络，把生物医学论文里被篡改的重复区域（源区域和被复制的目标区域）一起定位出来，在 BioFors 真实撤稿论文数据集上把 MCC 从此前最好的 0.43 左右拉到 0.70，且只用 36.7M 参数、29.6 GFLOPs。

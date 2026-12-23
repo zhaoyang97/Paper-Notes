@@ -13,13 +13,17 @@ tags:
   - "多模态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/dynamic_emotion_and_personality_profiling_for_multimodal_deception_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/dynamic_emotion_and_personality_profiling_for_multimodal_deception_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Emotion and Personality Profiling for Multimodal Deception Detection
 
 **会议**: ACL 2026  
 **arXiv**: [2604.17037](https://arxiv.org/abs/2604.17037)  
 **代码**: 无  
 **领域**: 多模态分析 / 情感计算  
-**关键词**: 欺骗检测, 动态情感标注, 人格特征, 可靠性加权融合, 多模态
+**关键词**: 欺骗检测, 动态情感标注, 人格特征, 可靠性加权融合, 多模态  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/dynamic_emotion_and_personality_profiling_for_multimodal_deception_detection/](https://papernotes.org/ACL2026/multimodal_vlm/dynamic_emotion_and_personality_profiling_for_multimodal_deception_detection/)  
 
 ## 一句话总结
 本文指出现有欺骗检测数据集仅提供受试者级别的情感/人格标签（同一人所有样本共用标签），提出样本级动态标注方案和可靠性加权多模态融合框架 Rel-DDEP，在欺骗检测 F1 上提升 2.53%，情感检测提升 2.66%，人格检测提升 9.30%。

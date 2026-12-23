@@ -13,6 +13,9 @@ tags:
   - "单事件挖掘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/audio_speech/a_semantically_consistent_dataset_for_data-efficient_query-based_universal_sound/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/a_semantically_consistent_dataset_for_data-efficient_query-based_universal_sound/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Semantically Consistent Dataset for Data-Efficient Query-Based Universal Sound Separation
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://cslikai.cn/Hive  
 **领域**: 音频语音 / 通用声音分离  
 **关键词**: 通用声音分离、音频数据集、语义一致混合、数据高效、单事件挖掘  
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/a_semantically_consistent_dataset_for_data-efficient_query-based_universal_sound/](https://papernotes.org/ICML2026/audio_speech/a_semantically_consistent_dataset_for_data-efficient_query-based_universal_sound/)  
 
 ## 一句话总结
 这篇论文提出 Hive，一个通过单事件净化和语义一致混合构造的通用声音分离数据集，用约 2.4k 小时高纯度源音频让 AudioSep、FlowSep 在多项分离指标上接近甚至超过百万小时级训练的系统。

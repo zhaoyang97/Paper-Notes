@@ -14,6 +14,9 @@ tags:
   - "FPGA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/light_differentiable_logic_gate_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/light_differentiable_logic_gate_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Light Differentiable Logic Gate Networks
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 模型压缩 / 高效推理（可微逻辑门网络）  
 **关键词**: Differentiable Logic Gate Networks, 重参数化, 梯度消失, 离散化误差, 硬件高效推理, FPGA  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/light_differentiable_logic_gate_networks/](https://papernotes.org/ICLR2026/model_compression/light_differentiable_logic_gate_networks/)  
 
 ## 一句话总结
 本文指出可微逻辑门网络（DLGN）的梯度消失、离散化误差与高训练成本的根源在于逻辑门神经元本身的"按函数枚举"参数化方式，提出一种"按输入"的无冗余重参数化（IWP），把每个门的参数量从 $2^{2^n}$ 对数级降到 $2^n$（二元输入即缩小 4 倍），并配合负号非对称的重尾残差初始化，使网络更省内存、收敛快 8.5 倍、反向传播快至 1.86 倍，且 CIFAR-100 精度持平甚至更优。

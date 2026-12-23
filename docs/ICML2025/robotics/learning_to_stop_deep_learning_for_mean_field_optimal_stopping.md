@@ -7,6 +7,9 @@ tags:
   - "机器人"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/robotics/learning_to_stop_deep_learning_for_mean_field_optimal_stopping/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/robotics/learning_to_stop_deep_learning_for_mean_field_optimal_stopping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Stop: Deep Learning for Mean Field Optimal Stopping
 
 ****会议****: ICML 2025  
@@ -14,6 +17,7 @@ tags:
 ****作者****: Lorenzo Magnino, Yuchen Zhu, Mathieu Laurière (NYU Shanghai, Georgia Tech)  
 ****领域****: 优化与控制 / 机器学习  
 ****关键词****: 最优停止、平均场控制、多智能体、深度学习、动态规划  
+**网页版**: [https://papernotes.org/ICML2025/robotics/learning_to_stop_deep_learning_for_mean_field_optimal_stopping/](https://papernotes.org/ICML2025/robotics/learning_to_stop_deep_learning_for_mean_field_optimal_stopping/)  
 
 ## 一句话总结
 

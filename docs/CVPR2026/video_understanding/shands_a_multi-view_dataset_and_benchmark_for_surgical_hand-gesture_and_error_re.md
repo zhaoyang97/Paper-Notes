@@ -13,13 +13,17 @@ tags:
   - "跨视角泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/shands_a_multi-view_dataset_and_benchmark_for_surgical_hand-gesture_and_error_re/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/shands_a_multi-view_dataset_and_benchmark_for_surgical_hand-gesture_and_error_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SHANDS: A Multi-View Dataset and Benchmark for Surgical Hand-Gesture and Error Recognition Toward Medical Training
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_SHands_A_Multi-View_Dataset_and_Benchmark_for_Surgical_Hand-Gesture_and_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 视频理解 / 多视角动作识别 / 手术技能评估  
-**关键词**: 手术训练, 多视角视频, 手势识别, 错误检测, 跨视角泛化
+**关键词**: 手术训练, 多视角视频, 手势识别, 错误检测, 跨视角泛化  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/shands_a_multi-view_dataset_and_benchmark_for_surgical_hand-gesture_and_error_re/](https://papernotes.org/CVPR2026/video_understanding/shands_a_multi-view_dataset_and_benchmark_for_surgical_hand-gesture_and_error_re/)  
 
 ## 一句话总结
 SHANDS 是首个面向开放手术训练的多视角 RGB 视频数据集，用五台同步相机记录 52 名专家/学员的切口与缝合操作，提供帧级 15 类手势原语和 8 类临床验证错误标注，并在单视角/多视角/跨视角三套协议上对主流视频模型做了基准评测。

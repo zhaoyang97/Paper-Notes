@@ -14,6 +14,9 @@ tags:
   - "RHAS"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/segmentation/hopadiff_holistic-partial_aware_fourier_conditioned_diffusion_for_referring_huma/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/hopadiff_holistic-partial_aware_fourier_conditioned_diffusion_for_referring_huma/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HopaDIFF: Holistic-Partial Aware Fourier Conditioned Diffusion for Referring Human Action Segmentation in Multi-Person Scenarios
 
 **会议**: NeurIPS 2025  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/KPeng9510/HopaDIFF](https://github.com/KPeng9510/HopaDIFF)  
 **领域**: 时序动作分割 / 多人视频理解  
 **关键词**: 指称人体动作分割, 多人场景, 扩散模型, xLSTM, 傅里叶条件, RHAS  
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/hopadiff_holistic-partial_aware_fourier_conditioned_diffusion_for_referring_huma/](https://papernotes.org/NeurIPS2025/segmentation/hopadiff_holistic-partial_aware_fourier_conditioned_diffusion_for_referring_huma/)  
 
 ## 一句话总结
 首次提出指称人体动作分割(RHAS)任务——通过文本描述定位多人视频中特定个体并做帧级动作分割。构建了包含133部电影、137个动作类别、33小时视频的RHAS133数据集，并提出基于全局-局部感知傅里叶条件扩散的HopaDIFF框架，在多种评估设置下显著超越现有基线。

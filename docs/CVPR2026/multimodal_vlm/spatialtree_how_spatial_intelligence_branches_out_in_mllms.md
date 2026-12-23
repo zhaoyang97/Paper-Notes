@@ -13,13 +13,17 @@ tags:
   - "auto-think RL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/spatialtree_how_spatial_intelligence_branches_out_in_mllms/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/spatialtree_how_spatial_intelligence_branches_out_in_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpatialTree: How Spatial Intelligence Branches Out in MLLMs
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xiao_SpatialTree_How_Spatial_Intelligence_Branches_Out_in_MLLMs_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 空间智能, 能力分层, 评测基准, 跨层迁移, auto-think RL
+**关键词**: 空间智能, 能力分层, 评测基准, 跨层迁移, auto-think RL  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/spatialtree_how_spatial_intelligence_branches_out_in_mllms/](https://papernotes.org/CVPR2026/multimodal_vlm/spatialtree_how_spatial_intelligence_branches_out_in_mllms/)  
 
 ## 一句话总结
 受认知科学启发，把多模态大模型（MLLM）的空间智能拆成"感知→建图→模拟→执行"四层 27 项原子能力，建成首个"以能力为中心"的分层基准 SpatialTree-Bench，并用 SFT/RL 干预实验揭示：低层能力彼此独立但能向高层强迁移，且过度"思考"会损害直觉感知——为此提出 auto-think 策略让 RL 在全层级稳定提升。

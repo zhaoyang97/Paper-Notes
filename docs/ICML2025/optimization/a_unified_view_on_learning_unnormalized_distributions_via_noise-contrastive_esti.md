@@ -13,13 +13,17 @@ tags:
   - "收敛率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/optimization/a_unified_view_on_learning_unnormalized_distributions_via_noise-contrastive_esti/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/a_unified_view_on_learning_unnormalized_distributions_via_noise-contrastive_esti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Unified View on Learning Unnormalized Distributions via Noise-Contrastive Estimation
 
 **会议**: ICML 2025  
 **arXiv**: [2409.18209](https://arxiv.org/abs/2409.18209)  
 **代码**: 无  
 **领域**: 优化 / 统计估计  
-**关键词**: noise-contrastive estimation, 非归一化分布, 能量模型, 指数族, 收敛率
+**关键词**: noise-contrastive estimation, 非归一化分布, 能量模型, 指数族, 收敛率  
+**网页版**: [https://papernotes.org/ICML2025/optimization/a_unified_view_on_learning_unnormalized_distributions_via_noise-contrastive_esti/](https://papernotes.org/ICML2025/optimization/a_unified_view_on_learning_unnormalized_distributions_via_noise-contrastive_esti/)  
 
 ## 一句话总结
 以f-NCE为基础提出alpha-CentNCE和f-CondNCE两个估计器家族，统一了MLE、MC-MLE、GlobalGISO、pseudo-likelihood、ISO等学习非归一化分布的方法，纠正了CondNCE与score matching的误导性联系，并为有界指数族首次建立有限样本收敛保证。

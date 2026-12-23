@@ -13,13 +13,17 @@ tags:
   - "染色感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/fluoclip_stain-aware_focus_quality_assessment_in_fluorescence_microscopy/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/fluoclip_stain-aware_focus_quality_assessment_in_fluorescence_microscopy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FluoCLIP: Stain-Aware Focus Quality Assessment in Fluorescence Microscopy
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.23791](https://arxiv.org/abs/2602.23791)  
 **代码**: 待确认  
 **领域**: 多模态VLM  
-**关键词**: 荧光显微镜, 对焦质量评估, CLIP, 序数回归, 染色感知
+**关键词**: 荧光显微镜, 对焦质量评估, CLIP, 序数回归, 染色感知  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/fluoclip_stain-aware_focus_quality_assessment_in_fluorescence_microscopy/](https://papernotes.org/CVPR2026/multimodal_vlm/fluoclip_stain-aware_focus_quality_assessment_in_fluorescence_microscopy/)  
 
 ## 一句话总结
 提出 FluoCLIP，一个两阶段视觉-语言框架：先通过染色锚定（stain-grounding）让 CLIP 学习荧光染色的语义，再通过染色引导排序（stain-guided ranking）实现染色感知的对焦质量评估，并引入首个多染色组织级荧光显微镜数据集 FluoMix。

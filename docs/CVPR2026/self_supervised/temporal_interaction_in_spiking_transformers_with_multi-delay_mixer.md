@@ -13,13 +13,17 @@ tags:
   - "自注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/temporal_interaction_in_spiking_transformers_with_multi-delay_mixer/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/temporal_interaction_in_spiking_transformers_with_multi-delay_mixer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Interaction in Spiking Transformers with Multi-Delay Mixer
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_Temporal_Interaction_in_Spiking_Transformers_with_Multi-Delay_Mixer_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 脉冲神经网络 / Spiking Transformer  
-**关键词**: 脉冲神经网络, Spiking Transformer, 时间建模, 学习延迟, 自注意力
+**关键词**: 脉冲神经网络, Spiking Transformer, 时间建模, 学习延迟, 自注意力  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/temporal_interaction_in_spiking_transformers_with_multi-delay_mixer/](https://papernotes.org/CVPR2026/self_supervised/temporal_interaction_in_spiking_transformers_with_multi-delay_mixer/)  
 
 ## 一句话总结
 针对脉冲 Transformer 的自注意力"只建模空间、几乎不建模时间"的缺陷，本文先提出 TIC 指标量化这一问题，再用受生物轴突传输延迟启发的 Multi-Delay Mixer（多分支可学习延迟）作为即插即用模块为 Key/Value 注入多尺度时间依赖，在静态、神经形态、长序列三类基准上一致刷新脉冲 Transformer 的 SOTA。

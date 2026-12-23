@@ -13,13 +13,17 @@ tags:
   - "尺度不变损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/distilling_monocular_foundation_model_for_fine-grained_depth_completion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/distilling_monocular_foundation_model_for_fine-grained_depth_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distilling Monocular Foundation Model for Fine-grained Depth Completion
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.16970](https://arxiv.org/abs/2503.16970)  
 **代码**: [Sharpiless/DMD3C](https://github.com/Sharpiless/DMD3C)  
 **领域**: 自动驾驶  
-**关键词**: 深度补全, 知识蒸馏, 单目深度估计, 基础模型, 尺度不变损失
+**关键词**: 深度补全, 知识蒸馏, 单目深度估计, 基础模型, 尺度不变损失  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/distilling_monocular_foundation_model_for_fine-grained_depth_completion/](https://papernotes.org/CVPR2025/autonomous_driving/distilling_monocular_foundation_model_for_fine-grained_depth_completion/)  
 
 ## 一句话总结
 本文提出DMD3C，一个两阶段知识蒸馏框架，将单目深度基础模型（如Depth Anything V2）的几何知识迁移到深度补全网络，第一阶段通过合成训练数据进行预训练，第二阶段通过尺度-偏移不变损失（SSI Loss）在真实数据上微调，在KITTI深度补全排行榜上取得第一名。

@@ -13,13 +13,17 @@ tags:
   - "语言引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/learning_to_track_instance_from_single_nature_language_description/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/learning_to_track_instance_from_single_nature_language_description/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Track Instance from Single Nature Language Description
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.07064](https://arxiv.org/abs/2605.07064)  
 **代码**: 无  
 **领域**: 视觉-语言跟踪 / 自监督学习 / 多模态融合  
-**关键词**: 自监督 VL 跟踪, 动态 token 聚合, 伪标签, 弱到强一致性, 语言引导
+**关键词**: 自监督 VL 跟踪, 动态 token 聚合, 伪标签, 弱到强一致性, 语言引导  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/learning_to_track_instance_from_single_nature_language_description/](https://papernotes.org/CVPR2026/object_detection/learning_to_track_instance_from_single_nature_language_description/)  
 
 ## 一句话总结
 SVLTrack 提出了一种**完全不依赖任何边界框标注**的自监督视觉-语言跟踪框架：用大型视觉-语言模型（LVLM）为视频首帧生成伪框，在弱到强一致性下做前向/后向跟踪自监督，并设计动态 token 聚合模块（DTA）把语言 token 与少数关键视觉 token 紧密对齐，最终仅凭一句自然语言描述就能跟踪任意目标，在四个 VL 跟踪基准上超越现有自监督方法。

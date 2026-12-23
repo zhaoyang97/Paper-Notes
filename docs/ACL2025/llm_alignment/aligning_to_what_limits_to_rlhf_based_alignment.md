@@ -14,13 +14,17 @@ tags:
   - "对齐局限"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_alignment/aligning_to_what_limits_to_rlhf_based_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/aligning_to_what_limits_to_rlhf_based_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning to What? Limits to RLHF Based Alignment
 
 **会议**: ACL 2025  
 **arXiv**: [2503.09025](https://arxiv.org/abs/2503.09025)  
 **代码**: 无  
 **领域**: 对齐RLHF  
-**关键词**: RLHF、隐性偏见、DPO、ORPO、方言偏见、对齐局限
+**关键词**: RLHF、隐性偏见、DPO、ORPO、方言偏见、对齐局限  
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/aligning_to_what_limits_to_rlhf_based_alignment/](https://papernotes.org/ACL2025/llm_alignment/aligning_to_what_limits_to_rlhf_based_alignment/)  
 
 ## 一句话总结
 本文通过系统实验发现RLHF（包括DPO、ORPO、RLOO等方法）在减少LLM隐性种族偏见方面基本无效，且SFT在RLHF之前进行会"固化"模型偏见，揭示了当前对齐技术在处理模糊目标（如消除偏见）方面的根本局限。

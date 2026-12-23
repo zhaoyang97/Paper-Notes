@@ -15,6 +15,9 @@ tags:
   - "mechanistic interpretability"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/hedonic_neurons_a_mechanistic_mapping_of_latent_coalitions_in_transformer_mlps/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/hedonic_neurons_a_mechanistic_mapping_of_latent_coalitions_in_transformer_mlps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hedonic Neurons: A Mechanistic Mapping of Latent Coalitions in Transformer MLPs
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/TaKneeAa/hedonicNeurons](https://github.com/TaKneeAa/hedonicNeurons)  
 **领域**: 机制可解释性 / 合作博弈论 / LLM 内部表征  
 **关键词**: hedonic game, neuron coalition, PAC-stable, LoRA, MLP, synergy, mechanistic interpretability  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/hedonic_neurons_a_mechanistic_mapping_of_latent_coalitions_in_transformer_mlps/](https://papernotes.org/ICLR2026/interpretability/hedonic_neurons_a_mechanistic_mapping_of_latent_coalitions_in_transformer_mlps/)  
 
 ## 一句话总结
 把 transformer MLP 里的神经元当作合作博弈中的"理性玩家"，用 hedonic game + PAC-Top-Cover 算法找出"联合消融效果非线性叠加"的神经元联盟（coalition），从而揭示 LoRA 微调到底在哪些协同神经元组里编码了任务特征。

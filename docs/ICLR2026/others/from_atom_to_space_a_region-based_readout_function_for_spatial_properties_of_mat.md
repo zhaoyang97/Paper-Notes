@@ -14,6 +14,9 @@ tags:
   - "归纳偏置"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/from_atom_to_space_a_region-based_readout_function_for_spatial_properties_of_mat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/from_atom_to_space_a_region-based_readout_function_for_spatial_properties_of_mat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From atom to space：面向材料空间性质的区域化读出函数 SpatialRead
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/nankusa/SpatialRead](https://github.com/nankusa/SpatialRead)  
 **领域**: AI for Science / 材料性质预测 / 图神经网络  
 **关键词**: 读出函数, 空间性质, 异质图, 多孔材料, MOF, 气体吸附, 归纳偏置  
+**网页版**: [https://papernotes.org/ICLR2026/others/from_atom_to_space_a_region-based_readout_function_for_spatial_properties_of_mat/](https://papernotes.org/ICLR2026/others/from_atom_to_space_a_region-based_readout_function_for_spatial_properties_of_mat/)  
 
 ## 一句话总结
 针对气体吸附等"按空间区域而非按原子分解"的材料性质，本文提出 SpatialRead：在体素化空间里插入"空间节点"、把原子图改造成原子—空间异质图，并用多模态注意力自适应融合原子与空间两种归纳偏置，使从零训练的小模型在这些任务上超越在 1.2 亿样本上预训练的基础模型。

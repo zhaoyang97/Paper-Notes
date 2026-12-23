@@ -13,6 +13,9 @@ tags:
   - "合成数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/guiding_diffusion_models_with_fine-grained_conditions_and_semantics-preserving_s/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/guiding_diffusion_models_with_fine-grained_conditions_and_semantics-preserving_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Guiding Diffusion Models with Fine-Grained Conditions and Semantics-Preserving Sampling for One-Shot Federated Learning
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 扩散模型 / 条件图像生成 / 联邦学习  
 **关键词**: 单轮联邦学习, 扩散模型引导, 细粒度条件, 隐空间噪声建模, 合成数据  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/guiding_diffusion_models_with_fine-grained_conditions_and_semantics-preserving_s/](https://papernotes.org/CVPR2026/image_generation/guiding_diffusion_models_with_fine-grained_conditions_and_semantics-preserving_s/)  
 
 ## 一句话总结
 针对"单轮联邦学习（OSFL）下用预训练扩散模型造数据，但条件太粗、合成数据保真度和多样性都不够"的问题，本文提出 **Espresso**：客户端先做类内聚类、为每个子模式直接学一个细粒度条件嵌入，再用 GMM 建模隐空间初始噪声分布 + Z-Sampling 自反思采样把条件语义更充分地注入生成过程，最终在 DomainNet/PACS/NICO++ 三个异构数据集上把全局模型精度刷到 SOTA。

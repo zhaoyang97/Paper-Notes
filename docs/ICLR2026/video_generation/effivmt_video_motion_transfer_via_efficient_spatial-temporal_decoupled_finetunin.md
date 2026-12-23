@@ -13,6 +13,9 @@ tags:
   - "稀疏采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/effivmt_video_motion_transfer_via_efficient_spatial-temporal_decoupled_finetunin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/effivmt_video_motion_transfer_via_efficient_spatial-temporal_decoupled_finetunin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EffiVMT: Video Motion Transfer via Efficient Spatial-Temporal Decoupled Finetuning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 作者称将部分开源（评审阶段未公开完整仓库）  
 **领域**: 视频生成 / 视频编辑 / 运动迁移  
 **关键词**: 视频运动迁移, Diffusion Transformer, 空间时间解耦, LoRA, 稀疏采样  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/effivmt_video_motion_transfer_via_efficient_spatial-temporal_decoupled_finetunin/](https://papernotes.org/ICLR2026/video_generation/effivmt_video_motion_transfer_via_efficient_spatial-temporal_decoupled_finetunin/)  
 
 ## 一句话总结
 EffiVMT 针对 DiT 视频运动迁移中的“运动不一致 + 微调太慢”两大问题，提出三阶段空间-时间解耦微调（头分类 -> 空间 LoRA -> 时间 LoRA）并结合稀疏运动采样与自适应 RoPE，在显著提速的同时保持更高的运动保真与时序一致性。

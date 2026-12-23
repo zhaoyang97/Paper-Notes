@@ -13,13 +13,17 @@ tags:
   - "时空融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/sparsely_timing_the_change_a_spiking_temporal_framework_for_remote_sensing_inter/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/sparsely_timing_the_change_a_spiking_temporal_framework_for_remote_sensing_inter/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparsely Timing the Change: A Spiking Temporal Framework for Remote Sensing Interpretation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Sparsely_Timing_the_Change_A_Spiking_Temporal_Framework_for_Remote_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 遥感变化检测  
-**关键词**: 变化检测, 脉冲神经网络, 时间到首脉冲, 双时相, 时空融合
+**关键词**: 变化检测, 脉冲神经网络, 时间到首脉冲, 双时相, 时空融合  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/sparsely_timing_the_change_a_spiking_temporal_framework_for_remote_sensing_inter/](https://papernotes.org/CVPR2026/remote_sensing/sparsely_timing_the_change_a_spiking_temporal_framework_for_remote_sensing_inter/)  
 
 ## 一句话总结
 针对遥感变化检测「只有两张时相图、难以建模稀疏时间演化」的痛点，本文提出 SpikeAdapter：用脑启发的「时间到首脉冲」机制把双时相辐射差异编码成稀疏脉冲序列（GSI-P），再用脉冲网络（SNN）抽时序线索、用 STSpikeFuse 把它与 ANN 主干的语义特征自适应融合，在 LEVIR-CD / CLCD / SYSU-CD 上 F1/IoU 全面超过 CNN、Transformer、Mamba 与伪视频方法。

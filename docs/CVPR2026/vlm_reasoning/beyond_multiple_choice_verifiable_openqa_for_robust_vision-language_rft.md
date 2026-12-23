@@ -13,6 +13,9 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/beyond_multiple_choice_verifiable_openqa_for_robust_vision-language_rft/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/beyond_multiple_choice_verifiable_openqa_for_robust_vision-language_rft/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Multiple Choice: Verifiable OpenQA for Robust Vision-Language RFT
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [项目页 flageval-baai.github.io/ReVeL](https://flageval-baai.github.io/ReVeL/)（承诺公开代码与数据）  
 **领域**: 多模态VLM  
 **关键词**: 强化微调(RFT)、可验证奖励、OpenQA、选择题偏置、GRPO  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/beyond_multiple_choice_verifiable_openqa_for_robust_vision-language_rft/](https://papernotes.org/CVPR2026/vlm_reasoning/beyond_multiple_choice_verifiable_openqa_for_robust_vision-language_rft/)  
 
 ## 一句话总结
 这篇论文指出多选题（MCQA）格式会泄露可被模型利用的选项信号、让评测虚高也让 RFT 学到"猜选项"的捷径，提出 ReVeL 框架把 MCQA 按答案类型自动改写成"开放式但仍可规则验证"的 OpenQA，用它改写 20k 样本做 GRPO 微调后开放式准确率提升约 6 个百分点、选择题分数不掉，同时作为评测工具揭示出 MCQA 相对 OpenQA 高达 20 个百分点的分数虚高。

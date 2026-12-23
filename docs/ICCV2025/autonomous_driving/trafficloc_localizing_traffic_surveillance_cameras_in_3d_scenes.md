@@ -13,13 +13,17 @@ tags:
   - "6-DoF位姿估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/trafficloc_localizing_traffic_surveillance_cameras_in_3d_scenes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/trafficloc_localizing_traffic_surveillance_cameras_in_3d_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TrafficLoc: Localizing Traffic Surveillance Cameras in 3D Scenes
 
 **会议**: ICCV 2025  
 **arXiv**: [2412.10308](https://arxiv.org/abs/2412.10308)  
 **代码**: [GitHub](https://tum-luk.github.io/projects/trafficloc/)  
 **领域**: 自动驾驶  
-**关键词**: 图像-点云配准, 交通相机定位, 跨模态特征融合, 对比学习, 6-DoF位姿估计
+**关键词**: 图像-点云配准, 交通相机定位, 跨模态特征融合, 对比学习, 6-DoF位姿估计  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/trafficloc_localizing_traffic_surveillance_cameras_in_3d_scenes/](https://papernotes.org/ICCV2025/autonomous_driving/trafficloc_localizing_traffic_surveillance_cameras_in_3d_scenes/)  
 
 ## 一句话总结
 提出 TrafficLoc，一种粗到细的图像-点云配准方法，通过几何引导注意力损失(GAL)、模态间-模态内对比学习(ICL)和稠密训练对齐(DTA)，实现交通监控相机在3D参考地图中的高精度定位，在自建 Carla Intersection 数据集上较 SOTA 提升达 86%。

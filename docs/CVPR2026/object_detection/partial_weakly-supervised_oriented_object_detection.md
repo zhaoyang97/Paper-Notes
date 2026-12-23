@@ -13,13 +13,17 @@ tags:
   - "标注成本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/partial_weakly-supervised_oriented_object_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/partial_weakly-supervised_oriented_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Partial Weakly-Supervised Oriented Object Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Partial_Weakly-Supervised_Oriented_Object_Detection_CVPR_2026_paper.html)  
 **代码**: https://github.com/VisionXLab/PWOOD  
 **领域**: 目标检测 / 旋转框检测 / 弱监督 / 遥感  
-**关键词**: 旋转目标检测, 部分弱监督, 师生框架, 伪标签过滤, 标注成本
+**关键词**: 旋转目标检测, 部分弱监督, 师生框架, 伪标签过滤, 标注成本  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/partial_weakly-supervised_oriented_object_detection/](https://papernotes.org/CVPR2026/object_detection/partial_weakly-supervised_oriented_object_detection/)  
 
 ## 一句话总结
 本文提出"部分弱监督旋转目标检测（PWOOD）"这一新设定——只用少量弱标注（水平框或单点）+ 大量无标注数据，配合能从弱标注里学到朝向与尺度的师生学生模型（OS-Student）和基于高斯混合的类无关伪标签过滤（CPF），在 DOTA / DIOR 上以更低标注成本逼近甚至超过用旋转框的半监督方法。

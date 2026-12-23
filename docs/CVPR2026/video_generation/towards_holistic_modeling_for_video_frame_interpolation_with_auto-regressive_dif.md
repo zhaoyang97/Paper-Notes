@@ -13,13 +13,17 @@ tags:
   - "4K 可扩展"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/towards_holistic_modeling_for_video_frame_interpolation_with_auto-regressive_dif/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/towards_holistic_modeling_for_video_frame_interpolation_with_auto-regressive_dif/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Holistic Modeling for Video Frame Interpolation with Auto-regressive Diffusion Transformers
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Peng_Towards_Holistic_Modeling_for_Video_Frame_Interpolation_with_Auto-regressive_Diffusion_CVPR_2026_paper.html)  
 **代码**: https://github.com/xypeng9903/LDF-VFI  
 **领域**: 视频生成 / 视频帧插值 / 扩散模型  
-**关键词**: 视频帧插值、自回归扩散、Diffusion Forcing、稀疏注意力、4K 可扩展
+**关键词**: 视频帧插值、自回归扩散、Diffusion Forcing、稀疏注意力、4K 可扩展  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/towards_holistic_modeling_for_video_frame_interpolation_with_auto-regressive_dif/](https://papernotes.org/CVPR2026/video_generation/towards_holistic_modeling_for_video_frame_interpolation_with_auto-regressive_dif/)  
 
 ## 一句话总结
 LDF-VFI 把视频帧插值（VFI）从"逐三元组各算各的"改成"整段视频统一建模"——用自回归扩散 Transformer 一次合成一个时间块内的全部帧，配合 skip-concatenate 采样压住自回归误差累积、稀疏注意力 + 分块 VAE 实现免训练泛化到 4K，在长视频时序一致性上拿到 SOTA。

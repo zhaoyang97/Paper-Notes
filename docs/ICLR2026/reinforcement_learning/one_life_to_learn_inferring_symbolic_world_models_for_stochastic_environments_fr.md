@@ -13,13 +13,17 @@ tags:
   - "Crafter"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/one_life_to_learn_inferring_symbolic_world_models_for_stochastic_environments_fr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/one_life_to_learn_inferring_symbolic_world_models_for_stochastic_environments_fr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Life to Learn: Inferring Symbolic World Models for Stochastic Environments from Unguided Exploration
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UQ36IrVCw2](https://openreview.net/forum?id=UQ36IrVCw2)  
 **代码**: https://onelife-worldmodel.github.io  
 **领域**: 强化学习 / 世界模型 / 程序合成  
-**关键词**: 符号世界模型, 概率程序, 单次探索, 信用分配, Crafter
+**关键词**: 符号世界模型, 概率程序, 单次探索, 信用分配, Crafter  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/one_life_to_learn_inferring_symbolic_world_models_for_stochastic_environments_fr/](https://papernotes.org/ICLR2026/reinforcement_learning/one_life_to_learn_inferring_symbolic_world_models_for_stochastic_environments_fr/)  
 
 ## 一句话总结
 本文提出 ONELIFE，让智能体在一个复杂、危险、随机的开放世界里只跑「一条命」（单个无引导 episode），仅靠观测就把环境的转移动力学 $p(s_{t+1}\mid s_t,a_t)$ 反推成一堆可执行的概率「定律」程序，靠「前提-效果」结构构造按需激活的动态计算图、把梯度只回传给真正相关的定律，从而在 Crafter-OO 的 23 个机制中有 16 个上超过强基线 PoE-World。

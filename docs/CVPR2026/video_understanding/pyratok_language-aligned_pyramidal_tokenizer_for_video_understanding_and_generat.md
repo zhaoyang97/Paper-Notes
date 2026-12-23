@@ -13,13 +13,17 @@ tags:
   - "零样本视频理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/pyratok_language-aligned_pyramidal_tokenizer_for_video_understanding_and_generat/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/pyratok_language-aligned_pyramidal_tokenizer_for_video_understanding_and_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PyraTok: Language-Aligned Pyramidal Tokenizer for Video Understanding and Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Susladkar_PyraTok_Language-Aligned_Pyramidal_Tokenizer_for_Video_Understanding_and_Generation_CVPR_2026_paper.html)  
 **代码**: 待确认（项目页 https://plan-lab.github.io/pyratok ）  
 **领域**: 视频理解 / 视频生成 / 离散视频 VAE  
-**关键词**: 视频分词器, 金字塔量化, 语言对齐, 离散 VAE, 零样本视频理解
+**关键词**: 视频分词器, 金字塔量化, 语言对齐, 离散 VAE, 零样本视频理解  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/pyratok_language-aligned_pyramidal_tokenizer_for_video_understanding_and_generat/](https://papernotes.org/CVPR2026/video_understanding/pyratok_language-aligned_pyramidal_tokenizer_for_video_understanding_and_generat/)  
 
 ## 一句话总结
 PyraTok 是一个语言对齐的金字塔式视频分词器：在冻结视频 VAE 的多个编码器深度上做逐级量化（LaPQ），配合一个共享的大词表二值码本和"局部跨注意力 + 全局自回归"双语义对齐，既把重建质量做到 SOTA，又让同一套离散 token 在零样本视频分割、时序动作定位、视频理解/分类上全面刷新纪录。

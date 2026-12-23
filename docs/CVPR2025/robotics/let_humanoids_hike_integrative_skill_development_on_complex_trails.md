@@ -13,13 +13,17 @@ tags:
   - "时序ViT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/robotics/let_humanoids_hike_integrative_skill_development_on_complex_trails/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/let_humanoids_hike_integrative_skill_development_on_complex_trails/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Let Humanoids Hike! Integrative Skill Development on Complex Trails
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.06218](https://arxiv.org/abs/2505.06218)  
 **代码**: [https://LEGO-H-HumanoidRobotHiking.github.io](https://LEGO-H-HumanoidRobotHiking.github.io)  
 **领域**: 机器人 / 人形机器人  
-**关键词**: 人形机器人, 户外导航, 运动技能, 层次潜空间匹配, 时序ViT
+**关键词**: 人形机器人, 户外导航, 运动技能, 层次潜空间匹配, 时序ViT  
+**网页版**: [https://papernotes.org/CVPR2025/robotics/let_humanoids_hike_integrative_skill_development_on_complex_trails/](https://papernotes.org/CVPR2025/robotics/let_humanoids_hike_integrative_skill_development_on_complex_trails/)  
 
 ## 一句话总结
 

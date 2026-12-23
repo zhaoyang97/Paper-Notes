@@ -13,13 +13,17 @@ tags:
   - "机制可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/decomposing_llm_computation_with_jets/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/decomposing_llm_computation_with_jets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decomposing LLM Computation with Jets
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=u6JLh0BO5h](https://openreview.net/forum?id=u6JLh0BO5h)  
 **代码**: 有（论文正文称 "Code is available"，未给具体仓库地址，⚠️ 以原文为准）  
 **领域**: 可解释性 / 机制可解释性  
-**关键词**: Jet 展开, 残差网络, 函数分解, Logit Lens, 机制可解释性
+**关键词**: Jet 展开, 残差网络, 函数分解, Logit Lens, 机制可解释性  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/decomposing_llm_computation_with_jets/](https://papernotes.org/ICLR2026/interpretability/decomposing_llm_computation_with_jets/)  
 
 ## 一句话总结
 本文提出 **JET EXPANSIONS**——用「jet 算子」（截断泰勒展开的泛函版）把 Transformer 的递归残差计算无训练、无数据地改写成一组显式的「输入→输出路径」加一个非线性余项，从而把纠缠的 LLM 计算「像刀一样」切开做模块化检查，并证明它能统一并推广 Logit Lens、无数据集地从模型里抽出 n-gram 表来诊断微调与毒性。

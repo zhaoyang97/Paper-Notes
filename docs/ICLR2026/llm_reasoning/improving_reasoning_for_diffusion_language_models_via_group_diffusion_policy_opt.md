@@ -14,6 +14,9 @@ tags:
   - "序列级似然"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/improving_reasoning_for_diffusion_language_models_via_group_diffusion_policy_opt/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/improving_reasoning_for_diffusion_language_models_via_group_diffusion_policy_opt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Reasoning for Diffusion Language Models via Group Diffusion Policy Optimization
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 推理 / 强化学习后训练 / 扩散语言模型  
 **关键词**: Diffusion Language Models, GRPO, ELBO, 方差缩减, Semi-deterministic Monte Carlo, 序列级似然  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/improving_reasoning_for_diffusion_language_models_via_group_diffusion_policy_opt/](https://papernotes.org/ICLR2026/llm_reasoning/improving_reasoning_for_diffusion_language_models_via_group_diffusion_policy_opt/)  
 
 ## 一句话总结
 本文提出 **GDPO**（Group Diffusion Policy Optimization），用一个低方差、低成本的「半确定性蒙特卡洛」方案高效估计扩散语言模型的序列级 ELBO，从而把 GRPO 风格的 RL 后训练真正落到扩散语言模型上，在数学、规划、代码三类推理任务上稳定超过此前的 diffu-GRPO。

@@ -13,13 +13,17 @@ tags:
   - "课程学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/finpercep_rm_a_fine_grained_reward_model_and_co_evolutionary_curriculum_for_rl_ba/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/finpercep_rm_a_fine_grained_reward_model_and_co_evolutionary_curriculum_for_rl_ba/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FinPercep-RM: A Fine-grained Reward Model and Co-evolutionary Curriculum for RL-based Real-world Super-Resolution
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.22647](https://arxiv.org/abs/2512.22647)  
 **代码**: [https://github.com/lyd-2022/FinPercep-RM](https://github.com/lyd-2022/FinPercep-RM)  
 **领域**: 图像修复 / 超分辨率  
-**关键词**: 图像超分辨率, 奖励模型, RLHF, 细粒度质量评估, 课程学习
+**关键词**: 图像超分辨率, 奖励模型, RLHF, 细粒度质量评估, 课程学习  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/finpercep_rm_a_fine_grained_reward_model_and_co_evolutionary_curriculum_for_rl_ba/](https://papernotes.org/CVPR2026/image_restoration/finpercep_rm_a_fine_grained_reward_model_and_co_evolutionary_curriculum_for_rl_ba/)  
 
 ## 一句话总结
 

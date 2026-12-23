@@ -9,11 +9,15 @@ tags:
   - 自监督
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/self_supervised/autossvh_exploring_automated_frame_sampling_for_efficient_self-supervised_video_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/self_supervised/autossvh_exploring_automated_frame_sampling_for_efficient_self-supervised_video_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoSSVH: Automated Frame Sampling for Self-Supervised Video Hashing
 
 **会议**: CVPR 2025  
 **机构**: 哈尔滨工业大学（深圳） / 清华大学 / 鹏城实验室  
 **关键词**: 视频哈希、帧采样、Gumbel-Softmax、梯度反转、自监督  
+**网页版**: [https://papernotes.org/CVPR2025/self_supervised/autossvh_exploring_automated_frame_sampling_for_efficient_self-supervised_video_/](https://papernotes.org/CVPR2025/self_supervised/autossvh_exploring_automated_frame_sampling_for_efficient_self-supervised_video_/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "梯度方差缩减"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/reinforcement_learning/bridging_sft_and_rl_dynamic_policy_optimization_for_robust_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/bridging_sft_and_rl_dynamic_policy_optimization_for_robust_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging SFT and RL: Dynamic Policy Optimization for Robust Reasoning
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.08926](https://arxiv.org/abs/2604.08926)  
 **代码**: [GitHub](https://github.com/Tocci-Zhu/DYPO)  
 **领域**: 强化学习  
-**关键词**: SFT与RL融合, 偏差-方差权衡, 动态难度分级, 多教师蒸馏, 梯度方差缩减
+**关键词**: SFT与RL融合, 偏差-方差权衡, 动态难度分级, 多教师蒸馏, 梯度方差缩减  
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/bridging_sft_and_rl_dynamic_policy_optimization_for_robust_reasoning/](https://papernotes.org/ACL2026/reinforcement_learning/bridging_sft_and_rl_dynamic_policy_optimization_for_robust_reasoning/)  
 
 ## 一句话总结
 提出 DYPO（Dynamic Policy Optimization），通过动态难度分级将样本路由到不同优化路径——Hard样本用多教师蒸馏降低SFT偏差、Mid样本用Group Alignment Loss降低RL方差，在数学推理benchmark上平均提升4.8%，OOD任务提升13.3%。

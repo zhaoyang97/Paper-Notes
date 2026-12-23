@@ -13,6 +13,9 @@ tags:
   - "诊断分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/probing_semantic_alignment_lexical_invariance_and_syntactic_influence_in_llm_met/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/probing_semantic_alignment_lexical_invariance_and_syntactic_influence_in_llm_met/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probing Semantic Alignment, Lexical Invariance, and Syntactic Influence in LLM Metaphor Processing
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（诊断分析论文）  
 **领域**: 可解释性 / 探针分析 / 隐喻处理  
 **关键词**: 隐喻处理、几何探针、词法不变性、句法扰动、诊断分析  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/probing_semantic_alignment_lexical_invariance_and_syntactic_influence_in_llm_met/](https://papernotes.org/ACL2026/interpretability/probing_semantic_alignment_lexical_invariance_and_syntactic_influence_in_llm_met/)  
 
 ## 一句话总结
 这是一篇诊断性分析论文：作者不比拼性能，而是从**语义属性对齐、词法不变性、句法影响**三个互补维度探针 LLM 的隐喻处理，发现"在隐喻 benchmark 上的高分"可能来自异质的浅层信号（语义漂移 + 稳定词法锚 + 对句法不规则的启发式敏感）而非稳健的整合式语义理解。

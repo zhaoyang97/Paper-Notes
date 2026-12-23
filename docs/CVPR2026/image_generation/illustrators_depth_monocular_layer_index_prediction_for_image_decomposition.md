@@ -13,13 +13,17 @@ tags:
   - "单目深度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/illustrators_depth_monocular_layer_index_prediction_for_image_decomposition/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/illustrators_depth_monocular_layer_index_prediction_for_image_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Illustrator's Depth: Monocular Layer Index Prediction for Image Decomposition
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Maruani_Illustrators_Depth_Monocular_Layer_Index_Prediction_for_Image_Decomposition_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 图像生成 / 矢量图 / 图像分层分解  
-**关键词**: Illustrator's Depth、图层索引预测、图像矢量化、可编辑分层、单目深度
+**关键词**: Illustrator's Depth、图层索引预测、图像矢量化、可编辑分层、单目深度  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/illustrators_depth_monocular_layer_index_prediction_for_image_decomposition/](https://papernotes.org/CVPR2026/image_generation/illustrators_depth_monocular_layer_index_prediction_for_image_decomposition/)  
 
 ## 一句话总结
 本文提出"插画师深度"（Illustrator's Depth）——一种把每个像素映射到**图层索引**而非物理深度的新概念，用一个基于 Depth Pro 的网络从单张光栅图直接预测这种全局一致的分层排序，从而把平面图像分解成可编辑、有序的图层，并在图像矢量化上大幅超越 SOTA，同时解锁文生矢量图、自动 3D 浮雕、深度感知编辑等下游应用。

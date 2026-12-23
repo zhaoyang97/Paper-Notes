@@ -14,13 +14,17 @@ tags:
   - "反集中不等式"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/algorithmic_guarantees_for_distilling_supervised_and_offline_rl_datasets/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/algorithmic_guarantees_for_distilling_supervised_and_offline_rl_datasets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Algorithmic Guarantees for Distilling Supervised and Offline RL Datasets
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=zueIXg5FP5](https://openreview.net/forum?id=zueIXg5FP5)  
 **代码**: https://github.com/google-deepmind/loss_matching_dataset_distillation  
 **领域**: 学习理论 / 数据集蒸馏 / 离线强化学习  
-**关键词**: 数据集蒸馏, 样本复杂度, 损失匹配, Bellman 损失, 反集中不等式
+**关键词**: 数据集蒸馏, 样本复杂度, 损失匹配, Bellman 损失, 反集中不等式  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/algorithmic_guarantees_for_distilling_supervised_and_offline_rl_datasets/](https://papernotes.org/ICLR2026/learning_theory/algorithmic_guarantees_for_distilling_supervised_and_offline_rl_datasets/)  
 
 ## 一句话总结
 本文给"数据集蒸馏"补上了第一套**无需训练模型**的可证明算法保证：对线性回归，证明只要用 $\tilde O(d^2)$ 个随机采样的回归器做凸的损失匹配，就能得到一份让任意有界线性模型 MSE 几乎不变的合成数据集，并给出匹配的 $\Omega(d^2)$ 下界；进一步把方法搬到离线 RL，用 Bellman 损失匹配得到同类保证，并在玩具 RL 环境上验证。

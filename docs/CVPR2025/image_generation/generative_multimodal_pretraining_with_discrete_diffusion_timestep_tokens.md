@@ -13,13 +13,17 @@ tags:
   - "统一理解生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/generative_multimodal_pretraining_with_discrete_diffusion_timestep_tokens/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/generative_multimodal_pretraining_with_discrete_diffusion_timestep_tokens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Multimodal Pretraining with Discrete Diffusion Timestep Tokens
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.14666](https://arxiv.org/abs/2504.14666)  
 **代码**: [https://DDT-LLaMA.github.io/](https://DDT-LLaMA.github.io/) (项目页)  
 **领域**: 多模态VLM / 图像生成  
-**关键词**: 多模态大语言模型, 扩散时间步token, 视觉tokenizer, 递归结构, 统一理解生成
+**关键词**: 多模态大语言模型, 扩散时间步token, 视觉tokenizer, 递归结构, 统一理解生成  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/generative_multimodal_pretraining_with_discrete_diffusion_timestep_tokens/](https://papernotes.org/CVPR2025/image_generation/generative_multimodal_pretraining_with_discrete_diffusion_timestep_tokens/)  
 
 ## 一句话总结
 DDT-LLaMA 提出用扩散时间步编码学习具有递归结构的离散视觉 token（DDT），使视觉 token 序列像自然语言一样具有层级依赖关系，从而在统一的 next-token-prediction 框架下同时实现多模态理解和生成的 SOTA 性能。

@@ -13,13 +13,17 @@ tags:
   - "注意力掩码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/scaling_zero-shot_reference-to-video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/scaling_zero-shot_reference-to-video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Zero-Shot Reference-to-Video Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_Scaling_Zero-Shot_Reference-to-Video_Generation_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 视频生成  
-**关键词**: 参考图到视频(R2V)、零样本、掩码训练、身份保持、注意力掩码
+**关键词**: 参考图到视频(R2V)、零样本、掩码训练、身份保持、注意力掩码  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/scaling_zero-shot_reference-to-video_generation/](https://papernotes.org/CVPR2026/video_generation/scaling_zero-shot_reference-to-video_generation/)  
 
 ## 一句话总结
 本文提出 Saber——首个**不依赖 R2V 三元组数据**的参考图到视频框架，仅用海量视频-文本对训练，靠"把随机掩码后的视频帧当作参考图"的掩码训练策略 + 定制注意力掩码 + 掩码增强，在 OpenS2V-Eval 上零样本超过了所有用显式 R2V 数据训练的方法（含商业闭源 Kling1.6）。

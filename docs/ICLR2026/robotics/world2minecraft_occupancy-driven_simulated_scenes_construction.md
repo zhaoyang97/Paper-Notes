@@ -13,6 +13,9 @@ tags:
   - "数据集构建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/world2minecraft_occupancy-driven_simulated_scenes_construction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/world2minecraft_occupancy-driven_simulated_scenes_construction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # World2Minecraft: Occupancy-Driven Simulated Scenes Construction
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [ICLR 2026 OpenReview](https://world2minecraft.github.io/)  
 **代码**: 项目页 https://world2minecraft.github.io/ （有）  
 **领域**: 机器人  
-**关键词**: 语义占据预测, real-to-sim, Minecraft, 视觉语言导航, 数据集构建
+**关键词**: 语义占据预测, real-to-sim, Minecraft, 视觉语言导航, 数据集构建  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/world2minecraft_occupancy-driven_simulated_scenes_construction/](https://papernotes.org/ICLR2026/robotics/world2minecraft_occupancy-driven_simulated_scenes_construction/)  
 
 ## 一句话总结
 把真实世界室内场景用「3D 语义占据预测」转成体素对齐的 Minecraft 可编辑环境，并顺手造了一个能直接跑 VLN 的仿真平台；同时反向用 Minecraft 自动批量生成 10 万张占据标注（MinecraftOcc 数据集），既当难 benchmark 又当真实数据集的增强料。

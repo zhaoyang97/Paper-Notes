@@ -13,6 +13,9 @@ tags:
   - "两阶段训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/evo-1_lightweight_vision-language-action_model_with_preserved_semantic_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/evo-1_lightweight_vision-language-action_model_with_preserved_semantic_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evo-1: Lightweight Vision-Language-Action Model with Preserved Semantic Alignment
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/MINT-SJTU/Evo-1 (有)  
 **领域**: 具身智能 / 视觉-语言-动作 (VLA)  
 **关键词**: 轻量化VLA, 语义对齐保持, 流匹配扩散, 交叉注意力DiT, 两阶段训练  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/evo-1_lightweight_vision-language-action_model_with_preserved_semantic_alignment/](https://papernotes.org/CVPR2026/robotics/evo-1_lightweight_vision-language-action_model_with_preserved_semantic_alignment/)  
 
 ## 一句话总结
 Evo-1 用一个仅 0.77B 参数的原生多模态 VLM 当主干，配上纯交叉注意力的流匹配扩散动作专家和一套"先冻结后微调"的两阶段训练，在完全不做机器人数据预训练的前提下，靠保住 VLM 的语义空间在 Meta-World / RoboTwin / LIBERO 上拿到 SOTA，真机 78% 成功率且推理频率 16.4 Hz、显存仅 2.3 GB。

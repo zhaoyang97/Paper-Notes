@@ -13,13 +13,17 @@ tags:
   - "姿态遵循"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/what_are_you_doing_a_closer_look_at_controllable_human_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/what_are_you_doing_a_closer_look_at_controllable_human_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Are You Doing? A Closer Look at Controllable Human Video Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bugliarello_What_Are_You_Doing_A_Closer_Look_at_Controllable_Human_CVPR_2026_paper.html)  
 **代码**: https://github.com/google-deepmind/wyd-benchmark  
 **领域**: 视频生成  
-**关键词**: 可控人体视频生成, 评测基准, 细粒度标注, 人体一致性, 姿态遵循
+**关键词**: 可控人体视频生成, 评测基准, 细粒度标注, 人体一致性, 姿态遵循  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/what_are_you_doing_a_closer_look_at_controllable_human_video_generation/](https://papernotes.org/CVPR2026/video_generation/what_are_you_doing_a_closer_look_at_controllable_human_video_generation/)  
 
 ## 一句话总结
 作者发现现有的可控人体视频生成基准（TikTok、TED-Talks、HumanVid）都太小太窄，于是构建了 1,544 段精细标注的 WYD 基准（9 大类 56 子类），并改造出 pICD / pAPE 两个人体专属指标，系统评测 8 个 SOTA 开源模型，首次量化暴露了它们在多人、人物交互、复杂场景、剧烈运动上的系统性短板。

@@ -13,13 +13,17 @@ tags:
   - "能量函数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/leveraging_pretrained_language_models_as_energy_functions_for_glauber_dynamics_t/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/leveraging_pretrained_language_models_as_energy_functions_for_glauber_dynamics_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Leveraging Pretrained Language Models as Energy Functions for Glauber Dynamics Text Diffusion
 
 **会议**: ACL 2026  
 **arXiv**: [2605.04291](https://arxiv.org/abs/2605.04291)  
 **代码**: 待确认  
 **领域**: 能量模型 / 文本生成 / 离散扩散  
-**关键词**: Glauber 动力学、离散扩散语言模型、UL2、score entropy loss、能量函数
+**关键词**: Glauber 动力学、离散扩散语言模型、UL2、score entropy loss、能量函数  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/leveraging_pretrained_language_models_as_energy_functions_for_glauber_dynamics_t/](https://papernotes.org/ACL2026/llm_nlp/leveraging_pretrained_language_models_as_energy_functions_for_glauber_dynamics_t/)  
 
 ## 一句话总结
 本文用统计物理中的 Glauber 动力学构造离散文本扩散：把预训练 UL2 模型当成"能量函数 / 噪声分布"，每一步把 mask infilling 当 Markov 转移核，训出的 Glauber-UL2 在生成 perplexity 上**首次匹配 GPT-2-M/L 同尺寸 AR 模型**，并在 Sudoku/Zebra 等搜索规划任务上击败 MDLM，同 compute 下 best-of-N 也优于 AR。

@@ -13,13 +13,17 @@ tags:
   - "图像重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/seeing_through_blur_tackling_defocus_in_spike-based_imaging/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/seeing_through_blur_tackling_defocus_in_spike-based_imaging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeSpike：脉冲相机的离焦去模糊与图像重建
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_Seeing_Through_Blur_Tackling_Defocus_in_Spike-Based_Imaging_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 图像恢复 / 神经形态视觉  
-**关键词**: 脉冲相机, 离焦去模糊, 积分发放神经元, PSF 先验, 图像重建
+**关键词**: 脉冲相机, 离焦去模糊, 积分发放神经元, PSF 先验, 图像重建  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/seeing_through_blur_tackling_defocus_in_spike-based_imaging/](https://papernotes.org/CVPR2026/image_restoration/seeing_through_blur_tackling_defocus_in_spike-based_imaging/)  
 
 ## 一句话总结
 DeSpike 是首个针对脉冲相机（spike camera）离焦模糊的端到端去模糊与重建框架，先用薄透镜物理模型刻画离焦如何扭曲脉冲发放，再用多时间尺度 IF 神经元 + 可学习离散 PSF 先验 + 多空间尺度迭代精修把模糊脉冲流恢复成清晰图像，在合成与真实离焦脉冲数据上全面超越现有去模糊方法。

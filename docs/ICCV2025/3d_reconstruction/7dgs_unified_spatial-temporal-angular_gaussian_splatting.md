@@ -13,13 +13,17 @@ tags:
   - "新视图合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_reconstruction/7dgs_unified_spatial-temporal-angular_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/7dgs_unified_spatial-temporal-angular_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 7DGS: Unified Spatial-Temporal-Angular Gaussian Splatting
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.07946](https://arxiv.org/abs/2503.07946)  
 **代码**: [https://gaozhongpai.github.io/7dgs/](https://gaozhongpai.github.io/7dgs/) (项目页)  
 **领域**: 重建与渲染  
-**关键词**: 高斯泼溅, 动态场景渲染, 视角依赖效果, 实时渲染, 新视图合成
+**关键词**: 高斯泼溅, 动态场景渲染, 视角依赖效果, 实时渲染, 新视图合成  
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/7dgs_unified_spatial-temporal-angular_gaussian_splatting/](https://papernotes.org/ICCV2025/3d_reconstruction/7dgs_unified_spatial-temporal-angular_gaussian_splatting/)  
 
 ## 一句话总结
 将3DGS扩展到7维（空间3D+时间1D+方向3D），通过条件切片机制将7D高斯投影为与3DGS管线兼容的3D高斯，在具有视角依赖效果的动态场景上PSNR提升最高7.36dB，同时维持401 FPS实时渲染。

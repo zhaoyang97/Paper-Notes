@@ -13,13 +13,17 @@ tags:
   - "磁性预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/robust_and_interpretable_adaptation_of_equivariant_materials_foundation_models_v/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/robust_and_interpretable_adaptation_of_equivariant_materials_foundation_models_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust and Interpretable Adaptation of Equivariant Materials Foundation Models via Sparsity-promoting Fine-tuning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=moBqB1CUym](https://openreview.net/forum?id=moBqB1CUym)  
 **代码**: 见补充材料（Supplementary Materials）  
 **领域**: 材料基础模型 / 等变图神经网络 / 参数高效微调 / 可解释性  
-**关键词**: 机器学习原子间势, E(3) 等变, 稀疏微调, STR, 磁性预测
+**关键词**: 机器学习原子间势, E(3) 等变, 稀疏微调, STR, 磁性预测  
+**网页版**: [https://papernotes.org/ICLR2026/physics/robust_and_interpretable_adaptation_of_equivariant_materials_foundation_models_v/](https://papernotes.org/ICLR2026/physics/robust_and_interpretable_adaptation_of_equivariant_materials_foundation_models_v/)  
 
 ## 一句话总结
 本文提出一种**稀疏促进（sparsity-promoting）微调**方法，在严格保持等变性的前提下，只更新材料基础模型（MLIP）中约 0.5–3% 的路径权重参数，就能在分子、晶体、磁性体系上达到或超过全量微调与 ELoRA 的能量/力预测精度，并且稀疏出来的更新模式还自带物理可解释性（如过渡金属体系中 d 轨道通道被重点修改）。

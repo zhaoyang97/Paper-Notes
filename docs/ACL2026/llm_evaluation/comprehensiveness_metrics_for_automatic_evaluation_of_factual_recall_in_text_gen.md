@@ -13,13 +13,17 @@ tags:
   - "端到端 LLM 评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/comprehensiveness_metrics_for_automatic_evaluation_of_factual_recall_in_text_gen/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/comprehensiveness_metrics_for_automatic_evaluation_of_factual_recall_in_text_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Comprehensiveness Metrics for Automatic Evaluation of Factual Recall in Text Generation
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2510.07926](https://arxiv.org/abs/2510.07926)  
 **代码**: 论文未提供（无）  
 **领域**: LLM 评测 / 事实性 / 信息覆盖度  
-**关键词**: 综合性评测, 事实召回率, NLI 图, 问答比对, 端到端 LLM 评估
+**关键词**: 综合性评测, 事实召回率, NLI 图, 问答比对, 端到端 LLM 评估  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/comprehensiveness_metrics_for_automatic_evaluation_of_factual_recall_in_text_gen/](https://papernotes.org/ACL2026/llm_evaluation/comprehensiveness_metrics_for_automatic_evaluation_of_factual_recall_in_text_gen/)  
 
 ## 一句话总结
 针对长文本生成中"遗漏关键信息"难以量化的问题，作者提出三种 comprehensiveness 度量——NLI 分解 + 图分析、QA 对比、端到端 LLM 直接识别——以参考语料 $\mathcal{C}$ 为基准计算覆盖率 $S = |\mathcal{A}_{in}| / (|\mathcal{A}_{in}| + |\mathcal{A}_{out}|)$；在 WikiContradict / ConflictBank 上 meta-evaluation 发现最简单的 E2E 方法平均最强（最佳 LMR=0.85），但 Q&A 鲁棒性更好（跨模型 std 仅 0.009 vs E2E 的 0.044），三者各有适用场景。

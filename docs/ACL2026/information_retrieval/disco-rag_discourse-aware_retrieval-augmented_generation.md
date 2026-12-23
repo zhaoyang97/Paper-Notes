@@ -13,13 +13,17 @@ tags:
   - "长文档推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/disco-rag_discourse-aware_retrieval-augmented_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/disco-rag_discourse-aware_retrieval-augmented_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disco-RAG: Discourse-Aware Retrieval-Augmented Generation
 
 **会议**: ACL 2026  
 **arXiv**: [2601.04377](https://arxiv.org/abs/2601.04377)  
 **代码**: https://dongqi.me/projects/Disco-RAG (有)  
 **领域**: 信息检索 / RAG / 篇章结构  
-**关键词**: RAG、RST、篇章结构、修辞图、长文档推理
+**关键词**: RAG、RST、篇章结构、修辞图、长文档推理  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/disco-rag_discourse-aware_retrieval-augmented_generation/](https://papernotes.org/ACL2026/information_retrieval/disco-rag_discourse-aware_retrieval-augmented_generation/)  
 
 ## 一句话总结
 作者提出 Disco-RAG，把修辞结构理论（RST）显式注入 RAG pipeline——对每个 chunk 解析 intra-chunk RST 树（局部层级）+ 跨 chunk 构建 inter-chunk 修辞图（全局连贯）+ 生成 discourse-aware blueprint 引导回答，在 Loong / ASQA / SciNews 三个长文档基准上 training-free 即拿下 SOTA（Loong overall +12.74 LLM Score）。

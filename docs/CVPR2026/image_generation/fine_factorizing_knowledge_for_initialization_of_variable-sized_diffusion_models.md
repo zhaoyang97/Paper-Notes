@@ -13,6 +13,9 @@ tags:
   - "DiT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/fine_factorizing_knowledge_for_initialization_of_variable-sized_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/fine_factorizing_knowledge_for_initialization_of_variable-sized_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FINE: Factorizing Knowledge for Initialization of Variable-sized Diffusion Models
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 扩散模型 / 图像生成 / 模型初始化  
 **关键词**: 扩散模型初始化, learngene, 权重分解, 可变尺寸模型, DiT  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/fine_factorizing_knowledge_for_initialization_of_variable-sized_diffusion_models/](https://papernotes.org/CVPR2026/image_generation/fine_factorizing_knowledge_for_initialization_of_variable-sized_diffusion_models/)  
 
 ## 一句话总结
 FINE 是一种扩散模型的预训练方法：它把每层权重写成 $U_\star \Sigma^{(l)}_\star V_\star^\top$，让跨层共享的奇异向量 $U_\star, V_\star$（称作 learngene）承载与尺寸无关的知识，只用层专属的奇异值 $\Sigma^{(l)}_\star$ 适配各层——于是面对任意目标尺寸时，只需冻结 learngene、轻量重训 $\Sigma$（约 0.3K 步 vs. 300K 步全量预训练）就能直接初始化，在 ImageNet 可变深度 DiT 上 FID 最多降低 4.89。

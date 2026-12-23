@@ -13,13 +13,17 @@ tags:
   - "开放集分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/few-shot_synthetic_image_attribution_identifying_unseen_generators_with_limited_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/few-shot_synthetic_image_attribution_identifying_unseen_generators_with_limited_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Few-Shot Synthetic Image Attribution: Identifying Unseen Generators with Limited Samples
 
 **会议**: ECCV 2026  
 **arXiv**: [2509.25682](https://arxiv.org/abs/2509.25682)  
 **代码**: [https://github.com/teheperinko541/OmniDFA](https://github.com/teheperinko541/OmniDFA)  
 **领域**: 图像生成  
-**关键词**: 合成图像溯源, 少样本学习, 对比学习, AI生成图像检测, 开放集分类
+**关键词**: 合成图像溯源, 少样本学习, 对比学习, AI生成图像检测, 开放集分类  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/few-shot_synthetic_image_attribution_identifying_unseen_generators_with_limited_/](https://papernotes.org/ECCV2026/image_generation/few-shot_synthetic_image_attribution_identifying_unseen_generators_with_limited_/)  
 
 ## 一句话总结
 本文定义了一个全新的「少样本合成图像溯源」任务——用每类仅 10 张参考图就能识别训练时未见过的图像生成器，并构建了含 45 个独立生成器（无 PEFT 变体）的 OmniFake 数据集和双路径对比学习基线 OmniDFA，在溯源与检测上均显著超越前人。

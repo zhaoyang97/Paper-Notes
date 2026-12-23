@@ -13,13 +13,17 @@ tags:
   - "条件散度损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/computational_biology/improving_flow_matching_by_aligning_flow_divergence/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/improving_flow_matching_by_aligning_flow_divergence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Flow Matching by Aligning Flow Divergence
 
 **会议**: ICML 2025  
 **arXiv**: [2602.00869](https://arxiv.org/abs/2602.00869)  
 **代码**: [https://github.com/Utah-Math-Data-Science](https://github.com/Utah-Math-Data-Science)  
 **领域**: 计算生物  
-**关键词**: Flow Matching, 散度匹配, 概率路径误差, Total Variation, 条件散度损失
+**关键词**: Flow Matching, 散度匹配, 概率路径误差, Total Variation, 条件散度损失  
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/improving_flow_matching_by_aligning_flow_divergence/](https://papernotes.org/ICML2025/computational_biology/improving_flow_matching_by_aligning_flow_divergence/)  
 
 ## 一句话总结
 从 PDE 视角分析了 Flow Matching 中学习概率路径与真实概率路径之间的误差，证明该误差受到向量场散度(divergence)差距的控制，并提出联合匹配流和散度的 FDM 训练目标，在密度估计、DNA 序列生成和视频预测等任务上显著提升了 FM 的表现。

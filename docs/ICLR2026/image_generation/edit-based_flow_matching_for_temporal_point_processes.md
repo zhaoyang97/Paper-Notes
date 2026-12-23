@@ -13,6 +13,9 @@ tags:
   - "非自回归采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/edit-based_flow_matching_for_temporal_point_processes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/edit-based_flow_matching_for_temporal_point_processes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Edit-Based Flow Matching for Temporal Point Processes
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 文中提到 `cs.cit.tum.de/daml/editpp`（以官方发布为准）  
 **领域**: time_series / learning_theory（当前文件位于 `image_generation`，应重分类）  
 **关键词**: 时间点过程、Flow Matching、编辑操作、条件生成、非自回归采样  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/edit-based_flow_matching_for_temporal_point_processes/](https://papernotes.org/ICLR2026/image_generation/edit-based_flow_matching_for_temporal_point_processes/)  
 
 ## 一句话总结
 论文提出 EDITPP：把时间点过程（TPP）的生成建模成连续时间马尔可夫链（CTMC）上的编辑流，通过插入/删除/替换三类原子编辑把噪声序列逐步运输到目标事件序列，在无条件生成与条件预测任务上达到或接近 SOTA，同时减少编辑步数并显著提速采样。

@@ -14,6 +14,9 @@ tags:
   - "谱比率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/interpretability/geometry-aware_similarity_metrics_for_neural_representations_on_riemannian_and_s/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/geometry-aware_similarity_metrics_for_neural_representations_on_riemannian_and_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry-Aware Similarity Metrics for Neural Representations on Riemannian and Statistical Manifolds
 
 **会议**: NeurIPS 2026  
@@ -21,7 +24,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=evbVz4WWXN](https://openreview.net/forum?id=evbVz4WWXN)  
 **论文**: [https://arxiv.org/abs/2603.28764](https://arxiv.org/abs/2603.28764)  
 **领域**: 可解释性  
-**关键词**: 神经网络表示相似度, 黎曼几何, 内蕴几何, 拉回度规, 谱比率
+**关键词**: 神经网络表示相似度, 黎曼几何, 内蕴几何, 拉回度规, 谱比率  
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/geometry-aware_similarity_metrics_for_neural_representations_on_riemannian_and_s/](https://papernotes.org/NeurIPS2026/interpretability/geometry-aware_similarity_metrics_for_neural_representations_on_riemannian_and_s/)  
 
 ## 一句话总结
 本文提出度规相似度分析（Metric Similarity Analysis, MSA），通过拉回度规、Fisher-Rao 信息度规与广义特征值谱比率直接度量神经表征的内蕴几何，在 Rich/Lazy 前馈网络、RNN/SSM 动力系统及 StableDiffusionXL 扩散模型上准确区分了现有外在相似度方法容易混淆的底层计算机制。

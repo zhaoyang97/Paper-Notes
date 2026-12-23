@@ -13,13 +13,17 @@ tags:
   - "无引导采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/a_noise_is_worth_diffusion_guidance/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/a_noise_is_worth_diffusion_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Noise is Worth Diffusion Guidance
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=xEWooSOgaz](https://openreview.net/forum?id=xEWooSOgaz)  
 **代码**: https://cvlab-kaist.github.io/NoiseRefine （项目页）  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 扩散引导, classifier-free guidance, 噪声精炼, 引导蒸馏, 无引导采样
+**关键词**: 扩散引导, classifier-free guidance, 噪声精炼, 引导蒸馏, 无引导采样  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/a_noise_is_worth_diffusion_guidance/](https://papernotes.org/ICLR2026/image_generation/a_noise_is_worth_diffusion_guidance/)  
 
 ## 一句话总结
 这篇论文提出 NoiseRefine：不去改扩散模型本身，而是训一个轻量网络把随机高斯噪声"精炼"成一份结构化噪声，使得**不开任何采样引导**、只跑一遍前向就能生成接近 CFG 引导质量的图像，从而把每步两次前向的引导开销直接省掉。

@@ -13,6 +13,9 @@ tags:
   - "表征几何"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/interpretability/beyond_steering_vector_flow-based_activation_steering_for_inference-time_interve/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/beyond_steering_vector_flow-based_activation_steering_for_inference-time_interve/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Steering Vector: Flow-based Activation Steering for Inference-Time Intervention
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=4edRXBSyRO](https://openreview.net/forum?id=4edRXBSyRO)  
 **代码**: [https://github.com/flas-ai/FLAS](https://github.com/flas-ai/FLAS)  
 **领域**: 可解释性  
-**关键词**: 激活引导、流匹配、常微分方程、推理期干预、表征几何
+**关键词**: 激活引导、流匹配、常微分方程、推理期干预、表征几何  
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/beyond_steering_vector_flow-based_activation_steering_for_inference-time_interve/](https://papernotes.org/NeurIPS2026/interpretability/beyond_steering_vector_flow-based_activation_steering_for_inference-time_interve/)  
 
 ## 一句话总结
 针对传统激活引导基于位置不变与单步平移假设导致的指令遵循与流畅度崩塌痛点，FLAS 将推理期干预重构为以自然语言概念为条件的时间连续速度场流输运，在 AxBench 上首次全面超越上下文提示并揭示出弯曲、多步且随位置变化的激活空间真实几何。

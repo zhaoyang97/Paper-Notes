@@ -13,13 +13,17 @@ tags:
   - "注意力传递"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_restoration/progressive_focused_transformer_for_single_image_super-resolution/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/progressive_focused_transformer_for_single_image_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Progressive Focused Transformer for Single Image Super-Resolution
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.20337](https://arxiv.org/abs/2503.20337)  
 **代码**: [https://github.com/LabShuHangGU/PFT-SR](https://github.com/LabShuHangGU/PFT-SR)  
 **领域**: 图像复原  
-**关键词**: 超分辨率, 稀疏注意力, Transformer, 渐进聚焦, 注意力传递
+**关键词**: 超分辨率, 稀疏注意力, Transformer, 渐进聚焦, 注意力传递  
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/progressive_focused_transformer_for_single_image_super-resolution/](https://papernotes.org/CVPR2025/image_restoration/progressive_focused_transformer_for_single_image_super-resolution/)  
 
 ## 一句话总结
 

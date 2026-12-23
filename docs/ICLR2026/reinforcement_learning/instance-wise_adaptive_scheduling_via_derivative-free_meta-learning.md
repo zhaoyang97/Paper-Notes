@@ -15,12 +15,16 @@ tags:
   - "实例级自适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/instance-wise_adaptive_scheduling_via_derivative-free_meta-learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/instance-wise_adaptive_scheduling_via_derivative-free_meta-learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Instance-wise Adaptive Scheduling via Derivative-Free Meta-Learning
 
 **会议**: ICLR 2026  
 **代码**: [https://github.com/calmQ/DF-META](https://github.com/calmQ/DF-META)  
 **领域**: 强化学习 / 神经组合优化 / 调度  
 **关键词**: 作业车间调度、FJSP、元学习、MAML、无导数优化、进化策略、实例级自适应  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/instance-wise_adaptive_scheduling_via_derivative-free_meta-learning/](https://papernotes.org/ICLR2026/reinforcement_learning/instance-wise_adaptive_scheduling_via_derivative-free_meta-learning/)  
 
 ## 一句话总结
 针对深度强化学习调度模型"只优化平均性能、对单个实例不够好"的问题，本文用 MAML 元学习训练一个"专为微调而生"的初始化模型，并把内外两层优化全部换成无导数的进化策略（ES）、配合 GPU 并行，让模型能在测试时对每个实例做全参数自适应搜索，显著超越 Active Search / EAS 等测试时方法。

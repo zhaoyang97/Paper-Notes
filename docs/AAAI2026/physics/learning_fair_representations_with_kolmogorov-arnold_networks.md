@@ -13,13 +13,17 @@ tags:
   - "大学录取"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/physics/learning_fair_representations_with_kolmogorov-arnold_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/physics/learning_fair_representations_with_kolmogorov-arnold_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Fair Representations with Kolmogorov-Arnold Networks
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.11767](https://arxiv.org/abs/2511.11767)  
 **代码**: 无  
 **领域**: 公平性机器学习 / 可解释AI  
-**关键词**: Kolmogorov-Arnold网络, 对抗去偏, 公平性, 自适应惩罚, 大学录取
+**关键词**: Kolmogorov-Arnold网络, 对抗去偏, 公平性, 自适应惩罚, 大学录取  
+**网页版**: [https://papernotes.org/AAAI2026/physics/learning_fair_representations_with_kolmogorov-arnold_networks/](https://papernotes.org/AAAI2026/physics/learning_fair_representations_with_kolmogorov-arnold_networks/)  
 
 ## 一句话总结
 

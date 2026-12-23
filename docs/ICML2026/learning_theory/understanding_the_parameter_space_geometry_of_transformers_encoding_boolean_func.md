@@ -16,13 +16,17 @@ tags:
   - "layer norm"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/understanding_the_parameter_space_geometry_of_transformers_encoding_boolean_func/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/understanding_the_parameter_space_geometry_of_transformers_encoding_boolean_func/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding the Parameter Space Geometry of Transformers Encoding Boolean Functions
 
 **会议**: ICML2026  
 **arXiv**: [2606.08768](https://arxiv.org/abs/2606.08768)  
 **代码**: 待确认  
 **领域**: 学习理论 / Transformer 表达力与可学习性 / 形式语言  
-**关键词**: 敏感度谱, 参数空间几何, 测度论, 可学习性, Parity, layer norm
+**关键词**: 敏感度谱, 参数空间几何, 测度论, 可学习性, Parity, layer norm  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/understanding_the_parameter_space_geometry_of_transformers_encoding_boolean_func/](https://papernotes.org/ICML2026/learning_theory/understanding_the_parameter_space_geometry_of_transformers_encoding_boolean_func/)  
 
 ## 一句话总结
 本文从**参数空间几何**的角度解释了 Transformer 为何学不会 Parity 这类"敏感"布尔函数：它证明随机初始化的 Transformer 几乎必然会计算出"含大量零敏感度字符串"的函数，而像 Parity、First 这种缺乏零敏感度字符串的函数所对应的参数只占整个参数空间的一个**勒贝格测度零**子集，随机初始化几乎必然错过，因而可证不可学。

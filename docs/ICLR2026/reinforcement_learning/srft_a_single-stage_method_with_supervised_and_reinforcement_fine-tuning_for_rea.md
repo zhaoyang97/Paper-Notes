@@ -13,13 +13,17 @@ tags:
   - "数学推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/srft_a_single-stage_method_with_supervised_and_reinforcement_fine-tuning_for_rea/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/srft_a_single-stage_method_with_supervised_and_reinforcement_fine-tuning_for_rea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SRFT: A Single-Stage Method with Supervised and Reinforcement Fine-Tuning for Reasoning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=n6E0r6kQWQ](https://openreview.net/forum?id=n6E0r6kQWQ)  
 **代码**: 有（论文正文给出链接，"The source code is available at here"）  
 **领域**: 强化学习 / LLM推理  
-**关键词**: SFT+RL融合, 单阶段微调, 熵自适应加权, GRPO, 数学推理
+**关键词**: SFT+RL融合, 单阶段微调, 熵自适应加权, GRPO, 数学推理  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/srft_a_single-stage_method_with_supervised_and_reinforcement_fine-tuning_for_rea/](https://papernotes.org/ICLR2026/reinforcement_learning/srft_a_single-stage_method_with_supervised_and_reinforcement_fine-tuning_for_rea/)  
 
 ## 一句话总结
 SRFT 用熵作为动态指标，把 SFT 和 RL 的损失在**同一个阶段**同时施加到示范数据和自探索 rollout 上，避免了 SFT→RL 两阶段"先学后改"的内耗，在五个数学推理基准上比 zero-RL 基线平均高 9.0 个点。

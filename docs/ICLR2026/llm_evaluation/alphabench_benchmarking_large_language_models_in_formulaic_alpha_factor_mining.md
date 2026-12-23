@@ -13,13 +13,17 @@ tags:
   - "因子搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/alphabench_benchmarking_large_language_models_in_formulaic_alpha_factor_mining/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/alphabench_benchmarking_large_language_models_in_formulaic_alpha_factor_mining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AlphaBench: Benchmarking Large Language Models in Formulaic Alpha Factor Mining
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=d97Q8r7ZKZ](https://openreview.net/forum?id=d97Q8r7ZKZ)  
 **代码**: https://alphabench.cc/  
 **领域**: LLM 评测 / 量化金融 / 公式化 Alpha 因子挖掘  
-**关键词**: Alpha 因子挖掘, LLM Benchmark, 因子生成, 因子评估, 因子搜索
+**关键词**: Alpha 因子挖掘, LLM Benchmark, 因子生成, 因子评估, 因子搜索  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/alphabench_benchmarking_large_language_models_in_formulaic_alpha_factor_mining/](https://papernotes.org/ICLR2026/llm_evaluation/alphabench_benchmarking_large_language_models_in_formulaic_alpha_factor_mining/)  
 
 ## 一句话总结
 AlphaBench 是第一个系统评测大语言模型在「公式化 Alpha 因子挖掘」（FAFM）能力的基准，把量化研究员的真实工作流拆成因子生成、因子评估、因子搜索三大任务，在 Qlib + CSI300 真实回测环境下横评十余个开源/闭源模型，发现 LLM 能可靠地生成合法因子、却在判断因子好坏（评估任务）上接近随机猜测。

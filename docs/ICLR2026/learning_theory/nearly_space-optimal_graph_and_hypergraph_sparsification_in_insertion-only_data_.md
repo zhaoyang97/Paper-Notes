@@ -7,7 +7,12 @@ tags:
 
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/nearly_space-optimal_graph_and_hypergraph_sparsification_in_insertion-only_data_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/nearly_space-optimal_graph_and_hypergraph_sparsification_in_insertion-only_data_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nearly Space-Optimal Graph and Hypergraph Sparsification in Insertion-Only Data Streams
+
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/nearly_space-optimal_graph_and_hypergraph_sparsification_in_insertion-only_data_/](https://papernotes.org/ICLR2026/learning_theory/nearly_space-optimal_graph_and_hypergraph_sparsification_in_insertion-only_data_/)  
 
 会议：ICLR 2026  
 代码：未公开  

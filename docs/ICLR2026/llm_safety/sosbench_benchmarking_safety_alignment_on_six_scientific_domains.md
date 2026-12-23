@@ -13,13 +13,17 @@ tags:
   - "策略违规率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/sosbench_benchmarking_safety_alignment_on_six_scientific_domains/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/sosbench_benchmarking_safety_alignment_on_six_scientific_domains/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SOSBench: Benchmarking Safety Alignment on Six Scientific Domains
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2Td8r7KYK2](https://openreview.net/forum?id=2Td8r7KYK2)  
 **代码**: https://sosbench.github.io/ (有)  
 **领域**: LLM 安全 / 对齐评测 / 红队  
-**关键词**: 安全对齐, 科学知识滥用, 安全基准, 监管接地, 策略违规率
+**关键词**: 安全对齐, 科学知识滥用, 安全基准, 监管接地, 策略违规率  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/sosbench_benchmarking_safety_alignment_on_six_scientific_domains/](https://papernotes.org/ICLR2026/llm_safety/sosbench_benchmarking_safety_alignment_on_six_scientific_domains/)  
 
 ## 一句话总结
 SOSBench 构建了首个**以监管法规为锚、聚焦真实危害**的安全基准，用 3000 条覆盖化学/生物/医学/药理/物理/心理六大高危科学领域的提示词，揭示出即便是号称对齐良好的前沿大模型，在需要深度科学知识的滥用场景下仍会大面积输出违规内容（Deepseek-R1 策略违规率 84.9%，GPT-4.1 50.3%）。

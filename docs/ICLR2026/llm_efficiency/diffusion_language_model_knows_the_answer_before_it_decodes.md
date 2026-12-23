@@ -13,13 +13,17 @@ tags:
   - "训练免费"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/diffusion_language_model_knows_the_answer_before_it_decodes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/diffusion_language_model_knows_the_answer_before_it_decodes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Language Models Know the Answer Before Decoding
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=g88nt4ieTG](https://openreview.net/forum?id=g88nt4ieTG)  
 **代码**: https://github.com/pixeli99/Prophet  
 **领域**: LLM效率  
-**关键词**: 扩散语言模型, 推理加速, 早停解码, 置信度, 训练免费
+**关键词**: 扩散语言模型, 推理加速, 早停解码, 置信度, 训练免费  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/diffusion_language_model_knows_the_answer_before_it_decodes/](https://papernotes.org/ICLR2026/llm_efficiency/diffusion_language_model_knows_the_answer_before_it_decodes/)  
 
 ## 一句话总结
 扩散语言模型（DLM）在解码到一半时往往就已经在内部确定了正确答案，本文据此提出训练免费的 Prophet 解码范式——用"前两名候选 token 的 logit 差距"判断答案是否收敛，一旦收敛就一步填完所有剩余位置（早提交解码），在 LLaDA-8B / Dream-7B 上把解码步数最多减少 3.4× 而精度几乎不掉。

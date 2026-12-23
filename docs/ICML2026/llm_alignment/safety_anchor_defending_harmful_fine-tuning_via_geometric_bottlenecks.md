@@ -13,13 +13,17 @@ tags:
   - "RLHF 鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_alignment/safety_anchor_defending_harmful_fine-tuning_via_geometric_bottlenecks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/safety_anchor_defending_harmful_fine-tuning_via_geometric_bottlenecks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Safety Anchor: Defending Harmful Fine-tuning via Geometric Bottlenecks
 
 **会议**: ICML 2026  
 **arXiv**: [2605.05995](https://arxiv.org/abs/2605.05995)  
 **代码**: [soyoaaa/SBR](https://github.com/soyoaaa/SBR)  
 **领域**: 对齐 / LLM 安全  
-**关键词**: Harmful Fine-tuning, Unembedding Bottleneck, 参数冗余, MSE Anchor, RLHF 鲁棒性
+**关键词**: Harmful Fine-tuning, Unembedding Bottleneck, 参数冗余, MSE Anchor, RLHF 鲁棒性  
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/safety_anchor_defending_harmful_fine-tuning_via_geometric_bottlenecks/](https://papernotes.org/ICML2026/llm_alignment/safety_anchor_defending_harmful_fine-tuning_via_geometric_bottlenecks/)  
 
 ## 一句话总结
 本文证明所有现有「在参数空间设约束」的 HFT 防御都会因参数冗余而被绕过，提出 Safety Bottleneck Regularization (SBR) 把防御战场搬到 unembedding 层这一几何瓶颈上：仅锚定 1 个高危 prompt 的最后一层隐状态，就能在 50 epoch 持续 HFT 攻击下把 Harmful Score 压到 < 10，同时不损 benign 任务精度。

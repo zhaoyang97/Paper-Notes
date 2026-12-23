@@ -13,13 +13,17 @@ tags:
   - "Mahalanobis范数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/implicit_bias_of_per-sample_adam_on_separable_data_departure_from_the_full-batch/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/implicit_bias_of_per-sample_adam_on_separable_data_departure_from_the_full-batch/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Implicit Bias of Per-sample Adam on Separable Data: Departure from the Full-batch Regime
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.26303](https://arxiv.org/abs/2510.26303)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: Adam, 隐式偏差, 最大间隔, Mini-batch, Mahalanobis范数
+**关键词**: Adam, 隐式偏差, 最大间隔, Mini-batch, Mahalanobis范数  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/implicit_bias_of_per-sample_adam_on_separable_data_departure_from_the_full-batch/](https://papernotes.org/ICLR2026/optimization/implicit_bias_of_per-sample_adam_on_separable_data_departure_from_the_full-batch/)  
 
 ## 一句话总结
 首次证明mini-batch Adam的隐式偏差与full-batch不同：构造数据集使单样本Adam收敛到 $\ell_2$ 最大间隔分类器（而full-batch Adam收敛到 $\ell_\infty$），并通过AdamProxy刻画一般数据集上的数据自适应Mahalanobis范数间隔最大化行为。

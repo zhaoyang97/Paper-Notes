@@ -13,13 +13,17 @@ tags:
   - "inference-time defense"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_reasoning/chain-of-thought_driven_adversarial_scenario_extrapolation_for_robust_language_m/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/chain-of-thought_driven_adversarial_scenario_extrapolation_for_robust_language_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chain-of-Thought Driven Adversarial Scenario Extrapolation for Robust Language Models
 
 **会议**: AAAI 2026  
 **arXiv**: [2505.17089](https://arxiv.org/abs/2505.17089)  
 **代码**: 无  
 **领域**: LLM推理 / 安全防御  
-**关键词**: adversarial defense, chain-of-thought, jailbreak, seamless response, inference-time defense
+**关键词**: adversarial defense, chain-of-thought, jailbreak, seamless response, inference-time defense  
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/chain-of-thought_driven_adversarial_scenario_extrapolation_for_robust_language_m/](https://papernotes.org/AAAI2026/llm_reasoning/chain-of-thought_driven_adversarial_scenario_extrapolation_for_robust_language_m/)  
 
 ## 一句话总结
 提出 ASE（Adversarial Scenario Extrapolation），一种推理时 CoT 防御框架，让 LLM 在回答前自主模拟对抗场景并制定防御策略，在四类安全威胁（越狱、毒性、幻觉、偏见）上实现近零攻击成功率，同时将直接拒绝率降至≤4%，兼顾鲁棒性和用户体验。

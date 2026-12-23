@@ -13,6 +13,9 @@ tags:
   - "人口公平"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/goldilocks_test_sets_for_face_verification/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/goldilocks_test_sets_for_face_verification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Goldilocks Test Sets for Face Verification
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/HaiyuWu/SOTA-FaceRecognition-Train-and-Test  
 **领域**: 人体理解  
 **关键词**: 人脸验证, 测试集基准, 面部属性, 双胞胎识别, 人口公平  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/goldilocks_test_sets_for_face_verification/](https://papernotes.org/CVPR2026/human_understanding/goldilocks_test_sets_for_face_verification/)  
 
 ## 一句话总结
 当主流人脸验证测试集已被刷到饱和（LFW 99.8%）时，本文不靠降画质/加遮挡造难度，而是从受控采集的高质量人脸库里挖出三类"自然但难"的图像对——大胡须差异（Hadrian）、强曝光差异（Eclipse）、同卵双胞胎（ND-Twins），并配一套"Goldilocks 三规则"保证测试集难得恰到好处，结果难度反超那些靠加合成口罩、降分辨率的人工 benchmark。

@@ -13,6 +13,9 @@ tags:
   - "模糊核估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_restoration/blind_noisy_image_deblurring_using_residual_guidance_strateg/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_restoration/blind_noisy_image_deblurring_using_residual_guidance_strateg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Blind Noisy Image Deblurring Using Residual Guidance Strategy
 
 **会议**: ICCV 2025  
@@ -22,6 +25,7 @@ tags:
 **单位**: 东北师范大学、电子科技大学、南京邮电大学、北师港浸大  
 **领域**: 图像恢复  
 **关键词**: 盲去模糊、噪声鲁棒、残差引导、图像金字塔、模糊核估计  
+**网页版**: [https://papernotes.org/ICCV2025/image_restoration/blind_noisy_image_deblurring_using_residual_guidance_strateg/](https://papernotes.org/ICCV2025/image_restoration/blind_noisy_image_deblurring_using_residual_guidance_strateg/)  
 
 ## 一句话总结
 

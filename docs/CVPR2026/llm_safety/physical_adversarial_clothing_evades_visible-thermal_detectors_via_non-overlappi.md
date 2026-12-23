@@ -13,13 +13,17 @@ tags:
   - "离散-连续优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/physical_adversarial_clothing_evades_visible-thermal_detectors_via_non-overlappi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/physical_adversarial_clothing_evades_visible-thermal_detectors_via_non-overlappi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physical Adversarial Clothing Evades Visible-Thermal Detectors via Non-Overlapping RGB-T Pattern
 
 **会议**: CVPR2026  
 **arXiv**: [2605.04675](https://arxiv.org/abs/2605.04675)  
 **代码**: https://github.com/zxp555/RGBT-Clothing  
 **领域**: 安全  
-**关键词**: RGB-T检测, 物理对抗攻击, 对抗衣物, 多模态融合, 离散-连续优化
+**关键词**: RGB-T检测, 物理对抗攻击, 对抗衣物, 多模态融合, 离散-连续优化  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/physical_adversarial_clothing_evades_visible-thermal_detectors_via_non-overlappi/](https://papernotes.org/CVPR2026/llm_safety/physical_adversarial_clothing_evades_visible-thermal_detectors_via_non-overlappi/)  
 
 ## 一句话总结
 本文用「可见光印花布 + 铝膜」两种互不重叠的材料做成一件 3D 对抗衣物（NORP），配合能同时优化连续 RGB 像素和离散热像素的 SDCO 优化方法，让穿戴者在可见光和热成像两种模态、0°–360° 全视角下都躲过 RGB-T 行人检测器，数字世界平均 ASR 99.6%、物理世界 71.0%。

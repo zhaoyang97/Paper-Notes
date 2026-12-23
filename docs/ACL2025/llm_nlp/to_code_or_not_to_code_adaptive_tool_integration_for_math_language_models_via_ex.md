@@ -14,13 +14,17 @@ tags:
   - "代码生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/to_code_or_not_to_code_adaptive_tool_integration_for_math_language_models_via_ex/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/to_code_or_not_to_code_adaptive_tool_integration_for_math_language_models_via_ex/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # To Code or not to Code? Adaptive Tool Integration for Math Language Models via Expectation-Maximization
 
 **会议**: ACL2025  
 **arXiv**: [2502.00691](https://arxiv.org/abs/2502.00691)  
 **代码**: [HaozheH3/AutoCode](https://github.com/HaozheH3/AutoCode)  
 **领域**: LLM/NLP  
-**关键词**: 数学推理, 工具集成, 元认知, EM算法, 强化学习, 代码生成
+**关键词**: 数学推理, 工具集成, 元认知, EM算法, 强化学习, 代码生成  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/to_code_or_not_to_code_adaptive_tool_integration_for_math_language_models_via_ex/](https://papernotes.org/ACL2025/llm_nlp/to_code_or_not_to_code_adaptive_tool_integration_for_math_language_models_via_ex/)  
 
 ## 一句话总结
 提出基于EM框架的AutoCode方法，让数学LLM自主决定何时使用代码工具辅助推理，通过E-step引导探索高潜力代码触发决策+M-step离线RL优化，7B模型在MATH500上提升11%+。

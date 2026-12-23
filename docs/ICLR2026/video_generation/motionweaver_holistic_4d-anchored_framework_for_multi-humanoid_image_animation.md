@@ -14,6 +14,9 @@ tags:
   - "运动-外观解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/motionweaver_holistic_4d-anchored_framework_for_multi-humanoid_image_animation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/motionweaver_holistic_4d-anchored_framework_for_multi-humanoid_image_animation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MotionWeaver: Holistic 4D-Anchored Framework for Multi-Humanoid Image Animation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 视频生成 / 角色图像动画 (Character Image Animation)  
 **关键词**: 多人体动画, 4D 表征, SMPL, 遮挡建模, Diffusion Transformer, 运动-外观解耦  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/motionweaver_holistic_4d-anchored_framework_for_multi-humanoid_image_animation/](https://papernotes.org/ICLR2026/video_generation/motionweaver_holistic_4d-anchored_framework_for_multi-humanoid_image_animation/)  
 
 ## 一句话总结
 MotionWeaver 把角色图像动画从单人扩展到多人体（机器人、拟人动物、游戏角色）场景，靠"提取身份无关的统一运动表征 + 在一个共享 4D 空间里融合运动与视频隐变量 + 分层 4D 监督"三件套，专治多角色互动里的身份混淆与遮挡。

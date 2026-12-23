@@ -13,13 +13,17 @@ tags:
   - "VQA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/llmind_bio-inspired_training-free_adaptive_visual_representations_for_vision-lan/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/llmind_bio-inspired_training-free_adaptive_visual_representations_for_vision-lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMind: Bio-inspired Training-free Adaptive Visual Representations for Vision-Language Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.14882](https://arxiv.org/abs/2603.14882)  
 **代码**: [https://empactlab.github.io/LLMind-CVPR-2026/](https://empactlab.github.io/LLMind-CVPR-2026/)  
 **领域**: 多模态VLM  
-**关键词**: 仿生视觉采样, Möbius变换, 训练免调, 像素预算, VQA
+**关键词**: 仿生视觉采样, Möbius变换, 训练免调, 像素预算, VQA  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/llmind_bio-inspired_training-free_adaptive_visual_representations_for_vision-lan/](https://papernotes.org/CVPR2026/multimodal_vlm/llmind_bio-inspired_training-free_adaptive_visual_representations_for_vision-lan/)  
 
 ## 一句话总结
 受人眼中央凹编码和皮层放大机制启发，提出无需训练的自适应采样框架 LLMind，通过 Möbius 变换实现非均匀像素分配，并利用闭环语义反馈在测试时优化采样参数，在仅使用 1%-5% 像素的紧张预算下大幅超越均匀采样。

@@ -13,6 +13,9 @@ tags:
   - "3D分子生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/computational_biology/atomic_diffusion_models_for_small_molecule_structure_elucidation_from_nmr_spectr/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/atomic_diffusion_models_for_small_molecule_structure_elucidation_from_nmr_spectr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Atomic Diffusion Models for Small Molecule Structure Elucidation from NMR Spectra
 
 **会议**: NEURIPS2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/zhonge/ChefNMR)  
 **领域**: 计算生物  
 **关键词**: NMR光谱, 分子结构解析, 扩散模型, 天然产物, 3D分子生成  
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/atomic_diffusion_models_for_small_molecule_structure_elucidation_from_nmr_spectr/](https://papernotes.org/NeurIPS2025/computational_biology/atomic_diffusion_models_for_small_molecule_structure_elucidation_from_nmr_spectr/)  
 
 ## 一句话总结
 

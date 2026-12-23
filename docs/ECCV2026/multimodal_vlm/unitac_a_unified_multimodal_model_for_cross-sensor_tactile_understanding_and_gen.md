@@ -13,13 +13,17 @@ tags:
   - "整流流"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/multimodal_vlm/unitac_a_unified_multimodal_model_for_cross-sensor_tactile_understanding_and_gen/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/unitac_a_unified_multimodal_model_for_cross-sensor_tactile_understanding_and_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniTac: A Unified Multimodal Model for Cross-Sensor Tactile Understanding and Generation
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.31451](https://arxiv.org/abs/2606.31451)  
 **代码**: 待确认  
 **领域**: 多模态VLM  
-**关键词**: 触觉理解, 触觉生成, 统一多模态模型, 跨传感器, 整流流
+**关键词**: 触觉理解, 触觉生成, 统一多模态模型, 跨传感器, 整流流  
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/unitac_a_unified_multimodal_model_for_cross-sensor_tactile_understanding_and_gen/](https://papernotes.org/ECCV2026/multimodal_vlm/unitac_a_unified_multimodal_model_for_cross-sensor_tactile_understanding_and_gen/)  
 
 ## 一句话总结
 UniTac 是第一个把「理解」与「生成」统一到单一框架里的触觉多模态大模型，通过同时建模「物体级语义」和「传感器级配置」这两层信息，在跨 GelSight/DIGIT/Duragel 等异构触觉传感器上既能推理物体物理属性、又能合成逼真的触觉信号。

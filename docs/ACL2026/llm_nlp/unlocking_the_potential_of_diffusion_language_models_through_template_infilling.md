@@ -13,6 +13,9 @@ tags:
   - "代码生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/unlocking_the_potential_of_diffusion_language_models_through_template_infilling/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/unlocking_the_potential_of_diffusion_language_models_through_template_infilling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlocking the Potential of Diffusion Language Models through Template Infilling
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 代码智能  
 **关键词**: 扩散语言模型, 模板填充, 结构化生成, 动态片段分配, 代码生成  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/unlocking_the_potential_of_diffusion_language_models_through_template_infilling/](https://papernotes.org/ACL2026/llm_nlp/unlocking_the_potential_of_diffusion_language_models_through_template_infilling/)  
 
 ## 一句话总结
 本文提出 Template Infilling，把扩散语言模型的生成条件从单一前缀改成分布在整段输出中的结构锚点，并用动态片段分配给复杂推理留出空间，从而在数学推理、代码生成和全局规划任务上显著稳定并提升并行生成质量。

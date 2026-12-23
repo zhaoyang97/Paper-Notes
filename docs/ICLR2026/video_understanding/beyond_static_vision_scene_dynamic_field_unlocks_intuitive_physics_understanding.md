@@ -13,13 +13,17 @@ tags:
   - "多任务微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/beyond_static_vision_scene_dynamic_field_unlocks_intuitive_physics_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/beyond_static_vision_scene_dynamic_field_unlocks_intuitive_physics_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Static Vision: Scene Dynamic Field Unlocks Intuitive Physics Understanding in Multi-modal Large Language Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Ax02eR2c3d](https://openreview.net/forum?id=Ax02eR2c3d)  
 **代码**: https://github.com/andylinx/Scene-Dynamic-Field  
 **领域**: 视频理解 / 多模态VLM  
-**关键词**: 直觉物理, 多模态大模型, 物理模拟器, 视觉提示, 多任务微调
+**关键词**: 直觉物理, 多模态大模型, 物理模拟器, 视觉提示, 多任务微调  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/beyond_static_vision_scene_dynamic_field_unlocks_intuitive_physics_understanding/](https://papernotes.org/ICLR2026/video_understanding/beyond_static_vision_scene_dynamic_field_unlocks_intuitive_physics_understanding/)  
 
 ## 一句话总结
 这篇论文先用 Next Frame Selection（下一帧选择）和 Temporal Coherence Verification（时序一致性判别）两个"低层"诊断任务，揭示当前 MLLM 连流体这类连续介质的直觉物理动态都看不懂；再提出 Scene Dynamic Field（SDF）——把物理模拟器算出的粒子速度映射成蓝色梯度图当视觉提示，配合多任务微调，让 Qwen2-VL / GLM-4.1V 在流体任务上最高涨 20.7%，并能迁移到布料、沙、烟雾等未见物理域。

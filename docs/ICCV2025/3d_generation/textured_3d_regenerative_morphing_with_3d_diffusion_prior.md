@@ -13,13 +13,17 @@ tags:
   - "频域增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_generation/textured_3d_regenerative_morphing_with_3d_diffusion_prior/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/textured_3d_regenerative_morphing_with_3d_diffusion_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Textured 3D Regenerative Morphing with 3D Diffusion Prior
 
 **会议**: ICCV 2025  
 **arXiv**: [2502.14316](https://arxiv.org/abs/2502.14316)  
 **代码**: 无  
 **领域**: 3D生成与编辑  
-**关键词**: 3D Morphing, 扩散模型, 纹理3D表示, 注意力融合, 频域增强
+**关键词**: 3D Morphing, 扩散模型, 纹理3D表示, 注意力融合, 频域增强  
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/textured_3d_regenerative_morphing_with_3d_diffusion_prior/](https://papernotes.org/ICCV2025/3d_generation/textured_3d_regenerative_morphing_with_3d_diffusion_prior/)  
 
 ## 一句话总结
 

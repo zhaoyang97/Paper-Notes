@@ -14,6 +14,9 @@ tags:
   - "过度思考"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/frost_filtering_reasoning_outliers_with_attention_for_efficient_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/frost_filtering_reasoning_outliers_with_attention_for_efficient_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FROST: Filtering Reasoning Outliers with Attention for Efficient Reasoning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 大模型高效推理 / LLM Reasoning  
 **关键词**: 高效推理, 推理离群点, 注意力剪枝, Softmax1, 注意力离群点, 过度思考  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/frost_filtering_reasoning_outliers_with_attention_for_efficient_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/frost_filtering_reasoning_outliers_with_attention_for_efficient_reasoning/)  
 
 ## 一句话总结
 把推理链里"低注意力、低贡献"的冗余句子定义为**推理离群点（reasoning outliers）**，用 Softmax₁ 替换 vanilla Softmax 并做轻量 SFT，让大推理模型在几乎不掉点甚至涨点的前提下把推理 token 砍掉约 70%。

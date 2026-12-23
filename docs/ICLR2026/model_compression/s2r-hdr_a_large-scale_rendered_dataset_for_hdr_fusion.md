@@ -7,6 +7,9 @@ tags:
   - "模型压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/s2r-hdr_a_large-scale_rendered_dataset_for_hdr_fusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/s2r-hdr_a_large-scale_rendered_dataset_for_hdr_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # S2R-HDR: A Large-Scale Rendered Dataset for HDR Fusion
 
 ## 基本信息
@@ -16,6 +19,7 @@ tags:
 - **代码**: [项目主页](https://openimaginglab.github.io/S2R-HDR)
 - **领域**: 计算机视觉 / 图像处理
 - **关键词**: HDR Fusion, Synthetic Dataset, Domain Adaptation, Unreal Engine, Sim-to-Real
+- **网页版**: [https://papernotes.org/ICLR2026/model_compression/s2r-hdr_a_large-scale_rendered_dataset_for_hdr_fusion/](https://papernotes.org/ICLR2026/model_compression/s2r-hdr_a_large-scale_rendered_dataset_for_hdr_fusion/)
 
 ## 一句话总结
 

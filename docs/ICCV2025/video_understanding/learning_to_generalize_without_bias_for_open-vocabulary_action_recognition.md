@@ -13,13 +13,17 @@ tags:
   - "自集成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_understanding/learning_to_generalize_without_bias_for_open-vocabulary_action_recognition/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/learning_to_generalize_without_bias_for_open-vocabulary_action_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Generalize Without Bias for Open-Vocabulary Action Recognition
 
 **会议**: ICCV 2025  
 **arXiv**: [2502.20158](https://arxiv.org/abs/2502.20158)  
 **代码**: [GitHub](https://github.com/Mia-YatingYu/Open-MeDe)  
 **领域**: 视频理解  
-**关键词**: 开放词汇动作识别, 元学习, 静态偏置消除, CLIP适配, 自集成
+**关键词**: 开放词汇动作识别, 元学习, 静态偏置消除, CLIP适配, 自集成  
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/learning_to_generalize_without_bias_for_open-vocabulary_action_recognition/](https://papernotes.org/ICCV2025/video_understanding/learning_to_generalize_without_bias_for_open-vocabulary_action_recognition/)  
 
 ## 一句话总结
 本文提出 Open-MeDe，一个基于元学习的开放词汇动作识别框架，通过跨批次元优化模拟"已知到开放"的泛化任务，并结合高斯自集成稳定化策略，在不依赖 CLIP 正则化的情况下同时提升上下文内和上下文外场景的泛化能力。

@@ -13,13 +13,17 @@ tags:
   - "保真度-效用间隙"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/active_tabular_augmentation_via_policy-guided_diffusion_inpainting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/active_tabular_augmentation_via_policy-guided_diffusion_inpainting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Active Tabular Augmentation via Policy-Guided Diffusion Inpainting
 
 **会议**: ICML 2026  
 **arXiv**: [2605.10315](https://arxiv.org/abs/2605.10315)  
 **代码**: https://github.com/oooranz/TAP  
 **领域**: 数据增强 / 表格生成 / 强化学习  
-**关键词**: 表格数据增强, 扩散填补, 效用驱动选择, 保守提交, 保真度-效用间隙
+**关键词**: 表格数据增强, 扩散填补, 效用驱动选择, 保守提交, 保真度-效用间隙  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/active_tabular_augmentation_via_policy-guided_diffusion_inpainting/](https://papernotes.org/ICML2026/model_compression/active_tabular_augmentation_via_policy-guided_diffusion_inpainting/)  
 
 ## 一句话总结
 本文形式化了表格增强中的"保真度-效用间隙"问题（生成器优化分布匹配，而增强价值源于低密度区域），提出 TAP 算法通过扩散填补做流形约束提议、策略引导的效用对齐选择、硬约束门控加保守窗口提交，在 7 个真实表格数据集上相比基线最多提升分类精度 15.6%、回归 RMSE 降低 32%。

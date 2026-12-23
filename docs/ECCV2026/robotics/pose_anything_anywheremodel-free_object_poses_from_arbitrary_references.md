@@ -13,13 +13,17 @@ tags:
   - "机器人感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/robotics/pose_anything_anywheremodel-free_object_poses_from_arbitrary_references/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/robotics/pose_anything_anywheremodel-free_object_poses_from_arbitrary_references/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pose Anything Anywhere: Model-free Object Poses from Arbitrary References
 
 **会议**: ECCV2026  
 **arXiv**: [2606.23634](https://arxiv.org/abs/2606.23634)  
 **代码**: 无  
 **领域**: 机器人 / 3D视觉  
-**关键词**: 6D姿态估计, 无模型位姿估计, 多视图几何, 跨视图特征匹配, 机器人感知
+**关键词**: 6D姿态估计, 无模型位姿估计, 多视图几何, 跨视图特征匹配, 机器人感知  
+**网页版**: [https://papernotes.org/ECCV2026/robotics/pose_anything_anywheremodel-free_object_poses_from_arbitrary_references/](https://papernotes.org/ECCV2026/robotics/pose_anything_anywheremodel-free_object_poses_from_arbitrary_references/)  
 
 ## 一句话总结
 PANY提出统一的无模型6D位姿估计框架，将多视图几何推理与跨视图对应学习联合端到端训练，从任意数量的稀疏参考图（含可选无位姿辅助视图）中直接估计未见物体的6D位姿，无需CAD模型或预注册，在YCB-V、LM-O等基准上大幅超越此前方法。

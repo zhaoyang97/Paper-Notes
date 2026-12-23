@@ -13,6 +13,9 @@ tags:
   - "分子设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/routing_by_reaching_composition_of_pre-trained_gflownets_for_multi-objective_gen/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/routing_by_reaching_composition_of_pre-trained_gflownets_for_multi-objective_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Routing by Reaching: Composition of Pre-trained GFlowNets for Multi-Objective Generation
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/ml-postech/gflownet-composition (有)  
 **领域**: 科学计算 / 生成式流网络 / 分子生成  
 **关键词**: GFlowNets, 多目标生成, 模型组合, 推理时混合, 分子设计  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/routing_by_reaching_composition_of_pre-trained_gflownets_for_multi-objective_gen/](https://papernotes.org/ICML2026/computational_biology/routing_by_reaching_composition_of_pre-trained_gflownets_for_multi-objective_gen/)  
 
 ## 一句话总结
 本文提出一种无需训练的 GFlowNets 组合框架，通过用每个预训练模型的"到达概率"作为权重去混合各自的前向策略，使得在推理阶段就能针对任意线性标量化或逻辑算子的多目标组合直接采样，并在线性情形下被证明可精确恢复目标分布。

@@ -13,13 +13,17 @@ tags:
   - "RLHF"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_alignment/when_distance_distracts_representation_distance_bias_in_bt-loss_for_reward_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/when_distance_distracts_representation_distance_bias_in_bt-loss_for_reward_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Distance Distracts: Representation Distance Bias in BT-Loss for Reward Models
 
 **会议**: ICML 2026  
 **arXiv**: [2512.06343](https://arxiv.org/abs/2512.06343)  
 **代码**: 待确认  
 **领域**: 对齐RLHF / 奖励模型  
-**关键词**: 奖励模型, Bradley-Terry 损失, 梯度分析, 表示距离, RLHF
+**关键词**: 奖励模型, Bradley-Terry 损失, 梯度分析, 表示距离, RLHF  
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/when_distance_distracts_representation_distance_bias_in_bt-loss_for_reward_model/](https://papernotes.org/ICML2026/llm_alignment/when_distance_distracts_representation_distance_bias_in_bt-loss_for_reward_model/)  
 
 ## 一句话总结
 本文把 Bradley-Terry（BT）奖励模型损失的梯度范数拆成「预测误差 × 表示距离」两项，指出表示距离会喧宾夺主——表示相近的难分对即使排错也只得到微弱更新，于是作者提出 NormBT，用一个与表示距离成反比的逐对权重把更新强度重新交还给预测误差，在 RewardBench 的 Reasoning 类上平均提升 5% 以上。

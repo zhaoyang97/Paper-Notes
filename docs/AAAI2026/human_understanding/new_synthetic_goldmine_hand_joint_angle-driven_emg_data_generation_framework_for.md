@@ -13,13 +13,17 @@ tags:
   - "数据增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/human_understanding/new_synthetic_goldmine_hand_joint_angle-driven_emg_data_generation_framework_for/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/human_understanding/new_synthetic_goldmine_hand_joint_angle-driven_emg_data_generation_framework_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # New Synthetic Goldmine: Hand Joint Angle-Driven EMG Data Generation Framework for Micro-Gesture Recognition
 
 **会议**: AAAI 2026  
 **arXiv**: [2509.23359](https://arxiv.org/abs/2509.23359)  
 **代码**: 无  
 **领域**: 人体理解  
-**关键词**: EMG信号生成, 手势识别, 条件GAN, 关节角度驱动, 数据增强
+**关键词**: EMG信号生成, 手势识别, 条件GAN, 关节角度驱动, 数据增强  
+**网页版**: [https://papernotes.org/AAAI2026/human_understanding/new_synthetic_goldmine_hand_joint_angle-driven_emg_data_generation_framework_for/](https://papernotes.org/AAAI2026/human_understanding/new_synthetic_goldmine_hand_joint_angle-driven_emg_data_generation_framework_for/)  
 
 ## 一句话总结
 

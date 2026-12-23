@@ -12,6 +12,9 @@ tags:
   - "结构化推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_agent/ams-io-bench_and_ams-io-agent_benchmarking_and_structured_re/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/ams-io-bench_and_ams-io-agent_benchmarking_and_structured_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AMS-IO-Bench and AMS-IO-Agent: Benchmarking and Structured Reasoning for Analog and Mixed-Signal Integrated Circuit Input/Output Design
 
 **会议**: AAAI 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: [https://github.com/Arcadia-1/AMS-IO-Agent](https://github.com/Arcadia-1/AMS-IO-Agent) / [https://github.com/Arcadia-1/AMS-IO-Bench](https://github.com/Arcadia-1/AMS-IO-Bench)  
 **领域**: 其他  
 **关键词**: LLM Agent, AMS IC, I/O Ring, EDA自动化, 结构化推理  
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/ams-io-bench_and_ams-io-agent_benchmarking_and_structured_re/](https://papernotes.org/AAAI2026/llm_agent/ams-io-bench_and_ams-io-agent_benchmarking_and_structured_re/)  
 
 ## 一句话总结
 提出AMS-IO-Agent，一个基于LLM的领域专用智能体，通过结构化意图图(Intent Graph)和领域知识库将自然语言设计意图转化为可生产的模拟混合信号IC I/O环设计，配套提出首个AMS I/O环自动化基准AMS-IO-Bench，在28nm CMOS流片中验证了智能体生成的I/O环可直接用于实际芯片制造。

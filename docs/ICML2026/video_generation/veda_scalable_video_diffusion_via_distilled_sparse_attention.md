@@ -12,13 +12,17 @@ tags:
   - "硬件优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_generation/veda_scalable_video_diffusion_via_distilled_sparse_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/veda_scalable_video_diffusion_via_distilled_sparse_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VEDA: Scalable Video Diffusion via Distilled Sparse Attention
 
 **会议**: ICML 2026  
 **arXiv**: [2605.30325](https://arxiv.org/abs/2605.30325)  
 **代码**: 待确认  
 **领域**: 视频生成 / 扩散模型 / 模型加速  
-**关键词**: 稀疏注意力, 视频扩散 Transformer, 蒸馏学习, 硬件优化
+**关键词**: 稀疏注意力, 视频扩散 Transformer, 蒸馏学习, 硬件优化  
+**网页版**: [https://papernotes.org/ICML2026/video_generation/veda_scalable_video_diffusion_via_distilled_sparse_attention/](https://papernotes.org/ICML2026/video_generation/veda_scalable_video_diffusion_via_distilled_sparse_attention/)  
 
 ## 一句话总结
 VEDA 把视频 DiT 的稀疏注意力问题重新表述为"对全注意力结构的显式蒸馏"——通过统计感知的瓦片评分 + 头感知分组搜索 + 硬件高效内核，在 90-95% 极端稀疏度下保持生成质量，给 Waver-12B 720P 10 秒视频带来 5.1× 端到端加速、10.5× 注意力加速。

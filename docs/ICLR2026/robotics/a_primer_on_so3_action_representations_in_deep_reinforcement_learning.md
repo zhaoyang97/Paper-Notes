@@ -14,6 +14,9 @@ tags:
   - "切空间动作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/a_primer_on_so3_action_representations_in_deep_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/a_primer_on_so3_action_representations_in_deep_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Primer on SO(3) Action Representations in Deep Reinforcement Learning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [amacati.github.io/so3_primer](https://amacati.github.io/so3_primer)  
 **领域**: robotics, reinforcement learning  
 **关键词**: SO(3), 旋转动作表示, 连续控制, PPO/SAC/TD3, 探索动力学, 切空间动作  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/a_primer_on_so3_action_representations_in_deep_reinforcement_learning/](https://papernotes.org/ICLR2026/robotics/a_primer_on_so3_action_representations_in_deep_reinforcement_learning/)  
 
 ## 一句话总结
 本文系统评估了 SO(3) 旋转动作在深度强化学习里的各种参数化方式（欧拉角 / 四元数 / 旋转矩阵 / 李代数切向量），通过对 PPO、SAC、TD3 在稠密与稀疏奖励下的大规模实验，证明"局部坐标系下的切空间增量动作（delta tangent vector）"几乎在所有算法和任务上最稳健，并给出一套可直接落地的旋转动作选型指南。

@@ -13,13 +13,17 @@ tags:
   - "Atari 2600"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/mastering_atari_2600_games_with_discovered_options/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/mastering_atari_2600_games_with_discovered_options/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mastering Atari 2600 Games With Discovered Options
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.03604](https://arxiv.org/abs/2610.03604)  
 **OpenReview**: [https://openreview.net/forum?id=MUlcXzyThE](https://openreview.net/forum?id=MUlcXzyThE)  
 **领域**: 强化学习  
-**关键词**: 选项发现, 拉普拉斯表示学习, 层次化强化学习, 稀疏奖励探索, Atari 2600
+**关键词**: 选项发现, 拉普拉斯表示学习, 层次化强化学习, 稀疏奖励探索, Atari 2600  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/mastering_atari_2600_games_with_discovered_options/](https://papernotes.org/ICLR2027/reinforcement_learning/mastering_atari_2600_games_with_discovered_options/)  
 
 ## 一句话总结
 本文提出通用在线深度强化学习智能体 Wayfarer，通过将主体中心拉普拉斯表示学习、多头特征选项发现与扩展动作空间值学习耦合在同一单流经验闭环中，在 Atari 2600 高难探索基准上实现了单流无模型方法的 SOTA 表现，并在 Montezuma's Revenge 和 Private Eye 等长视野任务中取得大幅突破。

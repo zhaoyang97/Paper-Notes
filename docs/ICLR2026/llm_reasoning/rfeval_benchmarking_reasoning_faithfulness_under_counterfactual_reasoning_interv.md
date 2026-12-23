@@ -13,13 +13,17 @@ tags:
   - "因果影响"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/rfeval_benchmarking_reasoning_faithfulness_under_counterfactual_reasoning_interv/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/rfeval_benchmarking_reasoning_faithfulness_under_counterfactual_reasoning_interv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RFEval: Benchmarking Reasoning Faithfulness under Counterfactual Reasoning Intervention in Large Reasoning Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.17053](https://arxiv.org/abs/2602.17053)  
 **代码**: [https://github.com/AIDASLab/RFEval](https://github.com/AIDASLab/RFEval)  
 **领域**: LLM推理  
-**关键词**: 推理忠实度, 反事实干预, 大推理模型, 立场一致性, 因果影响
+**关键词**: 推理忠实度, 反事实干预, 大推理模型, 立场一致性, 因果影响  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/rfeval_benchmarking_reasoning_faithfulness_under_counterfactual_reasoning_interv/](https://papernotes.org/ICLR2026/llm_reasoning/rfeval_benchmarking_reasoning_faithfulness_under_counterfactual_reasoning_interv/)  
 
 ## 一句话总结
 提出推理忠实度（Reasoning Faithfulness）的形式化定义（立场一致性 + 因果影响），构建 7,186 实例/7 任务的 RFEval 基准，通过输出层反事实推理干预评估 12 个开源 LRM，发现 49.7% 的输出不忠实，且 RL 后训练会降低忠实度、准确率不是忠实度的可靠代理指标。

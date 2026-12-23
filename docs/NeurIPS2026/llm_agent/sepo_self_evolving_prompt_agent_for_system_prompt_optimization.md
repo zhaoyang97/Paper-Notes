@@ -13,6 +13,9 @@ tags:
   - "跨任务泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/sepo_self_evolving_prompt_agent_for_system_prompt_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/sepo_self_evolving_prompt_agent_for_system_prompt_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SePO: Self-Evolving Prompt Agent for System Prompt Optimization
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=cJX1IpMwgF](https://openreview.net/forum?id=cJX1IpMwgF)  
 **代码**: [https://github.com/taowangcheng/SePO](https://github.com/taowangcheng/SePO)  
 **领域**: LLM Agent  
-**关键词**: 系统提示词优化, 自演化智能体, 开放式进化搜索, 自指闭环, 跨任务泛化
+**关键词**: 系统提示词优化, 自演化智能体, 开放式进化搜索, 自指闭环, 跨任务泛化  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/sepo_self_evolving_prompt_agent_for_system_prompt_optimization/](https://papernotes.org/NeurIPS2026/llm_agent/sepo_self_evolving_prompt_agent_for_system_prompt_optimization/)  
 
 ## 一句话总结
 提出基于自指闭环架构的自演化系统提示词优化框架 SePO，打破传统优化器系统提示词人工固定的上限，通过多任务预训练与单任务微调的两阶段开放式进化搜索，使提示词优化能力成为可跨任务积累与迁移的通用技能。

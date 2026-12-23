@@ -12,13 +12,17 @@ tags:
   - "难度分层"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/futurex_an_advanced_live_benchmark_for_llm_agents_in_future_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/futurex_an_advanced_live_benchmark_for_llm_agents_in_future_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FutureX: An Advanced Live Benchmark for LLM Agents in Future Prediction
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=z28PLIEj6l](https://openreview.net/forum?id=z28PLIEj6l)  
 **代码**: 无  
 **领域**: Agent / LLM 评测基准  
-**关键词**: 未来预测, LLM Agent, 动态基准, 数据污染, 难度分层
+**关键词**: 未来预测, LLM Agent, 动态基准, 数据污染, 难度分层  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/futurex_an_advanced_live_benchmark_for_llm_agents_in_future_prediction/](https://papernotes.org/ICLR2026/llm_agent/futurex_an_advanced_live_benchmark_for_llm_agents_in_future_prediction/)  
 
 ## 一句话总结
 FutureX 构建了一个面向"未来预测"任务的**实时动态基准**——通过全自动管线每天从 195 个高质量网站采集尚未发生的未来事件、让 25 个 LLM/agent 在事件起始日做预测、等事件揭晓后再自动爬取真实结果打分，从根本上消除数据污染，并发现即便最强的 Grok-4 在高波动开放式事件上仍显著落后于人类专家。

@@ -13,13 +13,17 @@ tags:
   - "协同稀疏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/vlm_efficiency/corematching_a_co-adaptive_sparse_inference_framework_with_token_and_neuron_prun/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/vlm_efficiency/corematching_a_co-adaptive_sparse_inference_framework_with_token_and_neuron_prun/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoreMatching: A Co-adaptive Sparse Inference Framework with Token and Neuron Pruning for Comprehensive Acceleration of Vision-Language Models
 
 **会议**: ICML 2025  
 **arXiv**: [2505.19235](https://arxiv.org/abs/2505.19235)  
 **代码**: [GitHub](https://github.com/wangqinsi1/2025-ICML-CoreMatching/tree/main)  
 **领域**: 多模态VLM  
-**关键词**: 推理加速, Token剪枝, 神经元稀疏, 视觉语言模型, 协同稀疏
+**关键词**: 推理加速, Token剪枝, 神经元稀疏, 视觉语言模型, 协同稀疏  
+**网页版**: [https://papernotes.org/ICML2025/vlm_efficiency/corematching_a_co-adaptive_sparse_inference_framework_with_token_and_neuron_prun/](https://papernotes.org/ICML2025/vlm_efficiency/corematching_a_co-adaptive_sparse_inference_framework_with_token_and_neuron_prun/)  
 
 ## 一句话总结
 

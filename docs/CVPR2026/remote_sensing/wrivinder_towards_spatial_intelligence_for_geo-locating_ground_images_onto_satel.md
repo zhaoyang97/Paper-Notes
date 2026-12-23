@@ -13,13 +13,17 @@ tags:
   - "卫星影像对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/wrivinder_towards_spatial_intelligence_for_geo-locating_ground_images_onto_satel/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/wrivinder_towards_spatial_intelligence_for_geo-locating_ground_images_onto_satel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WRIVINDER: Towards Spatial Intelligence for Geo-locating Ground Images onto Satellite Imagery
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gudavalli_WRIVINDER_Towards_Spatial_Intelligence_for_Geo-locating_Ground_Images_onto_Satellite_CVPR_2026_paper.html)  
 **代码**: https://github.com/Mayachitra-Inc/wrivinder  
 **领域**: 遥感 / 跨视角地理定位 / 3D 重建  
-**关键词**: 跨视角地理定位、零样本、3D Gaussian Splatting、SfM、卫星影像对齐
+**关键词**: 跨视角地理定位、零样本、3D Gaussian Splatting、SfM、卫星影像对齐  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/wrivinder_towards_spatial_intelligence_for_geo-locating_ground_images_onto_satel/](https://papernotes.org/CVPR2026/remote_sensing/wrivinder_towards_spatial_intelligence_for_geo-locating_ground_images_onto_satel/)  
 
 ## 一句话总结
 Wrivinder 把一组地面照片用 SfM+3DGS 重建成 3D 场景、渲染出俯视（zenith）视图，再用一个测试时自监督的模板匹配器把它对齐到地理配准的卫星影像上，从而在**完全零样本、无配对监督**的条件下反推出每台地面相机的 GPS 坐标，在 MC-Sat 上达到亚 30 米级定位精度。

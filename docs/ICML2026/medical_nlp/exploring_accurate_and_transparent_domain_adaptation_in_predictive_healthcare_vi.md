@@ -13,13 +13,17 @@ tags:
   - "概念归因"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/medical_nlp/exploring_accurate_and_transparent_domain_adaptation_in_predictive_healthcare_vi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/medical_nlp/exploring_accurate_and_transparent_domain_adaptation_in_predictive_healthcare_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Accurate and Transparent Domain Adaptation in Predictive Healthcare via Concept-Grounded Orthogonal Inference
 
 **会议**: ICML2026  
 **arXiv**: [2602.12542](https://arxiv.org/abs/2602.12542)  
 **代码**: 待确认  
 **领域**: 医学NLP / 域适应 / 可解释性  
-**关键词**: EHR预测, 域适应, 稀疏自编码器, 正交分解, 概念归因
+**关键词**: EHR预测, 域适应, 稀疏自编码器, 正交分解, 概念归因  
+**网页版**: [https://papernotes.org/ICML2026/medical_nlp/exploring_accurate_and_transparent_domain_adaptation_in_predictive_healthcare_vi/](https://papernotes.org/ICML2026/medical_nlp/exploring_accurate_and_transparent_domain_adaptation_in_predictive_healthcare_vi/)  
 
 ## 一句话总结
 ExtraCare 用一个"字典度量诱导的正交分解"把电子病历（EHR）患者表征拆成「跨域不变的标签信息」和「域特有的协变量残差」，既在两个真实 EHR 数据集上超过现有域适应基线，又能通过稀疏维度消融把每个隐变量映射回具体 ICD 医学概念，告诉临床医生"适应过程中保留了什么、丢掉了什么"。

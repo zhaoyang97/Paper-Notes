@@ -13,6 +13,9 @@ tags:
   - "认知任务"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/brain-like_processing_pathways_form_in_models_with_heterogeneous_experts/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/brain-like_processing_pathways_form_in_models_with_heterogeneous_experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Brain-Like Processing Pathways Form in Models With Heterogeneous Experts
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [jackcook/mixture-of-pathways](https://github.com/jackcook/mixture-of-pathways)  
 **领域**: others (计算神经科学 × MoE 架构)  
 **关键词**: Mixture-of-Experts, 异构专家, 处理通路, 归纳偏置, 类脑计算, 认知任务  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/brain-like_processing_pathways_form_in_models_with_heterogeneous_experts/](https://papernotes.org/NeurIPS2025/others/brain-like_processing_pathways_form_in_models_with_heterogeneous_experts/)  
 
 ## 一句话总结
 

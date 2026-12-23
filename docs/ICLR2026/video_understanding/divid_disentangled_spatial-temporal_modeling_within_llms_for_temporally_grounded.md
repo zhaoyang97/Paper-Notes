@@ -13,6 +13,9 @@ tags:
   - "Grounded VideoQA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/divid_disentangled_spatial-temporal_modeling_within_llms_for_temporally_grounded/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/divid_disentangled_spatial-temporal_modeling_within_llms_for_temporally_grounded/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Divid: Disentangled Spatial-Temporal Modeling within LLMs for Temporally Grounded Video Understanding
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 暂未公开  
 **领域**: 视频理解 / 时序定位视频理解  
 **关键词**: 时间定位视频理解, Video LLM, 时空解耦, 关键帧选择, Grounded VideoQA  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/divid_disentangled_spatial-temporal_modeling_within_llms_for_temporally_grounded/](https://papernotes.org/ICLR2026/video_understanding/divid_disentangled_spatial-temporal_modeling_within_llms_for_temporally_grounded/)  
 
 ## 一句话总结
 Divid 在 Video LLM 的 decoder 内部显式拆开时间分支与空间分支，用时间注意力为查询选择高分辨率关键帧，再通过 token 级 soft-router 融合两路信息，并配合 559K 时间戳监督数据 TempGCap，在时间定位和带证据 VideoQA 上同时提升精度与计算效率。

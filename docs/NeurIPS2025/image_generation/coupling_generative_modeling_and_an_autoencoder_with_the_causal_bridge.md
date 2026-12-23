@@ -14,6 +14,9 @@ tags:
   - "survival analysis"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/coupling_generative_modeling_and_an_autoencoder_with_the_causal_bridge/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/coupling_generative_modeling_and_an_autoencoder_with_the_causal_bridge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coupling Generative Modeling and an Autoencoder with the Causal Bridge
 
 **会议**: NeurIPS 2025  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 因果推断 / 生成模型 / 代理变量  
 **关键词**: causal bridge, proxy variable, unobserved confounder, autoencoder, treatment effect, survival analysis  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/coupling_generative_modeling_and_an_autoencoder_with_the_causal_bridge/](https://papernotes.org/NeurIPS2025/image_generation/coupling_generative_modeling_and_an_autoencoder_with_the_causal_bridge/)  
 
 ## 一句话总结
 在存在未观测混淆因子的因果推断中，提出将生成模型与自编码器耦合来提升因果桥函数 (causal bridge) 的估计质量——通过共享编码器在处理/控制/结果变量间传递统计强度，并将框架扩展到生存分析。

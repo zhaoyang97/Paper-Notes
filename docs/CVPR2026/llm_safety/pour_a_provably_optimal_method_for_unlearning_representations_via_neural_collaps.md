@@ -13,13 +13,17 @@ tags:
   - "正交投影"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/pour_a_provably_optimal_method_for_unlearning_representations_via_neural_collaps/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/pour_a_provably_optimal_method_for_unlearning_representations_via_neural_collaps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # POUR: A Provably Optimal Method for Unlearning Representations via Neural Collapse
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.19339](https://arxiv.org/abs/2511.19339)  
 **代码**: https://github.com/ale256/representation_unlearning (有)  
 **领域**: 安全  
-**关键词**: 机器遗忘、表征级遗忘、Neural Collapse、ETF、正交投影
+**关键词**: 机器遗忘、表征级遗忘、Neural Collapse、ETF、正交投影  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/pour_a_provably_optimal_method_for_unlearning_representations_via_neural_collaps/](https://papernotes.org/CVPR2026/llm_safety/pour_a_provably_optimal_method_for_unlearning_representations_via_neural_collaps/)  
 
 ## 一句话总结
 针对现有机器遗忘只改分类头、特征里仍残留被遗忘类信息的问题，本文把"遗忘"提升到表征层面，借助 Neural Collapse 的 simplex-ETF 几何证明"去掉一个类 = 沿其方向做正交投影后 ETF 依然是 ETF"，由此给出闭式投影算子 POUR-P 和蒸馏变体 POUR-D，在 CIFAR-10/100、PathMNIST 上同时刷新分类级和表征级遗忘指标，并形式化证明其在表征级弱遗忘定义下是最优的。

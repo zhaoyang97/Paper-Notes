@@ -13,13 +13,17 @@ tags:
   - "GPT-2"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_pretraining/on_the_proper_treatment_of_units_in_surprisal_theory/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_pretraining/on_the_proper_treatment_of_units_in_surprisal_theory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Proper Treatment of Units in Surprisal Theory
 
 **会议**: ACL2026  
 **arXiv**: [2604.28147](https://arxiv.org/abs/2604.28147)  
 **代码**: https://github.com/samuki/units-surprisal  
 **领域**: LLM预训练 / 心理语言学 / 语言模型评估  
-**关键词**: 惊奇理论、单位库存、有限状态转导、眼动阅读时间、GPT-2
+**关键词**: 惊奇理论、单位库存、有限状态转导、眼动阅读时间、GPT-2  
+**网页版**: [https://papernotes.org/ACL2026/llm_pretraining/on_the_proper_treatment_of_units_in_surprisal_theory/](https://papernotes.org/ACL2026/llm_pretraining/on_the_proper_treatment_of_units_in_surprisal_theory/)  
 
 ## 一句话总结
 这篇论文指出 surprisal theory 中“下一个单位”的单位选择一直被预训练语言模型 tokenizer 悄悄决定，因而提出一个把模型 token、语言学单位和实验 ROI 明确分离的有限状态转导框架，并在 MECO 眼动数据上验证不同单位库存会改变 surprisal 对阅读时间的预测问题本身。

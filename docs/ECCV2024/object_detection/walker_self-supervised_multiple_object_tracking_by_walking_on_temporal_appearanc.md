@@ -13,13 +13,17 @@ tags:
   - "稀疏标注"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/object_detection/walker_self-supervised_multiple_object_tracking_by_walking_on_temporal_appearanc/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/object_detection/walker_self-supervised_multiple_object_tracking_by_walking_on_temporal_appearanc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WALKER: Self-supervised Multiple Object Tracking by Walking on Temporal Appearance Graphs
 
 **会议**: ECCV 2024  
 **arXiv**: [2409.17221](https://arxiv.org/abs/2409.17221)  
 **代码**: 无  
 **领域**: 目标检测 / 多目标跟踪  
-**关键词**: 自监督多目标跟踪, 随机游走, 时序外观图, 对比学习, 稀疏标注
+**关键词**: 自监督多目标跟踪, 随机游走, 时序外观图, 对比学习, 稀疏标注  
+**网页版**: [https://papernotes.org/ECCV2024/object_detection/walker_self-supervised_multiple_object_tracking_by_walking_on_temporal_appearanc/](https://papernotes.org/ECCV2024/object_detection/walker_self-supervised_multiple_object_tracking_by_walking_on_temporal_appearanc/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "无标签迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/anomaly-related_residual_fields_for_cross-domain_anomaly_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/anomaly-related_residual_fields_for_cross-domain_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anomaly-Related Residual Fields for Cross-domain Anomaly Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_Anomaly-Related_Residual_Fields_for_Cross-domain_Anomaly_Detection_CVPR_2026_paper.html)  
 **代码**: 未公开  
 **领域**: 目标检测  
-**关键词**: 跨域异常检测, 扩散模型残差, 残差演化场, 域对齐, 无标签迁移
+**关键词**: 跨域异常检测, 扩散模型残差, 残差演化场, 域对齐, 无标签迁移  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/anomaly-related_residual_fields_for_cross-domain_anomaly_detection/](https://papernotes.org/CVPR2026/object_detection/anomaly-related_residual_fields_for_cross-domain_anomaly_detection/)  
 
 ## 一句话总结
 针对扩散模型残差里"噪声大、单看幅值无法区分异常"的难题，本文提出残差演化场（REF）：从扩散反向过程的残差时空轨迹中分离出"持续不被吸收的非平稳异常信号"，再用跨域场对齐（CFA）把有标签源域学到的检测器迁移到无标签目标域，在 9 个跨域迁移任务上平均 AUROC 95.22%，比最强基线高 13 个百分点。

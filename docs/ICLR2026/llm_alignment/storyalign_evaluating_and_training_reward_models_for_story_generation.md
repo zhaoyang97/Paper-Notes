@@ -13,13 +13,17 @@ tags:
   - "Best-of-N"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/storyalign_evaluating_and_training_reward_models_for_story_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/storyalign_evaluating_and_training_reward_models_for_story_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StoryAlign：为故事生成评测并训练奖励模型
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=a3JmkJtTDV](https://openreview.net/forum?id=a3JmkJtTDV)  
 **代码**: https://github.com/THU-KEG/StoryReward  
 **领域**: 对齐RLHF / 文本生成  
-**关键词**: 奖励模型, 故事生成, 人类偏好, 偏好数据构造, Best-of-N
+**关键词**: 奖励模型, 故事生成, 人类偏好, 偏好数据构造, Best-of-N  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/storyalign_evaluating_and_training_reward_models_for_story_generation/](https://papernotes.org/ICLR2026/llm_alignment/storyalign_evaluating_and_training_reward_models_for_story_generation/)  
 
 ## 一句话总结
 本文指出现有奖励模型几乎无法识别人类偏好的故事（最强的 GPT-4o 也只有 66.3% 准确率），于是构建了首个故事偏好评测基准 STORYRMB（1133 条人工校验实例）并用约 10 万条自动构造的偏好对训练出专用奖励模型 STORYREWARD，仅 8B 规模就在基准上达到 75.0% 的 SoTA，并在 Best-of-N 测试时扩展中显著优于其他奖励模型。

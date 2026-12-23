@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/chartide_data-centric_chart-to-code_generation_via_tri-perspective_tuning_and_in/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/chartide_data-centric_chart-to-code_generation_via_tri-perspective_tuning_and_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CharTide: Data-Centric Chart-to-Code Generation via Tri-Perspective Tuning and Inquiry-Driven Evolution
 
 **会议**: ACL2026  
 **arXiv**: [2604.22192](https://arxiv.org/abs/2604.22192) ⚠️ 以原文为准  
 **代码**: 待确认  
 **领域**: 多模态VLM  
-**关键词**: 图表转代码, 数据中心, 三视角解耦SFT, 可验证奖励, GRPO
+**关键词**: 图表转代码, 数据中心, 三视角解耦SFT, 可验证奖励, GRPO  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/chartide_data-centric_chart-to-code_generation_via_tri-perspective_tuning_and_in/](https://papernotes.org/ACL2026/multimodal_vlm/chartide_data-centric_chart-to-code_generation_via_tri-perspective_tuning_and_in/)  
 
 ## 一句话总结
 CharTide 把"图表→绘图代码"的瓶颈归因到**数据本身**：用三视角解耦的 SFT（视觉感知 / 纯文本代码逻辑 / 模态融合三路正交数据流）打破同质数据的扩展墙，再用一个冻结 Inspector 通过原子 QA 客观核验生成图表来给可验证奖励做 RL，让 7B/8B 开源模型超过 GPT-4o、逼近 GPT-5。

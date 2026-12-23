@@ -13,13 +13,17 @@ tags:
   - "MLLM 校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/realbirdid_benchmarking_bird_species_identification_in_the_era_of_mllms/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/realbirdid_benchmarking_bird_species_identification_in_the_era_of_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RealBirdID: Benchmarking Bird Species Identification in the Era of MLLMs
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lawrence_RealBirdID_Benchmarking_Bird_Species_Identification_in_the_Era_of_MLLMs_CVPR_2026_paper.html)  
 **代码**: https://github.com/cvl-umass/RealBirdID  
 **领域**: 多模态VLM  
-**关键词**: 细粒度识别, 拒答(abstention), 鸟类基准, 分类法层级, MLLM 校准
+**关键词**: 细粒度识别, 拒答(abstention), 鸟类基准, 分类法层级, MLLM 校准  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/realbirdid_benchmarking_bird_species_identification_in_the_era_of_mllms/](https://papernotes.org/CVPR2026/multimodal_vlm/realbirdid_benchmarking_bird_species_identification_in_the_era_of_mllms/)  
 
 ## 一句话总结
 RealBirdID 是一个面向「答得出就给物种、答不出就给理由」的细粒度鸟类识别基准：它从 iNaturalist 真实争议样本里挖出 3.4k 张「不可答」图片（标注上「需要叫声 / 角度遮挡 / 画质太差」三类拒答理由）配上同属的「可答」样本，并配套三套指标，结果发现 GPT-5、Gemini-2.5 Pro 等顶尖 MLLM 在物种级准确率不足 13%、几乎无法区分可答与不可答、即使拒答理由也大多给错。

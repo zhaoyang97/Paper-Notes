@@ -13,13 +13,17 @@ tags:
   - "压缩感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/npn_non-linear_projections_of_the_null-space_for_imaging_inverse_problems/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/npn_non-linear_projections_of_the_null-space_for_imaging_inverse_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NPN: Non-Linear Projections of the Null-Space for Imaging Inverse Problems
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.01608](https://arxiv.org/abs/2510.01608)  
 **代码**: [GitHub](https://github.com/yromariogh/NPN)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 零空间投影, 成像反问题, 正则化, 即插即用方法, 压缩感知
+**关键词**: 零空间投影, 成像反问题, 正则化, 即插即用方法, 压缩感知  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/npn_non-linear_projections_of_the_null-space_for_imaging_inverse_problems/](https://papernotes.org/NeurIPS2025/image_generation/npn_non-linear_projections_of_the_null-space_for_imaging_inverse_problems/)  
 
 ## 一句话总结
 提出非线性零空间投影 (NPN)——一种新型正则化策略，训练神经网络从观测中预测信号在感知矩阵零空间低维子空间上的投影系数，将此作为"看不见的特征"的先验约束，可灵活嵌入 PnP、展开网络、DIP 和扩散模型等多种重建框架，理论证明了 PnP 算法中的收敛加速。

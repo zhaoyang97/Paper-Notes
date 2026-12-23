@@ -13,13 +13,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/phase-aligned_rope_for_mixed-resolution_diffusion_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/phase-aligned_rope_for_mixed-resolution_diffusion_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Phase-Aligned RoPE for Mixed-Resolution Diffusion Transformer
 
 **会议**: ECCV 2026  
 **arXiv**: [2511.19778](https://arxiv.org/abs/2511.19778)  
 **代码**: 无  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: RoPE, 混合分辨率注意力, 扩散Transformer, 位置编码相位对齐, 推理加速
+**关键词**: RoPE, 混合分辨率注意力, 扩散Transformer, 位置编码相位对齐, 推理加速  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/phase-aligned_rope_for_mixed-resolution_diffusion_transformer/](https://papernotes.org/ECCV2026/image_generation/phase-aligned_rope_for_mixed-resolution_diffusion_transformer/)  
 
 ## 一句话总结
 本文首次揭示 RoPE 在混合分辨率 DiT 中失败的根本原因——注意力分数是 token 相对距离的正弦周期函数 $\kappa(\Delta)$，不同分辨率 token 被映射到统一坐标空间后落到 $\kappa(\Delta)$ 曲线的不同相位，导致注意力分数系统性失真；据此提出训练无关的 Phase-Aligned Mixed-Resolution Attention (PMA)，对每个查询-键对在查询的原始尺度上计算位置偏移，恢复一致的相位基准，配合轻量边界精修模块 (BER)，在 Wan 视频模型和 FLUX 图像模型上以 4 倍加速实现与全分辨率可比甚至更优的生成质量。

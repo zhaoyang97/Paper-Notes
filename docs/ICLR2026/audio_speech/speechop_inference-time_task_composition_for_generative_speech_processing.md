@@ -13,13 +13,17 @@ tags:
   - "无分类器引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/speechop_inference-time_task_composition_for_generative_speech_processing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/speechop_inference-time_task_composition_for_generative_speech_processing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpeechOp: Inference-Time Task Composition for Generative Speech Processing
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eLsEjjFODE](https://openreview.net/forum?id=eLsEjjFODE)  
 **项目页**: [https://justinlovelace.github.io/projects/speechop](https://justinlovelace.github.io/projects/speechop)  
 **领域**: 语音处理 / 扩散模型 / 生成式语音  
-**关键词**: 潜空间扩散、多任务语音处理、TTS 预训练、推理时任务组合、无分类器引导
+**关键词**: 潜空间扩散、多任务语音处理、TTS 预训练、推理时任务组合、无分类器引导  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/speechop_inference-time_task_composition_for_generative_speech_processing/](https://papernotes.org/ICLR2026/audio_speech/speechop_inference-time_task_composition_for_generative_speech_processing/)  
 
 ## 一句话总结
 SpeechOp 把一个预训练好的 TTS 扩散模型改造成"万能语音处理器"，用一份多任务潜空间扩散模型同时做合成、增强、分离等任务；更关键的是提出 TC-CFG 引导策略，让这些独立学到的能力在**推理时**自由组合（如用 ASR 转写的文本去引导增强），在语音增强的内容保真上达到 SOTA（WER 相对 HiFi-GAN-2 降低 46%）。

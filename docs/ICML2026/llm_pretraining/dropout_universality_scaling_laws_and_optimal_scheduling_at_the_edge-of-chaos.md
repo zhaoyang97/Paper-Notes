@@ -13,13 +13,17 @@ tags:
   - "标度律"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_pretraining/dropout_universality_scaling_laws_and_optimal_scheduling_at_the_edge-of-chaos/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/dropout_universality_scaling_laws_and_optimal_scheduling_at_the_edge-of-chaos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dropout Universality: Scaling Laws and Optimal Scheduling at the Edge-of-Chaos
 
 **会议**: ICML 2026  
 **arXiv**: [2605.21648](https://arxiv.org/abs/2605.21648)  
 **代码**: 有 (dropout-universality-experiments, 论文附 commit-pinned 仓库)  
 **领域**: 训练理论 / Dropout / 平均场 / 信号传播 / 调度  
-**关键词**: 平均场理论, edge-of-chaos, dropout 调度, 普适类, 标度律
+**关键词**: 平均场理论, edge-of-chaos, dropout 调度, 普适类, 标度律  
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/dropout_universality_scaling_laws_and_optimal_scheduling_at_the_edge-of-chaos/](https://papernotes.org/ICML2026/llm_pretraining/dropout_universality_scaling_laws_and_optimal_scheduling_at_the_edge-of-chaos/)  
 
 ## 一句话总结
 作者把 dropout 看作平均场信号传播理论中破坏 $c^*=1$ 完美对齐不动点的"外场" $h$，推出 Landau 方程、两参数标度坍塌以及 smooth/kinked 激活的两个不同普适类，并由此得到一个"零开销"的实用结论——**前置 dropout（front-loaded schedule）**在同等预算下比常数 dropout 在 MLP 和 ViT 上把测试损失降低 18–35%。

@@ -13,13 +13,17 @@ tags:
   - "并行计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/a_formal_comparison_between_chain_of_thought_and_latent_thought/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/a_formal_comparison_between_chain_of_thought_and_latent_thought/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Formal Comparison Between Chain of Thought and Latent Thought
 
 **会议**: ICML 2026  
 **arXiv**: [2509.25239](https://arxiv.org/abs/2509.25239)  
 **代码**: https://github.com/kevin671/cot-vs-loop  
 **领域**: LLM 推理 / 理论  
-**关键词**: 链式思维, 隐式思维, 计算复杂度, 布尔电路, 并行计算
+**关键词**: 链式思维, 隐式思维, 计算复杂度, 布尔电路, 并行计算  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/a_formal_comparison_between_chain_of_thought_and_latent_thought/](https://papernotes.org/ICML2026/llm_reasoning/a_formal_comparison_between_chain_of_thought_and_latent_thought/)  
 
 ## 一句话总结
 本文从计算复杂度理论出发，形式化比较 CoT（链式思维）与隐式思维（Looped Transformer / Coconut）的表达能力，证明隐式思维在多对数深度下严格达到 $\mathsf{TC}^k$，而 CoT 最多到 $\mathsf{TC}^{k-1}$；同时在概率设置下首次揭示 CoT 通过随机解码可支持 FPRAS 计数，反过来超越确定论隐式思维。

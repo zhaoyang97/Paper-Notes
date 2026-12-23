@@ -13,13 +13,17 @@ tags:
   - "立场论文"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/position_the_ml_community_must_build_an_ai-augmented_peer-review_ecosystem/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/position_the_ml_community_must_build_an_ai-augmented_peer-review_ecosystem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: The ML Community Must Build an AI-Augmented Peer-Review Ecosystem
 
 **会议**: ICML2026  
 **arXiv**: [2506.08134](https://arxiv.org/abs/2506.08134)  
 **代码**: 待确认  
 **领域**: NLP理解 / 科研方法论  
-**关键词**: 同行评审, LLM 辅助, 评审生态, 过程数据, 立场论文
+**关键词**: 同行评审, LLM 辅助, 评审生态, 过程数据, 立场论文  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/position_the_ml_community_must_build_an_ai-augmented_peer-review_ecosystem/](https://papernotes.org/ICML2026/llm_nlp/position_the_ml_community_must_build_an_ai-augmented_peer-review_ecosystem/)  
 
 ## 一句话总结
 这是一篇立场论文，主张机器学习社区应当紧急建设一个"AI 增强"的同行评审生态——把 LLM 当作作者、评审人、领域主席（AC）三类角色的协作助手而非替代者，并指出真正的近期瓶颈不是更强的模型，而是缺少能记录"评分为何改变、哪句 rebuttal 化解了哪条质疑"的结构化过程数据。

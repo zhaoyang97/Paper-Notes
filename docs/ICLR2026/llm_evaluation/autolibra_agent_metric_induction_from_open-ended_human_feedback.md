@@ -13,13 +13,17 @@ tags:
   - "自我调节优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/autolibra_agent_metric_induction_from_open-ended_human_feedback/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/autolibra_agent_metric_induction_from_open-ended_human_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoLibra: Agent Metric Induction from Open-Ended Human Feedback
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=4BjGVZ7Bxn](https://openreview.net/forum?id=4BjGVZ7Bxn)  
 **代码**: https://autolibra.org （有）  
 **领域**: Agent 评测 / LLM-as-a-Judge  
-**关键词**: 智能体评测, 指标归纳, 开放式人类反馈, 主题分析, 自我调节优化
+**关键词**: 智能体评测, 指标归纳, 开放式人类反馈, 主题分析, 自我调节优化  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/autolibra_agent_metric_induction_from_open-ended_human_feedback/](https://papernotes.org/ICLR2026/llm_evaluation/autolibra_agent_metric_induction_from_open-ended_human_feedback/)  
 
 ## 一句话总结
 AutoLibra 把人类对智能体轨迹的开放式自然语言反馈（如"按钮已禁用就别再点了"）自动归纳成一组带定义和正反例的细粒度评测指标，再用 LLM-as-a-Judge 打分，并用"覆盖率/冗余度"两个元指标反过来优化这组指标，最终既能比专家手设指标更细地刻画智能体行为，又能当作优化目标让前沿模型在 2D 文字游戏上自我调节提升 20%+ 成功率。

@@ -12,6 +12,9 @@ tags:
   - "引用可追溯"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/hierarchical_memory_wikipedia_gen/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/hierarchical_memory_wikipedia_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Memory Organization for Wikipedia Generation
 
 **会议**: ACL 2025  
@@ -19,6 +22,7 @@ tags:
 **代码**: [https://github.com/eugeneyujunhao/mog](https://github.com/eugeneyujunhao/mog)  
 **领域**: 其他  
 **关键词**: 维基百科生成, 层次化记忆, RAG, 大纲生成, 引用可追溯  
+**网页版**: [https://papernotes.org/ACL2025/others/hierarchical_memory_wikipedia_gen/](https://papernotes.org/ACL2025/others/hierarchical_memory_wikipedia_gen/)  
 
 ## 一句话总结
 提出 Memory Organization-based Generation（MOG）框架，从网页文档中提取细粒度记忆单元（factoid），通过递归聚类-摘要算法组织为层次化 Wikipedia 大纲结构，使每个章节都有直接的记忆支撑，在 FreshWiki 和 WikiStart 数据集上信息量、引用率和可验证性全面超越 RAG 和 STORM 基线。

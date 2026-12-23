@@ -13,13 +13,17 @@ tags:
   - "补丁量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/model_compression/post_training_quantization_for_efficient_dataset_condensation/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/post_training_quantization_for_efficient_dataset_condensation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Post Training Quantization for Efficient Dataset Condensation
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2603.13346](https://arxiv.org/abs/2603.13346)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: 数据集蒸馏, 训练后量化, 低比特存储, 图像压缩, 补丁量化
+**关键词**: 数据集蒸馏, 训练后量化, 低比特存储, 图像压缩, 补丁量化  
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/post_training_quantization_for_efficient_dataset_condensation/](https://papernotes.org/AAAI2026/model_compression/post_training_quantization_for_efficient_dataset_condensation/)  
 
 ## 一句话总结
 首次将训练后量化（PTQ）应用于数据集蒸馏，提出基于补丁的量化框架（PAQ+分组+精炼），在 2-bit 极低比特下将蒸馏数据集的测试精度几乎翻倍（如 DM IPC=1 从 26.0% 提升至 54.1%），作为即插即用框架可应用于各种蒸馏方法。

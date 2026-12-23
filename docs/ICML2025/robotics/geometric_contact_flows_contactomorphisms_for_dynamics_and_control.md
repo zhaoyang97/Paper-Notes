@@ -15,13 +15,17 @@ tags:
   - "机器人交互控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/robotics/geometric_contact_flows_contactomorphisms_for_dynamics_and_control/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/robotics/geometric_contact_flows_contactomorphisms_for_dynamics_and_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometric Contact Flows: Contactomorphisms for Dynamics and Control
 
 **会议**: ICML2025  
 **arXiv**: [2506.17868](https://arxiv.org/abs/2506.17868)  
 **代码**: [项目主页](https://sites.google.com/view/geometric-contact-flows)  
 **领域**: 机器人/接触动力学  
-**关键词**: 接触几何, 接触哈密顿, 微分同胚, 动力系统学习, 不确定性量化, 黎曼测地线, 机器人交互控制
+**关键词**: 接触几何, 接触哈密顿, 微分同胚, 动力系统学习, 不确定性量化, 黎曼测地线, 机器人交互控制  
+**网页版**: [https://papernotes.org/ICML2025/robotics/geometric_contact_flows_contactomorphisms_for_dynamics_and_control/](https://papernotes.org/ICML2025/robotics/geometric_contact_flows_contactomorphisms_for_dynamics_and_control/)  
 
 ## 一句话总结
 提出 Geometric Contact Flows (GCF)，利用黎曼几何和接触几何作为归纳偏置，通过接触微分同胚（contactomorphisms）将具有稳定性/能量守恒等期望性质的潜在接触哈密顿动力学映射到目标动力学，同时利用集成不确定性驱动测地线实现鲁棒泛化和避障。

@@ -13,13 +13,17 @@ tags:
   - "大语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/multi-task_evolution_for_zero-shot_cross-problem_generalization_using_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/multi-task_evolution_for_zero-shot_cross-problem_generalization_using_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Task Evolution for Zero-Shot Cross-Problem Generalization using LLMs
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.03316](https://arxiv.org/abs/2610.03316)  
 **OpenReview**: [https://openreview.net/forum?id=LaiNhIg1kA](https://openreview.net/forum?id=LaiNhIg1kA)  
 **领域**: 优化/理论  
-**关键词**: 组合优化, 自动启发式设计, 多任务演化, 零样本跨问题泛化, 大语言模型
+**关键词**: 组合优化, 自动启发式设计, 多任务演化, 零样本跨问题泛化, 大语言模型  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/multi-task_evolution_for_zero-shot_cross-problem_generalization_using_llms/](https://papernotes.org/ICLR2027/optimization/multi-task_evolution_for_zero-shot_cross-problem_generalization_using_llms/)  
 
 ## 一句话总结
 本文提出基于大语言模型的多任务演化框架 MECo，仅利用少量单约束源任务的评估反馈，通过迁移间隙引导任务组合演化与互补集合选择，在车辆路径问题（VRP）与柔性作业车间调度（FJSP）共 32 个变体上实现了显著优于 8 个主流自动启发式设计基线的零样本跨问题泛化。

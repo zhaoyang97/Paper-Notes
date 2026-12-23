@@ -13,13 +13,17 @@ tags:
   - "视觉模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/the_impact_of_scaling_training_data_on_adversarial_robustness/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/the_impact_of_scaling_training_data_on_adversarial_robustness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Impact of Scaling Training Data on Adversarial Robustness
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.25927](https://arxiv.org/abs/2509.25927)  
 **代码**: 无  
 **领域**: 音频/语音 (对抗鲁棒性)  
-**关键词**: 对抗鲁棒性, 缩放定律, 黑盒攻击, 数据质量, 视觉模型
+**关键词**: 对抗鲁棒性, 缩放定律, 黑盒攻击, 数据质量, 视觉模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/the_impact_of_scaling_training_data_on_adversarial_robustness/](https://papernotes.org/NeurIPS2025/robotics/the_impact_of_scaling_training_data_on_adversarial_robustness/)  
 
 ## 一句话总结
 

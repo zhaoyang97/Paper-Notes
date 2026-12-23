@@ -13,13 +13,17 @@ tags:
   - "鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/howtobench_holistic_evaluation_for_llms_capability_in_human-level_writing_using_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/howtobench_holistic_evaluation_for_llms_capability_in_human-level_writing_using_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HoWToBench: Holistic Evaluation for LLM's Capability in Human-level Writing using Tree of Writing
 
 **会议**: ACL 2026  
 **arXiv**: [2604.19071](https://arxiv.org/abs/2604.19071)  
 **代码**: https://github.com/ZhuoerFeng/ACL2026-Tree-of-Writing (有)  
 **领域**: LLM 评测 / 写作 / LLM-as-a-judge  
-**关键词**: Tree-of-Writing, 写作评测, negotiation 偏差, 长度悖论, 鲁棒性
+**关键词**: Tree-of-Writing, 写作评测, negotiation 偏差, 长度悖论, 鲁棒性  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/howtobench_holistic_evaluation_for_llms_capability_in_human-level_writing_using_/](https://papernotes.org/ACL2026/llm_evaluation/howtobench_holistic_evaluation_for_llms_capability_in_human-level_writing_using_/)  
 
 ## 一句话总结
 本文指出 LLM-as-a-judge 在长篇开放式写作上有 "negotiation inconsistency" —— 子分聚合不稳定且不可解释，提出 Tree-of-Writing (ToW) 把写作评测显式建模成"内容 / 格式 / 印象"三主节点 + 子叶节点 + 显式 LLM-negotiator 权重的树形流水线，在 1302 条中文 12 体裁的 HoWToBench 上把 system-level Pearson 相关性从 0.85-0.89 拉到 **0.93** 并对常见文本扰动鲁棒。

@@ -13,6 +13,9 @@ tags:
   - "PPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/master_skill_learning_with_policy-grounded_synergy_of_llm-based_reward_shaping_a/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/master_skill_learning_with_policy-grounded_synergy_of_llm-based_reward_shaping_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Master Skill Learning with Policy-Grounded Synergy of LLM-based Reward Shaping and Exploring
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 强化学习 / 机器人技能学习  
 **关键词**: LLM 奖励设计, 好奇心探索, affordance 状态空间, 奖励-策略协同进化, PPO  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/master_skill_learning_with_policy-grounded_synergy_of_llm-based_reward_shaping_a/](https://papernotes.org/ICLR2026/reinforcement_learning/master_skill_learning_with_policy-grounded_synergy_of_llm-based_reward_shaping_a/)  
 
 ## 一句话总结
 PoRSE 让 LLM 不只生成目标导向奖励，还顺手设计一个"功能可供性状态空间"来驱动任务相关的探索，再用一套在线策略改进流程动态权衡两者，在 24 个机器人操作/运动任务上刷新 SOTA 并首次攻克两个此前无解的难任务。

@@ -13,13 +13,17 @@ tags:
   - "符号验证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/towards_reliable_code-as-policies_a_neuro-symbolic_framework_for_embodied_task_p/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/towards_reliable_code-as-policies_a_neuro-symbolic_framework_for_embodied_task_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Reliable Code-as-Policies: A Neuro-Symbolic Framework for Embodied Task Planning
 
 **会议**: NeurIPS 2025 (Spotlight)  
 **arXiv**: [2510.21302](https://arxiv.org/abs/2510.21302)  
 **代码**: 无  
 **领域**: 机器人 / 具身智能  
-**关键词**: Code-as-Policies, 神经符号框架, 任务规划, LLM代码生成, 符号验证
+**关键词**: Code-as-Policies, 神经符号框架, 任务规划, LLM代码生成, 符号验证  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/towards_reliable_code-as-policies_a_neuro-symbolic_framework_for_embodied_task_p/](https://papernotes.org/NeurIPS2025/robotics/towards_reliable_code-as-policies_a_neuro-symbolic_framework_for_embodied_task_p/)  
 
 ## 一句话总结
 

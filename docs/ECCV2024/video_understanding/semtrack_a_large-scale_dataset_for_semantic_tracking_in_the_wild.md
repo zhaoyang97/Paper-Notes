@@ -13,12 +13,16 @@ tags:
   - "语义轨迹"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/video_understanding/semtrack_a_large-scale_dataset_for_semantic_tracking_in_the_wild/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/semtrack_a_large-scale_dataset_for_semantic_tracking_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SemTrack: A Large-Scale Dataset for Semantic Tracking in the Wild
 
 **会议**: ECCV 2024  
 **代码**: [https://github.com/sutdcv/SemTrack](https://github.com/sutdcv/SemTrack)  
 **领域**: 视频理解  
-**关键词**: 语义跟踪, 数据集, 目标跟踪, 交互识别, 语义轨迹
+**关键词**: 语义跟踪, 数据集, 目标跟踪, 交互识别, 语义轨迹  
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/semtrack_a_large-scale_dataset_for_semantic_tracking_in_the_wild/](https://papernotes.org/ECCV2024/video_understanding/semtrack_a_large-scale_dataset_for_semantic_tracking_in_the_wild/)  
 
 ## 一句话总结
 提出 SemTrack 数据集和 SemTracker 方法，将传统目标跟踪从"定位目标在哪里"扩展到"理解目标在做什么"——跟踪目标的同时捕获其语义轨迹（与谁/什么交互、何时何地如何交互），并引入元学习策略应对长尾交互类别的挑战。

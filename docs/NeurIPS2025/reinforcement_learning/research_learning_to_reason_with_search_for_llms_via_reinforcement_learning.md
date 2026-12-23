@@ -12,13 +12,17 @@ tags:
   - "无监督推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/research_learning_to_reason_with_search_for_llms_via_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/research_learning_to_reason_with_search_for_llms_via_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReSearch: Learning to Reason with Search for LLMs via Reinforcement Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.19470](https://arxiv.org/abs/2503.19470)  
 **代码**: [GitHub](https://github.com/Agent-RL/ReSearch)  
 **领域**: 其他  
-**关键词**: 推理-搜索融合, GRPO, 多步检索增强, 无监督推理
+**关键词**: 推理-搜索融合, GRPO, 多步检索增强, 无监督推理  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/research_learning_to_reason_with_search_for_llms_via_reinforcement_learning/](https://papernotes.org/NeurIPS2025/reinforcement_learning/research_learning_to_reason_with_search_for_llms_via_reinforcement_learning/)  
 
 ## 一句话总结
 ReSearch框架将搜索操作嵌入推理链中作为第一类原语，通过GRPO强化学习自动学习何时何如搜索，无需任何推理步骤的监督标注，在多跳QA任务上相对基线平均提升15.81%。

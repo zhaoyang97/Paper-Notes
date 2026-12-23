@@ -13,13 +13,17 @@ tags:
   - "结构保持"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/moleditrl_structure-preserving_molecular_editing_via_discrete_diffusion_and_rein/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/moleditrl_structure-preserving_molecular_editing_via_discrete_diffusion_and_rein/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MolEditRL: Structure-Preserving Molecular Editing via Discrete Diffusion and Reinforcement Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=40QphlZ9fY](https://openreview.net/forum?id=40QphlZ9fY)  
 **代码**: 待确认  
 **领域**: 计算生物 / 分子编辑  
-**关键词**: 分子编辑, 离散图扩散, 强化学习, 药物设计, 结构保持
+**关键词**: 分子编辑, 离散图扩散, 强化学习, 药物设计, 结构保持  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/moleditrl_structure-preserving_molecular_editing_via_discrete_diffusion_and_rein/](https://papernotes.org/ICLR2026/computational_biology/moleditrl_structure-preserving_molecular_editing_via_discrete_diffusion_and_rein/)  
 
 ## 一句话总结
 MolEditRL 把分子编辑直接放在离散分子图上做：先用图文本条件扩散学会从源分子和自然语言指令重构目标分子，再用带结构约束的强化学习细调属性优化，在更少参数下同时提高编辑成功率、结构相似度和化学分布质量。

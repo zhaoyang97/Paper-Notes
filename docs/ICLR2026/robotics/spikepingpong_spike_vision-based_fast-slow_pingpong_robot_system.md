@@ -13,13 +13,17 @@ tags:
   - "高速操控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/spikepingpong_spike_vision-based_fast-slow_pingpong_robot_system/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/spikepingpong_spike_vision-based_fast-slow_pingpong_robot_system/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpikePingpong: Spike Vision-based Fast-Slow Pingpong Robot System
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=d08yOXs1Dl](https://openreview.net/forum?id=d08yOXs1Dl)  
 **代码**: 暂未公开（论文承诺录用后开源）  
 **领域**: 机器人 / 具身智能  
-**关键词**: 脉冲相机, 快慢双系统, 乒乓球机器人, 模仿学习, 高速操控
+**关键词**: 脉冲相机, 快慢双系统, 乒乓球机器人, 模仿学习, 高速操控  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/spikepingpong_spike_vision-based_fast-slow_pingpong_robot_system/](https://papernotes.org/ICLR2026/robotics/spikepingpong_spike_vision-based_fast-slow_pingpong_robot_system/)  
 
 ## 一句话总结
 SpikePingpong 把脉冲相机（spike camera）的高频视觉接入「快慢双系统」感知框架——System 1 用普通 RGB-D 相机 + 物理模型快速预测落点、System 2 用脉冲相机训练一个神经校准器修正物理误差，再配合模仿学习的 IMPACT 模块控制击球落区，最终在真实 ABB 机械臂上实现 30cm 区域 92%、20cm 区域 70% 的回球命中率，远超人类平均水平。

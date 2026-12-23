@@ -13,12 +13,16 @@ tags:
   - "Titans"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/tnt_improving_chunkwise_training_for_test-time_memorization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/tnt_improving_chunkwise_training_for_test-time_memorization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TNT: Improving Chunkwise Training for Test-Time Memorization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rajioNWfRs](https://openreview.net/forum?id=rajioNWfRs)  
 **领域**: LLM预训练 / 序列建模 / 高效训练  
-**关键词**: 测试时记忆, 深度记忆模块, 分块训练, 上下文并行, Titans
+**关键词**: 测试时记忆, 深度记忆模块, 分块训练, 上下文并行, Titans  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/tnt_improving_chunkwise_training_for_test-time_memorization/](https://papernotes.org/ICLR2026/llm_pretraining/tnt_improving_chunkwise_training_for_test-time_memorization/)  
 
 ## 一句话总结
 本文提出 TNT 训练范式，用「分层记忆 + 周期性状态重置」打破非线性 RNN 的序列依赖以实现大规模上下文并行，再用一个轻量微调阶段把局部记忆切换到小 chunk，从而把 Titans 类深度记忆模型的训练速度提升至多 17×、同时还提升了精度。

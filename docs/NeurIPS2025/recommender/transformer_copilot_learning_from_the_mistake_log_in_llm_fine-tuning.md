@@ -13,13 +13,17 @@ tags:
   - "error-aware"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/recommender/transformer_copilot_learning_from_the_mistake_log_in_llm_fine-tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/recommender/transformer_copilot_learning_from_the_mistake_log_in_llm_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transformer Copilot: Learning from The Mistake Log in LLM Fine-tuning
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.16270](https://arxiv.org/abs/2505.16270)  
 **代码**: [GitHub](https://github.com/jiaruzouu/TransformerCopilot)  
 **领域**: 推荐系统  
-**关键词**: Mistake Log, Pilot-Copilot, logits rectification, fine-tuning, error-aware
+**关键词**: Mistake Log, Pilot-Copilot, logits rectification, fine-tuning, error-aware  
+**网页版**: [https://papernotes.org/NeurIPS2025/recommender/transformer_copilot_learning_from_the_mistake_log_in_llm_fine-tuning/](https://papernotes.org/NeurIPS2025/recommender/transformer_copilot_learning_from_the_mistake_log_in_llm_fine-tuning/)  
 
 ## 一句话总结
 提出 Transformer Copilot 框架，在 LLM 微调过程中系统记录"错误日志"(Mistake Log)，训练一个辅助 Copilot 模型学习 Pilot 的错误模式，推理时通过 logits 修正提升生成质量，在 12 个基准上最高提升 34.5%。

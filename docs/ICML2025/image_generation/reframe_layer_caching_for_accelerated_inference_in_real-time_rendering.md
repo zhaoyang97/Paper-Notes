@@ -13,13 +13,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/reframe_layer_caching_for_accelerated_inference_in_real-time_rendering/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/reframe_layer_caching_for_accelerated_inference_in_real-time_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReFrame: Layer Caching for Accelerated Inference in Real-Time Rendering
 
 **会议**: ICML 2025  
 **arXiv**: [2506.13814](https://arxiv.org/abs/2506.13814)  
 **代码**: [https://ubc-aamodt-group.github.io/reframe-layer-caching/](https://ubc-aamodt-group.github.io/reframe-layer-caching/)  
 **领域**: 图像生成  
-**关键词**: 层缓存, 实时渲染, U-Net, 帧间一致性, 推理加速
+**关键词**: 层缓存, 实时渲染, U-Net, 帧间一致性, 推理加速  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/reframe_layer_caching_for_accelerated_inference_in_real-time_rendering/](https://papernotes.org/ICML2025/image_generation/reframe_layer_caching_for_accelerated_inference_in_real-time_rendering/)  
 
 ## 一句话总结
 将扩散模型中的中间层缓存技术（DeepCache）扩展到实时渲染 pipeline 中的 U-Net/U-Net++ 网络，通过帧差自适应缓存策略实现平均 1.4× 推理加速，且画质损失微乎其微。

@@ -13,6 +13,9 @@ tags:
   - "成本优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/paretosaddler_pareto-guided_optimization_of_agent_harnesses_for_quality_and_cost/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/paretosaddler_pareto-guided_optimization_of_agent_harnesses_for_quality_and_cost/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ParetoSaddler: Pareto-Guided Optimization of Agent Harnesses for Quality and Cost
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=pp7E0STAAK](https://openreview.net/forum?id=pp7E0STAAK)  
 **代码**: [https://aka.ms/ParetoSaddler-website](https://aka.ms/ParetoSaddler-website)  
 **领域**: LLM Agent  
-**关键词**: 智能体框架优化, 多目标优化, 帕累托前沿, 贝叶斯自助法, 成本优化
+**关键词**: 智能体框架优化, 多目标优化, 帕累托前沿, 贝叶斯自助法, 成本优化  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/paretosaddler_pareto-guided_optimization_of_agent_harnesses_for_quality_and_cost/](https://papernotes.org/ICLR2027/llm_agent/paretosaddler_pareto-guided_optimization_of_agent_harnesses_for_quality_and_cost/)  
 
 ## 一句话总结
 ParetoSaddler 在分阶段智能体框架（harness）优化中将探索期的帕累托晋级与最终部署偏好选择解耦，并结合重复执行与贝叶斯自助法筛选，在 ClawMark 与 GAIA2 上同时大幅提升任务质量并降低 token 成本（甚至在质量上反超纯质量优化基线）。

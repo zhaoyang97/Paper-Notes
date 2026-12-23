@@ -13,6 +13,9 @@ tags:
   - "强化学习规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/scenestreamer_continuous_scenario_generation_as_next_token_group_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/scenestreamer_continuous_scenario_generation_as_next_token_group_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SceneStreamer: Continuous Scenario Generation as Next Token Group Prediction
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [项目页](https://vail-ucla.github.io/scenestreamer/)  
 **代码**: 见项目页  
 **领域**: 自动驾驶 / 交通场景生成  
-**关键词**: 交通仿真, 自回归生成, token group prediction, 闭环仿真, 强化学习规划
+**关键词**: 交通仿真, 自回归生成, token group prediction, 闭环仿真, 强化学习规划  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/scenestreamer_continuous_scenario_generation_as_next_token_group_prediction/](https://papernotes.org/ICLR2026/autonomous_driving/scenestreamer_continuous_scenario_generation_as_next_token_group_prediction/)  
 
 ## 一句话总结
 SceneStreamer 把整个驾驶场景（地图、红绿灯、agent 状态、运动）编码成一条离散 token 序列，用单个自回归 Transformer 逐步"预测下一组 token"地生成它，从而能在无限时长里持续注入和退出 agent，做到真正开放系统的连续交通场景生成，并作为高保真仿真器显著提升下游 RL 规划器的鲁棒性与泛化。

@@ -13,13 +13,17 @@ tags:
   - "视觉信息传递"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/visual_thoughts_a_unified_perspective_of_understanding_multi/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/visual_thoughts_a_unified_perspective_of_understanding_multi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Thoughts: A Unified Perspective of Understanding Multimodal Chain-of-Thought
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.15510](https://arxiv.org/abs/2505.15510)  
 **代码**: 无  
 **领域**: LLM推理 / 多模态  
-**关键词**: 多模态CoT, 视觉思维, T-MCoT, I-MCoT, 视觉信息传递
+**关键词**: 多模态CoT, 视觉思维, T-MCoT, I-MCoT, 视觉信息传递  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/visual_thoughts_a_unified_perspective_of_understanding_multi/](https://papernotes.org/NeurIPS2025/llm_reasoning/visual_thoughts_a_unified_perspective_of_understanding_multi/)  
 
 ## 一句话总结
 

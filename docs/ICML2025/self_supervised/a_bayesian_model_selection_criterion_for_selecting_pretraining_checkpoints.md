@@ -14,13 +14,17 @@ tags:
   - "隐式正则化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/self_supervised/a_bayesian_model_selection_criterion_for_selecting_pretraining_checkpoints/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/self_supervised/a_bayesian_model_selection_criterion_for_selecting_pretraining_checkpoints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Bayesian Model Selection Criterion for Selecting Pretraining Checkpoints
 
 **会议**: ICML 2025  
 **arXiv**: [2410.05612](https://arxiv.org/abs/2410.05612)  
 **代码**: 无  
 **领域**: 迁移学习理论  
-**关键词**: 贝叶斯模型选择, 自由能, 预训练检查点, 迁移学习, 损失景观, 隐式正则化
+**关键词**: 贝叶斯模型选择, 自由能, 预训练检查点, 迁移学习, 损失景观, 隐式正则化  
+**网页版**: [https://papernotes.org/ICML2025/self_supervised/a_bayesian_model_selection_criterion_for_selecting_pretraining_checkpoints/](https://papernotes.org/ICML2025/self_supervised/a_bayesian_model_selection_criterion_for_selecting_pretraining_checkpoints/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "primal-dual"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/optimization/a_near-optimal_single-loop_stochastic_algorithm_for_convex_finite-sum_coupled_co/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/a_near-optimal_single-loop_stochastic_algorithm_for_convex_finite-sum_coupled_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Near-Optimal Single-Loop Stochastic Algorithm for Convex Finite-Sum Coupled Compositional Optimization
 
 **会议**: ICML 2025  
 **arXiv**: [2312.02277](https://arxiv.org/abs/2312.02277)  
 **代码**: 无  
 **领域**: 优化  
-**关键词**: compositional optimization, stochastic optimization, distributionally robust optimization, pAUC maximization, primal-dual
+**关键词**: compositional optimization, stochastic optimization, distributionally robust optimization, pAUC maximization, primal-dual  
+**网页版**: [https://papernotes.org/ICML2025/optimization/a_near-optimal_single-loop_stochastic_algorithm_for_convex_finite-sum_coupled_co/](https://papernotes.org/ICML2025/optimization/a_near-optimal_single-loop_stochastic_algorithm_for_convex_finite-sum_coupled_co/)  
 
 ## 一句话总结
 本文提出 ALEXR 算法——一种高效的单循环原始-对偶块坐标随机算法，用于求解凸有限和耦合复合优化（cFCCO）问题，在光滑和非光滑条件下均达到近最优收敛速率，并通过推导下界证明了算法的最优性。

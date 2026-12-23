@@ -13,13 +13,17 @@ tags:
   - "LoRA微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/conceptguard_continual_personalized_text-to-image_generation_with_forgetting_and/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/conceptguard_continual_personalized_text-to-image_generation_with_forgetting_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConceptGuard: Continual Personalized Text-to-Image Generation with Forgetting and Confusion Mitigation
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.10358](https://arxiv.org/abs/2503.10358)  
 **代码**: 无（未提及）  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 持续学习, 个性化生成, 灾难性遗忘, 概念混淆, LoRA微调
+**关键词**: 持续学习, 个性化生成, 灾难性遗忘, 概念混淆, LoRA微调  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/conceptguard_continual_personalized_text-to-image_generation_with_forgetting_and/](https://papernotes.org/CVPR2025/image_generation/conceptguard_continual_personalized_text-to-image_generation_with_forgetting_and/)  
 
 ## 一句话总结
 提出 ConceptGuard，通过移位嵌入、概念绑定提示、记忆保持正则化和优先队列回放四种策略，实现持续个性化 T2I 生成中灾难性遗忘和概念混淆的缓解，在多概念基准上大幅超越现有方法。

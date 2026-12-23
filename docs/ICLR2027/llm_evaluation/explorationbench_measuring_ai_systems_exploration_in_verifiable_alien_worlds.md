@@ -13,13 +13,17 @@ tags:
   - "闭卷迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_evaluation/explorationbench_measuring_ai_systems_exploration_in_verifiable_alien_worlds/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/explorationbench_measuring_ai_systems_exploration_in_verifiable_alien_worlds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExplorationBench: Measuring AI Systems' Exploration in Verifiable Alien Worlds
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.30199](https://arxiv.org/abs/2609.30199)  
 **OpenReview**: [https://openreview.net/forum?id=p2caASr8D3](https://openreview.net/forum?id=p2caASr8D3)  
 **领域**: LLM评测  
-**关键词**: 主动探索评测, 可验证沙盒, 规则归纳, 工具调用, 闭卷迁移
+**关键词**: 主动探索评测, 可验证沙盒, 规则归纳, 工具调用, 闭卷迁移  
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/explorationbench_measuring_ai_systems_exploration_in_verifiable_alien_worlds/](https://papernotes.org/ICLR2027/llm_evaluation/explorationbench_measuring_ai_systems_exploration_in_verifiable_alien_worlds/)  
 
 ## 一句话总结
 本文提出 ExplorationBench，通过构建语义反直觉且可精确执行的异星编程语言（AlienCode）与自然演绎系统（AlienLogic）两大沙盒，系统评测 10 个前沿 AI 系统在多轮自主探针实验后发现未知规则并闭卷迁移到新任务的能力，揭示了前沿模型虽能借探索大幅提分（AlienCode 最高达 89.0%），但轨迹波动高达 73.3 个百分点且存在「知道规则却用不对」的显著执行鸿沟。

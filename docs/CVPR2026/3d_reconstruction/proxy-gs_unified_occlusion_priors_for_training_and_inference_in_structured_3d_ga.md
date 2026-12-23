@@ -13,13 +13,17 @@ tags:
   - "大场景渲染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/proxy-gs_unified_occlusion_priors_for_training_and_inference_in_structured_3d_ga/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/proxy-gs_unified_occlusion_priors_for_training_and_inference_in_structured_3d_ga/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Proxy-GS: Unified Occlusion Priors for Training and Inference in Structured 3D Gaussian Splatting
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_Proxy-GS_Unified_Occlusion_Priors_for_Training_and_Inference_in_Structured_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 重建与渲染  
-**关键词**: 高斯泼溅, 遮挡剔除, 代理网格, 层次细节, 大场景渲染
+**关键词**: 高斯泼溅, 遮挡剔除, 代理网格, 层次细节, 大场景渲染  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/proxy-gs_unified_occlusion_priors_for_training_and_inference_in_structured_3d_ga/](https://papernotes.org/CVPR2026/3d_reconstruction/proxy-gs_unified_occlusion_priors_for_training_and_inference_in_structured_3d_ga/)  
 
 ## 一句话总结
 Proxy-GS 用一张「轻量代理网格 + 硬件光栅化」在 1 ms 内产出的遮挡深度图，既在推理时剔除被遮挡的锚点/高斯加速渲染、又在训练时把锚点稠密化引导到可见表面上，从而在重遮挡的大规模城市场景里相比 Octree-GS 取得 3× 以上的 FPS 提升且渲染质量不降反升。

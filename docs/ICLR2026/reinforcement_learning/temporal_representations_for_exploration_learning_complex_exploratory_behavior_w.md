@@ -13,6 +13,9 @@ tags:
   - "探索表征"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/temporal_representations_for_exploration_learning_complex_exploratory_behavior_w/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/temporal_representations_for_exploration_learning_complex_exploratory_behavior_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Representations for Exploration: Learning Complex Exploratory Behavior without Extrinsic Rewards
 
 **会议**: ICLR2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: https://github.com/FaisalAhmed0/c-tec.git  
 **领域**: 强化学习 / 探索 / 表征学习  
 **关键词**: 时序对比学习、内在奖励、无监督强化学习、状态覆盖、探索表征  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/temporal_representations_for_exploration_learning_complex_exploratory_behavior_w/](https://papernotes.org/ICLR2026/reinforcement_learning/temporal_representations_for_exploration_learning_complex_exploratory_behavior_w/)  
 
 ## 一句话总结
 这篇论文提出 C-TeC，用时序对比表征估计当前状态动作对与未来状态的相似性，再把“未来结果在表征空间里难以预测”的程度转成内在奖励，从而在没有外部奖励的情况下学到迷宫覆盖、机械臂拾放和 Craftax 生存游戏中的复杂探索行为。

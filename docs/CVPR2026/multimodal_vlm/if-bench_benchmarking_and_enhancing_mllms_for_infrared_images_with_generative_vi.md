@@ -13,13 +13,17 @@ tags:
   - "训练无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/if-bench_benchmarking_and_enhancing_mllms_for_infrared_images_with_generative_vi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/if-bench_benchmarking_and_enhancing_mllms_for_infrared_images_with_generative_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IF-Bench: Benchmarking and Enhancing MLLMs for Infrared Images with Generative Visual Prompting
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_IF-Bench_Benchmarking_and_Enhancing_MLLMs_for_Infrared_Images_with_Generative_CVPR_2026_paper.html)  
 **代码**: https://github.com/casiatao/IF-Bench  
 **领域**: 多模态VLM  
-**关键词**: 红外图像理解, MLLM 评测基准, 生成式视觉提示, 域偏移, 训练无关
+**关键词**: 红外图像理解, MLLM 评测基准, 生成式视觉提示, 域偏移, 训练无关  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/if-bench_benchmarking_and_enhancing_mllms_for_infrared_images_with_generative_vi/](https://papernotes.org/CVPR2026/multimodal_vlm/if-bench_benchmarking_and_enhancing_mllms_for_infrared_images_with_generative_vi/)  
 
 ## 一句话总结
 本文构建了首个系统评测多模态大模型（MLLM）红外图像理解能力的高质量基准 IF-Bench（499 图 / 680 道 VQA / 10 个维度），系统评测 40+ 模型，并提出训练无关的生成式视觉提示 GenViP——用图像编辑模型把红外图翻译成对齐的 RGB 图、与原红外图一起喂给 MLLM 以缓解域偏移，在不微调任何模型的前提下带来最高约 7% 的相对提升。

@@ -14,6 +14,9 @@ tags:
   - "回溯解码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/lmask_learn_to_solve_constrained_routing_problems_with_lazy_masking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/lmask_learn_to_solve_constrained_routing_problems_with_lazy_masking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LMask: Learn to Solve Constrained Routing Problems with Lazy Masking
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/optsuite/LMask](https://github.com/optsuite/LMask)  
 **领域**: optimization  
 **关键词**: 神经组合优化, 约束路由, TSPTW, TSPDL, 可行性掩码, 回溯解码  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/lmask_learn_to_solve_constrained_routing_problems_with_lazy_masking/](https://papernotes.org/ICLR2026/optimization/lmask_learn_to_solve_constrained_routing_problems_with_lazy_masking/)  
 
 ## 一句话总结
 LMask 把神经路由求解器的「一次前向、不可回头」构造范式改成可前进可回溯的惰性掩码解码，配合搜索轨迹嵌入与训练期软约束惩罚，在带时间窗 / 吃水限制的约束 TSP 上把不可行率压到近 0%、同时拿到更优解。

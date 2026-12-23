@@ -13,13 +13,17 @@ tags:
   - "视觉定位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_agent/mmbench-gui_a_unified_hierarchical_evaluation_framework_for_multi-platform_gui_a/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/mmbench-gui_a_unified_hierarchical_evaluation_framework_for_multi-platform_gui_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMBench-GUI: A Unified Hierarchical Evaluation Framework for Multi-Platform GUI Agents
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_MMBench-GUI_A_Unified_Hierarchical_Evaluation_Framework_for_Multi-Platform_GUI_Agents_CVPR_2026_paper.html)  
 **代码**: https://github.com/opencompass/MMBench-GUI  
 **领域**: Agent / GUI Benchmark  
-**关键词**: GUI Agent、分层评测、跨平台、效率度量、视觉定位
+**关键词**: GUI Agent、分层评测、跨平台、效率度量、视觉定位  
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/mmbench-gui_a_unified_hierarchical_evaluation_framework_for_multi-platform_gui_a/](https://papernotes.org/CVPR2026/llm_agent/mmbench-gui_a_unified_hierarchical_evaluation_framework_for_multi-platform_gui_a/)  
 
 ## 一句话总结
 MMBench-GUI 把 GUI 智能体评测组织成「内容理解→元素定位→单应用自动化→跨应用协作」四个递进层级、覆盖 Windows/macOS/Linux/iOS/Android/Web 六大平台共 8000+ 任务，并提出同时考量成功率与动作冗余的 EQA 度量，系统揭示出「精确视觉定位才是决定成败的关键、几乎所有 agent 都存在严重步数冗余」等六条诊断结论。

@@ -13,13 +13,17 @@ tags:
   - "fairness"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/solving_probabilistic_verification_problems_of_neural_networks_using_branch_and_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/solving_probabilistic_verification_problems_of_neural_networks_using_branch_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Solving Probabilistic Verification Problems of Neural Networks Using Branch and Bound
 
 **会议**: ICML 2025  
 **arXiv**: [2405.17556](https://arxiv.org/abs/2405.17556)  
 **代码**: 有  
 **领域**: 安全  
-**关键词**: neural network verification, probabilistic verification, branch and bound, bound propagation, fairness
+**关键词**: neural network verification, probabilistic verification, branch and bound, bound propagation, fairness  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/solving_probabilistic_verification_problems_of_neural_networks_using_branch_and_/](https://papernotes.org/ICML2025/llm_safety/solving_probabilistic_verification_problems_of_neural_networks_using_branch_and_/)  
 
 ## 一句话总结
 本文提出一种基于分支定界（Branch and Bound）的神经网络概率验证算法，通过迭代精化输出概率的上下界来回答"给定输入分布下，网络输出满足特定条件的概率是多少"，速度比已有方法快一到两个数量级。

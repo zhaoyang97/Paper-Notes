@@ -13,13 +13,17 @@ tags:
   - "多尺度 Boosting"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/learning_theory/provable_compositional_reasoning_via_curriculum_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/provable_compositional_reasoning_via_curriculum_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Provable Compositional Reasoning via Curriculum Learning
 
 **会议**: ICLR 2027  
 **arXiv**: [2606.27721](https://arxiv.org/abs/2606.27721)  
 **OpenReview**: [https://openreview.net/forum?id=bm3NOmiwlx](https://openreview.net/forum?id=bm3NOmiwlx)  
 **领域**: 学习理论  
-**关键词**: 课程学习, 组合泛化, 半自动机, 思维链推理, 多尺度 Boosting
+**关键词**: 课程学习, 组合泛化, 半自动机, 思维链推理, 多尺度 Boosting  
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/provable_compositional_reasoning_via_curriculum_learning/](https://papernotes.org/ICLR2027/learning_theory/provable_compositional_reasoning_via_curriculum_learning/)  
 
 ## 一句话总结
 本文以半自动机（semiautomata）模拟为理论模型，提出基于多尺度 Boosting 与逆向采样（inverted sampling）的自生成组合课程算法 `AutoLearn` 及其强化学习版本 `AutoLearn.RL`，在交互式思维链监督（iSFT）中将监督查询复杂度从线性 $\Omega(T)$ 降至亚多项式 $2^{\widetilde{\mathcal{O}}(\sqrt{\log T})}$，并在可验证奖励强化学习（RLVR）中将参考模型的覆盖度需求从全长 $T$ 指数级放宽至短块长度 $B \ll T$。

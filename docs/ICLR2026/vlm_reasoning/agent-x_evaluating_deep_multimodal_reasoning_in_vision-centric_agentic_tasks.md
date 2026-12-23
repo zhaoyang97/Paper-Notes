@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/agent-x_evaluating_deep_multimodal_reasoning_in_vision-centric_agentic_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/agent-x_evaluating_deep_multimodal_reasoning_in_vision-centric_agentic_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agent-X: Evaluating Deep Multimodal Reasoning in Vision-Centric Agentic Tasks
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Vjruxvp1Xd](https://openreview.net/forum?id=Vjruxvp1Xd)  
 **代码**: https://github.com/mbzuai-oryx/Agent-X  
 **领域**: 多模态VLM / Agent / 评测基准  
-**关键词**: 视觉中心 Agent、深度多模态推理、工具调用、步级评测、benchmark
+**关键词**: 视觉中心 Agent、深度多模态推理、工具调用、步级评测、benchmark  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/agent-x_evaluating_deep_multimodal_reasoning_in_vision-centric_agentic_tasks/](https://papernotes.org/ICLR2026/vlm_reasoning/agent-x_evaluating_deep_multimodal_reasoning_in_vision-centric_agentic_tasks/)  
 
 ## 一句话总结
 Agent-X 是一个面向「视觉中心 agent」的大规模评测基准，用 828 个真实多模态任务（图像/多图/视频/指令文本）覆盖 6 类场景，配上一套细粒度的「步级 + 推理链 + 结果」三模评测指标，结果显示连 GPT/Gemini/Qwen 系列最强模型的全链路成功率都不到 50%，暴露出当前大模型在多步视觉推理和工具调用上的硬伤。

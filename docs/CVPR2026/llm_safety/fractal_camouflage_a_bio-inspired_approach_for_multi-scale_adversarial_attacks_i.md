@@ -13,6 +13,9 @@ tags:
   - "黑盒攻击"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/fractal_camouflage_a_bio-inspired_approach_for_multi-scale_adversarial_attacks_i/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/fractal_camouflage_a_bio-inspired_approach_for_multi-scale_adversarial_attacks_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fractal Camouflage: A Bio-Inspired Approach for Multi-Scale Adversarial Attacks in the Infrared Domain
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/wangxinwangxin123/AdvFractal  
 **领域**: 安全  
 **关键词**: 红外行人检测, 物理对抗攻击, 分形几何, 多尺度攻击, 黑盒攻击  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/fractal_camouflage_a_bio-inspired_approach_for_multi-scale_adversarial_attacks_i/](https://papernotes.org/CVPR2026/llm_safety/fractal_camouflage_a_bio-inspired_approach_for_multi-scale_adversarial_attacks_i/)  
 
 ## 一句话总结
 针对红外行人检测器，用 H 型分形几何天然的自相似结构生成"跨尺度都有效"的物理对抗扰动（贴在衣服上的冷贴片），并用粒子群优化在黑盒条件下搜参数，物理世界 ASR 达 97.54%、跨数据集 99.16%，远超现有单尺度方法。

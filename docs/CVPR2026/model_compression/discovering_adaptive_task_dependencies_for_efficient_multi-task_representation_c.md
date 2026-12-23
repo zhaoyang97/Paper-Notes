@@ -13,6 +13,9 @@ tags:
   - "机器视觉编码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/discovering_adaptive_task_dependencies_for_efficient_multi-task_representation_c/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/discovering_adaptive_task_dependencies_for_efficient_multi-task_representation_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discovering Adaptive Task Dependencies for Efficient Multi-Task Representation Compression
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 模型压缩  
 **关键词**: 多任务表示压缩, 任务依赖DAG, 条件熵编码, 率失真优化, 机器视觉编码  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/discovering_adaptive_task_dependencies_for_efficient_multi-task_representation_c/](https://papernotes.org/CVPR2026/model_compression/discovering_adaptive_task_dependencies_for_efficient_multi-task_representation_c/)  
 
 ## 一句话总结
 ATDC 把"按什么顺序压缩多个任务的特征"做成**逐图自适应**的：先用一个轻量代理头估计任务间的可预测性、拼成相关性矩阵，再贪心构造一张有向无环图（DAG）决定压缩顺序，让每个任务的特征都条件于它的"父任务"做残差编码，从而在 Taskonomy 上以更低码率换来更高的多任务精度。

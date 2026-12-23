@@ -13,13 +13,17 @@ tags:
   - "横截性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/embedding_hybrid_systems_into_continuous_latent_vector_fields/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/embedding_hybrid_systems_into_continuous_latent_vector_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Embedding Hybrid Systems into Continuous Latent Vector Fields
 
 **会议**: ICML2026  
 **arXiv**: [2606.10596](https://arxiv.org/abs/2606.10596)  
 **代码**: https://github.com/SangliTeng/Continuous-Hybrid-System-Learning  
 **领域**: 时间序列 / 动力系统学习  
-**关键词**: 混合系统, Neural ODE, 隐空间嵌入, Whitney 嵌入定理, 横截性
+**关键词**: 混合系统, Neural ODE, 隐空间嵌入, Whitney 嵌入定理, 横截性  
+**网页版**: [https://papernotes.org/ICML2026/time_series/embedding_hybrid_systems_into_continuous_latent_vector_fields/](https://papernotes.org/ICML2026/time_series/embedding_hybrid_systems_into_continuous_latent_vector_fields/)  
 
 ## 一句话总结
 本文先证明一条存在性定理——只要隐空间维数 $m>2n$，一个本质上**不连续**的 $n$ 维混合系统就能被嵌入到 $m$ 维欧氏空间、并在其像上配出一个**连续**向量场——再据此设计隐空间 Neural ODE 框架 CHyLL++，仅凭时间序列就能高精度恢复各种几何拓扑的混合系统流。

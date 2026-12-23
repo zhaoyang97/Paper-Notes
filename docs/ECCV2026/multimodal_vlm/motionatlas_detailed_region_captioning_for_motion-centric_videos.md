@@ -13,13 +13,17 @@ tags:
   - "评测 benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/multimodal_vlm/motionatlas_detailed_region_captioning_for_motion-centric_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/motionatlas_detailed_region_captioning_for_motion-centric_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MotionAtlas: Detailed Region Captioning for Motion-Centric Videos
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.29531](https://arxiv.org/abs/2606.29531)  
 **代码**: [https://kagura-0001.github.io/projects/MotionAtlas](https://kagura-0001.github.io/projects/MotionAtlas) (项目页，含 benchmark / 数据 / 代码)  
 **领域**: 多模态VLM / 视频理解  
-**关键词**: 区域级运动描述, Video-MLLM, 细粒度运动, 自举精炼, 评测 benchmark
+**关键词**: 区域级运动描述, Video-MLLM, 细粒度运动, 自举精炼, 评测 benchmark  
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/motionatlas_detailed_region_captioning_for_motion-centric_videos/](https://papernotes.org/ECCV2026/multimodal_vlm/motionatlas_detailed_region_captioning_for_motion-centric_videos/)  
 
 ## 一句话总结
 MotionAtlas 把「描述整段视频运动」这个难以量化评测的任务，收窄为「给定视频 + 时空掩码，只描述目标区域内的运动」，并配套交付了一个 2073 题 MCQ 的诊断性 benchmark、一条能规模化产出 15.9 万条高保真运动描述的自举数据流水线，以及一套让 Qwen3-VL / Molmo2 在八个运动理解 benchmark 上普遍涨点的训练配方。

@@ -13,13 +13,17 @@ tags:
   - "符号对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/modeling_llm_unlearning_as_an_asymmetric_two-task_learning_problem/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/modeling_llm_unlearning_as_an_asymmetric_two-task_learning_problem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Modeling LLM Unlearning as an Asymmetric Two-Task Learning Problem
 
 **会议**: ACL 2026  
 **arXiv**: [2604.14808](https://arxiv.org/abs/2604.14808)  
 **代码**: https://github.com/sustech-nlp/SAGO  
 **领域**: LLM 安全 / Machine Unlearning  
-**关键词**: LLM Unlearning, 梯度冲突, 多任务学习, PCGrad, 符号对齐
+**关键词**: LLM Unlearning, 梯度冲突, 多任务学习, PCGrad, 符号对齐  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/modeling_llm_unlearning_as_an_asymmetric_two-task_learning_problem/](https://papernotes.org/ACL2026/llm_safety/modeling_llm_unlearning_as_an_asymmetric_two-task_learning_problem/)  
 
 ## 一句话总结
 把 LLM unlearning 显式建模为「retain 为主、forget 为辅」的非对称两任务问题，提出 SAGO——对 retain/forget 梯度做**元素级符号对齐门控**，在 WMDP 与 RWKU 上把 retention 性能逼近原模型，同时几乎不损失 forget 效果。

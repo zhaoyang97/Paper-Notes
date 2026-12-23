@@ -13,13 +13,17 @@ tags:
   - "双系统架构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/active_intelligence_in_video_avatars_via_closed-loop_world_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/active_intelligence_in_video_avatars_via_closed-loop_world_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Active Intelligence in Video Avatars via Closed-loop World Modeling
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_Active_Intelligence_in_Video_Avatars_via_Closed-loop_World_Modeling_CVPR_2026_paper.html)  
 **代码**: [项目页 ORCA](https://xuanhuahe.github.io/ORCA/)（未见公开代码仓库）  
 **领域**: 视频理解 / 数字人 / 智能体  
-**关键词**: 视频数字人, 内部世界模型, 闭环规划, POMDP, 双系统架构
+**关键词**: 视频数字人, 内部世界模型, 闭环规划, POMDP, 双系统架构  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/active_intelligence_in_video_avatars_via_closed-loop_world_modeling/](https://papernotes.org/CVPR2026/video_understanding/active_intelligence_in_video_avatars_via_closed-loop_world_modeling/)  
 
 ## 一句话总结
 针对当前视频数字人"只会被动跟随语音/姿态、缺乏自主目标驱动"的问题，本文提出 L-IVA 任务（把数字人控制建模成以 I2V 生成模型为环境模拟器的 POMDP）和 ORCA 框架——用「观察-思考-行动-反思」(OTAR) 闭环对抗生成随机性、用 System 2/System 1 双系统分层完成开放域规划与精确落地，在 100 个任务的基准上把平均任务成功率做到 71.0%，显著超过开环、反应式与无反思基线。

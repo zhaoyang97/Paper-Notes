@@ -13,6 +13,9 @@ tags:
   - "π3重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/geomotion_rethinking_motion_segmentation_via_latent_4d_geometry/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/geomotion_rethinking_motion_segmentation_via_latent_4d_geometry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoMotion: Rethinking Motion Segmentation via Latent 4D Geometry
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/zjutcvg/GeoMotion  
 **领域**: 运动分割 / 视频理解  
 **关键词**: 运动分割, 4D几何先验, 前馈模型, 光流, π3重建  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/geomotion_rethinking_motion_segmentation_via_latent_4d_geometry/](https://papernotes.org/CVPR2026/segmentation/geomotion_rethinking_motion_segmentation_via_latent_4d_geometry/)  
 
 ## 一句话总结
 GeoMotion 把运动分割从"显式估计相机位姿与点对应 + 迭代优化"重新表述为"直接从预训练 4D 重建模型（π3）的潜在几何特征里前馈解码运动掩码"，靠一个特征聚合模块 + 5 层自注意力解码器，单次前馈就把物体运动从相机运动里解耦出来，在多个零样本基准上达到 SOTA，且每帧 0.31s，比迭代优化方法快 20 倍以上。

@@ -13,13 +13,17 @@ tags:
   - "功能等价"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/precise_and_interpretable_editing_of_code_knowledge_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/precise_and_interpretable_editing_of_code_knowledge_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Precise and Interpretable Editing of Code Knowledge in Large Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=diVf17SNek](https://openreview.net/forum?id=diVf17SNek)  
 **代码**: https://github.com/minxue29031/TCPE  
 **领域**: 机制可解释性 / 知识编辑 / 代码大模型  
-**关键词**: 知识编辑, TransCoder, 单义神经元, 代码翻译, 功能等价
+**关键词**: 知识编辑, TransCoder, 单义神经元, 代码翻译, 功能等价  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/precise_and_interpretable_editing_of_code_knowledge_in_large_language_models/](https://papernotes.org/ICLR2026/interpretability/precise_and_interpretable_editing_of_code_knowledge_in_large_language_models/)  
 
 ## 一句话总结
 本文把 Transformer 某一层的 MLP 换成稀疏单义的 TransCoder 模块，只更新对目标错误真正激活的少数神经元来做知识编辑（TCPE），既精准又能在神经元层面解释「改了哪、为什么改」，并配套提出基于功能等价的代码翻译编辑基准 KECode，把 CodeLlama-7b 在低资源 Java→D 翻译上的准确率从 57.5% 提到 64.0%。

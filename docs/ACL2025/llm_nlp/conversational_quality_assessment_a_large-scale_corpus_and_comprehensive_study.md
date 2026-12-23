@@ -13,11 +13,15 @@ tags:
   - "人工标注"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/conversational_quality_assessment_a_large-scale_corpus_and_comprehensive_study/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/conversational_quality_assessment_a_large-scale_corpus_and_comprehensive_study/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conversational Quality Assessment: A Large-Scale Corpus and Comprehensive Study
 
 **会议**: ACL 2025  
 **领域**: NLP理解  
-**关键词**: 对话质量评估、大规模语料库、多维度评估、对话系统评估、人工标注
+**关键词**: 对话质量评估、大规模语料库、多维度评估、对话系统评估、人工标注  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/conversational_quality_assessment_a_large-scale_corpus_and_comprehensive_study/](https://papernotes.org/ACL2025/llm_nlp/conversational_quality_assessment_a_large-scale_corpus_and_comprehensive_study/)  
 
 ## 一句话总结
 本文构建了一个大规模多维度对话质量评估语料库，涵盖流畅性、一致性、信息量、参与度等多个质量维度，并基于此语料库对现有对话评估方法进行了全面的基准测试和分析。

@@ -12,12 +12,16 @@ tags:
   - "零成本代理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/others/auto-gas_automated_proxy_discovery_for_training-free_generative_architecture_sea/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/others/auto-gas_automated_proxy_discovery_for_training-free_generative_architecture_sea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Auto-GAS: Automated Proxy Discovery for Training-Free Generative Architecture Search
 
 **会议**: ECCV 2024  
 **代码**: [https://github.com/lliai/Auto-GAS](https://github.com/lliai/Auto-GAS)  
 **领域**: 其他  
-**关键词**: 生成架构搜索, 免训练代理, 进化算法, GAN压缩, 零成本代理
+**关键词**: 生成架构搜索, 免训练代理, 进化算法, GAN压缩, 零成本代理  
+**网页版**: [https://papernotes.org/ECCV2024/others/auto-gas_automated_proxy_discovery_for_training-free_generative_architecture_sea/](https://papernotes.org/ECCV2024/others/auto-gas_automated_proxy_discovery_for_training-free_generative_architecture_sea/)  
 
 ## 一句话总结
 

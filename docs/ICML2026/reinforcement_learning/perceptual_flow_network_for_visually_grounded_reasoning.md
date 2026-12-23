@@ -13,13 +13,17 @@ tags:
   - "LVLM 幻觉"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/perceptual_flow_network_for_visually_grounded_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/perceptual_flow_network_for_visually_grounded_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Perceptual Flow Network for Visually Grounded Reasoning
 
 **会议**: ICML 2026  
 **arXiv**: [2605.02730](https://arxiv.org/abs/2605.02730)  
 **代码**: 无  
 **领域**: 多模态VLM / 强化学习 / 视觉推理  
-**关键词**: 视觉接地推理, GFlowNet, Sub-TB, 变分强化学习, LVLM 幻觉
+**关键词**: 视觉接地推理, GFlowNet, Sub-TB, 变分强化学习, LVLM 幻觉  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/perceptual_flow_network_for_visually_grounded_reasoning/](https://papernotes.org/ICML2026/reinforcement_learning/perceptual_flow_network_for_visually_grounded_reasoning/)  
 
 ## 一句话总结
 摒弃"用视觉专家的精确框做硬监督"的传统 RLVR 路线，PFlowNet 把感知行为本身建模为一段结构化的 Perceptual Flow 潜变量，用变分分布 $p_\theta(Z|X)$ 近似面向推理的理想后验，并用 Sub-TB 变分 RL + 多维奖励 + 邻域几何整形 (Vicinal Geometric Shaping) 训练，使得 8B 的 Qwen3-VL 在 V* Bench 拿到 90.6%、MME-RealWorld-lite 67.0% 的新 SOTA。

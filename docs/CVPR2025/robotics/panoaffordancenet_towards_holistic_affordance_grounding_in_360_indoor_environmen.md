@@ -13,13 +13,17 @@ tags:
   - "one-shot学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/robotics/panoaffordancenet_towards_holistic_affordance_grounding_in_360_indoor_environmen/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/panoaffordancenet_towards_holistic_affordance_grounding_in_360_indoor_environmen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PanoAffordanceNet: Towards Holistic Affordance Grounding in 360° Indoor Environments
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.09760](https://arxiv.org/abs/2603.09760)  
 **代码**: [https://github.com/GL-ZHU925/PanoAffordanceNet](https://github.com/GL-ZHU925/PanoAffordanceNet)  
 **领域**: 机器人 / 3D理解  
-**关键词**: 全景affordance, 360度场景, ERP畸变, 球面传播, one-shot学习
+**关键词**: 全景affordance, 360度场景, ERP畸变, 球面传播, one-shot学习  
+**网页版**: [https://papernotes.org/CVPR2025/robotics/panoaffordancenet_towards_holistic_affordance_grounding_in_360_indoor_environmen/](https://papernotes.org/CVPR2025/robotics/panoaffordancenet_towards_holistic_affordance_grounding_in_360_indoor_environmen/)  
 
 ## 一句话总结
 提出PanoAffordanceNet——首个360°全景affordance grounding框架，通过失真感知频谱调制器(DASM)处理ERP纬度依赖畸变、全球面致密化头(OSDH)恢复稀疏激活为拓扑连续区域、多层级训练目标抑制语义漂移，并构建首个全景affordance数据集360-AGD，全面超越现有方法。

@@ -13,13 +13,17 @@ tags:
   - "多轮对话奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/probing_to_refine_reinforcement_distillation_of_llm_reasoners_via_explanatory_in/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/probing_to_refine_reinforcement_distillation_of_llm_reasoners_via_explanatory_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probing to Refine: Reinforcement Distillation of LLMs via Explanatory Inversion
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rkIw2GqYEt](https://openreview.net/forum?id=rkIw2GqYEt)  
 **代码**: https://github.com/Zhen-Tan-dmml/ExGRPO  
 **领域**: LLM推理 / 知识蒸馏 / 强化学习  
-**关键词**: 推理蒸馏, 解释性反演, GRPO, 泛化性, 多轮对话奖励
+**关键词**: 推理蒸馏, 解释性反演, GRPO, 泛化性, 多轮对话奖励  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/probing_to_refine_reinforcement_distillation_of_llm_reasoners_via_explanatory_in/](https://papernotes.org/ICLR2026/llm_reasoning/probing_to_refine_reinforcement_distillation_of_llm_reasoners_via_explanatory_in/)  
 
 ## 一句话总结
 这篇论文指出蒸馏出来的小模型会"放大"泛化缺陷（只记套路、一换方向就崩），于是用"解释性反演"生成逼学生讲清底层逻辑的探针，再用带"对话结构效用奖励"的 ExGRPO 强化学习把这些探针串成多轮对话去精炼学生，12 个数据集上让 Gemma-7B 平均比零样本涨 20.39%、比最强蒸馏基线涨 6.02%。

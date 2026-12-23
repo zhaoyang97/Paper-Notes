@@ -13,13 +13,17 @@ tags:
   - "国际象棋"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/a_geometric_relation_of_the_error_introduced_by_sampling_a_language_models_outpu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/a_geometric_relation_of_the_error_introduced_by_sampling_a_language_models_outpu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Geometric Relation of the Error Introduced by Sampling a Language Model's Output Distribution to its Internal State
 
 **会议**: ICML 2026  
 **arXiv**: [2605.04899](https://arxiv.org/abs/2605.04899)  
 **代码**: 见补充材料  
 **领域**: LLM 可解释性 / NLP  
-**关键词**: 采样误差, 微分几何, 平行输运, 世界模型, 国际象棋
+**关键词**: 采样误差, 微分几何, 平行输运, 世界模型, 国际象棋  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/a_geometric_relation_of_the_error_introduced_by_sampling_a_language_models_outpu/](https://papernotes.org/ICML2026/llm_nlp/a_geometric_relation_of_the_error_introduced_by_sampling_a_language_models_outpu/)  
 
 ## 一句话总结
 本文从微分几何视角刻画 GPT 风格 LLM 在高熵分布上采样所引入的信息丧失，构造 $\mathfrak{so}(n)$ 值 1-形式与平行输运算子，并在国际象棋探针实验中证明这种几何旋转与模型学到的世界向量高度同向。

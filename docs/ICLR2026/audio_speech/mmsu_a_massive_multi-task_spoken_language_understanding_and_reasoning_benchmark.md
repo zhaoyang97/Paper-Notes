@@ -13,13 +13,17 @@ tags:
   - "感知与推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/mmsu_a_massive_multi-task_spoken_language_understanding_and_reasoning_benchmark/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/mmsu_a_massive_multi-task_spoken_language_understanding_and_reasoning_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMSU: A Massive Multi-task Spoken Language Understanding and Reasoning Benchmark
 
 **会议**: ICLR 2026  
 **arXiv**: [2506.04779](https://arxiv.org/abs/2506.04779)  
 **代码**: [https://huggingface.co/datasets/ddwang2000/MMSU](https://huggingface.co/datasets/ddwang2000/MMSU)  
 **领域**: 音频语音  
-**关键词**: 语音理解, SpeechLLM, 语言学基准, 多任务评测, 感知与推理
+**关键词**: 语音理解, SpeechLLM, 语言学基准, 多任务评测, 感知与推理  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/mmsu_a_massive_multi-task_spoken_language_understanding_and_reasoning_benchmark/](https://papernotes.org/ICLR2026/audio_speech/mmsu_a_massive_multi-task_spoken_language_understanding_and_reasoning_benchmark/)  
 
 ## 一句话总结
 提出 MMSU（5000 条音频 QA、47 个任务），首个系统融合语言学理论的语音理解与推理基准，评测 22 个 SpeechLLM，发现现有模型在音韵感知和复杂推理上仍存在显著差距。

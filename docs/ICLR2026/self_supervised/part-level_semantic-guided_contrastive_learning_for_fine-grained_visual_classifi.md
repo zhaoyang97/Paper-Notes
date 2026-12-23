@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/part-level_semantic-guided_contrastive_learning_for_fine-grained_visual_classifi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/part-level_semantic-guided_contrastive_learning_for_fine-grained_visual_classifi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Part-level Semantic-guided Contrastive Learning for Fine-grained Visual Classification
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Bzmb5LeCKx](https://openreview.net/forum?id=Bzmb5LeCKx)  
 **代码**: https://github.com/joker-lin9/PSCL  
 **领域**: 细粒度视觉分类 / 视觉-语言对比学习 / 部件定位  
-**关键词**: 细粒度分类, ClearCLIP, 部件定位, 多粒度文本, 对比学习
+**关键词**: 细粒度分类, ClearCLIP, 部件定位, 多粒度文本, 对比学习  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/part-level_semantic-guided_contrastive_learning_for_fine-grained_visual_classifi/](https://papernotes.org/ICLR2026/self_supervised/part-level_semantic-guided_contrastive_learning_for_fine-grained_visual_classifi/)  
 
 ## 一句话总结
 PSCL 用 ClearCLIP 把"选哪块区域"和"怎么表征区域"解耦成两条支路，再配合多尺度多部件的渐进推理和引入中间粒度类别的视觉-语言对比损失，在 5 个 FGVC 数据集上取得 SOTA 或高度竞争的精度。

@@ -13,13 +13,17 @@ tags:
   - "steering vector"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/controlling_thinking_speed_in_reasoning_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/controlling_thinking_speed_in_reasoning_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Controlling Thinking Speed in Reasoning Models
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2507.03704](https://arxiv.org/abs/2507.03704)  
 **代码**: 基于 vLLM 实现  
 **领域**: LLM推理效率 / 表示工程  
-**关键词**: thinking speed, representation engineering, System 1/2, test-time scaling, steering vector
+**关键词**: thinking speed, representation engineering, System 1/2, test-time scaling, steering vector  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/controlling_thinking_speed_in_reasoning_models/](https://papernotes.org/NeurIPS2025/llm_reasoning/controlling_thinking_speed_in_reasoning_models/)  
 
 ## 一句话总结
 通过表示工程（Representation Engineering）从 LRM 的隐藏空间中提取控制快/慢思考转换的 steering vector，结合基于层间 logit 散度的实时推理难度估计，实现无需训练的自适应推理速度调节，在 4 个 LRM 上平均提升 +1.3% 准确率并减少 -8.6% token 使用。

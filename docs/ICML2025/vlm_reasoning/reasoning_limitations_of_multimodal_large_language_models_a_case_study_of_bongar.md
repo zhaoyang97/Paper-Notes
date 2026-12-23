@@ -13,13 +13,17 @@ tags:
   - "few-shot concept learning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/vlm_reasoning/reasoning_limitations_of_multimodal_large_language_models_a_case_study_of_bongar/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/vlm_reasoning/reasoning_limitations_of_multimodal_large_language_models_a_case_study_of_bongar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning Limitations of Multimodal Large Language Models. A Case Study of Bongard Problems
 
 **会议**: ICML 2025  
 **arXiv**: [2411.01173](https://arxiv.org/abs/2411.01173)  
 **代码**: [GitHub](https://github.com/pavonism/bongard-rwr)  
 **领域**: 多模态推理评估 / 抽象视觉推理  
-**关键词**: Bongard Problems, abstract visual reasoning, MLLM evaluation, Bongard-RWR, few-shot concept learning
+**关键词**: Bongard Problems, abstract visual reasoning, MLLM evaluation, Bongard-RWR, few-shot concept learning  
+**网页版**: [https://papernotes.org/ICML2025/vlm_reasoning/reasoning_limitations_of_multimodal_large_language_models_a_case_study_of_bongar/](https://papernotes.org/ICML2025/vlm_reasoning/reasoning_limitations_of_multimodal_large_language_models_a_case_study_of_bongar/)  
 
 ## 一句话总结
 

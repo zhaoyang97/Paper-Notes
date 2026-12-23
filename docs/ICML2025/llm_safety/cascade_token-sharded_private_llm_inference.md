@@ -13,13 +13,17 @@ tags:
   - "vocab-matching攻击"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/cascade_token-sharded_private_llm_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/cascade_token-sharded_private_llm_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cascade: Token-Sharded Private LLM Inference
 
 **会议**: ICML 2025  
 **arXiv**: [2507.05228](https://arxiv.org/abs/2507.05228)  
 **代码**: 无  
 **领域**: AI安全  
-**关键词**: 隐私推理, Token分片, 多方计算, LLM隐私, vocab-matching攻击
+**关键词**: 隐私推理, Token分片, 多方计算, LLM隐私, vocab-matching攻击  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/cascade_token-sharded_private_llm_inference/](https://papernotes.org/ICML2025/llm_safety/cascade_token-sharded_private_llm_inference/)  
 
 ## 一句话总结
 提出 Cascade——一种基于 token 维度分片的多方推理协议，通过将隐藏状态按 token 维度分发给不同计算节点，避免密码学原语的高昂开销，在保持抵抗 vocab-matching 攻击能力的同时实现比 SMPC 方案快 100× 的推理速度。

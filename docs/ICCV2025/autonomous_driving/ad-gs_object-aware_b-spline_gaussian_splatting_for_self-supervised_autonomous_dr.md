@@ -12,13 +12,17 @@ tags:
   - "动态场景渲染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/ad-gs_object-aware_b-spline_gaussian_splatting_for_self-supervised_autonomous_dr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/ad-gs_object-aware_b-spline_gaussian_splatting_for_self-supervised_autonomous_dr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AD-GS: Object-Aware B-Spline Gaussian Splatting for Self-Supervised Autonomous Driving
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.12137](https://arxiv.org/abs/2507.12137)  
 **代码**: [Project Page](https://jiaweixu8.github.io/AD-GS-web/)  
 **领域**: 自动驾驶场景重建  
-**关键词**: Gaussian Splatting, 自动驾驶, 自监督学习, B-spline运动建模, 动态场景渲染
+**关键词**: Gaussian Splatting, 自动驾驶, 自监督学习, B-spline运动建模, 动态场景渲染  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/ad-gs_object-aware_b-spline_gaussian_splatting_for_self-supervised_autonomous_dr/](https://papernotes.org/ICCV2025/autonomous_driving/ad-gs_object-aware_b-spline_gaussian_splatting_for_self-supervised_autonomous_dr/)  
 
 ## 一句话总结
 本文提出 AD-GS，一种基于 3D Gaussian Splatting 的自监督自动驾驶场景渲染框架，核心创新是将可学习 B-spline 曲线与三角函数结合进行局部-全局运动建模，并通过简化的二值伪分割实现鲁棒的场景分解，在不依赖人工 3D 标注的条件下大幅超越现有自监督方法。

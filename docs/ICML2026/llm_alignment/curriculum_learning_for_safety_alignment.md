@@ -13,13 +13,17 @@ tags:
   - "越狱攻击"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_alignment/curriculum_learning_for_safety_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/curriculum_learning_for_safety_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Curriculum Learning for Safety Alignment
 
 **会议**: ICML 2026  
 **arXiv**: [2605.26315](https://arxiv.org/abs/2605.26315)  
 **代码**: https://github.com/Sandeep5500/curriculum-learning-for-safety  
 **领域**: 对齐RLHF / LLM安全  
-**关键词**: DPO、安全对齐、课程学习、OOD 鲁棒性、越狱攻击
+**关键词**: DPO、安全对齐、课程学习、OOD 鲁棒性、越狱攻击  
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/curriculum_learning_for_safety_alignment/](https://papernotes.org/ICML2026/llm_alignment/curriculum_learning_for_safety_alignment/)  
 
 ## 一句话总结
 本文提出 Staged-Competence —— 一个把"模型自身的偏好对齐 margin"作为难度分、再用"分阶段更新参考模型 + 阶段内 competence-based 采样"双重课程的 DPO 安全对齐框架，在三种 8B 量级 LLM 上把 OOD 有害回答率平均降 16%、越狱攻击成功率降 20%，同时几乎不损伤通用能力与不引入过度拒答。

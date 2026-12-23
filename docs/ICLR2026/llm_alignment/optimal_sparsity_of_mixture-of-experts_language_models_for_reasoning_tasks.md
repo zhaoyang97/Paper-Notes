@@ -16,13 +16,17 @@ tags:
   - "测试时计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/optimal_sparsity_of_mixture-of-experts_language_models_for_reasoning_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/optimal_sparsity_of_mixture-of-experts_language_models_for_reasoning_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimal Sparsity of Mixture-of-Experts Language Models for Reasoning Tasks
 
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2508.18672](https://arxiv.org/abs/2508.18672)  
 **代码**: [GitHub](https://github.com/rioyokotalab/optimal-sparsity)  
 **领域**: LLM对齐  
-**关键词**: MoE, scaling laws, sparsity, 推理, 记忆, tokens per parameter, GRPO, 测试时计算
+**关键词**: MoE, scaling laws, sparsity, 推理, 记忆, tokens per parameter, GRPO, 测试时计算  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/optimal_sparsity_of_mixture-of-experts_language_models_for_reasoning_tasks/](https://papernotes.org/ICLR2026/llm_alignment/optimal_sparsity_of_mixture-of-experts_language_models_for_reasoning_tasks/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "强化学习对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/information_retrieval/improving_consistency_in_retrieval-augmented_systems_with_group_similarity_rewar/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/information_retrieval/improving_consistency_in_retrieval-augmented_systems_with_group_similarity_rewar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Consistency in Retrieval-Augmented Systems with Group Similarity Rewards
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.04392](https://arxiv.org/abs/2510.04392)  
 **代码**: 待确认  
 **领域**: 信息检索  
-**关键词**: RAG一致性, GRPO, 信息一致性, 语义等价查询, 强化学习对齐
+**关键词**: RAG一致性, GRPO, 信息一致性, 语义等价查询, 强化学习对齐  
+**网页版**: [https://papernotes.org/NeurIPS2025/information_retrieval/improving_consistency_in_retrieval-augmented_systems_with_group_similarity_rewar/](https://papernotes.org/NeurIPS2025/information_retrieval/improving_consistency_in_retrieval-augmented_systems_with_group_similarity_rewar/)  
 
 ## 一句话总结
 

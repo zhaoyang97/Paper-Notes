@@ -13,12 +13,16 @@ tags:
   - "reason-then-restore"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/uare_a_unified_vision-language_model_for_image_quality_assessment_restoration_an/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/uare_a_unified_vision-language_model_for_image_quality_assessment_restoration_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UARE: A Unified Vision-Language Model for Image Quality Assessment, Restoration, and Enhancement
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_UARE_A_Unified_Vision-Language_Model_for_Image_Quality_Assessment_Restoration_CVPR_2026_paper.html)  
 **领域**: 多模态VLM  
-**关键词**: 统一视觉语言模型, 图像质量评估, 图像恢复, MoT 专家, reason-then-restore
+**关键词**: 统一视觉语言模型, 图像质量评估, 图像恢复, MoT 专家, reason-then-restore  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/uare_a_unified_vision-language_model_for_image_quality_assessment_restoration_an/](https://papernotes.org/CVPR2026/multimodal_vlm/uare_a_unified_vision-language_model_for_image_quality_assessment_restoration_an/)  
 
 ## 一句话总结
 UARE 把图像质量评估（IQA）、图像恢复与增强塞进同一个基于 MoT（mixture-of-transformers）的视觉语言模型里，用"先评估、再恢复"（reason-then-restore）的交错数据做两阶段训练，首次系统验证了"让模型先把质量分析说清楚，恢复结果就更好"这一假设，在 SR / 多退化恢复 / IQA 三类任务上都拿到有竞争力的成绩。

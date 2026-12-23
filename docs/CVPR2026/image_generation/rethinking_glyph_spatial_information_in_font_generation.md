@@ -13,13 +13,17 @@ tags:
   - "矢量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/rethinking_glyph_spatial_information_in_font_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/rethinking_glyph_spatial_information_in_font_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Glyph Spatial Information in Font Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Su_Rethinking_Glyph_Spatial_Information_in_Font_Generation_CVPR_2026_paper.html)  
 **代码**: https://github.com/sp777g/GlyphSpatialNet （有）  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 少样本字体生成, 中文字体, 空间信息, 形位解耦, 矢量化
+**关键词**: 少样本字体生成, 中文字体, 空间信息, 形位解耦, 矢量化  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/rethinking_glyph_spatial_information_in_font_generation/](https://papernotes.org/CVPR2026/image_generation/rethinking_glyph_spatial_information_in_font_generation/)  
 
 ## 一句话总结
 针对少样本中文字体生成（FFG），本文指出现有方法忽略了"字形空间信息"，既在数据管线层面用失真渲染破坏了控制点坐标、又在模型层面把字形的"形状"和"位置"隐式耦合在一起优化；为此提出一套保空间渲染方案 SPR（配 OFL 中文字体数据集与归一化指标）打通栅格↔矢量的可逆映射，并设计两阶段的 GlyphSpatialNet（形位解耦 SPD + 梯度广播 GBM + 风格细节增强 SDE）在像素空间显式建模空间变换，无需任何部件/笔画标签即在统一基准上刷新 SOTA。

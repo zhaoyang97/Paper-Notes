@@ -13,13 +13,17 @@ tags:
   - "知识保留"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/resting_neurons_active_insights_robustify_activation_sparsity_for_large_language/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/resting_neurons_active_insights_robustify_activation_sparsity_for_large_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Resting Neurons, Active Insights: Robustify Activation Sparsity for Large Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2512.12744](https://arxiv.org/abs/2512.12744)  
 **代码**: https://github.com/hxu105/SPON (有)  
 **领域**: 模型压缩 / LLM 效率  
-**关键词**: 激活稀疏、表示稳定性、自发神经元、偏置吸收、知识保留
+**关键词**: 激活稀疏、表示稳定性、自发神经元、偏置吸收、知识保留  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/resting_neurons_active_insights_robustify_activation_sparsity_for_large_language/](https://papernotes.org/ICML2026/llm_nlp/resting_neurons_active_insights_robustify_activation_sparsity_for_large_language/)  
 
 ## 一句话总结
 本文把激活稀疏导致 LLM 掉点的本质归因为"表示漂移"，并仿照生物自发放电向每层注入一个输入无关、训练后可吸收进 bias 的小向量（SPON），以接近零推理开销显著缩小稀疏模型与稠密模型的差距。

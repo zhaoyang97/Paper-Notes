@@ -13,13 +13,17 @@ tags:
   - "collective intelligence"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/learning_to_orchestrate_agents_in_natural_language_with_the_conductor/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/learning_to_orchestrate_agents_in_natural_language_with_the_conductor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Orchestrate Agents in Natural Language with the Conductor
 
 **会议**: ICLR 2026  
 **arXiv**: [2512.04388](https://arxiv.org/abs/2512.04388)  
 **代码**: 有（随论文提交）  
 **领域**: 强化学习  
-**关键词**: multi-agent coordination, reinforcement-learning, workflow orchestration, test-time scaling, collective intelligence
+**关键词**: multi-agent coordination, reinforcement-learning, workflow orchestration, test-time scaling, collective intelligence  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/learning_to_orchestrate_agents_in_natural_language_with_the_conductor/](https://papernotes.org/ICLR2026/reinforcement_learning/learning_to_orchestrate_agents_in_natural_language_with_the_conductor/)  
 
 ## 一句话总结
 用GRPO训练一个7B Qwen2.5模型作为"Conductor"，通过自然语言输出完整的Agent工作流（子任务指令+worker分配+通信拓扑访问列表），协调GPT-5/Claude Sonnet 4/Gemini 2.5 Pro等frontier模型，仅用960题×200迭代训练，在7个推理benchmark上平均77.27%超越所有单模型（GPT-5为74.78%）和多Agent基线。

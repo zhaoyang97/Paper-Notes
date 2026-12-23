@@ -13,13 +13,17 @@ tags:
   - "自适应批构造"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/buffer_matters_unleashing_the_power_of_off-policy_reinforcement_learning_in_larg/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/buffer_matters_unleashing_the_power_of_off-policy_reinforcement_learning_in_larg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Buffer Matters: Unleashing the Power of Off-Policy Reinforcement Learning in Large Language Model Reasoning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=RduOiisl1S](https://openreview.net/forum?id=RduOiisl1S)  
 **代码**: 有（原文以 "The code is available in Here" 形式给出链接，⚠️ 具体仓库以原文为准）  
 **领域**: LLM推理 / 强化学习 / RLVR / 离策略RL  
-**关键词**: 离策略RLVR, 经验回放, 难样本, GRPO, 自适应批构造
+**关键词**: 离策略RLVR, 经验回放, 难样本, GRPO, 自适应批构造  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/buffer_matters_unleashing_the_power_of_off-policy_reinforcement_learning_in_larg/](https://papernotes.org/ICLR2026/reinforcement_learning/buffer_matters_unleashing_the_power_of_off-policy_reinforcement_learning_in_larg/)  
 
 ## 一句话总结
 针对在线（on-policy）RLVR 训练中"难样本学不动、采样数据用一次就扔"两大浪费，本文提出离策略框架 **BAPO（Batch Adaptation Policy Optimization）**，用一个"难度感知的经验回放 + 自适应批构造"机制把历史难题和历史高质量轨迹重新拉回训练批次，并在理论上证明改造后的批次仍满足策略改进下界，最终在数学、规划、视觉几何三类推理任务上平均比 GRPO 提升 12.5%，还把基座模型一直做不对的 40.7% 难题给解决了。

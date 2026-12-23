@@ -13,6 +13,9 @@ tags:
   - "Black-Box Alignment"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/recommender/inference-aware_prompt_optimization_for_aligning_black-box_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/recommender/inference-aware_prompt_optimization_for_aligning_black-box_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inference-Aware Prompt Optimization for Aligning Black-Box Large Language Models
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://iapo-aaai25.github.io/](https://iapo-aaai25.github.io/)  
 **领域**: 推荐系统  
 **关键词**: Inference-Aware Optimization, Prompt Optimization, Best-of-N Sampling, Contextual Bandits, Black-Box Alignment  
+**网页版**: [https://papernotes.org/AAAI2026/recommender/inference-aware_prompt_optimization_for_aligning_black-box_large_language_models/](https://papernotes.org/AAAI2026/recommender/inference-aware_prompt_optimization_for_aligning_black-box_large_language_models/)  
 
 ## 一句话总结
 揭示 prompt 选择与推理策略（Best-of-N、Majority Voting）之间存在非平凡交互关系，提出 IAPO 框架将 prompt 设计与推理规模联合优化为上下文最优臂识别问题，并设计 PSST 固定预算训练算法，在 6 个任务上相比推理无关方法提升最高 50%。

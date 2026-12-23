@@ -13,13 +13,17 @@ tags:
   - "训练-推理差异"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_understanding/context-enhanced_memory-refined_transformer_for_online_action_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/context-enhanced_memory-refined_transformer_for_online_action_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Context-Enhanced Memory-Refined Transformer for Online Action Detection
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.18359](https://arxiv.org/abs/2503.18359)  
 **代码**: [GitHub](https://github.com/pangzhan27/CMeRT)  
 **领域**: 视频理解  
-**关键词**: 在线动作检测, 动作预测, Transformer, 记忆机制, 训练-推理差异
+**关键词**: 在线动作检测, 动作预测, Transformer, 记忆机制, 训练-推理差异  
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/context-enhanced_memory-refined_transformer_for_online_action_detection/](https://papernotes.org/CVPR2025/video_understanding/context-enhanced_memory-refined_transformer_for_online_action_detection/)  
 
 ## 一句话总结
 本文揭示了现有在线动作检测（OAD）方法中的训练-推理不一致问题——短时记忆帧的不均衡上下文暴露和伪未来引入的非因果信息泄漏导致学习偏向中间帧——并提出CMeRT通过近过去上下文增强编码器和基于近未来的记忆精炼解码器来解决该问题，在THUMOS'14、CrossTask和EK100上实现SOTA。

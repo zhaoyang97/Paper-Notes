@@ -13,13 +13,17 @@ tags:
   - "MaskGIT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/threshold-guided_optimization_for_visual_generative_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/threshold-guided_optimization_for_visual_generative_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Threshold-Guided Optimization for Visual Generative Models
 
 **会议**: ICML 2026  
 **arXiv**: [2605.04653](https://arxiv.org/abs/2605.04653)  
 **代码**: 无  
 **领域**: 图像生成 / 偏好对齐  
-**关键词**: 阈值引导, 无配对偏好优化, 标量反馈, 扩散模型对齐, MaskGIT
+**关键词**: 阈值引导, 无配对偏好优化, 标量反馈, 扩散模型对齐, MaskGIT  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/threshold-guided_optimization_for_visual_generative_models/](https://papernotes.org/ICML2026/image_generation/threshold-guided_optimization_for_visual_generative_models/)  
 
 ## 一句话总结
 作者把 DPO 的成对偏好假设拆掉，证明 KL 正则化最优策略本质上是把每个样本的 reward 与一个无法计算的实例相关基线 $\tau^*(x)=\beta\log Z(x)$ 比较，于是用从分数分位数估出的全局阈值 $\tau$ 替代它，再加一个与 $|s-\tau|$ 成正比的置信度权重，让扩散模型和 MaskGIT 在仅有标量打分（无成对偏好）时也能稳定对齐，并在五个 reward model 三个测试集上一致优于 Diffusion-DPO / KTO / DSPO。

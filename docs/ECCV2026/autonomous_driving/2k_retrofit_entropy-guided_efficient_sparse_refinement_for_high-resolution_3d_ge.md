@@ -13,13 +13,17 @@ tags:
   - "3D重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/autonomous_driving/2k_retrofit_entropy-guided_efficient_sparse_refinement_for_high-resolution_3d_ge/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/2k_retrofit_entropy-guided_efficient_sparse_refinement_for_high-resolution_3d_ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 2K Retrofit: Entropy-Guided Efficient Sparse Refinement for High-Resolution 3D Geometry Prediction
 
 **会议**: ECCV 2026  
 **arXiv**: [2603.19964](https://arxiv.org/abs/2603.19964)  
 **代码**: 无（论文承诺接收后开源）  
 **领域**: 3D视觉  
-**关键词**: 2K分辨率, 稀疏细化, 熵引导选择, 深度估计, 3D重建
+**关键词**: 2K分辨率, 稀疏细化, 熵引导选择, 深度估计, 3D重建  
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/2k_retrofit_entropy-guided_efficient_sparse_refinement_for_high-resolution_3d_ge/](https://papernotes.org/ECCV2026/autonomous_driving/2k_retrofit_entropy-guided_efficient_sparse_refinement_for_high-resolution_3d_ge/)  
 
 ## 一句话总结
 本文提出 2K Retrofit，一种无需修改或重训练基座模型即可让现有 3D 基础模型（如 Depth Anything、VGGT）输出 2K 分辨率几何预测的通用框架——核心思路是用冻结的基座做快速粗预测，再通过熵引导的稀疏细化机制只对高不确定性像素区域做全分辨率修正，在大幅降低计算和显存开销的同时达到或超越全分辨率方法的精度。

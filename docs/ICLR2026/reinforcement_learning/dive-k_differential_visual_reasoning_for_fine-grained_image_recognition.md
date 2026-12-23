@@ -14,13 +14,17 @@ tags:
   - "LVLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/dive-k_differential_visual_reasoning_for_fine-grained_image_recognition/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/dive-k_differential_visual_reasoning_for_fine-grained_image_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiVE-k: Differential Visual Reasoning for Fine-grained Image Recognition
 
 **会议**: ICLR2026  
 **arXiv**: [2511.18305](https://arxiv.org/abs/2511.18305)  
 **代码**: [raja-kumar/DiVE-k](https://github.com/raja-kumar/DiVE-k)  
 **领域**: 强化学习  
-**关键词**: fine-grained recognition, reinforcement-learning, GRPO, visual reasoning, multiple-choice question, LVLM
+**关键词**: fine-grained recognition, reinforcement-learning, GRPO, visual reasoning, multiple-choice question, LVLM  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/dive-k_differential_visual_reasoning_for_fine-grained_image_recognition/](https://papernotes.org/ICLR2026/reinforcement_learning/dive-k_differential_visual_reasoning_for_fine-grained_image_recognition/)  
 
 ## 一句话总结
 

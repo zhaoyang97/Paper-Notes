@@ -15,13 +15,17 @@ tags:
   - "Mixture of Experts"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/audio_speech/tcsinger_2_customizable_multilingual_zero-shot_singing_voice_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/tcsinger_2_customizable_multilingual_zero-shot_singing_voice_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TCSinger 2: Customizable Multilingual Zero-shot Singing Voice Synthesis
 
 **会议**: ACL2025  
 **arXiv**: [2505.14910](https://arxiv.org/abs/2505.14910)  
 **代码**: [AaronZ345/TCSinger2](https://github.com/AaronZ345/TCSinger2)  
 **领域**: 音频语音  
-**关键词**: 歌声合成, 零样本, 多语言, 风格迁移, 风格控制, Flow Matching, Mixture of Experts
+**关键词**: 歌声合成, 零样本, 多语言, 风格迁移, 风格控制, Flow Matching, Mixture of Experts  
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/tcsinger_2_customizable_multilingual_zero-shot_singing_voice_synthesis/](https://papernotes.org/ACL2025/audio_speech/tcsinger_2_customizable_multilingual_zero-shot_singing_voice_synthesis/)  
 
 ## 一句话总结
 

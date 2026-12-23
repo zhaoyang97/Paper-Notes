@@ -13,13 +13,17 @@ tags:
   - "Bezier曲线"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/3drawagent_teaching_llm_to_draw_in_3d_with_early_contrastive_experience/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/3drawagent_teaching_llm_to_draw_in_3d_with_early_contrastive_experience/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3DrawAgent: Teaching LLM to Draw in 3D with Early Contrastive Experience
 
 **会议**: CVPR 2026 Highlight  
 **arXiv**: [2604.08042](https://arxiv.org/abs/2604.08042)  
 **代码**: 无（基于LLM API）  
 **领域**: 3D生成与编辑  
-**关键词**: 3D草图生成, LLM, 免训练, 对比经验优化, Bezier曲线
+**关键词**: 3D草图生成, LLM, 免训练, 对比经验优化, Bezier曲线  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/3drawagent_teaching_llm_to_draw_in_3d_with_early_contrastive_experience/](https://papernotes.org/CVPR2026/3d_generation/3drawagent_teaching_llm_to_draw_in_3d_with_early_contrastive_experience/)  
 
 ## 一句话总结
 提出免训练的 3DrawAgent 框架，让冻结的 LLM 通过"对比经验优化"（contrastive experience optimization）自我学习3D空间推理，以自回归方式生成语言驱动的3D Bezier草图，无需参数更新即可达到接近有训练方法的水平。

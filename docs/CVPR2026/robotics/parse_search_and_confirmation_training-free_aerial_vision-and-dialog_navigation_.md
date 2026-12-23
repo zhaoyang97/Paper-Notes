@@ -13,13 +13,17 @@ tags:
   - "空间记忆"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/parse_search_and_confirmation_training-free_aerial_vision-and-dialog_navigation_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/parse_search_and_confirmation_training-free_aerial_vision-and-dialog_navigation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parse, Search, and Confirmation: Training-Free Aerial Vision-and-Dialog Navigation with Chain-of-Thought Reasoning and Structured Spatial Memory
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qi_Parse_Search_and_Confirmation_Training-Free_Aerial_Vision-and-Dialog_Navigation_with_Chain-of-Thought_CVPR_2026_paper.html)  
 **代码**: https://github.com/QY6616/PSC-AVDN （待开源）  
 **领域**: 机器人 / 具身导航  
-**关键词**: 空中视觉对话导航, 无人机, 免训练, 思维链, 空间记忆
+**关键词**: 空中视觉对话导航, 无人机, 免训练, 思维链, 空间记忆  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/parse_search_and_confirmation_training-free_aerial_vision-and-dialog_navigation_/](https://papernotes.org/CVPR2026/robotics/parse_search_and_confirmation_training-free_aerial_vision-and-dialog_navigation_/)  
 
 ## 一句话总结
 针对"高空无人机视觉对话导航（AVDN）以往都得监督微调、换环境就要重标重训"的痛点，本文提出免训练框架 PSC-AVDN：把 MLLM 的导航拆成"解析—搜索—确认"三段式思维链，再配一个结构化空间记忆（SSM）补足 MLLM 缺失的空间/历史信息，在 ANDH / ANDH-Full 上拿到免训练设定下的 SOTA，甚至追平或超过若干微调方法。

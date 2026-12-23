@@ -14,13 +14,17 @@ tags:
   - "MoE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/conservation_laws_for_modern_neural_architectures/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/conservation_laws_for_modern_neural_architectures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conservation Laws for Modern Neural Architectures
 
 **会议**: ICML2026  
 **arXiv**: [2606.17816](https://arxiv.org/abs/2606.17816)  
 **代码**: 待确认  
 **领域**: 优化理论 / 隐式偏置  
-**关键词**: 守恒律, 梯度流, 隐式偏置, 注意力机制, RoPE, MoE
+**关键词**: 守恒律, 梯度流, 隐式偏置, 注意力机制, RoPE, MoE  
+**网页版**: [https://papernotes.org/ICML2026/optimization/conservation_laws_for_modern_neural_architectures/](https://papernotes.org/ICML2026/optimization/conservation_laws_for_modern_neural_architectures/)  
 
 ## 一句话总结
 这篇论文把"刻画训练动力学中所有守恒量"的问题重述为求解一个与数据无关的偏微分方程，并借助复分析里的亚纯延拓技巧，第一次给出了 GELU/SiLU/SwiGLU 前馈网、多头注意力（含正弦 PE 与 RoPE）、以及各种门控的 MoE 的**完整守恒律清单**，顺手解决了 Marcotte et al. (2025) 留下的多头注意力开放问题。

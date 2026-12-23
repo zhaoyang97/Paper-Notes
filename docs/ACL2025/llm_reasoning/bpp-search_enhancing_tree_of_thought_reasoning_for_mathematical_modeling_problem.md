@@ -13,13 +13,17 @@ tags:
   - "运筹学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_reasoning/bpp-search_enhancing_tree_of_thought_reasoning_for_mathematical_modeling_problem/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/bpp-search_enhancing_tree_of_thought_reasoning_for_mathematical_modeling_problem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BPP-Search: Enhancing Tree of Thought Reasoning for Mathematical Modeling Problem Solving
 
 **会议**: ACL 2025  
 **arXiv**: [2411.17404](https://arxiv.org/abs/2411.17404)  
 **代码**: [https://github.com/LLM4OR/StructuredOR](https://github.com/LLM4OR/StructuredOR)  
 **领域**: LLM推理  
-**关键词**: Tree-of-Thought, 数学建模, 过程奖励模型, Beam Search, 运筹学
+**关键词**: Tree-of-Thought, 数学建模, 过程奖励模型, Beam Search, 运筹学  
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/bpp-search_enhancing_tree_of_thought_reasoning_for_mathematical_modeling_problem/](https://papernotes.org/ACL2025/llm_reasoning/bpp-search_enhancing_tree_of_thought_reasoning_for_mathematical_modeling_problem/)  
 
 ## 一句话总结
 提出 BPP-Search 算法，将 Beam Search、过程奖励模型 (PRM) 和 Pairwise Preference 机制整合到 Tree-of-Thought 框架中，用于运筹学数学建模问题的自动求解，在 StructuredOR 等数据集上以更少的推理步骤显著超越 CoT/SC/ToT 基线。

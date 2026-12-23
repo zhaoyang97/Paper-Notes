@@ -13,13 +13,17 @@ tags:
   - "真实性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/real_reading_out_transformer_activations_for_precise_localization_in_language_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/real_reading_out_transformer_activations_for_precise_localization_in_language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REAL: Reading Out Transformer Activations for Precise Localization in Language Model Steering
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=P38RYdkFLI](https://openreview.net/forum?id=P38RYdkFLI)  
 **代码**: https://github.com/liam0949/REAL_ICLR  
 **领域**: 可解释性 / 激活定位 / 推理期干预  
-**关键词**: 激活引导, 模块定位, 向量量化自编码器, 注意力头选择, 真实性
+**关键词**: 激活引导, 模块定位, 向量量化自编码器, 注意力头选择, 真实性  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/real_reading_out_transformer_activations_for_precise_localization_in_language_mo/](https://papernotes.org/ICLR2026/interpretability/real_reading_out_transformer_activations_for_precise_localization_in_language_mo/)  
 
 ## 一句话总结
 REAL 给 Transformer 的每个注意力头（或层）训练一个向量量化自编码器（VQ-AE），把高度纠缠的隐藏激活映射到一个可分离的离散码空间，再用两个自回归先验的对数似然比 + AUC 打分来判断"这个模块到底跟目标行为多相关"，从而精准选出要干预的模块并按相关度自适应调节引导强度，在真实性引导上相对 ITI 平均提升 20%（最高 81.5%）。

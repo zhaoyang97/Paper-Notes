@@ -13,13 +13,17 @@ tags:
   - "Max@R"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/improving_semantic_proximity_in_information_retrieval_through_cross-lingual_alig/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/improving_semantic_proximity_in_information_retrieval_through_cross-lingual_alig/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Semantic Proximity in Information Retrieval through Cross-Lingual Alignment
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NvKvW5k6Kk](https://openreview.net/forum?id=NvKvW5k6Kk)  
 **代码**: 待确认  
 **领域**: 信息检索 / 跨语言检索 / 多语言表示  
-**关键词**: 跨语言检索, 语义对齐, Jensen-Shannon 散度, 英语偏置, Max@R
+**关键词**: 跨语言检索, 语义对齐, Jensen-Shannon 散度, 英语偏置, Max@R  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/improving_semantic_proximity_in_information_retrieval_through_cross-lingual_alig/](https://papernotes.org/ICLR2026/information_retrieval/improving_semantic_proximity_in_information_retrieval_through_cross-lingual_alig/)  
 
 ## 一句话总结
 针对"两种语言文档共存"的真实检索场景，本文揭示主流多语言 embedding 会盲目把无关英文文档排到目标语言相关文档前面，提出新评测场景 + Max@R 指标量化这一偏置，并用 JSD 分布级对齐 + InfoNCE 检索两项损失，仅 2.8k 样本就大幅改善跨语言对齐、压平语言间性能差距，且不损害单语检索。

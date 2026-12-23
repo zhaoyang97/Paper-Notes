@@ -13,13 +13,17 @@ tags:
   - "鲁棒性理论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/pmark_towards_robust_and_distortion-free_semantic-level_watermarking_with_channe/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/pmark_towards_robust_and_distortion-free_semantic-level_watermarking_with_channe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PMark: Towards Robust and Distortion-free Semantic-level Watermarking with Channel Constraints
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.21057](https://arxiv.org/abs/2509.21057)  
 **代码**: 即将发布  
 **领域**: AI安全 / 水印  
-**关键词**: LLM水印, 语义级水印, 无失真, 多通道约束, 鲁棒性理论
+**关键词**: LLM水印, 语义级水印, 无失真, 多通道约束, 鲁棒性理论  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/pmark_towards_robust_and_distortion-free_semantic-level_watermarking_with_channe/](https://papernotes.org/ICLR2026/llm_safety/pmark_towards_robust_and_distortion-free_semantic-level_watermarking_with_channe/)  
 
 ## 一句话总结
 提出PMark，一种理论上无失真且对改写攻击鲁棒的LLM语义级水印方法：通过多通道正交pivot向量对候选句子进行级联二分过滤，结合中位数采样保证无失真，多通道增加水印证据密度提升鲁棒性。在改写攻击下TP@FP1%达95%+，比此前SWM方法提升14.8%。

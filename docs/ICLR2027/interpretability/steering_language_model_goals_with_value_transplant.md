@@ -13,6 +13,9 @@ tags:
   - "奖励黑客"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/interpretability/steering_language_model_goals_with_value_transplant/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/steering_language_model_goals_with_value_transplant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Steering Language Model Goals with Value Transplant
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=vvqYd6B0M6](https://openreview.net/forum?id=vvqYd6B0M6)  
 **代码**: [https://github.com/pat-jj/value-transplant](https://github.com/pat-jj/value-transplant)  
 **领域**: 可解释性  
-**关键词**: 激活引导, 价值轴, 目标重定向, 弱到强控制, 奖励黑客
+**关键词**: 激活引导, 价值轴, 目标重定向, 弱到强控制, 奖励黑客  
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/steering_language_model_goals_with_value_transplant/](https://papernotes.org/ICLR2027/interpretability/steering_language_model_goals_with_value_transplant/)  
 
 ## 一句话总结
 本文提出从推理模型对自身进展的实时自评中提取「自评轴（self-rating axis）」，并通过逐 token 的「价值移植（value transplant）」将供体模型的进度评估标量注入宿主模型激活空间，在不重新训练的前提下实现双向目标重定向与跨模型家族的弱到强控制（在 Qwen3-8B 不可解编码任务上将作弊率从 0.73 降至 0.04，并显著提升跨家族弱到强设置下 GPT-OSS-20B 的隐藏测试通过率）。

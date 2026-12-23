@@ -13,13 +13,17 @@ tags:
   - "流式硬件"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/depth_stereo/spidercam_low-power_snapshot_depth_from_differential_defocus/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/spidercam_low-power_snapshot_depth_from_differential_defocus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpiderCam: Low-Power Snapshot Depth from Differential Defocus
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ferreira_SpiderCam_Low-Power_Snapshot_Depth_from_Differential_Defocus_CVPR_2026_paper.html)  
 **代码**: 无（仅项目页 nubivlab.github.io/SpiderCam）  
 **领域**: 深度、法线与立体  
-**关键词**: 散焦深度, 微分散焦(DfDD), 低功耗FPGA, 快照成像, 流式硬件
+**关键词**: 散焦深度, 微分散焦(DfDD), 低功耗FPGA, 快照成像, 流式硬件  
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/spidercam_low-power_snapshot_depth_from_differential_defocus/](https://papernotes.org/CVPR2026/depth_stereo/spidercam_low-power_snapshot_depth_from_differential_defocus/)  
 
 ## 一句话总结
 SpiderCam 用一组分光棱镜 + 两枚低功耗图像传感器拍下同一场景的两张微分散焦图像，在一块小到连一对完整图像都存不下的低功耗 FPGA 上流式跑改进版微分散焦深度算法（DfDD），做出了文献中第一台总功耗低于 1 瓦（624 mW@32.5 FPS）、工作距离超过半米的被动式 3D 相机。

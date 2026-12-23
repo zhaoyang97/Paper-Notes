@@ -7,6 +7,9 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/unsupervised_learning_of_efficient_exploration_pre-training_adaptive_policies_vi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/unsupervised_learning_of_efficient_exploration_pre-training_adaptive_policies_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unsupervised Learning of Efficient Exploration: Pre-training Adaptive Policies via Self-Imposed Goals
 
 ## 论文信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: 已开源
 - **领域**: 强化学习 / 无监督预训练 / 元学习
 - **关键词**: 无监督RL, 自动课程学习, 元学习, 目标生成, 探索策略
+- **网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/unsupervised_learning_of_efficient_exploration_pre-training_adaptive_policies_vi/](https://papernotes.org/ICLR2026/reinforcement_learning/unsupervised_learning_of_efficient_exploration_pre-training_adaptive_policies_vi/)
 
 ## 一句话总结
 提出 ULEE 方法，通过对抗式目标生成和基于适应后难度的课程学习，在无监督环境中元学习出具备高效探索和快速适应能力的预训练策略。

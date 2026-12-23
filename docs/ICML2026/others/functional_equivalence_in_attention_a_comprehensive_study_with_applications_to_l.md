@@ -12,13 +12,17 @@ tags:
   - "权重匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/functional_equivalence_in_attention_a_comprehensive_study_with_applications_to_l/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/functional_equivalence_in_attention_a_comprehensive_study_with_applications_to_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Functional Equivalence in Attention: A Comprehensive Study with Applications to Linear Mode Connectivity
 
 **会议**: ICML 2026  
 **arXiv**: [2606.17830](https://arxiv.org/abs/2606.17830)  
 **代码**: 未提及  
 **领域**: 神经网络理论 / 参数对称性 / 优化几何  
-**关键词**: 函数等价、位置编码、RoPE、线性模式连通性、权重匹配
+**关键词**: 函数等价、位置编码、RoPE、线性模式连通性、权重匹配  
+**网页版**: [https://papernotes.org/ICML2026/others/functional_equivalence_in_attention_a_comprehensive_study_with_applications_to_l/](https://papernotes.org/ICML2026/others/functional_equivalence_in_attention_a_comprehensive_study_with_applications_to_l/)  
 
 ## 一句话总结
 这篇论文从理论上刻画了带位置编码的 Transformer 注意力的「函数等价」对称群——证明正弦位置编码保持原始注意力的对称结构、而 RoPE 把对称群大幅压缩从而提升表达力，并据此设计了一个适配两种位置编码的两阶段权重匹配算法，系统验证了不同设置下的线性模式连通性（LMC）。

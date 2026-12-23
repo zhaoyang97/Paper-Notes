@@ -13,13 +13,17 @@ tags:
   - "ReVa"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/unlearners_can_lie_evaluating_and_improving_honesty_in_llm_unlearning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/unlearners_can_lie_evaluating_and_improving_honesty_in_llm_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlearners Can Lie: Evaluating and Improving Honesty in LLM Unlearning
 
 **会议**: ACL2026  
 **arXiv**: [2605.08765](https://arxiv.org/abs/2605.08765)  
 **代码**: https://github.com/OPTML-Group/ReVa  
 **领域**: LLM 安全  
-**关键词**: LLM unlearning, honest unlearning, 拒答稳定性, 表示对齐, ReVa
+**关键词**: LLM unlearning, honest unlearning, 拒答稳定性, 表示对齐, ReVa  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/unlearners_can_lie_evaluating_and_improving_honesty_in_llm_unlearning/](https://papernotes.org/ACL2026/llm_safety/unlearners_can_lie_evaluating_and_improving_honesty_in_llm_unlearning/)  
 
 ## 一句话总结
 这篇论文指出现有 LLM unlearning 方法即使“忘掉了”目标知识，也常会幻觉、伪装拒答或前后不一致，于是提出 honest unlearning 评测框架和 ReVa 表示对齐方法，让模型在遗忘后更稳定地承认自己不知道。

@@ -13,13 +13,17 @@ tags:
   - "弱到强泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_alignment/model_swarms_collaborative_search_to_adapt_llm_experts_via_swarm_intelligence/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_alignment/model_swarms_collaborative_search_to_adapt_llm_experts_via_swarm_intelligence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Model Swarms: Collaborative Search to Adapt LLM Experts via Swarm Intelligence
 
 **会议**: ICML 2025  
 **arXiv**: [2410.11163](https://arxiv.org/abs/2410.11163)  
 **代码**: [BunsenFeng/model_swarm](https://github.com/BunsenFeng/model_swarm)  
 **领域**: LLM对齐/模型组合  
-**关键词**: 群体智能, 模型融合, 粒子群优化, LLM专家适配, 弱到强泛化
+**关键词**: 群体智能, 模型融合, 粒子群优化, LLM专家适配, 弱到强泛化  
+**网页版**: [https://papernotes.org/ICML2025/llm_alignment/model_swarms_collaborative_search_to_adapt_llm_experts_via_swarm_intelligence/](https://papernotes.org/ICML2025/llm_alignment/model_swarms_collaborative_search_to_adapt_llm_experts_via_swarm_intelligence/)  
 
 ## 一句话总结
 

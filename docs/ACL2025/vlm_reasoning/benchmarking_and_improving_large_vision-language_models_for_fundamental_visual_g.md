@@ -13,12 +13,16 @@ tags:
   - "结构化视觉推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/vlm_reasoning/benchmarking_and_improving_large_vision-language_models_for_fundamental_visual_g/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/vlm_reasoning/benchmarking_and_improving_large_vision-language_models_for_fundamental_visual_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking and Improving Large Vision-Language Models for Fundamental Visual Graph Understanding and Reasoning
 
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 视觉图结构理解、视觉推理、图理解基准、大型视觉语言模型、结构化视觉推理
+**关键词**: 视觉图结构理解、视觉推理、图理解基准、大型视觉语言模型、结构化视觉推理  
+**网页版**: [https://papernotes.org/ACL2025/vlm_reasoning/benchmarking_and_improving_large_vision-language_models_for_fundamental_visual_g/](https://papernotes.org/ACL2025/vlm_reasoning/benchmarking_and_improving_large_vision-language_models_for_fundamental_visual_g/)  
 
 ## 一句话总结
 本文构建了一个系统性评测基准来评估大型视觉语言模型（LVLM）在基础视觉图结构理解与推理上的能力，发现现有模型在此类任务上表现欠佳，并提出了针对性的改进方法。

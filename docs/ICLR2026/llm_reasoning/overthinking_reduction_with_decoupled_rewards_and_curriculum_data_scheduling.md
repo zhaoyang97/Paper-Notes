@@ -13,13 +13,17 @@ tags:
   - "NRP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/overthinking_reduction_with_decoupled_rewards_and_curriculum_data_scheduling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/overthinking_reduction_with_decoupled_rewards_and_curriculum_data_scheduling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Overthinking Reduction with Decoupled Rewards and Curriculum Data Scheduling
 
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2509.25827](https://arxiv.org/abs/2509.25827)  
 **代码**: [github.com/pixas/DECS](https://github.com/pixas/DECS)  
 **领域**: LLM推理  
-**关键词**: overthinking, 解耦奖励, 课程学习, RLVR, NRP
+**关键词**: overthinking, 解耦奖励, 课程学习, RLVR, NRP  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/overthinking_reduction_with_decoupled_rewards_and_curriculum_data_scheduling/](https://papernotes.org/ICLR2026/llm_reasoning/overthinking_reduction_with_decoupled_rewards_and_curriculum_data_scheduling/)  
 
 ## 一句话总结
 

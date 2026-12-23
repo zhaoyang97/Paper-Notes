@@ -13,6 +13,9 @@ tags:
   - "成本压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/model_compression/veccisc_improving_confidence-informed_self-consistency_with_reasoning_trace_clus/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/veccisc_improving_confidence-informed_self-consistency_with_reasoning_trace_clus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VecCISC: Improving Confidence-Informed Self-Consistency with Reasoning Trace Clustering and Candidate Answer Selection
 
 **会议**: ACL2026 Findings  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 模型压缩  
 **关键词**: 推理时计算, 自一致性, 置信度加权投票, 轨迹聚类, 成本压缩  
+**网页版**: [https://papernotes.org/ACL2026/model_compression/veccisc_improving_confidence-informed_self-consistency_with_reasoning_trace_clus/](https://papernotes.org/ACL2026/model_compression/veccisc_improving_confidence-informed_self-consistency_with_reasoning_trace_clus/)  
 
 ## 一句话总结
 VecCISC 在 CISC 的置信度加权自一致性之前加入“按答案分组的推理轨迹嵌入聚类”，只把每个语义簇的代表轨迹交给 critic 打分，从而在基本保持甚至略微提升准确率的同时显著减少 critic 调用和 token 成本。

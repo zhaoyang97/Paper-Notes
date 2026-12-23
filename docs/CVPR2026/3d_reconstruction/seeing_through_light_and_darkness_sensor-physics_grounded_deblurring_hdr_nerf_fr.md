@@ -13,6 +13,9 @@ tags:
   - "相机响应函数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/seeing_through_light_and_darkness_sensor-physics_grounded_deblurring_hdr_nerf_fr/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/seeing_through_light_and_darkness_sensor-physics_grounded_deblurring_hdr_nerf_fr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing through Light and Darkness: Sensor-Physics Grounded Deblurring HDR NeRF from Single-Exposure Images and Events
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/iCVTEAM/See-NeRF  
 **领域**: 重建与渲染  
 **关键词**: NeRF, 高动态范围, 去模糊新视角合成, 事件相机, 相机响应函数  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/seeing_through_light_and_darkness_sensor-physics_grounded_deblurring_hdr_nerf_fr/](https://papernotes.org/CVPR2026/3d_reconstruction/seeing_through_light_and_darkness_sensor-physics_grounded_deblurring_hdr_nerf_fr/)  
 
 ## 一句话总结
 针对"单次曝光的模糊低动态范围（LDR）图 + 事件流"重建清晰高动态范围（HDR）3D 表示时、现有方法忽视传感器输出与物理辐射之间失配的问题，本文提出 See-NeRF：用 NeRF 直接表示场景的真实 HDR 辐射，再用一个像素级 RGB CRF 模型和一个延迟感知、光度校准的事件 CRF 模型把"物理辐射→传感器测量"这一过程显式建模出来，三者联合优化，从而在极端光照下拿到 SOTA 的去模糊 HDR 新视角合成结果。

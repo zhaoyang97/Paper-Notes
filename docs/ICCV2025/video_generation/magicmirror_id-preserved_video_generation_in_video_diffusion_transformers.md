@@ -13,13 +13,17 @@ tags:
   - "两阶段训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_generation/magicmirror_id-preserved_video_generation_in_video_diffusion_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/magicmirror_id-preserved_video_generation_in_video_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MagicMirror: ID-Preserved Video Generation in Video Diffusion Transformers
 
 **会议**: ICCV 2025  
 **arXiv**: [2501.03931](https://arxiv.org/abs/2501.03931)  
 **代码**: [https://github.com/dvlab-research/MagicMirror/](https://github.com/dvlab-research/MagicMirror/)  
 **领域**: 扩散模型  
-**关键词**: 身份保持视频生成、扩散Transformer、面部特征提取、自适应归一化、两阶段训练
+**关键词**: 身份保持视频生成、扩散Transformer、面部特征提取、自适应归一化、两阶段训练  
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/magicmirror_id-preserved_video_generation_in_video_diffusion_transformers/](https://papernotes.org/ICCV2025/video_generation/magicmirror_id-preserved_video_generation_in_video_diffusion_transformers/)  
 
 ## 一句话总结
 

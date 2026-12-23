@@ -13,13 +13,17 @@ tags:
   - "跨模态对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/depth_stereo/aimdepth_asymmetric_image-event_mamba_for_monocular_depth_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/aimdepth_asymmetric_image-event_mamba_for_monocular_depth_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AIMDepth: Asymmetric Image-Event Mamba for Monocular Depth Estimation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jing_AIMDepth_Asymmetric_Image-Event_Mamba_for_Monocular_Depth_Estimation_CVPR_2026_paper.html)  
 **代码**: 无（论文未提供）  
 **领域**: 深度、法线与立体  
-**关键词**: 单目深度估计, 事件相机, 图像-事件融合, Mamba/状态空间模型, 跨模态对齐
+**关键词**: 单目深度估计, 事件相机, 图像-事件融合, Mamba/状态空间模型, 跨模态对齐  
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/aimdepth_asymmetric_image-event_mamba_for_monocular_depth_estimation/](https://papernotes.org/CVPR2026/depth_stereo/aimdepth_asymmetric_image-event_mamba_for_monocular_depth_estimation/)  
 
 ## 一句话总结
 AIMDepth 把 Mamba（状态空间模型）首次用到图像-事件融合的单目深度估计上，并在融合前先做两级模态对齐——频域的双向先验注入（SCPG）做输入级对齐、非对称特征选择编码器（AME）做特征级对齐，再用模态交互局部精化模块（ModiLocal）融合，在 MVSEC / DENSE 上以仅 8.69 GFLOPs 的开销拿到 SOTA。

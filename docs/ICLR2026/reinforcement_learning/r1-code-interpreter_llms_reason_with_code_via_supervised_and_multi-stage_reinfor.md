@@ -13,13 +13,17 @@ tags:
   - "改进潜力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/r1-code-interpreter_llms_reason_with_code_via_supervised_and_multi-stage_reinfor/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/r1-code-interpreter_llms_reason_with_code_via_supervised_and_multi-stage_reinfor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R1-Code-Interpreter: LLMs Reason with Code via Supervised and Multi-stage Reinforcement Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FNlNH0iFOx](https://openreview.net/forum?id=FNlNH0iFOx)  
 **代码**: https://github.com/yongchao98/R1-Code-Interpreter  
 **领域**: LLM推理 / 强化学习 / 工具使用  
-**关键词**: Code Interpreter, 多阶段强化学习, 课程学习, GRPO, 改进潜力
+**关键词**: Code Interpreter, 多阶段强化学习, 课程学习, GRPO, 改进潜力  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/r1-code-interpreter_llms_reason_with_code_via_supervised_and_multi-stage_reinfor/](https://papernotes.org/ICLR2026/reinforcement_learning/r1-code-interpreter_llms_reason_with_code_via_supervised_and_multi-stage_reinfor/)  
 
 ## 一句话总结
 本文用 SFT 冷启动 + 多阶段课程式 GRPO，把开源 LLM 训练成能在推理过程中自主决定何时写代码、何时纯文本推理的通用 Code Interpreter；其关键创新是用「改进潜力」而非难度来排序样本做课程学习，把横跨 144 个异构任务的 RL 平均增益从 +3.4% 拉到 +9.3%，最终 R1-CI-14B 在 37 个测试任务上把准确率从 44.1% 提到 72.4%，反超体量大得多的 GPT-4o（含官方 Code Interpreter）。

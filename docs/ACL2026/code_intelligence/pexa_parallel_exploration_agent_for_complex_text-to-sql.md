@@ -13,13 +13,17 @@ tags:
   - "Spider 2.0"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/code_intelligence/pexa_parallel_exploration_agent_for_complex_text-to-sql/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/pexa_parallel_exploration_agent_for_complex_text-to-sql/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PExA: Parallel Exploration Agent for Complex Text-to-SQL
 
 **会议**: ACL2026  
 **arXiv**: [2604.22934](https://arxiv.org/abs/2604.22934)  
 **代码**: 未公开  
 **领域**: LLM Agent / Text-to-SQL / 数据库问答  
-**关键词**: Text-to-SQL, LLM Agent, 并行探索, 软件测试, Spider 2.0
+**关键词**: Text-to-SQL, LLM Agent, 并行探索, 软件测试, Spider 2.0  
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/pexa_parallel_exploration_agent_for_complex_text-to-sql/](https://papernotes.org/ACL2026/code_intelligence/pexa_parallel_exploration_agent_for_complex_text-to-sql/)  
 
 ## 一句话总结
 PExA 把复杂 Text-to-SQL 改写成“为自然语言查询生成并执行一组语义测试用例”的并行探索问题，通过 Planner、Test Case Generator 和 SQL Proposer 三个子代理在 Spider 2.0 上提升执行准确率，并把延迟控制在与强基线相近的水平。

@@ -13,13 +13,17 @@ tags:
   - "样本效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/predictive_cvar_q-learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/predictive_cvar_q-learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Predictive CVaR Q-Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=B4SCegRJOA](https://openreview.net/forum?id=B4SCegRJOA)  
 **代码**: 无  
 **领域**: 强化学习 / 风险敏感RL  
-**关键词**: CVaR、风险敏感强化学习、Q-learning、贝尔曼方程、样本效率
+**关键词**: CVaR、风险敏感强化学习、Q-learning、贝尔曼方程、样本效率  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/predictive_cvar_q-learning/](https://papernotes.org/ICLR2026/reinforcement_learning/predictive_cvar_q-learning/)  
 
 ## 一句话总结
 本文提出 Predictive CVaR Q-learning（PCVaR-Q），通过引入一对"预测式尾部值/尾部概率函数"把原本只能在轨迹末端结算的 CVaR 目标改写成可逐步递推的贝尔曼形式，再配一个同时探索动作和风险预算的"双向探索"策略，显著提升了风险敏感 RL 的样本效率与训练稳定性，在决策树和随机网格世界上都逼近 CVaR 最优策略。

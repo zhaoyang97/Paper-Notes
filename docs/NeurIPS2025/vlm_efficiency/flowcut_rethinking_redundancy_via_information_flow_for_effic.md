@@ -13,13 +13,17 @@ tags:
   - "training-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/vlm_efficiency/flowcut_rethinking_redundancy_via_information_flow_for_effic/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_efficiency/flowcut_rethinking_redundancy_via_information_flow_for_effic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowCut: Rethinking Redundancy via Information Flow for Efficient Vision-Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.19536](https://arxiv.org/abs/2505.19536)  
 **代码**: [https://github.com/TungChintao/FlowCut](https://github.com/TungChintao/FlowCut)  
 **领域**: 模型压缩 / 多模态VLM  
-**关键词**: 视觉token剪枝, 信息流, 多标准评分, 注意力熵, training-free
+**关键词**: 视觉token剪枝, 信息流, 多标准评分, 注意力熵, training-free  
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_efficiency/flowcut_rethinking_redundancy_via_information_flow_for_effic/](https://papernotes.org/NeurIPS2025/vlm_efficiency/flowcut_rethinking_redundancy_via_information_flow_for_effic/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "分类器级联"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/constitutional_classifiers_efficient_production-grade_defenses_against_universal/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/constitutional_classifiers_efficient_production-grade_defenses_against_universal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constitutional Classifiers++: Efficient Production-Grade Defenses against Universal Jailbreaks
 
 **会议**: ICLR2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: OpenReview  
 **代码**: 无  
 **领域**: LLM安全  
-**关键词**: 通用越狱防御, Constitutional Classifiers, exchange classifier, 线性探针, 分类器级联
+**关键词**: 通用越狱防御, Constitutional Classifiers, exchange classifier, 线性探针, 分类器级联  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/constitutional_classifiers_efficient_production-grade_defenses_against_universal/](https://papernotes.org/ICLR2026/llm_safety/constitutional_classifiers_efficient_production-grade_defenses_against_universal/)  
 
 ## 一句话总结
 这篇论文把 Constitutional Classifiers 从“鲁棒但偏贵”的安全过滤器推进到生产可用版本：用上下文感知的 exchange classifier、两阶段级联和激活线性探针组合，在通用越狱红队测试中提升鲁棒性，同时把计算开销压到单一 exchange classifier 的约 $1/40$。

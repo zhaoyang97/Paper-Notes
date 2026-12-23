@@ -13,13 +13,17 @@ tags:
   - "Llama 3.2"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/memorization_dynamics_of_fill-in-the-middle_pretraining/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/memorization_dynamics_of_fill-in-the-middle_pretraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memorization Dynamics of Fill-in-the-Middle Pretraining
 
 **会议**: ICML 2026  
 **arXiv**: [2605.22981](https://arxiv.org/abs/2605.22981)  
 **代码**: https://github.com/tobiasvonarx/memorization-study-fim  
 **领域**: 可解释性 / LLM 预训练 / 记忆与隐私  
-**关键词**: Fill-in-the-Middle、verbatim memorization、预训练目标、prefix-suffix probe、Llama 3.2
+**关键词**: Fill-in-the-Middle、verbatim memorization、预训练目标、prefix-suffix probe、Llama 3.2  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/memorization_dynamics_of_fill-in-the-middle_pretraining/](https://papernotes.org/ICML2026/interpretability/memorization_dynamics_of_fill-in-the-middle_pretraining/)  
 
 ## 一句话总结
 作者用相同架构、相同数据、相同算力训练了一对 Llama 3.2 3B（一个走标准 LTR，一个走 FIM），在 Gutenberg 重复语料上系统对比两种目标的逐字记忆行为，发现 FIM 把概率质量摊到更多"部分重建"上（短跨度/重叠召回更强且随重复次数近似线性增长），而 LTR 在长跨度高置信度续写上更强；FIM 的记忆仍然强烈依赖前缀，后缀只是辅助信号。

@@ -13,13 +13,17 @@ tags:
   - "矩阵鞅集中"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/online_linear_regression_with_paid_stochastic_features/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/online_linear_regression_with_paid_stochastic_features/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Linear Regression with Paid Stochastic Features
 
 **会议**: AAAI2026  
 **arXiv**: [2511.08073](https://arxiv.org/abs/2511.08073)  
 **代码**: 无  
 **领域**: 在线学习 / 线性回归  
-**关键词**: 在线线性回归, 噪声特征, 付费特征, 遗憾界, 协方差估计, 矩阵鞅集中
+**关键词**: 在线线性回归, 噪声特征, 付费特征, 遗憾界, 协方差估计, 矩阵鞅集中  
+**网页版**: [https://papernotes.org/AAAI2026/others/online_linear_regression_with_paid_stochastic_features/](https://papernotes.org/AAAI2026/others/online_linear_regression_with_paid_stochastic_features/)  
 
 ## 一句话总结
 

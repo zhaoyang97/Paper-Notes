@@ -13,12 +13,16 @@ tags:
   - "推理时优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/vga_empowering_aerial-ground_localization_by_visual_geometry_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/vga_empowering_aerial-ground_localization_by_visual_geometry_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VGA: Empowering Aerial-Ground Localization by Visual Geometry Alignment
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_VGA_Empowering_Aerial-Ground_Localization_by_Visual_Geometry_Alignment_CVPR_2026_paper.html)  
 **领域**: 几何匹配与定位  
-**关键词**: 空地定位, 相对位姿估计, 重力先验, BEV对齐, 推理时优化
+**关键词**: 空地定位, 相对位姿估计, 重力先验, BEV对齐, 推理时优化  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/vga_empowering_aerial-ground_localization_by_visual_geometry_alignment/](https://papernotes.org/CVPR2026/localization_slam/vga_empowering_aerial-ground_localization_by_visual_geometry_alignment/)  
 
 ## 一句话总结
 VGA 针对无标定的空中无人机视角与地面视角之间的极端宽基线 6-DoF 相对位姿估计，在 MASt3R 主干上额外学习两个物理先验——从透视场推出的重力对齐先验、把两视角投到共享俯视平面后做 Procrustes 对齐的平面方位先验，再用一个推理时联合优化把两类先验当几何约束去精修位姿，在 MatrixCity / ACC-NVS1 / ULTRRA 上把 AUC@30° 较次优方法提升约 11%。

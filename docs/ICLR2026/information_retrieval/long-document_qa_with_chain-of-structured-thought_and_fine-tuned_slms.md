@@ -14,6 +14,9 @@ tags:
   - "结构化输出"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/long-document_qa_with_chain-of-structured-thought_and_fine-tuned_slms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/long-document_qa_with_chain-of-structured-thought_and_fine-tuned_slms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Long-Document QA with Chain-of-Structured-Thought and Fine-Tuned SLMs
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/HKUSTDial/LiteCoST](https://github.com/HKUSTDial/LiteCoST)  
 **领域**: 信息检索 / 长文档问答 / 结构化信息抽取  
 **关键词**: 长文档 QA, 结构化思维链 (CoST), 小语言模型, SFT, GRPO, 结构化输出  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/long-document_qa_with_chain-of-structured-thought_and_fine-tuned_slms/](https://papernotes.org/ICLR2026/information_retrieval/long-document_qa_with_chain-of-structured-thought_and_fine-tuned_slms/)  
 
 ## 一句话总结
 LiteCoST 用强 LLM 把"长文档 QA"重写成"先抽结构再答题"的可审计轨迹，再用 SFT→GRPO 双信号把这种结构优先行为蒸馏进 3B/7B 小模型，让小模型在金融/法律/科研长文档 QA 上逼平 GPT-4o，同时延迟降低 2–4 倍。

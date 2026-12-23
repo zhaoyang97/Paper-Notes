@@ -13,13 +13,17 @@ tags:
   - "吞吐量预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/a_queueing-theoretic_framework_for_stability_analysis_of_llm_inference_with_kv_c/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/a_queueing-theoretic_framework_for_stability_analysis_of_llm_inference_with_kv_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Queueing-Theoretic Framework for Stability Analysis of LLM Inference with KV Cache Memory Constraints
 
 **会议**: ICML 2026  
 **arXiv**: [2605.04595](https://arxiv.org/abs/2605.04595)  
 **代码**: 论文附录提供  
 **领域**: LLM 推理效率 / 系统  
-**关键词**: 排队论, KV 缓存, 显存约束, 稳定性条件, 吞吐量预测
+**关键词**: 排队论, KV 缓存, 显存约束, 稳定性条件, 吞吐量预测  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/a_queueing-theoretic_framework_for_stability_analysis_of_llm_inference_with_kv_c/](https://papernotes.org/ICML2026/model_compression/a_queueing-theoretic_framework_for_stability_analysis_of_llm_inference_with_kv_c/)  
 
 ## 一句话总结
 本文建立首个显式纳入 KV 缓存显存动态的 LLM 推理排队模型，给出闭形稳定性条件 $\lambda < \mu(1-\delta)$，使运维人员可直接计算所需 GPU 数；在单 GPU、8 GPU 集群与 LongBench 真实数据上验证误差均 $\leq 10\%$。

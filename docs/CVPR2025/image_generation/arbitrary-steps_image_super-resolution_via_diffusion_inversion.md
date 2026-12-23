@@ -13,13 +13,17 @@ tags:
   - "任意步采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/arbitrary-steps_image_super-resolution_via_diffusion_inversion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/arbitrary-steps_image_super-resolution_via_diffusion_inversion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Arbitrary-Steps Image Super-Resolution via Diffusion Inversion
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.09013](https://arxiv.org/abs/2412.09013)  
 **代码**: [https://github.com/zsyOAOA/InvSR](https://github.com/zsyOAOA/InvSR)  
 **领域**: 扩散模型 / 图像超分辨率  
-**关键词**: 扩散反演, 图像超分辨率, 噪声预测, 部分噪声预测, 任意步采样
+**关键词**: 扩散反演, 图像超分辨率, 噪声预测, 部分噪声预测, 任意步采样  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/arbitrary-steps_image_super-resolution_via_diffusion_inversion/](https://papernotes.org/CVPR2025/image_generation/arbitrary-steps_image_super-resolution_via_diffusion_inversion/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "语义路径追踪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/graph_learning/neuropath_neurobiology-inspired_path_tracking_and_reflection_for_semantically_co/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/neuropath_neurobiology-inspired_path_tracking_and_reflection_for_semantically_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeuroPath: Neurobiology-Inspired Path Tracking and Reflection for Semantically Coherent Retrieval
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.14096](https://arxiv.org/abs/2511.14096)  
 **代码**: [GitHub](https://github.com/KennyCaty/NeuroPath)  
 **领域**: Video Understanding / RAG  
-**关键词**: RAG, 多跳问答, 知识图谱, 位置细胞, 语义路径追踪
+**关键词**: RAG, 多跳问答, 知识图谱, 位置细胞, 语义路径追踪  
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/neuropath_neurobiology-inspired_path_tracking_and_reflection_for_semantically_co/](https://papernotes.org/NeurIPS2025/graph_learning/neuropath_neurobiology-inspired_path_tracking_and_reflection_for_semantically_co/)  
 
 ## 一句话总结
 

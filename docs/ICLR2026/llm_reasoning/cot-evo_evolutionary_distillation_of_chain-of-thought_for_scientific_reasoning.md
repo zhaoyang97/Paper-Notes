@@ -13,13 +13,17 @@ tags:
   - "数据合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/cot-evo_evolutionary_distillation_of_chain-of-thought_for_scientific_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/cot-evo_evolutionary_distillation_of_chain-of-thought_for_scientific_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoT-Evo: Evolutionary Distillation of Chain-of-Thought for Scientific Reasoning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=OMf3w00d95](https://openreview.net/forum?id=OMf3w00d95)  
 **代码**: https://github.com/weiji-Feng/MAD-Eval  
 **领域**: LLM推理  
-**关键词**: 思维链蒸馏, 科学推理, 进化算法, 新颖性搜索, 数据合成
+**关键词**: 思维链蒸馏, 科学推理, 进化算法, 新颖性搜索, 数据合成  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/cot-evo_evolutionary_distillation_of_chain-of-thought_for_scientific_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/cot-evo_evolutionary_distillation_of_chain-of-thought_for_scientific_reasoning/)  
 
 ## 一句话总结
 CoT-Evo 把"多教师思维链蒸馏"重写成一套遗传算法：先用多个 LLM thinker 加检索知识造出一池子推理轨迹，再用"答案对不对 + 长度合不合适 + 知识用得对不对"的适应度函数打分，靠新颖性驱动选择挑出多样且优质的父代，最后用反思式重组和变异把它们融合改写成一条高质量链，用进化出的数据集微调 7-8B 小模型，在化学/生物两个科学推理 benchmark 上拿到 SOTA。

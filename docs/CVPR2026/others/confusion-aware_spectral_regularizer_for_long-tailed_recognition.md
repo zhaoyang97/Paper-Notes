@@ -12,6 +12,9 @@ tags:
   - "可微正则项"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/confusion-aware_spectral_regularizer_for_long-tailed_recognition/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/confusion-aware_spectral_regularizer_for_long-tailed_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Confusion-Aware Spectral Regularizer for Long-Tailed Recognition
 
 **会议**: CVPR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: https://github.com/misswayguy/CAR  
 **领域**: 长尾识别  
 **关键词**: 长尾识别, 最差类泛化, 混淆矩阵谱范数, PAC-Bayes 上界, 可微正则项  
+**网页版**: [https://papernotes.org/CVPR2026/others/confusion-aware_spectral_regularizer_for_long-tailed_recognition/](https://papernotes.org/CVPR2026/others/confusion-aware_spectral_regularizer_for_long-tailed_recognition/)  
 
 ## 一句话总结
 本文先证明长尾场景下「最差类误差」可被频率加权混淆矩阵的谱范数紧致地上界控制，进而提出一个直接最小化该谱范数的正则项 CAR（配可微混淆矩阵替代式 + EMA 估计器），在 ImageNet-LT / CIFAR100-LT / iNaturalist 等基准上把最差类准确率提升 6%~10%、整体准确率超过此前 SOTA 2.4%~4.8%。

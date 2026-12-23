@@ -14,6 +14,9 @@ tags:
   - "难题学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/learning_what_reinforcement_learning_cant_interleaved_online_fine-tuning_for_har/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/learning_what_reinforcement_learning_cant_interleaved_online_fine-tuning_for_har/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning What Reinforcement Learning Can't: Interleaved Online Fine-Tuning for Hardest Questions
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 已开源（论文 abstract 提供链接）  
 **领域**: LLM 推理 / 后训练（RL + SFT）  
 **关键词**: RLVR, GRPO, 监督微调, 在线微调, 数学推理, 难题学习  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/learning_what_reinforcement_learning_cant_interleaved_online_fine-tuning_for_har/](https://papernotes.org/ICLR2026/llm_reasoning/learning_what_reinforcement_learning_cant_interleaved_online_fine-tuning_for_har/)  
 
 ## 一句话总结
 通过分析 RL 与 SFT 在不同难度题目上的训练动态，发现 RL 只擅长把"已会的题做对"而学不会"超纲题"，于是提出 ReLIFT——在 RL 主训练中动态识别模型答全错的最难题、在线收集高质量 CoT 解答并穿插少量 SFT 步，用更少的演示数据和训练时间在六个推理基准上平均超越纯 RL/纯 SFT 及各种混合方法 +6.7 分。

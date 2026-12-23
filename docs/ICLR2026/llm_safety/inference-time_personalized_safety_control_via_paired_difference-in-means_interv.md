@@ -13,6 +13,9 @@ tags:
   - "训练无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/inference-time_personalized_safety_control_via_paired_difference-in-means_interv/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/inference-time_personalized_safety_control_via_paired_difference-in-means_interv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inference-Time Personalized Safety Control via Paired Difference-in-Means Intervention
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 安全 / 激活引导 / 个性化对齐  
 **关键词**: 个性化安全, 激活干预, difference-in-means, 推理时引导, 训练无关  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/inference-time_personalized_safety_control_via_paired_difference-in-means_interv/](https://papernotes.org/ICLR2026/llm_safety/inference-time_personalized_safety_control_via_paired_difference-in-means_interv/)  
 
 ## 一句话总结
 提出一种训练无关、推理时的激活干预方法 PCMS（Paired Contrast Mean Shift），用**话题配对**的均值差向量估计"有害方向"并从激活中减去它，在几乎不损失有用性的前提下按用户个性化偏好抑制特定类型（暴力/政治/性/心理健康）的内容。

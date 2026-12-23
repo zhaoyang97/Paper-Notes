@@ -12,13 +12,17 @@ tags:
   - "插值一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/one-shot_exemplars_for_class_grounding_in_self-supervised_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/one-shot_exemplars_for_class_grounding_in_self-supervised_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One-Shot Exemplars for Class Grounding in Self-Supervised Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Anv4gdNFaL](https://openreview.net/forum?id=Anv4gdNFaL)  
 **代码**: 无  
 **领域**: 自监督 / 表示学习  
-**关键词**: 自监督学习, 类别接地, 单样例标注, 原型学习, 插值一致性
+**关键词**: 自监督学习, 类别接地, 单样例标注, 原型学习, 插值一致性  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/one-shot_exemplars_for_class_grounding_in_self-supervised_learning/](https://papernotes.org/ICLR2026/self_supervised/one-shot_exemplars_for_class_grounding_in_self-supervised_learning/)  
 
 ## 一句话总结
 本文提出 OSESSL（One-Shot Exemplar SSL）设定——每个类只给一张标注图，用这极稀疏的监督把自监督学到的特征"接地"到真实类别空间；方法用标注样例 + 判别近邻构建类原型来对齐未标注数据，并用插值一致性平滑决策边界，在 CIFAR-100 / ImageNet-100 上 k-NN 准确率比 SOTA 高约 3% / 6%。

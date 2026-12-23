@@ -13,13 +13,17 @@ tags:
   - "内部计数器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/understanding_counting_mechanisms_in_large_language_and_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/understanding_counting_mechanisms_in_large_language_and_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Counting Mechanisms in Large Language and Vision-Language Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.17699](https://arxiv.org/abs/2511.17699)  
 **代码**: https://github.com/sharif-ml-lab/counting-mechanisms (有)  
 **领域**: 机制可解释性 / 多模态VLM  
-**关键词**: 机制可解释性、计数、激活补丁、因果中介分析、内部计数器
+**关键词**: 机制可解释性、计数、激活补丁、因果中介分析、内部计数器  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/understanding_counting_mechanisms_in_large_language_and_vision-language_models/](https://papernotes.org/CVPR2026/multimodal_vlm/understanding_counting_mechanisms_in_large_language_and_vision-language_models/)  
 
 ## 一句话总结
 作者用一套受控的"重复物体计数"实验 + 自研的因果探针工具 CountScope，逐层逐 token 地剖开 LLM 和 LVLM 是怎么数数的，发现计数不是一次性求和，而是一个随层数逐步涌现、靠"内部计数器"逐项更新、并严重依赖分隔符等结构捷径的分层过程。

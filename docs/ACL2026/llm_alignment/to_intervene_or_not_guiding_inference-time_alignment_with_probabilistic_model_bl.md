@@ -13,13 +13,17 @@ tags:
   - "引导模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_alignment/to_intervene_or_not_guiding_inference-time_alignment_with_probabilistic_model_bl/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/to_intervene_or_not_guiding_inference-time_alignment_with_probabilistic_model_bl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # To Intervene or Not: Guiding Inference-time Alignment with Probabilistic Model Blending
 
 **会议**: ACL 2026  
 **arXiv**: [2606.11201](https://arxiv.org/abs/2606.11201)  
 **代码**: https://github.com/DecayingSeart/BlendIn  
 **领域**: 对齐RLHF / 推理时对齐 / 解码策略  
-**关键词**: 推理时对齐、分布混合、质量盲区、干预悖论、引导模型
+**关键词**: 推理时对齐、分布混合、质量盲区、干预悖论、引导模型  
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/to_intervene_or_not_guiding_inference-time_alignment_with_probabilistic_model_bl/](https://papernotes.org/ACL2026/llm_alignment/to_intervene_or_not_guiding_inference-time_alignment_with_probabilistic_model_bl/)  
 
 ## 一句话总结
 针对推理时对齐里"用对齐模型逐 token 引导未对齐基座"时存在的质量盲区——现有方法一律二元接受/拒绝引导、无法分辨好坏建议，导致越干预性能越差的"干预悖论"——BlendIn 改用质量感知的概率分布混合：在基座不确定的位置按两模型置信度自适应加权融合二者的分布再贪心选 token，从而保留有益引导、压低不可靠引导，在最难的高干预模型对上取得最高 50% 的一致提升。

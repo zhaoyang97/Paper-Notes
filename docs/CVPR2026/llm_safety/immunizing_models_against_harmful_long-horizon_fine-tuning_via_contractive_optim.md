@@ -13,13 +13,17 @@ tags:
   - "无Hessian"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/immunizing_models_against_harmful_long-horizon_fine-tuning_via_contractive_optim/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/immunizing_models_against_harmful_long-horizon_fine-tuning_via_contractive_optim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Immunizing Models Against Harmful Long-Horizon Fine-Tuning via Contractive Optimization Dynamics
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sarker_Immunizing_Models_Against_Harmful_Long-Horizon_Fine-Tuning_via_Contractive_Optimization_Dynamics_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 模型免疫, 有害微调, 收缩动力学, 双层优化, 无Hessian
+**关键词**: 模型免疫, 有害微调, 收缩动力学, 双层优化, 无Hessian  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/immunizing_models_against_harmful_long-horizon_fine-tuning_via_contractive_optim/](https://papernotes.org/CVPR2026/llm_safety/immunizing_models_against_harmful_long-horizon_fine-tuning_via_contractive_optim/)  
 
 ## 一句话总结
 本文提出 CLAMP，一种针对"长时程有害微调"的模型免疫方法：它不只塑造初始权重的几何，而是把攻击者的整条优化轨迹"收缩"住——让每一步更新都比上一步更小，从而给出一个攻击者从第 0 步到无穷步可获收益的闭式上界，在分类、生成、自回归三类模型上都能在数千步微调后仍守住防线，同时几乎不损害良性微调能力。

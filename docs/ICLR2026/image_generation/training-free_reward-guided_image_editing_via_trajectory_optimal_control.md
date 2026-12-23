@@ -13,13 +13,17 @@ tags:
   - "Pontryagin's Maximum Principle"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/training-free_reward-guided_image_editing_via_trajectory_optimal_control/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/training-free_reward-guided_image_editing_via_trajectory_optimal_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training-Free Reward-Guided Image Editing via Trajectory Optimal Control
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.25845](https://arxiv.org/abs/2509.25845)  
 **代码**: 无  
 **领域**: 扩散模型 / 图像编辑  
-**关键词**: Optimal Control, Reward-Guided, training-free, Adjoint State, Pontryagin's Maximum Principle
+**关键词**: Optimal Control, Reward-Guided, training-free, Adjoint State, Pontryagin's Maximum Principle  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/training-free_reward-guided_image_editing_via_trajectory_optimal_control/](https://papernotes.org/ICLR2026/image_generation/training-free_reward-guided_image_editing_via_trajectory_optimal_control/)  
 
 ## 一句话总结
 将 reward-guided 图像编辑重新建模为轨迹最优控制问题，将扩散/Flow模型的反向过程视为可控轨迹，通过基于 Pontryagin 最大值原理（PMP）的伴随状态迭代优化整条轨迹，在无需训练的情况下实现有效的奖励引导编辑且不发生 reward hacking。

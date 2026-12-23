@@ -13,6 +13,9 @@ tags:
   - "pinball损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/colorful_pinball_density-weighted_quantile_regression_for_conditional_guarantee_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/colorful_pinball_density-weighted_quantile_regression_for_conditional_guarantee_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Colorful Pinball: Density-Weighted Quantile Regression for Conditional Guarantee of Conformal Prediction
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Colorful-Pinball/CPCP  
 **领域**: 优化  
 **关键词**: conformal prediction, 条件覆盖, 分位数回归, 密度加权, pinball损失  
+**网页版**: [https://papernotes.org/ICML2026/optimization/colorful_pinball_density-weighted_quantile_regression_for_conditional_guarantee_/](https://papernotes.org/ICML2026/optimization/colorful_pinball_density-weighted_quantile_regression_for_conditional_guarantee_/)  
 
 ## 一句话总结
 

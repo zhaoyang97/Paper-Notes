@@ -12,13 +12,17 @@ tags:
   - "双螺旋编码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/helix_hybrid_encoding_with_learnable_identity_and_cross-dimensional_synthesis_fo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/helix_hybrid_encoding_with_learnable_identity_and_cross-dimensional_synthesis_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HELIX: Hybrid Encoding with Learnable Identity and Cross-dimensional Synthesis for Time Series Imputation
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.02278](https://arxiv.org/abs/2605.02278)  
 **代码**: https://github.com/milaogou/HELIX (已集成进 PyPOTS)  
 **领域**: 时间序列 / 缺失值插补 / Transformer  
-**关键词**: 特征身份嵌入, 时间序列插补, 时空 Transformer, 双螺旋编码
+**关键词**: 特征身份嵌入, 时间序列插补, 时空 Transformer, 双螺旋编码  
+**网页版**: [https://papernotes.org/ICML2026/time_series/helix_hybrid_encoding_with_learnable_identity_and_cross-dimensional_synthesis_fo/](https://papernotes.org/ICML2026/time_series/helix_hybrid_encoding_with_learnable_identity_and_cross-dimensional_synthesis_fo/)  
 
 ## 一句话总结
 给每个特征学一个"身份嵌入"作为持久语义锚点，配合时间-特征双螺旋注意力，在 5 个公开多变量时序数据集 21 个缺失场景上全部拿下第一，比次优的 ImputeFormer 在 ETT-h1 等数据集上多 25% 以上的 MAE 降幅。

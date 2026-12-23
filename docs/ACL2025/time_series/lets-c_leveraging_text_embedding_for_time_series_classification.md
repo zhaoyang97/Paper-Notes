@@ -13,13 +13,17 @@ tags:
   - "CNN-MLP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/time_series/lets-c_leveraging_text_embedding_for_time_series_classification/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/time_series/lets-c_leveraging_text_embedding_for_time_series_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LETS-C: Leveraging Text Embedding for Time Series Classification
 
 **会议**: ACL 2025  
 **arXiv**: [2407.06533](https://arxiv.org/abs/2407.06533)  
 **代码**: 无（使用 OpenAI API）  
 **领域**: 时间序列  
-**关键词**: time series classification, text embedding, cross-modal transfer, lightweight model, CNN-MLP
+**关键词**: time series classification, text embedding, cross-modal transfer, lightweight model, CNN-MLP  
+**网页版**: [https://papernotes.org/ACL2025/time_series/lets-c_leveraging_text_embedding_for_time_series_classification/](https://papernotes.org/ACL2025/time_series/lets-c_leveraging_text_embedding_for_time_series_classification/)  
 
 ## 一句话总结
 提出 LETS-C——将时间序列数字化为文本字符串后用 text embedding 模型编码，与原始时间序列元素级相加融合后送入轻量 CNN+MLP 分类头，在 UEA 10 个多变量时间序列数据集上以仅 14.5% 的可训练参数量超越 OneFitsAll（GPT-2 微调）等 27 个 baseline 达到 SOTA。

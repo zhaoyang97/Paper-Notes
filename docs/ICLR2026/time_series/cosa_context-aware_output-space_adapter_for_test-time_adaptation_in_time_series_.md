@@ -13,13 +13,17 @@ tags:
   - "自适应学习率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/cosa_context-aware_output-space_adapter_for_test-time_adaptation_in_time_series_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/cosa_context-aware_output-space_adapter_for_test-time_adaptation_in_time_series_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COSA: Context-aware Output-Space Adapter for Test-Time Adaptation in Time Series Forecasting
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=L7Z5wBMPrW](https://openreview.net/forum?id=L7Z5wBMPrW)  
 **代码**: https://github.com/bigbases/COSA_ICLR2026  
 **领域**: 时序预测 / 测试时适应 / 分布漂移  
-**关键词**: 测试时适应、时序预测、输出空间残差、门控、自适应学习率
+**关键词**: 测试时适应、时序预测、输出空间残差、门控、自适应学习率  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/cosa_context-aware_output-space_adapter_for_test-time_adaptation_in_time_series_/](https://papernotes.org/ICLR2026/time_series/cosa_context-aware_output-space_adapter_for_test-time_adaptation_in_time_series_/)  
 
 ## 一句话总结
 COSA 给冻结的时序预测模型挂一个**只在输出端工作**的轻量线性适配器：用「基模型预测 + 近期真值统计量」算一个残差，再用门控约束校正幅度，部署时只在延迟到来的真值上更新这几个参数，比现有「输入+输出」双适配器方案简单得多，却在 6 个数据集上把 MSE 相对无 TTA 基线降了 13.91～17.03%、相对 SOTA TTA 降了 10.48～13.05%，且推理快 88～90%。

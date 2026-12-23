@@ -13,6 +13,9 @@ tags:
   - "风格化视频"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/frame_guidance_training-free_guidance_for_frame-level_control_in_video_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/frame_guidance_training-free_guidance_for_frame-level_control_in_video_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frame Guidance: Training-Free Guidance for Frame-Level Control in Video Diffusion Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://frame-guidance-video.github.io/](https://frame-guidance-video.github.io/)  
 **领域**: 扩散模型 / 视频生成  
 **关键词**: 无训练引导, 视频扩散模型, 帧级控制, 关键帧生成, 风格化视频  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/frame_guidance_training-free_guidance_for_frame-level_control_in_video_diffusion/](https://papernotes.org/ICLR2026/video_generation/frame_guidance_training-free_guidance_for_frame-level_control_in_video_diffusion/)  
 
 ## 一句话总结
 

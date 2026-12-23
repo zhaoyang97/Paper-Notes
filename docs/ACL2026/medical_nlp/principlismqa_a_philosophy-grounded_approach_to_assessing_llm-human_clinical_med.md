@@ -13,13 +13,17 @@ tags:
   - "基准评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/medical_nlp/principlismqa_a_philosophy-grounded_approach_to_assessing_llm-human_clinical_med/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/principlismqa_a_philosophy-grounded_approach_to_assessing_llm-human_clinical_med/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PrinciplismQA: A Philosophy-Grounded Approach to Assessing LLM-Human Clinical Medical Ethics Alignment
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2508.05132](https://arxiv.org/abs/2508.05132)  
 **代码**: 无  
 **领域**: 医学NLP  
-**关键词**: 医学伦理, Principlism原则主义, 临床决策对齐, LLM伦理推理, 基准评估
+**关键词**: 医学伦理, Principlism原则主义, 临床决策对齐, LLM伦理推理, 基准评估  
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/principlismqa_a_philosophy-grounded_approach_to_assessing_llm-human_clinical_med/](https://papernotes.org/ACL2026/medical_nlp/principlismqa_a_philosophy-grounded_approach_to_assessing_llm-human_clinical_med/)  
 
 ## 一句话总结
 

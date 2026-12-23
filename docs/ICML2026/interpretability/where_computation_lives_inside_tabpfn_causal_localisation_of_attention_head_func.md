@@ -13,13 +13,17 @@ tags:
   - "上下文学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/where_computation_lives_inside_tabpfn_causal_localisation_of_attention_head_func/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/where_computation_lives_inside_tabpfn_causal_localisation_of_attention_head_func/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Where Computation Lives Inside TabPFN: Causal Localisation of Attention Head Function
 
 **会议**: ICML 2026  
 **arXiv**: [2606.12917](https://arxiv.org/abs/2606.12917)  
 **代码**: 待确认  
 **领域**: 机制可解释性 / 表格基础模型  
-**关键词**: TabPFN, 激活补丁, 注意力头消融, 注意力熵, 上下文学习
+**关键词**: TabPFN, 激活补丁, 注意力头消融, 注意力熵, 上下文学习  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/where_computation_lives_inside_tabpfn_causal_localisation_of_attention_head_func/](https://papernotes.org/ICML2026/interpretability/where_computation_lives_inside_tabpfn_causal_localisation_of_attention_head_func/)  
 
 ## 一句话总结
 本文用激活补丁、消融和注意力熵，第一次对表格基础模型 TabPFN-2.5 做因果级机制分析，发现它三个特征注意力头中有一个头（Head 2）的因果必要性在峰值层比其余头大 2–5×，且峰值层会随任务复杂度迁移，而另两个头则呈对称的晚层模式；同时对比激活转向无法跨样本迁移，揭示纯上下文学习架构里"没有可注入的稳定任务方向"。

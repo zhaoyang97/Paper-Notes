@@ -13,13 +13,17 @@ tags:
   - "时变引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/stage-wise_dynamics_of_classifier-free_guidance_in_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/stage-wise_dynamics_of_classifier-free_guidance_in_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stage-wise Dynamics of Classifier-Free Guidance in Diffusion Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fP0s1TEow3](https://openreview.net/forum?id=fP0s1TEow3)  
 **代码**: https://github.com/sqt24/tvcfg  
 **领域**: 扩散模型  
-**关键词**: Classifier-Free Guidance, 扩散模型采样, 多样性塌缩, 高斯混合, 时变引导
+**关键词**: Classifier-Free Guidance, 扩散模型采样, 多样性塌缩, 高斯混合, 时变引导  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/stage-wise_dynamics_of_classifier-free_guidance_in_diffusion_models/](https://papernotes.org/ICLR2026/image_generation/stage-wise_dynamics_of_classifier-free_guidance_in_diffusion_models/)  
 
 ## 一句话总结
 本文在**多模态（高斯混合）条件分布**假设下，第一次把 Classifier-Free Guidance（CFG）的采样过程拆成"方向偏移 → 模态分离 → 模内收缩"三个阶段，用三条定理分别刻画 CFG 在每个阶段对轨迹的作用，统一解释了"引导越强、对齐越好但多样性越差"这一长期经验现象，并顺手给出一个低-高-低的时变引导日程同时提升质量与多样性。

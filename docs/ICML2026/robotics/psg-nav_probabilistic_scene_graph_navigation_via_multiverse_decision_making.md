@@ -13,13 +13,17 @@ tags:
   - "终身适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/psg-nav_probabilistic_scene_graph_navigation_via_multiverse_decision_making/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/psg-nav_probabilistic_scene_graph_navigation_via_multiverse_decision_making/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PSG-Nav: Probabilistic Scene Graph Navigation via Multiverse Decision Making
 
 **会议**: ICML 2026  
 **arXiv**: [2606.01313](https://arxiv.org/abs/2606.01313)  
 **代码**: https://psg-nav.github.io/  
 **领域**: 机器人 / 具身智能 / 开放词汇导航 / 不确定性建模  
-**关键词**: ObjectNav, 概率场景图, 多元宇宙采样, 证据校准, 终身适应
+**关键词**: ObjectNav, 概率场景图, 多元宇宙采样, 证据校准, 终身适应  
+**网页版**: [https://papernotes.org/ICML2026/robotics/psg-nav_probabilistic_scene_graph_navigation_via_multiverse_decision_making/](https://papernotes.org/ICML2026/robotics/psg-nav_probabilistic_scene_graph_navigation_via_multiverse_decision_making/)  
 
 ## 一句话总结
 本文提出 PSG-Nav，用"保留完整类别分布的 3D 概率场景图 + 从联合分布采样多个一致世界做决策 + 用成功/失败记忆库做证据校准"三件套替代传统确定性场景图导航，在 HM3D / MP3D / HSSD 三大 ObjectNav 基准上分别达到 66.1% / 44.8% / 67.9% SR，是新的 SOTA。

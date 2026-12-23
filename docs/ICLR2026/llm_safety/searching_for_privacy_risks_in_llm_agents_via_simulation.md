@@ -13,13 +13,17 @@ tags:
   - "多轮对话攻击"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/searching_for_privacy_risks_in_llm_agents_via_simulation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/searching_for_privacy_risks_in_llm_agents_via_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Searching for Privacy Risks in LLM Agents via Simulation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nz4ZqbrBEi](https://openreview.net/forum?id=nz4ZqbrBEi)  
 **代码**: https://github.com/SALT-NLP/search_privacy_risk  
 **领域**: AI安全 / LLM Agent / 隐私  
-**关键词**: 智能体隐私、攻防协同进化、搜索框架、情境完整性、多轮对话攻击
+**关键词**: 智能体隐私、攻防协同进化、搜索框架、情境完整性、多轮对话攻击  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/searching_for_privacy_risks_in_llm_agents_via_simulation/](https://papernotes.org/ICLR2026/llm_safety/searching_for_privacy_risks_in_llm_agents_via_simulation/)  
 
 ## 一句话总结
 把"智能体隐私攻击/防御策略"本身当成可搜索的优化对象，在三智能体仿真里用 LLM 作优化器反复反思轨迹、交替进化攻击与防御指令，自动挖出"伪造同意 / 多轮假冒"等人想不到的攻击，并逼出"身份核验状态机"这类强防御，且这些策略能跨模型、跨场景迁移。

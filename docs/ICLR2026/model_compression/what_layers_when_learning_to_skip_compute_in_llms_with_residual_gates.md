@@ -13,12 +13,16 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/what_layers_when_learning_to_skip_compute_in_llms_with_residual_gates/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/what_layers_when_learning_to_skip_compute_in_llms_with_residual_gates/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Layers When: Learning to Skip Compute in LLMs with Residual Gates
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.13876](https://arxiv.org/abs/2510.13876)  
 **领域**: 模型压缩  
-**关键词**: 残差门控, token级层跳过, 自适应深度, GateSkip, 推理加速
+**关键词**: 残差门控, token级层跳过, 自适应深度, GateSkip, 推理加速  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/what_layers_when_learning_to_skip_compute_in_llms_with_residual_gates/](https://papernotes.org/ICLR2026/model_compression/what_layers_when_learning_to_skip_compute_in_llms_with_residual_gates/)  
 
 ## 一句话总结
 

@@ -14,6 +14,9 @@ tags:
   - "动作量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/chain_of_world_world_model_thinking_in_latent_motion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/chain_of_world_world_model_thinking_in_latent_motion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chain of World: World Model Thinking in Latent Motion (CoWVLA)
 
 **会议**: CVPR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://fx-hit.github.io/cowvla-io](https://fx-hit.github.io/cowvla-io)  
 **领域**: 机器人操作 / 视觉-语言-动作模型 / 世界模型  
 **关键词**: [VLA, 世界模型, 隐运动建模, 视频VAE, 关键帧预测, 动作量化]  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/chain_of_world_world_model_thinking_in_latent_motion/](https://papernotes.org/CVPR2026/robotics/chain_of_world_world_model_thinking_in_latent_motion/)  
 
 ## 一句话总结
 提出CoWVLA，统一世界模型VLA和隐动作VLA的优势：通过Latent Motion Extractor将视频分解为结构隐变量和运动隐变量，VLA在隐运动空间做世界模型预测而非重建冗余像素，配合Co-Fine-tuning交替生成关键帧和动作token，LIBERO-LONG达95.2%超越π₀(85.2%)，SimplerEnv-WidowX avg 0.560超π₀(0.425)。

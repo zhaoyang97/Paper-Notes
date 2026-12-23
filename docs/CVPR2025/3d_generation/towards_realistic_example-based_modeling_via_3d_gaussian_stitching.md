@@ -13,13 +13,17 @@ tags:
   - "采样式克隆"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_generation/towards_realistic_example-based_modeling_via_3d_gaussian_stitching/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/towards_realistic_example-based_modeling_via_3d_gaussian_stitching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Realistic Example-Based Modeling via 3D Gaussian Stitching
 
 **会议**: CVPR 2025  
 **arXiv**: [2408.15708](https://arxiv.org/abs/2408.15708)  
 **代码**: 无  
 **领域**: 3D生成与编辑  
-**关键词**: 3D高斯拼接, 示例建模, 外观融合, 交互式编辑, 采样式克隆
+**关键词**: 3D高斯拼接, 示例建模, 外观融合, 交互式编辑, 采样式克隆  
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/towards_realistic_example-based_modeling_via_3d_gaussian_stitching/](https://papernotes.org/CVPR2025/3d_generation/towards_realistic_example-based_modeling_via_3d_gaussian_stitching/)  
 
 ## 一句话总结
 

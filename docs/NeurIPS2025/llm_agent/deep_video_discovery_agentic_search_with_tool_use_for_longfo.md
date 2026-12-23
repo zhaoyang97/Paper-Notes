@@ -14,13 +14,17 @@ tags:
   - "adaptive workflow"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_agent/deep_video_discovery_agentic_search_with_tool_use_for_longfo/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/deep_video_discovery_agentic_search_with_tool_use_for_longfo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Video Discovery: Agentic Search with Tool Use for Long-form Video Understanding
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.18079](https://arxiv.org/abs/2505.18079)  
 **代码**: [https://github.com/microsoft/DeepVideoDiscovery](https://github.com/microsoft/DeepVideoDiscovery)  
 **领域**: LLM Agent / 视频理解  
-**关键词**: video understanding, agentic search, tool use, long-form video, multi-granular database, adaptive workflow
+**关键词**: video understanding, agentic search, tool use, long-form video, multi-granular database, adaptive workflow  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/deep_video_discovery_agentic_search_with_tool_use_for_longfo/](https://papernotes.org/NeurIPS2025/llm_agent/deep_video_discovery_agentic_search_with_tool_use_for_longfo/)  
 
 ## 一句话总结
 提出 DVD（Deep Video Discovery）agent，将长视频理解建模为多步信息搜索问题：先将长视频构建为多粒度结构化数据库（全局摘要 + clip 级字幕嵌入 + 帧级像素），再提供三种搜索工具（Global Browse / Clip Search / Frame Inspect），由 reasoning LLM 通过 observe-reason-act 循环自主编排搜索轨迹，在 LVBench 达 74.2%（超先前 SOTA MR.Video 13.4 pp），加字幕 76.0%。

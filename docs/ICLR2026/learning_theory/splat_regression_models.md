@@ -13,12 +13,16 @@ tags:
   - "非参数回归"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/splat_regression_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/splat_regression_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Splat Regression Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rubeJmT1XM](https://openreview.net/forum?id=rubeJmT1XM)  
 **领域**: 学习理论 / 函数逼近  
-**关键词**: 函数逼近, 高斯泼溅, Wasserstein-Fisher-Rao 梯度流, 物理信息建模, 非参数回归
+**关键词**: 函数逼近, 高斯泼溅, Wasserstein-Fisher-Rao 梯度流, 物理信息建模, 非参数回归  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/splat_regression_models/](https://papernotes.org/ICLR2026/learning_theory/splat_regression_models/)  
 
 ## 一句话总结
 本文提出 Splat Regression Model（泼溅回归模型）——一类把输出写成「异质、各向异性 bump 函数（splat）加权混合」的函数逼近器，用 Wasserstein-Fisher-Rao 梯度流在测度空间上优化它；该框架把当下大热的 3D Gaussian Splatting 收编为一个特例，并在低维逼近、回归、物理信息拟合等任务上以远少的参数把 KAN / MLP 打出 $10\sim100$ 倍的误差差距。

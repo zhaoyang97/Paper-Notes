@@ -13,13 +13,17 @@ tags:
   - "CLAP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/audio_speech/mge-ldm_joint_latent_diffusion_for_simultaneous_music_generation_and_source_extr/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/mge-ldm_joint_latent_diffusion_for_simultaneous_music_generation_and_source_extr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MGE-LDM: Joint Latent Diffusion for Simultaneous Music Generation and Source Extraction
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.23305](https://arxiv.org/abs/2505.23305)  
 **代码**: 无（提供了音频样例页面）  
 **领域**: Image Generation / Audio Generation  
-**关键词**: 音乐生成, 源分离, 潜在扩散模型, 多轨建模, CLAP
+**关键词**: 音乐生成, 源分离, 潜在扩散模型, 多轨建模, CLAP  
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/mge-ldm_joint_latent_diffusion_for_simultaneous_music_generation_and_source_extr/](https://papernotes.org/NeurIPS2025/audio_speech/mge-ldm_joint_latent_diffusion_for_simultaneous_music_generation_and_source_extr/)  
 
 ## 一句话总结
 

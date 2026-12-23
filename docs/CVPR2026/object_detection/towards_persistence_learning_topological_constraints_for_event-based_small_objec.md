@@ -13,12 +13,16 @@ tags:
   - "稀疏卷积"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/towards_persistence_learning_topological_constraints_for_event-based_small_objec/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/towards_persistence_learning_topological_constraints_for_event-based_small_objec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Persistence: Learning Topological Constraints for Event-based Small Object Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_Towards_Persistence_Learning_Topological_Constraints_for_Event-based_Small_Object_Detection_CVPR_2026_paper.html)  
 **领域**: 目标检测 / 事件相机 / 小目标检测  
-**关键词**: 事件相机、小目标检测、持续同调、拓扑约束、稀疏卷积
+**关键词**: 事件相机、小目标检测、持续同调、拓扑约束、稀疏卷积  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/towards_persistence_learning_topological_constraints_for_event-based_small_objec/](https://papernotes.org/CVPR2026/object_detection/towards_persistence_learning_topological_constraints_for_event-based_small_objec/)  
 
 ## 一句话总结
 针对事件相机点云上小目标轨迹容易断裂的问题，本文提出 SpTopoNet，用「拓扑学习模块 + 空间一致性模块」在网络里隐式编码轨迹连通性，再用基于持续同调的 EvTopoLoss 在损失里显式约束轨迹拓扑结构，在 EV-UAV 基准上把 IoU 从 55.18% 拉到 66.62%。

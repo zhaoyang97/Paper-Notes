@@ -13,13 +13,17 @@ tags:
   - "差异增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_understanding/dpu_dynamic_prototype_updating_for_multimodal_out-of-distribution_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/dpu_dynamic_prototype_updating_for_multimodal_out-of-distribution_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DPU: Dynamic Prototype Updating for Multimodal Out-of-Distribution Detection
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.08227](https://arxiv.org/abs/2411.08227)  
 **代码**: [https://github.com/lili0415/DPU-OOD-Detection](https://github.com/lili0415/DPU-OOD-Detection)  
 **领域**: 视频理解  
-**关键词**: 多模态OOD检测, 动态原型更新, 类内变异, 对比学习, 差异增强
+**关键词**: 多模态OOD检测, 动态原型更新, 类内变异, 对比学习, 差异增强  
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/dpu_dynamic_prototype_updating_for_multimodal_out-of-distribution_detection/](https://papernotes.org/CVPR2025/video_understanding/dpu_dynamic_prototype_updating_for_multimodal_out-of-distribution_detection/)  
 
 ## 一句话总结
 

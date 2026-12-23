@@ -13,13 +13,17 @@ tags:
   - "混合精度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/model_compression/hot_hadamard-based_optimized_training/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/hot_hadamard-based_optimized_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HOT: Hadamard-based Optimized Training
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.21261](https://arxiv.org/abs/2503.21261)  
 **代码**: [https://github.com/sungonuni/HOT](https://github.com/sungonuni/HOT)  
 **领域**: 模型压缩  
-**关键词**: 训练加速、Hadamard变换、梯度量化、激活压缩、混合精度
+**关键词**: 训练加速、Hadamard变换、梯度量化、激活压缩、混合精度  
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/hot_hadamard-based_optimized_training/](https://papernotes.org/CVPR2025/model_compression/hot_hadamard-based_optimized_training/)  
 
 ## 一句话总结
 提出HOT方法，通过对反向传播中不同梯度路径（激活梯度$g_x$和权重梯度$g_m$）的差异化灵敏度分析，选择性地应用Hadamard变换+量化——$g_x$用HT+INT4加速计算、$g_m$用HLA+INT8节省激活内存，实现75%激活内存节省和2.6倍GPU加速，ViT-B在ImageNet上精度仅降0.17%。

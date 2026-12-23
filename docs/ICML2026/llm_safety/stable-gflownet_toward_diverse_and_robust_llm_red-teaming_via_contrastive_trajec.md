@@ -13,13 +13,17 @@ tags:
   - "噪声梯度剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/stable-gflownet_toward_diverse_and_robust_llm_red-teaming_via_contrastive_trajec/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/stable-gflownet_toward_diverse_and_robust_llm_red-teaming_via_contrastive_trajec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stable-GFlowNet: Toward Diverse and Robust LLM Red-Teaming via Contrastive Trajectory Balance
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.00553](https://arxiv.org/abs/2605.00553)  
 **代码**: 论文未公开链接  
 **领域**: 安全  
-**关键词**: 红队攻击, GFlowNet, Trajectory Balance, 对比目标, 噪声梯度剪枝
+**关键词**: 红队攻击, GFlowNet, Trajectory Balance, 对比目标, 噪声梯度剪枝  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/stable-gflownet_toward_diverse_and_robust_llm_red-teaming_via_contrastive_trajec/](https://papernotes.org/ICML2026/llm_safety/stable-gflownet_toward_diverse_and_robust_llm_red-teaming_via_contrastive_trajec/)  
 
 ## 一句话总结
 本文指出现有 GFlowNet 红队的两大不稳定来源——partition function $Z_\theta$ 估计带来的高方差，与 toxicity classifier 给 OOD gibberish 文本的噪声 reward 引发的 mode collapse——并用三件简单组件（pairwise 对比目标 CTB 消除 $Z$、Noisy Gradient Pruning 过滤无信息 pair、Min-K Fluency Stabilizer 卡掉 gibberish）让红队攻击在 Qwen2.5-1.5B 上独特攻击数从 17 飙到 134（约 7×），ASR 维持 92%，且跨模型/跨防御迁移性全面碾压 baseline。

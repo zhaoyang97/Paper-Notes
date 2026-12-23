@@ -13,13 +13,17 @@ tags:
   - "互补投影"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/depth_stereo/reper-360_releasing_perspective_priors_for_360circ_depth_estimation_via_self-mod/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/depth_stereo/reper-360_releasing_perspective_priors_for_360circ_depth_estimation_via_self-mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RePer-360: Releasing Perspective Priors for 360$^\circ$ Depth Estimation via Self-Modulation
 
 **会议**: ECCV2026  
 **arXiv**: [2603.05999](https://arxiv.org/abs/2603.05999)  
 **代码**: [https://github.com/munimo/RePer360](https://github.com/munimo/RePer360)  
 **领域**: 深度、法线与立体  
-**关键词**: 全景深度估计, 域自适应, 归一化调制, 深度基础模型, 互补投影
+**关键词**: 全景深度估计, 域自适应, 归一化调制, 深度基础模型, 互补投影  
+**网页版**: [https://papernotes.org/ECCV2026/depth_stereo/reper-360_releasing_perspective_priors_for_360circ_depth_estimation_via_self-mod/](https://papernotes.org/ECCV2026/depth_stereo/reper-360_releasing_perspective_priors_for_360circ_depth_estimation_via_self-mod/)  
 
 ## 一句话总结
 RePer-360 提出一种基于归一化调制的自条件框架，在不覆盖预训练透视先验的前提下，利用互补投影（CP 与 ERP）的特征作为几何对齐的引导信号来调制深度基础模型，从而以极少量全景数据（约 1%）实现 SOTA 的全景深度估计。

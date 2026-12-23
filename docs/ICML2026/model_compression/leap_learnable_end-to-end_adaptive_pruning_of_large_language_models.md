@@ -13,13 +13,17 @@ tags:
   - "LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/leap_learnable_end-to-end_adaptive_pruning_of_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/leap_learnable_end-to-end_adaptive_pruning_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LEAP: Learnable End-to-End Adaptive Pruning of Large Language Models
 
 **会议**: ICML2026  
 **arXiv**: [2605.17289](https://arxiv.org/abs/2605.17289)  
 **代码**: [github.com/Paramathic/patch/tree/leap](https://github.com/Paramathic/patch/tree/leap)  
 **领域**: 模型压缩 / LLM 剪枝  
-**关键词**: 非结构化稀疏, 可学习掩码, Gumbel-Sigmoid, 端到端剪枝, LLM
+**关键词**: 非结构化稀疏, 可学习掩码, Gumbel-Sigmoid, 端到端剪枝, LLM  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/leap_learnable_end-to-end_adaptive_pruning_of_large_language_models/](https://papernotes.org/ICML2026/model_compression/leap_learnable_end-to-end_adaptive_pruning_of_large_language_models/)  
 
 ## 一句话总结
 LEAP 把可学习掩码剪枝里"对每个分组的所有合法稀疏模式打一个 logit"的参数化（MaskLLM/PATCH）换成"对每个权重一个 Gumbel-Sigmoid 伯努利门"，绕开非结构化稀疏下组合爆炸的死结，从而第一次把端到端掩码学习搬到非结构化 LLM 剪枝上，在 0.5B–8B 五个模型、50%/60% 稀疏下平均零样本精度比最强逐层基线 ADMM 高 +2.59 分。

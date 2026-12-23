@@ -13,13 +13,17 @@ tags:
   - "保守性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/counterfactual_transport_flows_for_offline_conservative_trajectory_refinement/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/counterfactual_transport_flows_for_offline_conservative_trajectory_refinement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Counterfactual Transport Flows for Offline Conservative Trajectory Refinement
 
 **会议**: ICML2026  
 **arXiv**: [2606.09115](https://arxiv.org/abs/2606.09115)  
 **代码**: 待确认  
 **领域**: 强化学习 / 离线RL  
-**关键词**: 离线强化学习, 轨迹精炼, 条件流匹配, 反事实, 保守性
+**关键词**: 离线强化学习, 轨迹精炼, 条件流匹配, 反事实, 保守性  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/counterfactual_transport_flows_for_offline_conservative_trajectory_refinement/](https://papernotes.org/ICML2026/reinforcement_learning/counterfactual_transport_flows_for_offline_conservative_trajectory_refinement/)  
 
 ## 一句话总结
 给定一条"低回报"的候选轨迹，本文不重新生成动作，而是在潜在轨迹空间里检索附近"更优"的轨迹作为弱监督，用源条件流匹配（source-conditioned flow matching）学一个"实例专属"的精炼方向，并用一个精炼强度参数 $\alpha$ 控制改多少，从而在"保留原行为"和"提升回报"之间连续权衡。

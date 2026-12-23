@@ -13,13 +13,17 @@ tags:
   - "无训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/feat_fashion_editing_and_try-on_from_any_design/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/feat_fashion_editing_and_try-on_from_any_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FEAT: Fashion Editing and Try-On from Any Design
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kwon_FEAT_Fashion_Editing_and_Try-On_from_Any_Design_CVPR_2026_paper.html)  
 **代码**: 作者声明公开（含代码、生成结果与新数据集），具体仓库地址待确认 ⚠️  
 **领域**: 扩散模型 / 图像编辑 / 虚拟试穿  
-**关键词**: 虚拟试穿, 内容-风格解耦, 正交投影, 区域噪声融合, 无训练
+**关键词**: 虚拟试穿, 内容-风格解耦, 正交投影, 区域噪声融合, 无训练  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/feat_fashion_editing_and_try-on_from_any_design/](https://papernotes.org/CVPR2026/image_generation/feat_fashion_editing_and_try-on_from_any_design/)  
 
 ## 一句话总结
 FEAT 把"从任意图片（艺术画、自然照、抽象图）取设计灵感 + 给整套穿搭（含配饰）做虚拟试穿"两件事合在一个扩散框架里完成：用 DDI 把图片提示里的内容（形状轮廓）和风格（颜色纹理）拆开、分别注入 U-Net 不同注意力块来抑制内容泄漏，再用无训练的 OGNF 通过正交投影抹掉原有衣物、并对三类区域施加不同的噪声策略来合成新单品，在草图保真度、提示一致性和真实感上全面超过现有方法。

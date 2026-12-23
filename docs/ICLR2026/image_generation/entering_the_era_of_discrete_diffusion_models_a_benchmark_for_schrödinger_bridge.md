@@ -13,12 +13,16 @@ tags:
   - "CP 张量分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/entering_the_era_of_discrete_diffusion_models_a_benchmark_for_schrödinger_bridge/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/entering_the_era_of_discrete_diffusion_models_a_benchmark_for_schrödinger_bridge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Entering the Era of Discrete Diffusion Models: A Benchmark for Schrödinger Bridges and Entropic Optimal Transport
 
 **会议**: ICLR 2026  
 **代码**: [gregkseno/catsbench](https://github.com/gregkseno/catsbench)  
 **领域**: 离散扩散 / 最优传输  
-**关键词**: 离散薛定谔桥, 熵正则最优传输, 离散扩散模型, 基准测试, CP 张量分解
+**关键词**: 离散薛定谔桥, 熵正则最优传输, 离散扩散模型, 基准测试, CP 张量分解  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/entering_the_era_of_discrete_diffusion_models_a_benchmark_for_schrödinger_bridge/](https://papernotes.org/ICLR2026/image_generation/entering_the_era_of_discrete_diffusion_models_a_benchmark_for_schrödinger_bridge/)  
 
 ## 一句话总结
 

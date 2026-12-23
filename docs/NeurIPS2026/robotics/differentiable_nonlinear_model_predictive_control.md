@@ -13,13 +13,17 @@ tags:
   - "伴随灵敏度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/differentiable_nonlinear_model_predictive_control/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/differentiable_nonlinear_model_predictive_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentiable Nonlinear Model Predictive Control
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2505.01353](https://arxiv.org/abs/2505.01353)  
 **代码**: [https://github.com/acados/acados](https://github.com/acados/acados)  
 **领域**: 机器人 / 具身智能  
-**关键词**: 微分模型预测控制, 非线性规划, 内点法, 隐函数定理, 伴随灵敏度
+**关键词**: 微分模型预测控制, 非线性规划, 内点法, 隐函数定理, 伴随灵敏度  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/differentiable_nonlinear_model_predictive_control/](https://papernotes.org/NeurIPS2026/robotics/differentiable_nonlinear_model_predictive_control/)  
 
 ## 一句话总结
 基于隐函数定理与内点法平滑KKT条件，构建结构化非线性模型预测控制（NMPC）的前向与伴随解灵敏度计算框架，结合两求解器解耦架构并在 acados 中实现，在 CPU 上实现比现有方法超 3 倍的加速。

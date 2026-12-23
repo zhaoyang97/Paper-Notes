@@ -13,13 +13,17 @@ tags:
   - "建构主义"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_agent/cam_a_constructivist_view_of_agentic_memory_for_llm-based_reading_comprehension/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/cam_a_constructivist_view_of_agentic_memory_for_llm-based_reading_comprehension/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAM: A Constructivist View of Agentic Memory for LLM-Based Reading Comprehension
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.05520](https://arxiv.org/abs/2510.05520)  
 **代码**: [https://github.com/rui9812/CAM](https://github.com/rui9812/CAM)  
 **领域**: Agent  
-**关键词**: 智能体记忆, 长文本理解, 层次化记忆, 增量聚类, 建构主义
+**关键词**: 智能体记忆, 长文本理解, 层次化记忆, 增量聚类, 建构主义  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/cam_a_constructivist_view_of_agentic_memory_for_llm-based_reading_comprehension/](https://papernotes.org/NeurIPS2025/llm_agent/cam_a_constructivist_view_of_agentic_memory_for_llm-based_reading_comprehension/)  
 
 ## 一句话总结
 受皮亚杰建构主义理论启发，提出CAM——一种具有结构性（层次化schema）、灵活性（重叠聚类的同化）和动态性（增量适应）三大特征的智能体记忆系统，在6个长文本阅读理解任务上全面超越RAPTOR、GraphRAG等基线。

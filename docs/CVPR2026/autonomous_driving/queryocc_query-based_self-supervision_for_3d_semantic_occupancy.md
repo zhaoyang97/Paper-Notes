@@ -13,13 +13,17 @@ tags:
   - "自动驾驶感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/queryocc_query-based_self-supervision_for_3d_semantic_occupancy/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/queryocc_query-based_self-supervision_for_3d_semantic_occupancy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QueryOcc: Query-based Self-Supervision for 3D Semantic Occupancy
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lilja_QueryOcc_Query-based_Self-Supervision_for_3D_Semantic_Occupancy_CVPR_2026_paper.html)  
 **代码**: 无（仅 Project page）  
 **领域**: 自动驾驶 / 3D 语义占据 / 自监督  
-**关键词**: 3D 语义占据、自监督、4D query 监督、收缩式 BEV、自动驾驶感知
+**关键词**: 3D 语义占据、自监督、4D query 监督、收缩式 BEV、自动驾驶感知  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/queryocc_query-based_self-supervision_for_3d_semantic_occupancy/](https://papernotes.org/CVPR2026/autonomous_driving/queryocc_query-based_self-supervision_for_3d_semantic_occupancy/)  
 
 ## 一句话总结
 QueryOcc 用从相邻帧采样的独立 4D 时空 query 直接在连续 3D 空间监督几何与语义，配上一个可处理无界场景的收缩式 BEV 表示，在自监督 Occ3D-nuScenes 上把语义 RayIoU 提了 26%，同时保持 11.6 FPS 实时推理。

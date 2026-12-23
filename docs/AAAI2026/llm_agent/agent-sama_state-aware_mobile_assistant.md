@@ -13,6 +13,9 @@ tags:
   - "移动端任务自动化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_agent/agent-sama_state-aware_mobile_assistant/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/agent-sama_state-aware_mobile_assistant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agent-SAMA: State-Aware Mobile Assistant
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [Zenodo](https://doi.org/10.5281/zenodo.15430187)  
 **领域**: 其他  
 **关键词**: GUI Agent, 有限状态机, 多Agent协作, 错误恢复, 移动端任务自动化  
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/agent-sama_state-aware_mobile_assistant/](https://papernotes.org/AAAI2026/llm_agent/agent-sama_state-aware_mobile_assistant/)  
 
 ## 一句话总结
 提出Agent-SAMA，首次将有限状态机（FSM）引入移动端GUI Agent，将UI屏幕建模为状态、用户操作建模为转移，通过四个专门化Agent协作实现状态感知的任务规划、执行验证和错误恢复，在跨App基准上成功率提升最高12%、恢复率提升13.8%。

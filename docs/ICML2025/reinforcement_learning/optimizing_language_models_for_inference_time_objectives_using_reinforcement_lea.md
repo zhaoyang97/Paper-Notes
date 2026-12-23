@@ -15,6 +15,9 @@ tags:
   - "推理时目标优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/optimizing_language_models_for_inference_time_objectives_using_reinforcement_lea/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/optimizing_language_models_for_inference_time_objectives_using_reinforcement_lea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimizing Language Models for Inference Time Objectives using Reinforcement Learning
 
 **会议**: ICML2025  
@@ -23,7 +26,8 @@ tags:
 **机构**: Meta（FAIR）
 **代码**: 未开源  
 **领域**: 强化学习  
-**关键词**: inference-time compute, pass@k, majority voting, policy gradient, leave-one-out, REINFORCE, 推理时目标优化
+**关键词**: inference-time compute, pass@k, majority voting, policy gradient, leave-one-out, REINFORCE, 推理时目标优化  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/optimizing_language_models_for_inference_time_objectives_using_reinforcement_lea/](https://papernotes.org/ICML2025/reinforcement_learning/optimizing_language_models_for_inference_time_objectives_using_reinforcement_lea/)  
 
 ## 一句话总结
 

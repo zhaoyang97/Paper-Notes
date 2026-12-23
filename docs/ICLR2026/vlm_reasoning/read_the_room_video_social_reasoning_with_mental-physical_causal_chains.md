@@ -13,13 +13,17 @@ tags:
   - "社会认知基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/read_the_room_video_social_reasoning_with_mental-physical_causal_chains/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/read_the_room_video_social_reasoning_with_mental-physical_causal_chains/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Read the Room: Video Social Reasoning with Mental-Physical Causal Chains
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TJilJnZjpw](https://openreview.net/forum?id=TJilJnZjpw)  
 **代码**: https://github.com/LiXingNiu/Read-the-Room  
 **领域**: 多模态VLM / LLM推理  
-**关键词**: 视频社会推理、心理-物理因果链、心智理论、视觉语言模型评测、社会认知基准
+**关键词**: 视频社会推理、心理-物理因果链、心智理论、视觉语言模型评测、社会认知基准  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/read_the_room_video_social_reasoning_with_mental-physical_causal_chains/](https://papernotes.org/ICLR2026/vlm_reasoning/read_the_room_video_social_reasoning_with_mental-physical_causal_chains/)  
 
 ## 一句话总结
 本文提出 R3-Bench 评测基准与 R3-FDT 大规模训练集，通过「心理-物理因果链」结构系统评估 LVLM 的视频社会推理能力，揭示了当前顶尖模型与人类水平之间的巨大差距，并证明在 R3-FDT 上微调可显著提升多个基准的社会推理性能。

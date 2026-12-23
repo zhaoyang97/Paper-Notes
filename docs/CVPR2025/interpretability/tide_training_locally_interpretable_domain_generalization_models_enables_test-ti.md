@@ -13,12 +13,16 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/interpretability/tide_training_locally_interpretable_domain_generalization_models_enables_test-ti/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/interpretability/tide_training_locally_interpretable_domain_generalization_models_enables_test-ti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TIDE: Training Locally Interpretable Domain Generalization Models Enables Test-time Correction
 
 **会议**: CVPR 2025  
 **代码**: 无  
 **领域**: 域泛化  
-**关键词**: 单源域泛化, 局部可解释性, 概念对齐, 测试时矫正, 扩散模型
+**关键词**: 单源域泛化, 局部可解释性, 概念对齐, 测试时矫正, 扩散模型  
+**网页版**: [https://papernotes.org/CVPR2025/interpretability/tide_training_locally_interpretable_domain_generalization_models_enables_test-ti/](https://papernotes.org/CVPR2025/interpretability/tide_training_locally_interpretable_domain_generalization_models_enables_test-ti/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "多模态融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/audio_speech/investigating_and_enhancing_vision-audio_capability_in_omnimodal_large_language_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/investigating_and_enhancing_vision-audio_capability_in_omnimodal_large_language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Investigating and Enhancing Vision-Audio Capability in Omnimodal Large Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2503.00059](https://arxiv.org/abs/2503.00059)  
 **代码**: [https://github.com/isruihu/Self-KD](https://github.com/isruihu/Self-KD)  
 **领域**: 语音  
-**关键词**: 全模态大语言模型, 视觉-音频对齐, 自知识蒸馏, 模态间差距, 多模态融合
+**关键词**: 全模态大语言模型, 视觉-音频对齐, 自知识蒸馏, 模态间差距, 多模态融合  
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/investigating_and_enhancing_vision-audio_capability_in_omnimodal_large_language_/](https://papernotes.org/ACL2025/audio_speech/investigating_and_enhancing_vision-audio_capability_in_omnimodal_large_language_/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "检索增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/faith_factuality_alignment_through_integrating_trustworthiness_and_honestness/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/faith_factuality_alignment_through_integrating_trustworthiness_and_honestness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FAITH: Factuality Alignment through Integrating Trustworthiness and Honestness
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.10189](https://arxiv.org/abs/2604.10189)  
 **代码**: [https://github.com/xndong/FAITH](https://github.com/xndong/FAITH)  
 **领域**: 信息检索  
-**关键词**: 事实性对齐、知识状态象限、不确定性估计、PPO、检索增强
+**关键词**: 事实性对齐、知识状态象限、不确定性估计、PPO、检索增强  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/faith_factuality_alignment_through_integrating_trustworthiness_and_honestness/](https://papernotes.org/ACL2026/llm_safety/faith_factuality_alignment_through_integrating_trustworthiness_and_honestness/)  
 
 ## 一句话总结
 本文提出FAITH框架，通过将LLM的不确定性信号（一致性+语义熵）映射到自然语言描述的知识状态象限（可信度×诚实度），设计考虑不确定性的细粒度奖励函数进行PPO训练，再用RAG模块纠正潜在错误，系统性提升LLM的事实准确性。

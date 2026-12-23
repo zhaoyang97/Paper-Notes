@@ -13,13 +13,17 @@ tags:
   - "功率谱密度损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/physics/learning_to_refine_spectral-decoupled_iterative_refinement_framework_for_precipi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/physics/learning_to_refine_spectral-decoupled_iterative_refinement_framework_for_precipi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Refine: Spectral-Decoupled Iterative Refinement Framework for Precipitation Nowcasting
 
 **会议**: ICML 2026  
 **arXiv**: [2606.02661](https://arxiv.org/abs/2606.02661)  
 **代码**: https://github.com/RuntimeWarning/SDIR  
 **领域**: 科学计算 / 天气预报 / 时空预测  
-**关键词**: 降水临近预报, 频谱解耦, 迭代精化, Fourier 神经算子, 功率谱密度损失
+**关键词**: 降水临近预报, 频谱解耦, 迭代精化, Fourier 神经算子, 功率谱密度损失  
+**网页版**: [https://papernotes.org/ICML2026/physics/learning_to_refine_spectral-decoupled_iterative_refinement_framework_for_precipi/](https://papernotes.org/ICML2026/physics/learning_to_refine_spectral-decoupled_iterative_refinement_framework_for_precipi/)  
 
 ## 一句话总结
 SDIR 把雷达 0–2 小时降水临近预报重新表述为"频域解耦的迭代精化"过程：先用 SFG-Former 提取稳定的低频天气骨架，再用 FR-Refiner（含 Fourier 神经算子）按频段逐步合成高频对流细节，并用一条对齐 Kolmogorov 湍流功率律的 PCPSD 损失替代会导致过平滑的纯 MSE，在 CIKM / Shanghai / SEVIR 三个 benchmark 上同时显著超过回归类与扩散类 SOTA。

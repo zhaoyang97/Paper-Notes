@@ -13,13 +13,17 @@ tags:
   - "VLM推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/when_token_pruning_is_worse_than_random_understanding_visual_token_information_i/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/when_token_pruning_is_worse_than_random_understanding_visual_token_information_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Token Pruning is Worse than Random: Understanding Visual Token Information in VLLMs
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.07580](https://arxiv.org/abs/2512.07580)  
 **代码**: [https://github.com/YahongWang1/Information-Horizon](https://github.com/YahongWang1/Information-Horizon)  
 **领域**: 多模态VLM  
-**关键词**: token剪枝, 信息地平线, 视觉token信息量, 随机剪枝, VLM推理加速
+**关键词**: token剪枝, 信息地平线, 视觉token信息量, 随机剪枝, VLM推理加速  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/when_token_pruning_is_worse_than_random_understanding_visual_token_information_i/](https://papernotes.org/CVPR2026/vlm_efficiency/when_token_pruning_is_worse_than_random_understanding_visual_token_information_i/)  
 
 ## 一句话总结
 发现VLLM深层中现有token剪枝方法不如随机剪枝的现象，提出基于输出概率变化量化视觉token信息的方法，揭示了"信息地平线"——视觉token信息在某层均匀消散至零的临界层，其位置受任务视觉复杂度和模型能力动态影响，并证明简单集成随机剪枝能有效提升现有方法。

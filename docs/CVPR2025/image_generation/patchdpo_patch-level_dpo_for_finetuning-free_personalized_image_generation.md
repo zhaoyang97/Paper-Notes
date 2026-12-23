@@ -13,13 +13,17 @@ tags:
   - "质量估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/patchdpo_patch-level_dpo_for_finetuning-free_personalized_image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/patchdpo_patch-level_dpo_for_finetuning-free_personalized_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PatchDPO: Patch-level DPO for Finetuning-free Personalized Image Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.03177](https://arxiv.org/abs/2412.03177)  
 **代码**: [GitHub](https://github.com/hqhQAQ/PatchDPO)  
 **领域**: Image Generation  
-**关键词**: 个性化图像生成, 偏好优化, 补丁级DPO, 免微调生成, 质量估计
+**关键词**: 个性化图像生成, 偏好优化, 补丁级DPO, 免微调生成, 质量估计  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/patchdpo_patch-level_dpo_for_finetuning-free_personalized_image_generation/](https://papernotes.org/CVPR2025/image_generation/patchdpo_patch-level_dpo_for_finetuning-free_personalized_image_generation/)  
 
 ## 一句话总结
 

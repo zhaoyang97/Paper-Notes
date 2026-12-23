@@ -13,13 +13,17 @@ tags:
   - "模仿学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/momagen_generating_demonstrations_under_soft_and_hard_constraints_for_multi-step/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/momagen_generating_demonstrations_under_soft_and_hard_constraints_for_multi-step/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoMaGen: Generating Demonstrations under Soft and Hard Constraints for Multi-Step Bimanual Mobile Manipulation
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.18316](https://arxiv.org/abs/2510.18316)  
 **代码**: [项目页面](https://momagen.github.io)  
 **领域**: 强化学习  
-**关键词**: 移动操作, 双臂协调, 约束优化, 自动数据生成, 模仿学习
+**关键词**: 移动操作, 双臂协调, 约束优化, 自动数据生成, 模仿学习  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/momagen_generating_demonstrations_under_soft_and_hard_constraints_for_multi-step/](https://papernotes.org/ICLR2026/robotics/momagen_generating_demonstrations_under_soft_and_hard_constraints_for_multi-step/)  
 
 ## 一句话总结
 

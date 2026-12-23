@@ -13,13 +13,17 @@ tags:
   - "UI元素定位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/vlm_reasoning/what39s_missing_in_screen-to-action_towards_a_ui-in-the-loop_paradigm_for_multim/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/what39s_missing_in_screen-to-action_towards_a_ui-in-the-loop_paradigm_for_multim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What's Missing in Screen-to-Action? Towards a UI-in-the-Loop Paradigm for Multimodal GUI Reasoning
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.06995](https://arxiv.org/abs/2604.06995)  
 **代码**: 无  
 **领域**: 多模态VLM / LLM Agent  
-**关键词**: GUI推理, UI理解, 强化学习微调, 多模态Agent, UI元素定位
+**关键词**: GUI推理, UI理解, 强化学习微调, 多模态Agent, UI元素定位  
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/what39s_missing_in_screen-to-action_towards_a_ui-in-the-loop_paradigm_for_multim/](https://papernotes.org/ACL2026/vlm_reasoning/what39s_missing_in_screen-to-action_towards_a_ui-in-the-loop_paradigm_for_multim/)  
 
 ## 一句话总结
 

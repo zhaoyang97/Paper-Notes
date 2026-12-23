@@ -13,13 +13,17 @@ tags:
   - "姿态优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/localization_slam/gaussian_splatting_feature_fields_for_privacy-preserving_visual_localization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/gaussian_splatting_feature_fields_for_privacy-preserving_visual_localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gaussian Splatting Feature Fields for Privacy-Preserving Visual Localization
 
 **会议**: CVPR 2025  
 **arXiv**: [2507.23569](https://arxiv.org/abs/2507.23569)  
 **代码**: 无  
 **领域**: 几何匹配与定位  
-**关键词**: 视觉定位, 隐私保护, 高斯溅射特征场, 自监督学习, 姿态优化
+**关键词**: 视觉定位, 隐私保护, 高斯溅射特征场, 自监督学习, 姿态优化  
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/gaussian_splatting_feature_fields_for_privacy-preserving_visual_localization/](https://papernotes.org/CVPR2025/localization_slam/gaussian_splatting_feature_fields_for_privacy-preserving_visual_localization/)  
 
 ## 一句话总结
 提出 Gaussian Splatting Feature Fields (GSFFs)，将 3DGS 的显式几何与隐式特征场结合，通过自监督对比学习训练尺度感知的 3D 特征和 2D 编码器，并利用基于 Delaunay 图的空间聚类将特征转化为分割标签，实现了高精度的非隐私和隐私保护视觉定位。

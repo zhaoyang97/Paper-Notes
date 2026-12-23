@@ -13,13 +13,17 @@ tags:
   - "互相关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/object_detection/tensorial_template_matching_for_fast_cross-correlation_with_rotations_and_its_ap/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/object_detection/tensorial_template_matching_for_fast_cross-correlation_with_rotations_and_its_ap/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tensorial Template Matching for Fast Cross-Correlation with Rotations and Its Application for Tomography
 
 **会议**: ECCV 2024  
 **arXiv**: [2408.02398](https://arxiv.org/abs/2408.02398)  
 **代码**: 无（但算法伪代码完整）  
 **领域**: 目标检测 (模板匹配)  
-**关键词**: 模板匹配, 张量分析, 旋转不变检测, 冷冻电子断层扫描, 互相关
+**关键词**: 模板匹配, 张量分析, 旋转不变检测, 冷冻电子断层扫描, 互相关  
+**网页版**: [https://papernotes.org/ECCV2024/object_detection/tensorial_template_matching_for_fast_cross-correlation_with_rotations_and_its_ap/](https://papernotes.org/ECCV2024/object_detection/tensorial_template_matching_for_fast_cross-correlation_with_rotations_and_its_ap/)  
 
 ## 一句话总结
 

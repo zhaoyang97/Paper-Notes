@@ -13,13 +13,17 @@ tags:
   - "GPU-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/lora_fine-tuning_without_gpus_a_cpu-efficient_meta-generation_framework_for_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/lora_fine-tuning_without_gpus_a_cpu-efficient_meta-generation_framework_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoRA Fine-Tuning without GPUs: A CPU-Efficient Meta-Generation Framework for LLMs
 
 **会议**: ICML 2025  
 **arXiv**: [2507.01806](https://arxiv.org/abs/2507.01806)  
 **代码**: 无  
 **领域**: 模型压缩 / LLM效率  
-**关键词**: LoRA, CPU fine-tuning, meta-generation, LLM efficiency, GPU-free
+**关键词**: LoRA, CPU fine-tuning, meta-generation, LLM efficiency, GPU-free  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/lora_fine-tuning_without_gpus_a_cpu-efficient_meta-generation_framework_for_llms/](https://papernotes.org/ICML2025/model_compression/lora_fine-tuning_without_gpus_a_cpu-efficient_meta-generation_framework_for_llms/)  
 
 ## 一句话总结
 提出在 CPU 上高效进行 LoRA 微调的元生成框架，通过预计算和缓存策略避免 GPU 依赖，使资源受限环境下的 LLM 微调成为可能。

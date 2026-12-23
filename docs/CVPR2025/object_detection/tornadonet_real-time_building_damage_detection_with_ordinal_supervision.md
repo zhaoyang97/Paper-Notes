@@ -12,13 +12,17 @@ tags:
   - "实时推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/object_detection/tornadonet_real-time_building_damage_detection_with_ordinal_supervision/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/tornadonet_real-time_building_damage_detection_with_ordinal_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TornadoNet: Real-Time Building Damage Detection with Ordinal Supervision
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.11557](https://arxiv.org/abs/2603.11557)  
 **代码**: [https://github.com/crumeike/TornadoNet](https://github.com/crumeike/TornadoNet)  
 **领域**: 目标检测 / 灾害评估  
-**关键词**: 建筑损坏检测, 有序分类, 目标检测, 龙卷风灾害, 实时推理
+**关键词**: 建筑损坏检测, 有序分类, 目标检测, 龙卷风灾害, 实时推理  
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/tornadonet_real-time_building_damage_detection_with_ordinal_supervision/](https://papernotes.org/CVPR2025/object_detection/tornadonet_real-time_building_damage_detection_with_ordinal_supervision/)  
 
 ## 一句话总结
 TornadoNet 构建了首个针对龙卷风灾后街景建筑损坏评估的系统性 benchmark，通过对比 YOLO 系列（CNN）和 RT-DETR（Transformer）在五级损坏检测任务上的表现，并提出序数感知（ordinal-aware）监督策略，使 RT-DETR 的 mAP@0.5 提升 4.8 个百分点，证明了将损坏严重度的有序性质纳入损失函数设计的有效性。

@@ -13,13 +13,17 @@ tags:
   - "局部量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/meshmosaic_scaling_artist_mesh_generation_via_local-to-global_assembly/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/meshmosaic_scaling_artist_mesh_generation_via_local-to-global_assembly/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MeshMosaic: Scaling Artist Mesh Generation via Local-to-Global Assembly
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_MeshMosaic_Scaling_Artist_Mesh_Generation_via_Local-to-Global_Assembly_CVPR_2026_paper.html)  
 **代码**: [项目页](https://xrvitd.github.io/MeshMosaic/index.html)  
 **领域**: 3D生成与编辑  
-**关键词**: 艺术家网格生成、自回归、局部到全局、边界条件、局部量化
+**关键词**: 艺术家网格生成、自回归、局部到全局、边界条件、局部量化  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/meshmosaic_scaling_artist_mesh_generation_via_local-to-global_assembly/](https://papernotes.org/CVPR2026/3d_generation/meshmosaic_scaling_artist_mesh_generation_via_local-to-global_assembly/)  
 
 ## 一句话总结
 MeshMosaic 把"整张网格一口气自回归生成"换成"先切块、逐块生成、再无缝拼接"的局部到全局策略，靠共享边界条件 + 逐块独立量化突破了序列长度和量化分辨率两大瓶颈，用 0.5B 小模型就把艺术家网格规模从约 8K 面拉到 10 万面以上，几何保真度和用户偏好都全面超过现有 SOTA。

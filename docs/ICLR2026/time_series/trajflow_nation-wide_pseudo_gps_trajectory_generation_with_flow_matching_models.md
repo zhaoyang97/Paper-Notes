@@ -13,13 +13,17 @@ tags:
   - "OD 条件"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/trajflow_nation-wide_pseudo_gps_trajectory_generation_with_flow_matching_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/trajflow_nation-wide_pseudo_gps_trajectory_generation_with_flow_matching_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TrajFlow: Nationwide Pseudo GPS Trajectory Generation with Flow Matching Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BDOldEjwCE](https://openreview.net/forum?id=BDOldEjwCE)  
 **代码**: https://github.com/ZeroCSIS/TrajFlow  
 **领域**: 时序 / 时空数据 / 轨迹生成 / 流匹配生成模型  
-**关键词**: 伪 GPS 轨迹生成、Flow Matching、多尺度、轨迹规整、OD 条件
+**关键词**: 伪 GPS 轨迹生成、Flow Matching、多尺度、轨迹规整、OD 条件  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/trajflow_nation-wide_pseudo_gps_trajectory_generation_with_flow_matching_models/](https://papernotes.org/ICLR2026/time_series/trajflow_nation-wide_pseudo_gps_trajectory_generation_with_flow_matching_models/)  
 
 ## 一句话总结
 TrajFlow 把 Flow Matching 首次引入 GPS 轨迹生成，配合「逐条轨迹规整 + RDP 压缩 + OD 条件归一化」策略，用约 10 步 ODE 积分就在城市、都市圈、全国三种空间尺度上稳定生成伪 GPS 轨迹，在覆盖全日本数百万条真实轨迹的数据上全面超过扩散和其他深度生成基线，尤其在全国尺度优势明显。

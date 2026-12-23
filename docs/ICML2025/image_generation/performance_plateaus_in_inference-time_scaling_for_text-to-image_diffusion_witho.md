@@ -14,6 +14,9 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/performance_plateaus_in_inference-time_scaling_for_text-to-image_diffusion_witho/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/performance_plateaus_in_inference-time_scaling_for_text-to-image_diffusion_witho/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Performance Plateaus in Inference-Time Scaling for Text-to-Image Diffusion Without External Models
 
 **会议**: ICML2025  
@@ -21,7 +24,8 @@ tags:
 **作者**: Changhyun Choi, Sungha Kim, H. Jin Kim
 **代码**: [initno official](https://github.com/xiefan-guo/initno)  
 **领域**: 图像生成  
-**关键词**: inference-time scaling, text-to-image diffusion, initial noise optimization, Best-of-N, performance plateau, attention maps
+**关键词**: inference-time scaling, text-to-image diffusion, initial noise optimization, Best-of-N, performance plateau, attention maps  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/performance_plateaus_in_inference-time_scaling_for_text-to-image_diffusion_witho/](https://papernotes.org/ICML2025/image_generation/performance_plateaus_in_inference-time_scaling_for_text-to-image_diffusion_witho/)  
 
 ## 一句话总结
 

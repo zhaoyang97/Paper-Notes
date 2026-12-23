@@ -13,6 +13,9 @@ tags:
   - "神经算子"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/buckingham_pi-invariant_testtime_projection_for_robust_pde_surrogate_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/buckingham_pi-invariant_testtime_projection_for_robust_pde_surrogate_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Buckingham $\pi$-Invariant Test-Time Projection for Robust PDE Surrogate Modeling
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: AI for Science / PDE 代理模型  
 **关键词**: PDE 代理模型, Buckingham π 定理, 量纲分析, 测试时投影, OOD 泛化, 神经算子  
+**网页版**: [https://papernotes.org/ICLR2026/others/buckingham_pi-invariant_testtime_projection_for_robust_pde_surrogate_modeling/](https://papernotes.org/ICLR2026/others/buckingham_pi-invariant_testtime_projection_for_robust_pde_surrogate_modeling/)  
 
 ## 一句话总结
 利用 Buckingham π 定理把"不同单位/尺度造成的 OOD 偏移"识别为物理等价的尺度变换，提出一种**免训练、模型无关**的测试时投影：在 log 空间内沿保 π 等价类把测试样本平移到最近的训练等价类，使 FNO/U-Net 等代理模型在极端 OOD 下 MAE 最多降低约 91%。

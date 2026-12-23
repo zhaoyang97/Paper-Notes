@@ -13,13 +13,17 @@ tags:
   - "推理时对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/odesteer_a_unified_ode-based_steering_framework_for_llm_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/odesteer_a_unified_ode-based_steering_framework_for_llm_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ODESteer: A Unified ODE-Based Steering Framework for LLM Alignment
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.17560](https://arxiv.org/abs/2602.17560)  
 **代码**: [项目页面](https://odesteer.github.io)  
 **领域**: 模型压缩  
-**关键词**: 激活操纵, ODE, 障碍函数, 控制论, 推理时对齐
+**关键词**: 激活操纵, ODE, 障碍函数, 控制论, 推理时对齐  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/odesteer_a_unified_ode-based_steering_framework_for_llm_alignment/](https://papernotes.org/ICLR2026/model_compression/odesteer_a_unified_ode-based_steering_framework_for_llm_alignment/)  
 
 ## 一句话总结
 

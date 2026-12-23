@@ -13,13 +13,17 @@ tags:
   - "brain-computer interface"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/shrinking_the_teacher_an_adaptive_teaching_paradigm_for_asymmetric_eeg-vision_al/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/shrinking_the_teacher_an_adaptive_teaching_paradigm_for_asymmetric_eeg-vision_al/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Shrinking the Teacher: An Adaptive Teaching Paradigm for Asymmetric EEG-Vision Alignment
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.11422](https://arxiv.org/abs/2511.11422)  
 **代码**: [https://github.com/LukunWuXDU/ATS](https://github.com/LukunWuXDU/ATS)  
 **领域**: 其他  
-**关键词**: knowledge distillation, EEG decoding, cross-modal alignment, information bottleneck, brain-computer interface
+**关键词**: knowledge distillation, EEG decoding, cross-modal alignment, information bottleneck, brain-computer interface  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/shrinking_the_teacher_an_adaptive_teaching_paradigm_for_asymmetric_eeg-vision_al/](https://papernotes.org/AAAI2026/medical_imaging/shrinking_the_teacher_an_adaptive_teaching_paradigm_for_asymmetric_eeg-vision_al/)  
 
 ## 一句话总结
 

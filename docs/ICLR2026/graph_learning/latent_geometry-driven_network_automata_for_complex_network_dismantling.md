@@ -13,6 +13,9 @@ tags:
   - "鲁棒性工程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/latent_geometry-driven_network_automata_for_complex_network_dismantling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/latent_geometry-driven_network_automata_for_complex_network_dismantling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Geometry-Driven Network Automata for Complex Network Dismantling
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 图学习 / 复杂网络 / 网络拆解  
 **关键词**: 网络拆解, 潜在几何, 网络元胞自动机, 共同邻居, 鲁棒性工程  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/latent_geometry-driven_network_automata_for_complex_network_dismantling/](https://papernotes.org/ICLR2026/graph_learning/latent_geometry-driven_network_automata_for_complex_network_dismantling/)  
 
 ## 一句话总结
 本文提出 LGD-NA 框架，用只看局部拓扑的"网络元胞自动机规则"近似复杂网络的潜在几何距离，把节点的几何中心性当作拆解优先级，在 1475 个真实网络上超越所有现有拆解算法（除全局的 NBC 外），并可 GPU 加速、还能反过来用于加固网络鲁棒性。

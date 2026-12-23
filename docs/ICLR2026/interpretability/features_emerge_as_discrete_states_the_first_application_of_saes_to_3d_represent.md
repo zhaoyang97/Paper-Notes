@@ -14,6 +14,9 @@ tags:
   - "叠加干扰"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/features_emerge_as_discrete_states_the_first_application_of_saes_to_3d_represent/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/features_emerge_as_discrete_states_the_first_application_of_saes_to_3d_represent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Features Emerge as Discrete States: The First Application of SAEs to 3D Representations
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://feature3d.github.io/Dora-SAE/](https://feature3d.github.io/Dora-SAE/)  
 **领域**: 可解释性 / 机制可解释性 / 3D 表示  
 **关键词**: Sparse Autoencoder, 特征分解, 3D VAE, 离散状态空间, 相变, 叠加干扰  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/features_emerge_as_discrete_states_the_first_application_of_saes_to_3d_represent/](https://papernotes.org/ICLR2026/interpretability/features_emerge_as_discrete_states_the_first_application_of_saes_to_3d_represent/)  
 
 ## 一句话总结
 首次把稀疏自编码器（SAE）用到 3D 重建 VAE 的潜空间上，发现 3D 模型把连续位置编码成「离散状态 + 相变」的特征，并提出一套基于梯度动力学的框架，统一解释了位置编码偏好、ablation-loss 的 S 型曲线以及相变点的双峰分布。

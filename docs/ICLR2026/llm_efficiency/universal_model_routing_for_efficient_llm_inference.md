@@ -13,13 +13,17 @@ tags:
   - "聚类表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/universal_model_routing_for_efficient_llm_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/universal_model_routing_for_efficient_llm_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Universal Model Routing for Efficient LLM Inference
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ka82fvJ5f1](https://openreview.net/forum?id=ka82fvJ5f1)  
 **代码**: 无  
 **领域**: LLM效率  
-**关键词**: 模型路由, 动态 LLM 池, 推理成本, 零样本泛化, 聚类表示
+**关键词**: 模型路由, 动态 LLM 池, 推理成本, 零样本泛化, 聚类表示  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/universal_model_routing_for_efficient_llm_inference/](https://papernotes.org/ICLR2026/llm_efficiency/universal_model_routing_for_efficient_llm_inference/)  
 
 ## 一句话总结
 本文提出 UniRoute，把每个 LLM 编码成"在一小批代表性提示上的预测错误向量"，配合双线性打分器，让训练好的路由器**不重训**就能路由到测试时才出现的新 LLM，在 30+ 个未见模型上取得更好的成本-质量权衡。

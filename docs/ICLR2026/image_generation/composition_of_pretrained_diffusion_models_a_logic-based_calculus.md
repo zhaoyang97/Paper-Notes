@@ -13,6 +13,9 @@ tags:
   - "概念规避"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/composition_of_pretrained_diffusion_models_a_logic-based_calculus/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/composition_of_pretrained_diffusion_models_a_logic-based_calculus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Composition of Pretrained Diffusion Models: A Logic-Based Calculus
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Aalto-QuML/logic-diffusion-composition  
 **领域**: 扩散模型 / 图像生成  
 **关键词**: 扩散模型组合, 逻辑演算, Dombi 算子, Feynman-Kac 校正, 概念规避  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/composition_of_pretrained_diffusion_models_a_logic-based_calculus/](https://papernotes.org/ICLR2026/image_generation/composition_of_pretrained_diffusion_models_a_logic-based_calculus/)  
 
 ## 一句话总结
 这篇论文把预训练扩散模型的交、并、非组合从经验性的 PoE/MoE 拼接提升为一套基于模糊逻辑的 Dombi score calculus，并在 Stable Diffusion 多提示词组合、复杂 SAT 式组合和多目标分子生成中展示了更稳定的模式覆盖与采样校正。

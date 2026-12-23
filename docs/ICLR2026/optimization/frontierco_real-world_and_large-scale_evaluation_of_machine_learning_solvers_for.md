@@ -13,13 +13,17 @@ tags:
   - "LLM agent"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/frontierco_real-world_and_large-scale_evaluation_of_machine_learning_solvers_for/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/frontierco_real-world_and_large-scale_evaluation_of_machine_learning_solvers_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FrontierCO: Real-World and Large-Scale Evaluation of Machine Learning Solvers for Combinatorial Optimization
 
 **会议**: ICLR 2026  
 **arXiv**: [2505.16952](https://arxiv.org/abs/2505.16952)  
 **代码**: [HuggingFace](https://huggingface.co/datasets/CO-Bench/FrontierCO)  
 **领域**: Agent / 组合优化  
-**关键词**: combinatorial optimization, ML solver, benchmark, real-world instances, LLM agent
+**关键词**: combinatorial optimization, ML solver, benchmark, real-world instances, LLM agent  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/frontierco_real-world_and_large-scale_evaluation_of_machine_learning_solvers_for/](https://papernotes.org/ICLR2026/optimization/frontierco_real-world_and_large-scale_evaluation_of_machine_learning_solvers_for/)  
 
 ## 一句话总结
 FrontierCO 是一个涵盖 8 类组合优化问题（TSP、MIS、CVRP 等）的大规模真实世界基准测试，评估了 16 个 ML 求解器（神经网络方法 + LLM Agent）与 SOTA 传统求解器的差距，发现 ML 方法在结构复杂和极大规模实例上仍显著落后于传统方法，但在部分场景有超越潜力。

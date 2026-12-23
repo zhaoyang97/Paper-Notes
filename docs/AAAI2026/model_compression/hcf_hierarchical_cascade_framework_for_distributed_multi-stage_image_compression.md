@@ -13,13 +13,17 @@ tags:
   - "率失真优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/model_compression/hcf_hierarchical_cascade_framework_for_distributed_multi-stage_image_compression/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/hcf_hierarchical_cascade_framework_for_distributed_multi-stage_image_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HCF: Hierarchical Cascade Framework for Distributed Multi-Stage Image Compression
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2508.02051](https://arxiv.org/abs/2508.02051)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: 图像压缩, 分布式多级压缩, 潜在空间变换, 量化策略, 率失真优化
+**关键词**: 图像压缩, 分布式多级压缩, 潜在空间变换, 量化策略, 率失真优化  
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/hcf_hierarchical_cascade_framework_for_distributed_multi-stage_image_compression/](https://papernotes.org/AAAI2026/model_compression/hcf_hierarchical_cascade_framework_for_distributed_multi-stage_image_compression/)  
 
 ## 一句话总结
 

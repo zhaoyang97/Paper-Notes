@@ -13,13 +13,17 @@ tags:
   - "海洋动物分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/hfp-sam_hierarchical_frequency_prompted_sam_for_efficient_marine_animal_segmenta/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/hfp-sam_hierarchical_frequency_prompted_sam_for_efficient_marine_animal_segmenta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HFP-SAM: Hierarchical Frequency Prompted SAM for Efficient Marine Animal Segmentation
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12708](https://arxiv.org/abs/2603.12708)  
 **代码**: [GitHub](https://github.com/Drchip61/TIP-HFP-SAM)  
 **领域**: 分割 / 海洋动物  
-**关键词**: SAM 适配, 频率域先验, 点提示生成, Mamba 解码器, 海洋动物分割
+**关键词**: SAM 适配, 频率域先验, 点提示生成, Mamba 解码器, 海洋动物分割  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/hfp-sam_hierarchical_frequency_prompted_sam_for_efficient_marine_animal_segmenta/](https://papernotes.org/CVPR2025/segmentation/hfp-sam_hierarchical_frequency_prompted_sam_for_efficient_marine_animal_segmenta/)  
 
 ## 一句话总结
 HFP-SAM 提出分层频率提示的 SAM 框架，通过频率引导适配器（FGA）注入海洋场景信息、频率感知点选择（FPS）自动生成高质量点提示、全视图 Mamba（FVM）高效解码，在四个海洋动物分割数据集上取得 SOTA。

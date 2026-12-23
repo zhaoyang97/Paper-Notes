@@ -15,6 +15,9 @@ tags:
   - "autorater"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/multiple-prediction-powered_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/multiple-prediction-powered_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multiple-Prediction-Powered Inference
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: 统计推断 / 学习理论（预测驱动推断、预算分配）  
 **关键词**: Prediction-Powered Inference, 最优预算分配, minimax 最优, 二阶锥规划, LLM 评测, autorater  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/multiple-prediction-powered_inference/](https://papernotes.org/ICLR2026/learning_theory/multiple-prediction-powered_inference/)  
 
 ## 一句话总结
 MultiPPI 把"用多个不同成本/质量的预测器在固定预算下高效估计某个均值"形式化为一个凸优化问题（单约束下是二阶锥规划 SOCP），自动决定查询哪些模型子集、各查多少次、如何加权，理论上在协方差已知时是 minimax 最优，实验上在三类 LLM 评测任务中始终比现有 PPI 基线误差更低。

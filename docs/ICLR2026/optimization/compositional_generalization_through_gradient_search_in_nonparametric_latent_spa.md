@@ -13,13 +13,17 @@ tags:
   - "元学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/compositional_generalization_through_gradient_search_in_nonparametric_latent_spa/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/compositional_generalization_through_gradient_search_in_nonparametric_latent_spa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compositional Generalization through Gradient Search in Nonparametric Latent Space
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=RNTWTJe4x6](https://openreview.net/forum?id=RNTWTJe4x6)  
 **代码**: https://github.com/idiap/AbductionTransformer  
 **领域**: 优化 / 测试时自适应  
-**关键词**: 组合泛化, 非参数潜变量, 梯度搜索, Dirichlet Process, 元学习
+**关键词**: 组合泛化, 非参数潜变量, 梯度搜索, Dirichlet Process, 元学习  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/compositional_generalization_through_gradient_search_in_nonparametric_latent_spa/](https://papernotes.org/ICLR2026/optimization/compositional_generalization_through_gradient_search_in_nonparametric_latent_spa/)  
 
 ## 一句话总结
 这篇论文提出 Abduction Transformer，把 few-shot 抽象推理任务中的隐藏规则表示为可变大小的非参数潜在混合分布，并在测试时对潜在假设做梯度搜索，从而在 1-D ARC、SRAVEN 和语言系统性任务上显著提升 OOD 组合泛化能力。

@@ -13,13 +13,17 @@ tags:
   - "对比缩放"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/thinkomni_lifting_textual_reasoning_to_omni-modal_scenarios_via_guidance_decodin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/thinkomni_lifting_textual_reasoning_to_omni-modal_scenarios_via_guidance_decodin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ThinkOmni: Lifting Textual Reasoning to Omni-modal Scenarios via Guidance Decoding
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.23306](https://arxiv.org/abs/2602.23306)  
 **代码**: [https://1ranguan.github.io/thinkomni](https://1ranguan.github.io/thinkomni)  
 **领域**: 多模态VLM  
-**关键词**: 全模态推理, 引导解码, LRM, 无训练, 对比缩放
+**关键词**: 全模态推理, 引导解码, LRM, 无训练, 对比缩放  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/thinkomni_lifting_textual_reasoning_to_omni-modal_scenarios_via_guidance_decodin/](https://papernotes.org/ICLR2026/vlm_reasoning/thinkomni_lifting_textual_reasoning_to_omni-modal_scenarios_via_guidance_decodin/)  
 
 ## 一句话总结
 提出 ThinkOmni 无训练框架，利用纯文本大推理模型(LRM)在解码时引导全模态 LLM(OLLM)，通过 Stepwise Contrastive Scaling 自适应平衡感知与推理信号，MathVista 达 70.2%、MMAU 达 75.5%，匹配或超越 RFT 方法。

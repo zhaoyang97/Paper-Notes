@@ -13,6 +13,9 @@ tags:
   - "MMCoIR基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/codemmr_bridging_natural_language_code_and_image_for_unified_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/codemmr_bridging_natural_language_code_and_image_for_unified_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CodeMMR: Bridging Natural Language, Code, and Image for Unified Retrieval
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未提供（论文未给出公开仓库链接）  
 **领域**: 多模态VLM  
 **关键词**: 多模态代码检索, 统一嵌入空间, 指令对比学习, Code-RAG, MMCoIR基准  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/codemmr_bridging_natural_language_code_and_image_for_unified_retrieval/](https://papernotes.org/CVPR2026/multimodal_vlm/codemmr_bridging_natural_language_code_and_image_for_unified_retrieval/)  
 
 ## 一句话总结
 针对"代码检索只看文本、忽略代码渲染出来长什么样"这一缺口，本文造了首个多模态多语种代码检索基准 MMCoIR（5 个视觉域 / 8 种语言 / 11 个库），并基于 Qwen2VL 用指令条件对比学习训出统一模型 CodeMMR，把文本、代码、图像投到同一语义空间，nDCG@10 平均超过 VLM2Vec-v2/GME 等强基线约 10 分，接入 RAG 还能提升图生代码的执行率与视觉保真度。

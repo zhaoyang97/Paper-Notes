@@ -14,13 +14,17 @@ tags:
   - "扩散生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/efficient_long_video_tokenization_via_coordinate-based_patch_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/efficient_long_video_tokenization_via_coordinate-based_patch_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Long Video Tokenization via Coordinate-based Patch Reconstruction
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.14762](https://arxiv.org/abs/2411.14762)  
 **代码**: [https://huiwon-jang.github.io/coordtok](https://huiwon-jang.github.io/coordtok)  
 **领域**: 图像/视频生成  
-**关键词**: 视频tokenizer, Triplane表示, 坐标重建, 长视频编码, 视频压缩, 扩散生成
+**关键词**: 视频tokenizer, Triplane表示, 坐标重建, 长视频编码, 视频压缩, 扩散生成  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/efficient_long_video_tokenization_via_coordinate-based_patch_reconstruction/](https://papernotes.org/CVPR2025/image_generation/efficient_long_video_tokenization_via_coordinate-based_patch_reconstruction/)  
 
 ## 一句话总结
 

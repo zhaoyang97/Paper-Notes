@@ -13,6 +13,9 @@ tags:
   - "LLM评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/inductionbench_llms_fail_in_the_simplest_complexity_class/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/inductionbench_llms_fail_in_the_simplest_complexity_class/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InductionBench: LLMs Fail in the Simplest Complexity Class
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/Wenyueh/inductive_reasoning_benchmark)  
 **领域**: LLM/NLP  
 **关键词**: 归纳推理、基准测试、子正则层次、函数学习、LLM评估  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/inductionbench_llms_fail_in_the_simplest_complexity_class/](https://papernotes.org/ACL2025/llm_nlp/inductionbench_llms_fail_in_the_simplest_complexity_class/)  
 
 ## 一句话总结
 

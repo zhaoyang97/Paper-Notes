@@ -13,13 +13,17 @@ tags:
   - "激活度量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/activation_matters_test-time_activated_negative_labels_for_ood_detection_with_vi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/activation_matters_test-time_activated_negative_labels_for_ood_detection_with_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Activation Matters: Test-time Activated Negative Labels for OOD Detection with Vision-Language Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.25250](https://arxiv.org/abs/2603.25250)  
 **代码**: [GitHub](https://github.com/YBZh/OpenOOD-VLM)  
 **领域**: 多模态VLM / AI安全  
-**关键词**: OOD检测, 视觉语言模型, 负标签, 测试时自适应, 激活度量
+**关键词**: OOD检测, 视觉语言模型, 负标签, 测试时自适应, 激活度量  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/activation_matters_test-time_activated_negative_labels_for_ood_detection_with_vi/](https://papernotes.org/CVPR2026/multimodal_vlm/activation_matters_test-time_activated_negative_labels_for_ood_detection_with_vi/)  
 
 ## 一句话总结
 提出 TANL（Test-time Activated Negative Labels），通过在测试时动态评估负标签在OOD样本上的"激活程度"来挖掘最有效的负标签，配合激活感知评分函数，在 ImageNet 基准上将 FPR95 从 17.5% 大幅降至 9.8%，且完全免训练、测试高效。

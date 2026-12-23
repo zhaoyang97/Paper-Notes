@@ -13,13 +13,17 @@ tags:
   - "细胞重编程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/controllable_sequence_editing_for_biological_and_clinical_trajectories/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/controllable_sequence_editing_for_biological_and_clinical_trajectories/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Controllable Sequence Editing for Biological and Clinical Trajectories
 
 **会议**: ICLR 2026  
 **arXiv**: [2502.03569](https://arxiv.org/abs/2502.03569)  
 **代码**: [https://github.com/mims-harvard/CLEF](https://github.com/mims-harvard/CLEF)  
 **领域**: 计算生物学 / 生物信息学  
-**关键词**: 反事实生成, 序列编辑, 时间概念, 病人轨迹, 细胞重编程
+**关键词**: 反事实生成, 序列编辑, 时间概念, 病人轨迹, 细胞重编程  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/controllable_sequence_editing_for_biological_and_clinical_trajectories/](https://papernotes.org/ICLR2026/computational_biology/controllable_sequence_editing_for_biological_and_clinical_trajectories/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "表征通用性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/activation_space_interventions_can_be_transferred_between_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/activation_space_interventions_can_be_transferred_between_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Activation Space Interventions Can Be Transferred Between Large Language Models
 
 **会议**: ICML2025  
 **arXiv**: [2503.04429](https://arxiv.org/abs/2503.04429)  
 **代码**: [GitHub](https://github.com/)  
 **领域**: AI Safety  
-**关键词**: 激活空间迁移, 安全对齐, 转向向量, 后门移除, 表征通用性
+**关键词**: 激活空间迁移, 安全对齐, 转向向量, 后门移除, 表征通用性  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/activation_space_interventions_can_be_transferred_between_large_language_models/](https://papernotes.org/ICML2025/llm_safety/activation_space_interventions_can_be_transferred_between_large_language_models/)  
 
 ## 一句话总结
 

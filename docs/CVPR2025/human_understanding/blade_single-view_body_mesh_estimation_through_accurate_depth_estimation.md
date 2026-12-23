@@ -13,13 +13,17 @@ tags:
   - "SMPL-X"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/blade_single-view_body_mesh_estimation_through_accurate_depth_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/blade_single-view_body_mesh_estimation_through_accurate_depth_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BLADE: Single-view Body Mesh Learning through Accurate Depth Estimation
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.08640](https://arxiv.org/abs/2412.08640)  
 **代码**: [项目主页](https://research.nvidia.com/labs/amri/projects/blade/)  
 **领域**: 人体理解  
-**关键词**: 人体网格恢复, 透视投影参数估计, 深度估计, 近距离人体重建, SMPL-X
+**关键词**: 人体网格恢复, 透视投影参数估计, 深度估计, 近距离人体重建, SMPL-X  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/blade_single-view_body_mesh_estimation_through_accurate_depth_estimation/](https://papernotes.org/CVPR2025/human_understanding/blade_single-view_body_mesh_estimation_through_accurate_depth_estimation/)  
 
 ## 一句话总结
 

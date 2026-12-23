@@ -14,6 +14,9 @@ tags:
   - "AxBench"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/neologism_learning_for_controllability_and_self-verbalization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/neologism_learning_for_controllability_and_self-verbalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neologism Learning for Controllability and Self-Verbalization
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 论文 Appendix B 提供核心组件代码片段  
 **领域**: LLM 可控性 / 可解释性  
 **关键词**: neologism learning, 概念可控, self-verbalization, machine-only synonym, 词嵌入训练, AxBench  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/neologism_learning_for_controllability_and_self-verbalization/](https://papernotes.org/ICLR2026/llm_nlp/neologism_learning_for_controllability_and_self-verbalization/)  
 
 ## 一句话总结
 通过给冻结的 LLM 新增一个「造词」（neologism）词嵌入并只训练这个嵌入去拟合某概念的示例，既能精确控制模型行为（简短、奉承、错误答案等），又能反过来让模型用自然语言「自我言说」这个新词的含义，从而发现一类对人类看似无关却能稳定操控机器行为的「机器专属同义词」。

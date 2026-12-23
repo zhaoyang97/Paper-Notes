@@ -14,13 +14,17 @@ tags:
   - "面部表情控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/mvportrait_text-guided_motion_and_emotion_control_for_multi-view_vivid_portrait_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/mvportrait_text-guided_motion_and_emotion_control_for_multi-view_vivid_portrait_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MVPortrait: Text-Guided Motion and Emotion Control for Multi-View Vivid Portrait Animation
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.19383](https://arxiv.org/abs/2503.19383)  
 **代码**: 未开源  
 **领域**: 图像生成/肖像动画  
-**关键词**: 肖像动画, 文本驱动, FLAME, 多视角一致性, 扩散模型, 面部表情控制
+**关键词**: 肖像动画, 文本驱动, FLAME, 多视角一致性, 扩散模型, 面部表情控制  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/mvportrait_text-guided_motion_and_emotion_control_for_multi-view_vivid_portrait_/](https://papernotes.org/CVPR2025/image_generation/mvportrait_text-guided_motion_and_emotion_control_for_multi-view_vivid_portrait_/)  
 
 ## 一句话总结
 

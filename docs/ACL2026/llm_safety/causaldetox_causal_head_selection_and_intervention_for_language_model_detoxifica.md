@@ -13,13 +13,17 @@ tags:
   - "PNS"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/causaldetox_causal_head_selection_and_intervention_for_language_model_detoxifica/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/causaldetox_causal_head_selection_and_intervention_for_language_model_detoxifica/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CausalDetox: Causal Head Selection and Intervention for Language Model Detoxification
 
 **会议**: ACL 2026  
 **arXiv**: [2604.14602](https://arxiv.org/abs/2604.14602)  
 **代码**: 无  
 **领域**: 因果推理  
-**关键词**: 去毒化, 因果推断, 注意力头选择, 推理时干预, PNS
+**关键词**: 去毒化, 因果推断, 注意力头选择, 推理时干预, PNS  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/causaldetox_causal_head_selection_and_intervention_for_language_model_detoxifica/](https://papernotes.org/ACL2026/llm_safety/causaldetox_causal_head_selection_and_intervention_for_language_model_detoxifica/)  
 
 ## 一句话总结
 CausalDetox 使用"必要性和充分性概率"（PNS）作为因果准则来精确定位产生有毒内容的注意力头，并通过局部推理时干预和 PNS 引导的微调两种互补策略进行去毒化，在多个模型上实现最高 5.34% 的毒性降低，同时保持语言流畅性。

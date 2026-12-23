@@ -13,13 +13,17 @@ tags:
   - "迭代再训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/escaping_model_collapse_via_synthetic_data_verification_near-term_improvements_a/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/escaping_model_collapse_via_synthetic_data_verification_near-term_improvements_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Escaping Model Collapse via Synthetic Data Verification: Near-term Improvements and Long-term Convergence
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yfk6c39omW](https://openreview.net/forum?id=yfk6c39omW)  
 **代码**: [liuqiyuanhhh/Verified-Synthetic-Data](https://github.com/liuqiyuanhhh/Verified-Synthetic-Data)  
 **领域**: learning theory  
-**关键词**: 模型崩溃, 合成数据, 验证器过滤, 偏差-方差权衡, 迭代再训练
+**关键词**: 模型崩溃, 合成数据, 验证器过滤, 偏差-方差权衡, 迭代再训练  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/escaping_model_collapse_via_synthetic_data_verification_near-term_improvements_a/](https://papernotes.org/ICLR2026/learning_theory/escaping_model_collapse_via_synthetic_data_verification_near-term_improvements_a/)  
 
 ## 一句话总结
 本文从线性回归这一经典理论设定出发，证明只要引入一个外部"验证器"对自生成的合成数据做过滤再训练，模型崩溃就能被避免——短期靠偏差-方差权衡获得提升，长期则因验证器构成压缩映射而收敛到验证器的"知识中心"$\theta_c$（而非真值），并在 VAE/LLM 上实证验证。

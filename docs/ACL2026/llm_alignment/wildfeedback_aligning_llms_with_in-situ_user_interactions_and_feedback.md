@@ -13,13 +13,17 @@ tags:
   - "checklist评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_alignment/wildfeedback_aligning_llms_with_in-situ_user_interactions_and_feedback/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/wildfeedback_aligning_llms_with_in-situ_user_interactions_and_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WildFeedback: Aligning LLMs With In-situ User Interactions And Feedback
 
 **会议**: ACL2026  
 **arXiv**: [2408.15549](https://arxiv.org/abs/2408.15549)  
 **代码**: 无公开训练代码；数据集: https://huggingface.co/datasets/microsoft/WildFeedback  
 **领域**: LLM对齐 / 用户反馈 / 偏好学习  
-**关键词**: 原位用户反馈, 偏好数据构造, SAT/DSAT, DPO, checklist评估
+**关键词**: 原位用户反馈, 偏好数据构造, SAT/DSAT, DPO, checklist评估  
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/wildfeedback_aligning_llms_with_in-situ_user_interactions_and_feedback/](https://papernotes.org/ACL2026/llm_alignment/wildfeedback_aligning_llms_with_in-situ_user_interactions_and_feedback/)  
 
 ## 一句话总结
 WildFeedback 从真实用户与 ChatGPT 的多轮对话中自动识别满意/不满意反馈，把自然发生的用户偏好转成偏好训练样本和逐例 checklist 评估标准，使小型开源指令模型在通用 benchmark 与真实用户偏好测试上都比 UltraFeedback 训练更贴近用户需求。

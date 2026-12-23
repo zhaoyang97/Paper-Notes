@@ -14,13 +14,17 @@ tags:
   - "竞赛编程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_reasoning/nemotron_cascade_scaling_cascaded_reinforcement_learning_for_general_purpose_rea/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/nemotron_cascade_scaling_cascaded_reinforcement_learning_for_general_purpose_rea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nemotron-Cascade: Scaling Cascaded Reinforcement Learning for General-Purpose Reasoning Models
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2512.13607](https://arxiv.org/abs/2512.13607)  
 **代码**: [https://huggingface.co/collections/nvidia/nemotron-cascade](https://huggingface.co/collections/nvidia/nemotron-cascade)  
 **领域**: 大语言模型推理  
-**关键词**: 级联强化学习, 通用推理模型, 思考模式切换, 软件工程修复, 竞赛编程
+**关键词**: 级联强化学习, 通用推理模型, 思考模式切换, 软件工程修复, 竞赛编程  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/nemotron_cascade_scaling_cascaded_reinforcement_learning_for_general_purpose_rea/](https://papernotes.org/NeurIPS2026/llm_reasoning/nemotron_cascade_scaling_cascaded_reinforcement_learning_for_general_purpose_rea/)  
 
 ## 一句话总结
 Nemotron-Cascade 按领域串联偏好对齐、指令遵循、数学、竞赛编程和软件工程强化学习，训练出可切换思考模式的 8B 模型和专属思考的 14B 模型；后者在 LiveCodeBench v5、v6 和 Pro 上超过了监督微调阶段的教师模型 DeepSeek-R1-0528。

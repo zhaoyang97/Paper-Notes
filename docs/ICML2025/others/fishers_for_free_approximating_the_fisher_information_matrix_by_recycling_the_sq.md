@@ -12,13 +12,17 @@ tags:
   - "Parameter Sensitivity"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/fishers_for_free_approximating_the_fisher_information_matrix_by_recycling_the_sq/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/fishers_for_free_approximating_the_fisher_information_matrix_by_recycling_the_sq/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fishers for Free? Approximating the Fisher Information Matrix by Recycling the Squared Gradient Accumulator
 
 **会议**: ICML 2025 Spotlight  
 **arXiv**: [2507.18807](https://arxiv.org/abs/2507.18807)  
 **代码**: 有  
 **领域**: 其他  
-**关键词**: Fisher Information Matrix, Adam Optimizer, Squared Gradient Accumulator, Model Merging, Parameter Sensitivity
+**关键词**: Fisher Information Matrix, Adam Optimizer, Squared Gradient Accumulator, Model Merging, Parameter Sensitivity  
+**网页版**: [https://papernotes.org/ICML2025/others/fishers_for_free_approximating_the_fisher_information_matrix_by_recycling_the_sq/](https://papernotes.org/ICML2025/others/fishers_for_free_approximating_the_fisher_information_matrix_by_recycling_the_sq/)  
 
 ## 一句话总结
 本文系统分析了 Adam 优化器的平方梯度累积器（Squisher）与 Fisher 信息矩阵对角线之间的理论联系，证明 Squisher 可以作为 Fisher 对角线的免费近似，在模型合并、持续学习、稀疏化等五大应用中表现与 Fisher 相当。

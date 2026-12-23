@@ -13,13 +13,17 @@ tags:
   - "训练无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/optimizing_id_consistency_in_multimodal_large_models_facial_restoration_via_alig/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/optimizing_id_consistency_in_multimodal_large_models_facial_restoration_via_alig/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimizing ID Consistency in Multimodal Large Models: Facial Restoration via Alignment, Entanglement, and Disentanglement
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ohpsnceMSb](https://openreview.net/forum?id=ohpsnceMSb)  
 **代码**: https://github.com/NDYBSNDY/EditedID  
 **领域**: 图像恢复 / 扩散模型 / 人脸编辑  
-**关键词**: 人脸身份一致性, 扩散反演, 跨源特征解耦, 即插即用, 训练无关
+**关键词**: 人脸身份一致性, 扩散反演, 跨源特征解耦, 即插即用, 训练无关  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/optimizing_id_consistency_in_multimodal_large_models_facial_restoration_via_alig/](https://papernotes.org/ICLR2026/image_restoration/optimizing_id_consistency_in_multimodal_large_models_facial_restoration_via_alig/)  
 
 ## 一句话总结
 EditedID 是一个训练无关、即插即用的扩散反演框架，通过「对齐—解耦—纠缠」三步在不微调任何模型的前提下，把多模态编辑大模型编辑后丢失的人脸身份重新修复回来，同时保留编辑引入的配饰/服饰元素（Element IP），在单人/多人开放场景下取得 SOTA 的 ID 一致性。

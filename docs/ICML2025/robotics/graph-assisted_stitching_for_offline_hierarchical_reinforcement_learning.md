@@ -14,13 +14,17 @@ tags:
   - "子目标选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/robotics/graph-assisted_stitching_for_offline_hierarchical_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/robotics/graph-assisted_stitching_for_offline_hierarchical_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph-Assisted Stitching for Offline Hierarchical Reinforcement Learning
 
 **会议**: ICML2025  
 **arXiv**: [2506.07744](https://arxiv.org/abs/2506.07744)  
 **代码**: [GitHub](https://github.com/qortmdgh4141/GAS)  
 **领域**: 离线层级强化学习 (Offline Hierarchical RL)  
-**关键词**: 离线强化学习, 层级RL, 轨迹拼接, 图搜索, 时间距离表示, 子目标选择
+**关键词**: 离线强化学习, 层级RL, 轨迹拼接, 图搜索, 时间距离表示, 子目标选择  
+**网页版**: [https://papernotes.org/ICML2025/robotics/graph-assisted_stitching_for_offline_hierarchical_reinforcement_learning/](https://papernotes.org/ICML2025/robotics/graph-assisted_stitching_for_offline_hierarchical_reinforcement_learning/)  
 
 ## 一句话总结
 

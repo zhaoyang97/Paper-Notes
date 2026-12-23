@@ -13,6 +13,9 @@ tags:
   - "结构稀疏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/horseshoe_splatting_handling_structural_sparsity_for_uncertainty-aware_gaussian-/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/horseshoe_splatting_handling_structural_sparsity_for_uncertainty-aware_gaussian-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Horseshoe Splatting: Handling Structural Sparsity for Uncertainty-Aware Gaussian-Splatting Radiance Field Rendering
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/HKU-MedAI/Horseshoe-Splatting](https://github.com/HKU-MedAI/Horseshoe-Splatting)  
 **领域**: 重建与渲染  
 **关键词**: 3D Gaussian Splatting, Horseshoe 先验, 变分推断, 不确定性估计, 结构稀疏  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/horseshoe_splatting_handling_structural_sparsity_for_uncertainty-aware_gaussian-/](https://papernotes.org/ICLR2026/3d_reconstruction/horseshoe_splatting_handling_structural_sparsity_for_uncertainty-aware_gaussian-/)  
 
 ## 一句话总结
 给 3DGS 每个高斯的协方差尺度套上一个全局-局部 Horseshoe 收缩先验，用变分推断把"自动剪掉噪声方向 + 输出像素级不确定性"一并解决，既匹配 SOTA 渲染质量又给出可标定的不确定性图。

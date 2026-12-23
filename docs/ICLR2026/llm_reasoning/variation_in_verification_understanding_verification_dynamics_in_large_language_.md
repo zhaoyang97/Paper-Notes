@@ -13,12 +13,16 @@ tags:
   - "TPR/TNR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/variation_in_verification_understanding_verification_dynamics_in_large_language_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/variation_in_verification_understanding_verification_dynamics_in_large_language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Variation in Verification: Understanding Verification Dynamics in Large Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DcEuBwrWnB](https://openreview.net/forum?id=DcEuBwrWnB)  
 **领域**: LLM推理  
-**关键词**: 生成式验证器, 测试时扩展, 验证动力学, 问题难度, TPR/TNR
+**关键词**: 生成式验证器, 测试时扩展, 验证动力学, 问题难度, TPR/TNR  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/variation_in_verification_understanding_verification_dynamics_in_large_language_/](https://papernotes.org/ICLR2026/llm_reasoning/variation_in_verification_understanding_verification_dynamics_in_large_language_/)  
 
 ## 一句话总结
 这篇论文系统拆解了"LLM 验证器到底什么时候靠谱"这个问题：通过在 12 个基准、15 个模型上的大规模受控实验，作者发现验证效果由**问题难度、生成器能力、验证器能力**三个维度共同决定——难度主导"认对"（TPR）、生成器能力主导"挑错"（TNR）、验证器能力与验证效果的关系则随难度呈饱和/线性/阈值三种形态，从而揭示了"用最强模型当验证器"这一默认做法在很多场景下其实是浪费。

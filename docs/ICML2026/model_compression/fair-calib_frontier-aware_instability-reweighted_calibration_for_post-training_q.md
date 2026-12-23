@@ -13,13 +13,17 @@ tags:
   - "KL 代理目标"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/fair-calib_frontier-aware_instability-reweighted_calibration_for_post-training_q/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/fair-calib_frontier-aware_instability-reweighted_calibration_for_post-training_q/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FAIR-Calib: Frontier-Aware Instability-Reweighted Calibration for Post-Training Quantization of Diffusion Large Language Models
 
 **会议**: ICML2026  
 **arXiv**: [2606.06547](https://arxiv.org/abs/2606.06547)  
 **代码**: 待确认  
 **领域**: 模型压缩 / 量化  
-**关键词**: 后训练量化, 扩散语言模型, W4A4, 校准, KL 代理目标
+**关键词**: 后训练量化, 扩散语言模型, W4A4, 校准, KL 代理目标  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/fair-calib_frontier-aware_instability-reweighted_calibration_for_post-training_q/](https://papernotes.org/ICML2026/model_compression/fair-calib_frontier-aware_instability-reweighted_calibration_for_post-training_q/)  
 
 ## 一句话总结
 针对扩散语言模型（dLLM）"写入即不可改"的脆弱性，FAIR-Calib 先用全精度教师探测出一份"前沿位置先验"，再用这份权重去做逐层加权隐状态 MSE 校准，从而在 W4A4 下专门保护那些一旦被量化误差翻转就会被永久锁死并放大的边界 token，在 LLaDA / Dream 上稳定超过现有量化基线。

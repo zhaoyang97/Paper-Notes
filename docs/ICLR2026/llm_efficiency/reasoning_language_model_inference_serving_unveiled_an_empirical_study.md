@@ -13,13 +13,17 @@ tags:
   - "投机解码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/reasoning_language_model_inference_serving_unveiled_an_empirical_study/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/reasoning_language_model_inference_serving_unveiled_an_empirical_study/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning Language Model Inference Serving Unveiled: An Empirical Study
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6CGjZYp6ft](https://openreview.net/forum?id=6CGjZYp6ft)  
 **代码**: https://github.com/lqinfdim/RLMServing  
 **领域**: LLM效率 / 推理服务 / 系统  
-**关键词**: 推理大模型, 推理服务, KV Cache, 量化, 投机解码
+**关键词**: 推理大模型, 推理服务, KV Cache, 量化, 投机解码  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/reasoning_language_model_inference_serving_unveiled_an_empirical_study/](https://papernotes.org/ICLR2026/llm_efficiency/reasoning_language_model_inference_serving_unveiled_an_empirical_study/)  
 
 ## 一句话总结
 这是第一篇系统刻画"推理大模型（RLLM）线上推理服务"行为的实证研究：作者提出 ASU 评测框架与 ASU-Perf 基准套件，发现 RLLM 相比普通 LLM 在服务侧存在四个显著差异（显存剧烈波动、掉队请求、运行时随难度自适应、领域偏好），并逐一检验了量化、KV Cache 量化、前缀缓存、投机解码这些为传统 LLM 设计的优化技术对 RLLM 还灵不灵。

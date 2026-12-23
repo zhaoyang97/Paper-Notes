@@ -13,13 +13,17 @@ tags:
   - "认知地图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/cityseeker_how_do_vlms_explore_embodied_urban_navigation_with_implicit_human_nee/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/cityseeker_how_do_vlms_explore_embodied_urban_navigation_with_implicit_human_nee/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CitySeeker: How Do VLMs Explore Embodied Urban Navigation with Implicit Human Needs?
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=hzf23XSDcs](https://openreview.net/forum?id=hzf23XSDcs)  
 **代码**: 待确认  
 **领域**: 多模态VLM / 视觉语言导航 / Benchmark  
-**关键词**: 具身城市导航, 隐式需求, 空间推理, VLM 评测, 认知地图
+**关键词**: 具身城市导航, 隐式需求, 空间推理, VLM 评测, 认知地图  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/cityseeker_how_do_vlms_explore_embodied_urban_navigation_with_implicit_human_nee/](https://papernotes.org/ICLR2026/multimodal_vlm/cityseeker_how_do_vlms_explore_embodied_urban_navigation_with_implicit_human_nee/)  
 
 ## 一句话总结
 CitySeeker 构造了首个面向"隐式人类需求"的具身城市导航 benchmark（8 城、6,440 条真实街景轨迹、7 类需求），用统一的 ReAct 式导航框架评测 27 个 VLM，发现最强模型任务完成率也只有 21.1%，远落后于人类，并提出回溯 / 空间认知增强 / 记忆检索（BCR）三类受人类认知启发的策略把性能推到 26.9%。

@@ -13,13 +13,17 @@ tags:
   - "解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/visual_persuasion_what_influences_decisions_of_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/visual_persuasion_what_influences_decisions_of_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 视觉说服力：什么影响了视觉-语言模型的决策？
 
 **会议**: ICML 2026  
 **arXiv**: [2602.15278](https://arxiv.org/abs/2602.15278)  
 **代码**: https://github.com/MaggieCherepLabs  
 **领域**: 多模态 VLM  
-**关键词**: 视觉说服力, VLM 决策, 视觉偏好, 提示优化, 解释性
+**关键词**: 视觉说服力, VLM 决策, 视觉偏好, 提示优化, 解释性  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/visual_persuasion_what_influences_decisions_of_vision-language_models/](https://papernotes.org/ICML2026/multimodal_vlm/visual_persuasion_what_influences_decisions_of_vision-language_models/)  
 
 ## 一句话总结
 本论文通过系统使用图像编辑模型修改视觉属性（保持语义不变），发现 VLM 存在显著视觉偏好；提出三种视觉提示优化方法揭露这些偏好，开发自动可解释性管道理解驱动决策的视觉主题，并通过视觉归一化缓解风险。

@@ -13,13 +13,17 @@ tags:
   - "自适应重放"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/graph_learning/a_generative_adaptive_replay_continual_learning_model_for_temporal_knowledge_gra/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/graph_learning/a_generative_adaptive_replay_continual_learning_model_for_temporal_knowledge_gra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Generative Adaptive Replay Continual Learning Model for Temporal Knowledge Graph Reasoning
 
 **会议**: ACL 2025  
 **arXiv**: [2506.04083](https://arxiv.org/abs/2506.04083)  
 **代码**: 无  
 **领域**: 图学习 / 知识图谱  
-**关键词**: 时序知识图谱推理, 持续学习, 灾难性遗忘, 扩散模型, 自适应重放
+**关键词**: 时序知识图谱推理, 持续学习, 灾难性遗忘, 扩散模型, 自适应重放  
+**网页版**: [https://papernotes.org/ACL2025/graph_learning/a_generative_adaptive_replay_continual_learning_model_for_temporal_knowledge_gra/](https://papernotes.org/ACL2025/graph_learning/a_generative_adaptive_replay_continual_learning_model_for_temporal_knowledge_gra/)  
 
 ## 一句话总结
 

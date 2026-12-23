@@ -13,13 +13,17 @@ tags:
   - "骨骼约束"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/time_series/mitigating_error_accumulation_in_co-speech_motion_generation_via_global_rotation/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/mitigating_error_accumulation_in_co-speech_motion_generation_via_global_rotation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Error Accumulation in Co-Speech Motion Generation via Global Rotation Diffusion and Multi-Level Constraints
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.10076](https://arxiv.org/abs/2511.10076)  
 **代码**: [https://xiangyue-zhang.github.io/GlobalDiff](https://xiangyue-zhang.github.io/GlobalDiff)  
 **领域**: 时间序列  
-**关键词**: 语音驱动动作生成, 全局旋转, 扩散模型, 误差累积, 骨骼约束
+**关键词**: 语音驱动动作生成, 全局旋转, 扩散模型, 误差累积, 骨骼约束  
+**网页版**: [https://papernotes.org/AAAI2026/time_series/mitigating_error_accumulation_in_co-speech_motion_generation_via_global_rotation/](https://papernotes.org/AAAI2026/time_series/mitigating_error_accumulation_in_co-speech_motion_generation_via_global_rotation/)  
 
 ## 一句话总结
 

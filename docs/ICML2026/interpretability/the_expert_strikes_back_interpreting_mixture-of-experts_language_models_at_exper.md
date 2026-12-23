@@ -13,13 +13,17 @@ tags:
   - "专家特化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/the_expert_strikes_back_interpreting_mixture-of-experts_language_models_at_exper/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/the_expert_strikes_back_interpreting_mixture-of-experts_language_models_at_exper/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Expert Strikes Back: Interpreting Mixture-of-Experts Language Models at Expert Level
 
 **会议**: ICML 2026  
 **arXiv**: [2604.02178](https://arxiv.org/abs/2604.02178)  
 **代码**: https://github.com/jerryy33/MoE_analysis  
 **领域**: 机制可解释性 / MoE 大模型  
-**关键词**: Mixture-of-Experts, 多义性, 稀疏路由, 自动可解释性, 专家特化
+**关键词**: Mixture-of-Experts, 多义性, 稀疏路由, 自动可解释性, 专家特化  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/the_expert_strikes_back_interpreting_mixture-of-experts_language_models_at_exper/](https://papernotes.org/ICML2026/interpretability/the_expert_strikes_back_interpreting_mixture-of-experts_language_models_at_exper/)  
 
 ## 一句话总结
 本文用 $k$-sparse probing 系统比较了 MoE 专家神经元与 dense FFN 神经元的多义性，发现 MoE 在稀疏路由压力下天然更接近单义，进而把分析单元从"神经元"升到"整个专家"，用 LLM 自动给数百个专家打自然语言标签并通过因果触发实验验证，最终得出"专家既不是宽域领域专家、也不是 token 级处理器，而是细粒度任务专家"的结论。

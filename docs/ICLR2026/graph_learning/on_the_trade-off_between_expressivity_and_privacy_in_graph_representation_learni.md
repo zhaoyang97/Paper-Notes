@@ -13,13 +13,17 @@ tags:
   - "隐私-表达力权衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/on_the_trade-off_between_expressivity_and_privacy_in_graph_representation_learni/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/on_the_trade-off_between_expressivity_and_privacy_in_graph_representation_learni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Trade-off Between Expressivity and Privacy in Graph Representation Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XXLDvwMwbe](https://openreview.net/forum?id=XXLDvwMwbe)  
 **代码**: [https://github.com/tamaramagdr/private-homcounts](https://github.com/tamaramagdr/private-homcounts)  
 **领域**: 图表示学习 / 差分隐私 / 表达力理论  
-**关键词**: 同态密度, 差分隐私, 图表达力, 平滑敏感度, 隐私-表达力权衡
+**关键词**: 同态密度, 差分隐私, 图表达力, 平滑敏感度, 隐私-表达力权衡  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/on_the_trade-off_between_expressivity_and_privacy_in_graph_representation_learni/](https://papernotes.org/ICLR2026/graph_learning/on_the_trade-off_between_expressivity_and_privacy_in_graph_representation_learni/)  
 
 ## 一句话总结
 本文首次在理论上刻画「图表示的表达力」与「边级差分隐私」之间的根本张力，提出用**带噪同态密度向量**作为图嵌入：它在期望意义下保持完整的判别能力，同时按每个密度的平滑敏感度注入校准噪声以满足形式化的差分隐私保证，并证明越强表达力的模式类需要越多噪声这一显式权衡。

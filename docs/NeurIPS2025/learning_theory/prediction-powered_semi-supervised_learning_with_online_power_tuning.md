@@ -13,13 +13,17 @@ tags:
   - "AdaGrad"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/learning_theory/prediction-powered_semi-supervised_learning_with_online_power_tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/learning_theory/prediction-powered_semi-supervised_learning_with_online_power_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prediction-Powered Semi-Supervised Learning with Online Power Tuning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22586](https://arxiv.org/abs/2510.22586)  
 **代码**: [GitHub](https://github.com/noashoham/PP-SSL)  
 **领域**: 半监督学习 / 统计推断  
-**关键词**: 半监督学习, 预测驱动推断, 在线学习, 伪标签去偏, AdaGrad
+**关键词**: 半监督学习, 预测驱动推断, 在线学习, 伪标签去偏, AdaGrad  
+**网页版**: [https://papernotes.org/NeurIPS2025/learning_theory/prediction-powered_semi-supervised_learning_with_online_power_tuning/](https://papernotes.org/NeurIPS2025/learning_theory/prediction-powered_semi-supervised_learning_with_online_power_tuning/)  
 
 ## 一句话总结
 

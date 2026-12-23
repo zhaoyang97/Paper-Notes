@@ -15,6 +15,9 @@ tags:
   - "StructureMatcher"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/continuous_uniqueness_and_novelty_metrics_for_generative_modeling_of_inorganic_c/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/continuous_uniqueness_and_novelty_metrics_for_generative_modeling_of_inorganic_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous Uniqueness and Novelty Metrics for Generative Modeling of Inorganic Crystals
 
 **会议**: NeurIPS 2025 (AI4Mat Workshop)  
@@ -22,6 +25,7 @@ tags:
 **代码**: [GitHub](https://github.com/WMD-group/xtalmet)  
 **领域**: 生成模型 / 材料科学 / 评估指标  
 **关键词**: crystal generation, uniqueness, novelty, distance function, AMD, Magpie, StructureMatcher  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/continuous_uniqueness_and_novelty_metrics_for_generative_modeling_of_inorganic_c/](https://papernotes.org/NeurIPS2025/image_generation/continuous_uniqueness_and_novelty_metrics_for_generative_modeling_of_inorganic_c/)  
 
 ## 一句话总结
 针对无机晶体生成模型评估中广泛使用的离散距离函数 (StructureMatcher) 的四大缺陷，提出基于 Magpie 指纹（成分）和 AMD 向量（结构）的连续距离函数，实现更可靠的 uniqueness 和 novelty 度量。

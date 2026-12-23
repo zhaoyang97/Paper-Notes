@@ -13,13 +13,17 @@ tags:
   - "长视频"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/omnivideobench_towards_audio-visual_understanding_evaluation_for_omni_mllms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/omnivideobench_towards_audio-visual_understanding_evaluation_for_omni_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniVideoBench: Towards Audio-Visual Understanding Evaluation for Omni MLLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ItRYEe8E61](https://openreview.net/forum?id=ItRYEe8E61)  
 **代码**: https://github.com/NJU-LINK/OmniVideoBench  
 **领域**: 多模态VLM  
-**关键词**: 音视频理解, 评测基准, 全模态MLLM, 推理链标注, 长视频
+**关键词**: 音视频理解, 评测基准, 全模态MLLM, 推理链标注, 长视频  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/omnivideobench_towards_audio-visual_understanding_evaluation_for_omni_mllms/](https://papernotes.org/ICLR2026/multimodal_vlm/omnivideobench_towards_audio-visual_understanding_evaluation_for_omni_mllms/)  
 
 ## 一句话总结
 OmniVideoBench 是一个专门评测「音频与视觉协同推理」的高质量基准：从 628 个最长 30 分钟的真实视频里，经人工出题 + 双重模型过滤 + 人工精修，构造出 1000 道带原子级推理链标注的多选题，结果显示连最强的 Gemini-3.0-Pro 也只有 61.8% 准确率、远低于人类的 82.69%，开源模型则接近随机。

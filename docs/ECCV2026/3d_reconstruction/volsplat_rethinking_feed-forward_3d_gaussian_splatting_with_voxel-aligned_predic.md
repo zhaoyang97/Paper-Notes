@@ -13,6 +13,9 @@ tags:
   - "体素特征网格"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/3d_reconstruction/volsplat_rethinking_feed-forward_3d_gaussian_splatting_with_voxel-aligned_predic/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_reconstruction/volsplat_rethinking_feed-forward_3d_gaussian_splatting_with_voxel-aligned_predic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VolSplat: Rethinking Feed-Forward 3D Gaussian Splatting with Voxel-Aligned Prediction
 
 **会议**: ECCV 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 将开源  
 **领域**: 重建与渲染  
 **关键词**: 3D 高斯泼溅，前馈重建，体素对齐，稀疏视角新视角合成，体素特征网格  
+**网页版**: [https://papernotes.org/ECCV2026/3d_reconstruction/volsplat_rethinking_feed-forward_3d_gaussian_splatting_with_voxel-aligned_predic/](https://papernotes.org/ECCV2026/3d_reconstruction/volsplat_rethinking_feed-forward_3d_gaussian_splatting_with_voxel-aligned_predic/)  
 
 ## 一句话总结
 VolSplat 将前馈 3D Gaussian Splatting 的基元预测范式从逐像素对齐改为逐体素对齐：先将多视图 2D 特征通过深度图反投到 3D 空间形成体素特征网格，经稀疏 3D U-Net 残差精化后逐体素预测高斯参数，从而从根本上解耦 3D 表征与输入图像分辨率的刚性绑定，实现自适应高斯密度分配。

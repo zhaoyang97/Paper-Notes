@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/representation-based_exploration_for_language_models_from_test-time_to_post-trai/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/representation-based_exploration_for_language_models_from_test-time_to_post-trai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Representation-Based Exploration for Language Models: From Test-Time to Post-Training
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=S4PCF1YxoR](https://openreview.net/forum?id=S4PCF1YxoR)  
 **代码**: https://rep-exp.github.io  
 **领域**: 强化学习 / LLM推理  
-**关键词**: 探索, 椭圆奖励, 多样性, pass@k, GRPO
+**关键词**: 探索, 椭圆奖励, 多样性, pass@k, GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/representation-based_exploration_for_language_models_from_test-time_to_post-trai/](https://papernotes.org/ICLR2026/reinforcement_learning/representation-based_exploration_for_language_models_from_test-time_to_post-trai/)  
 
 ## 一句话总结
 本文提出 RepExp：用预训练语言模型自身隐状态构造的"椭圆多样性奖励"来显式激励探索，先在一个干净的"推理时选择"测试床上验证，再把同一奖励搬进 GRPO 后训练，结果在推理时把 verifier 效率提升 50%+、在后训练上彻底消除了 RL 常见的"pass@k 在大 k 处塌缩"现象。

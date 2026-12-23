@@ -13,13 +13,17 @@ tags:
   - "影响函数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/time_series/test_of_time_rethinking_temporal_signal_of_benchmark_contamination/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/time_series/test_of_time_rethinking_temporal_signal_of_benchmark_contamination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test of Time: Rethinking Temporal Signal of Benchmark Contamination
 
 **会议**: ACL2026  
 **arXiv**: [2509.00072](https://arxiv.org/abs/2509.00072)  
 **代码**: 无  
 **领域**: LLM评测 / 基准污染 / 时间分析  
-**关键词**: 基准污染、时间信号、LLM评测、题目改写、影响函数
+**关键词**: 基准污染、时间信号、LLM评测、题目改写、影响函数  
+**网页版**: [https://papernotes.org/ACL2026/time_series/test_of_time_rethinking_temporal_signal_of_benchmark_contamination/](https://papernotes.org/ACL2026/time_series/test_of_time_rethinking_temporal_signal_of_benchmark_contamination/)  
 
 ## 一句话总结
 这篇论文证明“cutoff 之后性能下降”并不是稳健的 benchmark contamination 证据：同一批源文档只要从原文填空题换成 LLM 改写题，时间衰减信号就会显著改变甚至消失。

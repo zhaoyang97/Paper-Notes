@@ -13,13 +13,17 @@ tags:
   - "负迁移缓解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/robotics/rep-mtl_unleashing_the_power_of_representation-level_task_saliency_for_multi-tas/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/robotics/rep-mtl_unleashing_the_power_of_representation-level_task_saliency_for_multi-tas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rep-MTL: Unleashing the Power of Representation-Level Task Saliency for Multi-Task Learning
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.21049](https://arxiv.org/abs/2507.21049)  
 **代码**: 无（项目页面可用）  
 **领域**: 机器人  
-**关键词**: 多任务学习, 任务显著性, 表示空间, 对比学习, 负迁移缓解
+**关键词**: 多任务学习, 任务显著性, 表示空间, 对比学习, 负迁移缓解  
+**网页版**: [https://papernotes.org/ICCV2025/robotics/rep-mtl_unleashing_the_power_of_representation-level_task_saliency_for_multi-tas/](https://papernotes.org/ICCV2025/robotics/rep-mtl_unleashing_the_power_of_representation-level_task_saliency_for_multi-tas/)  
 
 ## 一句话总结
 

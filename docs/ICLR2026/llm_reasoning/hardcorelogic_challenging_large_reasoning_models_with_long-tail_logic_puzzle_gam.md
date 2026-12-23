@@ -14,6 +14,9 @@ tags:
   - "不可解谜题"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/hardcorelogic_challenging_large_reasoning_models_with_long-tail_logic_puzzle_gam/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/hardcorelogic_challenging_large_reasoning_models_with_long-tail_logic_puzzle_gam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HardcoreLogic: Challenging Large Reasoning Models with Long-tail Logic Puzzle Games
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/ljcleo/hardcore-logic](https://github.com/ljcleo/hardcore-logic)  
 **领域**: LLM 推理 / 逻辑推理评测基准  
 **关键词**: 大推理模型, 逻辑谜题, 长尾变体, 推理鲁棒性, 记忆捷径, 不可解谜题  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/hardcorelogic_challenging_large_reasoning_models_with_long-tail_logic_puzzle_gam/](https://papernotes.org/ICLR2026/llm_reasoning/hardcorelogic_challenging_large_reasoning_models_with_long-tail_logic_puzzle_gam/)  
 
 ## 一句话总结
 HardcoreLogic 通过"增加复杂度 / 引入罕见元素 / 制造不可解"三类长尾变换，把 10 种逻辑谜题的非典型版本做成 5000+ 道题的基准，揭示出连 GPT-5 这样的顶尖大推理模型也严重依赖对经典题型的记忆套路，遇到变体便大幅掉分。

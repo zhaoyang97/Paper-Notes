@@ -13,13 +13,17 @@ tags:
   - "激活量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/blockdialect_block-wise_fine-grained_mixed_format_quantization_for_energy-effici/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/blockdialect_block-wise_fine-grained_mixed_format_quantization_for_energy-effici/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BlockDialect: Block-wise Fine-grained Mixed Format Quantization for Energy-Efficient LLM Inference
 
 **会议**: ICML 2025  
 **arXiv**: [2501.01144](https://arxiv.org/abs/2501.01144)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: 混合格式量化, FP4变体, 细粒度量化, 能效推理, 激活量化
+**关键词**: 混合格式量化, FP4变体, 细粒度量化, 能效推理, 激活量化  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/blockdialect_block-wise_fine-grained_mixed_format_quantization_for_energy-effici/](https://papernotes.org/ICML2025/model_compression/blockdialect_block-wise_fine-grained_mixed_format_quantization_for_energy-effici/)  
 
 ## 一句话总结
 提出 BlockDialect——对权重和激活进行块级细粒度混合格式量化，为每个 block 从 FP4 变体（方言）格式书中选择最优数值格式，在 LLaMA3-8B 上比 MXFP4 准确率提升 10.78%，仅比全精度低 5.45%。

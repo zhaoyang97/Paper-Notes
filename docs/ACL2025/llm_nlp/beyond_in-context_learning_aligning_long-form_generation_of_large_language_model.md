@@ -13,13 +13,17 @@ tags:
   - "Output Constraints"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/beyond_in-context_learning_aligning_long-form_generation_of_large_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/beyond_in-context_learning_aligning_long-form_generation_of_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond In-Context Learning: Aligning Long-form Generation of LLMs via Task-Inherent Attribute Guidelines
 
 **会议**: ACL 2025  
 **arXiv**: [2506.01265](https://arxiv.org/abs/2506.01265)  
 **机构**: National University of Singapore, NTU, A*STAR, Salesforce AI Research
 **领域**: LLM NLP / 长文本生成对齐  
-**关键词**: in-context learning, Long-form Generation, LongGuide, Metric Guidelines, Output Constraints
+**关键词**: in-context learning, Long-form Generation, LongGuide, Metric Guidelines, Output Constraints  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/beyond_in-context_learning_aligning_long-form_generation_of_large_language_model/](https://papernotes.org/ACL2025/llm_nlp/beyond_in-context_learning_aligning_long-form_generation_of_large_language_model/)  
 
 ## 一句话总结
 

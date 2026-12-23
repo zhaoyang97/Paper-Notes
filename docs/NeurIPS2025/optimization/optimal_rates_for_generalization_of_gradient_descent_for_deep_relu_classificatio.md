@@ -13,13 +13,17 @@ tags:
   - "梯度下降"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/optimal_rates_for_generalization_of_gradient_descent_for_deep_relu_classificatio/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/optimal_rates_for_generalization_of_gradient_descent_for_deep_relu_classificatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimal Rates for Generalization of Gradient Descent for Deep ReLU Classification
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.02779](https://arxiv.org/abs/2510.02779)  
 **代码**: 无  
 **领域**: 优化  
-**关键词**: 深度ReLU网络, 泛化界, Rademacher复杂度, NTK可分, 梯度下降
+**关键词**: 深度ReLU网络, 泛化界, Rademacher复杂度, NTK可分, 梯度下降  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/optimal_rates_for_generalization_of_gradient_descent_for_deep_relu_classificatio/](https://papernotes.org/NeurIPS2025/optimization/optimal_rates_for_generalization_of_gradient_descent_for_deep_relu_classificatio/)  
 
 ## 一句话总结
 

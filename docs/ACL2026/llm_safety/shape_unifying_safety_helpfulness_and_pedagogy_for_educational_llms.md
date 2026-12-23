@@ -13,13 +13,17 @@ tags:
   - "个性化辅导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/shape_unifying_safety_helpfulness_and_pedagogy_for_educational_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/shape_unifying_safety_helpfulness_and_pedagogy_for_educational_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SHAPE: Unifying Safety, Helpfulness and Pedagogy for Educational LLMs
 
 **会议**: ACL2026  
 **arXiv**: [2604.22134](https://arxiv.org/abs/2604.22134)  
 **代码**: https://github.com/MAPS-research/SHaPE  
 **领域**: LLM对齐 / 教育安全  
-**关键词**: 教育LLM、知识掌握图、教学安全、答案诱导、个性化辅导
+**关键词**: 教育LLM、知识掌握图、教学安全、答案诱导、个性化辅导  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/shape_unifying_safety_helpfulness_and_pedagogy_for_educational_llms/](https://papernotes.org/ACL2026/llm_safety/shape_unifying_safety_helpfulness_and_pedagogy_for_educational_llms/)  
 
 ## 一句话总结
 这篇论文把教育 LLM 的安全、帮助性和教学性统一到知识掌握图上，提出 SHAPE 基准评估模型在答案诱导压力下是否仍能按学生掌握状态选择“引导”或“直接作答”，并用图增强 gating pipeline 大幅提升鲁棒性。

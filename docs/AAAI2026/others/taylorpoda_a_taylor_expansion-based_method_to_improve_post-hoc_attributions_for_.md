@@ -12,13 +12,17 @@ tags:
   - "AUP optimization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/taylorpoda_a_taylor_expansion-based_method_to_improve_post-hoc_attributions_for_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/taylorpoda_a_taylor_expansion-based_method_to_improve_post-hoc_attributions_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TaylorPODA: A Taylor Expansion-Based Method to Improve Post-Hoc Attributions for Opaque Models
 
 **会议**: AAAI 2026  
 **arXiv**: [2507.10643](https://arxiv.org/abs/2507.10643)  
 **代码**: 附录提供  
 **领域**: 其他  
-**关键词**: local attribution, Taylor expansion, post-hoc explainability, feature interaction, AUP optimization
+**关键词**: local attribution, Taylor expansion, post-hoc explainability, feature interaction, AUP optimization  
+**网页版**: [https://papernotes.org/AAAI2026/others/taylorpoda_a_taylor_expansion-based_method_to_improve_post-hoc_attributions_for_/](https://papernotes.org/AAAI2026/others/taylorpoda_a_taylor_expansion-based_method_to_improve_post-hoc_attributions_for_/)  
 
 ## 一句话总结
 在Taylor展开框架下提出精确性(precision)、联合性(federation)、零偏差(zero-discrepancy)三个公设规范特征归因，并引入自适应属性(adaptation)通过AUP目标优化交互效应的分配权重，成为唯一同时满足所有公设和属性的事后模型无关归因方法。

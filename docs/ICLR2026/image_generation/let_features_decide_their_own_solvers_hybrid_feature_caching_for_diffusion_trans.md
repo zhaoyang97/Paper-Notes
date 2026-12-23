@@ -13,6 +13,9 @@ tags:
   - "维度级缓存"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/let_features_decide_their_own_solvers_hybrid_feature_caching_for_diffusion_trans/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/let_features_decide_their_own_solvers_hybrid_feature_caching_for_diffusion_trans/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Let Features Decide Their Own Solvers: Hybrid Feature Caching for Diffusion Transformers
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 项目主页（论文 Project Page，待确认仓库）  
 **领域**: 图像生成 / 扩散模型推理加速  
 **关键词**: Diffusion Transformer, 特征缓存, ODE 求解器, 训练无关加速, 维度级缓存  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/let_features_decide_their_own_solvers_hybrid_feature_caching_for_diffusion_trans/](https://papernotes.org/ICLR2026/image_generation/let_features_decide_their_own_solvers_hybrid_feature_caching_for_diffusion_trans/)  
 
 ## 一句话总结
 HyCa 把扩散 Transformer 的隐特征演化看成「不同维度服从不同 ODE」的混合系统，对每一簇维度离线挑一个最合适的数值求解器来预测/复用特征，从而在 FLUX、HunyuanVideo、Qwen-Image 上实现 5.5×~6.2× 的近无损训练无关加速。

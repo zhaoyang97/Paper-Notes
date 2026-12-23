@@ -14,6 +14,9 @@ tags:
   - "Grid2Op"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/marl2grid-tr_a_multi-agent_rl_benchmark_in_power_grid_operations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/marl2grid-tr_a_multi-agent_rl_benchmark_in_power_grid_operations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MARL2Grid-TR: A Multi-Agent RL Benchmark in Power Grid Operations
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 已开源（随论文发布于 OpenReview）  
 **领域**: 强化学习 / 多智能体强化学习 / 电网运营 Benchmark  
 **关键词**: 多智能体强化学习, 电网拓扑优化, 再调度与削减, Dec-POMDP, 约束 MARL, Grid2Op  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/marl2grid-tr_a_multi-agent_rl_benchmark_in_power_grid_operations/](https://papernotes.org/ICLR2026/reinforcement_learning/marl2grid-tr_a_multi-agent_rl_benchmark_in_power_grid_operations/)  
 
 ## 一句话总结
 本文提出 MARL2Grid-TR——首个面向真实输电网"拓扑优化 + 再调度/削减"控制的多智能体 RL 基准，基于法国 TSO 的高保真仿真平台 Grid2Op，把电网控制建模成多智能体协作任务，并用实验证明当前主流 MARL 方法在真实约束下尤其在高维拓扑任务上几乎全军覆没。

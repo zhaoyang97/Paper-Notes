@@ -13,13 +13,17 @@ tags:
   - "视频扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/gen3c_3d-informed_world-consistent_video_generation_with_precise_camera_control/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/gen3c_3d-informed_world-consistent_video_generation_with_precise_camera_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GEN3C: 3D-Informed World-Consistent Video Generation with Precise Camera Control
 
 **会议**: CVPR 2025 (Highlight)  
 **arXiv**: [2503.03751](https://arxiv.org/abs/2503.03751)  
 **代码**: [https://github.com/nv-tlabs/GEN3C](https://github.com/nv-tlabs/GEN3C)  
 **领域**: 自动驾驶 / 视频生成 / 3D视觉  
-**关键词**: 3D一致性视频生成, 相机控制, 点云缓存, 新视角合成, 视频扩散模型
+**关键词**: 3D一致性视频生成, 相机控制, 点云缓存, 新视角合成, 视频扩散模型  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/gen3c_3d-informed_world-consistent_video_generation_with_precise_camera_control/](https://papernotes.org/CVPR2025/video_generation/gen3c_3d-informed_world-consistent_video_generation_with_precise_camera_control/)  
 
 ## 一句话总结
 GEN3C 提出了一种基于 3D 缓存（point cloud cache）引导的视频生成框架，通过对种子图像预测深度并反投影得到 3D 点云，在生成下一帧时将 3D 缓存按用户指定的相机轨迹渲染为 2D 条件图，从而实现精确的相机控制和跨帧 3D 一致性。

@@ -13,13 +13,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/annealed_relaxation_of_speculative_decoding_for_faster_autor/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/annealed_relaxation_of_speculative_decoding_for_faster_autor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Annealed Relaxation of Speculative Decoding for Faster Autoregressive Image Generation
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.09212v1](https://arxiv.org/abs/2601.09212v1)  
 **代码**: [https://github.com/xingyaoL/COOL-SD](https://github.com/xingyaoL/COOL-SD)  
 **领域**: 图像生成 / 高效推理  
-**关键词**: 推测解码, 自回归图像生成, 退火松弛, 总变差距离, 推理加速
+**关键词**: 推测解码, 自回归图像生成, 退火松弛, 总变差距离, 推理加速  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/annealed_relaxation_of_speculative_decoding_for_faster_autor/](https://papernotes.org/AAAI2026/image_generation/annealed_relaxation_of_speculative_decoding_for_faster_autor/)  
 
 ## 一句话总结
 提出Cool-SD，一种有理论支撑的退火松弛speculative decoding框架：通过推导TV距离上界得到最优重采样分布，并证明接受概率递减调度比均匀调度产生更小的分布偏移，在LlamaGen和Lumina-mGPT上实现了比LANTERN++更优的速度-质量权衡。

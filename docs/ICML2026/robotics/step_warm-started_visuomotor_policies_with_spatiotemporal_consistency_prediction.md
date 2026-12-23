@@ -13,13 +13,17 @@ tags:
   - "速度感知扰动"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/step_warm-started_visuomotor_policies_with_spatiotemporal_consistency_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/step_warm-started_visuomotor_policies_with_spatiotemporal_consistency_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STEP: Warm-Started Visuomotor Policies with Spatiotemporal Consistency Prediction
 
 **会议**: ICML 2026  
 **arXiv**: [2602.08245](https://arxiv.org/abs/2602.08245)  
 **代码**: <https://github.com/Kimho666/STEP>  
 **领域**: 机器人 / 具身智能 / 扩散策略加速  
-**关键词**: diffusion policy, warm-start, 时空一致性, 局部收缩, 速度感知扰动
+**关键词**: diffusion policy, warm-start, 时空一致性, 局部收缩, 速度感知扰动  
+**网页版**: [https://papernotes.org/ICML2026/robotics/step_warm-started_visuomotor_policies_with_spatiotemporal_consistency_prediction/](https://papernotes.org/ICML2026/robotics/step_warm-started_visuomotor_policies_with_spatiotemporal_consistency_prediction/)  
 
 ## 一句话总结
 STEP 给 diffusion policy 接了一个轻量的 "前一段历史动作 + 当前观测 → 下一段动作"的 Transformer 预测器, 用它的输出作为去噪起点 (warm-start), 把 100 步去噪压到 2 步, 又附带一个 "动作变化太小就注一点噪声"的执行死锁防御机制, 在 9 个仿真任务和 2 个真机任务上比 BRIDGER / DDIM 平均提 21.6% / 27.5% 成功率。

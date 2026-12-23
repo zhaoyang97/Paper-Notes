@@ -13,13 +13,17 @@ tags:
   - "Bias-Conformity"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/mm-judgebias_a_benchmark_for_evaluating_compositional_biases_in_mllm-as-a-judge/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/mm-judgebias_a_benchmark_for_evaluating_compositional_biases_in_mllm-as-a-judge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MM-JudgeBias: A Benchmark for Evaluating Compositional Biases in MLLM-as-a-Judge
 
 **会议**: ACL 2026  
 **arXiv**: [2604.18164](https://arxiv.org/abs/2604.18164)  
 **代码**: 论文 project page + GitHub（abstract 中标注）  
 **领域**: 多模态评测 / MLLM-as-a-Judge / 偏见 benchmark  
-**关键词**: MLLM-as-a-Judge、compositional bias、modality bias、Bias-Deviation、Bias-Conformity
+**关键词**: MLLM-as-a-Judge、compositional bias、modality bias、Bias-Deviation、Bias-Conformity  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/mm-judgebias_a_benchmark_for_evaluating_compositional_biases_in_mllm-as-a-judge/](https://papernotes.org/ACL2026/llm_evaluation/mm-judgebias_a_benchmark_for_evaluating_compositional_biases_in_mllm-as-a-judge/)  
 
 ## 一句话总结
 作者把"MLLM 当 judge 时是否真的把图像、查询、回答三者综合起来评判"形式化为 Compositional Bias，并构建 MM-JudgeBias——一个含 9 类偏见、1804 条来自 29 个源 benchmark 样本的诊断集，用 Bias-Deviation（语义破坏后该降分但没降）+ Bias-Conformity（语义保不变时该稳但不稳）两个互补指标，发现 26 个 SOTA MLLM judge（含 Gemini-3 Pro、GPT-5.1、Claude Opus 4.5）都存在严重的 modality neglect。

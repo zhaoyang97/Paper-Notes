@@ -13,13 +13,17 @@ tags:
   - "零样本泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/neural_qaoa2_differentiable_joint_graph_partitioning_and_parameter_initializatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/neural_qaoa2_differentiable_joint_graph_partitioning_and_parameter_initializatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural QAOA$^2$: Differentiable Joint Graph Partitioning and Parameter Initialization for Quantum Combinatorial Optimization
 
 **会议**: ICML 2026  
 **arXiv**: [2605.13072](https://arxiv.org/abs/2605.13072)  
 **代码**: https://github.com/0SliverBullet/Neural-QAOA-Squared (有)  
 **领域**: 量子优化 / 可微编程 / 图分割  
-**关键词**: QAOA、divide-and-conquer、可微图分割、参数热启动、零样本泛化
+**关键词**: QAOA、divide-and-conquer、可微图分割、参数热启动、零样本泛化  
+**网页版**: [https://papernotes.org/ICML2026/optimization/neural_qaoa2_differentiable_joint_graph_partitioning_and_parameter_initializatio/](https://papernotes.org/ICML2026/optimization/neural_qaoa2_differentiable_joint_graph_partitioning_and_parameter_initializatio/)  
 
 ## 一句话总结
 用一个生成-评估神经网络（GEN）一次性地把 QAOA² 的"图分割 + 量子电路参数初始化"两件事联合可微化：评估器学一个高保真的 quantum performance surrogate，生成器在它的梯度引导下吐出离散分区 + 参数初值，配合直通估计器 + 正交补头让端到端可训练；在 183 个 QUBO/Ising/MaxCut 实例（21-1000 变量）上超越启发式 baseline，101 个实例排第一。

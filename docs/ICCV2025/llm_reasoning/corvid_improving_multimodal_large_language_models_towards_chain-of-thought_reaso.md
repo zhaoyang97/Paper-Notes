@@ -13,13 +13,17 @@ tags:
   - "CoT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_reasoning/corvid_improving_multimodal_large_language_models_towards_chain-of-thought_reaso/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_reasoning/corvid_improving_multimodal_large_language_models_towards_chain-of-thought_reaso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoRVid: Improving Multimodal Large Language Models Towards Chain-of-Thought Reasoning
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.07424](https://arxiv.org/abs/2507.07424)  
 **代码**: [项目主页](https://mm-vl.github.io/corvid)  
 **领域**: LLM推理  
-**关键词**: 多模态大语言模型, 链式推理, 视觉编码器, 推理时扩展, CoT
+**关键词**: 多模态大语言模型, 链式推理, 视觉编码器, 推理时扩展, CoT  
+**网页版**: [https://papernotes.org/ICCV2025/llm_reasoning/corvid_improving_multimodal_large_language_models_towards_chain-of-thought_reaso/](https://papernotes.org/ICCV2025/llm_reasoning/corvid_improving_multimodal_large_language_models_towards_chain-of-thought_reaso/)  
 
 ## 一句话总结
 

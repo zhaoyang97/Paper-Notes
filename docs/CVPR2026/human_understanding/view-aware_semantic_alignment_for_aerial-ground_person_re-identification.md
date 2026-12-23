@@ -13,13 +13,17 @@ tags:
   - "特征解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/view-aware_semantic_alignment_for_aerial-ground_person_re-identification/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/view-aware_semantic_alignment_for_aerial-ground_person_re-identification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # View-Aware Semantic Alignment for Aerial-Ground Person Re-Identification
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.18192](https://arxiv.org/abs/2605.18192)  
 **代码**: https://github.com/Cat-Zero/ViSA (有)  
 **领域**: 人体理解 / 行人重识别  
-**关键词**: 空地行人重识别, 视角感知, 混合专家, 图卷积, 特征解耦
+**关键词**: 空地行人重识别, 视角感知, 混合专家, 图卷积, 特征解耦  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/view-aware_semantic_alignment_for_aerial-ground_person_re-identification/](https://papernotes.org/CVPR2026/human_understanding/view-aware_semantic_alignment_for_aerial-ground_person_re-identification/)  
 
 ## 一句话总结
 针对无人机与地面相机间剧烈视角差异的空地行人重识别（AGPReID），本文提出 ViSA：不再追求"视角不变"地强行对齐共享部件，而是用一组视角感知专家（ETGM）生成自适应语义查询、再用双分支图推理（DLFM）把每个查询锚到它响应的局部区域，从而同时保留视角不变与视角特有的身份线索，在 CARGO 跨视角协议上把 mAP 拉高 10.06%。

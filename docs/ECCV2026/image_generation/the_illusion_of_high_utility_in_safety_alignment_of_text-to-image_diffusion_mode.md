@@ -13,13 +13,17 @@ tags:
   - "TIFA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/the_illusion_of_high_utility_in_safety_alignment_of_text-to-image_diffusion_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/the_illusion_of_high_utility_in_safety_alignment_of_text-to-image_diffusion_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Illusion of High Utility in Safety Alignment of Text-to-Image Diffusion Models
 
 **会议**: ECCV 2026  
 **arXiv**: [2607.00402](https://arxiv.org/abs/2607.00402)  
 **代码**: [https://adeelyousaf.github.io/SAGE_ECCV26_Project_Page/](https://adeelyousaf.github.io/SAGE_ECCV26_Project_Page/)  
 **领域**: 扩散模型 / 图像生成 / 安全对齐  
-**关键词**: T2I 安全对齐, 语义坍缩, 嵌入几何, 结构化保真度, TIFA
+**关键词**: T2I 安全对齐, 语义坍缩, 嵌入几何, 结构化保真度, TIFA  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/the_illusion_of_high_utility_in_safety_alignment_of_text-to-image_diffusion_mode/](https://papernotes.org/ECCV2026/image_generation/the_illusion_of_high_utility_in_safety_alignment_of_text-to-image_diffusion_mode/)  
 
 ## 一句话总结
 这篇论文揭穿了「T2I 安全对齐既安全又不掉能力」的假象——粗粒度指标（FID / CLIPScore）看不出的细粒度指令遵循能力其实大幅退化，根因是文本编码器嵌入空间发生「语义坍缩」，并提出 SAGE 用两个几何正则项（保住嵌入铺展 + 保住局部相似结构）在几乎不牺牲安全的前提下把结构化保真度追回来。

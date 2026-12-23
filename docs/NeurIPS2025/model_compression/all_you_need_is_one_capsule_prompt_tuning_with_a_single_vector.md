@@ -12,13 +12,17 @@ tags:
   - "parameter efficiency"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/all_you_need_is_one_capsule_prompt_tuning_with_a_single_vector/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/all_you_need_is_one_capsule_prompt_tuning_with_a_single_vector/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # All You Need is One: Capsule Prompt Tuning with a Single Vector
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.16670](https://arxiv.org/abs/2510.16670)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: prompt tuning, PEFT, capsule prompt, attention anchor, parameter efficiency
+**关键词**: prompt tuning, PEFT, capsule prompt, attention anchor, parameter efficiency  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/all_you_need_is_one_capsule_prompt_tuning_with_a_single_vector/](https://papernotes.org/NeurIPS2025/model_compression/all_you_need_is_one_capsule_prompt_tuning_with_a_single_vector/)  
 
 ## 一句话总结
 提出 Capsule Prompt-Tuning (CaPT)，发现现有 task-aware soft prompts 实际上与输入 tokens 缺乏交互（"attention 孤岛"），而将 instance-aware 信息融入单个 capsule prompt 可以作为"attention anchor"激活对关键结构信息的注意力，以极低参数量（如 Llama3.2-1B 上仅 0.003% 参数）实现超越多 prompt 方法的性能。

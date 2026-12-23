@@ -13,13 +13,17 @@ tags:
   - "scaling law"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/sleep2vec_unified_cross-modal_alignment_for_heterogeneous_nocturnal_biosignals/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/sleep2vec_unified_cross-modal_alignment_for_heterogeneous_nocturnal_biosignals/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # sleep2vec: Unified Cross-Modal Alignment for Heterogeneous Nocturnal Biosignals
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DDXhRN66eV](https://openreview.net/forum?id=DDXhRN66eV)  
 **代码**: 待确认  
 **领域**: 医学信号 / 自监督表示学习 / 多模态对齐  
-**关键词**: 睡眠监测, PSG 基础模型, 跨模态对比对齐, 元数据感知, scaling law
+**关键词**: 睡眠监测, PSG 基础模型, 跨模态对比对齐, 元数据感知, scaling law  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/sleep2vec_unified_cross-modal_alignment_for_heterogeneous_nocturnal_biosignals/](https://papernotes.org/ICLR2026/medical_imaging/sleep2vec_unified_cross-modal_alignment_for_heterogeneous_nocturnal_biosignals/)  
 
 ## 一句话总结
 sleep2vec 在 42,249 夜、九种睡眠生理信号上做跨模态对比预训练，用一个会按人口学/采集元数据动态加权负样本的 DASH-InfoNCE 目标把异构信号对齐进同一表示空间，从而在睡眠分期和临床诊断上既能用任意模态子集推理、又对传感器缺失鲁棒，并首次刻画了 PSG 信号随模态多样性与模型规模增长的 scaling law。

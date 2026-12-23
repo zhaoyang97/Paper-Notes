@@ -13,12 +13,16 @@ tags:
   - "评估基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/attribution_methods_in_nlp_navigating_a_fragmented_landscape/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/attribution_methods_in_nlp_navigating_a_fragmented_landscape/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attribution Methods in NLP: Navigating a Fragmented Landscape
 
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: 归因方法, 可解释NLP, 特征重要性, 模型解释, 评估基准
+**关键词**: 归因方法, 可解释NLP, 特征重要性, 模型解释, 评估基准  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/attribution_methods_in_nlp_navigating_a_fragmented_landscape/](https://papernotes.org/ACL2025/llm_nlp/attribution_methods_in_nlp_navigating_a_fragmented_landscape/)  
 
 ## 一句话总结
 本文对NLP领域的归因方法（Attribution Methods）进行了全面的综述和系统性比较，针对该领域评估标准碎片化、方法间缺乏公平对比的问题，提出了统一的评估框架，并揭示了不同归因方法在不同任务和模型架构上的适用性规律。

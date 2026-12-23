@@ -13,13 +13,17 @@ tags:
   - "对手建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/discovering_differences_in_strategic_behavior_between_humans_and_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/discovering_differences_in_strategic_behavior_between_humans_and_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discovering Differences in Strategic Behavior Between Humans and LLMs
 
 **会议**: ICML 2026  
 **arXiv**: [2602.10324](https://arxiv.org/abs/2602.10324)  
 **代码**: 暂未公布  
 **领域**: 可解释性 / 行为博弈论 / LLM 评测  
-**关键词**: 行为博弈论, AlphaEvolve, 程序合成, 迭代石头剪刀布, 对手建模
+**关键词**: 行为博弈论, AlphaEvolve, 程序合成, 迭代石头剪刀布, 对手建模  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/discovering_differences_in_strategic_behavior_between_humans_and_llms/](https://papernotes.org/ICML2026/interpretability/discovering_differences_in_strategic_behavior_between_humans_and_llms/)  
 
 ## 一句话总结
 本文用 AlphaEvolve（基于 LLM 的程序合成框架）直接从行为数据里"进化"出可解释的 Python 行为模型，并在迭代石头剪刀布（IRPS）上对比人类与前沿 LLM，发现 Gemini 2.5 Pro/Flash 与 GPT 5.1 在胜率和"对手模型"维度上都明显超过人类，而 GPT OSS 120B 反而越打越差。

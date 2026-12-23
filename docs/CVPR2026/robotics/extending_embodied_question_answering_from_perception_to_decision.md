@@ -13,6 +13,9 @@ tags:
   - "数据集与基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/extending_embodied_question_answering_from_perception_to_decision/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/extending_embodied_question_answering_from_perception_to_decision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Extending Embodied Question Answering from Perception to Decision
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 机器人 / 具身智能  
 **关键词**: 具身问答, 多模态大模型, 决策推理, GRPO, 数据集与基准  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/extending_embodied_question_answering_from_perception_to_decision/](https://papernotes.org/CVPR2026/robotics/extending_embodied_question_answering_from_perception_to_decision/)  
 
 ## 一句话总结
 本文构建了 400 万级的具身问答数据集 EQA-Decision（覆盖静态场景、空间理解、任务动态、即时决策四大模块九个子任务），并基于 Qwen3-VL-8B 用「SFT→CoT-SFT→GRPO + 混合奖励」三阶段训练出强基线 RoboDecision，把具身 QA 从"看到了什么"推进到"此刻该做什么"，在自建 benchmark 六类任务上整体分数从 48.84 提到 68.06。

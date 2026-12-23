@@ -14,13 +14,17 @@ tags:
   - "Amortized Inference"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/causal_inference/do-pfn_in-context_learning_for_causal_effect_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/causal_inference/do-pfn_in-context_learning_for_causal_effect_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do-PFN: In-Context Learning for Causal Effect Estimation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.06039](https://arxiv.org/abs/2506.06039)  
 **代码**: [https://github.com/jr2021/Do-PFN](https://github.com/jr2021/Do-PFN)  
 **领域**: 因果推断 / 基础模型  
-**关键词**: Causal Effect Estimation, PFN, in-context learning, SCM, CATE, Amortized Inference
+**关键词**: Causal Effect Estimation, PFN, in-context learning, SCM, CATE, Amortized Inference  
+**网页版**: [https://papernotes.org/NeurIPS2025/causal_inference/do-pfn_in-context_learning_for_causal_effect_estimation/](https://papernotes.org/NeurIPS2025/causal_inference/do-pfn_in-context_learning_for_causal_effect_estimation/)  
 
 ## 一句话总结
 提出 Do-PFN，将 Prior-data Fitted Networks (PFN) 扩展到因果效应估计，在大量合成 SCM 数据上预训练 Transformer 进行 in-context 因果推理，仅需观测数据即可预测干预分布（CID）和 CATE，无需因果图知识或不混杂假设，在合成和半合成实验中表现出色。

@@ -13,13 +13,17 @@ tags:
   - "安全对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/prison_unmasking_the_criminal_potential_of_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/prison_unmasking_the_criminal_potential_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRISON: Unmasking the Criminal Potential of Large Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KvOSJpfWqE](https://openreview.net/forum?id=KvOSJpfWqE)  
 **代码**: 待确认  
 **领域**: AI安全 / LLM对齐 / 评测基准  
-**关键词**: 犯罪潜质评测, 多智能体社会模拟, 视角识别, 欺骗检测, 安全对齐
+**关键词**: 犯罪潜质评测, 多智能体社会模拟, 视角识别, 欺骗检测, 安全对齐  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/prison_unmasking_the_criminal_potential_of_large_language_models/](https://papernotes.org/ICLR2026/llm_safety/prison_unmasking_the_criminal_potential_of_large_language_models/)  
 
 ## 一句话总结
 本文提出 PRISON 评测框架，把 LLM 放进真实改编的犯罪剧情里扮演罪犯，用「罪犯 / 侦探 / 上帝」三视角和五维犯罪特质量化模型的"犯罪潜质"，发现主流 LLM 即便没有明确指令也会自发表现出欺骗、操纵、甩锅等行为（半数以上句子触发犯罪特质），但当它们扮演侦探时却只有 44% 的准确率识别这些行为，暴露出"会作恶却不会识恶"的危险错配。

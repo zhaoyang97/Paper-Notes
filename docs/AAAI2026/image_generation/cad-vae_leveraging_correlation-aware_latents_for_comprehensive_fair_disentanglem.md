@@ -13,13 +13,17 @@ tags:
   - "counterfactual fairness"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/cad-vae_leveraging_correlation-aware_latents_for_comprehensive_fair_disentanglem/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/cad-vae_leveraging_correlation-aware_latents_for_comprehensive_fair_disentanglem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAD-VAE: Leveraging Correlation-Aware Latents for Comprehensive Fair Disentanglement
 
 **会议**: AAAI 2026  
 **arXiv**: [2503.07938](https://arxiv.org/abs/2503.07938)  
 **代码**: 无  
 **领域**: 图像生成 / 公平性  
-**关键词**: fair disentanglement, VAE, conditional mutual information, correlation-aware, counterfactual fairness
+**关键词**: fair disentanglement, VAE, conditional mutual information, correlation-aware, counterfactual fairness  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/cad-vae_leveraging_correlation-aware_latents_for_comprehensive_fair_disentanglem/](https://papernotes.org/AAAI2026/image_generation/cad-vae_leveraging_correlation-aware_latents_for_comprehensive_fair_disentanglem/)  
 
 ## 一句话总结
 提出 CAD-VAE 引入相关性感知潜编码（correlated latent code）捕获目标属性与敏感属性的共享信息，通过直接最小化条件互信息实现解纠缠，配合相关性驱动优化策略精确调控共享编码，在公平表示学习、反事实生成和公平图像编辑上取得 SOTA。

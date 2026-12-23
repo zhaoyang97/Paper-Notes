@@ -13,13 +13,17 @@ tags:
   - "一阶近似"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/model_compression/gradient_short-circuit_efficient_out-of-distribution_detection_via_feature_inter/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/gradient_short-circuit_efficient_out-of-distribution_detection_via_feature_inter/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gradient Short-Circuit: Efficient Out-of-Distribution Detection via Feature Intervention
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.01417](https://arxiv.org/abs/2507.01417)  
 **代码**: 无  
 **领域**: 模型压缩 / OOD检测  
-**关键词**: 分布外检测、梯度分析、特征干预、推理阶段、一阶近似
+**关键词**: 分布外检测、梯度分析、特征干预、推理阶段、一阶近似  
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/gradient_short-circuit_efficient_out-of-distribution_detection_via_feature_inter/](https://papernotes.org/ICCV2025/model_compression/gradient_short-circuit_efficient_out-of-distribution_detection_via_feature_inter/)  
 
 ## 一句话总结
 

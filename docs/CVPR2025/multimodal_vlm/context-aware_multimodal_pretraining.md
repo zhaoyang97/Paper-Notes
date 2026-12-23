@@ -13,13 +13,17 @@ tags:
   - "度量学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/context-aware_multimodal_pretraining/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/context-aware_multimodal_pretraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Context-Aware Multimodal Pretraining
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.15099](https://arxiv.org/abs/2411.15099)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 对比学习预训练, few-shot迁移, 上下文感知, SigLIP, 度量学习
+**关键词**: 对比学习预训练, few-shot迁移, 上下文感知, SigLIP, 度量学习  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/context-aware_multimodal_pretraining/](https://papernotes.org/CVPR2025/multimodal_vlm/context-aware_multimodal_pretraining/)  
 
 ## 一句话总结
 本文提出LIxP（Language-Image Contextual Pretraining），通过在对比式图文预训练中引入交叉注意力上下文化机制，使视觉-语言模型在不损失零样本性能的前提下，显著提升了基于度量的few-shot适应能力（21个下游任务平均提升5%以上，样本效率提升可达4倍）。

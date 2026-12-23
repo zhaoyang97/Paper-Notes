@@ -13,13 +13,17 @@ tags:
   - "感知结构化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/seeing_what_matters_visual_preference_policy_optimization_for_visual_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/seeing_what_matters_visual_preference_policy_optimization_for_visual_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing What Matters: Visual Preference Policy Optimization for Visual Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ni_Seeing_What_Matters_Visual_Preference_Policy_Optimization_for_Visual_Generation_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 图像生成 / 强化学习对齐  
-**关键词**: GRPO, 视觉偏好对齐, 像素级优势, 扩散/流匹配, 感知结构化
+**关键词**: GRPO, 视觉偏好对齐, 像素级优势, 扩散/流匹配, 感知结构化  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/seeing_what_matters_visual_preference_policy_optimization_for_visual_generation/](https://papernotes.org/CVPR2026/image_generation/seeing_what_matters_visual_preference_policy_optimization_for_visual_generation/)  
 
 ## 一句话总结
 ViPO 把 GRPO 里每个样本一个标量优势的「整图打分」改造成像素级、感知感知的结构化优势——用一个免训练的感知结构化模块（PSM）从预训练视觉骨干里提取偏好分配图，乘到标量优势上，让优化压力流向人眼真正在意的区域，从而在图像和视频生成上同时打败原版 GRPO（DanceGRPO）。

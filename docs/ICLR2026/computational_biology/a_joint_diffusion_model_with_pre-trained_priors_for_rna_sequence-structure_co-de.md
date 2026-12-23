@@ -13,13 +13,17 @@ tags:
   - "SE(3) 等变扩散"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/a_joint_diffusion_model_with_pre-trained_priors_for_rna_sequence-structure_co-de/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/a_joint_diffusion_model_with_pre-trained_priors_for_rna_sequence-structure_co-de/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Joint Diffusion Model with Pre-Trained Priors for RNA Sequence-Structure Co-Design
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=cpc63YrVWN](https://openreview.net/forum?id=cpc63YrVWN)  
 **代码**: 待确认  
 **领域**: 计算生物 / 扩散模型 / 生成式分子设计  
-**关键词**: RNA 设计, 序列-结构协同生成, 预训练先验, 离散扩散, SE(3) 等变扩散
+**关键词**: RNA 设计, 序列-结构协同生成, 预训练先验, 离散扩散, SE(3) 等变扩散  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/a_joint_diffusion_model_with_pre-trained_priors_for_rna_sequence-structure_co-de/](https://papernotes.org/ICLR2026/computational_biology/a_joint_diffusion_model_with_pre-trained_priors_for_rna_sequence-structure_co-de/)  
 
 ## 一句话总结
 把预训练的生物大分子结构预测模型 RoseTTAFold2NA 直接当作扩散去噪器，套进一个「离散序列扩散 + SE(3) 等变结构扩散」的联合框架（RiboDiff），用极少的 RNA 三维数据就能同时生成 RNA 序列和全原子三维构象，在单链 RNA、RNA-蛋白复合物、蛋白条件结合三类任务上把自洽性指标拉到远超从零训练的扩散/流匹配基线。

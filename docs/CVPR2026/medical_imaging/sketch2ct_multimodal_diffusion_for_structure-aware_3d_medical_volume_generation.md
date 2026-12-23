@@ -13,13 +13,17 @@ tags:
   - "数据增广"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/sketch2ct_multimodal_diffusion_for_structure-aware_3d_medical_volume_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/sketch2ct_multimodal_diffusion_for_structure-aware_3d_medical_volume_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sketch2CT: Multimodal Diffusion for Structure-Aware 3D Medical Volume Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/An_Sketch2CT_Multimodal_Diffusion_for_Structure-Aware_3D_Medical_Volume_Generation_CVPR_2026_paper.html)  
 **代码**: https://github.com/adlsn/Sketch2CT  
 **领域**: 医学图像  
-**关键词**: 医学图像合成, 潜空间扩散, 草图与文本条件, 3D体生成, 数据增广
+**关键词**: 医学图像合成, 潜空间扩散, 草图与文本条件, 3D体生成, 数据增广  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/sketch2ct_multimodal_diffusion_for_structure-aware_3d_medical_volume_generation/](https://papernotes.org/CVPR2026/medical_imaging/sketch2ct_multimodal_diffusion_for_structure-aware_3d_medical_volume_generation/)  
 
 ## 一句话总结
 Sketch2CT 让用户用一张 2D 草图加一段文本描述，先经双模态融合生成解剖一致的 3D 分割掩码、再用分割条件的潜扩散合成对应的 3D CT 体，实现低成本、可控、保结构的医学体数据增广。

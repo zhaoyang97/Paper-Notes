@@ -12,13 +12,17 @@ tags:
   - "XIL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/human_cognitive_biases_in_explanation-based_interaction_the_case_of_within_and_b/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/human_cognitive_biases_in_explanation-based_interaction_the_case_of_within_and_b/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Human Cognitive Biases in Explanation-based Interaction: The Case of Within and Between Session Order Effect
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.04764](https://arxiv.org/abs/2512.04764)  
 **代码**: 无  
 **领域**: 机器人（人机交互/可解释AI）  
-**关键词**: 解释性交互学习, 认知偏差, 顺序效应, 用户研究, XIL
+**关键词**: 解释性交互学习, 认知偏差, 顺序效应, 用户研究, XIL  
+**网页版**: [https://papernotes.org/AAAI2026/others/human_cognitive_biases_in_explanation-based_interaction_the_case_of_within_and_b/](https://papernotes.org/AAAI2026/others/human_cognitive_biases_in_explanation-based_interaction_the_case_of_within_and_b/)  
 
 ## 一句话总结
 

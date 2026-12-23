@@ -13,6 +13,9 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/rolling_forcing_autoregressive_long_video_diffusion_in_real_time/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/rolling_forcing_autoregressive_long_video_diffusion_in_real_time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rolling Forcing: Autoregressive Long Video Diffusion in Real Time
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 视频生成 / 长视频扩散 / 实时流式生成  
 **关键词**: 长视频生成、流式视频扩散、自回归生成、误差累积、attention sink  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/rolling_forcing_autoregressive_long_video_diffusion_in_real_time/](https://papernotes.org/ICLR2026/video_generation/rolling_forcing_autoregressive_long_video_diffusion_in_real_time/)  
 
 ## 一句话总结
 Rolling Forcing 把逐帧自回归视频扩散改成可滚动的多帧联合去噪，并用初始帧 attention sink 锚住全局外观，从而在单卡上以接近 16 FPS 实时生成多分钟长视频，同时显著压低长期误差累积。

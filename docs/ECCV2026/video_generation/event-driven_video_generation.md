@@ -13,13 +13,17 @@ tags:
   - "Flow Matching"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/video_generation/event-driven_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/event-driven_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Event-Driven Video Generation
 
 **会议**: ECCV 2026  
 **arXiv**: [2603.13402](https://arxiv.org/abs/2603.13402)  
 **代码**: 未公开；项目页: [https://evd-project-website.pages.dev](https://evd-project-website.pages.dev)  
 **领域**: 视频生成  
-**关键词**: 文本到视频, Diffusion Transformer, 事件门控, 交互动态, Flow Matching
+**关键词**: 文本到视频, Diffusion Transformer, 事件门控, 交互动态, Flow Matching  
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/event-driven_video_generation/](https://papernotes.org/ECCV2026/video_generation/event-driven_video_generation/)  
 
 ## 一句话总结
 EVD 给预训练视频 DiT 加了一个轻量 token-level event head，并在训练和采样时用事件门控约束 latent update 只发生在交互真正活跃的区域，从而减少物体提前动、接触缺失、支撑关系跳变和事件后漂移等视频生成动态错误。

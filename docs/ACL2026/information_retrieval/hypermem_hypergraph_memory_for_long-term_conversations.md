@@ -13,13 +13,17 @@ tags:
   - "LoCoMo"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/hypermem_hypergraph_memory_for_long-term_conversations/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/hypermem_hypergraph_memory_for_long-term_conversations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HyperMem: Hypergraph Memory for Long-Term Conversations
 
 **会议**: ACL 2026  
 **arXiv**: [2604.08256](https://arxiv.org/abs/2604.08256)  
 **代码**: 将开源（论文脚注声明 "source code is about to be released"）  
 **领域**: 长期对话记忆 / Agentic Memory / 检索增强生成（RAG）  
-**关键词**: 超图记忆, 三层架构, 高阶关联, 粗到细检索, LoCoMo
+**关键词**: 超图记忆, 三层架构, 高阶关联, 粗到细检索, LoCoMo  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/hypermem_hypergraph_memory_for_long-term_conversations/](https://papernotes.org/ACL2026/information_retrieval/hypermem_hypergraph_memory_for_long-term_conversations/)  
 
 ## 一句话总结
 HyperMem 用"超图（hyperedge 连接 ≥3 个节点）"代替传统 RAG 的 pairwise 边，把长期对话记忆组织成"主题 → 情节 → 事实"三层结构，通过粗到细检索 + 超图嵌入传播解决多 episode 跨时间相关性的检索碎片化问题，在 LoCoMo benchmark 上 LLM-as-judge 准确率打到 92.73%（前 SOTA 86.49%）。

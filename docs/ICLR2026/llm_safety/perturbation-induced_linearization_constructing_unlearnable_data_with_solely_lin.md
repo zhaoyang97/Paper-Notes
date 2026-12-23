@@ -13,13 +13,17 @@ tags:
   - "对抗扰动"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/perturbation-induced_linearization_constructing_unlearnable_data_with_solely_lin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/perturbation-induced_linearization_constructing_unlearnable_data_with_solely_lin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Perturbation-Induced Linearization: Constructing Unlearnable Data with Solely Linear Classifiers
 
 **会议**: ICLR 2026  
 **arXiv**: [2601.19967](https://arxiv.org/abs/2601.19967)  
 **代码**: [GitHub](https://github.com/jinlinll/pil)  
 **领域**: LLM安全  
-**关键词**: 不可学习样本, 数据保护, 线性化, 快捷学习, 对抗扰动
+**关键词**: 不可学习样本, 数据保护, 线性化, 快捷学习, 对抗扰动  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/perturbation-induced_linearization_constructing_unlearnable_data_with_solely_lin/](https://papernotes.org/ICLR2026/llm_safety/perturbation-induced_linearization_constructing_unlearnable_data_with_solely_lin/)  
 
 ## 一句话总结
 

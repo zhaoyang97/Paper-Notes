@@ -13,6 +13,9 @@ tags:
   - "ControlNet"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/diffusion-based_makeup_transfer_with_facial_region-aware_makeup_features/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/diffusion-based_makeup_transfer_with_facial_region-aware_makeup_features/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion-Based Makeup Transfer with Facial Region-Aware Makeup Features
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 扩散模型 / 图像编辑  
 **关键词**: 妆容迁移, 扩散模型, 区域可控, CLIP 微调, ControlNet  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/diffusion-based_makeup_transfer_with_facial_region-aware_makeup_features/](https://papernotes.org/CVPR2026/image_generation/diffusion-based_makeup_transfer_with_facial_region-aware_makeup_features/)  
 
 ## 一句话总结
 针对扩散妆容迁移里"现成 CLIP 抓不住妆容、且妆容被整体注入丧失分区可控性"两大痛点，FRAM 先用合成数据微调出一个专门的"妆容 CLIP 编码器"，再用可学习的人脸区域 query 从中抽出按区域分离的妆容特征、配合注意力损失注入扩散模型，首次让扩散方法支持把不同参考图的"皮肤/眼睛/嘴唇"妆容分区组合，同时在全局妆容迁移上取得身份保持与妆容一致性的更好平衡。

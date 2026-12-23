@@ -13,13 +13,17 @@ tags:
   - "Lost-in-the-Middle"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/code_intelligence/sense_and_sensitivity_examining_the_influence_of_semantic_recall_on_long_context/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/sense_and_sensitivity_examining_the_influence_of_semantic_recall_on_long_context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sense and Sensitivity: Examining the Influence of Semantic Recall on Long Context Code Understanding
 
 **会议**: ACL 2026  
 **arXiv**: [2505.13353](https://arxiv.org/abs/2505.13353)  
 **代码**: [GitHub](https://github.com/adamstorek/long-context-code-understanding)  
 **领域**: 长上下文理解 / 代码理解  
-**关键词**: 语义召回, 词汇召回, 长上下文, 代码理解, Lost-in-the-Middle
+**关键词**: 语义召回, 词汇召回, 长上下文, 代码理解, Lost-in-the-Middle  
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/sense_and_sensitivity_examining_the_influence_of_semantic_recall_on_long_context/](https://papernotes.org/ACL2026/code_intelligence/sense_and_sensitivity_examining_the_influence_of_semantic_recall_on_long_context/)  
 
 ## 一句话总结
 

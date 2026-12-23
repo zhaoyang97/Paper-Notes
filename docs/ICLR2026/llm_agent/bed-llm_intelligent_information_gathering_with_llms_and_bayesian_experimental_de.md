@@ -13,13 +13,17 @@ tags:
   - "20 Questions"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/bed-llm_intelligent_information_gathering_with_llms_and_bayesian_experimental_de/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/bed-llm_intelligent_information_gathering_with_llms_and_bayesian_experimental_de/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BED-LLM: Intelligent Information Gathering with LLMs and Bayesian Experimental Design
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qyylZMLYT8](https://openreview.net/forum?id=qyylZMLYT8)  
 **代码**: 待确认  
 **领域**: LLM Agent / 主动信息收集 / 贝叶斯实验设计  
-**关键词**: 期望信息增益、序贯贝叶斯实验设计、主动提问、信念过滤、20 Questions
+**关键词**: 期望信息增益、序贯贝叶斯实验设计、主动提问、信念过滤、20 Questions  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/bed-llm_intelligent_information_gathering_with_llms_and_bayesian_experimental_de/](https://papernotes.org/ICLR2026/llm_agent/bed-llm_intelligent_information_gathering_with_llms_and_bayesian_experimental_de/)  
 
 ## 一句话总结
 把序贯贝叶斯实验设计（BED）套到 LLM 上，让模型每一轮都挑"期望信息增益（EIG）最大"的问题去问用户，从而把 LLM 变成会主动、自适应收集信息的多轮对话 agent；在 20 Questions 和电影偏好推断上，平均成功率比直接 prompting 高出 37.4 个百分点。

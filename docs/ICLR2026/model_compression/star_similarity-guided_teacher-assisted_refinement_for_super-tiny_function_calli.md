@@ -13,13 +13,17 @@ tags:
   - "相似度奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/star_similarity-guided_teacher-assisted_refinement_for_super-tiny_function_calli/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/star_similarity-guided_teacher-assisted_refinement_for_super-tiny_function_calli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STAR: Similarity-guided Teacher-Assisted Refinement for Super-Tiny Function Calling Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.03022](https://arxiv.org/abs/2602.03022)  
 **代码**: [github.com/Qwen-Applications/STAR](https://github.com/Qwen-Applications/STAR)  
 **领域**: 模型压缩 / 知识蒸馏  
-**关键词**: 知识蒸馏, 强化学习, Function Calling, 超小模型, 相似度奖励
+**关键词**: 知识蒸馏, 强化学习, Function Calling, 超小模型, 相似度奖励  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/star_similarity-guided_teacher-assisted_refinement_for_super-tiny_function_calli/](https://papernotes.org/ICLR2026/model_compression/star_similarity-guided_teacher-assisted_refinement_for_super-tiny_function_calli/)  
 
 ## 一句话总结
 

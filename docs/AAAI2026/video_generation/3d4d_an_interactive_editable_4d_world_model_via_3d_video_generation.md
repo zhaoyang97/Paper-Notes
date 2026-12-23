@@ -15,6 +15,9 @@ tags:
   - "多模态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/video_generation/3d4d_an_interactive_editable_4d_world_model_via_3d_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/video_generation/3d4d_an_interactive_editable_4d_world_model_via_3d_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D4D: An Interactive Editable 4D World Model via 3D Video Generation
 
 **会议**: AAAI 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [项目页](https://yunhonghe1021.github.io/NOVA/)  
 **领域**: 4D场景生成 / 交互可视化  
 **关键词**: 4D场景, WebGL, Gaussian Splatting, 实时交互, 注视点渲染, VLM引导, 多模态  
+**网页版**: [https://papernotes.org/AAAI2026/video_generation/3d4d_an_interactive_editable_4d_world_model_via_3d_video_generation/](https://papernotes.org/AAAI2026/video_generation/3d4d_an_interactive_editable_4d_world_model_via_3d_video_generation/)  
 
 ## 一句话总结
 

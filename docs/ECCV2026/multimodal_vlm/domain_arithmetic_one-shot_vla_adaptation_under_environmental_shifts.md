@@ -13,13 +13,17 @@ tags:
   - "子空间对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/multimodal_vlm/domain_arithmetic_one-shot_vla_adaptation_under_environmental_shifts/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/domain_arithmetic_one-shot_vla_adaptation_under_environmental_shifts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Domain Arithmetic: One-Shot VLA Adaptation under Environmental Shifts
 
 **会议**: ECCV 2026  
 **arXiv**: [2607.00666](https://arxiv.org/abs/2607.00666)  
 **代码**: [https://github.com/snumprlab/dart](https://github.com/snumprlab/dart)  
 **领域**: 多模态VLM / 机器人  
-**关键词**: VLA适配, 权重算术, 域迁移, one-shot学习, 子空间对齐
+**关键词**: VLA适配, 权重算术, 域迁移, one-shot学习, 子空间对齐  
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/domain_arithmetic_one-shot_vla_adaptation_under_environmental_shifts/](https://papernotes.org/ECCV2026/multimodal_vlm/domain_arithmetic_one-shot_vla_adaptation_under_environmental_shifts/)  
 
 ## 一句话总结
 DART 提出一种基于权重空间类比运算的 VLA 模型 one-shot 域适配方法：用单个源域+目标域 demonstration 分别微调，通过子空间对齐过滤后相减提取纯域向量，再将其加回基座模型，在 LIBERO 多视角、视觉扰动、跨实体和真实机器人场景下，仅用 1 条 demonstrations 就显著超越现有适配基线。

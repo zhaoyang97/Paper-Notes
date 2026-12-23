@@ -13,13 +13,17 @@ tags:
   - "隐形八叉树"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/video_generation/geometry_as_address_routing_attention_to_visual_memory_for_long-horizon_camera-c/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/geometry_as_address_routing_attention_to_visual_memory_for_long-horizon_camera-c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry as Address: Routing Attention to Visual Memory for Long-Horizon Camera-Controlled Video Generation
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.34722](https://arxiv.org/abs/2609.34722)  
 **论文**: [Project Page](https://zju3dv.github.io/geometry-as-address/) / [OpenReview](https://openreview.net/forum?id=P2pKT1E7k5)  
 **领域**: 视频生成  
-**关键词**: 长程视频生成, 相机可控生成, 视觉记忆寻址, 几何对应注意力, 隐形八叉树
+**关键词**: 长程视频生成, 相机可控生成, 视觉记忆寻址, 几何对应注意力, 隐形八叉树  
+**网页版**: [https://papernotes.org/ICLR2027/video_generation/geometry_as_address_routing_attention_to_visual_memory_for_long-horizon_camera-c/](https://papernotes.org/ICLR2027/video_generation/geometry_as_address_routing_attention_to_visual_memory_for_long-horizon_camera-c/)  
 
 ## 一句话总结
 本文提出 GEAR 框架，将逐帧 3D 几何仅作为历史视觉潜变量的 token 级「寻址工具」而非持久化场景记忆，结合隐形八叉树可见性过滤与稀疏几何对应注意力（GCA），在冻结的 Wan2.1-14B 主干上以仅 1.9% 的额外参数实现了长达分钟级、相机轨迹误差（ATE）较最强基线降低 80.3% 且重访高度一致的视频生成。

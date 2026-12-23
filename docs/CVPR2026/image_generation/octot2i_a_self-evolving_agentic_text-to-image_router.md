@@ -13,13 +13,17 @@ tags:
   - "工具选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/octot2i_a_self-evolving_agentic_text-to-image_router/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/octot2i_a_self-evolving_agentic_text-to-image_router/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OctoT2I: A Self-Evolving Agentic Text-to-Image Router
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_OctoT2I_A_Self-Evolving_Agentic_Text-to-Image_Router_CVPR_2026_paper.html)  
 **代码**: https://github.com/JaxJiang2642081986/OctoT2I  
 **领域**: 扩散模型 / Agent / 图像生成  
-**关键词**: 智能体路由, 文生图, 自进化, 推理效率, 工具选择
+**关键词**: 智能体路由, 文生图, 自进化, 推理效率, 工具选择  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/octot2i_a_self-evolving_agentic_text-to-image_router/](https://papernotes.org/CVPR2026/image_generation/octot2i_a_self-evolving_agentic_text-to-image_router/)  
 
 ## 一句话总结
 OctoT2I 把"给定 prompt 该用哪个文生图模型"重构成"在满足质量阈值前提下挑成本最小的工具"的约束优化问题，用一个能多轮决策的路由智能体，配合一套**无需人工标注、从零自建**的工具知识库（PSEL 自进化循环），在 GenEval 上拿到 0.96 的综合分，同时相比最强基线 Flow-GRPO 提速 90.3%、能效提升 56.6%。

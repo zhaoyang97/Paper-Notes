@@ -13,13 +13,17 @@ tags:
   - "经验回放优先级"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/extreme_value_policy_optimization_for_safe_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/extreme_value_policy_optimization_for_safe_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Extreme Value Policy Optimization for Safe Reinforcement Learning
 
 **会议**: ICML2025  
 **arXiv**: [2601.12008](https://arxiv.org/abs/2601.12008)  
 **代码**: [ShiqingGao/EVO](https://github.com/ShiqingGao/EVO)  
 **领域**: 安全强化学习 / 约束强化学习  
-**关键词**: 安全RL, 极值理论, 约束满足, 广义Pareto分布, 经验回放优先级
+**关键词**: 安全RL, 极值理论, 约束满足, 广义Pareto分布, 经验回放优先级  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/extreme_value_policy_optimization_for_safe_reinforcement_learning/](https://papernotes.org/ICML2025/reinforcement_learning/extreme_value_policy_optimization_for_safe_reinforcement_learning/)  
 
 ## 一句话总结
 

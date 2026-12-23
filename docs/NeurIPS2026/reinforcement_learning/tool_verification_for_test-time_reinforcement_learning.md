@@ -12,6 +12,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/reinforcement_learning/tool_verification_for_test-time_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/tool_verification_for_test-time_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tool Verification for Test-Time Reinforcement Learning
 
 **会议**: NeurIPS 2026  
@@ -19,7 +22,8 @@ date: 2026-10-30
 **OpenReview**: [https://openreview.net/forum?id=Jd7P3rhNnN](https://openreview.net/forum?id=Jd7P3rhNnN)  
 **代码**: [https://github.com/mayhugotong/T3RL](https://github.com/mayhugotong/T3RL)  
 **领域**: 强化学习  
-**关键词**: 测试时强化学习, 工具验证, 代码执行, 假流行模式崩溃, 大推理模型
+**关键词**: 测试时强化学习, 工具验证, 代码执行, 假流行模式崩溃, 大推理模型  
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/tool_verification_for_test-time_reinforcement_learning/](https://papernotes.org/NeurIPS2026/reinforcement_learning/tool_verification_for_test-time_reinforcement_learning/)  
 
 ## 一句话总结
 针对测试时强化学习（TTRL）中多数投票容易因系统性错误而陷入假流行模式崩溃的问题，T3RL 引入外挂验证器与沙箱代码执行器对采样轨迹进行确定性验证，并采用验证加权多数投票生成可靠伪标签，以极低训练开销大幅提升大推理模型在复杂数学与逻辑推理上的泛化能力。

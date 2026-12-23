@@ -13,13 +13,17 @@ tags:
   - "蒙特卡洛树搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/operator_theory-driven_autoformulation_of_mdps_for_control_of_queueing_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/operator_theory-driven_autoformulation_of_mdps_for_control_of_queueing_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Operator Theory-Driven Autoformulation of MDPs for Control of Queueing Systems
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hPOImB2mZW](https://openreview.net/forum?id=hPOImB2mZW)  
 **代码**: 论文称随文公开数据集与代码（"available here"），具体仓库以原文为准  
 **领域**: 强化学习 / 序贯决策 / 运筹优化  
-**关键词**: 自动建模, MDP, 算子理论, 排队系统, 蒙特卡洛树搜索
+**关键词**: 自动建模, MDP, 算子理论, 排队系统, 蒙特卡洛树搜索  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/operator_theory-driven_autoformulation_of_mdps_for_control_of_queueing_systems/](https://papernotes.org/ICLR2026/reinforcement_learning/operator_theory-driven_autoformulation_of_mdps_for_control_of_queueing_systems/)  
 
 ## 一句话总结
 本文用大语言模型把自然语言描述的排队控制问题自动翻译成"算子图"形式的 Bellman 方程，借助一条被严格证明的"通用三层拓扑"把巨大的建模搜索空间砍小，再用定制 MCTS 搭图、用低复杂度动态规划自动识别最优策略的结构（如阈值型/单调型），在自建 36 题数据集上把建模正确率从基线的个位数提到 83.3%。

@@ -13,6 +13,9 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/aqua_toward_strategic_response_generation_for_ambiguous_visual_questions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/aqua_toward_strategic_response_generation_for_ambiguous_visual_questions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AQuA: Toward Strategic Response Generation for Ambiguous Visual Questions
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://aqua-iclr2026.github.io/](https://aqua-iclr2026.github.io/)  
 **领域**: LLM 其他  
 **关键词**: ambiguity, VQA, response strategy, uncertainty handling, GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/aqua_toward_strategic_response_generation_for_ambiguous_visual_questions/](https://papernotes.org/ICLR2026/llm_nlp/aqua_toward_strategic_response_generation_for_ambiguous_visual_questions/)  
 
 ## 一句话总结
 提出 AQuA，首个按模糊度细粒度分级（4 级）的视觉问答数据集（7.2K 样本），为每级定义最优回应策略（直接回答/推断/列举/请求澄清），发现 GPT-5 和 Gemini 在模糊 VQA 上都过度自信地直接回答，通过 SFT+GRPO 训练的 3B 模型反而能超越闭源大模型的策略适应能力。

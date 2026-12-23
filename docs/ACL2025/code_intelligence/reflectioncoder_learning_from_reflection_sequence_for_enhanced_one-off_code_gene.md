@@ -13,6 +13,9 @@ tags:
   - "一次性生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/code_intelligence/reflectioncoder_learning_from_reflection_sequence_for_enhanced_one-off_code_gene/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/code_intelligence/reflectioncoder_learning_from_reflection_sequence_for_enhanced_one-off_code_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReflectionCoder: Learning from Reflection Sequence for Enhanced One-off Code Generation
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/SenseLLM/ReflectionCoder)  
 **领域**: 文本生成/代码生成  
 **关键词**: 代码生成, 反思序列, 知识蒸馏, 编译反馈, 一次性生成  
+**网页版**: [https://papernotes.org/ACL2025/code_intelligence/reflectioncoder_learning_from_reflection_sequence_for_enhanced_one-off_code_gene/](https://papernotes.org/ACL2025/code_intelligence/reflectioncoder_learning_from_reflection_sequence_for_enhanced_one-off_code_gene/)  
 
 ## 一句话总结
 ReflectionCoder通过构建整合编译器反馈的"反思序列"（reflection sequence）数据，结合反思自蒸馏和动态掩码蒸馏两种训练策略，使模型在一次性代码生成中达到SOTA性能，无需运行时的多轮调试。

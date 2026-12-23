@@ -13,12 +13,16 @@ tags:
   - "3D物体性先验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/segmentation/part2object_hierarchical_unsupervised_3d_instance_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/part2object_hierarchical_unsupervised_3d_instance_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Part2Object: Hierarchical Unsupervised 3D Instance Segmentation
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.10084](https://arxiv.org/abs/2407.10084)  
 **领域**: 语义分割  
 **关键词**: 无监督3D实例分割, 层次聚类, 伪标签, 自训练, 3D物体性先验  
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/part2object_hierarchical_unsupervised_3d_instance_segmentation/](https://papernotes.org/ECCV2024/segmentation/part2object_hierarchical_unsupervised_3d_instance_segmentation/)  
 
 ## 一句话总结
 

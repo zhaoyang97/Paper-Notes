@@ -13,13 +13,17 @@ tags:
   - "POMDP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/think_less_act_early_reinforced_latent_reasoning_with_early_exit_in_vision-langu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/think_less_act_early_reinforced_latent_reasoning_with_early_exit_in_vision-langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Think Less, Act Early: Reinforced Latent Reasoning with Early Exit in Vision-Language-Action Models
 
 **会议**: ICML2026  
 **arXiv**: [2606.15099](https://arxiv.org/abs/2606.15099)  
 **代码**: 待确认  
 **领域**: 机器人/具身智能  
-**关键词**: 视觉-语言-动作模型, 隐变量推理, 强化学习, 早退出, POMDP
+**关键词**: 视觉-语言-动作模型, 隐变量推理, 强化学习, 早退出, POMDP  
+**网页版**: [https://papernotes.org/ICML2026/robotics/think_less_act_early_reinforced_latent_reasoning_with_early_exit_in_vision-langu/](https://papernotes.org/ICML2026/robotics/think_less_act_early_reinforced_latent_reasoning_with_early_exit_in_vision-langu/)  
 
 ## 一句话总结
 针对显式思维链（CoT）在 VLA 里又慢又会误差累积的问题，作者提出 AVA-VLA——把推理建模成一串看不见的隐变量、用强化学习给隐轨迹去噪、再用早退出机制按状态置信度自适应地决定想几步，在 LIBERO 上拿到 98.3% 平均成功率的同时比显式 CoT 推理快约 6 倍。

@@ -13,13 +13,17 @@ tags:
   - "张量低秩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/confident_block_diagonal_structure-aware_invariable_graph_completion_for_incompl/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/confident_block_diagonal_structure-aware_invariable_graph_completion_for_incompl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Confident Block Diagonal Structure-Aware Invariable Graph Completion for Incomplete Multi-view Clustering
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=YS8zgtES48](https://openreview.net/forum?id=YS8zgtES48)  
 **代码**: 待确认  
 **领域**: 图学习 / 多视图聚类 / 不完整多视图  
-**关键词**: 不完整多视图聚类, 块对角结构, 图补全, 自表示, 张量低秩
+**关键词**: 不完整多视图聚类, 块对角结构, 图补全, 自表示, 张量低秩  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/confident_block_diagonal_structure-aware_invariable_graph_completion_for_incompl/](https://papernotes.org/ICLR2026/graph_learning/confident_block_diagonal_structure-aware_invariable_graph_completion_for_incompl/)  
 
 ## 一句话总结
 针对部分视图缺失的不完整多视图聚类（IMVC），本文用一个"置信块对角正则"约束所有视图恢复出**严格一致的局部块对角结构**，再用跨视图的"不变图补全"项把缺失实例的真实结构推断回来，最后联合学一个共识谱聚类表示，在 BBCSport、COIL-20、Caltech-7、BUAA 等基准上全面超过现有 IMVC 方法。

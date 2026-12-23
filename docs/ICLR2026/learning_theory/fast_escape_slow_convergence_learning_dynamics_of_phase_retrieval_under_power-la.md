@@ -15,6 +15,9 @@ tags:
   - "Volterra equation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/fast_escape_slow_convergence_learning_dynamics_of_phase_retrieval_under_power-la/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/fast_escape_slow_convergence_learning_dynamics_of_phase_retrieval_under_power-la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast Escape, Slow Convergence: Learning Dynamics of Phase Retrieval under Power-Law Data
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: learning theory / 学习动力学  
 **关键词**: scaling laws, phase retrieval, anisotropic data, power-law spectrum, gradient flow, Volterra equation  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/fast_escape_slow_convergence_learning_dynamics_of_phase_retrieval_under_power-la/](https://papernotes.org/ICLR2026/learning_theory/fast_escape_slow_convergence_learning_dynamics_of_phase_retrieval_under_power-la/)  
 
 ## 一句话总结
 本文给出第一个对**各向异性（power-law 协方差）非线性回归**（phase retrieval）的严格学习动力学刻画：证明训练轨迹分成"快速逃离平庸—缓慢收敛—谱尾学习"三个阶段，并由谱衰减指数 $a$ 显式推出 MSE 的 scaling law。

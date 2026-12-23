@@ -13,6 +13,9 @@ tags:
   - "ρ-正则性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/good_allocations_from_bad_estimates/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/good_allocations_from_bad_estimates/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Good Allocations from Bad Estimates
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 因果推断 / 处理效应估计 / 样本复杂度理论  
 **关键词**: CATE 估计, 处理分配, 样本复杂度, 福利最大化, ρ-正则性  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/good_allocations_from_bad_estimates/](https://papernotes.org/ICLR2026/causal_inference/good_allocations_from_bad_estimates/)  
 
 ## 一句话总结
 本文证明了一个反直觉的结论：**给少数群体分配有限干预名额（treatment allocation）所需的样本量，比精确估计每个群体的处理效应（CATE）少一个 1/ϵ 的因子**——只需 $O(M/\epsilon)$ 而非 $O(M/\epsilon^2)$ 个样本，因为「粗糙的估计足以做出近最优的分配决策」。

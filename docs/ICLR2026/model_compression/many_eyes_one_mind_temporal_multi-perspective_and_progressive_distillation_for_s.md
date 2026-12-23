@@ -13,6 +13,9 @@ tags:
   - "Multi-Teacher"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/many_eyes_one_mind_temporal_multi-perspective_and_progressive_distillation_for_s/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/many_eyes_one_mind_temporal_multi-perspective_and_progressive_distillation_for_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Many Eyes, One Mind: Temporal Multi-Perspective and Progressive Distillation for Spiking Neural Networks
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/KaiSUN1/MEOM](https://github.com/KaiSUN1/MEOM)  
 **领域**: 模型压缩 / 知识蒸馏 / 脉冲神经网络  
 **关键词**: Spiking Neural Network, Knowledge Distillation, Temporal Dynamics, Truncated Inference, Multi-Teacher  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/many_eyes_one_mind_temporal_multi-perspective_and_progressive_distillation_for_s/](https://papernotes.org/ICLR2026/model_compression/many_eyes_one_mind_temporal_multi-perspective_and_progressive_distillation_for_s/)  
 
 ## 一句话总结
 针对脉冲神经网络（SNN）"时序蒸馏用一个固定 ANN 输出监督所有时间步、且截断推理会丢信息"两大痛点，本文用**掩码重加权造出多样化时序教师信号（Many Eyes）**+**累积平均预测逐步对齐全长预测（One Mind）**，在 CIFAR/ImageNet 上取得 SOTA 且支持任意时间步可靠推理。

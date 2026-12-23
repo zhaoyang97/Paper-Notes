@@ -13,13 +13,17 @@ tags:
   - "模型编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_safety/neural_gate_mitigating_privacy_risks_in_lvlms_via_neuron-level_gradient_gating/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/neural_gate_mitigating_privacy_risks_in_lvlms_via_neuron-level_gradient_gating/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Gate: Mitigating Privacy Risks in LVLMs via Neuron-Level Gradient Gating
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12598](https://arxiv.org/abs/2603.12598)  
 **代码**: 待确认  
 **领域**: AI安全 / 隐私保护  
-**关键词**: LVLM隐私, 神经元编辑, 梯度门控, 隐私保护, 模型编辑
+**关键词**: LVLM隐私, 神经元编辑, 梯度门控, 隐私保护, 模型编辑  
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/neural_gate_mitigating_privacy_risks_in_lvlms_via_neuron-level_gradient_gating/](https://papernotes.org/CVPR2025/llm_safety/neural_gate_mitigating_privacy_risks_in_lvlms_via_neuron-level_gradient_gating/)  
 
 ## 一句话总结
 Neural Gate 发现 LVLM 中隐私相关神经元具有强跨样本不一致性——仅约 10% 的神经元一致性编码隐私信号。基于此发现，提出神经元级梯度门控编辑：仅对强一致性隐私神经元施加梯度更新，在 MiniGPT 上将 Safety EtA 从 0.48 提升至 0.89，同时 Utility 保持不降。

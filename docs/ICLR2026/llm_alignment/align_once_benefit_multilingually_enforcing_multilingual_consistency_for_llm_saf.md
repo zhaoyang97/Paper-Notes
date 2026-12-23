@@ -13,13 +13,17 @@ tags:
   - "DPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/align_once_benefit_multilingually_enforcing_multilingual_consistency_for_llm_saf/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/align_once_benefit_multilingually_enforcing_multilingual_consistency_for_llm_saf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Align Once, Benefit Multilingually: Enforcing Multilingual Consistency for LLM Safety Alignment
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.16660](https://arxiv.org/abs/2602.16660)  
 **代码**: 无  
 **领域**: LLM对齐  
-**关键词**: multilingual safety, consistency alignment, singular value decomposition, cross-lingual transfer, DPO
+**关键词**: multilingual safety, consistency alignment, singular value decomposition, cross-lingual transfer, DPO  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/align_once_benefit_multilingually_enforcing_multilingual_consistency_for_llm_saf/](https://papernotes.org/ICLR2026/llm_alignment/align_once_benefit_multilingually_enforcing_multilingual_consistency_for_llm_saf/)  
 
 ## 一句话总结
 提出 Multi-Lingual Consistency (MLC) 辅助损失，通过 SVD 操控多语言表示矩阵的奇异值使其趋向秩-1（即多语言表示共线），仅需多语言 prompt 翻译（无需目标语言的 response），即可将一种语言的安全对齐效果一致性地迁移到所有语言。

@@ -13,13 +13,17 @@ tags:
   - "子集选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/dynaact_large_language_model_reasoning_with_dynamic_action_spaces/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/dynaact_large_language_model_reasoning_with_dynamic_action_spaces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DynaAct: Large Language Model Reasoning with Dynamic Action Spaces
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.08043](https://arxiv.org/abs/2511.08043)  
 **代码**: [https://github.com/zhaoxlpku/DynaAct](https://github.com/zhaoxlpku/DynaAct)  
 **领域**: LLM推理 / 决策优化  
-**关键词**: 动态动作空间, 子模函数, MCTS, LLM推理, 子集选择
+**关键词**: 动态动作空间, 子模函数, MCTS, LLM推理, 子集选择  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/dynaact_large_language_model_reasoning_with_dynamic_action_spaces/](https://papernotes.org/NeurIPS2025/optimization/dynaact_large_language_model_reasoning_with_dynamic_action_spaces/)  
 
 ## 一句话总结
 DynaAct 将 LLM 推理中的动作空间构建建模为子集选择问题，通过兼顾效用和多样性的子模函数在每步动态构建紧凑动作空间，在 6 个基准上显著优于 rStar、RAP 等方法，MATH-500 上比 rStar 高 6.8%。

@@ -13,13 +13,17 @@ tags:
   - "representation learning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/model_compression/flipping_kd_small_to_large/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/flipping_kd_small_to_large/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flipping Knowledge Distillation: Leveraging Small Models' Expertise to Enhance LLMs in Text Matching
 
 **会议**: ACL 2025  
 **arXiv**: [2507.05617](https://arxiv.org/abs/2507.05617)  
 **代码**: 无  
 **领域**: 模型压缩 / 知识蒸馏  
-**关键词**: knowledge distillation, text matching, reverse distillation, LoRA, representation learning
+**关键词**: knowledge distillation, text matching, reverse distillation, LoRA, representation learning  
+**网页版**: [https://papernotes.org/ACL2025/model_compression/flipping_kd_small_to_large/](https://papernotes.org/ACL2025/model_compression/flipping_kd_small_to_large/)  
 
 ## 一句话总结
 本文提出"反向知识蒸馏"范式——让 LLM 从微调过的小模型学习文本匹配的领域专家知识，通过将 decoder-only LLM 重新解释为 encoder-decoder 架构（用 LoRA 的压缩矩阵做 encoder）并设计 Margin-aware Contrastive Loss 来对齐表示相似度。

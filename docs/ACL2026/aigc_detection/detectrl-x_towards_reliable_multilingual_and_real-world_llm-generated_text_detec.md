@@ -13,13 +13,17 @@ tags:
   - "DetectRL-X"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/aigc_detection/detectrl-x_towards_reliable_multilingual_and_real-world_llm-generated_text_detec/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/aigc_detection/detectrl-x_towards_reliable_multilingual_and_real-world_llm-generated_text_detec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DetectRL-X: Towards Reliable Multilingual and Real-World LLM-Generated Text Detection
 
 **会议**: ACL2026  
 **arXiv**: [2605.15518](https://arxiv.org/abs/2605.15518)  
 **代码**: https://github.com/AIDC-AI/Marco-LLM/tree/main/DetectRL-X  
 **领域**: AIGC检测 / LLM生成文本检测  
-**关键词**: LLM生成文本检测, 多语言鲁棒性, 三分类检测, 攻击评测, DetectRL-X
+**关键词**: LLM生成文本检测, 多语言鲁棒性, 三分类检测, 攻击评测, DetectRL-X  
+**网页版**: [https://papernotes.org/ACL2026/aigc_detection/detectrl-x_towards_reliable_multilingual_and_real-world_llm-generated_text_detec/](https://papernotes.org/ACL2026/aigc_detection/detectrl-x_towards_reliable_multilingual_and_real-world_llm-generated_text_detec/)  
 
 ## 一句话总结
 DetectRL-X 构建了一个 345.6 万样本、多语言、多域、多攻击、多长度和二/三分类并行的 LLM 生成文本检测基准，证明现有检测器在真实多语言和人机协作写作场景下仍存在明显鲁棒性短板。

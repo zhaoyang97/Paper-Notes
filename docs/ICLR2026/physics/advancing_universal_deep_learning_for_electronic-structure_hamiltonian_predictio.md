@@ -14,6 +14,9 @@ tags:
   - "鬼态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/advancing_universal_deep_learning_for_electronic-structure_hamiltonian_predictio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/advancing_universal_deep_learning_for_electronic-structure_hamiltonian_predictio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Advancing Universal Deep Learning for Electronic-Structure Hamiltonian Prediction of Materials
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/DavidYin94/NextHAM](https://github.com/DavidYin94/NextHAM)  
 **领域**: AI for Science / 电子结构计算 / 等变图神经网络  
 **关键词**: 哈密顿量预测, E(3)-等变, DFT, 自旋轨道耦合, delta-learning, 鬼态  
+**网页版**: [https://papernotes.org/ICLR2026/physics/advancing_universal_deep_learning_for_electronic-structure_hamiltonian_predictio/](https://papernotes.org/ICLR2026/physics/advancing_universal_deep_learning_for_electronic-structure_hamiltonian_predictio/)  
 
 ## 一句话总结
 NextHAM 用"第零步哈密顿量"作为带物理先验的输入描述子、配合 E(3)-等变 Transformer 与实空间+倒空间联合训练损失，把跨 60+ 元素的材料电子结构哈密顿量预测做到 DFT 级精度（整体 Gauge MAE 1.417 meV、SOC 块亚 µeV），并发布了含自旋轨道耦合的 17,000 结构基准 Materials-HAM-SOC。

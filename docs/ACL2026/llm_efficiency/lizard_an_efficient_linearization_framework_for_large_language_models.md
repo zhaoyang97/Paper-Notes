@@ -13,13 +13,17 @@ tags:
   - "tensor core"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_efficiency/lizard_an_efficient_linearization_framework_for_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_efficiency/lizard_an_efficient_linearization_framework_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lizard: An Efficient Linearization Framework for Large Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2507.09025](https://arxiv.org/abs/2507.09025)  
 **代码**: 待确认（Adobe Research × University of Oregon）  
 **领域**: LLM 效率 / 线性注意 / 模型压缩  
-**关键词**: 线性化、Gated Linear Attention、长上下文外推、teacher-student、tensor core
+**关键词**: 线性化、Gated Linear Attention、长上下文外推、teacher-student、tensor core  
+**网页版**: [https://papernotes.org/ACL2026/llm_efficiency/lizard_an_efficient_linearization_framework_for_large_language_models/](https://papernotes.org/ACL2026/llm_efficiency/lizard_an_efficient_linearization_framework_for_large_language_models/)  
 
 ## 一句话总结
 Lizard 用一个"Gated Linear Attention（全局压缩）+ Anchor Window Attention（局部精度）+ 可学习 gate 替代 RoPE"的混合 subquadratic 注意力替换预训练 Transformer 的 softmax attention，只用 0.04B token 蒸馏就能在 5-shot MMLU 上把现有 linearization 方法甩开 9.4–24.5 分，并配套一个 tensor-core 友好的训练算法把吞吐量提升 32%。

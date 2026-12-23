@@ -14,13 +14,17 @@ tags:
   - "遗憾界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/an_improved_model-free_decision-estimation_coefficient_with_applications_in_adve/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/an_improved_model-free_decision-estimation_coefficient_with_applications_in_adve/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Improved Model-free Decision-estimation Coefficient with Applications in Adversarial MDPs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lbLAgGF8OO](https://openreview.net/forum?id=lbLAgGF8OO)  
 **代码**: 待确认  
 **领域**: 学习理论 / 强化学习理论  
-**关键词**: 决策估计系数(DEC)、无模型学习、对抗 MDP、信息增益、遗憾界
+**关键词**: 决策估计系数(DEC)、无模型学习、对抗 MDP、信息增益、遗憾界  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/an_improved_model-free_decision-estimation_coefficient_with_applications_in_adve/](https://papernotes.org/ICLR2026/learning_theory/an_improved_model-free_decision-estimation_coefficient_with_applications_in_adve/)  
 
 ## 一句话总结
 本文提出 Dig-DEC——一种"无需乐观主义、纯靠信息增益驱动探索"的无模型决策估计系数，它恒不大于已有的乐观 DEC，并因此能首次处理"随机转移 + 对抗奖励"的混合 MDP 在 bandit 反馈下的无模型学习，同时把在线函数估计的遗憾率从 $T^{3/4}/T^{5/6}/T^{2/3}$ 一路收紧到 $T^{2/3}/T^{7/9}/\sqrt{T}$。

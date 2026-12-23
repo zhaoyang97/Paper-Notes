@@ -13,13 +13,17 @@ tags:
   - "自蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/mic_maximizing_informational_capacity_in_adaptive_representations_via_isotropic_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/mic_maximizing_informational_capacity_in_adaptive_representations_via_isotropic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIC: Maximizing Informational Capacity in Adaptive Representations via Isotropic Subspace Alignment
 
 **会议**: ICML 2026  
 **arXiv**: [2605.29987](https://arxiv.org/abs/2605.29987)  
 **代码**: 待确认  
 **领域**: 模型压缩 / 表征学习 / Matryoshka Embedding  
-**关键词**: Matryoshka 表征, 嵌入压缩, 子空间对齐, 谱各向同性, 自蒸馏
+**关键词**: Matryoshka 表征, 嵌入压缩, 子空间对齐, 谱各向同性, 自蒸馏  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/mic_maximizing_informational_capacity_in_adaptive_representations_via_isotropic_/](https://papernotes.org/ICML2026/model_compression/mic_maximizing_informational_capacity_in_adaptive_representations_via_isotropic_/)  
 
 ## 一句话总结
 本文提出 MIC，在 Matryoshka 表征学习 (MRL) 之上加两个几何正则——SCR (限制 prefix/residual 子空间之间的相关) 和 SIR (强制 prefix 的方差均匀 + 超球面均匀)，让模型在被截断到 16/32/64 维这种极低维度时仍保持高判别性，平均超越 MRL/ESE 等基线。

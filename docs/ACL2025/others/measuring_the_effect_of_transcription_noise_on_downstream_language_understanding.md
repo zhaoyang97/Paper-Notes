@@ -12,6 +12,9 @@ tags:
   - "Framework"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/measuring_the_effect_of_transcription_noise_on_downstream_language_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/measuring_the_effect_of_transcription_noise_on_downstream_language_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measuring the Effect of Transcription Noise on Downstream Language Understanding Tasks
 
 **会议**: ACL2025  
@@ -19,6 +22,7 @@ tags:
 **代码**: [ENDow](https://github.com/OriShapira/ENDow)  
 **领域**: 口语理解 / ASR噪声分析  
 **关键词**: Spoken Language Understanding, ASR Noise, Transcript Cleaning, WER, Framework  
+**网页版**: [https://papernotes.org/ACL2025/others/measuring_the_effect_of_transcription_noise_on_downstream_language_understanding/](https://papernotes.org/ACL2025/others/measuring_the_effect_of_transcription_noise_on_downstream_language_understanding/)  
 
 ## 一句话总结
 

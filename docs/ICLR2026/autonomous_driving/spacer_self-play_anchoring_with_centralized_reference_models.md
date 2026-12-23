@@ -13,6 +13,9 @@ tags:
   - "人类驾驶分布"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/spacer_self-play_anchoring_with_centralized_reference_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/spacer_self-play_anchoring_with_centralized_reference_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPACeR: Self-Play Anchoring with Centralized Reference Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 自动驾驶 / 强化学习  
 **关键词**: 自博弈强化学习, 交通仿真, tokenized模型, KL散度对齐, 人类驾驶分布  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/spacer_self-play_anchoring_with_centralized_reference_models/](https://papernotes.org/ICLR2026/autonomous_driving/spacer_self-play_anchoring_with_centralized_reference_models/)  
 
 ## 一句话总结
 SPACeR 提出"类人自博弈"框架，用预训练的 tokenized 自回归运动模型作为集中式参考策略，通过对数似然奖励和 KL 散度约束引导去中心化自博弈 RL 策略向人类驾驶分布对齐，在 WOSAC 上超越纯自博弈方法，同时推理速度比模仿学习快 10 倍、参数量小 50 倍。

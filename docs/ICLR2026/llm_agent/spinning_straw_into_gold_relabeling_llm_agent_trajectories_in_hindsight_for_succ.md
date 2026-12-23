@@ -12,13 +12,17 @@ tags:
   - "目标条件学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/spinning_straw_into_gold_relabeling_llm_agent_trajectories_in_hindsight_for_succ/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/spinning_straw_into_gold_relabeling_llm_agent_trajectories_in_hindsight_for_succ/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spinning Straw into Gold: Relabeling LLM Agent Trajectories in Hindsight for Successful Demonstrations
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QNfmqMSR7r](https://openreview.net/forum?id=QNfmqMSR7r)  
 **代码**: 无  
 **领域**: Agent / LLM 后训练 / 模仿学习  
-**关键词**: LLM Agent、后见之明重标注、监督微调、样本效率、目标条件学习
+**关键词**: LLM Agent、后见之明重标注、监督微调、样本效率、目标条件学习  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/spinning_straw_into_gold_relabeling_llm_agent_trajectories_in_hindsight_for_succ/](https://papernotes.org/ICLR2026/llm_agent/spinning_straw_into_gold_relabeling_llm_agent_trajectories_in_hindsight_for_succ/)  
 
 ## 一句话总结
 把 LLM agent 跑出来的"失败/次优"轨迹用一个辅助 LLM 回看一遍、重新标注成它**实际完成了的所有目标**，再配合"无关动作掩码 + 演示重加权"把这些废料变成成功演示来追加微调；在 ALFWorld / PlanCraft / WebShop 上即插即用地涨点，并且只用四分之一的真实演示就能超过用全量数据训练的 baseline。

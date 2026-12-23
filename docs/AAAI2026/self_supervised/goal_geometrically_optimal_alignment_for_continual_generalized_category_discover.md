@@ -13,13 +13,17 @@ tags:
   - "confidence-guided alignment"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/self_supervised/goal_geometrically_optimal_alignment_for_continual_generalized_category_discover/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/self_supervised/goal_geometrically_optimal_alignment_for_continual_generalized_category_discover/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GOAL: Geometrically Optimal Alignment for Continual Generalized Category Discovery
 
 **会议**: AAAI 2026  
 **arXiv**: [2602.19872](https://arxiv.org/abs/2602.19872)  
 **代码**: 无  
 **领域**: LLM评测  
-**关键词**: continual generalized category discovery, Neural Collapse, ETF classifier, forgetting mitigation, confidence-guided alignment
+**关键词**: continual generalized category discovery, Neural Collapse, ETF classifier, forgetting mitigation, confidence-guided alignment  
+**网页版**: [https://papernotes.org/AAAI2026/self_supervised/goal_geometrically_optimal_alignment_for_continual_generalized_category_discover/](https://papernotes.org/AAAI2026/self_supervised/goal_geometrically_optimal_alignment_for_continual_generalized_category_discover/)  
 
 ## 一句话总结
 基于 Neural Collapse 理论，使用固定等角紧框架（ETF）分类器替代动态分类器，通过监督对齐和置信度引导的无监督对齐实现持续泛化类别发现，在四个基准上遗忘率降低 16.1%、新类发现提升 3.2%。

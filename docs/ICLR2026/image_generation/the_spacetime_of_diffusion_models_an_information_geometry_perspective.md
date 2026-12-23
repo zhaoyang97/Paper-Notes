@@ -13,13 +13,17 @@ tags:
   - "转移路径采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/the_spacetime_of_diffusion_models_an_information_geometry_perspective/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/the_spacetime_of_diffusion_models_an_information_geometry_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Spacetime of Diffusion Models: An Information Geometry Perspective
 
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2505.17517](https://arxiv.org/abs/2505.17517)  
 **代码**: [GitHub](https://github.com/rafalkarczewski/spacetime-geometry)  
 **领域**: 扩散模型 / 信息几何 / 理论分析  
-**关键词**: 时空几何, Fisher-Rao度量, 拉回几何, 扩散编辑距离, 转移路径采样
+**关键词**: 时空几何, Fisher-Rao度量, 拉回几何, 扩散编辑距离, 转移路径采样  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/the_spacetime_of_diffusion_models_an_information_geometry_perspective/](https://papernotes.org/ICLR2026/image_generation/the_spacetime_of_diffusion_models_an_information_geometry_perspective/)  
 
 ## 一句话总结
 

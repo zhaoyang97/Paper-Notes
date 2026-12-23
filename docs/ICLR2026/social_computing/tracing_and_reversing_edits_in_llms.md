@@ -13,13 +13,17 @@ tags:
   - "edit reversal"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/social_computing/tracing_and_reversing_edits_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/social_computing/tracing_and_reversing_edits_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tracing and Reversing Edits in LLMs
 
 **会议**: ICLR 2026  
 **arXiv**: [2505.20819](https://arxiv.org/abs/2505.20819)  
 **代码**: [https://github.com/paulyoussef/trace-and-reverse/](https://github.com/paulyoussef/trace-and-reverse/)  
 **领域**: 机器人  
-**关键词**: knowledge editing, model security, SVD, edit tracing, edit reversal
+**关键词**: knowledge editing, model security, SVD, edit tracing, edit reversal  
+**网页版**: [https://papernotes.org/ICLR2026/social_computing/tracing_and_reversing_edits_in_llms/](https://papernotes.org/ICLR2026/social_computing/tracing_and_reversing_edits_in_llms/)  
 
 ## 一句话总结
 针对知识编辑（Knowledge Editing）的双重使用风险，提出 EditScope 方法从编辑后的权重中推断被编辑的目标实体（准确率高达 99%），以及基于 SVD bottom-rank 近似的无训练编辑逆转方法（逆转率高达 94%），仅依赖编辑后的权重、不需要编辑 prompt 或原始权重信息。

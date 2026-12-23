@@ -13,13 +13,17 @@ tags:
   - "随机搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/praglocker_protecting_agent_intellectual_property_in_untrusted_deployments_via_n/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/praglocker_protecting_agent_intellectual_property_in_untrusted_deployments_via_n/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PragLocker: Protecting Agent Intellectual Property in Untrusted Deployments via Non-Portable Prompts
 
 **会议**: ICML 2026  
 **arXiv**: [2605.05974](https://arxiv.org/abs/2605.05974)  
 **代码**: 无  
 **领域**: Agent 安全 / Prompt 保护 / LLM IP 防护  
-**关键词**: prompt 混淆、agent IP、non-portability、black-box 优化、随机搜索
+**关键词**: prompt 混淆、agent IP、non-portability、black-box 优化、随机搜索  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/praglocker_protecting_agent_intellectual_property_in_untrusted_deployments_via_n/](https://papernotes.org/ICML2026/llm_agent/praglocker_protecting_agent_intellectual_property_in_untrusted_deployments_via_n/)  
 
 ## 一句话总结
 PragLocker 用 "代码符号初始化 + 黑盒目标模型反馈下的噪声注入" 两阶段策略，把 agent system prompt 编码成一段只能在 target LLM 上 work、迁移到其它任意 LLM 都会失效的 obfuscated text，从而在 prompt 被部署侧窃取时让攻击者无法在自己的 LLM 上复用。

@@ -13,6 +13,9 @@ tags:
   - "可行动性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/audio_speech/algorithmic_recourse_of_in-context_learning_for_tabular_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/algorithmic_recourse_of_in-context_learning_for_tabular_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Algorithmic Recourse of In-Context Learning for Tabular Data
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无公开代码  
 **领域**: 可解释性 / 表格数据 / 算法追索  
 **关键词**: 表格数据ICL、算法追索、黑盒优化、反事实解释、可行动性  
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/algorithmic_recourse_of_in-context_learning_for_tabular_data/](https://papernotes.org/ICML2026/audio_speech/algorithmic_recourse_of_in-context_learning_for_tabular_data/)  
 
 ## 一句话总结
 这篇论文首次系统研究表格数据 in-context learning 场景下的算法追索问题，证明 ICL 诱导的动态决策规则仍可定义可界定的 recourse，并提出 ASR-ICL 用自适应子空间零阶优化在黑盒 ICL 模型上生成低成本、稀疏且可行动的反事实修改。

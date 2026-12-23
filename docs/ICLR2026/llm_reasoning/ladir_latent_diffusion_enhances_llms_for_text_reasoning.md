@@ -15,6 +15,9 @@ tags:
   - "测试时计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/ladir_latent_diffusion_enhances_llms_for_text_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/ladir_latent_diffusion_enhances_llms_for_text_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LaDiR: Latent Diffusion Enhances LLMs for Text Reasoning
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 推理 / 潜空间扩散推理  
 **关键词**: 潜空间推理, 扩散模型, Flow Matching, VAE, 思维 token, 多样性引导, 测试时计算  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/ladir_latent_diffusion_enhances_llms_for_text_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/ladir_latent_diffusion_enhances_llms_for_text_reasoning/)  
 
 ## 一句话总结
 LaDiR 用 VAE 把每个推理步骤压缩成一"块"连续的思维 token，再用块级潜空间扩散（flow matching）对这些 token 反复去噪精炼，让 LLM 在语义层面做可迭代修正与并行多样探索，同时在数学、代码、规划任务上一致超越自回归 / 离散扩散 / 潜空间推理基线。

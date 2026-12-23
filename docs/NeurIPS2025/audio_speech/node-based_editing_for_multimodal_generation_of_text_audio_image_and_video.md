@@ -12,13 +12,17 @@ tags:
   - "人-AI 协作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/audio_speech/node-based_editing_for_multimodal_generation_of_text_audio_image_and_video/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/node-based_editing_for_multimodal_generation_of_text_audio_image_and_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Node-Based Editing for Multimodal Generation of Text, Audio, Image, and Video
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.03227](https://arxiv.org/abs/2511.03227)  
 **代码**: 预计公开  
 **领域**: 人机交互 / AI 辅助创作  
-**关键词**: 节点图接口, 叙事生成, 多模态生成, 人-AI 协作
+**关键词**: 节点图接口, 叙事生成, 多模态生成, 人-AI 协作  
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/node-based_editing_for_multimodal_generation_of_text_audio_image_and_video/](https://papernotes.org/NeurIPS2025/audio_speech/node-based_editing_for_multimodal_generation_of_text_audio_image_and_video/)  
 
 ## 一句话总结
 

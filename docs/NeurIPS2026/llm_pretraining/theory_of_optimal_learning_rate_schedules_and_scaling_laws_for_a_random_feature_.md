@@ -13,12 +13,16 @@ tags:
   - "偏差-方差权衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_pretraining/theory_of_optimal_learning_rate_schedules_and_scaling_laws_for_a_random_feature_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_pretraining/theory_of_optimal_learning_rate_schedules_and_scaling_laws_for_a_random_feature_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Theory of Optimal Learning Rate Schedules and Scaling Laws for a Random Feature Model
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.04774](https://arxiv.org/abs/2602.04774)  
 **领域**: 预训练  
-**关键词**: 学习率调度, 缩放定律, 随机特征模型, 最优控制理论, 偏差-方差权衡
+**关键词**: 学习率调度, 缩放定律, 随机特征模型, 最优控制理论, 偏差-方差权衡  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_pretraining/theory_of_optimal_learning_rate_schedules_and_scaling_laws_for_a_random_feature_/](https://papernotes.org/NeurIPS2026/llm_pretraining/theory_of_optimal_learning_rate_schedules_and_scaling_laws_for_a_random_feature_/)  
 
 ## 一句话总结
 本文利用最优控制理论解析求解了幂律谱随机特征模型在 SGD 训练下的全局最优学习率策略，揭示了“简单相”（多项式衰减）与“困难相”（类似 WSD 的快速退火）两种本质不同的调度相态及其泛化误差标度律，并成功解释了 ResNet 与 Transformer 在训练步长迁移上的经验差异。

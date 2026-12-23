@@ -13,13 +13,17 @@ tags:
   - "最优传输"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/aigc_detection/inconsistency-aware_multimodal_schrodinger_bridge_for_deepfake_localization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/aigc_detection/inconsistency-aware_multimodal_schrodinger_bridge_for_deepfake_localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inconsistency-aware Multimodal Schrodinger Bridge for Deepfake Localization
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xiong_Inconsistency-aware_Multimodal_Schrodinger_Bridge_for_Deepfake_Localization_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: AIGC 检测 / 深度伪造取证  
-**关键词**: 深度伪造定位, 薛定谔桥, 音视频取证, 跨模态一致性, 最优传输
+**关键词**: 深度伪造定位, 薛定谔桥, 音视频取证, 跨模态一致性, 最优传输  
+**网页版**: [https://papernotes.org/CVPR2026/aigc_detection/inconsistency-aware_multimodal_schrodinger_bridge_for_deepfake_localization/](https://papernotes.org/CVPR2026/aigc_detection/inconsistency-aware_multimodal_schrodinger_bridge_for_deepfake_localization/)  
 
 ## 一句话总结
 IaMSB 把音视频深度伪造的「时间区间定位」重新表述成一个薛定谔桥（Schrödinger Bridge）生成问题——用桥的传输代价直接读出跨模态一致性分数，再据此把计算步数非对称地分配给更可疑的那个模态，从而在严格 IoU（AP@0.95）上比现有方法高 3~10%。

@@ -14,6 +14,9 @@ tags:
   - "镶嵌 (mosaic)"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/mosa_mosaic_shared_adaptation_of_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/mosa_mosaic_shared_adaptation_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoSA: Mosaic Shared Adaptation of Large Language Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/XiequnWang/MoSA-ICLR26](https://github.com/XiequnWang/MoSA-ICLR26)  
 **领域**: 参数高效微调 / 模型压缩  
 **关键词**: PEFT, LoRA 替代, 参数共享, 全秩更新, 随机分组, 镶嵌 (mosaic)  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/mosa_mosaic_shared_adaptation_of_large_language_models/](https://papernotes.org/ICLR2026/model_compression/mosa_mosaic_shared_adaptation_of_large_language_models/)  
 
 ## 一句话总结
 MoSA 用「把权重矩阵随机切成若干小块、每块共享一个可学标量」的镶嵌式参数共享，替代 LoRA 的低秩分解，在完全相同的参数预算下实现全秩、逐元素的权重更新，并配套自定义反向 kernel 实现零推理开销与高效训练。

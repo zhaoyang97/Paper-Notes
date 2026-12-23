@@ -13,12 +13,16 @@ tags:
   - "numerical stability"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/reinforcement_learning/risk-sensitive_exponential_actor_critic/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/risk-sensitive_exponential_actor_critic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Risk-Sensitive Exponential Actor Critic
 
 **会议**: AAAI2026  
 **arXiv**: [2602.07202](https://arxiv.org/abs/2602.07202)  
 **领域**: 强化学习  
-**关键词**: risk-sensitive RL, entropic risk measure, policy gradient, actor-critic, numerical stability
+**关键词**: risk-sensitive RL, entropic risk measure, policy gradient, actor-critic, numerical stability  
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/risk-sensitive_exponential_actor_critic/](https://papernotes.org/AAAI2026/reinforcement_learning/risk-sensitive_exponential_actor_critic/)  
 
 ## 一句话总结
 针对 entropic risk measure 下 policy gradient 的高方差和数值不稳定问题，推导了完整的 on/off-policy 风险敏感策略梯度定理，并提出 rsEAC 算法，通过 log-domain critic 参数化和梯度归一化裁剪机制实现稳定的风险敏感连续控制。

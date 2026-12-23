@@ -13,6 +13,9 @@ tags:
   - "molecular dynamics"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/computational_biology/confrover_simultaneous_modeling_of_protein_conformation_and_dynamics_via_autoreg/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/confrover_simultaneous_modeling_of_protein_conformation_and_dynamics_via_autoreg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConfRover: Simultaneous Modeling of Protein Conformation and Dynamics via Autoregression
 
 **会议**: NeurIPS 2025  
@@ -20,7 +23,8 @@ tags:
 **项目**: https://bytedance-seed.github.io/ConfRover  
 **机构**: ByteDance Seed, 同济大学, 清华大学  
 **领域**: 蛋白质构象建模 / 分子动力学  
-**关键词**: protein dynamics, autoregressive generation, SE(3) diffusion, conformational sampling, molecular dynamics
+**关键词**: protein dynamics, autoregressive generation, SE(3) diffusion, conformational sampling, molecular dynamics  
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/confrover_simultaneous_modeling_of_protein_conformation_and_dynamics_via_autoreg/](https://papernotes.org/NeurIPS2025/computational_biology/confrover_simultaneous_modeling_of_protein_conformation_and_dynamics_via_autoreg/)  
 
 ## 一句话总结
 

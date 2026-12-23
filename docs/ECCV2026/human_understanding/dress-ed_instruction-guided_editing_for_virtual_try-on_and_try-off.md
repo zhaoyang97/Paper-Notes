@@ -13,6 +13,9 @@ tags:
   - "多模态数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/human_understanding/dress-ed_instruction-guided_editing_for_virtual_try-on_and_try-off/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/dress-ed_instruction-guided_editing_for_virtual_try-on_and_try-off/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dress-ED: Instruction-Guided Editing for Virtual Try-On and Try-Off
 
 **会议**: ECCV 2026  
@@ -20,7 +23,8 @@ tags:
 **项目页**: [https://aimagelab.github.io/Dress-ED/](https://aimagelab.github.io/Dress-ED/)  
 **代码**: 项目页面中提供  
 **领域**: 人体理解 / 虚拟试穿  
-**关键词**: 虚拟试穿, 虚拟试脱, 指令驱动编辑, 服装编辑, 多模态数据集
+**关键词**: 虚拟试穿, 虚拟试脱, 指令驱动编辑, 服装编辑, 多模态数据集  
+**网页版**: [https://papernotes.org/ECCV2026/human_understanding/dress-ed_instruction-guided_editing_for_virtual_try-on_and_try-off/](https://papernotes.org/ECCV2026/human_understanding/dress-ed_instruction-guided_editing_for_virtual_try-on_and_try-off/)  
 
 ## 一句话总结
 Dress-ED 构建了首个统一 VTON（虚拟试穿）、VTOFF（虚拟试脱）和文本指令驱动服装编辑的大规模基准数据集（146k 已验证四元组），并提出一套基于 MLLM + 双路径连接器 + DiT 的统一多模态扩散基线模型 Dress-EM，在指令驱动的服装编辑任务上全面超越通用编辑模型和领域专用 VTON 模型。

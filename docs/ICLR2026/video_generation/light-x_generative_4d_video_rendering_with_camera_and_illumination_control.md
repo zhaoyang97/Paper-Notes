@@ -13,6 +13,9 @@ tags:
   - "几何-光照解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/light-x_generative_4d_video_rendering_with_camera_and_illumination_control/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/light-x_generative_4d_video_rendering_with_camera_and_illumination_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Light-X: Generative 4D Video Rendering with Camera and Illumination Control
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 视频生成 / 可控视频渲染  
 **关键词**: 视频重打光, 相机轨迹控制, 4D 视频生成, 视频扩散模型, 几何-光照解耦  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/light-x_generative_4d_video_rendering_with_camera_and_illumination_control/](https://papernotes.org/ICLR2026/video_generation/light-x_generative_4d_video_rendering_with_camera_and_illumination_control/)  
 
 ## 一句话总结
 Light-X 把"相机视角"和"场景光照"两条原本割裂的可控视频生成路线第一次统一进同一个扩散模型里——通过把几何/运动与光照分别投影成两组点云作为细粒度条件来实现解耦，并用一条"退化+逆映射"的数据合成管线（Light-Syn）凭空造出真实世界几乎拿不到的"多视角×多光照"配对训练数据。

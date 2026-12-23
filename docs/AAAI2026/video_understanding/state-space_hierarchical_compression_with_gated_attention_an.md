@@ -13,6 +13,9 @@ tags:
   - "自适应帧采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/video_understanding/state-space_hierarchical_compression_with_gated_attention_an/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/video_understanding/state-space_hierarchical_compression_with_gated_attention_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MambaMia: State-Space Hierarchical Compression for Hour-Long Video Understanding in Large Multimodal Models
 
 **会议**: AAAI 2026 Oral  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/naver-ai/mambamia](https://github.com/naver-ai/mambamia)  
 **领域**: 多模态大模型 / 视频理解  
 **关键词**: 长视频压缩, 状态空间模型, Mamba, 门控Patch聚合, 自适应帧采样  
+**网页版**: [https://papernotes.org/AAAI2026/video_understanding/state-space_hierarchical_compression_with_gated_attention_an/](https://papernotes.org/AAAI2026/video_understanding/state-space_hierarchical_compression_with_gated_attention_an/)  
 
 ## 一句话总结
 MambaMia 提出了基于双向 Mamba 的两阶段层次化视频 Token 压缩框架：门控 Patch 聚合（GPA）做空间-时间局部压缩 + 时间轴聚合器（TAA）利用 Mamba 的自适应步长 $\Delta_t$ 做数据驱动的关键帧采样，将小时级视频压缩到仅 4.7K Token，在 LVBench 上达到 44.6 分超越 Qwen2-VL 和 mPLUG-Owl3。

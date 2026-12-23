@@ -13,13 +13,17 @@ tags:
   - "基准评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/charge_a_comprehensive_novel_view_synthesis_benchmark_and_dataset_to_bind_them_a/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/charge_a_comprehensive_novel_view_synthesis_benchmark_and_dataset_to_bind_them_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Charge: A Comprehensive Novel View Synthesis Benchmark and Dataset to Bind Them All
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nazarczuk_Charge_A_Comprehensive_Novel_View_Synthesis_Benchmark_and_Dataset_to_CVPR_2026_paper.html)  
 **代码**: [charge-benchmark.github.io](https://charge-benchmark.github.io)  
 **领域**: 重建与渲染  
-**关键词**: 新视角合成、动态场景、4D重建、合成数据集、基准评测
+**关键词**: 新视角合成、动态场景、4D重建、合成数据集、基准评测  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/charge_a_comprehensive_novel_view_synthesis_benchmark_and_dataset_to_bind_them_a/](https://papernotes.org/CVPR2026/3d_reconstruction/charge_a_comprehensive_novel_view_synthesis_benchmark_and_dataset_to_bind_them_a/)  
 
 ## 一句话总结
 作者把 Blender 开源动画电影《Charge》重新渲染成一个统一的新视角合成（NVS）数据集：同一批场景下同时提供 Dense / Sparse / Mono 三种相机布置、6 种像素级标注（RGB、深度、法线、分割、光流、UV）和**完美的真值相机位姿**，并用它把当前主流的 3DGS 动态重建方法和 VGGT 一类 3D 基础模型放在一把尺子上系统评测，暴露出它们在大运动、稀疏视角、几何—外观耦合上的短板。

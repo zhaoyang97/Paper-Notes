@@ -13,13 +13,17 @@ tags:
   - "鲁棒不确定性量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/learning_theory/split_conformal_interval_length_under_huber_contamination/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/split_conformal_interval_length_under_huber_contamination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Split Conformal Interval Length under Huber Contamination
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.15458](https://arxiv.org/abs/2610.15458)  
 **OpenReview**: [https://openreview.net/forum?id=CZAYiyPA34](https://openreview.net/forum?id=CZAYiyPA34)  
 **领域**: 学习理论  
-**关键词**: 分裂共形预测, Huber 污染, 预测区间长度, 极小极大下界, 鲁棒不确定性量化
+**关键词**: 分裂共形预测, Huber 污染, 预测区间长度, 极小极大下界, 鲁棒不确定性量化  
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/split_conformal_interval_length_under_huber_contamination/](https://papernotes.org/ICLR2027/learning_theory/split_conformal_interval_length_under_huber_contamination/)  
 
 ## 一句话总结
 本文在训练与校准双阶段 Huber 污染下建立了分裂共形预测（Split Conformal Prediction, SCP）区间长度偏离干净总体预言机的一致有限样本上界与匹配的极小极大下界，并精确刻画了校准污染的最坏情况区间膨胀/收缩及其崩溃阈值 $\alpha$，同时将结论推广至 CQR 与自适应残差分数。

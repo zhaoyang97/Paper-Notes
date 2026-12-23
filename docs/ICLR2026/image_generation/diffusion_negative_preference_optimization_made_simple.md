@@ -13,13 +13,17 @@ tags:
   - "单网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/diffusion_negative_preference_optimization_made_simple/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/diffusion_negative_preference_optimization_made_simple/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Negative Preference Optimization Made Simple
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=CU5EHe1KUt](https://openreview.net/forum?id=CU5EHe1KUt)  
 **代码**: https://github.com/JoshuaTTJ/DiffSNPO  
 **领域**: 扩散模型 / 偏好对齐  
-**关键词**: 扩散模型对齐, 负偏好优化, Classifier-Free Guidance, Bounded DPO, 单网络
+**关键词**: 扩散模型对齐, 负偏好优化, Classifier-Free Guidance, Bounded DPO, 单网络  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/diffusion_negative_preference_optimization_made_simple/](https://papernotes.org/ICLR2026/image_generation/diffusion_negative_preference_optimization_made_simple/)  
 
 ## 一句话总结
 针对扩散模型偏好对齐里"显式建模负偏好需要训两个模型 + 权重合并"的笨重做法，本文提出 Diff-SNPO：把 CFG 天然的条件/无条件双分支当作正/负偏好的两个出口，在**一个网络**里同时学正偏好和负偏好，并用改造自 Bounded DPO 的有界目标解决朴素做法的"训练越久图越糊"问题，最终在 Pick-a-Pic v2 上以一半算力超过双模型的 Diff-NPO。

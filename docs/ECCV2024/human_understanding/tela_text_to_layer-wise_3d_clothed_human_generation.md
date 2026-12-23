@@ -13,13 +13,17 @@ tags:
   - "虚拟试衣"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/human_understanding/tela_text_to_layer-wise_3d_clothed_human_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/tela_text_to_layer-wise_3d_clothed_human_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TELA: Text to Layer-wise 3D Clothed Human Generation
 
 **会议**: ECCV 2024  
 **arXiv**: [2404.16748](https://arxiv.org/abs/2404.16748)  
 **代码**: [http://jtdong.com/tela_layer/](http://jtdong.com/tela_layer/)  
 **领域**: 人体理解 / 3D生成  
-**关键词**: 3D人体生成, 服装生成, 分层表示, 文本到3D, 虚拟试衣
+**关键词**: 3D人体生成, 服装生成, 分层表示, 文本到3D, 虚拟试衣  
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/tela_text_to_layer-wise_3d_clothed_human_generation/](https://papernotes.org/ECCV2024/human_understanding/tela_text_to_layer-wise_3d_clothed_human_generation/)  
 
 ## 一句话总结
 TELA提出了分层的3D穿衣人体表示方法和渐进优化策略，从文本描述生成服装可解耦的3D人体模型，支持逐层穿衣生成和虚拟试衣等编辑应用。

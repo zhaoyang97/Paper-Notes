@@ -12,13 +12,17 @@ tags:
   - "排序学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_alignment/focalpo_enhancing_preference_optimizing_by_focusing_on_correct_preference_rankin/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/focalpo_enhancing_preference_optimizing_by_focusing_on_correct_preference_rankin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FocalPO: Enhancing Preference Optimizing by Focusing on Correct Preference Rankings
 
 **会议**: ACL 2025  
 **arXiv**: [2501.06645](https://arxiv.org/abs/2501.06645)  
 **代码**: 无  
 **领域**: 对齐RLHF  
-**关键词**: 偏好优化, 直接偏好优化, 焦点损失, LLM对齐, 排序学习
+**关键词**: 偏好优化, 直接偏好优化, 焦点损失, LLM对齐, 排序学习  
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/focalpo_enhancing_preference_optimizing_by_focusing_on_correct_preference_rankin/](https://papernotes.org/ACL2025/llm_alignment/focalpo_enhancing_preference_optimizing_by_focusing_on_correct_preference_rankin/)  
 
 ## 一句话总结
 

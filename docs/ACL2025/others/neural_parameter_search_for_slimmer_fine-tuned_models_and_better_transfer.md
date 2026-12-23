@@ -12,6 +12,9 @@ tags:
   - "Model Merging"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/neural_parameter_search_for_slimmer_fine-tuned_models_and_better_transfer/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/neural_parameter_search_for_slimmer_fine-tuned_models_and_better_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Parameter Search for Slimmer Fine-Tuned Models and Better Transfer
 
 **会议**: ACL2025  
@@ -19,6 +22,7 @@ tags:
 **代码**: [NPS-Pruning](https://github.com/duguodong7/NPS-Pruning)  
 **领域**: 其他  
 **关键词**: Task Vector, Model Pruning, Evolutionary Search, Knowledge Transfer, Model Merging  
+**网页版**: [https://papernotes.org/ACL2025/others/neural_parameter_search_for_slimmer_fine-tuned_models_and_better_transfer/](https://papernotes.org/ACL2025/others/neural_parameter_search_for_slimmer_fine-tuned_models_and_better_transfer/)  
 
 ## 一句话总结
 

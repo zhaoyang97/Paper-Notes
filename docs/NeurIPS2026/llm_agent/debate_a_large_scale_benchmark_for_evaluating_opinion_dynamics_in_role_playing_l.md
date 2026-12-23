@@ -13,13 +13,17 @@ tags:
   - "群体极化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/debate_a_large_scale_benchmark_for_evaluating_opinion_dynamics_in_role_playing_l/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/debate_a_large_scale_benchmark_for_evaluating_opinion_dynamics_in_role_playing_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DEBATE: A Large-Scale Benchmark for Evaluating Opinion Dynamics in Role-Playing LLM Agents
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.25110](https://arxiv.org/abs/2510.25110)  
 **代码**: [https://github.com/seantw/DEBATE_LLM](https://github.com/seantw/DEBATE_LLM)  
 **领域**: 大模型智能体  
-**关键词**: 观点动力学, 角色扮演智能体, 多智能体仿真, 监督微调, 群体极化
+**关键词**: 观点动力学, 角色扮演智能体, 多智能体仿真, 监督微调, 群体极化  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/debate_a_large_scale_benchmark_for_evaluating_opinion_dynamics_in_role_playing_l/](https://papernotes.org/NeurIPS2026/llm_agent/debate_a_large_scale_benchmark_for_evaluating_opinion_dynamics_in_role_playing_l/)  
 
 ## 一句话总结
 提出了首个评估角色扮演大模型智能体（RPLA）观点动力学保真度的大规模实证基准 DEBATE，揭示了当前多智能体仿真中普遍存在的“过早过度趋同”与对同伴观点过度敏感的问题，并通过监督微调部分恢复了人类群体的异质性与抗收敛特性。

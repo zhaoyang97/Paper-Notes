@@ -13,13 +13,17 @@ tags:
   - "LLM-as-a-Judge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/authoritybench_benchmarking_llm_authority_perception_for_reliable_retrieval-augm/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/authoritybench_benchmarking_llm_authority_perception_for_reliable_retrieval-augm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AuthorityBench: Benchmarking LLM Authority Perception for Reliable Retrieval-Augmented Generation
 
 **会议**: ACL 2026  
 **arXiv**: [2603.25092](https://arxiv.org/abs/2603.25092)  
 **代码**: [Trustworthy-Information-Access/AuthorityBench](https://github.com/Trustworthy-Information-Access/AuthorityBench)  
 **领域**: 信息检索 / RAG / 可信 AI  
-**关键词**: 权威感知, RAG 过滤, PageRank, 实体流行度, LLM-as-a-Judge
+**关键词**: 权威感知, RAG 过滤, PageRank, 实体流行度, LLM-as-a-Judge  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/authoritybench_benchmarking_llm_authority_perception_for_reliable_retrieval-augm/](https://papernotes.org/ACL2026/information_retrieval/authoritybench_benchmarking_llm_authority_perception_for_reliable_retrieval-augm/)  
 
 ## 一句话总结
 AuthorityBench 用 10K 网页域名（PageRank 真值）+22K 实体（Wikipedia 跨语言 sitelink 真值）+120 RAG 问题构造首个 LLM「权威感知」基准，发现 ListJudge / PairJudge + PointScore 输出最准，加入网页文本反而拖后腿，且把权威信号用作 RAG 过滤能把答案准确率最多提 14 个百分点。

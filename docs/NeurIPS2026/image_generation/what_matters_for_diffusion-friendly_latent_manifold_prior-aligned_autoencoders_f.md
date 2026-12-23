@@ -12,13 +12,17 @@ tags:
   - "视觉基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/what_matters_for_diffusion-friendly_latent_manifold_prior-aligned_autoencoders_f/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/what_matters_for_diffusion-friendly_latent_manifold_prior-aligned_autoencoders_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Matters for Diffusion-Friendly Latent Manifold? Prior-Aligned Autoencoders for Latent Diffusion
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.07915](https://arxiv.org/abs/2605.07915)  
 **论文**: [https://arxiv.org/abs/2605.07915](https://arxiv.org/abs/2605.07915)  
 **领域**: 图像生成  
-**关键词**: 潜扩散模型, 图像分词器, 先验对齐自编码器, 潜流形几何, 视觉基础模型
+**关键词**: 潜扩散模型, 图像分词器, 先验对齐自编码器, 潜流形几何, 视觉基础模型  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/what_matters_for_diffusion-friendly_latent_manifold_prior-aligned_autoencoders_f/](https://papernotes.org/NeurIPS2026/image_generation/what_matters_for_diffusion-friendly_latent_manifold_prior-aligned_autoencoders_f/)  
 
 ## 一句话总结
 论文从潜流形几何性质出发系统探究了扩散友好的潜空间特性，提出先验对齐自编码器（PAE），通过细节感知调制与三大针对性先验正则化显式塑造结构连贯、局部连续且语义有序的潜流形，在 ImageNet 256×256 上实现 13 倍收敛加速并刷新 1.03 gFID 的 SOTA 生成性能。

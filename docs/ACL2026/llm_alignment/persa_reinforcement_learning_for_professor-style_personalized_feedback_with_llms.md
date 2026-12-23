@@ -13,13 +13,17 @@ tags:
   - "风格对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_alignment/persa_reinforcement_learning_for_professor-style_personalized_feedback_with_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/persa_reinforcement_learning_for_professor-style_personalized_feedback_with_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PERSA: Reinforcement Learning for Professor-Style Personalized Feedback with LLMs
 
 **会议**: ACL2026  
 **arXiv**: [2605.01123](https://arxiv.org/abs/2605.01123)  
 **代码**: 未公开  
 **领域**: 教育反馈 / LLM个性化 / 对齐RLHF  
-**关键词**: 教育反馈, 个性化LLM, RLHF, LoRA, 风格对齐
+**关键词**: 教育反馈, 个性化LLM, RLHF, LoRA, 风格对齐  
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/persa_reinforcement_learning_for_professor-style_personalized_feedback_with_llms/](https://papernotes.org/ACL2026/llm_alignment/persa_reinforcement_learning_for_professor-style_personalized_feedback_with_llms/)  
 
 ## 一句话总结
 PERSA 用“教授示范 + 教授偏好奖励 + 只更新高层 LoRA 的 PPO”把通用 LLM 调成特定教师的编程反馈风格，在 APPS、PyFiXV、CodeReviewQA 上显著提升风格一致性，同时基本保持 100% 诊断正确率。

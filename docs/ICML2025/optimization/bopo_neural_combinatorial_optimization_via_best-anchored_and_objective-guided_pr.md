@@ -15,13 +15,17 @@ tags:
   - "sample efficiency"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/optimization/bopo_neural_combinatorial_optimization_via_best-anchored_and_objective-guided_pr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/bopo_neural_combinatorial_optimization_via_best-anchored_and_objective-guided_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BOPO: Neural Combinatorial Optimization via Best-anchored and Objective-guided Preference Optimization
 
 **会议**: ICML 2025  
 **arXiv**: [2503.07580](https://arxiv.org/abs/2503.07580)  
 **代码**: [https://github.com/L-Z-7/BOPO](https://github.com/L-Z-7/BOPO)  
 **领域**: 对齐RLHF  
-**关键词**: preference optimization, neural combinatorial optimization, job-shop scheduling, TSP, DPO, SimPO, sample efficiency
+**关键词**: preference optimization, neural combinatorial optimization, job-shop scheduling, TSP, DPO, SimPO, sample efficiency  
+**网页版**: [https://papernotes.org/ICML2025/optimization/bopo_neural_combinatorial_optimization_via_best-anchored_and_objective-guided_pr/](https://papernotes.org/ICML2025/optimization/bopo_neural_combinatorial_optimization_via_best-anchored_and_objective-guided_pr/)  
 
 ## 一句话总结
 

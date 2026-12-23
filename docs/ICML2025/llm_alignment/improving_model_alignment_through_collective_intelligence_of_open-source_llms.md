@@ -13,13 +13,17 @@ tags:
   - "自我改进"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_alignment/improving_model_alignment_through_collective_intelligence_of_open-source_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_alignment/improving_model_alignment_through_collective_intelligence_of_open-source_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Model Alignment through Collective Intelligence of Open-Source LLMs
 
 **会议**: ICML 2025  
 **arXiv**: [2505.03059](https://arxiv.org/abs/2505.03059)  
 **代码**: 即将发布  
 **领域**: LLM对齐  
-**关键词**: model alignment, mixture of agents, 合成数据, 偏好优化, 自我改进
+**关键词**: model alignment, mixture of agents, 合成数据, 偏好优化, 自我改进  
+**网页版**: [https://papernotes.org/ICML2025/llm_alignment/improving_model_alignment_through_collective_intelligence_of_open-source_llms/](https://papernotes.org/ICML2025/llm_alignment/improving_model_alignment_through_collective_intelligence_of_open-source_llms/)  
 
 ## 一句话总结
 本文提出 Mixture of Agents Alignment（MoAA），利用多个开源 LLM 的集体智慧生成高质量的对齐数据（SFT 数据和偏好数据），显著提升目标模型在 Arena-Hard 和 AlpacaEval2 上的表现，并展示了无需外部强监督的自我提升能力。

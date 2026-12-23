@@ -14,13 +14,17 @@ tags:
   - "机制可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/decomposing_representation_space_into_interpretable_subspaces_with_unsupervised_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/decomposing_representation_space_into_interpretable_subspaces_with_unsupervised_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decomposing Representation Space into Interpretable Subspaces with Unsupervised Learning
 
 **会议**: ICLR 2026  
 **arXiv**: [2508.01916](https://arxiv.org/abs/2508.01916)  
 **代码**: [GitHub](https://github.com/huangxt39/SubspacePartition)  
 **领域**: 可解释 AI / 机械可解释性 / 表征学习  
-**关键词**: 子空间分解, 表征解释, 近邻距离最小化, 无监督分解, 知识定位, 机制可解释性
+**关键词**: 子空间分解, 表征解释, 近邻距离最小化, 无监督分解, 知识定位, 机制可解释性  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/decomposing_representation_space_into_interpretable_subspaces_with_unsupervised_/](https://papernotes.org/ICLR2026/interpretability/decomposing_representation_space_into_interpretable_subspaces_with_unsupervised_/)  
 
 ## 一句话总结
 提出 NDM（Neighbor Distance Minimization），通过最小化子空间内的近邻距离来无监督地发现神经网络表征空间中的可解释非基对齐子空间，在 GPT-2 上平均 Gini=0.71（信息高度集中），在 Qwen2.5-1.5B 上发现了参数化知识与上下文知识路由的分离子空间。

@@ -13,13 +13,17 @@ tags:
   - "表示对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/unique_lives_shared_world_learning_from_single-life_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/unique_lives_shared_world_learning_from_single-life_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unique Lives, Shared World: Learning from Single-Life Videos
 
 **会议**: CVPR 2026  
 **论文**: [CVF OpenAccess](https://openaccess.thecvf.com/content/CVPR2026/html/Han_Unique_Lives_Shared_World_Learning_from_Single-Life_Videos_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://sites.google.com/view/learn-from-single-life）  
 **领域**: 自监督 / 表示学习  
-**关键词**: 单生命学习、第一人称视频、跨视角补全、几何表示、表示对齐
+**关键词**: 单生命学习、第一人称视频、跨视角补全、几何表示、表示对齐  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/unique_lives_shared_world_learning_from_single-life_videos/](https://papernotes.org/CVPR2026/self_supervised/unique_lives_shared_world_learning_from_single-life_videos/)  
 
 ## 一句话总结
 只用「一个人一辈子（实际是几小时到 38 小时）的第一人称视频」就能自监督训练出一个几何感知的视觉编码器，论文进一步发现不同人各自独立训练出来的模型会收敛到高度一致的几何表示，并且这种「单生命」表示能迁移到深度估计等下游任务、性能与同等时长的多样网络视频不相上下。

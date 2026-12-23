@@ -13,13 +13,17 @@ tags:
   - "专家路由"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/dual_randomized_smoothing_beyond_global_noise_variance/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/dual_randomized_smoothing_beyond_global_noise_variance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual Randomized Smoothing: Beyond Global Noise Variance
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=syvfsHSqm2](https://openreview.net/forum?id=syvfsHSqm2)  
 **代码**: https://github.com/eth-sri/Dual-Randomized-Smoothing  
 **领域**: 安全  
-**关键词**: 随机平滑, 认证鲁棒性, 输入相关噪声, 准确率-鲁棒性权衡, 专家路由
+**关键词**: 随机平滑, 认证鲁棒性, 输入相关噪声, 准确率-鲁棒性权衡, 专家路由  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/dual_randomized_smoothing_beyond_global_noise_variance/](https://papernotes.org/ICLR2026/llm_safety/dual_randomized_smoothing_beyond_global_noise_variance/)  
 
 ## 一句话总结
 本文指出标准随机平滑（RS）用一个全局噪声方差服务所有输入，导致小半径和大半径无法兼顾；作者先从理论上证明只要噪声方差在认证区域内"局部恒定"RS 认证依然成立，进而提出**双 RS 框架**——先用一个 RS 模型为每个输入预测最优方差、再用另一个 RS 分类器在该方差下分类，在 CIFAR-10 和 ImageNet 上同时拿到了小半径和大半径的强性能，推理开销仅增加约 60%。

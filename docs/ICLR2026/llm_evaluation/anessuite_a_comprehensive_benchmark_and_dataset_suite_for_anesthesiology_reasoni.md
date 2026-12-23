@@ -13,13 +13,17 @@ tags:
   - "GRPO强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/anessuite_a_comprehensive_benchmark_and_dataset_suite_for_anesthesiology_reasoni/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/anessuite_a_comprehensive_benchmark_and_dataset_suite_for_anesthesiology_reasoni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnesSuite: A Comprehensive Benchmark and Dataset Suite for Anesthesiology Reasoning
 
 **会议**: ICLR 2026  
 **arXiv**: [2504.02404](https://arxiv.org/abs/2504.02404)  
 **代码**: [MiliLab/AnesSuite](https://github.com/MiliLab/AnesSuite)  
 **领域**: LLM评测  
-**关键词**: 麻醉学推理, 医疗基准, 双语评测, 认知需求分级, GRPO强化学习
+**关键词**: 麻醉学推理, 医疗基准, 双语评测, 认知需求分级, GRPO强化学习  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/anessuite_a_comprehensive_benchmark_and_dataset_suite_for_anesthesiology_reasoni/](https://papernotes.org/ICLR2026/llm_evaluation/anessuite_a_comprehensive_benchmark_and_dataset_suite_for_anesthesiology_reasoni/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "data disguising"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_alignment/jailbreaking_the_non-transferable_barrier_via_test-time_data_disguising/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_alignment/jailbreaking_the_non-transferable_barrier_via_test-time_data_disguising/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Jailbreaking the Non-Transferable Barrier via Test-Time Data Disguising
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.17198](https://arxiv.org/abs/2503.17198)  
 **代码**: [https://github.com/tmllab/2025_CVPR_JailNTL](https://github.com/tmllab/2025_CVPR_JailNTL)  
 **领域**: LLM对齐  
-**关键词**: non-transferable learning, model IP protection, adversarial attack, domain adaptation, data disguising
+**关键词**: non-transferable learning, model IP protection, adversarial attack, domain adaptation, data disguising  
+**网页版**: [https://papernotes.org/CVPR2025/llm_alignment/jailbreaking_the_non-transferable_barrier_via_test-time_data_disguising/](https://papernotes.org/CVPR2025/llm_alignment/jailbreaking_the_non-transferable_barrier_via_test-time_data_disguising/)  
 
 ## 一句话总结
 提出 JailNTL，首个针对 Non-Transferable Learning (NTL) 模型的黑盒攻击方法，通过测试时数据伪装将未授权域的数据"变装"为授权域的数据，仅用 1% 授权样本即可将未授权域准确率提升最高 55.7%，无需修改模型。

@@ -14,6 +14,9 @@ tags:
   - "重复问题"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/self_supervised/magnet_augmenting_generative_decoders_with_representation_learning_and_infilling/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/self_supervised/magnet_augmenting_generative_decoders_with_representation_learning_and_infilling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Magnet: Augmenting Generative Decoders with Representation Learning and Infilling Capabilities
 
 **会议**: ACL 2025  
@@ -22,7 +25,8 @@ tags:
 **作者**: Savya Khosla, Aditi Tiwari, Kushal Kafle, Simon Jenni, Handong Zhao, John Collomosse, Jing Shi  
 **机构**: Adobe Research, University of Illinois Urbana-Champaign  
 **领域**: 自监督学习 / 语言模型统一  
-**关键词**: 解码器增强, 双向注意力, 表示学习, 文本填充, 联合训练, 重复问题
+**关键词**: 解码器增强, 双向注意力, 表示学习, 文本填充, 联合训练, 重复问题  
+**网页版**: [https://papernotes.org/ACL2025/self_supervised/magnet_augmenting_generative_decoders_with_representation_learning_and_infilling/](https://papernotes.org/ACL2025/self_supervised/magnet_augmenting_generative_decoders_with_representation_learning_and_infilling/)  
 
 ## 一句话总结
 

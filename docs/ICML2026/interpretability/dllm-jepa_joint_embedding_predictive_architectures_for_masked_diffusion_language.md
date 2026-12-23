@@ -13,13 +13,17 @@ tags:
   - "EMA 目标编码器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/dllm-jepa_joint_embedding_predictive_architectures_for_masked_diffusion_language/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/dllm-jepa_joint_embedding_predictive_architectures_for_masked_diffusion_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DLLM-JEPA: Joint Embedding Predictive Architectures for Masked Diffusion Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2606.00091](https://arxiv.org/abs/2606.00091)  
 **代码**: 待确认  
 **领域**: LLM 预训练 / 表示学习 / 扩散语言模型  
-**关键词**: JEPA, 掩码扩散语言模型, 表示学习, 微调, EMA 目标编码器
+**关键词**: JEPA, 掩码扩散语言模型, 表示学习, 微调, EMA 目标编码器  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/dllm-jepa_joint_embedding_predictive_architectures_for_masked_diffusion_language/](https://papernotes.org/ICML2026/interpretability/dllm-jepa_joint_embedding_predictive_architectures_for_masked_diffusion_language/)  
 
 ## 一句话总结
 在掩码扩散语言模型 (masked diffusion LM) 的微调阶段加上 JEPA 表示对齐目标：把同一句话用不同掩码比例切成"低掩码上下文视图"和"高掩码目标视图"，仅对上下文视图做一次带梯度前向同时算扩散 loss 和 JEPA embedding、对目标视图用 EMA 副本无梯度前向，相比 LLM-JEPA 节省 33% 训练 FLOPs，并在 4 个任务 × 2 个 backbone 上稳定涨点（GSM8K 最高 +18.7 pp）。

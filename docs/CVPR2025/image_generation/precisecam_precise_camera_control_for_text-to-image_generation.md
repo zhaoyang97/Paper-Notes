@@ -13,13 +13,17 @@ tags:
   - "镜头语言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/precisecam_precise_camera_control_for_text-to-image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/precisecam_precise_camera_control_for_text-to-image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PreciseCam: Precise Camera Control for Text-to-Image Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2501.12910](https://arxiv.org/abs/2501.12910)  
 **代码**: [项目页面](https://graphics.unizar.es/projects/PreciseCam2024)  
 **领域**: 3D Vision / Camera Control  
-**关键词**: 相机控制, 文本生成图像, Perspective Field, ControlNet, 镜头语言
+**关键词**: 相机控制, 文本生成图像, Perspective Field, ControlNet, 镜头语言  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/precisecam_precise_camera_control_for_text-to-image_generation/](https://papernotes.org/CVPR2025/image_generation/precisecam_precise_camera_control_for_text-to-image_generation/)  
 
 ## 一句话总结
 

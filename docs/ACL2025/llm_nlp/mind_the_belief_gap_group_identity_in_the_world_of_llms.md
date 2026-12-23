@@ -13,13 +13,17 @@ tags:
   - "群体心理学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/mind_the_belief_gap_group_identity_in_the_world_of_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/mind_the_belief_gap_group_identity_in_the_world_of_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mind the (Belief) Gap: Group Identity in the World of LLMs
 
 **会议**: ACL 2025  
 **arXiv**: [2503.02016](https://arxiv.org/abs/2503.02016)  
 **代码**: [GitHub](https://github.com/MichiganNLP/BeliefCongruenceSim)  
 **领域**: LLM/NLP  
-**关键词**: 信念一致性, 多智能体, 社会偏见, 错误信息传播, 群体心理学
+**关键词**: 信念一致性, 多智能体, 社会偏见, 错误信息传播, 群体心理学  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/mind_the_belief_gap_group_identity_in_the_world_of_llms/](https://papernotes.org/ACL2025/llm_nlp/mind_the_belief_gap_group_identity_in_the_world_of_llms/)  
 
 ## 一句话总结
 

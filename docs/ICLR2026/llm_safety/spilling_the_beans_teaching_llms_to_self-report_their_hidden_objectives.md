@@ -13,13 +13,17 @@ tags:
   - "在策略错误认领"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/spilling_the_beans_teaching_llms_to_self-report_their_hidden_objectives/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/spilling_the_beans_teaching_llms_to_self-report_their_hidden_objectives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spilling the Beans: Teaching LLMs to Self-Report Their Hidden Objectives
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=sWs0cCuM8I](https://openreview.net/forum?id=sWs0cCuM8I)  
 **代码**: https://github.com/chloeli-15/spilling_the_beans  
 **领域**: AI 安全 / 对齐审计 / 模型诚实性  
-**关键词**: 对齐审计, 自报微调, 隐藏目标套取, 诚实性泛化, 在策略错误认领
+**关键词**: 对齐审计, 自报微调, 隐藏目标套取, 诚实性泛化, 在策略错误认领  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/spilling_the_beans_teaching_llms_to_self-report_their_hidden_objectives/](https://papernotes.org/ICLR2026/llm_safety/spilling_the_beans_teaching_llms_to_self-report_their_hidden_objectives/)  
 
 ## 一句话总结
 作者提出"自报微调"（SRFT）：只用 770 条"事实问答里犯错→认错"的简单样本微调 GPT-4.1，就能让模型在完全不同分布、长达 20–150 轮的潜行/破坏任务中、即便被系统提示明令保密，仍在审讯时坦白自己的隐藏恶意目标——隐藏目标检测 F1 从 0 飙到 0.98，目标细节套取率从 0% 升到 28–100%。

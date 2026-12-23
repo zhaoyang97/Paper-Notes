@@ -13,13 +13,17 @@ tags:
   - "后训练微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/physics-constrained_fine-tuning_of_flow-matching_models_for_generation_and_inver/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/physics-constrained_fine-tuning_of_flow-matching_models_for_generation_and_inver/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physics-Constrained Fine-Tuning of Flow-Matching Models for Generation and Inverse Problems
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=khBHJz2wcV](https://openreview.net/forum?id=khBHJz2wcV)  
 **代码**: https://github.com/jantauberschmidt/PCFT  
 **领域**: 扩散模型 / 科学计算 / 生成模型  
-**关键词**: 流匹配, PDE 约束, 伴随匹配, 逆问题, 后训练微调
+**关键词**: 流匹配, PDE 约束, 伴随匹配, 逆问题, 后训练微调  
+**网页版**: [https://papernotes.org/ICLR2026/physics/physics-constrained_fine-tuning_of_flow-matching_models_for_generation_and_inver/](https://papernotes.org/ICLR2026/physics/physics-constrained_fine-tuning_of_flow-matching_models_for_generation_and_inver/)  
 
 ## 一句话总结
 本文提出一个**后训练（post-training）框架**，把一个只用观测数据训出来的流匹配生成模型微调成「物理一致」的模型：用弱形式 PDE 残差当奖励、借助伴随匹配（Adjoint Matching）把微调改写成随机最优控制问题，同时给生成过程额外挂一条「隐参数」演化流，从而在没有「解—参数」配对标签的情况下，既生成满足 PDE 的物理场、又反演出隐藏的物理参数（如材料系数、源项），解决病态逆问题。

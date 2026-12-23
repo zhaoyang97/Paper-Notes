@@ -13,6 +13,9 @@ tags:
   - "Actor-Critic图表精炼"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/multimodal_deepresearcher_generating_text-chart_interleaved_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/multimodal_deepresearcher_generating_text-chart_interleaved_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal DeepResearcher: Generating Text-Chart Interleaved Reports From Scratch with Agentic Framework
 
 **会议**: AAAI 2026 (Oral)  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/rickyang1114/multimodal-deepresearcher](https://github.com/rickyang1114/multimodal-deepresearcher)  
 **领域**: 信息检索  
 **关键词**: 深度研究Agent, 图文交替报告, 形式化可视化描述FDV, D3.js图表生成, Actor-Critic图表精炼  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/multimodal_deepresearcher_generating_text-chart_interleaved_/](https://papernotes.org/AAAI2026/multimodal_vlm/multimodal_deepresearcher_generating_text-chart_interleaved_/)  
 
 ## 一句话总结
 提出 Multimodal DeepResearcher，一个四阶段 Agent 框架从零生成图文交替研究报告：通过形式化可视化描述（FDV）让 LLM 学习和生成多样化图表，结合 Actor-Critic 迭代精炼机制（LLM生成D3.js代码→浏览器渲染→多模态LLM评审），在自建 MultimodalReportBench 上达到 82% 整体胜率（Claude 3.7），人类评估 100% 胜率。

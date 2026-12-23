@@ -13,13 +13,17 @@ tags:
   - "双线程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/real-time_reasoning_agents_in_evolving_environments/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/real-time_reasoning_agents_in_evolving_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Real-Time Reasoning Agents in Evolving Environments
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=n1AvXiU2lu](https://openreview.net/forum?id=n1AvXiU2lu)  
 **代码**: 待开源（作者承诺论文发表后放出）  
 **领域**: Agent / LLM 推理  
-**关键词**: 实时推理、动态环境、反应式智能体、规划式智能体、双线程
+**关键词**: 实时推理、动态环境、反应式智能体、规划式智能体、双线程  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/real-time_reasoning_agents_in_evolving_environments/](https://papernotes.org/ICLR2026/llm_agent/real-time_reasoning_agents_in_evolving_environments/)  
 
 ## 一句话总结
 这篇论文提出"实时推理（real-time reasoning）"这一新问题——环境在智能体思考时仍在不停演化，并构建了 Real-Time Reasoning Gym 来衡量它；进一步提出 AgileThinker，让"规划线程"和"反应线程"两个 LLM 并行跑、且反应线程能读到规划线程未完成的中间思考，在认知负荷和时间压力上升时稳定超越只用单一范式的智能体。

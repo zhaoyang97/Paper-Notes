@@ -13,13 +13,17 @@ tags:
   - "攻击成功率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/capability-based_scaling_trends_for_llm-based_red-teaming/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/capability-based_scaling_trends_for_llm-based_red-teaming/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Capability-Based Scaling Trends for LLM-Based Red-Teaming
 
 **会议**: ICLR 2026  
 **arXiv**: [2505.20162](https://arxiv.org/abs/2505.20162)  
 **代码**: [https://github.com/kotekjedi/capability-based-scaling](https://github.com/kotekjedi/capability-based-scaling)  
 **领域**: 人类理解 / AI安全 / LLM对齐  
-**关键词**: 红队测试, 越狱攻击, 能力缩放, 安全评估, 攻击成功率
+**关键词**: 红队测试, 越狱攻击, 能力缩放, 安全评估, 攻击成功率  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/capability-based_scaling_trends_for_llm-based_red-teaming/](https://papernotes.org/ICLR2026/llm_alignment/capability-based_scaling_trends_for_llm-based_red-teaming/)  
 
 ## 一句话总结
 在 600+ 对攻击者-目标 LLM 组合上系统评估了 4 种越狱方法，发现攻击成功率（ASR）与攻击者-目标的能力差距遵循 sigmoid 缩放定律（R^2=0.83），能力差距可用 MMLU-Pro 的 logit 变换量化。

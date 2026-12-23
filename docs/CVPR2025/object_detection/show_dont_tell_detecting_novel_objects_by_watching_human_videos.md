@@ -13,13 +13,17 @@ tags:
   - "开放集检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/object_detection/show_dont_tell_detecting_novel_objects_by_watching_human_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/show_dont_tell_detecting_novel_objects_by_watching_human_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Show, Don't Tell: Detecting Novel Objects by Watching Human Videos
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12751](https://arxiv.org/abs/2603.12751)  
 **代码**: 无  
 **领域**: 目标检测 / 机器人  
-**关键词**: 新物体检测, 人类演示视频, 自监督学习, 机器人操作, 开放集检测
+**关键词**: 新物体检测, 人类演示视频, 自监督学习, 机器人操作, 开放集检测  
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/show_dont_tell_detecting_novel_objects_by_watching_human_videos/](https://papernotes.org/CVPR2025/object_detection/show_dont_tell_detecting_novel_objects_by_watching_human_videos/)  
 
 ## 一句话总结
 本文提出"Show, Don't Tell"范式，通过观看人类操作演示视频自动创建训练数据集，训练专属的物体检测器来识别新颖物体，完全绕过了传统方法中依赖语言描述或 prompt 工程的环节，在真实机器人系统上显著提升了操作物体的检测和识别性能。

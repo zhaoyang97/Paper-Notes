@@ -13,13 +13,17 @@ tags:
   - "偏好分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/is_human-like_text_liked_by_humans_multilingual_human_detection_and_preference_a/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/is_human-like_text_liked_by_humans_multilingual_human_detection_and_preference_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is Human-Like Text Liked by Humans? Multilingual Human Detection and Preference Against AI
 
 **会议**: ACL 2026  
 **arXiv**: [2502.11614](https://arxiv.org/abs/2502.11614)  
 **代码**: https://github.com/xnlp-lab/HumanEval-MGT  
 **领域**: 多语言 / AIGC 检测 / 人机偏好  
-**关键词**: MGT 检测、多语言、人类评估、prompting 改写、偏好分析
+**关键词**: MGT 检测、多语言、人类评估、prompting 改写、偏好分析  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/is_human-like_text_liked_by_humans_multilingual_human_detection_and_preference_a/](https://papernotes.org/ACL2026/multilingual_mt/is_human-like_text_liked_by_humans_multilingual_human_detection_and_preference_a/)  
 
 ## 一句话总结
 作者组织 19 位母语专家对 9 种语言、9 个领域、11 个 SOTA LLM 共 16 个数据集做了 8.8k 例的人机文本判别，发现专家平均准确率高达 87.6%（远高于"接近随机"的早期结论），并进一步揭示：用显式说明差异的 prompt 改写后机器文本能把检测准确率压到 72.5%，但人在分不清来源时反而倾向选机器文本，挑战了"human-like 等于 liked-by-human"的隐含假设。

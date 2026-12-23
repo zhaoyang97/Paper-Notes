@@ -14,6 +14,9 @@ tags:
   - "Benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multilingual_mt/discox_benchmarking_discourse-level_translation_in_expert_domains/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multilingual_mt/discox_benchmarking_discourse-level_translation_in_expert_domains/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiscoX: Benchmarking Discourse-Level Translation in Expert Domains
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/ByteDance-Seed/DiscoX](https://github.com/ByteDance-Seed/DiscoX)  
 **领域**: 多语言机器翻译 / 评测基准  
 **关键词**: 篇章级翻译, 专家领域翻译, 中英互译, LLM-as-a-judge, 无参考评测, Benchmark  
+**网页版**: [https://papernotes.org/ICLR2026/multilingual_mt/discox_benchmarking_discourse-level_translation_in_expert_domains/](https://papernotes.org/ICLR2026/multilingual_mt/discox_benchmarking_discourse-level_translation_in_expert_domains/)  
 
 ## 一句话总结
 DiscoX 构建了首个面向**篇章级 + 专家级**中英互译的评测基准（200 篇、平均 1712 token、7 大领域、1330 人时人工打磨），并配套提出多智能体无参考评测系统 Metric-S，揭示出即便最强 LLM（GPT-5-high 76.66）仍落后人类专家（80.16）的真实差距。

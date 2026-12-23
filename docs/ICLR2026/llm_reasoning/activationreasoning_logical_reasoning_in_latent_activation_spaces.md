@@ -13,6 +13,9 @@ tags:
   - "模型控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/activationreasoning_logical_reasoning_in_latent_activation_spaces/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/activationreasoning_logical_reasoning_in_latent_activation_spaces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ActivationReasoning: Logical Reasoning in Latent Activation Spaces
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/ml-research/ActivationReasoning](https://github.com/ml-research/ActivationReasoning)  
 **领域**: LLM可解释性 / 推理  
 **关键词**: 稀疏自编码器, 逻辑推理, 潜空间干预, 概念组合, 模型控制  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/activationreasoning_logical_reasoning_in_latent_activation_spaces/](https://papernotes.org/ICLR2026/llm_reasoning/activationreasoning_logical_reasoning_in_latent_activation_spaces/)  
 
 ## 一句话总结
 提出 ActivationReasoning (AR) 框架，在 LLM 的潜在激活空间（通过 SAE 提取的特征）上嵌入显式逻辑推理，通过三阶段流程（发现概念表征→检测激活命题→逻辑规则推理）实现多跳推理、概念组合和安全控制，在 PrOntoQA 上 8B 模型达到 95%+ 准确率超越 GPT-4o。

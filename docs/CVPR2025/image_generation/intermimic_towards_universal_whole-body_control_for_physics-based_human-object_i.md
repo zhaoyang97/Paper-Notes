@@ -13,13 +13,17 @@ tags:
   - "全身控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/intermimic_towards_universal_whole-body_control_for_physics-based_human-object_i/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/intermimic_towards_universal_whole-body_control_for_physics-based_human-object_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InterMimic: Towards Universal Whole-Body Control for Physics-Based Human-Object Interactions
 
 **会议**: CVPR 2025  
 **arXiv**: [2502.20390](https://arxiv.org/abs/2502.20390)  
 **代码**: [https://sirui-xu.github.io/InterMimic](https://sirui-xu.github.io/InterMimic)  
 **领域**: 图像生成  
-**关键词**: 物理仿真, 人物交互, 动作模仿, 教师-学生蒸馏, 全身控制
+**关键词**: 物理仿真, 人物交互, 动作模仿, 教师-学生蒸馏, 全身控制  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/intermimic_towards_universal_whole-body_control_for_physics-based_human-object_i/](https://papernotes.org/CVPR2025/image_generation/intermimic_towards_universal_whole-body_control_for_physics-based_human-object_i/)  
 
 ## 一句话总结
 InterMimic 提出了一个课程式教师-学生蒸馏框架，首次实现了单策略从大规模不完美 MoCap 数据中学习多样化的全身物理人物交互技能，通过教师策略先"完善"每个动作子集，再蒸馏到学生策略，并用 RL 微调超越简单模仿，最终支持零样本泛化和与运动生成器的无缝集成。

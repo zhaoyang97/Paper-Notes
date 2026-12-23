@@ -13,13 +13,17 @@ tags:
   - "物理攻击"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/trap_hijacking_vla_cot-reasoning_via_adversarial_patches/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/trap_hijacking_vla_cot-reasoning_via_adversarial_patches/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRAP: 用对抗 patch 劫持 VLA 的 CoT 推理实现目标行为攻击
 
 **会议**: ICML 2026  
 **arXiv**: [2603.23117](https://arxiv.org/abs/2603.23117)  
 **代码**: TRAP-website（项目页）  
 **领域**: VLA 安全 / 对抗攻击 / 具身 AI  
-**关键词**: VLA, Chain-of-Thought, 对抗 patch, 目标行为劫持, 物理攻击
+**关键词**: VLA, Chain-of-Thought, 对抗 patch, 目标行为劫持, 物理攻击  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/trap_hijacking_vla_cot-reasoning_via_adversarial_patches/](https://papernotes.org/ICML2026/multimodal_vlm/trap_hijacking_vla_cot-reasoning_via_adversarial_patches/)  
 
 ## 一句话总结
 TRAP 是第一个针对 reasoning VLA 的目标行为劫持攻击——通过桌布大小的物理对抗 patch 劫持 VLA 的 CoT 推理（边界框/轨迹/子任务），让机器人在用户指令保持「拿苹果」时改为「拿刀给人」；在 MolmoAct/GraspVLA/InstructVLA 三种 CoT 范式上平均 ASR 52.54%，真实世界打印 patch 在 GraspVLA 上 occlusion-free 部署 86.7% 干扰成功率、33.3% 完全控制率。

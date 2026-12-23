@@ -14,6 +14,9 @@ tags:
   - "仿真+人类示范混合数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/dexmove_learning_tactile-guided_non-prehensile_manipulation_with_dexterous_hands/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/dexmove_learning_tactile-guided_non-prehensile_manipulation_with_dexterous_hands/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DexMove: Learning Tactile-Guided Non-Prehensile Manipulation with Dexterous Hands
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 项目主页 [https://peilin-666.github.io/projects/DexMove/](https://peilin-666.github.io/projects/DexMove/)  
 **领域**: 机器人 / 灵巧手 / 非抓取式操作 / 触觉感知  
 **关键词**: 非抓取式操作、灵巧手、视觉触觉传感器、流匹配策略、腕指协同控制、仿真+人类示范混合数据  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/dexmove_learning_tactile-guided_non-prehensile_manipulation_with_dexterous_hands/](https://papernotes.org/ICLR2026/robotics/dexmove_learning_tactile-guided_non-prehensile_manipulation_with_dexterous_hands/)  
 
 ## 一句话总结
 DexMove 用「大规模仿真轨迹 + 少量人类触觉示范」的混合数据范式，训练一个流匹配策略让多指灵巧手通过腕指协同 + 触觉闭环来推、转桌面物体（非抓取式重定位），真机 6 类物体平均成功率 77.8%，比消融基线高 36.6%、效率提升近 300%。

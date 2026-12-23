@@ -13,13 +13,17 @@ tags:
   - "token 效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/thinking-free_policy_initialization_makes_distilled_reasoning_models_more_effect/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/thinking-free_policy_initialization_makes_distilled_reasoning_models_more_effect/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thinking-Free Policy Initialization Makes Distilled Reasoning Models More Effective and Efficient Reasoners
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RKYO6R8Jgb](https://openreview.net/forum?id=RKYO6R8Jgb)  
 **代码**: 有（论文提供 GitHub 仓库与 HuggingFace 模型链接）  
 **领域**: LLM推理  
-**关键词**: RLVR、长链思维、高效推理、策略初始化、token 效率
+**关键词**: RLVR、长链思维、高效推理、策略初始化、token 效率  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/thinking-free_policy_initialization_makes_distilled_reasoning_models_more_effect/](https://papernotes.org/ICLR2026/llm_reasoning/thinking-free_policy_initialization_makes_distilled_reasoning_models_more_effect/)  
 
 ## 一句话总结
 在 SFT 蒸馏出来的长思维模型和标准 RLVR 之间插入一个叫 TFPI 的廉价初始化阶段——做法只是在 rollout 时给输入直接补一个 `</think>` 跳过显式思考、用很短的上下文做多阶段 RL——就能让模型在慢思考模式下既更准又更省 token，并把后续标准 RLVR 的收敛速度、性能上限一起抬上去（4B 模型用不到 4K H20 小时就在 AIME24 上达到 89.0%）。

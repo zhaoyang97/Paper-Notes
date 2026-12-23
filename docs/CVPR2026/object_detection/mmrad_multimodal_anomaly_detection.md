@@ -13,13 +13,17 @@ tags:
   - "通用异常检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/mmrad_multimodal_anomaly_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/mmrad_multimodal_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMR-AD: A Large-Scale Multimodal Dataset for Benchmarking General Anomaly Detection with MLLMs
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.10971](https://arxiv.org/abs/2604.10971)  
 **代码**: [https://xcyao00.github.io/MMR-AD](https://xcyao00.github.io/MMR-AD)  
 **领域**:目标检测  
-**关键词**: 异常检测, 多模态大语言模型, 推理数据集, 强化学习, 通用异常检测
+**关键词**: 异常检测, 多模态大语言模型, 推理数据集, 强化学习, 通用异常检测  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/mmrad_multimodal_anomaly_detection/](https://papernotes.org/CVPR2026/object_detection/mmrad_multimodal_anomaly_detection/)  
 
 ## 一句话总结
 MMR-AD 构建了当前最大规模的多模态推理型工业异常检测数据集（127K 图像、188 类产品、395 种异常），并提出基于 GRPO 强化学习的 Anomaly-R1 基线模型，显著优于通用 MLLM。

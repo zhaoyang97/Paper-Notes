@@ -13,12 +13,16 @@ tags:
   - "e-过程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_reasoning/cite_anytime_valid_statistical_inference_in_llm_self_consistency/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/cite_anytime_valid_statistical_inference_in_llm_self_consistency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CITE: Anytime-Valid Statistical Inference in LLM Self-Consistency
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.05873](https://arxiv.org/abs/2605.05873)  
 **领域**: Reasoning  
-**关键词**: 大语言模型, 自我一致性, 检验时计算, 随时有效统计推断, e-过程
+**关键词**: 大语言模型, 自我一致性, 检验时计算, 随时有效统计推断, e-过程  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/cite_anytime_valid_statistical_inference_in_llm_self_consistency/](https://papernotes.org/NeurIPS2026/llm_reasoning/cite_anytime_valid_statistical_inference_in_llm_self_consistency/)  
 
 ## 一句话总结
 针对大语言模型自适应自我一致性采样中类别空间未知且动态增长的挑战，本文提出基于 e-过程交并检验的随时有效众数认证算法 CITE，在任意数据驱动停止时刻严格控制假认证错误率，并证明其停时界与类别总数无关且达极小化极大最优阶。

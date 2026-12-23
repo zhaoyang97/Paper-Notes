@@ -12,13 +12,17 @@ tags:
   - "Greenberg Universal 20"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/anything_goes_a_crosslinguistic_study_of_impossible_language_learning_in_lms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/anything_goes_a_crosslinguistic_study_of_impossible_language_learning_in_lms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anything Goes? A Crosslinguistic Study of (Im)possible Language Learning in LMs
 
 **会议**: ACL 2025  
 **arXiv**: [2502.18795](https://arxiv.org/abs/2502.18795)  
 **代码**: [GitHub](https://github.com/picol-georgetown/multilingual-LM)  
 **领域**: 计算语言学 / 认知科学  
-**关键词**: 不可能语言, 语言类型学, 语言模型认知, GPT-2, Greenberg Universal 20
+**关键词**: 不可能语言, 语言类型学, 语言模型认知, GPT-2, Greenberg Universal 20  
+**网页版**: [https://papernotes.org/ACL2025/others/anything_goes_a_crosslinguistic_study_of_impossible_language_learning_in_lms/](https://papernotes.org/ACL2025/others/anything_goes_a_crosslinguistic_study_of_impossible_language_learning_in_lms/)  
 
 ## 一句话总结
 

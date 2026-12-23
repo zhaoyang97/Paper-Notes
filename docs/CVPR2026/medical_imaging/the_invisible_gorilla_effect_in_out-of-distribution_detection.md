@@ -13,13 +13,17 @@ tags:
   - "特征空间分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/the_invisible_gorilla_effect_in_out-of-distribution_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/the_invisible_gorilla_effect_in_out-of-distribution_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Invisible Gorilla Effect in Out-of-distribution Detection
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.20068](https://arxiv.org/abs/2602.20068)  
 **代码**: [有](https://github.com/HarryAnthony/Invisible_Gorilla_Effect)  
 **领域**: 医学图像  
-**关键词**: OOD检测, 分布外检测偏差, 视觉相似性, 医学影像安全, 特征空间分析
+**关键词**: OOD检测, 分布外检测偏差, 视觉相似性, 医学影像安全, 特征空间分析  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/the_invisible_gorilla_effect_in_out-of-distribution_detection/](https://papernotes.org/CVPR2026/medical_imaging/the_invisible_gorilla_effect_in_out-of-distribution_detection/)  
 
 ## 一句话总结
 

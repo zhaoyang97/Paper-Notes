@@ -13,13 +13,17 @@ tags:
   - "冻结策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/process_reward_agents_for_steering_knowledge-intensive_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/process_reward_agents_for_steering_knowledge-intensive_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Process Reward Agents for Steering Knowledge-Intensive Reasoning
 
 **会议**: ICML 2026  
 **arXiv**: [2604.09482](https://arxiv.org/abs/2604.09482)  
 **代码**: https://process-reward-agents.github.io/ (有)  
 **领域**: LLM Agent / 过程奖励 / 医学推理  
-**关键词**: Process Reward Model, Beam Search, 检索增强, 医学推理, 冻结策略
+**关键词**: Process Reward Model, Beam Search, 检索增强, 医学推理, 冻结策略  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/process_reward_agents_for_steering_knowledge-intensive_reasoning/](https://papernotes.org/ICML2026/llm_agent/process_reward_agents_for_steering_knowledge-intensive_reasoning/)  
 
 ## 一句话总结
 把过程奖励模型从"事后打分"重构成一个**在线 agent**：在每个推理步实时决定是否检索证据并给出奖励，借助 beam search 对冻结策略的候选轨迹进行剪枝，使 Qwen3-4B 在 MedQA 上达到 81.9% 的 4B-scale SOTA，且能直接迁移到 0.5B–8B 各种未见骨干（最高带来 25.7% 提升）。

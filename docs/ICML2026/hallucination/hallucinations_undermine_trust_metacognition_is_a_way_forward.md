@@ -13,13 +13,17 @@ tags:
   - "agentic 控制层"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/hallucination/hallucinations_undermine_trust_metacognition_is_a_way_forward/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/hallucination/hallucinations_undermine_trust_metacognition_is_a_way_forward/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hallucinations Undermine Trust; Metacognition is a Way Forward
 
 **会议**: ICML 2026 (Position Paper)  
 **arXiv**: [2605.01428](https://arxiv.org/abs/2605.01428)  
 **代码**: 无  
 **领域**: 幻觉检测  
-**关键词**: 幻觉, 校准 vs 区分度, faithful uncertainty, 元认知, agentic 控制层
+**关键词**: 幻觉, 校准 vs 区分度, faithful uncertainty, 元认知, agentic 控制层  
+**网页版**: [https://papernotes.org/ICML2026/hallucination/hallucinations_undermine_trust_metacognition_is_a_way_forward/](https://papernotes.org/ICML2026/hallucination/hallucinations_undermine_trust_metacognition_is_a_way_forward/)  
 
 ## 一句话总结
 本文是一篇 position paper，论证"彻底消除 LLM 幻觉"在原理上无法逃避一个"区分度税"（discrimination gap → utility tax）；作者主张把目标从"消灭幻觉"改为**忠实表达不确定性**（faithful uncertainty），并把这种 metacognition 视为 agentic LLM 调用工具时不可或缺的控制层。

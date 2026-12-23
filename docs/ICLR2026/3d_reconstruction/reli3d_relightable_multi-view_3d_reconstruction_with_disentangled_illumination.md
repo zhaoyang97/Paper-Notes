@@ -13,6 +13,9 @@ tags:
   - "多视图融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/reli3d_relightable_multi-view_3d_reconstruction_with_disentangled_illumination/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/reli3d_relightable_multi-view_3d_reconstruction_with_disentangled_illumination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReLi3D: Relightable Multi-View 3D Reconstruction with Disentangled Illumination
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [Project Page](https://reli3d.jdihlmann.com/)  
 **代码**: 论文承诺开源（will release code and weights）  
 **领域**: 重建与渲染  
-**关键词**: 前馈3D重建, 逆渲染, 材质光照解耦, svBRDF, 多视图融合
+**关键词**: 前馈3D重建, 逆渲染, 材质光照解耦, svBRDF, 多视图融合  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/reli3d_relightable_multi-view_3d_reconstruction_with_disentangled_illumination/](https://papernotes.org/ICLR2026/3d_reconstruction/reli3d_relightable_multi-view_3d_reconstruction_with_disentangled_illumination/)  
 
 ## 一句话总结
 ReLi3D 是第一个端到端前馈系统，能在不到 1 秒内从稀疏多视图图像同时重建出完整几何、空间变化的 PBR 材质和一致的 HDR 环境光照，核心思想是用"多视图约束"作为材质-光照解耦的主驱动力，把单图本质病态的逆渲染问题变成可解的约束问题。

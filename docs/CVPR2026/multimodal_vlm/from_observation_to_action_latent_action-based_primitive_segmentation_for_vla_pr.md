@@ -13,13 +13,17 @@ tags:
   - "工业制造"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/from_observation_to_action_latent_action-based_primitive_segmentation_for_vla_pr/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/from_observation_to_action_latent_action-based_primitive_segmentation_for_vla_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Observation to Action: Latent Action-based Primitive Segmentation for VLA Pre-training in Industrial Settings
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.21428](https://arxiv.org/abs/2511.21428)  
 **代码**: 无（工业数据集将部分公开）  
 **领域**: Multimodal / VLM  
-**关键词**: VLA预训练, 动作分割, 潜在动作能量, 无监督学习, 工业制造
+**关键词**: VLA预训练, 动作分割, 潜在动作能量, 无监督学习, 工业制造  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/from_observation_to_action_latent_action-based_primitive_segmentation_for_vla_pr/](https://papernotes.org/CVPR2026/multimodal_vlm/from_observation_to_action_latent_action-based_primitive_segmentation_for_vla_pr/)  
 
 ## 一句话总结
 

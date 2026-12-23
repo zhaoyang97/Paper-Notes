@@ -13,13 +13,17 @@ tags:
   - "理论证明"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/a_universal_compression_theory_for_lottery_ticket_hypothesis_and_neural_scaling_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/a_universal_compression_theory_for_lottery_ticket_hypothesis_and_neural_scaling_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A universal compression theory for lottery ticket hypothesis and neural scaling laws
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.00504](https://arxiv.org/abs/2510.00504)  
 **代码**: 无  
 **领域**: Model Compression  
-**关键词**: 彩票假说, 神经网络缩放定律, 数据压缩, 置换不变函数, 理论证明
+**关键词**: 彩票假说, 神经网络缩放定律, 数据压缩, 置换不变函数, 理论证明  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/a_universal_compression_theory_for_lottery_ticket_hypothesis_and_neural_scaling_/](https://papernotes.org/ICLR2026/model_compression/a_universal_compression_theory_for_lottery_ticket_hypothesis_and_neural_scaling_/)  
 
 ## 一句话总结
 本文证明了一个通用压缩定理：任意置换不变函数可以被渐近压缩至 polylog(d) 规模且误差趋近于零（这是最优压缩率），由此直接推导出动态彩票假说的证明——任何网络可被压缩至多对数宽度同时保持学习动力学不变，以及数据集可被压缩至多对数大小同时保持损失景观不变，并且幂律缩放定律可被加速至任意快的衰减率。

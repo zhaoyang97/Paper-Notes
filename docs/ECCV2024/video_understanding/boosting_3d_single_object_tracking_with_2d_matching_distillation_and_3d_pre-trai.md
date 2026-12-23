@@ -13,12 +13,16 @@ tags:
   - "匹配学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/video_understanding/boosting_3d_single_object_tracking_with_2d_matching_distillation_and_3d_pre-trai/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/boosting_3d_single_object_tracking_with_2d_matching_distillation_and_3d_pre-trai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosting 3D Single Object Tracking with 2D Matching Distillation and 3D Pre-training
 
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 视频理解 / 3D视觉  
-**关键词**: 3D单目标跟踪, 知识蒸馏, 点云预训练, LiDAR, 匹配学习
+**关键词**: 3D单目标跟踪, 知识蒸馏, 点云预训练, LiDAR, 匹配学习  
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/boosting_3d_single_object_tracking_with_2d_matching_distillation_and_3d_pre-trai/](https://papernotes.org/ECCV2024/video_understanding/boosting_3d_single_object_tracking_with_2d_matching_distillation_and_3d_pre-trai/)  
 
 ## 一句话总结
 

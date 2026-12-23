@@ -13,13 +13,17 @@ tags:
   - "Poster Tree"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/posterforest_hierarchical_multi-agent_collaboration_for_scientific_poster_genera/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/posterforest_hierarchical_multi-agent_collaboration_for_scientific_poster_genera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PosterForest: Hierarchical Multi-Agent Collaboration for Scientific Poster Generation
 
 **会议**: ACL2026  
 **arXiv**: [2508.21720](https://arxiv.org/abs/2508.21720)  
 **代码**: https://github.com/kaist-cvml/poster-forest  
 **领域**: LLM Agent  
-**关键词**: 科学海报生成、层次文档理解、多智能体协作、布局规划、Poster Tree
+**关键词**: 科学海报生成、层次文档理解、多智能体协作、布局规划、Poster Tree  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/posterforest_hierarchical_multi-agent_collaboration_for_scientific_poster_genera/](https://papernotes.org/ACL2026/llm_agent/posterforest_hierarchical_multi-agent_collaboration_for_scientific_poster_genera/)  
 
 ## 一句话总结
 PosterForest 用一个同时编码论文层次语义和海报空间布局的 Poster Tree 作为中间表示，再让 Content Agent、Layout Agent 和 Feedback Agent 递归协同优化，训练-free 地生成科学海报，并在人评中获得 59.2% overall preference，明显优于 P2P 和 Paper2Poster。

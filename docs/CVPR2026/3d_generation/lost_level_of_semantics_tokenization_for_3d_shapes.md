@@ -13,13 +13,17 @@ tags:
   - "扩散解码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/lost_level_of_semantics_tokenization_for_3d_shapes/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/lost_level_of_semantics_tokenization_for_3d_shapes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoST: Level of Semantics Tokenization for 3D Shapes
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.17995](https://arxiv.org/abs/2603.17995)  
 **代码**: [项目页](https://lost3d.github.io)  
 **领域**: 3D生成与编辑  
-**关键词**: 3D生成, 形状分词, 自回归模型, 语义层次, 扩散解码
+**关键词**: 3D生成, 形状分词, 自回归模型, 语义层次, 扩散解码  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/lost_level_of_semantics_tokenization_for_3d_shapes/](https://papernotes.org/CVPR2026/3d_generation/lost_level_of_semantics_tokenization_for_3d_shapes/)  
 
 ## 一句话总结
 

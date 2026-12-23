@@ -13,13 +13,17 @@ tags:
   - "WildGUI 数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/video2gui_synthesizing_large-scale_interaction_trajectories_for_generalized_gui_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/video2gui_synthesizing_large-scale_interaction_trajectories_for_generalized_gui_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video2GUI: Synthesizing Large-Scale Interaction Trajectories for Generalized GUI Agent Pretraining
 
 **会议**: ICML 2026  
 **arXiv**: [2605.14747](https://arxiv.org/abs/2605.14747)  
 **代码**: 项目页 <https://weiminxiong.github.io/Video2GUI/>  
 **领域**: GUI Agent / 多模态预训练 / 数据合成  
-**关键词**: GUI agent、视频转轨迹、coarse-to-fine 过滤、空间 grounding、WildGUI 数据集
+**关键词**: GUI agent、视频转轨迹、coarse-to-fine 过滤、空间 grounding、WildGUI 数据集  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/video2gui_synthesizing_large-scale_interaction_trajectories_for_generalized_gui_/](https://papernotes.org/ICML2026/llm_agent/video2gui_synthesizing_large-scale_interaction_trajectories_for_generalized_gui_/)  
 
 ## 一句话总结
 Video2GUI 用「元数据粗筛 → 视频质量精筛 → Gemini-3-Pro 提任务/动作 → 高分辨率三帧精确空间 grounding」四段流水线把 5 亿条 YouTube 视频元数据炼成 WildGUI（12.7M 轨迹、124.5M 截图、1500+ 应用），并把 Qwen2.5-VL/Mimo-VL 在多个 GUI grounding 与 agent benchmark 上提升 5–20%。

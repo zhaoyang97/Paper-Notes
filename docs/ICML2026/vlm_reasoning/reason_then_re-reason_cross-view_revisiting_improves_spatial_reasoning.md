@@ -13,13 +13,17 @@ tags:
   - "免训练推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/vlm_reasoning/reason_then_re-reason_cross-view_revisiting_improves_spatial_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/reason_then_re-reason_cross-view_revisiting_improves_spatial_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reason, Then Re-reason: Cross-view Revisiting Improves Spatial Reasoning
 
 **会议**: ICML 2026  
 **arXiv**: [2606.11683](https://arxiv.org/abs/2606.11683)  
 **代码**: https://zhenjiemao.github.io/ReRe/ (项目页)  
 **领域**: 多模态VLM / 空间推理 / 自我中心视频理解  
-**关键词**: 空间推理, MLLM, 跨视角验证, 新视角合成, 免训练推理
+**关键词**: 空间推理, MLLM, 跨视角验证, 新视角合成, 免训练推理  
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/reason_then_re-reason_cross-view_revisiting_improves_spatial_reasoning/](https://papernotes.org/ICML2026/vlm_reasoning/reason_then_re-reason_cross-view_revisiting_improves_spatial_reasoning/)  
 
 ## 一句话总结
 针对自我中心视频"单轮推理被相机轨迹困住、只能靠语义先验猜几何"的问题，本文提出免训练的 ReRe 框架：先在原视频上形成空间假设（Reason），再用从 3D 几何渲染出的"斜向俯瞰"新视角视频去验证或修正假设（Re-reason），让开源 MLLM 在 VSI-Bench / STI-Bench 上逼近闭源 SOTA。

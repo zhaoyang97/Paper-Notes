@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/self_supervised/fedgrpo_privately_optimizing_foundation_models_with_group-relative_rewards_from_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/self_supervised/fedgrpo_privately_optimizing_foundation_models_with_group-relative_rewards_from_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedGRPO: Privately Optimizing Foundation Models with Group-Relative Rewards from Domain Clients
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2602.12014](https://arxiv.org/abs/2602.12014)  
 **代码**: [https://github.com/Liar-Mask/FedGRPO](https://github.com/Liar-Mask/FedGRPO)  
 **领域**: 自监督  
-**关键词**: 联邦学习, 基础模型, GRPO, 隐私保护, 强化学习
+**关键词**: 联邦学习, 基础模型, GRPO, 隐私保护, 强化学习  
+**网页版**: [https://papernotes.org/AAAI2026/self_supervised/fedgrpo_privately_optimizing_foundation_models_with_group-relative_rewards_from_/](https://papernotes.org/AAAI2026/self_supervised/fedgrpo_privately_optimizing_foundation_models_with_group-relative_rewards_from_/)  
 
 ## 一句话总结
 提出 FedGRPO，将大模型优化重新定义为基于奖励的评估过程，通过能力感知的专家选择和联邦组相对策略优化（仅传输标量奖励信号），实现了隐私保护且通信效率极高的联邦基础模型优化，在数学推理和问答任务上性能接近甚至超越集中式 GRPO。

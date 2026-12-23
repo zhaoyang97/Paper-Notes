@@ -13,13 +13,17 @@ tags:
   - "可控生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/thinking_with_camera_a_unified_multimodal_model_for_camera-centric_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/thinking_with_camera_a_unified_multimodal_model_for_camera-centric_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thinking with Camera: A Unified Multimodal Model for Camera-Centric Understanding and Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5THcDkGGjt](https://openreview.net/forum?id=5THcDkGGjt)  
 **代码**: https://kangliao929.github.io/projects/puffin (有)  
 **领域**: 多模态VLM  
-**关键词**: 相机几何, 统一多模态模型, 空间智能, 思维链, 可控生成
+**关键词**: 相机几何, 统一多模态模型, 空间智能, 思维链, 可控生成  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/thinking_with_camera_a_unified_multimodal_model_for_camera-centric_understanding/](https://papernotes.org/ICLR2026/multimodal_vlm/thinking_with_camera_a_unified_multimodal_model_for_camera-centric_understanding/)  
 
 ## 一句话总结
 本文提出 Puffin，把"相机参数"当成一种语言塞进多模态大模型，用一套共享的"思考相机（thinking with camera）"思维链同时做相机理解（从图像反推 roll/pitch/FoV）和相机可控生成（按指定视角生成图像），在两类任务上都超过各自领域的专用模型。

@@ -14,6 +14,9 @@ tags:
   - "TasNet"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/knowing_when_to_quit_probabilistic_early_exits_for_speech_separation_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/knowing_when_to_quit_probabilistic_early_exits_for_speech_separation_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Knowing When to Quit: Probabilistic Early Exits for Speech Separation Networks
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 语音分离 / 动态推理 / 概率建模  
 **关键词**: 语音分离, 早退出 (early-exit), 不确定性建模, Student-t 似然, 动态计算, TasNet  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/knowing_when_to_quit_probabilistic_early_exits_for_speech_separation_networks/](https://papernotes.org/ICLR2026/audio_speech/knowing_when_to_quit_probabilistic_early_exits_for_speech_separation_networks/)  
 
 ## 一句话总结
 本文提出 PRESS：用一个"信号 + 误差方差"的概率模型为语音分离网络的每个早退出点估计出**可解释的预测 SNR 分布**，从而在推理时按"达到目标信噪比的置信度"决定何时停止计算，在不损失重建质量的前提下实现动态算力伸缩。

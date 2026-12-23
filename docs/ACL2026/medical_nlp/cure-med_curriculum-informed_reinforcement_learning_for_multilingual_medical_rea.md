@@ -13,13 +13,17 @@ tags:
   - "低资源语言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/medical_nlp/cure-med_curriculum-informed_reinforcement_learning_for_multilingual_medical_rea/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/cure-med_curriculum-informed_reinforcement_learning_for_multilingual_medical_rea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CURE-Med: Curriculum-Informed Reinforcement Learning for Multilingual Medical Reasoning
 
 **会议**: ACL 2026 Oral  
 **arXiv**: [2601.13262](https://arxiv.org/abs/2601.13262)  
 **代码**: cure_med（论文链接，仓库地址未在缓存中明示）  
 **领域**: 医学 NLP / 多语言 LLM / 强化学习  
-**关键词**: 多语言医学推理, GRPO, 课程学习, 代码切换 SFT, 低资源语言
+**关键词**: 多语言医学推理, GRPO, 课程学习, 代码切换 SFT, 低资源语言  
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/cure-med_curriculum-informed_reinforcement_learning_for_multilingual_medical_rea/](https://papernotes.org/ACL2026/medical_nlp/cure-med_curriculum-informed_reinforcement_learning_for_multilingual_medical_rea/)  
 
 ## 一句话总结
 作者构造了一个覆盖 13 种语言（含 Amharic、Yoruba、Swahili 等低资源语言）、共 15,774 条开放问答的医学推理数据集 CureMed-Bench，并提出 Cure-Med：一个两阶段「code-switching 感知的 SFT + 课程式 GRPO」框架，把推理正确性和语言一致性联合优化，在 7B 上将语言一致率 / 推理正确率拉到 85.21% / 54.35%，在 32B 上拉到 94.96% / 70.04%。

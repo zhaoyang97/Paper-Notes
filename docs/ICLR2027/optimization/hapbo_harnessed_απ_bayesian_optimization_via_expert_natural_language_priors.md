@@ -13,6 +13,9 @@ tags:
   - "鲁棒黑盒优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/hapbo_harnessed_απ_bayesian_optimization_via_expert_natural_language_priors/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/hapbo_harnessed_απ_bayesian_optimization_via_expert_natural_language_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HapBO: Harnessed α–π Bayesian Optimization via Expert Natural Language Priors
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=45k9l8zWbL](https://openreview.net/forum?id=45k9l8zWbL)  
 **代码**: [https://github.com/mbonizzato/HapBO](https://github.com/mbonizzato/HapBO)  
 **领域**: 优化/理论  
-**关键词**: 贝叶斯优化, 自然语言先验, 先验规范语言, 采集函数塑形, 鲁棒黑盒优化
+**关键词**: 贝叶斯优化, 自然语言先验, 先验规范语言, 采集函数塑形, 鲁棒黑盒优化  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/hapbo_harnessed_απ_bayesian_optimization_via_expert_natural_language_priors/](https://papernotes.org/ICLR2027/optimization/hapbo_harnessed_απ_bayesian_optimization_via_expert_natural_language_priors/)  
 
 ## 一句话总结
 HapBO 通过先验规范语言（PSL）一次性将专家或 LLM 的自然语言先验确定性地编译为非高斯先验地形与信任度，再以有界正乘子注入采集函数，在循环内零 LLM 调用的条件下于 40 个 HPOBench 任务、高维合成函数与真实神经刺激/太阳能设计任务上实现领先的样本效率与抗误导鲁棒性。

@@ -13,13 +13,17 @@ tags:
   - "overparameterization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/dependency_parsing_is_more_parameter-efficient_with_normalization/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/dependency_parsing_is_more_parameter-efficient_with_normalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dependency Parsing is More Parameter-Efficient with Normalization
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.20215](https://arxiv.org/abs/2505.20215)  
 **代码**: [https://github.com/paolo-gajo/EfficientSDP](https://github.com/paolo-gajo/EfficientSDP)  
 **领域**: 模型压缩  
-**关键词**: dependency parsing, biaffine scoring, normalization, parameter efficiency, overparameterization
+**关键词**: dependency parsing, biaffine scoring, normalization, parameter efficiency, overparameterization  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/dependency_parsing_is_more_parameter-efficient_with_normalization/](https://papernotes.org/NeurIPS2025/model_compression/dependency_parsing_is_more_parameter-efficient_with_normalization/)  
 
 ## 一句话总结
 揭示依存句法/语义分析中 biaffine scoring 缺乏归一化导致模型过参数化，通过简单的 $1/\sqrt{d}$ 缩放即可在减少高达 85% BiLSTM 参数的同时匹配甚至超越原始性能。

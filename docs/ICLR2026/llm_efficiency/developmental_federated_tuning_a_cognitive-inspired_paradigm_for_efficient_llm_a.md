@@ -14,6 +14,9 @@ tags:
   - "层融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/developmental_federated_tuning_a_cognitive-inspired_paradigm_for_efficient_llm_a/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/developmental_federated_tuning_a_cognitive-inspired_paradigm_for_efficient_llm_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Developmental Federated Tuning: A Cognitive-Inspired Paradigm for Efficient LLM Adaptation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 联邦微调 / LLM 高效适配  
 **关键词**: 联邦微调, LoRA, 渐进式训练, 课程学习, 边缘设备, 层融合  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/developmental_federated_tuning_a_cognitive-inspired_paradigm_for_efficient_llm_a/](https://papernotes.org/ICLR2026/llm_efficiency/developmental_federated_tuning_a_cognitive-inspired_paradigm_for_efficient_llm_a/)  
 
 ## 一句话总结
 DEVFT 把联邦微调拆成「先小后大」的发展阶段，从一个紧凑子模型逐步长成完整 LLM，并通过层分组与差分层融合实现跨阶段知识传递，在边缘设备上做到 4.59× 收敛加速、10.67× 通信节省、9.07% 平均性能提升。

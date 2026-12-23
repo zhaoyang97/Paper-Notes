@@ -13,13 +13,17 @@ tags:
   - "代码质量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/multifiletest_a_multi-file-level_llm_unit_test_generation_benchmark_and_impact_o/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/multifiletest_a_multi-file-level_llm_unit_test_generation_benchmark_and_impact_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MultiFileTest: A Multi-File-Level LLM Unit Test Generation Benchmark and Impact of Error Fixing Mechanisms
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2502.06556](https://arxiv.org/abs/2502.06556)  
 **代码**: [GitHub](https://github.com/MultiFileTest)  
 **领域**: LLM评测  
-**关键词**: 单元测试生成, 多文件基准, 跨文件依赖, 错误修复, 代码质量
+**关键词**: 单元测试生成, 多文件基准, 跨文件依赖, 错误修复, 代码质量  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/multifiletest_a_multi-file-level_llm_unit_test_generation_benchmark_and_impact_o/](https://papernotes.org/ACL2026/llm_evaluation/multifiletest_a_multi-file-level_llm_unit_test_generation_benchmark_and_impact_o/)  
 
 ## 一句话总结
 提出 MultiFileTest，首个多文件级别 LLM 单元测试生成基准，覆盖 Python/Java/JavaScript 各 20 个项目，评估 11 个前沿 LLM 并分析手动修复和自修复机制对测试质量的影响，揭示即使最强模型也存在大量基础可执行性错误。

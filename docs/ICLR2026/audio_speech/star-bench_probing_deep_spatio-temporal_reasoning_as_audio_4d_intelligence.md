@@ -13,13 +13,17 @@ tags:
   - "LALM 评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/star-bench_probing_deep_spatio-temporal_reasoning_as_audio_4d_intelligence/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/star-bench_probing_deep_spatio-temporal_reasoning_as_audio_4d_intelligence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STAR-Bench: Probing Deep Spatio-Temporal Reasoning as Audio 4D Intelligence
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Ts6j3GoZDE](https://openreview.net/forum?id=Ts6j3GoZDE)  
 **代码**: https://github.com/InternLM/StarBench  
 **领域**: 音频理解 / 多模态评测  
-**关键词**: 音频 4D 智能、时空推理、听觉感知基准、双声道空间推理、LALM 评测
+**关键词**: 音频 4D 智能、时空推理、听觉感知基准、双声道空间推理、LALM 评测  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/star-bench_probing_deep_spatio-temporal_reasoning_as_audio_4d_intelligence/](https://papernotes.org/ICLR2026/audio_speech/star-bench_probing_deep_spatio-temporal_reasoning_as_audio_4d_intelligence/)  
 
 ## 一句话总结
 本文提出"音频 4D 智能"（在时间 1D + 三维空间 3D 上对声源动态做物理化推理）的概念，并构建 STAR-Bench 基准——用程序合成 + 四阶段人工标注两条管线造出 2353 道题，专门考那些"难以用文字描述"的细粒度听觉线索；评测 19 个音频大模型发现，连最强的 Gemini 2.5 Pro 也只有 49.6% 平均准确率，远低于人类的 ~79%。

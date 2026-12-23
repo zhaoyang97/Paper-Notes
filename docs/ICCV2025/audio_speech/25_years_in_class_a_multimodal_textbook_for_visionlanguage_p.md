@@ -13,6 +13,9 @@ tags:
   - "上下文学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/audio_speech/25_years_in_class_a_multimodal_textbook_for_visionlanguage_p/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/audio_speech/25_years_in_class_a_multimodal_textbook_for_visionlanguage_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 2.5 Years in Class: A Multimodal Textbook for Vision-Language Pretraining
 
 **会议**: ICCV 2025  
@@ -20,7 +23,8 @@ tags:
 **代码**: [GitHub](https://github.com/DAMO-NLP-SG/multimodal_textbook) (已开源)  
 **作者**: Wenqi Zhang, Hang Zhang, Xin Li, Jiashuo Sun, Yongliang Shen, Weiming Lu, Deli Zhao, Yueting Zhuang, Lidong Bing (浙江大学 & 阿里达摩院)  
 **领域**: 音频语音  
-**关键词**: 多模态教科书, 交错图文语料, 教学视频, VLM预训练, 上下文学习
+**关键词**: 多模态教科书, 交错图文语料, 教学视频, VLM预训练, 上下文学习  
+**网页版**: [https://papernotes.org/ICCV2025/audio_speech/25_years_in_class_a_multimodal_textbook_for_visionlanguage_p/](https://papernotes.org/ICCV2025/audio_speech/25_years_in_class_a_multimodal_textbook_for_visionlanguage_p/)  
 
 ## 一句话总结
 

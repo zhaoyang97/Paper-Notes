@@ -14,13 +14,17 @@ tags:
   - "灾难性遗忘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/computational_biology/leveraging_partial_smiles_validation_scheme_for_enhanced_drug_design_in_reinforc/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/leveraging_partial_smiles_validation_scheme_for_enhanced_drug_design_in_reinforc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Leveraging Partial SMILES Validation Scheme for Enhanced Drug Design in Reinforcement Learning Frameworks
 
 **会议**: ICML2025  
 **arXiv**: [2505.00530](https://arxiv.org/abs/2505.00530)  
 **代码**: 待确认  
 **领域**: 计算生物  
-**关键词**: SMILES分子生成, 强化学习, PPO, 部分验证, 药物发现, 灾难性遗忘
+**关键词**: SMILES分子生成, 强化学习, PPO, 部分验证, 药物发现, 灾难性遗忘  
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/leveraging_partial_smiles_validation_scheme_for_enhanced_drug_design_in_reinforc/](https://papernotes.org/ICML2025/computational_biology/leveraging_partial_smiles_validation_scheme_for_enhanced_drug_design_in_reinforc/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "零样本检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/audio_speech/pushing_the_frontier_of_audiovisual_perception_with_large-scale_multimodal_corre/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/audio_speech/pushing_the_frontier_of_audiovisual_perception_with_large-scale_multimodal_corre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pushing the Frontier of Audiovisual Perception with Large-Scale Multimodal Correspondence Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Vyas_Pushing_the_Frontier_of_Audiovisual_Perception_with_Large-Scale_Multimodal_Correspondence_CVPR_2026_paper.html)  
 **代码**: https://github.com/facebookresearch/perception_models  
 **领域**: 多模态表示学习 / 对比学习 / 音视频理解  
-**关键词**: 音视频文本编码器, 对比学习, 合成字幕数据引擎, 联合嵌入, 零样本检索
+**关键词**: 音视频文本编码器, 对比学习, 合成字幕数据引擎, 联合嵌入, 零样本检索  
+**网页版**: [https://papernotes.org/CVPR2026/audio_speech/pushing_the_frontier_of_audiovisual_perception_with_large-scale_multimodal_corre/](https://papernotes.org/CVPR2026/audio_speech/pushing_the_frontier_of_audiovisual_perception_with_large-scale_multimodal_corre/)  
 
 ## 一句话总结
 PEAV（Perception Encoder Audiovisual）是 Meta 提出的「音-视-文」统一对比编码器家族：靠一个两阶段合成字幕数据引擎为 O(100M) 音视频对造出高质量的音频/视觉/音视频三类字幕，再用最多十组跨模态对比损失把音频、视频、文本对齐到同一空间，在声音、音乐、语音、视频四类零样本基准上全面刷新 SOTA（如 AudioCaps T→A 从 35.4 提到 45.8 R@1，VGGSound 分类 36.0→47.1），还首次让「语音→转写文本」检索从近 0 做到 85.6。

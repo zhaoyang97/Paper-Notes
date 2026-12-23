@@ -13,13 +13,17 @@ tags:
   - "学习曲线"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/position_adopting_ai_in_practice_does_not_guarantee_the_productivity_boost/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/position_adopting_ai_in_practice_does_not_guarantee_the_productivity_boost/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Adopting AI in Practice Does Not Guarantee the Productivity Boost
 
 **会议**: ICML 2026  
 **arXiv**: [2605.24688](https://arxiv.org/abs/2605.24688)  
 **代码**: 无  
 **领域**: AI 治理 / 立场论文 / AI 生产力经济学  
-**关键词**: AI 采纳, 生产力悖论, Gries-Naudé 模型, 组织因素, 学习曲线
+**关键词**: AI 采纳, 生产力悖论, Gries-Naudé 模型, 组织因素, 学习曲线  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/position_adopting_ai_in_practice_does_not_guarantee_the_productivity_boost/](https://papernotes.org/ICML2026/image_generation/position_adopting_ai_in_practice_does_not_guarantee_the_productivity_boost/)  
 
 ## 一句话总结
 本文是一篇立场论文，主张"组织引入 AI 并不自动等于生产力提升"，识别出五个被传统经济模型忽略的人与环境调节因子（人员组成、个体基线能力、学习曲线、公平使用激励、目标灵活性），并在 Gries-Naudé (2022) 偏均衡模型上加入组织有效性 $\Omega$、能力调整 $\phi(z,\kappa_i)$、学习曲线 $\lambda_i(\tau)$、有效自动化阈值 $\tilde N_{IT}$ 四类修正项，得到能描述"为什么同样投 AI 不同组织产出差距巨大"的修订生产函数。

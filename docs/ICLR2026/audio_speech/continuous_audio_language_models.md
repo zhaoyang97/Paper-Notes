@@ -13,13 +13,17 @@ tags:
   - "语音合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/continuous_audio_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/continuous_audio_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous Audio Language Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=MFrJ3NzA5H](https://openreview.net/forum?id=MFrJ3NzA5H)  
 **代码**: https://github.com/kyutai-labs/pocket-tts （Pocket TTS）  
 **领域**: 音频语音生成 / 自回归连续建模  
-**关键词**: 连续音频语言模型, 一致性模型, VAE, 自回归生成, 语音合成
+**关键词**: 连续音频语言模型, 一致性模型, VAE, 自回归生成, 语音合成  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/continuous_audio_language_models/](https://papernotes.org/ICLR2026/audio_speech/continuous_audio_language_models/)  
 
 ## 一句话总结
 作者提出 CALM（Continuous Audio Language Models），让自回归 Transformer 直接在 VAE 的连续潜空间里逐帧预测音频，用"一致性模型采样头"替代扩散头实现单步生成，从而绕开离散 RVQ token 在音质与算力之间的硬权衡，在语音和音乐上同时拿到更高保真度和更快推理，并据此放出可在笔记本 CPU 上超实时运行的 100M 参数 TTS 模型 Pocket TTS。

@@ -13,13 +13,17 @@ tags:
   - "正则化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/object_detection/lr_yolo_lipschitz_continuity_image_restoration_object_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/object_detection/lr_yolo_lipschitz_continuity_image_restoration_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Delving into Cascaded Instability: A Lipschitz Continuity View on Image Restoration and Object Detection Synergy
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.24232](https://arxiv.org/abs/2510.24232)  
 **代码**: [https://github.com/diasuki/LR-YOLO](https://github.com/diasuki/LR-YOLO)  
 **领域**: 目标检测  
-**关键词**: 恶劣条件检测, Lipschitz连续性, 图像复原与检测级联, YOLO, 正则化
+**关键词**: 恶劣条件检测, Lipschitz连续性, 图像复原与检测级联, YOLO, 正则化  
+**网页版**: [https://papernotes.org/NeurIPS2025/object_detection/lr_yolo_lipschitz_continuity_image_restoration_object_detection/](https://papernotes.org/NeurIPS2025/object_detection/lr_yolo_lipschitz_continuity_image_restoration_object_detection/)  
 
 ## 一句话总结
 从 Lipschitz 连续性视角分析图像复原与目标检测级联框架的不稳定性根源，发现两个网络在平滑性上存在量级差异，提出 LR-YOLO 通过将复原任务集成到检测backbone的特征学习中来正则化检测器的Lipschitz常数，在去雾和低光增强基准上持续提升检测稳定性。

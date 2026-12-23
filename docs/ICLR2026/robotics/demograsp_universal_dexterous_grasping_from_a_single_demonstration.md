@@ -13,13 +13,17 @@ tags:
   - "流匹配策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/demograsp_universal_dexterous_grasping_from_a_single_demonstration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/demograsp_universal_dexterous_grasping_from_a_single_demonstration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DemoGrasp: Universal Dexterous Grasping from a Single Demonstration
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Bf4FeuW0Mr](https://openreview.net/forum?id=Bf4FeuW0Mr)  
 **代码**: 项目页 https://research.beingbeyond.com/demograsp  
 **领域**: 机器人 / 具身智能 / 灵巧抓取  
-**关键词**: 灵巧抓取, 演示编辑, 单步强化学习, Sim-to-Real, 流匹配策略
+**关键词**: 灵巧抓取, 演示编辑, 单步强化学习, Sim-to-Real, 流匹配策略  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/demograsp_universal_dexterous_grasping_from_a_single_demonstration/](https://papernotes.org/ICLR2026/robotics/demograsp_universal_dexterous_grasping_from_a_single_demonstration/)  
 
 ## 一句话总结
 DemoGrasp 从**一条**成功抓取演示出发，让 RL 策略只学"如何编辑这条演示"（改手腕位姿决定抓哪、改手指关节决定怎么抓），把高维长程的灵巧抓取压成一个单步决策问题，用二值成功+碰撞惩罚这种极简奖励就能在数千物体上训出通用策略，仿真 95%、真机 110 个未见物体 86.5% 成功率，并能跨七种机械手本体迁移。

@@ -13,13 +13,17 @@ tags:
   - "多轮推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/chatr1_reinforcement_learning_for_conversational_reasoning_and_retrieval_augment/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/chatr1_reinforcement_learning_for_conversational_reasoning_and_retrieval_augment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChatR1: Reinforcement Learning for Conversational Reasoning and Retrieval Augmented Question Answering
 
 **会议**: ACL 2026  
 **arXiv**: [2510.13312](https://arxiv.org/abs/2510.13312)  
 **代码**: https://github.com/SimonLupart/ChatR1  
 **领域**: 强化学习 / 对话 RAG  
-**关键词**: 对话式问答、检索增强生成、意图奖励、PPO、多轮推理
+**关键词**: 对话式问答、检索增强生成、意图奖励、PPO、多轮推理  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/chatr1_reinforcement_learning_for_conversational_reasoning_and_retrieval_augment/](https://papernotes.org/ACL2026/information_retrieval/chatr1_reinforcement_learning_for_conversational_reasoning_and_retrieval_augment/)  
 
 ## 一句话总结
 作者把 Search-R1 / R1-Searcher 这类"搜索 + 推理"RL 框架从单轮问答扩展到**多轮对话问答**，提出 ChatR1：用 PPO 端到端联合优化 reasoning / search / answer，并设计"intent-aware reward"——用历史人工 rewrite 与模型自发 search query 的 token-F1 作为 turn-level dense reward，在 5 个 CQA 数据集上以 3B 主干击败 ChatGPT/Claude，并大幅提升域外迁移能力。

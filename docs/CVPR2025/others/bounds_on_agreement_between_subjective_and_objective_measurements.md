@@ -13,13 +13,17 @@ tags:
   - "二项分布投票模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/others/bounds_on_agreement_between_subjective_and_objective_measurements/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/others/bounds_on_agreement_between_subjective_and_objective_measurements/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bounds on Agreement between Subjective and Objective Measurements
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.13204](https://arxiv.org/abs/2603.13204)  
 **代码**: 待确认  
 **领域**: 其他 / 质量评估 / 统计理论  
-**关键词**: 主观测试, 客观估计器, MOS, 皮尔逊相关系数, 均方误差, 二项分布投票模型
+**关键词**: 主观测试, 客观估计器, MOS, 皮尔逊相关系数, 均方误差, 二项分布投票模型  
+**网页版**: [https://papernotes.org/CVPR2025/others/bounds_on_agreement_between_subjective_and_objective_measurements/](https://papernotes.org/CVPR2025/others/bounds_on_agreement_between_subjective_and_objective_measurements/)  
 
 ## 一句话总结
 

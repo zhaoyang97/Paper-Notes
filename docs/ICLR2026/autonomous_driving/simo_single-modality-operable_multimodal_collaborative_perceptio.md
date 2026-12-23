@@ -13,6 +13,9 @@ tags:
   - "3D detection"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/simo_single-modality-operable_multimodal_collaborative_perceptio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/simo_single-modality-operable_multimodal_collaborative_perceptio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SiMO: Single-Modality-Operable Multimodal Collaborative Perception
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [dempsey-wen/SiMO](https://github.com/dempsey-wen/SiMO)  
 **领域**: 协同感知 / 多模态融合 / 自动驾驶  
 **关键词**: collaborative perception, multimodal fusion, modality failure, BEV, 3D detection  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/simo_single-modality-operable_multimodal_collaborative_perceptio/](https://papernotes.org/ICLR2026/autonomous_driving/simo_single-modality-operable_multimodal_collaborative_perceptio/)  
 
 ## 一句话总结
 

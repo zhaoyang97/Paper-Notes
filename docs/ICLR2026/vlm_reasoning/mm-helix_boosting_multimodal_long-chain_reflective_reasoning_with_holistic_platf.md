@@ -13,6 +13,9 @@ tags:
   - "离线-在线混合 RL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/mm-helix_boosting_multimodal_long-chain_reflective_reasoning_with_holistic_platf/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/mm-helix_boosting_multimodal_long-chain_reflective_reasoning_with_holistic_platf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MM-HELIX: Boosting Multimodal Long-Chain Reflective Reasoning with Holistic Platform and Adaptive Hybrid Policy Optimization
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **项目主页**: [https://mm-helix.github.io/](https://mm-helix.github.io/)  
 **领域**: 多模态推理 / 反思推理 / 强化学习  
 **关键词**: MLLM, 长链反思推理, Benchmark, 数据合成, 离线-在线混合 RL  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/mm-helix_boosting_multimodal_long-chain_reflective_reasoning_with_holistic_platf/](https://papernotes.org/ICLR2026/vlm_reasoning/mm-helix_boosting_multimodal_long-chain_reflective_reasoning_with_holistic_platf/)  
 
 ## 一句话总结
 本文提出 MM-HELIX「评测—数据—训练」一条龙平台：用程序化生成搭出 42 个需要迭代试错与回溯的多模态难题 Benchmark，配套 SERG 流水线合成 10 万条高质量反思 CoT，并设计 AHPO 单阶段算法把离线专家监督与在线 RL 探索动态融合，让 Qwen2.5-VL-7B 在 MM-HELIX 上提升 +18.6%、在通用数学/逻辑任务上还泛化出 +5.7%。

@@ -13,13 +13,17 @@ tags:
   - "EMD域漂移检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/anatomical_domain_shifts_test-time_heterogeneous_adaptation_for_3d_human_pose_pr/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/anatomical_domain_shifts_test-time_heterogeneous_adaptation_for_3d_human_pose_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anatomical Domain Shifts: Test-time Heterogeneous Adaptation for 3D Human Pose Prediction
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cui_Anatomical_Domain_Shifts_Test-time_Heterogeneous_Adaptation_for_3D_Human_Pose_CVPR_2026_paper.html)  
 **代码**: 未公开  
 **领域**: 人体理解  
-**关键词**: 人体姿态预测, 持续测试时自适应, 解剖学异质性, 实例归一化, EMD域漂移检测
+**关键词**: 人体姿态预测, 持续测试时自适应, 解剖学异质性, 实例归一化, EMD域漂移检测  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/anatomical_domain_shifts_test-time_heterogeneous_adaptation_for_3d_human_pose_pr/](https://papernotes.org/CVPR2026/human_understanding/anatomical_domain_shifts_test-time_heterogeneous_adaptation_for_3d_human_pose_pr/)  
 
 ## 一句话总结
 针对 3D 人体姿态预测的持续测试时自适应（CTTA），本文指出"域漂移其实集中在个别身体部位、而非全身均匀发生"这一被忽视的事实，提出 TT-HA：把模型参数按左右臂、左右腿、躯干拆成五个解剖学子集，用 IN 统计量 + EMD 在线度量每个部位的域变化，再据此对小漂移部位做自监督微调、对突变部位只回滚该部位参数到源模型，从而在全身 MPJPE 降 4.7% 的同时让四肢误差多降 9.2%。

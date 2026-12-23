@@ -13,13 +13,17 @@ tags:
   - "推理效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/deep_think_with_confidence/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/deep_think_with_confidence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Think with Confidence
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8LqHs0KIM7](https://openreview.net/forum?id=8LqHs0KIM7)  
 **代码**: https://github.com/facebookresearch/deepconf  
 **领域**: LLM推理  
-**关键词**: 测试时扩展, 置信度, 自一致性, 多数投票, 推理效率
+**关键词**: 测试时扩展, 置信度, 自一致性, 多数投票, 推理效率  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/deep_think_with_confidence/](https://papernotes.org/ICLR2026/llm_reasoning/deep_think_with_confidence/)  
 
 ## 一句话总结
 DeepConf 利用大模型生成时自带的局部置信度信号，在并行思考（多采样 + 多数投票）的基础上动态过滤掉低质量推理链：离线时用置信度加权投票 + Top-η% 过滤，在线时用最低分组置信度做早停 + 自适应采样——无需训练、无需调参，在 AIME 2025 上把 GPT-OSS-120B 的准确率推到 99.9%，同时把生成 token 砍掉最多 84.7%。

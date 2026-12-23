@@ -13,13 +13,17 @@ tags:
   - "MADDPG"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/bridge_bi-level_reinforcement_learning_for_dynamic_group_structure_in_coalition_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/bridge_bi-level_reinforcement_learning_for_dynamic_group_structure_in_coalition_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BRIDGE: Bi-level Reinforcement Learning for Dynamic Group Structure in Coalition Formation Games
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=kIIG4Km1lu](https://openreview.net/forum?id=kIIG4Km1lu)  
 **代码**: 待确认  
 **领域**: LLM Agent  
-**关键词**: 联盟结构生成, 双层强化学习, 多智能体系统, Stackelberg 博弈, MADDPG
+**关键词**: 联盟结构生成, 双层强化学习, 多智能体系统, Stackelberg 博弈, MADDPG  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/bridge_bi-level_reinforcement_learning_for_dynamic_group_structure_in_coalition_/](https://papernotes.org/ICLR2026/llm_agent/bridge_bi-level_reinforcement_learning_for_dynamic_group_structure_in_coalition_/)  
 
 ## 一句话总结
 把"把一群智能体最优地划分成若干联盟"（NP 完全的联盟结构生成问题）建模成一个紧凑、可被强化学习吃下的 MDP，再用双层 RL（上层学合并联盟、下层学每个智能体的最优策略）联合求解，使得在 3 个智能体上训练的模型能泛化到 100 个智能体，并在推理速度和混合动机马尔可夫博弈上超过传统启发式方法。

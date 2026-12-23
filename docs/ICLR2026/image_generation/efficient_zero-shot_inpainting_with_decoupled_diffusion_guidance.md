@@ -13,6 +13,9 @@ tags:
   - "低NFE推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/efficient_zero-shot_inpainting_with_decoupled_diffusion_guidance/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/efficient_zero-shot_inpainting_with_decoupled_diffusion_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Zero-shot Inpainting with Decoupled Diffusion Guidance
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/YazidJanati/ding （有）  
 **领域**: image generation / diffusion inpainting  
 **关键词**: 零样本修复, 扩散模型, 后验采样, 去耦引导, 低NFE推理  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/efficient_zero-shot_inpainting_with_decoupled_diffusion_guidance/](https://papernotes.org/ICLR2026/image_generation/efficient_zero-shot_inpainting_with_decoupled_diffusion_guidance/)  
 
 ## 一句话总结
 这篇论文提出 DING（Decoupled INpainting Guidance），通过把似然引导中的去噪器输入与状态变量解耦，构造可精确采样的高斯后验转移，在不做任何任务微调的前提下实现了更快、更省显存且更高质量的零样本图像修复。

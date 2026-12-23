@@ -11,13 +11,17 @@ tags:
   - "memory capacity"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/nonparametric_modern_hopfield_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/nonparametric_modern_hopfield_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nonparametric Modern Hopfield Models
 
 **会议**: ICML 2025  
 **arXiv**: [2404.03900](https://arxiv.org/abs/2404.03900)  
 **代码**: 无  
 **领域**: 理论机器学习 / 联想记忆  
-**关键词**: Hopfield models, attention mechanism, nonparametric regression, sparse attention, memory capacity
+**关键词**: Hopfield models, attention mechanism, nonparametric regression, sparse attention, memory capacity  
+**网页版**: [https://papernotes.org/ICML2025/others/nonparametric_modern_hopfield_models/](https://papernotes.org/ICML2025/others/nonparametric_modern_hopfield_models/)  
 
 ## 一句话总结
 本文提出现代 Hopfield 模型的非参数框架，将记忆存储与检索过程建模为非参数回归问题，由此推导出首个具有亚二次复杂度的高效稀疏结构现代 Hopfield 模型，并提供了完备的理论分析（检索误差界、噪声鲁棒性、指数记忆容量）。

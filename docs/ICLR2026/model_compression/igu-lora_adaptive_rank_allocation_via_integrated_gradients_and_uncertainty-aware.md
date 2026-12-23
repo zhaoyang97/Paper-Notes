@@ -13,13 +13,17 @@ tags:
   - "PEFT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/igu-lora_adaptive_rank_allocation_via_integrated_gradients_and_uncertainty-aware/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/igu-lora_adaptive_rank_allocation_via_integrated_gradients_and_uncertainty-aware/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IGU-LoRA: Adaptive Rank Allocation via Integrated Gradients and Uncertainty-Aware Scoring
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MnToYQx9My](https://openreview.net/forum?id=MnToYQx9My)  
 **代码**: https://github.com/withyou12/igulora.git  
 **领域**: 模型压缩 / 参数高效微调  
-**关键词**: LoRA, 自适应秩分配, 积分梯度, 不确定性感知, PEFT
+**关键词**: LoRA, 自适应秩分配, 积分梯度, 不确定性感知, PEFT  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/igu-lora_adaptive_rank_allocation_via_integrated_gradients_and_uncertainty-aware/](https://papernotes.org/ICLR2026/model_compression/igu-lora_adaptive_rank_allocation_via_integrated_gradients_and_uncertainty-aware/)  
 
 ## 一句话总结
 针对 AdaLoRA 用瞬时梯度打分导致秩分配不稳的问题，IGU-LoRA 把"积分梯度（Integrated Gradients）"搬进参数空间来度量每个奇异值方向的重要性，再用 EMA 平滑 + 偏差跟踪算出一个信噪比式的不确定性感知分数来指导剪枝，在相同参数预算下稳定超过 LoRA / AdaLoRA / DoRA。

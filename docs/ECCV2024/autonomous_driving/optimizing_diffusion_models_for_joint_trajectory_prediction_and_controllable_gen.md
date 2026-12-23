@@ -13,13 +13,17 @@ tags:
   - "联合预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/autonomous_driving/optimizing_diffusion_models_for_joint_trajectory_prediction_and_controllable_gen/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/optimizing_diffusion_models_for_joint_trajectory_prediction_and_controllable_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimizing Diffusion Models for Joint Trajectory Prediction and Controllable Generation
 
 **会议**: ECCV 2024  
 **arXiv**: [2408.00766](https://arxiv.org/abs/2408.00766)  
 **代码**: [https://yixiaowang7.github.io/OptTrajDiff_Page/](https://yixiaowang7.github.io/OptTrajDiff_Page/) (有项目页)  
 **领域**: 自动驾驶  
-**关键词**: 扩散模型, 轨迹预测, 可控生成, 计算效率, 联合预测
+**关键词**: 扩散模型, 轨迹预测, 可控生成, 计算效率, 联合预测  
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/optimizing_diffusion_models_for_joint_trajectory_prediction_and_controllable_gen/](https://papernotes.org/ECCV2024/autonomous_driving/optimizing_diffusion_models_for_joint_trajectory_prediction_and_controllable_gen/)  
 
 ## 一句话总结
 

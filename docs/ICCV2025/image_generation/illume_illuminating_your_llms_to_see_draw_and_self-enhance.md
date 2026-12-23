@@ -13,13 +13,17 @@ tags:
   - "下一token预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/illume_illuminating_your_llms_to_see_draw_and_self-enhance/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/illume_illuminating_your_llms_to_see_draw_and_self-enhance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ILLUME: Illuminating Your LLMs to See, Draw, and Self-Enhance
 
 **会议**: ICCV 2025  
 **arXiv**: [2412.06673](https://arxiv.org/abs/2412.06673)  
 **代码**: 无公开  
 **领域**: 图像生成  
-**关键词**: 统一多模态模型, 视觉理解与生成, 语义视觉分词器, 自增强对齐, 下一token预测
+**关键词**: 统一多模态模型, 视觉理解与生成, 语义视觉分词器, 自增强对齐, 下一token预测  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/illume_illuminating_your_llms_to_see_draw_and_self-enhance/](https://papernotes.org/ICCV2025/image_generation/illume_illuminating_your_llms_to_see_draw_and_self-enhance/)  
 
 ## 一句话总结
 

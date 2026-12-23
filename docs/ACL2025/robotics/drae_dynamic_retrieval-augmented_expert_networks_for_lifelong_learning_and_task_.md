@@ -14,13 +14,17 @@ tags:
   - "DPMM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/robotics/drae_dynamic_retrieval-augmented_expert_networks_for_lifelong_learning_and_task_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/robotics/drae_dynamic_retrieval-augmented_expert_networks_for_lifelong_learning_and_task_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DRAE: Dynamic Retrieval-Augmented Expert Networks for Lifelong Learning and Task Adaptation in Robotics
 
 **会议**: ACL 2025  
 **arXiv**: [2507.04661](https://arxiv.org/abs/2507.04661)  
 **代码**: 无  
 **领域**: 机器人 / 终身学习  
-**关键词**: 终身学习, MoE, RAG, 层次强化学习, 灾难性遗忘, DPMM
+**关键词**: 终身学习, MoE, RAG, 层次强化学习, 灾难性遗忘, DPMM  
+**网页版**: [https://papernotes.org/ACL2025/robotics/drae_dynamic_retrieval-augmented_expert_networks_for_lifelong_learning_and_task_/](https://papernotes.org/ACL2025/robotics/drae_dynamic_retrieval-augmented_expert_networks_for_lifelong_learning_and_task_/)  
 
 ## 一句话总结
 提出 DRAE 框架，整合动态 MoE 路由、参数化 RAG（P-RAG）、三层认知控制架构（ReflexNet-SchemaPlanner-HyperOptima）和 DPMM 终身知识保留，在机器人操作和自动驾驶任务上平均成功率达 82.5%，有效缓解灾难性遗忘。

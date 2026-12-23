@@ -13,13 +13,17 @@ tags:
   - "组合性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/polysae_modeling_feature_interactions_in_sparse_autoencoders_via_polynomial_deco/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/polysae_modeling_feature_interactions_in_sparse_autoencoders_via_polynomial_deco/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PolySAE: Modeling Feature Interactions in Sparse Autoencoders via Polynomial Decoding
 
 **会议**: ICML 2026  
 **arXiv**: [2602.01322](https://arxiv.org/abs/2602.01322)  
 **代码**: https://github.com/pakoromilas/PolySAE (有)  
 **领域**: 可解释性 / 机理可解释性 / 稀疏字典学习  
-**关键词**: 稀疏自编码器, 特征交互, 多项式解码, 低秩张量分解, 组合性
+**关键词**: 稀疏自编码器, 特征交互, 多项式解码, 低秩张量分解, 组合性  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/polysae_modeling_feature_interactions_in_sparse_autoencoders_via_polynomial_deco/](https://papernotes.org/ICML2026/interpretability/polysae_modeling_feature_interactions_in_sparse_autoencoders_via_polynomial_deco/)  
 
 ## 一句话总结
 PolySAE 在标准稀疏自编码器（SAE）线性解码器之外，新增基于共享低秩投影的二阶/三阶多项式项，用极小参数代价（GPT-2 small 上 ~3%）显式建模稀疏特征之间的乘法交互，在 4 个 LLM × 3 种 SAE 变体上把探针 F1 平均提升约 8%、类条件分布的 Wasserstein 距离扩大 2–10 倍，并能用学到的交互方向因果引导模型输出对应的组合语义。

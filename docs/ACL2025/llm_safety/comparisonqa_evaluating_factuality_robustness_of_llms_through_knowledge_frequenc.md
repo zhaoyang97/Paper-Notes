@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_safety/comparisonqa_evaluating_factuality_robustness_of_llms_through_knowledge_frequenc/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/comparisonqa_evaluating_factuality_robustness_of_llms_through_knowledge_frequenc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ComparisonQA: Evaluating Factuality Robustness of LLMs Through Knowledge Frequency Control and Uncertainty
 
 **会议**: ACL 2025  
 **arXiv**: [2412.20251](https://arxiv.org/abs/2412.20251)  
 **代码**: [https://github.com/HKUST-KnowComp/ComparisonQA](https://github.com/HKUST-KnowComp/ComparisonQA)  
 **领域**: LLM安全  
-**关键词**: factuality, knowledge frequency, robustness, uncertainty, benchmark
+**关键词**: factuality, knowledge frequency, robustness, uncertainty, benchmark  
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/comparisonqa_evaluating_factuality_robustness_of_llms_through_knowledge_frequenc/](https://papernotes.org/ACL2025/llm_safety/comparisonqa_evaluating_factuality_robustness_of_llms_through_knowledge_frequenc/)  
 
 ## 一句话总结
 构建 ComparisonQA 基准（283K 配对问题），通过让高频和低频实体共享同一抽象问题实现受控对比，结合正确性和不确定性的两轮评估方法发现 LLM（包括 GPT-4o）对低频知识的鲁棒性极差。

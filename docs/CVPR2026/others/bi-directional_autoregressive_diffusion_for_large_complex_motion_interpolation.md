@@ -12,13 +12,17 @@ tags:
   - "时序一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/bi-directional_autoregressive_diffusion_for_large_complex_motion_interpolation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/bi-directional_autoregressive_diffusion_for_large_complex_motion_interpolation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bi-directional Autoregressive Diffusion for Large Complex Motion Interpolation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_Bi-directional_Autoregressive_Diffusion_for_Large_Complex_Motion_Interpolation_CVPR_2026_paper.html)  
 **代码**: 项目页提供（论文称 "Please visit the project page for the code"，具体仓库地址未在正文给出 ⚠️ 以原文为准）  
 **领域**: 视频插帧 / 扩散模型 / 人体运动  
-**关键词**: 视频帧插值, 自回归扩散, DINOv3运动表征, 大幅复杂运动, 时序一致性
+**关键词**: 视频帧插值, 自回归扩散, DINOv3运动表征, 大幅复杂运动, 时序一致性  
+**网页版**: [https://papernotes.org/CVPR2026/others/bi-directional_autoregressive_diffusion_for_large_complex_motion_interpolation/](https://papernotes.org/CVPR2026/others/bi-directional_autoregressive_diffusion_for_large_complex_motion_interpolation/)  
 
 ## 一句话总结
 ARVFI 把视频插帧从"一次性生成所有中间帧"改成"从两端输入帧向中间逐帧自回归生成"，并用 DINOv3 特征替代光流作为运动表征，在大幅复杂运动下既显著提升插帧精度（FID 全面领先）又把采样步数压到 15 步、比 backbone Wan 快约 3 倍。

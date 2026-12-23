@@ -13,13 +13,17 @@ tags:
   - "semantic alignment"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/model_compression/prototype-based_semantic_consistency_alignment_for_domain_adaptive_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/prototype-based_semantic_consistency_alignment_for_domain_adaptive_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prototype-Based Semantic Consistency Alignment for Domain Adaptive Retrieval
 
 **会议**: AAAI2026  
 **arXiv**: [2512.04524](https://arxiv.org/abs/2512.04524)  
 **代码**: 未公开  
 **领域**: 模型压缩  
-**关键词**: domain adaptive retrieval, hashing, prototype learning, pseudo-label correction, semantic alignment
+**关键词**: domain adaptive retrieval, hashing, prototype learning, pseudo-label correction, semantic alignment  
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/prototype-based_semantic_consistency_alignment_for_domain_adaptive_retrieval/](https://papernotes.org/AAAI2026/model_compression/prototype-based_semantic_consistency_alignment_for_domain_adaptive_retrieval/)  
 
 ## 一句话总结
 提出 PSCA 两阶段框架，通过正交 prototype 建立类级语义连接，结合几何-语义一致性对齐动态修正伪标签可靠性，并在重建特征上进行 hash 编码，在多个跨域检索数据集上大幅超越现有方法。

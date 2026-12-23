@@ -13,13 +13,17 @@ tags:
   - "自适应步数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/processmaker_a_generalized_process_visualization_framework_with_adaptive_sequenc/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/processmaker_a_generalized_process_visualization_framework_with_adaptive_sequenc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProcessMaker: A Generalized Process Visualization Framework with Adaptive Sequence Steps on Diffusion Transformers
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_ProcessMaker_A_Generalized_Process_Visualization_Framework_with_Adaptive_Sequence_Steps_CVPR_2026_paper.html)  
 **代码**: https://github.com/Molly260/ProcessMaker  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 流程序列生成, Diffusion Transformer, LoRA 稀疏掩码, 表示对齐, 自适应步数
+**关键词**: 流程序列生成, Diffusion Transformer, LoRA 稀疏掩码, 表示对齐, 自适应步数  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/processmaker_a_generalized_process_visualization_framework_with_adaptive_sequenc/](https://papernotes.org/CVPR2026/image_generation/processmaker_a_generalized_process_visualization_framework_with_adaptive_sequenc/)  
 
 ## 一句话总结
 ProcessMaker 在 Flux.1（DiT）上，用「稀疏掩码 LoRA + 自监督表示对齐」实现跨领域的流程图序列生成，再用滑动窗口按帧差自适应增删步数，仅训练 7.3% 参数就在 21 个领域的对齐度与连贯性上超过 MakeAnything。

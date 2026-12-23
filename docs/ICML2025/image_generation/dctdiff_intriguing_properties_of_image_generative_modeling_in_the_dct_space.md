@@ -12,13 +12,17 @@ tags:
   - "频谱自回归"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/dctdiff_intriguing_properties_of_image_generative_modeling_in_the_dct_space/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/dctdiff_intriguing_properties_of_image_generative_modeling_in_the_dct_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DCTdiff: Intriguing Properties of Image Generative Modeling in the DCT Space
 
 **会议**: ICML2025  
 **arXiv**: [2412.15032](https://arxiv.org/abs/2412.15032)  
 **代码**: [forever208/DCTdiff](https://github.com/forever208/DCTdiff)  
 **领域**: 图像生成  
-**关键词**: 扩散模型, DCT, 频域建模, 图像生成, 频谱自回归
+**关键词**: 扩散模型, DCT, 频域建模, 图像生成, 频谱自回归  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/dctdiff_intriguing_properties_of_image_generative_modeling_in_the_dct_space/](https://papernotes.org/ICML2025/image_generation/dctdiff_intriguing_properties_of_image_generative_modeling_in_the_dct_space/)  
 
 ## 一句话总结
 提出 DCTdiff，首次在离散余弦变换（DCT）频域空间中进行端到端扩散图像生成，无需 VAE 即可无缝扩展至 512×512 分辨率，并在生成质量和训练效率上均优于像素空间扩散模型。

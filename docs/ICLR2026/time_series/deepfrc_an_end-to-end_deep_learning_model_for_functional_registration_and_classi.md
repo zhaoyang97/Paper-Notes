@@ -13,13 +13,17 @@ tags:
   - "对比对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/deepfrc_an_end-to-end_deep_learning_model_for_functional_registration_and_classi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/deepfrc_an_end-to-end_deep_learning_model_for_functional_registration_and_classi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepFRC: An End-to-End Deep Learning Model for Functional Registration and Classification
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=5vdw8Qmrre](https://openreview.net/forum?id=5vdw8Qmrre)  
 **代码**: https://github.com/Drivergo-93589/DeepFRC  
 **领域**: 函数数据分析 / 时间序列分类  
-**关键词**: 函数数据分析、曲线配准、微分同胚形变、傅里叶谱表示、对比对齐
+**关键词**: 函数数据分析、曲线配准、微分同胚形变、傅里叶谱表示、对比对齐  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/deepfrc_an_end-to-end_deep_learning_model_for_functional_registration_and_classi/](https://papernotes.org/ICLR2026/time_series/deepfrc_an_end-to-end_deep_learning_model_for_functional_registration_and_classi/)  
 
 ## 一句话总结
 DeepFRC 把"曲线配准（对齐）"和"曲线分类"这两件原本分开做的事塞进一个端到端深度网络里联合训练——用 1D-CNN 学微分同胚时间扭曲、用傅里叶基做平滑谱嵌入、用类感知对比损失把对齐和分类拧成一股劲，还首次给这种联合模型证了配准逼近能力和泛化界，在五个真实数据集上对齐质量和分类精度同时超过 SOTA。

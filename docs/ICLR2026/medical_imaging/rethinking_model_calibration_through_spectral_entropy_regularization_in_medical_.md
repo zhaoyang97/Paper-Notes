@@ -13,6 +13,9 @@ tags:
   - "频域分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/rethinking_model_calibration_through_spectral_entropy_regularization_in_medical_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/rethinking_model_calibration_through_spectral_entropy_regularization_in_medical_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Model Calibration through Spectral Entropy Regularization in Medical Image Segmentation
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 医学图像  
 **关键词**: 医学图像分割, 模型校准, 谱熵正则, 不确定性估计, 频域分析  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/rethinking_model_calibration_through_spectral_entropy_regularization_in_medical_/](https://papernotes.org/ICLR2026/medical_imaging/rethinking_model_calibration_through_spectral_entropy_regularization_in_medical_/)  
 
 ## 一句话总结
 这篇论文把医学图像分割中的过置信校准问题重新放到频域里看，认为低频主导的 spectral bias 和置信图总谱能量被压低的 confidence saturation 会共同导致边界不确定性失真，并用谱熵正则与跨 batch 的功率谱平滑在训练时改善校准，同时基本不牺牲分割精度。

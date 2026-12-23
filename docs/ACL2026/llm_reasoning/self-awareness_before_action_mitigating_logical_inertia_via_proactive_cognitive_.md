@@ -13,13 +13,17 @@ tags:
   - "逻辑惰性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/self-awareness_before_action_mitigating_logical_inertia_via_proactive_cognitive_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/self-awareness_before_action_mitigating_logical_inertia_via_proactive_cognitive_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Awareness before Action: Mitigating Logical Inertia via Proactive Cognitive Awareness
 
 **会议**: ACL 2026  
 **arXiv**: [2604.20413](https://arxiv.org/abs/2604.20413)  
 **代码**: 无  
 **领域**: LLM评测  
-**关键词**: 自我感知推理, 非交互叙事推理, 结构化状态管理, 信息融合, 逻辑惰性
+**关键词**: 自我感知推理, 非交互叙事推理, 结构化状态管理, 信息融合, 逻辑惰性  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/self-awareness_before_action_mitigating_logical_inertia_via_proactive_cognitive_/](https://papernotes.org/ACL2026/llm_reasoning/self-awareness_before_action_mitigating_logical_inertia_via_proactive_cognitive_/)  
 
 ## 一句话总结
 本文提出 SABA 推理框架，通过"先感知再行动"的范式，在做出最终决策前显式构建和审计知识状态——利用信息融合 (IF) 将叙事整合为可验证的基线状态，再通过查询驱动的结构化推理 (QSR) 递归识别和解决缺失前提——在侦探推理和通用推理基准上均取得最佳表现。

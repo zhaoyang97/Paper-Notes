@@ -14,13 +14,17 @@ tags:
   - "尾部感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/autonomous_driving/differentiable_semantic_meta-learning_framework_for_long-tail_motion_forecasting/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/differentiable_semantic_meta-learning_framework_for_long-tail_motion_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentiable Semantic Meta-Learning Framework for Long-Tail Motion Forecasting in Autonomous Driving
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.06649](https://arxiv.org/abs/2511.06649)  
 **代码**: 暂无  
 **领域**: 自动驾驶 / 运动预测  
-**关键词**: 长尾分布, 元学习, 运动预测, 贝叶斯推理, MAML, 尾部感知
+**关键词**: 长尾分布, 元学习, 运动预测, 贝叶斯推理, MAML, 尾部感知  
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/differentiable_semantic_meta-learning_framework_for_long-tail_motion_forecasting/](https://papernotes.org/AAAI2026/autonomous_driving/differentiable_semantic_meta-learning_framework_for_long-tail_motion_forecasting/)  
 
 ## 一句话总结
 提出 SAML 框架，首次给出运动预测中"长尾性"的可微语义定义——通过 5 类内在/交互属性量化稀有度，经贝叶斯尾部感知器融合为连续 Tail Index 驱动 MAML 元学习适配，在 nuScenes worst-case top 1% 上 minADE 比次优低 17.2%。

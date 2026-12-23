@@ -13,13 +13,17 @@ tags:
   - "One-shot"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/avatarpointillist_autoregressive_4d_gaussian_avatarization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/avatarpointillist_autoregressive_4d_gaussian_avatarization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AvatarPointillist: AutoRegressive 4D Gaussian Avatarization
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.04787](https://arxiv.org/abs/2604.04787)  
 **代码**: [https://kumapowerliu.github.io/AvatarPointillist](https://kumapowerliu.github.io/AvatarPointillist)  
 **领域**: 人体理解  
-**关键词**: 4D Avatar, Autoregressive, 3D Gaussian Splatting, Point Cloud Generation, One-shot
+**关键词**: 4D Avatar, Autoregressive, 3D Gaussian Splatting, Point Cloud Generation, One-shot  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/avatarpointillist_autoregressive_4d_gaussian_avatarization/](https://papernotes.org/CVPR2026/human_understanding/avatarpointillist_autoregressive_4d_gaussian_avatarization/)  
 
 ## 一句话总结
 AvatarPointillist 提出了一种自回归（AR）生成框架来构建 4D 高斯头像：用 decoder-only Transformer 逐点生成 3DGS 点云（含绑定信息），再用 Gaussian Decoder 预测渲染属性，打破了固定模板拓扑的限制，实现了自适应点密度调整，在 NeRSemble 上全面超越 LAM、GAGAvatar 等基线。

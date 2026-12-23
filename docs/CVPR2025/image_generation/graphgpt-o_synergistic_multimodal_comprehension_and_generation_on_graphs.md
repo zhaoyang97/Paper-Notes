@@ -15,13 +15,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/graphgpt-o_synergistic_multimodal_comprehension_and_generation_on_graphs/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/graphgpt-o_synergistic_multimodal_comprehension_and_generation_on_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GraphGPT-o: Synergistic Multimodal Comprehension and Generation on Graphs
 
 **会议**: CVPR 2025  
 **arXiv**: [2502.11925](https://arxiv.org/abs/2502.11925)  
 **代码**: 待开源  
 **领域**: 图像生成  
-**关键词**: multimodal attributed graph, MLLM, graph linearization, hierarchical aligner, Q-Former, DreamLLM, Stable Diffusion
+**关键词**: multimodal attributed graph, MLLM, graph linearization, hierarchical aligner, Q-Former, DreamLLM, Stable Diffusion  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/graphgpt-o_synergistic_multimodal_comprehension_and_generation_on_graphs/](https://papernotes.org/CVPR2025/image_generation/graphgpt-o_synergistic_multimodal_comprehension_and_generation_on_graphs/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "数学物理推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/mmscibench_benchmarking_language_models_on_chinese_multimodal_scientific_problem/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/mmscibench_benchmarking_language_models_on_chinese_multimodal_scientific_problem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMSciBench: Benchmarking Language Models on Chinese Multimodal Scientific Problems
 
 **会议**: ACL 2025  
 **arXiv**: [2503.01891](https://arxiv.org/abs/2503.01891)  
 **代码**: [GitHub](https://github.com/xinwuye/MMSciBench-code) | [HuggingFace](https://huggingface.co/datasets/XinwuYe/MMSciBench)  
 **领域**: 多模态VLM  
-**关键词**: 科学推理基准, 多模态评估, 中文科学题, 视觉-语言模型, 数学物理推理
+**关键词**: 科学推理基准, 多模态评估, 中文科学题, 视觉-语言模型, 数学物理推理  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/mmscibench_benchmarking_language_models_on_chinese_multimodal_scientific_problem/](https://papernotes.org/ACL2025/multimodal_vlm/mmscibench_benchmarking_language_models_on_chinese_multimodal_scientific_problem/)  
 
 ## 一句话总结
 

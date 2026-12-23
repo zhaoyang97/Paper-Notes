@@ -13,13 +13,17 @@ tags:
   - "training-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/self-aug_query_and_entropy_adaptive_decoding_for_large_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/self-aug_query_and_entropy_adaptive_decoding_for_large_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Aug: Query and Entropy Adaptive Decoding for Large Vision-Language Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.13315](https://arxiv.org/abs/2510.13315)  
 **代码**: [https://eunwooim.github.io/selfaug](https://eunwooim.github.io/selfaug)  
 **领域**: 多模态VLM / 解码策略  
-**关键词**: visual contrastive decoding, hallucination mitigation, self-augmentation, entropy-aware thresholding, training-free
+**关键词**: visual contrastive decoding, hallucination mitigation, self-augmentation, entropy-aware thresholding, training-free  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/self-aug_query_and_entropy_adaptive_decoding_for_large_vision-language_models/](https://papernotes.org/ICLR2026/multimodal_vlm/self-aug_query_and_entropy_adaptive_decoding_for_large_vision-language_models/)  
 
 ## 一句话总结
 提出 Self-Aug，一种免训练的解码策略，通过自增强提示（SAS Prompting）让 LVLM 利用自身知识动态选择与查询语义对齐的视觉增强方式，并提出稀疏度自适应截断（SAT）算法利用输出分布的完整熵信息动态调节候选词集大小，在5个 LVLM 和7个基准上一致超越现有对比解码方法。

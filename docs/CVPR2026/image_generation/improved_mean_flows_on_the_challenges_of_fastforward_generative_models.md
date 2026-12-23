@@ -13,13 +13,17 @@ tags:
   - "1-NFE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/improved_mean_flows_on_the_challenges_of_fastforward_generative_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/improved_mean_flows_on_the_challenges_of_fastforward_generative_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improved Mean Flows: On the Challenges of Fastforward Generative Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Geng_Improved_Mean_Flows_On_the_Challenges_of_Fastforward_Generative_Models_CVPR_2026_paper.html)  
 **代码**: 复用原 MeanFlow 公开代码（论文未单列新仓库）  
 **领域**: 图像生成  
-**关键词**: 一步生成, MeanFlow, flow matching, classifier-free guidance, 1-NFE
+**关键词**: 一步生成, MeanFlow, flow matching, classifier-free guidance, 1-NFE  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/improved_mean_flows_on_the_challenges_of_fastforward_generative_models/](https://papernotes.org/CVPR2026/image_generation/improved_mean_flows_on_the_challenges_of_fastforward_generative_models/)  
 
 ## 一句话总结
 论文诊断出 MeanFlow（一步生成框架）的两个病根——训练目标依赖网络自身、CFG 引导尺度训练前被写死——并分别用"把目标重写成网络无关的 v-loss + 用预测的边际速度当 JVP 输入"和"把引导尺度当作可变条件 + 多 token in-context 条件注入"对症下药，得到的 iMF 在 ImageNet 256×256 上单次函数评估（1-NFE）从零训练拿到 1.72 FID，比原 MeanFlow 相对提升约 50%，逼近多步方法且全程不蒸馏。

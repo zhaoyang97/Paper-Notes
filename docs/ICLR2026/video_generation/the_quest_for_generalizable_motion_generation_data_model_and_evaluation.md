@@ -13,6 +13,9 @@ tags:
   - "动作评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/the_quest_for_generalizable_motion_generation_data_model_and_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/the_quest_for_generalizable_motion_generation_data_model_and_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Quest for Generalizable Motion Generation: Data, Model, and Evaluation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 有（论文承诺公开代码、数据与 benchmark）  
 **领域**: 视频生成 / 3D人体动作生成  
 **关键词**: 文本到动作生成, 人体动作生成, 视频生成先验, 多源动作数据, 动作评测  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/the_quest_for_generalizable_motion_generation_data_model_and_evaluation/](https://papernotes.org/ICLR2026/video_generation/the_quest_for_generalizable_motion_generation_data_model_and_evaluation/)  
 
 ## 一句话总结
 这篇论文围绕“可泛化的 3D 人体动作生成”同时补数据、改模型和重做评测：用 ViGen 的开放世界语义先验扩充 MoGen 的长尾动作覆盖，再用双分支门控 DiT 与蒸馏版 ViMoGen-light 把这种先验转成可用的文本到动作生成能力，并用 MBench 更细地验证泛化、对齐和动作质量。

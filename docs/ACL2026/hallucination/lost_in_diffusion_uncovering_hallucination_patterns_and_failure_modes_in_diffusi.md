@@ -13,13 +13,17 @@ tags:
   - "推理时计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/hallucination/lost_in_diffusion_uncovering_hallucination_patterns_and_failure_modes_in_diffusi/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/lost_in_diffusion_uncovering_hallucination_patterns_and_failure_modes_in_diffusi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lost in Diffusion: Uncovering Hallucination Patterns and Failure Modes in Diffusion Large Language Models
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.10556](https://arxiv.org/abs/2604.10556)  
 **代码**: [github.com/ZeroLoss-Lab/Lost-in-Diffusion](https://github.com/ZeroLoss-Lab/Lost-in-Diffusion)  
 **领域**: 幻觉检测  
-**关键词**: 扩散语言模型, 幻觉, 非自回归生成, 失败模式, 推理时计算
+**关键词**: 扩散语言模型, 幻觉, 非自回归生成, 失败模式, 推理时计算  
+**网页版**: [https://papernotes.org/ACL2026/hallucination/lost_in_diffusion_uncovering_hallucination_patterns_and_failure_modes_in_diffusi/](https://papernotes.org/ACL2026/hallucination/lost_in_diffusion_uncovering_hallucination_patterns_and_failure_modes_in_diffusi/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "Chronos 压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/understanding_transformers_for_time_series_rank_structure_flow-of-ranks_and_comp/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/understanding_transformers_for_time_series_rank_structure_flow-of-ranks_and_comp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Transformers for Time Series: Rank Structure, Flow-of-ranks, and Compressibility
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=axR2KZwaD3](https://openreview.net/forum?id=axR2KZwaD3)  
 **代码**: https://github.com/amazon-science/tsfm-compression  
 **领域**: 时间序列 / 可解释性 / 模型压缩  
-**关键词**: 时间序列基础模型, 数值秩, 低秩注意力, flow-of-ranks, Chronos 压缩
+**关键词**: 时间序列基础模型, 数值秩, 低秩注意力, flow-of-ranks, Chronos 压缩  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/understanding_transformers_for_time_series_rank_structure_flow-of-ranks_and_comp/](https://papernotes.org/ICLR2026/time_series/understanding_transformers_for_time_series_rank_structure_flow-of-ranks_and_comp/)  
 
 ## 一句话总结
 本文从「数值秩」的视角剖析时间序列 Transformer：证明时间序列的 patch 嵌入天然落在极低秩子空间，从而 Q/K/V 注意力矩阵可被低秩逼近，并提出 flow-of-ranks 解释「秩随深度增长、浅层最易压缩」的现象；据此把时间序列基础模型 Chronos 压缩到推理时间降 65%、显存降 81% 而精度不掉。

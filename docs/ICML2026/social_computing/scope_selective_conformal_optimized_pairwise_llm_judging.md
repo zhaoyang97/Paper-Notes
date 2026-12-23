@@ -13,13 +13,17 @@ tags:
   - "双向偏好熵"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/social_computing/scope_selective_conformal_optimized_pairwise_llm_judging/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/social_computing/scope_selective_conformal_optimized_pairwise_llm_judging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCOPE: Selective Conformal Optimized Pairwise LLM Judging
 
 **会议**: ICML 2026  
 **arXiv**: [2602.13110](https://arxiv.org/abs/2602.13110)  
 **代码**: 待确认  
 **领域**: LLM 评估 / 不确定性量化 / 保形预测  
-**关键词**: LLM-as-Judge, 保形预测, 位置偏差, 虚假发现率控制, 双向偏好熵
+**关键词**: LLM-as-Judge, 保形预测, 位置偏差, 虚假发现率控制, 双向偏好熵  
+**网页版**: [https://papernotes.org/ICML2026/social_computing/scope_selective_conformal_optimized_pairwise_llm_judging/](https://papernotes.org/ICML2026/social_computing/scope_selective_conformal_optimized_pairwise_llm_judging/)  
 
 ## 一句话总结
 SCOPE 通过**双向偏好熵（BPE）**消除 LLM 评判中的位置偏差，结合**保形风险控制**实现有限样本 FDR 控制——在保持高覆盖率的前提下提供统计有效的风险界保证（覆盖率 0.583 时 FDR 仅 0.099 vs Vanilla 1.000 但 FDR 0.198）。

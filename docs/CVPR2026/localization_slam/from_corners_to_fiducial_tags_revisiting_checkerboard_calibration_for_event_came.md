@@ -13,6 +13,9 @@ tags:
   - "AprilTag"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/from_corners_to_fiducial_tags_revisiting_checkerboard_calibration_for_event_came/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/from_corners_to_fiducial_tags_revisiting_checkerboard_calibration_for_event_came/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Corners to Fiducial Tags: Revisiting Checkerboard Calibration for Event Cameras
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [项目页](https://vision3dlab.github.io/corner2tag/)  
 **领域**: 几何匹配与定位  
 **关键词**: 事件相机, 相机标定, 棋盘格角点, IWE, AprilTag  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/from_corners_to_fiducial_tags_revisiting_checkerboard_calibration_for_event_came/](https://papernotes.org/CVPR2026/localization_slam/from_corners_to_fiducial_tags_revisiting_checkerboard_calibration_for_event_came/)  
 
 ## 一句话总结
 本文提出首个**不依赖灰度图重建**、直接在事件域检测棋盘格角点的事件相机标定框架：先用数学分析证明"角点处几乎不产生事件"，再用边缘线索初始化角点、把角点朝事件密度最小处精化到亚像素，并把同一套检测扩展到 AprilTag，在自采与公开数据上都取得了稳定标定。

@@ -13,6 +13,9 @@ tags:
   - "Tree-GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/deepsearch_overcome_the_bottleneck_of_reinforcement_learning_with_verifiable_rew/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/deepsearch_overcome_the_bottleneck_of_reinforcement_learning_with_verifiable_rew/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepSearch: Overcome the Bottleneck of Reinforcement Learning with Verifiable Rewards via Tree-based Search
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/smiles724/DeepSearch  
 **领域**: 强化学习 / RLVR / LLM推理  
 **关键词**: 可验证奖励, 蒙特卡洛树搜索, 训练时搜索, 数学推理, Tree-GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/deepsearch_overcome_the_bottleneck_of_reinforcement_learning_with_verifiable_rew/](https://papernotes.org/ICLR2026/reinforcement_learning/deepsearch_overcome_the_bottleneck_of_reinforcement_learning_with_verifiable_rew/)  
 
 ## 一句话总结
 DeepSearch 把 MCTS 从推理阶段前移到 RLVR 训练循环中，用全局 frontier 选择、置信错误轨迹监督和 replay buffer 缓存来提升数学推理模型的探索效率，在 1.5B 模型上以 62.95% 平均准确率超过延长训练基线，并显著减少 GPU 开销。

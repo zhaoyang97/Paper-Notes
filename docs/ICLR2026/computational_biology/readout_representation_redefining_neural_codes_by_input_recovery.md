@@ -13,6 +13,9 @@ tags:
   - "计算神经科学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/readout_representation_redefining_neural_codes_by_input_recovery/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/readout_representation_redefining_neural_codes_by_input_recovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Readout Representation: Redefining Neural Codes by Input Recovery
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 有（supplementary material）  
 **领域**: 计算神经科学 / 神经表征  
 **关键词**: 神经编码、读出表征、特征反演、表征冗余、计算神经科学  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/readout_representation_redefining_neural_codes_by_input_recovery/](https://papernotes.org/ICLR2026/computational_biology/readout_representation_redefining_neural_codes_by_input_recovery/)  
 
 ## 一句话总结
 这篇论文提出用“能从神经特征中读出什么”而不是“这个特征由什么输入因果地产生”来定义神经表征，并用视觉与语言模型的扰动特征反演实验表明：同一个输入往往对应特征空间中一大片可恢复区域，表征大小可作为刻画冗余、鲁棒性和单样本可表征性的指标。

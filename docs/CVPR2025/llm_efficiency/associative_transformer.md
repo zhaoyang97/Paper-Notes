@@ -13,13 +13,17 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_efficiency/associative_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_efficiency/associative_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Associative Transformer
 
 **会议**: CVPR 2025  
 **arXiv**: [2309.12862](https://arxiv.org/abs/2309.12862)  
 **代码**: 暂无公开  
 **领域**: LLM效率  
-**关键词**: Transformer, explicit memory, Hopfield network, sparse representation, bottleneck attention
+**关键词**: Transformer, explicit memory, Hopfield network, sparse representation, bottleneck attention  
+**网页版**: [https://papernotes.org/CVPR2025/llm_efficiency/associative_transformer/](https://papernotes.org/CVPR2025/llm_efficiency/associative_transformer/)  
 
 ## 一句话总结
 提出 Associative Transformer (AiT)，通过在 Transformer 中引入可学习的显式记忆模块和 Hopfield 网络进行 token 重建，以更少的参数实现优于 ViT 的分类和关系推理性能。

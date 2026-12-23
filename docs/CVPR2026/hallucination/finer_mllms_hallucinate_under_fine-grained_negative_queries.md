@@ -13,13 +13,17 @@ tags:
   - "幻觉基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/hallucination/finer_mllms_hallucinate_under_fine-grained_negative_queries/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/finer_mllms_hallucinate_under_fine-grained_negative_queries/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FINER: MLLMs Hallucinate under Fine-grained Negative Queries
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.17662](https://arxiv.org/abs/2603.17662)  
 **代码**: [https://explainableml.github.io/finer-project/](https://explainableml.github.io/finer-project/)  
 **领域**: 幻觉检测  
-**关键词**: MLLM幻觉, 细粒度负查询, DPO, 场景图, 幻觉基准
+**关键词**: MLLM幻觉, 细粒度负查询, DPO, 场景图, 幻觉基准  
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/finer_mllms_hallucinate_under_fine-grained_negative_queries/](https://papernotes.org/CVPR2026/hallucination/finer_mllms_hallucinate_under_fine-grained_negative_queries/)  
 
 ## 一句话总结
 发现 MLLM 在细粒度负查询（涉及多个对象/属性/关系的查询中仅有一个细微错误）下幻觉率急剧上升，提出 FINER 基准和 FINER-Tuning 方法（基于 DPO），在 InternVL3.5-14B 上最高提升 24.2%。

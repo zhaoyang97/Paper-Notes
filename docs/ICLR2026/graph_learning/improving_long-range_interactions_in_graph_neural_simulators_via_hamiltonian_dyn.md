@@ -13,13 +13,17 @@ tags:
   - "多步训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/improving_long-range_interactions_in_graph_neural_simulators_via_hamiltonian_dyn/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/improving_long-range_interactions_in_graph_neural_simulators_via_hamiltonian_dyn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Long-Range Interactions in Graph Neural Simulators via Hamiltonian Dynamics
 
 **会议**: ICLR 2026  
 **arXiv**: [2511.08185](https://arxiv.org/abs/2511.08185)  
 **代码**: [thobotics/neural_pde_matching](https://thobotics.github.io/neural_pde_matching)  
 **领域**: 3D视觉  
-**关键词**: 图神经仿真器, 哈密顿动力学, 长程交互, Port-Hamiltonian, 多步训练
+**关键词**: 图神经仿真器, 哈密顿动力学, 长程交互, Port-Hamiltonian, 多步训练  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/improving_long-range_interactions_in_graph_neural_simulators_via_hamiltonian_dyn/](https://papernotes.org/ICLR2026/graph_learning/improving_long-range_interactions_in_graph_neural_simulators_via_hamiltonian_dyn/)  
 
 ## 一句话总结
 提出 Information-preserving Graph Neural Simulators (IGNS)，利用 port-Hamiltonian 动力学结构在图上保持信息不耗散，结合 warmup 初始化、几何编码和多步训练目标，在 6 个物理仿真基准上全面超越现有图神经仿真器。

@@ -13,13 +13,17 @@ tags:
   - "多概念定制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/model_compression/iteris_iterative_inference-solving_alignment_for_lora_merging/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/iteris_iterative_inference-solving_alignment_for_lora_merging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IterIS: Iterative Inference-Solving Alignment for LoRA Merging
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.15231](https://arxiv.org/abs/2411.15231)  
 **代码**: [https://github.com/HKUST-LongGroup/IterIS-merging](https://github.com/HKUST-LongGroup/IterIS-merging)  
 **领域**: 扩散模型  
-**关键词**: LoRA合并, 多任务模型, 迭代优化, 参数高效微调, 多概念定制
+**关键词**: LoRA合并, 多任务模型, 迭代优化, 参数高效微调, 多概念定制  
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/iteris_iterative_inference-solving_alignment_for_lora_merging/](https://papernotes.org/CVPR2025/model_compression/iteris_iterative_inference-solving_alignment_for_lora_merging/)  
 
 ## 一句话总结
 IterIS提出了一种迭代推理-求解的LoRA合并方法，通过直接提取统一适配器的输入特征（而非近似）来建立更准确的优化目标，配合正则化减少样本需求至先前方法的1-5%，并引入自适应权重平衡优化，在文本到图像扩散模型、视觉语言模型和大语言模型的LoRA合并中显著超越基线。

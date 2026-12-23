@@ -14,12 +14,16 @@ tags:
   - "Triton kernel"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/specattn_speculating_sparse_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/specattn_speculating_sparse_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpecAttn: Speculating Sparse Attention
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.27641](https://arxiv.org/abs/2510.27641)  
 **领域**: 模型压缩  
-**关键词**: 稀疏注意力, 投机解码, KV缓存剪枝, KL散度层映射, 免排序top-p选择, Triton kernel
+**关键词**: 稀疏注意力, 投机解码, KV缓存剪枝, KL散度层映射, 免排序top-p选择, Triton kernel  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/specattn_speculating_sparse_attention/](https://papernotes.org/NeurIPS2025/model_compression/specattn_speculating_sparse_attention/)  
 
 ## 一句话总结
 SpecAttn 提出一种无需训练的方法，利用投机解码中草稿模型已计算的注意力权重来预测验证模型的重要 token，通过 KL 散度层映射 + 免排序 top-p 核选择 + 动态 KV 缓存剪枝，实现 78.4% 的 KV 缓存访问减少，困惑度仅增加 15.29%，显著优于现有稀疏注意力方法。

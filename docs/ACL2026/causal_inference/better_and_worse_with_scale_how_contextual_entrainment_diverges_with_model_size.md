@@ -13,13 +13,17 @@ tags:
   - "鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/causal_inference/better_and_worse_with_scale_how_contextual_entrainment_diverges_with_model_size/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/causal_inference/better_and_worse_with_scale_how_contextual_entrainment_diverges_with_model_size/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Better and Worse with Scale: How Contextual Entrainment Diverges with Model Size
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.13275](https://arxiv.org/abs/2604.13275)  
 **代码**: 无  
 **领域**: 因果推理  
-**关键词**: 上下文夹带效应, 缩放定律, 语义过滤, 模式复制, 鲁棒性
+**关键词**: 上下文夹带效应, 缩放定律, 语义过滤, 模式复制, 鲁棒性  
+**网页版**: [https://papernotes.org/ACL2026/causal_inference/better_and_worse_with_scale_how_contextual_entrainment_diverges_with_model_size/](https://papernotes.org/ACL2026/causal_inference/better_and_worse_with_scale_how_contextual_entrainment_diverges_with_model_size/)  
 
 ## 一句话总结
 本文首次为"上下文夹带效应"（contextual entrainment）建立缩放定律，发现更大的模型在语义上下文中更能抵抗虚假信息（负指数），但在非语义上下文中更容易复制无关 token（正指数），揭示了语义过滤和机械复制两种功能的对立缩放行为。

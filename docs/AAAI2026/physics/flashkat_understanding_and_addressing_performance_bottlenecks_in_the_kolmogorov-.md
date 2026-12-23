@@ -13,13 +13,17 @@ tags:
   - "内存瓶颈"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/physics/flashkat_understanding_and_addressing_performance_bottlenecks_in_the_kolmogorov-/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/physics/flashkat_understanding_and_addressing_performance_bottlenecks_in_the_kolmogorov-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlashKAT: Understanding and Addressing Performance Bottlenecks in the Kolmogorov-Arnold Transformer
 
 **会议**: AAAI 2026  
 **arXiv**: [2505.13813](https://arxiv.org/abs/2505.13813)  
 **代码**: [github](https://github.com/OSU-STARLAB/FlashKAT)  
 **领域**: 可解释性  
-**关键词**: Kolmogorov-Arnold Network, KAN, Transformer, GPU 优化, 内存瓶颈
+**关键词**: Kolmogorov-Arnold Network, KAN, Transformer, GPU 优化, 内存瓶颈  
+**网页版**: [https://papernotes.org/AAAI2026/physics/flashkat_understanding_and_addressing_performance_bottlenecks_in_the_kolmogorov-/](https://papernotes.org/AAAI2026/physics/flashkat_understanding_and_addressing_performance_bottlenecks_in_the_kolmogorov-/)  
 
 ## 一句话总结
 

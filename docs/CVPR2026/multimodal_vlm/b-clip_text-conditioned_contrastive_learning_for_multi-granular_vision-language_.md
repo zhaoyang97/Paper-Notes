@@ -13,6 +13,9 @@ tags:
   - "长文本检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/b-clip_text-conditioned_contrastive_learning_for_multi-granular_vision-language_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/b-clip_text-conditioned_contrastive_learning_for_multi-granular_vision-language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # β-CLIP: Text-Conditioned Contrastive Learning for Multi-Granular Vision-Language Alignment
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/fzohra/B-CLIP  
 **领域**: 多模态VLM  
 **关键词**: CLIP微调, 细粒度对齐, 文本条件注意力池化, 对比学习, 长文本检索  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/b-clip_text-conditioned_contrastive_learning_for_multi-granular_vision-language_/](https://papernotes.org/CVPR2026/multimodal_vlm/b-clip_text-conditioned_contrastive_learning_for_multi-granular_vision-language_/)  
 
 ## 一句话总结
 β-CLIP 把一张长描述拆成「整句 caption → 句子 → 短语」三层文本查询，用 cross-attention 把每个查询动态汇聚成专属的视觉特征，再用一个带 β 调节的对比损失（β-CAL）处理这些层级特征之间天然的语义重叠，在不使用任何 hard negative 的情况下把细粒度检索 FG-OVD(Hard) 拉到 30.9%、Urban1K 检索拉到 91.8/92.3%，刷新了「无 hard negative」设定下的 SOTA。

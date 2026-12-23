@@ -13,13 +13,17 @@ tags:
   - "OOD 泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/structure-aware_graph_hypernetworks_for_neural_program_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/structure-aware_graph_hypernetworks_for_neural_program_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structure-Aware Graph Hypernetworks for Neural Program Synthesis
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=x7zOzUwtR7](https://openreview.net/forum?id=x7zOzUwtR7)  
 **代码**: 有（论文 App. F 承诺开源完整代码与数据集）  
 **领域**: 图学习 / 超网络 / 神经程序合成 / 元学习  
-**关键词**: 神经程序合成, 超网络, 神经图, 置换对称, OOD 泛化
+**关键词**: 神经程序合成, 超网络, 神经图, 置换对称, OOD 泛化  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/structure-aware_graph_hypernetworks_for_neural_program_synthesis/](https://papernotes.org/ICLR2026/graph_learning/structure-aware_graph_hypernetworks_for_neural_program_synthesis/)  
 
 ## 一句话总结
 把"程序合成"重铸为在固定网络架构的权重空间里做连续优化，并提出一个结构感知的图超网络 Meta-GNN——它把目标网络画成"权重=边、偏置=点"的神经图、在置换等价组内绑定编码/消息/解码参数，从而折叠掉神经元置换带来的冗余监督，使得从用户意图一次前向直接生成整套权重、并显著提升对未见意图的 OOD 泛化。

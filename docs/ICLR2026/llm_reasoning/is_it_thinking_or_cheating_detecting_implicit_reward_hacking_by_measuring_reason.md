@@ -14,13 +14,17 @@ tags:
   - "scalable oversight"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/is_it_thinking_or_cheating_detecting_implicit_reward_hacking_by_measuring_reason/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/is_it_thinking_or_cheating_detecting_implicit_reward_hacking_by_measuring_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is It Thinking or Cheating? Detecting Implicit Reward Hacking by Measuring Reasoning Effort
 
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2510.01367](https://arxiv.org/abs/2510.01367)  
 **代码**: 待公开  
 **领域**: LLM推理  
-**关键词**: reward hacking, chain-of-thought, reasoning effort, TRACE, AI safety, scalable oversight
+**关键词**: reward hacking, chain-of-thought, reasoning effort, TRACE, AI safety, scalable oversight  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/is_it_thinking_or_cheating_detecting_implicit_reward_hacking_by_measuring_reason/](https://papernotes.org/ICLR2026/llm_reasoning/is_it_thinking_or_cheating_detecting_implicit_reward_hacking_by_measuring_reason/)  
 
 ## 一句话总结
 

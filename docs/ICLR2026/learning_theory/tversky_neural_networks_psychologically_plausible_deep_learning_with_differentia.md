@@ -13,6 +13,9 @@ tags:
   - "语言建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/tversky_neural_networks_psychologically_plausible_deep_learning_with_differentia/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/tversky_neural_networks_psychologically_plausible_deep_learning_with_differentia/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tversky Neural Networks: Psychologically Plausible Deep Learning with Differentiable Tversky Similarity
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/mdoumbouya/tversky-networks-iclr2026  
 **领域**: 学习理论 / 可解释神经网络  
 **关键词**: Tversky相似性, 心理学相似性, 原型学习, 可解释神经网络, 语言建模  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/tversky_neural_networks_psychologically_plausible_deep_learning_with_differentia/](https://papernotes.org/ICLR2026/learning_theory/tversky_neural_networks_psychologically_plausible_deep_learning_with_differentia/)  
 
 ## 一句话总结
 这篇论文把 Tversky 的“共同特征 + 区分特征”心理学相似性理论改写成可用梯度下降训练的神经网络层，用 Tversky Projection 替代线性投影后，在 GPT-2 语言建模和 ResNet-50 图像分类中同时展示了更强的表达能力、一定的参数效率和更好的可解释性。

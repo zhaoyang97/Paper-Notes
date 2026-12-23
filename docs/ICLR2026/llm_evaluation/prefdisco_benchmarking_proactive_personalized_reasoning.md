@@ -13,13 +13,17 @@ tags:
   - "主动提问"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/prefdisco_benchmarking_proactive_personalized_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/prefdisco_benchmarking_proactive_personalized_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PrefDisco: Benchmarking Proactive Personalized Reasoning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=O1hfVE0UxG](https://openreview.net/forum?id=O1hfVE0UxG)  
 **代码**: https://github.com/stellalisy/PrefDisco  
 **领域**: LLM 评测 / 个性化推理 / 偏好对齐  
-**关键词**: 个性化推理, 偏好发现, 冷启动, rubric 评测, 主动提问
+**关键词**: 个性化推理, 偏好发现, 冷启动, rubric 评测, 主动提问  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/prefdisco_benchmarking_proactive_personalized_reasoning/](https://papernotes.org/ICLR2026/llm_evaluation/prefdisco_benchmarking_proactive_personalized_reasoning/)  
 
 ## 一句话总结
 本文提出 PrefDisco——一套把任意静态推理基准改造成「交互式个性化任务」的评测方法，要求模型在冷启动（无历史）下主动提问来发现用户隐藏偏好、再据此调整推理链，并用细粒度 rubric 指标 PrefAlign 度量对齐程度；在 21 个前沿模型 × 10 个任务上发现 29.0% 的个性化尝试反而比通用回答更差。

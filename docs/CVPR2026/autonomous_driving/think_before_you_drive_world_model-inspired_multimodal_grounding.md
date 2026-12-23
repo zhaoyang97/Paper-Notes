@@ -12,13 +12,17 @@ tags:
   - "超图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/think_before_you_drive_world_model-inspired_multimodal_grounding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/think_before_you_drive_world_model-inspired_multimodal_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Think Before You Drive: World Model-Inspired Multimodal Grounding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liao_Think_Before_You_Drive_World_Model-Inspired_Multimodal_Grounding_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 自动驾驶 / 视觉定位（Visual Grounding） / 世界模型  
-**关键词**: 自动驾驶, 视觉定位, 世界模型, 深度先验, 超图
+**关键词**: 自动驾驶, 视觉定位, 世界模型, 深度先验, 超图  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/think_before_you_drive_world_model-inspired_multimodal_grounding/](https://papernotes.org/CVPR2026/autonomous_driving/think_before_you_drive_world_model-inspired_multimodal_grounding/)  
 
 ## 一句话总结
 ThinkDeeper 把"世界模型"引入自动驾驶视觉定位：先把当前场景+指令蒸馏成一个命令感知的潜状态 $z_0$，再在潜空间里"预演"未来若干步状态 $z_1,\dots,z_N$，最后用跨模态超图解码器融合这些前瞻状态做定位，并配套发布了用 RAG+CoT 自动标注的 DrivePilot 数据集，在六个 benchmark 上刷到 SOTA，39ms 推理满足车载实时要求。

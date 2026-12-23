@@ -13,13 +13,17 @@ tags:
   - "预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/barista_brain_scale_informed_spatiotemporal_representation_of_human_intracranial/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/barista_brain_scale_informed_spatiotemporal_representation_of_human_intracranial/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BaRISTA: Brain-Scale Informed Spatiotemporal Representation of Human Intracranial EEG
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.12135](https://arxiv.org/abs/2512.12135)  
 **代码**: [https://github.com/ShanechiLab/BaRISTA](https://github.com/ShanechiLab/BaRISTA)  
 **领域**: 神经科学 / 基础模型  
-**关键词**: 颅内脑电, 时空Transformer, 空间编码尺度, 掩码重建, 预训练
+**关键词**: 颅内脑电, 时空Transformer, 空间编码尺度, 掩码重建, 预训练  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/barista_brain_scale_informed_spatiotemporal_representation_of_human_intracranial/](https://papernotes.org/NeurIPS2025/model_compression/barista_brain_scale_informed_spatiotemporal_representation_of_human_intracranial/)  
 
 ## 一句话总结
 BaRISTA 系统探索 iEEG Transformer 的空间编码尺度（电极/脑区/脑叶），发现脑区级编码 + 空间掩码重建在语言任务解码上达 86.2% AUC（vs PopT 79.5%），编码尺度选择的影响 > 掩码策略选择，且跨被试泛化性好。

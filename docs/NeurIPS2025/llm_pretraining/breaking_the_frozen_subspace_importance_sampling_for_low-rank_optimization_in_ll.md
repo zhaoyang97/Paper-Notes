@@ -13,13 +13,17 @@ tags:
   - "内存高效"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_pretraining/breaking_the_frozen_subspace_importance_sampling_for_low-rank_optimization_in_ll/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/breaking_the_frozen_subspace_importance_sampling_for_low-rank_optimization_in_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking the Frozen Subspace: Importance Sampling for Low-Rank Optimization in LLM Pretraining
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.05790](https://arxiv.org/abs/2502.05790)  
 **代码**: 无  
 **领域**: LLM预训练  
-**关键词**: 低秩优化, GaLore, 重要性采样, LLM预训练, 内存高效
+**关键词**: 低秩优化, GaLore, 重要性采样, LLM预训练, 内存高效  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/breaking_the_frozen_subspace_importance_sampling_for_low-rank_optimization_in_ll/](https://papernotes.org/NeurIPS2025/llm_pretraining/breaking_the_frozen_subspace_importance_sampling_for_low-rank_optimization_in_ll/)  
 
 ## 一句话总结
 发现GaLore等低秩优化方法的主导子空间在预训练中会"冻结"（相邻子空间重叠度趋近1），导致权重更新卡在固定低秩子空间中；提出SARA（重要性采样子空间选择），按奇异值权重随机采样奇异向量构建子空间，证明收敛性的同时将低秩优化器与全秩Adam的性能差距缩小最高46%。

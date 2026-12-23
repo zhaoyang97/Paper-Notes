@@ -13,13 +13,17 @@ tags:
   - "无奖励评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/diffusion_sampling_path_tells_more_an_efficient_plug-and-play_strategy_for_sampl/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/diffusion_sampling_path_tells_more_an_efficient_plug-and-play_strategy_for_sampl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Sampling Path Tells More: An Efficient Plug-and-Play Strategy for Sample Filtering
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Diffusion_Sampling_Path_Tells_More_An_Efficient_Plug-and-Play_Strategy_for_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 图像生成 / 扩散模型 / 推理时对齐  
-**关键词**: 扩散采样, 样本筛选, Classifier-Free Guidance, 推理时对齐, 无奖励评估
+**关键词**: 扩散采样, 样本筛选, Classifier-Free Guidance, 推理时对齐, 无奖励评估  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/diffusion_sampling_path_tells_more_an_efficient_plug-and-play_strategy_for_sampl/](https://papernotes.org/CVPR2026/image_generation/diffusion_sampling_path_tells_more_an_efficient_plug-and-play_strategy_for_sampl/)  
 
 ## 一句话总结
 本文发现扩散去噪轨迹中「条件分数与无条件分数的累积差异（ASD）」强相关于样本质量，据此提出 CFG-Rejection——一个无需外部奖励模型、不改架构、在去噪早期就能剪掉低质量轨迹的即插即用筛选策略，在 HPSv2/PickScore/GenEval/DPG-Bench 上一致提升生成质量。

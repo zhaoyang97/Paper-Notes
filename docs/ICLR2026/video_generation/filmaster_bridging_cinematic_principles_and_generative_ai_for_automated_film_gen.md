@@ -12,13 +12,17 @@ tags:
   - "视听节奏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/filmaster_bridging_cinematic_principles_and_generative_ai_for_automated_film_gen/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/filmaster_bridging_cinematic_principles_and_generative_ai_for_automated_film_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FilMaster: Bridging Cinematic Principles and Generative AI for Automated Film Generation
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ovSDneawKY](https://openreview.net/forum?id=ovSDneawKY)  
 **代码**: 无  
 **领域**: 视频生成  
-**关键词**: 自动电影生成, 视频生成, 电影语言, 场景级RAG, 视听节奏
+**关键词**: 自动电影生成, 视频生成, 电影语言, 场景级RAG, 视听节奏  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/filmaster_bridging_cinematic_principles_and_generative_ai_for_automated_film_gen/](https://papernotes.org/ICLR2026/video_generation/filmaster_bridging_cinematic_principles_and_generative_ai_for_automated_film_gen/)  
 
 ## 一句话总结
 FilMaster 是一个从文本和角色/场景参考图自动生成可编辑电影的端到端系统，它把真实电影中的镜头语言和专业后期流程显式引入生成管线，在 camera language 与 cinematic rhythm 两个维度上明显优于 Anim-Director、MovieAgent 和 LTX-Studio。

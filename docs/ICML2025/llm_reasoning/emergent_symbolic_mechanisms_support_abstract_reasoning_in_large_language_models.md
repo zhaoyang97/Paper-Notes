@@ -13,13 +13,17 @@ tags:
   - "LLM内部机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_reasoning/emergent_symbolic_mechanisms_support_abstract_reasoning_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_reasoning/emergent_symbolic_mechanisms_support_abstract_reasoning_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Emergent Symbolic Mechanisms Support Abstract Reasoning in Large Language Models
 
 **会议**: ICML 2025  
 **arXiv**: [2502.20332](https://arxiv.org/abs/2502.20332)  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: 涌现符号机制, 抽象推理, 机械可解释性, 符号抽象头, LLM内部机制
+**关键词**: 涌现符号机制, 抽象推理, 机械可解释性, 符号抽象头, LLM内部机制  
+**网页版**: [https://papernotes.org/ICML2025/llm_reasoning/emergent_symbolic_mechanisms_support_abstract_reasoning_in_large_language_models/](https://papernotes.org/ICML2025/llm_reasoning/emergent_symbolic_mechanisms_support_abstract_reasoning_in_large_language_models/)  
 
 ## 一句话总结
 本文通过因果分析、表征分析和注意力分析等方法，在13个开源LLM中识别出支持抽象推理的三阶段涌现符号架构——符号抽象头将输入token转化为抽象变量、符号归纳头在抽象变量层面进行序列归纳、检索头根据预测的抽象变量检索对应值来完成下一token预测。

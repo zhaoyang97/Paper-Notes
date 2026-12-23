@@ -13,13 +13,17 @@ tags:
   - "少样本采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/object_detection/tailedcore_few-shot_sampling_for_unsupervised_long-tail_noisy_anomaly_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/tailedcore_few-shot_sampling_for_unsupervised_long-tail_noisy_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TailedCore: Few-Shot Sampling for Unsupervised Long-Tail Noisy Anomaly Detection
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.02775](https://arxiv.org/abs/2504.02775)  
 **代码**: [https://github.com/YoonGyoJung/TailedCore](https://github.com/YoonGyoJung/TailedCore)  
 **领域**: 其他  
-**关键词**: 无监督异常检测, 长尾分布, 噪声鲁棒, 内存库, 少样本采样
+**关键词**: 无监督异常检测, 长尾分布, 噪声鲁棒, 内存库, 少样本采样  
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/tailedcore_few-shot_sampling_for_unsupervised_long-tail_noisy_anomaly_detection/](https://papernotes.org/CVPR2025/object_detection/tailedcore_few-shot_sampling_for_unsupervised_long-tail_noisy_anomaly_detection/)  
 
 ## 一句话总结
 TailedCore 解决了无监督异常检测中"正常样本既包含噪声缺陷又服从未知长尾类别分布"的实际场景，提出 TailSampler 通过嵌入相似度的对称性假设预测类别基数来独立采样尾部类样本，构建了既能捕捉尾部类信息又对噪声鲁棒的内存库模型，在多种设置下超过 SOTA。

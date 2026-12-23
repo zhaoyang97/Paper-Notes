@@ -13,12 +13,16 @@ tags:
   - "图像编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/visiondirector_vision-language_guided_closed-loop_refinement_for_generative_imag/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/visiondirector_vision-language_guided_closed-loop_refinement_for_generative_imag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisionDirector: Vision-Language Guided Closed-Loop Refinement for Generative Image Synthesis
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chu_VisionDirector_Vision-Language_Guided_Closed-Loop_Refinement_for_Generative_Image_Synthesis_CVPR_2026_paper.html)  
 **领域**: 图像生成  
-**关键词**: 闭环精化, VLM 智能体, 长指令对齐, GRPO, 图像编辑
+**关键词**: 闭环精化, VLM 智能体, 长指令对齐, GRPO, 图像编辑  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/visiondirector_vision-language_guided_closed-loop_refinement_for_generative_imag/](https://papernotes.org/CVPR2026/image_generation/visiondirector_vision-language_guided_closed-loop_refinement_for_generative_imag/)  
 
 ## 一句话总结
 针对扩散模型在「一条指令塞 18~22 个目标」的专业设计任务上频繁漏改的痛点，本文先造了 LGBench（2000 任务、29k 个标注目标）把失败暴露出来，再提出 VisionDirector——一个无需训练的「导演式」闭环控制器：用 VLM planner 把长指令拆成结构化目标、动态决定一次生成还是分阶段编辑、每步做 micro-grid 采样 + 语义验证回滚，最后用 GRPO 把 planner 的编辑轨迹从 4.2 步压到 3.1 步，在 GenEval（+7%）和 ImgEdit（+0.07）上刷到新 SOTA。

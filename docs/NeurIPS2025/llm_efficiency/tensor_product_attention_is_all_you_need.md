@@ -13,13 +13,17 @@ tags:
   - "RoPE compatibility"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_efficiency/tensor_product_attention_is_all_you_need/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/tensor_product_attention_is_all_you_need/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tensor Product Attention Is All You Need
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2501.06425](https://arxiv.org/abs/2501.06425)  
 **代码**: [GitHub](https://github.com/tensorgi/TPA)  
 **领域**: LLM效率 / 注意力机制 / KV缓存压缩  
-**关键词**: tensor decomposition, KV cache, attention mechanism, low-rank, RoPE compatibility
+**关键词**: tensor decomposition, KV cache, attention mechanism, low-rank, RoPE compatibility  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/tensor_product_attention_is_all_you_need/](https://papernotes.org/NeurIPS2025/llm_efficiency/tensor_product_attention_is_all_you_need/)  
 
 ## 一句话总结
 通过上下文张量积分解将 Q/K/V 表示为低秩因子的加权和，将 KV 缓存压缩至 1/10~1/16，同时在验证损失和下游任务精度上超越标准 MHA/MQA/GQA/MLA。

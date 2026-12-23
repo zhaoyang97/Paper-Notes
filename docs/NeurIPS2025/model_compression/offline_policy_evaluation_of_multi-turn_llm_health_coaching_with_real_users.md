@@ -13,13 +13,17 @@ tags:
   - "POMDP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/offline_policy_evaluation_of_multi-turn_llm_health_coaching_with_real_users/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/offline_policy_evaluation_of_multi-turn_llm_health_coaching_with_real_users/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Offline Policy Evaluation of Multi-Turn LLM Health Coaching with Real Users
 
 **会议**: NeurIPS 2025 Workshop (Multi-Turn Interactions in Large Language Models)  
 **arXiv**: [2510.17173](https://arxiv.org/abs/2510.17173)  
 **代码**: [GitHub](https://github.com/stevenshci/NeurIPS-MTI-LLM)  
 **领域**: 模型压缩  
-**关键词**: 离线策略评估, LLM 健康教练, 多轮对话, 个性化, POMDP
+**关键词**: 离线策略评估, LLM 健康教练, 多轮对话, 个性化, POMDP  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/offline_policy_evaluation_of_multi-turn_llm_health_coaching_with_real_users/](https://papernotes.org/NeurIPS2025/model_compression/offline_policy_evaluation_of_multi-turn_llm_health_coaching_with_real_users/)  
 
 ## 一句话总结
 

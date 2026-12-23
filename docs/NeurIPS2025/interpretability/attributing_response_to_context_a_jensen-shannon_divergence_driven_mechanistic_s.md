@@ -13,13 +13,17 @@ tags:
   - "Logit Lens"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/attributing_response_to_context_a_jensen-shannon_divergence_driven_mechanistic_s/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/attributing_response_to_context_a_jensen-shannon_divergence_driven_mechanistic_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARC-JSD: Attributing Response to Context via Jensen-Shannon Divergence Driven Mechanistic Study
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.16415](https://arxiv.org/abs/2505.16415)  
 **代码**: [https://github.com/ruizheliUOA/ARC_JSD](https://github.com/ruizheliUOA/ARC_JSD)  
 **领域**: RAG / 可解释性  
-**关键词**: 上下文归因, Jensen-Shannon散度, 机制可解释性, RAG幻觉, Logit Lens
+**关键词**: 上下文归因, Jensen-Shannon散度, 机制可解释性, RAG幻觉, Logit Lens  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/attributing_response_to_context_a_jensen-shannon_divergence_driven_mechanistic_s/](https://papernotes.org/NeurIPS2025/interpretability/attributing_response_to_context_a_jensen-shannon_divergence_driven_mechanistic_s/)  
 
 ## 一句话总结
 ARC-JSD 提出基于 Jensen-Shannon 散度的 RAG 上下文归因方法——通过比较有/无特定上下文句子时模型输出分布的 JSD 差异，无需微调/梯度计算即可定位回答所依赖的上下文，计算效率比 baseline 快 3 倍，Top-1 归因准确率平均提升 10.7%，并通过 Logit Lens 揭示归因相关的注意力头集中在高层。

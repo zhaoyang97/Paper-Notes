@@ -13,6 +13,9 @@ tags:
   - "鲁棒预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/gcgnet_graph-consistent_generative_network_for_time_series_forecasting_with_exog/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/gcgnet_graph-consistent_generative_network_for_time_series_forecasting_with_exog/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GCGNet: Graph-Consistent Generative Network for Time Series Forecasting with Exogenous Variables
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: https://github.com/decisionintelligence/GCGNet  
 **领域**: 时间序列预测  
 **关键词**: 外生变量预测, 图一致性, 生成式时间序列, Graph VAE, 鲁棒预测  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/gcgnet_graph-consistent_generative_network_for_time_series_forecasting_with_exog/](https://papernotes.org/ICLR2026/time_series/gcgnet_graph-consistent_generative_network_for_time_series_forecasting_with_exog/)  
 
 ## 一句话总结
 GCGNet 面向带外生变量的时间序列预测，把生成的完整序列和真实完整序列都转成 patch 级图结构，用图一致性约束生成器，再用稀疏图卷积细化预测，在 12 个真实数据集上取得了多数指标第一，并且在未来外生变量缺失和外生变量被遮蔽时仍保持较强鲁棒性。

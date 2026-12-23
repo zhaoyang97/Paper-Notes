@@ -13,13 +13,17 @@ tags:
   - "迁移学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/robotics/transit_transient_transformer_for_non-line-of-sight_videography/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/robotics/transit_transient_transformer_for_non-line-of-sight_videography/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TransiT: Transient Transformer for Non-line-of-sight Videography
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.11328](https://arxiv.org/abs/2503.11328)  
 **代码**: 即将开源  
 **领域**: 机器人/计算成像  
-**关键词**: 非视距成像, NLOS视频重建, Transformer, 瞬态信号, 迁移学习
+**关键词**: 非视距成像, NLOS视频重建, Transformer, 瞬态信号, 迁移学习  
+**网页版**: [https://papernotes.org/ICCV2025/robotics/transit_transient_transformer_for_non-line-of-sight_videography/](https://papernotes.org/ICCV2025/robotics/transit_transient_transformer_for_non-line-of-sight_videography/)  
 
 ## 一句话总结
 

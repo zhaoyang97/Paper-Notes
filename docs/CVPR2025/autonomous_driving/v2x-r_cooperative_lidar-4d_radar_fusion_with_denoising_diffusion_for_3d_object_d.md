@@ -13,13 +13,17 @@ tags:
   - "恶劣天气"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/v2x-r_cooperative_lidar-4d_radar_fusion_with_denoising_diffusion_for_3d_object_d/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/v2x-r_cooperative_lidar-4d_radar_fusion_with_denoising_diffusion_for_3d_object_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # V2X-R: Cooperative LiDAR-4D Radar Fusion with Denoising Diffusion for 3D Object Detection
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.08402](https://arxiv.org/abs/2411.08402)  
 **代码**: [https://github.com/ylwhxht/V2X-R](https://github.com/ylwhxht/V2X-R)  
 **领域**: 自动驾驶  
-**关键词**: V2X协同感知, 4D毫米波雷达, LiDAR融合, 扩散去噪, 恶劣天气
+**关键词**: V2X协同感知, 4D毫米波雷达, LiDAR融合, 扩散去噪, 恶劣天气  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/v2x-r_cooperative_lidar-4d_radar_fusion_with_denoising_diffusion_for_3d_object_d/](https://papernotes.org/CVPR2025/autonomous_driving/v2x-r_cooperative_lidar-4d_radar_fusion_with_denoising_diffusion_for_3d_object_d/)  
 
 ## 一句话总结
 

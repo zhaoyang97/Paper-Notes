@@ -13,13 +13,17 @@ tags:
   - "DAPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_reasoning/diversifying_rlvr_rollouts_via_first-token_exploration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/diversifying_rlvr_rollouts_via_first-token_exploration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diversifying RLVR Rollouts via First-Token Exploration
 
 **会议**: ICLR 2027  
 **arXiv**: [2605.28295](https://arxiv.org/abs/2605.28295)  
 **OpenReview**: [https://openreview.net/forum?id=4H7FrE66De](https://openreview.net/forum?id=4H7FrE66De)  
 **领域**: LLM 推理  
-**关键词**: RLVR, 首词元探索, 采样多样性, GRPO, DAPO
+**关键词**: RLVR, 首词元探索, 采样多样性, GRPO, DAPO  
+**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/diversifying_rlvr_rollouts_via_first-token_exploration/](https://papernotes.org/ICLR2027/llm_reasoning/diversifying_rlvr_rollouts_via_first-token_exploration/)  
 
 ## 一句话总结
 针对可验证奖励强化学习（RLVR）中采样组多样性不足的瓶颈，本文发现回复首词元存在「概率极度集中但下游正确率几乎持平」的错配，据此提出零额外推理开销的首词元探索方法 REFT，在 0.5B–14B 多个模型及数学推理与代码生成任务上同步提升 Pass@1、Pass@8 与 Pass@64。

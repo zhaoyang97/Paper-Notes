@@ -12,13 +12,17 @@ tags:
   - "域不变特征"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/target-agnostic_calibration_under_distribution_shift_with_frequency-aware_gradie/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/target-agnostic_calibration_under_distribution_shift_with_frequency-aware_gradie/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Target-Agnostic Calibration under Distribution Shift with Frequency-Aware Gradient Rectification
 
 **会议**: ICML 2026  
 **arXiv**: [2508.19830](https://arxiv.org/abs/2508.19830)  
 **代码**: https://github.com/YilinZhang107/FGR-Calib (有)  
 **领域**: 可解释性 / 置信度校准 / 分布偏移鲁棒性  
-**关键词**: 校准、分布偏移、DCT 低通滤波、梯度投影、域不变特征
+**关键词**: 校准、分布偏移、DCT 低通滤波、梯度投影、域不变特征  
+**网页版**: [https://papernotes.org/ICML2026/others/target-agnostic_calibration_under_distribution_shift_with_frequency-aware_gradie/](https://papernotes.org/ICML2026/others/target-agnostic_calibration_under_distribution_shift_with_frequency-aware_gradie/)  
 
 ## 一句话总结
 FGR 用 DCT 低通滤波去掉训练图像里的高频虚假捷径来在 OOD 上校准更准，再把「校准要变好」与「ID 不能塌」之间的梯度冲突用一次几何投影按硬约束方式解决，无需调权重就同时压住 OOD 的 ECE 和保住 ID 表现。

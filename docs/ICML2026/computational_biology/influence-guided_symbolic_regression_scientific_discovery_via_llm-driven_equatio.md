@@ -13,13 +13,17 @@ tags:
   - "可解释建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/influence-guided_symbolic_regression_scientific_discovery_via_llm-driven_equatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/influence-guided_symbolic_regression_scientific_discovery_via_llm-driven_equatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Influence-Guided Symbolic Regression: Scientific Discovery via LLM-Driven Equation Search with Granular Feedback
 
 **会议**: ICML 2026  
 **arXiv**: [2605.29184](https://arxiv.org/abs/2605.29184)  
 **代码**: https://github.com/DrShushen/IGSR (有)  
 **领域**: 计算生物  
-**关键词**: 符号回归, 影响力分数, LLM 等式发现, MCTS, 可解释建模
+**关键词**: 符号回归, 影响力分数, LLM 等式发现, MCTS, 可解释建模  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/influence-guided_symbolic_regression_scientific_discovery_via_llm-driven_equatio/](https://papernotes.org/ICML2026/computational_biology/influence-guided_symbolic_regression_scientific_discovery_via_llm-driven_equatio/)  
 
 ## 一句话总结
 IGSR 把符号回归拆成"LLM 提议基函数 ψ_j + 逐项影响力分数 Δ_j 剪枝"两步循环，并把这个循环嵌入 MCTS 来搜组合空间，在 6 个生物医学基准和 LLM-SRBench 上同时拿下最佳 MSE 与符号召回，还在湿实验里发现了 DNA 甲基化与 RNA Pol II 停顿的新关系。

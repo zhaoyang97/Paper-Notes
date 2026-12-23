@@ -13,13 +13,17 @@ tags:
   - "单图重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/zero-shot_reconstruction_of_animatable_3d_avatars_with_cloth_dynamics_from_a_sin/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/zero-shot_reconstruction_of_animatable_3d_avatars_with_cloth_dynamics_from_a_sin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Shot Reconstruction of Animatable 3D Avatars with Cloth Dynamics from a Single Image
 
 **会议**: CVPR2026  
 **arXiv**: [2603.14772](https://arxiv.org/abs/2603.14772)  
 **代码**: [https://juhyeon-kwon.github.io/DynaAvatar.github.io/](https://juhyeon-kwon.github.io/DynaAvatar.github.io/) (项目页)  
 **领域**: 人体理解  
-**关键词**: 3D人体重建, 可动画化Avatar, 布料动态, 3D Gaussian Splatting, 单图重建
+**关键词**: 3D人体重建, 可动画化Avatar, 布料动态, 3D Gaussian Splatting, 单图重建  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/zero-shot_reconstruction_of_animatable_3d_avatars_with_cloth_dynamics_from_a_sin/](https://papernotes.org/CVPR2026/human_understanding/zero-shot_reconstruction_of_animatable_3d_avatars_with_cloth_dynamics_from_a_sin/)  
 
 ## 一句话总结
 DynaAvatar 提出首个零样本框架，从单张图像重建具有运动依赖布料动态效果的可动画化3D人体Avatar，核心通过静态-动态知识迁移策略和光流引导的 DynaFlow 损失函数，在有限动态数据下实现了逼真的衣物动态建模，全面超越现有方法。

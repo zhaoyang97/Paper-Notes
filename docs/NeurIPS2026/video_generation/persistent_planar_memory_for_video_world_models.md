@@ -13,6 +13,9 @@ tags:
   - "深度词元融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/video_generation/persistent_planar_memory_for_video_world_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/persistent_planar_memory_for_video_world_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Persistent Planar Memory for Video World Models
 
 **会议**: NeurIPS 2026  
@@ -21,6 +24,7 @@ tags:
 **论文**: [https://arxiv.org/abs/2610.23795](https://arxiv.org/abs/2610.23795)  
 **领域**: 视频生成  
 **关键词**: 视频世界模型、平面图元、持久化3D记忆、视频扩散Transformer、深度词元融合  
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/persistent_planar_memory_for_video_world_models/](https://papernotes.org/NeurIPS2026/video_generation/persistent_planar_memory_for_video_world_models/)  
 
 ## 一句话总结
 PPMem 将紧凑的参数化平面图元作为视频世界模型的持久化 3D 空间记忆，通过自回归分块联合预测视频与平面几何、几何合并更新记忆池并前瞻渲染深度回传条件，在仅占用约 5 MB 显式几何内存的极致紧凑性下，实现了数百帧大幅度视点漫游中的长时程视觉与度量几何一致性。

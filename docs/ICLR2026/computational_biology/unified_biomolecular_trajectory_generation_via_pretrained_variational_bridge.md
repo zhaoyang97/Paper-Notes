@@ -13,13 +13,17 @@ tags:
   - "强化学习微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/unified_biomolecular_trajectory_generation_via_pretrained_variational_bridge/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/unified_biomolecular_trajectory_generation_via_pretrained_variational_bridge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified Biomolecular Trajectory Generation via Pretrained Variational Bridge
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.07588](https://arxiv.org/abs/2602.07588)  
 **代码**: 无  
 **领域**: 计算生物  
-**关键词**: 分子动力学, 轨迹生成, 变分桥匹配, 预训练, 强化学习微调
+**关键词**: 分子动力学, 轨迹生成, 变分桥匹配, 预训练, 强化学习微调  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/unified_biomolecular_trajectory_generation_via_pretrained_variational_bridge/](https://papernotes.org/ICLR2026/computational_biology/unified_biomolecular_trajectory_generation_via_pretrained_variational_bridge/)  
 
 ## 一句话总结
 PVB（Pretrained Variational Bridge）通过编码器-解码器架构结合增强桥匹配，统一了单结构预训练和配对轨迹微调的训练目标，实现了跨领域生物分子轨迹生成，并通过RL微调加速蛋白质-配体holo态探索。

@@ -13,13 +13,17 @@ tags:
   - "答案验证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_nlp/b-score_detecting_biases_in_large_language_models_using_response_history/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/b-score_detecting_biases_in_large_language_models_using_response_history/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # B-score: Detecting biases in large language models using response history
 
 **会议**: ICML 2025  
 **arXiv**: [2505.18545](https://arxiv.org/abs/2505.18545)  
 **代码**: [b-score.github.io](https://b-score.github.io/)  
 **领域**: LLM/NLP  
-**关键词**: LLM偏见检测, 多轮对话, 自我去偏, 置信度校准, 答案验证
+**关键词**: LLM偏见检测, 多轮对话, 自我去偏, 置信度校准, 答案验证  
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/b-score_detecting_biases_in_large_language_models_using_response_history/](https://papernotes.org/ICML2025/llm_nlp/b-score_detecting_biases_in_large_language_models_using_response_history/)  
 
 ## 一句话总结
 

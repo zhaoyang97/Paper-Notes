@@ -13,13 +13,17 @@ tags:
   - "模型安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/blackmirror_black-box_backdoor_detection_for_text-to-image_models_via_instructio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/blackmirror_black-box_backdoor_detection_for_text-to-image_models_via_instructio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BlackMirror: Black-Box Backdoor Detection for Text-to-Image Models via Instruction-Response Deviation
 
 **会议**: CVPR2026  
 **arXiv**: [2603.05921](https://arxiv.org/abs/2603.05921)  
 **代码**: [GitHub](https://github.com/Ferry-Li/BlackMirror)  
 **领域**: 图像生成  
-**关键词**: 后门检测, 文本到图像模型, 黑盒检测, 视觉语言模型, 模型安全
+**关键词**: 后门检测, 文本到图像模型, 黑盒检测, 视觉语言模型, 模型安全  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/blackmirror_black-box_backdoor_detection_for_text-to-image_models_via_instructio/](https://papernotes.org/CVPR2026/image_generation/blackmirror_black-box_backdoor_detection_for_text-to-image_models_via_instructio/)  
 
 ## 一句话总结
 

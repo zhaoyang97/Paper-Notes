@@ -13,13 +13,17 @@ tags:
   - "regret 界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/combinatorial_bandit_bayesian_optimization_for_tensor_outputs/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/combinatorial_bandit_bayesian_optimization_for_tensor_outputs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Combinatorial Bandit Bayesian Optimization for Tensor Outputs
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=BgX4s1d2d0](https://openreview.net/forum?id=BgX4s1d2d0)  
 **代码**: 待确认  
 **领域**: 贝叶斯优化 / 组合多臂老虎机 / 高斯过程 / 张量学习 / 学习理论  
-**关键词**: 张量输出、贝叶斯优化、组合老虎机、张量高斯过程、regret 界
+**关键词**: 张量输出、贝叶斯优化、组合老虎机、张量高斯过程、regret 界  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/combinatorial_bandit_bayesian_optimization_for_tensor_outputs/](https://papernotes.org/ICLR2026/optimization/combinatorial_bandit_bayesian_optimization_for_tensor_outputs/)  
 
 ## 一句话总结
 针对"输出是一整块多模态张量"的昂贵黑箱系统，本文提出张量输出贝叶斯优化框架 TOBO（用一种能捕捉跨模态相关性的张量高斯过程 TOGP 当代理模型 + UCB 采样），并进一步把它扩展到"只有张量中一部分元素计入目标"的组合老虎机贝叶斯优化（CBBO）设定，设计 CMAB-UCB2 准则联合选输入点和子集，两者都给出了 $\tilde{O}(\sqrt{T})$ 的次线性 regret 证明。

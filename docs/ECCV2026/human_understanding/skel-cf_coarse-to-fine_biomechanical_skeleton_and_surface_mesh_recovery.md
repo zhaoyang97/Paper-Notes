@@ -13,6 +13,9 @@ tags:
   - "迭代优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/human_understanding/skel-cf_coarse-to-fine_biomechanical_skeleton_and_surface_mesh_recovery/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/skel-cf_coarse-to-fine_biomechanical_skeleton_and_surface_mesh_recovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SKEL-CF: Coarse-to-Fine Biomechanical Skeleton and Surface Mesh Recovery
 
 **会议**: ECCV 2026  
@@ -20,7 +23,8 @@ tags:
 **项目页**: https://pokerman8.github.io/SKEL-CF/  
 **代码**: 有 (项目页含实现)  
 **领域**: 人体理解  
-**关键词**: 3D人体重建, SKEL生物力学模型, 粗到细估计, 相机内参建模, 迭代优化
+**关键词**: 3D人体重建, SKEL生物力学模型, 粗到细估计, 相机内参建模, 迭代优化  
+**网页版**: [https://papernotes.org/ECCV2026/human_understanding/skel-cf_coarse-to-fine_biomechanical_skeleton_and_surface_mesh_recovery/](https://papernotes.org/ECCV2026/human_understanding/skel-cf_coarse-to-fine_biomechanical_skeleton_and_surface_mesh_recovery/)  
 
 ## 一句话总结
 SKEL-CF 提出了一种从单张 RGB 图像恢复生物力学骨骼和表面网格的粗到细框架：先用高质量 HMR-SKEL 数据集训练，再用显式相机内参建模消除深度歧义，最后通过编码器粗预测 + 解码器逐层迭代优化的策略，在 MOYO 等挑战性数据集上大幅超越此前 SKEL 方法 HSMR（MPJPE 降低 18.6%），同时达到与 SMPL 方法相当甚至更优的数值精度，且输出解剖学上更合理的姿态。

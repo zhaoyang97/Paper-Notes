@@ -13,6 +13,9 @@ tags:
   - "越狱防御"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/guardtrace-vl_detecting_unsafe_multimodel_reasoning_via_iterative_safety_supervi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/guardtrace-vl_detecting_unsafe_multimodel_reasoning_via_iterative_safety_supervi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GuardTrace-VL: Detecting Unsafe Multimodel Reasoning via Iterative Safety Supervision
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/xiangyx2020/GuardTrace-VL  
 **领域**: 安全  
 **关键词**: 多模态安全护栏, 推理轨迹审计, QTA检测, 偏好优化, 越狱防御  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/guardtrace-vl_detecting_unsafe_multimodel_reasoning_via_iterative_safety_supervi/](https://papernotes.org/CVPR2026/llm_safety/guardtrace-vl_detecting_unsafe_multimodel_reasoning_via_iterative_safety_supervi/)  
 
 ## 一句话总结
 针对多模态推理模型「最终答案安全、但中间推理已经泄露危险内容」的盲区，本文构建了首个图文 Question–Thinking–Answer（QTA）安全数据集 GuardTrace，并用「SFT → DPO → Oracle-Guided Refined DPO」三阶段渐进训练出一个 3B 视觉安全审计器，在自建测试集上 unsafe reasoning 检测 F1 达 93.1%，比最强多模态护栏高 13.5 个百分点。

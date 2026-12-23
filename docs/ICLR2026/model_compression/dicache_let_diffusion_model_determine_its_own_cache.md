@@ -13,6 +13,9 @@ tags:
   - "特征复用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/dicache_let_diffusion_model_determine_its_own_cache/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/dicache_let_diffusion_model_determine_its_own_cache/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiCache: Let Diffusion Model Determine Its Own Cache
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: https://github.com/Bujiazi/DiCache  
 **领域**: 模型压缩 / 扩散模型加速  
 **关键词**: 扩散模型缓存, DiT推理加速, 训练无关加速, 在线探针, 特征复用  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/dicache_let_diffusion_model_determine_its_own_cache/](https://papernotes.org/ICLR2026/model_compression/dicache_let_diffusion_model_determine_its_own_cache/)  
 
 ## 一句话总结
 DiCache 提出一种训练无关的扩散模型自适应缓存策略，让 DiT 在推理时用浅层在线探针自己判断何时复用缓存、如何组合历史缓存，在 WAN 2.1、HunyuanVideo 和 Flux 上同时提升速度与生成结果相对原始模型的保真度。

@@ -13,6 +13,9 @@ tags:
   - "grasp 提议"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/dlo-lab_benchmarking_deformable_linear_object_manipulations_with_differentiable_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/dlo-lab_benchmarking_deformable_linear_object_manipulations_with_differentiable_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DLO-Lab: Benchmarking Deformable Linear Object Manipulations with Differentiable Physics
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 项目主页 https://dlo-lab-26.github.io/  
 **领域**: 机器人  
 **关键词**: 可变形线性物体、可微仿真、机器人 benchmark、Discrete Elastic Rods、grasp 提议  
+**网页版**: [https://papernotes.org/ICML2026/robotics/dlo-lab_benchmarking_deformable_linear_object_manipulations_with_differentiable_/](https://papernotes.org/ICML2026/robotics/dlo-lab_benchmarking_deformable_linear_object_manipulations_with_differentiable_/)  
 
 ## 一句话总结
 DLO-Lab 在 Genesis 平台上用 Taichi 自研了一套以离散弹性杆（DER）为内核、支持双向耦合 + 弯曲塑性 + 闭环拓扑的可微仿真器，配套 10 个 rope/cable/橡皮筋 benchmark 任务和一个用 VLM 做"抓点提议 + 任务分解"的专门 agent，把 PPO/SAC/SHAC/SAPO/CMA-ES/GD 各路策略学习算法摆到统一擂台上 PK，并通过系统辨识做了真机 sim-to-real 验证。

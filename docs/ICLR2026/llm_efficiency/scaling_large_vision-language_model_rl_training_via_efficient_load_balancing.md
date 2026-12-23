@@ -13,13 +13,17 @@ tags:
   - "训练系统"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/scaling_large_vision-language_model_rl_training_via_efficient_load_balancing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/scaling_large_vision-language_model_rl_training_via_efficient_load_balancing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Large Vision-Language Model RL Training via Efficient Load Balancing
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aa14rlfR6k](https://openreview.net/forum?id=aa14rlfR6k)  
 **代码**: 无  
 **领域**: LLM效率 / 多模态VLM / RL训练系统  
-**关键词**: VLM 强化学习、负载均衡、序列分片、数据加载、训练系统
+**关键词**: VLM 强化学习、负载均衡、序列分片、数据加载、训练系统  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/scaling_large_vision-language_model_rl_training_via_efficient_load_balancing/](https://papernotes.org/ICLR2026/llm_efficiency/scaling_large_vision-language_model_rl_training_via_efficient_load_balancing/)  
 
 ## 一句话总结
 针对 VLM 强化学习训练中"集中式多模态数据加载"和"跨 GPU 序列负载极度不均"两大系统瓶颈，本文提出端到端系统 FlexRL，用 ShadowLoader 把视觉数据的解码/预处理下放到 worker 并只在控制器上传递轻量元数据，用 FlexUlysses 把序列自适应切成细粒度 chunk 做子序列级负载均衡，在 128-GPU 集群上把端到端吞吐最高提升 8.47×。

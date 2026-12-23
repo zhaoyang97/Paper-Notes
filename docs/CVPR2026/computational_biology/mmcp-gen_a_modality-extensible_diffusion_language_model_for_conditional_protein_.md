@@ -13,13 +13,17 @@ tags:
   - "模态可扩展"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/computational_biology/mmcp-gen_a_modality-extensible_diffusion_language_model_for_conditional_protein_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/computational_biology/mmcp-gen_a_modality-extensible_diffusion_language_model_for_conditional_protein_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMCP-GEN: A Modality-Extensible Diffusion Language Model for Conditional Protein Sequence Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/An_MMCP-GEN_A_Modality-Extensible_Diffusion_Language_Model_for_Conditional_Protein_Sequence_CVPR_2026_paper.html)  
 **代码**: https://github.com/WanyuGroup （论文称公开，⚠️ 仓库地址较泛，以原文为准）  
 **领域**: 计算生物学 / 扩散语言模型 / 多模态条件生成  
-**关键词**: 蛋白质设计, 扩散语言模型, 多模态条件, 可学习查询, 模态可扩展
+**关键词**: 蛋白质设计, 扩散语言模型, 多模态条件, 可学习查询, 模态可扩展  
+**网页版**: [https://papernotes.org/CVPR2026/computational_biology/mmcp-gen_a_modality-extensible_diffusion_language_model_for_conditional_protein_/](https://papernotes.org/CVPR2026/computational_biology/mmcp-gen_a_modality-extensible_diffusion_language_model_for_conditional_protein_/)  
 
 ## 一句话总结
 MMCP-GEN 在离散扩散蛋白质语言模型 DPLM 之上，设计了一套「模态指示头 + 可学习查询融合」的可组合条件机制，把结构、配体、功能注释、自由文本等异构生物条件统一融合进一个共享条件空间，新增模态时无需重训骨干，并配合序列-结构联合打分目标，在功能生成、逆折叠、多目标设计三类任务上同时刷新 SOTA（序列恢复率最高提升约 5%）。

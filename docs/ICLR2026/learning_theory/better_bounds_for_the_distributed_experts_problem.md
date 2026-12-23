@@ -13,13 +13,17 @@ tags:
   - "几何均值估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/better_bounds_for_the_distributed_experts_problem/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/better_bounds_for_the_distributed_experts_problem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Better Bounds for the Distributed Experts Problem
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=6oiqYdYFn8](https://openreview.net/forum?id=6oiqYdYFn8)  
 **代码**: https://github.com/samsonzhou/distributed-experts  
 **领域**: 学习理论 / 在线学习 / 通信复杂度  
-**关键词**: 分布式专家问题, 在线学习, 通信复杂度, ℓp 损失, 几何均值估计
+**关键词**: 分布式专家问题, 在线学习, 通信复杂度, ℓp 损失, 几何均值估计  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/better_bounds_for_the_distributed_experts_problem/](https://papernotes.org/ICLR2026/learning_theory/better_bounds_for_the_distributed_experts_problem/)  
 
 ## 一句话总结
 本文研究"专家分布在多台服务器上、损失按 $\ell_p$ 范数跨服务器聚合"的分布式在线预测问题，提出一套基于指数随机变量嵌入 + 几何均值方差缩减的协议，首次在 coordinator（消息传递）模型里处理一般 $\ell_p$ 损失，在目标 regret $R$ 下把通信量做到 $\left(\tfrac{n+s}{R^2}\right)\cdot\max(s^{1-2/p},1)\cdot\mathrm{polylog}(nsT)$ 比特，优于此前只能处理 $\ell_1$ 的工作。

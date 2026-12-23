@@ -13,12 +13,16 @@ tags:
   - "自回归解码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_efficiency/accelerating_speculative_decoding_via_efficient_context-aware_draft_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/accelerating_speculative_decoding_via_efficient_context-aware_draft_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerating Speculative Decoding via Efficient Context-Aware Draft Generation
 
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: LLM效率  
-**关键词**: 推测解码, 上下文感知, 草稿生成, LLM推理加速, 自回归解码
+**关键词**: 推测解码, 上下文感知, 草稿生成, LLM推理加速, 自回归解码  
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/accelerating_speculative_decoding_via_efficient_context-aware_draft_generation/](https://papernotes.org/ACL2025/llm_efficiency/accelerating_speculative_decoding_via_efficient_context-aware_draft_generation/)  
 
 ## 一句话总结
 本文提出了一种上下文感知的高效草稿生成策略来加速推测解码（Speculative Decoding），通过让草稿模型根据当前上下文动态调整生成质量，在保持输出一致性的前提下显著提升 LLM 推理吞吐量。

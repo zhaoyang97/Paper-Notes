@@ -13,13 +13,17 @@ tags:
   - "渐进式优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/3d_reconstruction/progressive_pose-guided_4d_animal_reconstruction_from_monocular_video/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_reconstruction/progressive_pose-guided_4d_animal_reconstruction_from_monocular_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Progressive Pose-Guided 4D Animal Reconstruction from Monocular Video
 
 **会议**: ECCV2026  
 **arXiv**: [2607.00157](https://arxiv.org/abs/2607.00157)  
 **代码**: 无  
 **领域**: 重建与渲染  
-**关键词**: 4D重建, 动物重建, 3D高斯溅射, 姿态估计, 渐进式优化
+**关键词**: 4D重建, 动物重建, 3D高斯溅射, 姿态估计, 渐进式优化  
+**网页版**: [https://papernotes.org/ECCV2026/3d_reconstruction/progressive_pose-guided_4d_animal_reconstruction_from_monocular_video/](https://papernotes.org/ECCV2026/3d_reconstruction/progressive_pose-guided_4d_animal_reconstruction_from_monocular_video/)  
 
 ## 一句话总结
 

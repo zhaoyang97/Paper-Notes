@@ -13,13 +13,17 @@ tags:
   - "特权信息"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/world_models_meet_language_models_on_the_complementarity_of_concrete_and_ab_1644/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/world_models_meet_language_models_on_the_complementarity_of_concrete_and_ab_1644/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # World Models Meet Language Models: On the Complementarity of Concrete and Abstract Reasoning
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1644/)  
 **代码**: [https://github.com/yczhou001/PF-OPSD](https://github.com/yczhou001/PF-OPSD)  
 **领域**: Reasoning  
-**关键词**: 世界模型, 多模态大语言模型, 受控具象推理, 在线自蒸馏, 特权信息
+**关键词**: 世界模型, 多模态大语言模型, 受控具象推理, 在线自蒸馏, 特权信息  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/world_models_meet_language_models_on_the_complementarity_of_concrete_and_ab_1644/](https://papernotes.org/EMNLP2026/llm_reasoning/world_models_meet_language_models_on_the_complementarity_of_concrete_and_ab_1644/)  
 
 ## 一句话总结
 针对直接接入视频世界模型易引发“仿真惯性”与“强制仿真悖论”的缺陷，本文提出受控具象推理范式与 PF-OPSD 框架，在训练期利用真实未来特权信息引导 MLLM 自主仲裁仿真触发、视频验证与证据整合，在两项高难度空间与物理基准上取得显著性能提升。

@@ -13,13 +13,17 @@ tags:
   - "零样本泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_restoration/degradation-aware_metric_prompting_for_hyperspectral_image_restoration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_restoration/degradation-aware_metric_prompting_for_hyperspectral_image_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Degradation-Aware Metric Prompting for Hyperspectral Image Restoration
 
 **会议**: ICML 2026  
 **arXiv**: [2512.20251](https://arxiv.org/abs/2512.20251)  
 **代码**: https://github.com/MiliLab/DAMP (有)  
 **领域**: 图像恢复 / 高光谱图像 / 统一恢复  
-**关键词**: 高光谱图像恢复, 退化感知提示, 可解释度量, Mixture-of-Experts, 零样本泛化
+**关键词**: 高光谱图像恢复, 退化感知提示, 可解释度量, Mixture-of-Experts, 零样本泛化  
+**网页版**: [https://papernotes.org/ICML2026/image_restoration/degradation-aware_metric_prompting_for_hyperspectral_image_restoration/](https://papernotes.org/ICML2026/image_restoration/degradation-aware_metric_prompting_for_hyperspectral_image_restoration/)  
 
 ## 一句话总结
 DAMP 用 6 个可解释的空间-光谱物理度量（高频能量比/纹理一致性/光谱曲率等）作为"退化提示" (DP) 代替黑盒嵌入与显式退化标签，再用 DP 作为门控驱动 Spatial-Spectral Adaptive MoE 选择不同的"空间专家/光谱专家"，在 5 种 HSI 恢复任务和 2 种未见退化（运动模糊、Poisson 噪声）上同时取得 SOTA。

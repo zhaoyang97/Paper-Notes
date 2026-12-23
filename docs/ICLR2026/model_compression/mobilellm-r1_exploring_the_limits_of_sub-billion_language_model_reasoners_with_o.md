@@ -13,13 +13,17 @@ tags:
   - "端侧部署"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/mobilellm-r1_exploring_the_limits_of_sub-billion_language_model_reasoners_with_o/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/mobilellm-r1_exploring_the_limits_of_sub-billion_language_model_reasoners_with_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MobileLLM-R1: Exploring the Limits of Sub-Billion Language Model Reasoners with Open Training Recipes
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.24945](https://arxiv.org/abs/2509.24945)  
 **代码**: [GitHub](https://github.com/facebookresearch/MobileLLM-R1)  
 **领域**: 模型压缩  
-**关键词**: 小模型推理, 数据筛选, 影响力分数, 数据混合, 端侧部署
+**关键词**: 小模型推理, 数据筛选, 影响力分数, 数据混合, 端侧部署  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/mobilellm-r1_exploring_the_limits_of_sub-billion_language_model_reasoners_with_o/](https://papernotes.org/ICLR2026/model_compression/mobilellm-r1_exploring_the_limits_of_sub-billion_language_model_reasoners_with_o/)  
 
 ## 一句话总结
 通过精心的数据筛选和自适应混合策略，仅用4.2T token（Qwen3的11.7%）预训练出亿级参数的推理模型 MobileLLM-R1-950M，在AIME等推理基准上匹配或超越 Qwen3-0.6B，同时完全开源数据源和训练配方。

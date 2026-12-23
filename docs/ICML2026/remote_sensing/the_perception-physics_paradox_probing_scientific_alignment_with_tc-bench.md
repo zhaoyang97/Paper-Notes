@@ -13,13 +13,17 @@ tags:
   - "探针评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/remote_sensing/the_perception-physics_paradox_probing_scientific_alignment_with_tc-bench/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/remote_sensing/the_perception-physics_paradox_probing_scientific_alignment_with_tc-bench/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Perception-Physics Paradox: Probing Scientific Alignment with TC-Bench
 
 **会议**: ICML 2026  
 **arXiv**: [2605.24782](https://arxiv.org/abs/2605.24782)  
 **代码**: https://github.com/CausalLearningAI/tc-bench  
 **领域**: 遥感 / 视觉基础模型评测 / 表示学习诊断  
-**关键词**: 科学对齐, 结构同构, 视觉基础模型, 热带气旋, 探针评估
+**关键词**: 科学对齐, 结构同构, 视觉基础模型, 热带气旋, 探针评估  
+**网页版**: [https://papernotes.org/ICML2026/remote_sensing/the_perception-physics_paradox_probing_scientific_alignment_with_tc-bench/](https://papernotes.org/ICML2026/remote_sensing/the_perception-physics_paradox_probing_scientific_alignment_with_tc-bench/)  
 
 ## 一句话总结
 作者指出视觉基础模型 (VFM) 在卫星图像上"看起来"很会预测，但在物理极端区段会沿物理坐标轴塌缩，于是用"结构同构"形式化"科学对齐"概念，并发布全球热带气旋基准 TC-Bench 与一套静态/动态/约束三层线性探针，系统揭露 DINO、CLIP、SigLIP、MAE 等冻结骨干在 $P_c<980$ hPa 强气旋段的表征崩溃。

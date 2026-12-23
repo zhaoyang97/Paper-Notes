@@ -13,13 +13,17 @@ tags:
   - "免训练加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/flashvid_efficient_video_large_language_models_via_training-free_tree-based_spat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/flashvid_efficient_video_large_language_models_via_training-free_tree-based_spat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlashVID: Efficient Video Large Language Models via Training-free Tree-Based Spatiotemporal Token Merging
 
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2602.08024](https://arxiv.org/abs/2602.08024)  
 **代码**: [https://github.com/Fanziyang-v/FlashVID](https://github.com/Fanziyang-v/FlashVID)  
 **领域**: 视频理解 / LLM效率 / 多模态VLM  
-**关键词**: 视觉token压缩, 时空冗余, token合并, 视频大语言模型, 免训练加速
+**关键词**: 视觉token压缩, 时空冗余, token合并, 视频大语言模型, 免训练加速  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/flashvid_efficient_video_large_language_models_via_training-free_tree-based_spat/](https://papernotes.org/ICLR2026/video_understanding/flashvid_efficient_video_large_language_models_via_training-free_tree-based_spat/)  
 
 ## 一句话总结
 提出 FlashVID，一个免训练的视频大语言模型推理加速框架，通过树状时空 token 合并（TSTM）联合建模空间和时间冗余，仅保留 10% 的视觉 token 就能保持 LLaVA-OneVision 99.1% 的性能，并能将 Qwen2.5-VL 的输入帧数提升 10 倍。

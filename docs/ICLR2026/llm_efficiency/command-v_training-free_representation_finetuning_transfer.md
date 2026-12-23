@@ -13,13 +13,17 @@ tags:
   - "模型编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/command-v_training-free_representation_finetuning_transfer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/command-v_training-free_representation_finetuning_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Command-V: Training-Free Representation Finetuning Transfer
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=oRYzpI3cmJ](https://openreview.net/forum?id=oRYzpI3cmJ)  
 **代码**: https://github.com/ippolito-cmu/Command-V/  
 **领域**: LLM效率 / 参数高效微调 / 行为迁移  
-**关键词**: 免训练迁移, ReFT, 表示微调, 激活画像, 模型编辑
+**关键词**: 免训练迁移, ReFT, 表示微调, 激活画像, 模型编辑  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/command-v_training-free_representation_finetuning_transfer/](https://papernotes.org/ICLR2026/llm_efficiency/command-v_training-free_representation_finetuning_transfer/)  
 
 ## 一句话总结
 Command-V（⌘V）把一个模型上训好的残差表示适配器（ReFT adapter），不经任何反向传播、也不需要原始训练数据，通过一对线性"转换器"直接搬到另一个架构不同的模型上，让接收方"免费"获得捐赠方的新行为（如拒答增强、越狱、自动思维链），效果接近直接微调而算力省几个数量级。

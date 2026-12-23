@@ -12,13 +12,17 @@ tags:
   - "cost matrix"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/provably_cost-sensitive_adversarial_defense_via_randomized_smoothing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/provably_cost-sensitive_adversarial_defense_via_randomized_smoothing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Provably Cost-Sensitive Adversarial Defense via Randomized Smoothing
 
 **会议**: ICML2025  
 **arXiv**: [2310.08732](https://arxiv.org/abs/2310.08732)  
 **代码**: [AppleXY/Cost-Sensitive-RS](https://github.com/AppleXY/Cost-Sensitive-RS)  
 **领域**: LLM评测  
-**关键词**: randomized smoothing, cost-sensitive robustness, certified defense, adversarial examples, cost matrix
+**关键词**: randomized smoothing, cost-sensitive robustness, certified defense, adversarial examples, cost matrix  
+**网页版**: [https://papernotes.org/ICML2025/others/provably_cost-sensitive_adversarial_defense_via_randomized_smoothing/](https://papernotes.org/ICML2025/others/provably_cost-sensitive_adversarial_defense_via_randomized_smoothing/)  
 
 ## 一句话总结
 基于 randomized smoothing 框架提出"代价敏感认证半径"（cost-sensitive certified radius），首次实现可扩展到大模型与高维数据的代价敏感对抗鲁棒性认证与训练，在保持整体准确率的同时显著提升对高代价误分类的鲁棒性。

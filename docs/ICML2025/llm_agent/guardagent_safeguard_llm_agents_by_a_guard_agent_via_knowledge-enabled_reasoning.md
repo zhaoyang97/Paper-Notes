@@ -13,13 +13,17 @@ tags:
   - "安全策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_agent/guardagent_safeguard_llm_agents_by_a_guard_agent_via_knowledge-enabled_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_agent/guardagent_safeguard_llm_agents_by_a_guard_agent_via_knowledge-enabled_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GuardAgent: Safeguard LLM Agents via Knowledge-Enabled Reasoning
 
 **会议**: ICML2025  
 **arXiv**: [2406.09187](https://arxiv.org/abs/2406.09187)  
 **代码**: [GuardAgent 项目页](https://guardagent.github.io/)  
 **领域**: LLM Agent  
-**关键词**: Agent 安全, 护栏代理, 代码生成执行, 访问控制, 安全策略
+**关键词**: Agent 安全, 护栏代理, 代码生成执行, 访问控制, 安全策略  
+**网页版**: [https://papernotes.org/ICML2025/llm_agent/guardagent_safeguard_llm_agents_by_a_guard_agent_via_knowledge-enabled_reasoning/](https://papernotes.org/ICML2025/llm_agent/guardagent_safeguard_llm_agents_by_a_guard_agent_via_knowledge-enabled_reasoning/)  
 
 ## 一句话总结
 GuardAgent 是首个"用 Agent 守护 Agent"的框架，通过将安全规则动态转化为可执行的护栏代码来检查目标 Agent 的动作是否违规，在医疗访问控制和 Web 安全控制两个新基准上分别达到 98%+ 和 83%+ 的护栏准确率。

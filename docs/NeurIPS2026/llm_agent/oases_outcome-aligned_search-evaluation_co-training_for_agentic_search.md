@@ -13,12 +13,16 @@ tags:
   - "多跳问答"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/oases_outcome-aligned_search-evaluation_co-training_for_agentic_search/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/oases_outcome-aligned_search-evaluation_co-training_for_agentic_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OASES: Outcome-Aligned Search-Evaluation Co-Training for Agentic Search
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.03675](https://arxiv.org/abs/2604.03675)  
 **领域**: LLM 智能体  
-**关键词**: 智能体搜索、可验证强化学习、过程奖励、协同训练、多跳问答
+**关键词**: 智能体搜索、可验证强化学习、过程奖励、协同训练、多跳问答  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/oases_outcome-aligned_search-evaluation_co-training_for_agentic_search/](https://papernotes.org/NeurIPS2026/llm_agent/oases_outcome-aligned_search-evaluation_co-training_for_agentic_search/)  
 
 ## 一句话总结
 针对智能体搜索中终端奖励稀疏与传统过程奖励易脱靶的问题，OASES 提出以状态条件下的答案验证增量作为结果对齐的过程奖励，并采用单模型参数共享联合协同训练搜索策略与状态评估器，在多跳问答任务上实现显著优于强 RL 基线的性能提升。

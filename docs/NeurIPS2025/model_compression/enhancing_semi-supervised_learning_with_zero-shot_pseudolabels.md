@@ -13,13 +13,17 @@ tags:
   - "小模型训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/enhancing_semi-supervised_learning_with_zero-shot_pseudolabels/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/enhancing_semi-supervised_learning_with_zero-shot_pseudolabels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Semi-supervised Learning with Zero-shot Pseudolabels
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.12584](https://arxiv.org/abs/2502.12584)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: 半监督学习, 知识蒸馏, 零样本伪标签, 基础模型, 小模型训练
+**关键词**: 半监督学习, 知识蒸馏, 零样本伪标签, 基础模型, 小模型训练  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/enhancing_semi-supervised_learning_with_zero-shot_pseudolabels/](https://papernotes.org/NeurIPS2025/model_compression/enhancing_semi-supervised_learning_with_zero-shot_pseudolabels/)  
 
 ## 一句话总结
 ZeroMatch 提出两阶段框架将基础模型的零样本伪标签与半监督学习相结合：先用知识蒸馏初始化学生模型，再以辅助 KD loss 防止灾难性遗忘的方式执行 SSL 训练，在 6 个视觉/NLP 基准上一致超越标准 SSL 和零样本增强方法。

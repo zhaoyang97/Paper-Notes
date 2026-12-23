@@ -14,6 +14,9 @@ tags:
   - "多语言 LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/hallucination/leveraging_pretrained_knowledge_at_inference_time_lora-gated_contrastive_decodin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/leveraging_pretrained_knowledge_at_inference_time_lora-gated_contrastive_decodin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Leveraging Pretrained Knowledge at Inference Time: LoRA-Gated Contrastive Decoding for Multilingual Factual Language Generation in Adapted LLMs
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 幻觉抑制 / 多语言事实性 / 推理时解码  
 **关键词**: 灾难性遗忘, 对比解码, LoRA, FFN 知识记忆, 训练免费, 多语言 LLM  
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/leveraging_pretrained_knowledge_at_inference_time_lora-gated_contrastive_decodin/](https://papernotes.org/ICLR2026/hallucination/leveraging_pretrained_knowledge_at_inference_time_lora-gated_contrastive_decodin/)  
 
 ## 一句话总结
 LGCD 用 SVD 把"原始预训练模型 vs 语言适配模型"的 FFN 权重差分解成一组 LoRA 矩阵，在解码时按 token 置信度动态判断是否触发对比解码，把适配过程中被灾难性遗忘掉的事实知识"重新注入"回来——全程无需训练、无需原始预训练数据。

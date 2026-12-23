@@ -13,13 +13,17 @@ tags:
   - "层选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/replaceme_network_simplification_via_depth_pruning_and_transformer_block_lineari/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/replaceme_network_simplification_via_depth_pruning_and_transformer_block_lineari/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReplaceMe: Network Simplification via Depth Pruning and Transformer Block Linearization
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.02819](https://arxiv.org/abs/2505.02819)  
 **代码**: [https://github.com/mts-ai/ReplaceMe](https://github.com/mts-ai/ReplaceMe)  
 **领域**: 模型压缩  
-**关键词**: 深度剪枝, Transformer线性化, 无训练压缩, LLM加速, 层选择
+**关键词**: 深度剪枝, Transformer线性化, 无训练压缩, LLM加速, 层选择  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/replaceme_network_simplification_via_depth_pruning_and_transformer_block_lineari/](https://papernotes.org/NeurIPS2025/model_compression/replaceme_network_simplification_via_depth_pruning_and_transformer_block_lineari/)  
 
 ## 一句话总结
 提出 ReplaceMe，一种无训练的深度剪枝方法：用少量校准数据估计线性变换来近似被剪枝的 Transformer 块组，该变换可融合到相邻层权重中不增加参数，在 LLaMA-2-7B 上实现 25% 剪枝率并保留约 90% 性能。

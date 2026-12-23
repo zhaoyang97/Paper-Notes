@@ -13,6 +13,9 @@ tags:
   - "数据高效"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/can_you_learn_to_see_without_images_procedural_warm-up_for_vision_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/can_you_learn_to_see_without_images_procedural_warm-up_for_vision_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can You Learn to See Without Images? Procedural Warm-Up for Vision Transformers
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://zlshinnick.github.io/procedural-pretraining-page/  
 **领域**: 自监督 / 表示学习  
 **关键词**: 程序化预训练, 形式文法, ViT 初始化, 归纳偏置, 数据高效  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/can_you_learn_to_see_without_images_procedural_warm-up_for_vision_transformers/](https://papernotes.org/CVPR2026/self_supervised/can_you_learn_to_see_without_images_procedural_warm-up_for_vision_transformers/)  
 
 ## 一句话总结
 在 ViT 正式看图像之前，先用形式文法生成的「平衡括号」之类**纯符号、无任何视觉内容**的序列做一段轻量 masked-token 预训练（warm-up），逼模型内化栈式层级、长程依赖这类通用计算机制；之后再接标准图像训练，仅花 1% 训练预算就能在 ImageNet-1K 上把 top-1 提升 +1.72%，相当于替代了 28% 的图像数据。

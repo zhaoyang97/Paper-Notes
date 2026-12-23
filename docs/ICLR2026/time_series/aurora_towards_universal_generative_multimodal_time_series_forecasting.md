@@ -13,13 +13,17 @@ tags:
   - "跨域泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/aurora_towards_universal_generative_multimodal_time_series_forecasting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/aurora_towards_universal_generative_multimodal_time_series_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aurora: Towards Universal Generative Multimodal Time Series Forecasting
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=VVJ6Ck9JBl](https://openreview.net/forum?id=VVJ6Ck9JBl)  
 **代码**: https://github.com/decisionintelligence/Aurora ；权重 https://huggingface.co/DecisionIntelligence/Aurora  
 **领域**: 时间序列预测 / 多模态基础模型  
-**关键词**: 时间序列预测, 多模态基础模型, 流匹配, 零样本预测, 跨域泛化
+**关键词**: 时间序列预测, 多模态基础模型, 流匹配, 零样本预测, 跨域泛化  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/aurora_towards_universal_generative_multimodal_time_series_forecasting/](https://papernotes.org/ICLR2026/time_series/aurora_towards_universal_generative_multimodal_time_series_forecasting/)  
 
 ## 一句话总结
 Aurora 是第一个**多模态时间序列基础模型**：在「时间序列 + 文本描述 + 内生图像」三模态的跨域语料上预训练，用模态引导注意力把文本/图像里的领域知识注入时序建模，再用「原型引导的流匹配」做生成式概率预测，从而在零样本/少样本的跨域场景下同时拿下确定性和概率性预测 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "大型视觉语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/causal_inference/learning_chain_of_counterfactual_thought_for_bias-robust_vision-language_reasoni/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/causal_inference/learning_chain_of_counterfactual_thought_for_bias-robust_vision-language_reasoni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Chain of Counterfactual Thought for Bias-Robust Vision-Language Reasoning
 
 **会议**: ECCV 2024  
 **论文**: [ECVA](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/1309_ECCV_2024_paper.php)
 **代码**: [GitHub](https://github.com/SuperJohnZhang/CoBRa)  
 **领域**: 多模态VLM / 因果推理  
-**关键词**: 反事实推理, 知识偏差, 视觉语言推理, VQA, 大型视觉语言模型
+**关键词**: 反事实推理, 知识偏差, 视觉语言推理, VQA, 大型视觉语言模型  
+**网页版**: [https://papernotes.org/ECCV2024/causal_inference/learning_chain_of_counterfactual_thought_for_bias-robust_vision-language_reasoni/](https://papernotes.org/ECCV2024/causal_inference/learning_chain_of_counterfactual_thought_for_bias-robust_vision-language_reasoni/)  
 
 ## 一句话总结
 

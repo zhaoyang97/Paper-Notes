@@ -13,13 +13,17 @@ tags:
   - "gMLP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/fusionregister_every_infrared_and_visible_image_fusion_deserves_registration/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/fusionregister_every_infrared_and_visible_image_fusion_deserves_registration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FusionRegister: Every Infrared and Visible Image Fusion Deserves Registration
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bian_FusionRegister_Every_Infrared_and_Visible_Image_Fusion_Deserves_Registration_CVPR_2026_paper.html)  
 **代码**: https://github.com/bociic/FusionRegister  
 **领域**: 图像恢复 / 低层视觉（红外可见光图像融合 + 配准）  
-**关键词**: 红外可见光融合, 跨模态配准, 视觉先验, 后配准, gMLP
+**关键词**: 红外可见光融合, 跨模态配准, 视觉先验, 后配准, gMLP  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/fusionregister_every_infrared_and_visible_image_fusion_deserves_registration/](https://papernotes.org/CVPR2026/image_restoration/fusionregister_every_infrared_and_visible_image_fusion_deserves_registration/)  
 
 ## 一句话总结
 针对红外-可见光图像融合（IVIF）里"先配准再融合"的高成本、依赖人造形变、难以适配真实场景的痛点，FusionRegister 反过来"先融合、再只对错配区域做后配准"——它挂在任意冻结的融合骨干之后，用融合结果当视觉先验定位错配区域、做双向 warping 纠偏、再用 gMLP 模块找回纹理，以仅 2.94M 参数、19ms 推理把五种主流融合方法的配准精度（SAM IoU）平均提升约 5%，同时完全保留原融合质量。

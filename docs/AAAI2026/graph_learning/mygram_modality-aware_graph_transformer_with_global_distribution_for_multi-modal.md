@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/graph_learning/mygram_modality-aware_graph_transformer_with_global_distribution_for_multi-modal/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/mygram_modality-aware_graph_transformer_with_global_distribution_for_multi-modal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MyGram: Modality-aware Graph Transformer with Global Distribution for Multi-modal Entity Alignment
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.11885](https://arxiv.org/abs/2601.11885)  
 **代码**: [https://github.com/HubuKG/MyGram](https://github.com/HubuKG/MyGram)  
 **领域**: 图学习 / 知识图谱  
-**关键词**: 多模态实体对齐, 知识图谱, Gram矩阵, 图扩散学习, Transformer
+**关键词**: 多模态实体对齐, 知识图谱, Gram矩阵, 图扩散学习, Transformer  
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/mygram_modality-aware_graph_transformer_with_global_distribution_for_multi-modal/](https://papernotes.org/AAAI2026/graph_learning/mygram_modality-aware_graph_transformer_with_global_distribution_for_multi-modal/)  
 
 ## 一句话总结
 

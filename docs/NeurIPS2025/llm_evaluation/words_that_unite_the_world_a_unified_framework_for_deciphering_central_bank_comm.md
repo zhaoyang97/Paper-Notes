@@ -13,13 +13,17 @@ tags:
   - "数据集基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_evaluation/words_that_unite_the_world_a_unified_framework_for_deciphering_central_bank_comm/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/words_that_unite_the_world_a_unified_framework_for_deciphering_central_bank_comm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Words That Unite The World: A Unified Framework for Deciphering Central Bank Communications Globally
 
 **会议**: NeurIPS 2025 (Main Conference)  
 **arXiv**: [2505.17048](https://arxiv.org/abs/2505.17048)  
 **代码**: HuggingFace + GitHub (有，CC-BY-NC-SA 4.0)  
 **领域**: LLM评测  
-**关键词**: 央行通讯, 货币政策, 立场检测, 大语言模型, 数据集基准
+**关键词**: 央行通讯, 货币政策, 立场检测, 大语言模型, 数据集基准  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/words_that_unite_the_world_a_unified_framework_for_deciphering_central_bank_comm/](https://papernotes.org/NeurIPS2025/llm_evaluation/words_that_unite_the_world_a_unified_framework_for_deciphering_central_bank_comm/)  
 
 ## 一句话总结
 

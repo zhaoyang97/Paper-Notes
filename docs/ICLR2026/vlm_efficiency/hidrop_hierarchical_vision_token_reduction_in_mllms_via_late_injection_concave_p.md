@@ -13,13 +13,17 @@ tags:
   - "扩散注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_efficiency/hidrop_hierarchical_vision_token_reduction_in_mllms_via_late_injection_concave_p/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_efficiency/hidrop_hierarchical_vision_token_reduction_in_mllms_via_late_injection_concave_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiDrop: Hierarchical Vision Token Reduction in MLLMs via Late Injection, Concave Pyramid Pruning, and Early Exit
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.23699](https://arxiv.org/abs/2602.23699)  
 **代码**: [https://github.com/EIT-NLP/HiDrop](https://github.com/EIT-NLP/HiDrop)  
 **领域**: 多模态VLM  
-**关键词**: 视觉token压缩, MLLM加速, 渐进式剪枝, Late Injection, 扩散注意力
+**关键词**: 视觉token压缩, MLLM加速, 渐进式剪枝, Late Injection, 扩散注意力  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_efficiency/hidrop_hierarchical_vision_token_reduction_in_mllms_via_late_injection_concave_p/](https://papernotes.org/ICLR2026/vlm_efficiency/hidrop_hierarchical_vision_token_reduction_in_mllms_via_late_injection_concave_p/)  
 
 ## 一句话总结
 

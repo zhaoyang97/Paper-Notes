@@ -13,13 +13,17 @@ tags:
   - "深度运动"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_understanding/emotive_event-guided_trajectory_modeling_for_3d_motion_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/emotive_event-guided_trajectory_modeling_for_3d_motion_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EMoTive: Event-Guided Trajectory Modeling for 3D Motion Estimation
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.11371](https://arxiv.org/abs/2503.11371)  
 **代码**: 无  
 **领域**: 视频理解  
-**关键词**: 事件相机, 3D运动估计, 非均匀参数曲线, 光流, 深度运动
+**关键词**: 事件相机, 3D运动估计, 非均匀参数曲线, 光流, 深度运动  
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/emotive_event-guided_trajectory_modeling_for_3d_motion_estimation/](https://papernotes.org/ICCV2025/video_understanding/emotive_event-guided_trajectory_modeling_for_3d_motion_estimation/)  
 
 ## 一句话总结
 本文提出 EMoTive，一个基于事件相机的 3D 运动估计框架，通过 Event Kymograph 编码精细时序演化信息，并使用事件密度引导的非均匀 NURBS 参数曲线建模时空轨迹，从轨迹中导出光流和深度运动场，在自建 CarlaEvent3D 数据集和真实世界基准上取得 SOTA 性能。

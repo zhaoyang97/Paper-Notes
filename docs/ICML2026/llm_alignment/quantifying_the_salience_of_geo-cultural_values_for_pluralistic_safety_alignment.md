@@ -13,13 +13,17 @@ tags:
   - "多层级建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_alignment/quantifying_the_salience_of_geo-cultural_values_for_pluralistic_safety_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/quantifying_the_salience_of_geo-cultural_values_for_pluralistic_safety_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantifying the Salience of Geo-Cultural Values for Pluralistic Safety Alignment
 
 **会议**: ICML 2026  
 **arXiv**: [2606.00369](https://arxiv.org/abs/2606.00369)  
 **代码**: https://github.com/asaakyan/culture-safety  
 **领域**: 对齐 / AI 安全 / Pluralistic Alignment  
-**关键词**: 多元对齐, 文化价值观, 安全标注, 标注者分歧, 多层级建模
+**关键词**: 多元对齐, 文化价值观, 安全标注, 标注者分歧, 多层级建模  
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/quantifying_the_salience_of_geo-cultural_values_for_pluralistic_safety_alignment/](https://papernotes.org/ICML2026/llm_alignment/quantifying_the_salience_of_geo-cultural_values_for_pluralistic_safety_alignment/)  
 
 ## 一句话总结
 作者用 Inglehart-Welzel 文化地图把标注者按"文化区/象限"重新分层，在 8 个安全数据集上用多层级回归（multilevel modeling）证明文化区在控制完人口学（年龄/性别/族裔）之后仍显著解释安全评分的方差（6/8 数据集 $p<0.05$），并提出 Bayesian 的"cultural sensitivity score"量化得出：当前数据集中约 10% 的样本若忽略某一文化象限就会被错标为 safe；进一步实验表明 LLM 当 rater 替身不靠谱，但当"文化敏感样本"的 triage 工具是可行的。

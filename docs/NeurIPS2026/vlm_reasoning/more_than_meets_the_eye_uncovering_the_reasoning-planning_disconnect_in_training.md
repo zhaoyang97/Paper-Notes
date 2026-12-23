@@ -13,12 +13,16 @@ tags:
   - "因果探针"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/vlm_reasoning/more_than_meets_the_eye_uncovering_the_reasoning-planning_disconnect_in_training/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/more_than_meets_the_eye_uncovering_the_reasoning-planning_disconnect_in_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # More Than Meets the Eye? Uncovering the Reasoning-Planning Disconnect in Training Vision-Language Driving Models
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.04532](https://arxiv.org/abs/2510.04532)  
 **领域**: 多模态推理  
-**关键词**: 自动驾驶, 视觉语言模型, 规划与推理断层, 快捷路径学习, 因果探针
+**关键词**: 自动驾驶, 视觉语言模型, 规划与推理断层, 快捷路径学习, 因果探针  
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/more_than_meets_the_eye_uncovering_the_reasoning-planning_disconnect_in_training/](https://papernotes.org/NeurIPS2026/vlm_reasoning/more_than_meets_the_eye_uncovering_the_reasoning-planning_disconnect_in_training/)  
 
 ## 一句话总结
 揭示了当前视觉语言模型（VLM）自动驾驶智能体在训练中普遍存在的“推理-规划解耦”现象，证实轨迹规划严重依赖文本先验的快捷路径而非因果链条中的思维链（CoT）推理，并提出了免训练因果探针进行量化诊断。

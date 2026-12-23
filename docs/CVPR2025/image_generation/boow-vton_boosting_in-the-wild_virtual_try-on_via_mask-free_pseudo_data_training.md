@@ -13,13 +13,17 @@ tags:
   - "野外场景"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/boow-vton_boosting_in-the-wild_virtual_try-on_via_mask-free_pseudo_data_training/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/boow-vton_boosting_in-the-wild_virtual_try-on_via_mask-free_pseudo_data_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BooW-VTON: Boosting In-the-Wild Virtual Try-On via Mask-Free Pseudo Data Training
 
 **会议**: CVPR 2025  
 **arXiv**: [2408.06047](https://arxiv.org/abs/2408.06047)  
 **代码**: 无（未提及）  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 虚拟试穿, 无掩码推理, 伪数据训练, 注意力正则化, 野外场景
+**关键词**: 虚拟试穿, 无掩码推理, 伪数据训练, 注意力正则化, 野外场景  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/boow-vton_boosting_in-the-wild_virtual_try-on_via_mask-free_pseudo_data_training/](https://papernotes.org/CVPR2025/image_generation/boow-vton_boosting_in-the-wild_virtual_try-on_via_mask-free_pseudo_data_training/)  
 
 ## 一句话总结
 提出 BooW-VTON，通过高质量伪数据构建 + 野外数据增广 + 试穿定位损失，训练出无需人体解析掩码的虚拟试穿扩散模型，在 VITON-HD/StreetVTON/WildVTON 多个基准上全面超越现有方法。

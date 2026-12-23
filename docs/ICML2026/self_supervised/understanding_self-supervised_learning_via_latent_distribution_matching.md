@@ -12,13 +12,17 @@ tags:
   - "Kalman 预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/self_supervised/understanding_self-supervised_learning_via_latent_distribution_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/understanding_self-supervised_learning_via_latent_distribution_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Self-Supervised Learning via Latent Distribution Matching
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.03517](https://arxiv.org/abs/2605.03517)  
 **代码**: 无  
 **领域**: 自监督表示学习 / ICA 与可识别性 / 表示学习理论  
-**关键词**: 自监督学习、潜在分布匹配、非线性 ICA、可识别性、Kalman 预测
+**关键词**: 自监督学习、潜在分布匹配、非线性 ICA、可识别性、Kalman 预测  
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/understanding_self-supervised_learning_via_latent_distribution_matching/](https://papernotes.org/ICML2026/self_supervised/understanding_self-supervised_learning_via_latent_distribution_matching/)  
 
 ## 一句话总结
 作者把对比 / 非对比 / 预测式 SSL 统一为"潜在分布匹配 (LDM)"：最大化样本在假设潜在模型下的对数概率 (alignment) + 最大化潜在熵 (uniformity)，并基于此推出带 Kalman 预测器的非线性可识别预测式 SSL。

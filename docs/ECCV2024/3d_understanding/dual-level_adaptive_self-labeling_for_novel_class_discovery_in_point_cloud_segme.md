@@ -13,13 +13,17 @@ tags:
   - "不平衡学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_understanding/dual-level_adaptive_self-labeling_for_novel_class_discovery_in_point_cloud_segme/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_understanding/dual-level_adaptive_self-labeling_for_novel_class_discovery_in_point_cloud_segme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-level Adaptive Self-Labeling for Novel Class Discovery in Point Cloud Segmentation
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.12489](https://arxiv.org/abs/2407.12489)  
 **代码**: [https://github.com/RikkiXu/NCD_PC](https://github.com/RikkiXu/NCD_PC)  
 **领域**: 3D表示与场景理解  
-**关键词**: 新类发现, 点云分割, 自标注学习, 最优传输, 不平衡学习
+**关键词**: 新类发现, 点云分割, 自标注学习, 最优传输, 不平衡学习  
+**网页版**: [https://papernotes.org/ECCV2024/3d_understanding/dual-level_adaptive_self-labeling_for_novel_class_discovery_in_point_cloud_segme/](https://papernotes.org/ECCV2024/3d_understanding/dual-level_adaptive_self-labeling_for_novel_class_discovery_in_point_cloud_segme/)  
 
 ## 一句话总结
 

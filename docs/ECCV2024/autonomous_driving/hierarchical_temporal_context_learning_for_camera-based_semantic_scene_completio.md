@@ -13,13 +13,17 @@ tags:
   - "占据预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/autonomous_driving/hierarchical_temporal_context_learning_for_camera-based_semantic_scene_completio/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/hierarchical_temporal_context_learning_for_camera-based_semantic_scene_completio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Temporal Context Learning for Camera-based Semantic Scene Completion
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.02077](https://arxiv.org/abs/2407.02077)  
 **代码**: [https://github.com/Arlo0o/HTCL](https://github.com/Arlo0o/HTCL)  
 **领域**: 自动驾驶  
-**关键词**: 语义场景补全, 时序上下文学习, 跨帧亲和度, 可变形卷积, 占据预测
+**关键词**: 语义场景补全, 时序上下文学习, 跨帧亲和度, 可变形卷积, 占据预测  
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/hierarchical_temporal_context_learning_for_camera-based_semantic_scene_completio/](https://papernotes.org/ECCV2024/autonomous_driving/hierarchical_temporal_context_learning_for_camera-based_semantic_scene_completio/)  
 
 ## 一句话总结
 针对相机语义场景补全（SSC）中时序信息利用粗糙的问题，提出层级式时序上下文学习（HTCL）范式：先通过跨帧模式亲和度（CPA）度量当前帧与历史帧的细粒度对应关系，再通过基于亲和度的动态精炼（ADR）自适应采样补偿不完整观测，在SemanticKITTI上排名第1，甚至在OpenOccupancy上mIoU超过LiDAR方法。

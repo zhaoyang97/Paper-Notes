@@ -13,13 +13,17 @@ tags:
   - "多模态融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/medical_imaging/din_diffusion_model_for_robust_medical_vqa_with_semantic_noisy_labels/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/din_diffusion_model_for_robust_medical_vqa_with_semantic_noisy_labels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiN: Diffusion Model for Robust Medical VQA with Semantic Noisy Labels
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.18536](https://arxiv.org/abs/2503.18536)  
 **代码**: [Erjian96/DiN](https://github.com/Erjian96/DiN)  
 **领域**: 医学影像  
-**关键词**: 医学VQA, 扩散模型, 语义噪声标签, 标签去噪, 多模态融合
+**关键词**: 医学VQA, 扩散模型, 语义噪声标签, 标签去噪, 多模态融合  
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/din_diffusion_model_for_robust_medical_vqa_with_semantic_noisy_labels/](https://papernotes.org/CVPR2025/medical_imaging/din_diffusion_model_for_robust_medical_vqa_with_semantic_noisy_labels/)  
 
 ## 一句话总结
 

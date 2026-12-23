@@ -13,13 +13,17 @@ tags:
   - "负引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/3d_reconstruction/fantasystyle_controllable_stylized_distillation_for_3d_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_reconstruction/fantasystyle_controllable_stylized_distillation_for_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FantasyStyle: Controllable Stylized Distillation for 3D Gaussian Splatting
 
 **会议**: AAAI 2026  
 **arXiv**: [2508.08136](https://arxiv.org/abs/2508.08136)  
 **代码**: [https://github.com/yangyt46/FantasyStyle](https://github.com/yangyt46/FantasyStyle)  
 **领域**: 重建与渲染  
-**关键词**: 3DGS风格迁移, 扩散模型蒸馏, 多视图一致性, 频率分析, 负引导
+**关键词**: 3DGS风格迁移, 扩散模型蒸馏, 多视图一致性, 频率分析, 负引导  
+**网页版**: [https://papernotes.org/AAAI2026/3d_reconstruction/fantasystyle_controllable_stylized_distillation_for_3d_gaussian_splatting/](https://papernotes.org/AAAI2026/3d_reconstruction/fantasystyle_controllable_stylized_distillation_for_3d_gaussian_splatting/)  
 
 ## 一句话总结
 本文提出FantasyStyle，首个完全基于扩散模型蒸馏的3DGS风格迁移框架，通过多视图频率一致性（MVFC）机制抑制低频分量减少视角间冲突，并设计可控风格化蒸馏（CSD）引入负引导消除风格图像的内容泄漏，在风格化质量和内容保持上均超越现有VGG和扩散方法。

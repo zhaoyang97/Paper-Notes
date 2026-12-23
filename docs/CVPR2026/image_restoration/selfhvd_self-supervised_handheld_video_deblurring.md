@@ -13,13 +13,17 @@ tags:
   - "自增强训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/selfhvd_self-supervised_handheld_video_deblurring/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/selfhvd_self-supervised_handheld_video_deblurring/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SelfHVD: Self-Supervised Handheld Video Deblurring
 
 **会议**: CVPR 2026  
 **arXiv**: [2508.08605](https://arxiv.org/abs/2508.08605)  
 **代码**: [https://cshonglei.github.io/SelfHVD](https://cshonglei.github.io/SelfHVD)  
 **领域**: 图像恢复  
-**关键词**: 视频去模糊, 自监督学习, 手持设备, 光学防抖, 自增强训练
+**关键词**: 视频去模糊, 自监督学习, 手持设备, 光学防抖, 自增强训练  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/selfhvd_self-supervised_handheld_video_deblurring/](https://papernotes.org/CVPR2026/image_restoration/selfhvd_self-supervised_handheld_video_deblurring/)  
 
 ## 一句话总结
 SelfHVD 利用手持视频中自然存在的清晰帧作为监督信号，通过自增强视频去模糊（SEVD）构建高质量训练对和自约束空间一致性维护（SCSCM）防止位移偏移，实现了无需配对数据的手持视频去模糊。

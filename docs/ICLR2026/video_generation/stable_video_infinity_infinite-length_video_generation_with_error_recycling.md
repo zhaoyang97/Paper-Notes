@@ -13,13 +13,17 @@ tags:
   - "LoRA 微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/stable_video_infinity_infinite-length_video_generation_with_error_recycling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/stable_video_infinity_infinite-length_video_generation_with_error_recycling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stable Video Infinity：用「误差回收」实现无限长视频生成
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=X96Ei9n34a](https://openreview.net/forum?id=X96Ei9n34a)  
 **项目页**: [https://stable-video-infinity.github.io/homepage/](https://stable-video-infinity.github.io/homepage/)  
 **领域**: 视频生成 / 扩散模型  
-**关键词**: 长视频生成, 误差累积, 流匹配, 自回归生成, LoRA 微调
+**关键词**: 长视频生成, 误差累积, 流匹配, 自回归生成, LoRA 微调  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/stable_video_infinity_infinite-length_video_generation_with_error_recycling/](https://papernotes.org/ICLR2026/video_generation/stable_video_infinity_infinite-length_video_generation_with_error_recycling/)  
 
 ## 一句话总结
 针对长视频自回归生成中「训练假设干净输入、测试却条件于自己生成的含误差帧」这一根本鸿沟，本文提出 Error-Recycling Fine-Tuning：把 DiT 自己犯的误差收集进记忆库、再注回干净输入去模拟退化轨迹，逼模型主动纠错，从而以零额外推理开销把视频从几秒拉到「无限长」，并在一致/创意/条件三类基准上取得 SOTA。

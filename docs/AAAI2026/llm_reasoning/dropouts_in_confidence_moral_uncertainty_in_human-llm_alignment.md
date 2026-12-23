@@ -13,13 +13,17 @@ tags:
   - "Moral Machine"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_reasoning/dropouts_in_confidence_moral_uncertainty_in_human-llm_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/dropouts_in_confidence_moral_uncertainty_in_human-llm_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dropouts in Confidence: Moral Uncertainty in Human-LLM Alignment
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.13290](https://arxiv.org/abs/2511.13290)  
 **代码**: [GitHub](https://github.com/jeakwon/MoralUncertainty)  
 **领域**: LLM推理  
-**关键词**: 道德推理, LLM对齐, 不确定性, Dropout, Moral Machine
+**关键词**: 道德推理, LLM对齐, 不确定性, Dropout, Moral Machine  
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/dropouts_in_confidence_moral_uncertainty_in_human-llm_alignment/](https://papernotes.org/AAAI2026/llm_reasoning/dropouts_in_confidence_moral_uncertainty_in_human-llm_alignment/)  
 
 ## 一句话总结
 系统研究 32 个开源 LLM 在道德困境（电车问题）中的决策不确定性，发现不确定性主要受模型架构而非道德维度驱动；在推理时引入 attention dropout 增加随机性后，模型的互信息显著上升，human-LLM 道德对齐度也随之改善——表明降低 LLM 在道德场景中的过度自信可以改善与人类偏好的一致性。

@@ -13,13 +13,17 @@ tags:
   - "AI安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_safety/language_models_can_subtly_deceive_without_lying_a_case_study_on_strategic_phras/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/language_models_can_subtly_deceive_without_lying_a_case_study_on_strategic_phras/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Models Can Subtly Deceive Without Lying: A Case Study on Strategic Phrasing
 
 **会议**: ACL 2025  
 **arXiv**: [2405.04325](https://arxiv.org/abs/2405.04325)  
 **代码**: [GitHub](https://github.com/AtharvanDogra/deception_legislation)  
 **领域**: LLM安全  
-**关键词**: LLM欺骗, 策略性措辞, 立法修正案, 红队测试, AI安全
+**关键词**: LLM欺骗, 策略性措辞, 立法修正案, 红队测试, AI安全  
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/language_models_can_subtly_deceive_without_lying_a_case_study_on_strategic_phras/](https://papernotes.org/ACL2025/llm_safety/language_models_can_subtly_deceive_without_lying_a_case_study_on_strategic_phras/)  
 
 ## 一句话总结
 

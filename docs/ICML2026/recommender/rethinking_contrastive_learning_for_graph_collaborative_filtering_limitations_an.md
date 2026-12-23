@@ -13,13 +13,17 @@ tags:
   - "类型感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/recommender/rethinking_contrastive_learning_for_graph_collaborative_filtering_limitations_an/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/recommender/rethinking_contrastive_learning_for_graph_collaborative_filtering_limitations_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Contrastive Learning for Graph Collaborative Filtering: Limitations and a Simple Remedy
 
 **会议**: ICML 2026  
 **arXiv**: [2605.24015](https://arxiv.org/abs/2605.24015)  
 **代码**: https://github.com/geon0325/NT-SSM  
 **领域**: 推荐系统 / 图协同过滤  
-**关键词**: 图协同过滤, 对比学习, Sampled Softmax, 多跳邻居, 类型感知
+**关键词**: 图协同过滤, 对比学习, Sampled Softmax, 多跳邻居, 类型感知  
+**网页版**: [https://papernotes.org/ICML2026/recommender/rethinking_contrastive_learning_for_graph_collaborative_filtering_limitations_an/](https://papernotes.org/ICML2026/recommender/rethinking_contrastive_learning_for_graph_collaborative_filtering_limitations_an/)  
 
 ## 一句话总结
 作者把 LightGCN 的前向预测打开成"多跳邻居对的可学习权重之和"，发现 Sampled Softmax 损失只按物品侧邻居的结构相似度来加权、且对 UU/II/UI/IU 四类邻居对一视同仁，于是提出 NT-SSM——把用户侧结构相似度也接入梯度、并按邻居对类型分别校准加权策略，在四个数据集和多种 GCF 主干上稳定优于 SSM。

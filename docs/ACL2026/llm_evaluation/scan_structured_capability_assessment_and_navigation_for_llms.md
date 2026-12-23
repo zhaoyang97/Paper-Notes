@@ -13,13 +13,17 @@ tags:
   - "模型诊断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/scan_structured_capability_assessment_and_navigation_for_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/scan_structured_capability_assessment_and_navigation_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCAN: Structured Capability Assessment and Navigation for LLMs
 
 **会议**: ACL2026  
 **arXiv**: [2505.06698](https://arxiv.org/abs/2505.06698)  
 **代码**: https://github.com/liudan193/SCAN  
 **领域**: LLM评测 / 能力画像  
-**关键词**: 细粒度评测、能力分类树、合成评测数据、LLM-as-a-Judge、模型诊断
+**关键词**: 细粒度评测、能力分类树、合成评测数据、LLM-as-a-Judge、模型诊断  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/scan_structured_capability_assessment_and_navigation_for_llms/](https://papernotes.org/ACL2026/llm_evaluation/scan_structured_capability_assessment_and_navigation_for_llms/)  
 
 ## 一句话总结
 SCAN 将大模型评测从单一排行榜推进到可导航的能力画像：它自动构建层级能力标签、用 RealMix 生成覆盖长尾能力的真实感查询，并用 PC2 judge 提升自动评分可靠性，从而在 21 个主流 LLM 上揭示总分掩盖的细粒度强弱项。

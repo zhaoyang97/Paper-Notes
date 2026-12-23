@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/audio_speech/infinityhuman_towards_long-term_audio-driven_human_animation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/audio_speech/infinityhuman_towards_long-term_audio-driven_human_animation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfinityHuman: Towards Long-Term Audio-Driven Human Animation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_InfinityHuman_Towards_Long-Term_Audio-Driven_Human_Animation_CVPR_2026_paper.html)  
 **代码**: https://infinityhuman.github.io/ (项目页)  
 **领域**: 视频生成（音频驱动人体动画）  
-**关键词**: 音频驱动动画、长视频生成、姿态引导精炼、手部奖励学习、扩散模型
+**关键词**: 音频驱动动画、长视频生成、姿态引导精炼、手部奖励学习、扩散模型  
+**网页版**: [https://papernotes.org/CVPR2026/audio_speech/infinityhuman_towards_long-term_audio-driven_human_animation/](https://papernotes.org/CVPR2026/audio_speech/infinityhuman_towards_long-term_audio-driven_human_animation/)  
 
 ## 一句话总结
 InfinityHuman 提出"先低分辨率出动作、再姿态引导精炼"的 coarse-to-fine 框架，用与外观解耦、抗时间退化的姿态序列 + 首帧视觉锚点来对抗长视频中的身份漂移和色偏，并引入手部专属奖励反馈学习修正手部畸变，在 EMTD/HDTF 上把长时音频驱动全身动画的画质、身份保持、手部准确度和唇音同步全面刷到 SOTA。

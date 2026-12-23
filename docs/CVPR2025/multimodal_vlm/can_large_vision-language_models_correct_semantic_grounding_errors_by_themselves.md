@@ -13,6 +13,9 @@ tags:
   - "iterative refinement"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/can_large_vision-language_models_correct_semantic_grounding_errors_by_themselves/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/can_large_vision-language_models_correct_semantic_grounding_errors_by_themselves/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Large Vision-Language Models Correct Semantic Grounding Errors By Themselves?
 
 **会议**: CVPR 2025  
@@ -20,7 +23,8 @@ tags:
 **作者**: Yuan-Hong Liao, Rafid Mahmood, Sanja Fidler, David Acuna  
 **机构**: University of Toronto, Vector Institute, NVIDIA, University of Ottawa  
 **领域**: 多模态VLM  
-**关键词**: VLM, semantic grounding, self-correction, visual prompting, iterative refinement
+**关键词**: VLM, semantic grounding, self-correction, visual prompting, iterative refinement  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/can_large_vision-language_models_correct_semantic_grounding_errors_by_themselves/](https://papernotes.org/CVPR2025/multimodal_vlm/can_large_vision-language_models_correct_semantic_grounding_errors_by_themselves/)  
 
 ## 一句话总结
 系统研究了VLM在语义定位任务中的自我纠错能力，发现内在自我纠错（无外部反馈）反而损害性能（-7至-17点），但通过同一VLM作为二值验证器提供反馈的迭代纠错最多可提升8.4个百分点，揭示了反馈质量是自我纠错的关键瓶颈。

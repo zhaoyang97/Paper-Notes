@@ -13,13 +13,17 @@ tags:
   - "维度自回归"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/model_compression/bridging_continuous_and_discrete_tokens_for_autoregressive_visual_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/bridging_continuous_and_discrete_tokens_for_autoregressive_visual_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Continuous and Discrete Tokens for Autoregressive Visual Generation
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.16430](https://arxiv.org/abs/2503.16430)  
 **代码**: [https://yuqingwang1029.github.io/TokenBridge](https://yuqingwang1029.github.io/TokenBridge)  
 **领域**: 视觉生成 / 模型压缩  
-**关键词**: 自回归生成, 视觉tokenizer, 后训练量化, 离散-连续桥接, 维度自回归
+**关键词**: 自回归生成, 视觉tokenizer, 后训练量化, 离散-连续桥接, 维度自回归  
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/bridging_continuous_and_discrete_tokens_for_autoregressive_visual_generation/](https://papernotes.org/ICCV2025/model_compression/bridging_continuous_and_discrete_tokens_for_autoregressive_visual_generation/)  
 
 ## 一句话总结
 

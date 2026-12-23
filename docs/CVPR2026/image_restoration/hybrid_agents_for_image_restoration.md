@@ -12,13 +12,17 @@ tags:
   - "LoRA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/hybrid_agents_for_image_restoration/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/hybrid_agents_for_image_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hybrid Agents for Image Restoration
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Hybrid_Agents_for_Image_Restoration_CVPR_2026_paper.html)  
 **代码**: 原文未给出明确代码仓库 ⚠️  
 **领域**: 图像恢复 / 智能体  
-**关键词**: 图像恢复, 多智能体, 多模态大模型, 混合退化, LoRA
+**关键词**: 图像恢复, 多智能体, 多模态大模型, 混合退化, LoRA  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/hybrid_agents_for_image_restoration/](https://papernotes.org/CVPR2026/image_restoration/hybrid_agents_for_image_restoration/)  
 
 ## 一句话总结
 针对真实图像恢复中「外行不会选工具」和「逐个去退化会误差传播」两个痛点，提出 HybridAgent——用「快/慢/反馈」三个智能体协同调度，配合一套三阶段训练得到的单退化 + 混合退化恢复工具，让简单指令走轻量快路、复杂退化走 MLLM 慢路并闭环反馈，从而又快又稳地完成自动图像恢复。

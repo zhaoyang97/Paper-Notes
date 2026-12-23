@@ -14,6 +14,9 @@ tags:
   - "少步采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/joint_distillation_for_fast_likelihood_evaluation_and_sampling_in_flow-based_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/joint_distillation_for_fast_likelihood_evaluation_and_sampling_in_flow-based_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Joint Distillation for Fast Likelihood Evaluation and Sampling in Flow-based Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 图像生成 / 流模型加速  
 **关键词**: 流匹配, 似然评估, 蒸馏, 流图, MeanFlow, 少步采样  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/joint_distillation_for_fast_likelihood_evaluation_and_sampling_in_flow-based_mod/](https://papernotes.org/ICLR2026/image_generation/joint_distillation_for_fast_likelihood_evaluation_and_sampling_in_flow-based_mod/)  
 
 ## 一句话总结
 通过把"采样轨迹"和"对数似然(累积散度)"耦合进同一个流图(flow map)联合蒸馏，F2D2 让流匹配模型同时把采样和似然评估的 NFE 从上千步压到几步，首次实现了 CNF/扩散类模型的**少步精确似然评估**。

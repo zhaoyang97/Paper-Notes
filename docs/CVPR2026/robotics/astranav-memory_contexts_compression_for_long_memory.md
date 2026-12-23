@@ -13,13 +13,17 @@ tags:
   - "VLN"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/astranav-memory_contexts_compression_for_long_memory/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/astranav-memory_contexts_compression_for_long_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AstraNav-Memory: Contexts Compression for Long Memory
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_AstraNav-Memory_Contexts_Compression_for_Long_Memory_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 机器人 / 具身导航  
-**关键词**: 具身导航, 长期记忆, 视觉上下文压缩, 视觉 token 压缩, VLN
+**关键词**: 具身导航, 长期记忆, 视觉上下文压缩, 视觉 token 压缩, VLN  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/astranav-memory_contexts_compression_for_long_memory/](https://papernotes.org/CVPR2026/robotics/astranav-memory_contexts_compression_for_long_memory/)  
 
 ## 一句话总结
 AstraNav-Memory 把具身终身导航的"记忆"做成图像中心的隐式表示——用一个 ViT-原生的视觉压缩 tokenizer 把每帧从 598 个视觉 token 压到约 30 个（≈20×），让 Qwen2.5-VL-3B 能在单个 context 里塞进数百帧历史，从而在陌生环境探索得更高效、在熟悉环境复用记忆走更短的路，在 GOAT-Bench 和 HM3D-OVON 上刷到 SOTA。

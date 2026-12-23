@@ -13,13 +13,17 @@ tags:
   - "Procgen"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/enhancing_interpretability_in_deep_reinforcement_learning_through_semantic_clust/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/enhancing_interpretability_in_deep_reinforcement_learning_through_semantic_clust/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Interpretability in Deep Reinforcement Learning through Semantic Clustering
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2409.17411](https://arxiv.org/abs/2409.17411)  
 **代码**: [github.com/ualiangzhang/semantic_rl](https://github.com/ualiangzhang/semantic_rl)  
 **领域**: 强化学习  
-**关键词**: interpretability, semantic clustering, VQ-VAE, dimensionality reduction, Procgen
+**关键词**: interpretability, semantic clustering, VQ-VAE, dimensionality reduction, Procgen  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/enhancing_interpretability_in_deep_reinforcement_learning_through_semantic_clust/](https://papernotes.org/NeurIPS2025/reinforcement_learning/enhancing_interpretability_in_deep_reinforcement_learning_through_semantic_clust/)  
 
 ## 一句话总结
 提出语义聚类模块(SCM)，将特征降维网络(FDR)与改进的 VQ-VAE 在线聚类相结合，无缝集成到 DRL 训练流程中，解决了 t-SNE 可视化不稳定的问题，揭示 DRL 内在具有基于语义的动态聚类特性。

@@ -13,13 +13,17 @@ tags:
   - "层级特征融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/binwang2hfnet_geogran-aware_hierarchical_feature_fusion_network_for_salient_obje/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/binwang2hfnet_geogran-aware_hierarchical_feature_fusion_network_for_salient_obje/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # G2HFNet: GeoGran-Aware Hierarchical Feature Fusion Network for Salient Object Detection in Optical Remote Sensing Images
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12680](https://arxiv.org/abs/2603.12680)  
 **代码**: 待确认  
 **领域**: 图像分割 / 遥感 / 显著性检测  
-**关键词**: 显著性目标检测, 光学遥感图像, 多尺度细节增强, 双分支几何-粒度互补, 层级特征融合
+**关键词**: 显著性目标检测, 光学遥感图像, 多尺度细节增强, 双分支几何-粒度互补, 层级特征融合  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/binwang2hfnet_geogran-aware_hierarchical_feature_fusion_network_for_salient_obje/](https://papernotes.org/CVPR2025/segmentation/binwang2hfnet_geogran-aware_hierarchical_feature_fusion_network_for_salient_obje/)  
 
 ## 一句话总结
 提出 G2HFNet，通过多尺度细节增强 (MDE)、双分支几何-粒度互补 (DGC)、深层语义感知 (DSP) 和局部-全局引导融合 (LGF) 四个模块，针对不同层级特征设计差异化优化策略，在三个遥感显著性检测数据集上全面超越 SOTA。

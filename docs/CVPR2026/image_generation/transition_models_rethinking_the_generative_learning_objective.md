@@ -13,13 +13,17 @@ tags:
   - "生成目标"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/transition_models_rethinking_the_generative_learning_objective/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/transition_models_rethinking_the_generative_learning_objective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transition Models: Rethinking the Generative Learning Objective
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Transition_Models_Rethinking_the_Generative_Learning_Objective_CVPR_2026_paper.html)  
 **代码**: https://github.com/WZDTHU/TiM  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 状态转移、任意步采样、PF-ODE、一致性模型、生成目标
+**关键词**: 状态转移、任意步采样、PF-ODE、一致性模型、生成目标  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/transition_models_rethinking_the_generative_learning_objective/](https://papernotes.org/CVPR2026/image_generation/transition_models_rethinking_the_generative_learning_objective/)  
 
 ## 一句话总结
 TiM 把扩散模型"无穷小步"的 PF-ODE 监督推广成一个对**任意时间间隔 $\Delta t$ 都精确成立的状态转移恒等式**，让一个 865M 的小模型既能 1 步出图、又能随采样步数单调变好，在 GenEval 上以远小于 SD3.5（8B）/FLUX.1（12B）的体量反超它们。

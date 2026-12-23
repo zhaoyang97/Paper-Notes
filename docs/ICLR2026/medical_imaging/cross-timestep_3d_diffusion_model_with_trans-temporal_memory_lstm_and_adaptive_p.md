@@ -13,13 +13,17 @@ tags:
   - "时间加权先验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/cross-timestep_3d_diffusion_model_with_trans-temporal_memory_lstm_and_adaptive_p/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/cross-timestep_3d_diffusion_model_with_trans-temporal_memory_lstm_and_adaptive_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Timestep: 3D Diffusion Model with Trans-temporal Memory LSTM and Adaptive Priori Decoding Strategy for Medical Segmentation
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=TE3asYO8PQ](https://openreview.net/forum?id=TE3asYO8PQ)  
 **代码**: https://github.com/Wushangqian404/Cross-Timestep  
 **领域**: 医学图像 / 扩散模型 / 3D 分割  
-**关键词**: 3D 医学分割, 扩散模型, 初期崩溃, 跨时间步记忆, 时间加权先验
+**关键词**: 3D 医学分割, 扩散模型, 初期崩溃, 跨时间步记忆, 时间加权先验  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/cross-timestep_3d_diffusion_model_with_trans-temporal_memory_lstm_and_adaptive_p/](https://papernotes.org/ICLR2026/medical_imaging/cross-timestep_3d_diffusion_model_with_trans-temporal_memory_lstm_and_adaptive_p/)  
 
 ## 一句话总结
 针对扩散模型用于 3D 医学分割时在高噪声起点处"开局崩溃"、且各时间步彼此孤立的两大顽疾，本文提出 Cross-Timestep，用「自适应先验解码（APDS）」从条件图像注入随时间衰减的结构先验来稳住反向扩散的初期，再用「跨时记忆 LSTM（tLSTM）」把低频结构和不确定性显著区跨时间步显式传递下去，在两个多中心鼻咽癌数据集上全面超过现有 SOTA。

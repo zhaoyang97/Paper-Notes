@@ -13,13 +13,17 @@ tags:
   - "沙盒评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/redcodeagent_automatic_red-teaming_agent_against_diverse_code_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/redcodeagent_automatic_red-teaming_agent_against_diverse_code_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RedCodeAgent: Automatic Red-teaming Agent against Diverse Code Agents
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IyIaAOihmZ](https://openreview.net/forum?id=IyIaAOihmZ)  
 **代码**: https://github.com/1mocat/RedCodeAgent  
 **领域**: Agent / LLM 安全  
-**关键词**: 代码智能体, 自动化红队, 越狱攻击, 记忆模块, 沙盒评测
+**关键词**: 代码智能体, 自动化红队, 越狱攻击, 记忆模块, 沙盒评测  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/redcodeagent_automatic_red-teaming_agent_against_diverse_code_agents/](https://papernotes.org/ICLR2026/llm_safety/redcodeagent_automatic_red-teaming_agent_against_diverse_code_agents/)  
 
 ## 一句话总结
 RedCodeAgent 是第一个针对「代码智能体」的全自动红队 agent，它用一个不断累积成功经验的记忆模块、一个混合通用越狱工具和代码替换工具的工具箱，再加上 Docker 沙盒真执行评测，自适应地组合调用工具来攻破目标代码 agent，在多个 benchmark、多种语言、多个商用 agent（Cursor、Codeium）上都拿到比单一越狱方法更高的攻击成功率、更低的拒答率。

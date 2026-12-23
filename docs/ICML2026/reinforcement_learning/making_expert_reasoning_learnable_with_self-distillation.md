@@ -13,13 +13,17 @@ tags:
   - "数学推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/making_expert_reasoning_learnable_with_self-distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/making_expert_reasoning_learnable_with_self-distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Making Expert Reasoning Learnable with Self-Distillation
 
 **会议**: ICML 2026  
 **arXiv**: [2602.02405](https://arxiv.org/abs/2602.02405)  
 **代码**: https://github.com/ethanm88/DAIL  
 **领域**: LLM推理  
-**关键词**: 专家轨迹, 自蒸馏, 对比学习, 分布对齐, 数学推理
+**关键词**: 专家轨迹, 自蒸馏, 对比学习, 分布对齐, 数学推理  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/making_expert_reasoning_learnable_with_self-distillation/](https://papernotes.org/ICML2026/reinforcement_learning/making_expert_reasoning_learnable_with_self-distillation/)  
 
 ## 一句话总结
 DAIL 用一个"教师 = 看过专家解的自己 + 学生 = 没看过专家解的自己"的混合策略 rollout，把不到 1000 条专家解题轨迹改写成与学生策略分布一致的推理链，再用对比损失压低"只看中间答案的负参考模型"高概率的捷径 token，在 Qwen2.5-Instruct / Qwen3 上拿到最高 31% 的 pass@128 提升，并把所需推理 token 砍掉一半。

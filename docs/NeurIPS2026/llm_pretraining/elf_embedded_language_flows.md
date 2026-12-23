@@ -13,13 +13,17 @@ tags:
   - "无分类器引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_pretraining/elf_embedded_language_flows/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_pretraining/elf_embedded_language_flows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ELF: Embedded Language Flows
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.10938](https://arxiv.org/abs/2605.10938)  
 **代码**: [https://github.com/lillian039/ELF](https://github.com/lillian039/ELF)  
 **领域**: 预训练  
-**关键词**: 连续扩散语言模型, 流匹配, 连续嵌入空间, 权重共享解码, 无分类器引导
+**关键词**: 连续扩散语言模型, 流匹配, 连续嵌入空间, 权重共享解码, 无分类器引导  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_pretraining/elf_embedded_language_flows/](https://papernotes.org/NeurIPS2026/llm_pretraining/elf_embedded_language_flows/)  
 
 ## 一句话总结
 提出基于连续时间流匹配的连续扩散语言模型 ELF，在连续嵌入空间全程去噪并仅在最终时刻复用主干网络进行离散化解码，以高数据效率与极少步数显著超越离散与连续扩散语言模型基线。

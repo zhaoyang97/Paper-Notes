@@ -13,13 +13,17 @@ tags:
   - "自动化设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/multi-agent_design_optimizing_agents_with_better_prompts_and_topologies/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/multi-agent_design_optimizing_agents_with_better_prompts_and_topologies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Agent Design: Optimizing Agents with Better Prompts and Topologies
 
 **会议**: ICLR 2026  
 **arXiv**: [2502.02533](https://arxiv.org/abs/2502.02533)  
 **代码**: 无  
 **领域**: LLM Agent  
-**关键词**: 多智能体系统, 提示优化, 拓扑搜索, LLM Agent, 自动化设计
+**关键词**: 多智能体系统, 提示优化, 拓扑搜索, LLM Agent, 自动化设计  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/multi-agent_design_optimizing_agents_with_better_prompts_and_topologies/](https://papernotes.org/ICLR2026/llm_agent/multi-agent_design_optimizing_agents_with_better_prompts_and_topologies/)  
 
 ## 一句话总结
 

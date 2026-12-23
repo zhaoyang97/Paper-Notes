@@ -12,13 +12,17 @@ tags:
   - "边缘感知分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/region-wise_correspondence_prediction_between_manga_line_art_images/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/region-wise_correspondence_prediction_between_manga_line_art_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Region-Wise Correspondence Prediction between Manga Line Art Images
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Region-Wise_Correspondence_Prediction_between_Manga_Line_Art_Images_CVPR_2026_paper.html)  
 **代码**: https://github.com/liyingxuan1012/r2r-lineart-correspondence  
 **领域**: 线稿理解 / 区域对应 / 漫画动画处理  
-**关键词**: 漫画线稿, 区域对应, Transformer, patch 相似度, 边缘感知分割
+**关键词**: 漫画线稿, 区域对应, Transformer, patch 相似度, 边缘感知分割  
+**网页版**: [https://papernotes.org/CVPR2026/others/region-wise_correspondence_prediction_between_manga_line_art_images/](https://papernotes.org/CVPR2026/others/region-wise_correspondence_prediction_between_manga_line_art_images/)  
 
 ## 一句话总结
 这篇论文首次提出"直接从未标注的原始漫画线稿对中预测区域级对应关系"这一任务，用一个 ViT + Multiplex Transformer 联合学习图内结构与跨图相似度，再配一套边缘感知的后处理把 patch 相似度变成像素级区域分割和匹配，在手绘风格线稿上做到 78.4–84.4% 的区域级准确率。

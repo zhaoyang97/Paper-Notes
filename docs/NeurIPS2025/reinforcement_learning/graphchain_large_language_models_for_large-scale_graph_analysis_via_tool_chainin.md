@@ -13,13 +13,17 @@ tags:
   - "图谱分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/graphchain_large_language_models_for_large-scale_graph_analysis_via_tool_chainin/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/graphchain_large_language_models_for_large-scale_graph_analysis_via_tool_chainin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GraphChain: Large Language Models for Large-scale Graph Analysis via Tool Chaining
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.00457](https://arxiv.org/abs/2511.00457)  
 **代码**: [GitHub](https://github.com/wuanjunruc/GraphChain)  
 **领域**: 强化学习  
-**关键词**: 大规模图分析, 工具链, 强化学习, 信息瓶颈, 测试时自适应, 图谱分析
+**关键词**: 大规模图分析, 工具链, 强化学习, 信息瓶颈, 测试时自适应, 图谱分析  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/graphchain_large_language_models_for_large-scale_graph_analysis_via_tool_chainin/](https://papernotes.org/NeurIPS2025/reinforcement_learning/graphchain_large_language_models_for_large-scale_graph_analysis_via_tool_chainin/)  
 
 ## 一句话总结
 提出 GraphChain 框架，通过渐进式图蒸馏（RL驱动的工具链序列生成）和结构感知测试时自适应（基于图拓扑指纹的轻量适配器），使 LLM 能像人类探索未知环境一样，通过动态工具链序列逐步分析大规模图数据，平均准确率 84.7% 超越最优基线 20.7%，可扩展至 20 万节点。

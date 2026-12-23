@@ -12,13 +12,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/reinforcement_learning/cross-modal_identity_mapping_minimizing_information_loss_in_modality_conversion_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/reinforcement_learning/cross-modal_identity_mapping_minimizing_information_loss_in_modality_conversion_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-modal Identity Mapping: Minimizing Information Loss in Modality Conversion via Reinforcement Learning
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.01696](https://arxiv.org/abs/2603.01696)  
 **代码**: 待发布（论文接收后公开）  
 **领域**: 强化学习  
-**关键词**: 图像描述, 跨模态信息损失, 检索奖励, 强化学习, GRPO
+**关键词**: 图像描述, 跨模态信息损失, 检索奖励, 强化学习, GRPO  
+**网页版**: [https://papernotes.org/CVPR2026/reinforcement_learning/cross-modal_identity_mapping_minimizing_information_loss_in_modality_conversion_/](https://papernotes.org/CVPR2026/reinforcement_learning/cross-modal_identity_mapping_minimizing_information_loss_in_modality_conversion_/)  
 
 ## 一句话总结
 提出 Cross-modal Identity Mapping (CIM)，通过分析用 caption 检索到的图像的表示一致性（GRC）和与源图像的相关性（QIR）来量化图像描述中的信息损失，将其作为 RL 奖励信号训练 LVLM 生成细粒度且精确的描述，无需额外标注。

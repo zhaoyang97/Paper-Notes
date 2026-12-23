@@ -13,13 +13,17 @@ tags:
   - "仿射变换"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/sgde_self-supervised_geometry_degradation_estimation_framework_for_coded_apertur/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/sgde_self-supervised_geometry_degradation_estimation_framework_for_coded_apertur/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SGDE: Self-supervised Geometry Degradation Estimation Framework for Coded Aperture Compressive Spectral Imaging
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_SGDE_Self-supervised_Geometry_Degradation_Estimation_Framework_for_Coded_Aperture_Compressive_CVPR_2026_paper.html)  
 **代码**: https://github.com/heyuqiao/SGDE  
 **领域**: 图像恢复 / 计算光谱成像  
-**关键词**: 编码孔径压缩光谱成像, CASSI, 掩膜错位, 自监督退化估计, 仿射变换
+**关键词**: 编码孔径压缩光谱成像, CASSI, 掩膜错位, 自监督退化估计, 仿射变换  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/sgde_self-supervised_geometry_degradation_estimation_framework_for_coded_apertur/](https://papernotes.org/CVPR2026/image_restoration/sgde_self-supervised_geometry_degradation_estimation_framework_for_coded_apertur/)  
 
 ## 一句话总结
 针对编码孔径压缩光谱成像（CASSI）中掩膜（mask）微小错位会严重破坏重建质量的问题，本文把掩膜错位显式建模成仿射变换嵌进成像模型，用一套自监督的"双生成器 + 多核估计"框架在不需要任何参考靶标和设备专属训练数据的情况下，同时估计仿射参数并重建高光谱图像，让重建在 1 像素平移、0.4° 旋转等扰动下仍能稳定保持 PSNR > 35 dB，且估出的仿射参数能即插即用地迁移到现有重建算法。

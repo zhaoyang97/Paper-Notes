@@ -13,13 +13,17 @@ tags:
   - "可学习变换"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/maximizing_incremental_information_entropy_for_contrastive_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/maximizing_incremental_information_entropy_for_contrastive_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Maximizing Incremental Information Entropy for Contrastive Learning
 
 **会议**: ICLR2026  
 **arXiv**: [2603.12594](https://arxiv.org/abs/2603.12594)  
 **代码**: 待确认  
 **领域**: 自监督  
-**关键词**: 对比学习, 信息熵, 增量熵, 信息瓶颈, 可学习变换
+**关键词**: 对比学习, 信息熵, 增量熵, 信息瓶颈, 可学习变换  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/maximizing_incremental_information_entropy_for_contrastive_learning/](https://papernotes.org/ICLR2026/self_supervised/maximizing_incremental_information_entropy_for_contrastive_learning/)  
 
 ## 一句话总结
 提出IE-CL（Incremental-Entropy Contrastive Learning）框架，通过显式优化增强视图间的熵增益（而非仅最大化互信息），将编码器视为信息瓶颈并联合优化可学习变换（生成熵）与编码器正则化器（保留熵），在小batch设置下一致提升CIFAR-10/100、STL-10和ImageNet上的对比学习性能，且核心模块可即插即用集成到现有框架。

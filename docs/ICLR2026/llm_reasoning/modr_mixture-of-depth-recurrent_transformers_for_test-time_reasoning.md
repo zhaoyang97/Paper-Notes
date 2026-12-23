@@ -15,6 +15,9 @@ tags:
   - "测试时计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/modr_mixture-of-depth-recurrent_transformers_for_test-time_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/modr_mixture-of-depth-recurrent_transformers_for_test-time_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoDr: Mixture-of-Depth-Recurrent Transformers for Test-Time Reasoning
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/zhangxjohn/MoDr](https://github.com/zhangxjohn/MoDr)  
 **领域**: LLM 推理 / 隐空间推理 / 递归深度 Transformer  
 **关键词**: 深度递归 Transformer、Huginn、隐空间推理、Mixture-of-Experts、LoRA、动态路由、测试时计算  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/modr_mixture-of-depth-recurrent_transformers_for_test-time_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/modr_mixture-of-depth-recurrent_transformers_for_test-time_reasoning/)  
 
 ## 一句话总结
 把深度递归 Transformer（Huginn）那条"单一链式"的隐空间循环模块，拆成多条共享主干、各带一个 LoRA 的递归分支，再用一个无辅助损失的硬门路由在生成每个 token 时动态接力选分支，仅训练 <0.2% 参数就把数学/常识推理准确率显著拉高。

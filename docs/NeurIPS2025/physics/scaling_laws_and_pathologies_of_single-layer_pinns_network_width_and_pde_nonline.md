@@ -7,6 +7,9 @@ tags:
   - "物理/科学计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/scaling_laws_and_pathologies_of_single-layer_pinns_network_width_and_pde_nonline/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/scaling_laws_and_pathologies_of_single-layer_pinns_network_width_and_pde_nonline/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Laws and Pathologies of Single-Layer PINNs: Network Width and PDE Nonlinearity
 
 ## 元信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: [GitHub](https://github.com/farischaudhry/pinn-width-vs-nonlinearity)
 - **领域**: 医学图像
 - **关键词**: 物理信息神经网络, 缩放定律, 优化病理, 谱偏置, PDE求解
+- **网页版**: [https://papernotes.org/NeurIPS2025/physics/scaling_laws_and_pathologies_of_single-layer_pinns_network_width_and_pde_nonline/](https://papernotes.org/NeurIPS2025/physics/scaling_laws_and_pathologies_of_single-layer_pinns_network_width_and_pde_nonline/)
 
 ## 一句话总结
 对单层PINN在典型非线性PDE上建立了经验缩放定律，发现了双重优化失败：宽度缩放病理（误差不随宽度下降）和复合病理（非线性加剧此失败），证明优化而非近似容量是主要瓶颈。

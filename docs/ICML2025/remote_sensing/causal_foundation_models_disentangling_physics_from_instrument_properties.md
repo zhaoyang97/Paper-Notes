@@ -13,13 +13,17 @@ tags:
   - "天文观测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/remote_sensing/causal_foundation_models_disentangling_physics_from_instrument_properties/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/remote_sensing/causal_foundation_models_disentangling_physics_from_instrument_properties/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal Foundation Models: Disentangling Physics from Instrument Properties
 
 **会议**: ICML 2025  
 **arXiv**: [2507.05333](https://arxiv.org/abs/2507.05333)  
 **代码**: 无  
 **领域**: 遥感  
-**关键词**: 因果基础模型, 物理-仪器解耦, 对比学习, 时间序列, 天文观测
+**关键词**: 因果基础模型, 物理-仪器解耦, 对比学习, 时间序列, 天文观测  
+**网页版**: [https://papernotes.org/ICML2025/remote_sensing/causal_foundation_models_disentangling_physics_from_instrument_properties/](https://papernotes.org/ICML2025/remote_sensing/causal_foundation_models_disentangling_physics_from_instrument_properties/)  
 
 ## 一句话总结
 提出因果驱动的基础模型，通过双编码器架构和结构化对比学习从天文时间序列中解耦物理信号和仪器效应，利用自然存在的观测三元组（同一目标不同仪器/同一仪器不同目标），在低数据场景下显著优于单一潜空间方法。

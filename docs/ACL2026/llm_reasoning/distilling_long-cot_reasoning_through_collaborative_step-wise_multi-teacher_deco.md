@@ -13,13 +13,17 @@ tags:
   - "predictive perplexity"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/distilling_long-cot_reasoning_through_collaborative_step-wise_multi-teacher_deco/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/distilling_long-cot_reasoning_through_collaborative_step-wise_multi-teacher_deco/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distilling Long-CoT Reasoning through Collaborative Step-wise Multi-Teacher Decoding (CoRD)
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.02290](https://arxiv.org/abs/2605.02290)  
 **代码**: 待确认 (论文未直接给出)  
 **领域**: 模型压缩 / 蒸馏 / Long-CoT 推理  
-**关键词**: 多教师蒸馏、Long-CoT、step-wise decoding、beam search、predictive perplexity
+**关键词**: 多教师蒸馏、Long-CoT、step-wise decoding、beam search、predictive perplexity  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/distilling_long-cot_reasoning_through_collaborative_step-wise_multi-teacher_deco/](https://papernotes.org/ACL2026/llm_reasoning/distilling_long-cot_reasoning_through_collaborative_step-wise_multi-teacher_deco/)  
 
 ## 一句话总结
 作者提出 CoRD（Collaborative Reasoning Decoding），把多教师 Long-CoT 推理蒸馏从「先生成完整轨迹再后选」改造成「step-wise 协同解码」——每步让多个 LRM 提议候选 step，用 meta-prover 的 predictive perplexity 评分 + beam search 保留 Top-B 部分轨迹，最终 32B 学生在 AIME24/25 上超越所有单教师（79.6 / 70.2 vs 78.9 / 67.9）。

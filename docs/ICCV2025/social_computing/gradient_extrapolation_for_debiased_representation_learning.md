@@ -13,13 +13,17 @@ tags:
   - "表征学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/social_computing/gradient_extrapolation_for_debiased_representation_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/social_computing/gradient_extrapolation_for_debiased_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gradient Extrapolation for Debiased Representation Learning
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.13236](https://arxiv.org/abs/2503.13236)  
 **代码**: [项目主页](https://gerne-debias.github.io/)  
 **领域**: 社会计算  
-**关键词**: 去偏差, 虚假相关, 梯度外推, 鲁棒性, 表征学习
+**关键词**: 去偏差, 虚假相关, 梯度外推, 鲁棒性, 表征学习  
+**网页版**: [https://papernotes.org/ICCV2025/social_computing/gradient_extrapolation_for_debiased_representation_learning/](https://papernotes.org/ICCV2025/social_computing/gradient_extrapolation_for_debiased_representation_learning/)  
 
 ## 一句话总结
 

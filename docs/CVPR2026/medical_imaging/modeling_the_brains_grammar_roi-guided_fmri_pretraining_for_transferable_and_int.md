@@ -13,13 +13,17 @@ tags:
   - "跨被试迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/modeling_the_brains_grammar_roi-guided_fmri_pretraining_for_transferable_and_int/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/modeling_the_brains_grammar_roi-guided_fmri_pretraining_for_transferable_and_int/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Modeling the Brain's Grammar: ROI-Guided fMRI Pretraining for Transferable and Interpretable Vision Decoding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Modeling_the_Brains_Grammar_ROI-Guided_fMRI_Pretraining_for_Transferable_and_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 医学图像 / 脑视觉解码  
-**关键词**: fMRI 预训练, 脑区 ROI, 视觉解码, Matryoshka 表示, 跨被试迁移
+**关键词**: fMRI 预训练, 脑区 ROI, 视觉解码, Matryoshka 表示, 跨被试迁移  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/modeling_the_brains_grammar_roi-guided_fmri_pretraining_for_transferable_and_int/](https://papernotes.org/CVPR2026/medical_imaging/modeling_the_brains_grammar_roi-guided_fmri_pretraining_for_transferable_and_int/)  
 
 ## 一句话总结
 ROITok 把 fMRI 跨被试预训练的基本单元从「整脑特征」换成「脑区 ROI token」，用稀疏 ROI 上下文融合学习脑区间的功能协同、再用 Matryoshka 式压缩让 token 按信息量排序，在 NSD / GOD 上拿到更强的低层重建保真度与小样本迁移能力，同时给出每个脑区对解码的可量化贡献，让模型更可解释。

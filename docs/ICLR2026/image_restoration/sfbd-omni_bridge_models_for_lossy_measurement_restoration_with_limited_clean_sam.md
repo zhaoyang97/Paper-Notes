@@ -13,13 +13,17 @@ tags:
   - "弱监督生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/sfbd-omni_bridge_models_for_lossy_measurement_restoration_with_limited_clean_sam/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/sfbd-omni_bridge_models_for_lossy_measurement_restoration_with_limited_clean_sam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SFBD-OMNI: Bridge Models for Lossy Measurement Restoration with Limited Clean Samples
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=28IuGdneJQ](https://openreview.net/forum?id=28IuGdneJQ)  
 **代码**: https://github.com/watml/SFBD-omni.git  
 **领域**: 扩散模型 / 图像恢复 / 逆问题  
-**关键词**: 分布恢复, 桥模型, 熵正则最优传输, 可辨识性, 弱监督生成
+**关键词**: 分布恢复, 桥模型, 熵正则最优传输, 可辨识性, 弱监督生成  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/sfbd-omni_bridge_models_for_lossy_measurement_restoration_with_limited_clean_sam/](https://papernotes.org/ICLR2026/image_restoration/sfbd-omni_bridge_models_for_lossy_measurement_restoration_with_limited_clean_sam/)  
 
 ## 一句话总结
 当只有海量含损测量、却几乎没有干净样本时，本文把"从损坏分布恢复真实分布"重写成一个**单边熵正则最优传输**问题，用桥模型（bridge model）做交替最小化求解，得到一套能处理任意黑盒损坏过程（掩码、灰度、模糊、加噪等）的算法 SFBD-OMNI，并证明：损坏过程可辨识时纯靠噪声样本就能恢复，不可辨识时只需 50 张干净图就能把分布拉回真实，FID 显著优于 AmbientGAN / EMDiffusion / SFBD 等基线。

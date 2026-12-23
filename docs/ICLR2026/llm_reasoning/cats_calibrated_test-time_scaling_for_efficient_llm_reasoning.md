@@ -14,6 +14,9 @@ tags:
   - "早停"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/cats_calibrated_test-time_scaling_for_efficient_llm_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/cats_calibrated_test-time_scaling_for_efficient_llm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CaTS: Calibrated Test-Time Scaling for Efficient LLM Reasoning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/Chengsong-Huang/Self-Calibration](https://github.com/Chengsong-Huang/Self-Calibration)  
 **领域**: LLM 推理 / 测试时扩展  
 **关键词**: 测试时扩展, 置信度校准, 自一致性, Best-of-N, 自适应采样, 早停  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/cats_calibrated_test-time_scaling_for_efficient_llm_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/cats_calibrated_test-time_scaling_for_efficient_llm_reasoning/)  
 
 ## 一句话总结
 通过把自一致性导出的置信度蒸馏回模型本身（Self-Calibration），让 LLM 在一次前向就能给出可靠的置信度，再以此对 Best-of-N / 自一致性等重复采样做"按题难度动态分配算力"的校准式测试时扩展，相同采样预算下显著提升精度、相同精度下大幅省算力。

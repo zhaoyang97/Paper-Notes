@@ -13,13 +13,17 @@ tags:
   - "超网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/3d_reconstruction/viewsplat_view-adaptive_3d_gaussian_splatting_for_feed-forward_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_reconstruction/viewsplat_view-adaptive_3d_gaussian_splatting_for_feed-forward_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViewSplat: View-Adaptive 3D Gaussian Splatting for Feed-Forward Synthesis
 
 **会议**: ECCV 2026  
 **arXiv**: [2603.25265](https://arxiv.org/abs/2603.25265)  
 **代码**: [https://cvlab-uos.github.io/ViewSplat](https://cvlab-uos.github.io/ViewSplat) （项目主页）  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯泼溅, 前馈重建, 新视角合成, 视角自适应, 超网络
+**关键词**: 3D高斯泼溅, 前馈重建, 新视角合成, 视角自适应, 超网络  
+**网页版**: [https://papernotes.org/ECCV2026/3d_reconstruction/viewsplat_view-adaptive_3d_gaussian_splatting_for_feed-forward_synthesis/](https://papernotes.org/ECCV2026/3d_reconstruction/viewsplat_view-adaptive_3d_gaussian_splatting_for_feed-forward_synthesis/)  
 
 ## 一句话总结
 ViewSplat 给无位姿前馈 3DGS 补上一个「视角自适应」环节——先预测一套基础高斯 + 一套场景条件化的 View MLP，渲染时让这些 MLP 吃目标视角坐标、为每个高斯的全部属性（位置/尺度/旋转/不透明度/颜色）现场算出残差偏移，从而在保持实时渲染（最大骨干仍有 90 FPS）的同时把镜面高光、锐利反射这类静态表示丢失的高频视角相关效果重建出来，刷新了 pose-free NVS 的保真度 SOTA。

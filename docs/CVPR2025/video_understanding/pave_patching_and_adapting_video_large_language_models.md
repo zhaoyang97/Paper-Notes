@@ -13,13 +13,17 @@ tags:
   - "3D场景理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_understanding/pave_patching_and_adapting_video_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/pave_patching_and_adapting_video_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PAVE: Patching and Adapting Video Large Language Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.19794](https://arxiv.org/abs/2503.19794)  
 **代码**: [https://github.com/dragonlzm/PAVE](https://github.com/dragonlzm/PAVE)  
 **领域**: 多模态VLM / 视频理解  
-**关键词**: Video LLM适配, 侧信道信号, 轻量适配器, 音视频问答, 3D场景理解
+**关键词**: Video LLM适配, 侧信道信号, 轻量适配器, 音视频问答, 3D场景理解  
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/pave_patching_and_adapting_video_large_language_models/](https://papernotes.org/CVPR2025/video_understanding/pave_patching_and_adapting_video_large_language_models/)  
 
 ## 一句话总结
 

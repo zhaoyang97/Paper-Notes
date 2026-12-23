@@ -13,13 +13,17 @@ tags:
   - "模型选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/collaborative_performance_prediction_for_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/collaborative_performance_prediction_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Collaborative Performance Prediction for Large Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2407.01300](https://arxiv.org/abs/2407.01300)  
 **代码**: [https://github.com/Don-Joey/CPP_LLM](https://github.com/Don-Joey/CPP_LLM)  
 **领域**: LLM/NLP  
-**关键词**: 性能预测, Scaling Law, 协同过滤, LLM评估, 模型选择
+**关键词**: 性能预测, Scaling Law, 协同过滤, LLM评估, 模型选择  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/collaborative_performance_prediction_for_large_language_models/](https://papernotes.org/ACL2025/llm_nlp/collaborative_performance_prediction_for_large_language_models/)  
 
 ## 一句话总结
 本文提出协同性能预测框架CPP，利用多个LLM在多个任务上的历史性能数据及模型/任务的设计因素进行协同过滤式预测，突破了传统Scaling Law仅限单模型族预测的限制，能跨模型族准确预测LLM的下游性能。

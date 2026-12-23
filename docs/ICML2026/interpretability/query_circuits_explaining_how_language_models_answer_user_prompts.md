@@ -13,13 +13,17 @@ tags:
   - "归一化偏差忠实度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/query_circuits_explaining_how_language_models_answer_user_prompts/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/query_circuits_explaining_how_language_models_answer_user_prompts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Query Circuits: Explaining How Language Models Answer User Prompts
 
 **会议**: ICML 2026  
 **arXiv**: [2509.24808](https://arxiv.org/abs/2509.24808)  
 **代码**: https://tony10101105.github.io/query-circuit/ (项目页)  
 **领域**: 可解释性 / 机制可解释性 / 电路发现  
-**关键词**: 查询电路, 机制可解释性, 电路发现, BoN 采样, 归一化偏差忠实度
+**关键词**: 查询电路, 机制可解释性, 电路发现, BoN 采样, 归一化偏差忠实度  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/query_circuits_explaining_how_language_models_answer_user_prompts/](https://papernotes.org/ICML2026/interpretability/query_circuits_explaining_how_language_models_answer_user_prompts/)  
 
 ## 一句话总结
 本文提出 **查询电路 (query circuit) 发现** 任务——直接在原 LLM 内部追踪解释"模型为何对某个具体输入产生该输出"的稀疏子网络，并配套提出更稳健的忠实度指标 NDF 和 Best-of-N 采样算法，使得 MMLU 上仅占模型 1.3% 边的电路即可恢复约 60% 的单题行为。

@@ -13,13 +13,17 @@ tags:
   - "跨模态联合训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/mm-act_learn_from_multimodal_parallel_generation_to_act/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/mm-act_learn_from_multimodal_parallel_generation_to_act/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MM-ACT: Learn from Multimodal Parallel Generation to Act
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liang_MM-ACT_Learn_from_Multimodal_Parallel_Generation_to_Act_CVPR_2026_paper.html)  
 **代码**: 有（https://github.com/HHYHRHY/MM-ACT）  
 **领域**: 机器人 / 具身智能（VLA）  
-**关键词**: VLA、统一离散token、并行解码、离散扩散、跨模态联合训练
+**关键词**: VLA、统一离散token、并行解码、离散扩散、跨模态联合训练  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/mm-act_learn_from_multimodal_parallel_generation_to_act/](https://papernotes.org/CVPR2026/robotics/mm-act_learn_from_multimodal_parallel_generation_to_act/)  
 
 ## 一句话总结
 MM-ACT 把文本、图像、动作都表示成同一套离散 token，用一个带双向注意力的掩码 token 预测器统一并行解码（文/图多步 re-mask、动作一步出），再用 Context-Shared 多模态学习让任务规划和未来图像预测反哺动作生成，在 LIBERO 拿 96.3%、RoboTwin2.0 八任务 52.38%（跨模态训练带来 +9.25%）、Franka 真机 72.0%。

@@ -13,12 +13,16 @@ tags:
   - "自改进"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/vista_a_test-time_self-improving_video_generation_agent/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/vista_a_test-time_self-improving_video_generation_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VISTA: A Test-Time Self-Improving Video Generation Agent
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Long_VISTA_A_Test-Time_Self-Improving_Video_Generation_Agent_CVPR_2026_paper.html)  
 **领域**: 视频生成 / Agent  
-**关键词**: 文生视频, 测试时优化, 多智能体, 提示词优化, 自改进
+**关键词**: 文生视频, 测试时优化, 多智能体, 提示词优化, 自改进  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/vista_a_test-time_self-improving_video_generation_agent/](https://papernotes.org/CVPR2026/video_generation/vista_a_test-time_self-improving_video_generation_agent/)  
 
 ## 一句话总结
 VISTA 是一个不碰模型权重、纯靠"反复改提示词 + 自我评判"在测试时迭代提升文生视频质量的多智能体系统，把用户想法拆成结构化时序剧本、用配对锦标赛选出最佳视频、再由视觉/音频/上下文三组陪审团式 agent 挑刺并由推理 agent 重写提示词，对 Veo 3 这类 SOTA 模型仍能拿到最高 60% 配对胜率、人类评测也有 66.4% 偏好。

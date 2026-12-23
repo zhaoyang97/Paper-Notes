@@ -13,13 +13,17 @@ tags:
   - "判别奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/learning_to_generate_unit_test_via_adversarial_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/learning_to_generate_unit_test_via_adversarial_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Generate Unit Test via Adversarial Reinforcement Learning
 
 **会议**: ICLR 2026  
 **arXiv**: [2508.21107](https://arxiv.org/abs/2508.21107)  
 **代码**: [项目页面](https://dgjun32.github.io/UTRL)  
 **领域**: 代码生成/强化学习  
-**关键词**: 单元测试生成, 对抗训练, RLVR, 自博弈, 判别奖励
+**关键词**: 单元测试生成, 对抗训练, RLVR, 自博弈, 判别奖励  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/learning_to_generate_unit_test_via_adversarial_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/learning_to_generate_unit_test_via_adversarial_reinforcement_learning/)  
 
 ## 一句话总结
 提出UTRL框架，通过对抗RL迭代训练单元测试生成器和代码生成器——测试生成器学习生成能区分LLM代码与正确代码的判别性测试用例，代码生成器学习通过这些测试——Qwen3-4B训练后超越GPT-4.1的测试生成质量。

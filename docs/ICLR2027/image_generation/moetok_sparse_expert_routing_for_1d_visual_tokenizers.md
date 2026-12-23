@@ -13,6 +13,9 @@ tags:
   - "统一多模态建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_generation/moetok_sparse_expert_routing_for_1d_visual_tokenizers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/moetok_sparse_expert_routing_for_1d_visual_tokenizers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoETok: Sparse Expert Routing for 1D Visual Tokenizers
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=iDTOFa9PjK](https://openreview.net/forum?id=iDTOFa9PjK)  
 **论文**: [Project Page](https://gjhhust.github.io/moetok-project)  
 **领域**: 图像生成  
-**关键词**: 1D 视觉词元化, 稀疏专家路由, 混合专家, 自回归图像生成, 统一多模态建模
+**关键词**: 1D 视觉词元化, 稀疏专家路由, 混合专家, 自回归图像生成, 统一多模态建模  
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/moetok_sparse_expert_routing_for_1d_visual_tokenizers/](https://papernotes.org/ICLR2027/image_generation/moetok_sparse_expert_routing_for_1d_visual_tokenizers/)  
 
 ## 一句话总结
 本文揭示语义监督下的 1D 视觉词元化器会自发分化出负责高层语义的 Content query 与负责精细重建的 Detail query，并提出在编码器中引入稀疏混合专家路由的 MoETok，在相同激活计算量下于 ImageNet 取得 0.76 rFID、80.4% 零样本分类与 1.39 gFID 的 1D 词元化器新 SOTA，且在统一自回归多模态模型中取得 DPG-Bench 87.61 与 GenEval2 40.04 GM。

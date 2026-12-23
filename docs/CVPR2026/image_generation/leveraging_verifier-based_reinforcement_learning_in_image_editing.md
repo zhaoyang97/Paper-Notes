@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/leveraging_verifier-based_reinforcement_learning_in_image_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/leveraging_verifier-based_reinforcement_learning_in_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Leveraging Verifier-Based Reinforcement Learning in Image Editing
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_Leveraging_Verifier-Based_Reinforcement_Learning_in_Image_Editing_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 图像生成 / 对齐RLHF / 多模态VLM  
-**关键词**: 图像编辑、奖励模型、强化学习、思维链验证器、GRPO
+**关键词**: 图像编辑、奖励模型、强化学习、思维链验证器、GRPO  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/leveraging_verifier-based_reinforcement_learning_in_image_editing/](https://papernotes.org/CVPR2026/image_generation/leveraging_verifier-based_reinforcement_learning_in_image_editing/)  
 
 ## 一句话总结
 Edit-R1 提出"验证器式推理奖励模型"（RRM）来替代图像编辑里粗糙的整体打分——把编辑指令拆成可验证的"保持/遵循/质量"原则、用思维链逐条核验再聚合成细粒度分数；再配上一套能用成对偏好数据优化"点式推理奖励"的新 RL 算法 GCPO，把 7B RRM 提到 82.2% 偏好预测精度，最后当作 GRPO 的奖励信号去优化 FLUX.Kontext / Qwen-Image-Edit 等编辑模型，带来一致的质量提升。

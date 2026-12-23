@@ -13,13 +13,17 @@ tags:
   - "Kronecker 分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/foam_frequency_and_operator_error-based_adaptive_damping_method_for_reducing_sta/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/foam_frequency_and_operator_error-based_adaptive_damping_method_for_reducing_sta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FOAM: Frequency and Operator Error-Based Adaptive Damping Method for Reducing Staleness-Oriented Error for Shampoo
 
 **会议**: ICML2026  
 **arXiv**: [2606.02365](https://arxiv.org/abs/2606.02365)  
 **代码**: https://github.com/REAL-KENTECH/FOAM.git (有)  
 **领域**: 优化器 / 二阶预条件 / 数值稳定性  
-**关键词**: Shampoo, 自适应阻尼, 特征分解频率, 预条件陈旧性, Kronecker 分解
+**关键词**: Shampoo, 自适应阻尼, 特征分解频率, 预条件陈旧性, Kronecker 分解  
+**网页版**: [https://papernotes.org/ICML2026/optimization/foam_frequency_and_operator_error-based_adaptive_damping_method_for_reducing_sta/](https://papernotes.org/ICML2026/optimization/foam_frequency_and_operator_error-based_adaptive_damping_method_for_reducing_sta/)  
 
 ## 一句话总结
 FOAM 通过一个可在陈旧特征空间里廉价估算的"算子相对误差代理 $h_t$"，把 Shampoo 的阻尼系数 $\epsilon$ 和特征分解（EVD）触发频率耦合成一个反馈控制回路，在大模型训练上把 EVD 调用次数砍掉 80%+ 同时保持收敛质量。

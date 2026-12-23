@@ -13,6 +13,9 @@ tags:
   - "可行性保证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/gauge_flow_matching_efficient_constrained_generative_modeling_over_general_conve/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/gauge_flow_matching_efficient_constrained_generative_modeling_over_general_conve/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gauge Flow Matching: Efficient Constrained Generative Modeling over General Convex Set and Beyond
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 生成模型 / 约束生成  
 **关键词**: 约束生成建模, 流匹配, gauge mapping, 反射采样, 可行性保证  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/gauge_flow_matching_efficient_constrained_generative_modeling_over_general_conve/](https://papernotes.org/ICLR2026/image_generation/gauge_flow_matching_efficient_constrained_generative_modeling_over_general_conve/)  
 
 ## 一句话总结
 本文提出 Gauge Flow Matching（GFM），用一个显式双射的 gauge 映射把任意紧凸集上的约束生成问题等价转换到单位球上，使得在球内做低复杂度的反射/投影即可严格保证可行性，再映回原空间，从而以接近普通流匹配的开销实现「100% 约束满足 + 高质量 + 高速度」，并进一步推广到星凸、测地凸等非凸集合。

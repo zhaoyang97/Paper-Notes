@@ -13,13 +13,17 @@ tags:
   - "人脸合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/mmface-dit_a_dual-stream_diffusion_transformer_for_high-fidelity_multimodal_face/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/mmface-dit_a_dual-stream_diffusion_transformer_for_high-fidelity_multimodal_face/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMFace-DiT: A Dual-Stream Diffusion Transformer for High-Fidelity Multimodal Face Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Krishnamurthy_MMFace-DiT_A_Dual-Stream_Diffusion_Transformer_for_High-Fidelity_Multimodal_Face_Generation_CVPR_2026_paper.html)  
 **代码**: 项目页 vcbsl/MMFace-DiT（论文称代码与数据集开源）  
 **领域**: 扩散模型 / 多模态可控人脸生成  
-**关键词**: 扩散 Transformer, 双流融合, RoPE 注意力, 多模态可控生成, 人脸合成
+**关键词**: 扩散 Transformer, 双流融合, RoPE 注意力, 多模态可控生成, 人脸合成  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/mmface-dit_a_dual-stream_diffusion_transformer_for_high-fidelity_multimodal_face/](https://papernotes.org/CVPR2026/image_generation/mmface-dit_a_dual-stream_diffusion_transformer_for_high-fidelity_multimodal_face/)  
 
 ## 一句话总结
 MMFace-DiT 用一个把"文本语义流"和"掩码/草图空间流"放在同一 Transformer 里**并行、对等处理**的双流 DiT，通过共享 RoPE 注意力做逐层深度融合，再配一个 Modality Embedder 让单个模型不重训就能切换掩码/草图条件，在文本+掩码、文本+草图两种可控人脸生成上相对 6 个 SOTA 把 FID 等指标整体拉高约 40%。

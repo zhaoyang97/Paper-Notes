@@ -13,6 +13,9 @@ tags:
   - "Long-Horizon Agents"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/boldsymbolf-opd_stabilizing_long-horizon_on-policy_distillation_with_freshness-a/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/boldsymbolf-opd_stabilizing_long-horizon_on-policy_distillation_with_freshness-a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 <!-- 由 src/gen_stubs.py 自动生成 -->
 # $\boldsymbol{f}$-OPD: Stabilizing Long-Horizon On-Policy Distillation with Freshness-Aware Control
 
@@ -21,7 +24,8 @@ tags:
 **论文**: [https://arxiv.org/abs/2605.17862](https://arxiv.org/abs/2605.17862) [https://openreview.net/forum?id=lN65pZRtXD](https://openreview.net/forum?id=lN65pZRtXD)  
 **代码**: 暂未开源  
 **领域**: 模型压缩 (知识蒸馏 / 在线蒸馏)  
-**关键词**: On-Policy Distillation, Asynchronous Post-Training, Freshness-Aware Control, Staleness Decomposition, Long-Horizon Agents, Model Compression
+**关键词**: On-Policy Distillation, Asynchronous Post-Training, Freshness-Aware Control, Staleness Decomposition, Long-Horizon Agents, Model Compression  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/boldsymbolf-opd_stabilizing_long-horizon_on-policy_distillation_with_freshness-a/](https://papernotes.org/NeurIPS2026/model_compression/boldsymbolf-opd_stabilizing_long-horizon_on-policy_distillation_with_freshness-a/)  
 
 ---
 

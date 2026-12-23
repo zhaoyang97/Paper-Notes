@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/m4v_multimodal_mamba_for_efficient_text-to-video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/m4v_multimodal_mamba_for_efficient_text-to-video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # M4V: Multimodal Mamba for Efficient Text-to-Video Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_M4V_Multimodal_Mamba_for_Efficient_Text-to-Video_Generation_CVPR_2026_paper.html)  
 **代码**: 项目页 https://huangjch526.github.io/M4V_project/（代码待确认）  
 **领域**: 视频生成 / 扩散模型 / 高效架构（Mamba）  
-**关键词**: 文生视频, Mamba/状态空间模型, 多模态融合, 线性复杂度, 扩散模型
+**关键词**: 文生视频, Mamba/状态空间模型, 多模态融合, 线性复杂度, 扩散模型  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/m4v_multimodal_mamba_for_efficient_text-to-video_generation/](https://papernotes.org/CVPR2026/video_generation/m4v_multimodal_mamba_for_efficient_text-to-video_generation/)  
 
 ## 一句话总结
 M4V 把文生视频扩散模型里二次复杂度的注意力块换成线性复杂度的 Mamba 块（MM-DiM），靠一套「多模态 token 重排」让单向扫描的 SSM 也能做文本条件融合和时空建模，在 768×1280 长视频上把混合层 FLOPs 砍掉约 45%，质量与基线 PyramidFlow 持平、迁移到 Wan2.1 后还反超原模型。

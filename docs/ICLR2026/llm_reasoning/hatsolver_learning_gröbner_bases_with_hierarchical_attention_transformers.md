@@ -13,13 +13,17 @@ tags:
   - "计算代数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/hatsolver_learning_gröbner_bases_with_hierarchical_attention_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/hatsolver_learning_gröbner_bases_with_hierarchical_attention_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HATSolver: Learning Gröbner Bases with Hierarchical Attention Transformers
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5C3LljOEGC](https://openreview.net/forum?id=5C3LljOEGC)  
 **代码**: 待确认  
 **领域**: 神经符号数学 / Transformer 架构 / LLM推理  
-**关键词**: Gröbner 基, 层次注意力, 多项式方程组求解, 课程学习, 计算代数
+**关键词**: Gröbner 基, 层次注意力, 多项式方程组求解, 课程学习, 计算代数  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/hatsolver_learning_gröbner_bases_with_hierarchical_attention_transformers/](https://papernotes.org/ICLR2026/llm_reasoning/hatsolver_learning_gröbner_bases_with_hierarchical_attention_transformers/)  
 
 ## 一句话总结
 把 Transformer 编码器里最贵的 flat 自注意力换成「自底向上局部注意力 + 自顶向下跨层注意力」的层次注意力，利用多项式方程组天然的树状结构把注意力的 $O(L^2)$ 序列代价压成接近 $O(L^{1+1/n})$，从而把「用神经网络预测 Gröbner 基」的规模从此前的 5 变量推到 13 变量、稠密度 100%，并在难实例上反超经典符号计算工具 STD-FGLM 和 Msolve。

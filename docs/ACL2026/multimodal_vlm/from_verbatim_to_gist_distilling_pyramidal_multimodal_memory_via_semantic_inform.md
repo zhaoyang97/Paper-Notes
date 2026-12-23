@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/from_verbatim_to_gist_distilling_pyramidal_multimodal_memory_via_semantic_inform/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/from_verbatim_to_gist_distilling_pyramidal_multimodal_memory_via_semantic_inform/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Verbatim to Gist: Distilling Pyramidal Multimodal Memory via Semantic Information Bottleneck
 
 **会议**: ACL 2026  
 **arXiv**: [2603.01455](https://arxiv.org/abs/2603.01455)  
 **代码**: [GitHub](https://github.com/EliSpectre/MM-Mem)  
 **领域**: 多模态VLM  
-**关键词**: 长视频理解, 多模态记忆, 信息瓶颈, 模糊痕迹理论, 强化学习
+**关键词**: 长视频理解, 多模态记忆, 信息瓶颈, 模糊痕迹理论, 强化学习  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/from_verbatim_to_gist_distilling_pyramidal_multimodal_memory_via_semantic_inform/](https://papernotes.org/ACL2026/multimodal_vlm/from_verbatim_to_gist_distilling_pyramidal_multimodal_memory_via_semantic_inform/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/trivia_self-supervised_fine-tuning_of_vision-language_models_for_table_recogniti/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/trivia_self-supervised_fine-tuning_of_vision-language_models_for_table_recogniti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRivia: Self-supervised Fine-tuning of Vision-Language Models for Table Recognition
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.01248](https://arxiv.org/abs/2512.01248)  
 **代码**: [https://github.com/HKU-TASR/TRivia](https://github.com/HKU-TASR/TRivia)  
 **领域**: 多模态VLM  
-**关键词**: 表格识别, 自监督微调, GRPO, 视觉语言模型, 强化学习
+**关键词**: 表格识别, 自监督微调, GRPO, 视觉语言模型, 强化学习  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/trivia_self-supervised_fine-tuning_of_vision-language_models_for_table_recogniti/](https://papernotes.org/CVPR2026/multimodal_vlm/trivia_self-supervised_fine-tuning_of_vision-language_models_for_table_recogniti/)  
 
 ## 一句话总结
 提出 TRivia 自监督微调框架，通过表格问答（QA）驱动的 GRPO 强化学习，让 VLM 直接从无标注表格图像中学习表格识别能力，3B 参数的 TRivia-3B 在多个基准上超越 Gemini 2.5 Pro 和 GPT-5 等私有模型。

@@ -13,13 +13,17 @@ tags:
   - "推理偏见"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multilingual_mt/mitigating_content_effects_on_reasoning_in_language_models_through_fine-grained_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multilingual_mt/mitigating_content_effects_on_reasoning_in_language_models_through_fine-grained_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Content Effects on Reasoning in Language Models through Fine-Grained Activation Steering
 
 **会议**: AAAI 2026  
 **arXiv**: [2505.12189](https://arxiv.org/abs/2505.12189)  
 **代码**: [https://github.com/neuro-symbolic-ai/steering_content_effects](https://github.com/neuro-symbolic-ai/steering_content_effects)  
 **领域**: 多语言翻译  
-**关键词**: 内容效应, 激活转向, 三段论推理, 形式逻辑, 推理偏见
+**关键词**: 内容效应, 激活转向, 三段论推理, 形式逻辑, 推理偏见  
+**网页版**: [https://papernotes.org/AAAI2026/multilingual_mt/mitigating_content_effects_on_reasoning_in_language_models_through_fine-grained_/](https://papernotes.org/AAAI2026/multilingual_mt/mitigating_content_effects_on_reasoning_in_language_models_through_fine-grained_/)  
 
 ## 一句话总结
 通过激活转向（activation steering）技术缓解 LLM 中的内容效应偏见——模型将内容可信度与形式逻辑有效性混淆的问题，提出 K-CAST（基于 kNN 的条件激活转向）方法，在不响应静态转向的模型上实现高达 15% 的形式推理准确率提升。

@@ -13,13 +13,17 @@ tags:
   - "跨模态对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/coin_coverage_and_informativeness-guided_token_reduction_for_efficient_large_mul/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/coin_coverage_and_informativeness-guided_token_reduction_for_efficient_large_mul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoIn: Coverage and Informativeness-Guided Token Reduction for Efficient Large Multimodal Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Du_CoIn_Coverage_and_Informativeness-Guided_Token_Reduction_for_Efficient_Large_Multimodal_CVPR_2026_paper.html)  
 **代码**: 暂未公开  
 **领域**: 模型压缩 / 多模态VLM  
-**关键词**: 视觉 token 削减, 训练免费推理加速, 子集选择, 子模优化, 跨模态对齐
+**关键词**: 视觉 token 削减, 训练免费推理加速, 子集选择, 子模优化, 跨模态对齐  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/coin_coverage_and_informativeness-guided_token_reduction_for_efficient_large_mul/](https://papernotes.org/CVPR2026/vlm_efficiency/coin_coverage_and_informativeness-guided_token_reduction_for_efficient_large_mul/)  
 
 ## 一句话总结
 把多模态大模型的视觉 token 削减重新建模成"最优子集选择"问题，用**信息量**（视觉显著性 + 跨模态对齐）打每个 token 的分、用**覆盖度**（log-det 体积）保证选出的子集张满特征空间，再用一次贪心子模优化端到端选出紧凑子集——无需训练、不依赖注意力、兼容 FlashAttention/KV cache，在 LLaVA-NeXT-7B 上削掉 94.4% 视觉 token 仍保留 86.7% 性能，prefill 提速 6.5×。

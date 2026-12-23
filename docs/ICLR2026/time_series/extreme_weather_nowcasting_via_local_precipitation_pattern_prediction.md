@@ -13,6 +13,9 @@ tags:
   - "雷达数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/extreme_weather_nowcasting_via_local_precipitation_pattern_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/extreme_weather_nowcasting_via_local_precipitation_pattern_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Extreme Weather Nowcasting via Local Precipitation Pattern Prediction
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/tony890048/exPreCast](https://github.com/tony890048/exPreCast)  
 **领域**: 时空序列预测 / 雷达降水临近预报  
 **关键词**: 降水临近预报, 极端天气, Video Swin Transformer, 上采样, 雷达数据集  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/extreme_weather_nowcasting_via_local_precipitation_pattern_prediction/](https://papernotes.org/ICLR2026/time_series/extreme_weather_nowcasting_via_local_precipitation_pattern_prediction/)  
 
 ## 一句话总结
 提出确定性临近预报框架 exPreCast，用局部时空注意力 + 立方双路上采样(CDU) + 时间提取器(TE) 在 SEVIR/MeteoNet 以及新构建的均衡 KMA 雷达数据集上以 1/30 的计算量逼近扩散集成模型的极端降水预报精度。

@@ -13,13 +13,17 @@ tags:
   - "测试时奖励引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/property-informed_diffusion-based_text-to-microstructure_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/property-informed_diffusion-based_text-to-microstructure_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Property-Informed Diffusion-Based Text-to-Microstructure Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dai_Property-Informed_Diffusion-Based_Text-to-Microstructure_Generation_CVPR_2026_paper.html)  
 **代码**: https://github.com/hongsong-wang/PropDiff-TMG  
 **领域**: 扩散模型  
-**关键词**: 文本到结构生成、超材料逆向设计、自条件扩散、跨模态对齐、测试时奖励引导
+**关键词**: 文本到结构生成、超材料逆向设计、自条件扩散、跨模态对齐、测试时奖励引导  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/property-informed_diffusion-based_text-to-microstructure_generation/](https://papernotes.org/CVPR2026/image_generation/property-informed_diffusion-based_text-to-microstructure_generation/)  
 
 ## 一句话总结
 PropDiff-TMG 用一个自条件 3D 扩散模型，直接从自然语言描述（叠加杨氏模量、各向异性、体积分数等物理量）生成三维超材料微结构，再靠"训练期对比对齐 + 测试期奖励引导对齐"双对齐机制保证生成结构既符合文本语义又物理可行，在 Geometries 2000 上把 FID 从 72.08 压到 70.81、CLIP 从 0.56 提到 0.69、CD 从 0.093 降到 0.040。

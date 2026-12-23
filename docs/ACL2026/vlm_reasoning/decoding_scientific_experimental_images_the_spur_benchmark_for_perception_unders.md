@@ -13,13 +13,17 @@ tags:
   - "PMC"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/vlm_reasoning/decoding_scientific_experimental_images_the_spur_benchmark_for_perception_unders/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/decoding_scientific_experimental_images_the_spur_benchmark_for_perception_unders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoding Scientific Experimental Images: The SPUR Benchmark for Perception, Understanding, and Reasoning
 
 **会议**: ACL 2026  
 **arXiv**: [2604.27604](https://arxiv.org/abs/2604.27604)  
 **代码**: https://github.com/BUPT-Reasoning-Lab/SPUR (有)  
 **领域**: 多模态 VLM / 科学图像理解 / AI4S  
-**关键词**: 实验图像、多面板理解、定量推理、MCoT、PMC
+**关键词**: 实验图像、多面板理解、定量推理、MCoT、PMC  
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/decoding_scientific_experimental_images_the_spur_benchmark_for_perception_unders/](https://papernotes.org/ACL2026/vlm_reasoning/decoding_scientific_experimental_images_the_spur_benchmark_for_perception_unders/)  
 
 ## 一句话总结
 SPUR 是首个针对生物医学实验图像（多面板染色图/Western blot/统计图）"感知 → 理解 → 推理"三阶段评测的 benchmark，包含 4264 道专家审定 MCQ，揭示当今 MLLM 仅 Gemini 3 Pro Preview 勉强突破 60%，定量推理普遍比定性推理低 12.76%–31.41%。

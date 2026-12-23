@@ -13,13 +13,17 @@ tags:
   - "移动成像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/disk_differentiable_sparse_kernel_complex_for_efficient_spatially-variant_convol/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/disk_differentiable_sparse_kernel_complex_for_efficient_spatially-variant_convol/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DISK: Differentiable Sparse Kernel Complex for Efficient Spatially-Variant Convolution
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=bbuxDoRD2D](https://openreview.net/forum?id=bbuxDoRD2D)  
 **代码**: 待确认  
 **领域**: 图像恢复 / 高效卷积  
-**关键词**: 稀疏核分解, 空间变卷积, 可微优化, 实时渲染, 移动成像
+**关键词**: 稀疏核分解, 空间变卷积, 可微优化, 实时渲染, 移动成像  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/disk_differentiable_sparse_kernel_complex_for_efficient_spatially-variant_convol/](https://papernotes.org/ICLR2026/image_restoration/disk_differentiable_sparse_kernel_complex_for_efficient_spatially-variant_convol/)  
 
 ## 一句话总结
 把一个大而复杂的稠密卷积核重新表示成「一串稀疏核的级联」，用端到端可微优化（而非启发式搜索）学出每层稀疏采样点的偏移与权重，再配上形状感知初始化和滤波器空间插值，在移动设备上以接近 ground-truth 的画质实现最高约 20× 的空间变滤波加速。

@@ -14,6 +14,9 @@ tags:
   - "vLLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/model_compression/bf16_or_death_quantization_tradeoffs/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/bf16_or_death_quantization_tradeoffs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # "Give Me BF16 or Give Me Death"? Accuracy-Performance Trade-Offs in LLM Quantization
 
 **会议**: ACL 2025  
@@ -21,6 +24,7 @@ tags:
 **代码**: 无  
 **领域**: 模型压缩 / LLM效率  
 **关键词**: LLM quantization, FP8, INT8, INT4, inference benchmark, vLLM  
+**网页版**: [https://papernotes.org/ACL2025/model_compression/bf16_or_death_quantization_tradeoffs/](https://papernotes.org/ACL2025/model_compression/bf16_or_death_quantization_tradeoffs/)  
 
 ## 一句话总结
 这是迄今最全面的 LLM 量化实证研究，在 Llama-3.1 全系列（8B/70B/405B）上对 FP8/INT8/INT4 进行了超过 50 万次评估，发现 FP8 几乎无损、INT8 仅降 1-3%、INT4 出奇地有竞争力，并给出了不同部署场景的量化格式选择建议。

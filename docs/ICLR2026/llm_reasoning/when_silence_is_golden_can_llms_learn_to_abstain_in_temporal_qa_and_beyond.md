@@ -13,13 +13,17 @@ tags:
   - "奖励设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/when_silence_is_golden_can_llms_learn_to_abstain_in_temporal_qa_and_beyond/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/when_silence_is_golden_can_llms_learn_to_abstain_in_temporal_qa_and_beyond/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Silence is Golden: Can LLMs Learn to Abstain in Temporal QA and Beyond?
 
 **会议**: ICLR 2026  
 **论文**: [OpenReview](https://openreview.net/)（⚠️ 以原文为准）  
 **代码**: https://github.com/Blackzxy/AbstentionTemporalQA  
 **领域**: LLM推理 / 可靠性与拒答  
-**关键词**: 拒答（Abstention）、时序问答、CoT 冷启动、GRPO、奖励设计
+**关键词**: 拒答（Abstention）、时序问答、CoT 冷启动、GRPO、奖励设计  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/when_silence_is_golden_can_llms_learn_to_abstain_in_temporal_qa_and_beyond/](https://papernotes.org/ICLR2026/llm_reasoning/when_silence_is_golden_can_llms_learn_to_abstain_in_temporal_qa_and_beyond/)  
 
 ## 一句话总结
 这篇论文系统研究"如何教 LLM 在时序问答里该不知道就拒答"，提出一条 **CoT-SFT 冷启动 + GRPO 强化学习（带拒答感知奖励）** 的流水线，让一个 1.5B 小模型在 TimeQA 上的 Exact-Match 反超 GPT-4o（Easy/Hard 分别 +3.46% / +5.80%），同时揭示出 SFT 会让模型过度自信、RL 提升准确率但拒答行为在难题上反而退化的 trade-off。

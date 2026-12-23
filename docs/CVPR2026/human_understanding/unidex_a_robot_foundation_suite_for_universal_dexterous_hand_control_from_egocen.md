@@ -13,13 +13,17 @@ tags:
   - "跨手迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/unidex_a_robot_foundation_suite_for_universal_dexterous_hand_control_from_egocen/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/unidex_a_robot_foundation_suite_for_universal_dexterous_hand_control_from_egocen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniDex: A Robot Foundation Suite for Universal Dexterous Hand Control from Egocentric Human Videos
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.22264](https://arxiv.org/abs/2603.22264)  
 **代码**: [https://unidex-ai.github.io/](https://unidex-ai.github.io/)  
 **领域**: 人体理解  
-**关键词**: 灵巧操作, VLA基础模型, 统一动作空间, 人类视频学习, 跨手迁移
+**关键词**: 灵巧操作, VLA基础模型, 统一动作空间, 人类视频学习, 跨手迁移  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/unidex_a_robot_foundation_suite_for_universal_dexterous_hand_control_from_egocen/](https://papernotes.org/CVPR2026/human_understanding/unidex_a_robot_foundation_suite_for_universal_dexterous_hand_control_from_egocen/)  
 
 ## 一句话总结
 提出UniDex机器人基础套件——包含跨8种灵巧手的大规模数据集（50K+轨迹/9M帧）、功能-执行器对齐的统一动作空间（FAAS）和3D VLA策略（UniDex-VLA），在真实世界工具使用任务上达到81%平均任务进度（vs π₀的38%），并展示了空间、物体和零样本跨手泛化能力。

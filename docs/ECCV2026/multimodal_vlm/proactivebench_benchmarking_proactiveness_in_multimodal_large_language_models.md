@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/multimodal_vlm/proactivebench_benchmarking_proactiveness_in_multimodal_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/proactivebench_benchmarking_proactiveness_in_multimodal_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProactiveBench: Benchmarking Proactiveness in Multimodal Large Language Models
 
 **会议**: ECCV 2026  
 **arXiv**: [2603.19466](https://arxiv.org/abs/2603.19466)  
 **代码**: [https://github.com/tdemin16/ProactiveBench](https://github.com/tdemin16/ProactiveBench)  
 **领域**: 多模态VLM  
-**关键词**: 多模态大模型, 主动性, Benchmark, 模糊查询, GRPO
+**关键词**: 多模态大模型, 主动性, Benchmark, 模糊查询, GRPO  
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/proactivebench_benchmarking_proactiveness_in_multimodal_large_language_models/](https://papernotes.org/ECCV2026/multimodal_vlm/proactivebench_benchmarking_proactiveness_in_multimodal_large_language_models/)  
 
 ## 一句话总结
 本文提出 ProactiveBench——首个评测多模态大模型「主动性」的基准，把 7 个现有数据集改造成「初始画面模糊、需要用户干预才能答对」的多轮交互环境，评测 22 个 MLLM 后发现它们几乎都不会主动求助（要么弃答要么幻觉），且主动性不随模型规模涌现，但用 GRPO 加定制奖励微调可以让模型学会主动、并泛化到没见过的场景。

@@ -13,13 +13,17 @@ tags:
   - "物理一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/3d_generation/physcene3d_physically_consistent_interactive_3d_tabletop_scene_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/3d_generation/physcene3d_physically_consistent_interactive_3d_tabletop_scene_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhyScene3D: Physically Consistent Interactive 3D Tabletop Scene Generation
 
 **会议**: ICML 2026  
 **arXiv**: [2606.01649](https://arxiv.org/abs/2606.01649)  
 **代码**: 待确认  
 **领域**: 3D生成与编辑  
-**关键词**: 桌面场景生成, VLM, 可微分SDF, 测试时优化, 物理一致性
+**关键词**: 桌面场景生成, VLM, 可微分SDF, 测试时优化, 物理一致性  
+**网页版**: [https://papernotes.org/ICML2026/3d_generation/physcene3d_physically_consistent_interactive_3d_tabletop_scene_generation/](https://papernotes.org/ICML2026/3d_generation/physcene3d_physically_consistent_interactive_3d_tabletop_scene_generation/)  
 
 ## 一句话总结
 PhyScene3D 把 3D 桌面场景生成重塑成"人类构造式"的层次化序列规划：用 Cognitive Topological Reasoning Chain (CTRC) 把场景图线性化为基于 AABB 的锚点序列，再用 Physics-Aware Denoising Alignment (PADA) 把可微分 SDF 物理引擎嵌入 VLM 训练循环，使模型生成的场景在物理合理性上反超人工标注训练数据（场景级碰撞率从 81.5% 降到 41.6%，资产级降到 3.86%）。

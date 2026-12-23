@@ -14,13 +14,17 @@ tags:
   - "隐私保护"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/targeted_unlearning_with_single_layer_unlearning_gradient/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/targeted_unlearning_with_single_layer_unlearning_gradient/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Targeted Unlearning with Single Layer Unlearning Gradient
 
 **会议**: ICML 2025  
 **arXiv**: [2407.11867](https://arxiv.org/abs/2407.11867)  
 **代码**: [github.com/CSIPlab/SLUG](https://github.com/CSIPlab/SLUG)  
 **领域**: 机器遗忘, 多模态基础模型, 可信AI  
-**关键词**: machine unlearning, CLIP, Stable Diffusion, VLM, Single Layer Update, 隐私保护
+**关键词**: machine unlearning, CLIP, Stable Diffusion, VLM, Single Layer Update, 隐私保护  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/targeted_unlearning_with_single_layer_unlearning_gradient/](https://papernotes.org/ICML2025/llm_safety/targeted_unlearning_with_single_layer_unlearning_gradient/)  
 
 ## 一句话总结
 

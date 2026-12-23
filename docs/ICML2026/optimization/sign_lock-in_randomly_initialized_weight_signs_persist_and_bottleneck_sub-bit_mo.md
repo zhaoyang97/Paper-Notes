@@ -13,6 +13,9 @@ tags:
   - "低秩模板"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/sign_lock-in_randomly_initialized_weight_signs_persist_and_bottleneck_sub-bit_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/sign_lock-in_randomly_initialized_weight_signs_persist_and_bottleneck_sub-bit_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sign Lock-In: Randomly Initialized Weight Signs Persist and Bottleneck Sub-Bit Model Compression
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 模型压缩 / 量化 / 优化动力学  
 **关键词**: 亚比特压缩, 符号位, 锁定理论, 几何尾律, 低秩模板  
+**网页版**: [https://papernotes.org/ICML2026/optimization/sign_lock-in_randomly_initialized_weight_signs_persist_and_bottleneck_sub-bit_mo/](https://papernotes.org/ICML2026/optimization/sign_lock-in_randomly_initialized_weight_signs_persist_and_bottleneck_sub-bit_mo/)  
 
 ## 一句话总结
 本文揭示训练后的权重符号矩阵在所有架构上都与 i.i.d. Rademacher 噪声难以区分，从而构成亚比特压缩的"一比特墙"，并用停时分析证明这种伪随机性其实是初始化符号的"锁定"——再据此提出低秩符号模板 + 间隙初始化 + 边界对数障碍正则的从头训练方案，把符号位摊销到接近 0 bit/weight。

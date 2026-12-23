@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/autonomous_driving/driveweaver_point-conditioned_video_inpainting_for_controllable_vehicle_insertio/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/driveweaver_point-conditioned_video_inpainting_for_controllable_vehicle_insertio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DriveWeaver: Point-Conditioned Video Inpainting for Controllable Vehicle Insertion in Autonomous Driving Simulation
 
 **会议**: ECCV2026  
 **arXiv**: [2606.31918](https://arxiv.org/abs/2606.31918)  
 **代码**: [https://github.com/LogosRoboticsGroup/DriveWeaver](https://github.com/LogosRoboticsGroup/DriveWeaver)  
 **领域**: 自动驾驶  
-**关键词**: 自动驾驶仿真, 视频修补, 点云条件, 车辆插入, 扩散模型
+**关键词**: 自动驾驶仿真, 视频修补, 点云条件, 车辆插入, 扩散模型  
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/driveweaver_point-conditioned_video_inpainting_for_controllable_vehicle_insertio/](https://papernotes.org/ECCV2026/autonomous_driving/driveweaver_point-conditioned_video_inpainting_for_controllable_vehicle_insertio/)  
 
 ## 一句话总结
 

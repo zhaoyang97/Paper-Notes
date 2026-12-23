@@ -13,13 +13,17 @@ tags:
   - "head-wise RMSNorm"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/the_structural_origin_of_attention_sink_variance_discrepancy_super_neurons_and_d/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/the_structural_origin_of_attention_sink_variance_discrepancy_super_neurons_and_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Structural Origin of Attention Sink: Variance Discrepancy, Super Neurons, and Dimension Disparity
 
 **会议**: ICML 2026  
 **arXiv**: [2605.06611](https://arxiv.org/abs/2605.06611)  
 **代码**: 无  
 **领域**: 可解释性  
-**关键词**: attention sink, 方差差异, super neurons, 维度坍塌, head-wise RMSNorm
+**关键词**: attention sink, 方差差异, super neurons, 维度坍塌, head-wise RMSNorm  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/the_structural_origin_of_attention_sink_variance_discrepancy_super_neurons_and_d/](https://papernotes.org/ICML2026/interpretability/the_structural_origin_of_attention_sink_variance_discrepancy_super_neurons_and_d/)  
 
 ## 一句话总结
 本文揭示 LLM 中"注意力汇聚到第一个 token"的结构性根源 —— 因果掩码下首 token 缺乏 value 聚合导致维度方差差异,被 FFN 中的 super neurons 选择性放大形成维度极度悬殊,最终锁死 QK 投影迫使形成 attention sink;并据此提出 head-wise RMSNorm 在预训练阶段从根上抑制 sink。

@@ -13,13 +13,17 @@ tags:
   - "跨域泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/isplat_iterative_learning_for_fine-grained_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/isplat_iterative_learning_for_fine-grained_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # iSplat: Iterative Learning for Fine-Grained Gaussian Splatting
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_iSplat_Iterative_Learning_for_Fine-Grained_Gaussian_Splatting_CVPR_2026_paper.html)  
 **代码**: https://github.com/haifengwu205/iSplat  
 **领域**: 重建与渲染  
-**关键词**: 前馈高斯泼溅, 迭代细化, GRU 递归优化, 不确定性深度, 跨域泛化
+**关键词**: 前馈高斯泼溅, 迭代细化, GRU 递归优化, 不确定性深度, 跨域泛化  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/isplat_iterative_learning_for_fine-grained_gaussian_splatting/](https://papernotes.org/CVPR2026/3d_reconstruction/isplat_iterative_learning_for_fine-grained_gaussian_splatting/)  
 
 ## 一句话总结
 iSplat 把前馈式 3D 高斯泼溅从"一次预测"改造成"GRU 递归的多次迭代细化"，靠不确定性驱动的深度细化和区域感知特征增强逐步自我纠错，用 42.6M 参数在 RealEstate10K 上超过 354M 的 DepthSplat，并在跨域 DTU 上把 PSNR 拉高 2.88 dB。

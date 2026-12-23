@@ -13,6 +13,9 @@ tags:
   - "数据合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/flare_fully_integration_of_vision-language_representations_for_deep_cross-modal_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/flare_fully_integration_of_vision-language_representations_for_deep_cross-modal_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FLARE: Fully Integration of Vision-Language Representations for Deep Cross-Modal Understanding
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待开源（论文承诺释放 code/data/models）  
 **领域**: 多模态 / 视觉-语言模型（VLM）  
 **关键词**: Vision-Language Model, 模态对齐, 文本引导视觉编码, 跨模态融合, 数据合成  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/flare_fully_integration_of_vision-language_representations_for_deep_cross-modal_/](https://papernotes.org/ICLR2026/multimodal_vlm/flare_fully_integration_of_vision-language_representations_for_deep_cross-modal_/)  
 
 ## 一句话总结
 FLARE 把"视觉与语言的深度融合"贯穿 VLM 全流程——编码阶段让文本引导视觉、解码阶段按文本上下文动态聚合视觉、用双向重建损失桥接模态空间、再用"文本先行"的数据合成喂养训练，使 3B 模型仅用 630 个视觉 token 就超过 Cambrian-1 8B 和 Florence-VL 8B。

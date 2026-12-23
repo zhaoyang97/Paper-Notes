@@ -13,13 +13,17 @@ tags:
   - "工具检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/traject-bencha_trajectory-aware_benchmark_for_evaluating_agentic_tool_use/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/traject-bencha_trajectory-aware_benchmark_for_evaluating_agentic_tool_use/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRAJECT-Bench：一个轨迹感知的智能体工具调用评测基准
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TZWnWvsQ0X](https://openreview.net/forum?id=TZWnWvsQ0X)  
 **代码**: https://github.com/PengfeiHePower/TRAJECT-Bench  
 **领域**: Agent  
-**关键词**: 工具调用, 智能体评测, 轨迹评测, RapidAPI, 工具检索
+**关键词**: 工具调用, 智能体评测, 轨迹评测, RapidAPI, 工具检索  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/traject-bencha_trajectory-aware_benchmark_for_evaluating_agentic_tool_use/](https://papernotes.org/ICLR2026/llm_agent/traject-bencha_trajectory-aware_benchmark_for_evaluating_agentic_tool_use/)  
 
 ## 一句话总结
 TRAJECT-Bench 用 1228 个可执行真实 API 构造了 5670 条「并行/串行」工具调用轨迹与「简单/困难」双难度查询，并把评测从「最终答案对不对」细化到「工具选对没、参数填对没、顺序/依赖满足没」的轨迹级诊断，从而揭示出大模型工具调用的具体失败模式（相似工具混淆、参数盲选）与「短轨迹→中等长度轨迹」的扩展瓶颈。

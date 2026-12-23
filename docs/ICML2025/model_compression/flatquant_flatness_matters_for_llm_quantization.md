@@ -13,13 +13,17 @@ tags:
   - "flatness"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/flatquant_flatness_matters_for_llm_quantization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/flatquant_flatness_matters_for_llm_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlatQuant: Flatness Matters for LLM Quantization
 
 **会议**: ICML2025  
 **arXiv**: [2410.09426](https://arxiv.org/abs/2410.09426)  
 **代码**: [ruikangliu/FlatQuant](https://github.com/ruikangliu/FlatQuant)  
 **领域**: LLM量化 / 模型压缩  
-**关键词**: post-training quantization, affine transformation, Kronecker product, W4A4, flatness
+**关键词**: post-training quantization, affine transformation, Kronecker product, W4A4, flatness  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/flatquant_flatness_matters_for_llm_quantization/](https://papernotes.org/ICML2025/model_compression/flatquant_flatness_matters_for_llm_quantization/)  
 
 ## 一句话总结
 

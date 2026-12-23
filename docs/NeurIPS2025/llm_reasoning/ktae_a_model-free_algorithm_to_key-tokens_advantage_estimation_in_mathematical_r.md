@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/ktae_a_model-free_algorithm_to_key-tokens_advantage_estimation_in_mathematical_r/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/ktae_a_model-free_algorithm_to_key-tokens_advantage_estimation_in_mathematical_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KTAE: A Model-Free Algorithm to Key-Tokens Advantage Estimation in Mathematical Reasoning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.16826](https://arxiv.org/abs/2505.16826)  
 **代码**: [GitHub](https://github.com/ZNLP/KTAE)  
 **领域**: 模型压缩  
-**关键词**: token级优势估计, GRPO, DAPO, 数学推理, 强化学习
+**关键词**: token级优势估计, GRPO, DAPO, 数学推理, 强化学习  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/ktae_a_model-free_algorithm_to_key-tokens_advantage_estimation_in_mathematical_r/](https://papernotes.org/NeurIPS2025/llm_reasoning/ktae_a_model-free_algorithm_to_key-tokens_advantage_estimation_in_mathematical_r/)  
 
 ## 一句话总结
 KTAE 提出了一种不依赖额外模型的 token 级优势估计算法，通过 Fisher 精确检验和信息增益量化每个 token 与正确推理结果的统计关联，将细粒度 token 重要性叠加到 GRPO/DAPO 的 rollout 级优势上，在5个数学推理基准上超越基线并显著缩短生成长度。

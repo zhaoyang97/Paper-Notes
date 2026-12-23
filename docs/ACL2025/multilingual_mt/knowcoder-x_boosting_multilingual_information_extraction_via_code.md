@@ -13,6 +13,9 @@ tags:
   - "平行数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/knowcoder-x_boosting_multilingual_information_extraction_via_code/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/knowcoder-x_boosting_multilingual_information_extraction_via_code/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KnowCoder-X: Boosting Multilingual Information Extraction via Code
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [ICT-GoKnow/KnowCoder](https://github.com/ICT-GoKnow/KnowCoder)  
 **领域**: 多语言翻译  
 **关键词**: 跨语言IE、代码生成、NER、schema统一、平行数据  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/knowcoder-x_boosting_multilingual_information_extraction_via_code/](https://papernotes.org/ACL2025/multilingual_mt/knowcoder-x_boosting_multilingual_information_extraction_via_code/)  
 
 ## 一句话总结
 

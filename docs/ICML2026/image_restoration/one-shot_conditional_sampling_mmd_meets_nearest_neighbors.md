@@ -13,13 +13,17 @@ tags:
   - "核均值嵌入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_restoration/one-shot_conditional_sampling_mmd_meets_nearest_neighbors/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_restoration/one-shot_conditional_sampling_mmd_meets_nearest_neighbors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One-shot Conditional Sampling: MMD meets Nearest Neighbors
 
 **会议**: ICML 2026  
 **arXiv**: [2509.25507](https://arxiv.org/abs/2509.25507)  
 **代码**: https://github.com/anirbanc96/cgmmd (有)  
 **领域**: 科学计算 / 条件生成 / 核方法  
-**关键词**: 条件采样, MMD, 最近邻估计, 一次性生成, 核均值嵌入
+**关键词**: 条件采样, MMD, 最近邻估计, 一次性生成, 核均值嵌入  
+**网页版**: [https://papernotes.org/ICML2026/image_restoration/one-shot_conditional_sampling_mmd_meets_nearest_neighbors/](https://papernotes.org/ICML2026/image_restoration/one-shot_conditional_sampling_mmd_meets_nearest_neighbors/)  
 
 ## 一句话总结
 CGMMD 用 k 近邻图把"期望条件 MMD（ECMMD）"估计成一个可直接最小化的非对抗目标，训出一个能在单次前向传播内从 $P_{Y\mid X}$ 采样的条件生成器，并给出了非渐近误差界与分布收敛性证明。

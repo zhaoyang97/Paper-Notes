@@ -13,13 +13,17 @@ tags:
   - "ReLU 样条逼近"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/transformers_can_implement_preconditioned_richardson_iteration_for_in-context_ga/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/transformers_can_implement_preconditioned_richardson_iteration_for_in-context_ga/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transformers Can Implement Preconditioned Richardson Iteration for In-Context Gaussian Kernel Regression
 
 **会议**: ICLR 2027  
 **arXiv**: [2605.08475](https://arxiv.org/abs/2605.08475)  
 **OpenReview**: [https://openreview.net/forum?id=q8pW2J584L](https://openreview.net/forum?id=q8pW2J584L)  
 **领域**: 优化/理论  
-**关键词**: 上下文学习, 高斯核岭回归, 预处理 Richardson 迭代, Softmax 注意力, ReLU 样条逼近
+**关键词**: 上下文学习, 高斯核岭回归, 预处理 Richardson 迭代, Softmax 注意力, ReLU 样条逼近  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/transformers_can_implement_preconditioned_richardson_iteration_for_in-context_ga/](https://papernotes.org/ICLR2027/optimization/transformers_can_implement_preconditioned_richardson_iteration_for_in-context_ga/)  
 
 ## 一句话总结
 本文显式构造了一个标准单头 Softmax 注意力 + ReLU MLP Transformer，通过前向传播近似执行对偶高斯核线性系统的行和预处理 Richardson 迭代，以 $\mathcal{O}(\log(1/\epsilon))$ 层深和 $\mathcal{O}(\sqrt{N/\epsilon})$ MLP 宽度给出端到端预测误差保证，并在从零预训练的 GPT-2 模型上通过逐层探针与诱导权重验证了模型随深度逐步逼近精确高斯 KRR 解。

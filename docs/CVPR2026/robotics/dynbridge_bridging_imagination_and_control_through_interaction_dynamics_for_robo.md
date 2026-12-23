@@ -13,6 +13,9 @@ tags:
   - "动作预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/dynbridge_bridging_imagination_and_control_through_interaction_dynamics_for_robo/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/dynbridge_bridging_imagination_and_control_through_interaction_dynamics_for_robo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DynBridge: Bridging Imagination and Control through Interaction Dynamics for Robot Manipulation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Wang-Alexz/DynBridge  
 **领域**: 机器人 / 具身智能  
 **关键词**: 机器人操作, 交互动力学, 模仿学习, 轨迹生成, 动作预测  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/dynbridge_bridging_imagination_and_control_through_interaction_dynamics_for_robo/](https://papernotes.org/CVPR2026/robotics/dynbridge_bridging_imagination_and_control_through_interaction_dynamics_for_robo/)  
 
 ## 一句话总结
 DynBridge 提出"交互动力学（interaction dynamics）"这一潜表征，端到端地把"想象未来（轨迹生成）"和"控制决策（动作预测）"耦合进同一套表示里，让机器人不只是预测"环境会在哪里变（where）"还学到"动作如何引起这些变化（how）"，在 LIBERO / Meta-World 等模拟与真机基准上无需任何额外机器人数据预训练就全面超越 ATM、GraphMimic 等方法。

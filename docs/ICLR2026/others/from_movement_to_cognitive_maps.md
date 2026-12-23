@@ -14,13 +14,17 @@ tags:
   - "cognitive maps"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/from_movement_to_cognitive_maps/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/from_movement_to_cognitive_maps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Movement to Cognitive Maps: RNNs Reveal How Locomotor Development Shapes Hippocampal Spatial Coding
 
 **会议**: ICLR 2026 Oral  
 **OpenReview**: [https://openreview.net/forum?id=8bM7MkxJee](https://openreview.net/forum?id=8bM7MkxJee)  
 **代码**: 有  
 **领域**: 计算神经科学  
-**关键词**: hippocampus, spatial coding, locomotor development, RNN, place cells, head direction cells, cognitive maps
+**关键词**: hippocampus, spatial coding, locomotor development, RNN, place cells, head direction cells, cognitive maps  
+**网页版**: [https://papernotes.org/ICLR2026/others/from_movement_to_cognitive_maps/](https://papernotes.org/ICLR2026/others/from_movement_to_cognitive_maps/)  
 
 ## 一句话总结
 结合幼鼠运动发育的聚类分析和浅层 RNN 预测学习模型，首次计算性地证明运动统计特征的发育变化（爬行→行走→奔跑→成年）驱动了海马空间调谐神经元（位置细胞、方向细胞、联合编码细胞）的序贯涌现，定量复现大鼠海马记录数据的发育时间线，并预测了联合位置-方向编码细胞在发育中逐渐增多这一现象且在实验数据中得到验证。

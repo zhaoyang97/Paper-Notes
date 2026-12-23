@@ -13,13 +13,17 @@ tags:
   - "字体排印"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/vecglypher_unified_vector_glyph_generation_with_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/vecglypher_unified_vector_glyph_generation_with_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VecGlypher: Unified Vector Glyph Generation with Language Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.21461](https://arxiv.org/abs/2602.21461)  
 **代码**: [https://xk-huang.github.io/VecGlypher](https://xk-huang.github.io/VecGlypher)  
 **领域**:图像生成  
-**关键词**: 字体生成, 矢量图形, SVG, 多模态语言模型, 字体排印
+**关键词**: 字体生成, 矢量图形, SVG, 多模态语言模型, 字体排印  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/vecglypher_unified_vector_glyph_generation_with_language_models/](https://papernotes.org/CVPR2026/image_generation/vecglypher_unified_vector_glyph_generation_with_language_models/)  
 
 ## 一句话总结
 提出VecGlypher——首个统一文本和图像引导的矢量字形生成语言模型，通过两阶段训练(大规模SVG语法学习+专家标注对齐)直接自回归生成可编辑SVG路径，无需光栅中间步骤或向量化后处理。

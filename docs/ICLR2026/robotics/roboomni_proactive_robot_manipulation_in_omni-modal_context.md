@@ -13,6 +13,9 @@ tags:
   - "人机确认"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/roboomni_proactive_robot_manipulation_in_omni-modal_context/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/roboomni_proactive_robot_manipulation_in_omni-modal_context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoboOmni: Proactive Robot Manipulation in Omni-modal Context
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/OpenMOSS/RoboOmni  
 **领域**: 机器人操作 / Omni-modal VLA / 主动人机交互  
 **关键词**: 主动机器人操作, 跨模态上下文指令, 语音视觉动作模型, 环境声音, 人机确认  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/roboomni_proactive_robot_manipulation_in_omni-modal_context/](https://papernotes.org/ICLR2026/robotics/roboomni_proactive_robot_manipulation_in_omni-modal_context/)  
 
 ## 一句话总结
 RoboOmni 把语音、环境声音、视觉观察和机器人动作放进统一的 omni-modal LLM 框架中，让机器人能从没有显式命令的家庭上下文里主动推断用户意图、先用语音确认，再执行 7-DoF 操作动作。

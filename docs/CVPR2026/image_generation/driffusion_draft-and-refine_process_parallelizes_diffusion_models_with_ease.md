@@ -13,13 +13,17 @@ tags:
   - "draft-and-refine"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/driffusion_draft-and-refine_process_parallelizes_diffusion_models_with_ease/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/driffusion_draft-and-refine_process_parallelizes_diffusion_models_with_ease/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DRiffusion: Draft-and-Refine Process Parallelizes Diffusion Models with Ease
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bai_DRiffusion_Draft-and-Refine_Process_Parallelizes_Diffusion_Models_with_Ease_CVPR_2026_paper.html)  
 **代码**: 未公开（论文未给出仓库链接）  
 **领域**: 扩散模型 / 推理加速  
-**关键词**: 扩散模型, 并行采样, 推理加速, 跳步变换, draft-and-refine
+**关键词**: 扩散模型, 并行采样, 推理加速, 跳步变换, draft-and-refine  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/driffusion_draft-and-refine_process_parallelizes_diffusion_models_with_ease/](https://papernotes.org/CVPR2026/image_generation/driffusion_draft-and-refine_process_parallelizes_diffusion_models_with_ease/)  
 
 ## 一句话总结
 DRiffusion 把扩散采样里"跳过中间时间步"这件事形式化成一个**局部算子**，先用它一次性草拟出未来 $k$ 个时间步的近似状态、把这些草稿**并行**喂进原始去噪网络求噪声，再沿原轨迹精修，从而在不改预训练模型/采样器的前提下用 $n$ 张卡换来 1.4×–3.7× 的墙钟加速，且 FID/CLIP 几乎不掉。

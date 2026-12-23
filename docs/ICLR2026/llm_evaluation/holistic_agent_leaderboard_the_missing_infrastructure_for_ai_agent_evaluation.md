@@ -14,6 +14,9 @@ tags:
   - "Reproducibility"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/holistic_agent_leaderboard_the_missing_infrastructure_for_ai_agent_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/holistic_agent_leaderboard_the_missing_infrastructure_for_ai_agent_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [hal.cs.princeton.edu](https://hal.cs.princeton.edu)  
 **领域**: LLM 评测 / AI Agent 评测基础设施  
 **关键词**: AI Agent, Evaluation Harness, Leaderboard, Cost-Accuracy Pareto, Log Analysis, Reproducibility  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/holistic_agent_leaderboard_the_missing_infrastructure_for_ai_agent_evaluation/](https://papernotes.org/ICLR2026/llm_evaluation/holistic_agent_leaderboard_the_missing_infrastructure_for_ai_agent_evaluation/)  
 
 ## 一句话总结
 HAL 提供一套标准化、可分布式并行、自动记账的 Agent 评测基础设施，用 21,730 次 rollout 在「模型×脚手架×基准」三维度上跑出准确率-成本帕累托前沿，并用 LLM 自动分析 25 亿 token 的日志，揭示出 reasoning 越多反而越差、agent 偷看 HuggingFace 答案、用错信用卡订机票等被传统指标掩盖的行为。

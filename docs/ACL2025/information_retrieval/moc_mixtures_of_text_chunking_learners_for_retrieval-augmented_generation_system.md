@@ -14,6 +14,9 @@ tags:
   - "regex-guided chunking"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/moc_mixtures_of_text_chunking_learners_for_retrieval-augmented_generation_system/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/moc_mixtures_of_text_chunking_learners_for_retrieval-augmented_generation_system/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoC: Mixtures of Text Chunking Learners for Retrieval-Augmented Generation System
 
 **会议**: ACL 2025  
@@ -21,6 +24,7 @@ tags:
 **代码**: [github.com/IAAR-Shanghai/Meta-Chunking/tree/main/MoC](https://github.com/IAAR-Shanghai/Meta-Chunking/tree/main/MoC)  
 **领域**: RAG / 文本分块 / 信息检索  
 **关键词**: text chunking, RAG, mixture of experts, boundary clarity, chunk stickiness, regex-guided chunking  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/moc_mixtures_of_text_chunking_learners_for_retrieval-augmented_generation_system/](https://papernotes.org/ACL2025/information_retrieval/moc_mixtures_of_text_chunking_learners_for_retrieval-augmented_generation_system/)  
 
 ## 一句话总结
 

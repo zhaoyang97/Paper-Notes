@@ -7,6 +7,9 @@ tags:
   - "图像生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/eedit_rethinking_the_spatial_and_temporal_redundancy_for_efficient_image_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/eedit_rethinking_the_spatial_and_temporal_redundancy_for_efficient_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EEdit: Rethinking the Spatial and Temporal Redundancy for Efficient Image Editing
 
 ## 元信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: [yuriYanZeXuan/EEdit](https://github.com/yuriYanZeXuan/EEdit)
 - **领域**: Image Generation / Image Editing
 - **关键词**: Diffusion Model, Image Editing, Inversion, Cache Acceleration, Spatial Redundancy, Temporal Redundancy
+- **网页版**: [https://papernotes.org/ICCV2025/image_generation/eedit_rethinking_the_spatial_and_temporal_redundancy_for_efficient_image_editing/](https://papernotes.org/ICCV2025/image_generation/eedit_rethinking_the_spatial_and_temporal_redundancy_for_efficient_image_editing/)
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "梯度方差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/fine-tuning_quantized_neural_networks_with_zeroth-order_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/fine-tuning_quantized_neural_networks_with_zeroth-order_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-tuning Quantized Neural Networks with Zeroth-order Optimization
 
 **会议**: ICLR 2026  
 **arXiv**: [2505.13430](https://arxiv.org/abs/2505.13430)  
 **代码**: [GitHub](https://github.com/maifoundations/QZO)  
 **领域**: 模型压缩/高效微调  
-**关键词**: 零阶优化, 量化模型微调, 内存高效训练, 量化缩放因子, 梯度方差
+**关键词**: 零阶优化, 量化模型微调, 内存高效训练, 量化缩放因子, 梯度方差  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/fine-tuning_quantized_neural_networks_with_zeroth-order_optimization/](https://papernotes.org/ICLR2026/model_compression/fine-tuning_quantized_neural_networks_with_zeroth-order_optimization/)  
 
 ## 一句话总结
 提出QZO方法，通过对量化缩放因子（而非离散权重）做零阶扰动来估计梯度，配合方向导数裁剪稳定训练，实现4-bit/2-bit LLM的极致内存高效微调，总内存降低18倍以上。

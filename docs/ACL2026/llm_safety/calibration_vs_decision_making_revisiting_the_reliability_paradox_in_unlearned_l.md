@@ -13,13 +13,17 @@ tags:
   - "Integrated Gradients"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/calibration_vs_decision_making_revisiting_the_reliability_paradox_in_unlearned_l/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/calibration_vs_decision_making_revisiting_the_reliability_paradox_in_unlearned_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Calibration vs Decision Making: Revisiting the Reliability Paradox in Unlearned Language Models
 
 **会议**: ACL2026  
 **arXiv**: [2605.20915](https://arxiv.org/abs/2605.20915)  
 **代码**: https://github.com/Exploration-Lab/Unlearning-Reliability-Paradox  
 **领域**: LLM 安全 / 机器遗忘 / 可靠性评估  
-**关键词**: machine unlearning, calibration, reliability paradox, shortcut learning, Integrated Gradients
+**关键词**: machine unlearning, calibration, reliability paradox, shortcut learning, Integrated Gradients  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/calibration_vs_decision_making_revisiting_the_reliability_paradox_in_unlearned_l/](https://papernotes.org/ACL2026/llm_safety/calibration_vs_decision_making_revisiting_the_reliability_paradox_in_unlearned_l/)  
 
 ## 一句话总结
 这篇论文说明机器遗忘后的 LLM 即使保持很低的校准误差，也可能更多依赖数据集捷径 token 做选择，因此只用 ECE/MCE/Brier 判断 unlearned model 是否可靠是不够的。

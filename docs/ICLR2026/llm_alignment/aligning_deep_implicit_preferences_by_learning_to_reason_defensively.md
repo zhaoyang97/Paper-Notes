@@ -13,13 +13,17 @@ tags:
   - "在线强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/aligning_deep_implicit_preferences_by_learning_to_reason_defensively/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/aligning_deep_implicit_preferences_by_learning_to_reason_defensively/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning Deep Implicit Preferences by Learning to Reason Defensively
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ZA7i5Otjqd](https://openreview.net/forum?id=ZA7i5Otjqd)  
 **代码**: https://DeepPref.github.io/ （数据集）  
 **领域**: 对齐RLHF / 个性化对齐 / 过程奖励模型  
-**关键词**: 个性化对齐, 隐式偏好, 过程奖励模型, 防御性推理, 在线强化学习
+**关键词**: 个性化对齐, 隐式偏好, 过程奖励模型, 防御性推理, 在线强化学习  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/aligning_deep_implicit_preferences_by_learning_to_reason_defensively/](https://papernotes.org/ICLR2026/llm_alignment/aligning_deep_implicit_preferences_by_learning_to_reason_defensively/)  
 
 ## 一句话总结
 针对 LLM 个性化对齐里"只会照搬用户说出口的偏好、推不出深层意图、也不会主动规避风险"的问题，本文把对齐从标量奖励匹配重构成结构化推理过程——先用"多角色认知委员会"造出带逐步批判标注的推理链数据集 DeepPref，再训练一个会"先写批判再打分"的生成式过程奖励模型 Pers-GenPRM，最后用融合数值与自然语言反馈的 token 级在线 RL（CDPA）对齐策略模型，在深度偏好理解和防御性推理上都拿到 SOTA。

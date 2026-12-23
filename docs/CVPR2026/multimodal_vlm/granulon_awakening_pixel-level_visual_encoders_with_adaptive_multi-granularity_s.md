@@ -13,6 +13,9 @@ tags:
   - "多粒度推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/granulon_awakening_pixel-level_visual_encoders_with_adaptive_multi-granularity_s/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/granulon_awakening_pixel-level_visual_encoders_with_adaptive_multi-granularity_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Granulon: Awakening Pixel-Level Visual Encoders with Adaptive Multi-Granularity Semantics for MLLM
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/jinlab-imvr/Granulon  
 **领域**: 多模态VLM  
 **关键词**: 像素级视觉编码器, DINOv3, 文本条件粒度控制, token 聚合, 多粒度推理  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/granulon_awakening_pixel-level_visual_encoders_with_adaptive_multi-granularity_s/](https://papernotes.org/CVPR2026/multimodal_vlm/granulon_awakening_pixel-level_visual_encoders_with_adaptive_multi-granularity_s/)  
 
 ## 一句话总结
 Granulon 给以 DINOv3 为代表、强于细节但缺乏粗粒度语义抽象的像素级视觉编码器，加上一个"文本条件的粒度控制器 + 自适应 token 聚合"模块，让单个编码器在一次前向里就能按问题语义动态做"像素→细→粗"的多粒度推理，在同等设置下推理准确率提升约 30%、幻觉率降低约 20%。

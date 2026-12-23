@@ -13,13 +13,17 @@ tags:
   - "结构一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/anchor_token_matching_implicit_structure_locking_for_training-free_ar_image_edit/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/anchor_token_matching_implicit_structure_locking_for_training-free_ar_image_edit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anchor Token Matching: Implicit Structure Locking for Training-free AR Image Editing
 
 **会议**: ICCV 2025  
 **arXiv**: [2504.10434](https://arxiv.org/abs/2504.10434)  
 **代码**: [https://github.com/hutaiHang/ATM](https://github.com/hutaiHang/ATM)  
 **领域**: 图像编辑 / 自回归生成  
-**关键词**: 自回归模型, 图像编辑, 训练无关, 注意力机制, 结构一致性
+**关键词**: 自回归模型, 图像编辑, 训练无关, 注意力机制, 结构一致性  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/anchor_token_matching_implicit_structure_locking_for_training-free_ar_image_edit/](https://papernotes.org/ICCV2025/image_generation/anchor_token_matching_implicit_structure_locking_for_training-free_ar_image_edit/)  
 
 ## 一句话总结
 

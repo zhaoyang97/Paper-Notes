@@ -13,13 +13,17 @@ tags:
   - "高斯表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/d-rex_differentiable_real-to-sim-to-real_engine_for_learning_dexterous_grasping/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/d-rex_differentiable_real-to-sim-to-real_engine_for_learning_dexterous_grasping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # D-REX: Differentiable Real-to-Sim-to-Real Engine for Learning Dexterous Grasping
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.01151](https://arxiv.org/abs/2603.01151)  
 **代码**: [drex.github.io](https://drex.github.io)  
 **领域**: 3D视觉 / 机器人操纵  
-**关键词**: real-to-sim-to-real, 可微物理仿真, 质量辨识, 灵巧抓取, 高斯表示
+**关键词**: real-to-sim-to-real, 可微物理仿真, 质量辨识, 灵巧抓取, 高斯表示  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/d-rex_differentiable_real-to-sim-to-real_engine_for_learning_dexterous_grasping/](https://papernotes.org/ICLR2026/robotics/d-rex_differentiable_real-to-sim-to-real_engine_for_learning_dexterous_grasping/)  
 
 ## 一句话总结
 提出D-REX，一个基于高斯表示的可微real-to-sim-to-real引擎，通过视觉观测和机器人控制信号进行端到端物体质量辨识，并利用辨识的质量进行力感知的灵巧抓取策略学习，有效缩小了sim-to-real差距。

@@ -14,12 +14,16 @@ tags:
   - "动态调度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/alpha-dpo_robust_preference_alignment_for_diffusion_models_via_alpha_divergence/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/alpha-dpo_robust_preference_alignment_for_diffusion_models_via_alpha_divergence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # $\alpha$-DPO: Robust Preference Alignment for Diffusion Models via $\alpha$ Divergence
 
 **会议**: ICLR 2026  
 **代码**: [github.com/yangli-lab/Diffusion_alpha-DPO_ICLR2026](https://github.com/yangli-lab/Diffusion_alpha-DPO_ICLR2026)  
 **领域**: image_generation  
 **关键词**: Diffusion-DPO, 偏好对齐, 噪声鲁棒, α-散度, mode-seeking, 动态调度  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/alpha-dpo_robust_preference_alignment_for_diffusion_models_via_alpha_divergence/](https://papernotes.org/ICLR2026/image_generation/alpha-dpo_robust_preference_alignment_for_diffusion_models_via_alpha_divergence/)  
 
 ## 一句话总结
 本文从分布匹配视角证明 Diffusion-DPO 等价于最小化前向 KL 散度、因而对噪声偏好对天然敏感，提出用 α-散度替换 FKL 并配合动态 α 调度，让扩散模型偏好对齐在标签翻转噪声下显著更鲁棒。

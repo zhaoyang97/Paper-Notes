@@ -13,6 +13,9 @@ tags:
   - "反思自修复"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/care_what_fails_contrastive_anchored-reflection_for_verifiable_multimodal_reason/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/care_what_fails_contrastive_anchored-reflection_for_verifiable_multimodal_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CARE What Fails: Contrastive Anchored-REflection for Verifiable Multimodal Reasoning
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开（论文未提供链接）  
 **领域**: 多模态VLM / 可验证多模态推理  
 **关键词**: RLVR, GRPO, 对比优势归一化, 难负样本, 反思自修复  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/care_what_fails_contrastive_anchored-reflection_for_verifiable_multimodal_reason/](https://papernotes.org/CVPR2026/vlm_reasoning/care_what_fails_contrastive_anchored-reflection_for_verifiable_multimodal_reason/)  
 
 ## 一句话总结
 CARE 是一套"以失败为中心"的多模态推理 RLVR 后训练框架：把组内最佳 rollout 当锚点、围绕它挑一小撮"差一点就对"的难负样本做子组内 z-score 归一化并只压制负样本，再对代表性失败做一次结构化反思重采样，把"近似错误"变成监督信号，在 Qwen2.5-VL-7B 上六个可验证视觉推理基准 macro 平均比 GRPO 高 4.62 分。

@@ -13,6 +13,9 @@ tags:
   - "高分辨率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/confidence-guided_multi-scale_aggregation_for_sparse-view_high-resolution_3d_gau/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/confidence-guided_multi-scale_aggregation_for_sparse-view_high-resolution_3d_gau/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Confidence-Guided Multi-Scale Aggregation for Sparse-View High-Resolution 3D Gaussian Splatting
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 重建与渲染  
 **关键词**: 稀疏视图重建, 3D高斯泼溅, 多尺度聚合, 置信度引导, 高分辨率  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/confidence-guided_multi-scale_aggregation_for_sparse-view_high-resolution_3d_gau/](https://papernotes.org/CVPR2026/3d_reconstruction/confidence-guided_multi-scale_aggregation_for_sparse-view_high-resolution_3d_gau/)  
 
 ## 一句话总结
 本文先用系统实验揭示稀疏视图 3DGS 下「低分辨率给稳结构、高分辨率给细节但带噪」的分辨率权衡，进而提出 CAGS：用低分辨率高斯场作锚、靠跨尺度置信度链给每个高分辨率高斯重加权不透明度、再配多尺度伪视图正则，从而在 3 视图等极稀疏条件下做出高分辨率重建，原分辨率 LLFF 上 PSNR 比 NexusGS 高 2.7dB。

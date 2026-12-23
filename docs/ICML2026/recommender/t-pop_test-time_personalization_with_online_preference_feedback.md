@@ -13,6 +13,9 @@ tags:
   - "神经 UCB"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/recommender/t-pop_test-time_personalization_with_online_preference_feedback/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/recommender/t-pop_test-time_personalization_with_online_preference_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T-POP: Test-Time Personalization with Online Preference Feedback
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/QuZikun/T-POP (有)  
 **领域**: LLM 对齐 / 个性化 / 在线学习  
 **关键词**: 测试时对齐, 决斗赌博机, 在线偏好反馈, 冷启动个性化, 神经 UCB  
+**网页版**: [https://papernotes.org/ICML2026/recommender/t-pop_test-time_personalization_with_online_preference_feedback/](https://papernotes.org/ICML2026/recommender/t-pop_test-time_personalization_with_online_preference_feedback/)  
 
 ## 一句话总结
 T-POP 把"测试时对齐"和"神经决斗赌博机"拼在一起，在不动 LLM 参数的前提下，用每轮一对回复的在线偏好反馈在线学习个性化奖励函数，从而解决新用户个性化的冷启动问题。

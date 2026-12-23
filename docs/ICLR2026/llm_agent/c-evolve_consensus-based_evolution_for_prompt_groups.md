@@ -14,6 +14,9 @@ tags:
   - "黑盒优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/c-evolve_consensus-based_evolution_for_prompt_groups/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/c-evolve_consensus-based_evolution_for_prompt_groups/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # C-Evolve: Consensus-based Evolution for Prompt Groups
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM Agent / 提示词优化 / 进化算法  
 **关键词**: 提示词进化, 共识聚合, 多数投票, 岛屿模型, 复合 AI 系统, 黑盒优化  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/c-evolve_consensus-based_evolution_for_prompt_groups/](https://papernotes.org/ICLR2026/llm_agent/c-evolve_consensus-based_evolution_for_prompt_groups/)  
 
 ## 一句话总结
 C-Evolve 把"进化出一个最优提示词"改成"进化出一组互补的提示词"，用一个衡量提示词在群体投票中贡献度的 **voting score** 作为进化适应度，让多个提示词聚合后达成共识，从而突破单提示词的能力天花板。

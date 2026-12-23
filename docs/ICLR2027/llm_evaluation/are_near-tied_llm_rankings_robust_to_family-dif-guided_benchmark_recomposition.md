@@ -13,13 +13,17 @@ tags:
   - "基准重构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_evaluation/are_near-tied_llm_rankings_robust_to_family-dif-guided_benchmark_recomposition/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/are_near-tied_llm_rankings_robust_to_family-dif-guided_benchmark_recomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are Near-Tied LLM Rankings Robust to Family-DIF-Guided Benchmark Recomposition?
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.00482](https://arxiv.org/abs/2609.00482)  
 **代码**: [https://github.com/qiaoyuan667/near-tie-robustness](https://github.com/qiaoyuan667/near-tie-robustness)  
 **领域**: LLM 评测  
-**关键词**: 大语言模型评测, 排行榜鲁棒性, 差异项目功能 (DIF), 多维项目反应理论 (MIRT), 基准重构
+**关键词**: 大语言模型评测, 排行榜鲁棒性, 差异项目功能 (DIF), 多维项目反应理论 (MIRT), 基准重构  
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/are_near-tied_llm_rankings_robust_to_family-dif-guided_benchmark_recomposition/](https://papernotes.org/ICLR2027/llm_evaluation/are_near-tied_llm_rankings_robust_to_family-dif-guided_benchmark_recomposition/)  
 
 ## 一句话总结
 本文提出基于无家族标签谱 MIRT 与所有者隔离交叉拟合的家族 DIF 基准重构审计框架，在五个主流 LLM 基准上证明：即便整体排行榜高度相关（$\tau_b = 0.900\text{--}0.948$），在四个基准中初始分差在 1 个百分点以内的跨家族近邻模型仍有 30.9%–47.1% 发生排名翻转，超出蓝图匹配随机子测验 16.9–28.6 个百分点（$p = 0.001$）。

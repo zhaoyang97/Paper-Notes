@@ -14,6 +14,9 @@ tags:
   - "Neyman 正交"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/causal_inference/finding_most_influential_sets/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/causal_inference/finding_most_influential_sets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Finding Most Influential Sets
 
 **会议**: ICML2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: https://github.com/nk027/findingMIS  
 **领域**: 因果推断 / 数据归因 / 影响诊断 / 组合优化  
 **关键词**: 最具影响力集合（MIS）、留集删除、线性分式优化、Dinkelbach 方法、偏线性模型、Neyman 正交  
+**网页版**: [https://papernotes.org/ICML2026/causal_inference/finding_most_influential_sets/](https://papernotes.org/ICML2026/causal_inference/finding_most_influential_sets/)  
 
 ## 一句话总结
 要找"删掉后最大改变某个估计量的 size-$k$ 子集"（最具影响力集合 MIS）本来需要在 $\binom{n}{k}$ 个子集里穷举、根本算不动；本文证明只要留集删除效应能写成**线性分式**形式，MIS 选择就坍缩成一串"选 top-$k$"的子问题，用 Dinkelbach 方法做到每轮 $\mathcal{O}(n)$、有限步终止，并在偏线性模型里给出从"固定输入精确最优"到"统计意义上恢复 oracle 集合"的完整理论保证。

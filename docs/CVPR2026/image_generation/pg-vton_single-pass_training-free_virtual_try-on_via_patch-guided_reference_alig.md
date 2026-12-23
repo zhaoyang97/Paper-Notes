@@ -13,13 +13,17 @@ tags:
   - "注意力调制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/pg-vton_single-pass_training-free_virtual_try-on_via_patch-guided_reference_alig/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/pg-vton_single-pass_training-free_virtual_try-on_via_patch-guided_reference_alig/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PG-VTON: Single-Pass Training-Free Virtual Try-On via Patch-Guided Reference Alignment
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_PG-VTON_Single-Pass_Training-Free_Virtual_Try-On_via_Patch-Guided_Reference_Alignment_CVPR_2026_paper.html)  
 **代码**: https://github.com/PKU-ICST-MIPL/PG-VTON  
 **领域**: 扩散模型 / 图像生成 / 虚拟试衣  
-**关键词**: 虚拟试衣、免训练、单次推理、扩散修复模型、注意力调制
+**关键词**: 虚拟试衣、免训练、单次推理、扩散修复模型、注意力调制  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/pg-vton_single-pass_training-free_virtual_try-on_via_patch-guided_reference_alig/](https://papernotes.org/CVPR2026/image_generation/pg-vton_single-pass_training-free_virtual_try-on_via_patch-guided_reference_alig/)  
 
 ## 一句话总结
 PG-VTON 不训练、不做姿态估计、不做显式 warping，只靠在冻结的 MM-DiT 修复模型推理时插两个轻量控制器（早期注入小块衣服 patch 锚定身份 + 放大「人→衣」注意力），就在**单次扩散**里完成高保真虚拟试衣，在 DressCode / VITON-HD 上拿到免训练方法的 SOTA，还能直接迁移到主体插入任务。

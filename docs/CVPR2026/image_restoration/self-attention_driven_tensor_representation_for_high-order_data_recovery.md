@@ -13,13 +13,17 @@ tags:
   - "高阶数据恢复"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/self-attention_driven_tensor_representation_for_high-order_data_recovery/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/self-attention_driven_tensor_representation_for_high-order_data_recovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Attention Driven Tensor Representation for High-Order Data Recovery
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_Self-Attention_Driven_Tensor_Representation_for_High-Order_Data_Recovery_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 图像恢复 / 低秩张量表示 / 张量补全  
-**关键词**: 低秩张量表示, 自注意力, 隐式稀疏, 张量补全, 高阶数据恢复
+**关键词**: 低秩张量表示, 自注意力, 隐式稀疏, 张量补全, 高阶数据恢复  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/self-attention_driven_tensor_representation_for_high-order_data_recovery/](https://papernotes.org/CVPR2026/image_restoration/self-attention_driven_tensor_representation_for_high-order_data_recovery/)  
 
 ## 一句话总结
 把自注意力机制搬进低秩张量表示（LRTR）的因子建模里，用「因子自表示」替代固定的 MLP/CNN 映射来动态捕捉因子空间的局部与非局部非线性依赖，再用 MLP 参数化核张量隐式施加稀疏约束，配上可恢复性理论证明，在补全、去噪、视频插帧三类高阶数据恢复任务上一致超过现有 SOTA。

@@ -7,6 +7,9 @@ tags:
   - "LLM评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/a_conformal_risk_control_framework_for_granular_word_assessment_and_uncertainty_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/a_conformal_risk_control_framework_for_granular_word_assessment_and_uncertainty_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Conformal Risk Control Framework for Granular Word Assessment and Uncertainty Calibration of CLIPScore Quality Estimates
 
 - **会议**: ACL 2025
@@ -14,6 +17,7 @@ tags:
 - **代码**: 未提供
 - **领域**: LLM Evaluation / 图文评估 / 不确定性量化
 - **关键词**: CLIPScore, Conformal Risk Control, Foil Word Detection, Uncertainty Calibration, Image Captioning Evaluation
+- **网页版**: [https://papernotes.org/ACL2025/llm_evaluation/a_conformal_risk_control_framework_for_granular_word_assessment_and_uncertainty_/](https://papernotes.org/ACL2025/llm_evaluation/a_conformal_risk_control_framework_for_granular_word_assessment_and_uncertainty_/)
 
 ## 一句话总结
 

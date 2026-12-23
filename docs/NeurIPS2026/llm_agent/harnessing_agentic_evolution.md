@@ -13,12 +13,16 @@ tags:
   - "开放式优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/harnessing_agentic_evolution/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/harnessing_agentic_evolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Harnessing Agentic Evolution
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.13821](https://arxiv.org/abs/2605.13821)  
 **领域**: LLM Agent  
-**关键词**: 智能体演化, 元编辑框架, 过程级交互环境, 评估隔离, 开放式优化
+**关键词**: 智能体演化, 元编辑框架, 过程级交互环境, 评估隔离, 开放式优化  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/harnessing_agentic_evolution/](https://papernotes.org/NeurIPS2026/llm_agent/harnessing_agentic_evolution/)  
 
 ## 一句话总结
 将智能体演化过程重塑为以演化上下文为状态的交互式环境，通过外部受控 Harness 隔离评估并驱动元智能体编辑演化机制本身，跨过程型与智能体型演化实现长程搜索的质变。

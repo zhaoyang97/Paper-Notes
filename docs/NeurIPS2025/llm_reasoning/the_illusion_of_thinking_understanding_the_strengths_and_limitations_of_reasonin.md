@@ -13,13 +13,17 @@ tags:
   - "推理崩溃"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/the_illusion_of_thinking_understanding_the_strengths_and_limitations_of_reasonin/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/the_illusion_of_thinking_understanding_the_strengths_and_limitations_of_reasonin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Illusion of Thinking: Understanding the Strengths and Limitations of Reasoning Models via the Lens of Problem Complexity
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.06941](https://arxiv.org/abs/2506.06941)  
 **代码**: 暂未开源  
 **领域**: LLM推理  
-**关键词**: Large Reasoning Models, 问题复杂度, 思考Token, Chain-of-Thought, 推理崩溃
+**关键词**: Large Reasoning Models, 问题复杂度, 思考Token, Chain-of-Thought, 推理崩溃  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/the_illusion_of_thinking_understanding_the_strengths_and_limitations_of_reasonin/](https://papernotes.org/NeurIPS2025/llm_reasoning/the_illusion_of_thinking_understanding_the_strengths_and_limitations_of_reasonin/)  
 
 ## 一句话总结
 通过可控拼图环境系统揭示大型推理模型（LRMs）的三阶段行为：低复杂度不如标准 LLM、中等复杂度显著优于、高复杂度完全崩溃(0%)，且反直觉地在崩溃时减少思考 token，证实当前 LRMs 并未发展出真正泛化的推理能力。

@@ -13,13 +13,17 @@ tags:
   - "流式推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/slarm_streaming_and_language-aligned_reconstruction_model_for_dynamic_scenes/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/slarm_streaming_and_language-aligned_reconstruction_model_for_dynamic_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SLARM: Streaming and Language-Aligned Reconstruction Model for Dynamic Scenes
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qiu_SLARM_Streaming_and_Language-Aligned_Reconstruction_Model_for_Dynamic_Scenes_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 重建与渲染  
-**关键词**: 动态场景重建, 4D高斯, 前馈重建, 语言对齐语义, 流式推理
+**关键词**: 动态场景重建, 4D高斯, 前馈重建, 语言对齐语义, 流式推理  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/slarm_streaming_and_language-aligned_reconstruction_model_for_dynamic_scenes/](https://papernotes.org/CVPR2026/3d_reconstruction/slarm_streaming_and_language-aligned_reconstruction_model_for_dynamic_scenes/)  
 
 ## 一句话总结
 SLARM 是一个前馈 Transformer，在单次前向里同时输出动态场景的 4D 高斯几何、3D 场景流和语言对齐语义——靠高阶运动函数无监督地学复杂非匀速运动、靠蒸馏 LSeg 拿到可被文本查询的语义、靠窗口因果注意力做恒定延迟的流式推理，在 Waymo 上把运动精度提升 21%、PSNR 提升 1.6 dB、分割 mIoU 提升 20%。

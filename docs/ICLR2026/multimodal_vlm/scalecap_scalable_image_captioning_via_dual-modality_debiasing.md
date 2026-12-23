@@ -13,13 +13,17 @@ tags:
   - "推理时扩展"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/scalecap_scalable_image_captioning_via_dual-modality_debiasing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/scalecap_scalable_image_captioning_via_dual-modality_debiasing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ScaleCap: Scalable Image Captioning via Dual-Modality Debiasing
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3tUSHgohi5](https://openreview.net/forum?id=3tUSHgohi5)  
 **代码**: https://github.com/Cooperx521/ScaleCap  
 **领域**: 多模态VLM  
-**关键词**: 图像描述, 去偏, 对比解码, 幻觉抑制, 推理时扩展
+**关键词**: 图像描述, 去偏, 对比解码, 幻觉抑制, 推理时扩展  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/scalecap_scalable_image_captioning_via_dual-modality_debiasing/](https://papernotes.org/ICLR2026/multimodal_vlm/scalecap_scalable_image_captioning_via_dual-modality_debiasing/)  
 
 ## 一句话总结
 ScaleCap 用"启发式问答 + 对比句子评分"两个互补模块，把开源 LVLM 的描述偏差掰正——前者靠不断追问把被略写的物体细节补齐，后者靠离线对比解码把语言先验导致的幻觉句删掉，并且能随推理预算增大持续变得更细更准；用它标注 45 万张图做预训练，在 11 个基准上一致涨点。

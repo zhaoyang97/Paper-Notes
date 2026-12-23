@@ -14,6 +14,9 @@ tags:
   - "渐进剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/flexhinm-gp_flexible_hierarchical_pruning_via_region_allocation_and_channel_perm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/flexhinm-gp_flexible_hierarchical_pruning_via_region_allocation_and_channel_perm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlexHiNM-GP: Flexible Hierarchical Pruning via Region Allocation and Channel Permutation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 模型压缩 / 结构化剪枝  
 **关键词**: N:M 稀疏, 层级稀疏, 通道置换, Sparse Tensor Core, Hard Concrete, 渐进剪枝  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/flexhinm-gp_flexible_hierarchical_pruning_via_region_allocation_and_channel_perm/](https://papernotes.org/ICLR2026/model_compression/flexhinm-gp_flexible_hierarchical_pruning_via_region_allocation_and_channel_perm/)  
 
 ## 一句话总结
 把每层权重自适应切成「稠密(4:4)/N:M(2:4)/全剪(0:4)」三块区域，再配上一种感知 HiNM 结构的陀螺式通道置换 (Gyro-Permutation) 和可微 2:4 掩码学习，让结构化剪枝在保持 GPU Sparse Tensor Core 硬件兼容的前提下逼近非结构化剪枝的精度。

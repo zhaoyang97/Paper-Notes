@@ -13,13 +13,17 @@ tags:
   - "LMM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/referring_multiple_regions_with_large_multimodal_models_via_contextual_latent_st/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/referring_multiple_regions_with_large_multimodal_models_via_contextual_latent_st/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Referring Multiple Regions with Large Multimodal Models via Contextual Latent Steering
 
 **会议**: ICML 2026  
 **arXiv**: [2605.01827](https://arxiv.org/abs/2605.01827)  
 **代码**: https://github.com/xing0047/csteer.git (有)  
 **领域**: 多模态VLM / 表征编辑 / 视觉指代  
-**关键词**: 多区域指代, latent steering, training-free, contextual vector, LMM
+**关键词**: 多区域指代, latent steering, training-free, contextual vector, LMM  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/referring_multiple_regions_with_large_multimodal_models_via_contextual_latent_st/](https://papernotes.org/ICML2026/multimodal_vlm/referring_multiple_regions_with_large_multimodal_models_via_contextual_latent_st/)  
 
 ## 一句话总结
 CSteer 提出一种训练无关的 latent steering 方法,通过在错误/正确指代回答的隐藏激活差上构造"上下文向量",并在推理时分层注入到 query 早期层和 decode 中后期层,让通用 LMM (Qwen3-VL、InternVL-3.5) 在多区域视觉指代任务上反超专门微调的 region LMM。

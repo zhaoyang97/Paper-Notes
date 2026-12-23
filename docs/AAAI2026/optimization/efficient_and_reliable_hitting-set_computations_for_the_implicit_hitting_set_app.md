@@ -13,13 +13,17 @@ tags:
   - "IP求解器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/optimization/efficient_and_reliable_hitting-set_computations_for_the_implicit_hitting_set_app/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/optimization/efficient_and_reliable_hitting-set_computations_for_the_implicit_hitting_set_app/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient and Reliable Hitting-Set Computations for the Implicit Hitting Set Approach
 
 **会议**: AAAI2026  
 **arXiv**: [2508.07015](https://arxiv.org/abs/2508.07015)  
 **代码**: [https://bitbucket.org/coreo-group/pbhs](https://bitbucket.org/coreo-group/pbhs)  
 **领域**: 组合优化 / 形式化验证  
-**关键词**: [隐式击中集, 伪布尔优化, 可认证计算, 随机局部搜索, IP求解器]
+**关键词**: [隐式击中集, 伪布尔优化, 可认证计算, 随机局部搜索, IP求解器]  
+**网页版**: [https://papernotes.org/AAAI2026/optimization/efficient_and_reliable_hitting-set_computations_for_the_implicit_hitting_set_app/](https://papernotes.org/AAAI2026/optimization/efficient_and_reliable_hitting-set_computations_for_the_implicit_hitting_set_app/)  
 
 ## 一句话总结
 

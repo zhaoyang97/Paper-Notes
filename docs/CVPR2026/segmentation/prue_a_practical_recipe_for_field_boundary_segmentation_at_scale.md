@@ -13,13 +13,17 @@ tags:
   - "大规模制图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/prue_a_practical_recipe_for_field_boundary_segmentation_at_scale/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/prue_a_practical_recipe_for_field_boundary_segmentation_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRUE: A Practical Recipe for Field Boundary Segmentation at Scale
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.27101](https://arxiv.org/abs/2603.27101)  
 **代码**: [https://github.com/fieldsoftheworld/ftw-prue](https://github.com/fieldsoftheworld/ftw-prue)  
 **领域**: 语义分割 / 遥感  
-**关键词**: 农田边界分割, 地理空间基础模型, U-Net, 部署鲁棒性, 大规模制图
+**关键词**: 农田边界分割, 地理空间基础模型, U-Net, 部署鲁棒性, 大规模制图  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/prue_a_practical_recipe_for_field_boundary_segmentation_at_scale/](https://papernotes.org/CVPR2026/segmentation/prue_a_practical_recipe_for_field_boundary_segmentation_at_scale/)  
 
 ## 一句话总结
 

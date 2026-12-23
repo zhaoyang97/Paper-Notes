@@ -13,13 +13,17 @@ tags:
   - "看与看作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/vision-language_asymmetry_in_bistable_image_captioning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/vision-language_asymmetry_in_bistable_image_captioning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision-Language Asymmetry in Bistable Image Captioning
 
 **会议**: ICML 2026  
 **arXiv**: [2606.08031](https://arxiv.org/abs/2606.08031)  
 **代码**: 有（作者承诺录用后释出代码/配置/逐刺激结果表）  
 **领域**: 可解释性 / 多模态VLM  
-**关键词**: 多稳态图像, 视觉-语言不对称, 稀疏自编码器, 因果干预, 看与看作
+**关键词**: 多稳态图像, 视觉-语言不对称, 稀疏自编码器, 因果干预, 看与看作  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/vision-language_asymmetry_in_bistable_image_captioning/](https://papernotes.org/ICML2026/interpretability/vision-language_asymmetry_in_bistable_image_captioning/)  
 
 ## 一句话总结
 这篇论文用维特根斯坦"鸭兔图"式的多稳态图像当探针，先用 3320 次生成刻画出 LLaVA 的三种行为 regime，再在它实际消费的 CLIP 层训一个 TopK 稀疏自编码器，发现 72% 的多稳态刺激在视觉端会**同时激活两种解读的特征池**（superposition），但因果 steering 只能翻转"默认主导"类刺激、翻不动"强制平衡"的少女/老妇——证明"承诺看作哪一面"的瓶颈不在视觉塔，而在下游的语言解码器。

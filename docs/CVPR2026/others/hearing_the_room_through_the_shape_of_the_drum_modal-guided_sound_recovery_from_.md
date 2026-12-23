@@ -12,13 +12,17 @@ tags:
   - "声音恢复"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/hearing_the_room_through_the_shape_of_the_drum_modal-guided_sound_recovery_from_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/hearing_the_room_through_the_shape_of_the_drum_modal-guided_sound_recovery_from_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hearing the Room Through the Shape of the Drum: Modal-Guided Sound Recovery from Multi-Point Surface Vibrations
 
 **会议**: CVPR 2026  
 **论文**: [项目主页 / CVF Open Access](https://shaibagon.github.io/hearing_the_shape_of_the_drum)  
 **代码**: 无（仅项目主页，含音频 demo）  
 **领域**: 视觉声音恢复 / 计算成像 / 多模态  
-**关键词**: 散斑测振, 视觉麦克风, 振动模态, 物理前向模型, 声音恢复
+**关键词**: 散斑测振, 视觉麦克风, 振动模态, 物理前向模型, 声音恢复  
+**网页版**: [https://papernotes.org/CVPR2026/others/hearing_the_room_through_the_shape_of_the_drum_modal-guided_sound_recovery_from_/](https://papernotes.org/CVPR2026/others/hearing_the_room_through_the_shape_of_the_drum_modal-guided_sound_recovery_from_/)  
 
 ## 一句话总结
 针对响应差、强共振的"硬"物体（鼓面、笔记本、相框等），本文用散斑测振一次性采集物体表面 10×10 个点的双轴振动，推导一个把"场景声音 → 多点振动"联系起来的物理前向模型（以物体的振动模态为桥梁），再通过优化反演这个模型，把几十路含噪振动融合成一路去噪、去共振音色的声音，质量显著优于单点散斑测振和经典信号处理融合（平均、delay-and-sum）。

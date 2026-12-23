@@ -13,13 +13,17 @@ tags:
   - "可扩展训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/scaling4d_pushing_the_frontier_of_video_novel_view_synthesis_through_large-scale/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/scaling4d_pushing_the_frontier_of_video_novel_view_synthesis_through_large-scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling4D: Pushing the Frontier of Video Novel View Synthesis through Large-Scale Monocular Videos
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cai_Scaling4D_Pushing_the_Frontier_of_Video_Novel_View_Synthesis_through_CVPR_2026_paper.html)  
 **代码**: 项目页 https://rainbowrui.github.io/scaling4d/  
 **领域**: 重建与渲染  
-**关键词**: 视频新视角合成, 对应关系制导, 单目视频, 扩散模型, 可扩展训练
+**关键词**: 视频新视角合成, 对应关系制导, 单目视频, 扩散模型, 可扩展训练  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/scaling4d_pushing_the_frontier_of_video_novel_view_synthesis_through_large-scale/](https://papernotes.org/CVPR2026/3d_reconstruction/scaling4d_pushing_the_frontier_of_video_novel_view_synthesis_through_large-scale/)  
 
 ## 一句话总结
 Scaling4D 把视频新视角合成（VNVS）从"先渲染点云再 inpainting"重新表述为"对应关系（correspondence）制导的生成任务"，从而能用海量真实单目视频做自监督训练，弥合了旧方法的训练-推理鸿沟，在单视角和多视角基准上全面超越 GEN3C / TrajectoryCrafter 等方法，且性能随数据量持续提升。

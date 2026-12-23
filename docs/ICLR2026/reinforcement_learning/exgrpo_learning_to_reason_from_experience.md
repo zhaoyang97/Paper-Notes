@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/exgrpo_learning_to_reason_from_experience/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/exgrpo_learning_to_reason_from_experience/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExGRPO: Learning to Reason from Experience
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.02245](https://arxiv.org/abs/2510.02245)  
 **代码**: [GitHub](https://github.com/RanranZhang/ExGRPO)  
 **领域**: LLM推理/强化学习  
-**关键词**: 经验回放, RLVR, 推理强化学习, 经验管理, GRPO
+**关键词**: 经验回放, RLVR, 推理强化学习, 经验管理, GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/exgrpo_learning_to_reason_from_experience/](https://papernotes.org/ICLR2026/reinforcement_learning/exgrpo_learning_to_reason_from_experience/)  
 
 ## 一句话总结
 首次系统研究什么样的推理经验对RLVR最有价值，发现中等难度问题+低熵轨迹最有效，据此提出ExGRPO框架进行经验管理和混合策略优化，在数学推理上平均+3.5分，通用推理+7.6分。

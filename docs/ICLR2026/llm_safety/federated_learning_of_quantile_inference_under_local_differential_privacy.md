@@ -14,6 +14,9 @@ tags:
   - "函数中心极限定理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/federated_learning_of_quantile_inference_under_local_differential_privacy/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/federated_learning_of_quantile_inference_under_local_differential_privacy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Federated Learning of Quantile Inference under Local Differential Privacy
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 安全  
 **关键词**: 局部差分隐私, 分位数推断, 联邦学习, Local SGD, 自归一化, 函数中心极限定理  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/federated_learning_of_quantile_inference_under_local_differential_privacy/](https://papernotes.org/ICLR2026/llm_safety/federated_learning_of_quantile_inference_under_local_differential_privacy/)  
 
 ## 一句话总结
 本文提出一种在局部差分隐私（LDP）下做联邦分位数**推断**（不只是点估计）的 Local-SGD 算法，通过一个隐私机制把 LDP 问题等价化约成非私有问题，进而在分位数损失非光滑的条件下首次建立了 Local SGD 的弱收敛理论，并用自归一化技术免去对渐近方差的估计、直接构造有效置信区间。

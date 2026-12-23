@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/beyond_text_prompts_precise_concept_erasure_through_text-image_collaboration/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/beyond_text_prompts_precise_concept_erasure_through_text-image_collaboration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Text Prompts: Precise Concept Erasure through Text–Image Collaboration
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.15829](https://arxiv.org/abs/2604.15829)  
 **代码**: https://github.com/OpenAscent-L/TICoE.git (有)  
 **领域**: 扩散模型 / 概念擦除 / AI 安全  
-**关键词**: 概念擦除, 文图协同, 凸概念流形, 多尺度视觉表征, 扩散模型
+**关键词**: 概念擦除, 文图协同, 凸概念流形, 多尺度视觉表征, 扩散模型  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/beyond_text_prompts_precise_concept_erasure_through_text-image_collaboration/](https://papernotes.org/CVPR2026/image_generation/beyond_text_prompts_precise_concept_erasure_through_text-image_collaboration/)  
 
 ## 一句话总结
 TICoE 用「连续凸概念流形（文本端）+ 多尺度层次视觉表征（图像端）」协同地从文生图扩散模型里精准擦除目标概念，既堵住文本擦除"换个说法就复活"的漏洞，又避免图像引导误伤形状/语境相似的无关概念，在 gun/nudity/Van Gogh 等任务上同时拿到更强擦除（UDA 0.02）和更好保真（FID 30.86）。

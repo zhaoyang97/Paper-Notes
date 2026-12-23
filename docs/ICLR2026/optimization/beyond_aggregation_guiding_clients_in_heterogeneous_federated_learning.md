@@ -13,13 +13,17 @@ tags:
   - "查询路由"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/beyond_aggregation_guiding_clients_in_heterogeneous_federated_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/beyond_aggregation_guiding_clients_in_heterogeneous_federated_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Aggregation: Guiding Clients in Heterogeneous Federated Learning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=RZT1ixYGk1](https://openreview.net/forum?id=RZT1ixYGk1)  
 **代码**: https://github.com/zijianwang0510/FedDRM.git  
 **领域**: 联邦学习 / 优化  
-**关键词**: 联邦学习, 统计异构性, 密度比模型, 经验似然, 查询路由
+**关键词**: 联邦学习, 统计异构性, 密度比模型, 经验似然, 查询路由  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/beyond_aggregation_guiding_clients_in_heterogeneous_federated_learning/](https://papernotes.org/ICLR2026/optimization/beyond_aggregation_guiding_clients_in_heterogeneous_federated_learning/)  
 
 ## 一句话总结
 FedDRM 把联邦学习中服务器的角色从「被动聚合器」升级为「智能路由器」——用密度比模型加经验似然把异构性建模成一个可学习的客户端分类任务，从而在训练好各客户端本地模型的同时，让服务器能把新查询直接派给最擅长它的客户端，在 CIFAR 与真实眼底医学数据上同时提升本地精度与系统级路由精度。

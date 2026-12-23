@@ -13,6 +13,9 @@ tags:
   - "工具调用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/geometrically-constrained_agent_for_spatial_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/geometrically-constrained_agent_for_spatial_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometrically-Constrained Agent for Spatial Reasoning
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://gca-spatial-reasoning.github.io （项目主页）  
 **领域**: 多模态VLM / Agent / 空间推理  
 **关键词**: 空间推理, VLM Agent, 形式约束, 神经符号, 工具调用  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/geometrically-constrained_agent_for_spatial_reasoning/](https://papernotes.org/CVPR2026/multimodal_vlm/geometrically-constrained_agent_for_spatial_reasoning/)  
 
 ## 一句话总结
 针对 VLM 在空间推理中"语义强、几何弱"的鸿沟，本文提出免训练智能体 GCA：先让 VLM 当"语义分析师"把模糊问题翻译成一个形式化的任务约束（参考系 + 目标），再让它当"任务求解器"在这个约束的确定性边界内调用几何工具算出答案，在多个空间推理 benchmark 上平均超过此前 SOTA 约 27%。

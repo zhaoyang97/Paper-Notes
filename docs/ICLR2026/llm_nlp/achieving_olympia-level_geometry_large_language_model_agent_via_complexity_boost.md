@@ -13,13 +13,17 @@ tags:
   - "复杂度提升课程 RL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/achieving_olympia-level_geometry_large_language_model_agent_via_complexity_boost/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/achieving_olympia-level_geometry_large_language_model_agent_via_complexity_boost/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Achieving Olympia-Level Geometry Large Language Model Agent via Complexity Boosting Reinforcement Learning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=1sffPGGQyT](https://openreview.net/forum?id=1sffPGGQyT)  
 **代码**: 待确认  
 **领域**: LLM推理 / 几何定理证明 / Agent / 课程强化学习  
-**关键词**: 几何定理证明, LLM Agent, 辅助线构造, 长程交互, 复杂度提升课程 RL
+**关键词**: 几何定理证明, LLM Agent, 辅助线构造, 长程交互, 复杂度提升课程 RL  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/achieving_olympia-level_geometry_large_language_model_agent_via_complexity_boost/](https://papernotes.org/ICLR2026/llm_nlp/achieving_olympia-level_geometry_large_language_model_agent_via_complexity_boost/)  
 
 ## 一句话总结
 本文提出 InternGeometry——首个达到奖牌选手水平的几何 LLM agent：它把符号引擎当工具，用「思考—构造/命题—验证—反思」的超长程交互（单题 200+ 步）攻克辅助线构造缺乏启发式的难题，再配合 Complexity-Boosting RL（CBRL）逐级提升合成题难度，仅用 13K 训练样本（AlphaGeometry 2 的 0.004%）就在 IMO 2000–2024 的 50 道几何题上解出 44 道，超过金牌选手平均分。

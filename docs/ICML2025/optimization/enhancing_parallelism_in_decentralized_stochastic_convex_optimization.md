@@ -13,13 +13,17 @@ tags:
   - "Anytime SGD"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/optimization/enhancing_parallelism_in_decentralized_stochastic_convex_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/enhancing_parallelism_in_decentralized_stochastic_convex_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Parallelism in Decentralized Stochastic Convex Optimization
 
 **会议**: ICML2025  
 **arXiv**: [2506.00961](https://arxiv.org/abs/2506.00961)  
 **代码**: 无  
 **领域**: 去中心化优化 / 分布式学习  
-**关键词**: 去中心化SGD, 随机凸优化, 并行度上界, gossip通信, Anytime SGD
+**关键词**: 去中心化SGD, 随机凸优化, 并行度上界, gossip通信, Anytime SGD  
+**网页版**: [https://papernotes.org/ICML2025/optimization/enhancing_parallelism_in_decentralized_stochastic_convex_optimization/](https://papernotes.org/ICML2025/optimization/enhancing_parallelism_in_decentralized_stochastic_convex_optimization/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "UCB"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/causal_inference/the_marginal_value_of_a_search_ad_an_online_causal_framework_for_repeated_second/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/causal_inference/the_marginal_value_of_a_search_ad_an_online_causal_framework_for_repeated_second/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The (Marginal) Value of a Search Ad: An Online Causal Framework for Repeated Second-price Auctions
 
 **会议**: ICML 2026  
 **arXiv**: [2605.01756](https://arxiv.org/abs/2605.01756)  
 **代码**: 无  
 **领域**: 因果推断 / 在线学习 / 拍卖与广告  
-**关键词**: 第二价格拍卖、treatment effect、contextual bandit、IPW、UCB
+**关键词**: 第二价格拍卖、treatment effect、contextual bandit、IPW、UCB  
+**网页版**: [https://papernotes.org/ICML2026/causal_inference/the_marginal_value_of_a_search_ad_an_online_causal_framework_for_repeated_second/](https://papernotes.org/ICML2026/causal_inference/the_marginal_value_of_a_search_ad_an_online_causal_framework_for_repeated_second/)  
 
 ## 一句话总结
 本文把搜索广告的真实价值建模为"赢拍 vs 输拍"的 treatment effect，在重复二价拍卖（SPA）binary 反馈下设计了一个利用支付规则的在线因果学习算法，得到 $\widetilde\Theta(\sqrt{dT})$ 的极小极大最优 regret，比同设定下的一价拍卖严格更易学。

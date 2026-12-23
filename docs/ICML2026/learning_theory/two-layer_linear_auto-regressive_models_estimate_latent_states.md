@@ -14,13 +14,17 @@ tags:
   - "非凸优化景观"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/two-layer_linear_auto-regressive_models_estimate_latent_states/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/two-layer_linear_auto-regressive_models_estimate_latent_states/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Two-Layer Linear Auto-Regressive Models Estimate Latent States
 
 **会议**: ICML2026  
 **arXiv**: [2606.12691](https://arxiv.org/abs/2606.12691)  
 **代码**: 待确认  
 **领域**: 学习理论 / 系统辨识 / 自回归模型  
-**关键词**: 自回归模型, 卡尔曼滤波, 潜在状态恢复, 有限样本保证, 非凸优化景观
+**关键词**: 自回归模型, 卡尔曼滤波, 潜在状态恢复, 有限样本保证, 非凸优化景观  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/two-layer_linear_auto-regressive_models_estimate_latent_states/](https://papernotes.org/ICML2026/learning_theory/two-layer_linear_auto-regressive_models_estimate_latent_states/)  
 
 ## 一句话总结
 本文从理论上证明：在部分可观测线性动力系统的数据上用经验风险最小化训练一个**两层线性自回归模型**，其隐层激活会自发地（在相似变换意义下）逼近最优卡尔曼滤波器给出的潜在状态估计——模型从未被告知系统参数或状态，却"端到端"地学会了滤波，并给出了预测、参数与状态恢复三重有限样本保证。

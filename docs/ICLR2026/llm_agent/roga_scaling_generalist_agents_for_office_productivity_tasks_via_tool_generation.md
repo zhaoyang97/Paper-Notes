@@ -13,13 +13,17 @@ tags:
   - "能力进化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/roga_scaling_generalist_agents_for_office_productivity_tasks_via_tool_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/roga_scaling_generalist_agents_for_office_productivity_tasks_via_tool_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ROGA: Scaling Generalist Agents for Office Productivity Tasks via Tool Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KTyLxtODB9](https://openreview.net/forum?id=KTyLxtODB9)  
 **代码**: https://github.com/morgen52/roga  
 **领域**: Agent / 工具生成 / 办公自动化  
-**关键词**: 通用智能体, 自动工具生成, 世界模型, 符号记忆, 能力进化
+**关键词**: 通用智能体, 自动工具生成, 世界模型, 符号记忆, 能力进化  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/roga_scaling_generalist_agents_for_office_productivity_tasks_via_tool_generation/](https://papernotes.org/ICLR2026/llm_agent/roga_scaling_generalist_agents_for_office_productivity_tasks_via_tool_generation/)  
 
 ## 一句话总结
 针对现有"自动工具生成"(ATG)智能体在长程、有状态的办公任务上严重掉点的问题，ROGA 重构了智能体范式——用主动世界建模补全部分可观测的文件上下文、用持久符号记忆维持跨步状态、用动态能力进化让生成的工具可复用，在 OSWorld / WindowsAgentArena / GAIA-Office 等基准上把任务成功率最高提升 13.64%，并在表格任务上反超专用智能体。

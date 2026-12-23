@@ -13,11 +13,15 @@ tags:
   - "视觉常识"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/causal_inference/coa-reasoning_explorations_on_counterfactual_analysis_in_physical_reasoning_of_l/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/causal_inference/coa-reasoning_explorations_on_counterfactual_analysis_in_physical_reasoning_of_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoA-Reasoning: Explorations on Counterfactual Analysis in Physical Reasoning of LVLMs
 
 **会议**: ACL 2025  
 **领域**: 因果推理  
-**关键词**: 反事实推理, 物理推理, 大型视觉语言模型, 因果分析, 视觉常识
+**关键词**: 反事实推理, 物理推理, 大型视觉语言模型, 因果分析, 视觉常识  
+**网页版**: [https://papernotes.org/ACL2025/causal_inference/coa-reasoning_explorations_on_counterfactual_analysis_in_physical_reasoning_of_l/](https://papernotes.org/ACL2025/causal_inference/coa-reasoning_explorations_on_counterfactual_analysis_in_physical_reasoning_of_l/)  
 
 ## 一句话总结
 本文提出CoA-Reasoning框架，通过构造反事实场景来系统性地评估和增强大型视觉语言模型（LVLMs）在物理世界推理中的因果理解能力，揭示了现有模型在反事实物理推理上的显著不足。

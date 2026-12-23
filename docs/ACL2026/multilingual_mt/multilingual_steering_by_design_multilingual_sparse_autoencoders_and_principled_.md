@@ -13,13 +13,17 @@ tags:
   - "CrossSumm"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/multilingual_steering_by_design_multilingual_sparse_autoencoders_and_principled_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/multilingual_steering_by_design_multilingual_sparse_autoencoders_and_principled_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multilingual Steering by Design: Multilingual Sparse Autoencoders and Principled Layer Selection
 
 **会议**: ACL2026  
 **arXiv**: [2605.23036](https://arxiv.org/abs/2605.23036)  
 **代码**: https://github.com/Yusser96/Multilingual-Steering-by-Design/  
 **领域**: 多语言控制 / 机制可解释性  
-**关键词**: 多语言SAE, activation steering, layer selection, 语言向量, CrossSumm
+**关键词**: 多语言SAE, activation steering, layer selection, 语言向量, CrossSumm  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/multilingual_steering_by_design_multilingual_sparse_autoencoders_and_principled_/](https://papernotes.org/ACL2026/multilingual_mt/multilingual_steering_by_design_multilingual_sparse_autoencoders_and_principled_/)  
 
 ## 一句话总结
 这篇论文证明，多语言 sparse autoencoder 和“多语言对齐-语言可分性”交叉点层选择可以让 SAE 语言 steering 更稳定，把原先靠经验选层的多语言控制问题转成可预测的表征诊断问题。

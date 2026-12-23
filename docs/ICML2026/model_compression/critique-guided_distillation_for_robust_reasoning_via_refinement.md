@@ -13,6 +13,9 @@ tags:
   - "监督微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/critique-guided_distillation_for_robust_reasoning_via_refinement/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/critique-guided_distillation_for_robust_reasoning_via_refinement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Critique-Guided Distillation for Robust Reasoning via Refinement
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 论文未公开仓库链接  
 **领域**: 模型压缩 / 知识蒸馏  
 **关键词**: 知识蒸馏, 数学推理, Critique, 自纠错, 监督微调  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/critique-guided_distillation_for_robust_reasoning_via_refinement/](https://papernotes.org/ICML2026/model_compression/critique-guided_distillation_for_robust_reasoning_via_refinement/)  
 
 ## 一句话总结
 让 student 在训练时**消费**而不是**生成** teacher 的 critique——以 (prompt, student 自答, teacher critique) 为条件预测 teacher 的 refined answer，推理时只需一遍 prompt 就能产出更长更准的推理链，且不像 CFT 那样把指令跟随能力毁掉。

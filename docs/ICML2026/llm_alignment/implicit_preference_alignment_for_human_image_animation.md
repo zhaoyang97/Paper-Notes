@@ -13,13 +13,17 @@ tags:
   - "手部生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_alignment/implicit_preference_alignment_for_human_image_animation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/implicit_preference_alignment_for_human_image_animation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Implicit Preference Alignment for Human Image Animation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.07545](https://arxiv.org/abs/2605.07545)  
 **代码**: https://github.com/mdswyz/IPA (有)  
 **领域**: 对齐RLHF / 视频生成 / 人体动画  
-**关键词**: 偏好对齐, DPO, 流匹配, 人体动画, 手部生成
+**关键词**: 偏好对齐, DPO, 流匹配, 人体动画, 手部生成  
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/implicit_preference_alignment_for_human_image_animation/](https://papernotes.org/ICML2026/llm_alignment/implicit_preference_alignment_for_human_image_animation/)  
 
 ## 一句话总结
 作者提出 Implicit Preference Alignment (IPA)：一种只需"好样本"、不需要构造好/坏配对的后训练方法，通过最大化与预训练参考模型 KL 间隔来等价地最大化隐式奖励，并配合一个把手部 mask 加权进损失的 HALO 模块，让大尺度视频 DiT 在仅 93 个挑选样本下显著改善人体动画的手部保真度。

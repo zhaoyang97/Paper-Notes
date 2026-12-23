@@ -13,13 +13,17 @@ tags:
   - "姿态鲁棒"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/h-adapter_pose-robust_hairstyle_transfer_via_attention-derived_source-aligned_ha/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/h-adapter_pose-robust_hairstyle_transfer_via_attention-derived_source-aligned_ha/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # H-Adapter: Pose-Robust Hairstyle Transfer via Attention-Derived, Source-Aligned Hair Masks
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.25578](https://arxiv.org/abs/2606.25578)  
 **代码**: 无  
 **领域**: 图像生成 / 扩散模型  
-**关键词**: 发型迁移, 扩散 inpainting, 交叉注意力, 区域特定损失, 姿态鲁棒
+**关键词**: 发型迁移, 扩散 inpainting, 交叉注意力, 区域特定损失, 姿态鲁棒  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/h-adapter_pose-robust_hairstyle_transfer_via_attention-derived_source-aligned_ha/](https://papernotes.org/ECCV2026/image_generation/h-adapter_pose-robust_hairstyle_transfer_via_attention-derived_source-aligned_ha/)  
 
 ## 一句话总结
 H-Adapter 用一个「区域特定损失」把 IP-Adapter 微调成只在头发区域注入参考发型、在非头发区域保持原样的适配器，训练后的交叉注意力自然分离出头发/非头发，从中导出一张与源头姿态对齐的粗掩码来引导两阶段扩散 inpainting，从而在源图与参考图头姿差异很大时也能把发型放对位置、贴合脸型。

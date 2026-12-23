@@ -13,13 +13,17 @@ tags:
   - "低资源语言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/indotabvqa_a_benchmark_for_cross-lingual_table_understanding_in_bahasa_indonesia/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/indotabvqa_a_benchmark_for_cross-lingual_table_understanding_in_bahasa_indonesia/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IndoTabVQA: A Benchmark for Cross-Lingual Table Understanding in Bahasa Indonesia Documents
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.11970](https://arxiv.org/abs/2604.11970)  
 **代码**: [https://huggingface.co/datasets/NusaBharat/INDOTABVQA](https://huggingface.co/datasets/NusaBharat/INDOTABVQA)  
 **领域**: 文档理解 / 跨语言VQA  
-**关键词**: 跨语言表格理解, 视觉问答, 印尼语文档, 空间先验, 低资源语言
+**关键词**: 跨语言表格理解, 视觉问答, 印尼语文档, 空间先验, 低资源语言  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/indotabvqa_a_benchmark_for_cross-lingual_table_understanding_in_bahasa_indonesia/](https://papernotes.org/ACL2026/multilingual_mt/indotabvqa_a_benchmark_for_cross-lingual_table_understanding_in_bahasa_indonesia/)  
 
 ## 一句话总结
 

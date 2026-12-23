@@ -13,13 +13,17 @@ tags:
   - "越狱攻击"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/treeteaming_autonomous_red-teaming_of_vision-language_models_via_hierarchical_s/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/treeteaming_autonomous_red-teaming_of_vision-language_models_via_hierarchical_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TreeTeaming: Autonomous Red-Teaming of Vision-Language Models via Hierarchical Strategy Exploration
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.22882](https://arxiv.org/abs/2603.22882)  
 **代码**: [https://github.com/ChunXiaostudy/TreeTeaming](https://github.com/ChunXiaostudy/TreeTeaming)  
 **领域**: 多模态VLM  
-**关键词**: 红队测试, 视觉语言模型安全, 自动化攻击, 策略树, 越狱攻击
+**关键词**: 红队测试, 视觉语言模型安全, 自动化攻击, 策略树, 越狱攻击  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/treeteaming_autonomous_red-teaming_of_vision-language_models_via_hierarchical_s/](https://papernotes.org/CVPR2026/multimodal_vlm/treeteaming_autonomous_red-teaming_of_vision-language_models_via_hierarchical_s/)  
 
 ## 一句话总结
 

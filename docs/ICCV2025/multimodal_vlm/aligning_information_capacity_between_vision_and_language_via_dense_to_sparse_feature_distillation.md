@@ -13,12 +13,16 @@ tags:
   - "跨模态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/aligning_information_capacity_between_vision_and_language_via_dense_to_sparse_feature_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/aligning_information_capacity_between_vision_and_language_via_dense_to_sparse_feature_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning Information Capacity Between Vision and Language via Dense-to-Sparse Feature Distillation for Image-Text Matching
 
 **会议**: ICCV 2025  
 **代码**: [项目页](https://d2s-vse.github.io)  
 **领域**: 图文匹配 / 视觉语义嵌入  
-**关键词**: image-text matching, visual semantic embedding, dense-to-sparse distillation, information capacity, cross-modal retrieval
+**关键词**: image-text matching, visual semantic embedding, dense-to-sparse distillation, information capacity, cross-modal retrieval  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/aligning_information_capacity_between_vision_and_language_via_dense_to_sparse_feature_distillation/](https://papernotes.org/ICCV2025/multimodal_vlm/aligning_information_capacity_between_vision_and_language_via_dense_to_sparse_feature_distillation/)  
 
 ## 一句话总结
 

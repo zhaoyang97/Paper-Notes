@@ -13,13 +13,17 @@ tags:
   - "编码器攻击"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/vlm_efficiency/on_the_adversarial_robustness_of_large_vision-language_models_under_visual_token/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_efficiency/on_the_adversarial_robustness_of_large_vision-language_models_under_visual_token/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Adversarial Robustness of Large Vision-Language Models under Visual Token Compression
 
 **会议**: ICML 2026  
 **arXiv**: [2601.21531](https://arxiv.org/abs/2601.21531)  
 **代码**: https://github.com/XinweiZhang1998/CAGE (有)  
 **领域**: 多模态VLM / AI安全 / 对抗鲁棒性  
-**关键词**: 视觉Token压缩, 对抗攻击, 鲁棒性评估, LVLM, 编码器攻击
+**关键词**: 视觉Token压缩, 对抗攻击, 鲁棒性评估, LVLM, 编码器攻击  
+**网页版**: [https://papernotes.org/ICML2026/vlm_efficiency/on_the_adversarial_robustness_of_large_vision-language_models_under_visual_token/](https://papernotes.org/ICML2026/vlm_efficiency/on_the_adversarial_robustness_of_large_vision-language_models_under_visual_token/)  
 
 ## 一句话总结
 本文首次系统研究了带视觉Token压缩的大视觉语言模型(LVLM)的对抗鲁棒性，指出现有编码器攻击存在"优化-推理空间不匹配"问题，并提出 CAGE 攻击通过期望特征扰动 (EFD) 与排名-扰动对齐 (RDA) 两个目标，在未知压缩机制与未知Token预算下显著降低被压缩 LVLM 的鲁棒精度。

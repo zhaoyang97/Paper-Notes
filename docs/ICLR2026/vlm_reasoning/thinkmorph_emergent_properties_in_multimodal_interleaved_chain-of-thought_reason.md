@@ -13,6 +13,9 @@ tags:
   - "涌现能力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/thinkmorph_emergent_properties_in_multimodal_interleaved_chain-of-thought_reason/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/thinkmorph_emergent_properties_in_multimodal_interleaved_chain-of-thought_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ThinkMorph: Emergent Properties in Multimodal Interleaved Chain-of-Thought Reasoning
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **代码**: https://github.com/ThinkMorph/ThinkMorph  
 **主页**: https://thinkmorph.github.io  
 **领域**: 多模态VLM / LLM推理  
-**关键词**: 交错思维链, 多模态推理, 统一模型, 视觉操作, 涌现能力
+**关键词**: 交错思维链, 多模态推理, 统一模型, 视觉操作, 涌现能力  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/thinkmorph_emergent_properties_in_multimodal_interleaved_chain-of-thought_reason/](https://papernotes.org/ICLR2026/vlm_reasoning/thinkmorph_emergent_properties_in_multimodal_interleaved_chain-of-thought_reason/)  
 
 ## 一句话总结
 ThinkMorph 提出"文本与图像应当是互补而非同构的思维模态"这一原则，在一个统一多模态模型（Bagel-7B）上用约 24K 条精心构造的交错推理轨迹微调，让模型学会"先文字假设→再具体操作图像→再文字验证"的交错推理，视觉密集任务上平均比基座提升 34.7%，并涌现出训练中未见的视觉操作、自主切换推理模式、测试时扩展更优等高阶多模态智能。

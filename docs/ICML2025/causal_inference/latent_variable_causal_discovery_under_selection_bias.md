@@ -13,13 +13,17 @@ tags:
   - "单因子模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/causal_inference/latent_variable_causal_discovery_under_selection_bias/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/causal_inference/latent_variable_causal_discovery_under_selection_bias/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Variable Causal Discovery under Selection Bias
 
 **会议**: ICML 2025  
 **arXiv**: [2512.11219](https://arxiv.org/abs/2512.11219)  
 **代码**: [https://github.com/MarkDana/Latent-Selection](https://github.com/MarkDana/Latent-Selection)  
 **领域**: 因果推理  
-**关键词**: 潜变量因果发现, 选择偏差, 秩约束, 线性高斯模型, 单因子模型
+**关键词**: 潜变量因果发现, 选择偏差, 秩约束, 线性高斯模型, 单因子模型  
+**网页版**: [https://papernotes.org/ICML2025/causal_inference/latent_variable_causal_discovery_under_selection_bias/](https://papernotes.org/ICML2025/causal_inference/latent_variable_causal_discovery_under_selection_bias/)  
 
 ## 一句话总结
 

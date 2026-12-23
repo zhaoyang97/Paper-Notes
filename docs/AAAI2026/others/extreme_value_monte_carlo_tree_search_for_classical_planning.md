@@ -14,13 +14,17 @@ tags:
   - "Full Bellman Backup"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/extreme_value_monte_carlo_tree_search_for_classical_planning/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/extreme_value_monte_carlo_tree_search_for_classical_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Extreme Value Monte Carlo Tree Search for Classical Planning
 
 **会议**: AAAI 2026  
 **arXiv**: [2405.18248](https://arxiv.org/abs/2405.18248)  
 **代码**: [https://github.com/guicho271828/pyperplan-mcts](https://github.com/guicho271828/pyperplan-mcts)  
 **领域**: 经典规划 / 搜索算法  
-**关键词**: MCTS, 极值理论, UCB1-Uniform, Generalized Pareto, 经典规划, 启发式搜索, Full Bellman Backup
+**关键词**: MCTS, 极值理论, UCB1-Uniform, Generalized Pareto, 经典规划, 启发式搜索, Full Bellman Backup  
+**网页版**: [https://papernotes.org/AAAI2026/others/extreme_value_monte_carlo_tree_search_for_classical_planning/](https://papernotes.org/AAAI2026/others/extreme_value_monte_carlo_tree_search_for_classical_planning/)  
 
 ## 一句话总结
 

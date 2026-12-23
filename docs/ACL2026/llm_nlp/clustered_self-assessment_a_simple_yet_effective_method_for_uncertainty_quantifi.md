@@ -13,13 +13,17 @@ tags:
   - "多选题重构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/clustered_self-assessment_a_simple_yet_effective_method_for_uncertainty_quantifi/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/clustered_self-assessment_a_simple_yet_effective_method_for_uncertainty_quantifi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Clustered Self-Assessment: A Simple yet Effective Method for Uncertainty Quantification in Large Language Models
 
 **会议**: ACL2026 Findings  
 **arXiv**: [2606.03846](https://arxiv.org/abs/2606.03846)  
 **代码**: https://github.com/ccqq77/clustered_self_assessment  
 **领域**: LLM不确定性估计 / NLP理解  
-**关键词**: 大语言模型校准, 不确定性量化, 语义聚类, 自评估, 多选题重构
+**关键词**: 大语言模型校准, 不确定性量化, 语义聚类, 自评估, 多选题重构  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/clustered_self-assessment_a_simple_yet_effective_method_for_uncertainty_quantifi/](https://papernotes.org/ACL2026/llm_nlp/clustered_self-assessment_a_simple_yet_effective_method_for_uncertainty_quantifi/)  
 
 ## 一句话总结
 这篇论文提出 Clustered Self-Assessment：先把 LLM 的多个采样答案按语义聚成互斥选项，再让同一个 LLM 通过多选题概率给原答案打置信分，从而在 TQA、NQ 和 XSum 上获得比语义熵、P(True) 等基线更好的 AUROC 与 Brier 校准表现。

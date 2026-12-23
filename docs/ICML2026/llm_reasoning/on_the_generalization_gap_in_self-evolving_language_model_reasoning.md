@@ -13,13 +13,17 @@ tags:
   - "推理泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/on_the_generalization_gap_in_self-evolving_language_model_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/on_the_generalization_gap_in_self-evolving_language_model_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Generalization Gap in Self-Evolving Language Model Reasoning
 
 **会议**: ICML 2026  
 **arXiv**: [2606.01075](https://arxiv.org/abs/2606.01075)  
 **代码**: 无  
 **领域**: LLM推理 / 自我进化 / 偏好学习  
-**关键词**: 闭环自我进化, DPO, 生成-验证博弈, Knights & Knaves, 推理泛化
+**关键词**: 闭环自我进化, DPO, 生成-验证博弈, Knights & Knaves, 推理泛化  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/on_the_generalization_gap_in_self-evolving_language_model_reasoning/](https://papernotes.org/ICML2026/llm_reasoning/on_the_generalization_gap_in_self-evolving_language_model_reasoning/)  
 
 ## 一句话总结
 本文在"只有未标注 prompt + 基座模型"的严格闭环设定下，系统比较了 4 种自我进化（SE）策略（单轮验证、多轮修订、迭代训练、课程学习）与 oracle 监督的差距，发现在 Knights & Knaves 逻辑推理上 SE 能把 Gemma 3 4B 从 31.0% 提到 44.8%，但相对 oracle 的 53.3% 仍有 8–13% 的持续 gap，只有 12B 模型的 RevisionSE 才能逼近 oracle（52.8% vs 53.6%）。

@@ -13,13 +13,17 @@ tags:
   - "基准数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/textual-visual_logic_challenge_understanding_and_reasoning_in_text-to-image_gene/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/textual-visual_logic_challenge_understanding_and_reasoning_in_text-to-image_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Textual-Visual Logic Challenge: Understanding and Reasoning in Text-to-Image Generation
 
 **会议**: ECCV 2024  
 **论文链接**: [ECVA](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/796_ECCV_2024_paper.php)
 **代码**: [GitHub](https://github.com/IntelLabs/Textual-Visual-Logic-Challenge)  
 **领域**: 图像生成 / 多模态推理 / 文本到图像  
-**关键词**: 文本到图像生成, 逻辑推理, 关系理解, 多模态融合, 基准数据集
+**关键词**: 文本到图像生成, 逻辑推理, 关系理解, 多模态融合, 基准数据集  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/textual-visual_logic_challenge_understanding_and_reasoning_in_text-to-image_gene/](https://papernotes.org/ECCV2024/image_generation/textual-visual_logic_challenge_understanding_and_reasoning_in_text-to-image_gene/)  
 
 ## 一句话总结
 

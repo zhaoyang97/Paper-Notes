@@ -13,6 +13,9 @@ tags:
   - "稳定性-可塑性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/recommender/rgmem_renormalization_group-inspired_memory_evolution_for_language_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/recommender/rgmem_renormalization_group-inspired_memory_evolution_for_language_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RGMem: Renormalization Group-Inspired Memory Evolution for Language Agents
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/fenhg297/RGMem (有)  
 **领域**: LLM Agent / 长期记忆 / 个性化对话  
 **关键词**: 重整化群, 多尺度记忆, 用户画像演化, 阈值相变, 稳定性-可塑性  
+**网页版**: [https://papernotes.org/ICML2026/recommender/rgmem_renormalization_group-inspired_memory_evolution_for_language_agents/](https://papernotes.org/ICML2026/recommender/rgmem_renormalization_group-inspired_memory_evolution_for_language_agents/)  
 
 ## 一句话总结
 RGMem 借统计物理里的重整化群思想，把语言 agent 的长期对话记忆建模成"事件层 → 关系层 → 概念层"的多尺度系统，通过阈值触发的非线性算子把零散对话粗粒化成稳定的用户画像，从而打破"稳定 vs 可塑"权衡。

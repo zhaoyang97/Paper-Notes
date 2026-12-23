@@ -14,6 +14,9 @@ tags:
   - "归一化流"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/learning_boltzmann_generators_via_constrained_mass_transport/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/learning_boltzmann_generators_via_constrained_mass_transport/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Boltzmann Generators via Constrained Mass Transport
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 概率方法 / 采样 / Boltzmann 生成器 / 分子模拟  
 **关键词**: Boltzmann generator, 变分采样, 退火路径, 信赖域约束, 熵约束, 归一化流  
+**网页版**: [https://papernotes.org/ICLR2026/physics/learning_boltzmann_generators_via_constrained_mass_transport/](https://papernotes.org/ICLR2026/physics/learning_boltzmann_generators_via_constrained_mass_transport/)  
 
 ## 一句话总结
 针对几何退火路径在训练 Boltzmann 生成器时常见的"质量瞬移"(mass teleportation)与模式坍缩问题，本文提出**约束质量传输 (Constrained Mass Transport, CMT)**：把直接最小化反向 KL 拆成一串"既约束相邻分布 KL、又约束熵衰减速率"的子优化问题，自动诱导出更平滑的退火路径，使有效样本量比 SOTA 高出 2.5 倍以上且不坍缩。

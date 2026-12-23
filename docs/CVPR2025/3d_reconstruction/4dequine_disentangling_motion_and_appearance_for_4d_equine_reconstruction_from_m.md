@@ -13,13 +13,17 @@ tags:
   - "运动-外观解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/4dequine_disentangling_motion_and_appearance_for_4d_equine_reconstruction_from_m/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/4dequine_disentangling_motion_and_appearance_for_4d_equine_reconstruction_from_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 4DEquine: Disentangling Motion and Appearance for 4D Equine Reconstruction from Monocular Video
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.10125](https://arxiv.org/abs/2603.10125)  
 **代码**: [项目页](https://luoxue-star.github.io/4DEquine_Project_Page/)  
 **领域**: 重建与渲染  
-**关键词**: 4D重建, 马匹重建, 3D Gaussian Splatting, VAREN模型, 运动-外观解耦
+**关键词**: 4D重建, 马匹重建, 3D Gaussian Splatting, VAREN模型, 运动-外观解耦  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/4dequine_disentangling_motion_and_appearance_for_4d_equine_reconstruction_from_m/](https://papernotes.org/CVPR2025/3d_reconstruction/4dequine_disentangling_motion_and_appearance_for_4d_equine_reconstruction_from_m/)  
 
 ## 一句话总结
 将单目视频的4D马匹重建解耦为运动估计（AniMoFormer时空Transformer）和外观重建（EquineGS单图前馈3DGS），依托VAREN参数化模型和两个大规模合成数据集，在真实数据上达到SOTA几何+外观重建效果，且能零样本泛化到驴和斑马。

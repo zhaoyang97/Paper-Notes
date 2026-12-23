@@ -13,13 +13,17 @@ tags:
   - "面部动画"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/rgbavatar_reduced_gaussian_blendshapes_for_online_modeling_of_head_avatars/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/rgbavatar_reduced_gaussian_blendshapes_for_online_modeling_of_head_avatars/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RGBAvatar: Reduced Gaussian Blendshapes for Online Modeling of Head Avatars
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.12886](https://arxiv.org/abs/2503.12886)  
 **代码**: [github.com/gapszju/RGBAvatar](https://github.com/gapszju/RGBAvatar)  
 **领域**: Human Understanding / 3D Vision  
-**关键词**: 头部虚拟形象, 高斯混合形状, 实时重建, 在线建模, 面部动画
+**关键词**: 头部虚拟形象, 高斯混合形状, 实时重建, 在线建模, 面部动画  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/rgbavatar_reduced_gaussian_blendshapes_for_online_modeling_of_head_avatars/](https://papernotes.org/CVPR2025/human_understanding/rgbavatar_reduced_gaussian_blendshapes_for_online_modeling_of_head_avatars/)  
 
 ## 一句话总结
 

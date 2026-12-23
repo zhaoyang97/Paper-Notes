@@ -12,6 +12,9 @@ tags:
   - "密度估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/normalizing_flows_are_capable_generative_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/normalizing_flows_are_capable_generative_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Normalizing Flows are Capable Generative Models
 
 **会议**: ICML2025  
@@ -19,7 +22,8 @@ tags:
 **代码**: [apple/ml-tarflow](https://github.com/apple/ml-tarflow)  
 **领域**: 图像生成  
 **关键词**: Normalizing Flows, Transformer, 自回归流, 图像生成, 密度估计  
-**作者**: Shuangfei Zhai, Ruixiang Zhang, Preetum Nakkiran, David Berthelot, Jiatao Gu 等 (Apple)
+**作者**: Shuangfei Zhai, Ruixiang Zhang, Preetum Nakkiran, David Berthelot, Jiatao Gu 等 (Apple)  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/normalizing_flows_are_capable_generative_models/](https://papernotes.org/ICML2025/image_generation/normalizing_flows_are_capable_generative_models/)  
 
 ## 一句话总结
 

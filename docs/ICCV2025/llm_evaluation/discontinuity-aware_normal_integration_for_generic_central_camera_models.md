@@ -13,13 +13,17 @@ tags:
   - "光度立体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_evaluation/discontinuity-aware_normal_integration_for_generic_central_camera_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/discontinuity-aware_normal_integration_for_generic_central_camera_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discontinuity-aware Normal Integration for Generic Central Camera Models
 
 **会议**: ICCV 2025 (Highlight)  
 **arXiv**: [2507.06075](https://arxiv.org/abs/2507.06075)  
 **代码**: 无  
 **领域**: LLM评测  
-**关键词**: 法线积分, 深度不连续性, 中心相机模型, 表面重建, 光度立体
+**关键词**: 法线积分, 深度不连续性, 中心相机模型, 表面重建, 光度立体  
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/discontinuity-aware_normal_integration_for_generic_central_camera_models/](https://papernotes.org/ICCV2025/llm_evaluation/discontinuity-aware_normal_integration_for_generic_central_camera_models/)  
 
 ## 一句话总结
 

@@ -14,13 +14,17 @@ tags:
   - "Potential Outcomes"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/conformal_prediction_for_causal_effects_of_continuous_treatments/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/conformal_prediction_for_causal_effects_of_continuous_treatments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conformal Prediction for Causal Effects of Continuous Treatments
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2407.03094](https://arxiv.org/abs/2407.03094)  
 **代码**: [GitHub](https://github.com/m-schroder/ContinuousCausalCP)  
 **领域**: 因果推断 / 共形预测  
-**关键词**: conformal prediction, Continuous Treatment, Causal Inference, Propensity Score, Uncertainty Quantification, Potential Outcomes
+**关键词**: conformal prediction, Continuous Treatment, Causal Inference, Propensity Score, Uncertainty Quantification, Potential Outcomes  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/conformal_prediction_for_causal_effects_of_continuous_treatments/](https://papernotes.org/NeurIPS2025/optimization/conformal_prediction_for_causal_effects_of_continuous_treatments/)  
 
 ## 一句话总结
 

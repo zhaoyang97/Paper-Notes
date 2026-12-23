@@ -13,13 +13,17 @@ tags:
   - "泛化分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/where_did_this_sentence_come_from_tracing_provenance_in_llm_reasoning_distillati/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/where_did_this_sentence_come_from_tracing_provenance_in_llm_reasoning_distillati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Where Did This Sentence Come From? Tracing Provenance in LLM Reasoning Distillation
 
 **会议**: ICLR 2026  
 **论文**: ICLR 2026 Conference Paper  
 **代码**: 无  
 **领域**: LLM推理  
-**关键词**: 推理蒸馏, 来源追踪(provenance), 教师导向数据选择, 句子级归因, 泛化分析
+**关键词**: 推理蒸馏, 来源追踪(provenance), 教师导向数据选择, 句子级归因, 泛化分析  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/where_did_this_sentence_come_from_tracing_provenance_in_llm_reasoning_distillati/](https://papernotes.org/ICLR2026/llm_reasoning/where_did_this_sentence_come_from_tracing_provenance_in_llm_reasoning_distillati/)  
 
 ## 一句话总结
 把蒸馏学生在测试时输出的每一句话，按"教师/学生/共享/被激活"四类归因到它真正的来源模型，证明学生在新场景里确实复用了教师句、且这些句子与答对相关；再据此提出一个"挑教师句最多的训练样本"的数据选择策略，在多组教师-学生配对上平均提升 1.7%–2.5%。

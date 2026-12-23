@@ -13,13 +13,17 @@ tags:
   - "最优推理长度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/smartthinker_progressive_chain-of-thought_length_calibration_for_efficient_large/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/smartthinker_progressive_chain-of-thought_length_calibration_for_efficient_large/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SmartThinker: Progressive Chain-of-Thought Length Calibration for Efficient Large Language Model Reasoning
 
 **会议**: ICML 2026  
 **arXiv**: [2603.08000](https://arxiv.org/abs/2603.08000)  
 **代码**: https://github.com/SJTU-RTEAS/SmartThinker (有)  
 **领域**: LLM推理 / 强化学习后训练 / 效率优化  
-**关键词**: GRPO、CoT 长度校准、动态奖励、过度思考、最优推理长度
+**关键词**: GRPO、CoT 长度校准、动态奖励、过度思考、最优推理长度  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/smartthinker_progressive_chain-of-thought_length_calibration_for_efficient_large/](https://papernotes.org/ICML2026/llm_reasoning/smartthinker_progressive_chain-of-thought_length_calibration_for_efficient_large/)  
 
 ## 一句话总结
 本文提出 SmartThinker，一种基于 GRPO 的高效推理后训练方法，通过对每个 prompt 的"全部轨迹长度分布"与"正确轨迹长度分布"做高斯建模，解析推导出"使正确率最大的最优长度"$l^{\text{opt}}$，并配合一个动态长度奖励系数 $\Lambda$ 保证正确轨迹的归一化优势非负，从而在最多压缩 52.6% token 的同时把 AIME25 准确率相对提升最多 16.6%。

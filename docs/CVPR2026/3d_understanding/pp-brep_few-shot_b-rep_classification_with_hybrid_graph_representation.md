@@ -13,13 +13,17 @@ tags:
   - "提示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/pp-brep_few-shot_b-rep_classification_with_hybrid_graph_representation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/pp-brep_few-shot_b-rep_classification_with_hybrid_graph_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PP-Brep: Few-Shot B-rep Classification with Hybrid Graph Representation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hao_PP-Brep_Few-Shot_B-rep_Classification_with_Hybrid_Graph_Representation_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 3D表示与场景理解  
-**关键词**: B-rep 分类, 少样本学习, 混合图表示, 对比预训练, 图 prompt
+**关键词**: B-rep 分类, 少样本学习, 混合图表示, 对比预训练, 图 prompt  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/pp-brep_few-shot_b-rep_classification_with_hybrid_graph_representation/](https://papernotes.org/CVPR2026/3d_understanding/pp-brep_few-shot_b-rep_classification_with_hybrid_graph_representation/)  
 
 ## 一句话总结
 把 CAD 的 B-rep 模型拆成「局部拓扑图 + 全局平行图 + 区域关联超图」三层混合图，配一个层次化异构 GNN，再用 RL 自适应扰动的对比预训练学通用表征、用结构感知的图 prompt 做少样本微调，在 TraceParts-11 / FabWave-31 两个零件数据集上以 1/3/5-shot 显著超过通用图 prompt 方法。

@@ -14,6 +14,9 @@ tags:
   - "监督微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/go-browse_training_web_agents_with_structured_exploration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/go-browse_training_web_agents_with_structured_exploration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Go-Browse: Training Web Agents with Structured Exploration
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/ApGa/Go-Browse](https://github.com/ApGa/Go-Browse)  
 **领域**: LLM Agent / Web Agent / 自动数据采集  
 **关键词**: Web Agent, 结构化探索, 图搜索, 数据合成, WebArena, 监督微调  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/go-browse_training_web_agents_with_structured_exploration/](https://papernotes.org/ICLR2026/llm_agent/go-browse_training_web_agents_with_structured_exploration/)  
 
 ## 一句话总结
 把网页智能体的训练数据采集建模成对网站的**图搜索**：用一个不断扩张的 URL 前沿（frontier）维护"已发现但未充分探索"的页面，每到一个页面就提任务、查可行性、采轨迹，并通过"重置到已发现页面"复用历史探索成果，从而在 WebArena 上采到 10K 条成功轨迹，微调 7B 模型即达 21.7% 成功率，超过 GPT-4o mini。

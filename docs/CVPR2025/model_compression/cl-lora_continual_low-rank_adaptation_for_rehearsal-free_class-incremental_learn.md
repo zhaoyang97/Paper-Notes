@@ -13,6 +13,9 @@ tags:
   - "catastrophic forgetting"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/model_compression/cl-lora_continual_low-rank_adaptation_for_rehearsal-free_class-incremental_learn/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/cl-lora_continual_low-rank_adaptation_for_rehearsal-free_class-incremental_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CL-LoRA: Continual Low-Rank Adaptation for Rehearsal-Free Class-Incremental Learning
 
 **会议**: CVPR 2025  
@@ -20,7 +23,8 @@ tags:
 **代码**: [JiangpengHe/CL-LoRA](https://github.com/JiangpengHe/CL-LoRA)  
 **机构**: MIT / Purdue University
 **领域**: 持续学习 / 模型压缩  
-**关键词**: Class-Incremental Learning, LoRA, PEFT, knowledge distillation, catastrophic forgetting
+**关键词**: Class-Incremental Learning, LoRA, PEFT, knowledge distillation, catastrophic forgetting  
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/cl-lora_continual_low-rank_adaptation_for_rehearsal-free_class-incremental_learn/](https://papernotes.org/CVPR2025/model_compression/cl-lora_continual_low-rank_adaptation_for_rehearsal-free_class-incremental_learn/)  
 
 ## 一句话总结
 提出 CL-LoRA，设计双适配器架构（任务共享 + 任务特定 LoRA），结合知识蒸馏与梯度重分配以及可学习块级权重，在仅 0.3% 可训练参数下实现 SOTA 持续学习性能。

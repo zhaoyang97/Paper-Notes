@@ -13,13 +13,17 @@ tags:
   - "社会层级先验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_nlp/control_illusion_the_failure_of_instruction_hierarchies_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/control_illusion_the_failure_of_instruction_hierarchies_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Control Illusion: The Failure of Instruction Hierarchies in Large Language Models
 
 **会议**: AAAI 2026  
 **arXiv**: [2502.15851](https://arxiv.org/abs/2502.15851)  
 **代码**: [https://github.com/yilin-geng/llm-instruction-conflicts](https://github.com/yilin-geng/llm-instruction-conflicts)  
 **领域**: LLM 安全与指令遵循  
-**关键词**: 指令层级, system/user分离, 冲突指令, 约束偏好, 社会层级先验
+**关键词**: 指令层级, system/user分离, 冲突指令, 约束偏好, 社会层级先验  
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/control_illusion_the_failure_of_instruction_hierarchies_in_large_language_models/](https://papernotes.org/AAAI2026/llm_nlp/control_illusion_the_failure_of_instruction_hierarchies_in_large_language_models/)  
 
 ## 一句话总结
 系统性揭示了当前 LLM 中 system/user 提示分离机制**无法有效建立指令优先级**，并发现预训练习得的社会层级先验（权威、专业、共识）比显式的 system/user 角色对模型行为有更强的控制力。

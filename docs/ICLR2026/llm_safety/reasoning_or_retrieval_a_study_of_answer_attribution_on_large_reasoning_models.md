@@ -15,13 +15,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/reasoning_or_retrieval_a_study_of_answer_attribution_on_large_reasoning_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/reasoning_or_retrieval_a_study_of_answer_attribution_on_large_reasoning_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning or Retrieval? A Study of Answer Attribution on Large Reasoning Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.24156](https://arxiv.org/abs/2509.24156)  
 **代码**: [ZJUWYH/FARL](https://github.com/ZJUWYH/FARL)  
 **领域**: LLM推理  
-**关键词**: large reasoning models, CoT reasoning, memory retrieval, answer attribution, reinforcement-learning, unlearning, GRPO
+**关键词**: large reasoning models, CoT reasoning, memory retrieval, answer attribution, reinforcement-learning, unlearning, GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/reasoning_or_retrieval_a_study_of_answer_attribution_on_large_reasoning_models/](https://papernotes.org/ICLR2026/llm_safety/reasoning_or_retrieval_a_study_of_answer_attribution_on_large_reasoning_models/)  
 
 ## 一句话总结
 

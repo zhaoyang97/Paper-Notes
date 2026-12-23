@@ -13,13 +13,17 @@ tags:
   - "掩码稳定化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_generation/refinement_is_inherently_editable_training-free_prompt-to-prompt_image_editing_w/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/refinement_is_inherently_editable_training-free_prompt-to-prompt_image_editing_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Refinement Is Inherently Editable: Training-Free Prompt-to-Prompt Image Editing with Generative Refinement Network
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.20633](https://arxiv.org/abs/2609.20633)  
 **代码**: [https://github.com/mura1n/RefineEdit](https://github.com/mura1n/RefineEdit)  
 **领域**: 图像生成  
-**关键词**: 免训练图像编辑, 生成式细化网络, 提示词到提示词编辑, 位路由, 掩码稳定化
+**关键词**: 免训练图像编辑, 生成式细化网络, 提示词到提示词编辑, 位路由, 掩码稳定化  
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/refinement_is_inherently_editable_training-free_prompt-to-prompt_image_editing_w/](https://papernotes.org/ICLR2027/image_generation/refinement_is_inherently_editable_training-free_prompt-to-prompt_image_editing_w/)  
 
 ## 一句话总结
 本文提出首个基于生成式细化网络（GRN）的免训练提示词到提示词图像编辑框架 RefineEdit，通过双分支位概率差实现编辑定位与内容生成的协同演化，并结合自适应空间冻结与有限位锁定，在 PIE-Bench 九类编辑任务上取得领先的背景保持度与文本对齐度。

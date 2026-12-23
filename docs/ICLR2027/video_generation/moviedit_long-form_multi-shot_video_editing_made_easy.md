@@ -13,6 +13,9 @@ tags:
   - "视频编辑基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/video_generation/moviedit_long-form_multi-shot_video_editing_made_easy/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/moviedit_long-form_multi-shot_video_editing_made_easy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoviEdit: Long-form Multi-Shot Video Editing Made Easy
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=eBRf1mIk7U](https://openreview.net/forum?id=eBRf1mIk7U)  
 **论文**: [Project Page](https://multi-shot-edit.github.io)  
 **领域**: 视频生成  
-**关键词**: 长视频编辑, 多镜头视频编辑, 级联扩散架构, 跨镜头一致性, 视频编辑基准
+**关键词**: 长视频编辑, 多镜头视频编辑, 级联扩散架构, 跨镜头一致性, 视频编辑基准  
+**网页版**: [https://papernotes.org/ICLR2027/video_generation/moviedit_long-form_multi-shot_video_editing_made_easy/](https://papernotes.org/ICLR2027/video_generation/moviedit_long-form_multi-shot_video_editing_made_easy/)  
 
 ## 一句话总结
 MoviEdit 提出了一套覆盖配对数据生成、级联双向-自回归扩散建模与评测基准的端到端长视频多镜头编辑框架，在文本引导（V2V）和任意帧参考引导（IV2V）编辑上大幅超越现有开源模型并达到闭源商业前沿水平，同时将 15 秒 540p 视频去噪延迟压缩至 11.8 秒。

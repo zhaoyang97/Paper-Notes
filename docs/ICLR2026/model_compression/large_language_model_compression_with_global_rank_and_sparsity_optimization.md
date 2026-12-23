@@ -13,6 +13,9 @@ tags:
   - "训练无关剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/large_language_model_compression_with_global_rank_and_sparsity_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/large_language_model_compression_with_global_rank_and_sparsity_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Large Language Model Compression with Global Rank and Sparsity Optimization
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 模型压缩 / LLM 剪枝  
 **关键词**: 低秩+稀疏分解, RPCA, 全局资源分配, 策略梯度, 训练无关剪枝  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/large_language_model_compression_with_global_rank_and_sparsity_optimization/](https://papernotes.org/ICLR2026/model_compression/large_language_model_compression_with_global_rank_and_sparsity_optimization/)  
 
 ## 一句话总结
 本文提出 CAP——一个两阶段 LLM 压缩框架，先用鲁棒主成分分析（RPCA）把权重矩阵分解成低秩与稀疏两个候选子空间，再用基于 Bernoulli 概率 + 策略梯度的全局预算分配，自动跨层决定保留哪些奇异值和稀疏项，无需人工阈值也无需对原始权重反传。

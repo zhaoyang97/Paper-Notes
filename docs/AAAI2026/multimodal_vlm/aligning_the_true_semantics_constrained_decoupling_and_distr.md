@@ -13,6 +13,9 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/aligning_the_true_semantics_constrained_decoupling_and_distr/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/aligning_the_true_semantics_constrained_decoupling_and_distr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning the True Semantics: Constrained Decoupling and Distribution Sampling for Cross-Modal Alignment
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 多模态VLM  
 **关键词**: 跨模态对齐, 嵌入解耦, 分布采样, 图文检索, 对比学习  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/aligning_the_true_semantics_constrained_decoupling_and_distr/](https://papernotes.org/AAAI2026/multimodal_vlm/aligning_the_true_semantics_constrained_decoupling_and_distr/)  
 
 ## 一句话总结
 提出 CDDS 算法，通过双路径 UNet 将嵌入解耦为语义和模态分量，并利用分布采样方法间接实现跨模态语义对齐，避免直接调整嵌入导致的分布扭曲，在 Flickr30K 和 MS-COCO 上超越 SOTA 6.6%~14.2%。

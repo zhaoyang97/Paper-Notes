@@ -13,13 +13,17 @@ tags:
   - "框架理论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/a_structured_clustering_approach_for_inducing_media_narratives/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/a_structured_clustering_approach_for_inducing_media_narratives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Structured Clustering Approach for Inducing Media Narratives
 
 **会议**: ACL 2026  
 **arXiv**: [2604.10368](https://arxiv.org/abs/2604.10368)  
 **代码**: 有（论文提及）  
 **领域**: 可解释性  
-**关键词**: 媒体叙事, 结构化聚类, 因果事件链, 角色分析, 框架理论
+**关键词**: 媒体叙事, 结构化聚类, 因果事件链, 角色分析, 框架理论  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/a_structured_clustering_approach_for_inducing_media_narratives/](https://papernotes.org/ACL2026/interpretability/a_structured_clustering_approach_for_inducing_media_narratives/)  
 
 ## 一句话总结
 提出一个从大规模新闻语料中自动归纳媒体叙事模式的框架，通过联合建模事件因果链和角色（英雄/威胁/受害者）信息，使用角色约束的聚类算法将叙事链组织成语义连贯的叙事模式，在移民和枪支控制两个领域生成了可解释且与框架理论一致的叙事模式。

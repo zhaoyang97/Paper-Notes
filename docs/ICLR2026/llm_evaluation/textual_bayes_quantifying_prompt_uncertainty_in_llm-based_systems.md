@@ -13,12 +13,16 @@ tags:
   - "黑盒LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/textual_bayes_quantifying_prompt_uncertainty_in_llm-based_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/textual_bayes_quantifying_prompt_uncertainty_in_llm-based_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Textual Bayes: Quantifying Prompt Uncertainty in LLM-based Systems
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VPmsAr1OTl](https://openreview.net/forum?id=VPmsAr1OTl)  
 **领域**: LLM评估 / 不确定性量化  
-**关键词**: 贝叶斯推断, 提示不确定性, MCMC, 校准, 黑盒LLM
+**关键词**: 贝叶斯推断, 提示不确定性, MCMC, 校准, 黑盒LLM  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/textual_bayes_quantifying_prompt_uncertainty_in_llm-based_systems/](https://papernotes.org/ICLR2026/llm_evaluation/textual_bayes_quantifying_prompt_uncertainty_in_llm-based_systems/)  
 
 ## 一句话总结
 本文把 LLM 系统里的提示（prompt）看作统计模型中的"文本参数 $\theta$"，用一个小训练集对其做贝叶斯推断，并提出一种文本版 MCMC 算法 MHLP（Metropolis-Hastings through LLM Proposals）从提示的后验里采样，从而对黑盒 LLM 的预测和不确定性给出有原则的量化，在准确率与校准（ECE/SECE）上同时优于若干 frequentist 基线。

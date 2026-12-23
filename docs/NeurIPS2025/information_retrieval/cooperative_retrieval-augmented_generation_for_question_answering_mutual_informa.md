@@ -13,13 +13,17 @@ tags:
   - "合作机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/information_retrieval/cooperative_retrieval-augmented_generation_for_question_answering_mutual_informa/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/information_retrieval/cooperative_retrieval-augmented_generation_for_question_answering_mutual_informa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cooperative Retrieval-Augmented Generation for Question Answering: Mutual Information Exchange and Ranking by Contrasting Layers
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.10422](https://arxiv.org/abs/2512.10422)  
 **代码**: [GitHub](https://github.com/meaningful96/CoopRAG)  
 **领域**: 检索增强生成与问答  
-**关键词**: RAG, 问题展开, 层对比排名, 多跳QA, 合作机制
+**关键词**: RAG, 问题展开, 层对比排名, 多跳QA, 合作机制  
+**网页版**: [https://papernotes.org/NeurIPS2025/information_retrieval/cooperative_retrieval-augmented_generation_for_question_answering_mutual_informa/](https://papernotes.org/NeurIPS2025/information_retrieval/cooperative_retrieval-augmented_generation_for_question_answering_mutual_informa/)  
 
 ## 一句话总结
 提出CoopRAG框架，通过问题展开、基于检索器层对比的重排、以及推理链补全，实现检索器与LLM的双向合作，在多跳QA上超越HippoRAG2 5.3%，单跳QA上提升35.2%。

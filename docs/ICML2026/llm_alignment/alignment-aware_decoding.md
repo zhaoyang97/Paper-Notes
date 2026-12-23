@@ -13,6 +13,9 @@ tags:
   - "偏好优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_alignment/alignment-aware_decoding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/alignment-aware_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alignment-Aware Decoding
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/ETH-DISCO/alignment-aware-decoding  
 **领域**: LLM 对齐 / 推理时解码 / DPO  
 **关键词**: alignment-aware decoding、DPO、推理时对齐、token-level reward、偏好优化  
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/alignment-aware_decoding/](https://papernotes.org/ICML2026/llm_alignment/alignment-aware_decoding/)  
 
 ## 一句话总结
 Alignment-Aware Decoding 直接在推理时利用 DPO 模型相对 SFT 参考模型的 token 概率比作为隐式对齐奖励，在无需额外训练或外部 reward model 的情况下，比 greedy、Bo2 和 EFT 更稳定地生成高对齐质量回答，并可进一步产生合成偏好数据改进 DPO。

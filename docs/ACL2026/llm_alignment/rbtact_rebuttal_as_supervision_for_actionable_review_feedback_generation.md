@@ -13,13 +13,17 @@ tags:
   - "同行评审数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_alignment/rbtact_rebuttal_as_supervision_for_actionable_review_feedback_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/rbtact_rebuttal_as_supervision_for_actionable_review_feedback_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RbtAct: Rebuttal as Supervision for Actionable Review Feedback Generation
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2603.09723](https://arxiv.org/abs/2603.09723)  
 **代码**: arXiv 页面标注 RbtAct，缓存中未解析出公开仓库 URL  
 **领域**: LLM对齐 / 学术同行评审 / 反馈生成  
-**关键词**: 作者 rebuttal、可执行评审反馈、偏好优化、DPO、同行评审数据集
+**关键词**: 作者 rebuttal、可执行评审反馈、偏好优化、DPO、同行评审数据集  
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/rbtact_rebuttal_as_supervision_for_actionable_review_feedback_generation/](https://papernotes.org/ACL2026/llm_alignment/rbtact_rebuttal_as_supervision_for_actionable_review_feedback_generation/)  
 
 ## 一句话总结
 RbtAct 把作者 rebuttal 视为“哪些评审意见真的促成修改”的隐式监督，构建 7.5 万条 review-rebuttal 段级映射，并用 SFT+DPO 训练 8B 模型生成更具体、更可执行的论文评审反馈。

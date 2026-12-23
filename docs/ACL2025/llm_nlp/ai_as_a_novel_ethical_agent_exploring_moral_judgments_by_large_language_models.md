@@ -13,11 +13,15 @@ tags:
   - "价值对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/ai_as_a_novel_ethical_agent_exploring_moral_judgments_by_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/ai_as_a_novel_ethical_agent_exploring_moral_judgments_by_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AI as a Novel Ethical Agent: Exploring Moral Judgments by Large Language Models
 
 **会议**: ACL 2025  
 **领域**: LLM/NLP  
-**关键词**: AI伦理、道德判断、大语言模型、道德推理、价值对齐
+**关键词**: AI伦理、道德判断、大语言模型、道德推理、价值对齐  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/ai_as_a_novel_ethical_agent_exploring_moral_judgments_by_large_language_models/](https://papernotes.org/ACL2025/llm_nlp/ai_as_a_novel_ethical_agent_exploring_moral_judgments_by_large_language_models/)  
 
 ## 一句话总结
 本文系统地探索了大语言模型作为新型伦理主体的道德判断能力，通过构建覆盖多种伦理框架的测试基准，揭示了LLM在道德推理中的偏好模式、一致性缺陷和文化偏差。

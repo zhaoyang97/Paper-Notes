@@ -13,13 +13,17 @@ tags:
   - "emergent reasoning patterns"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/loongrl_rl_for_reasoning_long_contexts/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/loongrl_rl_for_reasoning_long_contexts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoongRL: Reinforcement Learning for Advanced Reasoning over Long Contexts
 
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2510.19363](https://arxiv.org/abs/2510.19363)  
 **代码**: 有（附补充材料提供训练代码和 KeyChain 数据合成代码）  
 **领域**: 强化学习  
-**关键词**: long-context reasoning, reinforcement-learning, GRPO, multi-hop QA, emergent reasoning patterns
+**关键词**: long-context reasoning, reinforcement-learning, GRPO, multi-hop QA, emergent reasoning patterns  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/loongrl_rl_for_reasoning_long_contexts/](https://papernotes.org/ICLR2026/reinforcement_learning/loongrl_rl_for_reasoning_long_contexts/)  
 
 ## 一句话总结
 提出 LoongRL，通过构建 KeyChain 合成数据进行强化学习训练，使 LLM 涌现出 plan–retrieve–reason–recheck 的长上下文推理模式，仅在 16K 上下文上训练即可泛化到 128K，14B 模型达到 74.2 分接近 o3-mini (74.5) 和 DeepSeek-R1 (74.9)。

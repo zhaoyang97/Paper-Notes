@@ -13,13 +13,17 @@ tags:
   - "贝叶斯跟踪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/training-free_generation_of_temporally_consistent_rewards_from_vlms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/training-free_generation_of_temporally_consistent_rewards_from_vlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training-free Generation of Temporally Consistent Rewards from VLMs
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.04789](https://arxiv.org/abs/2507.04789)  
 **代码**: [https://github.com/nuomizai/T2VLM](https://github.com/nuomizai/T2VLM)  
 **领域**: 多模态VLM  
-**关键词**: 视觉语言模型, 奖励生成, 强化学习, 机器人操作, 贝叶斯跟踪
+**关键词**: 视觉语言模型, 奖励生成, 强化学习, 机器人操作, 贝叶斯跟踪  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/training-free_generation_of_temporally_consistent_rewards_from_vlms/](https://papernotes.org/ICCV2025/multimodal_vlm/training-free_generation_of_temporally_consistent_rewards_from_vlms/)  
 
 ## 一句话总结
 

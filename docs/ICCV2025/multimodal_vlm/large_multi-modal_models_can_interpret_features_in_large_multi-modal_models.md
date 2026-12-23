@@ -7,6 +7,9 @@ tags:
   - "多模态VLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/large_multi-modal_models_can_interpret_features_in_large_multi-modal_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/large_multi-modal_models_can_interpret_features_in_large_multi-modal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Large Multi-modal Models Can Interpret Features in Large Multi-modal Models
 
 ## 基本信息
@@ -16,6 +19,7 @@ tags:
 - **代码**: [GitHub](https://github.com/EvolvingLMMs-Lab/multimodal-sae)
 - **领域**: 多模态视觉语言模型 (Multimodal VLM)
 - **关键词**: 可解释性, 稀疏自编码器, 特征解释, 模型引导, 幻觉缓解
+- **网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/large_multi-modal_models_can_interpret_features_in_large_multi-modal_models/](https://papernotes.org/ICCV2025/multimodal_vlm/large_multi-modal_models_can_interpret_features_in_large_multi-modal_models/)
 
 ## 一句话总结
 

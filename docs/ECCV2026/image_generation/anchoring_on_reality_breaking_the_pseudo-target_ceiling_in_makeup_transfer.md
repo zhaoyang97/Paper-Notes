@@ -14,6 +14,9 @@ tags:
   - "高分辨率数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/anchoring_on_reality_breaking_the_pseudo-target_ceiling_in_makeup_transfer/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/anchoring_on_reality_breaking_the_pseudo-target_ceiling_in_makeup_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anchoring on Reality: Breaking the Pseudo-Target Ceiling in Makeup Transfer
 
 **会议**: ECCV 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 无  
 **领域**: 图像生成  
 **关键词**: 妆容迁移, 扩散Transformer, 现实锚定, 可微分重建, 伪目标天花板, 高分辨率数据集  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/anchoring_on_reality_breaking_the_pseudo-target_ceiling_in_makeup_transfer/](https://papernotes.org/ECCV2026/image_generation/anchoring_on_reality_breaking_the_pseudo-target_ceiling_in_makeup_transfer/)  
 
 ## 一句话总结
 提出ART双阶段DiT框架，通过可微分现实锚定循环——从裸肤参考重建真实参考让梯度回传惩罚遗漏——突破伪目标天花板，在2K分辨率下实现密集贴纸、面部彩绘等复杂妆容的高保真迁移。

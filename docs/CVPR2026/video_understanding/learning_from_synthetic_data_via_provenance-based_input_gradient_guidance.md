@@ -13,13 +13,17 @@ tags:
   - "出处信息"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/learning_from_synthetic_data_via_provenance-based_input_gradient_guidance/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/learning_from_synthetic_data_via_provenance-based_input_gradient_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning from Synthetic Data via Provenance-Based Input Gradient Guidance
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.02946](https://arxiv.org/abs/2604.02946)  
 **代码**: 无  
 **领域**: 深度学习方法  
-**关键词**: 合成数据学习, 输入梯度引导, 虚假相关性抑制, 数据增强, 出处信息
+**关键词**: 合成数据学习, 输入梯度引导, 虚假相关性抑制, 数据增强, 出处信息  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/learning_from_synthetic_data_via_provenance-based_input_gradient_guidance/](https://papernotes.org/CVPR2026/video_understanding/learning_from_synthetic_data_via_provenance-based_input_gradient_guidance/)  
 
 ## 一句话总结
 

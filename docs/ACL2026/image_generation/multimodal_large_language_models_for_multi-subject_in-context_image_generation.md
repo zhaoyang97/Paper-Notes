@@ -13,13 +13,17 @@ tags:
   - "测试时扩展"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/image_generation/multimodal_large_language_models_for_multi-subject_in-context_image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/image_generation/multimodal_large_language_models_for_multi-subject_in-context_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Large Language Models for Multi-Subject In-Context Image Generation
 
 **会议**: ACL2026  
 **arXiv**: [2604.07422](https://arxiv.org/abs/2604.07422)  
 **代码**: 未公开  
 **领域**: 多模态VLM / 个性化图像生成  
-**关键词**: 多主体生成、视觉链式思考、空间布局规划、主体一致性、测试时扩展
+**关键词**: 多主体生成、视觉链式思考、空间布局规划、主体一致性、测试时扩展  
+**网页版**: [https://papernotes.org/ACL2026/image_generation/multimodal_large_language_models_for_multi-subject_in-context_image_generation/](https://papernotes.org/ACL2026/image_generation/multimodal_large_language_models_for_multi-subject_in-context_image_generation/)  
 
 ## 一句话总结
 这篇论文提出 MUSIC，把多模态大语言模型的视觉推理能力引入多主体 in-context 图像生成，通过自动合成训练数据、视觉 CoT 和语义驱动空间布局规划，显著缓解多个参考主体同时生成时的主体遗漏、身份混淆和语义漂移问题。

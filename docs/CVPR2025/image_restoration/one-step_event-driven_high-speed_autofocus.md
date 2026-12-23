@@ -13,13 +13,17 @@ tags:
   - "高速对焦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_restoration/one-step_event-driven_high-speed_autofocus/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/one-step_event-driven_high-speed_autofocus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One-Step Event-Driven High-Speed Autofocus
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.01214](https://arxiv.org/abs/2503.01214)  
 **代码**: 将公开  
 **领域**: Image Restoration / Computational Photography  
-**关键词**: 事件相机, 自动对焦, 一步对焦, 拉普拉斯算子, 高速对焦
+**关键词**: 事件相机, 自动对焦, 一步对焦, 拉普拉斯算子, 高速对焦  
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/one-step_event-driven_high-speed_autofocus/](https://papernotes.org/CVPR2025/image_restoration/one-step_event-driven_high-speed_autofocus/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "分布外鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/low-rank_test-time_training_for_pre-trained_point_cloud_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/low-rank_test-time_training_for_pre-trained_point_cloud_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Low-Rank Test-Time Training for Pre-Trained Point Cloud Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ye_Low-Rank_Test-Time_Training_for_Pre-Trained_Point_Cloud_Models_CVPR_2026_paper.html)  
 **代码**: 未公开  
 **领域**: 3D表示与场景理解  
-**关键词**: 测试时训练, 点云分类, LoRA, 掩码特征对齐, 分布外鲁棒性
+**关键词**: 测试时训练, 点云分类, LoRA, 掩码特征对齐, 分布外鲁棒性  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/low-rank_test-time_training_for_pre-trained_point_cloud_models/](https://papernotes.org/CVPR2026/3d_understanding/low-rank_test-time_training_for_pre-trained_point_cloud_models/)  
 
 ## 一句话总结
 本文提出 LoTT-PC，一个面向预训练点云模型的轻量测试时训练框架：用 LoRA 式低秩调制单元替代全参数微调、用解码器无关的「掩码特征对齐」替代重建辅助头，在三个点云抗损坏基准上以单步在线更新平均超过 SOTA 约 2.7%。

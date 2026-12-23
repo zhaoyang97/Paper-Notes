@@ -13,13 +13,17 @@ tags:
   - "时序一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/drivinggen_a_comprehensive_benchmark_for_generative_video_world_models_in_autono/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/drivinggen_a_comprehensive_benchmark_for_generative_video_world_models_in_autono/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DrivingGen: A Comprehensive Benchmark for Generative Video World Models in Autonomous Driving
 
 **会议**: ICLR 2026  
 **arXiv**: [2601.01528](https://arxiv.org/abs/2601.01528)  
 **代码**: [https://drivinggen-bench.github.io/](https://drivinggen-bench.github.io/)  
 **领域**: 自动驾驶 / 世界模型  
-**关键词**: 视频世界模型, benchmark, 驾驶场景生成, 轨迹评估, 时序一致性
+**关键词**: 视频世界模型, benchmark, 驾驶场景生成, 轨迹评估, 时序一致性  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/drivinggen_a_comprehensive_benchmark_for_generative_video_world_models_in_autono/](https://papernotes.org/ICLR2026/video_generation/drivinggen_a_comprehensive_benchmark_for_generative_video_world_models_in_autono/)  
 
 ## 一句话总结
 DrivingGen 提出首个面向自动驾驶视频世界模型的综合性基准，包含跨天气/地域/时间/复杂场景的多样化评估数据集和四维度评估指标体系（分布、质量、时序一致性、轨迹对齐），对 14 个 SOTA 模型的评测揭示了通用模型与驾驶专用模型之间的核心权衡。

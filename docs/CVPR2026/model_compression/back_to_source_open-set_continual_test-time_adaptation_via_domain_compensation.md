@@ -13,13 +13,17 @@ tags:
   - "视觉提示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/back_to_source_open-set_continual_test-time_adaptation_via_domain_compensation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/back_to_source_open-set_continual_test-time_adaptation_via_domain_compensation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Back to Source: Open-Set Continual Test-Time Adaptation via Domain Compensation
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.21772](https://arxiv.org/abs/2604.21772)  
 **代码**: https://github.com/ekyle0522/DOCO (有)  
 **领域**: 测试时自适应 / 开放集识别 / OOD 检测  
-**关键词**: 测试时自适应、持续学习、开放集、OOD 检测、视觉提示学习
+**关键词**: 测试时自适应、持续学习、开放集、OOD 检测、视觉提示学习  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/back_to_source_open-set_continual_test-time_adaptation_via_domain_compensation/](https://papernotes.org/CVPR2026/model_compression/back_to_source_open-set_continual_test-time_adaptation_via_domain_compensation/)  
 
 ## 一句话总结
 针对"域持续漂移 + 未知新类同时出现"的开放集持续测试时自适应（OCTTA）场景，本文提出 DOCO：先把当前 batch 分成像 ID / 像 OOD 两堆，只用 ID 样本学一个把特征统计"拉回源域"的视觉 prompt，再把这个 prompt 直接复用到同 batch 的 OOD 样本上以剥离它们的语义新颖度，三步形成闭环互助，在 ImageNet-C 上 H-score 比次优方法高 4.7%。

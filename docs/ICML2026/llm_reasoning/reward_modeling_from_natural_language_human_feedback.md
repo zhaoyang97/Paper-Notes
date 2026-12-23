@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/reward_modeling_from_natural_language_human_feedback/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/reward_modeling_from_natural_language_human_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reward Modeling from Natural Language Human Feedback
 
 **会议**: ICML 2026  
 **arXiv**: [2601.07349](https://arxiv.org/abs/2601.07349)  
 **代码**: 未公开  
 **领域**: LLM 对齐 / 奖励建模 / RLHF  
-**关键词**: 生成式奖励模型 (GRM)、过程奖励、自然语言反馈、MetaRM、GRPO
+**关键词**: 生成式奖励模型 (GRM)、过程奖励、自然语言反馈、MetaRM、GRPO  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/reward_modeling_from_natural_language_human_feedback/](https://papernotes.org/ICML2026/llm_reasoning/reward_modeling_from_natural_language_human_feedback/)  
 
 ## 一句话总结
 本文指出在二元偏好奖励上训练的 generative reward model (GRM) 严重存在"猜对偏好但 critique 错误"的 outcome-process 不一致（20-30%、最高 44%），并提出 RM-NLHF：把模型 critique 与人工 critique 的核心论点相似度作为额外过程奖励，并用 MetaRM 自动预测过程奖励、在线随策略更新，从而在多个 benchmark 上稳定超过 outcome-only GRPO 训练的 SOTA GRM。

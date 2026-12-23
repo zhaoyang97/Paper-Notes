@@ -13,13 +13,17 @@ tags:
   - "视觉搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/vision-language_models_struggle_to_align_entities_across_modalities/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/vision-language_models_struggle_to_align_entities_across_modalities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision-Language Models Struggle to Align Entities across Modalities
 
 **会议**: ACL 2025  
 **arXiv**: [2503.03854](https://arxiv.org/abs/2503.03854)  
 **代码**: [GitHub](https://github.com/hitz-zentroa/MATE)  
 **领域**: 多模态VLM / 跨模态对齐  
-**关键词**: 跨模态实体链接, 视觉语言模型, benchmark, 实体属性对齐, 视觉搜索
+**关键词**: 跨模态实体链接, 视觉语言模型, benchmark, 实体属性对齐, 视觉搜索  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/vision-language_models_struggle_to_align_entities_across_modalities/](https://papernotes.org/ACL2025/multimodal_vlm/vision-language_models_struggle_to_align_entities_across_modalities/)  
 
 ## 一句话总结
 

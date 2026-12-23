@@ -13,6 +13,9 @@ tags:
   - "语义聚类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/cluster-aware_neural_collapse_prompt_tuning_for_long-tailed_generalization_of_vi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/cluster-aware_neural_collapse_prompt_tuning_for_long-tailed_generalization_of_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cluster-Aware Neural Collapse Prompt Tuning for Long-Tailed Generalization of Vision-Language Models
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 多模态VLM  
 **关键词**: 提示微调, 神经坍缩, 长尾识别, ETF, 语义聚类  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/cluster-aware_neural_collapse_prompt_tuning_for_long-tailed_generalization_of_vi/](https://papernotes.org/CVPR2026/multimodal_vlm/cluster-aware_neural_collapse_prompt_tuning_for_long-tailed_generalization_of_vi/)  
 
 ## 一句话总结
 CPT 把"神经坍缩 / ETF 等角分离"约束从**全局所有类**收缩到**预训练 VLM 自带的语义簇内部**，再配一个把可学习文本原型拴回冻结原型的旋转稳定损失，从而在长尾提示微调里提升尾类可分性，同时不破坏 CLIP 的全局语义层级——在 11 个数据集上超过 DPC/DeKg/NPT 等 SOTA。

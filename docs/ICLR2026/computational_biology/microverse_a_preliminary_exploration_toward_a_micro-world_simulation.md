@@ -13,6 +13,9 @@ tags:
   - "世界模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/microverse_a_preliminary_exploration_toward_a_micro-world_simulation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/microverse_a_preliminary_exploration_toward_a_micro-world_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MicroVerse: A Preliminary Exploration Toward a Micro-World Simulation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/FreedomIntelligence/MicroVerse](https://github.com/FreedomIntelligence/MicroVerse)  
 **领域**: 视频生成 / 微观世界模拟 / 生物医学  
 **关键词**: 微观世界模拟, 视频生成, Rubric 评测基准, 生物医学, 世界模型  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/microverse_a_preliminary_exploration_toward_a_micro-world_simulation/](https://papernotes.org/ICLR2026/computational_biology/microverse_a_preliminary_exploration_toward_a_micro-world_simulation/)  
 
 ## 一句话总结
 本文首次提出"微观世界模拟"（Micro-World Simulation）概念，构建了细粒度 rubric 评测基准 MicroWorldBench、专家核验数据集 MicroSim-10K，并基于 Wan2.1 微调出面向微观尺度的视频生成模型 MicroVerse，揭示并初步弥合了当前 SOTA 视频模型在微观生物机制模拟上"看似正确、实则违背物理/生物规律"的缺口。

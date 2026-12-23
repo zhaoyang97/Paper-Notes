@@ -13,13 +13,17 @@ tags:
   - "Schrödinger桥"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/computational_biology/fractional_diffusion_bridge_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/fractional_diffusion_bridge_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fractional Diffusion Bridge Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.01795](https://arxiv.org/abs/2511.01795)  
 **代码**: [GitHub-paired](https://github.com/GabrielNobis/FDBM_paired) / [GitHub-unpaired](https://github.com/mspringe/FDBM_unpaired) / [SBFlow](https://github.com/mspringe/Schroedinger-Bridge-Flow)  
 **领域**: 计算生物  
-**关键词**: 扩散桥模型, 分数布朗运动, 蛋白质构象预测, 图像翻译, Schrödinger桥
+**关键词**: 扩散桥模型, 分数布朗运动, 蛋白质构象预测, 图像翻译, Schrödinger桥  
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/fractional_diffusion_bridge_models/](https://papernotes.org/NeurIPS2025/computational_biology/fractional_diffusion_bridge_models/)  
 
 ## 一句话总结
 

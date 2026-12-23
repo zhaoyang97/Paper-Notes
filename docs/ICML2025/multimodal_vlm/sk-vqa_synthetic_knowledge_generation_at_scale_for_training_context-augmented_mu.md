@@ -13,13 +13,17 @@ tags:
   - "MLLM微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/multimodal_vlm/sk-vqa_synthetic_knowledge_generation_at_scale_for_training_context-augmented_mu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/sk-vqa_synthetic_knowledge_generation_at_scale_for_training_context-augmented_mu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SK-VQA: Synthetic Knowledge Generation at Scale for Training Context-Augmented Multimodal LLMs
 
 **会议**: ICML2025 Oral Spotlight  
 **arXiv**: [2406.19593](https://arxiv.org/abs/2406.19593)  
 **代码**: [GitHub](https://github.com/UKPLab/SK-VQA) / [HuggingFace](https://huggingface.co/datasets/skvqa/SK-VQA)  
 **领域**: 多模态VLM  
-**关键词**: 知识型VQA, 合成数据, 多模态RAG, 上下文增强生成, MLLM微调
+**关键词**: 知识型VQA, 合成数据, 多模态RAG, 上下文增强生成, MLLM微调  
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/sk-vqa_synthetic_knowledge_generation_at_scale_for_training_context-augmented_mu/](https://papernotes.org/ICML2025/multimodal_vlm/sk-vqa_synthetic_knowledge_generation_at_scale_for_training_context-augmented_mu/)  
 
 ## 一句话总结
 利用 GPT-4 全自动生成包含 200 万+ QA 对的大规模合成 KB-VQA 数据集 SK-VQA，训练 MLLM 适配上下文增强生成，在跨域泛化性能上显著优于已有数据集。

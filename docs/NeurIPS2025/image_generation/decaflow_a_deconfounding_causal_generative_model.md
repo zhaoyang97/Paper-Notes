@@ -13,13 +13,17 @@ tags:
   - "do-calculus"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/decaflow_a_deconfounding_causal_generative_model/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/decaflow_a_deconfounding_causal_generative_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeCaFlow: A Deconfounding Causal Generative Model
 
 **会议**: NeurIPS 2025 (Spotlight)  
 **arXiv**: [2503.15114](https://arxiv.org/abs/2503.15114)  
 **代码**: [GitHub](https://github.com/aalmodovares/DeCaFlow)  
 **领域**: 因果推断 / 生成模型  
-**关键词**: 因果推断, 隐藏混淆因子, Normalizing Flow, 反事实查询, do-calculus
+**关键词**: 因果推断, 隐藏混淆因子, Normalizing Flow, 反事实查询, do-calculus  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/decaflow_a_deconfounding_causal_generative_model/](https://papernotes.org/NeurIPS2025/image_generation/decaflow_a_deconfounding_causal_generative_model/)  
 
 ## 一句话总结
 

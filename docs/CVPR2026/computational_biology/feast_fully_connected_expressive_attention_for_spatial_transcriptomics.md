@@ -13,13 +13,17 @@ tags:
   - "负向注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/computational_biology/feast_fully_connected_expressive_attention_for_spatial_transcriptomics/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/computational_biology/feast_fully_connected_expressive_attention_for_spatial_transcriptomics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FEAST: Fully Connected Expressive Attention for Spatial Transcriptomics
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jeong_FEAST_Fully_Connected_Expressive_Attention_for_Spatial_Transcriptomics_CVPR_2026_paper.html)  
 **代码**: https://github.com/starforTJ/FEAST  
 **领域**: 计算生物 / 医学图像  
-**关键词**: 空间转录组学, 基因表达预测, 注意力机制, 全连接图, 负向注意力
+**关键词**: 空间转录组学, 基因表达预测, 注意力机制, 全连接图, 负向注意力  
+**网页版**: [https://papernotes.org/CVPR2026/computational_biology/feast_fully_connected_expressive_attention_for_spatial_transcriptomics/](https://papernotes.org/CVPR2026/computational_biology/feast_fully_connected_expressive_attention_for_spatial_transcriptomics/)  
 
 ## 一句话总结
 FEAST 把"从 H&E 病理大图预测空间基因表达"这件事从依赖预定义稀疏图的 GNN 范式，改造成一个全连接注意力框架——用自注意力天然建模所有 spot 两两交互，再补上能表达"抑制关系"的负向注意力和补全栅格空隙信息的 off-grid 采样，在三个公开 ST 数据集上 9 个指标里拿下 7 个 SOTA。

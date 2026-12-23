@@ -13,13 +13,17 @@ tags:
   - "实时渲染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/evolsplat_efficient_volume-based_gaussian_splatting_for_urban_view_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/evolsplat_efficient_volume-based_gaussian_splatting_for_urban_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EVolSplat: Efficient Volume-based Gaussian Splatting for Urban View Synthesis
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.20168](https://arxiv.org/abs/2503.20168)  
 **代码**: [https://xdimlab.github.io/EVolSplat/](https://xdimlab.github.io/EVolSplat/)  
 **领域**: 自动驾驶 / 新视角合成  
-**关键词**: 3D高斯泼溅, 城市场景, 前馈重建, 稀疏3D卷积, 实时渲染
+**关键词**: 3D高斯泼溅, 城市场景, 前馈重建, 稀疏3D卷积, 实时渲染  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/evolsplat_efficient_volume-based_gaussian_splatting_for_urban_view_synthesis/](https://papernotes.org/CVPR2025/autonomous_driving/evolsplat_efficient_volume-based_gaussian_splatting_for_urban_view_synthesis/)  
 
 ## 一句话总结
 

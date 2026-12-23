@@ -14,13 +14,17 @@ tags:
   - "Knowledge Fusion"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/probabilistic_token_alignment_for_large_language_model_fusion/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/probabilistic_token_alignment_for_large_language_model_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probabilistic Token Alignment for Large Language Model Fusion
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.17276](https://arxiv.org/abs/2509.17276)  
 **代码**: [runjia.tech/neurips_pta-llm](https://runjia.tech/neurips_pta-llm)  
 **领域**: 可解释性  
-**关键词**: 最优传输, Sinkhorn算法, 概率Token对齐, Logit融合, 跨架构模型融合, Knowledge Fusion
+**关键词**: 最优传输, Sinkhorn算法, 概率Token对齐, Logit融合, 跨架构模型融合, Knowledge Fusion  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/probabilistic_token_alignment_for_large_language_model_fusion/](https://papernotes.org/NeurIPS2025/interpretability/probabilistic_token_alignment_for_large_language_model_fusion/)  
 
 ## 一句话总结
 将 LLM 融合中的 token 对齐问题重新建模为最优传输（Optimal Transport）问题，用动态 token 配对 + Sinkhorn 算法实现"软"概率对齐取代传统硬映射，在 6 大基准 78 个任务上相比 FuseLLM 平均提升 +1.72%，同时在困难任务上大幅缓解性能退化（从 -13.04% 降至 -4.07%）。

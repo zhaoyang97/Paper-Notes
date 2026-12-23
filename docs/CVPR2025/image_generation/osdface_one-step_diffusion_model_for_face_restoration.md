@@ -13,13 +13,17 @@ tags:
   - "GAN"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/osdface_one-step_diffusion_model_for_face_restoration/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/osdface_one-step_diffusion_model_for_face_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OSDFace: One-Step Diffusion Model for Face Restoration
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.17163](https://arxiv.org/abs/2411.17163)  
 **代码**: [https://github.com/jkwang28/OSDFace](https://github.com/jkwang28/OSDFace)  
 **领域**: 图像生成  
-**关键词**: 人脸修复, 单步扩散, 向量量化, 视觉先验, GAN引导
+**关键词**: 人脸修复, 单步扩散, 向量量化, 视觉先验, GAN引导  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/osdface_one-step_diffusion_model_for_face_restoration/](https://papernotes.org/CVPR2025/image_generation/osdface_one-step_diffusion_model_for_face_restoration/)  
 
 ## 一句话总结
 

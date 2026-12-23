@@ -13,13 +13,17 @@ tags:
   - "统计检验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/benchmarking_quantum_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/benchmarking_quantum_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking Quantum Reinforcement Learning
 
 **会议**: ICML 2025  
 **arXiv**: [2501.15893](https://arxiv.org/abs/2501.15893)  
 **代码**: 无  
 **领域**: 强化学习  
-**关键词**: 量子强化学习, benchmark, 样本复杂度, 变分量子电路, 统计检验
+**关键词**: 量子强化学习, benchmark, 样本复杂度, 变分量子电路, 统计检验  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/benchmarking_quantum_reinforcement_learning/](https://papernotes.org/ICML2025/reinforcement_learning/benchmarking_quantum_reinforcement_learning/)  
 
 ## 一句话总结
 提出量子强化学习（QRL）的严格基准测试方法论——基于样本复杂度的统计估计器和统计显著性定义的"超越"概念，在新设计的 6G 波束管理环境上进行迄今最大规模（100 seeds）的 QRL vs 经典 RL 比较，发现先前关于 QRL 优越性的声称需要更审慎看待。

@@ -13,13 +13,17 @@ tags:
   - "自适应推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/radar_reasoning-ability_and_difficulty-aware_routing_for_reasoning_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/radar_reasoning-ability_and_difficulty-aware_routing_for_reasoning_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RADAR: Reasoning-Ability and Difficulty-Aware Routing for Reasoning LLMs
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.25426](https://arxiv.org/abs/2509.25426)  
 **代码**: 无  
 **领域**: 可解释性  
-**关键词**: 推理语言模型, 模型路由, 项目反应理论, 多目标优化, 自适应推理
+**关键词**: 推理语言模型, 模型路由, 项目反应理论, 多目标优化, 自适应推理  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/radar_reasoning-ability_and_difficulty-aware_routing_for_reasoning_llms/](https://papernotes.org/ICLR2026/interpretability/radar_reasoning-ability_and_difficulty-aware_routing_for_reasoning_llms/)  
 
 ## 一句话总结
 

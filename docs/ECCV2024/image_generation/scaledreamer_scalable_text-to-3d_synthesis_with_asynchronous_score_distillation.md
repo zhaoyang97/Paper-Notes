@@ -13,13 +13,17 @@ tags:
   - "大规模3D生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/scaledreamer_scalable_text-to-3d_synthesis_with_asynchronous_score_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/scaledreamer_scalable_text-to-3d_synthesis_with_asynchronous_score_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ScaleDreamer: Scalable Text-to-3D Synthesis with Asynchronous Score Distillation
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.02040](https://arxiv.org/abs/2407.02040)  
 **代码**: [https://github.com/theEricMa/ScaleDreamer](https://github.com/theEricMa/ScaleDreamer)  
 **领域**: 图像生成  
-**关键词**: 文本到3D, 分数蒸馏, 扩散模型, 异步时间步, 大规模3D生成
+**关键词**: 文本到3D, 分数蒸馏, 扩散模型, 异步时间步, 大规模3D生成  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/scaledreamer_scalable_text-to-3d_synthesis_with_asynchronous_score_distillation/](https://papernotes.org/ECCV2024/image_generation/scaledreamer_scalable_text-to-3d_synthesis_with_asynchronous_score_distillation/)  
 
 ## 一句话总结
 本文提出异步分数蒸馏（ASD），通过将扩散时间步前移（而非微调扩散模型）来降低噪声预测误差、对齐渲染图像分布，解决了VSD微调破坏文本理解能力的问题，实现了稳定训练且可扩展至10万条文本提示的prompt-amortized 3D生成器训练。

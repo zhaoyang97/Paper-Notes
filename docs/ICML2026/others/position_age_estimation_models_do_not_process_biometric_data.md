@@ -12,6 +12,9 @@ tags:
   - "AI Regulation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/position_age_estimation_models_do_not_process_biometric_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/position_age_estimation_models_do_not_process_biometric_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Age Estimation Models Do Not Process Biometric Data
 
 **会议**: ICML 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 暂无  
 **领域**: AI安全 / AI 治理 / 人脸分析  
 **关键词**: Biometric Data, Age Estimation, GDPR, Face Verification, AI Regulation  
+**网页版**: [https://papernotes.org/ICML2026/others/position_age_estimation_models_do_not_process_biometric_data/](https://papernotes.org/ICML2026/others/position_age_estimation_models_do_not_process_biometric_data/)  
 
 ## 一句话总结
 本文是一篇 position paper，用 14 个模型 × 3 个人脸验证基准的实证证据论证：人脸年龄估计模型在身份判别能力上比监管阈值低两个数量级，因此不应被自动归类为 GDPR / BIPA / EU AI Act 意义上的"生物特征数据处理"。

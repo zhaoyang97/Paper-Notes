@@ -15,6 +15,9 @@ tags:
   - "对数似然"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/mean_estimation_from_coarse_data_characterizations_and_efficient_algorithms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/mean_estimation_from_coarse_data_characterizations_and_efficient_algorithms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mean Estimation from Coarse Data: Characterizations and Efficient Algorithms
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: 学习理论 / 统计估计  
 **关键词**: 粗化数据, 高斯均值估计, 可识别性, 凸划分, 随机梯度下降, 对数似然  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/mean_estimation_from_coarse_data_characterizations_and_efficient_algorithms/](https://papernotes.org/ICLR2026/learning_theory/mean_estimation_from_coarse_data_characterizations_and_efficient_algorithms/)  
 
 ## 一句话总结
 本文彻底解决了凸划分下"粗化高斯均值估计"的两个开放问题——给出了可识别性的几何刻画（不可识别 ⟺ 几乎所有划分集合是同向"板"），并提供了首个匹配最优样本复杂度的多项式时间算法。

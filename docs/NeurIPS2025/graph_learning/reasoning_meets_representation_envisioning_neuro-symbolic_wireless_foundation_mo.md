@@ -13,13 +13,17 @@ tags:
   - "6G"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/graph_learning/reasoning_meets_representation_envisioning_neuro-symbolic_wireless_foundation_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/reasoning_meets_representation_envisioning_neuro-symbolic_wireless_foundation_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning Meets Representation: Envisioning Neuro-Symbolic Wireless Foundation Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.16369](https://arxiv.org/abs/2511.16369)  
 **代码**: 无  
 **领域**: 神经符号AI / 无线通信  
-**关键词**: 神经符号AI, 无线基础模型, 知识图谱, 可微逻辑, 6G
+**关键词**: 神经符号AI, 无线基础模型, 知识图谱, 可微逻辑, 6G  
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/reasoning_meets_representation_envisioning_neuro-symbolic_wireless_foundation_mo/](https://papernotes.org/NeurIPS2025/graph_learning/reasoning_meets_representation_envisioning_neuro-symbolic_wireless_foundation_mo/)  
 
 ## 一句话总结
 

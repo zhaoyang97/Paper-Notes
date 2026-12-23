@@ -12,12 +12,16 @@ tags:
   - "神经辐射场"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/others/free-viewpoint_video_of_outdoor_sports_using_a_flying_camera/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/others/free-viewpoint_video_of_outdoor_sports_using_a_flying_camera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Free-Viewpoint Video of Outdoor Sports Using a Flying Camera
 
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 自由视点视频, 无人机, 户外运动, 4D重建, 神经辐射场
+**关键词**: 自由视点视频, 无人机, 户外运动, 4D重建, 神经辐射场  
+**网页版**: [https://papernotes.org/ECCV2024/others/free-viewpoint_video_of_outdoor_sports_using_a_flying_camera/](https://papernotes.org/ECCV2024/others/free-viewpoint_video_of_outdoor_sports_using_a_flying_camera/)  
 
 ## 一句话总结
 

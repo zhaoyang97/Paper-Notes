@@ -13,13 +13,17 @@ tags:
   - "评估基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/recommender/lotus_a_leaderboard_for_detailed_image_captioning_from_quality_to_societal_bias_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/recommender/lotus_a_leaderboard_for_detailed_image_captioning_from_quality_to_societal_bias_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LOTUS: A Leaderboard for Detailed Image Captioning from Quality to Societal Bias and User Preferences
 
 **会议**: ACL 2025  
 **arXiv**: [2507.19362](https://arxiv.org/abs/2507.19362)  
 **代码**: [https://huggingface.co/spaces/nvidia/lotus-vlm-bias-leaderboard](https://huggingface.co/spaces/nvidia/lotus-vlm-bias-leaderboard) (有，Leaderboard)  
 **领域**: 推荐系统  
-**关键词**: 图像描述评估, 大型视觉语言模型, 社会偏见, 用户偏好, 评估基准
+**关键词**: 图像描述评估, 大型视觉语言模型, 社会偏见, 用户偏好, 评估基准  
+**网页版**: [https://papernotes.org/ACL2025/recommender/lotus_a_leaderboard_for_detailed_image_captioning_from_quality_to_societal_bias_/](https://papernotes.org/ACL2025/recommender/lotus_a_leaderboard_for_detailed_image_captioning_from_quality_to_societal_bias_/)  
 
 ## 一句话总结
 

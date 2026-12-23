@@ -13,13 +13,17 @@ tags:
   - "反事实回放"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/dover_intervention-driven_auto_debugging_for_llm_multi-agent_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/dover_intervention-driven_auto_debugging_for_llm_multi-agent_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DoVer: Intervention-Driven Auto Debugging for LLM Multi-Agent Systems
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=mrEK16Jy6h](https://openreview.net/forum?id=mrEK16Jy6h)  
 **代码**: https://aka.ms/DoVer （论文承诺开源，发布时以官方为准）  
 **领域**: LLM Agent  
-**关键词**: 多智能体系统, 自动调试, 失败归因, 干预验证, 反事实回放
+**关键词**: 多智能体系统, 自动调试, 失败归因, 干预验证, 反事实回放  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/dover_intervention-driven_auto_debugging_for_llm_multi-agent_systems/](https://papernotes.org/ICLR2026/llm_agent/dover_intervention-driven_auto_debugging_for_llm_multi-agent_systems/)  
 
 ## 一句话总结
 DoVer 把 LLM 多智能体系统的"日志归因"调试范式从"猜一个出错的 agent/step"升级为"做一次有针对性的干预再回放验证"（Do-then-Verify），通过把失败轨迹切成多个试验、对每个试验提出假设并改写编排者的指令或计划、原位重放并用里程碑进度打分，在 GAIA / AssistantBench 上把 18–28% 的失败案例翻盘成功、在 GSMPlus 上翻盘率达 49%。

@@ -12,13 +12,17 @@ tags:
   - "parallel decoding"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multilingual_mt/edit-based_refinement_for_parallel_masked_diffusion_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multilingual_mt/edit-based_refinement_for_parallel_masked_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Edit-Based Refinement for Parallel Masked Diffusion Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2605.09603](https://arxiv.org/abs/2605.09603)  
 **代码**: https://github.com/renhouxing/ME-DLM  
 **领域**: 扩散语言模型 / 并行解码 / LLaDA / 文本生成  
-**关键词**: Masked Diffusion、edit-based refinement、edit distance 监督、parallel decoding
+**关键词**: Masked Diffusion、edit-based refinement、edit distance 监督、parallel decoding  
+**网页版**: [https://papernotes.org/ICML2026/multilingual_mt/edit-based_refinement_for_parallel_masked_diffusion_language_models/](https://papernotes.org/ICML2026/multilingual_mt/edit-based_refinement_for_parallel_masked_diffusion_language_models/)  
 
 ## 一句话总结
 ME-DLM 给 masked diffusion 语言模型（如 LLaDA）加一个"解码完再编辑修补"的轻量阶段：第一阶段照常 unmask 出粗稿，第二阶段用替换/删除/插入三种 token 级编辑做并行修正，监督信号来自 edit distance 的最短编辑脚本，在只用 1/8 扩散步数的情况下 HumanEval +11.6 / GSM8K +33.6 点反超 LLaDA-Instruct。

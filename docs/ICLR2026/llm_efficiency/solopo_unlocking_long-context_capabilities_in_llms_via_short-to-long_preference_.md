@@ -13,6 +13,9 @@ tags:
   - "奖励对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/solopo_unlocking_long-context_capabilities_in_llms_via_short-to-long_preference_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/solopo_unlocking_long-context_capabilities_in_llms_via_short-to-long_preference_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SoLoPO: Unlocking Long-Context Capabilities in LLMs via Short-to-Long Preference Optimization
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/shs910/SoLoPO  
 **领域**: LLM效率  
 **关键词**: 长上下文对齐、偏好优化、短到长迁移、训练效率、奖励对齐  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/solopo_unlocking_long-context_capabilities_in_llms_via_short-to-long_preference_/](https://papernotes.org/ICLR2026/llm_efficiency/solopo_unlocking_long-context_capabilities_in_llms_via_short-to-long_preference_/)  
 
 ## 一句话总结
 SoLoPO 把长上下文偏好优化拆成“短上下文上的偏好学习”和“短长上下文奖励一致性”，用更短、更干净的数据激活 LLM 的长上下文定位与推理能力，同时显著降低长序列训练的时间和显存压力。

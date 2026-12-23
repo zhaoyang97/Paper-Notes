@@ -13,13 +13,17 @@ tags:
   - "视觉文本压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/hard_to_read_easy_to_jailbreak_how_visual_degradation_bypasses_mllm_safety_align/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/hard_to_read_easy_to_jailbreak_how_visual_degradation_bypasses_mllm_safety_align/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hard to Read, Easy to Jailbreak: How Visual Degradation Bypasses MLLM Safety Alignment
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.07250](https://arxiv.org/abs/2605.07250)  
 **代码**: https://github.com/Westlake-AGI-Lab/ACZ-Jailbreak  
 **领域**: 多模态 VLM / 安全对齐 / 越狱攻防  
-**关键词**: Attack Comfort Zone、认知过载、安全特征滞后、结构化卸载、视觉文本压缩
+**关键词**: Attack Comfort Zone、认知过载、安全特征滞后、结构化卸载、视觉文本压缩  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/hard_to_read_easy_to_jailbreak_how_visual_degradation_bypasses_mllm_safety_align/](https://papernotes.org/ACL2026/llm_safety/hard_to_read_easy_to_jailbreak_how_visual_degradation_bypasses_mllm_safety_align/)  
 
 ## 一句话总结
 本文首次揭示了 MLLM 在「视觉文本压缩」范式下的安全盲区——当渲染图像 DPI 落在 45–150 的 Attack Comfort Zone (ACZ) 时，模型 OCR 仍准但安全对齐崩塌（ASR 从 0% 飙至 70%+），原因是浅层算力被"认字"耗尽导致有害语义只在深层才出现，浅层 guardrail 被绕过；用 prompt 级的 Structured Cognitive Offloading（先转录→再审计→再回答）就能把 ASR 打回近基线水平。

@@ -13,13 +13,17 @@ tags:
   - "样本评分"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/from_parameter_dynamics_to_risk_scoring_quantifying_sample-level_safety_degradat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/from_parameter_dynamics_to_risk_scoring_quantifying_sample-level_safety_degradat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Parameter Dynamics to Risk Scoring: Quantifying Sample-Level Safety Degradation in LLM Fine-tuning
 
 **会议**: ICML 2026  
 **arXiv**: [2605.04572](https://arxiv.org/abs/2605.04572)  
 **代码**: https://github.com/(repo) (有)  
 **领域**: 安全  
-**关键词**: 安全对齐、微调风险、参数动态、任务向量、样本评分
+**关键词**: 安全对齐、微调风险、参数动态、任务向量、样本评分  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/from_parameter_dynamics_to_risk_scoring_quantifying_sample-level_safety_degradat/](https://papernotes.org/ICML2026/llm_safety/from_parameter_dynamics_to_risk_scoring_quantifying_sample-level_safety_degradat/)  
 
 ## 一句话总结
 作者通过追踪 LoRA 微调过程中参数沿"危险/安全方向"的累积漂移，发现善意数据破坏对齐的根本机制是参数在 fine-tuning 中向危险方向单调漂移；进而提出 SQSD——用单步梯度沿两方向的投影差对每个样本打连续风险分，在 3 个模型 × 2 数据集上保持单调 ASR 排名，且能跨架构、跨规模、跨 LoRA→Full 迁移。

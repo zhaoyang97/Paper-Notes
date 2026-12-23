@@ -13,13 +13,17 @@ tags:
   - "ScienceWorld"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/reinforcement_learning/dpepo_diverse_parallel_exploration_policy_optimization_for_llm-based_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/dpepo_diverse_parallel_exploration_policy_optimization_for_llm-based_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DPEPO: Diverse Parallel Exploration Policy Optimization for LLM-based Agents
 
 **会议**: ACL 2026  
 **arXiv**: [2604.24320](https://arxiv.org/abs/2604.24320)  
 **代码**: https://github.com/LePanda026/Code-for-DPEPO  
 **领域**: 强化学习 / LLM Agent / GRPO 改进  
-**关键词**: Parallel Exploration, GRPO, Diversity-Driven Reward, ALFWorld, ScienceWorld
+**关键词**: Parallel Exploration, GRPO, Diversity-Driven Reward, ALFWorld, ScienceWorld  
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/dpepo_diverse_parallel_exploration_policy_optimization_for_llm-based_agents/](https://papernotes.org/ACL2026/reinforcement_learning/dpepo_diverse_parallel_exploration_policy_optimization_for_llm-based_agents/)  
 
 ## 一句话总结
 作者提出"并行探索"新范式——agent 同步与 $K$ 个 environment 交互、跨轨迹共享经验，并给出对应的 RL 算法 **DPEPO**：先 SFT 冷启动学会并行 reasoning，再用"轨迹级成功 + 步级 Diverse Action / Diverse State Transition"分层奖励的 GRPO 训练，在 ALFWorld 与 ScienceWorld 全部 split 上拿下 SOTA（Qwen2.5-7B 上分别 98.2% / 61.4%），且在更大 $K$ 时 token 增长远低于"多采样"基线。

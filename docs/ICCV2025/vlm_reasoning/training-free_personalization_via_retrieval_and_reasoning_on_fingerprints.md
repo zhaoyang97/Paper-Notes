@@ -7,6 +7,9 @@ tags:
   - "多模态VLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/vlm_reasoning/training-free_personalization_via_retrieval_and_reasoning_on_fingerprints/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/vlm_reasoning/training-free_personalization_via_retrieval_and_reasoning_on_fingerprints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training-Free Personalization via Retrieval and Reasoning on Fingerprints
 
 ## 元信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: [项目主页](https://deepayan137.github.io/R2P/)
 - **领域**: 多模态VLM
 - **关键词**: VLM个性化, 免训练, 检索推理, 概念指纹, 跨模态验证
+- **网页版**: [https://papernotes.org/ICCV2025/vlm_reasoning/training-free_personalization_via_retrieval_and_reasoning_on_fingerprints/](https://papernotes.org/ICCV2025/vlm_reasoning/training-free_personalization_via_retrieval_and_reasoning_on_fingerprints/)
 
 ## 一句话总结
 

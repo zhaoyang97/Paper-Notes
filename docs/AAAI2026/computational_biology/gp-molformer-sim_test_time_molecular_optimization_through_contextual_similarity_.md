@@ -14,13 +14,17 @@ tags:
   - "相似性引导生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/computational_biology/gp-molformer-sim_test_time_molecular_optimization_through_contextual_similarity_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/computational_biology/gp-molformer-sim_test_time_molecular_optimization_through_contextual_similarity_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GP-MoLFormer-Sim: Test Time Molecular Optimization through Contextual Similarity Guidance
 
 **会议**: AAAI 2026  
 **arXiv**: [2506.05628](https://arxiv.org/abs/2506.05628)  
 **代码**: 无公开链接  
 **领域**: AI for Science / 药物发现  
-**关键词**: 分子优化, 化学语言模型, 测试时引导, 遗传算法, SMILES, 相似性引导生成
+**关键词**: 分子优化, 化学语言模型, 测试时引导, 遗传算法, SMILES, 相似性引导生成  
+**网页版**: [https://papernotes.org/AAAI2026/computational_biology/gp-molformer-sim_test_time_molecular_optimization_through_contextual_similarity_/](https://papernotes.org/AAAI2026/computational_biology/gp-molformer-sim_test_time_molecular_optimization_through_contextual_similarity_/)  
 
 ## 一句话总结
 提出 GP-MoLFormer-Sim，一种无需训练的测试时分子生成引导方法：利用化学语言模型（GP-MoLFormer）自身的上下文嵌入计算与目标分子的相似度，在自回归解码时动态调整logits来引导生成，结合遗传算法（GP-MoLFormer-Sim+GA）后在PMO基准的23个任务上平均排名第2，且在黑盒oracle设定下优于依赖GPT-4的MOLLEO。

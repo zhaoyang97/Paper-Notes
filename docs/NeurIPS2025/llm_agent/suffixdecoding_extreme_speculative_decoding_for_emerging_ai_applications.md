@@ -13,13 +13,17 @@ tags:
   - "无训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_agent/suffixdecoding_extreme_speculative_decoding_for_emerging_ai_applications/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/suffixdecoding_extreme_speculative_decoding_for_emerging_ai_applications/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SuffixDecoding: Extreme Speculative Decoding for Emerging AI Applications
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2411.04975](https://arxiv.org/abs/2411.04975)  
 **代码**: [https://github.com/snowflakedb/ArcticInference](https://github.com/snowflakedb/ArcticInference)  
 **领域**: LLM Agent / 推理优化  
-**关键词**: 推测解码, 后缀树, Agent推理, 推理加速, 无训练
+**关键词**: 推测解码, 后缀树, Agent推理, 推理加速, 无训练  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/suffixdecoding_extreme_speculative_decoding_for_emerging_ai_applications/](https://papernotes.org/NeurIPS2025/llm_agent/suffixdecoding_extreme_speculative_decoding_for_emerging_ai_applications/)  
 
 ## 一句话总结
 利用后缀树缓存长序列，通过自适应推测长度实现 5.3 倍加速，特别针对 Agent 场景中高度可预测的重复推理任务。

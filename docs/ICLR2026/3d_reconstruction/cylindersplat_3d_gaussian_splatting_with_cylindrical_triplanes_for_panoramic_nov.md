@@ -13,13 +13,17 @@ tags:
   - "遮挡补全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/cylindersplat_3d_gaussian_splatting_with_cylindrical_triplanes_for_panoramic_nov/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/cylindersplat_3d_gaussian_splatting_with_cylindrical_triplanes_for_panoramic_nov/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CylinderSplat: 3D Gaussian Splatting with Cylindrical Triplanes for Panoramic Novel View Synthesis
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=lEzkct87Uy](https://openreview.net/forum?id=lEzkct87Uy)  
 **代码**: https://github.com/wangqww/CylinderSplat  
 **领域**: 重建与渲染  
-**关键词**: 全景新视角合成, 前馈式3DGS, 柱面三平面, 双分支架构, 遮挡补全
+**关键词**: 全景新视角合成, 前馈式3DGS, 柱面三平面, 双分支架构, 遮挡补全  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/cylindersplat_3d_gaussian_splatting_with_cylindrical_triplanes_for_panoramic_nov/](https://papernotes.org/ICLR2026/3d_reconstruction/cylindersplat_3d_gaussian_splatting_with_cylindrical_triplanes_for_panoramic_nov/)  
 
 ## 一句话总结
 CylinderSplat 用一套"像素分支 + 体素分支"的前馈式 3D 高斯泼溅框架做全景（360°）新视角合成，核心是把传统的笛卡尔三平面换成贴合全景几何与曼哈顿世界假设的**柱面三平面**，用体素分支去补像素分支补不出的遮挡/稀疏区域，在单视角和多视角全景 NVS 上都取得了 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "Token 级信用分配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/pretrain_value_not_reward_decoupled_value_policy_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/pretrain_value_not_reward_decoupled_value_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pretrain Value, Not Reward: Decoupled Value Policy Optimization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qirGds1BmK](https://openreview.net/forum?id=qirGds1BmK)  
 **代码**: https://github.com/microsoft/DKI_LLM/tree/main/dvpo  
 **领域**: 对齐RLHF / LLM效率  
-**关键词**: RLHF, 价值模型, Critic 预训练, PPO, Token 级信用分配
+**关键词**: RLHF, 价值模型, Critic 预训练, PPO, Token 级信用分配  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/pretrain_value_not_reward_decoupled_value_policy_optimization/](https://papernotes.org/ICLR2026/llm_alignment/pretrain_value_not_reward_decoupled_value_policy_optimization/)  
 
 ## 一句话总结
 作者指出在固定偏好数据下「先训奖励模型再在线学 critic」与「直接预训练一个价值模型」在信息上等价，于是提出 DVPO：离线预训练一个全局价值模型（GVM）并冻结它作为通用 critic 来指导策略优化，省掉了在线 critic 训练，在 MT-Bench / Alpaca-Eval / Arena-Hard 上达到或超过主流 RLHF 方法，同时省 30–40% 显存、30–45% 训练时间。

@@ -13,13 +13,17 @@ tags:
   - "Waymo"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/autonomous_driving/improving_agent_behaviors_with_rl_fine-tuning_for_autonomous_driving/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/improving_agent_behaviors_with_rl_fine-tuning_for_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Agent Behaviors with RL Fine-tuning for Autonomous Driving
 
 **会议**: ECCV 2024  
 **arXiv**: [2409.18343](https://arxiv.org/abs/2409.18343)  
 **代码**: 无  
 **领域**: Autonomous Driving  
-**关键词**: 强化学习微调, 智能体行为建模, 自动驾驶仿真, 分布偏移, Waymo
+**关键词**: 强化学习微调, 智能体行为建模, 自动驾驶仿真, 分布偏移, Waymo  
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/improving_agent_behaviors_with_rl_fine-tuning_for_autonomous_driving/](https://papernotes.org/ECCV2024/autonomous_driving/improving_agent_behaviors_with_rl_fine-tuning_for_autonomous_driving/)  
 
 ## 一句话总结
 

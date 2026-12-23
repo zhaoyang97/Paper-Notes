@@ -13,13 +13,17 @@ tags:
   - "德语方言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/standard-to-dialect_transfer_trends_differ_across_text_and_speech_a_case_study_o/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/standard-to-dialect_transfer_trends_differ_across_text_and_speech_a_case_study_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Standard-to-Dialect Transfer Trends Differ across Text and Speech: A Case Study on Intent and Topic Classification in German Dialects
 
 **会议**: ACL2026  
 **arXiv**: [2510.07890](https://arxiv.org/abs/2510.07890)  
 **代码**: https://github.com/mainlp/dialects-text-vs-speech  
 **领域**: 语音 / 方言NLP  
-**关键词**: 方言迁移、语音理解、意图分类、ASR级联、德语方言
+**关键词**: 方言迁移、语音理解、意图分类、ASR级联、德语方言  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/standard-to-dialect_transfer_trends_differ_across_text_and_speech_a_case_study_o/](https://papernotes.org/ACL2026/audio_speech/standard-to-dialect_transfer_trends_differ_across_text_and_speech_a_case_study_o/)  
 
 ## 一句话总结
 这篇论文用德语-巴伐利亚语意图分类和德语-瑞士德语主题分类系统比较文本、语音、ASR级联三种迁移路径，发现标准语上的最佳方案不一定适合方言：文本模型最适合标准德语，而语音模型在方言输入上通常更稳。

@@ -13,6 +13,9 @@ tags:
   - "SLM-LLM联合训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/vlm_efficiency/hotelmatch_llm_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/vlm_efficiency/hotelmatch_llm_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HotelMatch-LLM: Joint Multi-Task Training of Small and Large Language Models for Efficient Multimodal Hotel Retrieval
 
 **会议**: ACL 2025 (Long Paper)  
@@ -21,6 +24,7 @@ tags:
 **机构**: Leiden University, Booking.com  
 **领域**: 多模态检索 / 信息检索 / 旅行搜索  
 **关键词**: 多模态稠密检索, 非对称编码器, 多任务优化, 酒店搜索, SLM-LLM联合训练  
+**网页版**: [https://papernotes.org/ACL2025/vlm_efficiency/hotelmatch_llm_retrieval/](https://papernotes.org/ACL2025/vlm_efficiency/hotelmatch_llm_retrieval/)  
 
 ## 一句话总结
 提出 HotelMatch-LLM，用 SLM 编码 query + LLM 编码酒店文档的非对称架构，配合三目标多任务优化（检索对齐 + MLM地理预测 + 视觉设施识别）和 patch 级 mean pooling 多图处理，在旅行领域多模态检索任务上显著超过 MARVEL/VISTA 等 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "策略改进"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/segagent_exploring_pixel_understanding_capabilities_in_mllms_by_imitating_human_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/segagent_exploring_pixel_understanding_capabilities_in_mllms_by_imitating_human_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SegAgent: Exploring Pixel Understanding Capabilities in MLLMs by Imitating Human Annotator Trajectories
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.08625](https://arxiv.org/abs/2503.08625)  
 **代码**: 待确认  
 **领域**: 多模态VLM  
-**关键词**: 交互式分割、MLLM标注代理、多步MDP、过程奖励模型、策略改进
+**关键词**: 交互式分割、MLLM标注代理、多步MDP、过程奖励模型、策略改进  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/segagent_exploring_pixel_understanding_capabilities_in_mllms_by_imitating_human_/](https://papernotes.org/CVPR2025/multimodal_vlm/segagent_exploring_pixel_understanding_capabilities_in_mllms_by_imitating_human_/)  
 
 ## 一句话总结
 SegAgent 将 referring expression segmentation 建模为人类标注员的迭代操作过程——MLLM 观察当前 mask 状态后预测下一个点击位置，交互式分割模型据此更新 mask，经过多轮迭代得到最终分割结果；通过 StaR+ 策略改进和 PRM+树搜索，在复杂场景下大幅提升分割精度。

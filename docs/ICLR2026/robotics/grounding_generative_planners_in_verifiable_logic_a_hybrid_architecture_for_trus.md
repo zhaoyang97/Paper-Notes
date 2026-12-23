@@ -13,13 +13,17 @@ tags:
   - "formal verification"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/grounding_generative_planners_in_verifiable_logic_a_hybrid_architecture_for_trus/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/grounding_generative_planners_in_verifiable_logic_a_hybrid_architecture_for_trus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grounding Generative Planners in Verifiable Logic: A Hybrid Architecture for Trustworthy Embodied AI
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.08373](https://arxiv.org/abs/2602.08373)  
 **代码**: [https://github.com/Sn0wm1an/VIRF](https://github.com/Sn0wm1an/VIRF)  
 **领域**: 机器人  
-**关键词**: embodied AI, neuro-symbolic, safe planning, LLM agent, formal verification
+**关键词**: embodied AI, neuro-symbolic, safe planning, LLM agent, formal verification  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/grounding_generative_planners_in_verifiable_logic_a_hybrid_architecture_for_trus/](https://papernotes.org/ICLR2026/robotics/grounding_generative_planners_in_verifiable_logic_a_hybrid_architecture_for_trus/)  
 
 ## 一句话总结
 

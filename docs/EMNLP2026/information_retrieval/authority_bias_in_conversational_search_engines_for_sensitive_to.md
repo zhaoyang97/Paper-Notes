@@ -13,6 +13,9 @@ tags:
   - "大语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/information_retrieval/authority_bias_in_conversational_search_engines_for_sensitive_to/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/information_retrieval/authority_bias_in_conversational_search_engines_for_sensitive_to/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Authority Bias in Conversational Search Engines for Academic Paper Recommendation
 
 **会议**: EMNLP 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/jinaduuthman/Authority-Bias-In-Conversational-Search-Engine](https://github.com/jinaduuthman/Authority-Bias-In-Conversational-Search-Engine)  
 **领域**: 信息检索  
 **关键词**: 权威偏见, 对话式搜索引擎, 论文推荐, 反事实因果审计, 大语言模型  
+**网页版**: [https://papernotes.org/EMNLP2026/information_retrieval/authority_bias_in_conversational_search_engines_for_sensitive_to/](https://papernotes.org/EMNLP2026/information_retrieval/authority_bias_in_conversational_search_engines_for_sensitive_to/)  
 
 ## 一句话总结
 

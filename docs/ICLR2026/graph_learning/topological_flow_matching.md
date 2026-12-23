@@ -13,13 +13,17 @@ tags:
   - "单纯复形"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/topological_flow_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/topological_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Topological Flow Matching
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5CM3ax45Ma](https://openreview.net/forum?id=5CM3ax45Ma)  
 **代码**: https://github.com/KacperWyrwal/topological-flow-matching  
 **领域**: 图学习 / 生成模型 / 流匹配  
-**关键词**: 流匹配, 薛定谔桥, Hodge 拉普拉斯, 拓扑信号, 单纯复形
+**关键词**: 流匹配, 薛定谔桥, Hodge 拉普拉斯, 拓扑信号, 单纯复形  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/topological_flow_matching/](https://papernotes.org/ICLR2026/graph_learning/topological_flow_matching/)  
 
 ## 一句话总结
 把流匹配重新诠释为"零噪声极限下的退化薛定谔桥"，再给其参考过程加一项由 Hodge 拉普拉斯导出的热扩散漂移，就得到 topological flow matching（TFM）——一个保留仿真无关训练目标与确定性采样路径、可即插即用替换标准流匹配的拓扑感知生成框架，在脑 fMRI、洋流、地震、交通等结构化信号上大幅超过流匹配与拓扑薛定谔桥。

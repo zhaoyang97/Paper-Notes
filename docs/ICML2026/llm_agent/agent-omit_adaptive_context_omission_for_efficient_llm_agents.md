@@ -13,13 +13,17 @@ tags:
   - "双采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/agent-omit_adaptive_context_omission_for_efficient_llm_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/agent-omit_adaptive_context_omission_for_efficient_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agent-Omit: Adaptive Context Omission for Efficient LLM Agents
 
 **会议**: ICML 2026  
 **arXiv**: [2602.04284](https://arxiv.org/abs/2602.04284)  
 **代码**: https://github.com/usail-hkust/Agent-Omit (有)  
 **领域**: LLM Agent / 高效推理 / Agentic Reinforcement Learning  
-**关键词**: 上下文管理, 思维省略, 观察省略, GRPO, 双采样
+**关键词**: 上下文管理, 思维省略, 观察省略, GRPO, 双采样  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/agent-omit_adaptive_context_omission_for_efficient_llm_agents/](https://papernotes.org/ICML2026/llm_agent/agent-omit_adaptive_context_omission_for_efficient_llm_agents/)  
 
 ## 一句话总结
 通过 Monte-Carlo rollout 量化"哪些回合的 thought / observation 可以省"，再用冷启动 SFT + 双采样 omit-aware GRPO 训出能自适应跳过冗余思考和观测的 8B agent，五个基准上 token 用量大降而准确率与七大前沿模型持平。

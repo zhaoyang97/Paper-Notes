@@ -14,13 +14,17 @@ tags:
   - "迁移学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/cost-sensitive_freeze-thaw_bayesian_optimization_for_efficient_hyperparameter_tu/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/cost-sensitive_freeze-thaw_bayesian_optimization_for_efficient_hyperparameter_tu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cost-Sensitive Freeze-thaw Bayesian Optimization for Efficient Hyperparameter Tuning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21379](https://arxiv.org/abs/2510.21379)  
 **代码**: [GitHub](https://github.com/db-Lee/CFBO)  
 **领域**: LLM评测  
-**关键词**: 超参优化, 贝叶斯优化, 冻结-解冻, 成本敏感, 学习曲线外推, 迁移学习
+**关键词**: 超参优化, 贝叶斯优化, 冻结-解冻, 成本敏感, 学习曲线外推, 迁移学习  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/cost-sensitive_freeze-thaw_bayesian_optimization_for_efficient_hyperparameter_tu/](https://papernotes.org/NeurIPS2025/optimization/cost-sensitive_freeze-thaw_bayesian_optimization_for_efficient_hyperparameter_tu/)  
 
 ## 一句话总结
 CFBO 将用户定义的效用函数（成本 vs 性能的权衡）引入冻结-解冻贝叶斯优化框架，结合自适应停止准则和基于 LC mixup 的迁移学习，在多保真度 HPO 基准上实现了成本-性能最优权衡。

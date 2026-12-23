@@ -13,13 +13,17 @@ tags:
   - "语义分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/a_unified_image-dense_annotation_generation_model_for_underwater_scenes/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/a_unified_image-dense_annotation_generation_model_for_underwater_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Unified Image-Dense Annotation Generation Model for Underwater Scenes
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.21771](https://arxiv.org/abs/2503.21771)  
 **代码**: [https://github.com/HongkLin/TIDE](https://github.com/HongkLin/TIDE)  
 **领域**: 图像生成  
-**关键词**: 水下场景, 数据合成, 扩散模型, 深度估计, 语义分割
+**关键词**: 水下场景, 数据合成, 扩散模型, 深度估计, 语义分割  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/a_unified_image-dense_annotation_generation_model_for_underwater_scenes/](https://papernotes.org/CVPR2025/image_generation/a_unified_image-dense_annotation_generation_model_for_underwater_scenes/)  
 
 ## 一句话总结
 本文提出TIDE，一种统一的文本到图像和密集标注生成方法，仅以文本为输入就能同时生成高度一致的水下图像、深度图和语义掩码，通过隐式布局共享（ILS）和时间自适应归一化（TAN）机制确保多模态输出的一致性，合成的SynTIDE数据集显著提升了水下深度估计和语义分割性能。

@@ -13,13 +13,17 @@ tags:
   - "大视觉语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/hallucination/dynamic_multimodal_activation_steering_for_hallucination_mitigation_in_large_vis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/dynamic_multimodal_activation_steering_for_hallucination_mitigation_in_large_vis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Multimodal Activation Steering for Hallucination Mitigation in Large Vision-Language Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.21704](https://arxiv.org/abs/2602.21704)  
 **代码**: 无  
 **领域**: 幻觉检测  
-**关键词**: 幻觉缓解, 激活工程, 注意力头干预, 无训练方法, 大视觉语言模型
+**关键词**: 幻觉缓解, 激活工程, 注意力头干预, 无训练方法, 大视觉语言模型  
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/dynamic_multimodal_activation_steering_for_hallucination_mitigation_in_large_vis/](https://papernotes.org/ICLR2026/hallucination/dynamic_multimodal_activation_steering_for_hallucination_mitigation_in_large_vis/)  
 
 ## 一句话总结
 提出动态多模态激活引导（DMAS），通过构建基于语义的真实性引导向量数据库和视觉感知引导向量，在推理时动态选择最相关的引导向量对关键注意力头进行干预，无需训练即可显著缓解LVLM幻觉，在MME上提升94.66分，在CHAIR上降低20.2%幻觉率。

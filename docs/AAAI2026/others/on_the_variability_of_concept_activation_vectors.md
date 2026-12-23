@@ -12,13 +12,17 @@ tags:
   - "可解释AI稳定性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/on_the_variability_of_concept_activation_vectors/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/on_the_variability_of_concept_activation_vectors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Variability of Concept Activation Vectors
 
 **会议**: AAAI 2026  
 **arXiv**: [2509.24058](https://arxiv.org/abs/2509.24058)  
 **代码**: 待发布  
 **领域**: 其他  
-**关键词**: Concept Activation Vectors, TCAV, 方差分析, 渐近正态性, 可解释AI稳定性
+**关键词**: Concept Activation Vectors, TCAV, 方差分析, 渐近正态性, 可解释AI稳定性  
+**网页版**: [https://papernotes.org/AAAI2026/others/on_the_variability_of_concept_activation_vectors/](https://papernotes.org/AAAI2026/others/on_the_variability_of_concept_activation_vectors/)  
 
 ## 一句话总结
 

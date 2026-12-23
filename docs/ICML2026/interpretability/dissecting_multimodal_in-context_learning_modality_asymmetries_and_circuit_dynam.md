@@ -13,13 +13,17 @@ tags:
   - "电路动力学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/dissecting_multimodal_in-context_learning_modality_asymmetries_and_circuit_dynam/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/dissecting_multimodal_in-context_learning_modality_asymmetries_and_circuit_dynam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dissecting Multimodal In-Context Learning: Modality Asymmetries and Circuit Dynamics in modern Transformers
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2601.20796](https://arxiv.org/abs/2601.20796)  
 **代码**: https://github.com/YiranHuangIrene/multimodal-icl (有)  
 **领域**: 可解释性 / 机制可解释性 / 多模态  
-**关键词**: 多模态 ICL、induction head、RoPE、模态非对称、电路动力学
+**关键词**: 多模态 ICL、induction head、RoPE、模态非对称、电路动力学  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/dissecting_multimodal_in-context_learning_modality_asymmetries_and_circuit_dynam/](https://papernotes.org/ICML2026/interpretability/dissecting_multimodal_in-context_learning_modality_asymmetries_and_circuit_dynam/)  
 
 ## 一句话总结
 作者用可控的两层 Transformer + 合成 GMM 数据系统拆解了多模态 in-context learning 的训练数据条件与注意力电路，发现一个"主-次模态非对称"现象：在高多样性主模态上预训练后，次模态只需极低数据复杂度就能解锁多模态 ICL，并通过 head knockout 在 Qwen2.5-VL-3B 上验证了"induction head 主导多模态 ICL、多模态训练只是 refine 而非重建"的电路图景。

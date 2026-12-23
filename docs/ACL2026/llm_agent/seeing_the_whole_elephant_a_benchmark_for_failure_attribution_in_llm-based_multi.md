@@ -13,13 +13,17 @@ tags:
   - "调试基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/seeing_the_whole_elephant_a_benchmark_for_failure_attribution_in_llm-based_multi/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/seeing_the_whole_elephant_a_benchmark_for_failure_attribution_in_llm-based_multi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing the Whole Elephant: A Benchmark for Failure Attribution in LLM-based Multi-Agent Systems
 
 **会议**: ACL2026  
 **arXiv**: [2604.22708](https://arxiv.org/abs/2604.22708)  
 **代码**: https://github.com/TraceElephant/TraceElephant  
 **领域**: LLM Agent  
-**关键词**: 失败归因、多智能体系统、执行轨迹、可观测性、调试基准
+**关键词**: 失败归因、多智能体系统、执行轨迹、可观测性、调试基准  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/seeing_the_whole_elephant_a_benchmark_for_failure_attribution_in_llm-based_multi/](https://papernotes.org/ACL2026/llm_agent/seeing_the_whole_elephant_a_benchmark_for_failure_attribution_in_llm-based_multi/)  
 
 ## 一句话总结
 TraceElephant 主张多智能体失败归因应在开发者真实可见的完整执行轨迹下评测，并提供 220 条失败 trace、责任 agent 与关键失败 step 标注，证明 full observability 能将 step-level 归因从输出-only 的 16% 提升到 28%-30% 以上。

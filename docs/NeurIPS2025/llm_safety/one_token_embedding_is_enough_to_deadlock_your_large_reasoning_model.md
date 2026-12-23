@@ -13,13 +13,17 @@ tags:
   - "Chain-of-Thought"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/one_token_embedding_is_enough_to_deadlock_your_large_reasoning_model/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/one_token_embedding_is_enough_to_deadlock_your_large_reasoning_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Token Embedding Is Enough to Deadlock Your Large Reasoning Model
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.15965](https://arxiv.org/abs/2510.15965)  
 **代码**: [GitHub](https://github.com/UNITES-Lab/Deadlock-Attack)  
 **领域**: LLM推理 / AI安全  
-**关键词**: 对抗攻击, 推理模型安全, 资源耗尽攻击, backdoor attack, Chain-of-Thought
+**关键词**: 对抗攻击, 推理模型安全, 资源耗尽攻击, backdoor attack, Chain-of-Thought  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/one_token_embedding_is_enough_to_deadlock_your_large_reasoning_model/](https://papernotes.org/NeurIPS2025/llm_safety/one_token_embedding_is_enough_to_deadlock_your_large_reasoning_model/)  
 
 ## 一句话总结
 本文提出 Deadlock Attack，通过优化单个对抗性 token embedding 并以后门方式植入 LRM，使模型在推理时陷入永久思考循环（无限生成 "Wait"、"But" 等过渡词），在 4 个 LRM 和 3 个数学推理 benchmark 上实现 100% 攻击成功率，且对正常输入几乎无性能影响。

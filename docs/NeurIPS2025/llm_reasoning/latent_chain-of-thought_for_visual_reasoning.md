@@ -14,13 +14,17 @@ tags:
   - "LVLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/latent_chain-of-thought_for_visual_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/latent_chain-of-thought_for_visual_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Chain-of-Thought for Visual Reasoning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.23925](https://arxiv.org/abs/2510.23925)  
 **代码**: [heliossun/LaCoT](https://github.com/heliossun/LaCoT)  
 **领域**: 多模态VLM / 视觉推理  
-**关键词**: visual reasoning, chain-of-thought, amortized variational inference, GFlowNets, inference-time scaling, LVLM
+**关键词**: visual reasoning, chain-of-thought, amortized variational inference, GFlowNets, inference-time scaling, LVLM  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/latent_chain-of-thought_for_visual_reasoning/](https://papernotes.org/NeurIPS2025/llm_reasoning/latent_chain-of-thought_for_visual_reasoning/)  
 
 ## 一句话总结
 将视觉CoT推理重新建模为后验推断问题，提出基于摊销变分推断(AVI)的LaCoT训练框架——包含参考引导GFlowNet微调(RGFN)、token级奖励近似和贝叶斯推理缩放(BiN)——在Qwen2.5-VL 3B/7B上比GRPO高出10.6%，在7个视觉推理基准上达到开源SOTA。

@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/reasoning-driven_anomaly_detection_and_localization_with_image-level_supervision/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/reasoning-driven_anomaly_detection_and_localization_with_image-level_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning-Driven Anomaly Detection and Localization with Image-Level Supervision
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.27179](https://arxiv.org/abs/2603.27179)  
 **代码**: [GitHub](https://github.com/YizhouJin313/ReADL)  
 **领域**:目标检测  
-**关键词**: 异常检测与定位, 推理驱动, 图像级监督, MLLM注意力, 强化学习
+**关键词**: 异常检测与定位, 推理驱动, 图像级监督, MLLM注意力, 强化学习  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/reasoning-driven_anomaly_detection_and_localization_with_image-level_supervision/](https://papernotes.org/CVPR2026/object_detection/reasoning-driven_anomaly_detection_and_localization_with_image-level_supervision/)  
 
 ## 一句话总结
 

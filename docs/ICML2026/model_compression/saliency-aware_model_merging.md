@@ -13,6 +13,9 @@ tags:
   - "LoRA 融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/saliency-aware_model_merging/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/saliency-aware_model_merging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Saliency-Aware Model Merging
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 论文未公布  
 **领域**: 模型压缩 / 模型融合 / 数据无关参数选择  
 **关键词**: model merging, task vector, SynFlow, 连接性显著度, LoRA 融合  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/saliency-aware_model_merging/](https://papernotes.org/ICML2026/model_compression/saliency-aware_model_merging/)  
 
 ## 一句话总结
 SA-Merging 把结构化剪枝里的 SynFlow 连接性分数搬到数据无关模型合并场景，对每个专家的 task vector 计算"端到端通路敏感度 × 聚合方向一致性"作为显著度，迭代地去掉低显著度更新，从而在视觉/语言/LoRA 多任务上把数据无关 merging 推到接近 test-time adaptation 的水平。

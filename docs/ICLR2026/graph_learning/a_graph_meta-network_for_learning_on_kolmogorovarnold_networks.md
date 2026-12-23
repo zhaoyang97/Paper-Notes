@@ -13,13 +13,17 @@ tags:
   - "图神经网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/a_graph_meta-network_for_learning_on_kolmogorovarnold_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/a_graph_meta-network_for_learning_on_kolmogorovarnold_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Graph Meta-Network for Learning on Kolmogorov–Arnold Networks
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ONpyYavBqR](https://openreview.net/forum?id=ONpyYavBqR)  
 **代码**: https://github.com/BarSGuy/KAN-Graph-Metanetwork  
 **领域**: 图学习 / 权重空间学习 / Kolmogorov–Arnold 网络  
-**关键词**: 权重空间模型, KAN, 图元网络, 置换对称性, 等变 GNN
+**关键词**: 权重空间模型, KAN, 图元网络, 置换对称性, 等变 GNN  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/a_graph_meta-network_for_learning_on_kolmogorovarnold_networks/](https://papernotes.org/ICLR2026/graph_learning/a_graph_meta-network_for_learning_on_kolmogorovarnold_networks/)  
 
 ## 一句话总结
 本文证明 Kolmogorov–Arnold 网络（KAN）和 MLP 共享同样的神经元置换对称性，据此把一个训练好的 KAN 编码成「KAN-graph」（节点是神经元、边携带那条边上一维函数的参数），并设计首个直接在 KAN 上做学习的权重空间架构 WS-KAN（一个双向消息传递 GNN），在预测精度、分类 INR、预测剪枝掩码等任务上大幅超过对称性无关的基线。

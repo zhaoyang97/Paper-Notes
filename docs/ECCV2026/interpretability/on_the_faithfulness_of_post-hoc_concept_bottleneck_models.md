@@ -13,13 +13,17 @@ tags:
   - "可解释AI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/interpretability/on_the_faithfulness_of_post-hoc_concept_bottleneck_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/interpretability/on_the_faithfulness_of_post-hoc_concept_bottleneck_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Faithfulness of Post-Hoc Concept Bottleneck Models
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.30498](https://arxiv.org/abs/2606.30498)  
 **项目页**: [https://posthoc-cbm-faithfulness.github.io/](https://posthoc-cbm-faithfulness.github.io/)  
 **领域**: 可解释性 / 概念瓶颈模型  
-**关键词**: 事后概念瓶颈模型, 概念忠实性, 协变量偏移, 代理标签噪声, 可解释AI
+**关键词**: 事后概念瓶颈模型, 概念忠实性, 协变量偏移, 代理标签噪声, 可解释AI  
+**网页版**: [https://papernotes.org/ECCV2026/interpretability/on_the_faithfulness_of_post-hoc_concept_bottleneck_models/](https://papernotes.org/ECCV2026/interpretability/on_the_faithfulness_of_post-hoc_concept_bottleneck_models/)  
 
 ## 一句话总结
 这篇论文系统分析了 post-hoc CBM 中概念投影（concept projection）的忠实性（faithfulness）问题，证明了分类器准确率不能作为瓶颈层质量的代理指标（随机投影也能达到竞争性能），识别出两个导致不忠实的根本原因——辅助数据集的协变量偏移和 VLM 代理标签的系统性错误——并提出了对应的诊断指标（$\mathcal{H}\Delta\mathcal{H}$-散度 和 误差-激活相关性）。

@@ -13,13 +13,17 @@ tags:
   - "五大挑战"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_nlp/llm_social_simulations_are_a_promising_research_method/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/llm_social_simulations_are_a_promising_research_method/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM Social Simulations Are a Promising Research Method
 
 **会议**: ICML 2025  
 **arXiv**: [2504.02234](https://arxiv.org/abs/2504.02234)  
 **代码**: 无  
 **领域**: 模型压缩/LLM应用（Position Paper）  
-**关键词**: LLM社会模拟, 社会科学, 人类行为, 虚拟受试者, 五大挑战
+**关键词**: LLM社会模拟, 社会科学, 人类行为, 虚拟受试者, 五大挑战  
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/llm_social_simulations_are_a_promising_research_method/](https://papernotes.org/ICML2025/llm_nlp/llm_social_simulations_are_a_promising_research_method/)  
 
 ## 一句话总结
 本文作为立场论文，通过综述 36 篇实证研究论证了 LLM 社会模拟（用 LLM 模拟人类研究受试者）是一种有前景的研究方法，识别了五大可解决挑战（多样性、偏见、奉承、异质性、泛化），并为每个挑战提出了有前景的方向。

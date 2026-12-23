@@ -13,6 +13,9 @@ tags:
   - "合成视图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/human_understanding/3dgazenet_generalizing_3d_gaze_estimation_with_weak-supervision_from_synthetic_v/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/3dgazenet_generalizing_3d_gaze_estimation_with_weak-supervision_from_synthetic_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3DGazeNet: Generalizing 3D Gaze Estimation with Weak-Supervision from Synthetic Views
 
 **会议**: ECCV 2024  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/Vagver/3DGazeNet](https://github.com/Vagver/3DGazeNet)  
 **领域**: 人体理解  
 **关键词**: 视线估计, 3D眼球网格回归, 弱监督, 多视图一致性, 合成视图  
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/3dgazenet_generalizing_3d_gaze_estimation_with_weak-supervision_from_synthetic_v/](https://papernotes.org/ECCV2024/human_understanding/3dgazenet_generalizing_3d_gaze_estimation_with_weak-supervision_from_synthetic_v/)  
 
 ## 一句话总结
 提出将视线估计重新表述为密集3D眼球网格回归，并通过从大规模野外人脸图像中自动提取伪标签+HeadGAN合成多视图进行弱监督训练，在跨域场景下比SOTA提升最多30%。

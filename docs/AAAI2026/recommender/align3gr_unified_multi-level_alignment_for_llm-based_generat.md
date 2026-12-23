@@ -13,6 +13,9 @@ tags:
   - "语义-协同ID"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/recommender/align3gr_unified_multi-level_alignment_for_llm-based_generat/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/recommender/align3gr_unified_multi-level_alignment_for_llm-based_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Align³GR: Unified Multi-Level Alignment for LLM-based Generative Recommendation
 
 **会议**: AAAI 2026 (Oral)  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 推荐系统 / 信息检索  
 **关键词**: 生成式推荐, LLM对齐, 协同过滤, DPO, 语义-协同ID  
+**网页版**: [https://papernotes.org/AAAI2026/recommender/align3gr_unified_multi-level_alignment_for_llm-based_generat/](https://papernotes.org/AAAI2026/recommender/align3gr_unified_multi-level_alignment_for_llm-based_generat/)  
 
 ## 一句话总结
 

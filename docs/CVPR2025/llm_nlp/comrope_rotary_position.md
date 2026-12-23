@@ -13,13 +13,17 @@ tags:
   - "可扩展性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_nlp/comrope_rotary_position/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_nlp/comrope_rotary_position/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ComRoPE: Scalable and Robust Rotary Position Embedding Parameterized by Trainable Commuting Angle Matrices
 
 **会议**: CVPR 2025  
 **arXiv**: [2506.03737](https://arxiv.org/abs/2506.03737)  
 **代码**: [https://github.com/Longin-Yu/ComRoPE](https://github.com/Longin-Yu/ComRoPE)  
 **领域**: LLM/NLP  
-**关键词**: 位置编码, 旋转位置嵌入, Transformer, 可训练矩阵, 可扩展性
+**关键词**: 位置编码, 旋转位置嵌入, Transformer, 可训练矩阵, 可扩展性  
+**网页版**: [https://papernotes.org/CVPR2025/llm_nlp/comrope_rotary_position/](https://papernotes.org/CVPR2025/llm_nlp/comrope_rotary_position/)  
 
 ## 一句话总结
 本文提出ComRoPE，通过将RoPE推广为由可训练交换角矩阵参数化的旋转位置编码，理论证明了角矩阵的成对交换性是RoPE满足相对位置依赖性的充要条件，在ImageNet-1K上比SOTA方法LieRE提升1.6%（训练分辨率）和2.9%（更高分辨率）。

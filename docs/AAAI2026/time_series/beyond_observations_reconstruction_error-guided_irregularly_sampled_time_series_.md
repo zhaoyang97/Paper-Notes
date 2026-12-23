@@ -13,13 +13,17 @@ tags:
   - "伪观测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/time_series/beyond_observations_reconstruction_error-guided_irregularly_sampled_time_series_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/beyond_observations_reconstruction_error-guided_irregularly_sampled_time_series_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # iTimER: Reconstruction Error-Guided Irregularly Sampled Time Series Representation Learning
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.06854](https://arxiv.org/abs/2511.06854)  
 **代码**: 无  
 **领域**: 时间序列 / 自监督学习  
-**关键词**: 不规则采样时序, 重建误差, 自监督预训练, Wasserstein对齐, 伪观测
+**关键词**: 不规则采样时序, 重建误差, 自监督预训练, Wasserstein对齐, 伪观测  
+**网页版**: [https://papernotes.org/AAAI2026/time_series/beyond_observations_reconstruction_error-guided_irregularly_sampled_time_series_/](https://papernotes.org/AAAI2026/time_series/beyond_observations_reconstruction_error-guided_irregularly_sampled_time_series_/)  
 
 ## 一句话总结
 提出 iTimER，利用模型自身的重建误差分布作为学习信号——从观测点估计误差分布后采样生成未观测时刻的伪观测值，通过 Wasserstein 距离对齐观测/伪观测区域的误差分布 + 对比学习，在不规则采样时序的分类、插值、预测任务上全面超越 SOTA。

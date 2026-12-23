@@ -13,13 +13,17 @@ tags:
   - "基准数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/is_your_model_fairly_certain_uncertainty-aware_fairness_evaluation_for_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/is_your_model_fairly_certain_uncertainty-aware_fairness_evaluation_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is Your Model Fairly Certain? Uncertainty-Aware Fairness Evaluation for LLMs
 
 **会议**: ICML 2025  
 **arXiv**: [2505.23996](https://arxiv.org/abs/2505.23996)  
 **代码**: [https://github.com/apple/ml-synthbias](https://github.com/apple/ml-synthbias)  
 **领域**: AI安全 / LLM公平性  
-**关键词**: 公平性评估, 不确定性感知, 性别偏见, 共指消解, 基准数据集
+**关键词**: 公平性评估, 不确定性感知, 性别偏见, 共指消解, 基准数据集  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/is_your_model_fairly_certain_uncertainty-aware_fairness_evaluation_for_llms/](https://papernotes.org/ICML2025/llm_safety/is_your_model_fairly_certain_uncertainty-aware_fairness_evaluation_for_llms/)  
 
 ## 一句话总结
 提出不确定性感知的公平性指标 UCerF 和大规模合成数据集 SynthBias，通过联合考虑模型预测正确性与置信度来更细粒度地评估 LLM 的性别-职业偏见。

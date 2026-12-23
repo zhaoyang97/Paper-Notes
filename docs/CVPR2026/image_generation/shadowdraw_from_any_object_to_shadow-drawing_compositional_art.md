@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/shadowdraw_from_any_object_to_shadow-drawing_compositional_art/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/shadowdraw_from_any_object_to_shadow-drawing_compositional_art/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShadowDraw: From Any Object to Shadow-Drawing Compositional Art
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luo_ShadowDraw_From_Any_Object_to_Shadow-Drawing_Compositional_Art_CVPR_2026_paper.html)  
 **代码**: 无（仅有 project page）  
 **领域**: 图像生成 / 计算视觉艺术  
-**关键词**: 影子艺术、线稿生成、阴影轮廓、可微渲染、扩散模型
+**关键词**: 影子艺术、线稿生成、阴影轮廓、可微渲染、扩散模型  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/shadowdraw_from_any_object_to_shadow-drawing_compositional_art/](https://papernotes.org/CVPR2026/image_generation/shadowdraw_from_any_object_to_shadow-drawing_compositional_art/)  
 
 ## 一句话总结
 ShadowDraw 把任意 3D 物体变成"影子-线稿"合成艺术：系统联合优化光照/物体姿态以投出"有意思"的影子，再用阴影轮廓 + VLM 文本提示去条件化一个线稿扩散模型，让投影的影子刚好补全画家手绘的局部线稿成一幅完整图画，并用自动评估筛掉影子贡献不足的结果。

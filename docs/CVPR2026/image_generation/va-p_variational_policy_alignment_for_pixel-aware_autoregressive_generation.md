@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/va-p_variational_policy_alignment_for_pixel-aware_autoregressive_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/va-p_variational_policy_alignment_for_pixel-aware_autoregressive_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VA-π: Variational Policy Alignment for Pixel-Aware Autoregressive Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liao_VA-p_Variational_Policy_Alignment_for_Pixel-Aware_Autoregressive_Generation_CVPR_2026_paper.html)  
 **代码**: https://github.com/LilShake/VA-Pi  
 **领域**: 图像生成 / 自回归生成 / 强化学习对齐  
-**关键词**: 自回归图像生成、tokenizer 对齐、像素空间对齐、ELBO、GRPO
+**关键词**: 自回归图像生成、tokenizer 对齐、像素空间对齐、ELBO、GRPO  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/va-p_variational_policy_alignment_for_pixel-aware_autoregressive_generation/](https://papernotes.org/CVPR2026/image_generation/va-p_variational_policy_alignment_for_pixel-aware_autoregressive_generation/)  
 
 ## 一句话总结
 自回归（AR）图像生成里 tokenizer 和生成器的训练目标是脱节的（一个学像素重建、一个只学 token 似然），VA-π 把二者的对齐写成一个变分目标（ELBO），再用强化学习把"解码回去能不能重建出原图"当作像素级奖励来微调 AR 生成器——只用 1% 的 ImageNet 数据、25 分钟，就把 LlamaGen-XXL 的 FID 从 14.36 降到 7.65。

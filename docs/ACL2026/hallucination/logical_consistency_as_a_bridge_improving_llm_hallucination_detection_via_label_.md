@@ -13,13 +13,17 @@ tags:
   - "内部特征"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/hallucination/logical_consistency_as_a_bridge_improving_llm_hallucination_detection_via_label_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/logical_consistency_as_a_bridge_improving_llm_hallucination_detection_via_label_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Logical Consistency as a Bridge: Improving LLM Hallucination Detection via Label Constraint Modeling between Responses and Self-Judgments
 
 **会议**: ACL 2026  
 **arXiv**: [2605.03971](https://arxiv.org/abs/2605.03971)  
 **代码**: https://summerrice.github.io/LaaB (项目主页)  
 **领域**: 幻觉检测  
-**关键词**: 幻觉检测, Self-Judgment, 元判断, 逻辑约束, 互学习, 内部特征
+**关键词**: 幻觉检测, Self-Judgment, 元判断, 逻辑约束, 互学习, 内部特征  
+**网页版**: [https://papernotes.org/ACL2026/hallucination/logical_consistency_as_a_bridge_improving_llm_hallucination_detection_via_label_/](https://papernotes.org/ACL2026/hallucination/logical_consistency_as_a_bridge_improving_llm_hallucination_detection_via_label_/)  
 
 ## 一句话总结
 把 LLM 的 self-judgment ("它觉得自己刚才答对了没") 也当成一个可能幻觉的 generation，先用 intrinsic feature 训一个 "meta-judgment detector" 估它的可信度，再用"如果 self-judgment 说真→两标签相同/说假→两标签相反"这条天然逻辑规则，把 response detector 和 meta-judgment detector 通过 Huber loss 互相约束、用置信度加权的互学习联合训练；推理时只用 response detector 但已经吸收了 self-judgment 的知识，零额外推理成本就拿到双视角增益。

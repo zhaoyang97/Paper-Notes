@@ -13,13 +13,17 @@ tags:
   - "基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/audio_speech/data-juicer_20_cloud-scale_adaptive_data_processing_for_and_with_foundation_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/data-juicer_20_cloud-scale_adaptive_data_processing_for_and_with_foundation_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data-Juicer 2.0: Cloud-Scale Adaptive Data Processing for and with Foundation Models
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2501.14755](https://arxiv.org/abs/2501.14755)  
 **代码**: [GitHub](https://github.com/modelscope/data-juicer)  
 **领域**: 音频语音  
-**关键词**: 数据处理系统, 多模态数据, 分布式计算, 数据质量, 基础模型
+**关键词**: 数据处理系统, 多模态数据, 分布式计算, 数据质量, 基础模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/data-juicer_20_cloud-scale_adaptive_data_processing_for_and_with_foundation_mode/](https://papernotes.org/NeurIPS2025/audio_speech/data-juicer_20_cloud-scale_adaptive_data_processing_for_and_with_foundation_mode/)  
 
 ## 一句话总结
 Data-Juicer 2.0 是面向基础模型的云规模多模态数据处理系统，150+ 跨文本/图像/视频/音频算子，支持自适应分布式执行（Ray/MaxCompute），在 10000+ CPU 核心上高效处理 TB 级数据，已广泛应用于阿里云 PAI 等产品。

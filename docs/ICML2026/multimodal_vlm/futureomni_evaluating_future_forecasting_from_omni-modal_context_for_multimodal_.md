@@ -13,13 +13,17 @@ tags:
   - "指令微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/futureomni_evaluating_future_forecasting_from_omni-modal_context_for_multimodal_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/futureomni_evaluating_future_forecasting_from_omni-modal_context_for_multimodal_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FutureOmni: Evaluating Future Forecasting from Omni-Modal Context for Multimodal LLMs
 
 **会议**: ICML2026  
 **arXiv**: [2601.13836](https://arxiv.org/abs/2601.13836)  
 **代码**: https://github.com/OpenMOSS/FutureOmni  
 **领域**: 多模态VLM  
-**关键词**: 音视频理解, 未来预测, 全模态基准, 因果推理, 指令微调
+**关键词**: 音视频理解, 未来预测, 全模态基准, 因果推理, 指令微调  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/futureomni_evaluating_future_forecasting_from_omni-modal_context_for_multimodal_/](https://papernotes.org/ICML2026/multimodal_vlm/futureomni_evaluating_future_forecasting_from_omni-modal_context_for_multimodal_/)  
 
 ## 一句话总结
 提出首个评测多模态大模型「从音视频上下文预测未来事件」能力的基准 FutureOmni（919 视频 / 1034 道选择题），发现连最强模型 Gemini 3 Flash 也只有 64.8% 准确率，并用一套带推理链的指令微调方法 OFF 把开源模型的预测与泛化能力同时拉高。

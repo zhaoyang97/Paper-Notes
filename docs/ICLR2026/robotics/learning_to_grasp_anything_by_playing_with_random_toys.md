@@ -13,6 +13,9 @@ tags:
   - "行为克隆"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/learning_to_grasp_anything_by_playing_with_random_toys/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/learning_to_grasp_anything_by_playing_with_random_toys/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Grasp Anything By Playing with Random Toys
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://lego-grasp.github.io/](https://lego-grasp.github.io/)  
 **领域**: 机器人 / 抓取操作 / 泛化  
 **关键词**: 物体中心表征, 形状基元, 零样本抓取, 检测池化, 行为克隆  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/learning_to_grasp_anything_by_playing_with_random_toys/](https://papernotes.org/ICLR2026/robotics/learning_to_grasp_anything_by_playing_with_random_toys/)  
 
 ## 一句话总结
 LEGO 用「球、立方体、圆柱、环」四种形状基元随机拼成的 3D 打印「玩具」来训练抓取策略，靠一个把视觉注意力锁死在目标物体上的检测池化（DetPool）机制学到物体中心表征，从而在真实 YCB 物体上零样本拿到 67% 抓取成功率，反超数据量和参数量都大上几个数量级的 VLA 大模型。

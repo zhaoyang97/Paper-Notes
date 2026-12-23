@@ -13,6 +13,9 @@ tags:
   - "文档重排序"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/information_retrieval/blitzrank_principled_zero-shot_ranking_agents_with_tournament_graphs/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/blitzrank_principled_zero-shot_ranking_agents_with_tournament_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BlitzRank: Principled Zero-shot Ranking Agents with Tournament Graphs
 
 **会议**: ICML2026 Spotlight  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/ContextualAI/BlitzRank  
 **领域**: 信息检索  
 **关键词**: 锦标赛图, k-wise排序, 零样本重排序, 强连通分量, 文档重排序  
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/blitzrank_principled_zero-shot_ranking_agents_with_tournament_graphs/](https://papernotes.org/ICML2026/information_retrieval/blitzrank_principled_zero-shot_ranking_agents_with_tournament_graphs/)  
 
 ## 一句话总结
 提出基于锦标赛图（tournament graph）的零样本重排序框架 BlitzRank，通过将每次 $k$-wise 比较产生的 $\binom{k}{2}$ 个偏好对累积到全局偏好图中并利用传递闭包推断额外排序关系，在 14 个基准、5 个 LLM oracle 上实现 Pareto 最优——在匹配或超越现有方法精度的同时减少 25–40% token 消耗。

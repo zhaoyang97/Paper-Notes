@@ -13,13 +13,17 @@ tags:
   - "Marr's levels"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/how_controllable_are_large_language_models_a_unified_evaluation_across_behaviora/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/how_controllable_are_large_language_models_a_unified_evaluation_across_behaviora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SteerEval: How Controllable Are Large Language Models? A Unified Evaluation across Behavioral Granularities
 
 **会议**: ACL 2026  
 **arXiv**: [2603.02578](https://arxiv.org/abs/2603.02578)  
 **代码**: https://github.com/zjunlp/EasyEdit/blob/main/examples/SteerEval.md  
 **领域**: 可解释性 / 模型可控性 / Benchmark  
-**关键词**: LLM steering, controllability, hierarchical benchmark, activation steering, Marr's levels
+**关键词**: LLM steering, controllability, hierarchical benchmark, activation steering, Marr's levels  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/how_controllable_are_large_language_models_a_unified_evaluation_across_behaviora/](https://papernotes.org/ACL2026/llm_nlp/how_controllable_are_large_language_models_a_unified_evaluation_across_behaviora/)  
 
 ## 一句话总结
 SteerEval 把 LLM 可控性按 Marr 的三层分析框架拆成 L1（表达什么）/L2（怎么表达）/L3（具体落到哪个词），覆盖 Personality、Sentiment、Language Features 三个域共 7560 个 paired sample，系统揭示了"细粒度上现有 steering 方法普遍崩溃"这一关键缺口。

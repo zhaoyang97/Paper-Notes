@@ -13,13 +13,17 @@ tags:
   - "提示注入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/the_shape_of_adversarial_influence_characterizing_llm_latent_spaces_with_persist/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/the_shape_of_adversarial_influence_characterizing_llm_latent_spaces_with_persist/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Shape of Adversarial Influence: Characterizing LLM Latent Spaces with Persistent Homology
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=v2PglvLLKT](https://openreview.net/forum?id=v2PglvLLKT)  
 **代码**: 待确认  
 **领域**: 可解释性 / LLM 安全  
-**关键词**: 持续同调, 拓扑数据分析, 对抗攻击, 表示几何, 提示注入
+**关键词**: 持续同调, 拓扑数据分析, 对抗攻击, 表示几何, 提示注入  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/the_shape_of_adversarial_influence_characterizing_llm_latent_spaces_with_persist/](https://papernotes.org/ICLR2026/interpretability/the_shape_of_adversarial_influence_characterizing_llm_latent_spaces_with_persist/)  
 
 ## 一句话总结
 本文用持续同调（persistent homology, PH）把 LLM 各层激活点云转成可跨模型比较的拓扑指纹，发现间接提示注入与后门微调两类机理完全不同的攻击都会在隐空间留下同一种"拓扑压缩"签名——表示从"小而多、紧凑多样"塌缩成"大而少、稀疏主导"，且这一现象在 3.8B 到 70B 六个模型上一致、出现得早、跨层高度可判别。

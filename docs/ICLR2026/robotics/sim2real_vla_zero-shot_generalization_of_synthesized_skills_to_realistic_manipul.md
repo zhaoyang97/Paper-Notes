@@ -13,13 +13,17 @@ tags:
   - "仿真数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/sim2real_vla_zero-shot_generalization_of_synthesized_skills_to_realistic_manipul/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/sim2real_vla_zero-shot_generalization_of_synthesized_skills_to_realistic_manipul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sim2Real VLA: Zero-Shot Generalization of Synthesized Skills to Realistic Manipulation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=H4SyKHjd4c](https://openreview.net/forum?id=H4SyKHjd4c)  
 **代码**: https://github.com/DexForce/EmbodiChain  
 **领域**: 机器人 / VLA 操控  
-**关键词**: Sim2Real、Vision-Language-Action、机器人操控、affordance、仿真数据
+**关键词**: Sim2Real、Vision-Language-Action、机器人操控、affordance、仿真数据  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/sim2real_vla_zero-shot_generalization_of_synthesized_skills_to_realistic_manipul/](https://papernotes.org/ICLR2026/robotics/sim2real_vla_zero-shot_generalization_of_synthesized_skills_to_realistic_manipul/)  
 
 ## 一句话总结
 Sim2Real-VLA 用“高层 affordance 链规划 + 低层 token 化动作执行”的双系统 VLA 架构，把纯仿真生成的操控技能零样本迁移到真实机器人上，在双臂、灵巧和长时程任务中显著缩小 Sim2Real gap。

@@ -14,6 +14,9 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/wearvqa_a_visual_question_answering_benchmark_for_wearables_in_egocentric_authen/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/wearvqa_a_visual_question_answering_benchmark_for_wearables_in_egocentric_authen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WearVQA: A Visual Question Answering Benchmark for Wearables in Egocentric Authentic Real-world scenarios
 
 **会议**: NeurIPS 2025  
@@ -21,7 +24,8 @@ tags:
 **代码**: [HuggingFace Dataset](https://huggingface.co/datasets/tonyliao-meta/WearVQA)  
 **领域**: 多模态VLM / 可穿戴设备  
 **关键词**: VQA, 可穿戴设备, 第一人称视角, 图像质量退化, 智能眼镜, benchmark  
-**作者**: Eun Chang, Zhuangqun Huang, Yiwei Liao 等 (Meta Reality Labs)
+**作者**: Eun Chang, Zhuangqun Huang, Yiwei Liao 等 (Meta Reality Labs)  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/wearvqa_a_visual_question_answering_benchmark_for_wearables_in_egocentric_authen/](https://papernotes.org/NeurIPS2025/multimodal_vlm/wearvqa_a_visual_question_answering_benchmark_for_wearables_in_egocentric_authen/)  
 
 ## 一句话总结
 

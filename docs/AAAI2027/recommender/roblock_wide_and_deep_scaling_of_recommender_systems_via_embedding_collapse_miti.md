@@ -13,6 +13,9 @@ tags:
   - "逐字段路由"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/recommender/roblock_wide_and_deep_scaling_of_recommender_systems_via_embedding_collapse_miti/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/recommender/roblock_wide_and_deep_scaling_of_recommender_systems_via_embedding_collapse_miti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoBlock: Wide and Deep Scaling of Recommender Systems via Embedding Collapse Mitigation
 
 **会议**: AAAI 2027（录用为作者自报，未独立核验）  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/vasile-paskardlgm/RoBlock](https://github.com/vasile-paskardlgm/RoBlock)  
 **领域**: 推荐系统  
 **关键词**: 点击率预测、多嵌入、嵌入秩塌陷、谱再平衡、逐字段路由  
+**网页版**: [https://papernotes.org/AAAI2027/recommender/roblock_wide_and_deep_scaling_of_recommender_systems_via_embedding_collapse_miti/](https://papernotes.org/AAAI2027/recommender/roblock_wide_and_deep_scaling_of_recommender_systems_via_embedding_collapse_miti/)  
 
 ## 一句话总结
 

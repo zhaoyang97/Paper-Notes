@@ -13,13 +13,17 @@ tags:
   - "路由器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/tas-lora_transformer_architecture_search_with_mixture-of-lora_experts/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/tas-lora_transformer_architecture_search_with_mixture-of-lora_experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TAS-LoRA: Transformer Architecture Search with Mixture-of-LoRA Experts
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.07256](https://arxiv.org/abs/2605.07256)  
 **代码**: https://cvlab.yonsei.ac.kr/projects/TAS-LoRA/ (项目页)  
 **领域**: 模型压缩 / 神经架构搜索 / 参数高效微调  
-**关键词**: Transformer架构搜索, 权重纠缠超网, 特征坍缩, LoRA专家混合, 路由器
+**关键词**: Transformer架构搜索, 权重纠缠超网, 特征坍缩, LoRA专家混合, 路由器  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/tas-lora_transformer_architecture_search_with_mixture-of-lora_experts/](https://papernotes.org/CVPR2026/model_compression/tas-lora_transformer_architecture_search_with_mixture-of-lora_experts/)  
 
 ## 一句话总结
 针对一次性 Transformer 架构搜索（TAS）中"子网共享权重导致特征坍缩"的顽疾，TAS-LoRA 给冻结的超网挂上一组 LoRA 专家，用一个吃"架构配置"的 LSTM 路由器为每个子网动态组合专家、学到子网专属特征，并靠分组式路由器初始化逼专家从训练初期就学得各不相同，在 ImageNet 上把 AutoFormer 各尺度的搜索结果稳定提升 0.2~1.0 个点且推理零额外开销。

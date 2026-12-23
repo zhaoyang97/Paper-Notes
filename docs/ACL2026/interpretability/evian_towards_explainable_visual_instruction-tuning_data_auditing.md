@@ -13,13 +13,17 @@ tags:
   - "多模态大模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/evian_towards_explainable_visual_instruction-tuning_data_auditing/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/evian_towards_explainable_visual_instruction-tuning_data_auditing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evian: Towards Explainable Visual Instruction-tuning Data Auditing
 
 **会议**: ACL 2026  
 **arXiv**: [2604.20544](https://arxiv.org/abs/2604.20544)  
 **代码**: 无  
 **领域**: 可解释性  
-**关键词**: 数据审计、视觉指令微调、可解释评估、数据质量、多模态大模型
+**关键词**: 数据审计、视觉指令微调、可解释评估、数据质量、多模态大模型  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/evian_towards_explainable_visual_instruction-tuning_data_auditing/](https://papernotes.org/ACL2026/interpretability/evian_towards_explainable_visual_instruction-tuning_data_auditing/)  
 
 ## 一句话总结
 

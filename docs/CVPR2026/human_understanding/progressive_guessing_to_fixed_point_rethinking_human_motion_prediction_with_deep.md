@@ -13,13 +13,17 @@ tags:
   - "流式预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/progressive_guessing_to_fixed_point_rethinking_human_motion_prediction_with_deep/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/progressive_guessing_to_fixed_point_rethinking_human_motion_prediction_with_deep/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Progressive Guessing to Fixed Point: Rethinking Human Motion Prediction with Deep Equilibrium Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wei_Progressive_Guessing_to_Fixed_Point_Rethinking_Human_Motion_Prediction_with_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 人体理解 / 人体运动预测  
-**关键词**: 运动预测, 深度均衡模型, 不动点, 等变建模, 流式预测
+**关键词**: 运动预测, 深度均衡模型, 不动点, 等变建模, 流式预测  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/progressive_guessing_to_fixed_point_rethinking_human_motion_prediction_with_deep/](https://papernotes.org/CVPR2026/human_understanding/progressive_guessing_to_fixed_point_rethinking_human_motion_prediction_with_deep/)  
 
 ## 一句话总结
 MotionDEQ 把人体运动预测里「多阶段渐进猜测」的级联框架重写成一个隐式层内的**不动点求解问题**——等价于无限多次精化但只需 $O(1)$ 训练显存，再把欧氏几何等变性注入这个均衡过程，并利用相邻预测的时间连贯性把上一轮不动点当「暖启动」复用，在 Human3.6M 上用不到 300K 参数取得 400ms@55.3mm 的 SOTA 精度、训练显存比多阶段对手省 2 倍多。

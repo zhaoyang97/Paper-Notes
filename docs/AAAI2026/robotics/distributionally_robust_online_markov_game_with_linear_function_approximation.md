@@ -13,6 +13,9 @@ tags:
   - "Sample Complexity"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/robotics/distributionally_robust_online_markov_game_with_linear_function_approximation/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/distributionally_robust_online_markov_game_with_linear_function_approximation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distributionally Robust Online Markov Game with Linear Function Approximation
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 多智能体强化学习/鲁棒博弈  
 **关键词**: Markov Game, Distributional Robustness, Linear Function Approximation, Coarse Correlated Equilibrium, Sample Complexity  
+**网页版**: [https://papernotes.org/AAAI2026/robotics/distributionally_robust_online_markov_game_with_linear_function_approximation/](https://papernotes.org/AAAI2026/robotics/distributionally_robust_online_markov_game_with_linear_function_approximation/)  
 
 ## 一句话总结
 

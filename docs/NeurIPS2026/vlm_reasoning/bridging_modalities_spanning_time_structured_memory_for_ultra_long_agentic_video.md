@@ -13,13 +13,17 @@ tags:
   - "个性化PageRank"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/vlm_reasoning/bridging_modalities_spanning_time_structured_memory_for_ultra_long_agentic_video/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/bridging_modalities_spanning_time_structured_memory_for_ultra_long_agentic_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Modalities, Spanning Time: Structured Memory for Ultra-Long Agentic Video Reasoning
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.08271](https://arxiv.org/abs/2605.08271)  
 **代码**: [https://github.com/MAGIC-Video/MAGIC-Video](https://github.com/MAGIC-Video/MAGIC-Video)  
 **领域**: VLM Reasoning  
-**关键词**: 超长视频推理, 具身与生活记录, 多模态记忆图, 叙事记忆链, 个性化PageRank
+**关键词**: 超长视频推理, 具身与生活记录, 多模态记忆图, 叙事记忆链, 个性化PageRank  
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/bridging_modalities_spanning_time_structured_memory_for_ultra_long_agentic_video/](https://papernotes.org/NeurIPS2026/vlm_reasoning/bridging_modalities_spanning_time_structured_memory_for_ultra_long_agentic_video/)  
 
 ## 一句话总结
 针对跨越数天至数月的超长视频理解，提出免训练框架 MAGIC-Video，通过多模态记忆图与时序叙事记忆链实现跨模态与跨时序事实的高效检索与智能体多轮推理。

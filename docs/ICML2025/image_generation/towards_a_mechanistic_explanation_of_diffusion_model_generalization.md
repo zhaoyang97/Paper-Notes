@@ -13,13 +13,17 @@ tags:
   - "Patch Set Posterior Composites"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/towards_a_mechanistic_explanation_of_diffusion_model_generalization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/towards_a_mechanistic_explanation_of_diffusion_model_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards a Mechanistic Explanation of Diffusion Model Generalization
 
 **会议**: ICML 2025 Spotlight  
 **arXiv**: [2411.19339](https://arxiv.org/abs/2411.19339)  
 **代码**: [https://github.com/plai-group/pspc](https://github.com/plai-group/pspc)  
 **领域**: 图像生成  
-**关键词**: 扩散模型, 泛化机制, 归纳偏置, 局部去噪, Patch Set Posterior Composites
+**关键词**: 扩散模型, 泛化机制, 归纳偏置, 局部去噪, Patch Set Posterior Composites  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/towards_a_mechanistic_explanation_of_diffusion_model_generalization/](https://papernotes.org/ICML2025/image_generation/towards_a_mechanistic_explanation_of_diffusion_model_generalization/)  
 
 ## 一句话总结
 通过比较神经网络去噪器与理论最优经验去噪器的近似误差，发现扩散模型的泛化源于跨架构共享的**局部归纳偏置**——神经网络在去噪时倾向于执行局部化操作，并据此提出无需训练的 Patch Set Posterior Composites (PSPC) 去噪器，通过聚合局部经验去噪器来复现网络行为，证实 patch 去噪与组合是扩散模型泛化的重要机制。

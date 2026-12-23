@@ -13,12 +13,16 @@ tags:
   - "细粒度评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/human_understanding/beyond_surface_simplicity_revealing_hidden_reasoning_attributes_for_precise_comm/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/human_understanding/beyond_surface_simplicity_revealing_hidden_reasoning_attributes_for_precise_comm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Surface Simplicity: Revealing Hidden Reasoning Attributes for Precise Commonsense Diagnosis
 
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 人体理解  
-**关键词**: 常识推理诊断、隐藏推理属性、推理难度分析、精确诊断、细粒度评估
+**关键词**: 常识推理诊断、隐藏推理属性、推理难度分析、精确诊断、细粒度评估  
+**网页版**: [https://papernotes.org/ACL2025/human_understanding/beyond_surface_simplicity_revealing_hidden_reasoning_attributes_for_precise_comm/](https://papernotes.org/ACL2025/human_understanding/beyond_surface_simplicity_revealing_hidden_reasoning_attributes_for_precise_comm/)  
 
 ## 一句话总结
 本文揭示了常识推理基准中表面简单但实际隐含复杂推理属性的问题，提出了一种基于隐藏推理属性的细粒度诊断框架，能够更精确地分析和评估模型的常识推理能力。

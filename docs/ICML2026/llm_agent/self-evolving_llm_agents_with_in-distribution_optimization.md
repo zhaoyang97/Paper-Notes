@@ -13,13 +13,17 @@ tags:
   - "分布内优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/self-evolving_llm_agents_with_in-distribution_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/self-evolving_llm_agents_with_in-distribution_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-evolving LLM agents with in-distribution Optimization
 
 **会议**: ICML2026  
 **arXiv**: [2606.07367](https://arxiv.org/abs/2606.07367)  
 **代码**: [qevolve.github.io](https://qevolve.github.io/)  
 **领域**: LLM Agent / 强化学习 / 过程奖励  
-**关键词**: 自进化智能体, 过程奖励, 隐式Q学习, 信用分配, 分布内优化
+**关键词**: 自进化智能体, 过程奖励, 隐式Q学习, 信用分配, 分布内优化  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/self-evolving_llm_agents_with_in-distribution_optimization/](https://papernotes.org/ICML2026/llm_agent/self-evolving_llm_agents_with_in-distribution_optimization/)  
 
 ## 一句话总结
 Q-Evolve 让 LLM 智能体在一个固定的混合离线数据集上学一个「分布内 critic」、用优势估计自动给每一步打过程奖励、再用 behavior-proximal 策略优化更新，全程不离开数据分布，从而在 AlfWorld/WebShop/ScienceWorld 上以远少的环境交互实现稳定的自我进化。

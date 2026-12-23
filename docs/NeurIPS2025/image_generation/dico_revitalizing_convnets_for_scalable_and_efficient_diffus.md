@@ -13,13 +13,17 @@ tags:
   - "U-shaped架构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/dico_revitalizing_convnets_for_scalable_and_efficient_diffus/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/dico_revitalizing_convnets_for_scalable_and_efficient_diffus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiCo: Revitalizing ConvNets for Scalable and Efficient Diffusion Modeling
 
 **会议**: NeurIPS 2025 (Spotlight)  
 **arXiv**: [2505.11196](https://arxiv.org/abs/2505.11196)  
 **代码**: [https://github.com/shallowdream204/DiCo](https://github.com/shallowdream204/DiCo)  
 **领域**: 图像生成  
-**关键词**: ConvNet, 扩散模型, 通道注意力, 高效生成, U-shaped架构
+**关键词**: ConvNet, 扩散模型, 通道注意力, 高效生成, U-shaped架构  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/dico_revitalizing_convnets_for_scalable_and_efficient_diffus/](https://papernotes.org/NeurIPS2025/image_generation/dico_revitalizing_convnets_for_scalable_and_efficient_diffus/)  
 
 ## 一句话总结
 发现预训练DiT的全局self-attention在生成任务中主要捕获局部模式存在大量冗余，提出用标准卷积模块+紧凑通道注意力（CCA）构建纯卷积扩散模型DiCo，在ImageNet-256上FID达2.05超越DiT-XL/2且推理速度快2.7倍，512分辨率下更快3.1倍。

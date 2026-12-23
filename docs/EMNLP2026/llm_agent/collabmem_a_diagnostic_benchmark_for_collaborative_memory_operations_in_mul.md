@@ -13,13 +13,17 @@ tags:
   - "冲突消歧"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_agent/collabmem_a_diagnostic_benchmark_for_collaborative_memory_operations_in_mul/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/collabmem_a_diagnostic_benchmark_for_collaborative_memory_operations_in_mul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COLLABMEM: A Diagnostic Benchmark for Collaborative Memory Operations in Multi-Agent LLM Systems
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1194/)  
 **代码**: [https://github.com/NLPerWS/COLLABMEM](https://github.com/NLPerWS/COLLABMEM)  
 **领域**: 大模型智能体  
-**关键词**: 协同记忆评测, 多智能体系统, 交互式记忆系统, 权限隔离, 冲突消歧
+**关键词**: 协同记忆评测, 多智能体系统, 交互式记忆系统, 权限隔离, 冲突消歧  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/collabmem_a_diagnostic_benchmark_for_collaborative_memory_operations_in_mul/](https://papernotes.org/EMNLP2026/llm_agent/collabmem_a_diagnostic_benchmark_for_collaborative_memory_operations_in_mul/)  
 
 ## 一句话总结
 针对多智能体系统中记忆失真混淆于规划与工具调用缺陷的痛点，COLLABMEM 提出了面向六项交互记忆能力的解耦式评测基准，并构建了基于权限过滤与时序现值标记的图记忆架构 TMS-GRAPH++。

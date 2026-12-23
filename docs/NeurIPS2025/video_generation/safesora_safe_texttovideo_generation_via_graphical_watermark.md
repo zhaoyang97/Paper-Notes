@@ -12,6 +12,9 @@ tags:
   - "自适应匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/video_generation/safesora_safe_texttovideo_generation_via_graphical_watermark/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_generation/safesora_safe_texttovideo_generation_via_graphical_watermark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Safe-Sora: Safe Text-to-Video Generation via Graphical Watermarking
 
 **会议**: NeurIPS 2025  
@@ -19,6 +22,7 @@ tags:
 **代码**: [https://github.com/Sugewud/Safe-Sora](https://github.com/Sugewud/Safe-Sora)  
 **领域**: 视频生成 / 数字水印 / 版权保护  
 **关键词**: 图形水印, 视频生成, Mamba, 3D小波变换, 自适应匹配  
+**网页版**: [https://papernotes.org/NeurIPS2025/video_generation/safesora_safe_texttovideo_generation_via_graphical_watermark/](https://papernotes.org/NeurIPS2025/video_generation/safesora_safe_texttovideo_generation_via_graphical_watermark/)  
 
 ## 一句话总结
 Safe-Sora 首次将**图形水印**（如logo图像）直接嵌入到视频生成管线中，通过分层粗到细自适应匹配将水印patch分配到视觉最相似的帧和区域，并设计3D小波变换增强Mamba架构实现时空融合，在视频质量（FVD 3.77 vs 次优154.35）和水印保真度上大幅超越所有基线。

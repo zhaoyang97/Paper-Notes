@@ -13,13 +13,17 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/autonomous_driving/progressive_pretext_task_learning_for_human_trajectory_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/progressive_pretext_task_learning_for_human_trajectory_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Progressive Pretext Task Learning for Human Trajectory Prediction
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.11588](https://arxiv.org/abs/2407.11588)  
 **代码**: 有 ([https://github.com/iSEE-Laboratory/PPT](https://github.com/iSEE-Laboratory/PPT))  
 **领域**: 自动驾驶  
-**关键词**: 行人轨迹预测, 渐进式学习, 前置任务, Transformer, 知识蒸馏
+**关键词**: 行人轨迹预测, 渐进式学习, 前置任务, Transformer, 知识蒸馏  
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/progressive_pretext_task_learning_for_human_trajectory_prediction/](https://papernotes.org/ECCV2024/autonomous_driving/progressive_pretext_task_learning_for_human_trajectory_prediction/)  
 
 ## 一句话总结
 

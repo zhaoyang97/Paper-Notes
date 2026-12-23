@@ -13,13 +13,17 @@ tags:
   - "内容安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/concept_replacer_replacing_sensitive_concepts_in_diffusion_models_via_precision_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/concept_replacer_replacing_sensitive_concepts_in_diffusion_models_via_precision_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Concept Replacer: Replacing Sensitive Concepts in Diffusion Models via Precision Localization
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.01244](https://arxiv.org/abs/2412.01244)  
 **代码**: [https://github.com/zhang-lingyun/ConceptReplacer](https://github.com/zhang-lingyun/ConceptReplacer)  
 **领域**: 扩散模型 / AI安全  
-**关键词**: 概念擦除, 精确定位, 少样本分割, 双提示交叉注意力, 内容安全
+**关键词**: 概念擦除, 精确定位, 少样本分割, 双提示交叉注意力, 内容安全  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/concept_replacer_replacing_sensitive_concepts_in_diffusion_models_via_precision_/](https://papernotes.org/CVPR2025/image_generation/concept_replacer_replacing_sensitive_concepts_in_diffusion_models_via_precision_/)  
 
 ## 一句话总结
 提出 Concept Replacer，通过少样本训练的概念定位器精确识别去噪过程中的敏感概念区域，再用训练免费的双提示交叉注意力（DPCA）将定位区域替换为安全内容，实现精确局部概念替换而非全局图像失真。

@@ -13,13 +13,17 @@ tags:
   - "representation ratio"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/matchings_under_biased_and_correlated_evaluations/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/matchings_under_biased_and_correlated_evaluations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Matchings Under Biased and Correlated Evaluations
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.23628](https://arxiv.org/abs/2510.23628)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: stable matching, bias, correlation, fairness, representation ratio
+**关键词**: stable matching, bias, correlation, fairness, representation ratio  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/matchings_under_biased_and_correlated_evaluations/](https://papernotes.org/NeurIPS2025/llm_safety/matchings_under_biased_and_correlated_evaluations/)  
 
 ## 一句话总结
 在两机构稳定匹配模型中引入评估相关性参数 $\gamma$（机构间评分的对齐程度），分析偏差 $\beta$ 和相关性 $\gamma$ 如何联合影响弱势群体的代表性比率，证明即使轻微的相关性损失也可导致代表性急剧下降，并提出公平性干预策略的 Pareto 前沿。

@@ -13,13 +13,17 @@ tags:
   - "去中心化训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_efficiency/ir3de_a_linear_router_for_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/ir3de_a_linear_router_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IR3DE: A Linear Router for Large Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2606.06098](https://arxiv.org/abs/2606.06098)  
 **代码**: https://github.com/gensyn-ai/IR3DE  
 **领域**: LLM效率 / 推理路由 / 专家模型选择  
-**关键词**: LLM 路由、岭回归、领域专家、token 级路由、去中心化训练
+**关键词**: LLM 路由、岭回归、领域专家、token 级路由、去中心化训练  
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/ir3de_a_linear_router_for_large_language_models/](https://papernotes.org/ICML2026/llm_efficiency/ir3de_a_linear_router_for_large_language_models/)  
 
 ## 一句话总结
 这篇论文提出 IR3DE——一个用**岭回归闭式解**构建的线性 LLM 路由器，仅凭 token 嵌入就把每条 prompt 路由到最合适的领域专家模型，无需训练额外语言模型、无需把各领域数据集中到一处，且专家可随时增删而不必重训路由器；尽管是线性的，它在推理任务上以 98.4% 的归一化性能超过所有基线。

@@ -13,13 +13,17 @@ tags:
   - "硬件感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/model_compression/mdp_multidimensional_vision_model_pruning_with_latency_constraint/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/mdp_multidimensional_vision_model_pruning_with_latency_constraint/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MDP: Multidimensional Vision Model Pruning with Latency Constraint
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.02168](https://arxiv.org/abs/2504.02168)  
 **代码**: 无（论文提及 acceptance 后开源）  
 **领域**: 模型压缩  
-**关键词**: 结构化剪枝, 延迟约束, 混合整数非线性规划, 多维度剪枝, 硬件感知
+**关键词**: 结构化剪枝, 延迟约束, 混合整数非线性规划, 多维度剪枝, 硬件感知  
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/mdp_multidimensional_vision_model_pruning_with_latency_constraint/](https://papernotes.org/CVPR2025/model_compression/mdp_multidimensional_vision_model_pruning_with_latency_constraint/)  
 
 ## 一句话总结
 MDP 提出多维度剪枝范式，将通道、注意力头、Q/K/V、嵌入维度和整个 block 等不同粒度的结构化剪枝统一建模为混合整数非线性规划(MINLP)问题，在严格延迟约束下联合求解全局最优剪枝结构，在高剪枝比下大幅超越已有方法。

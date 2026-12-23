@@ -13,13 +13,17 @@ tags:
   - "多模态检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/the_many_senses_of_visual_similarity_a_text-prompted_image_perceptual_metric/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/the_many_senses_of_visual_similarity_a_text-prompted_image_perceptual_metric/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Many Senses of Visual Similarity: A Text-Prompted Image Perceptual Metric
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.18237](https://arxiv.org/abs/2607.18237)  
 **代码**: [https://peterwang512.github.io/TPIPS](https://peterwang512.github.io/TPIPS)  
 **领域**: 多模态 VLM  
-**关键词**: 图像感知相似度, 文本引导相似度度量, 视觉语言模型, 细粒度属性对齐, 多模态检索
+**关键词**: 图像感知相似度, 文本引导相似度度量, 视觉语言模型, 细粒度属性对齐, 多模态检索  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/the_many_senses_of_visual_similarity_a_text-prompted_image_perceptual_metric/](https://papernotes.org/NeurIPS2026/multimodal_vlm/the_many_senses_of_visual_similarity_a_text-prompted_image_perceptual_metric/)  
 
 ## 一句话总结
 针对传统感知度量（如 LPIPS、DreamSim）将图像相似度坍缩为单一标量而无法区分多维度视觉属性的问题，本文构建了包含 100 万人工标注判断的文本条件三元组感知数据集，并提出支持自由文本提示调控的图像感知相似度度量 TPIPS，显著缩小了机器度量与人类感知共识的差距。

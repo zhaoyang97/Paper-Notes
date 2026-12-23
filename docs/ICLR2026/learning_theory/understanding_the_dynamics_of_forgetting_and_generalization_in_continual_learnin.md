@@ -14,13 +14,17 @@ tags:
   - "正交梯度下降"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/understanding_the_dynamics_of_forgetting_and_generalization_in_continual_learnin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/understanding_the_dynamics_of_forgetting_and_generalization_in_continual_learnin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding the Dynamics of Forgetting and Generalization in Continual Learning via the Neural Tangent Kernel
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NE2yIxdo1w](https://openreview.net/forum?id=NE2yIxdo1w)  
 **代码**: 无  
 **领域**: 持续学习理论 / 学习理论  
-**关键词**: 持续学习, 神经正切核(NTK), 灾难性遗忘, 泛化界, 正交梯度下降
+**关键词**: 持续学习, 神经正切核(NTK), 灾难性遗忘, 泛化界, 正交梯度下降  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/understanding_the_dynamics_of_forgetting_and_generalization_in_continual_learnin/](https://papernotes.org/ICLR2026/learning_theory/understanding_the_dynamics_of_forgetting_and_generalization_in_continual_learnin/)  
 
 ## 一句话总结
 本文在 NTK 范式下首次刻画了持续学习"训练过程中"（而非收敛后）遗忘与泛化误差的动态上下界，证明**降低损失关于预测的 Lipschitz 常数**和**把跨任务核压到零**这两件事同时缓解遗忘、改善泛化，并据此设计出 OGD+ 与 OPGD 两个算法，在 Permuted/Rotated MNIST 与 Split CIFAR-100 上验证了理论。

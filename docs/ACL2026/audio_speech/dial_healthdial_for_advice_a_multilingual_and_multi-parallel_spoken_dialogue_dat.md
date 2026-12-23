@@ -13,13 +13,17 @@ tags:
   - "ASR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/dial_healthdial_for_advice_a_multilingual_and_multi-parallel_spoken_dialogue_dat/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/dial_healthdial_for_advice_a_multilingual_and_multi-parallel_spoken_dialogue_dat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dial HEALTHDIAL for Advice: A Multilingual and Multi-Parallel Spoken Dialogue Dataset for Knowledge-Grounded Information Seeking
 
 **会议**: ACL2026 Findings  
 **arXiv**: [2605.30107](https://arxiv.org/abs/2605.30107)  
 **代码**: https://github.com/cambridgeltl/healthdial  
 **领域**: 语音对话 / 多语言RAG  
-**关键词**: spoken dialogue, multilingual benchmark, health RAG, WHO knowledge, ASR
+**关键词**: spoken dialogue, multilingual benchmark, health RAG, WHO knowledge, ASR  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/dial_healthdial_for_advice_a_multilingual_and_multi-parallel_spoken_dialogue_dat/](https://papernotes.org/ACL2026/audio_speech/dial_healthdial_for_advice_a_multilingual_and_multi-parallel_spoken_dialogue_dat/)  
 
 ## 一句话总结
 HEALTHDIAL 构建了一个包含 4 种 WHO 官方语言、6,000 个多平行健康信息寻求对话和 163 小时真实用户语音的数据集，并基于 ASR、TTS、检索、知识过滤和用户研究建立了多语言 spoken RAG benchmark。

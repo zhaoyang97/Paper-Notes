@@ -13,13 +13,17 @@ tags:
   - "replay-based learning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_safety/unveiling_and_addressing_pseudo_forgetting_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/unveiling_and_addressing_pseudo_forgetting_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unveiling and Addressing Pseudo Forgetting in Large Language Models
 
 **会议**: ACL2025  
 **arXiv**: [2411.11932](https://arxiv.org/abs/2411.11932)  
 **代码**: [GitHub](https://github.com/BIT-NLP/Pseudo-Forgetting)  
 **领域**: LLM安全  
-**关键词**: continual learning, catastrophic forgetting, pseudo forgetting, instruction dependence, replay-based learning
+**关键词**: continual learning, catastrophic forgetting, pseudo forgetting, instruction dependence, replay-based learning  
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/unveiling_and_addressing_pseudo_forgetting_in_large_language_models/](https://papernotes.org/ACL2025/llm_safety/unveiling_and_addressing_pseudo_forgetting_in_large_language_models/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "多智能体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/coggen_a_cognitively_inspired_recursive_framework_for_deep_research_report_gener/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/coggen_a_cognitively_inspired_recursive_framework_for_deep_research_report_gener/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CogGen: A Cognitively Inspired Recursive Framework for Deep Research Report Generation
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.17072](https://arxiv.org/abs/2604.17072)  
 **代码**: [GitHub](https://github.com/NJUNLP/CogGen)  
 **领域**: 多模态VLM  
-**关键词**: 深度研究报告, 递归写作框架, 多模态融合, 认知负荷评估, 多智能体
+**关键词**: 深度研究报告, 递归写作框架, 多模态融合, 认知负荷评估, 多智能体  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/coggen_a_cognitively_inspired_recursive_framework_for_deep_research_report_gener/](https://papernotes.org/ACL2026/multimodal_vlm/coggen_a_cognitively_inspired_recursive_framework_for_deep_research_report_gener/)  
 
 ## 一句话总结
 CogGen 提出一个模拟人类认知写作过程的多智能体递归框架，通过宏观认知循环实现全局重构、微观认知循环实现并行章节精炼、抽象视觉表示（AVR）实现文本-图表的语义级协同规划，在 OWID 基准上达到人类专家水平并超越 Gemini Deep Research。

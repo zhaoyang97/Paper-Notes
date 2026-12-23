@@ -13,13 +13,17 @@ tags:
   - "无训练方法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/spatial_transport_optimization_by_repositioning_attention_map_for_training-free_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/spatial_transport_optimization_by_repositioning_attention_map_for_training-free_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STORM: Spatial Transport Optimization by Repositioning Attention Map for Training-Free Text-to-Image Synthesis
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.22168](https://arxiv.org/abs/2503.22168)  
 **代码**: 无  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 文本到图像生成, 空间对齐, 最优传输, 注意力图重定位, 无训练方法
+**关键词**: 文本到图像生成, 空间对齐, 最优传输, 注意力图重定位, 无训练方法  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/spatial_transport_optimization_by_repositioning_attention_map_for_training-free_/](https://papernotes.org/CVPR2025/image_generation/spatial_transport_optimization_by_repositioning_attention_map_for_training-free_/)  
 
 ## 一句话总结
 STORM 提出基于最优传输理论的空间传输优化方法（STO），在扩散模型去噪过程中动态调整物体的注意力图位置，无需任何训练即可实现精确的空间布局控制，有效解决了 T2I 模型中"物体位置错误"这一被忽视的关键问题。

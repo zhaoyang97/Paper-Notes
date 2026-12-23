@@ -13,13 +13,17 @@ tags:
   - "隐私审计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/no_caption_no_problem_caption-free_membership_inference_via_model-fitted_embeddi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/no_caption_no_problem_caption-free_membership_inference_via_model-fitted_embeddi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # No Caption, No Problem: Caption-Free Membership Inference via Model-Fitted Embeddings
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.22689](https://arxiv.org/abs/2602.22689)  
 **代码**: [GitHub](https://github.com/JoonsungJeon/MoFit)  
 **领域**: AI 安全 / 隐私攻击  
-**关键词**: 成员推断攻击, 扩散模型, 无标题设定, 模型拟合嵌入, 隐私审计
+**关键词**: 成员推断攻击, 扩散模型, 无标题设定, 模型拟合嵌入, 隐私审计  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/no_caption_no_problem_caption-free_membership_inference_via_model-fitted_embeddi/](https://papernotes.org/ICLR2026/llm_safety/no_caption_no_problem_caption-free_membership_inference_via_model-fitted_embeddi/)  
 
 ## 一句话总结
 

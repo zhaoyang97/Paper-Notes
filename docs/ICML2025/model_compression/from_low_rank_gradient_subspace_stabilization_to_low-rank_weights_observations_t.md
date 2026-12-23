@@ -14,6 +14,9 @@ tags:
   - "SVD分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/from_low_rank_gradient_subspace_stabilization_to_low-rank_weights_observations_t/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/from_low_rank_gradient_subspace_stabilization_to_low-rank_weights_observations_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Low Rank Gradient Subspace Stabilization to Low-Rank Weights: Observations, Theories, and Applications
 
 **会议**: ICML2025  
@@ -21,7 +24,8 @@ tags:
 **代码**: [VITA-Group/WeLore](https://github.com/VITA-Group/WeLore)  
 **领域**: 模型压缩  
 **关键词**: 低秩压缩, 梯度子空间, Hessian分析, 参数高效微调, LLM压缩, SVD分解  
-**作者**: Ajay Jaiswal, Yifan Wang, Lu Yin, Shiwei Liu, Runjin Chen, Jiawei Zhao, Ananth Grama, Yuandong Tian, Zhangyang Wang
+**作者**: Ajay Jaiswal, Yifan Wang, Lu Yin, Shiwei Liu, Runjin Chen, Jiawei Zhao, Ananth Grama, Yuandong Tian, Zhangyang Wang  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/from_low_rank_gradient_subspace_stabilization_to_low-rank_weights_observations_t/](https://papernotes.org/ICML2025/model_compression/from_low_rank_gradient_subspace_stabilization_to_low-rank_weights_observations_t/)  
 
 ## 一句话总结
 

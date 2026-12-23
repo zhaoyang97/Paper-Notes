@@ -12,13 +12,17 @@ tags:
   - "特征学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/predicting_kernel_regression_learning_curves_from_only_raw_data_statistics/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/predicting_kernel_regression_learning_curves_from_only_raw_data_statistics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Predicting Kernel Regression Learning Curves from Only Raw Data Statistics
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.14878](https://arxiv.org/abs/2510.14878)  
 **代码**: [https://github.com/JoeyTurn/hermite-eigenstructure-ansatz](https://github.com/JoeyTurn/hermite-eigenstructure-ansatz)  
 **领域**: 其他 / 学习理论 / 核方法  
-**关键词**: 核回归学习曲线, Hermite特征结构, 各向异性数据, 核岭回归, 特征学习
+**关键词**: 核回归学习曲线, Hermite特征结构, 各向异性数据, 核岭回归, 特征学习  
+**网页版**: [https://papernotes.org/ICLR2026/others/predicting_kernel_regression_learning_curves_from_only_raw_data_statistics/](https://papernotes.org/ICLR2026/others/predicting_kernel_regression_learning_curves_from_only_raw_data_statistics/)  
 
 ## 一句话总结
 提出 Hermite 特征结构假设（HEA），仅用数据协方差矩阵和目标函数的 Hermite 分解两个统计量，就能解析预测旋转不变核在真实图像数据集（CIFAR-5m、SVHN、ImageNet）上的学习曲线（测试误差 vs 样本量），并证明该假设在高斯数据下成立，且 MLP 在特征学习 regime 下也按 HEA 预测的顺序学习 Hermite 多项式。

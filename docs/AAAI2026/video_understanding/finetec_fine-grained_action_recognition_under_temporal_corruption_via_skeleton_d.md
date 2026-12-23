@@ -13,13 +13,17 @@ tags:
   - "序列补全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/video_understanding/finetec_fine-grained_action_recognition_under_temporal_corruption_via_skeleton_d/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/video_understanding/finetec_fine-grained_action_recognition_under_temporal_corruption_via_skeleton_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FineTec: Fine-Grained Action Recognition Under Temporal Corruption via Skeleton Decomposition and Sequence Completion
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.25067](https://arxiv.org/abs/2512.25067)  
 **代码**: [项目页](https://smartdianlab.github.io/projects-FineTec/)  
 **领域**: 视频理解  
-**关键词**: 细粒度动作识别, 时序损坏, 骨架分解, 拉格朗日动力学, 序列补全
+**关键词**: 细粒度动作识别, 时序损坏, 骨架分解, 拉格朗日动力学, 序列补全  
+**网页版**: [https://papernotes.org/AAAI2026/video_understanding/finetec_fine-grained_action_recognition_under_temporal_corruption_via_skeleton_d/](https://papernotes.org/AAAI2026/video_understanding/finetec_fine-grained_action_recognition_under_temporal_corruption_via_skeleton_d/)  
 
 ## 一句话总结
 

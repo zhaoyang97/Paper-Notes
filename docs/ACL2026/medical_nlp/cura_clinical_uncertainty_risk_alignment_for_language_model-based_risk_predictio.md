@@ -13,13 +13,17 @@ tags:
   - "临床语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/medical_nlp/cura_clinical_uncertainty_risk_alignment_for_language_model-based_risk_predictio/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/cura_clinical_uncertainty_risk_alignment_for_language_model-based_risk_predictio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CURA: Clinical Uncertainty Risk Alignment for Language Model-Based Risk Prediction
 
 **会议**: ACL 2026  
 **arXiv**: [2604.14651](https://arxiv.org/abs/2604.14651)  
 **代码**: [GitHub](https://github.com/sizhe04/CURA)  
 **领域**: 医学NLP  
-**关键词**: 临床风险预测, 不确定性校准, 双层对齐, 队列感知, 临床语言模型
+**关键词**: 临床风险预测, 不确定性校准, 双层对齐, 队列感知, 临床语言模型  
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/cura_clinical_uncertainty_risk_alignment_for_language_model-based_risk_predictio/](https://papernotes.org/ACL2026/medical_nlp/cura_clinical_uncertainty_risk_alignment_for_language_model-based_risk_predictio/)  
 
 ## 一句话总结
 CURA 提出一个双层不确定性校准框架：个体层面将预测不确定性与错误概率对齐，队列层面通过嵌入空间的邻域风险率正则化预测，在 MIMIC-IV 的五个临床风险预测任务上一致提升校准指标而不牺牲判别性能。

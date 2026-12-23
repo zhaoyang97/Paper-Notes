@@ -13,13 +13,17 @@ tags:
   - "DiT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/nami_efficient_image_generation_via_bridged_progressive_rectified_flow_transform/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/nami_efficient_image_generation_via_bridged_progressive_rectified_flow_transform/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NAMI: Efficient Image Generation via Bridged Progressive Rectified Flow Transformers
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_NAMI_Efficient_Image_Generation_via_Bridged_Progressive_Rectified_Flow_Transformers_CVPR_2026_paper.html)  
 **代码**: 未提及  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 整流流、渐进式生成、多分辨率训练、推理加速、DiT
+**关键词**: 整流流、渐进式生成、多分辨率训练、推理加速、DiT  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/nami_efficient_image_generation_via_bridged_progressive_rectified_flow_transform/](https://papernotes.org/CVPR2026/image_generation/nami_efficient_image_generation_via_bridged_progressive_rectified_flow_transform/)  
 
 ## 一句话总结
 NAMI 把文生图的整流流（rectified flow）按分辨率切成多个时间窗，低分辨率阶段只用少量 Transformer 层快速画布局、高分辨率阶段才逐步堆满层数精修细节，并用一个可学习的 BridgeFlow 模块衔接相邻阶段的分布，在 2B 参数规模下把 1024×1024 图像的推理时间砍掉 64%，质量仍与同规模 SOTA 持平。

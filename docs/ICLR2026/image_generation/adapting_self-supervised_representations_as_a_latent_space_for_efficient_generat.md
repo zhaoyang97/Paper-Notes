@@ -13,13 +13,17 @@ tags:
   - "文生图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/adapting_self-supervised_representations_as_a_latent_space_for_efficient_generat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/adapting_self-supervised_representations_as_a_latent_space_for_efficient_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adapting Self-Supervised Representations as a Latent Space for Efficient Generation
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=0b6a2SE23v](https://openreview.net/forum?id=0b6a2SE23v)  
 **代码**: https://github.com/CompVis/RepTok  
 **领域**: 扩散模型 / 高效生成  
-**关键词**: 单 token 潜空间, 自监督表示, 流匹配, MLP-Mixer, 文生图
+**关键词**: 单 token 潜空间, 自监督表示, 流匹配, MLP-Mixer, 文生图  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/adapting_self-supervised_representations_as_a_latent_space_for_efficient_generat/](https://papernotes.org/ICLR2026/image_generation/adapting_self-supervised_representations_as_a_latent_space_for_efficient_generat/)  
 
 ## 一句话总结
 RepTok 把预训练自监督 ViT 的 `[cls]` token 微调成「单个连续 token」的潜空间，配一个流匹配解码器就能高保真重建图像，再用一个无注意力的 MLP-Mixer 在这个一维潜空间里做生成，从而在 ImageNet/MS-COCO 上以不到对手 10% 的训练算力拿到有竞争力的 FID。

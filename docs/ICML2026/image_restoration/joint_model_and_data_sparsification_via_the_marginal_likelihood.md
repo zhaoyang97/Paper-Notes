@@ -12,13 +12,17 @@ tags:
   - "神经切线核"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_restoration/joint_model_and_data_sparsification_via_the_marginal_likelihood/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_restoration/joint_model_and_data_sparsification_via_the_marginal_likelihood/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Joint Model and Data Sparsification via the Marginal Likelihood
 
 **会议**: ICML 2026  
 **arXiv**: [2605.29107](https://arxiv.org/abs/2605.29107)  
 **代码**: 待确认  
 **领域**: 图像恢复  
-**关键词**: 联合稀疏化, 边缘似然, 拉普拉斯近似, 神经切线核
+**关键词**: 联合稀疏化, 边缘似然, 拉普拉斯近似, 神经切线核  
+**网页版**: [https://papernotes.org/ICML2026/image_restoration/joint_model_and_data_sparsification_via_the_marginal_likelihood/](https://papernotes.org/ICML2026/image_restoration/joint_model_and_data_sparsification_via_the_marginal_likelihood/)  
 
 ## 一句话总结
 JMDS 通过**最大化边缘似然**的统一目标同时实现模型和数据稀疏化——避免分阶段优化的次优性，在 CIFAR / ImageNet / WikiText 上以 5-10× 联合压缩比下保持优于独立稀疏化的性能。

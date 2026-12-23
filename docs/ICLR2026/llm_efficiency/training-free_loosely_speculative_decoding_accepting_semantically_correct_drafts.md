@@ -13,13 +13,17 @@ tags:
   - "训练无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/training-free_loosely_speculative_decoding_accepting_semantically_correct_drafts/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/training-free_loosely_speculative_decoding_accepting_semantically_correct_drafts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training-Free Loosely Speculative Decoding: Accepting Semantically Correct Drafts Beyond Exact Match
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JjoTg34YiU](https://openreview.net/forum?id=JjoTg34YiU)  
 **代码**: https://github.com/AMD-AGI/FLy  
 **领域**: LLM效率  
-**关键词**: 投机解码, 宽松验证, 熵门控, 自纠正, 训练无关
+**关键词**: 投机解码, 宽松验证, 熵门控, 自纠正, 训练无关  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/training-free_loosely_speculative_decoding_accepting_semantically_correct_drafts/](https://papernotes.org/ICLR2026/llm_efficiency/training-free_loosely_speculative_decoding_accepting_semantically_correct_drafts/)  
 
 ## 一句话总结
 针对标准投机解码"精确匹配"会误杀语义正确草稿的问题，FLy 用目标模型自身的熵和"自纠正"行为，无需任何训练就放行措辞不同但语义等价的 token，在保持 ≥99% 精度的同时把 Llama-3.1-70B 平均加速 2.81×、405B 加速 5.07×，且在分布外任务上比训练式的 EAGLE-3 快 1.62×。

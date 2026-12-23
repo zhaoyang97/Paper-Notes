@@ -13,13 +13,17 @@ tags:
   - "上下文窗口扩展"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/towards_long-window_anchoring_in_vision-language_model_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/towards_long-window_anchoring_in_vision-language_model_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Long-window Anchoring in Vision-Language Model Distillation
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.21576](https://arxiv.org/abs/2512.21576)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 知识蒸馏, 长上下文VLM, RoPE位置编码, 傅里叶分析, 上下文窗口扩展
+**关键词**: 知识蒸馏, 长上下文VLM, RoPE位置编码, 傅里叶分析, 上下文窗口扩展  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/towards_long-window_anchoring_in_vision-language_model_distillation/](https://papernotes.org/AAAI2026/multimodal_vlm/towards_long-window_anchoring_in_vision-language_model_distillation/)  
 
 ## 一句话总结
 LAid（Long-window Anchoring distillation）提出了一种位置感知的知识蒸馏框架，通过头部级别的傅里叶增强位置知识传递，将小型VLM（3B/7B）的有效上下文窗口扩展至原来的3.2倍，接近大型教师模型（32B）的水平，同时保持标准VL基准上的性能。

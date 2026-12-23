@@ -13,13 +13,17 @@ tags:
   - "Gale-Stewart game"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/realizable_bayes-consistency_for_general_metric_losses/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/realizable_bayes-consistency_for_general_metric_losses/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Realizable Bayes-Consistency for General Metric Losses
 
 **会议**: ICML 2026  
 **arXiv**: [2605.03823](https://arxiv.org/abs/2605.03823)  
 **代码**: 无  
 **领域**: 学习理论 / 度量损失 / Bayes 一致性  
-**关键词**: 可学习性, 度量损失, Littlestone tree, 通用一致性, Gale-Stewart game
+**关键词**: 可学习性, 度量损失, Littlestone tree, 通用一致性, Gale-Stewart game  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/realizable_bayes-consistency_for_general_metric_losses/](https://papernotes.org/ICML2026/learning_theory/realizable_bayes-consistency_for_general_metric_losses/)  
 
 ## 一句话总结
 本文对"在一般（可能无界）度量损失下，假设类 $\mathcal{H}$ 何时存在分布无关的强通用 Bayes 一致学习算法"这一开放问题在 realizable 情形下给出锐刻画——充分必要条件是 $\mathcal{H}$ 不包含一种新的"无界 gap Littlestone 树"组合障碍。

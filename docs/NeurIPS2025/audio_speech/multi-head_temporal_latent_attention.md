@@ -13,13 +13,17 @@ tags:
   - "stride-aware causal mask"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/audio_speech/multi-head_temporal_latent_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/multi-head_temporal_latent_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-head Temporal Latent Attention
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.13544](https://arxiv.org/abs/2505.13544)  
 **代码**: [https://github.com/D-Keqi/mtla](https://github.com/D-Keqi/mtla)  
 **领域**: 高效注意力 / 语音处理  
-**关键词**: KV缓存压缩, 时序维度压缩, MLA, 超网络, stride-aware causal mask
+**关键词**: KV缓存压缩, 时序维度压缩, MLA, 超网络, stride-aware causal mask  
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/multi-head_temporal_latent_attention/](https://papernotes.org/NeurIPS2025/audio_speech/multi-head_temporal_latent_attention/)  
 
 ## 一句话总结
 MTLA 在 MLA 低秩潜在维度压缩基础上，用超网络动态融合时序相邻的 KV 向量，实现 KV 缓存在特征维度和时序维度的双重压缩，配合 stride-aware 因果 mask 保证训练-推理一致性，在语音翻译等任务上达到 4.29× 加速和 6.58× 内存降低，质量持平甚至略优于标准 MHA。

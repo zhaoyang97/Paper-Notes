@@ -13,13 +13,17 @@ tags:
   - "Reddit"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/plurule_a_benchmark_for_moderating_pluralistic_communities_on_social_media/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/plurule_a_benchmark_for_moderating_pluralistic_communities_on_social_media/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PluRule: A Benchmark for Moderating Pluralistic Communities on Social Media
 
 **会议**: ACL2026  
 **arXiv**: [2605.17187](https://arxiv.org/abs/2605.17187)  
 **代码**: https://github.com/osome-iu/PluRule  
 **领域**: 多语言内容治理 / 社交媒体审核  
-**关键词**: 内容审核、社区规则、多语言基准、多模态 VLM、Reddit
+**关键词**: 内容审核、社区规则、多语言基准、多模态 VLM、Reddit  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/plurule_a_benchmark_for_moderating_pluralistic_communities_on_social_media/](https://papernotes.org/ACL2026/multilingual_mt/plurule_a_benchmark_for_moderating_pluralistic_communities_on_social_media/)  
 
 ## 一句话总结
 PluRule 把 Reddit 社区审核建模为“给定评论和上下文，选择违反了哪条本社区规则或没有违规”的多选题，构建了覆盖 1,989 个社区、2,885 条规则和 9 种语言的基准，并显示 GPT-5.2 high reasoning 全上下文也只有约 57.6% 准确率。

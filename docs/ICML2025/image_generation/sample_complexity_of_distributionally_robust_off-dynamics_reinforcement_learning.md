@@ -14,13 +14,17 @@ tags:
   - "Regret Bounds"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/sample_complexity_of_distributionally_robust_off-dynamics_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/sample_complexity_of_distributionally_robust_off-dynamics_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sample Complexity of Distributionally Robust Off-Dynamics Reinforcement Learning with Online Interaction
 
 **会议**: ICML2025  
 **arXiv**: [2511.05396](https://arxiv.org/abs/2511.05396)  
 **代码**: [panxulab/Online-Robust-Bellman-Iteration](https://github.com/panxulab/Online-Robust-Bellman-Iteration)  
 **领域**: 图像生成  
-**关键词**: Robust MDP, Off-dynamics RL, Sample Complexity, online learning, f-divergence, Regret Bounds
+**关键词**: Robust MDP, Off-dynamics RL, Sample Complexity, online learning, f-divergence, Regret Bounds  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/sample_complexity_of_distributionally_robust_off-dynamics_reinforcement_learning/](https://papernotes.org/ICML2025/image_generation/sample_complexity_of_distributionally_robust_off-dynamics_reinforcement_learning/)  
 
 ## 一句话总结
 

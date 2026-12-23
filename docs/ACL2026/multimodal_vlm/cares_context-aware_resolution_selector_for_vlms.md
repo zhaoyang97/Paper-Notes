@@ -13,13 +13,17 @@ tags:
   - "连续路由"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/cares_context-aware_resolution_selector_for_vlms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/cares_context-aware_resolution_selector_for_vlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CARES: Context-Aware Resolution Selector for VLMs
 
 **会议**: ACL2026 Oral  
 **arXiv**: [2510.19496](https://arxiv.org/abs/2510.19496)  
 **代码**: https://mkimhi.github.io/CARES/  
 **领域**: 多模态VLM / 推理效率 / 自适应分辨率  
-**关键词**: 分辨率选择、视觉token压缩、VLM推理加速、ANLS、连续路由
+**关键词**: 分辨率选择、视觉token压缩、VLM推理加速、ANLS、连续路由  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/cares_context-aware_resolution_selector_for_vlms/](https://papernotes.org/ACL2026/multimodal_vlm/cares_context-aware_resolution_selector_for_vlms/)  
 
 ## 一句话总结
 CARES 在目标 VLM 前增加一个轻量 query-aware 分辨率选择器，用低分辨率图像和文本问题预测“足够回答”的最小输入分辨率，在 9 个多模态 benchmark 上基本保持准确率，同时平均节省约 65–85% 的 prefill 计算成本。

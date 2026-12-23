@@ -13,13 +13,17 @@ tags:
   - "real estate"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/time_series/odtqa-fore_an_open-domain_tabular_question_answering_dataset_for_future_data_for/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/time_series/odtqa-fore_an_open-domain_tabular_question_answering_dataset_for_future_data_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ODTQA-FoRe: An Open-Domain Tabular Question Answering Dataset for Future Data Forecasting and Reasoning
 
 **会议**: ACL2026 Findings  
 **arXiv**: [2606.02433](https://arxiv.org/abs/2606.02433)  
 **代码**: https://github.com/jensenw1/ODTQA-FoRe  
 **领域**: 时间序列 / 表格问答  
-**关键词**: open-domain tabular QA, time-series forecasting, LLM agent, text-to-SQL, real estate
+**关键词**: open-domain tabular QA, time-series forecasting, LLM agent, text-to-SQL, real estate  
+**网页版**: [https://papernotes.org/ACL2026/time_series/odtqa-fore_an_open-domain_tabular_question_answering_dataset_for_future_data_for/](https://papernotes.org/ACL2026/time_series/odtqa-fore_an_open-domain_tabular_question_answering_dataset_for_future_data_for/)  
 
 ## 一句话总结
 ODTQA-FoRe 提出面向未来数值预测和预测后推理的开放域表格问答任务，并用 TimeFore 三代理框架把表格检索、SQL 取数、专用时间序列预测和答案规范化串成一个可评测 baseline。

@@ -13,13 +13,17 @@ tags:
   - "扩散训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/geometry-aware_dataset_condensation_for_diffusion_model_training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/geometry-aware_dataset_condensation_for_diffusion_model_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry-Aware Dataset Condensation for Diffusion Model Training
 
 **会议**: ICML2026  
 **arXiv**: [2606.05883](https://arxiv.org/abs/2606.05883)  
 **代码**: https://github.com/2018cx/GADC  
 **领域**: 扩散模型 / 数据集压缩  
-**关键词**: 数据集压缩, 真实子集选择, 部分最优传输, 分布对齐, 扩散训练
+**关键词**: 数据集压缩, 真实子集选择, 部分最优传输, 分布对齐, 扩散训练  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/geometry-aware_dataset_condensation_for_diffusion_model_training/](https://papernotes.org/ICML2026/image_generation/geometry-aware_dataset_condensation_for_diffusion_model_training/)  
 
 ## 一句话总结
 针对"现有数据集压缩方法不适合训扩散模型"的痛点，本文把真实子集选择重新表述为**几何感知的分布对齐问题**，用单边部分最优传输（POT）+ 统计正则化定义对齐目标，再用两阶段离散优化（贪心 + 交换）求解，在 ImageNet 上只用 0.8% 数据训 DiT/SiT，FID 就显著低于此前最强的 D2C（10K 预算下 4.20→3.43）。

@@ -13,6 +13,9 @@ tags:
   - "低秩估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/dual-estimator_decoupling_global_and_local_semantic_shift_for_drift_compensation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/dual-estimator_decoupling_global_and_local_semantic_shift_for_drift_compensation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-Estimator: Decoupling Global and Local Semantic Shift for Drift Compensation in Class-Incremental Learning
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/AldrinLake/Dual-E.git  
 **领域**: 持续学习 / 类增量学习  
 **关键词**: 无样本类增量学习, 漂移补偿, 语义漂移, 专家混合, 低秩估计  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/dual-estimator_decoupling_global_and_local_semantic_shift_for_drift_compensation/](https://papernotes.org/CVPR2026/self_supervised/dual-estimator_decoupling_global_and_local_semantic_shift_for_drift_compensation/)  
 
 ## 一句话总结
 针对无样本类增量学习中"特征漂移补偿假设语义分布与漂移均匀"这一不切实际的前提，本文用一个混合专家估计器（建模局部语义漂移）和一个低秩估计器（建模全局语义漂移）协同解耦补偿，二者都靠闭式解在几轮内更新、可即插即用挂到现有方法上，在六个数据集上稳定超过当前 SOTA。

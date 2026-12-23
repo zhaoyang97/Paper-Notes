@@ -13,6 +13,9 @@ tags:
   - "迭代DPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_nlp/acesearcher_bootstrapping_reasoning_and_search_for_llms_via_reinforced_self-play/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/acesearcher_bootstrapping_reasoning_and_search_for_llms_via_reinforced_self-play/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AceSearcher: Bootstrapping Reasoning and Search for LLMs via Reinforced Self-Play
 
 **会议**: NeurIPS 2025 Spotlight  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/ritaranx/AceSearcher/) / [HuggingFace](https://huggingface.co/AceSearcher)  
 **领域**: LLM/NLP  
 **关键词**: 搜索增强LLM, 多跳推理, 问题分解, 自我博弈, 迭代DPO  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/acesearcher_bootstrapping_reasoning_and_search_for_llms_via_reinforced_self-play/](https://papernotes.org/NeurIPS2025/llm_nlp/acesearcher_bootstrapping_reasoning_and_search_for_llms_via_reinforced_self-play/)  
 
 ## 一句话总结
 提出 AceSearcher——一种协作式自我博弈框架，让单个 LLM 同时扮演**问题分解者**（将复杂查询拆解为子问题引导检索）和**求解者**（整合检索上下文生成答案），通过 SFT + 迭代 DPO 两阶段训练，仅用最终答案作为奖励信号，在 10 个数据集上平均 EM 提升 7.6%，32B 模型匹配 DeepSeek-V3（<5% 参数）。

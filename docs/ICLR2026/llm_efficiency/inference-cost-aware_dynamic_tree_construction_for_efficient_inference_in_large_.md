@@ -13,6 +13,9 @@ tags:
   - "批处理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/inference-cost-aware_dynamic_tree_construction_for_efficient_inference_in_large_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/inference-cost-aware_dynamic_tree_construction_for_efficient_inference_in_large_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inference-Cost-Aware Dynamic Tree Construction for Efficient Inference in Large Language Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/EAGLE-Research/sglang-eagle4](https://github.com/EAGLE-Research/sglang-eagle4)  
 **领域**: LLM 高效推理 / 投机解码 (Speculative Decoding)  
 **关键词**: 投机解码, 动态草稿树, 推理成本感知, EAGLE, 批处理加速  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/inference-cost-aware_dynamic_tree_construction_for_efficient_inference_in_large_/](https://papernotes.org/ICLR2026/llm_efficiency/inference-cost-aware_dynamic_tree_construction_for_efficient_inference_in_large_/)  
 
 ## 一句话总结
 CAST 在 EAGLE-2/3 的动态草稿树上引入"推理成本"这一被忽视的系统变量（GPU 型号、batch size），把树的宽度、深度和验证 token 数建模成"接受收益 vs 推理代价"的效用最大化问题，从而在单样本场景小幅、在 batch 场景大幅超越现有 SOTA，最高可达 5.2× 加速。

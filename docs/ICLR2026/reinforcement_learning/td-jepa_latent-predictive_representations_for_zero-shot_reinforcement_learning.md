@@ -13,6 +13,9 @@ tags:
   - "reward-free offline RL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/td-jepa_latent-predictive_representations_for_zero-shot_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/td-jepa_latent-predictive_representations_for_zero-shot_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TD-JEPA: Latent-predictive Representations for Zero-Shot Reinforcement Learning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/facebookresearch/td_jepa  
 **领域**: 强化学习 / 零样本强化学习 / 表示学习  
 **关键词**: 零样本强化学习, latent prediction, successor features, temporal difference, reward-free offline RL  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/td-jepa_latent-predictive_representations_for_zero-shot_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/td-jepa_latent-predictive_representations_for_zero-shot_reinforcement_learning/)  
 
 ## 一句话总结
 TD-JEPA 把 JEPA 式 latent prediction 从“一步预测辅助损失”改造成“多策略、多步、TD 训练的核心目标”，在无奖励离线数据上同时学习状态编码器、任务编码器、successor-feature 预测器和潜在策略，从而在测试时只用少量奖励样本就能零样本选择对应策略。

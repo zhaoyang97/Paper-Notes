@@ -13,13 +13,17 @@ tags:
   - "摊销推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/self_supervised/riemannian_metric_matching_for_scalable_geometric_modeling_of_distributions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/riemannian_metric_matching_for_scalable_geometric_modeling_of_distributions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Riemannian Metric Matching for Scalable Geometric Modeling of Distributions
 
 **会议**: ICML 2026  
 **arXiv**: [2606.14334](https://arxiv.org/abs/2606.14334)  
 **代码**: 待确认  
 **领域**: 表示学习 / 流形几何 / 扩散几何  
-**关键词**: 黎曼度量、carré du champ、流形假设、去噪损失、摊销推理
+**关键词**: 黎曼度量、carré du champ、流形假设、去噪损失、摊销推理  
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/riemannian_metric_matching_for_scalable_geometric_modeling_of_distributions/](https://papernotes.org/ICML2026/self_supervised/riemannian_metric_matching_for_scalable_geometric_modeling_of_distributions/)  
 
 ## 一句话总结
 把"数据流形的黎曼度量"重写成一个 carré du champ 算子，再用一条去噪式的条件回归损失让神经网络直接学这个算子，从而不建 kNN 图、不算大网络 Jacobian，就能在高维数据上以常数代价摊销地估计内蕴维度、切空间和测地路径，推理最高比基于 kNN 的扩散几何估计快约 400 倍。

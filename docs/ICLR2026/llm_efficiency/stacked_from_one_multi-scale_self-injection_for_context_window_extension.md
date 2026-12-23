@@ -13,13 +13,17 @@ tags:
   - "自注入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/stacked_from_one_multi-scale_self-injection_for_context_window_extension/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/stacked_from_one_multi-scale_self-injection_for_context_window_extension/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stacked From One: Multi-Scale Self-Injection for Context Window Extension
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lh3Aa1u7kU](https://openreview.net/forum?id=lh3Aa1u7kU)  
 **代码**: https://github.com/Clement25/SharedLLM  
 **领域**: LLM效率  
-**关键词**: 上下文窗口扩展, 长上下文压缩, KV共享, 上下文树, 自注入
+**关键词**: 上下文窗口扩展, 长上下文压缩, KV共享, 上下文树, 自注入  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/stacked_from_one_multi-scale_self-injection_for_context_window_extension/](https://papernotes.org/ICLR2026/llm_efficiency/stacked_from_one_multi-scale_self-injection_for_context_window_extension/)  
 
 ## 一句话总结
 SHAREDLLM 把同一个短上下文 LLM 拆成「下层压缩器 + 上层解码器」两份堆叠模型，下层把长输入压成粗到细的多粒度上下文树并只在最底部几层把 KV「自注入」给上层，于是仅用 8K 序列训练就能外推到 128K，速度比流式快 2 倍、比 encoder-decoder 快 3 倍，且性能持平或更优。

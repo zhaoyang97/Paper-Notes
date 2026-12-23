@@ -13,13 +13,17 @@ tags:
   - "公平性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/causally_reliable_concept_bottleneck_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/causally_reliable_concept_bottleneck_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causally Reliable Concept Bottleneck Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.04363](https://arxiv.org/abs/2503.04363)  
 **代码**: 提交时附带补充材料  
 **领域**: 安全  
-**关键词**: 概念瓶颈模型, causal reasoning, structural causal model, 可解释性, 公平性
+**关键词**: 概念瓶颈模型, causal reasoning, structural causal model, 可解释性, 公平性  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/causally_reliable_concept_bottleneck_models/](https://papernotes.org/NeurIPS2025/llm_safety/causally_reliable_concept_bottleneck_models/)  
 
 ## 一句话总结
 

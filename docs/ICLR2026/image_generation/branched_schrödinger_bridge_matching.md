@@ -13,13 +13,17 @@ tags:
   - "最优传输"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/branched_schrödinger_bridge_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/branched_schrödinger_bridge_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Branched Schrödinger Bridge Matching
 
 **会议**: ICLR 2026  
 **arXiv**: [2506.09007](https://arxiv.org/abs/2506.09007)  
 **代码**: [HuggingFace](https://huggingface.co/ChatterjeeLab/BranchSBM)  
 **领域**: 图像生成 / 生成模型理论  
-**关键词**: Schrödinger Bridge, 分支轨迹, 流匹配, 细胞命运分化, 最优传输
+**关键词**: Schrödinger Bridge, 分支轨迹, 流匹配, 细胞命运分化, 最优传输  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/branched_schrödinger_bridge_matching/](https://papernotes.org/ICLR2026/image_generation/branched_schrödinger_bridge_matching/)  
 
 ## 一句话总结
 提出 BranchSBM 框架，通过参数化多个时间依赖的速度场和增长过程，将 Schrödinger Bridge Matching 扩展到分支场景，能够建模从单一初始分布到多个目标分布的分叉动态轨迹，在 LiDAR 表面导航和单细胞扰动建模等任务上显著优于单分支方法。

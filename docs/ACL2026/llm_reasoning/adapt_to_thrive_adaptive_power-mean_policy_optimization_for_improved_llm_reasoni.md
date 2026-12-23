@@ -13,13 +13,17 @@ tags:
   - "数学推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/adapt_to_thrive_adaptive_power-mean_policy_optimization_for_improved_llm_reasoni/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/adapt_to_thrive_adaptive_power-mean_policy_optimization_for_improved_llm_reasoni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adapt to Thrive! Adaptive Power-Mean Policy Optimization for Improved LLM Reasoning
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.04066](https://arxiv.org/abs/2605.04066)  
 **代码**: 暂无公开  
 **领域**: LLM 推理 / 强化学习  
-**关键词**: RLVR, GRPO, 幂平均目标, 自适应裁剪, 数学推理
+**关键词**: RLVR, GRPO, 幂平均目标, 自适应裁剪, 数学推理  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/adapt_to_thrive_adaptive_power-mean_policy_optimization_for_improved_llm_reasoni/](https://papernotes.org/ACL2026/llm_reasoning/adapt_to_thrive_adaptive_power-mean_policy_optimization_for_improved_llm_reasoni/)  
 
 ## 一句话总结
 本文提出 APMPO，用一个由当前奖励均值控制的"幂平均"统一了 GRPO（算术平均）与 GMPO（几何平均）目标，并配合基于奖励稳定度的自适应 clip 范围，使 RLVR 训练能在不同阶段动态切换"放大稀有高奖励"与"强调一致性"的策略，在 9 个数学/SQL/多模态推理基准上稳定超越 GRPO/DAPO/GMPO。

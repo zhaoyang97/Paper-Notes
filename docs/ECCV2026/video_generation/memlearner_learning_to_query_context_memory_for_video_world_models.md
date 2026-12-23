@@ -13,6 +13,9 @@ tags:
   - "长视频生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/video_generation/memlearner_learning_to_query_context_memory_for_video_world_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/memlearner_learning_to_query_context_memory_for_video_world_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MemLearner: Learning to Query Context Memory for Video World Models
 
 **会议**: ECCV 2026  
@@ -20,7 +23,8 @@ tags:
 **项目页**: [https://yujiwen.github.io/memlearner/](https://yujiwen.github.io/memlearner/)  
 **代码**: 无  
 **领域**: 视频生成  
-**关键词**: 视频世界模型, 上下文记忆, 可学习查询令牌, 扩散Transformer, 长视频生成
+**关键词**: 视频世界模型, 上下文记忆, 可学习查询令牌, 扩散Transformer, 长视频生成  
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/memlearner_learning_to_query_context_memory_for_video_world_models/](https://papernotes.org/ECCV2026/video_generation/memlearner_learning_to_query_context_memory_for_video_world_models/)  
 
 ## 一句话总结
 MemLearner 提出一种基于可学习查询令牌（Q tokens）的自适应上下文记忆机制，让视频世界模型在生成长视频时能端到端地学会"从历史帧里查什么信息有用"，而非依赖人工规则检索关键帧。Q tokens 作为 C（context）和 P（predicted）之间的信息桥，在预训练 Video DiT 内部通过 3D 注意力完成上下文查询，配合浅层查询+深层生成的分层策略和注意力裁剪大幅降低计算开销；在遮挡和动态物体场景下，PSNR 比 CaM 提升 1.38 dB，LPIPS 降低 0.057。

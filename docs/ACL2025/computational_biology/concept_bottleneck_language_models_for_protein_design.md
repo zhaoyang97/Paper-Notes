@@ -13,12 +13,16 @@ tags:
   - "蛋白质语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/computational_biology/concept_bottleneck_language_models_for_protein_design/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/computational_biology/concept_bottleneck_language_models_for_protein_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Concept Bottleneck Language Models For Protein Design
 
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 计算生物  
-**关键词**: 概念瓶颈模型, 蛋白质设计, 语言模型, 可解释AI, 蛋白质语言模型
+**关键词**: 概念瓶颈模型, 蛋白质设计, 语言模型, 可解释AI, 蛋白质语言模型  
+**网页版**: [https://papernotes.org/ACL2025/computational_biology/concept_bottleneck_language_models_for_protein_design/](https://papernotes.org/ACL2025/computational_biology/concept_bottleneck_language_models_for_protein_design/)  
 
 ## 一句话总结
 本文将概念瓶颈模型（Concept Bottleneck Model）的可解释性设计理念引入蛋白质语言模型，通过中间层的生物学概念作为瓶颈，实现既能设计功能性蛋白质序列又能提供人类可理解的设计理由的蛋白质生成系统。

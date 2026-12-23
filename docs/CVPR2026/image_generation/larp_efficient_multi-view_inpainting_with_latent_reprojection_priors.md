@@ -13,13 +13,17 @@ tags:
   - "潜在重投影"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/larp_efficient_multi-view_inpainting_with_latent_reprojection_priors/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/larp_efficient_multi-view_inpainting_with_latent_reprojection_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LaRP: Efficient Multi-View Inpainting with Latent Reprojection Priors
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_LaRP_Efficient_Multi-View_Inpainting_with_Latent_Reprojection_Priors_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 图像生成 / 扩散模型 / 3D视觉  
-**关键词**: 多视图修复、扩散模型、跨视图条件、3D 基础模型、潜在重投影
+**关键词**: 多视图修复、扩散模型、跨视图条件、3D 基础模型、潜在重投影  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/larp_efficient_multi-view_inpainting_with_latent_reprojection_priors/](https://papernotes.org/CVPR2026/image_generation/larp_efficient_multi-view_inpainting_with_latent_reprojection_priors/)  
 
 ## 一句话总结
 LaRP 把预训练的 2D 扩散修复模型改造成"天生 3D 感知"的多视图修复器——克隆一份 UNet 编码器去吃干净的参考视图、再用 3D 基础模型估计的相机位姿把参考特征几何重投影到目标视图后注入解码器，从源头就保证修复结果跨视图一致；得到的图甚至能用最朴素的重建损失训练 NeRF，做到新视图合成质量与 SOTA 相当却快约 50×。

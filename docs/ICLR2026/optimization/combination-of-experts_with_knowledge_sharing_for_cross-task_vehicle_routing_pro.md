@@ -13,13 +13,17 @@ tags:
   - "分布外泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/combination-of-experts_with_knowledge_sharing_for_cross-task_vehicle_routing_pro/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/combination-of-experts_with_knowledge_sharing_for_cross-task_vehicle_routing_pro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Combination-of-Experts with Knowledge Sharing for Cross-Task Vehicle Routing Problems
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=lHBs9mbgwp](https://openreview.net/forum?id=lHBs9mbgwp)  
 **代码**: https://github.com/yuzikang0/CoEKS  
 **领域**: 神经组合优化 / 车辆路径问题(VRP) / 混合专家  
-**关键词**: 跨任务泛化, 约束组合, 组合专家, 互蒸馏, 分布外泛化
+**关键词**: 跨任务泛化, 约束组合, 组合专家, 互蒸馏, 分布外泛化  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/combination-of-experts_with_knowledge_sharing_for_cross-task_vehicle_routing_pro/](https://papernotes.org/ICLR2026/optimization/combination-of-experts_with_knowledge_sharing_for_cross-task_vehicle_routing_pro/)  
 
 ## 一句话总结
 针对车辆路径问题（VRP）"每个任务由若干基础约束组合而成"这一结构特性，本文提出 CoEKS：用「约束专属专家 + 组合器」按需激活并加权组合各约束的专家，再配一套「专家互蒸馏 + 共享变换层」的多视角知识共享，让一个统一模型既能在见过的约束组合上更准，又能零样本泛化到没见过的约束组合（相对 SOTA 提升约 12–18%），还能插入新专家适配全新约束（提升约 25%）。

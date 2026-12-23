@@ -13,6 +13,9 @@ tags:
   - "技能进化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/memskill_learning_and_evolving_memory_skills_for_self_evolving_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/memskill_learning_and_evolving_memory_skills_for_self_evolving_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MemSkill: Learning and Evolving Memory Skills for Self-Evolving Agents
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=3R1dZaZmxU](https://openreview.net/forum?id=3R1dZaZmxU)  
 **代码**: [https://github.com/ViktorAxelsen/MemSkill](https://github.com/ViktorAxelsen/MemSkill)  
 **领域**: LLM Agent  
-**关键词**: 智能体记忆, 记忆技能, 自进化智能体, 强化学习, 技能进化
+**关键词**: 智能体记忆, 记忆技能, 自进化智能体, 强化学习, 技能进化  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/memskill_learning_and_evolving_memory_skills_for_self_evolving_agents/](https://papernotes.org/NeurIPS2026/llm_agent/memskill_learning_and_evolving_memory_skills_for_self_evolving_agents/)  
 
 ## 一句话总结
 

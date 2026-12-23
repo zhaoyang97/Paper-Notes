@@ -13,13 +13,17 @@ tags:
   - "序列推荐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/recommender/from_past_to_path_masked_history_learning_for_next-item_prediction_in_generative/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/recommender/from_past_to_path_masked_history_learning_for_next-item_prediction_in_generative/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Past To Path: Masked History Learning for Next-Item Prediction in Generative Recommendation
 
 **会议**: ACL 2026  
 **arXiv**: [2509.23649](https://arxiv.org/abs/2509.23649)  
 **代码**: [GitHub](https://github.com/CQU-MM-Intelligent-Lab/MHL)  
 **领域**: 图像生成  
-**关键词**: 生成式推荐, 掩码历史学习, 信息熵引导, 课程学习, 序列推荐
+**关键词**: 生成式推荐, 掩码历史学习, 信息熵引导, 课程学习, 序列推荐  
+**网页版**: [https://papernotes.org/ACL2026/recommender/from_past_to_path_masked_history_learning_for_next-item_prediction_in_generative/](https://papernotes.org/ACL2026/recommender/from_past_to_path_masked_history_learning_for_next-item_prediction_in_generative/)  
 
 ## 一句话总结
 

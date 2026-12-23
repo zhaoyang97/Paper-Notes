@@ -13,13 +13,17 @@ tags:
   - "推理效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/beyond_fixed_training-free_variable-length_denoising_for_diffusion_large_languag/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/beyond_fixed_training-free_variable-length_denoising_for_diffusion_large_languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Fixed: Training-Free Variable-Length Denoising for Diffusion Large Language Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Ic2A2gCseC](https://openreview.net/forum?id=Ic2A2gCseC)  
 **代码**: https://github.com/Li-Jinsong/DAEDAL  
 **领域**: LLM效率 / 扩散语言模型 / 推理解码  
-**关键词**: 扩散大语言模型, 变长去噪, 训练无关, EOS 置信度, 推理效率
+**关键词**: 扩散大语言模型, 变长去噪, 训练无关, EOS 置信度, 推理效率  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/beyond_fixed_training-free_variable-length_denoising_for_diffusion_large_languag/](https://papernotes.org/ICLR2026/llm_efficiency/beyond_fixed_training-free_variable-length_denoising_for_diffusion_large_languag/)  
 
 ## 一句话总结
 DAEDAL 利用扩散大语言模型（DLLM）在去噪时对 EOS token 的预测置信度这一内部信号，免训练地在去噪前先把序列长度从一个短的统一初值粗调到任务合适的长度、再在去噪过程中对低置信度区域局部插入 mask 扩容，从而摆脱"必须手工预设生成长度"的桎梏，在四个数学/代码基准上达到甚至超过精调定长基线的精度，同时大幅提升有效 token 占比。

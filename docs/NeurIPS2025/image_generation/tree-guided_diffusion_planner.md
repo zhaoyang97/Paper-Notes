@@ -13,13 +13,17 @@ tags:
   - "轨迹生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/tree-guided_diffusion_planner/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/tree-guided_diffusion_planner/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tree-Guided Diffusion Planner
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.21800](https://arxiv.org/abs/2508.21800)  
 **代码**: [项目主页](https://tree-diffusion-planner.github.io)  
 **领域**: 扩散模型 / 规划与生成  
-**关键词**: 扩散规划, 树搜索, 测试时引导, 零样本规划, 轨迹生成
+**关键词**: 扩散规划, 树搜索, 测试时引导, 零样本规划, 轨迹生成  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/tree-guided_diffusion_planner/](https://papernotes.org/NeurIPS2025/image_generation/tree-guided_diffusion_planner/)  
 
 ## 一句话总结
 

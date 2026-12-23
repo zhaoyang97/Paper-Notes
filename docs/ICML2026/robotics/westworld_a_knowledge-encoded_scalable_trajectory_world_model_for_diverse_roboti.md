@@ -13,13 +13,17 @@ tags:
   - "跨具身"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/westworld_a_knowledge-encoded_scalable_trajectory_world_model_for_diverse_roboti/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/westworld_a_knowledge-encoded_scalable_trajectory_world_model_for_diverse_roboti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WestWorld: 知识编码的可扩展轨迹世界模型
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2603.14392](https://arxiv.org/abs/2603.14392)  
 **代码**: https://github.com/511205787/WestWorld  
 **领域**: 机器人学 / 具身智能 / 世界模型  
-**关键词**: 世界模型, 知识编码, 轨迹预测, 机器人多样化, 跨具身
+**关键词**: 世界模型, 知识编码, 轨迹预测, 机器人多样化, 跨具身  
+**网页版**: [https://papernotes.org/ICML2026/robotics/westworld_a_knowledge-encoded_scalable_trajectory_world_model_for_diverse_roboti/](https://papernotes.org/ICML2026/robotics/westworld_a_knowledge-encoded_scalable_trajectory_world_model_for_diverse_roboti/)  
 
 ## 一句话总结
 WestWorld 用系统感知 MoE（Sys-MoE）+ 知识编码的结构嵌入，把多种异构机器人的轨迹动力学统一进一个可扩展世界模型：在 89 个仿真+真实环境上预训练后，零样本/少样本轨迹预测的 MAE/MSE 显著优于 MLP Ensemble、TDM、TrajWorld，并提升下游 MPPI 控制、成功部署到真实 Unitree Go1。

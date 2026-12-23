@@ -13,13 +13,17 @@ tags:
   - "跨源泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/audio_speech/probing_token_spaces_under_generator_shift_in_ai-generated_music_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/probing_token_spaces_under_generator_shift_in_ai-generated_music_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probing Token Spaces under Generator Shift in AI-Generated Music Detection
 
 **会议**: ICML2026  
 **arXiv**: [2606.08663](https://arxiv.org/abs/2606.08663)  
 **代码**: https://github.com/MAAP-LAB/CoMoE  
 **领域**: 音频/语音 · AI 生成内容检测  
-**关键词**: AI音乐检测, 神经音频编解码, 离散token, 生成器迁移, 跨源泛化
+**关键词**: AI音乐检测, 神经音频编解码, 离散token, 生成器迁移, 跨源泛化  
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/probing_token_spaces_under_generator_shift_in_ai-generated_music_detection/](https://papernotes.org/ICML2026/audio_speech/probing_token_spaces_under_generator_shift_in_ai-generated_music_detection/)  
 
 ## 一句话总结
 这篇论文把 AI 音乐检测里被当成"预处理细节"的 **token 空间**（用哪种 tokenizer）提升为一个**主实验变量**：通过固定下游分类器 CoMoE、只替换输入 token，并在新构造的 MoM-open 上做"训练时只见一种伪造生成器、测试时换生成器"的 source-restricted 评测，证明在生成器迁移场景下不同 token 空间的鲁棒性差距巨大（Fake-Udio 上 X-Codec token 89.0% AUC vs EnCodec token 58.6%）。

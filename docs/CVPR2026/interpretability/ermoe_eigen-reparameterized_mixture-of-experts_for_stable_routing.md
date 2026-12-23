@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/interpretability/ermoe_eigen-reparameterized_mixture-of-experts_for_stable_routing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/ermoe_eigen-reparameterized_mixture-of-experts_for_stable_routing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ERMoE: Eigen-Reparameterized Mixture-of-Experts for Stable Routing and Interpretable Specialization
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.10971](https://arxiv.org/abs/2511.10971)  
 **代码**: 无  
 **领域**: 可解释性  
-**关键词**: 混合专家模型, 特征值重参数化, 路由稳定性, 专家特化, 视觉Transformer
+**关键词**: 混合专家模型, 特征值重参数化, 路由稳定性, 专家特化, 视觉Transformer  
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/ermoe_eigen-reparameterized_mixture-of-experts_for_stable_routing/](https://papernotes.org/CVPR2026/interpretability/ermoe_eigen-reparameterized_mixture-of-experts_for_stable_routing/)  
 
 ## 一句话总结
 ERMoE 提出在正交特征基（eigenbasis）中重参数化MoE专家权重，并用特征基分数（cosine similarity）替代传统路由logits，无需辅助负载均衡损失即可实现稳定路由和可解释的专家特化。

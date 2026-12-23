@@ -12,13 +12,17 @@ tags:
   - "语音交流"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/the_time_scale_of_redundancy_between_prosody_and_linguistic_context/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/the_time_scale_of_redundancy_between_prosody_and_linguistic_context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Time Scale of Redundancy between Prosody and Linguistic Context
 
 **会议**: ACL 2025  
 **arXiv**: [2503.11630](https://arxiv.org/abs/2503.11630)  
 **代码**: [GitHub](https://github.com/Chief-Buka/contextual-redundancy)  
 **领域**: 其他  
-**关键词**: 韵律特征, 语言冗余性, 互信息, 上下文长度, 语音交流
+**关键词**: 韵律特征, 语言冗余性, 互信息, 上下文长度, 语音交流  
+**网页版**: [https://papernotes.org/ACL2025/others/the_time_scale_of_redundancy_between_prosody_and_linguistic_context/](https://papernotes.org/ACL2025/others/the_time_scale_of_redundancy_between_prosody_and_linguistic_context/)  
 
 ## 一句话总结
 

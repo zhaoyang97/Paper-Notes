@@ -13,13 +13,17 @@ tags:
   - "AI Scientist"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/deepscientist_advancing_frontier-pushing_scientific_findings_progressively/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/deepscientist_advancing_frontier-pushing_scientific_findings_progressively/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepScientist: Advancing Frontier-Pushing Scientific Findings Progressively
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=cZFgsLq8Gs](https://openreview.net/forum?id=cZFgsLq8Gs)  
 **代码**: https://github.com/ResearAI/DeepScientist  
 **领域**: LLM Agent / 自动科学发现 / 贝叶斯优化  
-**关键词**: 自动科研, 目标导向发现, 贝叶斯优化, Findings Memory, AI Scientist
+**关键词**: 自动科研, 目标导向发现, 贝叶斯优化, Findings Memory, AI Scientist  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/deepscientist_advancing_frontier-pushing_scientific_findings_progressively/](https://papernotes.org/ICLR2026/llm_agent/deepscientist_advancing_frontier-pushing_scientific_findings_progressively/)  
 
 ## 一句话总结
 DeepScientist 把"自动科学发现"建模成一个目标导向的贝叶斯优化问题，用一块持续累积的 Findings Memory 在月级时间尺度上自主"提假设—实现验证—分析归纳"地迭代，烧掉 2 万多 GPU 小时、生成约 5000 个想法、验证约 1100 个，最终在三个前沿 AI 任务上分别把人类 2025 SOTA 超出 183.7%、1.9%、7.9%，且靠的是自主重设计核心方法而非简单拼接已有技术。

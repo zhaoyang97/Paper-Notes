@@ -13,6 +13,9 @@ tags:
   - "说话人无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/human_understanding/sicage_speaker-independent_culture-aware_gesture_generation_using_ted4c-l_datase/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/sicage_speaker-independent_culture-aware_gesture_generation_using_ted4c-l_datase/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SICAGE: Speaker-Independent Culture-Aware Gesture Generation using TED4C-L Dataset
 
 **会议**: ECCV 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [Project Page](https://arielgjaci.com/sicage)  
 **代码**: [https://arielgjaci.com/sicage](https://arielgjaci.com/sicage) (含数据集与源码)  
 **领域**: 人体理解 / 手势生成  
-**关键词**: 手势生成, 文化感知, 领域泛化, 扩散模型, 说话人无关
+**关键词**: 手势生成, 文化感知, 领域泛化, 扩散模型, 说话人无关  
+**网页版**: [https://papernotes.org/ECCV2026/human_understanding/sicage_speaker-independent_culture-aware_gesture_generation_using_ted4c-l_datase/](https://papernotes.org/ECCV2026/human_understanding/sicage_speaker-independent_culture-aware_gesture_generation_using_ted4c-l_datase/)  
 
 ## 一句话总结
 SICAGE 将文化感知的共语手势生成建模为领域泛化问题：把每位说话人视为一个域，用 Fishr 正则化或对抗学习从音视频和文本中提取说话人无关的文化表征，再以此条件一个实时扩散生成器 ALaDiT，在自建的 106 小时四文化 TED4C-L 数据集上显著提升手势的真实性、多样性、节拍同步和文化一致性。

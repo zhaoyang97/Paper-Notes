@@ -13,13 +13,17 @@ tags:
   - "视频基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/internvideo-next_towards_world-understanding_video_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/internvideo-next_towards_world-understanding_video_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InternVideo-Next: Towards World-Understanding Video Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_InternVideo-Next_Towards_World-Understanding_Video_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/OpenGVLab/InternVideo （论文称将发布）  
 **领域**: 视频理解 / 自监督表示学习  
-**关键词**: 掩码视频建模、自监督预训练、潜空间世界模型、扩散解码器、视频基础模型
+**关键词**: 掩码视频建模、自监督预训练、潜空间世界模型、扩散解码器、视频基础模型  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/internvideo-next_towards_world-understanding_video_models/](https://papernotes.org/CVPR2026/video_understanding/internvideo-next_towards_world-understanding_video_models/)  
 
 ## 一句话总结
 InternVideo-Next 把传统掩码视频建模的"编码器-解码器"拆成 **编码器-预测器-解码器（EPD）** 三段，并用两阶段自监督预训练（阶段一：条件扩散解码器 + 图像级语义先验构造一个"既保细节又有高语义"的潜空间；阶段二：在该潜空间上向冻结教师做潜空间预测学世界知识），仅用公开无标注视频，就让一个**没有任何视频-文本监督**的模型在 K400/SSv2 等基准上首次超过视频-文本预训练对手。

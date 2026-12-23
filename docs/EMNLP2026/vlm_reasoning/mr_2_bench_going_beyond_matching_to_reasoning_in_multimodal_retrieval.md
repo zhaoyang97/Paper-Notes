@@ -13,12 +13,16 @@ tags:
   - "视觉语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/vlm_reasoning/mr_2_bench_going_beyond_matching_to_reasoning_in_multimodal_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/vlm_reasoning/mr_2_bench_going_beyond_matching_to_reasoning_in_multimodal_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MR^2-Bench: Going Beyond Matching to Reasoning in Multimodal Retrieval
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.538/)  
 **领域**: VLM 多模态推理  
 **关键词**: 多模态检索、推理密集型基准、多模态知识检索、视觉关系推理、视觉语言模型  
+**网页版**: [https://papernotes.org/EMNLP2026/vlm_reasoning/mr_2_bench_going_beyond_matching_to_reasoning_in_multimodal_retrieval/](https://papernotes.org/EMNLP2026/vlm_reasoning/mr_2_bench_going_beyond_matching_to_reasoning_in_multimodal_retrieval/)  
 
 ## 一句话总结
 提出了首个涵盖知识检索、图解搜索与视觉关系推理三层体系的推理密集型多模态检索基准 MR^2-Bench，涵盖 12 个子任务与 1,309 个经过严格视觉不可替代性验证的查询，揭示了当前顶尖嵌入模型在深度视觉推理上的巨大性能断层，并证明显式思维链重写与两阶段推理重排能带来最高 +15.22 nDCG@10 的显著收益。

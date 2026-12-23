@@ -13,13 +13,17 @@ tags:
   - "MLLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/coido_efficient_data_selection_for_visual_instruction_tuning_via_coupled_importa/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/coido_efficient_data_selection_for_visual_instruction_tuning_via_coupled_importa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoIDO: Efficient Data Selection for Visual Instruction Tuning via Coupled Importance-Diversity Optimization
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.17847](https://arxiv.org/abs/2510.17847)  
 **代码**: [GitHub](https://github.com/SuDIS-ZJU/CoIDO)  
 **领域**: 多模态VLM  
-**关键词**: 数据选择, 指令微调, 重要性-多样性优化, 轻量评分器, MLLM
+**关键词**: 数据选择, 指令微调, 重要性-多样性优化, 轻量评分器, MLLM  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/coido_efficient_data_selection_for_visual_instruction_tuning_via_coupled_importa/](https://papernotes.org/NeurIPS2025/multimodal_vlm/coido_efficient_data_selection_for_visual_instruction_tuning_via_coupled_importa/)  
 
 ## 一句话总结
 

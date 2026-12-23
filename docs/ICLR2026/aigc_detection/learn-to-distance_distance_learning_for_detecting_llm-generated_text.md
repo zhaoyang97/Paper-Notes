@@ -13,6 +13,9 @@ tags:
   - "零样本检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/aigc_detection/learn-to-distance_distance_learning_for_detecting_llm-generated_text/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/learn-to-distance_distance_learning_for_detecting_llm-generated_text/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learn-to-Distance: Distance Learning for Detecting LLM-Generated Text
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/Mamba413/L2D](https://github.com/Mamba413/L2D)  
 **领域**: AIGC 检测 / LLM 生成文本检测  
 **关键词**: rewrite-based detection, 距离学习, 几何视角, 重写误差, 零样本检测  
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/learn-to-distance_distance_learning_for_detecting_llm-generated_text/](https://papernotes.org/ICLR2026/aigc_detection/learn-to-distance_distance_learning_for_detecting_llm-generated_text/)  
 
 ## 一句话总结
 本文用几何投影视角解释了"重写式"LLM 文本检测方法的有效性，并据此提出 L2D——不再用固定距离衡量原文与重写文本的差异，而是自适应地**学习一个距离函数**，在 100+ 个设定上相对最强 baseline 取得 41.5%~75.4% 的平均提升。

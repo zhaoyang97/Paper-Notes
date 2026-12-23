@@ -14,13 +14,17 @@ tags:
   - "无训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/relags_relational_language_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/relags_relational_language_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReLaGS: Relational Language Gaussian Splatting
 
 **会议**: CVPR2026  
 **arXiv**: [2603.17605](https://arxiv.org/abs/2603.17605)  
 **代码**: [项目主页](https://dfki-av.github.io/ReLaGS/)  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D高斯溅射, 开放词汇, 3D场景图, 层级语义, 关系推理, 无训练
+**关键词**: 3D高斯溅射, 开放词汇, 3D场景图, 层级语义, 关系推理, 无训练  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/relags_relational_language_gaussian_splatting/](https://papernotes.org/CVPR2026/3d_understanding/relags_relational_language_gaussian_splatting/)  
 
 ## 一句话总结
 

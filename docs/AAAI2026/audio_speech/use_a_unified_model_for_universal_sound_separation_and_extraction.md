@@ -13,13 +13,17 @@ tags:
   - "跨任务对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/audio_speech/use_a_unified_model_for_universal_sound_separation_and_extraction/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/use_a_unified_model_for_universal_sound_separation_and_extraction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # USE: A Unified Model for Universal Sound Separation and Extraction
 
 **会议**: AAAI2026 Oral  
 **arXiv**: [2512.21215](https://arxiv.org/abs/2512.21215)  
 **代码**: [https://hongyuwang414.github.io/USE-demo/](https://hongyuwang414.github.io/USE-demo/)  
 **领域**: 语音 / 声音分离  
-**关键词**: 通用声音分离, 目标声音提取, 多模态融合, EDA网络, 跨任务对齐
+**关键词**: 通用声音分离, 目标声音提取, 多模态融合, EDA网络, 跨任务对齐  
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/use_a_unified_model_for_universal_sound_separation_and_extraction/](https://papernotes.org/AAAI2026/audio_speech/use_a_unified_model_for_universal_sound_separation_and_extraction/)  
 
 ## 一句话总结
 提出 USE 统一框架，通过 EDA 网络推断声源数量和声学线索实现声音分离 (SS)，多模态融合网络解释用户提供的文本/视频/标签线索实现目标声音提取 (TSE)，联合训练+跨任务对齐使两项任务互相增强，SS +1.4dB SDR，TSE 匹配准确率 86%。

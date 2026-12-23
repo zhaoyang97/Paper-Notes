@@ -13,6 +13,9 @@ tags:
   - "长文生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/social_computing/precise_information_control_in_long-form_text_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/social_computing/precise_information_control_in_long-form_text_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Precise Information Control in Long-Form Text Generation
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 社会计算  
 **关键词**: 精确信息控制, 忠实性幻觉, 可验证声明, 偏好学习, 长文生成  
+**网页版**: [https://papernotes.org/NeurIPS2025/social_computing/precise_information_control_in_long-form_text_generation/](https://papernotes.org/NeurIPS2025/social_computing/precise_information_control_in_long-form_text_generation/)  
 
 ## 一句话总结
 提出Precise Information Control (PIC)任务——要求LLM生成的长文严格基于给定声明集合（不遗漏不添加），构建PIC-Bench评测8个任务发现SOTA模型70%以上生成包含忠实性幻觉，通过弱监督偏好数据构建+DPO训练的PIC-LM将8B模型F1从69.1%提升至91.0%。

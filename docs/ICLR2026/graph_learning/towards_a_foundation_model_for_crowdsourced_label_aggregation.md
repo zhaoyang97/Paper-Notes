@@ -13,13 +13,17 @@ tags:
   - "零样本泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/towards_a_foundation_model_for_crowdsourced_label_aggregation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/towards_a_foundation_model_for_crowdsourced_label_aggregation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards a Foundation Model for Crowdsourced Label Aggregation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FF9QVQduAu](https://openreview.net/forum?id=FF9QVQduAu)  
 **代码**: https://github.com/liiuhaao/CrowdFM (有)  
 **领域**: 图学习 / 众包标签聚合 / 基础模型  
-**关键词**: 标签聚合, 众包, 二部图神经网络, 合成数据预训练, 零样本泛化
+**关键词**: 标签聚合, 众包, 二部图神经网络, 合成数据预训练, 零样本泛化  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/towards_a_foundation_model_for_crowdsourced_label_aggregation/](https://papernotes.org/ICLR2026/graph_learning/towards_a_foundation_model_for_crowdsourced_label_aggregation/)  
 
 ## 一句话总结
 CrowdFM 把"从众包噪声标签里推真值"这件事从"每个数据集单独估参数"升级成"一个预训练好的二部图神经网络零样本通吃"：用领域随机化的合成众包数据预训练一个显式建模 worker / task / option 的注意力 GNN，在 22 个真实数据集上无需任何重训就能匹配甚至超过逐数据集定制的方法，且推理只要 0.53 秒/数据集。

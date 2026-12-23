@@ -13,13 +13,17 @@ tags:
   - "合成数据基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/recommender/multitab_a_scalable_foundation_for_multitask_learning_on_tabular_data/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/recommender/multitab_a_scalable_foundation_for_multitask_learning_on_tabular_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MultiTab: A Scalable Foundation for Multitask Learning on Tabular Data
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.09970](https://arxiv.org/abs/2511.09970)  
 **代码**: [Armanfard-Lab/MultiTab](https://github.com/Armanfard-Lab/MultiTab)  
 **领域**: 推荐系统 / 表格数据  
-**关键词**: 多任务学习, Transformer, 表格数据, 掩码注意力, 合成数据基准
+**关键词**: 多任务学习, Transformer, 表格数据, 掩码注意力, 合成数据基准  
+**网页版**: [https://papernotes.org/AAAI2026/recommender/multitab_a_scalable_foundation_for_multitask_learning_on_tabular_data/](https://papernotes.org/AAAI2026/recommender/multitab_a_scalable_foundation_for_multitask_learning_on_tabular_data/)  
 
 ## 一句话总结
 

@@ -15,6 +15,9 @@ tags:
   - "免训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/context_tokens_are_anchors_understanding_the_repeat_curse_in_dmllms_from_an_info/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/context_tokens_are_anchors_understanding_the_repeat_curse_in_dmllms_from_an_info/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Context Tokens are Anchors: Understanding the Repeat Curse in dMLLMs from an Information Flow Perspective
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/ErikZ719/CoTA](https://github.com/ErikZ719/CoTA)  
 **领域**: 多模态大模型 / 扩散语言模型 / 可解释性  
 **关键词**: dMLLM, 重复诅咒, 缓存加速, 信息流, 注意力锚点, 信息熵, 免训练  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/context_tokens_are_anchors_understanding_the_repeat_curse_in_dmllms_from_an_info/](https://papernotes.org/ICLR2026/multimodal_vlm/context_tokens_are_anchors_understanding_the_repeat_curse_in_dmllms_from_an_info/)  
 
 ## 一句话总结
 本文发现扩散式多模态大模型（dMLLM）在使用缓存加速时会出现严重的文本重复（Repeat Curse），从信息流视角揭示其根因是"上下文锚点 token"的信息流被破坏、深层信息熵无法收敛，并据此提出免训练的 CoTA（增强上下文注意力 + 熵引导投票）来根治重复。

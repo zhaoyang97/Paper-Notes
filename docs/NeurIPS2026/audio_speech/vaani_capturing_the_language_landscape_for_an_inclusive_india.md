@@ -12,6 +12,9 @@ tags:
   - "语音识别"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/audio_speech/vaani_capturing_the_language_landscape_for_an_inclusive_india/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/audio_speech/vaani_capturing_the_language_landscape_for_an_inclusive_india/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VAANI: Capturing the Language Landscape for an Inclusive Digital India
 
 **会议**: NeurIPS 2026  
@@ -19,7 +22,8 @@ tags:
 **论文**: [https://arxiv.org/abs/2603.28714](https://arxiv.org/abs/2603.28714)  
 **代码**: [https://huggingface.co/datasets/artpark-iisc/VAANI](https://huggingface.co/datasets/artpark-iisc/VAANI)  
 **领域**: 音频/语音  
-**关键词**: 语音数据集, 印度语言, 自发语音, 多模态提示, 语音识别
+**关键词**: 语音数据集, 印度语言, 自发语音, 多模态提示, 语音识别  
+**网页版**: [https://papernotes.org/NeurIPS2026/audio_speech/vaani_capturing_the_language_landscape_for_an_inclusive_india/](https://papernotes.org/NeurIPS2026/audio_speech/vaani_capturing_the_language_landscape_for_an_inclusive_india/)  
 
 ## 一句话总结
 针对现有印度语言语音数据集语言覆盖狭窄、缺乏真实地域方言多样性及视觉接地的问题，Project VAANI 采用真实图像提示诱发自发表达，构建了覆盖印度 165 个地区、105 种语言、超 31,255 小时自发语音与 2,043 小时精准转录的大规模多模态多语言语料库，并在多模型 ASR 微调上取得显著增益。

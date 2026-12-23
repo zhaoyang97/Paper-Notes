@@ -13,13 +13,17 @@ tags:
   - "表征轨迹"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_alignment/topology-enhanced_alignment_for_large_language_models_trajectory_topology_loss_a/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/topology-enhanced_alignment_for_large_language_models_trajectory_topology_loss_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Topology-Enhanced Alignment for Large Language Models: Trajectory Topology Loss and Topological Preference Optimization
 
 **会议**: ACL2026  
 **arXiv**: [2605.07172](https://arxiv.org/abs/2605.07172)  
 **代码**: 待确认  
 **领域**: LLM对齐  
-**关键词**: 拓扑数据分析, 持久同调, SFT, DPO, 表征轨迹
+**关键词**: 拓扑数据分析, 持久同调, SFT, DPO, 表征轨迹  
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/topology-enhanced_alignment_for_large_language_models_trajectory_topology_loss_a/](https://papernotes.org/ACL2026/llm_alignment/topology-enhanced_alignment_for_large_language_models_trajectory_topology_loss_a/)  
 
 ## 一句话总结
 这篇论文把 LLM 对齐看成隐藏空间中的“语义轨迹”塑形问题，在 SFT 阶段用 0 维持久同调抽取 prompt-answer 拓扑桥并加入 TTL，在 DPO 阶段用主题偏好方向加入 TPO，使 UltraChat 和 HH-RLHF 上的奖励、胜率和无害性指标都稳定优于非拓扑基线。

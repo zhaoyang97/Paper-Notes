@@ -13,6 +13,9 @@ tags:
   - "IVON"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_reasoning/train_for_many_update_with_one_improving_multi-sample_reasoning_via_fenchel-breg/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/train_for_many_update_with_one_improving_multi-sample_reasoning_via_fenchel-breg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Train for Many, Update with One: Improving Multi-Sample Reasoning via Fenchel-Bregman Posterior Learning
 
 **会议**: ICLR 2027  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/team-approx-bayes/Fenchel-Bregman](https://github.com/team-approx-bayes/Fenchel-Bregman)  
 **领域**: Reasoning  
 **关键词**: 多样本推理, 变分贝叶斯后验学习, Fenchel 对偶, Bregman 更新, IVON  
+**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/train_for_many_update_with_one_improving_multi-sample_reasoning_via_fenchel-breg/](https://papernotes.org/ICLR2027/llm_reasoning/train_for_many_update_with_one_improving_multi-sample_reasoning_via_fenchel-breg/)  
 
 ## 一句话总结
 本文提出有限 $K$ 后验学习以直接优化多样本推理的候选覆盖率（Pass@$K$），并通过精确的 Fenchel 对偶重构与闭式 Bregman 权重追踪（实例化为 FBI），仅用单次后验采样即可完成参数分布更新，在递归推理与自回归数学推理任务上全面提升覆盖率，且单步训练耗时仅为直接 $K$ 次蒙特卡洛估计（Direct-10）的 12.3%。

@@ -13,13 +13,17 @@ tags:
   - "组合优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_nlp/moose-chem2_exploring_llm_limits_in_fine-grained_scientific_hypothesis_discovery/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/moose-chem2_exploring_llm_limits_in_fine-grained_scientific_hypothesis_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MOOSE-Chem2: Exploring LLM Limits in Fine-Grained Scientific Hypothesis Discovery
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.19209](https://arxiv.org/abs/2505.19209)  
 **代码**: [https://github.com/ZonglinY/MOOSE-Chem2](https://github.com/ZonglinY/MOOSE-Chem2)  
 **领域**: LLM / 科学发现  
-**关键词**: 假设生成, 层次搜索, 化学, LLM推理, 组合优化
+**关键词**: 假设生成, 层次搜索, 化学, LLM推理, 组合优化  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/moose-chem2_exploring_llm_limits_in_fine-grained_scientific_hypothesis_discovery/](https://papernotes.org/NeurIPS2025/llm_nlp/moose-chem2_exploring_llm_limits_in_fine-grained_scientific_hypothesis_discovery/)  
 
 ## 一句话总结
 将细粒度科学假设生成形式化为组合优化问题，提出层次启发式搜索（HHS）——利用 LLM 的成对比较作为梯度信号在假设空间中导航，层次化抽象平滑奖励景观减少局部最优陷阱，在 2024 年后化学论文 51 篇的专家标注 benchmark 上 Soft Recall 从 19.99% 提升到 40.35%。

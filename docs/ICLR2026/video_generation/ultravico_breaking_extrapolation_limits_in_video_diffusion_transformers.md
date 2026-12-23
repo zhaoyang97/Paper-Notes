@@ -13,6 +13,9 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/ultravico_breaking_extrapolation_limits_in_video_diffusion_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/ultravico_breaking_extrapolation_limits_in_video_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UltraViCo: Breaking Extrapolation Limits in Video Diffusion Transformers
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **项目页**: [https://thu-ml.github.io/UltraViCo.github.io/](https://thu-ml.github.io/UltraViCo.github.io/)  
 **代码**: 见项目页  
 **领域**: 视频生成 / 扩散模型  
-**关键词**: 视频长度外推, 注意力分散, RoPE, training-free, 扩散 Transformer
+**关键词**: 视频长度外推, 注意力分散, RoPE, training-free, 扩散 Transformer  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/ultravico_breaking_extrapolation_limits_in_video_diffusion_transformers/](https://papernotes.org/ICLR2026/video_generation/ultravico_breaking_extrapolation_limits_in_video_diffusion_transformers/)  
 
 ## 一句话总结
 本文发现视频扩散 Transformer 在超出训练长度生成时出现的"周期性重复"和"通用质量退化"两种失败都源于同一个机制——**注意力分散**（超窗口的新 token 稀释了训练窗口内学到的注意力分布），并据此提出 training-free、即插即用的 UltraViCo：对窗口外 token 的注意力 logits 乘一个常数衰减因子，把外推极限从 2× 推到 4×（4× 下动态度和成像质量分别比前最优高 233% 和 40.5%）。

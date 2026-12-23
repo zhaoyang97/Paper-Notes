@@ -14,6 +14,9 @@ tags:
   - "渐进式后训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/flexivoice_enabling_flexible_style_control_in_zero-shot_tts_with_natural_languag/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/flexivoice_enabling_flexible_style_control_in_zero-shot_tts_with_natural_languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlexiVoice: Enabling Flexible Style Control in Zero-Shot TTS with Natural Language Instructions
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://flexi-voice.github.io/](https://flexi-voice.github.io/)（音频样例页）  
 **领域**: 语音合成 / 可控 TTS  
 **关键词**: 零样本 TTS, 自然语言指令控制, 风格-音色解耦, DPO, GRPO, 渐进式后训练  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/flexivoice_enabling_flexible_style_control_in_zero-shot_tts_with_natural_languag/](https://papernotes.org/ICLR2026/audio_speech/flexivoice_enabling_flexible_style_control_in_zero-shot_tts_with_natural_languag/)  
 
 ## 一句话总结
 FlexiVoice 用一个 LLM 内核同时接收文本、风格指令和音色参考语音，通过"DPO→解耦 GRPO→指令 GRPO"三阶段渐进式后训练，专门破解风格-音色-内容三者纠缠的难题，让零样本 TTS 既能精准跟随自然语言风格指令、又能稳定克隆参考音色。

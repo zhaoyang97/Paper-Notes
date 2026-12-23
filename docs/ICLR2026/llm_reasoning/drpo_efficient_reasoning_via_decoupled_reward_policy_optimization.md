@@ -13,13 +13,17 @@ tags:
   - "reinforcement-learning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/drpo_efficient_reasoning_via_decoupled_reward_policy_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/drpo_efficient_reasoning_via_decoupled_reward_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DRPO: Efficient Reasoning via Decoupled Reward Policy Optimization
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.04474](https://arxiv.org/abs/2510.04474)  
 **代码**: [https://github.com/Optimization-AI/DRPO](https://github.com/Optimization-AI/DRPO)  
 **领域**: LLM推理  
-**关键词**: efficient reasoning, overthinking, GRPO, length penalty, reinforcement-learning
+**关键词**: efficient reasoning, overthinking, GRPO, length penalty, reinforcement-learning  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/drpo_efficient_reasoning_via_decoupled_reward_policy_optimization/](https://papernotes.org/ICLR2026/llm_reasoning/drpo_efficient_reasoning_via_decoupled_reward_policy_optimization/)  
 
 ## 一句话总结
 诊断出 GRPO 在加入长度惩罚后的根本缺陷——正确但冗长的回答可能获得负优势值从而被错误惩罚——提出 DRPO 将正负样本的奖励信号解耦，确保长度惩罚只在正确回答组内归一化，在 1.5B 模型上实现 77% 长度缩减仅 1.1% 性能损失（对比基线 68% 缩减 4.3% 损失）。

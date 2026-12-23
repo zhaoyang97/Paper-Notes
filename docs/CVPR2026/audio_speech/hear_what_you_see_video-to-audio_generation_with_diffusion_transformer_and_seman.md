@@ -13,6 +13,9 @@ tags:
   - "时序对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/audio_speech/hear_what_you_see_video-to-audio_generation_with_diffusion_transformer_and_seman/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/audio_speech/hear_what_you_see_video-to-audio_generation_with_diffusion_transformer_and_seman/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hear What You See: Video-to-Audio Generation with Diffusion Transformer and Semantic-Temporal Alignment-Ranked Direct Preference Optimization
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [项目页 VisioSonic](https://kaiw7.github.io/VisioSonic/)  
 **领域**: 视频到音频生成 / 扩散模型 / 多模态对齐  
 **关键词**: 视频到音频生成, 扩散 Transformer, 整流流匹配, 偏好优化(DPO), 时序对齐  
+**网页版**: [https://papernotes.org/CVPR2026/audio_speech/hear_what_you_see_video-to-audio_generation_with_diffusion_transformer_and_seman/](https://papernotes.org/CVPR2026/audio_speech/hear_what_you_see_video-to-audio_generation_with_diffusion_transformer_and_seman/)  
 
 ## 一句话总结
 VisioSonic 用「CLIP 低帧率语义 + Synchformer 高帧率时序」双路条件喂给一个 video-text-audio 共注意力扩散 Transformer 做整流流匹配生成无声视频的配音，再用全自动、无需人工标注的 STAR-DPO 偏好优化把语义和时序对齐进一步拉满——以 151M 可训练参数（同类最少）拿到 VGGSound 上最强的分布匹配与音视频同步。

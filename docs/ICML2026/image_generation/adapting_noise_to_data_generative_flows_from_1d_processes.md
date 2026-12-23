@@ -13,6 +13,9 @@ tags:
   - "重尾生成建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/adapting_noise_to_data_generative_flows_from_1d_processes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/adapting_noise_to_data_generative_flows_from_1d_processes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adapting Noise to Data: Generative Flows from Learned 1D Processes
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/TUB-Angewandte-Mathematik/Adapting-Noise  
 **领域**: 图像生成 / Flow Matching  
 **关键词**: flow matching, 数据自适应噪声, quantile function, 非高斯先验, 重尾生成建模  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/adapting_noise_to_data_generative_flows_from_1d_processes/](https://papernotes.org/ICML2026/image_generation/adapting_noise_to_data_generative_flows_from_1d_processes/)  
 
 ## 一句话总结
 本文认为 flow/diffusion 模型默认高斯 latent 并不总适合数据分布，提出用可学习的一维 quantile functions 构造数据自适应 product prior，在 flow matching 中联合学习噪声和速度场，从而缩短 transport path 并改善重尾天气数据和低容量图像生成表现。

@@ -13,13 +13,17 @@ tags:
   - "跨队列迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/computational_biology/taxomfm_a_taxonomy-aware_foundation_model_for_the_human_gut_microbiome/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/taxomfm_a_taxonomy-aware_foundation_model_for_the_human_gut_microbiome/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TaxoMFM: A Taxonomy-Aware Foundation Model for the Human Gut Microbiome
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.39316](https://arxiv.org/abs/2610.39316)  
 **OpenReview**: [https://openreview.net/forum?id=Azyz6klPCa](https://openreview.net/forum?id=Azyz6klPCa)  
 **领域**: 计算生物  
-**关键词**: 肠道微生物组基础模型, 分类学层级, 成分数据, 自监督预训练, 跨队列迁移
+**关键词**: 肠道微生物组基础模型, 分类学层级, 成分数据, 自监督预训练, 跨队列迁移  
+**网页版**: [https://papernotes.org/ICLR2027/computational_biology/taxomfm_a_taxonomy-aware_foundation_model_for_the_human_gut_microbiome/](https://papernotes.org/ICLR2027/computational_biology/taxomfm_a_taxonomy-aware_foundation_model_for_the_human_gut_microbiome/)  
 
 ## 一句话总结
 本文提出分类学感知的人类肠道微生物组基础模型 TaxoMFM，将「种—属—科—目」生物分类层级融入关系偏置编码器与自顶向下层级成分解码器，并在新构建的 100,806 样本数据集 TaxoGut-HPP 上全面超越现有基础模型，在结直肠癌、2 型糖尿病和炎症性肠病的跨队列零样本迁移中分别取得 0.838、0.736 和 0.722 的 AUROC。

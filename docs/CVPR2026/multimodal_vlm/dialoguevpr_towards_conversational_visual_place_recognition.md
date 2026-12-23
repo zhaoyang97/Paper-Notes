@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/dialoguevpr_towards_conversational_visual_place_recognition/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/dialoguevpr_towards_conversational_visual_place_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DialogueVPR: Towards Conversational Visual Place Recognition
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Song_DialogueVPR_Towards_Conversational_Visual_Place_Recognition_CVPR_2026_paper.html)  
 **代码**: https://github.com/Graysonggg/DlgPR  
 **领域**: 多模态VLM  
-**关键词**: 视觉地点识别, 对话式检索, 推理检索, 课程学习, GRPO
+**关键词**: 视觉地点识别, 对话式检索, 推理检索, 课程学习, GRPO  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/dialoguevpr_towards_conversational_visual_place_recognition/](https://papernotes.org/CVPR2026/multimodal_vlm/dialoguevpr_towards_conversational_visual_place_recognition/)  
 
 ## 一句话总结
 把语言引导的地点识别从「一句话查一次、查完就完」的静态检索，改造成「检索器先粗筛 → 多模态大模型主动提问 → 用户回答 → 再检索」的多轮对话推理（DlgPR），并配套造了首个对话式地点识别基准 DQ-Cities 和一套「SFT + GRPO 课程学习」训练的提问智能体 DQ-Pilot，5 轮对话后 R@1 比 7B 基座提升 13.4%、甚至超过 72B 模型。

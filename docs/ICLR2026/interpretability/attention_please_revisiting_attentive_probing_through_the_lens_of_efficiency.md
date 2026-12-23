@@ -13,13 +13,17 @@ tags:
   - "冻结主干"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/attention_please_revisiting_attentive_probing_through_the_lens_of_efficiency/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/attention_please_revisiting_attentive_probing_through_the_lens_of_efficiency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attention, Please! Revisiting Attentive Probing Through the Lens of Efficiency
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PXo0gtT7Al](https://openreview.net/forum?id=PXo0gtT7Al)  
 **代码**: https://vrg.fel.cvut.cz/ep/ (项目页)  
 **领域**: 自监督 / 表示学习评估  
-**关键词**: 注意力探测, 表示评估, 多查询交叉注意力, 参数高效, 冻结主干
+**关键词**: 注意力探测, 表示评估, 多查询交叉注意力, 参数高效, 冻结主干  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/attention_please_revisiting_attentive_probing_through_the_lens_of_efficiency/](https://papernotes.org/ICLR2026/interpretability/attention_please_revisiting_attentive_probing_through_the_lens_of_efficiency/)  
 
 ## 一句话总结
 针对「注意力探测」这一日益流行的冻结表示评估协议普遍参数臃肿的问题，本文先把已有方法统一成一个框架，再利用多头交叉注意力与多查询交叉注意力的**数学等价性**砍掉冗余投影矩阵，提出极轻量的 Efficient Probing（EP）——在 ImageNet-1K 上以不到 1.4M 参数把 MAE ViT-B 的探测精度从线性探测的 67.7% 拉到 75.6%，且各预训练范式上全面超越线性探测与已有注意力探测方法。

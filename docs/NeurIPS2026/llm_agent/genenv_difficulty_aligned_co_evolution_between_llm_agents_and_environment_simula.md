@@ -13,13 +13,17 @@ tags:
   - "动态数据演化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/genenv_difficulty_aligned_co_evolution_between_llm_agents_and_environment_simula/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/genenv_difficulty_aligned_co_evolution_between_llm_agents_and_environment_simula/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenEnv: Difficulty-Aligned Co-Evolution Between LLM Agents and Environment Simulators
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2512.19682](https://arxiv.org/abs/2512.19682)  
 **代码**: [https://github.com/Gen-Verse/GenEnv](https://github.com/Gen-Verse/GenEnv)  
 **领域**: 大模型智能体  
-**关键词**: 智能体模拟环境, 协同进化, 难度对齐课程, 强化学习, 动态数据演化
+**关键词**: 智能体模拟环境, 协同进化, 难度对齐课程, 强化学习, 动态数据演化  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/genenv_difficulty_aligned_co_evolution_between_llm_agents_and_environment_simula/](https://papernotes.org/NeurIPS2026/llm_agent/genenv_difficulty_aligned_co_evolution_between_llm_agents_and_environment_simula/)  
 
 ## 一句话总结
 GenEnv 提出了一种智能体与环境模拟器协同进化的双人博弈框架，利用高斯分布形式的 $\alpha$-课程奖励将生成任务难度动态锚定在智能体的“最近发展区”，在保持训练分布实时演化的同时以 3.3 倍更少的数据超越了基于 Gemini 2.5 Pro 的离线增强基准。

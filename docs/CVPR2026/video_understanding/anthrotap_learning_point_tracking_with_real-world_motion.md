@@ -13,13 +13,17 @@ tags:
   - "光流一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/anthrotap_learning_point_tracking_with_real-world_motion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/anthrotap_learning_point_tracking_with_real-world_motion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnthroTAP: Learning Point Tracking with Real-World Motion
 
 **会议**: CVPR 2026  
 **arXiv**: [2507.06233](https://arxiv.org/abs/2507.06233)  
 **代码**: [Project Page](https://cvlab-kaist.github.io/AnthroTAP/)  
 **领域**: 视频理解  
-**关键词**: 点跟踪, 人体运动, 伪标签, SMPL, 光流一致性
+**关键词**: 点跟踪, 人体运动, 伪标签, SMPL, 光流一致性  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/anthrotap_learning_point_tracking_with_real-world_motion/](https://papernotes.org/CVPR2026/video_understanding/anthrotap_learning_point_tracking_with_real-world_motion/)  
 
 ## 一句话总结
 AnthroTAP 提出了一种自动化管线，从真实人体运动视频中通过 SMPL 拟合和光流过滤生成大规模伪标签点跟踪数据，仅用 1.4K 视频 + 4 GPU 一天训练即达到TAP-Vid 基准的 SOTA 性能，超越使用 15M 视频的 BootsTAPIR。

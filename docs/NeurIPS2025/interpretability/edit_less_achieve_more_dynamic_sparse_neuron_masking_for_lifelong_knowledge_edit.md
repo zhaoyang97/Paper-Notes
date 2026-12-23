@@ -13,13 +13,17 @@ tags:
   - "LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/edit_less_achieve_more_dynamic_sparse_neuron_masking_for_lifelong_knowledge_edit/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/edit_less_achieve_more_dynamic_sparse_neuron_masking_for_lifelong_knowledge_edit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Edit Less, Achieve More: Dynamic Sparse Neuron Masking for Lifelong Knowledge Editing in LLMs
 
 **会议**: NEURIPS2025  
 **arXiv**: [2510.22139](https://arxiv.org/abs/2510.22139)  
 **代码**: [LiuJinzhe-Keepgoing/NMKE](https://github.com/LiuJinzhe-Keepgoing/NMKE)  
 **领域**: 可解释性  
-**关键词**: knowledge editing, lifelong learning, sparse masking, neuron attribution, LLM
+**关键词**: knowledge editing, lifelong learning, sparse masking, neuron attribution, LLM  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/edit_less_achieve_more_dynamic_sparse_neuron_masking_for_lifelong_knowledge_edit/](https://papernotes.org/NeurIPS2025/interpretability/edit_less_achieve_more_dynamic_sparse_neuron_masking_for_lifelong_knowledge_edit/)  
 
 ## 一句话总结
 提出 NMKE 框架，通过神经元级归因发现 knowledge-general 和 knowledge-specific 两类知识神经元，并结合熵引导的动态稀疏 mask，实现精准神经元级知识编辑，在 5000 步连续编辑后仍保持高编辑成功率和模型通用能力。

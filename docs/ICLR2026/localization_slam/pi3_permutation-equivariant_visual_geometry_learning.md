@@ -13,13 +13,17 @@ tags:
   - "点云重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/localization_slam/pi3_permutation-equivariant_visual_geometry_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/localization_slam/pi3_permutation-equivariant_visual_geometry_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # $\pi^3$: Permutation-Equivariant Visual Geometry Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DTQIjngDta](https://openreview.net/forum?id=DTQIjngDta)  
 **代码**: https://github.com/yyfz/Pi3  
 **领域**: 几何匹配与定位  
-**关键词**: 视觉几何重建, 置换等变, 前馈三维重建, 相机位姿估计, 点云重建
+**关键词**: 视觉几何重建, 置换等变, 前馈三维重建, 相机位姿估计, 点云重建  
+**网页版**: [https://papernotes.org/ICLR2026/localization_slam/pi3_permutation-equivariant_visual_geometry_learning/](https://papernotes.org/ICLR2026/localization_slam/pi3_permutation-equivariant_visual_geometry_learning/)  
 
 ## 一句话总结
 $\pi^3$ 提出一个完全置换等变的前馈网络，彻底丢掉「固定参考视角」这个延续自传统 SfM 的归纳偏置，改为预测每帧自己坐标系下的「仿射不变相机位姿 + 尺度不变局部点图」，从而对输入顺序天然鲁棒，并在相机位姿、单目/视频深度、稠密点图等多个任务上刷新 SOTA，同时跑到 57.4 FPS。

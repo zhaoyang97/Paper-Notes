@@ -13,12 +13,16 @@ tags:
   - "子模/超模函数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/unifying_formal_explanations_a_complexity-theoretic_perspective/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/unifying_formal_explanations_a_complexity-theoretic_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unifying Formal Explanations: A Complexity-Theoretic Perspective
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.18160](https://arxiv.org/abs/2602.18160)  
 **领域**: 优化  
-**关键词**: 可解释AI, 计算复杂性, 充分理由, 对比理由, 子模/超模函数
+**关键词**: 可解释AI, 计算复杂性, 充分理由, 对比理由, 子模/超模函数  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/unifying_formal_explanations_a_complexity-theoretic_perspective/](https://papernotes.org/ICLR2026/optimization/unifying_formal_explanations_a_complexity-theoretic_perspective/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "前馈位姿初始化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/physir-splat_physically_consistent_thermal_infrared_radiative_transfer_in_3d_gau/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/physir-splat_physically_consistent_thermal_infrared_radiative_transfer_in_3d_gau/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhysIR-Splat: Physically Consistent Thermal Infrared Radiative Transfer in 3D Gaussian Splatting
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_PhysIR-Splat_Physically_Consistent_Thermal_Infrared_Radiative_Transfer_in_3D_Gaussian_CVPR_2026_paper.html)  
 **代码**: https://github.com/JingyuanGao0919/physir-splat  
 **领域**: 重建与渲染  
-**关键词**: 热红外重建, 3D高斯, 辐射传输, 新视角合成, 前馈位姿初始化
+**关键词**: 热红外重建, 3D高斯, 辐射传输, 新视角合成, 前馈位姿初始化  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/physir-splat_physically_consistent_thermal_infrared_radiative_transfer_in_3d_gau/](https://papernotes.org/CVPR2026/3d_reconstruction/physir-splat_physically_consistent_thermal_infrared_radiative_transfer_in_3d_gau/)  
 
 ## 一句话总结
 PhysIR-Splat 不再把 3DGS 颜色当作热辐射来糊，而是给每个高斯原语显式赋上温度、发射率、环境辐照三个物理量，并把"自发射 + 环境反射 → 大气透过率 → 辐射响应"这条热红外成像链直接嵌进渲染器；再配一个吃热红外（可选 RGB）的前馈初始化器 VGGT-IR 直接回归相机位姿与初始几何，解决了热红外弱纹理下 SfM 退化的老大难。

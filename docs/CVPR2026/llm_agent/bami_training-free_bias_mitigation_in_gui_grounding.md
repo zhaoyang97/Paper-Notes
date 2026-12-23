@@ -13,13 +13,17 @@ tags:
   - "由粗到精"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_agent/bami_training-free_bias_mitigation_in_gui_grounding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/bami_training-free_bias_mitigation_in_gui_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BAMI: Training-Free Bias Mitigation in GUI Grounding
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.06664](https://arxiv.org/abs/2605.06664)  
 **代码**: https://github.com/Neur-IO/BAMI (有)  
 **领域**: Agent / 多模态VLM  
-**关键词**: GUI Grounding, 免训练, 归纳偏差, 测试时推理, 由粗到精
+**关键词**: GUI Grounding, 免训练, 归纳偏差, 测试时推理, 由粗到精  
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/bami_training-free_bias_mitigation_in_gui_grounding/](https://papernotes.org/CVPR2026/llm_agent/bami_training-free_bias_mitigation_in_gui_grounding/)  
 
 ## 一句话总结
 本文先用 MPD 归因法诊断出 GUI grounding 的错误主要来自两类归纳偏差（精度偏差 + 歧义偏差），再提出免训练的 BAMI 推理框架，用「由粗到精聚焦」消除精度偏差、用「候选选择」消除歧义偏差，把 TianXi-Action-7B 在 ScreenSpot-Pro 上的准确率从 51.9% 提到 57.8%。

@@ -13,13 +13,17 @@ tags:
   - "人脸重演"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/object_detection/portrait4d-v2_pseudo_multi-view_data_creates_better_4d_head_synthesizer/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/object_detection/portrait4d-v2_pseudo_multi-view_data_creates_better_4d_head_synthesizer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Portrait4D-v2: Pseudo Multi-View Data Creates Better 4D Head Synthesizer
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.13570](https://arxiv.org/abs/2403.13570)  
 **代码**: 无（项目页面: [https://yudeng.github.io/Portrait4D-v2/](https://yudeng.github.io/Portrait4D-v2/)）  
 **领域**: 目标检测  
-**关键词**: 4D头部合成, 单图驱动, 伪多视角, NeRF, 人脸重演
+**关键词**: 4D头部合成, 单图驱动, 伪多视角, NeRF, 人脸重演  
+**网页版**: [https://papernotes.org/ECCV2024/object_detection/portrait4d-v2_pseudo_multi-view_data_creates_better_4d_head_synthesizer/](https://papernotes.org/ECCV2024/object_detection/portrait4d-v2_pseudo_multi-view_data_creates_better_4d_head_synthesizer/)  
 
 ## 一句话总结
 

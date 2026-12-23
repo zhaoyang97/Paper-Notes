@@ -13,13 +13,17 @@ tags:
   - "双人交互"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_nlp/vim_versatile_interactive_motion_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_nlp/vim_versatile_interactive_motion_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VIM: Versatile Interactive Motion-Language Model
 
 **会议**: ICCV 2025  
 **arXiv**: [2410.05628](https://arxiv.org/abs/2410.05628)  
 **代码**: [https://vim-motion-language.github.io/](https://vim-motion-language.github.io/)  
 **领域**: LLM/NLP  
-**关键词**: 交互运动生成, 运动-语言模型, 多轮对话, RQ-VAE, 双人交互
+**关键词**: 交互运动生成, 运动-语言模型, 多轮对话, RQ-VAE, 双人交互  
+**网页版**: [https://papernotes.org/ICCV2025/llm_nlp/vim_versatile_interactive_motion_language_model/](https://papernotes.org/ICCV2025/llm_nlp/vim_versatile_interactive_motion_language_model/)  
 
 ## 一句话总结
 提出 VIM，首个能在统一框架内同时理解和生成双人交互运动与文本的多模态大模型，配合82.7K多轮交互运动指令数据集 Inter-MT²，支持文本到运动、运动到文本、反应生成、运动编辑和运动推理等多种任务。

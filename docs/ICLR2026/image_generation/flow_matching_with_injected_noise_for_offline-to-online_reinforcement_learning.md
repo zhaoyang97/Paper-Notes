@@ -13,13 +13,17 @@ tags:
   - "熵引导采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/flow_matching_with_injected_noise_for_offline-to-online_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/flow_matching_with_injected_noise_for_offline-to-online_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow Matching with Injected Noise for Offline-to-Online Reinforcement Learning
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.18117](https://arxiv.org/abs/2602.18117)  
 **代码**: [GitHub](https://github.com/CTID282/FINO)  
 **领域**: 流匹配/强化学习  
-**关键词**: Flow Matching, 离线-在线RL, 噪声注入, 探索-利用平衡, 熵引导采样
+**关键词**: Flow Matching, 离线-在线RL, 噪声注入, 探索-利用平衡, 熵引导采样  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/flow_matching_with_injected_noise_for_offline-to-online_reinforcement_learning/](https://papernotes.org/ICLR2026/image_generation/flow_matching_with_injected_noise_for_offline-to-online_reinforcement_learning/)  
 
 ## 一句话总结
 通过在流匹配训练中注入可控噪声扩大策略覆盖范围，并结合熵引导的采样机制在在线微调时动态平衡探索与利用，在有限交互预算下显著提升离线到在线RL的样本效率。

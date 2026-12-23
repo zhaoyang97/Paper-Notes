@@ -13,6 +13,9 @@ tags:
   - "逆向优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_safety/relearn_unlearning_via_learning_for_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/relearn_unlearning_via_learning_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReLearn: Unlearning via Learning for Large Language Models
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/zjunlp/unlearn)  
 **领域**: LLM安全  
 **关键词**: 知识遗忘, 机器遗忘, 数据增强, 语言质量保持, 逆向优化  
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/relearn_unlearning_via_learning_for_large_language_models/](https://papernotes.org/ACL2025/llm_safety/relearn_unlearning_via_learning_for_large_language_models/)  
 
 ## 一句话总结
 ReLearn提出用"正向学习"替代传统的"逆向优化"来实现LLM知识遗忘，通过数据增强和微调pipeline使模型在遗忘目标知识的同时保持语言生成质量和流畅性，并设计了包含KFR、KRR和LS三个指标的综合评估框架。

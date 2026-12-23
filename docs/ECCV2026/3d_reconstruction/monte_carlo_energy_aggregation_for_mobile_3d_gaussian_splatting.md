@@ -13,13 +13,17 @@ tags:
   - "神经渲染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/3d_reconstruction/monte_carlo_energy_aggregation_for_mobile_3d_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_reconstruction/monte_carlo_energy_aggregation_for_mobile_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Monte Carlo Energy Aggregation for Mobile 3D Gaussian Splatting
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.30017](https://arxiv.org/abs/2606.30017)  
 **代码**: [https://xiaobiaodu.github.io/flux-gs-project/](https://xiaobiaodu.github.io/flux-gs-project/)  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯泼溅, 移动端渲染, 球谐函数压缩, 多视图一致性, 神经渲染
+**关键词**: 3D高斯泼溅, 移动端渲染, 球谐函数压缩, 多视图一致性, 神经渲染  
+**网页版**: [https://papernotes.org/ECCV2026/3d_reconstruction/monte_carlo_energy_aggregation_for_mobile_3d_gaussian_splatting/](https://papernotes.org/ECCV2026/3d_reconstruction/monte_carlo_energy_aggregation_for_mobile_3d_gaussian_splatting/)  
 
 ## 一句话总结
 Flux-GS 通过蒙特卡洛镜面能量聚合将三阶球谐函数压缩为一阶表示，辅以零推理开销的属性条件增强模块和多视图 alpha 加权致密化/剪枝策略，在移动端骁龙 8 Gen 3 上实现 130+ FPS 的实时高保真新视角合成，同时将存储压缩至 2-5 MB，训练时间从 Mobile-GS 的 80+ 分钟降至 11 分钟。

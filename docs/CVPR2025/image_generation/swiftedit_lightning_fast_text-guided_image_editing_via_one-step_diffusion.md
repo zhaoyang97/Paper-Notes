@@ -13,13 +13,17 @@ tags:
   - "实时编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/swiftedit_lightning_fast_text-guided_image_editing_via_one-step_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/swiftedit_lightning_fast_text-guided_image_editing_via_one-step_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SwiftEdit: Lightning Fast Text-Guided Image Editing via One-Step Diffusion
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.04301](https://arxiv.org/abs/2412.04301)  
 **代码**: [https://swift-edit.github.io/](https://swift-edit.github.io/)  
 **领域**: 图像生成  
-**关键词**: 图像编辑, 单步扩散, 反演网络, 注意力重缩放, 实时编辑
+**关键词**: 图像编辑, 单步扩散, 反演网络, 注意力重缩放, 实时编辑  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/swiftedit_lightning_fast_text-guided_image_editing_via_one-step_diffusion/](https://papernotes.org/CVPR2025/image_generation/swiftedit_lightning_fast_text-guided_image_editing_via_one-step_diffusion/)  
 
 ## 一句话总结
 

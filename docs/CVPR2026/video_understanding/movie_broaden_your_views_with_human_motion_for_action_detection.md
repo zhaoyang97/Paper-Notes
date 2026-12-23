@@ -13,12 +13,16 @@ tags:
   - "多模态融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/movie_broaden_your_views_with_human_motion_for_action_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/movie_broaden_your_views_with_human_motion_for_action_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoVie: Broaden Your Views with Human Motion for Action Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_MoVie_Broaden_Your_Views_with_Human_Motion_for_Action_Detection_CVPR_2026_paper.html)  
 **领域**: 视频理解  
-**关键词**: 时序动作检测, 骨架运动, 运动基元字典, 正交特征正则, 多模态融合
+**关键词**: 时序动作检测, 骨架运动, 运动基元字典, 正交特征正则, 多模态融合  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/movie_broaden_your_views_with_human_motion_for_action_detection/](https://papernotes.org/CVPR2026/video_understanding/movie_broaden_your_views_with_human_motion_for_action_detection/)  
 
 ## 一句话总结
 MoVie 把人体骨架运动拆解成一组「运动基元」（可学习的运动字典），再用一个正交投影把这些细粒度运动信号当作「正则器」去校正 RGB 视觉特征，而不是粗暴地把两路特征拼接/融合——在 TSU、Charades、Multi-THUMOS、PKU-MMD 四个真实场景数据集上把帧级动作检测推到新 SOTA（TSU-CS 上比纯视觉基线提升约 +15.9% mAP）。

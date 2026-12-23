@@ -13,6 +13,9 @@ tags:
   - "扩散语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_nlp/one-step_text_generation_by_seq-drifting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_nlp/one-step_text_generation_by_seq-drifting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One-Step Text Generation by Seq-Drifting
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=YHqiLhTols](https://openreview.net/forum?id=YHqiLhTols)  
 **代码**: [https://github.com/jyliu-ai/Seq-Drifting](https://github.com/jyliu-ai/Seq-Drifting)  
 **领域**: LLM 其他  
-**关键词**: 单步文本生成, 漂移模型, 球面表示, 非自回归生成, 扩散语言模型
+**关键词**: 单步文本生成, 漂移模型, 球面表示, 非自回归生成, 扩散语言模型  
+**网页版**: [https://papernotes.org/ICLR2027/llm_nlp/one-step_text_generation_by_seq-drifting/](https://papernotes.org/ICLR2027/llm_nlp/one-step_text_generation_by_seq-drifting/)  
 
 ## 一句话总结
 本文提出 Seq-Drifting，将连续域漂移（Drifting）框架拓展至词元表示序列，借助单位球面几何、上下文依赖的候选词支持集与角向吸引/排斥力，直接学出从高斯噪声到整段文本的单步前向映射；在 LM1B 上单步即达 36.01 Gen-PPL，较最强 4 步蒸馏扩散语言模型提速 11.2 倍。

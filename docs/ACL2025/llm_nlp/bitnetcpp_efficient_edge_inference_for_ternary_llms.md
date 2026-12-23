@@ -13,13 +13,17 @@ tags:
   - "BitNet"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/bitnetcpp_efficient_edge_inference_for_ternary_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/bitnetcpp_efficient_edge_inference_for_ternary_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bitnet.cpp: Efficient Edge Inference for Ternary LLMs
 
 **会议**: ACL 2025  
 **arXiv**: [2502.11880](https://arxiv.org/abs/2502.11880)  
 **代码**: [https://github.com/microsoft/BitNet/tree/paper](https://github.com/microsoft/BitNet/tree/paper)  
 **领域**: LLM/NLP  
-**关键词**: 三值量化、边缘推理、混合精度矩阵乘法、查找表、BitNet
+**关键词**: 三值量化、边缘推理、混合精度矩阵乘法、查找表、BitNet  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/bitnetcpp_efficient_edge_inference_for_ternary_llms/](https://papernotes.org/ACL2025/llm_nlp/bitnetcpp_efficient_edge_inference_for_ternary_llms/)  
 
 ## 一句话总结
 本文提出Bitnet.cpp推理系统，通过两种创新的混合精度矩阵乘法核心——基于元素级查找表的TL和基于Int2+Scale的I2_S——实现了三值LLM（如BitNet b1.58）在边缘设备上的高效无损推理，相比全精度基线加速最高6.25倍，相比低比特基线加速最高2.32倍。

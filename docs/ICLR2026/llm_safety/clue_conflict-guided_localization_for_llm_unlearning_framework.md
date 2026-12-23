@@ -13,13 +13,17 @@ tags:
   - "冲突节点"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/clue_conflict-guided_localization_for_llm_unlearning_framework/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/clue_conflict-guided_localization_for_llm_unlearning_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLUE: Conflict-guided Localization for LLM Unlearning Framework
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=jtRYvazBWv](https://openreview.net/forum?id=jtRYvazBWv)  
 **代码**: https://github.com/Zodiark-ch/CLUE  
 **领域**: LLM安全 / 机器遗忘 / 机制可解释性  
-**关键词**: LLM unlearning, 电路发现, CNF 可满足性, 神经元定位, 冲突节点
+**关键词**: LLM unlearning, 电路发现, CNF 可满足性, 神经元定位, 冲突节点  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/clue_conflict-guided_localization_for_llm_unlearning_framework/](https://papernotes.org/ICLR2026/llm_safety/clue_conflict-guided_localization_for_llm_unlearning_framework/)  
 
 ## 一句话总结
 CLUE 借助机制可解释性里的"电路发现"，分别抽出 forget set 和 retain set 的逻辑电路，把它们转成合取范式（CNF）后用 SAT 求解器判定每个节点该被遗忘、保留还是处于冲突状态，再对不同类别节点施加不同的微调目标，从而以更少的改动参数同时获得更强的遗忘效果和保留效用。

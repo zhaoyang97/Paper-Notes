@@ -14,13 +14,17 @@ tags:
   - "generative agents"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/recommender/propersim_developing_proactive_and_personalized_ai_assistants_through_user-assis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/propersim_developing_proactive_and_personalized_ai_assistants_through_user-assis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProPerSim: Developing Proactive and Personalized AI Assistants through User-Assistant Simulation
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.21730](https://arxiv.org/abs/2509.21730)  
 **代码**: [GitHub](https://github.com/jiho283/ProPerSim)  
 **领域**: 推荐系统  
-**关键词**: proactive agent, personalization, user simulation, DPO, Big Five personality, generative agents
+**关键词**: proactive agent, personalization, user simulation, DPO, Big Five personality, generative agents  
+**网页版**: [https://papernotes.org/ICLR2026/recommender/propersim_developing_proactive_and_personalized_ai_assistants_through_user-assis/](https://papernotes.org/ICLR2026/recommender/propersim_developing_proactive_and_personalized_ai_assistants_through_user-assis/)  
 
 ## 一句话总结
 提出ProPerSim模拟框架，构建基于大五人格的32种用户persona在Smallville家庭环境中的日常行为模拟，AI助手通过每2.5分钟的主动推荐决策和DPO偏好学习，在14天模拟中将用户满意度从2.2/4提升至3.3/4，首次验证了主动性+个性化统一的可行性。

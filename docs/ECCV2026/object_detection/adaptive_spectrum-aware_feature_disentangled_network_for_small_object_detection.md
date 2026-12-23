@@ -13,13 +13,17 @@ tags:
   - "背景抑制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/object_detection/adaptive_spectrum-aware_feature_disentangled_network_for_small_object_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/object_detection/adaptive_spectrum-aware_feature_disentangled_network_for_small_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Spectrum-Aware Feature Disentangled Network for Small Object Detection
 
 **会议**: ECCV2026  
 **arXiv**: [2606.29029](https://arxiv.org/abs/2606.29029)  
 **代码**: [https://github.com/ManOfStory/SFDNet](https://github.com/ManOfStory/SFDNet)  
 **领域**: 目标检测  
-**关键词**: 小目标检测, 频谱解耦, 状态空间模型, 原型蒸馏, 背景抑制
+**关键词**: 小目标检测, 频谱解耦, 状态空间模型, 原型蒸馏, 背景抑制  
+**网页版**: [https://papernotes.org/ECCV2026/object_detection/adaptive_spectrum-aware_feature_disentangled_network_for_small_object_detection/](https://papernotes.org/ECCV2026/object_detection/adaptive_spectrum-aware_feature_disentangled_network_for_small_object_detection/)  
 
 ## 一句话总结
 SFDNet将特征在频谱域显式解耦为低/中/高三频分量，分别为每个频谱设计专属的Mamba扫描策略进行上下文建模后自适应融合，同时构造类别级原型通过对比蒸馏压缩同类目标特征分布，在AI-TOD和SODA-D/SODA-A上大幅超越此前SOTA。

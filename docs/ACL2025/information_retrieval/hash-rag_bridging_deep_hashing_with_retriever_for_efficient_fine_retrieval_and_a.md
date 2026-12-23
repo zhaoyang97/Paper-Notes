@@ -13,13 +13,17 @@ tags:
   - "提示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/hash-rag_bridging_deep_hashing_with_retriever_for_efficient_fine_retrieval_and_a/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/hash-rag_bridging_deep_hashing_with_retriever_for_efficient_fine_retrieval_and_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HASH-RAG: Bridging Deep Hashing with Retriever for Efficient, Fine Retrieval and Augmented Generation
 
 **会议**: ACL 2025  
 **arXiv**: [2505.16133](https://arxiv.org/abs/2505.16133)  
 **代码**: 有（[https://github.com/ratSquealer/HASH-RAG](https://github.com/ratSquealer/HASH-RAG)）  
 **领域**: NLP / 信息检索 / RAG  
-**关键词**: Deep Hashing, RAG, Proposition-level Chunking, Hash-based Retrieval, Prompt Optimization
+**关键词**: Deep Hashing, RAG, Proposition-level Chunking, Hash-based Retrieval, Prompt Optimization  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/hash-rag_bridging_deep_hashing_with_retriever_for_efficient_fine_retrieval_and_a/](https://papernotes.org/ACL2025/information_retrieval/hash-rag_bridging_deep_hashing_with_retriever_for_efficient_fine_retrieval_and_a/)  
 
 ## 一句话总结
 

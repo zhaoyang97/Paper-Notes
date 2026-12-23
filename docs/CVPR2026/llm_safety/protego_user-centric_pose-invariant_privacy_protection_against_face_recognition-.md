@@ -13,13 +13,17 @@ tags:
   - "黑盒防护"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/protego_user-centric_pose-invariant_privacy_protection_against_face_recognition-/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/protego_user-centric_pose-invariant_privacy_protection_against_face_recognition-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Protego: User-Centric Pose-Invariant Privacy Protection Against Face Recognition-Induced Digital Footprint Exposure
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Protego_User-Centric_Pose-Invariant_Privacy_Protection_Against_Face_Recognition-Induced_Digital_Footprint_CVPR_2026_paper.html)  
 **代码**: https://github.com/HKU-TASR/Protego  
 **领域**: 安全  
-**关键词**: 人脸识别对抗, 隐私保护, 姿态无关, UV映射, 黑盒防护
+**关键词**: 人脸识别对抗, 隐私保护, 姿态无关, UV映射, 黑盒防护  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/protego_user-centric_pose-invariant_privacy_protection_against_face_recognition-/](https://papernotes.org/CVPR2026/llm_safety/protego_user-centric_pose-invariant_privacy_protection_against_face_recognition-/)  
 
 ## 一句话总结
 Protego 把用户的 3D 人脸特征压缩成一张姿态无关的二维「隐私保护纹理」(PPT)，配合一个让人脸识别模型对受保护图像「超敏感」的新损失，使受保护的人脸照片即使彼此之间也无法被检索匹配，从而在 Clearview AI、PimEyes 这类以脸搜人的引擎面前保护用户的数字足迹，黑盒检索召回率至少比现有方法低一半。

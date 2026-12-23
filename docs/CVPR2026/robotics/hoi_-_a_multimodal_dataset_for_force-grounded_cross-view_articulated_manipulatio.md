@@ -13,13 +13,17 @@ tags:
   - "触觉感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/hoi_-_a_multimodal_dataset_for_force-grounded_cross-view_articulated_manipulatio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/hoi_-_a_multimodal_dataset_for_force-grounded_cross-view_articulated_manipulatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hoi! - A Multimodal Dataset for Force-Grounded, Cross-View Articulated Manipulation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Engelbracht_Hoi_-_A_Multimodal_Dataset_for_Force-Grounded_Cross-View_Articulated_Manipulation_CVPR_2026_paper.html)  
 **代码**: 项目页 https://hoi-dataset.ethz.ch （夹爪设计开源）  
 **领域**: 机器人 / 具身操作 / 多模态数据集  
-**关键词**: 铰接操作, 力接地, 跨视角, 多具身, 触觉感知
+**关键词**: 铰接操作, 力接地, 跨视角, 多具身, 触觉感知  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/hoi_-_a_multimodal_dataset_for_force-grounded_cross-view_articulated_manipulatio/](https://papernotes.org/CVPR2026/robotics/hoi_-_a_multimodal_dataset_for_force-grounded_cross-view_articulated_manipulatio/)  
 
 ## 一句话总结
 Hoi! 是一个面向"力接地、跨视角、跨具身"铰接家具操作的真实多模态数据集——用一把自研的手持力反馈夹爪，在 38 个真实室内场景里采集了人用四种具身（裸手 / 裸手+腕相机 / UMI 夹爪 / Hoi! 夹爪）操作 381 个抽屉门冰箱等铰接部件的 3048 条序列，每条序列时空对齐了 RGB-D、力/力矩、触觉、手部位姿和场景级激光点云，并配套了铰接估计、触觉测力、视觉测力三个 benchmark。

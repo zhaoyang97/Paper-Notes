@@ -13,13 +13,17 @@ tags:
   - "图像生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/tts-var_a_test-time_scaling_framework_for_visual_auto-regressive_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/tts-var_a_test-time_scaling_framework_for_visual_auto-regressive_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TTS-VAR: A Test-Time Scaling Framework for Visual Auto-Regressive Generation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.18537](https://arxiv.org/abs/2507.18537)  
 **代码**: [GitHub](https://github.com/ali-vilab/TTS-VAR)  
 **领域**: LLM推理  
-**关键词**: test-time scaling, visual auto-regressive, VAR, path searching, image generation
+**关键词**: test-time scaling, visual auto-regressive, VAR, path searching, image generation  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/tts-var_a_test-time_scaling_framework_for_visual_auto-regressive_generation/](https://papernotes.org/NeurIPS2025/llm_reasoning/tts-var_a_test-time_scaling_framework_for_visual_auto-regressive_generation/)  
 
 ## 一句话总结
 提出 TTS-VAR——首个针对 Visual Auto-Regressive (VAR) 模型的测试时扩展框架，将图像生成建模为路径搜索问题，通过自适应递减批量 + 早期聚类多样性搜索 + 后期重采样潜力选择，在 Infinity 2B 上将 GenEval 分数从 0.69 提升到 0.75（+8.7%），N=2 即超越 Best-of-N 的 N=8 效果。

@@ -13,13 +13,17 @@ tags:
   - "两阶段 SFT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/fusar-gpt_a_spatiotemporal_feature-embedded_and_two-stage_decoupled_visual_langu/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/fusar-gpt_a_spatiotemporal_feature-embedded_and_two-stage_decoupled_visual_langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FUSAR-GPT: A Spatiotemporal Feature-Embedded and Two-Stage Decoupled Visual Language Model for SAR Imagery
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_FUSAR-GPT_A_Spatiotemporal_Feature-Embedded_and_Two-Stage_Decoupled_Visual_Language_Model_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 遥感 / SAR 视觉语言模型  
-**关键词**: SAR 解译, 视觉语言模型, 地理空间先验, 条件调制, 两阶段 SFT
+**关键词**: SAR 解译, 视觉语言模型, 地理空间先验, 条件调制, 两阶段 SFT  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/fusar-gpt_a_spatiotemporal_feature-embedded_and_two-stage_decoupled_visual_langu/](https://papernotes.org/CVPR2026/remote_sensing/fusar-gpt_a_spatiotemporal_feature-embedded_and_two-stage_decoupled_visual_langu/)  
 
 ## 一句话总结
 FUSAR-GPT 在 Qwen2.5-VL-7B 上为 SAR（合成孔径雷达）图像定制了一个视觉语言模型：把全球遥感基座模型 AlphaEarth 的多源时空特征当作"世界知识"先验，通过"时空锚点"对齐后用 Token-wise 线性调制（TLM）注入视觉 backbone，以补偿 SAR 图像稀疏、信息极化的表征，再用"知识注入 / 任务执行"解耦的两阶段 SFT 训练，在计数、定位、分类、检测四类 SAR 解译任务上比主流 VLM 高出 10% 以上。

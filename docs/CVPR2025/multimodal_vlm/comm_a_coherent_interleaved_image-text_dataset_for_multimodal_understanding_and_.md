@@ -13,13 +13,17 @@ tags:
   - "偏好数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/comm_a_coherent_interleaved_image-text_dataset_for_multimodal_understanding_and_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/comm_a_coherent_interleaved_image-text_dataset_for_multimodal_understanding_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoMM: A Coherent Interleaved Image-Text Dataset for Multimodal Understanding and Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2406.10462](https://arxiv.org/abs/2406.10462)  
 **代码**: [GitHub](https://github.com/HKUST-LongGroup/CoMM)  
 **领域**: 多模态VLM / 数据集  
-**关键词**: 交错图文数据集, 多模态连贯性, Few-shot学习, 图文生成, 偏好数据集
+**关键词**: 交错图文数据集, 多模态连贯性, Few-shot学习, 图文生成, 偏好数据集  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/comm_a_coherent_interleaved_image-text_dataset_for_multimodal_understanding_and_/](https://papernotes.org/CVPR2025/multimodal_vlm/comm_a_coherent_interleaved_image-text_dataset_for_multimodal_understanding_and_/)  
 
 ## 一句话总结
 

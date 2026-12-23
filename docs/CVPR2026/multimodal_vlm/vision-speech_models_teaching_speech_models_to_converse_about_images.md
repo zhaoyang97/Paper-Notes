@@ -13,12 +13,16 @@ tags:
   - "合成语音对话"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/vision-speech_models_teaching_speech_models_to_converse_about_images/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/vision-speech_models_teaching_speech_models_to_converse_about_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision-Speech Models: Teaching Speech Models to Converse about Images
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Royer_Vision-Speech_Models_Teaching_Speech_Models_to_Converse_about_Images_CVPR_2026_paper.html)  
 **领域**: 多模态VLM / 语音对话  
-**关键词**: 视觉-语音模型, 门控交叉注意力, 参数高效微调, 全双工对话, 合成语音对话
+**关键词**: 视觉-语音模型, 门控交叉注意力, 参数高效微调, 全双工对话, 合成语音对话  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/vision-speech_models_teaching_speech_models_to_converse_about_images/](https://papernotes.org/CVPR2026/multimodal_vlm/vision-speech_models_teaching_speech_models_to_converse_about_images/)  
 
 ## 一句话总结
 这篇论文提出 MoshiVis，用一组轻量的门控交叉注意力适配模块，把一个实时全双工语音对话大模型 Moshi 改造成能"看着图片用语音聊天"的视觉-语音模型（VSM），靠"图文无声数据 + 少量图-语音数据"的单阶段混合微调把训练成本压到一天 8×H100，且推理每步只增加约 7ms 延迟。

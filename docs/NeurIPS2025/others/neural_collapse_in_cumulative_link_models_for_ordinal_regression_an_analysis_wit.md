@@ -13,6 +13,9 @@ tags:
   - "阈值模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/neural_collapse_in_cumulative_link_models_for_ordinal_regression_an_analysis_wit/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/neural_collapse_in_cumulative_link_models_for_ordinal_regression_an_analysis_wit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Collapse in Cumulative Link Models for Ordinal Regression: An Analysis with Unconstrained Feature Model
 
 **会议**: NeurIPS 2025  
@@ -21,6 +24,7 @@ tags:
 **代码**: 未公开  
 **领域**: 其他  
 **关键词**: Neural Collapse, 序数回归, 累积链接模型, 无约束特征模型, 正则化, 阈值模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/neural_collapse_in_cumulative_link_models_for_ordinal_regression_an_analysis_wit/](https://papernotes.org/NeurIPS2025/others/neural_collapse_in_cumulative_link_models_for_ordinal_regression_an_analysis_wit/)  
 
 ## 一句话总结
 

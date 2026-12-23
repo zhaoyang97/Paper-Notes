@@ -13,13 +13,17 @@ tags:
   - "信息流控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/cimemories_a_compositional_benchmark_for_contextual_integrity_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/cimemories_a_compositional_benchmark_for_contextual_integrity_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CIMemories: A Compositional Benchmark For Contextual Integrity In LLMs
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=YnNIp38v1M](https://openreview.net/forum?id=YnNIp38v1M)  
 **代码**: https://github.com/facebookresearch/CIMemories  
 **领域**: LLM 安全 / 隐私评测 / 上下文完整性  
-**关键词**: 上下文完整性, 记忆增强 LLM, 隐私泄露, 组合式 benchmark, 信息流控制
+**关键词**: 上下文完整性, 记忆增强 LLM, 隐私泄露, 组合式 benchmark, 信息流控制  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/cimemories_a_compositional_benchmark_for_contextual_integrity_in_llms/](https://papernotes.org/ICLR2026/llm_safety/cimemories_a_compositional_benchmark_for_contextual_integrity_in_llms/)  
 
 ## 一句话总结
 CIMemories 是一个评测「记忆增强 LLM 会不会在不该说的场景里把记忆里的隐私属性说出去」的组合式 benchmark：它用每人 100+ 属性的合成用户画像配上几十个社交任务，逐个 (属性, 任务) 标注「该说 / 不该说」，结果发现前沿模型最高有 69% 的属性级越界，且降低越界往往以牺牲任务完整性为代价，越界还会随任务数和采样次数不断累积。

@@ -15,13 +15,17 @@ tags:
   - "RAKE遮蔽"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multilingual_mt/reflective_translation_improving_low-resource_machine_translation_via_structured/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multilingual_mt/reflective_translation_improving_low-resource_machine_translation_via_structured/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reflective Translation: Improving Low-Resource Machine Translation via Structured Self-Reflection
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2601.19871](https://arxiv.org/abs/2601.19871)  
 **代码**: [GitHub](https://github.com/Nickcheng123/reflective-translation-mt)  
 **领域**: 机器翻译 / 低资源语言 / 提示工程  
-**关键词**: 低资源翻译, 自反思, 结构化提示, LLM翻译, isiZulu, isiXhosa, RAKE遮蔽
+**关键词**: 低资源翻译, 自反思, 结构化提示, LLM翻译, isiZulu, isiXhosa, RAKE遮蔽  
+**网页版**: [https://papernotes.org/NeurIPS2025/multilingual_mt/reflective_translation_improving_low-resource_machine_translation_via_structured/](https://papernotes.org/NeurIPS2025/multilingual_mt/reflective_translation_improving_low-resource_machine_translation_via_structured/)  
 
 ## 一句话总结
 提出 Reflective Translation 框架，让 LLM 在推理时对自身的初始翻译进行结构化自我批判（识别误译/遗漏/语义扭曲），再根据批判生成修正翻译，无需微调或额外标注数据即可在 isiZulu/isiXhosa 等低资源非洲语言上取得 BLEU 和 COMET 的统计显著提升。

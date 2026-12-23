@@ -13,6 +13,9 @@ tags:
   - "AuxDPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/why_dpo_is_misspecified_estimator/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/why_dpo_is_misspecified_estimator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why DPO is a Misspecified Estimator and How to Fix It
 
 **会议**: ICLR 2026 Oral  
@@ -20,6 +23,7 @@ tags:
 **代码**: 有（基于 TRL 的 AuxDPOTrainer 实现）  
 **领域**: LLM对齐 / 偏好优化  
 **关键词**: DPO, RLHF, misspecification, reward alignment, AuxDPO  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/why_dpo_is_misspecified_estimator/](https://papernotes.org/ICLR2026/llm_alignment/why_dpo_is_misspecified_estimator/)  
 
 ## 一句话总结
 从信息几何角度证明 DPO 在参数化（非 tabular）策略类下本质上是一个误指定的统计估计问题——DPO 将真实奖励函数 KL 投影到隐式奖励流形上，当奖励不可实现时会导致偏好反转和奖励下降——并提出 AuxDPO 通过引入零空间辅助变量来修复此问题。

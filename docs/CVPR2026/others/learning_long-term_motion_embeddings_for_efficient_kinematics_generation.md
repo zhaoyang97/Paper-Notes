@@ -12,13 +12,17 @@ tags:
   - "轨迹自编码器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/learning_long-term_motion_embeddings_for_efficient_kinematics_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/learning_long-term_motion_embeddings_for_efficient_kinematics_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Long-term Motion Embeddings for Efficient Kinematics Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Stracke_Learning_Long-term_Motion_Embeddings_for_Efficient_Kinematics_Generation_CVPR_2026_paper.html)  
 **代码**: [compvis.github.io/long-term-motion](https://compvis.github.io/long-term-motion)（项目页）  
 **领域**: 运动表示学习 / 运动生成 / 具身规划  
-**关键词**: 长时运动嵌入、时间压缩、流匹配、目标条件运动生成、轨迹自编码器
+**关键词**: 长时运动嵌入、时间压缩、流匹配、目标条件运动生成、轨迹自编码器  
+**网页版**: [https://papernotes.org/CVPR2026/others/learning_long-term_motion_embeddings_for_efficient_kinematics_generation/](https://papernotes.org/CVPR2026/others/learning_long-term_motion_embeddings_for_efficient_kinematics_generation/)  
 
 ## 一句话总结
 与其用视频生成模型逐像素同时建模"外观+运动"，本文直接学一个**只编码运动、时间压缩 64× 的长时运动隐空间**：先用轨迹 VAE 把稀疏跟踪轨迹压成稠密可查询的运动网格，再在这个空间里训一个条件流匹配模型按文本/戳点（poke）生成长时目标导向运动，比 SOTA 视频模型快一万倍以上、质量还更好。

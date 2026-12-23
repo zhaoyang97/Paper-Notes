@@ -13,13 +13,17 @@ tags:
   - "无监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/model_compression/basecal_unsupervised_confidence_calibration_via_base_model_signals/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/basecal_unsupervised_confidence_calibration_via_base_model_signals/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BaseCal: Unsupervised Confidence Calibration via Base Model Signals
 
 **会议**: ACL 2026  
 **arXiv**: [2601.03042](https://arxiv.org/abs/2601.03042)  
 **代码**: https://github.com/Tan-Hexiang/BaseCal (有)  
 **领域**: 模型校准 / LLM 可靠性  
-**关键词**: confidence calibration, post-trained LLM, base model, 隐状态投影, 无监督
+**关键词**: confidence calibration, post-trained LLM, base model, 隐状态投影, 无监督  
+**网页版**: [https://papernotes.org/ACL2026/model_compression/basecal_unsupervised_confidence_calibration_via_base_model_signals/](https://papernotes.org/ACL2026/model_compression/basecal_unsupervised_confidence_calibration_via_base_model_signals/)  
 
 ## 一句话总结
 观察到 base LLM 在 free-form QA 上仍然保持良好校准、而 post-trained LLM（PoLLM）严重过自信，BaseCal 提出两种无监督方案——把 PoLLM 的回答喂进 base LLM 拿 token 概率做置信度（BaseCal-ReEval），或用一层线性投影把 PoLLM 末层隐状态映射回 base LLM 空间再过 base 的输出层（BaseCal-Proj），在 5 个数据集 × 3 个模型族上把 ECE 相对最佳无监督基线平均降低 42.9%。

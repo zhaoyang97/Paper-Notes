@@ -13,13 +13,17 @@ tags:
   - "刚性ODE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/stork_faster_diffusion_and_flow_matching_sampling_by_resolving_both_stiffness_an/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/stork_faster_diffusion_and_flow_matching_sampling_by_resolving_both_stiffness_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STORK: 通过同时解决刚性与结构依赖来加速扩散与流匹配采样
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CeOIVXMl4r](https://openreview.net/forum?id=CeOIVXMl4r)  
 **代码**: https://github.com/ZT220501/STORK  
 **领域**: 扩散模型 / 快速采样 / 数值求解器  
-**关键词**: 扩散模型, 流匹配, 训练无关采样, 稳定龙格-库塔, 刚性ODE
+**关键词**: 扩散模型, 流匹配, 训练无关采样, 稳定龙格-库塔, 刚性ODE  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/stork_faster_diffusion_and_flow_matching_sampling_by_resolving_both_stiffness_an/](https://papernotes.org/ICLR2026/image_generation/stork_faster_diffusion_and_flow_matching_sampling_by_resolving_both_stiffness_an/)  
 
 ## 一句话总结
 STORK 把数值分析里专治"刚性 ODE"的稳定龙格-库塔（SRK）方法搬进扩散与流匹配采样，再用泰勒展开把 SRK 高昂的函数评估次数（NFE）压成"虚拟 NFE"，得到一个既能扛刚性、又不依赖半线性结构的训练无关求解器，在 7–20 NFE 的极低预算下 FID 全面优于 DPM-Solver++ 与 UniPC。

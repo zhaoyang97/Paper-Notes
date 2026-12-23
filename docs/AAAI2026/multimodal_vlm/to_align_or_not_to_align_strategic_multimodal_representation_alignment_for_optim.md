@@ -13,13 +13,17 @@ tags:
   - "单模态编码器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/to_align_or_not_to_align_strategic_multimodal_representation_alignment_for_optim/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/to_align_or_not_to_align_strategic_multimodal_representation_alignment_for_optim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # To Align or Not to Align: Strategic Multimodal Representation Alignment for Optimal Performance
 
 **会议**: AAAI2026  
 **arXiv**: [2511.12121](https://arxiv.org/abs/2511.12121)  
 **代码**: 无  
 **领域**: 机器人  
-**关键词**: [多模态对齐, 对比学习, 偏信息分解, 冗余信息, 单模态编码器]
+**关键词**: [多模态对齐, 对比学习, 偏信息分解, 冗余信息, 单模态编码器]  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/to_align_or_not_to_align_strategic_multimodal_representation_alignment_for_optim/](https://papernotes.org/AAAI2026/multimodal_vlm/to_align_or_not_to_align_strategic_multimodal_representation_alignment_for_optim/)  
 
 ## 一句话总结
 

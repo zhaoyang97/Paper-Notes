@@ -13,13 +13,17 @@ tags:
   - "Gaussian选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_understanding/spatialsplat_efficient_semantic_3d_from_sparse_unposed_images/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/spatialsplat_efficient_semantic_3d_from_sparse_unposed_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpatialSplat: Efficient Semantic 3D from Sparse Unposed Images
 
 **会议**: ICCV 2025  
 **arXiv**: [2505.23044](https://arxiv.org/abs/2505.23044)  
 **代码**: [GitHub](https://github.com/shengyu724/SpatialSplat)  
 **领域**: 3D表示与场景理解  
-**关键词**: 语义3DGS, 前馈重建, 无位姿, 双场架构, Gaussian选择
+**关键词**: 语义3DGS, 前馈重建, 无位姿, 双场架构, Gaussian选择  
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/spatialsplat_efficient_semantic_3d_from_sparse_unposed_images/](https://papernotes.org/ICCV2025/3d_understanding/spatialsplat_efficient_semantic_3d_from_sparse_unposed_images/)  
 
 ## 一句话总结
 

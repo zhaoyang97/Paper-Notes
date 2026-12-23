@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/hierarchical_masked_autoregressive_models_with_low-resolution_token_pivots/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/hierarchical_masked_autoregressive_models_with_low-resolution_token_pivots/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Masked Autoregressive Models with Low-Resolution Token Pivots
 
 **会议**: ICML 2025  
 **arXiv**: [2505.20288](https://arxiv.org/abs/2505.20288)  
 **代码**: [https://github.com/HiDream-ai/himar](https://github.com/HiDream-ai/himar)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 自回归模型, 层次化生成, 掩码自回归, 全局上下文, Diffusion Transformer Head
+**关键词**: 自回归模型, 层次化生成, 掩码自回归, 全局上下文, Diffusion Transformer Head  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/hierarchical_masked_autoregressive_models_with_low-resolution_token_pivots/](https://papernotes.org/ICML2025/image_generation/hierarchical_masked_autoregressive_models_with_low-resolution_token_pivots/)  
 
 ## 一句话总结
 提出 Hi-MAR，在掩码自回归图像生成中引入低分辨率 token 作为中间枢纽，建立从粗到细的层次化生成流程，并用 Diffusion Transformer Head 增强 token 间依赖建模，在 ImageNet 上以更少计算量显著超越 MAR（FID 提升 0.38）。

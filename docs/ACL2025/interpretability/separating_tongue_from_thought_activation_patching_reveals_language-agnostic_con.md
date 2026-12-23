@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/interpretability/separating_tongue_from_thought_activation_patching_reveals_language-agnostic_con/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/interpretability/separating_tongue_from_thought_activation_patching_reveals_language-agnostic_con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Separating Tongue from Thought: Activation Patching Reveals Language-Agnostic Concept Representations in Transformers
 
 **会议**: ACL 2025  
 **arXiv**: [2411.08745](https://arxiv.org/abs/2411.08745)  
 **代码**: [https://github.com/Butanium/llm-lang-agnostic](https://github.com/Butanium/llm-lang-agnostic)  
 **领域**: 可解释性  
-**关键词**: 多语言表示, 语言无关概念, 激活修补, 机械可解释性, Transformer
+**关键词**: 多语言表示, 语言无关概念, 激活修补, 机械可解释性, Transformer  
+**网页版**: [https://papernotes.org/ACL2025/interpretability/separating_tongue_from_thought_activation_patching_reveals_language-agnostic_con/](https://papernotes.org/ACL2025/interpretability/separating_tongue_from_thought_activation_patching_reveals_language-agnostic_con/)  
 
 ## 一句话总结
 

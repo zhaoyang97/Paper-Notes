@@ -12,13 +12,17 @@ tags:
   - "连续时间建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/deep_continuous-time_state-space_models_for_marked_event_sequences/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/deep_continuous-time_state-space_models_for_marked_event_sequences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Continuous-Time State-Space Models for Marked Event Sequences
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2412.19634](https://arxiv.org/abs/2412.19634)  
 **代码**: 集成于 [EasyTPP](https://github.com/ant-research/EasyTPP)  
 **领域**: others (时序点过程 / 状态空间模型)  
-**关键词**: 标记时间点过程, 状态空间模型, Hawkes过程, 并行扫描, 连续时间建模
+**关键词**: 标记时间点过程, 状态空间模型, Hawkes过程, 并行扫描, 连续时间建模  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/deep_continuous-time_state-space_models_for_marked_event_sequences/](https://papernotes.org/NeurIPS2025/others/deep_continuous-time_state-space_models_for_marked_event_sequences/)  
 
 ## 一句话总结
 S2P2 将线性 Hawkes 过程与深度状态空间模型结合，通过堆叠多层隐式线性 Hawkes (LLH) 层 + 非线性激活构建高表达力的连续时间 MTPP 模型，利用并行扫描实现线性复杂度和亚线性时间，在 8 个真实数据集上平均提升 33% 预测似然。

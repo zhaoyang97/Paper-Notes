@@ -13,6 +13,9 @@ tags:
   - "自适应决策"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_agent/meco_metacognition_tool_use/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/meco_metacognition_tool_use/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Tool Use in Large Language Models with Meta-Cognition Trigger
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无 (Huawei)  
 **领域**: LLM Agent  
 **关键词**: 工具使用, 元认知, 自我评估, 表示工程, 自适应决策  
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/meco_metacognition_tool_use/](https://papernotes.org/ACL2025/llm_agent/meco_metacognition_tool_use/)  
 
 ## 一句话总结
 提出 MeCo（Meta-Cognition Trigger），通过表示工程从 LLM 内部提取"元认知信号"——模型对自身能力的自我评估——来自适应决定是否需要调用外部工具，无需微调且计算开销极小，在多个骨干模型和基准上显著改善工具使用决策的准确性。

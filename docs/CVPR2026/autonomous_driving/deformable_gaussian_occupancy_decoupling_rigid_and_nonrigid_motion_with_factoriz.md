@@ -13,13 +13,17 @@ tags:
   - "VGGT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/deformable_gaussian_occupancy_decoupling_rigid_and_nonrigid_motion_with_factoriz/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/deformable_gaussian_occupancy_decoupling_rigid_and_nonrigid_motion_with_factoriz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deformable Gaussian Occupancy: Decoupling Rigid and Nonrigid Motion with Factorized Distillation
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.28587](https://arxiv.org/abs/2605.28587)  
 **代码**: https://github.com/vita-epfl/DeGO (有)  
 **领域**: 自动驾驶 / 3D占据预测 / 高斯泼溅  
-**关键词**: 弱监督占据预测、可形变高斯、刚性/非刚性解耦、4D基础模型蒸馏、VGGT
+**关键词**: 弱监督占据预测、可形变高斯、刚性/非刚性解耦、4D基础模型蒸馏、VGGT  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/deformable_gaussian_occupancy_decoupling_rigid_and_nonrigid_motion_with_factoriz/](https://papernotes.org/CVPR2026/autonomous_driving/deformable_gaussian_occupancy_decoupling_rigid_and_nonrigid_motion_with_factoriz/)  
 
 ## 一句话总结
 DeGO 给弱监督相机占据预测的每个 3D 高斯加一个"软刚体掩码"，让它自适应地走"刚性位移"还是"非刚性形变"，再从 VGGT 这个 4D 基础模型蒸馏跨相机+跨帧特征，在 Occ3D-NuScenes 上把整体 mIoU 提了 10.9%、人体类指标提了 13.5%。

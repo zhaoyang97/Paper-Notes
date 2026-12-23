@@ -13,13 +13,17 @@ tags:
   - "日常活动"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/multimodal_vlm/nymeria_a_massive_collection_of_multimodal_egocentric_daily_motion_in_the_wild/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/nymeria_a_massive_collection_of_multimodal_egocentric_daily_motion_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nymeria: A Massive Collection of Multimodal Egocentric Daily Motion in the Wild
 
 **会议**: ECCV 2024  
 **arXiv**: [2406.09905](https://arxiv.org/abs/2406.09905)  
 **代码**: [https://www.projectaria.com/datasets/nymeria](https://www.projectaria.com/datasets/nymeria)  
 **领域**: 多模态VLM  
-**关键词**: 自我中心视角, 人体运动数据集, 多模态, 运动-语言, 日常活动
+**关键词**: 自我中心视角, 人体运动数据集, 多模态, 运动-语言, 日常活动  
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/nymeria_a_massive_collection_of_multimodal_egocentric_daily_motion_in_the_wild/](https://papernotes.org/ECCV2024/multimodal_vlm/nymeria_a_massive_collection_of_multimodal_egocentric_daily_motion_in_the_wild/)  
 
 ## 一句话总结
 

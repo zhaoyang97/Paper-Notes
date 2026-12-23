@@ -14,13 +14,17 @@ tags:
   - "仿真到现实"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/towards_bridging_the_gap_between_large-scale_pretraining_and_efficient_finetunin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/towards_bridging_the_gap_between_large-scale_pretraining_and_efficient_finetunin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Bridging the Gap between Large-Scale Pretraining and Efficient Finetuning for Humanoid Control
 
 **会议**: ICLR 2026  
 **arXiv**: [2601.21363](https://arxiv.org/abs/2601.21363)  
 **代码**: [https://lift-humanoid.github.io](https://lift-humanoid.github.io)  
 **领域**: 强化学习  
-**关键词**: 人形机器人控制, 大规模预训练, 高效微调, SAC, 物理先验世界模型, 仿真到现实
+**关键词**: 人形机器人控制, 大规模预训练, 高效微调, SAC, 物理先验世界模型, 仿真到现实  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/towards_bridging_the_gap_between_large-scale_pretraining_and_efficient_finetunin/](https://papernotes.org/ICLR2026/robotics/towards_bridging_the_gap_between_large-scale_pretraining_and_efficient_finetunin/)  
 
 ## 一句话总结
 LIFT提出预训练-微调三阶段框架：(i) 大规模并行SAC预训练实现零样本部署；(ii) 基于拉格朗日动力学的物理先验世界模型离线预训练；(iii) 确定性动作执行+世界模型内随机探索的高效微调，在Booster T1和Unitree G1人形机器人上验证了从仿真到真实世界的全流程。

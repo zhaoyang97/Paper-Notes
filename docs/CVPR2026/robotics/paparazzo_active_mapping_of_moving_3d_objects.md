@@ -13,13 +13,17 @@ tags:
   - "高斯泼溅"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/paparazzo_active_mapping_of_moving_3d_objects/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/paparazzo_active_mapping_of_moving_3d_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Paparazzo: Active Mapping of Moving 3D Objects
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Allegro_Paparazzo_Active_Mapping_of_Moving_3D_Objects_CVPR_2026_paper.html)  
 **代码**: [项目页](https://davidea97.github.io/paparazzo-page/)  
 **领域**: 机器人  
-**关键词**: 主动建图、运动物体重建、扩展卡尔曼滤波、Fisher信息、高斯泼溅
+**关键词**: 主动建图、运动物体重建、扩展卡尔曼滤波、Fisher信息、高斯泼溅  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/paparazzo_active_mapping_of_moving_3d_objects/](https://papernotes.org/CVPR2026/robotics/paparazzo_active_mapping_of_moving_3d_objects/)  
 
 ## 一句话总结
 Paparazzo 提出"主动重建运动物体"这一新任务，并给出一个免训练的双模框架：用扩展卡尔曼滤波预测非合作运动目标的轨迹、用 FisherRF 信息增益选最优观测视角，并在"信息量高但够不着"与"信息量低但好同步"之间做权衡，从而比被动/随机基线更完整高效地重建移动中的 3D 物体。

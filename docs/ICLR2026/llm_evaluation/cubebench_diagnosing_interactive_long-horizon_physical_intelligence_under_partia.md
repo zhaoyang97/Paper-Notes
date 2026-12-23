@@ -14,6 +14,9 @@ tags:
   - "LLM Agent"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/cubebench_diagnosing_interactive_long-horizon_physical_intelligence_under_partia/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/cubebench_diagnosing_interactive_long-horizon_physical_intelligence_under_partia/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CubeBench: Diagnosing Interactive, Long-Horizon Spatial Reasoning under Partial Observations
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://cubebench.c7w.tech/](https://cubebench.c7w.tech/)  
 **领域**: LLM 评测 / Agent 基准 / 空间推理  
 **关键词**: 空间智能, 长程规划, 部分可观测, POMDP, 魔方, LLM Agent  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/cubebench_diagnosing_interactive_long-horizon_physical_intelligence_under_partia/](https://papernotes.org/ICLR2026/llm_evaluation/cubebench_diagnosing_interactive_long-horizon_physical_intelligence_under_partia/)  
 
 ## 一句话总结
 用魔方搭了一个三层难度的生成式基准 CubeBench，把「空间推理 / 长程心智模拟 / 部分观测下的主动探索」三种物理世界核心认知能力从感知里剥离出来单独测，结果发现包括 GPT-5 在内的所有主流 LLM 在长程任务上 pass rate 一律 0.00。

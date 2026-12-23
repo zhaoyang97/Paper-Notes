@@ -13,13 +13,17 @@ tags:
   - "训练无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/stop_when_further_reasoning_wont_help_attention-state_adaptive_generation_in_rea/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/stop_when_further_reasoning_wont_help_attention-state_adaptive_generation_in_rea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stop When Further Reasoning Won't Help: Attention-State Adaptive Generation in Reasoning Models
 
 **会议**: ICML2026  
 **arXiv**: [2606.15070](https://arxiv.org/abs/2606.15070)  
 **代码**: 待确认  
 **领域**: LLM推理  
-**关键词**: 过度思考, 早停, 注意力熵, 测试时计算, 训练无关
+**关键词**: 过度思考, 早停, 注意力熵, 测试时计算, 训练无关  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/stop_when_further_reasoning_wont_help_attention-state_adaptive_generation_in_rea/](https://papernotes.org/ICML2026/llm_reasoning/stop_when_further_reasoning_wont_help_attention-state_adaptive_generation_in_rea/)  
 
 ## 一句话总结
 ASAG 是一个训练无关、即插即用的推理早停框架：它在大推理模型（LRM）每个"思考动作"切换点上同时读取模型置信度和注意力熵，判断推理是否真的收敛，从而自适应地选择"早停 / 注入 logits 推一把 / 跳出思维陷阱 / 继续"四种策略，在 Qwen3-8B 上把平均准确率提升 3.2% 的同时把生成 token 数砍掉近 40%。

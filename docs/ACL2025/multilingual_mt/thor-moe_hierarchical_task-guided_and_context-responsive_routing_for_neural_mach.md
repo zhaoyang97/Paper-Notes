@@ -14,6 +14,9 @@ tags:
   - "多语言翻译"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/thor-moe_hierarchical_task-guided_and_context-responsive_routing_for_neural_mach/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/thor-moe_hierarchical_task-guided_and_context-responsive_routing_for_neural_mach/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # THOR-MoE: Hierarchical Task-Guided and Context-Responsive Routing for Neural Machine Translation
 
 **会议**: ACL 2025  
@@ -21,7 +24,8 @@ tags:
 **作者**: Yunlong Liang, Fandong Meng, Jie Zhou (腾讯微信AI)
 **代码**: 未公开  
 **领域**: 多语言翻译  
-**关键词**: Mixture-of-Experts, 神经机器翻译, 层级路由, 上下文感知路由, 多领域翻译, 多语言翻译
+**关键词**: Mixture-of-Experts, 神经机器翻译, 层级路由, 上下文感知路由, 多领域翻译, 多语言翻译  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/thor-moe_hierarchical_task-guided_and_context-responsive_routing_for_neural_mach/](https://papernotes.org/ACL2025/multilingual_mt/thor-moe_hierarchical_task-guided_and_context-responsive_routing_for_neural_mach/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "自适应阈值"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/video_understanding/interleaving_one-class_and_weakly-supervised_models_with_adaptive_thresholding_f/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/interleaving_one-class_and_weakly-supervised_models_with_adaptive_thresholding_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interleaving One-Class and Weakly-Supervised Models with Adaptive Thresholding for Unsupervised Video Anomaly Detection
 
 **会议**: ECCV 2024  
 **arXiv**: [2401.13551](https://arxiv.org/abs/2401.13551)  
 **代码**: [github.com/benedictstar/Joint-VAD](https://github.com/benedictstar/Joint-VAD)  
 **领域**: 人体理解  
-**关键词**: 视频异常检测, 无监督学习, 单类分类, 弱监督学习, 自适应阈值
+**关键词**: 视频异常检测, 无监督学习, 单类分类, 弱监督学习, 自适应阈值  
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/interleaving_one-class_and_weakly-supervised_models_with_adaptive_thresholding_f/](https://papernotes.org/ECCV2024/video_understanding/interleaving_one-class_and_weakly-supervised_models_with_adaptive_thresholding_f/)  
 
 ## 一句话总结
 

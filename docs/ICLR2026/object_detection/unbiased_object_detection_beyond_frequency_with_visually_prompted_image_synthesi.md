@@ -13,13 +13,17 @@ tags:
   - "生成对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/object_detection/unbiased_object_detection_beyond_frequency_with_visually_prompted_image_synthesi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/unbiased_object_detection_beyond_frequency_with_visually_prompted_image_synthesi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unbiased Object Detection Beyond Frequency with Visually Prompted Image Synthesis
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SGSF9t9Vq2](https://openreview.net/forum?id=SGSF9t9Vq2)  
 **代码**: https://github.com/NUST-Machine-Intelligence-Laboratory/Beyond_Freq  
 **领域**: 目标检测 / 数据增强 / 可控扩散生成  
-**关键词**: 检测去偏, 布局到图像合成, 表征分数, 视觉蓝图, 生成对齐
+**关键词**: 检测去偏, 布局到图像合成, 表征分数, 视觉蓝图, 生成对齐  
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/unbiased_object_detection_beyond_frequency_with_visually_prompted_image_synthesi/](https://papernotes.org/ICLR2026/object_detection/unbiased_object_detection_beyond_frequency_with_visually_prompted_image_synthesi/)  
 
 ## 一句话总结
 针对目标检测训练数据的类别/尺寸/位置偏差，本文提出一套"诊断—生成"去偏框架：用超越频率的**表征分数（RS）**找出真正欠表征的数据组，用 RS 重标定布局并以**视觉蓝图**（彩色矩形像素条件）+ **对偶生成对齐**合成高保真样本，把稀有类提升 3.6 mAP、大目标提升 4.4 mAP，合成图布局准确率比此前 L2I SOTA 高 15.9 mAP。

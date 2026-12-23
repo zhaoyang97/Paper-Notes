@@ -13,13 +13,17 @@ tags:
   - "交叉注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/retformer_multimodal_retrieval_for_enhancing_image_recognition/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/retformer_multimodal_retrieval_for_enhancing_image_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RetFormer: Multimodal Retrieval for Enhancing Image Recognition
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_RetFormer_Multimodal_Retrieval_for_Enhancing_Image_Recognition_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 检索增强分类, 图文多模态, 长尾识别, 噪声标签, 交叉注意力
+**关键词**: 检索增强分类, 图文多模态, 长尾识别, 噪声标签, 交叉注意力  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/retformer_multimodal_retrieval_for_enhancing_image_recognition/](https://papernotes.org/CVPR2026/multimodal_vlm/retformer_multimodal_retrieval_for_enhancing_image_recognition/)  
 
 ## 一句话总结
 RetFormer 把世界知识从"压进模型权重"改为"存进外部图文知识库"，对查询图像做 k-NN 检索后用一个图文交叉融合注意力模块计算每个邻居的贡献，再和主干分支融合输出 logits，在长尾识别和噪声标签学习上把 ImageNet-LT 整体精度从 78.3% 提到 81.9%。

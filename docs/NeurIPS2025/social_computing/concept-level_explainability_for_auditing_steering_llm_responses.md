@@ -13,13 +13,17 @@ tags:
   - "偏见审计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/social_computing/concept-level_explainability_for_auditing_steering_llm_responses/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/social_computing/concept-level_explainability_for_auditing_steering_llm_responses/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Concept-Level Explainability for Auditing & Steering LLM Responses
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.07610](https://arxiv.org/abs/2505.07610)  
 **代码**: [https://github.com/k-amara/ConceptX](https://github.com/k-amara/ConceptX)  
 **领域**: 社会计算  
-**关键词**: 可解释性, 概念级归因, LLM安全, Shapley值, 偏见审计
+**关键词**: 可解释性, 概念级归因, LLM安全, Shapley值, 偏见审计  
+**网页版**: [https://papernotes.org/NeurIPS2025/social_computing/concept-level_explainability_for_auditing_steering_llm_responses/](https://papernotes.org/NeurIPS2025/social_computing/concept-level_explainability_for_auditing_steering_llm_responses/)  
 
 ## 一句话总结
 提出 ConceptX，一种基于概念级（而非 token 级）Shapley 归因的 LLM 可解释性方法，通过语义相似度而非 token 重合度来衡量输入概念对输出的影响，可用于审计偏见和通过 prompt 编辑引导 LLM 输出，在越狱防御中将攻击成功率从 0.463 降至 0.242。

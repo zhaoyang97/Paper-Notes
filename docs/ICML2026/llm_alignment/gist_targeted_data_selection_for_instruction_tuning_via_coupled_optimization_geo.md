@@ -13,13 +13,17 @@ tags:
   - "SVD"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_alignment/gist_targeted_data_selection_for_instruction_tuning_via_coupled_optimization_geo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/gist_targeted_data_selection_for_instruction_tuning_via_coupled_optimization_geo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GIST: 用梯度子空间投影做 instruction tuning 的 targeted 数据选择
 
 **会议**: ICML 2026  
 **arXiv**: [2602.18584](https://arxiv.org/abs/2602.18584)  
 **代码**: https://github.com/GuanghuiMin/GIST  
 **领域**: 数据选择 / LLM 指令微调 / 优化几何  
-**关键词**: targeted data selection, instruction tuning, LoRA, gradient subspace, SVD
+**关键词**: targeted data selection, instruction tuning, LoRA, gradient subspace, SVD  
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/gist_targeted_data_selection_for_instruction_tuning_via_coupled_optimization_geo/](https://papernotes.org/ICML2026/llm_alignment/gist_targeted_data_selection_for_instruction_tuning_via_coupled_optimization_geo/)  
 
 ## 一句话总结
 GIST 把"为 target task 挑 instruction tuning 数据"看作 gradient subspace alignment——证明 LESS 等用 Adam states 当 diagonal preconditioner 在 LoRA 上失效（cross-parameter 耦合 + 低秩 task subspace），改用 validation gradients SVD 抽 task-specific 低秩子空间 + cosine similarity 选样本；在 MMLU/TydiQA/BBH 上匹配或超越 LESS，只用 0.29% 存储和 25% 计算时间。

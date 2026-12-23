@@ -14,13 +14,17 @@ tags:
   - "公平性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/attention_speaks_volumes_localizing_and_mitigating_bias_in_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/attention_speaks_volumes_localizing_and_mitigating_bias_in_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attention Speaks Volumes: Localizing and Mitigating Bias in Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2410.22517](https://arxiv.org/abs/2410.22517)  
 **代码**: 未公开  
 **领域**: LLM/NLP  
-**关键词**: LLM偏见, 注意力机制, 偏见定位, 偏见缓解, 推理时干预, 公平性
+**关键词**: LLM偏见, 注意力机制, 偏见定位, 偏见缓解, 推理时干预, 公平性  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/attention_speaks_volumes_localizing_and_mitigating_bias_in_language_models/](https://papernotes.org/ACL2025/llm_nlp/attention_speaks_volumes_localizing_and_mitigating_bias_in_language_models/)  
 
 ## 一句话总结
 

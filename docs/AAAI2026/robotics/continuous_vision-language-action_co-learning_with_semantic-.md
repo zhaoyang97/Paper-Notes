@@ -13,6 +13,9 @@ tags:
   - "语言条件操控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/robotics/continuous_vision-language-action_co-learning_with_semantic-/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/continuous_vision-language-action_co-learning_with_semantic-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous Vision-Language-Action Co-Learning with Semantic-Physical Alignment for Behavioral Cloning
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（未公开）  
 **领域**: 多模态VLM / 机器人操作 / 行为克隆  
 **关键词**: 行为克隆, 语义-物理对齐, NeuralODE, 多模态连续协同学习, 语言条件操控  
+**网页版**: [https://papernotes.org/AAAI2026/robotics/continuous_vision-language-action_co-learning_with_semantic-/](https://papernotes.org/AAAI2026/robotics/continuous_vision-language-action_co-learning_with_semantic-/)  
 
 ## 一句话总结
 提出CCoL框架，通过NeuralODE驱动的多模态连续协同学习（MCC）和双向交叉注意力的语义-物理对齐（CSA），在Behavioral Cloning中同时解决动作序列的物理不连续性和语义-物理失配问题，在三个仿真平台上平均相对提升8.0%，双臂插入任务最高达19.2%。

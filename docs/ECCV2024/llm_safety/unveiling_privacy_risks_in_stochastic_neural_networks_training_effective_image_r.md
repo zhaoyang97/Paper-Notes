@@ -13,13 +13,17 @@ tags:
   - "图像重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/llm_safety/unveiling_privacy_risks_in_stochastic_neural_networks_training_effective_image_r/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_safety/unveiling_privacy_risks_in_stochastic_neural_networks_training_effective_image_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unveiling Privacy Risks in Stochastic Neural Networks Training: Effective Image Reconstruction from Gradients
 
 **会议**: ECCV 2024  
 **PDF**: [ECVA](https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/04439.pdf)
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 梯度反演攻击, 随机神经网络, 联邦学习, 隐私泄露, 图像重建
+**关键词**: 梯度反演攻击, 随机神经网络, 联邦学习, 隐私泄露, 图像重建  
+**网页版**: [https://papernotes.org/ECCV2024/llm_safety/unveiling_privacy_risks_in_stochastic_neural_networks_training_effective_image_r/](https://papernotes.org/ECCV2024/llm_safety/unveiling_privacy_risks_in_stochastic_neural_networks_training_effective_image_r/)  
 
 ## 一句话总结
 

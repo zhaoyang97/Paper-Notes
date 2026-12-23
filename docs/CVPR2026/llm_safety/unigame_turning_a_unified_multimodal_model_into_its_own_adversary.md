@@ -13,13 +13,17 @@ tags:
   - "极小极大优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/unigame_turning_a_unified_multimodal_model_into_its_own_adversary/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/unigame_turning_a_unified_multimodal_model_into_its_own_adversary/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniGame: Turning a Unified Multimodal Model Into Its Own Adversary
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.19413](https://arxiv.org/abs/2511.19413)  
 **代码**: [https://github.com/AIFrontierLab/TorchUMM](https://github.com/AIFrontierLab/TorchUMM)  
 **领域**:安全  
-**关键词**: 统一多模态模型, 自对抗训练, 一致性, 后训练, 极小极大优化
+**关键词**: 统一多模态模型, 自对抗训练, 一致性, 后训练, 极小极大优化  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/unigame_turning_a_unified_multimodal_model_into_its_own_adversary/](https://papernotes.org/CVPR2026/llm_safety/unigame_turning_a_unified_multimodal_model_into_its_own_adversary/)  
 
 ## 一句话总结
 UniGame 提出首个针对统一多模态模型（UMM）的自对抗后训练框架，通过在共享视觉 token 接口安装轻量扰动器，让生成分支主动创造语义一致的对抗样本来挑战理解分支，形成极小极大自博弈，显著提升一致性 (+4.6%)、理解 (+3.6%)、生成和鲁棒性。

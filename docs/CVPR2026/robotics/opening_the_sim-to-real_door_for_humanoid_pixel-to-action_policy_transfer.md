@@ -13,13 +13,17 @@ tags:
   - "教师-学生蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/opening_the_sim-to-real_door_for_humanoid_pixel-to-action_policy_transfer/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/opening_the_sim-to-real_door_for_humanoid_pixel-to-action_policy_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Opening the Sim-to-Real Door for Humanoid Pixel-to-Action Policy Transfer
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xue_Opening_the_Sim-to-Real_Door_for_Humanoid_Pixel-to-Action_Policy_Transfer_CVPR_2026_paper.html)  
 **代码**: https://doorman-humanoid.github.io/ （项目页）  
 **领域**: 机器人 / 具身智能  
-**关键词**: 人形机器人, 全身操作, sim-to-real, 视觉强化学习, 教师-学生蒸馏
+**关键词**: 人形机器人, 全身操作, sim-to-real, 视觉强化学习, 教师-学生蒸馏  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/opening_the_sim-to-real_door_for_humanoid_pixel-to-action_policy_transfer/](https://papernotes.org/CVPR2026/robotics/opening_the_sim-to-real_door_for_humanoid_pixel-to-action_policy_transfer/)  
 
 ## 一句话总结
 DoorMan 用一条「教师-学生-自举（teacher-student-bootstrap）」的三阶段管线，在 IsaacLab 里靠大规模物理+视觉随机化训练出一个**纯 RGB 输入**的人形全身开门策略，零样本迁移到真实世界开各种门，任务完成时间比人类遥操作还快最多 31.7%。

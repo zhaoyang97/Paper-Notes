@@ -13,6 +13,9 @@ tags:
   - "DiffuAgent"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/the_bitter_lesson_of_diffusion_language_models_for_agentic_workflows_a_comprehen/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/the_bitter_lesson_of_diffusion_language_models_for_agentic_workflows_a_comprehen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Bitter Lesson of Diffusion Language Models for Agentic Workflows: A Comprehensive Reality Check
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: Agent / 扩散语言模型  
 **关键词**: 扩散语言模型、智能体、工具调用、长程规划、DiffuAgent  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/the_bitter_lesson_of_diffusion_language_models_for_agentic_workflows_a_comprehen/](https://papernotes.org/ACL2026/llm_agent/the_bitter_lesson_of_diffusion_language_models_for_agentic_workflows_a_comprehen/)  
 
 ## 一句话总结
 这篇论文系统评估扩散语言模型在具身智能体和工具调用智能体中的表现，发现它们虽然有并行解码带来的速度潜力，却在长程因果规划和严格格式生成上显著落后于自回归 LLM，并进一步用 DiffuAgent 证明 dLLM 更适合作为记忆压缩、工具筛选等非因果辅助模块。

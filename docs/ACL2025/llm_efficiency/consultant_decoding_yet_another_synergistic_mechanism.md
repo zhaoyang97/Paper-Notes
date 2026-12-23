@@ -13,13 +13,17 @@ tags:
   - "大模型推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_efficiency/consultant_decoding_yet_another_synergistic_mechanism/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/consultant_decoding_yet_another_synergistic_mechanism/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Consultant Decoding: Yet Another Synergistic Mechanism
 
 **会议**: ACL 2025  
 **arXiv**: [2506.02391](https://arxiv.org/abs/2506.02391)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: Consultant Decoding, 推测解码, NLL验证, 推理加速, 大模型推理
+**关键词**: Consultant Decoding, 推测解码, NLL验证, 推理加速, 大模型推理  
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/consultant_decoding_yet_another_synergistic_mechanism/](https://papernotes.org/ACL2025/llm_efficiency/consultant_decoding_yet_another_synergistic_mechanism/)  
 
 ## 一句话总结
 

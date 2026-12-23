@@ -13,13 +13,17 @@ tags:
   - "LMM评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/visiomath_benchmarking_figure-based_mathematical_reasoning_in_lmms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/visiomath_benchmarking_figure-based_mathematical_reasoning_in_lmms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisioMath: Benchmarking Figure-based Mathematical Reasoning in LMMs
 
 **会议**: ICLR 2026  
 **arXiv**: [2506.06727](https://arxiv.org/abs/2506.06727)  
 **代码**: [GitHub](https://github.com/Nefefilibata/VisioMath)  
 **领域**: 多模态VLM  
-**关键词**: 数学推理基准, 多图像推理, 视觉相似性, 图文对齐, LMM评测
+**关键词**: 数学推理基准, 多图像推理, 视觉相似性, 图文对齐, LMM评测  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/visiomath_benchmarking_figure-based_mathematical_reasoning_in_lmms/](https://papernotes.org/ICLR2026/llm_reasoning/visiomath_benchmarking_figure-based_mathematical_reasoning_in_lmms/)  
 
 ## 一句话总结
 

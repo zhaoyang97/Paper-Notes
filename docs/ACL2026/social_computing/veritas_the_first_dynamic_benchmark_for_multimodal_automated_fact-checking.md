@@ -13,13 +13,17 @@ tags:
   - "事实核查评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/social_computing/veritas_the_first_dynamic_benchmark_for_multimodal_automated_fact-checking/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/veritas_the_first_dynamic_benchmark_for_multimodal_automated_fact-checking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VeriTaS: The First Dynamic Benchmark for Multimodal Automated Fact-Checking
 
 **会议**: ACL2026 Oral  
 **arXiv**: [2601.08611](https://arxiv.org/abs/2601.08611)  
 **代码**: https://veritas.mai.informatik.tu-darmstadt.de  
 **领域**: 音频语音  
-**关键词**: 多模态事实核查, 动态基准, 数据泄漏, ClaimReview, 事实核查评估
+**关键词**: 多模态事实核查, 动态基准, 数据泄漏, ClaimReview, 事实核查评估  
+**网页版**: [https://papernotes.org/ACL2026/social_computing/veritas_the_first_dynamic_benchmark_for_multimodal_automated_fact-checking/](https://papernotes.org/ACL2026/social_computing/veritas_the_first_dynamic_benchmark_for_multimodal_automated_fact-checking/)  
 
 ## 一句话总结
 VeriTaS 用一个季度更新的七阶段自动化流水线，把专业事实核查机构的真实多语种图文视频声明转成标准化、可解释、可评测的多模态事实核查基准，并显示当前最强多模态模型离可靠 AFC 仍有明显距离。

@@ -13,13 +13,17 @@ tags:
   - "弱正样本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/nose_neural_olfactory-semantic_embedding_with_tri-modal_orthogonal_contrastive_l/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/nose_neural_olfactory-semantic_embedding_with_tri-modal_orthogonal_contrastive_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NOSE: Neural Olfactory-Semantic Embedding with Tri-Modal Orthogonal Contrastive Learning
 
 **会议**: ACL 2026  
 **arXiv**: [2604.10452](https://arxiv.org/abs/2604.10452)  
 **代码**: [GitHub](https://github.com/Xianyusyy/NOSE)  
 **领域**: 可解释性  
-**关键词**: 嗅觉表示学习, 三模态对齐, 正交解耦, 对比学习, 弱正样本
+**关键词**: 嗅觉表示学习, 三模态对齐, 正交解耦, 对比学习, 弱正样本  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/nose_neural_olfactory-semantic_embedding_with_tri-modal_orthogonal_contrastive_l/](https://papernotes.org/ACL2026/interpretability/nose_neural_olfactory-semantic_embedding_with_tri-modal_orthogonal_contrastive_l/)  
 
 ## 一句话总结
 提出 NOSE 三模态嗅觉表示学习框架，以分子为枢纽通过正交注入机制对齐分子结构、受体序列和自然语言描述三个模态，配合 LLM 驱动的弱正样本策略缓解描述稀疏问题，在 11 个下游任务上达到 SOTA 并展现优秀的零样本泛化能力。

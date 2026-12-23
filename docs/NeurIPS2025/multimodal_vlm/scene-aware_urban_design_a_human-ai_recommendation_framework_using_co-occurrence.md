@@ -13,13 +13,17 @@ tags:
   - "AR交互"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/scene-aware_urban_design_a_human-ai_recommendation_framework_using_co-occurrence/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/scene-aware_urban_design_a_human-ai_recommendation_framework_using_co-occurrence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scene-Aware Urban Design: A Human-AI Recommendation Framework Using Co-Occurrence Embeddings and Vision-Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.06201](https://arxiv.org/abs/2511.06201)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 城市设计, 人机协作, 共现嵌入, VLM推荐, AR交互
+**关键词**: 城市设计, 人机协作, 共现嵌入, VLM推荐, AR交互  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/scene-aware_urban_design_a_human-ai_recommendation_framework_using_co-occurrence/](https://papernotes.org/NeurIPS2025/multimodal_vlm/scene-aware_urban_design_a_human-ai_recommendation_framework_using_co-occurrence/)  
 
 ## 一句话总结
 提出一个人机协同的计算机视觉框架，使用Grounding DINO进行城市物体检测，基于ADE20K数据集构建共现嵌入捕捉真实空间配置，再通过VLM进行场景感知的第三物体推荐，并生成3D模型用于AR预览，旨在让居民参与微观城市设计。

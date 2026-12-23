@@ -13,13 +13,17 @@ tags:
   - "收敛分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/arbitrary-order_block_signsgd_for_memory-efficient_llm_fine-tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/arbitrary-order_block_signsgd_for_memory-efficient_llm_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Arbitrary-Order Block SignSGD for Memory-Efficient LLM Fine-Tuning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=NQsdnYkCar](https://openreview.net/forum?id=NQsdnYkCar)  
 **代码**: https://github.com/yijiezcn/ABSignSGD  
 **领域**: 优化算法 / LLM 高效微调  
-**关键词**: SignSGD, 块坐标更新, 全参数微调, 内存高效, 收敛分析
+**关键词**: SignSGD, 块坐标更新, 全参数微调, 内存高效, 收敛分析  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/arbitrary-order_block_signsgd_for_memory-efficient_llm_fine-tuning/](https://papernotes.org/ICLR2026/optimization/arbitrary-order_block_signsgd_for_memory-efficient_llm_fine-tuning/)  
 
 ## 一句话总结
 本文提出 ABSignSGD——把 SignSGD 和"任意顺序的块坐标更新"结合起来的优化器：每步只更新一个 Transformer 层块、只存这一块的状态、只用梯度的符号更新，从而把全参数微调的显存压到接近推理水平，同时配一个深度偏置的块选择策略再省 20% 运行时；并给出统一的 $O(1/\sqrt{K})$ 收敛证明和一个只传符号、通信量降 960× 的多卡 majority-vote 变体。

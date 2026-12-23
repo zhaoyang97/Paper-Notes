@@ -13,13 +13,17 @@ tags:
   - "地理空间一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/mapgclr_geospatial_contrastive_learning_of_representations_for_online_vectorized/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/mapgclr_geospatial_contrastive_learning_of_representations_for_online_vectorized/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MapGCLR: Geospatial Contrastive Learning of Representations for Online Vectorized HD Map Construction
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.10688](https://arxiv.org/abs/2603.10688)  
 **代码**: 无  
 **领域**: 自动驾驶 / HD地图构建  
-**关键词**: 在线高清地图, 对比学习, 半监督学习, BEV特征, 地理空间一致性
+**关键词**: 在线高清地图, 对比学习, 半监督学习, BEV特征, 地理空间一致性  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/mapgclr_geospatial_contrastive_learning_of_representations_for_online_vectorized/](https://papernotes.org/CVPR2025/autonomous_driving/mapgclr_geospatial_contrastive_learning_of_representations_for_online_vectorized/)  
 
 ## 一句话总结
 MapGCLR 提出地理空间对比学习方法，通过强制多次行驶中地理空间重叠区域的 BEV 特征一致性来改善在线矢量化 HD 地图构建的 BEV 编码器，在仅 5% 标注数据下实现 42% 的相对 mAP 提升。

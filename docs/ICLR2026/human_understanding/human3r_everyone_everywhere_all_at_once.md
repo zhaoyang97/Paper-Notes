@@ -14,6 +14,9 @@ tags:
   - "在线前馈重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/human3r_everyone_everywhere_all_at_once/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/human3r_everyone_everywhere_all_at_once/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Human3R: Everyone Everywhere All at Once
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [fanegg.github.io/Human3R](https://fanegg.github.io/Human3R)  
 **领域**: 人体理解  
 **关键词**: 人体网格恢复, 全局人体运动估计, 4D 重建基础模型, CUT3R, 视觉提示微调, 在线前馈重建  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/human3r_everyone_everywhere_all_at_once/](https://papernotes.org/ICLR2026/human_understanding/human3r_everyone_everywhere_all_at_once/)  
 
 ## 一句话总结
 Human3R 把在线 4D 重建基础模型 CUT3R 冻住、只用视觉提示微调插入「人体提示」，就能在单次前馈中同时吐出多人 SMPL-X 网格（everyone）、稠密场景点云（everywhere）和相机轨迹（all-at-once），15 FPS、8 GB 显存、单卡一天训练即达 SOTA。

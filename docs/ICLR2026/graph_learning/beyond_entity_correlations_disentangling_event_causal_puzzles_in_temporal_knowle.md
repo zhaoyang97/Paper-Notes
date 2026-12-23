@@ -13,6 +13,9 @@ tags:
   - "Structural Causal Model"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/beyond_entity_correlations_disentangling_event_causal_puzzles_in_temporal_knowle/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/beyond_entity_correlations_disentangling_event_causal_puzzles_in_temporal_knowle/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Entity Correlations: Disentangling Event Causal Puzzles in Temporal Knowledge Graphs
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 时序知识图谱 / 图表示学习 / 因果解耦  
 **关键词**: Temporal Knowledge Graph, Event Prediction, Causal Disentanglement, Instrumental Variable, Structural Causal Model  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/beyond_entity_correlations_disentangling_event_causal_puzzles_in_temporal_knowle/](https://papernotes.org/ICLR2026/graph_learning/beyond_entity_correlations_disentangling_event_causal_puzzles_in_temporal_knowle/)  
 
 ## 一句话总结
 本文提出 HEDRA，第一个在时序知识图谱（TKG）**事件级别**做异质因果解耦的表示学习框架，通过反事实检测、工具变量引导、演化正交三个模块逐级剥离非因果、伪因果，并分离动态/静态因果，在五个真实数据集上取得 SOTA。

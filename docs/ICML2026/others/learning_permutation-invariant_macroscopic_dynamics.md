@@ -12,13 +12,17 @@ tags:
   - "宏观动力学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/learning_permutation-invariant_macroscopic_dynamics/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/learning_permutation-invariant_macroscopic_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Permutation-Invariant Macroscopic Dynamics
 
 **会议**: ICML2026  
 **arXiv**: [2605.30812](https://arxiv.org/abs/2605.30812)  
 **代码**: 暂未公开  
 **领域**: 科学计算 / 闭包建模 / 集合表示学习  
-**关键词**: 置换不变闭包变量, 分布重构, DeepSet 编码器, 条件归一化流, 宏观动力学
+**关键词**: 置换不变闭包变量, 分布重构, DeepSet 编码器, 条件归一化流, 宏观动力学  
+**网页版**: [https://papernotes.org/ICML2026/others/learning_permutation-invariant_macroscopic_dynamics/](https://papernotes.org/ICML2026/others/learning_permutation-invariant_macroscopic_dynamics/)  
 
 ## 一句话总结
 本文针对粒子系统这类天然无序的微观状态，提出"重构密度而非重构粒子"的自编码器框架——用 DeepSet 编码器得到置换不变的闭包变量 $\hat{\bm{z}}$，再用条件归一化流把以观测点为中心的高斯混合密度作为重构目标，从而绕开点云匹配，并和宏观可观测量一起被一个 SDE/ODE 学到。

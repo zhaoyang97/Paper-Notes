@@ -13,13 +13,17 @@ tags:
   - "大规模训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/decentralized_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/decentralized_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decentralized Diffusion Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2501.05450](https://arxiv.org/abs/2501.05450)  
 **代码**: [https://decentralizeddiffusion.github.io/](https://decentralizeddiffusion.github.io/)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 去中心化训练, Flow Matching, 专家混合, 扩散模型, 大规模训练
+**关键词**: 去中心化训练, Flow Matching, 专家混合, 扩散模型, 大规模训练  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/decentralized_diffusion_models/](https://papernotes.org/CVPR2025/image_generation/decentralized_diffusion_models/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "knowledge representation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/factual_knowledge_in_language_models_robustness_and_anomalies_under_simple_tempo/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/factual_knowledge_in_language_models_robustness_and_anomalies_under_simple_tempo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Factual Knowledge in Language Models: Robustness and Anomalies under Simple Temporal Context Variations
 
 **会议**: ACL 2025  
 **arXiv**: [2502.01220](https://arxiv.org/abs/2502.01220)  
 **代码**: [https://github.com/Orange-OpenSource/TimeStress](https://github.com/Orange-OpenSource/TimeStress)  
 **领域**: LLM/NLP  
-**关键词**: temporal robustness, factual knowledge, TimeStress, temporal context, knowledge representation
+**关键词**: temporal robustness, factual knowledge, TimeStress, temporal context, knowledge representation  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/factual_knowledge_in_language_models_robustness_and_anomalies_under_simple_tempo/](https://papernotes.org/ACL2025/llm_nlp/factual_knowledge_in_language_models_robustness_and_anomalies_under_simple_tempo/)  
 
 ## 一句话总结
 发布 TimeStress 数据集（521K 陈述，2003 条时间事实），评估 18 个 LLM 在时间上下文变化下的事实知识鲁棒性，发现最好的模型仅对 11% 的事实实现完美鲁棒，且存在人类不会犯的关键错误。

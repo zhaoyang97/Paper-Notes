@@ -13,13 +13,17 @@ tags:
   - "alignment"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_alignment/preference_optimization_by_estimating_the_ratio_of_the_data_distribution/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/preference_optimization_by_estimating_the_ratio_of_the_data_distribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preference Optimization by Estimating the Ratio of the Data Distribution
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.19601](https://arxiv.org/abs/2505.19601)  
 **代码**: [GitHub](https://github.com/aailab-kaist/BPO)  
 **领域**: 对齐RLHF  
-**关键词**: DPO, Bregman divergence, likelihood ratio estimation, preference optimization, alignment
+**关键词**: DPO, Bregman divergence, likelihood ratio estimation, preference optimization, alignment  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/preference_optimization_by_estimating_the_ratio_of_the_data_distribution/](https://papernotes.org/NeurIPS2025/llm_alignment/preference_optimization_by_estimating_the_ratio_of_the_data_distribution/)  
 
 ## 一句话总结
 将 DPO 重新解释为似然比估计（ratio matching）问题，基于 Bregman 散度框架提出 BPO（Bregman Preference Optimization），包含 DPO 为特例的广义损失函数族，并设计了 SBA（Scaled Basu's Power Divergence）实例，在 Llama-3-8B 上实现 55.9% AlpacaEval2 length-controlled win rate 的 SOTA。

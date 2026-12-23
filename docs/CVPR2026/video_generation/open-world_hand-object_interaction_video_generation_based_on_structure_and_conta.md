@@ -12,13 +12,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/open-world_hand-object_interaction_video_generation_based_on_structure_and_conta/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/open-world_hand-object_interaction_video_generation_based_on_structure_and_conta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Open-world Hand-Object Interaction Video Generation Based on Structure and Contact-aware Representation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yan_Open-world_Hand-Object_Interaction_Video_Generation_Based_on_Structure_and_Contact-aware_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://hgzn258.github.io/SCAR/）  
 **领域**: 视频生成 / 手物交互  
-**关键词**: 手物交互, 视频生成, 接触感知表征, 联合生成, 扩散 Transformer
+**关键词**: 手物交互, 视频生成, 接触感知表征, 联合生成, 扩散 Transformer  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/open-world_hand-object_interaction_video_generation_based_on_structure_and_conta/](https://papernotes.org/CVPR2026/video_generation/open-world_hand-object_interaction_video_generation_based_on_structure_and_conta/)  
 
 ## 一句话总结
 SCAR 提出一种「结构+接触感知」的 2D HOI 表征（接触增强的手物轮廓 + 深度图），并用一个「联合生成」范式让扩散 Transformer 同时去噪 RGB 视频和该表征，从而在不依赖 3D 标注的情况下学到符合物理约束的手物交互，并能泛化到开放世界场景。

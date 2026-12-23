@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/finematch_aspect-based_fine-grained_image_and_text_mismatch_detection_and_correc/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/finematch_aspect-based_fine-grained_image_and_text_mismatch_detection_and_correc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FineMatch: Aspect-based Fine-grained Image and Text Mismatch Detection and Correction
 
 **会议**: ECCV 2024  
 **arXiv**: [2404.14715](https://arxiv.org/abs/2404.14715)  
 **代码**: [项目页](https://hanghuacs.github.io/finematch/)  
 **领域**: 图像生成  
-**关键词**: 视觉语言模型, 图文匹配, 组合性理解, 细粒度检测, benchmark
+**关键词**: 视觉语言模型, 图文匹配, 组合性理解, 细粒度检测, benchmark  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/finematch_aspect-based_fine-grained_image_and_text_mismatch_detection_and_correc/](https://papernotes.org/ECCV2024/image_generation/finematch_aspect-based_fine-grained_image_and_text_mismatch_detection_and_correc/)  
 
 ## 一句话总结
 

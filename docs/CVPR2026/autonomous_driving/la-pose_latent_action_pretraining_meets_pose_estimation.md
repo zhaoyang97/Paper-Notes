@@ -13,13 +13,17 @@ tags:
   - "自车运动"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/la-pose_latent_action_pretraining_meets_pose_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/la-pose_latent_action_pretraining_meets_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LA-Pose: Latent Action Pretraining Meets Pose Estimation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_LA-Pose_Latent_Action_Pretraining_Meets_Pose_Estimation_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 自动驾驶 / 相机位姿估计  
-**关键词**: 自监督预训练、隐动作、逆动力学、相机位姿、自车运动
+**关键词**: 自监督预训练、隐动作、逆动力学、相机位姿、自车运动  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/la-pose_latent_action_pretraining_meets_pose_estimation/](https://papernotes.org/CVPR2026/autonomous_driving/la-pose_latent_action_pretraining_meets_pose_estimation/)  
 
 ## 一句话总结
 LA-Pose 把 Genie 式"逆动力学隐动作"从驱动世界模型/机器人策略的本职工作里挪出来，改当相机位姿估计的输入特征——先在 1000 万条无标注驾驶视频上自监督学隐动作，再用极少量带 3D 标注的数据后训一个轻量位姿头，在 Waymo/PandaSet 上用少几个数量级的标注数据反而比 VGGT 等前馈 SOTA 高 10%+ 的位姿精度。

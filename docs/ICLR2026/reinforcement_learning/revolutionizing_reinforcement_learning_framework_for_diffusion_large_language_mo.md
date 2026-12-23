@@ -13,13 +13,17 @@ tags:
   - "数学/代码推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/revolutionizing_reinforcement_learning_framework_for_diffusion_large_language_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/revolutionizing_reinforcement_learning_framework_for_diffusion_large_language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revolutionizing Reinforcement Learning Framework for Diffusion Large Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KNAyc9DMe3](https://openreview.net/forum?id=KNAyc9DMe3)  
 **代码**: https://github.com/Gen-Verse/dLLM-RL  
 **领域**: 强化学习 / 扩散语言模型 / LLM 推理  
-**关键词**: 扩散语言模型, 轨迹感知 RL, 价值模型, 块扩散, 数学/代码推理
+**关键词**: 扩散语言模型, 轨迹感知 RL, 价值模型, 块扩散, 数学/代码推理  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/revolutionizing_reinforcement_learning_framework_for_diffusion_large_language_mo/](https://papernotes.org/ICLR2026/reinforcement_learning/revolutionizing_reinforcement_learning_framework_for_diffusion_large_language_mo/)  
 
 ## 一句话总结
 本文提出 TraceRL——一个把扩散语言模型（DLM）推理时的**解码轨迹**纳入后训练目标的轨迹感知强化学习框架，同时配套一个降方差的扩散式价值模型，统一适配全注意力与块注意力 DLM，并据此训出在数学/代码推理上反超同尺寸甚至更大自回归模型的 TraDo 系列 SOTA 扩散语言模型。

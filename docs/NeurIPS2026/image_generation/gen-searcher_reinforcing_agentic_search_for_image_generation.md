@@ -13,6 +13,9 @@ tags:
   - "知识密集型生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/gen-searcher_reinforcing_agentic_search_for_image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/gen-searcher_reinforcing_agentic_search_for_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gen-Searcher: Reinforcing Agentic Search for Image Generation
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [https://arxiv.org/abs/2603.28767](https://arxiv.org/abs/2603.28767) [https://openreview.net/forum?id=M0ZcmOLHIp](https://openreview.net/forum?id=M0ZcmOLHIp)  
 **代码**: [https://gen-searcher.vercel.app/](https://gen-searcher.vercel.app/)  
 **领域**: 图像生成  
-**关键词**: 图像生成, 多模态智能体, 智能体强化学习, GRPO, 知识检索增强
+**关键词**: 图像生成, 多模态智能体, 智能体强化学习, GRPO, 知识检索增强  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/gen-searcher_reinforcing_agentic_search_for_image_generation/](https://papernotes.org/NeurIPS2026/image_generation/gen-searcher_reinforcing_agentic_search_for_image_generation/)  
 
 ## 一句话总结
 提出 Gen-Searcher 作为首个面向图像生成的主动式多模态深度搜索智能体，构建了专用数据管线与 KnowGen 基准，通过文本与图像双奖励反馈驱动的 GRPO 强化学习，为下游生成模型提供高质接地的文本线索与视觉参考图，使 Qwen-Image 在 KnowGen 上实现 16.54 分的跨越式性能提升。

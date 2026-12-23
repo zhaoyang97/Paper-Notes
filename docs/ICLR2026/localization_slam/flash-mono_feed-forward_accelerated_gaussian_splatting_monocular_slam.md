@@ -14,6 +14,9 @@ tags:
   - "Sim(3) 优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/localization_slam/flash-mono_feed-forward_accelerated_gaussian_splatting_monocular_slam/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/localization_slam/flash-mono_feed-forward_accelerated_gaussian_splatting_monocular_slam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flash-Mono: Feed-Forward Accelerated Gaussian Splatting Monocular SLAM
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://victkk.github.io/flash-mono](https://victkk.github.io/flash-mono)  
 **领域**: 几何匹配与定位  
 **关键词**: 单目 SLAM, 2D Gaussian Splatting, 前馈重建, 循环 Transformer, 回环检测, Sim(3) 优化  
+**网页版**: [https://papernotes.org/ICLR2026/localization_slam/flash-mono_feed-forward_accelerated_gaussian_splatting_monocular_slam/](https://papernotes.org/ICLR2026/localization_slam/flash-mono_feed-forward_accelerated_gaussian_splatting_monocular_slam/)  
 
 ## 一句话总结
 用一个循环前馈模型直接预测每帧相机位姿和像素对齐的 2D 高斯面元，把单目 GS-SLAM 从"每帧从零训练高斯"换成"预测+轻量精修"，在保证 SOTA 渲染与跟踪质量的同时实现约 10 倍提速。

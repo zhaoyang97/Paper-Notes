@@ -13,13 +13,17 @@ tags:
   - "奖励模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/sdiareward_modeling_and_benchmarking_spoken_dialogue_rewards_with_modality_and_c/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/sdiareward_modeling_and_benchmarking_spoken_dialogue_rewards_with_modality_and_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SDiaReward: Modeling and Benchmarking Spoken Dialogue Rewards with Modality and Colloquialness
 
 **会议**: ACL2026  
 **arXiv**: [2603.14889](https://arxiv.org/abs/2603.14889)  
 **代码**: https://github.com/MM-Speech/SDiaReward/  
 **领域**: 语音对话 / Reward Model  
-**关键词**: 语音对话评测、偏好学习、韵律自然性、口语化、奖励模型
+**关键词**: 语音对话评测、偏好学习、韵律自然性、口语化、奖励模型  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/sdiareward_modeling_and_benchmarking_spoken_dialogue_rewards_with_modality_and_c/](https://papernotes.org/ACL2026/audio_speech/sdiareward_modeling_and_benchmarking_spoken_dialogue_rewards_with_modality_and_c/)  
 
 ## 一句话总结
 SDiaReward 构建了面向多轮语音对话的成对偏好数据集与 ESDR-Bench，并训练端到端语音 reward model，让评测不再只看文本语义，而能同时判断韵律/情感等 modality gap 与自然口语风格的 colloquialness gap。

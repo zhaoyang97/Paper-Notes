@@ -13,6 +13,9 @@ tags:
   - "distance learning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/matching_without_group_barrier_for_heterogeneous_treatment_effect_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/matching_without_group_barrier_for_heterogeneous_treatment_effect_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Matching without Group Barrier for Heterogeneous Treatment Effect Estimation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 因果推断 / 异质处理效应估计 / 最优传输  
 **关键词**: matching, heterogeneous treatment effect, optimal transport, counterfactual prediction, distance learning  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/matching_without_group_barrier_for_heterogeneous_treatment_effect_estimation/](https://papernotes.org/ICLR2026/causal_inference/matching_without_group_barrier_for_heterogeneous_treatment_effect_estimation/)  
 
 ## 一句话总结
 MOGA 打破匹配方法"只能在目标处理组里找邻居"的组别壁垒，把全体样本都纳入候选池，用一个自最优传输（self optimal transport）模型学匹配权重、用随机游走在流形上传播事实结果来预测反事实结果，从而在样本稀疏、组间分布偏移大的情况下也能找到足够近的邻居，显著提升异质处理效应估计精度。

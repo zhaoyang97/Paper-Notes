@@ -12,13 +12,17 @@ tags:
   - "pBRDF"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/others/neisf_neural_incident_stokes_field_for_polarized_inverse_rendering_of_conductors/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/others/neisf_neural_incident_stokes_field_for_polarized_inverse_rendering_of_conductors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeISF++: Neural Incident Stokes Field for Polarized Inverse Rendering of Conductors and Dielectrics
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.10189](https://arxiv.org/abs/2411.10189)  
 **代码**: 待发布  
 **领域**: 其他  
-**关键词**: 偏振逆渲染、导体、复折射率、Stokes向量、pBRDF
+**关键词**: 偏振逆渲染、导体、复折射率、Stokes向量、pBRDF  
+**网页版**: [https://papernotes.org/CVPR2025/others/neisf_neural_incident_stokes_field_for_polarized_inverse_rendering_of_conductors/](https://papernotes.org/CVPR2025/others/neisf_neural_incident_stokes_field_for_polarized_inverse_rendering_of_conductors/)  
 
 ## 一句话总结
 

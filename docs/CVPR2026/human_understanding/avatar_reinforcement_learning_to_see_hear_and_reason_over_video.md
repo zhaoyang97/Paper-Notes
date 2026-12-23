@@ -13,13 +13,17 @@ tags:
   - "多模态大语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/avatar_reinforcement_learning_to_see_hear_and_reason_over_video/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/avatar_reinforcement_learning_to_see_hear_and_reason_over_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AVATAR: Reinforcement Learning to See, Hear, and Reason Over Video
 
 **会议**: CVPR 2026  
 **arXiv**: [2508.03100](https://arxiv.org/abs/2508.03100)  
 **代码**: [https://people-robots.github.io/AVATAR/](https://people-robots.github.io/AVATAR/)  
 **领域**: 人体理解 / 多模态推理  
-**关键词**: 音视频推理, GRPO改进, 离策略强化学习, 时间优势塑形, 多模态大语言模型
+**关键词**: 音视频推理, GRPO改进, 离策略强化学习, 时间优势塑形, 多模态大语言模型  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/avatar_reinforcement_learning_to_see_hear_and_reason_over_video/](https://papernotes.org/CVPR2026/human_understanding/avatar_reinforcement_learning_to_see_hear_and_reason_over_video/)  
 
 ## 一句话总结
 提出AVATAR框架，通过离策略训练架构（分层重放缓冲区）和时间优势塑形（TAS，U形加权强调推理链首尾）两个核心组件改进GRPO，解决其数据低效、优势消失和均匀信用分配三大问题，在音视频推理基准上显著超越GRPO基线。

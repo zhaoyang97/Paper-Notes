@@ -7,6 +7,9 @@ tags:
   - "图像生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/diff-icmh_harmonizing_machine_and_human_vision_in_image_compression_with_generat/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/diff-icmh_harmonizing_machine_and_human_vision_in_image_compression_with_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diff-ICMH: Harmonizing Machine and Human Vision in Image Compression with Generative Prior
 
 ## 基本信息
@@ -15,6 +18,7 @@ tags:
 - **作者**: Ruoyu Feng, Yunpeng Qi, Jinming Liu, Yixin Gao, Xin Li, Xin Jin, Zhibo Chen
 - **机构**: USTC, Eastern Institute of Technology (Ningbo)
 - **代码**: https://github.com/RuoyuFeng/Diff-ICMH
+- **网页版**: [https://papernotes.org/NeurIPS2025/image_generation/diff-icmh_harmonizing_machine_and_human_vision_in_image_compression_with_generat/](https://papernotes.org/NeurIPS2025/image_generation/diff-icmh_harmonizing_machine_and_human_vision_in_image_compression_with_generat/)
 
 ## 一句话总结
 提出 Diff-ICMH，一种基于扩散模型的生成式图像压缩框架，通过语义一致性损失（SC loss）保持语义完整性，通过标签引导模块（TGM）激活生成先验，以单一编解码器和码流同时服务 10+ 种智能任务和人类视觉感知，无需任何任务特定适配。

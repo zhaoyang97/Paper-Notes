@@ -12,13 +12,17 @@ tags:
   - "安全评测基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/redsage_a_cybersecurity_generalist_llm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/redsage_a_cybersecurity_generalist_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RedSage: A Cybersecurity Generalist LLM
 
 **会议**: ICLR 2026  
 **arXiv**: [2601.22159](https://arxiv.org/abs/2601.22159)  
 **代码**: [GitHub](https://github.com/AraLabs-AI/RedSage) (开源数据+模型+代码)  
 **领域**: AI安全 / 网络安全  
-**关键词**: 网络安全LLM, 持续预训练, 智能体数据增强, 安全评测基准
+**关键词**: 网络安全LLM, 持续预训练, 智能体数据增强, 安全评测基准  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/redsage_a_cybersecurity_generalist_llm/](https://papernotes.org/ICLR2026/llm_safety/redsage_a_cybersecurity_generalist_llm/)  
 
 ## 一句话总结
 

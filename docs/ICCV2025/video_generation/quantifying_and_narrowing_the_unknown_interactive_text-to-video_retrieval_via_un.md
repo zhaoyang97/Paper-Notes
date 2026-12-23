@@ -13,13 +13,17 @@ tags:
   - "帧质量采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_generation/quantifying_and_narrowing_the_unknown_interactive_text-to-video_retrieval_via_un/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/quantifying_and_narrowing_the_unknown_interactive_text-to-video_retrieval_via_un/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantifying and Narrowing the Unknown: Interactive Text-to-Video Retrieval via Uncertainty Minimization
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.15504](https://arxiv.org/abs/2507.15504)  
 **代码**: [GitHub](https://github.com/bingqingzhang/umivr)  
 **领域**: 视频生成  
-**关键词**: 文本视频检索, 不确定性量化, 交互式检索, 语义熵, 帧质量采样
+**关键词**: 文本视频检索, 不确定性量化, 交互式检索, 语义熵, 帧质量采样  
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/quantifying_and_narrowing_the_unknown_interactive_text-to-video_retrieval_via_un/](https://papernotes.org/ICCV2025/video_generation/quantifying_and_narrowing_the_unknown_interactive_text-to-video_retrieval_via_un/)  
 
 ## 一句话总结
 本文提出UMIVR框架，显式量化文本视频检索中的三种不确定性——文本歧义（语义熵）、映射不确定性（JS散度）和帧不确定性（时序质量帧采样），基于量化的不确定性自适应生成澄清问题，迭代精炼查询，在MSR-VTT-1k上经10轮交互达到69.2% R@1。

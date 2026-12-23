@@ -13,6 +13,9 @@ tags:
   - "computational traces"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/hallucination/neural_message-passing_on_attention_graphs_for_hallucination_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/neural_message-passing_on_attention_graphs_for_hallucination_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Message-Passing on Attention Graphs for Hallucination Detection
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/Noired/charm](https://github.com/Noired/charm)  
 **领域**: 幻觉检测 / 图神经网络 / LLM 可解释性  
 **关键词**: hallucination detection, attention graph, GNN, message passing, computational traces  
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/neural_message-passing_on_attention_graphs_for_hallucination_detection/](https://papernotes.org/ICLR2026/hallucination/neural_message-passing_on_attention_graphs_for_hallucination_detection/)  
 
 ## 一句话总结
 把 LLM 内部的注意力矩阵和激活看作一张「带属性的有向图」（token 是节点、注意力流是边），用 GNN 做消息传递来检测幻觉，并从理论上证明该框架能涵盖此前的注意力启发式方法，实验上全面超越它们。

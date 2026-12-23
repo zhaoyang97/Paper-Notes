@@ -13,13 +13,17 @@ tags:
   - "零阶优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/safa-snn_sparsity-aware_on-device_few-shot_class-incremental_learning_with_fast-/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/safa-snn_sparsity-aware_on-device_few-shot_class-incremental_learning_with_fast-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAFA-SNN: 面向端侧小样本类增量学习的稀疏感知快速自适应脉冲神经网络
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9jcB40wjk3](https://openreview.net/forum?id=9jcB40wjk3)  
 **代码**: https://github.com/ZhangHuiJing2020/SAFA-SNN  
 **领域**: 模型压缩 / 端侧学习 / 脉冲神经网络 / 类增量学习  
-**关键词**: 脉冲神经网络, 小样本类增量, 端侧学习, 动态阈值, 零阶优化
+**关键词**: 脉冲神经网络, 小样本类增量, 端侧学习, 动态阈值, 零阶优化  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/safa-snn_sparsity-aware_on-device_few-shot_class-incremental_learning_with_fast-/](https://papernotes.org/ICLR2026/model_compression/safa-snn_sparsity-aware_on-device_few-shot_class-incremental_learning_with_fast-/)  
 
 ## 一句话总结
 本文提出 SAFA-SNN，用「稀疏感知动态阈值 + 零阶优化 + 原型正交子空间投影」三件套，让脉冲神经网络（SNN）能在资源受限的边缘设备上完成小样本类增量学习（FSCIL），在 Mini-ImageNet 最后一个 session 比次优方法高 4.01%，并在 CIFAR-100 上把训练能耗降低约 20%。

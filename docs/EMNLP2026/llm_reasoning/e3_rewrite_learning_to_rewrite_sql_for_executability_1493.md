@@ -13,12 +13,16 @@ tags:
   - "混合范例检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/e3_rewrite_learning_to_rewrite_sql_for_executability_1493/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/e3_rewrite_learning_to_rewrite_sql_for_executability_1493/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # E3-Rewrite: Learning to Rewrite SQL for Executability, Equivalence, and Efficiency
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1493/)  
 **领域**: LLM推理  
-**关键词**: SQL查询重写, 强化学习, GRPO, 执行感知提示, 混合范例检索
+**关键词**: SQL查询重写, 强化学习, GRPO, 执行感知提示, 混合范例检索  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/e3_rewrite_learning_to_rewrite_sql_for_executability_1493/](https://papernotes.org/EMNLP2026/llm_reasoning/e3_rewrite_learning_to_rewrite_sql_for_executability_1493/)  
 
 ## 一句话总结
 针对传统基于预定义规则的 SQL 重写方法难以泛化及大模型直接重写缺乏执行感知的问题，E3-Rewrite 提出了融合查询计划与混合结构-语义示例检索的执行感知提示，并基于两阶段 GRPO 课程强化学习联合优化可执行性、语义等价性与执行效率，实现了超越规则系统的高效端到端 SQL 重写。

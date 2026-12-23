@@ -13,13 +13,17 @@ tags:
   - "序列推荐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/recommender/steering_diffusion_models_towards_credible_content_recommendation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/steering_diffusion_models_towards_credible_content_recommendation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Steering Diffusion Models Towards Credible Content Recommendation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gcT2BCGcZJ](https://openreview.net/forum?id=gcT2BCGcZJ)  
 **代码**: 无  
 **领域**: 推荐系统 / 扩散模型 / 可信内容推荐  
-**关键词**: 扩散推荐, 内容可信度, 信息解耦, 零空间投影, 序列推荐
+**关键词**: 扩散推荐, 内容可信度, 信息解耦, 零空间投影, 序列推荐  
+**网页版**: [https://papernotes.org/ICLR2026/recommender/steering_diffusion_models_towards_credible_content_recommendation/](https://papernotes.org/ICLR2026/recommender/steering_diffusion_models_towards_credible_content_recommendation/)  
 
 ## 一句话总结
 针对扩散模型做序列推荐时会推送假新闻、虚假信息等不可信内容的问题，本文提出 Disco：用一个"解耦扩散模型"把用户真实偏好信号和不可信内容信号分离开、再把扩散目标投影到不可信特征的零空间里抑制不可信内容，并在标签稀缺时渐进地检测潜在不可信物品来补全这个零空间，最终在三个真实数据集上同时拿到更高的推荐准确率和可信率。

@@ -13,13 +13,17 @@ tags:
   - "语义关系"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_understanding/3dgraphllm_combining_semantic_graphs_and_large_language_models_for_3d_scene_unde/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/3dgraphllm_combining_semantic_graphs_and_large_language_models_for_3d_scene_unde/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3DGraphLLM: Combining Semantic Graphs and Large Language Models for 3D Scene Understanding
 
 **会议**: ICCV 2025  
 **arXiv**: [2412.18450](https://arxiv.org/abs/2412.18450)  
 **代码**: [https://github.com/CognitiveAISystems/3DGraphLLM](https://github.com/CognitiveAISystems/3DGraphLLM)  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D场景理解, 场景图, 大语言模型, 视觉-语言任务, 语义关系
+**关键词**: 3D场景理解, 场景图, 大语言模型, 视觉-语言任务, 语义关系  
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/3dgraphllm_combining_semantic_graphs_and_large_language_models_for_3d_scene_unde/](https://papernotes.org/ICCV2025/3d_understanding/3dgraphllm_combining_semantic_graphs_and_large_language_models_for_3d_scene_unde/)  
 
 ## 一句话总结
 本文提出3DGraphLLM，将3D场景中物体间的语义关系编码为可学习的图表示并输入LLM，在object grounding、场景描述和视觉问答等多个3D视觉-语言任务上显著超越不使用语义关系的基线方法，同时推理速度比LVLM方法快5倍。

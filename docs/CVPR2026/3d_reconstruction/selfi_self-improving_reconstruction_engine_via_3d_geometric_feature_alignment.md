@@ -13,13 +13,17 @@ tags:
   - "无位姿重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/selfi_self-improving_reconstruction_engine_via_3d_geometric_feature_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/selfi_self-improving_reconstruction_engine_via_3d_geometric_feature_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Selfi: Self-improving Reconstruction Engine via 3D Geometric Feature Alignment
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Deng_Selfi_Self-improving_Reconstruction_Engine_via_3D_Geometric_Feature_Alignment_CVPR_2026_paper.html)  
 **代码**: 项目页 https://denghilbert.github.io/selfi  
 **领域**: 重建与渲染  
-**关键词**: 新视角合成, 3D视觉基础模型, 特征对齐, 高斯泼溅, 无位姿重建
+**关键词**: 新视角合成, 3D视觉基础模型, 特征对齐, 高斯泼溅, 无位姿重建  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/selfi_self-improving_reconstruction_engine_via_3d_geometric_feature_alignment/](https://papernotes.org/CVPR2026/3d_reconstruction/selfi_self-improving_reconstruction_engine_via_3d_geometric_feature_alignment/)  
 
 ## 一句话总结
 Selfi 冻结 VGGT 这类 3D 视觉基础模型作骨干，仅训练一个轻量特征适配器——用 VGGT 自己输出的深度/位姿做伪标签、靠重投影一致性损失把特征蒸馏成「几何对齐」的新特征空间，从而把一个本不为高保真渲染设计的基础模型变成无位姿输入下 SOTA 的新视角合成与相机位姿估计引擎，全程零 3D 真值标注。

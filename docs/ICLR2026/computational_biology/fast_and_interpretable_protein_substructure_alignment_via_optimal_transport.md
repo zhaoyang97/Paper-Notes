@@ -13,6 +13,9 @@ tags:
   - "残基级对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/fast_and_interpretable_protein_substructure_alignment_via_optimal_transport/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/fast_and_interpretable_protein_substructure_alignment_via_optimal_transport/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast and Interpretable Protein Substructure Alignment via Optimal Transport
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/ZW471/PLASMA-Protein-Local-Alignment](https://github.com/ZW471/PLASMA-Protein-Local-Alignment)  
 **领域**: 计算生物学 / 蛋白质结构对齐  
 **关键词**: 蛋白质局部结构对齐, 最优传输, Sinkhorn 算法, 可解释性, 残基级对齐  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/fast_and_interpretable_protein_substructure_alignment_via_optimal_transport/](https://papernotes.org/ICLR2026/computational_biology/fast_and_interpretable_protein_substructure_alignment_via_optimal_transport/)  
 
 ## 一句话总结
 PLASMA 把蛋白质局部结构对齐重新表述为带熵正则的最优传输问题，用可微 Sinkhorn 迭代直接输出残基级对齐矩阵和一个 [0,1] 区间的可解释相似度分数，做到了又快（约 10ms/对，比 TM-align 快 50×）又准又能看懂的活性位点/结合位点对齐。

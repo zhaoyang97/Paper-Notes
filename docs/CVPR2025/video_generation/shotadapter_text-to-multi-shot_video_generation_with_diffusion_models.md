@@ -13,13 +13,17 @@ tags:
   - "注意力掩码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/shotadapter_text-to-multi-shot_video_generation_with_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/shotadapter_text-to-multi-shot_video_generation_with_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShotAdapter: Text-to-Multi-Shot Video Generation with Diffusion Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.07652](https://arxiv.org/abs/2505.07652)  
 **代码**: [https://shotadapter.github.io/](https://shotadapter.github.io/)  
 **领域**: 扩散模型 / 视频生成  
-**关键词**: 多镜头视频生成, 扩散Transformer, 转场控制, 身份一致性, 注意力掩码
+**关键词**: 多镜头视频生成, 扩散Transformer, 转场控制, 身份一致性, 注意力掩码  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/shotadapter_text-to-multi-shot_video_generation_with_diffusion_models/](https://papernotes.org/CVPR2025/video_generation/shotadapter_text-to-multi-shot_video_generation_with_diffusion_models/)  
 
 ## 一句话总结
 

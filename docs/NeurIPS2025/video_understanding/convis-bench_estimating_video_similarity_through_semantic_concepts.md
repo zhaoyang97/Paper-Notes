@@ -13,13 +13,17 @@ tags:
   - "video retrieval"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/video_understanding/convis-bench_estimating_video_similarity_through_semantic_concepts/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/convis-bench_estimating_video_similarity_through_semantic_concepts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConViS-Bench: Estimating Video Similarity Through Semantic Concepts
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.19245](https://arxiv.org/abs/2509.19245)  
 **代码**: [GitHub](https://github.com/benedettaliberatori/convisbench)  
 **领域**: 视频理解  
-**关键词**: video similarity, benchmark, semantic concepts, Large Multimodal Models, video retrieval
+**关键词**: video similarity, benchmark, semantic concepts, Large Multimodal Models, video retrieval  
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/convis-bench_estimating_video_similarity_through_semantic_concepts/](https://papernotes.org/NeurIPS2025/video_understanding/convis-bench_estimating_video_similarity_through_semantic_concepts/)  
 
 ## 一句话总结
 

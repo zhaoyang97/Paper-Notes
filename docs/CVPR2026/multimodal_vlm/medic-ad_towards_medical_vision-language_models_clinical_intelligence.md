@@ -13,13 +13,17 @@ tags:
   - "热力图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/medic-ad_towards_medical_vision-language_models_clinical_intelligence/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/medic-ad_towards_medical_vision-language_models_clinical_intelligence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Medic-AD: Towards Medical Vision-Language Model's Clinical Intelligence
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.27176](https://arxiv.org/abs/2603.27176)  
 **代码**: [https://github.com/AIDASLab/Medic-AD](https://github.com/AIDASLab/Medic-AD)  
 **领域**: 多模态VLM  
-**关键词**: 医学VLM, 异常检测, 时序追踪, 可解释性, 热力图
+**关键词**: 医学VLM, 异常检测, 时序追踪, 可解释性, 热力图  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/medic-ad_towards_medical_vision-language_models_clinical_intelligence/](https://papernotes.org/CVPR2026/multimodal_vlm/medic-ad_towards_medical_vision-language_models_clinical_intelligence/)  
 
 ## 一句话总结
 

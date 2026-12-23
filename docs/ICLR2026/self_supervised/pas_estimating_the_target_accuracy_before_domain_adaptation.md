@@ -13,13 +13,17 @@ tags:
   - "轮廓系数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/pas_estimating_the_target_accuracy_before_domain_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/pas_estimating_the_target_accuracy_before_domain_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PAS: Estimating the Target Accuracy Before Domain Adaptation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0Z2l4XtTdz](https://openreview.net/forum?id=0Z2l4XtTdz)  
 **代码**: 待确认  
 **领域**: 表示学习 / 迁移学习 / 域适应  
-**关键词**: 可迁移性估计, 无监督域适应, 预训练特征, 源域选择, 轮廓系数
+**关键词**: 可迁移性估计, 无监督域适应, 预训练特征, 源域选择, 轮廓系数  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/pas_estimating_the_target_accuracy_before_domain_adaptation/](https://papernotes.org/ICLR2026/self_supervised/pas_estimating_the_target_accuracy_before_domain_adaptation/)  
 
 ## 一句话总结
 本文提出 **PAS（Potential Adaptability Score）**——一个在**真正做域适应训练之前**、仅靠预训练模型的嵌入就能算出来的非对称分数，用目标样本到各源类质心的「最近 / 次近距离相对间隔」衡量源域与预训练模型对某个无标签目标任务的可迁移性，从而在一堆候选里挑出适配后目标精度最高的「源域 + 预训练模型」组合，省去逐一训练的巨大开销。

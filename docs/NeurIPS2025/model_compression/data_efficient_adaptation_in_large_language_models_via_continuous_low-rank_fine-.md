@@ -13,13 +13,17 @@ tags:
   - "参数高效微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/data_efficient_adaptation_in_large_language_models_via_continuous_low-rank_fine-/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/data_efficient_adaptation_in_large_language_models_via_continuous_low-rank_fine-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data Efficient Adaptation in Large Language Models via Continuous Low-Rank Fine-Tuning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.18942](https://arxiv.org/abs/2509.18942)  
 **代码**: [GitHub](https://github.com/zzm-black/DEAL-Continuous-Low-Rank-Fine-Tuning)  
 **领域**: 模型压缩  
-**关键词**: 持续学习, LoRA, 小波核, 知识保留, 参数高效微调
+**关键词**: 持续学习, LoRA, 小波核, 知识保留, 参数高效微调  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/data_efficient_adaptation_in_large_language_models_via_continuous_low-rank_fine-/](https://papernotes.org/NeurIPS2025/model_compression/data_efficient_adaptation_in_large_language_models_via_continuous_low-rank_fine-/)  
 
 ## 一句话总结
 

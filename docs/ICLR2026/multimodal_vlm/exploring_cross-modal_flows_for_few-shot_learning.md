@@ -14,6 +14,9 @@ tags:
   - "Velocity Field"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/exploring_cross-modal_flows_for_few-shot_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/exploring_cross-modal_flows_for_few-shot_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Cross-Modal Flows for Few-Shot Learning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [HKUST-LongGroup/FMA](https://github.com/HKUST-LongGroup/FMA)  
 **领域**: 多模态视觉语言模型 / 少样本学习  
 **关键词**: Few-Shot Learning, CLIP, PEFT, Flow Matching, Cross-Modal Alignment, Velocity Field  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/exploring_cross-modal_flows_for_few-shot_learning/](https://papernotes.org/ICLR2026/multimodal_vlm/exploring_cross-modal_flows_for_few-shot_learning/)  
 
 ## 一句话总结
 把图像特征向文本特征对齐这件事，从所有 PEFT 方法的"一步到位"重构成 Flow Matching 的"多步迭代修正"，用一个即插即用的速度场（velocity field）把难数据集上纠缠的跨模态分布逐步拉齐，从而显著提升少样本分类。

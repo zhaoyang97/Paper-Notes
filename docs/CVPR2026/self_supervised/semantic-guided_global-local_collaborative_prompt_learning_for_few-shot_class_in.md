@@ -13,13 +13,17 @@ tags:
   - "LLM 语义蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/semantic-guided_global-local_collaborative_prompt_learning_for_few-shot_class_in/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/semantic-guided_global-local_collaborative_prompt_learning_for_few-shot_class_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic-Guided Global-Local Collaborative Prompt Learning for Few-Shot Class Incremental Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yan_Semantic-Guided_Global-Local_Collaborative_Prompt_Learning_for_Few-Shot_Class_Incremental_Learning_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 小样本增量学习 / 提示学习 / 视觉语言模型  
-**关键词**: FSCIL, 提示学习, CLIP, 最优传输, LLM 语义蒸馏
+**关键词**: FSCIL, 提示学习, CLIP, 最优传输, LLM 语义蒸馏  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/semantic-guided_global-local_collaborative_prompt_learning_for_few-shot_class_in/](https://papernotes.org/CVPR2026/self_supervised/semantic-guided_global-local_collaborative_prompt_learning_for_few-shot_class_in/)  
 
 ## 一句话总结
 SGLC 把冻结的 CLIP 当骨干，用「全局视觉-文本原型对齐 + 局部属性-多视角最优传输对齐」双层提示学习适配 FSCIL，再让 LLM 生成的语义描述通过知识蒸馏给两层提示当老师，在 miniImageNet/CIFAR-100/CUB200 三个基准上全面超过此前 SOTA。

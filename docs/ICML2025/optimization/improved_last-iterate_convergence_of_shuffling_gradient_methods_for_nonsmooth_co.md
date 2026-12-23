@@ -13,13 +13,17 @@ tags:
   - "suffix average"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/optimization/improved_last-iterate_convergence_of_shuffling_gradient_methods_for_nonsmooth_co/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/improved_last-iterate_convergence_of_shuffling_gradient_methods_for_nonsmooth_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improved Last-Iterate Convergence of Shuffling Gradient Methods for Nonsmooth Convex Optimization
 
 **会议**: ICML 2025  
 **arXiv**: [2505.23056](https://arxiv.org/abs/2505.23056)  
 **代码**: 无  
 **领域**: 优化理论  
-**关键词**: shuffling gradient, Random Reshuffle, last-iterate convergence, nonsmooth convex, suffix average
+**关键词**: shuffling gradient, Random Reshuffle, last-iterate convergence, nonsmooth convex, suffix average  
+**网页版**: [https://papernotes.org/ICML2025/optimization/improved_last-iterate_convergence_of_shuffling_gradient_methods_for_nonsmooth_co/](https://papernotes.org/ICML2025/optimization/improved_last-iterate_convergence_of_shuffling_gradient_methods_for_nonsmooth_co/)  
 
 ## 一句话总结
 

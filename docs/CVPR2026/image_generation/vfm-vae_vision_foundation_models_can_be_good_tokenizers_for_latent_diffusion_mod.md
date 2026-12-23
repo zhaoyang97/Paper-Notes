@@ -13,13 +13,17 @@ tags:
   - "冻结编码器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/vfm-vae_vision_foundation_models_can_be_good_tokenizers_for_latent_diffusion_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/vfm-vae_vision_foundation_models_can_be_good_tokenizers_for_latent_diffusion_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VFM-VAE: Vision Foundation Models Can Be Good Tokenizers for Latent Diffusion Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2510.18457](https://arxiv.org/abs/2510.18457)  
 **代码**: 无  
 **领域**: 扩散模型 / 视觉 tokenizer / 表示学习  
-**关键词**: 视觉基础模型, 隐空间扩散, VAE tokenizer, 表示对齐, 冻结编码器
+**关键词**: 视觉基础模型, 隐空间扩散, VAE tokenizer, 表示对齐, 冻结编码器  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/vfm-vae_vision_foundation_models_can_be_good_tokenizers_for_latent_diffusion_mod/](https://papernotes.org/CVPR2026/image_generation/vfm-vae_vision_foundation_models_can_be_good_tokenizers_for_latent_diffusion_mod/)  
 
 ## 一句话总结
 把一个冻结的视觉基础模型（VFM，如 SigLIP2-Large）直接当作隐空间扩散模型的 VAE 编码器，再配一个多尺度专用解码器把语义特征解回逼真图像，从而跳过"蒸馏对齐"带来的表示退化——结果在 ImageNet 256×256 上用 80 epoch 就把 gFID（无 CFG）做到 2.22（比此前 tokenizer 快约 10×），训练到 640 epoch 进一步到 1.62。

@@ -13,13 +13,17 @@ tags:
   - "工作记忆"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/temporal_superposition_and_feature_geometry_of_rnns_under_memory_demands/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/temporal_superposition_and_feature_geometry_of_rnns_under_memory_demands/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Superposition and Feature Geometry of RNNs under Memory Demands
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7cMzTpbJHC](https://openreview.net/forum?id=7cMzTpbJHC)  
 **代码**: https://github.com/kashparty/iclr-rnn-superposition  
 **领域**: 可解释性 / 表示几何 / 循环网络  
-**关键词**: 时间叠加, 特征几何, RNN, 叠加假设, 工作记忆
+**关键词**: 时间叠加, 特征几何, RNN, 叠加假设, 工作记忆  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/temporal_superposition_and_feature_geometry_of_rnns_under_memory_demands/](https://papernotes.org/ICLR2026/interpretability/temporal_superposition_and_feature_geometry_of_rnns_under_memory_demands/)  
 
 ## 一句话总结
 本文把前馈网络里的"特征叠加"(superposition)概念扩展到时间维度，提出**时间叠加**(temporal superposition)：在 $k$-延迟回忆任务上训练线性/非线性 RNN，通过把损失解析分解为四项、识别出 ReLU 诱导的"无干扰空间"、以及密集→稀疏两个机制之间的相变，机制性地解释了 RNN 在记忆压力下为何、如何选择不同的表示几何。

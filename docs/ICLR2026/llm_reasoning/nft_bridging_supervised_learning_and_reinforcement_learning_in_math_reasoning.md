@@ -14,6 +14,9 @@ tags:
   - "隐式策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/nft_bridging_supervised_learning_and_reinforcement_learning_in_math_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/nft_bridging_supervised_learning_and_reinforcement_learning_in_math_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NFT: Bridging Supervised Learning and Reinforcement Learning in Math Reasoning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://research.nvidia.com/labs/dir/Negative-aware-Fine-Tuning](https://research.nvidia.com/labs/dir/Negative-aware-Fine-Tuning)  
 **领域**: LLM 推理 / 后训练算法  
 **关键词**: 数学推理, 负样本利用, 监督学习, 强化学习, GRPO, 隐式策略  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/nft_bridging_supervised_learning_and_reinforcement_learning_in_math_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/nft_bridging_supervised_learning_and_reinforcement_learning_in_math_reasoning/)  
 
 ## 一句话总结
 NFT（Negative-aware Fine-Tuning）证明监督学习也能做"验证驱动"的自我提升：通过给负样本构造一个由目标正策略隐式参数化的负策略，把所有自生成答案（对的和错的）统一进最大似然训练，性能追平甚至超过 GRPO/DAPO，并在严格 on-policy 下与 GRPO 梯度完全等价。

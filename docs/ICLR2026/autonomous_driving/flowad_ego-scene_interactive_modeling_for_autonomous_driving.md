@@ -13,6 +13,9 @@ tags:
   - "闭环评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/flowad_ego-scene_interactive_modeling_for_autonomous_driving/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/flowad_ego-scene_interactive_modeling_for_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowAD: Ego-Scene Interactive Modeling for Autonomous Driving
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待开源（论文承诺 Code/model/configs 将释出）  
 **领域**: 自动驾驶 / 端到端规划 / 世界模型  
 **关键词**: 自动驾驶, ego-scene 交互, scene flow, 世界模型, 端到端规划, 闭环评测  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/flowad_ego-scene_interactive_modeling_for_autonomous_driving/](https://papernotes.org/ICLR2026/autonomous_driving/flowad_ego-scene_interactive_modeling_for_autonomous_driving/)  
 
 ## 一句话总结
 FlowAD 把"自车运动对未来观测的反馈"建模成自车相对的 **scene flow**，用 ego 引导的场景划分 + 时空 flow 预测在隐空间学习这种交互动态，从而在感知、端到端规划和 VLM 分析上一致涨点，并提出 FCP 指标专门度量场景理解速度。

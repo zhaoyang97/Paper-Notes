@@ -13,13 +13,17 @@ tags:
   - "信息瓶颈"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/optimization/gcal_adapting_graph_models_to_evolving_domain_shifts/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/gcal_adapting_graph_models_to_evolving_domain_shifts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GCAL: Adapting Graph Models to Evolving Domain Shifts
 
 **会议**: ICML 2025  
 **arXiv**: [2505.16860](https://arxiv.org/abs/2505.16860)  
 **代码**: [https://github.com/joe817/GCAL](https://github.com/joe817/GCAL)  
 **领域**: 优化  
-**关键词**: 图持续学习, 域适应, 灾难性遗忘, 记忆重放, 信息瓶颈
+**关键词**: 图持续学习, 域适应, 灾难性遗忘, 记忆重放, 信息瓶颈  
+**网页版**: [https://papernotes.org/ICML2025/optimization/gcal_adapting_graph_models_to_evolving_domain_shifts/](https://papernotes.org/ICML2025/optimization/gcal_adapting_graph_models_to_evolving_domain_shifts/)  
 
 ## 一句话总结
 

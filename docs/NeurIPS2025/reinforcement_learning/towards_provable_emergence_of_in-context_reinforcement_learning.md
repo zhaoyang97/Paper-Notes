@@ -13,13 +13,17 @@ tags:
   - "时序差分学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/towards_provable_emergence_of_in-context_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/towards_provable_emergence_of_in-context_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Provable Emergence of In-Context Reinforcement Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.18389](https://arxiv.org/abs/2509.18389)  
 **代码**: 无  
 **领域**: 强化学习 / In-Context Learning  
-**关键词**: In-Context RL, Transformer, 预训练, 策略评估, 时序差分学习
+**关键词**: In-Context RL, Transformer, 预训练, 策略评估, 时序差分学习  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/towards_provable_emergence_of_in-context_reinforcement_learning/](https://papernotes.org/NeurIPS2025/reinforcement_learning/towards_provable_emergence_of_in-context_reinforcement_learning/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "对话模拟"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/alignment_drift_in_cefr-prompted_llms_for_interactive_spanish_tutoring/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/alignment_drift_in_cefr-prompted_llms_for_interactive_spanish_tutoring/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alignment Drift in CEFR-prompted LLMs for Interactive Spanish Tutoring
 
 **会议**: ACL 2025  
 **arXiv**: [2505.08351](https://arxiv.org/abs/2505.08351)  
 **代码**: [https://github.com/INTERACT-LLM/alignment-drift-llms](https://github.com/INTERACT-LLM/alignment-drift-llms)  
 **领域**: LLM应用 / 教育NLP  
-**关键词**: alignment drift, CEFR, 语言教学, system prompting, 对话模拟
+**关键词**: alignment drift, CEFR, 语言教学, system prompting, 对话模拟  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/alignment_drift_in_cefr-prompted_llms_for_interactive_spanish_tutoring/](https://papernotes.org/ACL2025/llm_nlp/alignment_drift_in_cefr-prompted_llms_for_interactive_spanish_tutoring/)  
 
 ## 一句话总结
 通过 LLM 模拟师生对话实验，发现基于 CEFR 等级的 system prompting 虽然能初步约束 LLM 输出的西班牙语难度，但随着对话轮次增加，这种约束效果逐渐衰减——作者将此现象命名为"alignment drift"，表明仅靠提示工程不足以支撑长期的自适应语言教学。

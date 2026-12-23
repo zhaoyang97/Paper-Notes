@@ -13,6 +13,9 @@ tags:
   - "物理约束"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_generation/wind_weather_inverse_diffusion_for_zero-shot_atmospheric_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/wind_weather_inverse_diffusion_for_zero-shot_atmospheric_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WIND: Weather Inverse Diffusion for Zero-Shot Atmospheric Modeling
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未见公开代码  
 **领域**: 科学计算 / 大气建模 / 扩散模型  
 **关键词**: 气象基础模型, 逆问题, diffusion forcing, posterior sampling, 物理约束  
+**网页版**: [https://papernotes.org/ICML2026/video_generation/wind_weather_inverse_diffusion_for_zero-shot_atmospheric_modeling/](https://papernotes.org/ICML2026/video_generation/wind_weather_inverse_diffusion_for_zero-shot_atmospheric_modeling/)  
 
 ## 一句话总结
 WIND 把全球大气序列建模成一个无条件视频扩散先验，并在推理时把预测、下采样、稀疏重建、质量守恒和暖化情景都写成可微逆问题，用同一个冻结模型零样本求解多类天气与气候任务。

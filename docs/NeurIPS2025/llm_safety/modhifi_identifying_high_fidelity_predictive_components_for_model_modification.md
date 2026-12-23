@@ -14,6 +14,9 @@ tags:
   - "synthetic data"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/modhifi_identifying_high_fidelity_predictive_components_for_model_modification/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/modhifi_identifying_high_fidelity_predictive_components_for_model_modification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ModHiFi: Identifying High Fidelity Predictive Components for Model Modification
 
 **会议**: NeurIPS 2025 Spotlight  
@@ -21,7 +24,8 @@ tags:
 **代码**: [DhruvaKashyap/modhifi](https://github.com/DhruvaKashyap/modhifi)  
 **作者**: Dhruva Kashyap, Chaitanya Murti, Pranav Nayak, Tanay Narshana, Chiranjib Bhattacharyya (IISc, HP AI Lab, Google)
 **领域**: 模型压缩  
-**关键词**: model modification, structured pruning, machine unlearning, subset fidelity, Lipschitz continuity, synthetic data
+**关键词**: model modification, structured pruning, machine unlearning, subset fidelity, Lipschitz continuity, synthetic data  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/modhifi_identifying_high_fidelity_predictive_components_for_model_modification/](https://papernotes.org/NeurIPS2025/llm_safety/modhifi_identifying_high_fidelity_predictive_components_for_model_modification/)  
 
 ## 一句话总结
 

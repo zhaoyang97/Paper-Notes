@@ -13,13 +13,17 @@ tags:
   - "white DoS"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/saferag_benchmarking_security_in_retrieval-augmented_generation_of_large_languag/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/saferag_benchmarking_security_in_retrieval-augmented_generation_of_large_languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SafeRAG: Benchmarking Security in Retrieval-Augmented Generation of Large Language Model
 
 **会议**: ACL 2025  
 **arXiv**: [2501.18636](https://arxiv.org/abs/2501.18636)  
 **代码**: [GitHub](https://github.com/IAAR-Shanghai/SafeRAG)  
 **领域**: 信息检索 / RAG 安全  
-**关键词**: RAG security, silver noise, inter-context conflict, soft ad, white DoS
+**关键词**: RAG security, silver noise, inter-context conflict, soft ad, white DoS  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/saferag_benchmarking_security_in_retrieval-augmented_generation_of_large_languag/](https://papernotes.org/ACL2025/information_retrieval/saferag_benchmarking_security_in_retrieval-augmented_generation_of_large_languag/)  
 
 ## 一句话总结
 

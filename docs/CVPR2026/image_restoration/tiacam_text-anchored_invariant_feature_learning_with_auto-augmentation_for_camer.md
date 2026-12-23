@@ -15,13 +15,17 @@ tags:
   - "不变特征学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/tiacam_text-anchored_invariant_feature_learning_with_auto-augmentation_for_camer/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/tiacam_text-anchored_invariant_feature_learning_with_auto-augmentation_for_camer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TIACam: Text-Anchored Invariant Feature Learning with Auto-Augmentation for Camera-Robust Zero-Watermarking
 
 **会议**: CVPR2026  
 **arXiv**: [2602.18863](https://arxiv.org/abs/2602.18863)  
 **代码**: 待确认  
 **领域**: 目标检测（实际为多媒体安全/水印）  
-**关键词**: 零水印, 跨模态对齐, 可学习数据增强, 相机鲁棒性, CLIP, 对抗训练, 不变特征学习
+**关键词**: 零水印, 跨模态对齐, 可学习数据增强, 相机鲁棒性, CLIP, 对抗训练, 不变特征学习  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/tiacam_text-anchored_invariant_feature_learning_with_auto-augmentation_for_camer/](https://papernotes.org/CVPR2026/image_restoration/tiacam_text-anchored_invariant_feature_learning_with_auto-augmentation_for_camer/)  
 
 ## 一句话总结
 

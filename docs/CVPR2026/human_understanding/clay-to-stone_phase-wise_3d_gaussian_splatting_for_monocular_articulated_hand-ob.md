@@ -13,6 +13,9 @@ tags:
   - "分阶段优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/clay-to-stone_phase-wise_3d_gaussian_splatting_for_monocular_articulated_hand-ob/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/clay-to-stone_phase-wise_3d_gaussian_splatting_for_monocular_articulated_hand-ob/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Clay-to-Stone: Phase-wise 3D Gaussian Splatting for Monocular Articulated Hand-Object Manipulation Modeling
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/ru1ven/ARGS  
 **领域**: 人体理解  
 **关键词**: 手物交互, 关节物体建模, 3D高斯泼溅, 单目重建, 分阶段优化  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/clay-to-stone_phase-wise_3d_gaussian_splatting_for_monocular_articulated_hand-ob/](https://papernotes.org/CVPR2026/human_understanding/clay-to-stone_phase-wise_3d_gaussian_splatting_for_monocular_articulated_hand-ob/)  
 
 ## 一句话总结
 针对单目视频里"几何形状"与"关节运动"强耦合导致优化不稳定的问题，本文提出 Clay-to-Stone 双阶段 3DGS 框架——先用"软泥"阶段（CLAY）做细粒度、语义感知的自由形变去探索结构与运动，再用"石化"阶段（STONE）施加刚性约束、显式估计转轴/枢轴/转角，在 ARCTIC 关节物体数据集上同时拿到 SOTA 的几何重建与逼真渲染。

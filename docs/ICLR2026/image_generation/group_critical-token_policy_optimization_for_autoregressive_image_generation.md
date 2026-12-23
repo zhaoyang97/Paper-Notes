@@ -14,6 +14,9 @@ tags:
   - "文生图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/group_critical-token_policy_optimization_for_autoregressive_image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/group_critical-token_policy_optimization_for_autoregressive_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Group Critical-token Policy Optimization for Autoregressive Image Generation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/zghhui/GCPO](https://github.com/zghhui/GCPO)  
 **领域**: 图像生成 / 自回归视觉生成 / RLVR  
 **关键词**: 自回归图像生成, GRPO, RLVR, 关键 token, token-wise 优化, 文生图  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/group_critical-token_policy_optimization_for_autoregressive_image_generation/](https://papernotes.org/ICLR2026/image_generation/group_critical-token_policy_optimization_for_autoregressive_image_generation/)  
 
 ## 一句话总结
 本文提出 GCPO，从因果依赖、熵梯度空间结构、组内 token 多样性三个角度筛出自回归图像生成中真正"关键"的 token，只对其中 30% 的 token 做 RLVR 优化并配以动态优势权重，就能超越对全部 token 做 GRPO 的效果。

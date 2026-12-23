@@ -13,13 +13,17 @@ tags:
   - "多任务学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/text-aware_image_restoration_with_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/text-aware_image_restoration_with_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text-Aware Image Restoration with Diffusion Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jt2c2H6auR](https://openreview.net/forum?id=jt2c2H6auR)  
 **代码**: 论文承诺公开 code / weights / dataset（截稿时未放出）  
 **领域**: 扩散模型 / 图像复原 / 场景文字  
-**关键词**: 文字感知复原, 扩散模型, text-spotting, 文字幻觉, 多任务学习
+**关键词**: 文字感知复原, 扩散模型, text-spotting, 文字幻觉, 多任务学习  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/text-aware_image_restoration_with_diffusion_models/](https://papernotes.org/ICLR2026/image_restoration/text-aware_image_restoration_with_diffusion_models/)  
 
 ## 一句话总结
 本文提出"文字感知图像复原 (TAIR)"这一新任务——同时恢复画面观感与文字内容，并用一个把 text-spotting 模块嵌进扩散复原网络、共享扩散特征联合训练的模型 TeReDiff，配上 10 万张高质量带密集文字标注的 SA-Text 数据集，显著缓解了扩散复原模型"把退化文字编造成似是而非乱码"的文字幻觉问题，并在 STISR 基准 TextZoom 上刷新 SOTA。

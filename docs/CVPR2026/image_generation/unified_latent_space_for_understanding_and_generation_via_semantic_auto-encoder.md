@@ -13,12 +13,16 @@ tags:
   - "语义正则化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/unified_latent_space_for_understanding_and_generation_via_semantic_auto-encoder/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/unified_latent_space_for_understanding_and_generation_via_semantic_auto-encoder/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified Latent Space for Understanding and Generation via Semantic Auto-encoder
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Unified_Latent_Space_for_Understanding_and_Generation_via_Semantic_Auto-encoder_CVPR_2026_paper.html)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 语义自编码器, 统一潜空间, DINOv3, 潜在扩散, 语义正则化
+**关键词**: 语义自编码器, 统一潜空间, DINOv3, 潜在扩散, 语义正则化  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/unified_latent_space_for_understanding_and_generation_via_semantic_auto-encoder/](https://papernotes.org/CVPR2026/image_generation/unified_latent_space_for_understanding_and_generation_via_semantic_auto-encoder/)  
 
 ## 一句话总结
 针对"语义编码器潜空间有语义但丢几何、重建 VAE 潜空间有几何但没语义"这一根本权衡，本文用冻结的 DINOv3 当编码器、配两阶段渐进训练和一个把学生编码器拉回教师特征的语义正则化损失，得到一个同时支持高保真重建（rFID 0.06）和线性探测分类（ImageNet 81.9%）的统一潜空间 Semantic Auto-encoder（S-AE）。

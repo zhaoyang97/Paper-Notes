@@ -13,13 +13,17 @@ tags:
   - "Knowledge Acquisition"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/self-tuning_instructing_llms_to_effectively_acquire_new_knowledge_through_self-t/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/self-tuning_instructing_llms_to_effectively_acquire_new_knowledge_through_self-t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Tuning: Instructing LLMs to Effectively Acquire New Knowledge through Self-Teaching
 
 **会议**: ACL 2025  
 **arXiv**: [2406.06326](https://arxiv.org/abs/2406.06326)  
 **代码**: [https://github.com/zhangxy-2019/Effective-Knowledge-Injection](https://github.com/zhangxy-2019/Effective-Knowledge-Injection)  
 **领域**: LLM NLP / 知识注入  
-**关键词**: Knowledge Injection, Self-Teaching, Feynman Technique, continual learning, Knowledge Acquisition
+**关键词**: Knowledge Injection, Self-Teaching, Feynman Technique, continual learning, Knowledge Acquisition  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/self-tuning_instructing_llms_to_effectively_acquire_new_knowledge_through_self-t/](https://papernotes.org/ACL2025/llm_nlp/self-tuning_instructing_llms_to_effectively_acquire_new_knowledge_through_self-t/)  
 
 ## 一句话总结
 受费曼学习法启发，提出 Self-Tuning 框架，通过记忆-理解-自省三层自教学策略，显著提升 LLM 从新文档中有效获取和回忆知识的能力。

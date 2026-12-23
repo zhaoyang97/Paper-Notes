@@ -13,13 +13,17 @@ tags:
   - "RLHF"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/beyond_binary_preferences_a_principled_framework_for_reward_modeling_with_ordina/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/beyond_binary_preferences_a_principled_framework_for_reward_modeling_with_ordina/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Binary Preferences: A Principled Framework for Reward Modeling with Ordinal Feedback
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=mteZOi0xyu](https://openreview.net/forum?id=mteZOi0xyu)  
 **代码**: 待确认（作者称基于 TRL 库扩展，验收后开源）  
 **领域**: 对齐RLHF / 奖励建模  
-**关键词**: 奖励模型, 序数回归, Likert 偏好, 阈值学习, RLHF
+**关键词**: 奖励模型, 序数回归, Likert 偏好, 阈值学习, RLHF  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/beyond_binary_preferences_a_principled_framework_for_reward_modeling_with_ordina/](https://papernotes.org/ICLR2026/llm_alignment/beyond_binary_preferences_a_principled_framework_for_reward_modeling_with_ordina/)  
 
 ## 一句话总结
 这篇论文指出现有奖励模型只会用"A 好于 B"的二元偏好，面对人类打的 Likert 分级反馈（"明显更好/更好/略好"）只能靠加 margin、乘权重这种拍脑袋的启发式补丁；作者把奖励建模重新表述成**离散序数回归**问题，从有序 logit 模型自然推出两个有理论根据的损失（NLL 与 all-threshold），让分隔各偏好等级的"阈值"直接从数据里学出来，在 RewardBench / RM-Bench 上一致追平或超过启发式基线，并把错误严重度降低 87%。

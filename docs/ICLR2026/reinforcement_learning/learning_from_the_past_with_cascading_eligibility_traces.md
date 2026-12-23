@@ -12,13 +12,17 @@ tags:
   - "状态空间模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/learning_from_the_past_with_cascading_eligibility_traces/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/learning_from_the_past_with_cascading_eligibility_traces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning From the Past with Cascading Eligibility Traces
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=yQ7ssakeKM](https://openreview.net/forum?id=yQ7ssakeKM)  
 **代码**: https://github.com/avecplezir/CET  
 **领域**: 强化学习 / 生物可解释信用分配  
-**关键词**: [资格迹, 延迟信用分配, 强化学习, 生物可解释学习, 状态空间模型]
+**关键词**: [资格迹, 延迟信用分配, 强化学习, 生物可解释学习, 状态空间模型]  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/learning_from_the_past_with_cascading_eligibility_traces/](https://papernotes.org/ICLR2026/reinforcement_learning/learning_from_the_past_with_cascading_eligibility_traces/)  
 
 ## 一句话总结
 本文把传统指数衰减资格迹推广成由多个状态串联而成的级联资格迹，让突触记忆在指定延迟 $T$ 附近集中达到峰值，从而在秒级行为反馈和分钟级逆行轴突信号两类延迟场景下更准确地把误差信号归因到过去活动。

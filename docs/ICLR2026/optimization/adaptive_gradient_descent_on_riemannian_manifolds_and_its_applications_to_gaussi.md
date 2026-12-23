@@ -13,13 +13,17 @@ tags:
   - "Bures-Wasserstein 几何"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/adaptive_gradient_descent_on_riemannian_manifolds_and_its_applications_to_gaussi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/adaptive_gradient_descent_on_riemannian_manifolds_and_its_applications_to_gaussi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive gradient descent on Riemannian manifolds and its applications to Gaussian variational inference
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=2TTQjRkgFn](https://openreview.net/forum?id=2TTQjRkgFn)  
 **代码**: https://github.com/wldyddl5510/RAdaGD  
 **领域**: optimization  
-**关键词**: 黎曼优化, 自适应步长, 收敛率, 高斯变分推断, Bures-Wasserstein 几何
+**关键词**: 黎曼优化, 自适应步长, 收敛率, 高斯变分推断, Bures-Wasserstein 几何  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/adaptive_gradient_descent_on_riemannian_manifolds_and_its_applications_to_gaussi/](https://papernotes.org/ICLR2026/optimization/adaptive_gradient_descent_on_riemannian_manifolds_and_its_applications_to_gaussi/)  
 
 ## 一句话总结
 本文提出 RAdaGD——一族无需线搜索的黎曼流形自适应梯度下降方法，通过在线估计局部光滑常数自动调步长，在"局部测地光滑 + 广义测地凸"的弱假设下取得非遍历收敛率 $f(x_k)-f(x^\star)\le O(1/k)$，并据此给出高斯变分推断在目标对数密度**不满足全局 L-光滑**时的首个收敛保证。

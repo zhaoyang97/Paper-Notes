@@ -13,13 +13,17 @@ tags:
   - "初始噪声优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/weak_diffusion_priors_can_still_achieve_strong_inverse-problem_performance/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/weak_diffusion_priors_can_still_achieve_strong_inverse-problem_performance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Weak Diffusion Priors Can Still Achieve Strong Inverse-Problem Performance
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2601.22443](https://arxiv.org/abs/2601.22443)  
 **代码**: 待确认  
 **领域**: 图像生成 / 扩散模型 / 逆问题求解  
-**关键词**: 扩散模型先验, 逆问题, 弱先验, 贝叶斯推断, 初始噪声优化
+**关键词**: 扩散模型先验, 逆问题, 弱先验, 贝叶斯推断, 初始噪声优化  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/weak_diffusion_priors_can_still_achieve_strong_inverse-problem_performance/](https://papernotes.org/ICML2026/image_generation/weak_diffusion_priors_can_still_achieve_strong_inverse-problem_performance/)  
 
 ## 一句话总结
 论文发现低保真或领域不匹配的扩散模型先验在信息丰富的逆问题中仍能取得强劲性能——通过贝叶斯一致性理论和局部相关性分析解释了这一看似矛盾的现象，并给出何时弱先验有效的明确条件。

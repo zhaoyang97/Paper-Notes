@@ -13,13 +13,17 @@ tags:
   - "环境光归一化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/phasr_generalized_image_shadow_removal_with_physically_aligned_priors/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/phasr_generalized_image_shadow_removal_with_physically_aligned_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhaSR: Generalized Image Shadow Removal with Physically Aligned Priors
 
 **会议**: CVPR 2026  
 **arXiv**: [2601.17470](https://arxiv.org/abs/2601.17470)  
 **代码**: [https://github.com/ming053l/PhaSR](https://github.com/ming053l/PhaSR)  
 **领域**: 图像复原  
-**关键词**: 阴影去除, Retinex分解, 差分注意力, 几何-语义先验对齐, 环境光归一化
+**关键词**: 阴影去除, Retinex分解, 差分注意力, 几何-语义先验对齐, 环境光归一化  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/phasr_generalized_image_shadow_removal_with_physically_aligned_priors/](https://papernotes.org/CVPR2026/image_restoration/phasr_generalized_image_shadow_removal_with_physically_aligned_priors/)  
 
 ## 一句话总结
 提出PhaSR框架，通过双层物理先验对齐——全局级的PAN执行无参数Retinex分解抑制色彩偏差、局部级的GSRA利用差分注意力对齐DepthAnything深度先验和DINO-v2语义嵌入——实现从单光源直射阴影到多光源环境光场景的泛化阴影去除，在WSRD+和Ambient6K上达到SOTA且FLOPs最低。

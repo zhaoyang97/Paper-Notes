@@ -12,6 +12,9 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/mars_memory-adaptive_routing_for_reliable_capacity_expansion_and_knowledge_reten/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/mars_memory-adaptive_routing_for_reliable_capacity_expansion_and_knowledge_reten/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MaRS: Memory-Adaptive Routing for Reliable Capacity Expansion and Knowledge Retention
 
 **会议**: ICLR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 待确认  
 **领域**: 持续学习 / 终身学习, 参数高效适配  
 **关键词**: continual learning, frozen pre-trained models, slot routing, statistical expansion, knowledge distillation  
+**网页版**: [https://papernotes.org/ICLR2026/others/mars_memory-adaptive_routing_for_reliable_capacity_expansion_and_knowledge_reten/](https://papernotes.org/ICLR2026/others/mars_memory-adaptive_routing_for_reliable_capacity_expansion_and_knowledge_reten/)  
 
 ## 一句话总结
 MARS 在冻结大模型骨干上挂一个槽位记忆路由器，用统计假设检验决定"何时扩容"（SGSE），用对比+蒸馏两阶段决定"如何融合"（DCDA），在不回放原始数据的前提下兼顾可塑性与稳定性，且扩容与遗忘都有形式化保证。

@@ -13,13 +13,17 @@ tags:
   - "doubt mechanism"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/are_reasoning_llms_robust_to_interventions_on_their_chain-of-thought/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/are_reasoning_llms_robust_to_interventions_on_their_chain-of-thought/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are Reasoning LLMs Robust to Interventions on Their Chain-of-Thought?
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.07470](https://arxiv.org/abs/2602.07470)  
 **代码**: 无  
 **领域**: LLM推理  
-**关键词**: reasoning LLM, chain-of-thought, robustness, self-correction, doubt mechanism
+**关键词**: reasoning LLM, chain-of-thought, robustness, self-correction, doubt mechanism  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/are_reasoning_llms_robust_to_interventions_on_their_chain-of-thought/](https://papernotes.org/ICLR2026/llm_reasoning/are_reasoning_llms_robust_to_interventions_on_their_chain-of-thought/)  
 
 ## 一句话总结
 系统评估推理型 LLM 对其 CoT 中各种干预（良性/中性/对抗性）的鲁棒性：发现模型总体鲁棒能从干预中恢复，但改写风格（paraphrasing）会抑制"自我怀疑"表达导致正确率下降，恢复过程有显著计算开销（CoT 膨胀最高 665%）。

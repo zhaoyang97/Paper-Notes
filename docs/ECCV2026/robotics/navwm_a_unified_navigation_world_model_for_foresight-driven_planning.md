@@ -13,13 +13,17 @@ tags:
   - "潜在世界推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/robotics/navwm_a_unified_navigation_world_model_for_foresight-driven_planning/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/robotics/navwm_a_unified_navigation_world_model_for_foresight-driven_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NavWM: A Unified Navigation World Model for Foresight-Driven Planning
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.24101](https://arxiv.org/abs/2606.24101)  
 **代码**: 无  
 **领域**: 机器人 / 具身智能  
-**关键词**: 世界模型, 视觉导航, 多模态轨迹预测, 视觉预见规划, 潜在世界推理
+**关键词**: 世界模型, 视觉导航, 多模态轨迹预测, 视觉预见规划, 潜在世界推理  
+**网页版**: [https://papernotes.org/ECCV2026/robotics/navwm_a_unified_navigation_world_model_for_foresight-driven_planning/](https://papernotes.org/ECCV2026/robotics/navwm_a_unified_navigation_world_model_for_foresight-driven_planning/)  
 
 ## 一句话总结
 NavWM 提出一个统一导航世界模型，在共享的双向 Mamba 主干上联合学习潜在世界推理（深度/语义场景抽象）、锚点式多模态轨迹预测和 Flow Matching 条件视觉生成，使得世界模型本身能充当"视觉预见"闭环规划器——对每条候选轨迹模拟未来观测并选出最优路径——在五个机器人数据集上离线生成质量（PSNR 14.17→17.34）和零样本导航成功率（44%）均达到 SOTA。

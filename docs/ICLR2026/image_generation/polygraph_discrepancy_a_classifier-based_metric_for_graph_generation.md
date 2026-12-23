@@ -13,13 +13,17 @@ tags:
   - "TabPFN"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/polygraph_discrepancy_a_classifier-based_metric_for_graph_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/polygraph_discrepancy_a_classifier-based_metric_for_graph_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PolyGraph Discrepancy: a classifier-based metric for graph generation
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.06122](https://arxiv.org/abs/2510.06122)  
 **代码**: PolyGraph 开源库（文中提及，将公开发布）  
 **领域**: 图生成模型评估  
-**关键词**: 图生成, Jensen-Shannon 距离, 分类器评估, MMD, TabPFN
+**关键词**: 图生成, Jensen-Shannon 距离, 分类器评估, MMD, TabPFN  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/polygraph_discrepancy_a_classifier-based_metric_for_graph_generation/](https://papernotes.org/ICLR2026/image_generation/polygraph_discrepancy_a_classifier-based_metric_for_graph_generation/)  
 
 ## 一句话总结
 

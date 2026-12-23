@@ -13,13 +13,17 @@ tags:
   - "可信代码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/an_agentic_framework_with_llms_for_solving_complex_vehicle_routing_problems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/an_agentic_framework_with_llms_for_solving_complex_vehicle_routing_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Agentic Framework with LLMs for Solving Complex Vehicle Routing Problems
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BMOgYw4EhQ](https://openreview.net/forum?id=BMOgYw4EhQ)  
 **代码**: https://github.com/ZHANG-NI/AFL （有）  
 **领域**: LLM Agent / 组合优化  
-**关键词**: 车辆路径问题, LLM 多智能体, 代码生成, 自包含求解器, 可信代码
+**关键词**: 车辆路径问题, LLM 多智能体, 代码生成, 自包含求解器, 可信代码  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/an_agentic_framework_with_llms_for_solving_complex_vehicle_routing_problems/](https://papernotes.org/ICLR2026/code_intelligence/an_agentic_framework_with_llms_for_solving_complex_vehicle_routing_problems/)  
 
 ## 一句话总结
 AFL 把"用 LLM 解复杂车辆路径问题（VRP）"拆成问题描述、代码生成、求解三个子任务，并用生成、判断、修订、错误分析四个专职 agent 互相把关，从一份原始 VRPLIB 实例全自动产出一个不依赖外部求解器的 Python 求解器；在 60 个 VRP 变体上把 LLM 方法的运行报错率压到 0%、可行解率拉到 100%，且与人工精心设计的算法相比差距大多落在 3% 以内。

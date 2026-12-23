@@ -13,13 +13,17 @@ tags:
   - "跨域泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/post-training_feature_pruning_for_fundus_images_classification/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/post-training_feature_pruning_for_fundus_images_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Post-training Feature Pruning for Fundus Images Classification
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Pham_Post-training_Feature_Pruning_for_Fundus_Images_Classification_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 医学图像  
-**关键词**: 眼底图像分类, 特征剪枝, 后训练, 贪心算法, 跨域泛化
+**关键词**: 眼底图像分类, 特征剪枝, 后训练, 贪心算法, 跨域泛化  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/post-training_feature_pruning_for_fundus_images_classification/](https://papernotes.org/CVPR2026/medical_imaging/post-training_feature_pruning_for_fundus_images_classification/)  
 
 ## 一句话总结
 GFP 是一种训练后、与架构无关的特征剪枝框架——冻结 backbone，只对最后展平的特征向量做"贪心 + 最小保留比"的子集选择，删掉冗余维度后在 5 个眼底数据集上常能提升 AUROC/AUPRC，同时砍掉 4%–96% 的特征维度并改善跨数据集泛化。

@@ -12,13 +12,17 @@ tags:
   - "分类器校正"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/others/open_set_label_shift_with_test_time_out-of-distribution_reference/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/others/open_set_label_shift_with_test_time_out-of-distribution_reference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Open Set Label Shift with Test Time Out-of-Distribution Reference
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.05868](https://arxiv.org/abs/2505.05868)  
 **代码**: [GitHub](https://github.com/ChangkunYe/OpenSetLabelShift)  
 **领域**: 分布偏移 / OOD检测  
-**关键词**: 开集标签偏移, 分布外检测, EM算法, 最大似然估计, 分类器校正
+**关键词**: 开集标签偏移, 分布外检测, EM算法, 最大似然估计, 分类器校正  
+**网页版**: [https://papernotes.org/CVPR2025/others/open_set_label_shift_with_test_time_out-of-distribution_reference/](https://papernotes.org/CVPR2025/others/open_set_label_shift_with_test_time_out-of-distribution_reference/)  
 
 ## 一句话总结
 本文针对开集标签偏移（OSLS）问题——目标分布包含源分布中没有的OOD类且标签分布变化——提出无需重训练的三阶段估计方法：利用已有的ID分类器和OOD检测器，通过EM算法估计目标域的标签分布和OOD比例，并校正分类器以适应目标分布。

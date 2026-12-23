@@ -14,6 +14,9 @@ tags:
   - "顺序微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/fresh_in_memory_training-order_recency_is_linearly_encoded_in_language_model_act/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/fresh_in_memory_training-order_recency_is_linearly_encoded_in_language_model_act/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fresh in Memory: Training-order Recency is Linearly Encoded in Language Model Activations
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 可解释性 / 模型内部机制  
 **关键词**: 训练顺序, 线性探针, 激活方向, 时序编码, 知识时效, 顺序微调  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/fresh_in_memory_training-order_recency_is_linearly_encoded_in_language_model_act/](https://papernotes.org/ICLR2026/interpretability/fresh_in_memory_training-order_recency_is_linearly_encoded_in_language_model_act/)  
 
 ## 一句话总结
 通过对 Llama-3.2-1B 顺序微调六个互不相交的实体数据集，作者发现语言模型的激活空间里存在**一条线性方向，能按训练先后顺序排列各阶段数据的激活质心**——也就是说模型给学到的信息悄悄打上了"什么时候学的"的时间戳，且这个时序信号能被线性探针读出（>90% 区分早/晚实体）、能被模型自己显式报告（~80%），还能在打乱混训 30 个 epoch 后顽强存活。

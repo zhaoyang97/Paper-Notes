@@ -13,13 +13,17 @@ tags:
   - "LLM agent"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/simulating_diverse_students/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/simulating_diverse_students/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Embracing Imperfection: Simulating Students with Diverse Cognitive Levels Using LLM-based Agents
 
 **会议**: ACL 2025  
 **arXiv**: [2505.19997](https://arxiv.org/abs/2505.19997)  
 **代码**: [https://mccartney01.github.io/student_sim](https://mccartney01.github.io/student_sim)  
 **领域**: LLM NLP / 教育AI  
-**关键词**: student simulation, cognitive prototype, knowledge graph, beam search refinement, LLM agent
+**关键词**: student simulation, cognitive prototype, knowledge graph, beam search refinement, LLM agent  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/simulating_diverse_students/](https://papernotes.org/ACL2025/llm_nlp/simulating_diverse_students/)  
 
 ## 一句话总结
 针对 LLM 难以模拟低水平学生犯错行为的问题，提出基于知识图谱认知原型的 training-free 框架，通过认知状态建模 → 行为预测 → beam search 自精炼三阶段生成逼真的学生解答，在 Student_100 数据集上模拟准确率提升 100%。

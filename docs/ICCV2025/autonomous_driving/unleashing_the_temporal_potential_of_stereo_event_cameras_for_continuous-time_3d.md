@@ -13,13 +13,17 @@ tags:
   - "语义-几何双重滤波"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/unleashing_the_temporal_potential_of_stereo_event_cameras_for_continuous-time_3d/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/unleashing_the_temporal_potential_of_stereo_event_cameras_for_continuous-time_3d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unleashing the Temporal Potential of Stereo Event Cameras for Continuous-Time 3D Perception
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.02288](https://arxiv.org/abs/2508.02288)  
 **代码**: [GitHub](https://github.com/mickeykang16/Ev-Stereo3D)  
 **领域**: 自动驾驶  
-**关键词**: 事件相机, 立体视觉, 3D目标检测, 连续时间感知, 语义-几何双重滤波
+**关键词**: 事件相机, 立体视觉, 3D目标检测, 连续时间感知, 语义-几何双重滤波  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/unleashing_the_temporal_potential_of_stereo_event_cameras_for_continuous-time_3d/](https://papernotes.org/ICCV2025/autonomous_driving/unleashing_the_temporal_potential_of_stereo_event_cameras_for_continuous-time_3d/)  
 
 ## 一句话总结
 提出首个仅依赖立体事件相机的 3D 目标检测框架，通过语义-几何双重滤波模块和目标中心 ROI 对齐，在 blind time 期间实现连续时间 3D 检测，在动态大运动场景下显著优于依赖同步传感器的方法（Ev-3DOD），行人 AP3D 甚至超越使用 LiDAR+RGB+Event 的方法。

@@ -14,13 +14,17 @@ tags:
   - "LoRA intervention"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/optimization/aligned_but_blind_implicit_bias/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/optimization/aligned_but_blind_implicit_bias/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligned but Blind: Alignment Increases Implicit Bias by Reducing Awareness of Race
 
 **会议**: ACL 2025  
 **arXiv**: [2506.00253](https://arxiv.org/abs/2506.00253)  
 **代码**: [https://github.com/slhleosun/aligned-but-blind](https://github.com/slhleosun/aligned-but-blind)  
 **领域**: 其他  
-**关键词**: implicit bias, race blindness, alignment side-effect, activation patching, bias mitigation, LoRA intervention
+**关键词**: implicit bias, race blindness, alignment side-effect, activation patching, bias mitigation, LoRA intervention  
+**网页版**: [https://papernotes.org/ACL2025/optimization/aligned_but_blind_implicit_bias/](https://papernotes.org/ACL2025/optimization/aligned_but_blind_implicit_bias/)  
 
 ## 一句话总结
 

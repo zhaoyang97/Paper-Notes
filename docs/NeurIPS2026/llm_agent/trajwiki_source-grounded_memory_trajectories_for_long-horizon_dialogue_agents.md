@@ -12,13 +12,17 @@ tags:
 date: 2026-10-30
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/trajwiki_source-grounded_memory_trajectories_for_long-horizon_dialogue_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/trajwiki_source-grounded_memory_trajectories_for_long-horizon_dialogue_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TrajWiki: Source-Grounded Memory Trajectories for Long-Horizon Dialogue Agents
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2608.00967](https://arxiv.org/abs/2608.00967)  
 **代码**: [https://github.com/TrajWiki/TrajWiki](https://github.com/TrajWiki/TrajWiki)  
 **领域**: LLM Agent  
-**关键词**: 长期对话记忆、记忆轨迹、来源溯源、分层检索、断言级演变
+**关键词**: 长期对话记忆、记忆轨迹、来源溯源、分层检索、断言级演变  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/trajwiki_source-grounded_memory_trajectories_for_long-horizon_dialogue_agents/](https://papernotes.org/NeurIPS2026/llm_agent/trajwiki_source-grounded_memory_trajectories_for_long-horizon_dialogue_agents/)  
 
 ## 一句话总结
 针对长程对话中传统外部记忆易状态覆盖、碎片化检索与缺乏溯源的问题，TrajWiki提出不可变情节快照与断言演化轨迹，并构建持久化Memory Wiki实现分层路由与证据溯源问答。

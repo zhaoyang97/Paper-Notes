@@ -13,13 +13,17 @@ tags:
   - "分布偏移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/can_we_generate_portable_representations_for_clinical_time_series_data_using_llm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/can_we_generate_portable_representations_for_clinical_time_series_data_using_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can we generate portable representations for clinical time series data using LLMs?
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=pXw0uRTSKT](https://openreview.net/forum?id=pXw0uRTSKT)  
 **代码**: https://github.com/Jerryji007/Record2Vec-ICLR2026  
 **领域**: 临床时间序列 / 表示学习 / LLM 应用 / 跨医院迁移  
-**关键词**: 可移植表示, ICU 时间序列, LLM 摘要, 文本嵌入, 分布偏移
+**关键词**: 可移植表示, ICU 时间序列, LLM 摘要, 文本嵌入, 分布偏移  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/can_we_generate_portable_representations_for_clinical_time_series_data_using_llm/](https://papernotes.org/ICLR2026/time_series/can_we_generate_portable_representations_for_clinical_time_series_data_using_llm/)  
 
 ## 一句话总结
 本文提出 **Record2Vec**：用冻结的 LLM 把不规则的 ICU 时间序列记录写成简洁的临床交班式自然语言摘要，再用冻结的文本嵌入模型把摘要编码成定长向量，作为标准预测器的输入；在三个医院队列、五类任务上，它不仅院内（in-distribution）有竞争力，更关键的是跨医院迁移时性能掉得更少、少样本更省数据、且不增加人口学隐私泄露。

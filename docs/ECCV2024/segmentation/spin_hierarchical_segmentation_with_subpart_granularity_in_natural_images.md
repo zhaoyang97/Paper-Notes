@@ -13,13 +13,17 @@ tags:
   - "细粒度视觉理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/segmentation/spin_hierarchical_segmentation_with_subpart_granularity_in_natural_images/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/spin_hierarchical_segmentation_with_subpart_granularity_in_natural_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPIN: Hierarchical Segmentation with Subpart Granularity in Natural Images
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.09686](https://arxiv.org/abs/2407.09686)  
 **代码**: [https://joshmyersdean.github.io/spin/index.html](https://joshmyersdean.github.io/spin/index.html) (有，数据集公开)  
 **领域**: 分割  
-**关键词**: 层级分割, 子部件分割, 数据集基准, 评估指标, 细粒度视觉理解
+**关键词**: 层级分割, 子部件分割, 数据集基准, 评估指标, 细粒度视觉理解  
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/spin_hierarchical_segmentation_with_subpart_granularity_in_natural_images/](https://papernotes.org/ECCV2024/segmentation/spin_hierarchical_segmentation_with_subpart_granularity_in_natural_images/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "双层优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/quadratic_direct_forecast_for_training_multi-step_time-series_forecast_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/quadratic_direct_forecast_for_training_multi-step_time-series_forecast_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quadratic Direct Forecast for Training Multi-Step Time-Series Forecast Models
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Master-PLC/QDF  
 **领域**: 时间序列  
 **关键词**: 时序预测、学习目标、标签自相关、异质任务权重、双层优化  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/quadratic_direct_forecast_for_training_multi-step_time-series_forecast_models/](https://papernotes.org/ICLR2026/time_series/quadratic_direct_forecast_for_training_multi-step_time-series_forecast_models/)  
 
 ## 一句话总结
 针对多步时序预测里 MSE 把每个未来步当成独立、等权任务的缺陷，本文从最大似然推出一个由条件协方差逆矩阵加权的「二次型学习目标」，并用一套双层优化（QDF）把这个加权矩阵当作可学习参数、面向泛化在留出集上学出来，作为即插即用的损失替换 MSE，在 8 个数据集、多种预测模型上稳定刷到 SOTA。

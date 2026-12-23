@@ -13,6 +13,9 @@ tags:
   - "谄媚偏差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/multimodal_vlm/learning_to_deny_action_denial_in_multimodal_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/learning_to_deny_action_denial_in_multimodal_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Deny: Action Denial in Multimodal Large Language Models
 
 **会议**: ECCV2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [项目主页 raiyaan-abdullah.github.io/Learn-to-Deny-webpage](https://raiyaan-abdullah.github.io/Learn-to-Deny-webpage)  
 **代码**: [https://github.com/raiyaan-abdullah/Learn-to-Deny](https://github.com/raiyaan-abdullah/Learn-to-Deny)  
 **领域**: 多模态VLM / 视频理解 / 因果推理  
-**关键词**: 动作否定, 视频MLLM, 因果图, 捷径学习, 谄媚偏差
+**关键词**: 动作否定, 视频MLLM, 因果图, 捷径学习, 谄媚偏差  
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/learning_to_deny_action_denial_in_multimodal_large_language_models/](https://papernotes.org/ECCV2026/multimodal_vlm/learning_to_deny_action_denial_in_multimodal_large_language_models/)  
 
 ## 一句话总结
 本文提出 UCF101-AD 基准（1.1 万条「动作在场/动作缺席」配对视频）专门测 MLLM 能否在「场景、物体、人都在但定义性动作没发生」时正确否定该动作，发现 20 个 SOTA 模型正样本识别 >85% 却在否定样本上普遍跌破 50%；再提出 CausalAct 因果图框架（把场景拆成 P/O/L/S/I/M/A 七节点的 DAG，用自然语言 prompt + 图概念微调），显著降低误报、证明「否定」是可学习的推理技能。

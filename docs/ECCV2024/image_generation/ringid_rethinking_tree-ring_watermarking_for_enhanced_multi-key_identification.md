@@ -13,13 +13,17 @@ tags:
   - "分布偏移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/ringid_rethinking_tree-ring_watermarking_for_enhanced_multi-key_identification/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/ringid_rethinking_tree-ring_watermarking_for_enhanced_multi-key_identification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RingID: Rethinking Tree-Ring Watermarking for Enhanced Multi-Key Identification
 
 **会议**: ECCV 2024  
 **arXiv**: [2404.14055](https://arxiv.org/abs/2404.14055)  
 **代码**: [https://github.com/showlab/RingID](https://github.com/showlab/RingID)  
 **领域**: AI安全  
-**关键词**: 扩散模型水印, Tree-Ring水印, 多密钥识别, 频域水印, 分布偏移
+**关键词**: 扩散模型水印, Tree-Ring水印, 多密钥识别, 频域水印, 分布偏移  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/ringid_rethinking_tree-ring_watermarking_for_enhanced_multi-key_identification/](https://papernotes.org/ECCV2024/image_generation/ringid_rethinking_tree-ring_watermarking_for_enhanced_multi-key_identification/)  
 
 ## 一句话总结
 本文深入分析了 Tree-Ring 水印方法的鲁棒性来源（发现分布偏移是其验证任务中意外的隐藏助力），揭示其在多密钥识别任务中的严重缺陷，并提出 RingID——一种多通道异构水印框架，通过离散化、无损嵌入和更圆环形设计，将2048个密钥的识别准确率从0.07提升至0.82。

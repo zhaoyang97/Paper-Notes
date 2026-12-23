@@ -13,13 +13,17 @@ tags:
   - "强化微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/minddriver_introducing_progressive_multimodal_reasoning_for_autonomous_driving/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/minddriver_introducing_progressive_multimodal_reasoning_for_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MindDriver: Introducing Progressive Multimodal Reasoning for Autonomous Driving
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.21952](https://arxiv.org/abs/2602.21952)  
 **代码**: [https://github.com/hotdogcheesewhite/MindDriver](https://github.com/hotdogcheesewhite/MindDriver)  
 **领域**: 自动驾驶  
-**关键词**: 多模态推理, Chain-of-Thought, VLM自动驾驶, 渐进式推理, 强化微调
+**关键词**: 多模态推理, Chain-of-Thought, VLM自动驾驶, 渐进式推理, 强化微调  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/minddriver_introducing_progressive_multimodal_reasoning_for_autonomous_driving/](https://papernotes.org/CVPR2026/autonomous_driving/minddriver_introducing_progressive_multimodal_reasoning_for_autonomous_driving/)  
 
 ## 一句话总结
 提出渐进式多模态推理框架 MindDriver，模仿人类"感知→想象→行动"机制——先文本语义理解，再想象未来场景图像（桥接语义和物理空间），最后预测轨迹，配合反馈引导数据标注和渐进式强化微调，在 nuScenes 开环和 Bench2Drive 闭环评估上均取得最优表现。

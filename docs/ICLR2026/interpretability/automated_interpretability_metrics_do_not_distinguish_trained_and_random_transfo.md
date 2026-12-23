@@ -13,13 +13,17 @@ tags:
   - "评测指标"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/automated_interpretability_metrics_do_not_distinguish_trained_and_random_transfo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/automated_interpretability_metrics_do_not_distinguish_trained_and_random_transfo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automated Interpretability Metrics Do Not Distinguish Trained and Random Transformers
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=USyGD0eUod](https://openreview.net/forum?id=USyGD0eUod)  
 **代码**: 待确认  
 **领域**: 可解释性 / 机制可解释性 / 稀疏自编码器  
-**关键词**: 稀疏自编码器, 自动可解释性, 随机基线, 叠加表示, 评测指标
+**关键词**: 稀疏自编码器, 自动可解释性, 随机基线, 叠加表示, 评测指标  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/automated_interpretability_metrics_do_not_distinguish_trained_and_random_transfo/](https://papernotes.org/ICLR2026/interpretability/automated_interpretability_metrics_do_not_distinguish_trained_and_random_transfo/)  
 
 ## 一句话总结
 这篇论文给当下火热的稀疏自编码器（SAE）做了一次"理智检查"：把 SAE 同时套到训练好的 Transformer 和**随机初始化**的 Transformer 上，发现常用的自动可解释性分数（auto-interp AUROC）和重建指标在两者之间几乎区分不开，说明高可解释性分数本身**不能**证明 SAE 抓到了模型真正学到的计算特征。

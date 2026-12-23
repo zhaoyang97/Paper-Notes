@@ -13,6 +13,9 @@ tags:
   - "约束满足率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/if-vidcap_can_video_caption_models_follow_instructions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/if-vidcap_can_video_caption_models_follow_instructions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IF-VidCap: Can Video Caption Models Follow Instructions?
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://if-vidcap.github.io/](https://if-vidcap.github.io/)  
 **领域**: 视频理解 / 视频描述 / 指令遵循评测  
 **关键词**: 可控视频描述, 指令遵循, MLLM 评测, Benchmark, 约束满足率  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/if-vidcap_can_video_caption_models_follow_instructions/](https://papernotes.org/ICLR2026/video_understanding/if-vidcap_can_video_caption_models_follow_instructions/)  
 
 ## 一句话总结
 本文提出 IF-VidCap——首个面向"可控视频描述"的指令遵循评测基准，含 1,400 条平均带 6 个约束的复合指令，用"格式正确性 + 内容正确性"双维度自动评测协议系统性测了 26 个 MLLM，发现专门做密集描述的模型在指令约束下反而打不过通用 MLLM。

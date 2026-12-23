@@ -13,13 +13,17 @@ tags:
   - "类激活图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/segmentation/ssr_semantic_and_spatial_rectification_for_clip-based_weakly_supervised_segmenta/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/ssr_semantic_and_spatial_rectification_for_clip-based_weakly_supervised_segmenta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SSR: Semantic and Spatial Rectification for CLIP-based Weakly Supervised Segmentation
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.01701](https://arxiv.org/abs/2512.01701)  
 **代码**: 无  
 **领域**: 分割  
-**关键词**: 弱监督语义分割, CLIP, 跨模态原型对齐, 超像素引导校正, 类激活图
+**关键词**: 弱监督语义分割, CLIP, 跨模态原型对齐, 超像素引导校正, 类激活图  
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/ssr_semantic_and_spatial_rectification_for_clip-based_weakly_supervised_segmenta/](https://papernotes.org/AAAI2026/segmentation/ssr_semantic_and_spatial_rectification_for_clip-based_weakly_supervised_segmenta/)  
 
 ## 一句话总结
 

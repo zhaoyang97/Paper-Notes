@@ -13,13 +13,17 @@ tags:
   - "区域隔离"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/multihuman-testbench_benchmarking_image_generation_for_multiple_humans/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/multihuman-testbench_benchmarking_image_generation_for_multiple_humans/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MultiHuman-Testbench: Benchmarking Image Generation for Multiple Humans
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.20879](https://arxiv.org/abs/2506.20879)  
 **代码**: [GitHub](https://github.com/Qualcomm-AI-research/MultiHuman-Testbench)  
 **领域**: 图像分割  
-**关键词**: 多人图像生成, 身份保持, benchmark, 扩散模型, 区域隔离
+**关键词**: 多人图像生成, 身份保持, benchmark, 扩散模型, 区域隔离  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/multihuman-testbench_benchmarking_image_generation_for_multiple_humans/](https://papernotes.org/NeurIPS2025/image_generation/multihuman-testbench_benchmarking_image_generation_for_multiple_humans/)  
 
 ## 一句话总结
 

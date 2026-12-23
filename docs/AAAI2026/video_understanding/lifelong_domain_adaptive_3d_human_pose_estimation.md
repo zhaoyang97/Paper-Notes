@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/video_understanding/lifelong_domain_adaptive_3d_human_pose_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/video_understanding/lifelong_domain_adaptive_3d_human_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lifelong Domain Adaptive 3D Human Pose Estimation
 
 **会议**: AAAI2026  
 **arXiv**: [2512.23860](https://arxiv.org/abs/2512.23860)  
 **代码**: [davidpengucf/lifelongpose](https://github.com/davidpengucf/lifelongpose)  
 **领域**: 视频理解  
-**关键词**: 3D human pose estimation, lifelong domain adaptation, catastrophic forgetting, GAN, diffusion model
+**关键词**: 3D human pose estimation, lifelong domain adaptation, catastrophic forgetting, GAN, diffusion model  
+**网页版**: [https://papernotes.org/AAAI2026/video_understanding/lifelong_domain_adaptive_3d_human_pose_estimation/](https://papernotes.org/AAAI2026/video_understanding/lifelong_domain_adaptive_3d_human_pose_estimation/)  
 
 ## 一句话总结
 提出 lifelong domain adaptive 3D HPE 新任务，设计包含 pose-aware、temporal-aware 和 domain-aware 编码的 GAN 框架，利用 diffusion sampler 生成 domain-aware prior 缓解灾难性遗忘，在多个跨场景/跨数据集适应任务上显著超越现有方法。

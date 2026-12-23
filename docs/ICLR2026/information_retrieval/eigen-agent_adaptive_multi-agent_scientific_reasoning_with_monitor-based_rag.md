@@ -14,6 +14,9 @@ tags:
   - "质量感知迭代"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/eigen-agent_adaptive_multi-agent_scientific_reasoning_with_monitor-based_rag/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/eigen-agent_adaptive_multi-agent_scientific_reasoning_with_monitor-based_rag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Eigen-Agent: Adaptive Multi-Agent Scientific Reasoning with Monitor-Based RAG
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/tangxiangru/Eigen-1](https://github.com/tangxiangru/Eigen-1)  
 **领域**: 信息检索 / 多智能体科学推理  
 **关键词**: Monitor-based RAG, 隐式检索, 多智能体, 科学推理, 分层求解精修, 质量感知迭代  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/eigen-agent_adaptive_multi-agent_scientific_reasoning_with_monitor-based_rag/](https://papernotes.org/ICLR2026/information_retrieval/eigen-agent_adaptive_multi-agent_scientific_reasoning_with_monitor-based_rag/)  
 
 ## 一句话总结
 Eigen-Agent 用「token 级监控的隐式检索 + 锚点-参考式分层求解精修 + 质量感知迭代」三件套，消掉显式 RAG 打断推理的"工具税"、并避免多智能体把强解平均成弱解，在 HLE Bio/Chem Gold 上拿到 48.3% 的当前最高准确率，同时把 token 用量降 53.5%、agent 步数降 43.7%。

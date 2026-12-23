@@ -13,6 +13,9 @@ tags:
   - "鲁棒性基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/concept_regions_matter_benchmarking_clip_with_a_new_cluster-importance_approach/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/concept_regions_matter_benchmarking_clip_with_a_new_cluster-importance_approach/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Concept Regions Matter: Benchmarking CLIP with a New Cluster-Importance Approach
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（论文未给出）  
 **领域**: 多模态VLM / 可解释性  
 **关键词**: CLIP可解释性, 虚假相关, 背景依赖, 概念聚类, 鲁棒性基准  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/concept_regions_matter_benchmarking_clip_with_a_new_cluster-importance_approach/](https://papernotes.org/CVPR2026/multimodal_vlm/concept_regions_matter_benchmarking_clip_with_a_new_cluster-importance_approach/)  
 
 ## 一句话总结
 提出一种免训练的 CLIP 解释方法 CCI（把图像 patch 聚成语义簇、逐簇屏蔽注意力、用相似度下降量化每簇贡献），用它揭示「CLIP 的错误大多不是背景依赖、而是细粒度混淆」，并配套构建受控变体基准 COVAR 系统评测 18 个 CLIP 变体的虚假相关倾向。

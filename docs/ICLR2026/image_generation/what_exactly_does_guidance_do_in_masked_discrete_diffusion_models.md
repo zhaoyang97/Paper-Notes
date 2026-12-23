@@ -13,12 +13,16 @@ tags:
   - "双指数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/what_exactly_does_guidance_do_in_masked_discrete_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/what_exactly_does_guidance_do_in_masked_discrete_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Exactly Does Guidance Do in Masked Discrete Diffusion Models
 
 **会议**: ICLR 2026  
 **代码**: 无  
 **领域**: 扩散模型 / 离散扩散 / 理论分析  
-**关键词**: 掩码离散扩散, classifier-free guidance, tilted 分布, 收敛速率, 双指数
+**关键词**: 掩码离散扩散, classifier-free guidance, tilted 分布, 收敛速率, 双指数  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/what_exactly_does_guidance_do_in_masked_discrete_diffusion_models/](https://papernotes.org/ICLR2026/image_generation/what_exactly_does_guidance_do_in_masked_discrete_diffusion_models/)  
 
 ## 一句话总结
 这篇论文在低维（1D/2D）可解析的设定下，第一次严格刻画了 classifier-free guidance（CFG）在**掩码离散扩散模型**里到底干了什么——它把概率质量从"类间重叠区域"挪到"类专属区域"，并且让反向采样动力学向目标分布收敛的速度随引导强度 $w$ 呈**双指数**加速。

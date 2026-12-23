@@ -12,13 +12,17 @@ tags:
   - "VLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/interpretability/flexible_concept_bottleneck_model/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/flexible_concept_bottleneck_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flexible Concept Bottleneck Model
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.06678](https://arxiv.org/abs/2511.06678)  
 **代码**: [https://github.com/deepopo/FCBM](https://github.com/deepopo/FCBM)  
 **领域**: 可解释性  
-**关键词**: 概念瓶颈模型, 可解释性, 超网络, 稀疏激活, VLM
+**关键词**: 概念瓶颈模型, 可解释性, 超网络, 稀疏激活, VLM  
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/flexible_concept_bottleneck_model/](https://papernotes.org/AAAI2026/interpretability/flexible_concept_bottleneck_model/)  
 
 ## 一句话总结
 本文提出Flexible Concept Bottleneck Model (FCBM)，通过引入超网络动态生成概念权重和可学习温度的sparsemax模块，实现了概念池的动态适配（包括完全替换），并在5个公开数据集上以相似的有效概念数达到了与SOTA基线可比的精度，仅需单个epoch微调即可适应全新概念集。

@@ -7,6 +7,9 @@ tags:
   - "LLM效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_efficiency/memdefrag_latent_memory_defragmentation_for_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_efficiency/memdefrag_latent_memory_defragmentation_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MemDefrag: Latent Memory Defragmentation for Large Language Models
 
 **标题**: MemDefrag: Latent Memory Defragmentation for Large Language Models<br>
@@ -14,7 +17,8 @@ tags:
 **机构**: Kyoto University, LIGHTSPEED, Independent Researcher<br>
 **论文**: https://aclanthology.org/2026.emnlp-main.1043/<br>
 **代码**: [https://github.com/ryehr/MemDefrag](https://github.com/ryehr/MemDefrag)<br>
-**领域**: LLM效率<br>
+**领域**: LLM效率<br>  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_efficiency/memdefrag_latent_memory_defragmentation_for_large_language_models/](https://papernotes.org/EMNLP2026/llm_efficiency/memdefrag_latent_memory_defragmentation_for_large_language_models/)  
 
 ## 一句话总结
 MemDefrag 发现 Transformer 中间层对目标隐式记忆片段具有内在聚集追踪特性，提出免训练的推理期碎片整理与基于自信息的等比遗忘机制，有效克服了长程隐式记忆在持续更新中的位置编码失真与噪声干扰难题。

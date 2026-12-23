@@ -15,13 +15,17 @@ tags:
   - "收敛分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/reshaping_reasoning_in_llms_a_theoretical_analysis_of_rl_training_dynamics_throu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/reshaping_reasoning_in_llms_a_theoretical_analysis_of_rl_training_dynamics_throu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reshaping Reasoning in LLMs: A Theoretical Analysis of RL Training Dynamics through Pattern Selection
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2OO399hRD6](https://openreview.net/forum?id=2OO399hRD6)  
 **代码**: 待确认  
 **领域**: 学习理论 / LLM推理 / 强化学习  
-**关键词**: RL训练动态, RLVR, RLIF, 推理模式选择, 收敛分析
+**关键词**: RL训练动态, RLVR, RLIF, 推理模式选择, 收敛分析  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/reshaping_reasoning_in_llms_a_theoretical_analysis_of_rl_training_dynamics_throu/](https://papernotes.org/ICLR2026/learning_theory/reshaping_reasoning_in_llms_a_theoretical_analysis_of_rl_training_dynamics_throu/)  
 
 ## 一句话总结
 本文把 LLM 的推理抽象成「先选推理模式 $r$、再据此推答案 $a$」的两阶段过程 $q\to r\to a$，用 tabular policy + 梯度流刻画 RLVR 与 RLIF 的训练动态，证明 RLVR 会稳定收敛到成功率最高的推理模式（强基座快收敛、弱基座要经历"纠缠期"），而 RLIF 初期提升、长训却有 50% 概率收敛到最差模式，从理论上解释了二者实测曲线的差异。

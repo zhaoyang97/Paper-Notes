@@ -13,13 +13,17 @@ tags:
   - "频率先验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/gfrrn_explore_the_gaps_in_single_image_reflection_removal/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/gfrrn_explore_the_gaps_in_single_image_reflection_removal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GFRRN: Explore the Gaps in Single Image Reflection Removal
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_GFRRN_Explore_the_Gaps_in_Single_Image_Reflection_Removal_CVPR_2026_paper.html)  
 **代码**: [项目页](http://tabe-i.github.io/GFRRN-project/)  
 **领域**: 图像恢复 / 反射去除  
-**关键词**: 单图反射去除、参数高效微调、语义鸿沟、统一标签、频率先验
+**关键词**: 单图反射去除、参数高效微调、语义鸿沟、统一标签、频率先验  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/gfrrn_explore_the_gaps_in_single_image_reflection_removal/](https://papernotes.org/CVPR2026/image_restoration/gfrrn_explore_the_gaps_in_single_image_reflection_removal/)  
 
 ## 一句话总结
 GFRRN 把单图反射去除（SIRR）里两条长期被忽视的"鸿沟"——预训练模型与去反射模型之间的语义鸿沟、合成数据与真实数据之间的反射标签不一致——分别用 Mona 参数高效微调和统一低频标签补上，再叠加高斯自适应频率块与动态智能体注意力，在 5 个真实测试集上把平均 PSNR 推到 27.33 dB（较此前 SOTA +0.7 dB）。

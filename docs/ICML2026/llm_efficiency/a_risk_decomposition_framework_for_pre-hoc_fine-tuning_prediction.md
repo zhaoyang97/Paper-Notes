@@ -13,6 +13,9 @@ tags:
   - "最优停止"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_efficiency/a_risk_decomposition_framework_for_pre-hoc_fine-tuning_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/a_risk_decomposition_framework_for_pre-hoc_fine-tuning_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Risk Decomposition Framework for Pre-Hoc Fine-Tuning Prediction
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: LLM效率 / 微调成本预测 / 不确定性量化  
 **关键词**: pre-hoc 预测, 风险分解, 优化方差, 幂律衰减, 最优停止  
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/a_risk_decomposition_framework_for_pre-hoc_fine-tuning_prediction/](https://papernotes.org/ICML2026/llm_efficiency/a_risk_decomposition_framework_for_pre-hoc_fine-tuning_prediction/)  
 
 ## 一句话总结
 微调 LLM 又贵又难预测，本文把「在开训前/早期就预测微调最终性能」这件事形式化成一个信息约束下的随机估计问题，把预测风险分解成**不可约的内在极限（数据-模型静态兼容性）+ 可约的优化方差**，证明优化方差的衰减速率有一个 $c^{-\alpha}$ 的必然下界（再强的预测器也快不过它），由此推出预算最优的探测停止条件，并用「内在极限 × 衰减率」两个轴把任务组织成 Static-Sufficient / Dynamic-Critical / Noise-Dominant 三个可预测性区制，解释了为什么浅探测在 SST-2 上够用、在 GSM8K 上却失败。

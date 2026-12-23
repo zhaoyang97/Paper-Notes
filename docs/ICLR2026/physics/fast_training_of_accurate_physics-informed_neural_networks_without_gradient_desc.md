@@ -13,13 +13,17 @@ tags:
   - "时空分离"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/fast_training_of_accurate_physics-informed_neural_networks_without_gradient_desc/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/fast_training_of_accurate_physics-informed_neural_networks_without_gradient_desc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast training of accurate physics-informed neural networks without gradient descent
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3VdSuh3sie](https://openreview.net/forum?id=3VdSuh3sie)  
 **代码**: https://gitlab.com/felix.dietrich/swimpde-paper；https://gitlab.com/fd-research/swimpde  
 **领域**: 物理机器学习 / PINNs / 神经 PDE 求解  
-**关键词**: 物理信息神经网络, PDE 求解, 无梯度训练, 随机特征, 时空分离
+**关键词**: 物理信息神经网络, PDE 求解, 无梯度训练, 随机特征, 时空分离  
+**网页版**: [https://papernotes.org/ICLR2026/physics/fast_training_of_accurate_physics-informed_neural_networks_without_gradient_desc/](https://papernotes.org/ICLR2026/physics/fast_training_of_accurate_physics-informed_neural_networks_without_gradient_desc/)  
 
 ## 一句话总结
 

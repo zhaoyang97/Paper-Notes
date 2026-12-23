@@ -14,6 +14,9 @@ tags:
   - "Domain-Dependent Planning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/aigc_detection/classical_planning_with_llm-generated_heuristics_challenging_the_state_of_the_ar/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/aigc_detection/classical_planning_with_llm-generated_heuristics_challenging_the_state_of_the_ar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Classical Planning with LLM-Generated Heuristics: Challenging the State of the Art with Python Code
 
 **会议**: NeurIPS 2025  
@@ -21,7 +24,8 @@ tags:
 **代码**: [公开可用](https://doi.org/10.5281/zenodo.14964025)  
 **作者**: Augusto B. Corrêa, André G. Pereira, Jendrik Seipp  
 **领域**: AI 规划 — 经典规划、启发式搜索  
-**关键词**: Classical Planning, LLM Code Generation, Heuristic Function, PDDL, Greedy Best-First Search, Domain-Dependent Planning
+**关键词**: Classical Planning, LLM Code Generation, Heuristic Function, PDDL, Greedy Best-First Search, Domain-Dependent Planning  
+**网页版**: [https://papernotes.org/NeurIPS2025/aigc_detection/classical_planning_with_llm-generated_heuristics_challenging_the_state_of_the_ar/](https://papernotes.org/NeurIPS2025/aigc_detection/classical_planning_with_llm-generated_heuristics_challenging_the_state_of_the_ar/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "多模态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/openvision_2_a_family_of_generative_pretrained_visual_encoders_for_multimodal_le/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/openvision_2_a_family_of_generative_pretrained_visual_encoders_for_multimodal_le/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenVision 2: A Family of Generative Pretrained Visual Encoders for Multimodal Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_OpenVision_2_A_Family_of_Generative_Pretrained_Visual_Encoders_for_CVPR_2026_paper.html)  
 **代码**: https://github.com/UCSC-VLAA/OpenVision  
 **领域**: 自监督 / 表示学习  
-**关键词**: 视觉编码器预训练, 生成式预训练, caption-only, token掩码, 多模态
+**关键词**: 视觉编码器预训练, 生成式预训练, caption-only, token掩码, 多模态  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/openvision_2_a_family_of_generative_pretrained_visual_encoders_for_multimodal_le/](https://papernotes.org/CVPR2026/self_supervised/openvision_2_a_family_of_generative_pretrained_visual_encoders_for_multimodal_le/)  
 
 ## 一句话总结
 OpenVision 2 把上一代 OpenVision 里的文本编码器和对比损失全删掉，只留"图像编码器 + 文本解码器"做 caption-only 的纯生成式预训练，再随机掩掉约 2/3 视觉 token，在几乎不掉点的前提下把 ViT-L/14 训练时间砍掉 ~1.5×、显存砍掉 ~1.8×，并得以把视觉编码器一路扩到 10 亿参数。

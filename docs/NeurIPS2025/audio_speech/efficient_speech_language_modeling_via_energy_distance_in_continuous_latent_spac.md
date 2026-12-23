@@ -13,13 +13,17 @@ tags:
   - "streaming synthesis"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/audio_speech/efficient_speech_language_modeling_via_energy_distance_in_continuous_latent_spac/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/efficient_speech_language_modeling_via_energy_distance_in_continuous_latent_spac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Speech Language Modeling via Energy Distance in Continuous Latent Space
 
 **会议**: NEURIPS2025  
 **arXiv**: [2505.13181](https://arxiv.org/abs/2505.13181)  
 **代码**: [ictnlp/SLED-TTS](https://github.com/ictnlp/SLED-TTS)  
 **领域**: 音频语音  
-**关键词**: speech language model, continuous latent space, energy distance, zero-shot TTS, streaming synthesis
+**关键词**: speech language model, continuous latent space, energy distance, zero-shot TTS, streaming synthesis  
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/efficient_speech_language_modeling_via_energy_distance_in_continuous_latent_spac/](https://papernotes.org/NeurIPS2025/audio_speech/efficient_speech_language_modeling_via_energy_distance_in_continuous_latent_spac/)  
 
 ## 一句话总结
 

@@ -14,13 +14,17 @@ tags:
   - "早停"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/the_power_of_small_initialization_in_noisy_low-tubal-rank_tensor_recovery/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/the_power_of_small_initialization_in_noisy_low-tubal-rank_tensor_recovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Power of Small Initialization in Noisy Low-Tubal-Rank Tensor Recovery
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6lobo2PXdl](https://openreview.net/forum?id=6lobo2PXdl)  
 **代码**: 待确认  
 **领域**: 优化理论 / 低秩张量恢复 / 隐式正则化  
-**关键词**: 低 tubal-rank 张量恢复, 因子化梯度下降, 小初始化, 过参数化, minimax 最优, 早停
+**关键词**: 低 tubal-rank 张量恢复, 因子化梯度下降, 小初始化, 过参数化, minimax 最优, 早停  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/the_power_of_small_initialization_in_noisy_low-tubal-rank_tensor_recovery/](https://papernotes.org/ICLR2026/optimization/the_power_of_small_initialization_in_noisy_low-tubal-rank_tensor_recovery/)  
 
 ## 一句话总结
 在带噪声、过估计 tubal-rank 的低秩张量恢复中，本文证明把因子化梯度下降（FGD）的初始化尺度取到接近 0（小初始化），就能让最终恢复误差只依赖于真实 tubal-rank $r$、而与被高估的秩 $R$ 无关，从而逼近信息论 minimax 下界，并用验证集早停在无任何先验的情况下达到该误差。

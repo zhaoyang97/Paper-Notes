@@ -13,13 +13,17 @@ tags:
   - "RTT Attack"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/beyond_superficial_forgetting_thorough_unlearning_through_knowledge_density_esti/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/beyond_superficial_forgetting_thorough_unlearning_through_knowledge_density_esti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Superficial Forgetting: Thorough Unlearning through Knowledge Density Estimation and Block Re-insertion
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.11667](https://arxiv.org/abs/2511.11667)  
 **代码**: [github.com/llmgfffffff/Beyond-Superficial-Forgetting-KUnBR](https://github.com/llmgfffffff/Beyond-Superficial-Forgetting-KUnBR)  
 **领域**: AI安全  
-**关键词**: machine unlearning, Knowledge Density, Block Re-insertion, LLM safety, RTT Attack
+**关键词**: machine unlearning, Knowledge Density, Block Re-insertion, LLM safety, RTT Attack  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/beyond_superficial_forgetting_thorough_unlearning_through_knowledge_density_esti/](https://papernotes.org/AAAI2026/llm_safety/beyond_superficial_forgetting_thorough_unlearning_through_knowledge_density_esti/)  
 
 ## 一句话总结
 

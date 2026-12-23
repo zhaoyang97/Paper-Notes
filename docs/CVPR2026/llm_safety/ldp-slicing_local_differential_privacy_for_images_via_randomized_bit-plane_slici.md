@@ -13,13 +13,17 @@ tags:
   - "人脸识别"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/ldp-slicing_local_differential_privacy_for_images_via_randomized_bit-plane_slici/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/ldp-slicing_local_differential_privacy_for_images_via_randomized_bit-plane_slici/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LDP-Slicing: Local Differential Privacy for Images via Randomized Bit-Plane Slicing
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cao_LDP-Slicing_Local_Differential_Privacy_for_Images_via_Randomized_Bit-Plane_Slicing_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 局部差分隐私, 位平面切分, 随机响应, 隐私预算分配, 人脸识别
+**关键词**: 局部差分隐私, 位平面切分, 随机响应, 隐私预算分配, 人脸识别  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/ldp-slicing_local_differential_privacy_for_images_via_randomized_bit-plane_slici/](https://papernotes.org/CVPR2026/llm_safety/ldp-slicing_local_differential_privacy_for_images_via_randomized_bit-plane_slici/)  
 
 ## 一句话总结
 把每个像素拆成 8 个二进制位平面、对每个比特独立做随机响应，再配上小波域感知遮蔽和按位重要度分配隐私预算的优化，LDP-Slicing 第一次让"逐像素 $\varepsilon$-LDP"在标准图像上既严格可证又能保住下游任务精度，且零额外存储、毫秒级开销。

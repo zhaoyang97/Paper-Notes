@@ -13,12 +13,16 @@ tags:
   - "贝叶斯深度学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/sgd-based_knowledge_distillation_with_bayesian_teachers_theory_and_guidelines/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/sgd-based_knowledge_distillation_with_bayesian_teachers_theory_and_guidelines/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SGD-Based Knowledge Distillation with Bayesian Teachers: Theory and Guidelines
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YZGBnZbMYN](https://openreview.net/forum?id=YZGBnZbMYN)  
 **领域**: 模型压缩 / 知识蒸馏理论  
-**关键词**: 知识蒸馏, SGD 收敛分析, 贝叶斯类后验, 教师校准, 贝叶斯深度学习
+**关键词**: 知识蒸馏, SGD 收敛分析, 贝叶斯类后验, 教师校准, 贝叶斯深度学习  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/sgd-based_knowledge_distillation_with_bayesian_teachers_theory_and_guidelines/](https://papernotes.org/ICLR2026/model_compression/sgd-based_knowledge_distillation_with_bayesian_teachers_theory_and_guidelines/)  
 
 ## 一句话总结
 本文从贝叶斯视角把知识蒸馏（KD）看作"用类后验概率（BCP）而非 one-hot 标签做监督"，严格分析了学生用 SGD 训练时的收敛行为，证明从精确 BCP 学习能消除收敛界里的"邻域项"（方差归零、可用更大学习率），并据此给出一条实践指南——用校准更好的贝叶斯教师做蒸馏，实验上学生精度最高提升 +4.27%、收敛噪声最多降 30%。

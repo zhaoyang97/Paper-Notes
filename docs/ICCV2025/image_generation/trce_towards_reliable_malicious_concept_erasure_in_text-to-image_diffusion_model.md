@@ -7,13 +7,17 @@ tags:
   - "图像生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/trce_towards_reliable_malicious_concept_erasure_in_text-to-image_diffusion_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/trce_towards_reliable_malicious_concept_erasure_in_text-to-image_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRCE: Towards Reliable Malicious Concept Erasure in Text-to-Image Diffusion Models
 
 > **会议**: ICCV 2025
 > **arXiv**: [2503.07389](https://arxiv.org/abs/2503.07389)
 > **代码**: [GitHub](https://github.com/ddgoodgood/TRCE)
 > **领域**: 扩散模型安全·概念擦除·图像生成
-> **关键词**: concept erasure, text-to-image safety, adversarial robustness, cross-attention editing, denoising trajectory
+> **关键词**: concept erasure, text-to-image safety, adversarial robustness, cross-attention editing, denoising trajectory  
+> **网页版**: [https://papernotes.org/ICCV2025/image_generation/trce_towards_reliable_malicious_concept_erasure_in_text-to-image_diffusion_model/](https://papernotes.org/ICCV2025/image_generation/trce_towards_reliable_malicious_concept_erasure_in_text-to-image_diffusion_model/)  
 
 ## 一句话总结
 

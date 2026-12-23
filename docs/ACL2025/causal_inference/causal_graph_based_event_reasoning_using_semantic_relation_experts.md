@@ -13,13 +13,17 @@ tags:
   - "可解释预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/causal_inference/causal_graph_based_event_reasoning_using_semantic_relation_experts/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/causal_inference/causal_graph_based_event_reasoning_using_semantic_relation_experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal Graph based Event Reasoning using Semantic Relation Experts
 
 **会议**: ACL 2025  
 **arXiv**: [2506.06910](https://arxiv.org/abs/2506.06910)  
 **代码**: [github](https://github.com/StonyBrookNLP/causal-graphs)  
 **领域**: 因果推理  
-**关键词**: 因果图生成, 事件推理, 多智能体协作, 语义关系专家, 可解释预测
+**关键词**: 因果图生成, 事件推理, 多智能体协作, 语义关系专家, 可解释预测  
+**网页版**: [https://papernotes.org/ACL2025/causal_inference/causal_graph_based_event_reasoning_using_semantic_relation_experts/](https://papernotes.org/ACL2025/causal_inference/causal_graph_based_event_reasoning_using_semantic_relation_experts/)  
 
 ## 一句话总结
 

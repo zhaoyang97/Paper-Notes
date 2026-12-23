@@ -13,13 +13,17 @@ tags:
   - "verifiable inference"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/knowledge_is_overrated_a_zero-knowledge_machine_learning_and_cryptographic_hashi/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/knowledge_is_overrated_a_zero-knowledge_machine_learning_and_cryptographic_hashi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Knowledge is Overrated: A Zero-Knowledge ML and Cryptographic Hashing-Based Framework for Verifiable, Low Latency Inference at the LHC
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.12592](https://arxiv.org/abs/2511.12592)  
 **代码**: [PHAZE](https://zenodo.org/records/17370252) (开源)  
 **领域**: 物理学  
-**关键词**: zero-knowledge proof, LHC trigger, early-exit, cryptographic hashing, verifiable inference
+**关键词**: zero-knowledge proof, LHC trigger, early-exit, cryptographic hashing, verifiable inference  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/knowledge_is_overrated_a_zero-knowledge_machine_learning_and_cryptographic_hashi/](https://papernotes.org/NeurIPS2025/physics/knowledge_is_overrated_a_zero-knowledge_machine_learning_and_cryptographic_hashi/)  
 
 ## 一句话总结
 提出PHAZE框架，利用密码学哈希（Rabin指纹）和零知识机器学习（zkML）实现LHC触发器级别的可验证早退出推理，理论延迟降至~152-253ns量级，同时内建异常检测能力。

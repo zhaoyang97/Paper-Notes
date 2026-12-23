@@ -13,13 +13,17 @@ tags:
   - "梯度修正"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/stochastic_minimum-cost_reach-avoid_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/stochastic_minimum-cost_reach-avoid_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stochastic Minimum-Cost Reach-Avoid Reinforcement Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2605.11975](https://arxiv.org/abs/2605.11975)  
 **代码**: 无  
 **领域**: 强化学习 / 安全 RL / Reach-Avoid 控制  
-**关键词**: reach-avoid, 概率证书, Bellman 收缩, 补偿因子, 梯度修正
+**关键词**: reach-avoid, 概率证书, Bellman 收缩, 补偿因子, 梯度修正  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/stochastic_minimum-cost_reach-avoid_reinforcement_learning/](https://papernotes.org/ICML2026/reinforcement_learning/stochastic_minimum-cost_reach-avoid_reinforcement_learning/)  
 
 ## 一句话总结
 本文提出 Reach-Avoid Probability Certificate (RAPC), 用一个 max-min-夹紧的 Bellman 收缩算子让值函数下界 reach-avoid 概率, 配合一个对抗 $\gamma^T$ 衰减的 "补偿因子"作归一化, 再用对称梯度投影联合优化 "成本"与 "reach-avoid 概率"两个冲突目标, 在 MuJoCo 上同时拿到比 RC-PPO / RESPO / CPPO 更低的累积成本和更高的 reach 成功率。

@@ -13,13 +13,17 @@ tags:
   - "physically-based"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/interpretability/differentiable_inverse_rendering_with_interpretable_basis_brdfs/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/interpretability/differentiable_inverse_rendering_with_interpretable_basis_brdfs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentiable Inverse Rendering with Interpretable Basis BRDFs
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.17994](https://arxiv.org/abs/2411.17994)  
 **代码**: 无  
 **领域**: 可解释性  
-**关键词**: inverse rendering, BRDF, differentiable rendering, material estimation, physically-based
+**关键词**: inverse rendering, BRDF, differentiable rendering, material estimation, physically-based  
+**网页版**: [https://papernotes.org/CVPR2025/interpretability/differentiable_inverse_rendering_with_interpretable_basis_brdfs/](https://papernotes.org/CVPR2025/interpretability/differentiable_inverse_rendering_with_interpretable_basis_brdfs/)  
 
 ## 一句话总结
 提出基于可解释基 BRDF 的可微逆渲染方法，将材质分解为有物理意义的基函数组合，实现可解释的材质估计

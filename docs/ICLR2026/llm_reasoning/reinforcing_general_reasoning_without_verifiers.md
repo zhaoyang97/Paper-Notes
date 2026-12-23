@@ -13,13 +13,17 @@ tags:
   - "通用推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/reinforcing_general_reasoning_without_verifiers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/reinforcing_general_reasoning_without_verifiers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reinforcing General Reasoning without Verifiers
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nnwvwge40d](https://openreview.net/forum?id=nnwvwge40d)  
 **代码**: 有（论文标注 Code Link，Sea AI Lab）  
 **领域**: LLM推理 / 强化学习 / RLVR  
-**关键词**: 无验证器RL、RLVR、推理链、方差缩减、通用推理
+**关键词**: 无验证器RL、RLVR、推理链、方差缩减、通用推理  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/reinforcing_general_reasoning_without_verifiers/](https://papernotes.org/ICLR2026/llm_reasoning/reinforcing_general_reasoning_without_verifiers/)  
 
 ## 一句话总结
 本文提出 VeriFree——一种**不需要任何验证器**的 DeepSeek-R1-Zero 式强化学习方法：它不再判断模型答案对错，而是直接最大化「在模型自己生成的推理链条件下，参考答案被生成的概率」，从 RL 目标里严格推导出来，把 R1-Zero 训练从数学/代码扩展到化学、医疗、法律等无法规则判分的通用推理领域，且在 MMLU-Pro、GPQA、SuperGPQA 上追平甚至超过带验证器的方法。

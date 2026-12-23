@@ -13,6 +13,9 @@ tags:
   - "Structure-from-Motion"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/amb3r_accurate_feed-forward_metric-scale_3d_reconstruction_with_backend/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/amb3r_accurate_feed-forward_metric-scale_3d_reconstruction_with_backend/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AMB3R: Accurate Feed-forward Metric-scale 3D Reconstruction with Backend
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://hengyiwang.github.io/projects/amber （开源代码/权重/评测工具）  
 **领域**: 重建与渲染  
 **关键词**: 前馈3D重建, 度量尺度, 稀疏体素后端, 视觉里程计, Structure-from-Motion  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/amb3r_accurate_feed-forward_metric-scale_3d_reconstruction_with_backend/](https://papernotes.org/CVPR2026/3d_reconstruction/amb3r_accurate_feed-forward_metric-scale_3d_reconstruction_with_backend/)  
 
 ## 一句话总结
 AMB3R 在冻结的 VGGT 前端之上挂一个「稀疏但紧凑」的体素后端做显式 3D 几何推理，再加一个轻量标度头恢复度量尺度，仅用约 80 H100 GPU 时训练就在 7 个任务/13 个数据集上刷到 SOTA；配套的 AMB3R-VO / AMB3R-SfM 两条免训练管线，让前馈模型首次在 VO/SLAM 与 SfM 上超过了基于优化的传统系统。

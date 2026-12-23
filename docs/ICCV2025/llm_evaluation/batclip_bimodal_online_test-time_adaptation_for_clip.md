@@ -13,13 +13,17 @@ tags:
   - "视觉语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_evaluation/batclip_bimodal_online_test-time_adaptation_for_clip/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/batclip_bimodal_online_test-time_adaptation_for_clip/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BATCLIP: Bimodal Online Test-Time Adaptation for CLIP
 
 **会议**: ICCV 2025  
 **arXiv**: [2412.02837](https://arxiv.org/abs/2412.02837)  
 **代码**: [https://github.com/sarthaxxxxx/BATCLIP](https://github.com/sarthaxxxxx/BATCLIP)  
 **领域**: LLM评测  
-**关键词**: CLIP, 测试时自适应, 双模态适应, 图像损坏鲁棒性, 视觉语言模型
+**关键词**: CLIP, 测试时自适应, 双模态适应, 图像损坏鲁棒性, 视觉语言模型  
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/batclip_bimodal_online_test-time_adaptation_for_clip/](https://papernotes.org/ICCV2025/llm_evaluation/batclip_bimodal_online_test-time_adaptation_for_clip/)  
 
 ## 一句话总结
 提出BATCLIP，一种针对CLIP的双模态在线测试时自适应（TTA）方法，通过同时适应视觉编码器和文本编码器的LayerNorm参数，引入投影匹配损失和类间可分性损失来增强图文特征对齐和类别区分度，在CIFAR-10C/100C/ImageNet-C上达到SOTA效果。

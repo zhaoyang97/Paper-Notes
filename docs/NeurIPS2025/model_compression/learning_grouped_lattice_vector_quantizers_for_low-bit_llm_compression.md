@@ -13,13 +13,17 @@ tags:
   - "companding变换"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/learning_grouped_lattice_vector_quantizers_for_low-bit_llm_compression/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/learning_grouped_lattice_vector_quantizers_for_low-bit_llm_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Grouped Lattice Vector Quantizers for Low-Bit LLM Compression
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20984](https://arxiv.org/abs/2510.20984)  
 **代码**: [GitHub](https://github.com/xzhang9308/GLVQ)  
 **领域**: 模型压缩  
-**关键词**: 格向量量化, 低比特压缩, 后训练量化, 可学习码本, companding变换
+**关键词**: 格向量量化, 低比特压缩, 后训练量化, 可学习码本, companding变换  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/learning_grouped_lattice_vector_quantizers_for_low-bit_llm_compression/](https://papernotes.org/NeurIPS2025/model_compression/learning_grouped_lattice_vector_quantizers_for_low-bit_llm_compression/)  
 
 ## 一句话总结
 GLVQ 提出为 LLM 权重的每个分组学习专属的格（lattice）码本（由可学习生成矩阵定义），配合分组特异的 μ-law companding 变换适应重尾分布，在 2-bit 量化下 Llama-2-70B 的 Wikitext-2 困惑度达到 3.36，大幅领先 QuIP#（3.91）和 QTIP（3.78）。

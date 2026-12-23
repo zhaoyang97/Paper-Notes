@@ -13,13 +13,17 @@ tags:
   - "免训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/towards_highly-constrained_human_motion_generation_with_retrieval-guided_diffusi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/towards_highly-constrained_human_motion_generation_with_retrieval-guided_diffusi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Highly-Constrained Human Motion Generation with Retrieval-Guided Diffusion Noise Optimization
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Towards_Highly-Constrained_Human_Motion_Generation_with_Retrieval-Guided_Diffusion_Noise_Optimization_CVPR_2026_paper.html)  
 **代码**: 项目页 https://hanchaoliu.github.io/RetrievalGuidedDNO/  
 **领域**: 人体动作生成 / 扩散模型  
-**关键词**: 人体动作生成, 扩散噪声优化, 检索增强, 约束生成, 免训练
+**关键词**: 人体动作生成, 扩散噪声优化, 检索增强, 约束生成, 免训练  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/towards_highly-constrained_human_motion_generation_with_retrieval-guided_diffusi/](https://papernotes.org/CVPR2026/human_understanding/towards_highly-constrained_human_motion_generation_with_retrieval-guided_diffusi/)  
 
 ## 一句话总结
 针对"穿过 0.4 米窄缝""走 4 米恰好 6 步"这类极难时空/数值约束的动作生成任务，本文在免训练的扩散噪声优化（DNO）框架上加了一条检索通道——先用关系式任务解析挑出最难的约束，再从动作数据集里检索能满足它的参考动作并反演成参考噪声，最后用奖励引导的掩码把随机噪声和检索噪声拼起来当作更好的初始化，使约束误差相比原生 DNO 大幅下降。

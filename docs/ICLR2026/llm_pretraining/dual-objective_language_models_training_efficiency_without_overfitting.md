@@ -13,13 +13,17 @@ tags:
   - "数据墙"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/dual-objective_language_models_training_efficiency_without_overfitting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/dual-objective_language_models_training_efficiency_without_overfitting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-objective Language Models: Training Efficiency Without Overfitting
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=BrPt0GFgOM](https://openreview.net/forum?id=BrPt0GFgOM)  
 **代码**: https://github.com/ltgoslo/dual-language-models （有，模型也开源在 HuggingFace `ltg/dual-lm-470m`）  
 **领域**: LLM 预训练 / 训练目标 / 数据受限缩放  
-**关键词**: 双目标训练, 自回归, 掩码扩散, 过拟合, 数据墙
+**关键词**: 双目标训练, 自回归, 掩码扩散, 过拟合, 数据墙  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/dual-objective_language_models_training_efficiency_without_overfitting/](https://papernotes.org/ICLR2026/llm_pretraining/dual-objective_language_models_training_efficiency_without_overfitting/)  
 
 ## 一句话总结
 在**不改动任何模型结构**的前提下，把自回归（AR）和掩码扩散（masked-diffusion, MD）两种训练目标用一个权重 $\alpha$ 线性混合到同一个 Transformer 上训练，让模型同时拥有 AR 的训练高效率和 MD 的抗过拟合能力；作者训了 50 个 470M 模型系统地扫出了在不同数据重复次数下的最优 $\alpha$，结论是「任何设置下混合都比单目标好」。

@@ -13,13 +13,17 @@ tags:
   - "视觉多样性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/social_computing/visual_diversity_and_region-aware_prompt_learning_for_zero-shot_hoi_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/social_computing/visual_diversity_and_region-aware_prompt_learning_for_zero-shot_hoi_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VDRP: Visual Diversity and Region-aware Prompt Learning for Zero-shot HOI Detection
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.25094](https://arxiv.org/abs/2510.25094)  
 **代码**: [https://github.com/mlvlab/VDRP](https://github.com/mlvlab/VDRP)  
 **领域**: 视频/图像理解  
-**关键词**: HOI检测, 零样本学习, Prompt Learning, CLIP, 视觉多样性
+**关键词**: HOI检测, 零样本学习, Prompt Learning, CLIP, 视觉多样性  
+**网页版**: [https://papernotes.org/NeurIPS2025/social_computing/visual_diversity_and_region-aware_prompt_learning_for_zero-shot_hoi_detection/](https://papernotes.org/NeurIPS2025/social_computing/visual_diversity_and_region-aware_prompt_learning_for_zero-shot_hoi_detection/)  
 
 ## 一句话总结
 提出 VDRP 框架，通过视觉多样性感知的 prompt 学习（注入组级方差 + 高斯扰动）和区域感知的 prompt 增强（基于 LLM 生成的区域概念检索），解决零样本 HOI 检测中类内视觉多样性和类间视觉纠缠两大挑战。

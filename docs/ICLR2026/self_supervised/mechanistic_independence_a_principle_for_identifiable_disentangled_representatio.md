@@ -13,6 +13,9 @@ tags:
   - "子空间可识别性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/mechanistic_independence_a_principle_for_identifiable_disentangled_representatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/mechanistic_independence_a_principle_for_identifiable_disentangled_representatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mechanistic Independence: A Principle for Identifiable Disentangled Representations
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 表示学习 / 解耦表示 / 可识别性理论  
 **关键词**: 解耦表示, 可识别性, 机制独立性, 非线性 ICA, 子空间可识别性  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/mechanistic_independence_a_principle_for_identifiable_disentangled_representatio/](https://papernotes.org/ICLR2026/self_supervised/mechanistic_independence_a_principle_for_identifiable_disentangled_representatio/)  
 
 ## 一句话总结
 本文提出"机制独立性"（mechanistic independence）作为解耦表示可识别性的统一原则——用隐因子如何通过生成器**作用于观测**（而非如何分布）来定义因子，从而给出一族对隐分布重加权不变、即使在非线性非可逆混合下也成立的子空间可识别性定理。

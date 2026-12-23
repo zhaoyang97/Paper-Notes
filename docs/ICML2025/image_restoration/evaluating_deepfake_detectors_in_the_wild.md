@@ -12,13 +12,17 @@ tags:
   - "真实场景评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_restoration/evaluating_deepfake_detectors_in_the_wild/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_restoration/evaluating_deepfake_detectors_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Deepfake Detectors in the Wild
 
 **会议**: ICML 2025  
 **arXiv**: [2507.21905](https://arxiv.org/abs/2507.21905)  
 **代码**: [github.com/SumSubstance/Deepfake-Detectors-in-the-Wild](https://github.com/SumSubstance/Deepfake-Detectors-in-the-Wild)  
 **领域**: 图像复原  
-**关键词**: Deepfake检测, 鲁棒性, Face Swapping, 真实场景评估
+**关键词**: Deepfake检测, 鲁棒性, Face Swapping, 真实场景评估  
+**网页版**: [https://papernotes.org/ICML2025/image_restoration/evaluating_deepfake_detectors_in_the_wild/](https://papernotes.org/ICML2025/image_restoration/evaluating_deepfake_detectors_in_the_wild/)  
 
 ## 一句话总结
 构建包含50万+高质量deepfake图像的新数据集，通过引入JPEG压缩、降分辨率、图像增强等真实场景增强，系统评估6种开源deepfake检测器，揭示不到一半检测器AUC>60%，最低仅约50%（随机水平）。

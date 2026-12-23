@@ -13,6 +13,9 @@ tags:
   - "对比学习损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/causal_inference/a_visual_leap_in_clip_compositionality_reasoning_through_gen/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/causal_inference/a_visual_leap_in_clip_compositionality_reasoning_through_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Visual Leap in CLIP Compositionality Reasoning through Generation of Counterfactual Sets
 
 **会议**: ICCV 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（未公开）  
 **领域**: 因果推理  
 **关键词**: CLIP, 组合推理, 反事实数据增强, 扩散模型, 对比学习  
+**网页版**: [https://papernotes.org/ICCV2025/causal_inference/a_visual_leap_in_clip_compositionality_reasoning_through_gen/](https://papernotes.org/ICCV2025/causal_inference/a_visual_leap_in_clip_compositionality_reasoning_through_gen/)  
 
 ## 一句话总结
 提出基于block-based diffusion的反事实图文对自动生成方法，将图像实体视为"拼图块"进行独立生成与组装，配合集合内/集合间双层损失函数微调CLIP（LoRA），在ARO、Winoground、sDCI等多个组合推理benchmark上以10K-300K合成数据超越使用3M手标数据的SOTA方法。

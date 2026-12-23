@@ -14,6 +14,9 @@ tags:
   - "边缘推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/himae_hierarchical_masked_autoencoders_discover_resolution-specific_structure_in/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/himae_hierarchical_masked_autoencoders_discover_resolution-specific_structure_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiMAE: Hierarchical Masked Autoencoders Discover Resolution-Specific Structure in Wearable Time Series
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 自监督表示学习 / 可穿戴生理时序  
 **关键词**: 掩码自编码, 层次化卷积, U-Net, 多分辨率表示, PPG, 边缘推理  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/himae_hierarchical_masked_autoencoders_discover_resolution-specific_structure_in/](https://papernotes.org/ICLR2026/self_supervised/himae_hierarchical_masked_autoencoders_discover_resolution-specific_structure_in/)  
 
 ## 一句话总结
 HiMAE 把掩码自编码塞进一个 U-Net 式层次化 1D CNN，让中间各层天然对应不同时间分辨率的嵌入，从而把"分辨率"从一个超参变成可探针的诊断工具，同时模型小到能在智能手表 CPU 上做亚毫秒推理。

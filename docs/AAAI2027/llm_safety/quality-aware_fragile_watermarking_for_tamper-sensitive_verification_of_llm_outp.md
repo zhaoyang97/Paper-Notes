@@ -13,12 +13,16 @@ tags:
   - "递推状态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/llm_safety/quality-aware_fragile_watermarking_for_tamper-sensitive_verification_of_llm_outp/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_safety/quality-aware_fragile_watermarking_for_tamper-sensitive_verification_of_llm_outp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quality-Aware Fragile Watermarking for Tamper-Sensitive Verification of LLM Outputs
 
 **会议**: AAAI2027（录用为作者自报，未获独立核实）  
 **arXiv**: [2612.09855](https://arxiv.org/abs/2612.09855)  
 **领域**: 安全  
 **关键词**: 脆弱水印、内容完整性、滑动窗口、期限调度、递推状态  
+**网页版**: [https://papernotes.org/AAAI2027/llm_safety/quality-aware_fragile_watermarking_for_tamper-sensitive_verification_of_llm_outp/](https://papernotes.org/AAAI2027/llm_safety/quality-aware_fragile_watermarking_for_tamper-sensitive_verification_of_llm_outp/)  
 
 ## 一句话总结
 论文用带密钥的递推状态和可延后满足的滑动窗口约束验证大语言模型输出的完整性，在两种模型的默认内部编辑评测中均无观测误接受，同时比逐词元硬约束显著降低困惑度代价。

@@ -13,6 +13,9 @@ tags:
   - "全局空间 token"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/rethinking_expressivity_and_degradation-awareness_in_attention_for_all-in-one_bl/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/rethinking_expressivity_and_degradation-awareness_in_attention_for_all-in-one_bl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Expressivity and Degradation-Awareness in Attention for All-in-One Blind Image Restoration
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [项目页 ExDA](https://amazingren.github.io/ExDA/)  
 **代码**: 论文承诺接收后开源（暂未释出）  
 **领域**: 图像恢复 / 注意力机制  
-**关键词**: All-in-One 图像恢复, 盲恢复, Restormer, 非线性 value, 全局空间 token
+**关键词**: All-in-One 图像恢复, 盲恢复, Restormer, 非线性 value, 全局空间 token  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/rethinking_expressivity_and_degradation-awareness_in_attention_for_all-in-one_bl/](https://papernotes.org/ICLR2026/image_restoration/rethinking_expressivity_and_degradation-awareness_in_attention_for_all-in-one_bl/)  
 
 ## 一句话总结
 针对 Restormer 式通道注意力在 All-in-One 盲图像恢复中暴露的两个被忽视的瓶颈——value 路径纯线性、缺少显式全局槽位——本文提出两个极简且骨干无关的原语（非线性 value 变换 + 全局空间 token），在几乎零额外开销下把注意力从"特征选择器"升级为"选择器+变换器"并赋予退化感知能力，在六大 All-in-One 基准上一致超越更大的 SOTA。

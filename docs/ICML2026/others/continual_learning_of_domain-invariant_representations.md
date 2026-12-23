@@ -12,13 +12,17 @@ tags:
   - "Fishr / CORAL / MMD / ANDMask"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/continual_learning_of_domain-invariant_representations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/continual_learning_of_domain-invariant_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continual Learning of Domain-Invariant Representations
 
 **会议**: ICML 2026  
 **arXiv**: [2605.15775](https://arxiv.org/abs/2605.15775)  
 **代码**: 无  
 **领域**: 持续学习 / 自监督表示学习 / 域泛化  
-**关键词**: continual learning, domain-invariant representation, replay buffer, VREX, Fishr / CORAL / MMD / ANDMask
+**关键词**: continual learning, domain-invariant representation, replay buffer, VREX, Fishr / CORAL / MMD / ANDMask  
+**网页版**: [https://papernotes.org/ICML2026/others/continual_learning_of_domain-invariant_representations/](https://papernotes.org/ICML2026/others/continual_learning_of_domain-invariant_representations/)  
 
 ## 一句话总结
 作者首次把"域不变表示学习（DIRL）"显式注入到持续学习里：以 replay buffer 为载体做 multi-domain 不变性计算 + 域条件对齐，提出 ⋆-CL-{VREX, Fishr, CORAL, MMD, ANDMask} 五个方法，在六个跨视觉/医学/制造/生态的数据集上把目标域准确率推到 SOTA。

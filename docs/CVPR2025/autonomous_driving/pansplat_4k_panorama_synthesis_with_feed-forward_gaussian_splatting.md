@@ -13,13 +13,17 @@ tags:
   - "球面表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/pansplat_4k_panorama_synthesis_with_feed-forward_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/pansplat_4k_panorama_synthesis_with_feed-forward_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PanSplat: 4K Panorama Synthesis with Feed-Forward Gaussian Splatting
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.12096](https://arxiv.org/abs/2412.12096)  
 **代码**: [https://github.com/chengzhag/PanSplat](https://github.com/chengzhag/PanSplat)  
 **领域**: 3D视觉 / 自动驾驶  
-**关键词**: 全景图合成, 高斯溅射, 前馈式, 4K分辨率, 球面表示
+**关键词**: 全景图合成, 高斯溅射, 前馈式, 4K分辨率, 球面表示  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/pansplat_4k_panorama_synthesis_with_feed-forward_gaussian_splatting/](https://papernotes.org/CVPR2025/autonomous_driving/pansplat_4k_panorama_synthesis_with_feed-forward_gaussian_splatting/)  
 
 ## 一句话总结
 PanSplat 提出了一种前馈式全景视图合成方法，通过球面 3D 高斯金字塔、Fibonacci 点阵排列和层级球面代价体积设计，首次实现了 4K 分辨率（2048×4096）的高效全景图生成，在单张 A100 GPU 上即可训练。

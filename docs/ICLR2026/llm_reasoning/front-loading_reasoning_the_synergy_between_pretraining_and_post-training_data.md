@@ -13,6 +13,9 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/front-loading_reasoning_the_synergy_between_pretraining_and_post-training_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/front-loading_reasoning_the_synergy_between_pretraining_and_post-training_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Front-Loading Reasoning: The Synergy between Pretraining and Post-Training Data
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 推理 / 训练数据配置  
 **关键词**: 推理数据, 预训练, 监督微调, 数据配比, 强化学习  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/front-loading_reasoning_the_synergy_between_pretraining_and_post-training_data/](https://papernotes.org/ICLR2026/llm_reasoning/front-loading_reasoning_the_synergy_between_pretraining_and_post-training_data/)  
 
 ## 一句话总结
 在固定推理 token 预算下系统拆解"推理数据该放在预训练还是后训练"，发现把推理数据**前置到预训练**能建立 SFT 无法补偿的持久优势，并提出"预训练重多样性、SFT 重质量"的非对称数据分配原则。

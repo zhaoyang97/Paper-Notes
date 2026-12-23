@@ -13,13 +13,17 @@ tags:
   - "开放词表检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/synthetic_object_compositions_for_scalable_and_accurate_learning_in_detection_se/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/synthetic_object_compositions_for_scalable_and_accurate_learning_in_detection_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synthetic Object Compositions for Scalable and Accurate Learning in Detection, Segmentation, and Grounding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Synthetic_Object_Compositions_for_Scalable_and_Accurate_Learning_in_Detection_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 合成数据 / 目标检测 / 实例分割 / 视觉定位  
-**关键词**: 合成数据, 物体组合, 3D 布局增广, 生成式协调, 开放词表检测
+**关键词**: 合成数据, 物体组合, 3D 布局增广, 生成式协调, 开放词表检测  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/synthetic_object_compositions_for_scalable_and_accurate_learning_in_detection_se/](https://papernotes.org/CVPR2026/segmentation/synthetic_object_compositions_for_scalable_and_accurate_learning_in_detection_se/)  
 
 ## 一句话总结
 SOC 是一条"以物体为中心"的合成数据流水线：先用生成模型造出 2000 万个高质量单物体分割片段，再用 3D 几何布局 + 相机配置增广把它们拼进 200 万张图，配上像素级精确的掩码/框/指代表达——仅用 10 万张合成图训练，开放词表检测/分割/定位就能超过 GRIT 20M、V3Det 200K 等真实数据集（LVIS +10.9 AP，gRefCOCO +8.4 NAcc）。

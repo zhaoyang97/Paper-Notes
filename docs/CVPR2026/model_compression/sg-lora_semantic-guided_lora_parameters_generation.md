@@ -13,13 +13,17 @@ tags:
   - "语义引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/sg-lora_semantic-guided_lora_parameters_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/sg-lora_semantic-guided_lora_parameters_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SG-LoRA: Semantic-guided LoRA Parameters Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_SG-LoRA_Semantic-guided_LoRA_Parameters_Generation_CVPR_2026_paper.html)  
 **代码**: https://github.com/keepgoingjkg/SG-LoRA  
 **领域**: 模型压缩 / LoRA 参数生成  
-**关键词**: LoRA 生成, 参数高效微调, 零样本开放世界, 条件 VAE, 语义引导
+**关键词**: LoRA 生成, 参数高效微调, 零样本开放世界, 条件 VAE, 语义引导  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/sg-lora_semantic-guided_lora_parameters_generation/](https://papernotes.org/CVPR2026/model_compression/sg-lora_semantic-guided_lora_parameters_generation/)  
 
 ## 一句话总结
 SG-LoRA 用一句任务文字描述作为"语义桥梁"，从一组已训练好的专家 LoRA 中加权聚合出任务语义，再用条件 VAE 直接采样生成目标任务的 LoRA 参数，从而在**没有目标任务任何数据、且任务空间开放**的条件下实现免微调的实时模型适配，在图文检索上达到甚至超过逐任务微调（Oracle）的水平。

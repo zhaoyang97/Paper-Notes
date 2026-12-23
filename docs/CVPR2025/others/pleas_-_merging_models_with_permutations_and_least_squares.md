@@ -12,13 +12,17 @@ tags:
   - "特征蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/others/pleas_-_merging_models_with_permutations_and_least_squares/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/others/pleas_-_merging_models_with_permutations_and_least_squares/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PLeaS: Merging Models with Permutations and Least Squares
 
 **会议**: CVPR 2025  
 **arXiv**: [2407.02447](https://arxiv.org/abs/2407.02447)  
 **代码**: [https://github.com/SewoongLab/PLeaS-Merging](https://github.com/SewoongLab/PLeaS-Merging)  
 **领域**: 其他 / 模型合并  
-**关键词**: 模型合并, 置换对称性, 最小二乘, 部分合并, 特征蒸馏
+**关键词**: 模型合并, 置换对称性, 最小二乘, 部分合并, 特征蒸馏  
+**网页版**: [https://papernotes.org/CVPR2025/others/pleas_-_merging_models_with_permutations_and_least_squares/](https://papernotes.org/CVPR2025/others/pleas_-_merging_models_with_permutations_and_least_squares/)  
 
 ## 一句话总结
 提出 PLeaS，一种两步模型合并算法：第一步利用置换对称性部分匹配两个模型的特征（相似特征合并、不相似特征保留），第二步通过逐层最小二乘优化使合并模型的特征逼近原模型置换后的集成特征，在相同模型大小下比现有方法提升高达 15 个百分点。

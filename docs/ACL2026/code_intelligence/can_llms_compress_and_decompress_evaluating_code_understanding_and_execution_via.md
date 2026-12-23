@@ -13,13 +13,17 @@ tags:
   - "评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/code_intelligence/can_llms_compress_and_decompress_evaluating_code_understanding_and_execution_via/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/can_llms_compress_and_decompress_evaluating_code_understanding_and_execution_via/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can LLMs Compress (and Decompress)? Evaluating Code Understanding and Execution via Invertibility
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.13398](https://arxiv.org/abs/2601.13398)  
 **代码**: https://github.com/Nickil21/round-trip-code-compression  
 **领域**: 代码智能  
-**关键词**: 代码推理, 双向执行, 压缩算法, 自一致性, 评测
+**关键词**: 代码推理, 双向执行, 压缩算法, 自一致性, 评测  
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/can_llms_compress_and_decompress_evaluating_code_understanding_and_execution_via/](https://papernotes.org/ACL2026/code_intelligence/can_llms_compress_and_decompress_evaluating_code_understanding_and_execution_via/)  
 
 ## 一句话总结
 本文提出 RoundTripCodeEval (RTCE)：用 4 种无损压缩算法（LZW/AE/RLE/Huffman）构造 250 输入 × 4 子任务 = 1000 个严格回环（encode→decode 必须 bit-精确还原）的代码推理基准，结果显示即使是 QwQ-32B 在 Huffman 编码上 EM 仍为 0%，SFT 和 self-reflection 都救不回来。

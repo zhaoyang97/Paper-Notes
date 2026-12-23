@@ -14,6 +14,9 @@ tags:
   - "model confidence"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/distac_conditioning_task_vectors_via_distillation_for_robust_model_merging/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/distac_conditioning_task_vectors_via_distillation_for_robust_model_merging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DisTaC: Conditioning Task Vectors via Distillation for Robust Model Merging
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/katoro8989/DisTaC](https://github.com/katoro8989/DisTaC)  
 **领域**: 模型合并 / Model Merging  
 **关键词**: task vector, model merging, knowledge distillation, robustness, task vector norm, model confidence  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/distac_conditioning_task_vectors_via_distillation_for_robust_model_merging/](https://papernotes.org/ICLR2026/model_compression/distac_conditioning_task_vectors_via_distillation_for_robust_model_merging/)  
 
 ## 一句话总结
 本文揭示了模型合并的两个隐藏失效模式——任务向量范数差异和源模型低置信度，并提出 DisTaC：在合并前用知识蒸馏对任务向量做"预调理"（重缩放范数 + 提升置信度），让现有 SOTA 合并方法在原本会崩盘的现实场景下也能正常工作。

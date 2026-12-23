@@ -13,13 +13,17 @@ tags:
   - "鞍点均衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/bilevel_optimization_over_saddle_points_of_zero-sum_markov_games/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/bilevel_optimization_over_saddle_points_of_zero-sum_markov_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bilevel Optimization over Saddle Points of Zero-Sum Markov Games
 
 **会议**: ICML2026  
 **arXiv**: [2605.26654](https://arxiv.org/abs/2605.26654)  
 **代码**: 无  
 **领域**: 强化学习  
-**关键词**: 双层优化, 零和马尔可夫博弈, 策略梯度, Nikaido-Isoda函数, 鞍点均衡
+**关键词**: 双层优化, 零和马尔可夫博弈, 策略梯度, Nikaido-Isoda函数, 鞍点均衡  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/bilevel_optimization_over_saddle_points_of_zero-sum_markov_games/](https://papernotes.org/ICML2026/reinforcement_learning/bilevel_optimization_over_saddle_points_of_zero-sum_markov_games/)  
 
 ## 一句话总结
 提出 PANDA 算法，通过基于 Nikaido-Isoda 函数的惩罚重构，用纯一阶策略梯度方法求解下层为正则化零和马尔可夫博弈的双层 RL 问题，达到 $\tilde{O}(\epsilon^{-1})$ 迭代复杂度和 $\tilde{O}(\epsilon^{-3})$ 样本复杂度，匹配单策略下层 BRL 的最优已知速率。

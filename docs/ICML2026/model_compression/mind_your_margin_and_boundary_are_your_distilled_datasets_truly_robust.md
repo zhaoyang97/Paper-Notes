@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/mind_your_margin_and_boundary_are_your_distilled_datasets_truly_robust/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/mind_your_margin_and_boundary_are_your_distilled_datasets_truly_robust/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mind Your Margin and Boundary: Are Your Distilled Datasets Truly Robust?
 
 **会议**: ICML 2026  
 **arXiv**: [2605.20606](https://arxiv.org/abs/2605.20606)  
 **代码**: https://github.com/SLGSP/CCR  
 **领域**: 模型压缩 / 数据集蒸馏 / 对抗鲁棒性  
-**关键词**: 数据集蒸馏, 鲁棒蒸馏, 对抗课程, 鲁棒边距, 对比学习
+**关键词**: 数据集蒸馏, 鲁棒蒸馏, 对抗课程, 鲁棒边距, 对比学习  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/mind_your_margin_and_boundary_are_your_distilled_datasets_truly_robust/](https://papernotes.org/ICML2026/model_compression/mind_your_margin_and_boundary_are_your_distilled_datasets_truly_robust/)  
 
 ## 一句话总结
 本文提出 C2R 框架，把数据集蒸馏中的鲁棒性问题重新拆解成"最小鲁棒边距"问题，用"攻击感知课程 (AAC) + 对比鲁棒损失 (CRL) + 线搜索 PGD (LS-PGD)"三件套，让合成集训练出的模型在六种攻击上平均比之前的鲁棒蒸馏 SOTA 高出约 2.8% 鲁棒准确率。

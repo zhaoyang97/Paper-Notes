@@ -13,13 +13,17 @@ tags:
   - "时间步条件化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/a_two-phase_deep_learning_framework_for_adaptive_time-stepping_in_high-speed_flo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/a_two-phase_deep_learning_framework_for_adaptive_time-stepping_in_high-speed_flo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Two-Phase Deep Learning Framework for Adaptive Time-Stepping in High-Speed Flow Modeling
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=d4gzLgGl7I](https://openreview.net/forum?id=d4gzLgGl7I)  
 **代码**: https://github.com/divelab/AIRS （ShockCast 作为 AIRS 库一部分开源）  
 **领域**: 科学计算 / 流体力学 / 神经 PDE 求解器  
-**关键词**: 高速流动, 自适应时间步, 神经 PDE 求解器, CFL 条件, 时间步条件化
+**关键词**: 高速流动, 自适应时间步, 神经 PDE 求解器, CFL 条件, 时间步条件化  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/a_two-phase_deep_learning_framework_for_adaptive_time-stepping_in_high-speed_flo/](https://papernotes.org/ICLR2026/llm_efficiency/a_two-phase_deep_learning_framework_for_adaptive_time-stepping_in_high-speed_flo/)  
 
 ## 一句话总结
 ShockCast 把"高速流动的自适应时间步进"拆成两个学习问题——先用一个 Neural CFL 模型根据当前流场预测下一步该走多大的时间步 $\Delta t$，再用一个被 $\Delta t$ 条件化的 Neural Solver 把流场往前推进 $\Delta t$，两者在推理时自回归交替，从而让神经求解器能在含激波的超声速流场上像经典求解器一样"该细的地方细、该粗的地方粗"。

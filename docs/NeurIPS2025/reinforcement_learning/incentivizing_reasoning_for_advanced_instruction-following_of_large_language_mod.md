@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/incentivizing_reasoning_for_advanced_instruction-following_of_large_language_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/incentivizing_reasoning_for_advanced_instruction-following_of_large_language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Incentivizing Reasoning for Advanced Instruction-Following of Large Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.01413](https://arxiv.org/abs/2506.01413)  
 **代码**: [https://github.com/yuleiqin/RAIF](https://github.com/yuleiqin/RAIF)  
 **领域**: 强化学习  
-**关键词**: 指令跟随, 强化学习, 推理激励, 规则奖励, CoT, GRPO
+**关键词**: 指令跟随, 强化学习, 推理激励, 规则奖励, CoT, GRPO  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/incentivizing_reasoning_for_advanced_instruction-following_of_large_language_mod/](https://papernotes.org/NeurIPS2025/reinforcement_learning/incentivizing_reasoning_for_advanced_instruction-following_of_large_language_mod/)  
 
 ## 一句话总结
 提出 RAIF，通过 RL+规则中心奖励培养 LLM 在复杂指令（含 And/Chain/Selection/Nested 组合约束）下的深度推理能力：发现 vanilla CoT 对指令跟随有负面影响（因 LLM 只会浅层复述指令），设计 superior CoT enforcement（样本级对比过滤无效推理）+ 行为克隆控制分布偏移，1.5B 模型匹配 8B 性能，7 个 benchmark 平均提升 11.74%。

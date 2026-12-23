@@ -12,12 +12,16 @@ tags:
   - "词义量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/a_new_formulation_of_zipfs_meaning-frequency_law_through_contextual_diversity/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/a_new_formulation_of_zipfs_meaning-frequency_law_through_contextual_diversity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A New Formulation of Zipf's Meaning-Frequency Law through Contextual Diversity
 
 **会议**: ACL 2025 (Outstanding Paper)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: Zipf定律, 语义-频率关系, 上下文多样性, 语言模型, 词义量化
+**关键词**: Zipf定律, 语义-频率关系, 上下文多样性, 语言模型, 词义量化  
+**网页版**: [https://papernotes.org/ACL2025/others/a_new_formulation_of_zipfs_meaning-frequency_law_through_contextual_diversity/](https://papernotes.org/ACL2025/others/a_new_formulation_of_zipfs_meaning-frequency_law_through_contextual_diversity/)  
 
 ## 一句话总结
 本文提出将 Zipf 语义-频率定律重新形式化为词频与上下文多样性之间的幂律关系，通过语言模型生成的上下文化词向量方向来量化词义数量，发现该定律在小规模语言模型中不可观测，且自回归 LM 需要比掩码 LM 多得多的参数才能呈现该定律。

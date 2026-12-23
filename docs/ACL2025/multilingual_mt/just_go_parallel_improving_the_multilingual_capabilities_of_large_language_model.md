@@ -13,13 +13,17 @@ tags:
   - "cross-lingual alignment"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/just_go_parallel_improving_the_multilingual_capabilities_of_large_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/just_go_parallel_improving_the_multilingual_capabilities_of_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Just Go Parallel: Improving the Multilingual Capabilities of Large Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2506.13044](https://arxiv.org/abs/2506.13044)  
 **代码**: [nusnlp/just-go-parallel](https://github.com/nusnlp/just-go-parallel)  
 **领域**: Multilingual / MT  
-**关键词**: parallel data, multilingual LLM, continual pre-training, translation, cross-lingual alignment
+**关键词**: parallel data, multilingual LLM, continual pre-training, translation, cross-lingual alignment  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/just_go_parallel_improving_the_multilingual_capabilities_of_large_language_model/](https://papernotes.org/ACL2025/multilingual_mt/just_go_parallel_improving_the_multilingual_capabilities_of_large_language_model/)  
 
 ## 一句话总结
 

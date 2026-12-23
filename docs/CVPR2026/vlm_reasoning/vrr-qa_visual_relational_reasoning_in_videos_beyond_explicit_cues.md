@@ -13,13 +13,17 @@ tags:
   - "多模态理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/vrr-qa_visual_relational_reasoning_in_videos_beyond_explicit_cues/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/vrr-qa_visual_relational_reasoning_in_videos_beyond_explicit_cues/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VRR-QA: Visual Relational Reasoning in Videos Beyond Explicit Cues
 
 **会议**: CVPR 2026  
 **arXiv**: [2506.21742](https://arxiv.org/abs/2506.21742)  
 **代码**: 有（数据集和数据收集框架已开源）  
 **领域**: 视频理解  
-**关键词**: 视频问答, 隐式推理, 视觉关系推理, 基准测试, 多模态理解
+**关键词**: 视频问答, 隐式推理, 视觉关系推理, 基准测试, 多模态理解  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/vrr-qa_visual_relational_reasoning_in_videos_beyond_explicit_cues/](https://papernotes.org/CVPR2026/vlm_reasoning/vrr-qa_visual_relational_reasoning_in_videos_beyond_explicit_cues/)  
 
 ## 一句话总结
 本文提出 VRR-QA 基准，包含 1K 精心标注的视频问答对，专门测试模型对视频中隐式视觉关系的推理能力（如屏幕外事件、跨帧因果、空间关系推断），揭示当前最强 VideoQA 模型（包括 GPT-O3）在隐式推理上的显著不足——最优模型仅达 64% 准确率，远低于人类的 83%。

@@ -14,6 +14,9 @@ tags:
   - "一致性偏好"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/recommender/more_than_what_was_chosen_llm-based_explainable_recommendation_beyond_noisy_user/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/more_than_what_was_chosen_llm-based_explainable_recommendation_beyond_noisy_user/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # More Than What Was Chosen: LLM-based Explainable Recommendation Beyond Noisy User Preferences
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/cpark88/C-APO](https://github.com/cpark88/C-APO)  
 **领域**: 推荐系统 / 可解释推荐 / LLM 偏好对齐  
 **关键词**: LLM 推荐, 偏好对齐, DPO, 可解释推荐, 显示偏好, 一致性偏好  
+**网页版**: [https://papernotes.org/ICLR2026/recommender/more_than_what_was_chosen_llm-based_explainable_recommendation_beyond_noisy_user/](https://papernotes.org/ICLR2026/recommender/more_than_what_was_chosen_llm-based_explainable_recommendation_beyond_noisy_user/)  
 
 ## 一句话总结
 用户点过的东西未必是真喜欢的——本文提出"一致性偏好"(Coherent Preference)来补充传统"显示偏好"(Revealed Preference)，并设计冲突感知的 DPO 变体 C-APO，在 RP 与 CP 一致时放大、冲突时压制其影响，从而同时提升推荐准确率和理由的说服力。

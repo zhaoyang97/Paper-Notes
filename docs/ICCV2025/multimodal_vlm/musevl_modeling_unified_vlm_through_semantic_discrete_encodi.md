@@ -13,13 +13,17 @@ tags:
   - "图像生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/musevl_modeling_unified_vlm_through_semantic_discrete_encodi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/musevl_modeling_unified_vlm_through_semantic_discrete_encodi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MUSE-VL: Modeling Unified VLM through Semantic Discrete Encoding
 
 **会议**: ICCV 2025  
 **arXiv**: [2411.17762](https://arxiv.org/abs/2411.17762)  
 **代码**: 无  
 **领域**: 多模态VLM / 统一理解与生成  
-**关键词**: unified VLM, visual tokenizer, semantic discrete encoding, autoregressive, image generation
+**关键词**: unified VLM, visual tokenizer, semantic discrete encoding, autoregressive, image generation  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/musevl_modeling_unified_vlm_through_semantic_discrete_encodi/](https://papernotes.org/ICCV2025/multimodal_vlm/musevl_modeling_unified_vlm_through_semantic_discrete_encodi/)  
 
 ## 一句话总结
 提出语义离散编码（SDE）视觉tokenizer，在VQGAN基础上加入SigLIP语义特征约束，使离散视觉token与语言token语义对齐，构建统一的自回归VLM（MUSE-VL），在仅用24M数据的条件下理解性能比Emu3提升4.8%，超过LLaVA-NeXT 34B专用理解模型3.7%，同时支持图像生成。

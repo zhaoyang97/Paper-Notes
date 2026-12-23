@@ -13,13 +13,17 @@ tags:
   - "最优传输"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/computational_biology/multi-view_hierarchical_alignment_learning_for_spatial_transcriptomics/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/computational_biology/multi-view_hierarchical_alignment_learning_for_spatial_transcriptomics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-View Hierarchical Alignment Learning for Spatial Transcriptomics
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Multi-View_Hierarchical_Alignment_Learning_for_Spatial_Transcriptomics_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 计算生物学 / 空间转录组 / 多视图聚类  
-**关键词**: 空间转录组、空间域识别、多视图对比聚类、原型对比学习、最优传输
+**关键词**: 空间转录组、空间域识别、多视图对比聚类、原型对比学习、最优传输  
+**网页版**: [https://papernotes.org/CVPR2026/computational_biology/multi-view_hierarchical_alignment_learning_for_spatial_transcriptomics/](https://papernotes.org/CVPR2026/computational_biology/multi-view_hierarchical_alignment_learning_for_spatial_transcriptomics/)  
 
 ## 一句话总结
 MHAL 把空间转录组的"空间坐标视图"和"基因表达视图"做两级对齐——样本级用 MSE 拉齐同一 spot 的双视图嵌入，语义级用一组可学习原型 + 最优传输做交换预测对比，再配自适应图融合和 ZINB 解码器，在 DLPFC、人乳腺癌、小鼠脑前部三套数据集上的空间域识别（ARI）显著超过 11 个现有方法。

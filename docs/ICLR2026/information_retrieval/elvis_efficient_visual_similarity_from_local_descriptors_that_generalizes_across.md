@@ -14,6 +14,9 @@ tags:
   - "Chamfer similarity"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/elvis_efficient_visual_similarity_from_local_descriptors_that_generalizes_across/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/elvis_efficient_visual_similarity_from_local_descriptors_that_generalizes_across/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ELViS: Efficient Visual Similarity from Local Descriptors that Generalizes Across Domains
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/pavelsuma/ELViS](https://github.com/pavelsuma/ELViS)  
 **领域**: 实例级图像检索 / 重排序 / 单源域泛化  
 **关键词**: image retrieval, re-ranking, local descriptors, optimal transport, domain generalization, Chamfer similarity  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/elvis_efficient_visual_similarity_from_local_descriptors_that_generalizes_across/](https://papernotes.org/ICLR2026/information_retrieval/elvis_efficient_visual_similarity_from_local_descriptors_that_generalizes_across/)  
 
 ## 一句话总结
 ELViS 不在"表观特征空间"而在"相似度空间"做图像对重排序：先把两图局部描述子的相似度矩阵用带数据相关 dustbin 增益的最优传输（OT）精炼，再把每个描述子最强的对应关系当作"投票"经可学习函数加权求和成图像级相似度，从而以 1/20 的参数量、几倍的速度在跨域检索上大幅超过 transformer 类重排序方法。

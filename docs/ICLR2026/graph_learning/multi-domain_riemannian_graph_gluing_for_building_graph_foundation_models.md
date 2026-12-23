@@ -14,6 +14,9 @@ tags:
   - "Transferability"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/multi-domain_riemannian_graph_gluing_for_building_graph_foundation_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/multi-domain_riemannian_graph_gluing_for_building_graph_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Domain Riemannian Graph Gluing for Building Graph Foundation Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/RiemannGraph/GraphGlue](https://github.com/RiemannGraph/GraphGlue)  
 **领域**: 图基础模型 / 黎曼几何表示学习 / 多域图预训练  
 **关键词**: Graph Foundation Model, Multi-domain Pre-training, Riemannian Manifold, Manifold Gluing, Holonomy, Transferability  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/multi-domain_riemannian_graph_gluing_for_building_graph_foundation_models/](https://papernotes.org/ICLR2026/graph_learning/multi-domain_riemannian_graph_gluing_for_building_graph_foundation_models/)  
 
 ## 一句话总结
 本文用微分几何的"流形粘接"视角重构多域图预训练：把任意图数据集融合进一个统一、光滑的黎曼流形上，从而第一次给"知识如何跨域整合与迁移"提供了严格的理论刻画，并据此提出可量化迁移难度、带几何缩放律的 GRAPHGLUE 框架。

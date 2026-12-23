@@ -13,13 +13,17 @@ tags:
   - "熵过滤"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/truthfulrag_resolving_factual-level_conflicts_in_retrieval-augmented_generation_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/truthfulrag_resolving_factual-level_conflicts_in_retrieval-augmented_generation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TruthfulRAG: Resolving Factual-level Conflicts in Retrieval-Augmented Generation with Knowledge Graphs
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.10375](https://arxiv.org/abs/2511.10375)  
 **代码**: 无  
 **领域**: image_generation (实际为 NLP/RAG)  
-**关键词**: 知识冲突, 检索增强生成, 知识图谱, 事实级推理, 熵过滤
+**关键词**: 知识冲突, 检索增强生成, 知识图谱, 事实级推理, 熵过滤  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/truthfulrag_resolving_factual-level_conflicts_in_retrieval-augmented_generation_/](https://papernotes.org/AAAI2026/image_generation/truthfulrag_resolving_factual-level_conflicts_in_retrieval-augmented_generation_/)  
 
 ## 一句话总结
 

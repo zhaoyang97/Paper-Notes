@@ -13,13 +13,17 @@ tags:
   - "多模态融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/from_talking_to_singing_a_new_challenge_for_audio-visual_deepfake_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/from_talking_to_singing_a_new_challenge_for_audio-visual_deepfake_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Talking to Singing: A New Challenge for Audio-Visual Deepfake Detection
 
 **会议**: ICML 2026  
 **arXiv**: [2605.27944](https://arxiv.org/abs/2605.27944)  
 **代码**: https://LiuKe3068LikWix.github.io/SingingHead-DeepFake/  
 **领域**: AI 安全 / 音视频深度伪造检测  
-**关键词**: 深度伪造、跨场景泛化、文本引导、唱歌驱动头像、多模态融合
+**关键词**: 深度伪造、跨场景泛化、文本引导、唱歌驱动头像、多模态融合  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/from_talking_to_singing_a_new_challenge_for_audio-visual_deepfake_detection/](https://papernotes.org/ICML2026/image_generation/from_talking_to_singing_a_new_challenge_for_audio-visual_deepfake_detection/)  
 
 ## 一句话总结
 针对"唱歌头像"这一被现有 deepfake 检测器忽视的高难度域，作者一边构建 SHDF 数据集量化"说话→唱歌"的域漂移，一边提出 T-AVFD 框架，用 Alpha-CLIP+多粒度真假文本对比学习"真实人脸的语义模式"，再用差分权重模块自适应融合唇音一致性与人脸语义，仅在真实说话视频上训练就能跨域泛化到唱歌伪造，SHDF AUC 从 50% 量级抬到 80.2%。

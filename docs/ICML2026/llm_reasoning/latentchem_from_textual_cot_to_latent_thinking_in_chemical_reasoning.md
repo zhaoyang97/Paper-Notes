@@ -13,13 +13,17 @@ tags:
   - "modality mismatch"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/latentchem_from_textual_cot_to_latent_thinking_in_chemical_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/latentchem_from_textual_cot_to_latent_thinking_in_chemical_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LatentChem: From Textual CoT to Latent Thinking in Chemical Reasoning
 
 **会议**: ICML 2026  
 **arXiv**: [2602.07075](https://arxiv.org/abs/2602.07075)  
 **代码**: 有（论文声明 GitHub + HuggingFace 公开，但脚注未给出确切链接）  
 **领域**: LLM推理 / 科学计算 (化学 LLM)  
-**关键词**: 化学推理, latent thinking, 连续思考向量, GRPO, modality mismatch
+**关键词**: 化学推理, latent thinking, 连续思考向量, GRPO, modality mismatch  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/latentchem_from_textual_cot_to_latent_thinking_in_chemical_reasoning/](https://papernotes.org/ICML2026/llm_reasoning/latentchem_from_textual_cot_to_latent_thinking_in_chemical_reasoning/)  
 
 ## 一句话总结
 LatentChem 在化学 LLM 上把"显式 CoT 文本链"换成"连续 latent 思考向量 + 动态分子感知更新"，并在 GRPO 纯结果奖励下观察到模型**自发抛弃文本 CoT**、改用 latent 推理，在 ChemCoTBench 上对显式 CoT baseline 非平局胜率 59.88%，推理步数平均下降 10.84 倍、wall-clock 加速 5.96 倍。

@@ -13,13 +13,17 @@ tags:
   - "Power-of-Two缩放"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/dmq_dissecting_outliers_of_diffusion_models_for_post-training_quantization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/dmq_dissecting_outliers_of_diffusion_models_for_post-training_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DMQ: Dissecting Outliers of Diffusion Models for Post-Training Quantization
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.12933](https://arxiv.org/abs/2507.12933)  
 **代码**: [GitHub](https://github.com/LeeDongYeun/dmq)  
 **领域**: 扩散模型/图像生成  
-**关键词**: 训练后量化, 扩散模型量化, 异常值处理, 等价缩放, Power-of-Two缩放
+**关键词**: 训练后量化, 扩散模型量化, 异常值处理, 等价缩放, Power-of-Two缩放  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/dmq_dissecting_outliers_of_diffusion_models_for_post-training_quantization/](https://papernotes.org/ICCV2025/image_generation/dmq_dissecting_outliers_of_diffusion_models_for_post-training_quantization/)  
 
 ## 一句话总结
 

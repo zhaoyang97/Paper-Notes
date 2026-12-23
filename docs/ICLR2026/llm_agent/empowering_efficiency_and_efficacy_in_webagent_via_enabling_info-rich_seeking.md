@@ -13,13 +13,17 @@ tags:
   - "轨迹筛选"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/empowering_efficiency_and_efficacy_in_webagent_via_enabling_info-rich_seeking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/empowering_efficiency_and_efficacy_in_webagent_via_enabling_info-rich_seeking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Empowering Efficiency and Efficacy in WebAgent via Enabling Info-Rich Seeking
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=MVFGY1nS6b](https://openreview.net/forum?id=MVFGY1nS6b)  
 **代码**: 待确认  
 **领域**: LLM Agent / 信息检索 Agent  
-**关键词**: 信息搜索、Web Agent、数据合成、搜索效率、轨迹筛选
+**关键词**: 信息搜索、Web Agent、数据合成、搜索效率、轨迹筛选  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/empowering_efficiency_and_efficacy_in_webagent_via_enabling_info-rich_seeking/](https://papernotes.org/ICLR2026/llm_agent/empowering_efficiency_and_efficacy_in_webagent_via_enabling_info-rich_seeking/)  
 
 ## 一句话总结
 WebLeaper 把信息搜索（IS）任务重新建模成"树状推理"，用 Wikipedia 表格批量合成"目标实体密集"的训练任务（Basic / Union / Reverse-Union 三种变体），再用 ISR / ISE 两个指标筛掉低覆盖、低效率的轨迹，让 30B 级别的开源 Web Agent 在 5 个深度搜索榜上同时把"找得全"和"找得快"都拉到开源 SOTA。

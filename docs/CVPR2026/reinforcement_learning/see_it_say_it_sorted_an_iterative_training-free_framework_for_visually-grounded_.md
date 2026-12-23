@@ -13,13 +13,17 @@ tags:
   - "evidence pool"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/reinforcement_learning/see_it_say_it_sorted_an_iterative_training-free_framework_for_visually-grounded_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/reinforcement_learning/see_it_say_it_sorted_an_iterative_training-free_framework_for_visually-grounded_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # See It, Say It, Sorted: An Iterative Training-Free Framework for Visually-Grounded Multimodal Reasoning in LVLMs
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.21497](https://arxiv.org/abs/2602.21497)  
 **代码**: [GitHub](https://github.com/uuuuZYC/See-It-Say-It-Sorted)  
 **领域**: 强化学习  
-**关键词**: ECRD, visual grounding, hallucination mitigation, training-free, evidence pool
+**关键词**: ECRD, visual grounding, hallucination mitigation, training-free, evidence pool  
+**网页版**: [https://papernotes.org/CVPR2026/reinforcement_learning/see_it_say_it_sorted_an_iterative_training-free_framework_for_visually-grounded_/](https://papernotes.org/CVPR2026/reinforcement_learning/see_it_say_it_sorted_an_iterative_training-free_framework_for_visually-grounded_/)  
 
 ## 一句话总结
 

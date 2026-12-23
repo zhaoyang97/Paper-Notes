@@ -13,13 +13,17 @@ tags:
   - "自动标注"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/clutch_contextualized_language_model_for_unlocking_text-conditioned_hand_motion_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/clutch_contextualized_language_model_for_unlocking_text-conditioned_hand_motion_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLUTCH: Contextualized Language model for Unlocking Text-Conditioned Hand motion modelling in the wild
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=W7YRskO47j](https://openreview.net/forum?id=W7YRskO47j)  
 **代码**: 项目页 https://balamuruganthambiraja.github.io/CLUTCH （承诺开源代码、数据、模型）  
 **领域**: 人体理解 / 手部动作生成  
-**关键词**: 手部动作生成, 文本到动作, VQ-VAE, 运动语言模型, 自动标注
+**关键词**: 手部动作生成, 文本到动作, VQ-VAE, 运动语言模型, 自动标注  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/clutch_contextualized_language_model_for_unlocking_text-conditioned_hand_motion_/](https://papernotes.org/ICLR2026/human_understanding/clutch_contextualized_language_model_for_unlocking_text-conditioned_hand_motion_/)  
 
 ## 一句话总结
 CLUTCH 用「VLM 自动标注的 3.2 万条野外手部动作数据（3D-HIW）+ 把轨迹/姿态、左/右手分别离散化的 SHIFT 分解式 VQ-VAE + 在动作空间上加几何重建损失微调 LLM」三件套，第一次把文本↔手部动作建模做到了"野外"场景（弹琴、揉面、写字等），在文生动作与动作生文两项任务上都刷到 SOTA。

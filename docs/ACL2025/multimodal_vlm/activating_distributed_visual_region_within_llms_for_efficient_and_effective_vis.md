@@ -13,13 +13,17 @@ tags:
   - "层剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/activating_distributed_visual_region_within_llms_for_efficient_and_effective_vis/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/activating_distributed_visual_region_within_llms_for_efficient_and_effective_vis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Activating Distributed Visual Region within LLMs for Efficient and Effective Vision-Language Training and Inference
 
 **会议**: ACL 2025  
 **arXiv**: [2412.12785](https://arxiv.org/abs/2412.12785)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 视觉区域, 高效训练, 层选择, 视觉-语言模型, 层剪枝
+**关键词**: 视觉区域, 高效训练, 层选择, 视觉-语言模型, 层剪枝  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/activating_distributed_visual_region_within_llms_for_efficient_and_effective_vis/](https://papernotes.org/ACL2025/multimodal_vlm/activating_distributed_visual_region_within_llms_for_efficient_and_effective_vis/)  
 
 ## 一句话总结
 

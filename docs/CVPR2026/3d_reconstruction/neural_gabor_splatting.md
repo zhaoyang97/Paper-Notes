@@ -13,13 +13,17 @@ tags:
   - "频率感知致密化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/neural_gabor_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/neural_gabor_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Gabor Splatting: Enhanced Gaussian Splatting with Neural Gabor for High-frequency Surface Reconstruction
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.15941](https://arxiv.org/abs/2604.15941)  
 **代码**: [https://github.com/haato-w/neural-gabor-splatting](https://github.com/haato-w/neural-gabor-splatting)  
 **领域**: 重建与渲染  
-**关键词**: 高斯溅射, 高频表面重建, 神经纹理, MLP原语, 频率感知致密化
+**关键词**: 高斯溅射, 高频表面重建, 神经纹理, MLP原语, 频率感知致密化  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/neural_gabor_splatting/](https://papernotes.org/CVPR2026/3d_reconstruction/neural_gabor_splatting/)  
 
 ## 一句话总结
 

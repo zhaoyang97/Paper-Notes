@@ -13,13 +13,17 @@ tags:
   - "互联网级数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/nitrogen_an_open_foundation_model_for_generalist_gaming_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/nitrogen_an_open_foundation_model_for_generalist_gaming_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NitroGen: An Open Foundation Model for Generalist Gaming Agents
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Magne_NitroGen_An_Open_Foundation_Model_for_Generalist_Gaming_Agents_CVPR_2026_paper.html)  
 **代码**: 待开源（项目页 https://nitrogen.minedojo.org，论文承诺录用后放出数据集 / 模拟器 / 权重）  
 **领域**: 通用游戏 Agent / 具身基础模型 / 视觉-动作策略  
-**关键词**: 游戏 Agent, 视觉-动作模型, 行为克隆, flow matching, 互联网级数据
+**关键词**: 游戏 Agent, 视觉-动作模型, 行为克隆, flow matching, 互联网级数据  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/nitrogen_an_open_foundation_model_for_generalist_gaming_agents/](https://papernotes.org/CVPR2026/self_supervised/nitrogen_an_open_foundation_model_for_generalist_gaming_agents/)  
 
 ## 一句话总结
 NitroGen 把「玩家在直播画面里叠加的手柄按键 overlay」当成天然动作标签，从 4 万小时、1000+ 款游戏的公开视频里自动抽出 (画面, 动作) 对，用 flow-matching 训练一个单一的视觉-动作 Transformer，让一个模型在 2D/3D 多种游戏里直接玩，且预训练权重微调到没见过的游戏上成功率最高相对提升 52%。

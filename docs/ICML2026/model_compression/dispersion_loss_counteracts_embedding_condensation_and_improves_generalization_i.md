@@ -13,13 +13,17 @@ tags:
   - "GPT2 / Qwen3"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/dispersion_loss_counteracts_embedding_condensation_and_improves_generalization_i/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/dispersion_loss_counteracts_embedding_condensation_and_improves_generalization_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dispersion Loss Counteracts Embedding Condensation and Improves Generalization in Small Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2602.00217](https://arxiv.org/abs/2602.00217)  
 **代码**: https://github.com/KrishnaswamyLab/LM-Dispersion  
 **领域**: 模型压缩 / 表征学习 / 小模型训练  
-**关键词**: 嵌入坍缩, 分散损失, 小模型泛化, 知识蒸馏, GPT2 / Qwen3
+**关键词**: 嵌入坍缩, 分散损失, 小模型泛化, 知识蒸馏, GPT2 / Qwen3  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/dispersion_loss_counteracts_embedding_condensation_and_improves_generalization_i/](https://papernotes.org/ICML2026/model_compression/dispersion_loss_counteracts_embedding_condensation_and_improves_generalization_i/)  
 
 ## 一句话总结
 本文系统观测到 "小语言模型的 token 嵌入会随深度坍缩到一个窄锥体"（embedding condensation）这个普遍现象——大模型反而不会——并设计了一个角度分散损失 $\mathcal{L}_{\text{disp}}$ 直接逼嵌入散开，无须加参数就让 Qwen3 / GPT2 在 10 个 benchmark 上平均提升 3.3%。

@@ -13,6 +13,9 @@ tags:
   - "阴影去除"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/eda_arbitrary_noise_diffusion_design_space/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/eda_arbitrary_noise_diffusion_design_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Elucidating the Design Space of Arbitrary-Noise-Based Diffusion Models
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/PerceptionComputingLab/EDA](https://github.com/PerceptionComputingLab/EDA)  
 **领域**: 扩散模型 / 图像复原  
 **关键词**: 任意噪声扩散, EDM统一框架, SDE设计空间, 医学图像去噪, 阴影去除  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/eda_arbitrary_noise_diffusion_design_space/](https://papernotes.org/CVPR2026/image_generation/eda_arbitrary_noise_diffusion_design_space/)  
 
 ## 一句话总结
 提出 EDA 框架，将 EDM 的设计空间从纯高斯噪声扩展至任意噪声模式，通过多元高斯分布和多独立维纳过程驱动的 SDE 实现灵活噪声扩散，且证明噪声复杂度的提升不引入额外采样开销；仅用 5 步采样即可在 MRI 偏置场矫正、CT 金属伪影去除和自然图像阴影去除三项任务上取得媲美或优于百步 Refusion 和专用方法的效果。

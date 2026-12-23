@@ -13,6 +13,9 @@ tags:
   - "本体感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/3d_reconstruction/physically_grounded_3d_generative_reconstruction_under_hand_occlusion_using_prop/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_reconstruction/physically_grounded_3d_generative_reconstruction_under_hand_occlusion_using_prop/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physically Grounded 3D Generative Reconstruction under Hand Occlusion using Proprioception and Multi-Contact Touch
 
 **会议**: ECCV 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/hsp-iit/physical-generative-reconstruction](https://github.com/hsp-iit/physical-generative-reconstruction)  
 **领域**: 重建与渲染  
 **关键词**: 手部遮挡重建, 触觉感知, 流匹配扩散, 物理约束, 本体感知  
+**网页版**: [https://papernotes.org/ECCV2026/3d_reconstruction/physically_grounded_3d_generative_reconstruction_under_hand_occlusion_using_prop/](https://papernotes.org/ECCV2026/3d_reconstruction/physically_grounded_3d_generative_reconstruction_under_hand_occlusion_using_prop/)  
 
 ## 一句话总结
 本文融合单目RGB视觉、本体感知（手部姿态）和多点触觉，在流匹配扩散框架下生成严重手部遮挡下的公制尺度物体SDF，并通过非贯穿与接触一致性两项物理损失同时在训练和推理采样阶段引导形状重建，使输出在物理上可行且位姿隐式估计。

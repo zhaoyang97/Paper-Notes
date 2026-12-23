@@ -13,13 +13,17 @@ tags:
   - "对抗样本生成器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_alignment/new_wide-net-casting_jailbreak_attacks_risk_large_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/new_wide-net-casting_jailbreak_attacks_risk_large_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # New Wide-Net-Casting Jailbreak Attacks Risk Large Models
 
 **会议**: ICML 2026  
 **arXiv**: [2605.17128](https://arxiv.org/abs/2605.17128)  
 **代码**: 论文中标注 "Code is available here"，仓库链接未在正文中显式给出  
 **领域**: LLM 安全 / 对抗攻击 / 多模型联合越狱  
-**关键词**: wide-net-casting, jailbreak, 模型族特异性漏洞, exploration-to-exploitation, 对抗样本生成器
+**关键词**: wide-net-casting, jailbreak, 模型族特异性漏洞, exploration-to-exploitation, 对抗样本生成器  
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/new_wide-net-casting_jailbreak_attacks_risk_large_models/](https://papernotes.org/ICML2026/llm_alignment/new_wide-net-casting_jailbreak_attacks_risk_large_models/)  
 
 ## 一句话总结
 本文首次定义并系统分析了"广撒网"越狱场景（攻击者同时向一组大模型发起请求，只要任一模型被攻破即视为成功），并据此设计了一种基于 exploration-to-exploitation 调度的"专家化"对抗样本生成器联合训练方法，在多个 LLM/MLLM 上把无外加防御时的攻击成功率推到 100%，揭示现行单模型越狱评估严重低估了真实世界风险。

@@ -13,6 +13,9 @@ tags:
   - "PFN 代理模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/optimization/dabo_difficulty-aware_bayesian_optimization_with_diffusion-learned_priors/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/dabo_difficulty-aware_bayesian_optimization_with_diffusion-learned_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DABO: Difficulty-Aware Bayesian Optimization with Diffusion-Learned Priors
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 贝叶斯优化 / 超参数优化  
 **关键词**: 超参数优化, Freeze-Thaw 贝叶斯优化, 难度感知, 条件扩散模型, PFN 代理模型  
+**网页版**: [https://papernotes.org/CVPR2026/optimization/dabo_difficulty-aware_bayesian_optimization_with_diffusion-learned_priors/](https://papernotes.org/CVPR2026/optimization/dabo_difficulty-aware_bayesian_optimization_with_diffusion-learned_priors/)  
 
 ## 一句话总结
 DABO 把"优化难度"作为一等条件变量贯穿整条 freeze-thaw 超参数优化流水线——用三层难度刻画 + 条件扩散模型生成 100 万条带难度标注的合成学习曲线，训出难度感知的 PFN 代理与自适应采集函数，在 75 个任务上比当前 SOTA（ifBO）平均降低 11–18% 的 regret，且越难的任务收益越大。

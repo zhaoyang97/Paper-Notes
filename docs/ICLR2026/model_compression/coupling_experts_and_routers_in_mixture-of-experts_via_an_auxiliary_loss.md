@@ -13,13 +13,17 @@ tags:
   - "大语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/coupling_experts_and_routers_in_mixture-of-experts_via_an_auxiliary_loss/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/coupling_experts_and_routers_in_mixture-of-experts_via_an_auxiliary_loss/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coupling Experts and Routers in Mixture-of-Experts via an Auxiliary Loss
 
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2512.23447](https://arxiv.org/abs/2512.23447)  
 **代码**: 无  
 **领域**: 模型架构 / MoE  
-**关键词**: Mixture-of-Experts, 路由-专家耦合, 辅助损失, 专家特化, 大语言模型
+**关键词**: Mixture-of-Experts, 路由-专家耦合, 辅助损失, 专家特化, 大语言模型  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/coupling_experts_and_routers_in_mixture-of-experts_via_an_auxiliary_loss/](https://papernotes.org/ICLR2026/model_compression/coupling_experts_and_routers_in_mixture-of-experts_via_an_auxiliary_loss/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "CLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/segmentation/dreamlip_language-image_pre-training_with_long_captions/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/dreamlip_language-image_pre-training_with_long_captions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DreamLIP: Language-Image Pre-training with Long Captions
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.17007](https://arxiv.org/abs/2403.17007)  
 **代码**: [有](https://zyf0619sjtu.github.io/dream-lip)  
 **领域**: LLM预训练  
-**关键词**: 视觉语言预训练, 长文本描述, 对比学习, 细粒度对齐, CLIP
+**关键词**: 视觉语言预训练, 长文本描述, 对比学习, 细粒度对齐, CLIP  
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/dreamlip_language-image_pre-training_with_long_captions/](https://papernotes.org/ECCV2024/segmentation/dreamlip_language-image_pre-training_with_long_captions/)  
 
 ## 一句话总结
 

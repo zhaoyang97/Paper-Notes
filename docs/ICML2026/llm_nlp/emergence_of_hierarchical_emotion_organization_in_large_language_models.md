@@ -13,13 +13,17 @@ tags:
   - "认知评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/emergence_of_hierarchical_emotion_organization_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/emergence_of_hierarchical_emotion_organization_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Emergence of Hierarchical Emotion Organization in Large Language Models
 
 **会议**: ICML2026  
 **arXiv**: [2507.10599](https://arxiv.org/abs/2507.10599)  
 **代码**: 待确认  
 **领域**: LLM / NLP（认知科学交叉·表征分析）  
-**关键词**: 情绪层级、表征工程、规模涌现、人口学偏见、认知评估
+**关键词**: 情绪层级、表征工程、规模涌现、人口学偏见、认知评估  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/emergence_of_hierarchical_emotion_organization_in_large_language_models/](https://papernotes.org/ICML2026/llm_nlp/emergence_of_hierarchical_emotion_organization_in_large_language_models/)  
 
 ## 一句话总结
 论文用一个只靠 LLM 输出 logits、无需任何标注的建树算法，从模型对情绪词的下一词分布里"挖"出层级化情绪树，发现这种树随模型规模增大越来越接近人类心理学的情绪轮（emotion wheel），并进一步证明 LLM 在不同人口学 persona 下复现了与真人一致的系统性情绪识别偏见。

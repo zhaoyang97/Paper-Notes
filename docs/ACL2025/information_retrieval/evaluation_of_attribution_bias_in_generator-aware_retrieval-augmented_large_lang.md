@@ -13,13 +13,17 @@ tags:
   - "citation generation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/evaluation_of_attribution_bias_in_generator-aware_retrieval-augmented_large_lang/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/evaluation_of_attribution_bias_in_generator-aware_retrieval-augmented_large_lang/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluation of Attribution Bias in Generator-Aware Retrieval-Augmented Large Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2410.12380](https://arxiv.org/abs/2410.12380)  
 **代码**: [https://github.com/aminvenv/attrieval](https://github.com/aminvenv/attrieval)  
 **领域**: 信息检索  
-**关键词**: attribution bias, RAG, counterfactual evaluation, authorship, citation generation
+**关键词**: attribution bias, RAG, counterfactual evaluation, authorship, citation generation  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/evaluation_of_attribution_bias_in_generator-aware_retrieval-augmented_large_lang/](https://papernotes.org/ACL2025/information_retrieval/evaluation_of_attribution_bias_in_generator-aware_retrieval-augmented_large_lang/)  
 
 ## 一句话总结
 定义并研究 RAG 中 LLM 对作者身份信息的归因敏感性和偏差，通过反事实评估发现告知 LLM 文档作者身份可显著改变归因质量 3-18%，且 LLM 存在对人类作者身份的归因偏差。

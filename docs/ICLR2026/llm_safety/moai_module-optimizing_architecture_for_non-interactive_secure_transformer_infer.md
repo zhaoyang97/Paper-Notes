@@ -14,6 +14,9 @@ tags:
   - "BERT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/moai_module-optimizing_architecture_for_non-interactive_secure_transformer_infer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/moai_module-optimizing_architecture_for_non-interactive_secure_transformer_infer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MOAI: Module-Optimizing Architecture for Non-Interactive Secure Transformer Inference
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/dtc2025ag/MOAI](https://github.com/dtc2025ag/MOAI)（CPU）/ [https://github.com/dtc2025ag/MOAI_GPU](https://github.com/dtc2025ag/MOAI_GPU)（GPU）  
 **领域**: 隐私计算 / 同态加密推理 / 安全 Transformer 推理  
 **关键词**: 全同态加密(FHE)、CKKS、非交互式安全推理、矩阵打包、rotation-free、BERT  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/moai_module-optimizing_architecture_for_non-interactive_secure_transformer_infer/](https://papernotes.org/ICLR2026/llm_safety/moai_module-optimizing_architecture_for_non-interactive_secure_transformer_infer/)  
 
 ## 一句话总结
 MOAI 用「列打包 + 对角打包跨层一致」的求值流、以及无旋转(rotation-free)的 Softmax/LayerNorm 算法，把纯 FHE 非交互式 Transformer 推理里最贵的 HE 旋转操作砍到极致（BERT-base 全程仅 9648 次矩阵乘旋转、Softmax/LayerNorm 旋转归零），相比 SOTA THOR 端到端提速 52.8%，单卡每条输入摊销 2.36 分钟。

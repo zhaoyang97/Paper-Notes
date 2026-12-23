@@ -13,6 +13,9 @@ tags:
   - "LLM 可靠性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/direct_confidence_alignment_aligning_verbalized_confidence_with_internal_confide/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/direct_confidence_alignment_aligning_verbalized_confidence_with_internal_confide/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Direct Confidence Alignment: Aligning Verbalized Confidence with Internal Confidence In Large Language Models
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: LLM/NLP  
 **关键词**: 置信度校准, DPO, 内部置信度, 表达置信度, LLM 可靠性  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/direct_confidence_alignment_aligning_verbalized_confidence_with_internal_confide/](https://papernotes.org/ACL2025/llm_nlp/direct_confidence_alignment_aligning_verbalized_confidence_with_internal_confide/)  
 
 ## 一句话总结
 

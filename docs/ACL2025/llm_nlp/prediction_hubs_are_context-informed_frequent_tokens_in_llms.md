@@ -13,13 +13,17 @@ tags:
   - "词频分布"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/prediction_hubs_are_context-informed_frequent_tokens_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/prediction_hubs_are_context-informed_frequent_tokens_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prediction Hubs are Context-Informed Frequent Tokens in LLMs
 
 **会议**: ACL 2025  
 **arXiv**: [2502.10201](https://arxiv.org/abs/2502.10201)  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: 高维空间、hubness现象、预测hub、概率距离、词频分布
+**关键词**: 高维空间、hubness现象、预测hub、概率距离、词频分布  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/prediction_hubs_are_context-informed_frequent_tokens_in_llms/](https://papernotes.org/ACL2025/llm_nlp/prediction_hubs_are_context-informed_frequent_tokens_in_llms/)  
 
 ## 一句话总结
 

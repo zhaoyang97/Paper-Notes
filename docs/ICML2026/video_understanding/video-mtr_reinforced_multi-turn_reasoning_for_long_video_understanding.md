@@ -12,13 +12,17 @@ tags:
   - "关键帧检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_understanding/video-mtr_reinforced_multi-turn_reasoning_for_long_video_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_understanding/video-mtr_reinforced_multi-turn_reasoning_for_long_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video-MTR: Reinforced Multi-Turn Reasoning for Long Video Understanding
 
 **会议**: ICML 2026  
 **arXiv**: [2508.20478](https://arxiv.org/abs/2508.20478)  
 **代码**: 待确认  
 **领域**: 视频理解 / 强化学习 / 多模态推理  
-**关键词**: 强化学习, 多轮推理, 长视频理解, 关键帧检索
+**关键词**: 强化学习, 多轮推理, 长视频理解, 关键帧检索  
+**网页版**: [https://papernotes.org/ICML2026/video_understanding/video-mtr_reinforced_multi-turn_reasoning_for_long_video_understanding/](https://papernotes.org/ICML2026/video_understanding/video-mtr_reinforced_multi-turn_reasoning_for_long_video_understanding/)  
 
 ## 一句话总结
 Video-MTR 是一个基于强化学习的**多轮推理**框架——通过**门控双层奖励机制**引导 MLLM 迭代选择关键视频片段，仅用 **8K 数据**实现长视频理解的 SOTA 性能，对标方法需要 257K~440 万样本（数据效率提升两个数量级）。

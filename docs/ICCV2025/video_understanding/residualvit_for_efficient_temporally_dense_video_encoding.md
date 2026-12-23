@@ -13,13 +13,17 @@ tags:
   - "时间密集特征"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_understanding/residualvit_for_efficient_temporally_dense_video_encoding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/residualvit_for_efficient_temporally_dense_video_encoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ResidualViT for Efficient Temporally Dense Video Encoding
 
 **会议**: ICCV 2025  
 **arXiv**: [2509.13255](https://arxiv.org/abs/2509.13255)  
 **代码**: 无  
 **领域**: 视频理解  
-**关键词**: 视频编码效率, ViT, 时序冗余, 知识蒸馏, 时间密集特征
+**关键词**: 视频编码效率, ViT, 时序冗余, 知识蒸馏, 时间密集特征  
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/residualvit_for_efficient_temporally_dense_video_encoding/](https://papernotes.org/ICCV2025/video_understanding/residualvit_for_efficient_temporally_dense_video_encoding/)  
 
 ## 一句话总结
 本文提出 ResidualViT，通过类比视频压缩中的 I帧/P帧 策略，交替使用完整 ViT 和轻量残差 ViT 编码视频帧，在保持接近原始 CLIP 精度的同时，实现最高 60% 的计算成本降低和 2.5 倍推理加速。

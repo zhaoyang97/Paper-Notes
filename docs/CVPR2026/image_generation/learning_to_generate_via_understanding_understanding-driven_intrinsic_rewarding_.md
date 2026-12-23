@@ -14,12 +14,16 @@ tags:
   - "理解增强生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/learning_to_generate_via_understanding_understanding-driven_intrinsic_rewarding_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/learning_to_generate_via_understanding_understanding-driven_intrinsic_rewarding_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Generate via Understanding: Understanding-Driven Intrinsic Rewarding for Unified Multimodal Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.06043](https://arxiv.org/abs/2603.06043)  
 **领域**: 图像生成 / 多模态统一模型  
-**关键词**: 统一多模态模型, 自监督强化学习, 内在奖励, 文图对齐, GRPO, 理解增强生成
+**关键词**: 统一多模态模型, 自监督强化学习, 内在奖励, 文图对齐, GRPO, 理解增强生成  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/learning_to_generate_via_understanding_understanding-driven_intrinsic_rewarding_/](https://papernotes.org/CVPR2026/image_generation/learning_to_generate_via_understanding_understanding-driven_intrinsic_rewarding_/)  
 
 ## 一句话总结
 提出 GvU，利用统一多模态模型（UMM）自身的视觉理解分支作为内在奖励信号，通过 token 级文图对齐概率构建自监督 RL 框架（基于 GRPO），在无外部监督下迭代提升 T2I 生成质量，GenEval++ 上实现 43.3% 提升，且生成增强反过来促进细粒度理解。

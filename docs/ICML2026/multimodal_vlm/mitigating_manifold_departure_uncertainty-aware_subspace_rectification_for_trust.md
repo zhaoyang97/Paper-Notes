@@ -13,13 +13,17 @@ tags:
   - "流形偏离"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/mitigating_manifold_departure_uncertainty-aware_subspace_rectification_for_trust/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/mitigating_manifold_departure_uncertainty-aware_subspace_rectification_for_trust/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Manifold Departure: Uncertainty-Aware Subspace Rectification for Trustworthy MLLM Decoding
 
 **会议**: ICML2026  
 **arXiv**: [2606.09859](https://arxiv.org/abs/2606.09859)  
 **代码**: 待确认  
 **领域**: 多模态VLM  
-**关键词**: 幻觉抑制, 训练无关解码, 语言先验子空间, 表示几何, 流形偏离
+**关键词**: 幻觉抑制, 训练无关解码, 语言先验子空间, 表示几何, 流形偏离  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/mitigating_manifold_departure_uncertainty-aware_subspace_rectification_for_trust/](https://papernotes.org/ICML2026/multimodal_vlm/mitigating_manifold_departure_uncertainty-aware_subspace_rectification_for_trust/)  
 
 ## 一句话总结
 针对训练无关解码方法"无差别压制语言先验"会把隐状态推离正常解码流形（manifold departure）从而损害正常生成的问题，MGAP 用 SVD 从盲文本隐状态中估出一个低秩"语言先验子空间"，解码时只把隐状态在该子空间上的投影分量按"视觉冲突程度 + 预测不确定度"自适应衰减，在 POPE / CHAIR 上同时拿到更强的幻觉抑制和更稳的生成保真。

@@ -13,13 +13,17 @@ tags:
   - "ROUGE vs GPT Score"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/chartdiff_a_large-scale_benchmark_for_comprehending_pairs_of_charts/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/chartdiff_a_large-scale_benchmark_for_comprehending_pairs_of_charts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChartDiff: A Large-Scale Benchmark for Comprehending Pairs of Charts
 
 **会议**: ACL 2026  
 **arXiv**: [2603.28902](https://arxiv.org/abs/2603.28902)  
 **代码**: https://ckchaos.github.io/ChartDiff  
 **领域**: 多模态 / 图表理解  
-**关键词**: 图表对比、Benchmark、VLM 评测、跨图推理、ROUGE vs GPT Score
+**关键词**: 图表对比、Benchmark、VLM 评测、跨图推理、ROUGE vs GPT Score  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/chartdiff_a_large-scale_benchmark_for_comprehending_pairs_of_charts/](https://papernotes.org/ACL2026/multimodal_vlm/chartdiff_a_large-scale_benchmark_for_comprehending_pairs_of_charts/)  
 
 ## 一句话总结
 作者构建了第一个面向"两图对比摘要"的大规模 benchmark ChartDiff（8,541 对图表，覆盖 6 种图类型、3 个绘图库、约 60 种视觉风格、LLM 生成 + 人工核验的对比摘要），系统评测了 14 个 VLM/pipeline，发现前沿闭源大模型在 GPT Score 上领先但 ROUGE 低，专业图表模型/pipeline 反之，揭示了 ROUGE 与人感知质量的严重失配；同时多系列图始终是所有模型最难的死角。

@@ -13,6 +13,9 @@ tags:
   - "逆问题"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/efficient_approximate_posterior_sampling_with_annealed_langevin_monte_carlo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/efficient_approximate_posterior_sampling_with_annealed_langevin_monte_carlo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Approximate Posterior Sampling with Annealed Langevin Monte Carlo
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 暂未开源（以 OpenReview 页面更新为准）  
 **领域**: image_generation  
 **关键词**: 后验采样, 扩散模型, Annealed Langevin, KL-FI 双保证, 逆问题  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/efficient_approximate_posterior_sampling_with_annealed_langevin_monte_carlo/](https://papernotes.org/ICLR2026/image_generation/efficient_approximate_posterior_sampling_with_annealed_langevin_monte_carlo/)  
 
 ## 一句话总结
 这篇工作提出了 Annealed Langevin Monte Carlo (ALMC) 的可证明版本：先在“只看测量一致性”的强凸目标上 warm start，再沿着“噪声先验的后验路径”逐步退火，在多项式时间内同时获得“对噪声后验的 KL 接近”与“对真实后验的 Fisher 接近”。

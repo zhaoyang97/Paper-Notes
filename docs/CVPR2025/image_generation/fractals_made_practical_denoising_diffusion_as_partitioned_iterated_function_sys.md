@@ -14,13 +14,17 @@ tags:
   - "理论分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/fractals_made_practical_denoising_diffusion_as_partitioned_iterated_function_sys/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/fractals_made_practical_denoising_diffusion_as_partitioned_iterated_function_sys/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fractals made Practical: Denoising Diffusion as Partitioned Iterated Function Systems
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.13069](https://arxiv.org/abs/2603.13069)  
 **代码**: 无  
 **领域**: 图像生成 / 扩散模型理论  
-**关键词**: 扩散模型, 分形几何, PIFS, DDIM, 噪声调度, 理论分析
+**关键词**: 扩散模型, 分形几何, PIFS, DDIM, 噪声调度, 理论分析  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/fractals_made_practical_denoising_diffusion_as_partitioned_iterated_function_sys/](https://papernotes.org/CVPR2025/image_generation/fractals_made_practical_denoising_diffusion_as_partitioned_iterated_function_sys/)  
 
 ## 一句话总结
 

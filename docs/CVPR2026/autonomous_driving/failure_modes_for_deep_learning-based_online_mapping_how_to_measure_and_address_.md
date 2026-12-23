@@ -13,13 +13,17 @@ tags:
   - "地图几何多样性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/failure_modes_for_deep_learning-based_online_mapping_how_to_measure_and_address_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/failure_modes_for_deep_learning-based_online_mapping_how_to_measure_and_address_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Failure Modes for Deep Learning-Based Online Mapping: How to Measure and Address Them
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.19852](https://arxiv.org/abs/2603.19852)  
 **代码**: 有（GitHub Page）  
 **领域**: 自动驾驶  
-**关键词**: 在线建图, 过拟合分析, 泛化评估, 数据集偏差, 地图几何多样性
+**关键词**: 在线建图, 过拟合分析, 泛化评估, 数据集偏差, 地图几何多样性  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/failure_modes_for_deep_learning-based_online_mapping_how_to_measure_and_address_/](https://papernotes.org/CVPR2026/autonomous_driving/failure_modes_for_deep_learning-based_online_mapping_how_to_measure_and_address_/)  
 
 ## 一句话总结
 

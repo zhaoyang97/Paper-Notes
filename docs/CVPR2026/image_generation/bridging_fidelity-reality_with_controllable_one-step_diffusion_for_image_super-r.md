@@ -13,6 +13,9 @@ tags:
   - "文本对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/bridging_fidelity-reality_with_controllable_one-step_diffusion_for_image_super-r/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/bridging_fidelity-reality_with_controllable_one-step_diffusion_for_image_super-r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Fidelity-Reality with Controllable One-Step Diffusion for Image Super-Resolution
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Chanson94/CODSR  
 **领域**: 扩散模型 / 图像超分辨率  
 **关键词**: 一步扩散、真实图像超分、生成先验激活、特征调制、文本对齐  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/bridging_fidelity-reality_with_controllable_one-step_diffusion_for_image_super-r/](https://papernotes.org/CVPR2026/image_generation/bridging_fidelity-reality_with_controllable_one-step_diffusion_for_image_super-r/)  
 
 ## 一句话总结
 CODSR 用一步扩散做真实场景超分：先按梯度图给纹理区"定点注噪"激活生成先验，再用未压缩的 LQ 特征调制 U-Net 中间层补回保真信息，最后用 Grounded-SAM2 的名词掩码约束 cross-attention 对齐文本，在四个真实数据集上同时拿到更好的感知质量和有竞争力的保真度。

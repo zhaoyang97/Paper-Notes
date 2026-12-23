@@ -13,6 +13,9 @@ tags:
   - "自监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/disco-gs_gaussian_splatting_in_dynamic_color_lighting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/disco-gs_gaussian_splatting_in_dynamic_color_lighting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disco-GS: Gaussian Splatting in Dynamic Color Lighting
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/akumar005/Disco-GS  
 **领域**: 重建与渲染  
 **关键词**: 高斯泼溅, 新视角合成, 本征外观恢复, 动态彩色光照, 自监督  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/disco-gs_gaussian_splatting_in_dynamic_color_lighting/](https://papernotes.org/CVPR2026/3d_reconstruction/disco-gs_gaussian_splatting_in_dynamic_color_lighting/)  
 
 ## 一句话总结
 Disco-GS 用单阶段端到端的高斯泼溅框架，从"迪斯科灯光"（随时间随机变化的彩色光）下拍摄的视频里同时重建 3D 场景几何、恢复物体在白光下的本征（canonical）外观，并支持推理时自由调节亮度。

@@ -13,13 +13,17 @@ tags:
   - "合成数据生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/circuitsense_a_hierarchical_mllm_benchmark_bridging_visual_comprehension_and_sym/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/circuitsense_a_hierarchical_mllm_benchmark_bridging_visual_comprehension_and_sym/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CircuitSense: A Hierarchical MLLM Benchmark Bridging Visual Comprehension and Symbolic Reasoning in Engineering Design Process
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=WEuJlEJmX8](https://openreview.net/forum?id=WEuJlEJmX8)  
 **代码**: [项目页](https://circuitsense-benchmark.github.io)  
 **领域**: 多模态VLM / 视觉推理 / 数据集与基准  
-**关键词**: 电路理解, 视觉到符号推理, MLLM 评测, 层级化基准, 合成数据生成
+**关键词**: 电路理解, 视觉到符号推理, MLLM 评测, 层级化基准, 合成数据生成  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/circuitsense_a_hierarchical_mllm_benchmark_bridging_visual_comprehension_and_sym/](https://papernotes.org/ICLR2026/vlm_reasoning/circuitsense_a_hierarchical_mllm_benchmark_bridging_visual_comprehension_and_sym/)  
 
 ## 一句话总结
 CircuitSense 构建了首个"按工程抽象层级组织、强调从电路图推导符号方程"的多模态大模型基准，用 8,006 道题（人工 curated + 合成生成）系统评测 8 个 MLLM，揭示出闭源模型在感知任务上能超过 85%、但在符号推导上骤降到 19% 以下的根本断层。

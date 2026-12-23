@@ -13,13 +13,17 @@ tags:
   - "隐式偏见"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/information_retrieval/as_eastern_powers_i_will_veto_an_investigation_of_nation-level_bias_of_large_lan/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/information_retrieval/as_eastern_powers_i_will_veto_an_investigation_of_nation-level_bias_of_large_lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # "As Eastern Powers, I Will Veto." : An Investigation of Nation-Level Bias of Large Language Models in International Relations
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.10695](https://arxiv.org/abs/2511.10695)  
 **代码**: [GitHub](https://github.com/concistency/Nation-Level_Bias)  
 **领域**: 信息检索  
-**关键词**: 国家级偏见, 国际关系, 联合国安理会, 显式偏见, 隐式偏见
+**关键词**: 国家级偏见, 国际关系, 联合国安理会, 显式偏见, 隐式偏见  
+**网页版**: [https://papernotes.org/AAAI2026/information_retrieval/as_eastern_powers_i_will_veto_an_investigation_of_nation-level_bias_of_large_lan/](https://papernotes.org/AAAI2026/information_retrieval/as_eastern_powers_i_will_veto_an_investigation_of_nation-level_bias_of_large_lan/)  
 
 ## 一句话总结
 

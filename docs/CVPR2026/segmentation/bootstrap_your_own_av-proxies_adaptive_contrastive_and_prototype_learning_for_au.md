@@ -13,13 +13,17 @@ tags:
   - "模态内去噪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/bootstrap_your_own_av-proxies_adaptive_contrastive_and_prototype_learning_for_au/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/bootstrap_your_own_av-proxies_adaptive_contrastive_and_prototype_learning_for_au/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bootstrap Your Own AV-Proxies: Adaptive Contrastive and Prototype Learning for Audio-Visual Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Bootstrap_Your_Own_AV-Proxies_Adaptive_Contrastive_and_Prototype_Learning_for_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 视听分割 / 多模态  
-**关键词**: 音视分割, 自监督对比学习, 原型学习, 跨模态对齐, 模态内去噪
+**关键词**: 音视分割, 自监督对比学习, 原型学习, 跨模态对齐, 模态内去噪  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/bootstrap_your_own_av-proxies_adaptive_contrastive_and_prototype_learning_for_au/](https://papernotes.org/CVPR2026/segmentation/bootstrap_your_own_av-proxies_adaptive_contrastive_and_prototype_learning_for_au/)  
 
 ## 一句话总结
 针对音视分割（AVS）里"单模态内部噪声 + 音视语义鸿沟"两大顽疾，本文提出 BYOAVP：用 BYOL 式无负样本对比学习（SSAE）让视觉语义去监督音频、抑制画外音/背景音，再用动量更新的动态原型（DPC）做像素级分类并跨模态强化发声区域；无需 SAM/离线原型等任何先验，在 AVSBench + VPO 两个数据集六个子任务上全面刷到 SOTA。

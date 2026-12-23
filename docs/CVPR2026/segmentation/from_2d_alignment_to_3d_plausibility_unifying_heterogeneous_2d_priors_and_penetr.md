@@ -13,13 +13,17 @@ tags:
   - "遮挡鲁棒"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/from_2d_alignment_to_3d_plausibility_unifying_heterogeneous_2d_priors_and_penetr/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/from_2d_alignment_to_3d_plausibility_unifying_heterogeneous_2d_priors_and_penetr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From 2D Alignment to 3D Plausibility: Unifying Heterogeneous 2D Priors and Penetration-Free Diffusion for Occlusion-Robust Two-Hand Reconstruction
 
 **会议**: CVPR 2026  
 **arXiv**: [2503.17788](https://arxiv.org/abs/2503.17788)  
 **代码**: [项目页](https://gaogehan.github.io/A2P/)  
 **领域**: 分割 / 3D手部重建  
-**关键词**: 双手重建, 2D先验融合, 扩散模型, 穿透消除, 遮挡鲁棒
+**关键词**: 双手重建, 2D先验融合, 扩散模型, 穿透消除, 遮挡鲁棒  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/from_2d_alignment_to_3d_plausibility_unifying_heterogeneous_2d_priors_and_penetr/](https://papernotes.org/CVPR2026/segmentation/from_2d_alignment_to_3d_plausibility_unifying_heterogeneous_2d_priors_and_penetr/)  
 
 ## 一句话总结
 

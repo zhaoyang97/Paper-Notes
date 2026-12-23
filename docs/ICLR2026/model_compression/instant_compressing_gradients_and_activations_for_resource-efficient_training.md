@@ -14,6 +14,9 @@ tags:
   - "校准子空间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/instant_compressing_gradients_and_activations_for_resource-efficient_training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/instant_compressing_gradients_and_activations_for_resource-efficient_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # INSTANT: Compressing Gradients and Activations for Resource-Efficient Training
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 已开源（论文标注 INSTANT 链接）  
 **领域**: model_compression  
 **关键词**: 高效训练, 反向传播加速, 激活压缩, 梯度压缩, 低秩投影, 校准子空间  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/instant_compressing_gradients_and_activations_for_resource-efficient_training/](https://papernotes.org/ICLR2026/model_compression/instant_compressing_gradients_and_activations_for_resource-efficient_training/)  
 
 ## 一句话总结
 INSTANT 把反向传播中的激活 $x$ 和输出梯度 $g_y$ 同时投影到各自校准出来的低秩子空间里，用低秩乘法替代全秩矩阵乘，在几乎不掉点的前提下把反传计算量降 15×、激活显存降 32×。

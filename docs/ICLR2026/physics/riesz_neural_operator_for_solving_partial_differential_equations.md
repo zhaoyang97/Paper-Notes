@@ -13,6 +13,9 @@ tags:
   - "频谱建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/riesz_neural_operator_for_solving_partial_differential_equations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/riesz_neural_operator_for_solving_partial_differential_equations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Riesz Neural Operator for Solving Partial Differential Equations
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 神经算子 / PDE 求解 / 科学机器学习  
 **关键词**: Riesz 变换, 神经算子, PDE 求解, 局部导数, 频谱建模  
+**网页版**: [https://papernotes.org/ICLR2026/physics/riesz_neural_operator_for_solving_partial_differential_equations/](https://papernotes.org/ICLR2026/physics/riesz_neural_operator_for_solving_partial_differential_equations/)  
 
 ## 一句话总结
 RNO 把 Riesz 变换引入神经算子，用频域中的方向导数通道补足 FNO/LNO 对局部非平稳细节的建模不足，在多类 PDE、Navier-Stokes 和 ERA5 天气数据上同时提升精度、鲁棒性与效率。

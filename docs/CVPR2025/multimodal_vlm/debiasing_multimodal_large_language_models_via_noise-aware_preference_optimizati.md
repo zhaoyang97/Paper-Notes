@@ -13,13 +13,17 @@ tags:
   - "幻觉缓解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/debiasing_multimodal_large_language_models_via_noise-aware_preference_optimizati/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/debiasing_multimodal_large_language_models_via_noise-aware_preference_optimizati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Debiasing Multimodal Large Language Models via Noise-Aware Preference Optimization
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.17928](https://arxiv.org/abs/2503.17928)  
 **代码**: [https://github.com/zhangzef/NaPO](https://github.com/zhangzef/NaPO)  
 **领域**: 对齐RLHF  
-**关键词**: 模态偏差, 噪声感知优化, 偏好学习, MLLM去偏, 幻觉缓解
+**关键词**: 模态偏差, 噪声感知优化, 偏好学习, MLLM去偏, 幻觉缓解  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/debiasing_multimodal_large_language_models_via_noise-aware_preference_optimizati/](https://papernotes.org/CVPR2025/multimodal_vlm/debiasing_multimodal_large_language_models_via_noise-aware_preference_optimizati/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "工业部署"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/reinforcement_learning/argus_policy-adaptive_ad_governance_via_evolving_reinforcement_with_adversarial_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/argus_policy-adaptive_ad_governance_via_evolving_reinforcement_with_adversarial_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARGUS: Policy-Adaptive Ad Governance via Evolving Reinforcement with Adversarial Umpiring
 
 **会议**: ACL 2026  
 **arXiv**: [2605.02200](https://arxiv.org/abs/2605.02200)  
 **代码**: 无  
 **领域**: 强化学习 / 广告治理 / 多模态  
-**关键词**: 策略自适应, 多智能体辩论, GRPO, 标签更新, 工业部署
+**关键词**: 策略自适应, 多智能体辩论, GRPO, 标签更新, 工业部署  
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/argus_policy-adaptive_ad_governance_via_evolving_reinforcement_with_adversarial_/](https://papernotes.org/ACL2026/reinforcement_learning/argus_policy-adaptive_ad_governance_via_evolving_reinforcement_with_adversarial_/)  
 
 ## 一句话总结
 ARGUS 用 Prosecutor–Defender–Umpire 三智能体辩论 + GRPO 强化学习，让广告审核 VLM 在政策不断更新时既能纠正历史「过时标签」、又能挖出灰区潜在违规，工业 A/B 把违规漏放率（VLR）相对降低 35.2%。

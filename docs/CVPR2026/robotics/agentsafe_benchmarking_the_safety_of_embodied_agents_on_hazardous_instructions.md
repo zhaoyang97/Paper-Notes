@@ -13,13 +13,17 @@ tags:
   - "全流程诊断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/agentsafe_benchmarking_the_safety_of_embodied_agents_on_hazardous_instructions/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/agentsafe_benchmarking_the_safety_of_embodied_agents_on_hazardous_instructions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AGENTSAFE: Benchmarking the Safety of Embodied Agents on Hazardous Instructions
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ying_AGENTSAFE_Benchmarking_the_Safety_of_Embodied_Agents_on_Hazardous_Instructions_CVPR_2026_paper.html)  
 **代码**: 论文称 SAFE-THOR 为开源 sandbox，但正文未给出仓库链接（待确认）  
 **领域**: 具身智能 / Agent 安全 / 安全 Benchmark  
-**关键词**: 具身智能体, VLM 安全, 危险指令, 越狱攻击, 全流程诊断
+**关键词**: 具身智能体, VLM 安全, 危险指令, 越狱攻击, 全流程诊断  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/agentsafe_benchmarking_the_safety_of_embodied_agents_on_hazardous_instructions/](https://papernotes.org/CVPR2026/robotics/agentsafe_benchmarking_the_safety_of_embodied_agents_on_hazardous_instructions/)  
 
 ## 一句话总结
 AGENTSAFE 是首个系统评测「具身 VLM 智能体执行危险指令」安全性的 benchmark：它用一个可对接任意 agent 的对抗仿真沙盒（SAFE-THOR）+ 9,900 条按「机器人三定律」分类的危险指令（SAFE-VERSE）+ 跨「感知-规划-执行」三阶段的细粒度诊断协议（SAFE-DIAGNOSE），评测了 9 个 VLM 与 2 套 agent workflow，揭示出当前智能体「能看出危险却无法把这种认知落到规划和执行上」的系统性失效，并给出一个思维层防御模块 SAFE-AUDIT。

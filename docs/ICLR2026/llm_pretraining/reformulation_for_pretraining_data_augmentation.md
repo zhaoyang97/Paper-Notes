@@ -13,13 +13,17 @@ tags:
   - "数据复用瓶颈"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/reformulation_for_pretraining_data_augmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/reformulation_for_pretraining_data_augmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reformulation for Pretraining Data Augmentation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dIOYpj9K8P](https://openreview.net/forum?id=dIOYpj9K8P)  
 **代码**: 数据集开源 [ByteDance-Seed/mga-fineweb-edu](https://huggingface.co/datasets/ByteDance-Seed/mga-fineweb-edu)  
 **领域**: LLM 预训练 / 数据合成  
-**关键词**: 数据增广, 预训练语料, 体裁-受众改写, 合成数据, 数据复用瓶颈
+**关键词**: 数据增广, 预训练语料, 体裁-受众改写, 合成数据, 数据复用瓶颈  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/reformulation_for_pretraining_data_augmentation/](https://papernotes.org/ICLR2026/llm_pretraining/reformulation_for_pretraining_data_augmentation/)  
 
 ## 一句话总结
 针对优质预训练语料不够用、反复重复又会掉点的困境，本文提出 **MGA（Massive Genre-Audience reformulation）**：用一个轻量 3.3B MoE 小模型，自适应地为每篇原始文档生成多组「体裁-受众」对，再据此把同一篇文档改写成 5 个风格各异但事实一致的新版本，最终把 195B 优质 token 扩成 770B 合成 token（3.9× 扩张），在 134M–13B 模型上都跑出比「数据重复 / 上采样」更好的 N/D 双向 scaling。

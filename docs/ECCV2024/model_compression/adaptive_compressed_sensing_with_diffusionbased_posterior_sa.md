@@ -13,13 +13,17 @@ tags:
   - "主动测量获取"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/model_compression/adaptive_compressed_sensing_with_diffusionbased_posterior_sa/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/model_compression/adaptive_compressed_sensing_with_diffusionbased_posterior_sa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Compressed Sensing with Diffusion-Based Posterior Sampling
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.08256](https://arxiv.org/abs/2407.08256)  
 **代码**: [https://github.com/noamelata/AdaSense](https://github.com/noamelata/AdaSense)  
 **领域**: Model Compression / Compressed Sensing  
-**关键词**: 自适应压缩感知, 扩散模型, 后验采样, 医学成像, 主动测量获取
+**关键词**: 自适应压缩感知, 扩散模型, 后验采样, 医学成像, 主动测量获取  
+**网页版**: [https://papernotes.org/ECCV2024/model_compression/adaptive_compressed_sensing_with_diffusionbased_posterior_sa/](https://papernotes.org/ECCV2024/model_compression/adaptive_compressed_sensing_with_diffusionbased_posterior_sa/)  
 
 ## 一句话总结
 本文提出 AdaSense，利用预训练扩散模型的零样本后验采样能力来量化重建不确定性，从而自适应地选择最优测量矩阵，在人脸图像、MRI 和 CT 等多个领域实现了无需额外训练的自适应压缩感知，性能超越非自适应方法甚至基于 PCA 的最优非自适应方案。

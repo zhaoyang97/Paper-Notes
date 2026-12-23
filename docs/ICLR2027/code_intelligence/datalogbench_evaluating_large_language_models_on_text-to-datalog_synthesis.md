@@ -13,6 +13,9 @@ tags:
   - "代码评测基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/code_intelligence/datalogbench_evaluating_large_language_models_on_text-to-datalog_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/code_intelligence/datalogbench_evaluating_large_language_models_on_text-to-datalog_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DatalogBench: Evaluating Large Language Models on Text-to-Datalog Synthesis
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=gQNIsKfOh5](https://openreview.net/forum?id=gQNIsKfOh5)  
 **代码**: [https://github.com/ZJU-PL/DatalogBench](https://github.com/ZJU-PL/DatalogBench)  
 **领域**: 代码智能  
-**关键词**: Text-to-Datalog, 程序合成, 声明式逻辑编程, 递归推理, 代码评测基准
+**关键词**: Text-to-Datalog, 程序合成, 声明式逻辑编程, 递归推理, 代码评测基准  
+**网页版**: [https://papernotes.org/ICLR2027/code_intelligence/datalogbench_evaluating_large_language_models_on_text-to-datalog_synthesis/](https://papernotes.org/ICLR2027/code_intelligence/datalogbench_evaluating_large_language_models_on_text-to-datalog_synthesis/)  
 
 ## 一句话总结
 本文构建了包含 136 个 Soufflé 方言任务的 Text-to-Datalog 评测基准 DatalogBench，通过变异分析验证的执行预言机系统评测 6 个大语言模型与 2 个编程智能体，发现直接提示最高精确匹配仅 75.7% 且以辅助谓词未声明导致的编译失败为主，而编程智能体虽达 86.8% 并几乎消除编译错误，但在递归推理与辅助谓词分解上仍存在显著语义短板。

@@ -14,6 +14,9 @@ tags:
   - "标注者特征"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/inews_a_multimodal_dataset_for_modeling_personalized_affective_responses_to_news/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/inews_a_multimodal_dataset_for_modeling_personalized_affective_responses_to_news/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # iNews: A Multimodal Dataset for Modeling Personalized Affective Responses to News
 
 **会议**: ACL 2025  
@@ -22,7 +25,8 @@ tags:
 **作者**: Tiancheng Hu, Nigel Collier
 **机构**: University of Cambridge
 **领域**: 多模态 / 情感计算 / 个性化建模  
-**关键词**: 个性化情感响应, 新闻感知, 多模态数据集, LLM人格提示, VAD情感模型, 标注者特征
+**关键词**: 个性化情感响应, 新闻感知, 多模态数据集, LLM人格提示, VAD情感模型, 标注者特征  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/inews_a_multimodal_dataset_for_modeling_personalized_affective_responses_to_news/](https://papernotes.org/ACL2025/multimodal_vlm/inews_a_multimodal_dataset_for_modeling_personalized_affective_responses_to_news/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "动态稀疏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/token_sparse_attention_efficient_long-context_inference_with_interleaved_token_s/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/token_sparse_attention_efficient_long-context_inference_with_interleaved_token_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Token Sparse Attention: Efficient Long-Context Inference with Interleaved Token Selection
 
 **会议**: ICML 2026  
 **arXiv**: [2602.03216](https://arxiv.org/abs/2602.03216)  
 **代码**: https://github.com/dongwonjo/Token-Sparse-Attention  
 **领域**: 模型压缩 / 长文本推理加速  
-**关键词**: 稀疏注意力, prefill 加速, 可逆 token 选择, FlashAttention 兼容, 动态稀疏
+**关键词**: 稀疏注意力, prefill 加速, 可逆 token 选择, FlashAttention 兼容, 动态稀疏  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/token_sparse_attention_efficient_long-context_inference_with_interleaved_token_s/](https://papernotes.org/ICML2026/model_compression/token_sparse_attention_efficient_long-context_inference_with_interleaved_token_s/)  
 
 ## 一句话总结
 作者发现 token 的"重要性"在层间和头间剧烈变化，传统 token eviction 一次性删除是不可逆的早期决策错误；他们提出 Token Sparse Attention，每层每个 attention head 独立选 $L' \ll L$ 个 token 做密集 attention，输出再 scatter 回原始序列长度，配上残差路径让被略过的 token 在下一层重新有机会被选中——既保留头/层级动态选择，又能直接调用 FlashAttention 等密集 kernel，在 128K 上下文上叠加 FlexPrefill 后达到 ×3.23 注意力加速、精度损失 <1%。

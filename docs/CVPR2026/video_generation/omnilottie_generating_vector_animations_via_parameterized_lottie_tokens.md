@@ -13,13 +13,17 @@ tags:
   - "VLM生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/omnilottie_generating_vector_animations_via_parameterized_lottie_tokens/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/omnilottie_generating_vector_animations_via_parameterized_lottie_tokens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniLottie: Generating Vector Animations via Parameterized Lottie Tokens
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.02138](https://arxiv.org/abs/2603.02138)  
 **代码**: 待确认（论文提到 Project Page）  
 **领域**:视频生成  
-**关键词**: Lottie, 矢量动画, tokenization, 多模态指令, VLM生成
+**关键词**: Lottie, 矢量动画, tokenization, 多模态指令, VLM生成  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/omnilottie_generating_vector_animations_via_parameterized_lottie_tokens/](https://papernotes.org/CVPR2026/video_generation/omnilottie_generating_vector_animations_via_parameterized_lottie_tokens/)  
 
 ## 一句话总结
 OmniLottie 提出一种将 Lottie JSON 文件转化为结构化命令-参数序列的 Lottie Tokenizer，使预训练 VLM 可以基于多模态交叉指令生成高质量矢量动画，并构建了 MMLottie-2M 大规模数据集支撑训练。

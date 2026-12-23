@@ -13,12 +13,16 @@ tags:
   - "零样本泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/neural_bayesian_filtering/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/neural_bayesian_filtering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Bayesian Filtering
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.03614](https://arxiv.org/abs/2510.03614)  
 **领域**: 多模态大模型  
-**关键词**: 神经贝叶斯滤波, 生成式分布嵌入, 流匹配, 粒子滤波, 零样本泛化
+**关键词**: 神经贝叶斯滤波, 生成式分布嵌入, 流匹配, 粒子滤波, 零样本泛化  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/neural_bayesian_filtering/](https://papernotes.org/NeurIPS2026/multimodal_vlm/neural_bayesian_filtering/)  
 
 ## 一句话总结
 提出神经贝叶斯滤波（NBF），通过集合编码器将带权粒子集压缩为紧凑分布嵌入，并借助条件流匹配在每个时步重新生成无偏粒子集进行动态演化与贝叶斯更新，消除了传统粒子滤波的样本贫化瓶颈，并在高维与多峰后验下展现出对未知动力学的零样本泛化能力。

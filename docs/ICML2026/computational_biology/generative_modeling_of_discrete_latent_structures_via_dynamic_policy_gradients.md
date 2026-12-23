@@ -13,13 +13,17 @@ tags:
   - "RNA 异构体重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/generative_modeling_of_discrete_latent_structures_via_dynamic_policy_gradients/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/generative_modeling_of_discrete_latent_structures_via_dynamic_policy_gradients/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Modeling of Discrete Latent Structures via Dynamic Policy Gradients
 
 **会议**: ICML2026  
 **arXiv**: [2606.07400](https://arxiv.org/abs/2606.07400)  
 **代码**: 待确认  
 **领域**: 计算生物学 / 强化学习 / 离散生成建模  
-**关键词**: 策略梯度, 动态奖励, 离散隐状态, 最大似然, RNA 异构体重建
+**关键词**: 策略梯度, 动态奖励, 离散隐状态, 最大似然, RNA 异构体重建  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/generative_modeling_of_discrete_latent_structures_via_dynamic_policy_gradients/](https://papernotes.org/ICML2026/computational_biology/generative_modeling_of_discrete_latent_structures_via_dynamic_policy_gradients/)  
 
 ## 一句话总结
 GReinSS 用一个**随参数动态重缩放的奖励** $r(\tau)=\sum_i \Pr(X_i\mid\tau)/\Pr(X_i\mid\theta)$ 把策略梯度变成对"观测数据对数似然"的无偏梯度上升，从而在组合爆炸的离散隐状态空间上做生成建模与推断；在模拟图 / 集合重建上全面超过 GFlowNets、朴素策略梯度和 VAE/扩散/自回归 GEM 基线，并在真实短读 RNA 测序的异构体重建上胜过标准 RSEM。

@@ -13,6 +13,9 @@ tags:
   - "双目标优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/exposing_vulnerabilities_in_explanation_for_time_series_classifiers_via_dual-tar/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/exposing_vulnerabilities_in_explanation_for_time_series_classifiers_via_dual-tar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exposing Vulnerabilities in Explanation for Time Series Classifiers via Dual-Target Adversarial Attack
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Bohan7/TSEF  
 **领域**: 安全  
 **关键词**: 时序解释器、对抗攻击、解释忠实性、频域扰动、双目标优化  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/exposing_vulnerabilities_in_explanation_for_time_series_classifiers_via_dual-tar/](https://papernotes.org/ICML2026/llm_safety/exposing_vulnerabilities_in_explanation_for_time_series_classifiers_via_dual-tar/)  
 
 ## 一句话总结
 本文提出 TSEF——一个针对"时序分类器 + 解释器"联合系统的对偶目标攻击框架：通过学习"时间脆弱掩码 + 频域扰动滤波器"，在 $\ell_\infty$ 预算内同时把模型预测推到目标标签、又把解释推到攻击者指定的参考显著图，证明现有时序可解释流水线的"解释稳定 = 决策可信"假设根本不成立。

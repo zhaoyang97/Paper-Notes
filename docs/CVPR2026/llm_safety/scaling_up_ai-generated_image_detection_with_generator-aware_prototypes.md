@@ -13,13 +13,17 @@ tags:
   - "可扩展性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/scaling_up_ai-generated_image_detection_with_generator-aware_prototypes/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/scaling_up_ai-generated_image_detection_with_generator-aware_prototypes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Up AI-Generated Image Detection with Generator-Aware Prototypes
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qin_Scaling_Up_AI-Generated_Image_Detection_with_Generator-Aware_Prototypes_CVPR_2026_paper.html)  
 **代码**: https://github.com/UltraCapture/GAPL  
 **领域**: 安全  
-**关键词**: AIGI 检测, 原型学习, 数据异质性, LoRA, 可扩展性
+**关键词**: AIGI 检测, 原型学习, 数据异质性, LoRA, 可扩展性  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/scaling_up_ai-generated_image_detection_with_generator-aware_prototypes/](https://papernotes.org/CVPR2026/llm_safety/scaling_up_ai-generated_image_detection_with_generator-aware_prototypes/)  
 
 ## 一句话总结
 作者发现"用越多生成器训练 AIGI 检测器、效果反而先升后降"（Benefit then Conflict）这一悖论，归因于生成图像特征过度异质 + 冻结编码器的能力瓶颈，提出 GAPL——先用 PCA 把上千个生成器蒸馏成一小撮"生成器感知原型"，再用交叉注意力把任意图像特征重组到这个低方差原型空间，配合两阶段 LoRA 微调，在 6 个基准上平均准确率 90.4%、超过此前 SOTA 3.5%。

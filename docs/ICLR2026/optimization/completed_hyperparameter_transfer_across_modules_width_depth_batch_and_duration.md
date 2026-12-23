@@ -13,13 +13,17 @@ tags:
   - "逐模块超参"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/completed_hyperparameter_transfer_across_modules_width_depth_batch_and_duration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/completed_hyperparameter_transfer_across_modules_width_depth_batch_and_duration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Completed Hyperparameter Transfer across Modules, Width, Depth, Batch and Duration
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=elB9k4nTL1](https://openreview.net/forum?id=elB9k4nTL1)  
 **代码**: 待确认  
 **领域**: 优化 / 超参迁移 / 缩放律  
-**关键词**: 超参迁移, μP, CompleteP, SDE 缩放律, 逐模块超参
+**关键词**: 超参迁移, μP, CompleteP, SDE 缩放律, 逐模块超参  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/completed_hyperparameter_transfer_across_modules_width_depth_batch_and_duration/](https://papernotes.org/ICLR2026/optimization/completed_hyperparameter_transfer_across_modules_width_depth_batch_and_duration/)  
 
 ## 一句话总结
 作者把 μP/CompleteP 这套"小模型调参、大模型直接迁移"的缩放规则补全到四条最关键的训练轴——宽度、深度、批量、训练时长——并进一步证明：在正确的参数化下，连"逐模块"（每种张量、每层各自一组学习率/权重衰减/Adam 参数）的细粒度超参也能从 5000 万参数的小模型直接迁移到 72 亿参数的大模型，带来约 1.3× 的训练加速。

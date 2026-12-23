@@ -13,13 +13,17 @@ tags:
   - "LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/audio_speech/mome_mixture_of_matryoshka_experts_for_audio-visual_speech_recognition/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/mome_mixture_of_matryoshka_experts_for_audio-visual_speech_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoME: Mixture of Matryoshka Experts for Audio-Visual Speech Recognition
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.04136](https://arxiv.org/abs/2510.04136)  
 **代码**: 无  
 **领域**: Audio & Speech  
-**关键词**: 音视频语音识别, Matryoshka表示学习, Mixture-of-Experts, 弹性推理, LLM
+**关键词**: 音视频语音识别, Matryoshka表示学习, Mixture-of-Experts, 弹性推理, LLM  
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/mome_mixture_of_matryoshka_experts_for_audio-visual_speech_recognition/](https://papernotes.org/NeurIPS2025/audio_speech/mome_mixture_of_matryoshka_experts_for_audio-visual_speech_recognition/)  
 
 ## 一句话总结
 

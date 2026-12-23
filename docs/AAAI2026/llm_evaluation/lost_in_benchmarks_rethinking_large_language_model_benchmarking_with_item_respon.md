@@ -13,13 +13,17 @@ tags:
   - "PSN-IRT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_evaluation/lost_in_benchmarks_rethinking_large_language_model_benchmarking_with_item_respon/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_evaluation/lost_in_benchmarks_rethinking_large_language_model_benchmarking_with_item_respon/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lost in Benchmarks? Rethinking Large Language Model Benchmarking with Item Response Theory
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2505.15055](https://arxiv.org/abs/2505.15055)  
 **代码**: [https://github.com/Joe-Hall-Lee/PSN-IRT](https://github.com/Joe-Hall-Lee/PSN-IRT)  
 **领域**: LLM评测  
-**关键词**: IRT, 基准评估, 条件数, 题目质量, PSN-IRT
+**关键词**: IRT, 基准评估, 条件数, 题目质量, PSN-IRT  
+**网页版**: [https://papernotes.org/AAAI2026/llm_evaluation/lost_in_benchmarks_rethinking_large_language_model_benchmarking_with_item_respon/](https://papernotes.org/AAAI2026/llm_evaluation/lost_in_benchmarks_rethinking_large_language_model_benchmarking_with_item_respon/)  
 
 ## 一句话总结
 提出 PSN-IRT（Pseudo-Siamese Network for IRT），用增强版项目反应理论同时估计 LLM 能力参数和题目的四参数特征（难度/区分度/猜测率/可行性），在 11 个基准 41,871 题上发现当前基准存在广泛饱和、难度天花板不足、数据污染等系统性问题，PSN-IRT 选出的题目子集排名一致性达 Kendall τ=1.00。

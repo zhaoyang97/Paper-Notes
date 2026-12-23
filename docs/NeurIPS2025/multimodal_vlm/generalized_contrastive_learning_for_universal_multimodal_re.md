@@ -13,13 +13,17 @@ tags:
   - "CLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/generalized_contrastive_learning_for_universal_multimodal_re/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/generalized_contrastive_learning_for_universal_multimodal_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalized Contrastive Learning for Universal Multimodal Retrieval
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.25638](https://arxiv.org/abs/2509.25638)  
 **代码**: 未提及  
 **领域**: 信息检索  
-**关键词**: multimodal retrieval, contrastive learning, GCL, fused modality, CLIP
+**关键词**: multimodal retrieval, contrastive learning, GCL, fused modality, CLIP  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/generalized_contrastive_learning_for_universal_multimodal_re/](https://papernotes.org/NeurIPS2025/multimodal_vlm/generalized_contrastive_learning_for_universal_multimodal_re/)  
 
 ## 一句话总结
 提出 Generalized Contrastive Learning (GCL)——在 mini-batch 内对所有 6 种模态对组合（image↔text, image↔image+text, text↔image+text）执行对比学习，无需构建新的三元组数据集，仅用现有图文对即可在 M-BEIR 上将 VISTA 的平均检索精度从 21.18 提升到 34.06（+60.8%），在 MMEB 的 text→image+text 任务上从 10.1% 提升到 31.1%。

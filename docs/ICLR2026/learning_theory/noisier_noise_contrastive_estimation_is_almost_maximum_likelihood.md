@@ -14,6 +14,9 @@ tags:
   - "扩散蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/noisier_noise_contrastive_estimation_is_almost_maximum_likelihood/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/noisier_noise_contrastive_estimation_is_almost_maximum_likelihood/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # "Noisier" Noise Contrastive Estimation is (Almost) Maximum Likelihood
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/yuPeiyu98/Noisier-NCE](https://github.com/yuPeiyu98/Noisier-NCE)  
 **领域**: 学习理论 / 密度比估计 / 能量模型  
 **关键词**: NCE, 密度比估计, 最大似然, 能量模型, density-chasm, 扩散蒸馏  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/noisier_noise_contrastive_estimation_is_almost_maximum_likelihood/](https://papernotes.org/ICLR2026/learning_theory/noisier_noise_contrastive_estimation_is_almost_maximum_likelihood/)  
 
 ## 一句话总结
 通过给噪声分布人为放大一个倍数 $M$，让 NCE 目标的梯度逐渐收敛到最大似然（MLE）梯度，从而在"目标分布与噪声分布差异巨大"这一经典难题（density-chasm）下也能快速、稳定地估计密度比——而代价几乎为零。

@@ -13,13 +13,17 @@ tags:
   - "模型排行榜分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_evaluation/benchmarks_are_not_atomic_composition-aware_llm_evaluation_using_benchhub/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/benchmarks_are_not_atomic_composition-aware_llm_evaluation_using_benchhub/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarks Are Not Atomic: Composition-Aware LLM Evaluation using BenchHub
 
 **会议**: NeurIPS 2026 Datasets and Benchmarks Track  
 **arXiv**: [2506.00482](https://arxiv.org/abs/2506.00482)  
 **代码**: [https://github.com/rladmstn1714/BenchHub](https://github.com/rladmstn1714/BenchHub)  
 **领域**: LLM 评估  
-**关键词**: 大语言模型评估, 基准组合感知, 实例级属性标注, 动态评测集构建, 模型排行榜分析
+**关键词**: 大语言模型评估, 基准组合感知, 实例级属性标注, 动态评测集构建, 模型排行榜分析  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/benchmarks_are_not_atomic_composition-aware_llm_evaluation_using_benchhub/](https://papernotes.org/NeurIPS2026/llm_evaluation/benchmarks_are_not_atomic_composition-aware_llm_evaluation_using_benchhub/)  
 
 ## 一句话总结
 提出了将评测基准拆解为多维属性分布的组合感知评估框架 BenchHub，整合 10 种语言 54 个基准的 83.9 万道题目并训练专用轻量分类器，揭示了总分聚合会掩盖子领域性能与排行榜位移的核心现象。

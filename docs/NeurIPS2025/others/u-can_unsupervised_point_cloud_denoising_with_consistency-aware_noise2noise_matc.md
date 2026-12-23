@@ -13,13 +13,17 @@ tags:
   - "几何重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/u-can_unsupervised_point_cloud_denoising_with_consistency-aware_noise2noise_matc/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/u-can_unsupervised_point_cloud_denoising_with_consistency-aware_noise2noise_matc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # U-CAN: Unsupervised Point Cloud Denoising with Consistency-Aware Noise2Noise Matching
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.25210](https://arxiv.org/abs/2510.25210)  
 **代码**: 有（Project Page）  
 **领域**: 其他  
-**关键词**: 点云去噪, 无监督学习, Noise2Noise, 一致性约束, 几何重建
+**关键词**: 点云去噪, 无监督学习, Noise2Noise, 一致性约束, 几何重建  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/u-can_unsupervised_point_cloud_denoising_with_consistency-aware_noise2noise_matc/](https://papernotes.org/NeurIPS2025/others/u-can_unsupervised_point_cloud_denoising_with_consistency-aware_noise2noise_matc/)  
 
 ## 一句话总结
 

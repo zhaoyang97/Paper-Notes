@@ -13,12 +13,16 @@ tags:
   - "软件工程与NLP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/achieving_certification-by-design_through_model-driven_development/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/achieving_certification-by-design_through_model-driven_development/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Achieving Certification-by-Design Through Model-Driven Development
 
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 认证驱动设计, 模型驱动开发, NLP系统合规, 安全认证, 软件工程与NLP
+**关键词**: 认证驱动设计, 模型驱动开发, NLP系统合规, 安全认证, 软件工程与NLP  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/achieving_certification-by-design_through_model-driven_development/](https://papernotes.org/ACL2025/llm_nlp/achieving_certification-by-design_through_model-driven_development/)  
 
 ## 一句话总结
 本文提出了一种"认证驱动设计"（Certification-by-Design）的模型驱动开发方法，通过在 NLP 系统的设计阶段就嵌入安全认证要求，使得最终系统能够自动满足相关行业标准和法规，减少事后认证的高昂成本。

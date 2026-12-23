@@ -13,6 +13,9 @@ tags:
   - "跨平台迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/autonomous_driving/3eed_ground_everything_everywhere_in_3d/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/3eed_ground_everything_everywhere_in_3d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3EED: Ground Everything Everywhere in 3D
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/worldbench/3EED](https://github.com/worldbench/3EED)  
 **领域**: 自动驾驶  
 **关键词**: 3D visual grounding, 多平台, 多模态, 室外场景, 跨平台迁移  
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/3eed_ground_everything_everywhere_in_3d/](https://papernotes.org/NeurIPS2025/autonomous_driving/3eed_ground_everything_everywhere_in_3d/)  
 
 ## 一句话总结
 提出 3EED——首个大规模多平台（车、无人机、四足机器人）、多模态（LiDAR+RGB）室外 3D 视觉定位基准，包含超 12.8 万目标和 2.2 万语言描述，规模是现有室外数据集的 10 倍；同时设计了跨平台对齐、多尺度采样和尺度自适应融合的基线方法，揭示了跨平台 3D grounding 的巨大性能差距。

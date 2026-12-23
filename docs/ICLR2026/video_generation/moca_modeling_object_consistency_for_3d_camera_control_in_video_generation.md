@@ -13,6 +13,9 @@ tags:
   - "双分支扩散"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/moca_modeling_object_consistency_for_3d_camera_control_in_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/moca_modeling_object_consistency_for_3d_camera_control_in_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoCa: Modeling Object Consistency for 3D Camera Control in Video Generation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 视频生成 / 相机控制  
 **关键词**: 相机可控视频生成, 物体一致性, Plücker 嵌入, 运动解耦, 双分支扩散  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/moca_modeling_object_consistency_for_3d_camera_control_in_video_generation/](https://papernotes.org/ICLR2026/video_generation/moca_modeling_object_consistency_for_3d_camera_control_in_video_generation/)  
 
 ## 一句话总结
 MoCa 不去显式重建 3D，而是把"平滑相机运动会让 2D 帧里的物体在视角、外观、运动上保持一致"这一观察拆成三类一致性约束，用双分支扩散框架同时管住相机轨迹、外观稳定和物体运动解耦，从而隐式学到相机与场景的 3D 关系。

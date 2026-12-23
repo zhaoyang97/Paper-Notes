@@ -13,13 +13,17 @@ tags:
   - "概率分布对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/when_to_ensemble_identifying_token-level_points_for_stable_and_fast_llm_ensembli/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/when_to_ensemble_identifying_token-level_points_for_stable_and_fast_llm_ensembli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When to Ensemble: Identifying Token-Level Points for Stable and Fast LLM Ensembling
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.15346](https://arxiv.org/abs/2510.15346)  
 **代码**: [https://github.com/yoon6503/SAFE](https://github.com/yoon6503/SAFE)  
 **领域**: LLM评测  
-**关键词**: LLM集成, 分词不匹配, OOV-like token, 投机式集成, 概率分布对齐
+**关键词**: LLM集成, 分词不匹配, OOV-like token, 投机式集成, 概率分布对齐  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/when_to_ensemble_identifying_token-level_points_for_stable_and_fast_llm_ensembli/](https://papernotes.org/ICLR2026/llm_evaluation/when_to_ensemble_identifying_token-level_points_for_stable_and_fast_llm_ensembli/)  
 
 ## 一句话总结
 提出 SAFE（Stable And Fast LLM Ensembling），通过 Generate-Verify-Ensemble 循环在 token 级别选择性地集成多个异构分词器 LLM，解决长序列生成中分词不匹配导致的 OOV-like 污染问题，仅在不到 1% 的 token 上集成即可提升效果，MATH500 上将 UniTE 从 59.6% 提升到 77.4%。

@@ -13,6 +13,9 @@ tags:
   - "内容保真"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/bi-bridge_bidirectional_diffusion_bridges_for_low-light_image_enhancement/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/bi-bridge_bidirectional_diffusion_bridges_for_low-light_image_enhancement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bi-Bridge: Bidirectional Diffusion Bridges for Low-Light Image Enhancement
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 图像恢复 / 扩散模型  
 **关键词**: 低光增强, 扩散桥, 双向一致性, DDBM, 内容保真  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/bi-bridge_bidirectional_diffusion_bridges_for_low-light_image_enhancement/](https://papernotes.org/CVPR2026/image_restoration/bi-bridge_bidirectional_diffusion_bridges_for_low-light_image_enhancement/)  
 
 ## 一句话总结
 把"低光→正常光"的增强和"正常光→低光"的退化塞进**同一个对称扩散桥**里、用一张共享 U-Net 同时学，靠这个双向一致性约束当隐式正则，让低光增强在保真度（PSNR/LPIPS）上显著超过现有 SOTA。

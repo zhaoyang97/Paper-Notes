@@ -13,13 +13,17 @@ tags:
   - "免费午餐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/think_in_sentences_explicit_sentence_boundaries_enhance_language_model39s_capabi/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/think_in_sentences_explicit_sentence_boundaries_enhance_language_model39s_capabi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Think in Sentences: Explicit Sentence Boundaries Enhance Language Model's Capabilities
 
 **会议**: ACL 2026  
 **arXiv**: [2604.10135](https://arxiv.org/abs/2604.10135)  
 **代码**: [GitHub](https://github.com/CLCS-SUSTech/think-in-sentence)  
 **领域**: LLM/NLP  
-**关键词**: 句子边界, 分隔符, 上下文学习, 监督微调, 免费午餐
+**关键词**: 句子边界, 分隔符, 上下文学习, 监督微调, 免费午餐  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/think_in_sentences_explicit_sentence_boundaries_enhance_language_model39s_capabi/](https://papernotes.org/ACL2026/llm_nlp/think_in_sentences_explicit_sentence_boundaries_enhance_language_model39s_capabi/)  
 
 ## 一句话总结
 

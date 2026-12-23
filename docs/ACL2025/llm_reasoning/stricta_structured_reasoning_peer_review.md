@@ -13,13 +13,17 @@ tags:
   - "人机协作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_reasoning/stricta_structured_reasoning_peer_review/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/stricta_structured_reasoning_peer_review/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STRICTA: Structured Reasoning in Critical Text Assessment for Peer Review and Beyond
 
 **会议**: ACL 2025  
 **arXiv**: [2409.05367](https://arxiv.org/abs/2409.05367)  
 **代码**: [https://github.com/UKPLab/acl2025-stricta](https://github.com/UKPLab/acl2025-stricta)  
 **领域**: LLM推理  
-**关键词**: 结构化推理, 同行评审, 因果模型, 文本评估, 人机协作
+**关键词**: 结构化推理, 同行评审, 因果模型, 文本评估, 人机协作  
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/stricta_structured_reasoning_peer_review/](https://papernotes.org/ACL2025/llm_reasoning/stricta_structured_reasoning_peer_review/)  
 
 ## 一句话总结
 提出 STRICTA 框架，将专家文本评估（如论文审稿）建模为基于结构因果模型（SCM）的逐步推理图，收集 40+ 生物医学专家对 22 篇论文的 4000+ 推理步骤数据，揭示先验知识差异是评审分歧的主因、写作风格对终审影响过大，并发现 LLM 在人工监督下可有效辅助结构化评估。

@@ -13,6 +13,9 @@ tags:
   - "社交模拟"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_agent/agent4faceforgery_multi-agent_llm_framework_for_realistic_face_forgery_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/agent4faceforgery_multi-agent_llm_framework_for_realistic_face_forgery_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agent4FaceForgery: Multi-Agent LLM Framework for Realistic Face Forgery Detection
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/laiyingxin2/Agent4FaceForgery  
 **领域**: Agent / 多模态VLM / AI安全  
 **关键词**: 人脸伪造检测, 多智能体LLM, 数据合成, deepfake, 社交模拟  
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/agent4faceforgery_multi-agent_llm_framework_for_realistic_face_forgery_detection/](https://papernotes.org/CVPR2026/llm_agent/agent4faceforgery_multi-agent_llm_framework_for_realistic_face_forgery_detection/)  
 
 ## 一句话总结
 用一套 LLM 驱动的多智能体系统去"扮演"造假者和社交网络上的吃瓜群众，模拟人脸伪造从创作到传播的完整生命周期，合成出带文图一致性标注的训练数据，让 deepfake 检测器在跨域、跨伪造算法的真实场景下涨点显著（如 Celeb-DF AUC 从 70% 级提到 87.1%）。

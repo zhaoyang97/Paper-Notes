@@ -13,13 +13,17 @@ tags:
   - "自蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/depth_stereo/hyden_a_hybrid_dual-path_encoder_for_monocular_geometry_of_high-resolution_image/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/depth_stereo/hyden_a_hybrid_dual-path_encoder_for_monocular_geometry_of_high-resolution_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hyden: A Hybrid Dual-Path Encoder for Monocular Geometry of High-resolution Images
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=2eL6yXLCh8](https://openreview.net/forum?id=2eL6yXLCh8)  
 **代码**: 无  
 **领域**: 深度、法线与立体  
-**关键词**: 单目几何估计, 高分辨率深度, 点云图, 表面法线, 自蒸馏
+**关键词**: 单目几何估计, 高分辨率深度, 点云图, 表面法线, 自蒸馏  
+**网页版**: [https://papernotes.org/ICLR2026/depth_stereo/hyden_a_hybrid_dual-path_encoder_for_monocular_geometry_of_high-resolution_image/](https://papernotes.org/ICLR2026/depth_stereo/hyden_a_hybrid_dual-path_encoder_for_monocular_geometry_of_high-resolution_image/)  
 
 ## 一句话总结
 Hyden 用低分辨率 ViT 抓全局几何、全分辨率 CNN 补局部细节，并通过全图与局部裁剪伪标签自蒸馏，把 DepthAnything-v2 和 MoGe2 这类单目几何模型升级到高分辨率输入下更快、更锐利、更准确的版本。

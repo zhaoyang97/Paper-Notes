@@ -13,13 +13,17 @@ tags:
   - "遮挡分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/analyzing_the_synthetic-to-real_domain_gap_in_3d_hand_pose_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/analyzing_the_synthetic-to-real_domain_gap_in_3d_hand_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Analyzing the Synthetic-to-Real Domain Gap in 3D Hand Pose Estimation
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.19307](https://arxiv.org/abs/2503.19307)  
 **代码**: [https://github.com/delaprada/HandSynthesis](https://github.com/delaprada/HandSynthesis)  
 **领域**: 人体理解 / 3D手势估计  
-**关键词**: 合成数据到真实域迁移, 3D手势估计, 域差距分析, 数据合成管线, 遮挡分析
+**关键词**: 合成数据到真实域迁移, 3D手势估计, 域差距分析, 数据合成管线, 遮挡分析  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/analyzing_the_synthetic-to-real_domain_gap_in_3d_hand_pose_estimation/](https://papernotes.org/CVPR2025/human_understanding/analyzing_the_synthetic-to-real_domain_gap_in_3d_hand_pose_estimation/)  
 
 ## 一句话总结
 

@@ -12,13 +12,17 @@ tags:
   - "测地线细化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/others/edm_equirectangular_projection-oriented_dense_kernelized_feature_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/others/edm_equirectangular_projection-oriented_dense_kernelized_feature_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EDM: Equirectangular Projection-Oriented Dense Kernelized Feature Matching
 
 **会议**: CVPR 2025  
 **arXiv**: [2502.20685](https://arxiv.org/abs/2502.20685)  
 **代码**: [https://jdk9405.github.io/EDM](https://jdk9405.github.io/EDM)  
 **领域**: 其他  
-**关键词**: 全景图像、等距柱状投影、密集匹配、球面对齐、测地线细化
+**关键词**: 全景图像、等距柱状投影、密集匹配、球面对齐、测地线细化  
+**网页版**: [https://papernotes.org/CVPR2025/others/edm_equirectangular_projection-oriented_dense_kernelized_feature_matching/](https://papernotes.org/CVPR2025/others/edm_equirectangular_projection-oriented_dense_kernelized_feature_matching/)  
 
 ## 一句话总结
 提出EDM，首个基于学习的等距柱状投影（ERP）全景图像密集特征匹配方法，通过球面空间对齐模块（SSAM，使用3D笛卡尔坐标的球面位置编码+高斯过程回归）和测地线流细化处理ERP的极区畸变，在Matterport3D上AUC@5°超越DKM 26.72%、在Stanford2D3D上超越42.62%。

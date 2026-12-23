@@ -13,13 +13,17 @@ tags:
   - "重排序"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/oscar_online_soft_compression_for_rag/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/oscar_online_soft_compression_for_rag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OSCAR: Online Soft Compression for RAG
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ideKAUWvFE](https://openreview.net/forum?id=ideKAUWvFE)  
 **代码**: https://github.com/naver/pisco （模型权重 naver/oscar）  
 **领域**: 信息检索 / RAG 上下文压缩  
-**关键词**: RAG、软压缩、查询相关压缩、序列级蒸馏、重排序
+**关键词**: RAG、软压缩、查询相关压缩、序列级蒸馏、重排序  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/oscar_online_soft_compression_for_rag/](https://papernotes.org/ICLR2026/information_retrieval/oscar_online_soft_compression_for_rag/)  
 
 ## 一句话总结
 OSCAR 让一个轻量压缩器在线地、依据当前 query 把每篇检索文档压成几个 embedding token，再交给生成器作答，从而在 1B–24B 的 LLM 上实现 2–5× 端到端推理加速、且几乎不掉点。

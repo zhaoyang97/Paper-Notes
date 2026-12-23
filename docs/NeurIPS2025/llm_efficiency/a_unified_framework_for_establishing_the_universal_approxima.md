@@ -13,13 +13,17 @@ tags:
   - "控制论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_efficiency/a_unified_framework_for_establishing_the_universal_approxima/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/a_unified_framework_for_establishing_the_universal_approxima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Unified Framework for Establishing the Universal Approximation of Transformer-Type Architectures
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.23551](https://arxiv.org/abs/2506.23551)  
 **代码**: 无  
 **领域**: Transformer理论 / 逼近论  
-**关键词**: 万能逼近性, Token可区分性, 注意力机制, 置换等变性, 控制论
+**关键词**: 万能逼近性, Token可区分性, 注意力机制, 置换等变性, 控制论  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/a_unified_framework_for_establishing_the_universal_approxima/](https://papernotes.org/NeurIPS2025/llm_efficiency/a_unified_framework_for_establishing_the_universal_approxima/)  
 
 ## 一句话总结
 建立了统一的理论框架证明各类Transformer架构的万能逼近性(UAP)，核心条件仅两个——前馈层的非线性仿射不变性和注意力层的token可区分性——并利用解析性假设将后者简化为仅需检验两样本情况，成功覆盖softmax、RBF kernel、Performer、BigBird、Linformer等多种实用架构。

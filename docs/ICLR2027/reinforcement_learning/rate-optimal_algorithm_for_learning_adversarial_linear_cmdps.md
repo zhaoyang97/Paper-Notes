@@ -13,6 +13,9 @@ tags:
   - "硬约束违背"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/rate-optimal_algorithm_for_learning_adversarial_linear_cmdps/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/rate-optimal_algorithm_for_learning_adversarial_linear_cmdps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rate-Optimal Algorithm for Learning Adversarial Linear CMDPs
 
 **会议**: ICLR 2027  
@@ -20,6 +23,7 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=EBhtPdtKOL](https://openreview.net/forum?id=EBhtPdtKOL)  
 **领域**: 强化学习  
 **关键词**: 对抗线性 CMDP、安全强化学习、原对偶算法、自适应 FTRL、硬约束违背  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/rate-optimal_algorithm_for_learning_adversarial_linear_cmdps/](https://papernotes.org/ICLR2027/reinforcement_learning/rate-optimal_algorithm_for_learning_adversarial_linear_cmdps/)  
 
 ## 一句话总结
 本文针对转移核未知、损失与约束函数均逐回合对抗变化的线性约束马尔可夫决策过程（CMDP），提出一种免 Slater 条件的计算高效原对偶算法，通过自适应 FTRL、带自适应正则项的指数 Lyapunov 对偶更新与多项式截断机制摆脱策略混合瓶颈，首次在后悔度、累积约束违背及硬约束违背上均达到速率最优的 $\widetilde{\mathcal{O}}(\sqrt{K})$ 保证。

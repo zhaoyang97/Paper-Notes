@@ -12,13 +12,17 @@ tags:
   - "probabilistic modeling"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/segmentation/exploring_probabilistic_modeling_beyond_domain_generalization_for_semantic_segme/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/exploring_probabilistic_modeling_beyond_domain_generalization_for_semantic_segme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Probabilistic Modeling Beyond Domain Generalization for Semantic Segmentation
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.21367](https://arxiv.org/abs/2507.21367)  
 **代码**: [https://pdaf-iccv.github.io](https://pdaf-iccv.github.io)  
 **领域**: 图像分割  
-**关键词**: 领域泛化, 语义分割, 扩散模型, latent domain prior, probabilistic modeling
+**关键词**: 领域泛化, 语义分割, 扩散模型, latent domain prior, probabilistic modeling  
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/exploring_probabilistic_modeling_beyond_domain_generalization_for_semantic_segme/](https://papernotes.org/ICCV2025/segmentation/exploring_probabilistic_modeling_beyond_domain_generalization_for_semantic_segme/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "主体辨别"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/scone_bridging_composition_and_distinction_in_subject-driven_image_generation_vi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/scone_bridging_composition_and_distinction_in_subject-driven_image_generation_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scone: Bridging Composition and Distinction in Subject-Driven Image Generation via Unified Understanding-Generation Modeling
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.12675](https://arxiv.org/abs/2512.12675)  
 **代码**: https://github.com/Ryann-Ran/Scone (有)  
 **领域**: 扩散模型 / 主体驱动图像生成  
-**关键词**: 主体驱动生成, 统一理解-生成模型, 语义桥, 注意力掩码, 主体辨别
+**关键词**: 主体驱动生成, 统一理解-生成模型, 语义桥, 注意力掩码, 主体辨别  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/scone_bridging_composition_and_distinction_in_subject-driven_image_generation_vi/](https://papernotes.org/CVPR2026/image_generation/scone_bridging_composition_and_distinction_in_subject-driven_image_generation_vi/)  
 
 ## 一句话总结
 Scone 在统一理解-生成模型 BAGEL 上，把"理解专家"改造成一座**语义桥**——通过早期多模态对齐和注意力掩码筛除参考图中的无关主体，再端到端引导"生成专家"，从而在一张参考图含多个候选主体时也能准确"认对人再画对人"，在 OmniContext 上拿到开源模型第一。

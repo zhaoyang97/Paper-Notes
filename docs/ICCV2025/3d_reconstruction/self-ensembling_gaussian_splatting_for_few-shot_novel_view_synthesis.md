@@ -7,6 +7,9 @@ tags:
   - "重建与渲染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_reconstruction/self-ensembling_gaussian_splatting_for_few-shot_novel_view_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/self-ensembling_gaussian_splatting_for_few-shot_novel_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Ensembling Gaussian Splatting for Few-Shot Novel View Synthesis
 
 ## 论文信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: [项目页面](https://chen-zhao.com/SE-GS)
 - **领域**: 3D视觉
 - **关键词**: 3D Gaussian Splatting, 少样本新视角合成, 自集成学习, 不确定性感知扰动
+- **网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/self-ensembling_gaussian_splatting_for_few-shot_novel_view_synthesis/](https://papernotes.org/ICCV2025/3d_reconstruction/self-ensembling_gaussian_splatting_for_few-shot_novel_view_synthesis/)
 
 ## 一句话总结
 SE-GS 通过不确定性感知扰动策略在训练过程中动态生成多样化的 3DGS 模型，并利用自集成机制使 Σ-model 聚合扰动模型的信息，有效缓解稀疏视角下的过拟合问题，在多个数据集上实现 SOTA 的少样本新视角合成性能。

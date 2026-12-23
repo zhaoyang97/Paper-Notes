@@ -14,6 +14,9 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/video_understanding/causality_matters_how_temporal_information_emerges_in_video_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/video_understanding/causality_matters_how_temporal_information_emerges_in_video_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causality Matters: How Temporal Information Emerges in Video Language Models
 
 **会议**: AAAI 2026  
@@ -21,7 +24,8 @@ tags:
 **作者**: Yumeng Shi, Quanyu Long, Yin Wu, Wenya Wang (NTU)
 **代码**: [github.com/ANDgate99/Causality-Matters](https://github.com/ANDgate99/Causality-Matters)  
 **领域**: 视频理解  
-**关键词**: 视频语言模型, 时序理解, 因果注意力, 位置编码, 模型可解释性, 推理加速
+**关键词**: 视频语言模型, 时序理解, 因果注意力, 位置编码, 模型可解释性, 推理加速  
+**网页版**: [https://papernotes.org/AAAI2026/video_understanding/causality_matters_how_temporal_information_emerges_in_video_language_models/](https://papernotes.org/AAAI2026/video_understanding/causality_matters_how_temporal_information_emerges_in_video_language_models/)  
 
 ## 一句话总结
 

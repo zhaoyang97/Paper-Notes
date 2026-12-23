@@ -13,13 +13,17 @@ tags:
   - "篇章分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/aigc_detection/beyond_the_final_actor_modeling_the_dual_roles_of_creator_and_editor_for_fine-gr/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/aigc_detection/beyond_the_final_actor_modeling_the_dual_roles_of_creator_and_editor_for_fine-gr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond the Final Actor: Modeling the Dual Roles of Creator and Editor for Fine-Grained LLM-Generated Text Detection
 
 **会议**: ACL 2026  
 **arXiv**: [2604.04932](https://arxiv.org/abs/2604.04932)  
 **代码**: [https://race.yang-li.cn](https://race.yang-li.cn)  
 **领域**: AIGC检测  
-**关键词**: LLM生成文本检测, 修辞结构理论, 创作者-编辑者建模, 细粒度分类, 篇章分析
+**关键词**: LLM生成文本检测, 修辞结构理论, 创作者-编辑者建模, 细粒度分类, 篇章分析  
+**网页版**: [https://papernotes.org/ACL2026/aigc_detection/beyond_the_final_actor_modeling_the_dual_roles_of_creator_and_editor_for_fine-gr/](https://papernotes.org/ACL2026/aigc_detection/beyond_the_final_actor_modeling_the_dual_roles_of_creator_and_editor_for_fine-gr/)  
 
 ## 一句话总结
 提出 RACE（Rhetorical Analysis for Creator-Editor Modeling），利用修辞结构理论(RST)构建逻辑图来建模文本"创作者"的思维架构，同时提取篇章单元级特征捕获"编辑者"的语言风格，实现四类细粒度 LLM 生成文本检测（人写/LLM写/LLM润色人文/人改写LLM文）。

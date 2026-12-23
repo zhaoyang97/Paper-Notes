@@ -13,13 +13,17 @@ tags:
   - "残差流"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/query_lens_interpreting_sparse_key-value_features_with_indirect_effects/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/query_lens_interpreting_sparse_key-value_features_with_indirect_effects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Query Lens: Interpreting Sparse Key-Value Features with Indirect Effects
 
 **会议**: ICML 2026  
 **arXiv**: [2606.07617](https://arxiv.org/abs/2606.07617)  
 **代码**: https://github.com/HYU-NLP/query-lens  
 **领域**: 机制可解释性 / 稀疏自编码器  
-**关键词**: 稀疏自编码器, Logit Lens, 间接效应, key-value 记忆, 残差流
+**关键词**: 稀疏自编码器, Logit Lens, 间接效应, key-value 记忆, 残差流  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/query_lens_interpreting_sparse_key-value_features_with_indirect_effects/](https://papernotes.org/ICML2026/interpretability/query_lens_interpreting_sparse_key-value_features_with_indirect_effects/)  
 
 ## 一句话总结
 针对 Logit Lens 只看"直接效应"、对大量 SAE 特征解释失败的问题，本文提出 Query Lens：同时利用编码器侧的 key 特征和解码器侧的 value 特征，并把特征经下游模块产生的**间接效应**（残差流雅可比乘积）纳入投影，从而对此前"不可解释"的特征也能给出连贯的输入/输出 token 解释。

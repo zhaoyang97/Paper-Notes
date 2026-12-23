@@ -13,13 +13,17 @@ tags:
   - "CLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/sota_self-adaptive_optimal_transport_for_zero-shot_classification_with_multiple_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/sota_self-adaptive_optimal_transport_for_zero-shot_classification_with_multiple_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SOTA: Self-adaptive Optimal Transport for Zero-Shot Classification with Multiple Foundation Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_SOTA_Self-adaptive_Optimal_Transport_for_Zero-Shot_Classification_with_Multiple_Foundation_CVPR_2026_paper.html)  
 **代码**: https://github.com/Afleve/selfadaptive-Optimal-Transport  
 **领域**: 多模态VLM  
-**关键词**: 零样本分类, 最优传输, 基础模型集成, 自适应加权, CLIP
+**关键词**: 零样本分类, 最优传输, 基础模型集成, 自适应加权, CLIP  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/sota_self-adaptive_optimal_transport_for_zero-shot_classification_with_multiple_/](https://papernotes.org/CVPR2026/multimodal_vlm/sota_self-adaptive_optimal_transport_for_zero-shot_classification_with_multiple_/)  
 
 ## 一句话总结
 SOTA 把每个基础模型（CLIP 这类 VLM、DINO 这类 VFM）的分类输出都转成一张代价矩阵，再用一个"平方内积"目标的自适应最优传输求一个软分配 transport plan，免训练、免先验地自动平衡各模型贡献，在自然/遥感/医学三大域 26 个 benchmark 上比最强单模型大幅涨点。

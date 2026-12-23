@@ -12,13 +12,17 @@ tags:
   - "训练稳定性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_alignment/udm-grpo_stable_and_efficient_group_relative_policy_optimization_for_uniform_dis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/udm-grpo_stable_and_efficient_group_relative_policy_optimization_for_uniform_dis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UDM-GRPO: 统一离散扩散模型的稳定高效 GRPO
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2604.18518](https://arxiv.org/abs/2604.18518)  
 **代码**: https://github.com/Yovecent/UDM-GRPO  
 **领域**: 扩散模型 / 文本图像生成 / 强化学习对齐  
-**关键词**: 离散扩散模型, 策略优化, 文本生成图像, 训练稳定性
+**关键词**: 离散扩散模型, 策略优化, 文本生成图像, 训练稳定性  
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/udm-grpo_stable_and_efficient_group_relative_policy_optimization_for_uniform_dis/](https://papernotes.org/ICML2026/llm_alignment/udm-grpo_stable_and_efficient_group_relative_policy_optimization_for_uniform_dis/)  
 
 ## 一句话总结
 通过将最终干净样本定义为动作并使用前向过程重构轨迹——首次成功将 GRPO 集成到离散扩散模型中，解决训练不稳定问题，在 GenEval 等多个基准上达到 SOTA。

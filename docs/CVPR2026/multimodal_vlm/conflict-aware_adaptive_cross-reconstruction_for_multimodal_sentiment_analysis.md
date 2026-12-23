@@ -13,6 +13,9 @@ tags:
   - "自适应加权"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/conflict-aware_adaptive_cross-reconstruction_for_multimodal_sentiment_analysis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/conflict-aware_adaptive_cross-reconstruction_for_multimodal_sentiment_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conflict-Aware Adaptive Cross-Reconstruction for Multimodal Sentiment Analysis
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（论文未公开仓库）  
 **领域**: 多模态VLM  
 **关键词**: 多模态情感分析, 解耦表示, 情感冲突, 交叉重构, 自适应加权  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/conflict-aware_adaptive_cross-reconstruction_for_multimodal_sentiment_analysis/](https://papernotes.org/CVPR2026/multimodal_vlm/conflict-aware_adaptive_cross-reconstruction_for_multimodal_sentiment_analysis/)  
 
 ## 一句话总结
 针对多模态情感分析中"同一样本里语言/视觉/音频情感极性互相矛盾"这个被忽视的痛点，CACR 先在共享子空间里量化每个模态的情感冲突分数，再用一个**带冲突权重的交叉重构模块**隐式对齐共享语义、压制冲突模态，并用细粒度情感精化补充文本语义，在三个标准数据集上全面超过现有 SOTA。

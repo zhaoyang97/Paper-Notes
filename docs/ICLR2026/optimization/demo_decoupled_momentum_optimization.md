@@ -13,13 +13,17 @@ tags:
   - "top-k 稀疏化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/demo_decoupled_momentum_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/demo_decoupled_momentum_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeMo: Decoupled Momentum Optimization
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=U9oewpa7cn](https://openreview.net/forum?id=U9oewpa7cn)  
 **代码**: https://github.com/bloc97/DeMo  
 **领域**: optimization  
-**关键词**: 分布式训练, 通信压缩, 动量优化, 误差反馈, top-k 稀疏化
+**关键词**: 分布式训练, 通信压缩, 动量优化, 误差反馈, top-k 稀疏化  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/demo_decoupled_momentum_optimization/](https://papernotes.org/ICLR2026/optimization/demo_decoupled_momentum_optimization/)  
 
 ## 一句话总结
 DeMo 把分布式数据并行里"每步同步全精度梯度"换成"只同步压缩后的局部动量"——通过解耦各 worker 的动量更新、用 DCT 正交变换 + top-k 稀疏化压缩动量、再用动量缓冲自身充当误差反馈，做到每步每卡通信量比 AdamW-DDP 少最多 85×，而下游精度与收敛基本持平。

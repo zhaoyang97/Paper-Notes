@@ -13,13 +13,17 @@ tags:
   - "PEFT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/make_lora_great_again_boosting_lora_with_adaptive_singular_values_and_mixture-of/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/make_lora_great_again_boosting_lora_with_adaptive_singular_values_and_mixture-of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Make LoRA Great Again: Boosting LoRA with Adaptive Singular Values and Mixture-of-Experts Optimization Alignment
 
 **会议**: ICML 2025  
 **arXiv**: [2502.16894](https://arxiv.org/abs/2502.16894)  
 **代码**: [https://github.com/Facico/GOAT-PEFT](https://github.com/Facico/GOAT-PEFT)  
 **领域**: model_compression（LLM 参数高效微调 / LoRA）  
-**关键词**: LoRA, Mixture-of-Experts, SVD Initialization, Optimization Alignment, PEFT
+**关键词**: LoRA, Mixture-of-Experts, SVD Initialization, Optimization Alignment, PEFT  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/make_lora_great_again_boosting_lora_with_adaptive_singular_values_and_mixture-of/](https://papernotes.org/ICML2025/model_compression/make_lora_great_again_boosting_lora_with_adaptive_singular_values_and_mixture-of/)  
 
 ## 一句话总结
 GOAT 通过“按 SVD 分段初始化的 LoRA-MoE + 理论推导的缩放对齐”，在不改训练算法和主体架构的前提下显著提升 LoRA 表现，并在 25 个任务上达到 SOTA、明显缩小与 Full FT 的差距。

@@ -13,13 +13,17 @@ tags:
   - "低秩先验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/recover_cell_tensor_diffusion-equivalent_tensor_completion_for_fluorescence_micr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/recover_cell_tensor_diffusion-equivalent_tensor_completion_for_fluorescence_micr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Recover Cell Tensor: Diffusion-Equivalent Tensor Completion for Fluorescence Microscopy Imaging
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AzZB0BaeT4](https://openreview.net/forum?id=AzZB0BaeT4)  
 **代码**: 无  
 **领域**: 图像恢复 / 荧光显微 / 张量补全 / 扩散模型  
-**关键词**: 荧光显微成像、张量补全、Tucker分解、条件扩散、低秩先验
+**关键词**: 荧光显微成像、张量补全、Tucker分解、条件扩散、低秩先验  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/recover_cell_tensor_diffusion-equivalent_tensor_completion_for_fluorescence_micr/](https://papernotes.org/ICLR2026/image_restoration/recover_cell_tensor_diffusion-equivalent_tensor_completion_for_fluorescence_micr/)  
 
 ## 一句话总结
 这篇论文把 3D 荧光显微（FM）活细胞成像的恢复问题，从"逆问题去模糊"换成"张量补全"视角：把 Z 轴等距稀疏采样看作一次均匀随机采样下的低秩张量补全，先推导出精确恢复的观测数下界，再证明用 Tucker 分解 + ADMM 求解这个补全问题的迭代过程在数学上等价于一条条件扩散的反向轨迹，从而无需训练 score 网络就能得到去噪、几何连贯的 3D 细胞体重建，在 SR-CACO-2 和三套真实活体 C. elegans 数据上 PSNR / SSIM / LPIPS 全面领先。

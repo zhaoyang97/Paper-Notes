@@ -13,13 +13,17 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/object_detection/correcting_false_alarms_from_unseen_adapting_graph_anomaly_detectors_at_test_tim/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/object_detection/correcting_false_alarms_from_unseen_adapting_graph_anomaly_detectors_at_test_tim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Correcting False Alarms from Unseen: Adapting Graph Anomaly Detectors at Test Time
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.07023](https://arxiv.org/abs/2511.07023)  
 **代码**: [GitHub](https://github.com/CampanulaBells/TUNE)  
 **领域**: 模型压缩/图异常检测  
-**关键词**: 图异常检测, 测试时适应, 正常性偏移, 聚合污染, 即插即用
+**关键词**: 图异常检测, 测试时适应, 正常性偏移, 聚合污染, 即插即用  
+**网页版**: [https://papernotes.org/AAAI2026/object_detection/correcting_false_alarms_from_unseen_adapting_graph_anomaly_detectors_at_test_tim/](https://papernotes.org/AAAI2026/object_detection/correcting_false_alarms_from_unseen_adapting_graph_anomaly_detectors_at_test_tim/)  
 
 ## 一句话总结
 提出 TUNE，一个即插即用的测试时适应框架，通过图对齐器变换节点特征来解决图异常检测中因新正常类别出现导致的"正常性偏移"问题，利用聚合污染程度作为无监督适应信号，在 10 个真实数据集上显著增强多种预训练 GAD 模型的泛化能力。

@@ -14,6 +14,9 @@ tags:
   - "策略镜像下降"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/multi-agent_guided_policy_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/multi-agent_guided_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Agent Guided Policy Optimization
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 基于 JAX MARL 库 Mava 实现（论文未公开独立仓库）  
 **领域**: reinforcement_learning（合作式多智能体强化学习 / MARL）  
 **关键词**: CTDE, 多智能体强化学习, 自回归联合策略, 教师-学生蒸馏, 单调策略改进, 策略镜像下降  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/multi-agent_guided_policy_optimization/](https://papernotes.org/ICLR2026/reinforcement_learning/multi-agent_guided_policy_optimization/)  
 
 ## 一句话总结
 MAGPO 用一个**自回归联合"引导者"策略**做集中式协调探索，并通过 KL 对齐把它约束在去中心化"学习者"策略能实现的范围内，既保住了 CTDE 的可部署性，又给出了单调策略改进的理论保证。

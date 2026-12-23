@@ -13,13 +13,17 @@ tags:
   - "Agent框架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/agentmath_empowering_mathematical_reasoning_for_large_language_models_via_tool-a/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/agentmath_empowering_mathematical_reasoning_for_large_language_models_via_tool-a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentMath: Empowering Mathematical Reasoning for Large Language Models via Tool-Augmented Agent
 
 **会议**: ICLR 2026  
 **arXiv**: [2512.20745](https://arxiv.org/abs/2512.20745)  
 **代码**: 无  
 **领域**: LLM Reasoning  
-**关键词**: 数学推理, 工具增强, 强化学习, 代码解释器, Agent框架
+**关键词**: 数学推理, 工具增强, 强化学习, 代码解释器, Agent框架  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/agentmath_empowering_mathematical_reasoning_for_large_language_models_via_tool-a/](https://papernotes.org/ICLR2026/llm_reasoning/agentmath_empowering_mathematical_reasoning_for_large_language_models_via_tool-a/)  
 
 ## 一句话总结
 AgentMath提出一个工具增强的Agent框架，通过自动化数据合成、多轮交互式强化学习和高效异步训练系统，将LLM推理能力与代码解释器的计算精度无缝结合，在AIME24/25和HMMT25上以30B-A3B规模达到SOTA水平（90.6%/86.4%/73.8%），超越o3-mini和Claude-Opus-4.0-Thinking。

@@ -13,13 +13,17 @@ tags:
   - "医学评测基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/omnict_towards_a_unified_slice-volume_lvlm_for_comprehensive_ct_analysis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/omnict_towards_a_unified_slice-volume_lvlm_for_comprehensive_ct_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniCT: Towards a Unified Slice-Volume LVLM for Comprehensive CT Analysis
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nrZI64gTvC](https://openreview.net/forum?id=nrZI64gTvC)  
 **代码**: https://github.com/ZJU4HealthCare/OmniCT  
 **领域**: 医学图像 / 多模态VLM  
-**关键词**: CT 理解, 切片-体素统一, 大视觉语言模型, 器官级语义, 医学评测基准
+**关键词**: CT 理解, 切片-体素统一, 大视觉语言模型, 器官级语义, 医学评测基准  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/omnict_towards_a_unified_slice-volume_lvlm_for_comprehensive_ct_analysis/](https://papernotes.org/ICLR2026/medical_imaging/omnict_towards_a_unified_slice-volume_lvlm_for_comprehensive_ct_analysis/)  
 
 ## 一句话总结
 OmniCT 用一套「切片组合 + 三轴位置编码 + MoE 混合投影」的空间一致性增强（SCE）把 2D 切片和 3D 体素统一进同一个 LVLM 的 token 空间，再用器官级语义增强（OSE）把解剖区域显式注入表征，配上 170 万样本的 MedEval-CT 数据集与混合基准，在切片驱动和体素驱动两类 CT 任务上都大幅超过现有医学/通用 LVLM（7B 切片平均 81.45，体素平均 66.15）。

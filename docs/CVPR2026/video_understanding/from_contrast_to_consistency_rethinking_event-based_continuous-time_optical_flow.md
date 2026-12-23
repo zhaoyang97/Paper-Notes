@@ -13,13 +13,17 @@ tags:
   - "课程学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/from_contrast_to_consistency_rethinking_event-based_continuous-time_optical_flow/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/from_contrast_to_consistency_rethinking_event-based_continuous-time_optical_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Contrast to Consistency: Rethinking Event-based Continuous-Time Optical Flow Estimation
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.25570](https://arxiv.org/abs/2605.25570)  
 **代码**: 待确认  
 **领域**: 视频理解 / 事件相机 / 光流估计  
-**关键词**: 事件相机, 连续时间光流, 时空结构一致性, 自监督, 课程学习
+**关键词**: 事件相机, 连续时间光流, 时空结构一致性, 自监督, 课程学习  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/from_contrast_to_consistency_rethinking_event-based_continuous-time_optical_flow/](https://papernotes.org/CVPR2026/video_understanding/from_contrast_to_consistency_rethinking_event-based_continuous-time_optical_flow/)  
 
 ## 一句话总结
 针对事件相机连续时间光流缺乏密集真值、而对比度最大化（CM）又只追求"对齐到一点"忽略轨迹连续性的问题，本文提出**时空结构一致性（STSC）** 自监督范式，把事件看成时空流形上的采样而非待对齐的散点，配合双向多尺度网络和课程引导的混合监督训练，在 DSEC-Flow / MVSEC 上同时刷新标准光流和高时间分辨率（HTR）光流的 SOTA（DSEC EPE 0.663，相对 BFlow 降 11.6%）。

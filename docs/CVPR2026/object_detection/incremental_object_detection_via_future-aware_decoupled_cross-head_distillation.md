@@ -13,13 +13,17 @@ tags:
   - "灾难性遗忘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/incremental_object_detection_via_future-aware_decoupled_cross-head_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/incremental_object_detection_via_future-aware_decoupled_cross-head_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Incremental Object Detection via Future-Aware Decoupled Cross-Head Distillation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yin_Incremental_Object_Detection_via_Future-Aware_Decoupled_Cross-Head_Distillation_CVPR_2026_paper.html)  
 **代码**: 未公布  
 **领域**: 目标检测 / 增量学习  
-**关键词**: 增量目标检测, 知识蒸馏, 跨头解耦, 语义漂移补偿, 灾难性遗忘
+**关键词**: 增量目标检测, 知识蒸馏, 跨头解耦, 语义漂移补偿, 灾难性遗忘  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/incremental_object_detection_via_future-aware_decoupled_cross-head_distillation/](https://papernotes.org/CVPR2026/object_detection/incremental_object_detection_via_future-aware_decoupled_cross-head_distillation/)  
 
 ## 一句话总结
 针对增量目标检测中"检测头偏置污染骨干特征导致蒸馏失效"的问题，本文提出 FaCHD——用历史教师与中间教师两个冻结教师跨头解码学生 ROI 特征做特征蒸馏，把分类头从骨干解耦开，再配合 RPSC 多粒度原型语义漂移补偿重训分类头，在 VOC 与 COCO 两个增量基准上刷新了无样本回放方法的 SOTA。

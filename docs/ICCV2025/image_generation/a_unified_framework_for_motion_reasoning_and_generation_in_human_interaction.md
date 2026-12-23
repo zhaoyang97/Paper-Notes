@@ -13,12 +13,16 @@ tags:
   - "动作推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/a_unified_framework_for_motion_reasoning_and_generation_in_human_interaction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/a_unified_framework_for_motion_reasoning_and_generation_in_human_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Unified Framework for Motion Reasoning and Generation in Human Interaction
 
 **会议**: ICCV 2025  
 **代码**: [https://molam-motion-language.github.io/](https://molam-motion-language.github.io/)  
 **领域**: 图像生成  
-**关键词**: 人体交互动作, 动作-语言模型, 多轮对话, 指令微调, 动作推理
+**关键词**: 人体交互动作, 动作-语言模型, 多轮对话, 指令微调, 动作推理  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/a_unified_framework_for_motion_reasoning_and_generation_in_human_interaction/](https://papernotes.org/ICCV2025/image_generation/a_unified_framework_for_motion_reasoning_and_generation_in_human_interaction/)  
 
 ## 一句话总结
 

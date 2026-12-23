@@ -13,13 +13,17 @@ tags:
   - "Prefill优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/segmo_co-designing_content-aware_sparsity_and_locally-cohesive_segment_paralleli/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/segmo_co-designing_content-aware_sparsity_and_locally-cohesive_segment_paralleli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SegMo: Co-Designing Content-Aware Sparsity and Locally-Cohesive Segment Parallelism for Efficient VLM Inference
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_SegMo_Co-Designing_Content-Aware_Sparsity_and_Locally-Cohesive_Segment_Parallelism_for_Efficient_CVPR_2026_paper.html)  
 **代码**: https://github.com/LIHAOJUAN/SegMo  
 **领域**: 模型压缩 / 高效VLM推理  
-**关键词**: 长视频理解, VLM推理加速, 内容感知稀疏化, 段并行, Prefill优化
+**关键词**: 长视频理解, VLM推理加速, 内容感知稀疏化, 段并行, Prefill优化  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/segmo_co-designing_content-aware_sparsity_and_locally-cohesive_segment_paralleli/](https://papernotes.org/CVPR2026/vlm_efficiency/segmo_co-designing_content-aware_sparsity_and_locally-cohesive_segment_paralleli/)  
 
 ## 一句话总结
 SegMo 针对长视频 VLM 的 token 爆炸与 $O(N^2)$ Prefill 瓶颈，用「算法-系统协同设计」把*算什么*（内容感知稀疏化 CAS）与*怎么算*（局部内聚段并行 LSP）联合优化，凭 VLM 注意力的「局部内聚」特性把视频按场景切段并行、Prefill 期间零跨卡通信，在三个长视频基准上同时拿到 up to 12.00% 的精度提升和 up to 3.55× 的 Prefill 加速。

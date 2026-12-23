@@ -13,6 +13,9 @@ tags:
   - "奇异值分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/attndiff_attention-based_differential_fingerprinting_for_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/attndiff_attention-based_differential_fingerprinting_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AttnDiff: Attention-based Differential Fingerprinting for Large Language Models
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=WO87YWvex8](https://openreview.net/forum?id=WO87YWvex8)  
 **代码**: [https://github.com/zhb0119/AttnDiff](https://github.com/zhb0119/AttnDiff)  
 **领域**: 安全  
-**关键词**: 模型指纹, 知识产权保护, 差分注意力, CKA相似度, 奇异值分解
+**关键词**: 模型指纹, 知识产权保护, 差分注意力, CKA相似度, 奇异值分解  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/attndiff_attention-based_differential_fingerprinting_for_large_language_models/](https://papernotes.org/NeurIPS2026/llm_safety/attndiff_attention-based_differential_fingerprinting_for_large_language_models/)  
 
 ## 一句话总结
 通过单词翻转构造受控语义冲突的微扰 Prompt 对，提取跨层注意力差分矩阵的奇异值降维谱描述符，并借助居中线性 CKA 实现强抗微调、剪枝、合并及蒸馏的白盒模型血缘溯源。

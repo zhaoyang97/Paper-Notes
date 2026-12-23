@@ -12,6 +12,9 @@ tags:
   - "连续表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/hybrid_latent_reasoning_via_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/hybrid_latent_reasoning_via_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hybrid Latent Reasoning via Reinforcement Learning
 
 **会议**: NeurIPS 2025  
@@ -19,6 +22,7 @@ tags:
 **代码**: 无  
 **领域**: 强化学习  
 **关键词**: 潜在推理, 混合推理, 强化学习, 门控机制, 连续表示  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/hybrid_latent_reasoning_via_reinforcement_learning/](https://papernotes.org/NeurIPS2025/reinforcement_learning/hybrid_latent_reasoning_via_reinforcement_learning/)  
 
 ## 一句话总结
 HRPO 提出混合潜在推理策略优化：通过可学习的门控机制将前一步的隐藏状态表示逐步融入到采样的 token embedding 中，使 LLM 在推理阶段同时利用离散 token 和连续潜在表示，无需 CoT 标注即可通过 RL 训练，在知识密集型和 STEM 推理任务上均超越 PPO/GRPO 等基线。

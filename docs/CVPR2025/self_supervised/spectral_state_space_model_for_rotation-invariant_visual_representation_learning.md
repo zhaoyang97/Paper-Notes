@@ -13,13 +13,17 @@ tags:
   - "图拉普拉斯"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/self_supervised/spectral_state_space_model_for_rotation-invariant_visual_representation_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/self_supervised/spectral_state_space_model_for_rotation-invariant_visual_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spectral State Space Model for Rotation-Invariant Visual Representation Learning
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.06369](https://arxiv.org/abs/2503.06369)  
 **代码**: 有  
 **领域**: 自监督学习 / 视觉架构  
-**关键词**: 状态空间模型, 旋转不变性, 谱图遍历, VMamba, 图拉普拉斯
+**关键词**: 状态空间模型, 旋转不变性, 谱图遍历, VMamba, 图拉普拉斯  
+**网页版**: [https://papernotes.org/CVPR2025/self_supervised/spectral_state_space_model_for_rotation-invariant_visual_representation_learning/](https://papernotes.org/CVPR2025/self_supervised/spectral_state_space_model_for_rotation-invariant_visual_representation_learning/)  
 
 ## 一句话总结
 

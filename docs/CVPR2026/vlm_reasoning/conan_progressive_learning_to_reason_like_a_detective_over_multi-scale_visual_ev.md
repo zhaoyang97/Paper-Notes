@@ -13,13 +13,17 @@ tags:
   - "多步推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/conan_progressive_learning_to_reason_like_a_detective_over_multi-scale_visual_ev/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/conan_progressive_learning_to_reason_like_a_detective_over_multi-scale_visual_ev/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conan: Progressive Learning to Reason Like a Detective over Multi-Scale Visual Evidence
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ouyang_Conan_Progressive_Learning_to_Reason_Like_a_Detective_over_Multi-Scale_CVPR_2026_paper.html)  
 **代码**: https://github.com/OuyangKun10/Conan  
 **领域**: 多模态VLM / 视频推理  
-**关键词**: 视频推理, 证据定位, RLVR, 帧检索, 多步推理
+**关键词**: 视频推理, 证据定位, RLVR, 帧检索, 多步推理  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/conan_progressive_learning_to_reason_like_a_detective_over_multi-scale_visual_ev/](https://papernotes.org/CVPR2026/vlm_reasoning/conan_progressive_learning_to_reason_like_a_detective_over_multi-scale_visual_ev/)  
 
 ## 一句话总结
 Conan 让 7B 视频多模态大模型像侦探一样工作：先把帧分成证据/上下文/干扰三类，再边推理边决定"取证够了就答、不够就再调帧"，靠自建的 Conan-91k 数据集 + 三阶段冷启动 + 联合奖励 RLVR 训出来，六个多步推理基准平均比基座 Qwen2.5-VL-7B 涨 10.5%，多数榜超过 GPT-4o。

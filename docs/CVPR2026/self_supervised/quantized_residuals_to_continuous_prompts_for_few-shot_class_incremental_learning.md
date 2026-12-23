@@ -13,13 +13,17 @@ tags:
   - "灾难性遗忘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/quantized_residuals_to_continuous_prompts_for_few-shot_class_incremental_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/quantized_residuals_to_continuous_prompts_for_few-shot_class_incremental_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantized Residuals to Continuous Prompts for Few-Shot Class Incremental Learning in Vision-Language Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF OpenAccess](https://openaccess.thecvf.com/content/CVPR2026/html/Sinha_Quantized_Residuals_to_Continuous_Prompts_for_Few-Shot_Class_Incremental_Learning_CVPR_2026_paper.html)  
 **代码**: 无（论文未提供）  
 **领域**: 自监督/持续学习 · 少样本类增量学习（FSCIL）· 视觉-语言模型  
-**关键词**: FSCIL、CLIP 残差、乘积量化、连续提示、灾难性遗忘
+**关键词**: FSCIL、CLIP 残差、乘积量化、连续提示、灾难性遗忘  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/quantized_residuals_to_continuous_prompts_for_few-shot_class_incremental_learning/](https://papernotes.org/CVPR2026/self_supervised/quantized_residuals_to_continuous_prompts_for_few-shot_class_incremental_learning/)  
 
 ## 一句话总结
 QR-Prompt 把 CLIP 视觉特征与文本特征之间被对比学习抹平的"残差"离散量化成一组冻结的判别码本（DSQ），再通过层次提示编码器（HPE）和提示组合器（PC）把这些离散码翻译成类自适应的连续提示，从而在少样本类增量学习中同时拿住稳定性与可塑性，在 CUB200/CIFAR100/miniImageNet 上全面超过现有 SOTA。

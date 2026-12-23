@@ -13,13 +13,17 @@ tags:
   - "鲁棒性基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/trust_before_fusion_qimg_7_and_source_aware_resolution_for_polluted_multimodal_rag_1720/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/trust_before_fusion_qimg_7_and_source_aware_resolution_for_polluted_multimodal_rag_1720/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trust Before Fusion: QIMG-7 and Source-Aware Resolution for Polluted Multimodal RAG
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1720/)  
 **代码**: [https://github.com/mbzuai-nlp/Trust_Before_Fusion](https://github.com/mbzuai-nlp/Trust_Before_Fusion)  
 **领域**: LLM 推理  
-**关键词**: 多模态RAG, 检索污染, 选择性信任路由, 事实性问答, 鲁棒性基准
+**关键词**: 多模态RAG, 检索污染, 选择性信任路由, 事实性问答, 鲁棒性基准  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/trust_before_fusion_qimg_7_and_source_aware_resolution_for_polluted_multimodal_rag_1720/](https://papernotes.org/EMNLP2026/llm_reasoning/trust_before_fusion_qimg_7_and_source_aware_resolution_for_polluted_multimodal_rag_1720/)  
 
 ## 一句话总结
 针对多模态检索增强生成（Multimodal RAG）中外部检索图文证据主题相关但事实被污染的脆弱性，本文构建了首个跨4个数据集、7类视觉污染与16种配对机制的受控压力测试基准 QIMG-7，并提出无需训练的源感知信任消解框架 SATR（如 Field-Selector），通过显式隔离与对比参数化、纯文本与多模态候选回答分支，使平衡事实支持度相比无条件多模态融合提升11.7个百分点。

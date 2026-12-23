@@ -13,13 +13,17 @@ tags:
   - "无监督分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/from_vicious_to_virtuous_cycles_synergistic_representation_learning_for_unsuperv/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/from_vicious_to_virtuous_cycles_synergistic_representation_learning_for_unsuperv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Vicious to Virtuous Cycles: Synergistic Representation Learning for Unsupervised Video Object-Centric Learning
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.03390](https://arxiv.org/abs/2602.03390)  
 **代码**: [https://github.com/hynnsk/SRL](https://github.com/hynnsk/SRL)  
 **领域**: 视频理解 / 自监督学习 / 目标发现  
-**关键词**: 以目标为中心的学习, slot attention, 对比学习, 编码器-解码器对齐, 无监督分割
+**关键词**: 以目标为中心的学习, slot attention, 对比学习, 编码器-解码器对齐, 无监督分割  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/from_vicious_to_virtuous_cycles_synergistic_representation_learning_for_unsuperv/](https://papernotes.org/ICLR2026/video_understanding/from_vicious_to_virtuous_cycles_synergistic_representation_learning_for_unsuperv/)  
 
 ## 一句话总结
 发现 slot-based 目标中心学习中编码器（产生尖锐但有噪声的注意力图）与解码器（产生空间一致但模糊的重建掩码）之间的恶性循环，提出同步对比学习目标和 slot 正则化预热策略将其转化为良性循环，在 MOVi 和 YouTube-VIS 上大幅提升物体发现性能。

@@ -13,13 +13,17 @@ tags:
   - "Checklist 评分"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/acadreason_exploring_the_limits_of_reasoning_models_with_academic_research_probl/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/acadreason_exploring_the_limits_of_reasoning_models_with_academic_research_probl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ACADREASON: Exploring the Limits of Reasoning Models with Academic Research Problems
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=vl0hQuluv4](https://openreview.net/forum?id=vl0hQuluv4)  
 **代码**: https://github.com/OPPO-PersonalAI/Acadreason-benchmark  
 **领域**: LLM评测 / 推理 Benchmark  
-**关键词**: 学术推理、研究级评测、LLM-as-Judge、Agent、Checklist 评分
+**关键词**: 学术推理、研究级评测、LLM-as-Judge、Agent、Checklist 评分  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/acadreason_exploring_the_limits_of_reasoning_models_with_academic_research_probl/](https://papernotes.org/ICLR2026/llm_evaluation/acadreason_exploring_the_limits_of_reasoning_models_with_academic_research_probl/)  
 
 ## 一句话总结
 AcadReason 用 5 个高推理学科（计算机、经济、法律、数学、哲学）的 50 道顶刊论文研究问题，专门考 LLM 和 Agent 能不能"像研究者一样"获取并推理学术知识——结果是绝大多数 LLM 不到 20 分、连 GPT-5 也只有 16 分，最强 Agent OAgents 也只拿到 34 分，揭示了模型在"超智能学术研究"上的巨大差距。

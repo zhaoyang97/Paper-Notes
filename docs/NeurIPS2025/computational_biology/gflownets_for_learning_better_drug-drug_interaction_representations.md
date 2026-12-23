@@ -13,13 +13,17 @@ tags:
   - "图生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/computational_biology/gflownets_for_learning_better_drug-drug_interaction_representations/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/gflownets_for_learning_better_drug-drug_interaction_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GFlowNets for Learning Better Drug-Drug Interaction Representations
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.06576](https://arxiv.org/abs/2508.06576)  
 **代码**: 无  
 **领域**: 医学AI / 药物发现  
-**关键词**: 药物相互作用, GFlowNet, 变分图自编码器, 类别不平衡, 图生成
+**关键词**: 药物相互作用, GFlowNet, 变分图自编码器, 类别不平衡, 图生成  
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/gflownets_for_learning_better_drug-drug_interaction_representations/](https://papernotes.org/NeurIPS2025/computational_biology/gflownets_for_learning_better_drug-drug_interaction_representations/)  
 
 ## 一句话总结
 

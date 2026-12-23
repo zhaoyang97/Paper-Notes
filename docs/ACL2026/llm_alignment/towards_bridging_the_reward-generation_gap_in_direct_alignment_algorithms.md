@@ -13,13 +13,17 @@ tags:
   - "DPO/SimPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_alignment/towards_bridging_the_reward-generation_gap_in_direct_alignment_algorithms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/towards_bridging_the_reward-generation_gap_in_direct_alignment_algorithms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Bridging the Reward-Generation Gap in Direct Alignment Algorithms
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2506.09457](https://arxiv.org/abs/2506.09457)  
 **代码**: [GitHub](https://github.com/sustech-nlp/POET)  
 **领域**: LLM 对齐 / 偏好优化  
-**关键词**: 直接对齐算法, 前缀重要性, 等长训练, 奖励-生成鸿沟, DPO/SimPO
+**关键词**: 直接对齐算法, 前缀重要性, 等长训练, 奖励-生成鸿沟, DPO/SimPO  
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/towards_bridging_the_reward-generation_gap_in_direct_alignment_algorithms/](https://papernotes.org/ACL2026/llm_alignment/towards_bridging_the_reward-generation_gap_in_direct_alignment_algorithms/)  
 
 ## 一句话总结
 

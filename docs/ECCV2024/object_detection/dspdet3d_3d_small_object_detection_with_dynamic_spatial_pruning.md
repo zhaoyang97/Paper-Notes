@@ -13,13 +13,17 @@ tags:
   - "点云"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/object_detection/dspdet3d_3d_small_object_detection_with_dynamic_spatial_pruning/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/object_detection/dspdet3d_3d_small_object_detection_with_dynamic_spatial_pruning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DSPDet3D: 3D Small Object Detection with Dynamic Spatial Pruning
 
 **会议**: ECCV2024  
 **arXiv**: [2305.03716](https://arxiv.org/abs/2305.03716)  
 **代码**: [https://github.com/xuxw98/DSPDet3D](https://github.com/xuxw98/DSPDet3D)  
 **领域**: 目标检测  
-**关键词**: 3D小目标检测, 动态空间剪枝, 稀疏卷积, 多级检测, 点云
+**关键词**: 3D小目标检测, 动态空间剪枝, 稀疏卷积, 多级检测, 点云  
+**网页版**: [https://papernotes.org/ECCV2024/object_detection/dspdet3d_3d_small_object_detection_with_dynamic_spatial_pruning/](https://papernotes.org/ECCV2024/object_detection/dspdet3d_3d_small_object_detection_with_dynamic_spatial_pruning/)  
 
 ## 一句话总结
 提出动态空间剪枝（DSP）策略，在多级 3D 检测器的解码器中逐级移除已检测到大物体区域的体素特征，使检测器能以高空间分辨率处理场景、大幅提升小目标检测精度（ScanNet 小目标 mAP@0.25 从 27.5% 提升到 44.8%），同时通过剪枝将显存降低为同分辨率方法的 1/5。

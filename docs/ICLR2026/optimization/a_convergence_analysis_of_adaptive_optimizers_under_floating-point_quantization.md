@@ -13,13 +13,17 @@ tags:
   - "收敛分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/a_convergence_analysis_of_adaptive_optimizers_under_floating-point_quantization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/a_convergence_analysis_of_adaptive_optimizers_under_floating-point_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Convergence Analysis of Adaptive Optimizers under Floating-Point Quantization
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.21314](https://arxiv.org/abs/2510.21314)  
 **代码**: 无  
 **领域**: 优化  
-**关键词**: 低精度训练, Adam, Muon, 浮点量化, 收敛分析
+**关键词**: 低精度训练, Adam, Muon, 浮点量化, 收敛分析  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/a_convergence_analysis_of_adaptive_optimizers_under_floating-point_quantization/](https://papernotes.org/ICLR2026/optimization/a_convergence_analysis_of_adaptive_optimizers_under_floating-point_quantization/)  
 
 ## 一句话总结
 本文建立了首个在浮点量化下分析自适应优化器收敛性的理论框架，对梯度、权重和优化器状态（动量、二阶矩）同时施加相对误差量化模型，证明了量化 Adam 和 Muon 在尾数长度仅需对数增长于迭代次数时即可保持与全精度相同的 $\tilde{O}(T^{-1/4})$ 收敛率，并揭示了 Adam 对权重和二阶矩量化高度敏感而 Muon 更为鲁棒的理论机制。

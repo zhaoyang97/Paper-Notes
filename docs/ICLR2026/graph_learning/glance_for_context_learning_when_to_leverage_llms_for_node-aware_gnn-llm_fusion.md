@@ -14,6 +14,9 @@ tags:
   - "contextual bandit"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/glance_for_context_learning_when_to_leverage_llms_for_node-aware_gnn-llm_fusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/glance_for_context_learning_when_to_leverage_llms_for_node-aware_gnn-llm_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Glance for Context: Learning When to Leverage LLMs for Node-Aware GNN-LLM Fusion
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 图学习 / 文本属性图 / GNN-LLM 融合  
 **关键词**: text-attributed graph, GNN-LLM fusion, LLM routing, local homophily, heterophily, contextual bandit  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/glance_for_context_learning_when_to_leverage_llms_for_node-aware_gnn-llm_fusion/](https://papernotes.org/ICLR2026/graph_learning/glance_for_context_learning_when_to_leverage_llms_for_node-aware_gnn-llm_fusion/)  
 
 ## 一句话总结
 针对文本属性图，本文不再把 LLM 均匀地用在所有节点上，而是用一个轻量路由器只在 GNN 容易翻车的"异配（heterophilous）/低度数"节点上"瞄一眼"LLM，再用反事实优势信号训练这个不可微的路由决策，在显著减少 LLM 调用的同时把异配节点准确率最多拉高 +13%。

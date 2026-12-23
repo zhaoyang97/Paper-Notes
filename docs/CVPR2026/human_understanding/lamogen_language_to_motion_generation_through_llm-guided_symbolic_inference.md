@@ -13,13 +13,17 @@ tags:
   - "可解释动作合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/lamogen_language_to_motion_generation_through_llm-guided_symbolic_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/lamogen_language_to_motion_generation_through_llm-guided_symbolic_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LaMoGen: Language to Motion Generation Through LLM-Guided Symbolic Inference
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.11605](https://arxiv.org/abs/2603.11605)  
 **代码**: 有 ([项目页](https://jjkislele.github.io/LaMoGen/))  
 **领域**: 人体理解  
-**关键词**: 文本驱动动作生成, Labanotation, 符号推理, LLM Agent, 可解释动作合成
+**关键词**: 文本驱动动作生成, Labanotation, 符号推理, LLM Agent, 可解释动作合成  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/lamogen_language_to_motion_generation_through_llm-guided_symbolic_inference/](https://papernotes.org/CVPR2026/human_understanding/lamogen_language_to_motion_generation_through_llm-guided_symbolic_inference/)  
 
 ## 一句话总结
 

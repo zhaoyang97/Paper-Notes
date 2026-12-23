@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/holistic_unlearning_benchmark_a_multi-faceted_evaluation_for_text-to-image_diffu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/holistic_unlearning_benchmark_a_multi-faceted_evaluation_for_text-to-image_diffu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Holistic Unlearning Benchmark: A Multi-Faceted Evaluation for Text-to-Image Diffusion Model Unlearning
 
 **会议**: ICCV 2025  
 **arXiv**: [2410.05664](https://arxiv.org/abs/2410.05664)  
 **代码**: [GitHub](https://github.com/ml-postech/HUB)  
 **领域**: 扩散模型/概念遗忘  
-**关键词**: 概念遗忘, 评估基准, 文生图安全, 多维度评估, 扩散模型
+**关键词**: 概念遗忘, 评估基准, 文生图安全, 多维度评估, 扩散模型  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/holistic_unlearning_benchmark_a_multi-faceted_evaluation_for_text-to-image_diffu/](https://papernotes.org/ICCV2025/image_generation/holistic_unlearning_benchmark_a_multi-faceted_evaluation_for_text-to-image_diffu/)  
 
 ## 一句话总结
 HUB 提出了首个全面评估文生图扩散模型概念遗忘（concept unlearning）方法的基准框架，覆盖 33 个目标概念和 6 大评估维度（忠实度、对齐性、精确性、多语言鲁棒性、对抗鲁棒性、效率），每个概念使用 16,000 条 prompt，发现没有任何单一方法能在所有维度上占优。

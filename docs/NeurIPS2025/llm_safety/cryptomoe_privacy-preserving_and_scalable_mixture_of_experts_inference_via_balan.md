@@ -13,13 +13,17 @@ tags:
   - "专家路由"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/cryptomoe_privacy-preserving_and_scalable_mixture_of_experts_inference_via_balan/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/cryptomoe_privacy-preserving_and_scalable_mixture_of_experts_inference_via_balan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CryptoMoE: Privacy-Preserving and Scalable Mixture of Experts Inference via Balanced Expert Routing
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.01197](https://arxiv.org/abs/2511.01197)  
 **代码**: [https://github.com/PKU-SEC-Lab/CryptoMoE](https://github.com/PKU-SEC-Lab/CryptoMoE)  
 **领域**: AI安全  
-**关键词**: 隐私推理, MoE, 同态加密, 安全多方计算, 专家路由
+**关键词**: 隐私推理, MoE, 同态加密, 安全多方计算, 专家路由  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/cryptomoe_privacy-preserving_and_scalable_mixture_of_experts_inference_via_balan/](https://papernotes.org/NeurIPS2025/llm_safety/cryptomoe_privacy-preserving_and_scalable_mixture_of_experts_inference_via_balan/)  
 
 ## 一句话总结
 首个支持 MoE 架构 LLM 隐私推理的框架 CryptoMoE，通过平衡专家路由隐藏路由信息、置信度感知调度协议和批量密文矩阵乘法协议，相比 dense baseline 实现 2.8~3.5× 延迟降低和 2.9~4.3× 通信量降低，准确率损失仅 0.8%。

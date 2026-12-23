@@ -13,13 +13,17 @@ tags:
   - "VLM安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/do_vision-language_models_respect_contextual_integrity_in_location_disclosure/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/do_vision-language_models_respect_contextual_integrity_in_location_disclosure/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Vision-Language Models Respect Contextual Integrity in Location Disclosure?
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.05023](https://arxiv.org/abs/2602.05023)  
 **代码**: [https://github.com/99starman/VLM-GeoPrivacyBench](https://github.com/99starman/VLM-GeoPrivacyBench)  
 **领域**: Multimodal VLM  
-**关键词**: 视觉语言模型, 上下文完整性, 地理隐私, 位置披露, VLM安全
+**关键词**: 视觉语言模型, 上下文完整性, 地理隐私, 位置披露, VLM安全  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/do_vision-language_models_respect_contextual_integrity_in_location_disclosure/](https://papernotes.org/ICLR2026/llm_safety/do_vision-language_models_respect_contextual_integrity_in_location_disclosure/)  
 
 ## 一句话总结
 本文基于 Nissenbaum 的上下文完整性（Contextual Integrity）理论构建了 VLM-GEOPRIVACY 基准，通过7个层次递进的上下文感知问题和三级位置披露粒度（拒绝/城市级/精确位置），系统评估14个主流VLM是否能根据图像中的社会规范线索判断适当的位置信息披露级别，结果发现所有模型均严重偏向过度披露（Over-Disclosure率高达46-52%），且恶意提示可将抽象违反率推至100%。

@@ -12,13 +12,17 @@ tags:
   - "Gaussian mixture"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/why_prototypes_collapse_diagnosing_and_preventing_partial_collapse_in_prototypic/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/why_prototypes_collapse_diagnosing_and_preventing_partial_collapse_in_prototypic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Prototypes Collapse: Diagnosing and Preventing Partial Collapse in Prototypical Self-Supervised Learning
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.20108](https://arxiv.org/abs/2510.20108)  
 **代码**: [GitHub](https://dsb-ifi.github.com/proto-decoupling)  
 **领域**: 自监督学习 / 原型学习 / 表征坍缩  
-**关键词**: prototype collapse, self-supervised learning, DINO, decoupling, Gaussian mixture
+**关键词**: prototype collapse, self-supervised learning, DINO, decoupling, Gaussian mixture  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/why_prototypes_collapse_diagnosing_and_preventing_partial_collapse_in_prototypic/](https://papernotes.org/ICLR2026/self_supervised/why_prototypes_collapse_diagnosing_and_preventing_partial_collapse_in_prototypic/)  
 
 ## 一句话总结
 诊断出原型自监督学习中部分原型坍缩的根因是编码器与原型的联合优化导致的快捷学习，提出全解耦训练策略——用在线 GMM 独立估计原型——彻底消除坍缩并提升下游性能。

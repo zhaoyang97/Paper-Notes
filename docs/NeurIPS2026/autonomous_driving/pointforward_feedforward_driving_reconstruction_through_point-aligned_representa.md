@@ -12,6 +12,9 @@ tags:
   - "场景图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/autonomous_driving/pointforward_feedforward_driving_reconstruction_through_point-aligned_representa/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/autonomous_driving/pointforward_feedforward_driving_reconstruction_through_point-aligned_representa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PointForward: Feedforward Driving Reconstruction through Point-Aligned Representations
 
 **会议**: NeurIPS 2026  
@@ -19,7 +22,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=yXM799qzPo](https://openreview.net/forum?id=yXM799qzPo)  
 **论文**: [Project Page](https://wm-research.github.io/PointForward)  
 **领域**: 自动驾驶  
-**关键词**: 自动驾驶, 前馈重建, 3D高斯泼溅, 点对齐表征, 场景图
+**关键词**: 自动驾驶, 前馈重建, 3D高斯泼溅, 点对齐表征, 场景图  
+**网页版**: [https://papernotes.org/NeurIPS2026/autonomous_driving/pointforward_feedforward_driving_reconstruction_through_point-aligned_representa/](https://papernotes.org/NeurIPS2026/autonomous_driving/pointforward_feedforward_driving_reconstruction_through_point-aligned_representa/)  
 
 ## 一句话总结
 针对前馈 3D 高斯泼溅驾驶重建中逐像素预测引发的多视角几何冲突与层叠重影、以及密集流场建模动态物体导致的撕裂碎片化问题，PointForward 提出在世界空间中初始化稀疏 3D 查询以构建全局点对齐表征，结合 3D 边界框场景图将动态实例规范化并实现实例级运动传播，并通过几何与时序融合实现跨视角高度一致的单次前向动态驾驶场景重建。

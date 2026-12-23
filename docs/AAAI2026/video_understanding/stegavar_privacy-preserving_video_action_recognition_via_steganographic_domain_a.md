@@ -13,13 +13,17 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/video_understanding/stegavar_privacy-preserving_video_action_recognition_via_steganographic_domain_a/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/video_understanding/stegavar_privacy-preserving_video_action_recognition_via_steganographic_domain_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StegaVAR: Privacy-Preserving Video Action Recognition via Steganographic Domain Analysis
 
 **会议**: AAAI2026  
 **arXiv**: [2512.12586](https://arxiv.org/abs/2512.12586)  
 **代码**: 即将公开  
 **领域**: 视频理解  
-**关键词**: privacy-preserving, video action recognition, steganography, wavelet transform, cross-band attention
+**关键词**: privacy-preserving, video action recognition, steganography, wavelet transform, cross-band attention  
+**网页版**: [https://papernotes.org/AAAI2026/video_understanding/stegavar_privacy-preserving_video_action_recognition_via_steganographic_domain_a/](https://papernotes.org/AAAI2026/video_understanding/stegavar_privacy-preserving_video_action_recognition_via_steganographic_domain_a/)  
 
 ## 一句话总结
 提出 StegaVAR 框架，首次将视频隐写术与动作识别结合，将隐私视频嵌入自然 cover 视频后直接在隐写域做分类，通过 STeP（secret 视频引导的时空特征学习）和 CroDA（跨频带差分注意力）实现接近原始视频的识别精度，同时提供优于匿名化方法的隐私保护。

@@ -14,13 +14,17 @@ tags:
   - "MLLM评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/sea-vision_a_multilingual_benchmark_for_comprehensive_document_and_scene_text_un/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/sea-vision_a_multilingual_benchmark_for_comprehensive_document_and_scene_text_un/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEA-Vision: A Multilingual Benchmark for Document and Scene Text Understanding in Southeast Asia
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.15409](https://arxiv.org/abs/2603.15409)  
 **代码**: 无  
 **领域**: 多语言文档理解  
-**关键词**: 多语言基准, 东南亚, 文档解析, 文本VQA, 低资源语言, MLLM评测
+**关键词**: 多语言基准, 东南亚, 文档解析, 文本VQA, 低资源语言, MLLM评测  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/sea-vision_a_multilingual_benchmark_for_comprehensive_document_and_scene_text_un/](https://papernotes.org/CVPR2026/multimodal_vlm/sea-vision_a_multilingual_benchmark_for_comprehensive_document_and_scene_text_un/)  
 
 ## 一句话总结
 

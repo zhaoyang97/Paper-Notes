@@ -13,13 +13,17 @@ tags:
   - "因果表征学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/multimodal_vlm/clap_isolating_content_from_style_through_contrastive_learning_with_augmented_pr/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/clap_isolating_content_from_style_through_contrastive_learning_with_augmented_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLAP: Isolating Content from Style through Contrastive Learning with Augmented Prompts
 
 **会议**: ECCV2024  
 **arXiv**: [2311.16445](https://arxiv.org/abs/2311.16445)  
 **代码**: [YichaoCai1/CLAP](https://github.com/YichaoCai1/CLAP)  
 **领域**: 多模态VLM  
-**关键词**: CLIP, 内容-风格解耦, 对比学习, 文本增强, 因果表征学习
+**关键词**: CLIP, 内容-风格解耦, 对比学习, 文本增强, 因果表征学习  
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/clap_isolating_content_from_style_through_contrastive_learning_with_augmented_pr/](https://papernotes.org/ECCV2024/multimodal_vlm/clap_isolating_content_from_style_through_contrastive_learning_with_augmented_pr/)  
 
 ## 一句话总结
 

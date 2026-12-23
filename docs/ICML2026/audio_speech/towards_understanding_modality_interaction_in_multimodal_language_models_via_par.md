@@ -13,13 +13,17 @@ tags:
   - "LoRA重加权"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/audio_speech/towards_understanding_modality_interaction_in_multimodal_language_models_via_par/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/towards_understanding_modality_interaction_in_multimodal_language_models_via_par/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Understanding Modality Interaction in Multimodal Language Models via Partial Information Decomposition
 
 **会议**: ICML 2026  
 **arXiv**: [2606.00959](https://arxiv.org/abs/2606.00959)  
 **代码**: 待确认  
 **领域**: 多模态VLM / 可解释性 / 信息论分析  
-**关键词**: PID, 模态协同, 全模态模型, 视觉主导, LoRA重加权
+**关键词**: PID, 模态协同, 全模态模型, 视觉主导, LoRA重加权  
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/towards_understanding_modality_interaction_in_multimodal_language_models_via_par/](https://papernotes.org/ICML2026/audio_speech/towards_understanding_modality_interaction_in_multimodal_language_models_via_par/)  
 
 ## 一句话总结
 本文把多模态大模型的决策看成一次输入到输出的信息分解，借 Partial Information Decomposition (PID) 把 VL/全模态模型的预测互信息拆成"视觉独有 / 文本独有 / 冗余 / 协同"四项，发现协同项是预测视觉敏感性的最佳指标、全模态模型存在"视觉霸权"型协同瓶颈，并用 PID 得到的样本级分数指导 LoRA 重加权微调，在 MMStar/MMBench/POPE 上稳定提升 1–2 个百分点。

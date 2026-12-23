@@ -13,13 +13,17 @@ tags:
   - "零样本能力保持"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/enhanced_continual_learning_of_vision-language_models_with_model_fusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/enhanced_continual_learning_of_vision-language_models_with_model_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhanced Continual Learning of Vision-Language Models with Model Fusion
 
 **会议**: ICLR 2026  
 **arXiv**: [2503.10705](https://arxiv.org/abs/2503.10705)  
 **代码**: [GitHub](https://github.com/zhangzicong518/ConDU)  
 **领域**: 多模态VLM  
-**关键词**: 持续学习, 模型融合, 灾难性遗忘, CLIP, 零样本能力保持
+**关键词**: 持续学习, 模型融合, 灾难性遗忘, CLIP, 零样本能力保持  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/enhanced_continual_learning_of_vision-language_models_with_model_fusion/](https://papernotes.org/ICLR2026/multimodal_vlm/enhanced_continual_learning_of_vision-language_models_with_model_fusion/)  
 
 ## 一句话总结
 提出Continual Decoupling-Unifying（ConDU）框架，首次将模型融合引入VLM持续学习，通过维护统一模型并结合任务触发器进行解耦-统一迭代操作，在MTIL基准上平均性能超SOTA 2%，同时增强了零样本能力。

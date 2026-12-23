@@ -12,13 +12,17 @@ tags:
   - "Enterprise RAG"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/hard_negative_mining_for_domain-specific_retrieval_in_enterprise_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/hard_negative_mining_for_domain-specific_retrieval_in_enterprise_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hard Negative Mining for Domain-Specific Retrieval in Enterprise Systems
 
 **会议**: ACL 2025  
 **arXiv**: [2505.18366](https://arxiv.org/abs/2505.18366)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: Hard Negative Mining, Domain-Specific Retrieval, Reranking, Ensemble Embeddings, Enterprise RAG
+**关键词**: Hard Negative Mining, Domain-Specific Retrieval, Reranking, Ensemble Embeddings, Enterprise RAG  
+**网页版**: [https://papernotes.org/ACL2025/others/hard_negative_mining_for_domain-specific_retrieval_in_enterprise_systems/](https://papernotes.org/ACL2025/others/hard_negative_mining_for_domain-specific_retrieval_in_enterprise_systems/)  
 
 ## 一句话总结
 

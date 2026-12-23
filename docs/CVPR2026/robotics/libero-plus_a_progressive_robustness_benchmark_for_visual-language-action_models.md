@@ -13,13 +13,17 @@ tags:
   - "泛化分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/libero-plus_a_progressive_robustness_benchmark_for_visual-language-action_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/libero-plus_a_progressive_robustness_benchmark_for_visual-language-action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LIBERO-Plus: A Progressive Robustness Benchmark for Visual-Language-Action Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fei_LIBERO-Plus_A_Progressive_Robustness_Benchmark_for_Visual-Language-Action_Models_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 机器人 / 具身智能 / VLA 鲁棒性评测  
-**关键词**: VLA 模型, 鲁棒性基准, 分布偏移, 扰动评测, 泛化分析
+**关键词**: VLA 模型, 鲁棒性基准, 分布偏移, 扰动评测, 泛化分析  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/libero-plus_a_progressive_robustness_benchmark_for_visual-language-action_models/](https://papernotes.org/CVPR2026/robotics/libero-plus_a_progressive_robustness_benchmark_for_visual-language-action_models/)  
 
 ## 一句话总结
 针对"VLA 模型在 LIBERO 上动辄报 95%+ 成功率却在真实部署里频频翻车"的虚高假象，构建了一个自动、细粒度、七维度可控扰动的鲁棒性基准 LIBERO-Plus，对 10 个主流 VLA 做系统评测，揭示出在适度扰动下成功率从 95% 暴跌到 30% 以下，并发现这些模型存在"忽略语言、依赖固定视觉、靠位置记忆"等深层脆弱性。

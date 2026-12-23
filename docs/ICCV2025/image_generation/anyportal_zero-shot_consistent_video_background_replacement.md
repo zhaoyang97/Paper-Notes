@@ -13,13 +13,17 @@ tags:
   - "时序一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/anyportal_zero-shot_consistent_video_background_replacement/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/anyportal_zero-shot_consistent_video_background_replacement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnyPortal: Zero-Shot Consistent Video Background Replacement
 
 **会议**: ICCV 2025  
 **arXiv**: [2509.07472](https://arxiv.org/abs/2509.07472)  
 **代码**: 待发布  
 **领域**: 扩散模型 / 视频编辑  
-**关键词**: 视频背景替换, 前景重光照, 零样本, 扩散模型, 时序一致性
+**关键词**: 视频背景替换, 前景重光照, 零样本, 扩散模型, 时序一致性  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/anyportal_zero-shot_consistent_video_background_replacement/](https://papernotes.org/ICCV2025/image_generation/anyportal_zero-shot_consistent_video_background_replacement/)  
 
 ## 一句话总结
 AnyPortal 提出了一个零样本、免训练的视频背景替换框架，通过协同利用 IC-Light 的重光照能力和视频扩散模型（CogVideoX）的时序先验，配合新提出的 Refinement Projection Algorithm (RPA) 实现像素级前景保持，在单张 24GB GPU 上即可高效运行。

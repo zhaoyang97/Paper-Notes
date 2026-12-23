@@ -13,13 +13,17 @@ tags:
   - "移动端加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/attention_surgery_an_efficient_recipe_to_linearize_your_video_diffusion_transfor/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/attention_surgery_an_efficient_recipe_to_linearize_your_video_diffusion_transfor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attention Surgery: An Efficient Recipe to Linearize Your Video Diffusion Transformer
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ghafoorian_Attention_Surgery_An_Efficient_Recipe_to_Linearize_Your_Video_Diffusion_CVPR_2026_paper.html)  
 **代码**: 无（Qualcomm AI Research，未公开）  
 **领域**: 视频生成 / 扩散模型效率  
-**关键词**: 视频扩散模型, 线性注意力, 混合注意力, 注意力蒸馏, 移动端加速
+**关键词**: 视频扩散模型, 线性注意力, 混合注意力, 注意力蒸馏, 移动端加速  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/attention_surgery_an_efficient_recipe_to_linearize_your_video_diffusion_transfor/](https://papernotes.org/CVPR2026/video_generation/attention_surgery_an_efficient_recipe_to_linearize_your_video_diffusion_transfor/)  
 
 ## 一句话总结
 把预训练视频扩散 Transformer（Wan2.1）里昂贵的 softmax 自注意力，用「少量 softmax 锚点 token + 多数 linear token」的混合注意力替换掉，再配一套逐层蒸馏 + 背包式 block-rate 选择 + 轻量微调的「手术」流程，**只花不到 0.4k GPU 小时**就把模型线性化到接近原画质，同时长视频上单块注意力推理快约 6×。

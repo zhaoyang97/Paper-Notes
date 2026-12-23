@@ -13,13 +13,17 @@ tags:
   - "行为克隆"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/recommender/rank-grpo_training_llm-based_conversational_recommender_systems_with_reinforceme/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/rank-grpo_training_llm-based_conversational_recommender_systems_with_reinforceme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rank-GRPO: Training LLM-based Conversational Recommender Systems with Reinforcement Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Xgw2D9cALS](https://openreview.net/forum?id=Xgw2D9cALS)  
 **代码**: https://github.com/yaochenzhu/Rank-GRPO  
 **领域**: 推荐系统 / 对齐RLHF / LLM推理  
-**关键词**: 对话推荐, GRPO, 强化学习对齐, 排序奖励, 行为克隆
+**关键词**: 对话推荐, GRPO, 强化学习对齐, 排序奖励, 行为克隆  
+**网页版**: [https://papernotes.org/ICLR2026/recommender/rank-grpo_training_llm-based_conversational_recommender_systems_with_reinforceme/](https://papernotes.org/ICLR2026/recommender/rank-grpo_training_llm-based_conversational_recommender_systems_with_reinforceme/)  
 
 ## 一句话总结
 本文提出 ConvRec-R1 两阶段框架训练 LLM 对话推荐系统：先用 Remap–Reflect–Adjust 蒸馏管线从黑盒教师造出「落在目标 catalog 内」的高质量演示做 SFT 预热，再用 Rank-GRPO（把推荐列表中的「每个 rank」当作动作单元的 GRPO 改造）做 RL 对齐，让 0.5B–3B 的小模型在 REDDIT-V2 上的 Recall/NDCG 收敛更快、并能追平甚至超过 GPT-4o。

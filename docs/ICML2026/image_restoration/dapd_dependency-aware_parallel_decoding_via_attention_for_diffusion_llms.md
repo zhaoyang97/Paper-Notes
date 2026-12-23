@@ -13,13 +13,17 @@ tags:
   - "图着色"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_restoration/dapd_dependency-aware_parallel_decoding_via_attention_for_diffusion_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_restoration/dapd_dependency-aware_parallel_decoding_via_attention_for_diffusion_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DAPD: Dependency-Aware Parallel Decoding via Attention for Diffusion LLMs
 
 **会议**: ICML 2026  
 **arXiv**: [2603.12996](https://arxiv.org/abs/2603.12996)  
 **代码**: https://ai-isl.github.io/dapd (项目页)  
 **领域**: LLM效率 / 扩散语言模型 / 并行解码  
-**关键词**: dLLM, 并行解码, 自注意力, 马尔可夫随机场, 图着色
+**关键词**: dLLM, 并行解码, 自注意力, 马尔可夫随机场, 图着色  
+**网页版**: [https://papernotes.org/ICML2026/image_restoration/dapd_dependency-aware_parallel_decoding_via_attention_for_diffusion_llms/](https://papernotes.org/ICML2026/image_restoration/dapd_dependency-aware_parallel_decoding_via_attention_for_diffusion_llms/)  
 
 ## 一句话总结
 DAPD 把 dLLM 单步并行解掩问题转化为「在自注意力诱导的 MRF 上选独立集」的动态图着色问题，无需训练即可同时解掩弱依赖位置，在 LLaDA / Dream 上把多问题混合提示的解码步数压到原始的 1/3.87，且准确率几乎不掉。

@@ -13,6 +13,9 @@ tags:
   - "跨模态评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/cg-reasoner_centroid-guided_positional_reasoning_segmentation_for_medical_imagin/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/cg-reasoner_centroid-guided_positional_reasoning_segmentation_for_medical_imagin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CG-Reasoner: Centroid-Guided Positional Reasoning Segmentation for Medical Imaging with a Robust Visual-Text Consistency Metric
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/lpmm2025/CGReasoner  
 **领域**: 医学图像  
 **关键词**: 医学图像分割, 位置推理, 多模态LLM, 质心引导, 跨模态评估  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/cg-reasoner_centroid-guided_positional_reasoning_segmentation_for_medical_imagin/](https://papernotes.org/CVPR2026/medical_imaging/cg-reasoner_centroid-guided_positional_reasoning_segmentation_for_medical_imagin/)  
 
 ## 一句话总结
 CG-Reasoner 用一个轻量编码器-解码器接 LLaVA-Med，再加一个把推理文本回归成病灶质心坐标的 Text2Centroid 模块，让模型在分割掩码之外还能产出"空间上对得上病灶位置"的可解释推理文本，并配套提出 PRScore 同时度量语义+空间+视觉三者一致性；在六种医学影像模态上分割和推理都接近/超过 SOTA。

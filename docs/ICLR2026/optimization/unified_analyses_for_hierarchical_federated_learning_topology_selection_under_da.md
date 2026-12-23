@@ -13,12 +13,16 @@ tags:
   - "环形聚合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/unified_analyses_for_hierarchical_federated_learning_topology_selection_under_da/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/unified_analyses_for_hierarchical_federated_learning_topology_selection_under_da/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified Analyses for Hierarchical Federated Learning: Topology Selection under Data Heterogeneity
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ojdYVjLX7S](https://openreview.net/forum?id=ojdYVjLX7S)  
 **领域**: 联邦学习 / 分布式优化理论  
-**关键词**: 层次联邦学习, 收敛性分析, 拓扑选择, 数据异质性, 环形聚合
+**关键词**: 层次联邦学习, 收敛性分析, 拓扑选择, 数据异质性, 环形聚合  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/unified_analyses_for_hierarchical_federated_learning_topology_selection_under_da/](https://papernotes.org/ICLR2026/optimization/unified_analyses_for_hierarchical_federated_learning_topology_selection_under_da/)  
 
 ## 一句话总结
 本文为层次联邦学习（HFL）的四种两层拓扑（Star-Star / Star-Ring / Ring-Star / Ring-Ring）建立了**首个统一的非凸收敛框架**，用同一套假设和"有效学习率"把它们的收敛界放进同一张表里直接比较，进而推导出三条可落地的拓扑选择原则，并在 CIFAR-10/CINIC-10/Fashion-MNIST/SST-2 上验证。

@@ -13,13 +13,17 @@ tags:
   - "室内场景"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/channel-wise_noise_scheduled_diffusion_for_inverse_rendering_in_indoor_scenes/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/channel-wise_noise_scheduled_diffusion_for_inverse_rendering_in_indoor_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Channel-wise Noise Scheduled Diffusion for Inverse Rendering in Indoor Scenes
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.09993](https://arxiv.org/abs/2503.09993)  
 **代码**: 无（未提及）  
 **领域**: 扩散模型 / 3D视觉  
-**关键词**: 逆渲染, 通道级噪声调度, 扩散模型, 逐像素光照, 室内场景
+**关键词**: 逆渲染, 通道级噪声调度, 扩散模型, 逐像素光照, 室内场景  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/channel-wise_noise_scheduled_diffusion_for_inverse_rendering_in_indoor_scenes/](https://papernotes.org/CVPR2025/image_generation/channel-wise_noise_scheduled_diffusion_for_inverse_rendering_in_indoor_scenes/)  
 
 ## 一句话总结
 提出通道级噪声调度方法，让单一扩散模型架构通过不同噪声调度实现精度优先（SDM, T=4）和多样性优先（PDM, T=1000）两种逆渲染模式，同时引入 ILR 隐式光照表征支持逐像素环境图推理和真实物体插入。

@@ -13,13 +13,17 @@ tags:
   - "计数 Agent"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/see_what_we_cannot_see_a_geo-guided_reasoning_benchmark_for_object_counting_unde/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/see_what_we_cannot_see_a_geo-guided_reasoning_benchmark_for_object_counting_unde/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # See What We Cannot See: A Geo-guided Reasoning Benchmark for Object Counting under Adverse Earth Observation Conditions
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_See_What_We_Cannot_See_A_Geo-guided_Reasoning_Benchmark_for_CVPR_2026_paper.html)  
 **代码**: https://github.com/jwang-rs/GROC  
 **领域**: 目标检测 / 遥感计数  
-**关键词**: 遥感计数, 地理多模态, amodal 推理, 数据引擎, 计数 Agent
+**关键词**: 遥感计数, 地理多模态, amodal 推理, 数据引擎, 计数 Agent  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/see_what_we_cannot_see_a_geo-guided_reasoning_benchmark_for_object_counting_unde/](https://papernotes.org/CVPR2026/object_detection/see_what_we_cannot_see_a_geo-guided_reasoning_benchmark_for_object_counting_unde/)  
 
 ## 一句话总结
 提出 GROC——首个面向「恶劣对地观测条件下地理引导推理计数」的大规模基准（14K 图像、1.2M 点标注，每图对齐 land use / map / DSM 三种地理模态并配套清晰-退化成对样本），通过一套可控退化 + 交互标注的数据引擎构建，并配一个以 GPT-5 为骨干、调用专家计数工具的 GROC Agent 作为基线，系统性揭示：现有计数模型一旦云雾/低光遮挡视觉线索就大幅掉点，而地理模态能提供稳定的结构与语境先验显著提升鲁棒性。

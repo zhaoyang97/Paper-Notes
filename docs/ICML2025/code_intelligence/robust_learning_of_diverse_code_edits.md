@@ -14,13 +14,17 @@ tags:
   - "SeleKT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/code_intelligence/robust_learning_of_diverse_code_edits/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/code_intelligence/robust_learning_of_diverse_code_edits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Learning of Diverse Code Edits (NextCoder)
 
 **会议**: ICML 2025  
 **arXiv**: [2503.03656](https://arxiv.org/abs/2503.03656)  
 **代码**: [aka.ms/nextcoder](https://aka.ms/nextcoder)  
 **领域**: NLP生成 / 代码编辑  
-**关键词**: 代码编辑, 合成数据, 鲁棒微调, 选择性知识迁移, 灾难性遗忘, SeleKT
+**关键词**: 代码编辑, 合成数据, 鲁棒微调, 选择性知识迁移, 灾难性遗忘, SeleKT  
+**网页版**: [https://papernotes.org/ICML2025/code_intelligence/robust_learning_of_diverse_code_edits/](https://papernotes.org/ICML2025/code_intelligence/robust_learning_of_diverse_code_edits/)  
 
 ## 一句话总结
 

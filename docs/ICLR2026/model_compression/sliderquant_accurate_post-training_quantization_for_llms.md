@@ -13,13 +13,17 @@ tags:
   - "低比特量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/sliderquant_accurate_post-training_quantization_for_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/sliderquant_accurate_post-training_quantization_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SliderQuant: Accurate Post-Training Quantization for LLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YNqZqw4fLT](https://openreview.net/forum?id=YNqZqw4fLT)  
 **代码**: https://github.com/deep-optimization/SliderQuant  
 **领域**: 模型压缩  
-**关键词**: 后训练量化, LLM, 滑动窗口, 层敏感度, 低比特量化
+**关键词**: 后训练量化, LLM, 滑动窗口, 层敏感度, 低比特量化  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/sliderquant_accurate_post-training_quantization_for_llms/](https://papernotes.org/ICLR2026/model_compression/sliderquant_accurate_post-training_quantization_for_llms/)  
 
 ## 一句话总结
 SliderQuant 发现 LLM 的浅层/深层（尤其是第一层和最后一层）对量化远比中间层敏感，于是用「层间滑动窗口（浅层渐扩、中间固定、深层渐缩）+ 层内增量量化」这套自适应滑动量化框架，在 W4A4、W2A16 等极低比特设置下显著超过 GPTQ / OmniQuant / CBQ 等现有 PTQ 方法。

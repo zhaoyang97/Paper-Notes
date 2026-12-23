@@ -13,13 +13,17 @@ tags:
   - "可变码率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/perceptual_neural_video_compression_with_color_separation_and_rank_chain/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/perceptual_neural_video_compression_with_color_separation_and_rank_chain/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Perceptual Neural Video Compression with Color Separation and Rank Chain
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liang_Perceptual_Neural_Video_Compression_with_Color_Separation_and_Rank_Chain_CVPR_2026_paper.html)  
 **代码**: https://github.com/lxz-nan/PNVC-CR  
 **领域**: 神经视频压缩 / 图像视频恢复  
-**关键词**: 神经视频压缩, 感知质量, 亮度色度分离, 秩链损失, 可变码率
+**关键词**: 神经视频压缩, 感知质量, 亮度色度分离, 秩链损失, 可变码率  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/perceptual_neural_video_compression_with_color_separation_and_rank_chain/](https://papernotes.org/CVPR2026/model_compression/perceptual_neural_video_compression_with_color_separation_and_rank_chain/)  
 
 ## 一句话总结
 针对现有神经视频压缩只追 PSNR、忽视人眼对亮度/色度感知差异、且可变码率下感知质量不一致两个问题，本文用「亮度-色度分离的双编解码框架（PNVC-C）」+「码率秩链对抗优化（Rc-GAN）」组合出 PNVC-CR，在 LPIPS / DISTS / KID / FID 等感知指标上相对 VTM 取得 77.71% / 53.94% / 54.44% / 42.27% 的 BD-rate 节省，同时仍保留客观保真度。

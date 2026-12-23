@@ -13,13 +13,17 @@ tags:
   - "无监督训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/search_self-play_pushing_the_frontier_of_agent_capability_without_supervision/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/search_self-play_pushing_the_frontier_of_agent_capability_without_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Search Self-Play: Pushing the Frontier of Agent Capability without Supervision
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZmGirmNJqE](https://openreview.net/forum?id=ZmGirmNJqE)  
 **代码**: https://github.com/Qwen-Applications/SSP  
 **领域**: Agent / 强化学习 / 深度搜索  
-**关键词**: 自博弈, 深度搜索智能体, RLVR, RAG 验证, 无监督训练
+**关键词**: 自博弈, 深度搜索智能体, RLVR, RAG 验证, 无监督训练  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/search_self-play_pushing_the_frontier_of_agent_capability_without_supervision/](https://papernotes.org/ICLR2026/llm_agent/search_self-play_pushing_the_frontier_of_agent_capability_without_supervision/)  
 
 ## 一句话总结
 让同一个 LLM 同时扮演"出题人"和"答题人"在深度搜索任务上自我对弈：出题人造越来越难、但有可验证标准答案的搜索问题，答题人去解，再用出题人搜到的网页做 RAG 反向验证问题是否站得住脚——整套流程不需要任何人工标注，就能在七个 QA benchmark 上把搜索智能体的性能全面拉高（Qwen2.5-7B-Base 平均 +26.4 分）。

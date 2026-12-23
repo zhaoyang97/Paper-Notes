@@ -13,13 +13,17 @@ tags:
   - "后处理干预"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/adaptive_logit_adjustment_for_debiasing_multimodal_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/adaptive_logit_adjustment_for_debiasing_multimodal_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Logit Adjustment for Debiasing Multimodal Language Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=u02Tgg4UYg](https://openreview.net/forum?id=u02Tgg4UYg)  
 **代码**: 有（论文称已开源在 GitHub，链接待确认）  
 **领域**: 安全  
-**关键词**: 多模态去偏, logit 调整, 公平性, 集成梯度, 后处理干预
+**关键词**: 多模态去偏, logit 调整, 公平性, 集成梯度, 后处理干预  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/adaptive_logit_adjustment_for_debiasing_multimodal_language_models/](https://papernotes.org/ICLR2026/llm_safety/adaptive_logit_adjustment_for_debiasing_multimodal_language_models/)  
 
 ## 一句话总结
 ALA 是一种**后处理**去偏方法：在自回归生成的每一步，用外部图像/文本分类器测出"图像该有的属性"与"文本当前流露的偏见"之间的偏差，再沿梯度方向**只对偏见相关词的 logit** 做按比例微调，从而在不改动模型内部表征、不重训的前提下，把图文属性对齐或中和有害刻板印象，且几乎不掉模型实用性。

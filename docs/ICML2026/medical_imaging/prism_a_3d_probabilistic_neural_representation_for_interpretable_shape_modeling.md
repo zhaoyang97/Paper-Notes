@@ -13,13 +13,17 @@ tags:
   - "异常检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/medical_imaging/prism_a_3d_probabilistic_neural_representation_for_interpretable_shape_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/prism_a_3d_probabilistic_neural_representation_for_interpretable_shape_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRISM: A 3D Probabilistic Neural Representation for Interpretable Shape Modeling
 
 **会议**: ICML 2026  
 **arXiv**: [2602.11467](https://arxiv.org/abs/2602.11467)  
 **代码**: https://github.com/uncbiag/PRISM  
 **领域**: 医学图像 / 统计形状建模 / 不确定性量化  
-**关键词**: 隐式神经表示、统计形状分析、Fisher 信息、异方差高斯场、异常检测
+**关键词**: 隐式神经表示、统计形状分析、Fisher 信息、异方差高斯场、异常检测  
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/prism_a_3d_probabilistic_neural_representation_for_interpretable_shape_modeling/](https://papernotes.org/ICML2026/medical_imaging/prism_a_3d_probabilistic_neural_representation_for_interpretable_shape_modeling/)  
 
 ## 一句话总结
 PRISM 把隐式神经表示与不确定性感知的统计形状分析打通——用一个条件异方差高斯场建模解剖结构随协变量（如年龄）演化的均值轨迹与空间异质变异，并推导出闭式的 Fisher 信息度量来解析地量化「内在发育时间」的局部不确定性，在合成与儿童气道临床数据上同时支持形状演化、个性化预测与异常检测。

@@ -13,13 +13,17 @@ tags:
   - "视听失衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_generation/t2av-compass_towards_unified_evaluation_for_text-to-audio-video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/t2av-compass_towards_unified_evaluation_for_text-to-audio-video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T2AV-Compass: Towards Unified Evaluation for Text-to-Audio-Video Generation
 
 **会议**: ICML 2026  
 **arXiv**: [2512.21094](https://arxiv.org/abs/2512.21094)  
 **代码**: 待确认  
 **领域**: 多模态 VLM / 基准评估  
-**关键词**: 文本到音视频生成, 跨模态对齐, 评估基准, MLLM 评判, 视听失衡
+**关键词**: 文本到音视频生成, 跨模态对齐, 评估基准, MLLM 评判, 视听失衡  
+**网页版**: [https://papernotes.org/ICML2026/video_generation/t2av-compass_towards_unified_evaluation_for_text-to-audio-video_generation/](https://papernotes.org/ICML2026/video_generation/t2av-compass_towards_unified_evaluation_for_text-to-audio-video_generation/)  
 
 ## 一句话总结
 T2AV-Compass 是首个针对文本到音视频（T2AV）生成的综合评估基准——500 条复杂提示 + 双层评估框架（低层信号指标 + 高层 MLLM 诊断），系统评估 15 个前沿 T2AV 系统，定量揭示了即便顶级模型也存在的"音频真实感瓶颈"现象（视频维度 85%+ 真实感 vs 音频仅 50%）。

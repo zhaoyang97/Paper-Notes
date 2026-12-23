@@ -13,13 +13,17 @@ tags:
   - "上下文压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/when_do_multi-agent_systems_help_an_information_bottleneck_perspective/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/when_do_multi-agent_systems_help_an_information_bottleneck_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Do Multi-Agent Systems Help? An Information Bottleneck Perspective
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.16133](https://arxiv.org/abs/2607.16133)  
 **代码**: [https://github.com/divelab/MAS-SAS](https://github.com/divelab/MAS-SAS)  
 **领域**: 大模型智能体  
-**关键词**: 多智能体系统, 单智能体系统, 信息瓶颈, 继电器通信, 上下文压缩
+**关键词**: 多智能体系统, 单智能体系统, 信息瓶颈, 继电器通信, 上下文压缩  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/when_do_multi-agent_systems_help_an_information_bottleneck_perspective/](https://papernotes.org/NeurIPS2026/llm_agent/when_do_multi-agent_systems_help_an_information_bottleneck_perspective/)  
 
 ## 一句话总结
 本文从信息瓶颈理论视角形式化了多智能体与单智能体系统的核心差异，揭示了多智能体收益本质上取决于“抑制冗余上下文噪声的收益”与“中间传递信息损失”之间的权衡，并受下游模型能力参数调节。

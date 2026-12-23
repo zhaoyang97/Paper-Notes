@@ -13,13 +13,17 @@ tags:
   - "test-time scaling"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/lattice_democratize_high-fidelity_3d_generation_at_scale/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/lattice_democratize_high-fidelity_3d_generation_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LATTICE: Democratize High-Fidelity 3D Generation at Scale
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lai_LATTICE_Democratize_High-Fidelity_3D_Generation_at_Scale_CVPR_2026_paper.html)  
 **代码**: https://lattice3d.github.io （项目页）  
 **领域**: 3D生成与编辑  
-**关键词**: 3D生成, 半结构化latent, VecSet, 体素查询, test-time scaling
+**关键词**: 3D生成, 半结构化latent, VecSet, 体素查询, test-time scaling  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/lattice_democratize_high-fidelity_3d_generation_at_scale/](https://papernotes.org/CVPR2026/3d_generation/lattice_democratize_high-fidelity_3d_generation_at_scale/)  
 
 ## 一句话总结
 LATTICE 提出一种半结构化的 3D latent 表示 VoxSet——把 VecSet 那套紧凑的 latent token 锚定到粗体素网格上，从而能给扩散 transformer 注入位置信息；配合"先生成粗结构、再细化几何"的两阶段 pipeline，用纯 transformer 架构把 image-to-3D 模型规模化到 4.5B，同时实现了 3D 生成里少见的 token-level test-time scaling，在重建/生成质量上超过此前 SOTA。

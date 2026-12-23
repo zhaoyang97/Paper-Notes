@@ -13,13 +13,17 @@ tags:
   - "领域解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/personality-guided_public-private_domain_disentangled_hypergraph-former_network_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/personality-guided_public-private_domain_disentangled_hypergraph-former_network_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Personality-guided Public-Private Domain Disentangled Hypergraph-Former Network for Multimodal Depression Detection
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.12460](https://arxiv.org/abs/2511.12460)  
 **代码**: [https://github.com/hacilab/P3HF](https://github.com/hacilab/P3HF)  
 **领域**: 医学图像  
-**关键词**: 抑郁检测, 多模态融合, 超图神经网络, 人格引导, 领域解耦
+**关键词**: 抑郁检测, 多模态融合, 超图神经网络, 人格引导, 领域解耦  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/personality-guided_public-private_domain_disentangled_hypergraph-former_network_/](https://papernotes.org/AAAI2026/medical_imaging/personality-guided_public-private_domain_disentangled_hypergraph-former_network_/)  
 
 ## 一句话总结
 

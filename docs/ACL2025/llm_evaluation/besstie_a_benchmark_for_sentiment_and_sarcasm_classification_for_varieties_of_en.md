@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/besstie_a_benchmark_for_sentiment_and_sarcasm_classification_for_varieties_of_en/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/besstie_a_benchmark_for_sentiment_and_sarcasm_classification_for_varieties_of_en/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BESSTIE: A Benchmark for Sentiment and Sarcasm Classification for Varieties of English
 
 **会议**: ACL 2025  
 **arXiv**: [2412.04726](https://arxiv.org/abs/2412.04726)  
 **代码**: [https://huggingface.co/datasets/unswnlporg/BESSTIE](https://huggingface.co/datasets/unswnlporg/BESSTIE)  
 **领域**: LLM评测  
-**关键词**: 英语变体, 情感分析, 讽刺检测, 语言公平性, benchmark
+**关键词**: 英语变体, 情感分析, 讽刺检测, 语言公平性, benchmark  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/besstie_a_benchmark_for_sentiment_and_sarcasm_classification_for_varieties_of_en/](https://papernotes.org/ACL2025/llm_evaluation/besstie_a_benchmark_for_sentiment_and_sarcasm_classification_for_varieties_of_en/)  
 
 ## 一句话总结
 构建 BESSTIE，首个针对英语变体（澳大利亚/印度/英国英语）的情感分析和讽刺检测标注基准，通过 9 个微调 LLM 评估发现模型在印度英语（外圈变体）上表现显著差于内圈变体，跨变体泛化能力也有限。

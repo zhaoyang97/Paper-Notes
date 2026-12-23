@@ -13,13 +13,17 @@ tags:
   - "score-based 先验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/provably_accelerated_imaging_with_restarted_inertia_and_score-based_image_priors/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/provably_accelerated_imaging_with_restarted_inertia_and_score-based_image_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Provably Accelerated Imaging with Restarted Inertia and Score-based Image Priors
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8pQsiFyTQi](https://openreview.net/forum?id=8pQsiFyTQi)  
 **代码**: https://github.com/Hopkins-CIG/RISP  
 **领域**: 优化算法 / 成像逆问题 / 扩散模型先验  
-**关键词**: 成像逆问题, RED, 惯性加速, 重启机制, score-based 先验
+**关键词**: 成像逆问题, RED, 惯性加速, 重启机制, score-based 先验  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/provably_accelerated_imaging_with_restarted_inertia_and_score-based_image_priors/](https://papernotes.org/ICLR2026/optimization/provably_accelerated_imaging_with_restarted_inertia_and_score-based_image_priors/)  
 
 ## 一句话总结
 针对 RED 类成像重建算法收敛慢的问题，本文提出 RISP——给迭代加上「惯性步 + 重启机制」，在不要求先验凸性的前提下把收敛率从 $O(n^{-1/2})$ 证明性地提升到 $O(n^{-4/7})$，在大尺度成像上实测最高提速 24×，同时保持重建质量。

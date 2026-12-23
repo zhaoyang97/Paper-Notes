@@ -12,13 +12,17 @@ tags:
   - "速度调节"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/normalization_in_attention_dynamics/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/normalization_in_attention_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Normalization in Attention Dynamics
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22026](https://arxiv.org/abs/2510.22026)  
 **代码**: 无  
 **领域**: 深度学习理论、Transformer 架构  
-**关键词**: 层归一化, 注意力动力学, 表示坍缩, 交互粒子系统, 速度调节
+**关键词**: 层归一化, 注意力动力学, 表示坍缩, 交互粒子系统, 速度调节  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/normalization_in_attention_dynamics/](https://papernotes.org/NeurIPS2025/others/normalization_in_attention_dynamics/)  
 
 ## 一句话总结
 

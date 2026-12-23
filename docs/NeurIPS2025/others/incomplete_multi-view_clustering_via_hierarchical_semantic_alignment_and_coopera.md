@@ -12,13 +12,17 @@ tags:
   - "协同补全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/incomplete_multi-view_clustering_via_hierarchical_semantic_alignment_and_coopera/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/incomplete_multi-view_clustering_via_hierarchical_semantic_alignment_and_coopera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Incomplete Multi-view Clustering via Hierarchical Semantic Alignment and Cooperative Completion
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.13887](https://arxiv.org/abs/2510.13887)  
 **代码**: [GitHub](https://github.com/XiaojianDing/2025-NeurIPS-HSACC)  
 **领域**: LLM评测  
-**关键词**: 不完整多视图聚类, 层级语义对齐, 动态加权融合, MMD, 协同补全
+**关键词**: 不完整多视图聚类, 层级语义对齐, 动态加权融合, MMD, 协同补全  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/incomplete_multi-view_clustering_via_hierarchical_semantic_alignment_and_coopera/](https://papernotes.org/NeurIPS2025/others/incomplete_multi-view_clustering_via_hierarchical_semantic_alignment_and_coopera/)  
 
 ## 一句话总结
 

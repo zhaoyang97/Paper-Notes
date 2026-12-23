@@ -13,13 +13,17 @@ tags:
   - "迭代推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/pose_prior_learner_unsupervised_categorical_prior_learning_for_pose_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/pose_prior_learner_unsupervised_categorical_prior_learning_for_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pose Prior Learner: Unsupervised Categorical Prior Learning for Pose Estimation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hPY2jwJzZ4](https://openreview.net/forum?id=hPY2jwJzZ4)  
 **代码**: 有（论文称已公开，见 OpenReview 页 link）  
 **领域**: 姿态估计 / 自监督学习 / 人体理解  
-**关键词**: 类别级先验、无监督姿态估计、层次记忆、模板变换、迭代推理
+**关键词**: 类别级先验、无监督姿态估计、层次记忆、模板变换、迭代推理  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/pose_prior_learner_unsupervised_categorical_prior_learning_for_pose_estimation/](https://papernotes.org/ICLR2026/human_understanding/pose_prior_learner_unsupervised_categorical_prior_learning_for_pose_estimation/)  
 
 ## 一句话总结
 本文提出 Pose Prior Learner（PPL），用一个层次记忆模块以纯自监督（图像重建）的方式，为某个物体类别"凭空"学出一套显式、可视化的姿态先验（关键点先验 + 连接性先验），再用它约束并迭代修正单张图像的姿态估计；在人体/动物多个数据集上超过手工先验和无先验的基线，且在重度遮挡下仍能补全成合理的全身姿态。

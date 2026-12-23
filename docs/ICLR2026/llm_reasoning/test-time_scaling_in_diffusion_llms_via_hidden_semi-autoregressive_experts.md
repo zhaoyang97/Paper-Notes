@@ -13,13 +13,17 @@ tags:
   - "多数投票"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/test-time_scaling_in_diffusion_llms_via_hidden_semi-autoregressive_experts/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/test-time_scaling_in_diffusion_llms_via_hidden_semi-autoregressive_experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Scaling in Diffusion LLMs via Hidden Semi-Autoregressive Experts
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=L5y7in91vd](https://openreview.net/forum?id=L5y7in91vd)  
 **代码**: [https://github.com/junos-ai-org/Test-Time-Scaling](https://github.com/junos-ai-org/Test-Time-Scaling)  
 **领域**: LLM推理 / 扩散模型  
-**关键词**: 扩散语言模型, 测试时扩展, 半自回归解码, 隐式专家混合, 多数投票
+**关键词**: 扩散语言模型, 测试时扩展, 半自回归解码, 隐式专家混合, 多数投票  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/test-time_scaling_in_diffusion_llms_via_hidden_semi-autoregressive_experts/](https://papernotes.org/ICLR2026/llm_reasoning/test-time_scaling_in_diffusion_llms_via_hidden_semi-autoregressive_experts/)  
 
 ## 一句话总结
 本文发现扩散语言模型（dLLM）在训练时隐式学到了一组"半自回归专家"，不同的 block 解码顺序会激活不同专家；据此提出免训练推理方法 HEX，用多种 block 调度跑出多条生成路径再多数投票，在 GSM8K 上把准确率从 24.72% 提到 88.10%，甚至超过用 GRPO 强化微调过的模型。

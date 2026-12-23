@@ -13,13 +13,17 @@ tags:
   - "性能预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/sparseeval_efficient_evaluation_of_large_language_models_by_sparse_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/sparseeval_efficient_evaluation_of_large_language_models_by_sparse_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SparseEval: Efficient Evaluation of Large Language Models by Sparse Optimization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CZAzAedGSV](https://openreview.net/forum?id=CZAzAedGSV)  
 **代码**: https://github.com/taolinzhang/SparseEval  
 **领域**: LLM 高效评估  
-**关键词**: 高效评估, 锚点选择, 稀疏优化, 基准子集, 性能预测
+**关键词**: 高效评估, 锚点选择, 稀疏优化, 基准子集, 性能预测  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/sparseeval_efficient_evaluation_of_large_language_models_by_sparse_optimization/](https://papernotes.org/ICLR2026/llm_evaluation/sparseeval_efficient_evaluation_of_large_language_models_by_sparse_optimization/)  
 
 ## 一句话总结
 本文把"用少量样本估计 LLM 在整个基准上的成绩"形式化为一个稀疏优化问题，首次用梯度下降的 MLP 直接学习锚点权重，并通过 AIS/CIS 两个重要性分数迭代替换锚点，只用约 100 个样本就能把估计误差压到 1–2% 并保持很高的排名一致性（Kendall's τ）。

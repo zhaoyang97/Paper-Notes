@@ -13,6 +13,9 @@ tags:
   - "后训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/revisiting_long-context_modeling_from_context_denoising_perspective/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/revisiting_long-context_modeling_from_context_denoising_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Long-context Modeling from Context Denoising Perspective
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/LCM-Lab/context-denoising-training  
 **领域**: LLM效率  
 **关键词**: 长上下文建模, 上下文去噪, 积分梯度, 关键 token 检测, 后训练  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/revisiting_long-context_modeling_from_context_denoising_perspective/](https://papernotes.org/ICLR2026/llm_efficiency/revisiting_long-context_modeling_from_context_denoising_perspective/)  
 
 ## 一句话总结
 本文把长上下文建模看成一个"信号去噪"问题：用积分梯度（IG）分数精确定位上下文里真正影响预测的关键 token，再用一个轻量的去噪训练策略 CDT 在输入端压制无关 token 的影响，让 8B 开源模型在 LongBench-E 上做到 50.92 分、逼近 GPT-4o 的 51.00 分。

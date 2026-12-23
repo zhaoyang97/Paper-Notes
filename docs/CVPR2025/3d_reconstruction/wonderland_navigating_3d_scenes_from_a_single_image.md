@@ -13,13 +13,17 @@ tags:
   - "前馈重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/wonderland_navigating_3d_scenes_from_a_single_image/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/wonderland_navigating_3d_scenes_from_a_single_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Wonderland: Navigating 3D Scenes from a Single Image
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.12091](https://arxiv.org/abs/2412.12091)  
 **代码**: [https://snap-research.github.io/wonderland/](https://snap-research.github.io/wonderland/)  
 **领域**: 重建与渲染  
-**关键词**: 3D场景生成, 视频扩散模型, 单图重建, 高斯溅射, 前馈重建
+**关键词**: 3D场景生成, 视频扩散模型, 单图重建, 高斯溅射, 前馈重建  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/wonderland_navigating_3d_scenes_from_a_single_image/](https://papernotes.org/CVPR2025/3d_reconstruction/wonderland_navigating_3d_scenes_from_a_single_image/)  
 
 ## 一句话总结
 

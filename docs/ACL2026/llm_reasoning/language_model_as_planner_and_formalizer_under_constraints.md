@@ -13,13 +13,17 @@ tags:
   - "PDDL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/language_model_as_planner_and_formalizer_under_constraints/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/language_model_as_planner_and_formalizer_under_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Model as Planner and Formalizer under Constraints
 
 **会议**: ACL 2026  
 **arXiv**: [2510.05486](https://arxiv.org/abs/2510.05486)  
 **代码**: [GitHub](https://github.com/CassieHuang22/LLM-as-Formalizer-constraints)  
 **领域**: LLM评测  
-**关键词**: 约束规划, LLM-as-Planner, LLM-as-Formalizer, 基准测试, PDDL
+**关键词**: 约束规划, LLM-as-Planner, LLM-as-Formalizer, 基准测试, PDDL  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/language_model_as_planner_and_formalizer_under_constraints/](https://papernotes.org/ACL2026/llm_reasoning/language_model_as_planner_and_formalizer_under_constraints/)  
 
 ## 一句话总结
 

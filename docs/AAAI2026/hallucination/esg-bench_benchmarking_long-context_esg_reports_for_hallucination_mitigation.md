@@ -12,13 +12,17 @@ tags:
   - "合规性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/hallucination/esg-bench_benchmarking_long-context_esg_reports_for_hallucination_mitigation/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/hallucination/esg-bench_benchmarking_long-context_esg_reports_for_hallucination_mitigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ESG-Bench: Benchmarking Long-Context ESG Reports for Hallucination Mitigation
 
 **会议**: AAAI 2026  
 **arXiv**: [2603.13154](https://arxiv.org/abs/2603.13154)  
 **代码**: 有  
 **领域**: 幻觉检测  
-**关键词**: ESG报告, 长上下文, 幻觉检测, CoT微调, 合规性
+**关键词**: ESG报告, 长上下文, 幻觉检测, CoT微调, 合规性  
+**网页版**: [https://papernotes.org/AAAI2026/hallucination/esg-bench_benchmarking_long-context_esg_reports_for_hallucination_mitigation/](https://papernotes.org/AAAI2026/hallucination/esg-bench_benchmarking_long-context_esg_reports_for_hallucination_mitigation/)  
 
 ## 一句话总结
 构建 ESG-Bench——270 个人工标注 QA 对来自 94 份真实 ESG 报告（2020-2024），提出三阶段幻觉缓解：SFT（有基础答案+「不提供」弃权标签）→ CoT Prompting（2/4步提示模板）→ CoT 微调（人工推理链），其中 4 步 CoT 微调的 Llama-3 达到 92.52% 有答案准确率 + 99.37% 无答案准确率（平衡 96%），且迁移到 HaluEval/BioASQ 也有提升。

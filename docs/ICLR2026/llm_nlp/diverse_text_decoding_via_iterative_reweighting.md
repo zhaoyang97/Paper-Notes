@@ -13,13 +13,17 @@ tags:
   - "并行解码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/diverse_text_decoding_via_iterative_reweighting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/diverse_text_decoding_via_iterative_reweighting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diverse Text Decoding via Iterative Reweighting
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2Xd5RlypLx](https://openreview.net/forum?id=2Xd5RlypLx)  
 **代码**: https://github.com/shi-rq/OverRIDE  
 **领域**: LLM 其他  
-**关键词**: 多样性解码, 重加权, 推理时微调, 引导模型, 并行解码
+**关键词**: 多样性解码, 重加权, 推理时微调, 引导模型, 并行解码  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/diverse_text_decoding_via_iterative_reweighting/](https://papernotes.org/ICLR2026/llm_nlp/diverse_text_decoding_via_iterative_reweighting/)  
 
 ## 一句话总结
 本文提出 OverRIDE（Reweighting-based Iterative DEcoding），在多轮采样时用历史生成结果在推理阶段增量微调一个"引导模型"，再用它去压低会导致历史模式重现的 token 概率，从而在几乎不损失质量的前提下显著提升多个回答之间的多样性，并能以 6.4%（72B）的吞吐损失嵌入 vLLM 这类服务系统。

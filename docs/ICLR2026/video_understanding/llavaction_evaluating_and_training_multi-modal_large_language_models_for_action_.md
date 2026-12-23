@@ -14,6 +14,9 @@ tags:
   - "第一人称视频"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/llavaction_evaluating_and_training_multi-modal_large_language_models_for_action_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/llavaction_evaluating_and_training_multi-modal_large_language_models_for_action_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLaVAction: Evaluating and Training Multi-modal Large Language Models for Action Understanding
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/AdaptiveMotorControlLab/LLaVAction](https://github.com/AdaptiveMotorControlLab/LLaVAction)  
 **领域**: 视频理解 / 多模态大模型 / 细粒度动作识别  
 **关键词**: MLLM, 动作理解, EPIC-KITCHENS-100, 困难样本挖掘, 动作 token, 第一人称视频  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/llavaction_evaluating_and_training_multi-modal_large_language_models_for_action_/](https://papernotes.org/ICLR2026/video_understanding/llavaction_evaluating_and_training_multi-modal_large_language_models_for_action_/)  
 
 ## 一句话总结
 本文用"专家动作识别模型挑困难干扰项"把 EPIC-KITCHENS-100 重构成一个真正考验细粒度动作辨别的 MLLM 基准（EPIC-KITCHENS-100-MQA），并提出 LLaVAction——通过动作 token 强化视觉信息利用 + 两阶段结构化输出，让通用视频 MLLM 在第一人称动作识别上反超 GPT-4o 21 个点并刷新多个动作识别 SOTA。

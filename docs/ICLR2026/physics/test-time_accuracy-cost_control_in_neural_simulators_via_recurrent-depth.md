@@ -13,13 +13,17 @@ tags:
   - "不动点"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/test-time_accuracy-cost_control_in_neural_simulators_via_recurrent-depth/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/test-time_accuracy-cost_control_in_neural_simulators_via_recurrent-depth/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Accuracy-Cost Control in Neural Simulators via Recurrent-Depth
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=U2j9ZNgHqw](https://openreview.net/forum?id=U2j9ZNgHqw)  
 **代码**: 无（论文承诺开源，发表时未给链接）  
 **领域**: AI for Science / 神经 PDE 模拟器  
-**关键词**: 神经模拟器, 精度-成本权衡, 递归深度, 自适应计算, 不动点
+**关键词**: 神经模拟器, 精度-成本权衡, 递归深度, 自适应计算, 不动点  
+**网页版**: [https://papernotes.org/ICLR2026/physics/test-time_accuracy-cost_control_in_neural_simulators_via_recurrent-depth/](https://papernotes.org/ICLR2026/physics/test-time_accuracy-cost_control_in_neural_simulators_via_recurrent-depth/)  
 
 ## 一句话总结
 本文提出 RecurrSim（Recurrent-Depth Simulator）——一个与具体网络结构无关的"编码器 + 递归深度块 + 解码器"框架，让训练好的神经 PDE 模拟器**在推理时只用一个旋钮 $K$（递归迭代次数）就能滑动地换取精度与计算成本**，无需重训或改结构；在多个流体力学基准上，用更少参数/显存就达到甚至超过更大的基线和扩散类自适应方法。

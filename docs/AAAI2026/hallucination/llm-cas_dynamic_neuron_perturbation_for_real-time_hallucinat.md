@@ -13,6 +13,9 @@ tags:
   - "自适应掩码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/hallucination/llm-cas_dynamic_neuron_perturbation_for_real-time_hallucinat/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/hallucination/llm-cas_dynamic_neuron_perturbation_for_real-time_hallucinat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM-CAS: Dynamic Neuron Perturbation for Real-Time Hallucination Correction
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 即将开源  
 **领域**: 幻觉检测  
 **关键词**: 动态神经元扰动, 层次强化学习, 推理时干预, 因果追踪, 自适应掩码  
+**网页版**: [https://papernotes.org/AAAI2026/hallucination/llm-cas_dynamic_neuron_perturbation_for_real-time_hallucinat/](https://papernotes.org/AAAI2026/hallucination/llm-cas_dynamic_neuron_perturbation_for_real-time_hallucinat/)  
 
 ## 一句话总结
 LLM-CAS 首次将 LLM 实时幻觉纠正建模为层次强化学习（HRL）问题，训练 RL Agent 在推理时动态选择最优的神经元扰动策略（高层选择功能网络类别，低层选择扰动类型和幅度），结合自适应掩码+因果追踪精确定位目标神经元，在 StoryCloze 上提升 10.98%，超越 ITI/CAA/SADI 等静态/动态基线。

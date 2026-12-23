@@ -13,13 +13,17 @@ tags:
   - "对抗鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_pretraining/influence_malleability_in_linearized_attention_dual_implications_of_non-converge/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_pretraining/influence_malleability_in_linearized_attention_dual_implications_of_non-converge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Influence Malleability in Linearized Attention: Dual Implications of Non-Convergent NTK Dynamics
 
 **会议**: CVPR2025  
 **arXiv**: [2603.13085](https://arxiv.org/abs/2603.13085)  
 **代码**: 待确认  
 **领域**: 深度学习理论  
-**关键词**: Neural Tangent Kernel, 注意力机制, 核方法, 影响函数, 对抗鲁棒性
+**关键词**: Neural Tangent Kernel, 注意力机制, 核方法, 影响函数, 对抗鲁棒性  
+**网页版**: [https://papernotes.org/CVPR2025/llm_pretraining/influence_malleability_in_linearized_attention_dual_implications_of_non-converge/](https://papernotes.org/CVPR2025/llm_pretraining/influence_malleability_in_linearized_attention_dual_implications_of_non-converge/)  
 
 ## 一句话总结
 

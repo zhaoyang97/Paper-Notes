@@ -13,13 +13,17 @@ tags:
   - "训练加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/predictive_differential_training_guided_by_training_dynamics/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/predictive_differential_training_guided_by_training_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Predictive Differential Training Guided by Training Dynamics
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zSTgrLkpRi](https://openreview.net/forum?id=zSTgrLkpRi)  
 **代码**: https://github.com/aicip/PDT  
 **领域**: 训练优化 / 收敛加速  
-**关键词**: Koopman 算子, 动态模态分解, 权重预测, 差分学习, 训练加速
+**关键词**: Koopman 算子, 动态模态分解, 权重预测, 差分学习, 训练加速  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/predictive_differential_training_guided_by_training_dynamics/](https://papernotes.org/ICLR2026/optimization/predictive_differential_training_guided_by_training_dynamics/)  
 
 ## 一句话总结
 把 DNN 的训练过程当成一个高维权重空间上的非线性动力系统，用 Koopman/DMD 直接预测几个 epoch 之后的权重来跳过 SGD 迭代，并通过一套"动态一致性分析"掩码只采纳那些局部动态与全局动态一致的高保真预测权重，从而作为即插即用插件给各种优化器（SGD/Adam/LAMB 等）提速 10–40%、且不掉精度。

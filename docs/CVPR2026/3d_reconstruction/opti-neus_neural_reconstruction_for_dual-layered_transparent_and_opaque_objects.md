@@ -13,13 +13,17 @@ tags:
   - "多视图重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/opti-neus_neural_reconstruction_for_dual-layered_transparent_and_opaque_objects/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/opti-neus_neural_reconstruction_for_dual-layered_transparent_and_opaque_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Opti-NeuS: Neural Reconstruction for Dual-Layered Transparent and Opaque Objects
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Opti-NeuS_Neural_Reconstruction_for_Dual-Layered_Transparent_and_Opaque_Objects_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 重建与渲染  
-**关键词**: 透明物体重建, 神经隐式曲面, 折射光线追踪, SDF, 多视图重建
+**关键词**: 透明物体重建, 神经隐式曲面, 折射光线追踪, SDF, 多视图重建  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/opti-neus_neural_reconstruction_for_dual-layered_transparent_and_opaque_objects/](https://papernotes.org/CVPR2026/3d_reconstruction/opti-neus_neural_reconstruction_for_dual-layered_transparent_and_opaque_objects/)  
 
 ## 一句话总结
 Opti-NeuS 用「两阶段分层重建 + 可学习的折射率网络（IoRNetwork）」在无受控环境、无额外输入的条件下，把一个既有透明外壳又有不透明内核的双层物体拆成外层透明面和内层不透明面分别重建，先抑制折射重建外表面、再用 Snell 定律追踪折射光线重建内部，Chamfer Distance 比 Alpha-NeuS / NeTO / NU-NeRF 等都更低。

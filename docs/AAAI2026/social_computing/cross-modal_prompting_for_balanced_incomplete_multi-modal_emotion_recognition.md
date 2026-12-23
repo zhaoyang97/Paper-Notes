@@ -13,13 +13,17 @@ tags:
   - "知识传播"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/social_computing/cross-modal_prompting_for_balanced_incomplete_multi-modal_emotion_recognition/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/social_computing/cross-modal_prompting_for_balanced_incomplete_multi-modal_emotion_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-modal Prompting for Balanced Incomplete Multi-modal Emotion Recognition
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.11239](https://arxiv.org/abs/2512.11239)  
 **代码**: [GitHub](https://github.com/WenjueHE/2026-AAAI-ComP)  
 **领域**: 社会计算  
-**关键词**: 不完整多模态, 情感识别, 提示学习, 模态平衡, 知识传播
+**关键词**: 不完整多模态, 情感识别, 提示学习, 模态平衡, 知识传播  
+**网页版**: [https://papernotes.org/AAAI2026/social_computing/cross-modal_prompting_for_balanced_incomplete_multi-modal_emotion_recognition/](https://papernotes.org/AAAI2026/social_computing/cross-modal_prompting_for_balanced_incomplete_multi-modal_emotion_recognition/)  
 
 ## 一句话总结
 提出 Cross-modal Prompting (ComP) 方法，通过渐进式提示生成+跨模态知识传播+动态调度器来解决不完整多模态情感识别中的模态不平衡问题，在 4 个数据集、 7 种缺失率下均达到 SOTA。

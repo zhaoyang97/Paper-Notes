@@ -14,13 +14,17 @@ tags:
   - "DETR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/ew-detr_evolving_world_object_detection_via_incremental_low-rank_detection_trans/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/ew-detr_evolving_world_object_detection_via_incremental_low-rank_detection_trans/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EW-DETR: Evolving World Object Detection via Incremental Low-Rank DEtection TRansformer
 
 **会议**: CVPR2026  
 **arXiv**: [2602.20985](https://arxiv.org/abs/2602.20985)  
 **代码**: 待确认  
 **领域**: 目标检测  
-**关键词**: 开放世界目标检测, 增量学习, 域适应, 未知目标检测, LoRA, DETR
+**关键词**: 开放世界目标检测, 增量学习, 域适应, 未知目标检测, LoRA, DETR  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/ew-detr_evolving_world_object_detection_via_incremental_low-rank_detection_trans/](https://papernotes.org/CVPR2026/object_detection/ew-detr_evolving_world_object_detection_via_incremental_low-rank_detection_trans/)  
 
 ## 一句话总结
 

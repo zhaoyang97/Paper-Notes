@@ -13,13 +13,17 @@ tags:
   - "扩散采样加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/efficient_weighted_sampling_via_score-based_generative_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/efficient_weighted_sampling_via_score-based_generative_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Weighted Sampling via Score-based Generative Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Efficient_Weighted_Sampling_via_Score-based_Generative_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/Heasung-Kim/efficient-weighted-sampling-via-score-based-generative-models  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 加权采样, score-based生成模型, training-free引导, 不确定性自适应调度, 扩散采样加速
+**关键词**: 加权采样, score-based生成模型, training-free引导, 不确定性自适应调度, 扩散采样加速  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/efficient_weighted_sampling_via_score-based_generative_models/](https://papernotes.org/CVPR2026/image_generation/efficient_weighted_sampling_via_score-based_generative_models/)  
 
 ## 一句话总结
 针对"从 $w(x)p(x)$ 这类加权分布中采样"的需求，本文提出 LAGS：在预训练扩散模型的 score 上加一个**不含二阶导/Hessian**的一阶引导近似，再用一个由误差理论推出的**单参数时间调度器**动态调引导强度，做到完全 training-free，在 SDXL 上比 SOTA 重采样方法快 1.2–4.7×且 PickScore 还更高。

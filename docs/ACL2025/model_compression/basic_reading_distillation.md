@@ -13,13 +13,17 @@ tags:
   - "小模型增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/model_compression/basic_reading_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/basic_reading_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Basic Reading Distillation
 
 **会议**: ACL 2025  
 **arXiv**: [2507.19741](https://arxiv.org/abs/2507.19741)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: 知识蒸馏, 基础阅读教育, 命名实体识别, 问答, 小模型增强
+**关键词**: 知识蒸馏, 基础阅读教育, 命名实体识别, 问答, 小模型增强  
+**网页版**: [https://papernotes.org/ACL2025/model_compression/basic_reading_distillation/](https://papernotes.org/ACL2025/model_compression/basic_reading_distillation/)  
 
 ## 一句话总结
 本文提出基础阅读蒸馏（BRD），通过让教师LLM在通用语料上生成基础阅读行为数据（包括NER和问答），训练小型学生模型模仿这些行为，使564M参数的小模型在不接触下游任务数据的情况下就能在多种NLP任务上达到或超过20倍大的教师模型性能。

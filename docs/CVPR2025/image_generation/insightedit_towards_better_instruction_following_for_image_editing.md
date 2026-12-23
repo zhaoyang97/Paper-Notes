@@ -14,13 +14,17 @@ tags:
   - "AdvancedEdit dataset"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/insightedit_towards_better_instruction_following_for_image_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/insightedit_towards_better_instruction_following_for_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InsightEdit: Towards Better Instruction Following for Image Editing
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.17323](https://arxiv.org/abs/2411.17323)  
 **代码**: [项目页面](https://poppyxu.github.io/InsightEdit_web/)  
 **领域**: 图像生成  
-**关键词**: image editing, instruction following, MLLM, diffusion model, two-stream bridging, AdvancedEdit dataset
+**关键词**: image editing, instruction following, MLLM, diffusion model, two-stream bridging, AdvancedEdit dataset  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/insightedit_towards_better_instruction_following_for_image_editing/](https://papernotes.org/CVPR2025/image_generation/insightedit_towards_better_instruction_following_for_image_editing/)  
 
 ## 一句话总结
 

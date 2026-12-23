@@ -13,13 +13,17 @@ tags:
   - "视觉语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/inscal_calibrated_multi-source_fully_test-time_prompt_tuning_for_object_detectio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/inscal_calibrated_multi-source_fully_test-time_prompt_tuning_for_object_detectio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InsCal: Calibrated Multi-Source Fully Test-Time Prompt Tuning for Object Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Que_InsCal_Calibrated_Multi-Source_Fully_Test-Time_Prompt_Tuning_for_Object_Detection_CVPR_2026_paper.html)  
 **代码**: 未公布  
 **领域**: 目标检测 / 测试时自适应  
-**关键词**: 测试时提示微调, 跨域目标检测, 模型校准, 熵最小化, 视觉语言模型
+**关键词**: 测试时提示微调, 跨域目标检测, 模型校准, 熵最小化, 视觉语言模型  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/inscal_calibrated_multi-source_fully_test-time_prompt_tuning_for_object_detectio/](https://papernotes.org/CVPR2026/object_detection/inscal_calibrated_multi-source_fully_test-time_prompt_tuning_for_object_detectio/)  
 
 ## 一句话总结
 本文把测试时提示微调（TPT）从分类扩展到文本驱动的目标检测，并指出熵最小化会导致过自信/校准失准，于是提出 InsCal——用多源提示微调聚合多域知识、文本引导风格增强缩小域差、实例级校准熵抑制过自信，在跨域检测基准上把检测校准误差 D-ECE 从约 20% 压到约 10%，同时提升 mAP。

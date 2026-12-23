@@ -13,6 +13,9 @@ tags:
   - "可解释 AI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/from_what_to_why_a_multi-agent_system_for_evidence-based_chemical_reaction_condi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/from_what_to_why_a_multi-agent_system_for_evidence-based_chemical_reaction_condi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From What to Why: A Multi-Agent System for Evidence-based Chemical Reaction Condition Reasoning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM Agent  
 **关键词**: 多智能体辩论, 化学反应条件预测, 证据驱动推理, 工具集成推理, 可解释 AI  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/from_what_to_why_a_multi-agent_system_for_evidence-based_chemical_reaction_condi/](https://papernotes.org/ICLR2026/llm_agent/from_what_to_why_a_multi-agent_system_for_evidence-based_chemical_reaction_condi/)  
 
 ## 一句话总结
 ChemMAS 把"推荐什么反应条件"重构成"为什么这样选"的证据驱动推理任务，用「通用化学家解析机理→多通道召回候选→锦标赛淘汰→多智能体辩论投票」四阶段流水线，让每个条件决策都附带可证伪、可审计的化学依据，在 Top-1 相似度上比专用模型高 20–35%、比通用大模型高 10–15%。

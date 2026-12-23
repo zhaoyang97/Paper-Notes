@@ -13,13 +13,17 @@ tags:
   - "高分辨率生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/parallel_sequence_modeling_via_generalized_spatial_propagation_network/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/parallel_sequence_modeling_via_generalized_spatial_propagation_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parallel Sequence Modeling via Generalized Spatial Propagation Network
 
 **会议**: CVPR 2025  
 **arXiv**: [2501.12381](https://arxiv.org/abs/2501.12381)  
 **代码**: [项目页面](https://whj363636.github.io/GSPN/)  
 **领域**: Image Generation / Architecture Design  
-**关键词**: 注意力机制, 空间传播网络, 线性复杂度, 2D结构, 高分辨率生成
+**关键词**: 注意力机制, 空间传播网络, 线性复杂度, 2D结构, 高分辨率生成  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/parallel_sequence_modeling_via_generalized_spatial_propagation_network/](https://papernotes.org/CVPR2025/image_generation/parallel_sequence_modeling_via_generalized_spatial_propagation_network/)  
 
 ## 一句话总结
 

@@ -14,12 +14,16 @@ tags:
   - "SLAM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/localization_slam/mac-ego3d_multi-agent_gaussian_consensus_for_real-time_collaborative_ego-motion_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/mac-ego3d_multi-agent_gaussian_consensus_for_real-time_collaborative_ego-motion_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAC-Ego3D: Multi-Agent Gaussian Consensus for Real-Time Collaborative Ego-Motion and Photorealistic 3D Reconstruction
 
 **会议**: CVPR 2025  
 **代码**: 待确认  
 **领域**: 几何匹配与定位  
-**关键词**: 3D 高斯泼溅, 多智能体协作, 位姿估计, 实时重建, 高斯共识, SLAM
+**关键词**: 3D 高斯泼溅, 多智能体协作, 位姿估计, 实时重建, 高斯共识, SLAM  
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/mac-ego3d_multi-agent_gaussian_consensus_for_real-time_collaborative_ego-motion_/](https://papernotes.org/CVPR2025/localization_slam/mac-ego3d_multi-agent_gaussian_consensus_for_real-time_collaborative_ego-motion_/)  
 
 ## 一句话总结
 提出 MAC-Ego3D 框架，通过统一的 3D 高斯泼溅（Gaussian Splatting）表示让多个智能体独立构建、对齐和迭代优化局部地图，利用智能体内和智能体间高斯共识机制实现实时协作位姿估计和逼真 3D 重建，达到 15 倍推理加速、位姿误差降低一个数量级、RGB PSNR 提升 4-10 dB。

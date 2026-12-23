@@ -7,7 +7,12 @@ tags:
   - "医学图像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/medical_imaging/multi-resolution_pathology-language_pre-training_model_with_text-guided_visual_r/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/multi-resolution_pathology-language_pre-training_model_with_text-guided_visual_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Resolution Pathology-Language Pre-training Model with Text-Guided Visual Representation
+
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/multi-resolution_pathology-language_pre-training_model_with_text-guided_visual_r/](https://papernotes.org/CVPR2025/medical_imaging/multi-resolution_pathology-language_pre-training_model_with_text-guided_visual_r/)  
 
 ## 一句话总结
 

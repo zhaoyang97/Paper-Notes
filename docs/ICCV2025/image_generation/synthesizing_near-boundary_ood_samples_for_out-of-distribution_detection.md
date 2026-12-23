@@ -13,13 +13,17 @@ tags:
   - "负标签"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/synthesizing_near-boundary_ood_samples_for_out-of-distribution_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/synthesizing_near-boundary_ood_samples_for_out-of-distribution_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synthesizing Near-Boundary OOD Samples for Out-of-Distribution Detection
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.10225](https://arxiv.org/abs/2507.10225)  
 **代码**: [https://github.com/Jarvisgivemeasuit/SynOOD](https://github.com/Jarvisgivemeasuit/SynOOD)  
 **领域**: 图像生成  
-**关键词**: 分布外检测, 近边界样本合成, CLIP微调, 扩散模型生成, 负标签
+**关键词**: 分布外检测, 近边界样本合成, CLIP微调, 扩散模型生成, 负标签  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/synthesizing_near-boundary_ood_samples_for_out-of-distribution_detection/](https://papernotes.org/ICCV2025/image_generation/synthesizing_near-boundary_ood_samples_for_out-of-distribution_detection/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "网格提取"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_reconstruction/billboard_splatting_bbsplat_learnable_textured_primitives_fo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/billboard_splatting_bbsplat_learnable_textured_primitives_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BillBoard Splatting (BBSplat): Learnable Textured Primitives for Novel View Synthesis
 
 **会议**: ICCV 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/david-svitov/BBSplat)  
 **领域**: 重建与渲染  
 **关键词**: Gaussian Splatting, 纹理化基元, 新视角合成, 模型压缩, 网格提取  
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/billboard_splatting_bbsplat_learnable_textured_primitives_fo/](https://papernotes.org/ICCV2025/3d_reconstruction/billboard_splatting_bbsplat_learnable_textured_primitives_fo/)  
 
 ## 一句话总结
 

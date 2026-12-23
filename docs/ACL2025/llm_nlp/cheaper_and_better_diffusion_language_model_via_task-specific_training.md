@@ -13,11 +13,15 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/cheaper_and_better_diffusion_language_model_via_task-specific_training/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/cheaper_and_better_diffusion_language_model_via_task-specific_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cheaper and Better Diffusion Language Model via Task-Specific Training
 
 **会议**: ACL 2025  
 **领域**: LLM/NLP  
-**关键词**: 扩散语言模型, 任务特定训练, 文本生成, 去噪效率, 推理加速
+**关键词**: 扩散语言模型, 任务特定训练, 文本生成, 去噪效率, 推理加速  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/cheaper_and_better_diffusion_language_model_via_task-specific_training/](https://papernotes.org/ACL2025/llm_nlp/cheaper_and_better_diffusion_language_model_via_task-specific_training/)  
 
 ## 一句话总结
 本文提出通过任务特定的训练策略优化扩散语言模型，在保持生成质量的同时大幅降低训练和推理成本，使扩散模型在文本生成任务上更具实用性。

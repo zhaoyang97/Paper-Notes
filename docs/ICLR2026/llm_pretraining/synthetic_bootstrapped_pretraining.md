@@ -13,13 +13,17 @@ tags:
   - "贝叶斯概念模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/synthetic_bootstrapped_pretraining/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/synthetic_bootstrapped_pretraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synthetic Bootstrapped Pretraining
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5CfsI9FoAs](https://openreview.net/forum?id=5CfsI9FoAs)  
 **代码**: 无  
 **领域**: LLM预训练 / 合成数据 / 数据高效  
-**关键词**: 合成预训练、文档间相关性、自举、条件合成器、贝叶斯概念模型
+**关键词**: 合成预训练、文档间相关性、自举、条件合成器、贝叶斯概念模型  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/synthetic_bootstrapped_pretraining/](https://papernotes.org/ICLR2026/llm_pretraining/synthetic_bootstrapped_pretraining/)  
 
 ## 一句话总结
 SBP（Synthetic Bootstrapped Pretraining）先从预训练语料里挖出语义相近的文档对、训练一个"给定 $d_1$ 生成相关 $d_2$"的条件合成器，再把它铺到整个语料上合成一大批新文档与真实数据联合预训练；在算力对齐的 3B / 6B、1T token 设定下，它稳定超过强复读基线，并能补回 oracle（拥有 20 倍新数据）增益的最多约 60%。

@@ -13,6 +13,9 @@ tags:
   - "长文本生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/reconsidering_llm_uncertainty_estimation_methods_in_the_wild/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/reconsidering_llm_uncertainty_estimation_methods_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reconsidering LLM Uncertainty Estimation Methods in the Wild
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/duygunuryldz/uncertainty_in_the_wild)  
 **领域**: LLM/NLP  
 **关键词**: 不确定性估计, 幻觉检测, 阈值敏感性, 对抗鲁棒性, 长文本生成  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/reconsidering_llm_uncertainty_estimation_methods_in_the_wild/](https://papernotes.org/ACL2025/llm_nlp/reconsidering_llm_uncertainty_estimation_methods_in_the_wild/)  
 
 ## 一句话总结
 本文系统性地考察了19种LLM不确定性估计方法在实际部署中面临的四大挑战（阈值选择敏感性、查询变换鲁棒性、长文本生成适用性、多分数集成策略），揭示了现有方法在真实场景下的显著局限并提出了集成策略作为实用改进方向。

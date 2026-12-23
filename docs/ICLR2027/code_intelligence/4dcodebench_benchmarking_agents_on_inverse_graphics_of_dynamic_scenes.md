@@ -13,13 +13,17 @@ tags:
   - "基准评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/code_intelligence/4dcodebench_benchmarking_agents_on_inverse_graphics_of_dynamic_scenes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/code_intelligence/4dcodebench_benchmarking_agents_on_inverse_graphics_of_dynamic_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 4DCodeBench: Benchmarking Agents on Inverse Graphics of Dynamic Scenes
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.03715](https://arxiv.org/abs/2610.03715)  
 **代码**: [https://github.com/4DCodeBench/4DCodeBench](https://github.com/4DCodeBench/4DCodeBench)  
 **领域**: 代码智能  
-**关键词**: 4D 逆图形学, 代码生成智能体, 动态场景重建, 物理仿真, 基准评测
+**关键词**: 4D 逆图形学, 代码生成智能体, 动态场景重建, 物理仿真, 基准评测  
+**网页版**: [https://papernotes.org/ICLR2027/code_intelligence/4dcodebench_benchmarking_agents_on_inverse_graphics_of_dynamic_scenes/](https://papernotes.org/ICLR2027/code_intelligence/4dcodebench_benchmarking_agents_on_inverse_graphics_of_dynamic_scenes/)  
 
 ## 一句话总结
 本文提出面向动态场景代码化逆图形学的基准 4DCodeBench（100 个真实视频 + 100 个带 4D 真值的合成场景），要求多模态代码智能体将视频重建为可执行 4D 图形程序，对 18 个前沿模型的评测表明，即使外观与静态几何重建已相当成熟，动态物理演化仍是普遍短板（最强模型 GPT-6 Astra [Max] 静态得分 0.91、动态仅 0.67）。

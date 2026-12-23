@@ -13,13 +13,17 @@ tags:
   - "梯度级约束"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/parameter-efficient_adaptation_for_mllms_via_implicit_modality_decomposition/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/parameter-efficient_adaptation_for_mllms_via_implicit_modality_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parameter-Efficient Adaptation for MLLMs via Implicit Modality Decomposition
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Parameter-Efficient_Adaptation_for_MLLMs_via_Implicit_Modality_Decomposition_CVPR_2026_paper.html)  
 **代码**: https://github.com/mmffzzz/IMoD.git  
 **领域**: 多模态VLM / LLM效率  
-**关键词**: PEFT, LoRA, 多模态大模型, 模态失衡, 梯度级约束
+**关键词**: PEFT, LoRA, 多模态大模型, 模态失衡, 梯度级约束  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/parameter-efficient_adaptation_for_mllms_via_implicit_modality_decomposition/](https://papernotes.org/CVPR2026/multimodal_vlm/parameter-efficient_adaptation_for_mllms_via_implicit_modality_decomposition/)  
 
 ## 一句话总结
 针对 LoRA 微调多模态大模型时"文本模态过度主导参数更新"的失衡问题，本文提出 IMoD：把单个 LoRA 矩阵隐式划分成文本专属、非文本专属、共享三块，再用两条直接注入反向传播的梯度级约束去引导它们各司其职，在不增加任何可训练参数、保持权重可合并的前提下，音视文任务平均提升约 3.3%。

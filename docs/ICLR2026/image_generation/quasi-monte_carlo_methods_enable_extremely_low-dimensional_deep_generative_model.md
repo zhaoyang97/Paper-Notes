@@ -13,13 +13,17 @@ tags:
   - "边际似然"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/quasi-monte_carlo_methods_enable_extremely_low-dimensional_deep_generative_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/quasi-monte_carlo_methods_enable_extremely_low-dimensional_deep_generative_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quasi-Monte Carlo Methods Enable Extremely Low-Dimensional Deep Generative Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fdLU72nQdr](https://openreview.net/forum?id=fdLU72nQdr)  
 **代码**: 待确认  
 **领域**: 深度生成模型 / 隐变量模型 / 可解释表示学习  
-**关键词**: 准蒙特卡洛, 隐变量模型, 低维嵌入, VAE, 边际似然
+**关键词**: 准蒙特卡洛, 隐变量模型, 低维嵌入, VAE, 边际似然  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/quasi-monte_carlo_methods_enable_extremely_low-dimensional_deep_generative_model/](https://papernotes.org/ICLR2026/image_generation/quasi-monte_carlo_methods_enable_extremely_low-dimensional_deep_generative_model/)  
 
 ## 一句话总结
 本文提出 QLVM（quasi-Monte Carlo latent variable model）：扔掉 VAE 的 encoder 和变分下界，直接用随机化准蒙特卡洛（QMC）格点积分逼近边际似然来训练 decoder，从而在 1/2/3 维这种极低维隐空间里训出比同维度 VAE/IWAE 更好、且天然可直接可视化的深度生成模型。

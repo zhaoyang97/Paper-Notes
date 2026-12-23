@@ -14,13 +14,17 @@ tags:
   - "OOV泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/openfs_multi-hand-capable_fingerspelling_recognition_with_implicit_signing-hand_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/openfs_multi-hand-capable_fingerspelling_recognition_with_implicit_signing-hand_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenFS: Multi-Hand-Capable Fingerspelling Recognition with Implicit Signing-Hand Detection and Frame-Wise Letter-Conditioned Synthesis
 
 **会议**: CVPR2026  
 **arXiv**: [2602.22949](https://arxiv.org/abs/2602.22949)  
 **代码**: [JunukCha/OpenFS](https://github.com/JunukCha/OpenFS)  
 **领域**: 人体理解  
-**关键词**: 指拼识别, 手语理解, 隐式签名手检测, 单调对齐损失, 扩散生成, OOV泛化
+**关键词**: 指拼识别, 手语理解, 隐式签名手检测, 单调对齐损失, 扩散生成, OOV泛化  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/openfs_multi-hand-capable_fingerspelling_recognition_with_implicit_signing-hand_/](https://papernotes.org/CVPR2026/human_understanding/openfs_multi-hand-capable_fingerspelling_recognition_with_implicit_signing-hand_/)  
 
 ## 一句话总结
 

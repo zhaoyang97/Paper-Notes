@@ -13,13 +13,17 @@ tags:
   - "DrQ-v2"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/timerewarder_learning_dense_reward_from_passive_videos_via_frame-wise_temporal_d/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/timerewarder_learning_dense_reward_from_passive_videos_via_frame-wise_temporal_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TimeRewarder: Learning Dense Reward from Passive Videos via Frame-wise Temporal Distance
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2509.26627](https://arxiv.org/abs/2509.26627)  
 **代码**: timerewarder.github.io（项目页）  
 **领域**: 机器人 / 强化学习 / 模仿学习  
-**关键词**: 稠密奖励学习, 时间距离, 被动视频, Meta-World, DrQ-v2
+**关键词**: 稠密奖励学习, 时间距离, 被动视频, Meta-World, DrQ-v2  
+**网页版**: [https://papernotes.org/ICML2026/robotics/timerewarder_learning_dense_reward_from_passive_videos_via_frame-wise_temporal_d/](https://papernotes.org/ICML2026/robotics/timerewarder_learning_dense_reward_from_passive_videos_via_frame-wise_temporal_d/)  
 
 ## 一句话总结
 TimeRewarder 把"任务进度"形式化为视频帧对之间的归一化时间距离，仅用动作无关的专家视频自监督训练一个 ViT 距离回归器，并将相邻帧距离作为稠密奖励喂给 DrQ-v2，在 10 个 Meta-World 任务上以 200K 交互逼近 9/10 满分，甚至超过手工设计的环境稠密奖励。

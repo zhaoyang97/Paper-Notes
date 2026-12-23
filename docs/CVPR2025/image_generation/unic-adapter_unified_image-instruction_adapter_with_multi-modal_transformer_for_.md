@@ -13,13 +13,17 @@ tags:
   - "旋转位置编码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/unic-adapter_unified_image-instruction_adapter_with_multi-modal_transformer_for_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/unic-adapter_unified_image-instruction_adapter_with_multi-modal_transformer_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UNIC-Adapter: Unified Image-Instruction Adapter with Multi-modal Transformer for Image Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.18928](https://arxiv.org/abs/2412.18928)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: 统一可控生成, 适配器, MM-DiT, 跨注意力, 旋转位置编码
+**关键词**: 统一可控生成, 适配器, MM-DiT, 跨注意力, 旋转位置编码  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/unic-adapter_unified_image-instruction_adapter_with_multi-modal_transformer_for_/](https://papernotes.org/CVPR2025/image_generation/unic-adapter_unified_image-instruction_adapter_with_multi-modal_transformer_for_/)  
 
 ## 一句话总结
 UNIC-Adapter 基于 MM-DiT 架构设计了一个统一的图像-指令适配器，通过跨注意力机制和 RoPE 增强的空间感知注入，使单个 SD3 模型能够处理像素级控制、主题驱动生成和风格迁移等 14 种条件图像生成任务。

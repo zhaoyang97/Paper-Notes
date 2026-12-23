@@ -13,13 +13,17 @@ tags:
   - "跨模态对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/instap_instance-aware_vision-language_pre-train_for_spatial-temporal_understandi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/instap_instance-aware_vision-language_pre-train_for_spatial-temporal_understandi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InstAP: Instance-Aware Vision-Language Pre-Train for Spatial-Temporal Understanding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kumar_InstAP_Instance-Aware_Vision-Language_Pre-Train_for_Spatial-Temporal_Understanding_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 多模态VLM  
-**关键词**: 视觉语言预训练, 实例级对齐, 时空理解, 视频检索, 跨模态对比学习
+**关键词**: 视觉语言预训练, 实例级对齐, 时空理解, 视频检索, 跨模态对比学习  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/instap_instance-aware_vision-language_pre-train_for_spatial-temporal_understandi/](https://papernotes.org/CVPR2026/multimodal_vlm/instap_instance-aware_vision-language_pre-train_for_spatial-temporal_understandi/)  
 
 ## 一句话总结
 InstAP 在视频-语言预训练里把"全局对齐"和"实例级对齐"放进同一个目标联合优化——通过跨注意力把目标框特征和全场景上下文融合、再和对应的实例描述做对比学习，配合自建的双粒度数据集 InstVL，让模型既能把整段视频和整句话对齐，也能把"红色的球""跳起来的狗"精确落到对应的时空轨迹上，实例级检索大幅超过现有 VLP 模型，连全局零样本检索（MSR-VTT、DiDeMo）也一并刷到 SOTA。

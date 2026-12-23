@@ -12,13 +12,17 @@ tags:
   - "文本驱动"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_restoration/uniphys_unified_planner_and_controller_with_diffusion_for_flexible_physics-based/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_restoration/uniphys_unified_planner_and_controller_with_diffusion_for_flexible_physics-based/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniPhys: Unified Planner and Controller with Diffusion for Flexible Physics-Based Character Control
 
 **会议**: ICCV 2025  
 **arXiv**: [2504.12540](https://arxiv.org/abs/2504.12540)  
 **代码**: [项目主页](https://wuyan01.github.io/uniphys-project/)  
 **领域**: 图像复原（注：本文实际属于物理仿真角色控制领域，被分类到图像复原可能有误）  
-**关键词**: 物理仿真角色控制, 扩散模型, 行为克隆, Diffusion Forcing, 文本驱动
+**关键词**: 物理仿真角色控制, 扩散模型, 行为克隆, Diffusion Forcing, 文本驱动  
+**网页版**: [https://papernotes.org/ICCV2025/image_restoration/uniphys_unified_planner_and_controller_with_diffusion_for_flexible_physics-based/](https://papernotes.org/ICCV2025/image_restoration/uniphys_unified_planner_and_controller_with_diffusion_for_flexible_physics-based/)  
 
 ## 一句话总结
 

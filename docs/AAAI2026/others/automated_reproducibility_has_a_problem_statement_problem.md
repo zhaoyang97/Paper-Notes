@@ -12,13 +12,17 @@ tags:
   - "经验研究"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/automated_reproducibility_has_a_problem_statement_problem/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/automated_reproducibility_has_a_problem_statement_problem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automated Reproducibility Has a Problem Statement Problem
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.04226](https://arxiv.org/abs/2601.04226)  
 **代码**: [有](https://github.com/thijssnelleman/automated-reproducibility)  
 **领域**: 其他  
-**关键词**: 可复现性, 科学方法, 问题形式化, LLM自动化, 经验研究
+**关键词**: 可复现性, 科学方法, 问题形式化, LLM自动化, 经验研究  
+**网页版**: [https://papernotes.org/AAAI2026/others/automated_reproducibility_has_a_problem_statement_problem/](https://papernotes.org/AAAI2026/others/automated_reproducibility_has_a_problem_statement_problem/)  
 
 ## 一句话总结
 

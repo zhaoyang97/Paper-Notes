@@ -13,6 +13,9 @@ tags:
   - "自回归生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/video_generation/avtok_1d_unified_tokenization_for_holistic_audio-video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/avtok_1d_unified_tokenization_for_holistic_audio-video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AVTok: 1D Unified Tokenization for Holistic Audio-Video Generation
 
 **会议**: ECCV 2026  
@@ -20,7 +23,8 @@ tags:
 **项目**: [https://hkust-longgroup.github.io/AVTok/](https://hkust-longgroup.github.io/AVTok/)  
 **代码**: 无（论文承诺后续开源）  
 **领域**: 视频生成 / 音视频生成  
-**关键词**: 音视频生成, 统一tokenization, 1D离散隐空间, 双流Transformer, 自回归生成
+**关键词**: 音视频生成, 统一tokenization, 1D离散隐空间, 双流Transformer, 自回归生成  
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/avtok_1d_unified_tokenization_for_holistic_audio-video_generation/](https://papernotes.org/ECCV2026/video_generation/avtok_1d_unified_tokenization_for_holistic_audio-video_generation/)  
 
 ## 一句话总结
 AVTok 提出首个统一的音视频 tokenizer，用双流 Transformer 架构（共享编解码器 + 模态特定可学习查询）将音视频对联合编码到单个 1D 离散隐空间，配合 VFAL 分层训练策略和表示对齐学习，在重建质量和下游自回归生成任务（A2V / V2A / 联合生成）上均达到领先水平，且参数量和计算量远小于主流双分支方案。

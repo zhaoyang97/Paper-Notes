@@ -13,13 +13,17 @@ tags:
   - "大规模基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/hallucination/dash_detection_and_assessment_of_systematic_hallucinations_of_vlms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/hallucination/dash_detection_and_assessment_of_systematic_hallucinations_of_vlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DASH: Detection and Assessment of Systematic Hallucinations of VLMs
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.23573](https://arxiv.org/abs/2503.23573)  
 **代码**: [https://YanNeu.github.io/DASH](https://YanNeu.github.io/DASH)  
 **领域**: 幻觉检测  
-**关键词**: 视觉语言模型, 对象幻觉, 系统性错误检测, 扩散模型优化, 大规模基准
+**关键词**: 视觉语言模型, 对象幻觉, 系统性错误检测, 扩散模型优化, 大规模基准  
+**网页版**: [https://papernotes.org/ICCV2025/hallucination/dash_detection_and_assessment_of_systematic_hallucinations_of_vlms/](https://papernotes.org/ICCV2025/hallucination/dash_detection_and_assessment_of_systematic_hallucinations_of_vlms/)  
 
 ## 一句话总结
 提出DASH自动化流水线，通过LLM生成文本查询（DASH-LLM）和扩散模型优化图像查询（DASH-OPT）两种策略，在ReLAION-5B中系统性地发现VLM的假阳性对象幻觉聚类，共发现19k+聚类和950k+图像，并构建了更具挑战性的DASH-B基准。

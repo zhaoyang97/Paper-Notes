@@ -13,13 +13,17 @@ tags:
   - "层间一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/crow_eliminating_backdoors_from_large_language_models_via_internal_consistency_r/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/crow_eliminating_backdoors_from_large_language_models_via_internal_consistency_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CROW: Eliminating Backdoors from Large Language Models via Internal Consistency Regularization
 
 **会议**: ICML 2025  
 **arXiv**: [2411.12768](https://arxiv.org/abs/2411.12768)  
 **代码**: [GitHub](https://github.com/NayMyatMin/CROW)  
 **领域**: AI安全  
-**关键词**: 后门攻击防御, 内部一致性正则化, 对抗扰动, 大语言模型安全, 层间一致性
+**关键词**: 后门攻击防御, 内部一致性正则化, 对抗扰动, 大语言模型安全, 层间一致性  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/crow_eliminating_backdoors_from_large_language_models_via_internal_consistency_r/](https://papernotes.org/ICML2025/llm_safety/crow_eliminating_backdoors_from_large_language_models_via_internal_consistency_r/)  
 
 ## 一句话总结
 

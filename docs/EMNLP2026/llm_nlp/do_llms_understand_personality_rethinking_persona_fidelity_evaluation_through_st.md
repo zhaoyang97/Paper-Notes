@@ -13,13 +13,17 @@ tags:
   - "幻觉缓解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_nlp/do_llms_understand_personality_rethinking_persona_fidelity_evaluation_through_st/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_nlp/do_llms_understand_personality_rethinking_persona_fidelity_evaluation_through_st/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do LLMs Understand Personality? Rethinking Persona Fidelity Evaluation through Structured Behavioral Inference
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.952/)  
 **代码**: [https://github.com/CGCL-codes/prism-persona](https://github.com/CGCL-codes/prism-persona)  
 **领域**: LLM 其他  
-**关键词**: 角色扮演大模型, 人格一致性评估, 系统功能语言学, 逆向结构化推断, 幻觉缓解
+**关键词**: 角色扮演大模型, 人格一致性评估, 系统功能语言学, 逆向结构化推断, 幻觉缓解  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_nlp/do_llms_understand_personality_rethinking_persona_fidelity_evaluation_through_st/](https://papernotes.org/EMNLP2026/llm_nlp/do_llms_understand_personality_rethinking_persona_fidelity_evaluation_through_st/)  
 
 ## 一句话总结
 针对传统全景式 LLM 裁判容易被表面流畅度误导、产生“全景评估幻觉”的问题，本文基于系统功能语言学（SFL）将角色保真度解构为任务框架、人际立场与语言风格三维，提出基于逆向结构化推断的评估框架 PRISM，在保持极高稳定性的同时显著提升对细粒度人格偏离的诊断与判别精度。

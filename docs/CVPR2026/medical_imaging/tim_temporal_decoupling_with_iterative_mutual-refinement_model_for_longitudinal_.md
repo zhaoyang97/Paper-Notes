@@ -13,13 +13,17 @@ tags:
   - "胸片"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/tim_temporal_decoupling_with_iterative_mutual-refinement_model_for_longitudinal_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/tim_temporal_decoupling_with_iterative_mutual-refinement_model_for_longitudinal_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TIM: Temporal Decoupling with Iterative Mutual-Refinement Model for Longitudinal Radiology Report Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dong_TIM_Temporal_Decoupling_with_Iterative_Mutual-Refinement_Model_for_Longitudinal_Radiology_CVPR_2026_paper.html)  
 **代码**: https://github.com/yihengd/TIM  
 **领域**: 医学图像 / 放射报告生成  
-**关键词**: 纵向报告生成、时序解耦、动态进展建模、互校正精修、胸片
+**关键词**: 纵向报告生成、时序解耦、动态进展建模、互校正精修、胸片  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/tim_temporal_decoupling_with_iterative_mutual-refinement_model_for_longitudinal_/](https://papernotes.org/CVPR2026/medical_imaging/tim_temporal_decoupling_with_iterative_mutual-refinement_model_for_longitudinal_/)  
 
 ## 一句话总结
 TIM 把纵向放射报告生成拆成「静态病理识别」和「动态进展建模」两条解耦分支，再用一个让先前报告与当前报告互相纠错的迭代精修阶段反复打磨，在 Longitudinal-MIMIC 上把语言与临床指标都刷到了新 SOTA。

@@ -12,6 +12,9 @@ tags:
   - "论文检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_agent/pasa_an_llm_agent_for_comprehensive_academic_paper_search/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/pasa_an_llm_agent_for_comprehensive_academic_paper_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PaSa: An LLM Agent for Comprehensive Academic Paper Search
 
 **会议**: ACL2025  
@@ -19,6 +22,7 @@ tags:
 **代码**: [bytedance/pasa](https://github.com/bytedance/pasa)  
 **领域**: LLM Agent  
 **关键词**: 学术论文搜索, LLM Agent, 强化学习, 引用网络, 论文检索  
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/pasa_an_llm_agent_for_comprehensive_academic_paper_search/](https://papernotes.org/ACL2025/llm_agent/pasa_an_llm_agent_for_comprehensive_academic_paper_search/)  
 
 ## 一句话总结
 

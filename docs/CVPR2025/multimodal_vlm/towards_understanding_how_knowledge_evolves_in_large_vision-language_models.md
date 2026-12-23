@@ -14,13 +14,17 @@ tags:
   - "模型压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/towards_understanding_how_knowledge_evolves_in_large_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/towards_understanding_how_knowledge_evolves_in_large_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Understanding How Knowledge Evolves in Large Vision-Language Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.02862](https://arxiv.org/abs/2504.02862)  
 **代码**: [https://github.com/XIAO4579/Vlm-interpretability](https://github.com/XIAO4579/Vlm-interpretability)  
 **领域**: 多模态VLM  
-**关键词**: LVLM可解释性, 知识演化, early exit, 幻觉分析, 层级分析, 模型压缩
+**关键词**: LVLM可解释性, 知识演化, early exit, 幻觉分析, 层级分析, 模型压缩  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/towards_understanding_how_knowledge_evolves_in_large_vision-language_models/](https://papernotes.org/CVPR2025/multimodal_vlm/towards_understanding_how_knowledge_evolves_in_large_vision-language_models/)  
 
 ## 一句话总结
 首次系统分析LVLM中多模态知识的演化过程，从**单token概率**、**token概率分布**和**特征编码**三个层次揭示知识演化的"关键层-突变层"双节点模式，将演化过程划分为**快速演化→稳定→突变**三个阶段，并发现深层突变与幻觉现象密切相关。

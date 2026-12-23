@@ -12,6 +12,9 @@ tags:
   - "图卷积网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/coachme_sport_instruction/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/coachme_sport_instruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoachMe: Decoding Sport Elements with a Reference-Based Coaching Instruction Generation Model
 
 **会议**: ACL 2025  
@@ -19,6 +22,7 @@ tags:
 **代码**: [https://motionxperts.github.io/](https://motionxperts.github.io/)  
 **领域**: 其他  
 **关键词**: 运动指导生成, 姿态分析, 参考对比, 动作理解, 图卷积网络  
+**网页版**: [https://papernotes.org/ACL2025/others/coachme_sport_instruction/](https://papernotes.org/ACL2025/others/coachme_sport_instruction/)  
 
 ## 一句话总结
 提出 CoachMe，通过对比学习者动作与参考动作的差异（时间+物理两个维度），自动生成运动特异性的教练指导文本，在花样滑冰和拳击上分别超过 GPT-4o 31.6% 和 58.3%（G-Eval）。

@@ -13,6 +13,9 @@ tags:
   - "通用对抗载荷"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_safety/hidden_in_memory_sleeper_memory_poisoning_in_llm_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/hidden_in_memory_sleeper_memory_poisoning_in_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hidden in Memory: Sleeper Memory Poisoning in LLM Agents
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=0imYw5ajm4](https://openreview.net/forum?id=0imYw5ajm4)  
 **代码**: [https://github.com/ivaxi0s/LLM-agent-memory-poisoning](https://github.com/ivaxi0s/LLM-agent-memory-poisoning)  
 **领域**: 安全  
-**关键词**: 潜伏记忆投毒, 持久化记忆, 间接提示注入, 智能体安全, 通用对抗载荷
+**关键词**: 潜伏记忆投毒, 持久化记忆, 间接提示注入, 智能体安全, 通用对抗载荷  
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/hidden_in_memory_sleeper_memory_poisoning_in_llm_agents/](https://papernotes.org/ICLR2027/llm_safety/hidden_in_memory_sleeper_memory_poisoning_in_llm_agents/)  
 
 ## 一句话总结
 本文系统提出并评测了面向持久化记忆 LLM 智能体的「潜伏记忆投毒」攻击，通过 Actor-Critic 通用载荷搜索与检索感知目标改写，在不直接接触记忆库的前提下在 GPT-5.5 上实现高达 99.8% 的记忆注入率，并在后续新会话中以 60%–89% 的条件使用率操纵智能体行为。

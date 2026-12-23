@@ -13,13 +13,17 @@ tags:
   - "分布外泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/unveiling_the_visual_counting_bottleneck_in_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/unveiling_the_visual_counting_bottleneck_in_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 揭示视觉-语言模型中的视觉计数瓶颈
 
 **会议**: ICML 2026  
 **arXiv**: [2605.30170](https://arxiv.org/abs/2605.30170)  
 **代码**: https://github.com/Russellpang/semproj  
 **领域**: 多模态 VLM  
-**关键词**: 视觉计数, 系统泛化, 象征映射, VLM, 分布外泛化
+**关键词**: 视觉计数, 系统泛化, 象征映射, VLM, 分布外泛化  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/unveiling_the_visual_counting_bottleneck_in_vision-language_models/](https://papernotes.org/ICML2026/multimodal_vlm/unveiling_the_visual_counting_bottleneck_in_vision-language_models/)  
 
 ## 一句话总结
 通过将视觉计数分解为三个认知阶段——发现 VLM 的计数失败根源不在视觉感知或数量理解，而在符号映射阶段无法将视觉表征投影到正确的文本标记，反映出模型缺乏统一的跨模态数字表示空间。

@@ -13,13 +13,17 @@ tags:
   - "CoT 不忠实"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/thought_branches_interpreting_llm_reasoning_requires_resampling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/thought_branches_interpreting_llm_reasoning_requires_resampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thought Branches: Interpreting LLM Reasoning Requires Resampling
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bVsAuIOvJ5](https://openreview.net/forum?id=bVsAuIOvJ5)  
 **代码**: https://github.com/interp-reasoning/thought-branches  
 **领域**: LLM推理 / 可解释性  
-**关键词**: 思维链可解释性, 重采样, 反事实重要性, 因果中介, CoT 不忠实
+**关键词**: 思维链可解释性, 重采样, 反事实重要性, 因果中介, CoT 不忠实  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/thought_branches_interpreting_llm_reasoning_requires_resampling/](https://papernotes.org/ICLR2026/interpretability/thought_branches_interpreting_llm_reasoning_requires_resampling/)  
 
 ## 一句话总结
 这篇论文指出：解读推理模型不能只看一条思维链（CoT），而要把模型在同一 prompt 下能产生的**所有可能轨迹的分布**当成研究对象——通过从 CoT 中间某句开始**重采样后续文本**来度量这一句的因果影响，由此提出反事实重要性、韧性（resilience）、反事实++ 与移植重采样等一套方法，并用它们重新审视"自我保护是否真的驱动了模型勒索""人工改写 CoT 能否真正操控推理""不忠实 CoT 里隐藏信息如何起作用"等安全相关问题。

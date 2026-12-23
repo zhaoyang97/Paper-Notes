@@ -13,13 +13,17 @@ tags:
   - "dialogue"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/convert_language_model_into_a_value-based_strategic_planner/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/convert_language_model_into_a_value-based_strategic_planner/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Convert Language Model into a Value-based Strategic Planner
 
 **会议**: ACL 2025  
 **arXiv**: [2505.06987](https://arxiv.org/abs/2505.06987)  
 **代码**: [https://github.com/suran662/StraQ](https://github.com/suran662/StraQ)  
 **领域**: LLM/NLP  
-**关键词**: emotional support conversation, Q-learning, strategic planning, reinforcement learning, dialogue
+**关键词**: emotional support conversation, Q-learning, strategic planning, reinforcement learning, dialogue  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/convert_language_model_into_a_value-based_strategic_planner/](https://papernotes.org/ACL2025/llm_nlp/convert_language_model_into_a_value-based_strategic_planner/)  
 
 ## 一句话总结
 

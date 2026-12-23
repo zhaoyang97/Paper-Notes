@@ -13,6 +13,9 @@ tags:
   - "层合并"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/gradpruner_gradient-guided_layer_pruning_enabling_efficient_fine-tuning_and_infe/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/gradpruner_gradient-guided_layer_pruning_enabling_efficient_fine-tuning_and_infe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GradPruner: Gradient-guided Layer Pruning Enabling Efficient Fine-Tuning and Inference for LLMs
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/secretflow/ACoLab/tree/main/PaperCode/GradPrune](https://github.com/secretflow/ACoLab/tree/main/PaperCode/GradPrune)  
 **领域**: 模型压缩 / LLM 结构化剪枝  
 **关键词**: 层剪枝, 结构化剪枝, LoRA 微调, 梯度重要性, 层合并  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/gradpruner_gradient-guided_layer_pruning_enabling_efficient_fine-tuning_and_infe/](https://papernotes.org/ICLR2026/model_compression/gradpruner_gradient-guided_layer_pruning_enabling_efficient_fine-tuning_and_infe/)  
 
 ## 一句话总结
 GradPruner 用 LoRA 微调**最初 1% 步**累积的梯度算出每层重要性（IGIA-Matrix）来做层剪枝，再把被剪层"同符号合并"进保留层，从而在下游任务上同时省训练和推理：剪掉 40% 参数只掉 0.99% 精度。

@@ -13,13 +13,17 @@ tags:
   - "基准数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/vudg_a_dataset_for_video_understanding_domain_generalization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/vudg_a_dataset_for_video_understanding_domain_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VUDG: A Dataset for Video Understanding Domain Generalization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0mUiXz1TNq](https://openreview.net/forum?id=0mUiXz1TNq)  
 **项目主页**: [https://VUDG-Video.github.io](https://VUDG-Video.github.io)  
 **领域**: 视频理解  
-**关键词**: 域泛化、视频问答、LVLM 评测、多专家标注、基准数据集
+**关键词**: 域泛化、视频问答、LVLM 评测、多专家标注、基准数据集  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/vudg_a_dataset_for_video_understanding_domain_generalization/](https://papernotes.org/ICLR2026/video_understanding/vudg_a_dataset_for_video_understanding_domain_generalization/)  
 
 ## 一句话总结
 VUDG 构建了首个专门评测视频理解域泛化能力的数据集，用 11 个共享同一语义空间、只在视觉风格/视角/环境条件上变化的域，配合多专家级联自动标注流水线生成 36K 问答对，结果显示包括最强 LVLM 在内的几乎所有模型遇到域偏移都会明显掉点。

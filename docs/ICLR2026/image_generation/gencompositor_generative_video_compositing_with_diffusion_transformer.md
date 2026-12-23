@@ -13,6 +13,9 @@ tags:
   - "轨迹控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/gencompositor_generative_video_compositing_with_diffusion_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/gencompositor_generative_video_compositing_with_diffusion_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenCompositor: Generative Video Compositing with Diffusion Transformer
 
 **会议**: ICLR2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待开源  
 **领域**: 扩散模型 / 视频生成 / 视频编辑  
 **关键词**: 生成式视频合成, Diffusion Transformer, 视频编辑, ERoPE, 轨迹控制  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/gencompositor_generative_video_compositing_with_diffusion_transformer/](https://papernotes.org/ICLR2026/image_generation/gencompositor_generative_video_compositing_with_diffusion_transformer/)  
 
 ## 一句话总结
 GenCompositor 提出“生成式视频合成”任务，用一个专门设计的 DiT 管线把外部前景视频按用户指定轨迹和尺度注入背景视频，在保持背景一致性的同时继承前景的身份与动态，并在视频调和、轨迹控制和消融实验中都明显优于可替代方案。

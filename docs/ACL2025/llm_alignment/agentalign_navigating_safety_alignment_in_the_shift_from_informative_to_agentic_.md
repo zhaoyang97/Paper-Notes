@@ -13,13 +13,17 @@ tags:
   - "safety-utility trade-off"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_alignment/agentalign_navigating_safety_alignment_in_the_shift_from_informative_to_agentic_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/agentalign_navigating_safety_alignment_in_the_shift_from_informative_to_agentic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentAlign: Navigating Safety Alignment in the Shift from Informative to Agentic LLMs
 
 **会议**: ACL 2025  
 **arXiv**: [2505.23020](https://arxiv.org/abs/2505.23020)  
 **代码**: [https://github.com/](https://github.com/) (已开源，具体链接见论文)  
 **领域**: LLM对齐 / Agent安全  
-**关键词**: agent safety alignment, behavior chain, agentic LLM, tool use, safety-utility trade-off
+**关键词**: agent safety alignment, behavior chain, agentic LLM, tool use, safety-utility trade-off  
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/agentalign_navigating_safety_alignment_in_the_shift_from_informative_to_agentic_/](https://papernotes.org/ACL2025/llm_alignment/agentalign_navigating_safety_alignment_in_the_shift_from_informative_to_agentic_/)  
 
 ## 一句话总结
 本文提出 AgentAlign 框架，利用抽象行为链作为中介，在模拟环境中合成高质量的 agent 安全对齐数据（有害+良性），通过 SFT 使三类开源模型的 agent 安全性提升35.8%-79.5%，同时保持甚至提升了任务能力。

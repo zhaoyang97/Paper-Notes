@@ -13,13 +13,17 @@ tags:
   - "view synthesis"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_understanding/beyond_the_frame_generating_360deg_panoramic_videos_from_perspective_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/beyond_the_frame_generating_360deg_panoramic_videos_from_perspective_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond the Frame: Generating 360° Panoramic Videos from Perspective Videos
 
 **会议**: ICCV 2025  
 **arXiv**: [2504.07940](https://arxiv.org/abs/2504.07940)  
 **代码**: 无（有项目页面）  
 **领域**: 视频理解 / 视频生成  
-**关键词**: 360° video generation, video outpainting, diffusion model, panoramic video, view synthesis
+**关键词**: 360° video generation, video outpainting, diffusion model, panoramic video, view synthesis  
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/beyond_the_frame_generating_360deg_panoramic_videos_from_perspective_videos/](https://papernotes.org/ICCV2025/video_understanding/beyond_the_frame_generating_360deg_panoramic_videos_from_perspective_videos/)  
 
 ## 一句话总结
 

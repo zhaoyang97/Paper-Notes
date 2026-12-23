@@ -13,13 +13,17 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/saving_foundation_flow-matching_priors_for_inverse_problems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/saving_foundation_flow-matching_priors_for_inverse_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Saving Foundation Flow-Matching Priors for Inverse Problems
 
 **会议**: ICML 2026  
 **arXiv**: [2511.16520](https://arxiv.org/abs/2511.16520)  
 **代码**: https://sun-umn.github.io/xm-plug/ (项目页)  
 **领域**: 扩散模型 / 逆问题 / Flow Matching  
-**关键词**: 基础流匹配先验、逆问题、warm-start、高斯正则、即插即用
+**关键词**: 基础流匹配先验、逆问题、warm-start、高斯正则、即插即用  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/saving_foundation_flow-matching_priors_for_inverse_problems/](https://papernotes.org/ICML2026/image_generation/saving_foundation_flow-matching_priors_for_inverse_problems/)  
 
 ## 一句话总结
 针对 Stable Diffusion / Flux 这类基础流匹配模型在求解逆问题上明显逊于领域专用先验甚至未训练先验的现象，作者提出 FMPlug：用一个由近似样本指导、时间可学习的 warm-start 加上锐利高斯壳层约束，把基础 FM 的潜变量塞回它真正"懂"的薄壳上，从而显著恢复其作为逆问题先验的能力。

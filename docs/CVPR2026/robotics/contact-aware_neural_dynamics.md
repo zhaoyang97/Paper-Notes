@@ -13,6 +13,9 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/contact-aware_neural_dynamics/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/contact-aware_neural_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contact-Aware Neural Dynamics
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [项目页](https://changwei-jing.github.io/neural-physics/)  
 **领域**: 机器人 / 具身智能  
 **关键词**: sim-to-real、接触动力学、触觉感知、神经动力学模型、扩散模型  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/contact-aware_neural_dynamics/](https://papernotes.org/CVPR2026/robotics/contact-aware_neural_dynamics/)  
 
 ## 一句话总结
 针对灵巧手富接触操作的 sim-to-real 鸿沟，本文把现成仿真器当先验、用一个"先预测接触事件、再做接触条件扩散位姿预测"的神经前向动力学模型来隐式对齐仿真与真实，靠机器人手上的触觉二值接触信号锚定真实物理，在单/多物体任务上把长程预测 MSE 和 ADD-S 都刷到最好，并能把纯仿真训练的策略筛选/微调到更高真实成功率。

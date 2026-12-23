@@ -13,13 +13,17 @@ tags:
   - "可查询解释"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/training-free_counterfactual_explanation_for_temporal_graph_model_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/training-free_counterfactual_explanation_for_temporal_graph_model_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training-Free Counterfactual Explanation for Temporal Graph Model Inference
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NqtYz3A8tQ](https://openreview.net/forum?id=NqtYz3A8tQ)  
 **代码**: https://github.com/nicej1899/TemGX/  
 **领域**: 图学习 / 时序图神经网络 / 可解释性  
-**关键词**: 时序图神经网络, 反事实解释, 时间影响力, 子模优化, 可查询解释
+**关键词**: 时序图神经网络, 反事实解释, 时间影响力, 子模优化, 可查询解释  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/training-free_counterfactual_explanation_for_temporal_graph_model_inference/](https://papernotes.org/ICLR2026/graph_learning/training-free_counterfactual_explanation_for_temporal_graph_model_inference/)  
 
 ## 一句话总结
 TemGX 是一个免训练、模型无关、可查询的时序图神经网络（TGNN）解释框架——它把"哪段历史子图导致了 TGNN 的当前预测"形式化成滑动窗口下的反事实分析，用一套融合"级联影响力 + 时间有效电阻 + 时间衰减"的可解释性打分挑出真正影响决策的节点，并以贪心"选择-验证"算法在保证 $(1-1/e)$ 近似的前提下高效生成解释，在 fidelity 和速度上都明显超过现有 TGNN 解释器。

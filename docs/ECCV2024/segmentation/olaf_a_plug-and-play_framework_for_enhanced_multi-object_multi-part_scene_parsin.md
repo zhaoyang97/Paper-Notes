@@ -13,13 +13,17 @@ tags:
   - "weight adaptation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/segmentation/olaf_a_plug-and-play_framework_for_enhanced_multi-object_multi-part_scene_parsin/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/olaf_a_plug-and-play_framework_for_enhanced_multi-object_multi-part_scene_parsin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OLAF: A Plug-and-Play Framework for Enhanced Multi-object Multi-part Scene Parsing
 
 **会议**: ECCV 2024  
 **arXiv**: [2411.02858](https://arxiv.org/abs/2411.02858)  
 **代码**: [olafseg.github.io](https://olafseg.github.io)  
 **领域**: 分割  
-**关键词**: multi-part segmentation, plug-and-play, input augmentation, low-level features, weight adaptation
+**关键词**: multi-part segmentation, plug-and-play, input augmentation, low-level features, weight adaptation  
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/olaf_a_plug-and-play_framework_for_enhanced_multi-object_multi-part_scene_parsin/](https://papernotes.org/ECCV2024/segmentation/olaf_a_plug-and-play_framework_for_enhanced_multi-object_multi-part_scene_parsin/)  
 
 ## 一句话总结
 

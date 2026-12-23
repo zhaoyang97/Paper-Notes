@@ -13,13 +13,17 @@ tags:
   - "自我纠错"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/diagnosing_multi-step_reasoning_failures_in_black-box_llms_via_stepwise_confiden/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/diagnosing_multi-step_reasoning_failures_in_black-box_llms_via_stepwise_confiden/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diagnosing Multi-step Reasoning Failures in Black-box LLMs via Stepwise Confidence Attribution
 
 **会议**: ICML2026  
 **arXiv**: [2605.19228](https://arxiv.org/abs/2605.19228)  
 **代码**: https://anonymous.4open.science/r/ICML_2026_step_wise-2D45  
 **领域**: LLM推理 / 置信度估计 / 推理诊断  
-**关键词**: 步骤级置信度, 信息瓶颈, 共识图, 黑盒LLM, 自我纠错
+**关键词**: 步骤级置信度, 信息瓶颈, 共识图, 黑盒LLM, 自我纠错  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/diagnosing_multi-step_reasoning_failures_in_black-box_llms_via_stepwise_confiden/](https://papernotes.org/ICML2026/llm_reasoning/diagnosing_multi-step_reasoning_failures_in_black-box_llms_via_stepwise_confiden/)  
 
 ## 一句话总结
 本文把"找出 CoT 推理链里哪一步出错"形式化为黑盒场景下的步级置信度归因问题，用信息瓶颈原则把"同一问题多次采样得到的正确推理轨迹"压成共识结构，分别给出免训练的 NIBS（语义共识对齐）和可学习的 GIBS（图共识子图选择）两种实例，在 GSM8K / Math / MoreHopQA 上稳定优于白盒基线，并用步级反馈把自我纠错成功率提升最多 13.5%。

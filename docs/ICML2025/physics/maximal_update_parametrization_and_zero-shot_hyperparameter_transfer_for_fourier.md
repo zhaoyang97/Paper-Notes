@@ -14,13 +14,17 @@ tags:
   - "Fourier 模式缩放"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/physics/maximal_update_parametrization_and_zero-shot_hyperparameter_transfer_for_fourier/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/physics/maximal_update_parametrization_and_zero-shot_hyperparameter_transfer_for_fourier/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Maximal Update Parametrization and Zero-Shot Hyperparameter Transfer for Fourier Neural Operators
 
 **会议**: ICML2025  
 **arXiv**: [2506.19396](https://arxiv.org/abs/2506.19396)  
 **代码**: [LithiumDA/muTransfer-FNO](https://github.com/LithiumDA/muTransfer-FNO)  
 **领域**: 科学计算 / Fourier Neural Operator  
-**关键词**: μP, μTransfer, FNO, 超参数迁移, PDE 求解, Fourier 模式缩放
+**关键词**: μP, μTransfer, FNO, 超参数迁移, PDE 求解, Fourier 模式缩放  
+**网页版**: [https://papernotes.org/ICML2025/physics/maximal_update_parametrization_and_zero-shot_hyperparameter_transfer_for_fourier/](https://papernotes.org/ICML2025/physics/maximal_update_parametrization_and_zero-shot_hyperparameter_transfer_for_fourier/)  
 
 ## 一句话总结
 

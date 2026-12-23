@@ -13,13 +13,17 @@ tags:
   - "图像版权"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/anti-tamper_protection_for_unauthorized_individual_image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/anti-tamper_protection_for_unauthorized_individual_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anti-Tamper Protection for Unauthorized Individual Image Generation
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.06325](https://arxiv.org/abs/2508.06325)  
 **代码**: [https://github.com/Seeyn/Anti-Tamper-Perturbation](https://github.com/Seeyn/Anti-Tamper-Perturbation)  
 **领域**: AI安全 / 图像生成防护  
-**关键词**: 防篡改保护, 个性化图像生成, 对抗扰动, 频域水印, 图像版权
+**关键词**: 防篡改保护, 个性化图像生成, 对抗扰动, 频域水印, 图像版权  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/anti-tamper_protection_for_unauthorized_individual_image_generation/](https://papernotes.org/ICCV2025/image_generation/anti-tamper_protection_for_unauthorized_individual_image_generation/)  
 
 ## 一句话总结
 提出Anti-Tamper Perturbation (ATP)，在频域中将保护扰动（阻止伪造生成）和授权扰动（检测净化篡改）分离嵌入，当攻击者尝试净化保护信息时触发防篡改机制拒绝服务，在各种净化攻击下实现100%保护成功率。

@@ -12,13 +12,17 @@ tags:
   - "余弦相似度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/self_supervised/nitp_next_implicit_token_prediction_for_llm_pre-training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/nitp_next_implicit_token_prediction_for_llm_pre-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NITP: Next Implicit Token Prediction for LLM Pre-training
 
 **会议**: ICML 2026  
 **arXiv**: [2605.24956](https://arxiv.org/abs/2605.24956)  
 **代码**: 待确认  
 **领域**: LLM 预训练 / 表示学习  
-**关键词**: NTP 表示退化, 隐式目标, 浅层监督, 余弦相似度
+**关键词**: NTP 表示退化, 隐式目标, 浅层监督, 余弦相似度  
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/nitp_next_implicit_token_prediction_for_llm_pre-training/](https://papernotes.org/ICML2026/self_supervised/nitp_next_implicit_token_prediction_for_llm_pre-training/)  
 
 ## 一句话总结
 NITP 通过用**浅层表示作为隐式目标**为最后隐藏状态提供连续的表示空间监督——补充标准 NTP 防止隐藏表示退化为低维各向异性配置，在 9B MoE 上 MMLU-Pro 提升 5.7%、推理任务普遍提升 4-6%，额外计算开销仅 ~2%。

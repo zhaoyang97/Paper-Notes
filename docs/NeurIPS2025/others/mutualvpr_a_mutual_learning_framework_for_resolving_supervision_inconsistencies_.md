@@ -12,13 +12,17 @@ tags:
   - "DINOv2"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/mutualvpr_a_mutual_learning_framework_for_resolving_supervision_inconsistencies_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/mutualvpr_a_mutual_learning_framework_for_resolving_supervision_inconsistencies_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MutualVPR: A Mutual Learning Framework for Resolving Supervision Inconsistencies via Adaptive Clustering
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2412.09199](https://arxiv.org/abs/2412.09199)  
 **代码**: [有](https://github.com/Gucci233/MutualVPR)  
 **领域**: 视觉定位 / 图像检索  
-**关键词**: Visual Place Recognition, 自适应聚类, 互学习, 监督一致性, DINOv2
+**关键词**: Visual Place Recognition, 自适应聚类, 互学习, 监督一致性, DINOv2  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/mutualvpr_a_mutual_learning_framework_for_resolving_supervision_inconsistencies_/](https://papernotes.org/NeurIPS2025/others/mutualvpr_a_mutual_learning_framework_for_resolving_supervision_inconsistencies_/)  
 
 ## 一句话总结
 

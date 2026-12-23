@@ -13,13 +13,17 @@ tags:
   - "基准测试"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/oric_benchmarking_object_recognition_under_contextual_incongruity_in_large_visio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/oric_benchmarking_object_recognition_under_contextual_incongruity_in_large_visio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ORIC: Benchmarking Object Recognition under Contextual Incongruity in Large Vision-Language Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_ORIC_Benchmarking_Object_Recognition_under_Contextual_Incongruity_in_Large_Vision-Language_CVPR_2026_paper.html)  
 **代码**: https://github.com/ZhaoyangLi-1/ORIC  
 **领域**: 多模态VLM  
-**关键词**: 物体识别, 上下文不一致, 幻觉, 不确定性, 基准测试
+**关键词**: 物体识别, 上下文不一致, 幻觉, 不确定性, 基准测试  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/oric_benchmarking_object_recognition_under_contextual_incongruity_in_large_visio/](https://papernotes.org/CVPR2026/multimodal_vlm/oric_benchmarking_object_recognition_under_contextual_incongruity_in_large_visio/)  
 
 ## 一句话总结
 ORIC 把"物体出现在不该出现的场景 / 该出现却缺席"这种**上下文不一致**形式化为一种不确定性来源，用 LLM 引导和 CLIP 引导两种采样策略从 MSCOCO 造出专门考验这种情形的二分类基准 ORIC-Bench，揭示 18 个主流 LVLM 在此场景下宏 F1 从近满分跌到约 60–80，并用 600 条 ORIC 风格样本做 Visual-RFT 微调把表现拉回来且更贴近人类判断。

@@ -13,13 +13,17 @@ tags:
   - "黑盒优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_alignment/picaco_pluralistic_in-context_value_alignment_of_llms_via_total_correlation_opti/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/picaco_pluralistic_in-context_value_alignment_of_llms_via_total_correlation_opti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PICACO: Pluralistic In-Context Value Alignment of LLMs via Total Correlation Optimization
 
 **会议**: ICML 2026  
 **arXiv**: [2507.16679](https://arxiv.org/abs/2507.16679)  
 **代码**: https://github.com/Salomeeeee/PICACO  
 **领域**: 对齐RLHF / 价值对齐 / In-Context Alignment  
-**关键词**: 多元价值对齐, 上下文对齐 (ICA), 总相关性 (Total Correlation), 元指令优化, 黑盒优化
+**关键词**: 多元价值对齐, 上下文对齐 (ICA), 总相关性 (Total Correlation), 元指令优化, 黑盒优化  
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/picaco_pluralistic_in-context_value_alignment_of_llms_via_total_correlation_opti/](https://papernotes.org/ICML2026/llm_alignment/picaco_pluralistic_in-context_value_alignment_of_llms_via_total_correlation_opti/)  
 
 ## 一句话总结
 PICACO 把"让 LLM 在一个 prompt 里同时遵守多个甚至互相冲突的人类价值"形式化为最大化"价值集与响应之间的条件总相关性"(Total Correlation, TC),不动模型参数,通过 EM-like 的"响应增强 + 指令精炼"两步迭代自动搜索一条 meta-instruction,使 GPT-3.5 / LLaMA-3.1-8B / Gemini-1.5-Flash 在 Schwartz、HH 等 5 套最多 8 个价值的组合上都超过 OPRO、Modular Pluralism 等强基线。

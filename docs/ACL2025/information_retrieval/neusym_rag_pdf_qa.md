@@ -13,13 +13,17 @@ tags:
   - "multiview chunking"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/neusym_rag_pdf_qa/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/neusym_rag_pdf_qa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeuSym-RAG: Hybrid Neural Symbolic Retrieval with Multiview Structuring for PDF Question Answering
 
 **会议**: ACL 2025  
 **arXiv**: [2505.19754](https://arxiv.org/abs/2505.19754)  
 **代码**: [https://github.com/X-LANCE/NeuSym-RAG](https://github.com/X-LANCE/NeuSym-RAG)  
 **领域**: LLM Agent / RAG  
-**关键词**: RAG, PDF QA, neural-symbolic retrieval, text-to-SQL, multiview chunking
+**关键词**: RAG, PDF QA, neural-symbolic retrieval, text-to-SQL, multiview chunking  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/neusym_rag_pdf_qa/](https://papernotes.org/ACL2025/information_retrieval/neusym_rag_pdf_qa/)  
 
 ## 一句话总结
 NeuSym-RAG 提出了一个混合神经-符号检索框架，将 PDF 文档通过多视角分块解析同时存入关系数据库和向量库，LLM Agent 通过可执行动作（SQL 查询 + 向量检索 + 查看图片等）迭代式交互检索，在学术论文 QA 上比经典 RAG 提升 17.3%。

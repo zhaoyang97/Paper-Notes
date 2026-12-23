@@ -13,13 +13,17 @@ tags:
   - "测试时扩展"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/all_roads_lead_to_rome_incentivizing_divergent_thinking_in_vision-language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/all_roads_lead_to_rome_incentivizing_divergent_thinking_in_vision-language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # All Roads Lead to Rome: Incentivizing Divergent Thinking in Vision-Language Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tian_All_Roads_Lead_to_Rome_Incentivizing_Divergent_Thinking_in_Vision-Language_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 多模态VLM / 强化学习推理  
-**关键词**: GRPO, 发散思维, 多样性坍缩, 多组策略优化, 测试时扩展
+**关键词**: GRPO, 发散思维, 多样性坍缩, 多组策略优化, 测试时扩展  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/all_roads_lead_to_rome_incentivizing_divergent_thinking_in_vision-language_model/](https://papernotes.org/CVPR2026/vlm_reasoning/all_roads_lead_to_rome_incentivizing_divergent_thinking_in_vision-language_model/)  
 
 ## 一句话总结
 作者发现 GRPO 训练的 VLM 虽然单次推理更深，却会在训练早期发生"多样性坍缩"、退化成一条主导策略，于是提出 MUPO——把采样回答按推理模式聚类成多个组、组内局部估计优势、组间加多样性奖励，让模型在保持深度的同时维持多种解题策略，在九个推理基准上 acc@1/acc@4 平均提升 2~7%。

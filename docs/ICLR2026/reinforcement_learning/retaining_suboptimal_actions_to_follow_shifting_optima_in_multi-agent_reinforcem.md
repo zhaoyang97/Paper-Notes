@@ -14,13 +14,17 @@ tags:
   - "CTDE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/retaining_suboptimal_actions_to_follow_shifting_optima_in_multi-agent_reinforcem/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/retaining_suboptimal_actions_to_follow_shifting_optima_in_multi-agent_reinforcem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retaining Suboptimal Actions to Follow Shifting Optima in Multi-Agent RL
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.17062](https://arxiv.org/abs/2602.17062)  
 **代码**: [GitHub](https://github.com/hyeon1996/S2Q)  
 **领域**: 强化学习  
-**关键词**: 多Agent RL, 值分解, 次优动作保留, Softmax行为策略, S2Q, CTDE
+**关键词**: 多Agent RL, 值分解, 次优动作保留, Softmax行为策略, S2Q, CTDE  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/retaining_suboptimal_actions_to_follow_shifting_optima_in_multi-agent_reinforcem/](https://papernotes.org/ICLR2026/reinforcement_learning/retaining_suboptimal_actions_to_follow_shifting_optima_in_multi-agent_reinforcem/)  
 
 ## 一句话总结
 

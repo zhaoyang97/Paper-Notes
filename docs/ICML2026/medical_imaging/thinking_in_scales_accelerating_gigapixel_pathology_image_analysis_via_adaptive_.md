@@ -13,13 +13,17 @@ tags:
   - "置信感知早停"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/medical_imaging/thinking_in_scales_accelerating_gigapixel_pathology_image_analysis_via_adaptive_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/thinking_in_scales_accelerating_gigapixel_pathology_image_analysis_via_adaptive_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PathCTM: Thinking in Scales — Accelerating Gigapixel Pathology Image Analysis via Adaptive Continuous Reasoning
 
 **会议**: ICML 2026  
 **arXiv**: [2605.19491](https://arxiv.org/abs/2605.19491)  
 **代码**: https://github.com/JSGe-AI/PathCTM  
 **领域**: 医学图像 / 病理 / WSI 分析效率  
-**关键词**: 全切片图像, MIL 加速, 连续思维模型, 多尺度推理, 置信感知早停
+**关键词**: 全切片图像, MIL 加速, 连续思维模型, 多尺度推理, 置信感知早停  
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/thinking_in_scales_accelerating_gigapixel_pathology_image_analysis_via_adaptive_/](https://papernotes.org/ICML2026/medical_imaging/thinking_in_scales_accelerating_gigapixel_pathology_image_analysis_via_adaptive_/)  
 
 ## 一句话总结
 PathCTM 把全切片图像（WSI）分析从"穷举高倍 patch"重构为"从低倍全局到高倍局部"的连续多尺度推理——基于 Continuous Thought Machine 引入 thinking-in-scales 范式 + 注意力引导区域剪枝 + 置信感知早停，patch 数减少 95.95%、推理时间减少 95.62% 且 AUC 不降反升。

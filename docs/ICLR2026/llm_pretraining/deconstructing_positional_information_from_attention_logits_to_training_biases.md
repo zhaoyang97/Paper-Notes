@@ -13,6 +13,9 @@ tags:
   - "单头沉积模式"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/deconstructing_positional_information_from_attention_logits_to_training_biases/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/deconstructing_positional_information_from_attention_logits_to_training_biases/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deconstructing Positional Information: From Attention Logits to Training Biases
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM预训练  
 **关键词**: 位置编码, RoPE, Toeplitz矩阵, 注意力机制, 单头沉积模式  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/deconstructing_positional_information_from_attention_logits_to_training_biases/](https://papernotes.org/ICLR2026/llm_pretraining/deconstructing_positional_information_from_attention_logits_to_training_biases/)  
 
 ## 一句话总结
 提出基于 Toeplitz 矩阵的统一分析框架，将位置编码分为加法（Absolute/T5/ALiBi）和乘法（RoPE）两类；通过合成任务发现 RoPE 在位置敏感任务上优势显著但存在"单头沉积模式"（single-head deposit pattern）——浅层几乎所有位置推理集中于单个注意力头；理论证明该模式是 RoPE 乘法结构的固有属性。

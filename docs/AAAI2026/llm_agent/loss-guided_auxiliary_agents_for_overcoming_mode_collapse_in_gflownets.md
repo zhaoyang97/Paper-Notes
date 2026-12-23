@@ -13,13 +13,17 @@ tags:
   - "多样性采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_agent/loss-guided_auxiliary_agents_for_overcoming_mode_collapse_in_gflownets/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/loss-guided_auxiliary_agents_for_overcoming_mode_collapse_in_gflownets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Loss-Guided Auxiliary Agents for Overcoming Mode Collapse in GFlowNets
 
 **会议**: AAAI 2026  
 **arXiv**: [2505.15251](https://arxiv.org/abs/2505.15251)  
 **代码**: 有  
 **领域**: 生成式流网络 / 探索  
-**关键词**: GFlowNet, 模式坍缩, 辅助Agent, 损失引导, 多样性采样
+**关键词**: GFlowNet, 模式坍缩, 辅助Agent, 损失引导, 多样性采样  
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/loss-guided_auxiliary_agents_for_overcoming_mode_collapse_in_gflownets/](https://papernotes.org/AAAI2026/llm_agent/loss-guided_auxiliary_agents_for_overcoming_mode_collapse_in_gflownets/)  
 
 ## 一句话总结
 提出 LGGFN（Loss-Guided GFlowNets），用辅助 GFlowNet 的探索直接由主 GFlowNet 的训练损失驱动——辅助 Agent 的奖励 = 原始奖励 + λ·主模型损失，优先采样主模型理解不足的区域，在网格/序列/贝叶斯结构学习任务上分别发现 40× 更多唯一模式、99% 探索误差降低。

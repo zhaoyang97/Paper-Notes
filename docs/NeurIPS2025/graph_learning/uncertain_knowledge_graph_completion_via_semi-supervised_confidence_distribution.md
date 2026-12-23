@@ -13,13 +13,17 @@ tags:
   - "知识图谱补全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/graph_learning/uncertain_knowledge_graph_completion_via_semi-supervised_confidence_distribution/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/uncertain_knowledge_graph_completion_via_semi-supervised_confidence_distribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncertain Knowledge Graph Completion via Semi-Supervised Confidence Distribution Learning
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.16601](https://arxiv.org/abs/2510.16601)  
 **代码**: [https://github.com/seucoin/unKR/tree/main/unKR_ssCDL](https://github.com/seucoin/unKR/tree/main/unKR_ssCDL)  
 **领域**: 图学习 / 知识图谱  
-**关键词**: 不确定知识图谱, 置信度分布学习, 半监督学习, 元自训练, 知识图谱补全
+**关键词**: 不确定知识图谱, 置信度分布学习, 半监督学习, 元自训练, 知识图谱补全  
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/uncertain_knowledge_graph_completion_via_semi-supervised_confidence_distribution/](https://papernotes.org/NeurIPS2025/graph_learning/uncertain_knowledge_graph_completion_via_semi-supervised_confidence_distribution/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "语言生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_nlp/continuous_diffusion_scales_competitively_with_discrete_diffusion_for_language/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/continuous_diffusion_scales_competitively_with_discrete_diffusion_for_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous Diffusion Scales Competitively with Discrete Diffusion for Language
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.18530](https://arxiv.org/abs/2605.18530)  
 **代码**: [https://github.com/NVlabs/RePlaid](https://github.com/NVlabs/RePlaid)  
 **领域**: LLM 其他  
-**关键词**: 连续扩散模型、离散扩散模型、扩展律、变分推断、语言生成
+**关键词**: 连续扩散模型、离散扩散模型、扩展律、变分推断、语言生成  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/continuous_diffusion_scales_competitively_with_discrete_diffusion_for_language/](https://papernotes.org/NeurIPS2026/llm_nlp/continuous_diffusion_scales_competitively_with_discrete_diffusion_for_language/)  
 
 ## 一句话总结
 本文重新审视基于变分似然（ELBO）的连续扩散语言模型，通过对齐现代扩散架构与统一步骤评估，提出了 RePlaid，打破了连续扩散在语言建模上扩展性差的固有认知，证明其扩展效率与离散扩散不相上下。

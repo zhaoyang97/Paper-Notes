@@ -13,13 +13,17 @@ tags:
   - "谱方法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/physics/topology-preserving_neural_operator_learning_via_hodge_decomposition/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/physics/topology-preserving_neural_operator_learning_via_hodge_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Topology-Preserving Neural Operator Learning via Hodge Decomposition
 
 **会议**: ICML 2026  
 **arXiv**: [2605.13834](https://arxiv.org/abs/2605.13834)  
 **代码**: https://github.com/ContinuumCoder/Hodge-Spectral-Duality (有)  
 **领域**: 3D视觉 / 神经算子 / 流形PDE  
-**关键词**: Hodge分解, 神经算子, 离散外微分, 流形PDE, 谱方法
+**关键词**: Hodge分解, 神经算子, 离散外微分, 流形PDE, 谱方法  
+**网页版**: [https://papernotes.org/ICML2026/physics/topology-preserving_neural_operator_learning_via_hodge_decomposition/](https://papernotes.org/ICML2026/physics/topology-preserving_neural_operator_learning_via_hodge_decomposition/)  
 
 ## 一句话总结
 本文提出 Hodge Spectral Duality (HSD) 神经算子，把流形 PDE 的解算子按 Hodge 正交分解拆成"低频拓扑分量（谱基底）+ 高频几何分量（FNO 辅助网格）"双分支，再用一个交换子修正项耦合二者，从而在复杂网格上同时获得高精度与守恒律保真。

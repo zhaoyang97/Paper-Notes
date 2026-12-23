@@ -13,13 +13,17 @@ tags:
   - "相变"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_pretraining/how_do_llms_acquire_new_knowledge_a_knowledge_circuits_perspective_on_continual_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/how_do_llms_acquire_new_knowledge_a_knowledge_circuits_perspective_on_continual_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Do LLMs Acquire New Knowledge? A Knowledge Circuits Perspective on Continual Pre-Training
 
 **会议**: ACL 2025  
 **arXiv**: [2502.11196](https://arxiv.org/abs/2502.11196)  
 **代码**: [GitHub](https://github.com/zjunlp/DynamicKnowledgeCircuits)  
 **领域**: LLM预训练 / 机制可解释性  
-**关键词**: 知识电路, 持续预训练, 知识获取, 电路演化, 相变
+**关键词**: 知识电路, 持续预训练, 知识获取, 电路演化, 相变  
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/how_do_llms_acquire_new_knowledge_a_knowledge_circuits_perspective_on_continual_/](https://papernotes.org/ACL2025/llm_pretraining/how_do_llms_acquire_new_knowledge_a_knowledge_circuits_perspective_on_continual_/)  
 
 ## 一句话总结
 

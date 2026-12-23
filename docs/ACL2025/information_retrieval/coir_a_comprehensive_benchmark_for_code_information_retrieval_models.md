@@ -13,13 +13,17 @@ tags:
   - "代码理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/coir_a_comprehensive_benchmark_for_code_information_retrieval_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/coir_a_comprehensive_benchmark_for_code_information_retrieval_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoIR: A Comprehensive Benchmark for Code Information Retrieval Models
 
 **会议**: ACL 2025  
 **arXiv**: [2407.02883](https://arxiv.org/abs/2407.02883)  
 **代码**: [https://github.com/CoIR-team/coir](https://github.com/CoIR-team/coir)  
 **领域**: 信息检索  
-**关键词**: 代码检索, 信息检索基准, 嵌入模型, 多编程语言, 代码理解
+**关键词**: 代码检索, 信息检索基准, 嵌入模型, 多编程语言, 代码理解  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/coir_a_comprehensive_benchmark_for_code_information_retrieval_models/](https://papernotes.org/ACL2025/information_retrieval/coir_a_comprehensive_benchmark_for_code_information_retrieval_models/)  
 
 ## 一句话总结
 

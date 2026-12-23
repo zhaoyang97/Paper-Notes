@@ -13,13 +13,17 @@ tags:
   - "解码加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/sparse_attention_adaptation_for_long_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/sparse_attention_adaptation_for_long_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparse Attention Adaptation for Long Reasoning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=c5BOcHM6J8](https://openreview.net/forum?id=c5BOcHM6J8)  
 **代码**: 待确认  
 **领域**: LLM效率 / 稀疏注意力 / 推理加速  
-**关键词**: 稀疏注意力, 长链推理, 自蒸馏门控, KV Cache, 解码加速
+**关键词**: 稀疏注意力, 长链推理, 自蒸馏门控, KV Cache, 解码加速  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/sparse_attention_adaptation_for_long_reasoning/](https://papernotes.org/ICLR2026/llm_efficiency/sparse_attention_adaptation_for_long_reasoning/)  
 
 ## 一句话总结
 本文提出 SeerAttention-R——一个专为推理模型「长解码」阶段设计的稀疏注意力框架，通过一个轻量、可插拔的自蒸馏注意力门控（AttnGate）学出每一步该激活哪些 KV 块，仅用 0.4B token 训练门控、不动原模型权重，就能在 AIME 等基准上以 4K token 预算保持近乎无损的推理精度，并配套 TileLang 块稀疏解码 kernel 在 H100 上相比 FlashAttention-3 取得最高约 9× 的加速。

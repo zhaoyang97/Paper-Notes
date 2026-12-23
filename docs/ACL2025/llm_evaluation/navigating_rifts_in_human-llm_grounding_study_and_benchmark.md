@@ -14,13 +14,17 @@ tags:
   - "指令跟随"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/navigating_rifts_in_human-llm_grounding_study_and_benchmark/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/navigating_rifts_in_human-llm_grounding_study_and_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Navigating Rifts in Human-LLM Grounding: Study and Benchmark
 
 **会议**: ACL2025  
 **arXiv**: [2503.13975](https://arxiv.org/abs/2503.13975)  
 **代码**: [GitHub](https://github.com/microsoft/rifts)  
 **领域**: LLM评测  
-**关键词**: 对话grounding, 人机交互, 对话行为分析, 基准评测, 澄清请求, 指令跟随
+**关键词**: 对话grounding, 人机交互, 对话行为分析, 基准评测, 澄清请求, 指令跟随  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/navigating_rifts_in_human-llm_grounding_study_and_benchmark/](https://papernotes.org/ACL2025/llm_evaluation/navigating_rifts_in_human-llm_grounding_study_and_benchmark/)  
 
 ## 一句话总结
 

@@ -13,12 +13,16 @@ tags:
   - "帧级评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_alignment/thinking_with_frames_generative_video_distortion_evaluation_via_frame_reward_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_alignment/thinking_with_frames_generative_video_distortion_evaluation_via_frame_reward_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thinking with Frames: Generative Video Distortion Evaluation via Frame Reward Model
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Thinking_with_Frames_Generative_Video_Distortion_Evaluation_via_Frame_Reward_CVPR_2026_paper.html)  
 **领域**: 对齐RLHF / 视频奖励模型  
-**关键词**: 视频奖励模型, 结构失真, GRPO, CoT 合成, 帧级评估
+**关键词**: 视频奖励模型, 结构失真, GRPO, CoT 合成, 帧级评估  
+**网页版**: [https://papernotes.org/CVPR2026/llm_alignment/thinking_with_frames_generative_video_distortion_evaluation_via_frame_reward_mod/](https://papernotes.org/CVPR2026/llm_alignment/thinking_with_frames_generative_video_distortion_evaluation_via_frame_reward_mod/)  
 
 ## 一句话总结
 REACT 是一个面向生成视频「结构失真」的帧级奖励模型：先建一套八类失真分类体系并标注 1.5 万对帧偏好数据，用 grounding 重构 + Gemini-2.5-Pro 低成本合成 6K 条 CoT，再以「掩码 SFT + GRPO 成对奖励」两阶段训练 Qwen2.5-VL-7B，推理时用动态采样聚焦最可能失真的帧，在偏好对齐和失真识别两项任务上都显著超过现有视频/图像评估器。

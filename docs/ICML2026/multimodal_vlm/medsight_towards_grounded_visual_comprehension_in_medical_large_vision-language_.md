@@ -13,13 +13,17 @@ tags:
   - "渐进式训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/medsight_towards_grounded_visual_comprehension_in_medical_large_vision-language_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/medsight_towards_grounded_visual_comprehension_in_medical_large_vision-language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedSIGHT: Towards Grounded Visual Comprehension in Medical Large Vision-Language Models
 
 **会议**: ICML2026  
 **arXiv**: [2606.06760](https://arxiv.org/abs/2606.06760)  
 **代码**: 公开（论文称 Code and model available at GitHub，具体链接 ⚠️ 以原文为准）  
 **领域**: 多模态VLM / 医学图像  
-**关键词**: 医学大视觉语言模型, 像素级 grounding, 区域 codebook, 统一分割与理解, 渐进式训练
+**关键词**: 医学大视觉语言模型, 像素级 grounding, 区域 codebook, 统一分割与理解, 渐进式训练  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/medsight_towards_grounded_visual_comprehension_in_medical_large_vision-language_/](https://papernotes.org/ICML2026/multimodal_vlm/medsight_towards_grounded_visual_comprehension_in_medical_large_vision-language_/)  
 
 ## 一句话总结
 MedSIGHT 把"区域感知器"和一套"按模态分组的区域 codebook"塞进医学 LVLM，让同一个生成式模型既能做诊断推理、又能直接吐出离散区域码并解码成分割掩码，仅用 72K 指令样本就在理解与分割两类任务上同时达到 SOTA。

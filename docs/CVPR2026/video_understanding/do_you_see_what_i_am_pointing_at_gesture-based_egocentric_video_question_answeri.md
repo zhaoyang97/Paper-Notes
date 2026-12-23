@@ -13,13 +13,17 @@ tags:
   - "多模态大模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/do_you_see_what_i_am_pointing_at_gesture-based_egocentric_video_question_answeri/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/do_you_see_what_i_am_pointing_at_gesture-based_egocentric_video_question_answeri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do You See What I Am Pointing At? Gesture-Based Egocentric Video Question Answering
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.12533](https://arxiv.org/abs/2603.12533)  
 **代码**: [https://yuuraa.github.io/papers/choi2026egovqa](https://yuuraa.github.io/papers/choi2026egovqa) (即将发布)  
 **领域**: 视频理解  
-**关键词**: 第一人称视频QA, 手势理解, deictic指示, 3D手关键点, 多模态大模型
+**关键词**: 第一人称视频QA, 手势理解, deictic指示, 3D手关键点, 多模态大模型  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/do_you_see_what_i_am_pointing_at_gesture-based_egocentric_video_question_answeri/](https://papernotes.org/CVPR2026/video_understanding/do_you_see_what_i_am_pointing_at_gesture-based_egocentric_video_question_answeri/)  
 
 ## 一句话总结
 提出 EgoPointVQA 数据集和 HINT（Hand Intent Tokens）方法，通过将 3D 手部关键点编码为手意图 token 并与视觉 token 交错输入 MLLM，解决第一人称视频中基于手势指向的指示性问答任务，HINT-14B 达 68.1% 准确率超越 InternVL3-14B 5.4pp。

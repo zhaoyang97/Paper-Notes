@@ -13,6 +13,9 @@ tags:
   - "遮挡关系"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/spatialhand_generative_object_manipulation_from_3d_prespective/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/spatialhand_generative_object_manipulation_from_3d_prespective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpatialHand: Generative Object Manipulation from 3D Perspective
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **项目页**: [https://spatialhand.github.io/](https://spatialhand.github.io/)  
 **代码**: 见项目页  
 **领域**: 图像生成  
-**关键词**: 物体插入, 6DoF 位姿, 深度条件, 朝向控制, 遮挡关系
+**关键词**: 物体插入, 6DoF 位姿, 深度条件, 朝向控制, 遮挡关系  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/spatialhand_generative_object_manipulation_from_3d_prespective/](https://papernotes.org/ICLR2026/image_generation/spatialhand_generative_object_manipulation_from_3d_prespective/)  
 
 ## 一句话总结
 SpatialHand 把生成式物体插入从 2D 图像平面提升到「3D 视角」，通过把 6DoF 位姿拆解成 2D 位置（mask）+ 深度（depth map）+ 3D 朝向（latent 嵌入）三路条件喂给 FLUX 扩散 Transformer，再配上一条全自动的合成数据构造管线和渐进式多阶段训练，实现了对插入物体精确的 3D 定位、任意角度旋转和正确遮挡关系控制。

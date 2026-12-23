@@ -13,13 +13,17 @@ tags:
   - "自然梯度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/svrg_and_beyond_via_posterior_correction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/svrg_and_beyond_via_posterior_correction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SVRG and Beyond via Posterior Correction
 
 **会议**: ICML2026  
 **arXiv**: [2512.01930](https://arxiv.org/abs/2512.01930)  
 **代码**: 有（论文称公开于 GitHub，正文未给具体地址 ⚠️ 以原文为准）  
 **领域**: 优化理论 / 变分贝叶斯 / 方差缩减  
-**关键词**: SVRG, 方差缩减, 后验校正, 贝叶斯学习规则, 自然梯度
+**关键词**: SVRG, 方差缩减, 后验校正, 贝叶斯学习规则, 自然梯度  
+**网页版**: [https://papernotes.org/ICML2026/optimization/svrg_and_beyond_via_posterior_correction/](https://papernotes.org/ICML2026/optimization/svrg_and_beyond_via_posterior_correction/)  
 
 ## 一句话总结
 论文证明了经典的方差缩减算法 SVRG 其实是贝叶斯"后验校正"（PoCo）在各向同性高斯后验下的一个特例，并由此自动推导出两类此前难以得到的新扩展——一个会同时校正 Hessian 的 Newton 型变体，和一个能扩展到深度学习的 Adam 型变体（IVON-PoCo）。

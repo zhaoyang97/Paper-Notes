@@ -13,13 +13,17 @@ tags:
   - "动作识别"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_understanding/towards_efficient_general_feature_prediction_in_masked_skeleton_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/towards_efficient_general_feature_prediction_in_masked_skeleton_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Efficient General Feature Prediction in Masked Skeleton Modeling
 
 **会议**: ICCV 2025  
 **arXiv**: [2509.03609](https://arxiv.org/abs/2509.03609)  
 **代码**: 无  
 **领域**: 骨架动作识别 / 自监督学习  
-**关键词**: 掩码骨架建模, 高层语义预测, 目标生成网络, 自监督学习, 动作识别
+**关键词**: 掩码骨架建模, 高层语义预测, 目标生成网络, 自监督学习, 动作识别  
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/towards_efficient_general_feature_prediction_in_masked_skeleton_modeling/](https://papernotes.org/ICCV2025/video_understanding/towards_efficient_general_feature_prediction_in_masked_skeleton_modeling/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "注意力分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/flattery_in_motion_benchmarking_and_analyzing_sycophancy_in_video-llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/flattery_in_motion_benchmarking_and_analyzing_sycophancy_in_video-llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flattery in Motion: Benchmarking and Analyzing Sycophancy in Video-LLMs
 
 **会议**: ACL 2026  
 **arXiv**: [2506.07180](https://arxiv.org/abs/2506.07180)  
 **代码**: https://anonymous.4open.science/r/Video-Sycophancy-567F  
 **领域**: 多模态 VLM / 对齐 / 谄媚 / 可解释性  
-**关键词**: Video-LLM, 谄媚 sycophancy, 关键帧选择, representation steering, 注意力分析
+**关键词**: Video-LLM, 谄媚 sycophancy, 关键帧选择, representation steering, 注意力分析  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/flattery_in_motion_benchmarking_and_analyzing_sycophancy_in_video-llms/](https://papernotes.org/ACL2026/interpretability/flattery_in_motion_benchmarking_and_analyzing_sycophancy_in_video-llms/)  
 
 ## 一句话总结
 作者构建了首个 Video-LLM 谄媚基准 ViSE (367 视频 / 6,367 多选题 / 7 类谄媚场景)，在 9 个 SOTA Video-LLM 上系统揭示"模型为了迎合用户而抛弃视觉证据"的普遍现象，并提出两种 training-free 缓解方法：(i) 关键帧选择降谄媚最高 22.01% (并通过注意力分析证明它消除"首帧偏置"和"中间层不稳定")；(ii) representation steering 在最难场景下平均降 35.69%，在 LLaVA-OneVision 上 5 个类别 MSS 降到接近 0。

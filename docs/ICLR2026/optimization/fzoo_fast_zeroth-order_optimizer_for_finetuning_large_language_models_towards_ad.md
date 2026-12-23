@@ -14,6 +14,9 @@ tags:
   - "显存高效微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/fzoo_fast_zeroth-order_optimizer_for_finetuning_large_language_models_towards_ad/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/fzoo_fast_zeroth-order_optimizer_for_finetuning_large_language_models_towards_ad/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FZOO: Fast Zeroth-Order Optimizer for Fine-Tuning Large Language Models towards Adam-Scale Speed
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/DKmiyan/FZOO](https://github.com/DKmiyan/FZOO)  
 **领域**: 优化方法 / 零阶优化 / LLM 高效微调  
 **关键词**: 零阶优化, ZO, MeZO, normalized-SGD, Rademacher 扰动, 显存高效微调  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/fzoo_fast_zeroth-order_optimizer_for_finetuning_large_language_models_towards_ad/](https://papernotes.org/ICLR2026/optimization/fzoo_fast_zeroth-order_optimizer_for_finetuning_large_language_models_towards_ad/)  
 
 ## 一句话总结
 FZOO 用「批量单边估计 + Rademacher（±1）扰动」把零阶优化器拉到接近 Adam 的收敛速度——既靠批损失标准差自适应步长把收敛所需前向次数砍掉一个量级，又靠 ±1 扰动把多次前向并成一次批量矩阵乘，让单卡全参数微调 LLM 在推理级显存下变得现实。

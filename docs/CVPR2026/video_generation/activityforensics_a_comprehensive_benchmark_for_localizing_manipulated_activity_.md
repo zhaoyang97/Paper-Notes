@@ -13,13 +13,17 @@ tags:
   - "视频取证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/activityforensics_a_comprehensive_benchmark_for_localizing_manipulated_activity_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/activityforensics_a_comprehensive_benchmark_for_localizing_manipulated_activity_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ActivityForensics: A Comprehensive Benchmark for Localizing Manipulated Activity in Videos
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.03819](https://arxiv.org/abs/2604.03819)  
 **代码**: [https://activityforensics.github.io](https://activityforensics.github.io)  
 **领域**: 视频生成  
-**关键词**: 视频篡改检测, 活动级伪造, 时间定位, 扩散模型特征正则化, 视频取证
+**关键词**: 视频篡改检测, 活动级伪造, 时间定位, 扩散模型特征正则化, 视频取证  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/activityforensics_a_comprehensive_benchmark_for_localizing_manipulated_activity_/](https://papernotes.org/CVPR2026/video_generation/activityforensics_a_comprehensive_benchmark_for_localizing_manipulated_activity_/)  
 
 ## 一句话总结
 首次提出活动级视频伪造定位任务和ActivityForensics大规模基准数据集（6K+伪造片段），通过grounding辅助的自动化数据构造管线制造高度逼真的活动篡改，并提出Temporal Artifact Diffuser (TADiff)基线方法，通过扩散式特征正则化放大伪造线索。

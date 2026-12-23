@@ -13,13 +13,17 @@ tags:
   - "燃烧"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/realpdebench_a_benchmark_for_complex_physical_systems_with_real-world_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/realpdebench_a_benchmark_for_complex_physical_systems_with_real-world_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RealPDEBench: A Benchmark for Complex Physical Systems with Real-World Data
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=y3oHMcoItR](https://openreview.net/forum?id=y3oHMcoItR)  
 **代码**: https://realpdebench.github.io/  
 **领域**: 科学机器学习 / PDE 代理模型 / Benchmark  
-**关键词**: 真实世界数据, sim-to-real, PDE 求解, 流体动力学, 燃烧
+**关键词**: 真实世界数据, sim-to-real, PDE 求解, 流体动力学, 燃烧  
+**网页版**: [https://papernotes.org/ICLR2026/physics/realpdebench_a_benchmark_for_complex_physical_systems_with_real-world_data/](https://papernotes.org/ICLR2026/physics/realpdebench_a_benchmark_for_complex_physical_systems_with_real-world_data/)  
 
 ## 一句话总结
 RealPDEBench 是首个把**真实实验测量数据与配对数值仿真数据**一起打包的科学机器学习基准，覆盖 5 个复杂物理系统、3 类任务、9 个指标和 10 个 baseline，系统揭示了仿真数据与真实数据之间的巨大差距，并证明"先用仿真预训练、再用真实数据微调"能稳定提升精度与收敛速度。

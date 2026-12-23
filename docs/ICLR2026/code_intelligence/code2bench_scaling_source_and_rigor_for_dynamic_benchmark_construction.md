@@ -13,13 +13,17 @@ tags:
   - "依赖分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/code2bench_scaling_source_and_rigor_for_dynamic_benchmark_construction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/code2bench_scaling_source_and_rigor_for_dynamic_benchmark_construction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Code2Bench: Scaling Source and Rigor for Dynamic Benchmark Construction
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=QZmKyAy1VK](https://openreview.net/forum?id=QZmKyAy1VK)  
 **代码**: https://code2bench.github.io/  
 **领域**: 代码智能 / 评测基准  
-**关键词**: 代码生成评测、动态基准、属性测试 PBT、数据污染、依赖分类
+**关键词**: 代码生成评测、动态基准、属性测试 PBT、数据污染、依赖分类  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/code2bench_scaling_source_and_rigor_for_dynamic_benchmark_construction/](https://papernotes.org/ICLR2026/code_intelligence/code2bench_scaling_source_and_rigor_for_dynamic_benchmark_construction/)  
 
 ## 一句话总结
 针对代码生成评测中「题源静态易污染 + 测试浮于表面」两大顽疾，本文提出 **Dual Scaling（双重扩展）** 哲学——一边从真实代码仓库按模型知识截止日期动态取题（扩展题源），一边用属性测试 PBT 配合 100% 分支覆盖的「Great Filter」自动生成高严谨度测试（扩展严谨度）——并实例化为端到端框架 Code2Bench，产出含 Python/Java 原生实例的 Code2Bench-2509 基准，对 10 个主流 LLM 给出细粒度诊断。

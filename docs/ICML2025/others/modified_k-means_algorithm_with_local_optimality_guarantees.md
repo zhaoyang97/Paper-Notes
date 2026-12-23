@@ -12,13 +12,17 @@ tags:
   - "组合优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/modified_k-means_algorithm_with_local_optimality_guarantees/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/modified_k-means_algorithm_with_local_optimality_guarantees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Modified K-means Algorithm with Local Optimality Guarantees
 
 **会议**: ICML2025  
 **arXiv**: [2506.06990](https://arxiv.org/abs/2506.06990)  
 **代码**: [GitHub](https://github.com/lmingyi/LO-K-means)  
 **领域**: 其他/聚类  
-**关键词**: K-means, 局部最优性, Bregman散度, 聚类算法, 组合优化
+**关键词**: K-means, 局部最优性, Bregman散度, 聚类算法, 组合优化  
+**网页版**: [https://papernotes.org/ICML2025/others/modified_k-means_algorithm_with_local_optimality_guarantees/](https://papernotes.org/ICML2025/others/modified_k-means_algorithm_with_local_optimality_guarantees/)  
 
 ## 一句话总结
 

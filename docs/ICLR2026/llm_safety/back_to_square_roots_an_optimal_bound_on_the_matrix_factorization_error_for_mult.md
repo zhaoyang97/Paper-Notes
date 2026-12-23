@@ -14,13 +14,17 @@ tags:
   - "optimal error bounds"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/back_to_square_roots_an_optimal_bound_on_the_matrix_factorization_error_for_mult/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/back_to_square_roots_an_optimal_bound_on_the_matrix_factorization_error_for_mult/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Back to Square Roots: An Optimal Bound on the Matrix Factorization Error for Multi-Epoch Differentially Private SGD
 
 **会议**: ICLR 2026  
 **arXiv**: [2505.12128](https://arxiv.org/abs/2505.12128)  
 **代码**: 无（使用 jax-privacy 库进行基线比较）  
 **领域**: 安全  
-**关键词**: differential privacy, matrix factorization, DP-SGD, multi-epoch participation, banded factorization, optimal error bounds
+**关键词**: differential privacy, matrix factorization, DP-SGD, multi-epoch participation, banded factorization, optimal error bounds  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/back_to_square_roots_an_optimal_bound_on_the_matrix_factorization_error_for_mult/](https://papernotes.org/ICLR2026/llm_safety/back_to_square_roots_an_optimal_bound_on_the_matrix_factorization_error_for_mult/)  
 
 ## 一句话总结
 提出 Banded Inverse Square Root (BISR) 矩阵分解方法，通过对逆相关矩阵（而非相关矩阵本身）施加带状结构，首次在多轮参与差分隐私 SGD 中实现渐近最优的分解误差界，并配套低存储优化变体 BandInvMF。

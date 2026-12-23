@@ -13,13 +13,17 @@ tags:
   - "虚拟迭代"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/composite_optimization_with_error_feedback_the_dual_averaging_approach/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/composite_optimization_with_error_feedback_the_dual_averaging_approach/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Composite Optimization with Error Feedback: the Dual Averaging Approach
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PSmakC4sw5](https://openreview.net/forum?id=PSmakC4sw5)  
 **代码**: https://github.com/mlolab/comp-opt-da_iclr  
 **领域**: 分布式优化 / 通信压缩 / 凸优化理论  
-**关键词**: 误差反馈, 复合优化, 对偶平均, 通信压缩, 虚拟迭代
+**关键词**: 误差反馈, 复合优化, 对偶平均, 通信压缩, 虚拟迭代  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/composite_optimization_with_error_feedback_the_dual_averaging_approach/](https://papernotes.org/ICLR2026/optimization/composite_optimization_with_error_feedback_the_dual_averaging_approach/)  
 
 ## 一句话总结
 针对"误差反馈（Error Feedback）在带非光滑正则项/约束的复合优化里会失效"这个长期空白，本文用**对偶平均（Dual Averaging）**重塑迭代的求和结构，把它和最新的 EControl 误差反馈机制结合，首次给出复合凸优化下与无复合项情形**完全匹配**的收敛率。

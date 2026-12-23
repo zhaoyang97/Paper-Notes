@@ -13,13 +13,17 @@ tags:
   - "马尔可夫过程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/direct_segmentation_without_logits_optimization_for_training-free_open-vocabular/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/direct_segmentation_without_logits_optimization_for_training-free_open-vocabular/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Direct Segmentation without Logits Optimization for Training-Free Open-Vocabulary Semantic Segmentation
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.07723](https://arxiv.org/abs/2604.07723)  
 **代码**: [GitHub](https://github.com/liblacklucy/DSLO)  
 **领域**: 图像分割  
-**关键词**: 开放词汇语义分割, 免训练, 分布差异, 最优传输, 马尔可夫过程
+**关键词**: 开放词汇语义分割, 免训练, 分布差异, 最优传输, 马尔可夫过程  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/direct_segmentation_without_logits_optimization_for_training-free_open-vocabular/](https://papernotes.org/CVPR2026/segmentation/direct_segmentation_without_logits_optimization_for_training-free_open-vocabular/)  
 
 ## 一句话总结
 

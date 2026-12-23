@@ -13,6 +13,9 @@ tags:
   - "校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/quantifying_the_uncertainty_of_foundation_models_with_singular_value_ensembles/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/quantifying_the_uncertainty_of_foundation_models_with_singular_value_ensembles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantifying the Uncertainty of Foundation Models with Singular Value Ensembles
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/moturkoglu/Singular-Value-Ensemble  
 **领域**: AI 安全 / 不确定性量化  
 **关键词**: 不确定性量化, 隐式集成, 奇异值微调, 参数高效, 校准  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/quantifying_the_uncertainty_of_foundation_models_with_singular_value_ensembles/](https://papernotes.org/ICML2026/model_compression/quantifying_the_uncertainty_of_foundation_models_with_singular_value_ensembles/)  
 
 ## 一句话总结
 Singular Value Ensemble（SVE）把"集成多样性"做成纯粹由 SVD 奇异值的不同重新加权来表达——冻结预训练权重的左右奇异向量（共享的"知识基底"），只为每个集成成员训一组独立的奇异值，参数开销 $\lesssim1\%$ 而校准质量接近真正的 Deep Ensemble，把 UQ 带进了 PEFT 友好的资源受限场景。

@@ -13,13 +13,17 @@ tags:
   - "反向传播优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/a_semantic-aware_layer-freezing_approach_to_computation-efficient_fine-tuning_of/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/a_semantic-aware_layer-freezing_approach_to_computation-efficient_fine-tuning_of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Semantic-Aware Layer-Freezing Approach to Computation-Efficient Fine-Tuning of Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2406.11753](https://arxiv.org/abs/2406.11753)  
 **代码**: 无  
 **领域**: LLM微调效率  
-**关键词**: 层冻结, 微调效率, 语义偏差, 缩放律, 反向传播优化
+**关键词**: 层冻结, 微调效率, 语义偏差, 缩放律, 反向传播优化  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/a_semantic-aware_layer-freezing_approach_to_computation-efficient_fine-tuning_of/](https://papernotes.org/ACL2025/llm_nlp/a_semantic-aware_layer-freezing_approach_to_computation-efficient_fine-tuning_of/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "red-teaming"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/evo-attacker_memory-augmented_reinforcement_learning_for_long-horizon_tool_attac/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/evo-attacker_memory-augmented_reinforcement_learning_for_long-horizon_tool_attac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evo-Attacker: Memory-Augmented Reinforcement Learning for Long-Horizon Tool Attacks on LLM-MAS
 
 **会议**: ACL2026  
 **arXiv**: [2605.25389](https://arxiv.org/abs/2605.25389)  
 **代码**: 未在缓存中看到公开代码链接  
 **领域**: LLM安全 / 多智能体系统 / 工具调用鲁棒性  
-**关键词**: LLM-MAS, tool attack, attack memory, GRPO, red-teaming
+**关键词**: LLM-MAS, tool attack, attack memory, GRPO, red-teaming  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/evo-attacker_memory-augmented_reinforcement_learning_for_long-horizon_tool_attac/](https://papernotes.org/ACL2026/llm_reasoning/evo-attacker_memory-augmented_reinforcement_learning_for_long-horizon_tool_attac/)  
 
 ## 一句话总结
 本文提出 Evo-Attacker，把面向 LLM 多智能体系统的工具返回篡改建模为带动态攻击记忆的长程强化学习问题，并用 Attack-Flow GRPO 优化检索、反思和修改决策，在多架构、多任务 benchmark 上显著降低系统成功率。

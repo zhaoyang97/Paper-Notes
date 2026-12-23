@@ -13,13 +13,17 @@ tags:
   - "Pythia"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/pretraining_scaling_laws_for_generative_evaluations_of_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/pretraining_scaling_laws_for_generative_evaluations_of_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pretraining Scaling Laws for Generative Evaluations of Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Ym33xJYINV](https://openreview.net/forum?id=Ym33xJYINV)  
 **代码**: 待确认  
 **领域**: LLM 预训练 / Scaling Laws  
-**关键词**: 缩放定律, 生成式评测, pass@k, 计算最优, Pythia
+**关键词**: 缩放定律, 生成式评测, pass@k, 计算最优, Pythia  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/pretraining_scaling_laws_for_generative_evaluations_of_language_models/](https://papernotes.org/ICLR2026/llm_pretraining/pretraining_scaling_laws_for_generative_evaluations_of_language_models/)  
 
 ## 一句话总结
 本文为「生成式评测」（数学解题等可验证二值奖励、按 pass@k 打分的任务）提出并系统对比了三套预训练缩放定律——分别以**预训练算力**、**参数量+训练 token**、**黄金参考解的对数似然**为自变量去拟合并外推 pass@k；揭示了采样次数 $k$ 是一个能调控缩放行为与可预测性的新杠杆，发现「黄金参考似然」定律的参数在近 5 个数量级上异常稳定，并从理论上证明算力定律就是参数+token 定律的「计算最优包络」。

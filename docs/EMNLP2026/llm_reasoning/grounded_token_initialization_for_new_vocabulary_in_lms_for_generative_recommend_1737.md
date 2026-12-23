@@ -13,12 +13,16 @@ tags:
   - "Grounded Token Initialization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/grounded_token_initialization_for_new_vocabulary_in_lms_for_generative_recommend_1737/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/grounded_token_initialization_for_new_vocabulary_in_lms_for_generative_recommend_1737/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grounded Token Initialization for New Vocabulary in LMs for Generative Recommendation
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1737/)  
 **领域**: LLM 推理  
-**关键词**: 生成式推荐, 词表扩充, 词向量坍塌, 语义ID, Grounded Token Initialization
+**关键词**: 生成式推荐, 词表扩充, 词向量坍塌, 语义ID, Grounded Token Initialization  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/grounded_token_initialization_for_new_vocabulary_in_lms_for_generative_recommend_1737/](https://papernotes.org/EMNLP2026/llm_reasoning/grounded_token_initialization_for_new_vocabulary_in_lms_for_generative_recommend_1737/)  
 
 ## 一句话总结
 针对语言模型在生成式推荐等任务中扩充词表时均值初始化导致的语义表征低秩坍塌问题，本文提出在端到端微调前插入仅训练新词向量、冻结骨干的轻量级语言对齐初始化阶段（GTI），使新引入的语义编码保持流形几何结构并在工业级与公开基准上显著提升检索召回率。

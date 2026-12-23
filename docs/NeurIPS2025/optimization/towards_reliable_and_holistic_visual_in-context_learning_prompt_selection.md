@@ -13,13 +13,17 @@ tags:
   - "global ranking"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/towards_reliable_and_holistic_visual_in-context_learning_prompt_selection/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/towards_reliable_and_holistic_visual_in-context_learning_prompt_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Reliable and Holistic Visual In-Context Learning Prompt Selection
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.25989](https://arxiv.org/abs/2509.25989)  
 **代码**: [github.com/Wu-Wenxiao/RH-Partial2Global](https://github.com/Wu-Wenxiao/RH-Partial2Global)  
 **领域**: 视觉上下文学习 / 提示选择  
-**关键词**: visual in-context learning, conformal prediction, covering design, prompt selection, global ranking
+**关键词**: visual in-context learning, conformal prediction, covering design, prompt selection, global ranking  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/towards_reliable_and_holistic_visual_in-context_learning_prompt_selection/](https://papernotes.org/NeurIPS2025/optimization/towards_reliable_and_holistic_visual_in-context_learning_prompt_selection/)  
 
 ## 一句话总结
 提出RH-Partial2Global方法，首次用Spearman秩相关检验证明VICL中"相似性优先假设"虽统计显著但相关强度极弱($\bar{\rho} \approx 0.03\text{-}0.05$)，通过Jackknife共形预测构建可靠候选集+覆盖设计实现全面均匀的成对偏好采样，在分割/检测/着色三个视觉任务上一致超越SOTA。

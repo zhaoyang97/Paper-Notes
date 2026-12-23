@@ -13,13 +13,17 @@ tags:
   - "行为克隆"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/robotics/anybimanual_transferring_unimanual_policy_for_general_bimanual_manipulation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/robotics/anybimanual_transferring_unimanual_policy_for_general_bimanual_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnyBimanual: Transferring Unimanual Policy for General Bimanual Manipulation
 
 **会议**: ICCV 2025  
 **arXiv**: [2412.06779](https://arxiv.org/abs/2412.06779)  
 **代码**: [https://anybimanual.github.io/](https://anybimanual.github.io/)  
 **领域**: 机器人操控  
-**关键词**: 双臂操控, 策略迁移, 技能原语, 视觉对齐, 行为克隆
+**关键词**: 双臂操控, 策略迁移, 技能原语, 视觉对齐, 行为克隆  
+**网页版**: [https://papernotes.org/ICCV2025/robotics/anybimanual_transferring_unimanual_policy_for_general_bimanual_manipulation/](https://papernotes.org/ICCV2025/robotics/anybimanual_transferring_unimanual_policy_for_general_bimanual_manipulation/)  
 
 ## 一句话总结
 

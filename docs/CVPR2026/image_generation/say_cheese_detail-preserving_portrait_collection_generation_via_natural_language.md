@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/say_cheese_detail-preserving_portrait_collection_generation_via_natural_language/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/say_cheese_detail-preserving_portrait_collection_generation_via_natural_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Say Cheese! Detail-Preserving Portrait Collection Generation via Natural Language Edits
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Say_Cheese_Detail-Preserving_Portrait_Collection_Generation_via_Natural_Language_Edits_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: 肖像生成, 自然语言编辑, IP-Adapter, 细节保持, 扩散模型
+**关键词**: 肖像生成, 自然语言编辑, IP-Adapter, 细节保持, 扩散模型  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/say_cheese_detail-preserving_portrait_collection_generation_via_natural_language/](https://papernotes.org/CVPR2026/image_generation/say_cheese_detail-preserving_portrait_collection_generation_via_natural_language/)  
 
 ## 一句话总结
 本文提出"肖像合集生成（PCG）"新任务——给一张参考肖像和自然语言编辑指令，生成一组身份/细节一致但姿态、视角、构图各异的写真；为此构建了首个大规模数据集 CHEESE（约 24K 合集、576K 三元组，用大视觉语言模型标注 + 反演验证），并设计 SCheese 框架（Fusion IP-Adapter 管身份、ConsistencyNet + 解耦注意力管细节），在指令遵循（PF）和细节保持（DP）上达到 SOTA。

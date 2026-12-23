@@ -13,13 +13,17 @@ tags:
   - "遥感"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/fourier_angle_alignment_for_oriented_object_detection_in_remote_sensing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/fourier_angle_alignment_for_oriented_object_detection_in_remote_sensing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fourier Angle Alignment for Oriented Object Detection in Remote Sensing
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.23790](https://arxiv.org/abs/2602.23790)  
 **代码**: [https://github.com/gcy0423/Fourier-Angle-Alignment](https://github.com/gcy0423/Fourier-Angle-Alignment)  
 **领域**: 目标检测  
-**关键词**: 旋转目标检测, 傅里叶旋转等变性, 频域方向估计, 特征融合, 遥感
+**关键词**: 旋转目标检测, 傅里叶旋转等变性, 频域方向估计, 特征融合, 遥感  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/fourier_angle_alignment_for_oriented_object_detection_in_remote_sensing/](https://papernotes.org/CVPR2026/object_detection/fourier_angle_alignment_for_oriented_object_detection_in_remote_sensing/)  
 
 ## 一句话总结
 

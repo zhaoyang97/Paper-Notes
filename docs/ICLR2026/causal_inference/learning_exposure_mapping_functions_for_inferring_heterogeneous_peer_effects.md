@@ -14,6 +14,9 @@ tags:
   - "图神经网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/learning_exposure_mapping_functions_for_inferring_heterogeneous_peer_effects/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/learning_exposure_mapping_functions_for_inferring_heterogeneous_peer_effects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Exposure Mapping Functions for Inferring Heterogeneous Peer Effects
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 因果推断 / 网络干扰 / 图神经网络  
 **关键词**: 同伴效应, 暴露映射函数, 网络干扰, 异质因果效应, 因果网络 motif, GNN  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/learning_exposure_mapping_functions_for_inferring_heterogeneous_peer_effects/](https://papernotes.org/ICLR2026/causal_inference/learning_exposure_mapping_functions_for_inferring_heterogeneous_peer_effects/)  
 
 ## 一句话总结
 本文提出 **EGONETGNN**，用图神经网络**自动学习**网络同伴效应中的"暴露映射函数"（exposure mapping function），无需人工指定"被多少治疗过的邻居影响"，从而在影响机制未知、依赖局部结构（三角、聚类系数、属性相似度）时仍能稳健估计异质同伴效应。

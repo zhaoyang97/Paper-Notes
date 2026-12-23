@@ -13,13 +13,17 @@ tags:
   - "多文化LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/geocultural_grounded_llm/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/geocultural_grounded_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Geo-Culturally Grounded LLM Generations
 
 **会议**: ACL 2025  
 **arXiv**: [2502.13497](https://arxiv.org/abs/2502.13497)  
 **代码**: 无  
 **领域**: LLM / 文化意识与公平性  
-**关键词**: 文化感知, RAG, 搜索增强, 刻板印象, 多文化LLM
+**关键词**: 文化感知, RAG, 搜索增强, 刻板印象, 多文化LLM  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/geocultural_grounded_llm/](https://papernotes.org/ACL2025/llm_nlp/geocultural_grounded_llm/)  
 
 ## 一句话总结
 

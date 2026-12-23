@@ -13,13 +13,17 @@ tags:
   - "零误报校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/time_series/tsfmaudit_data_contamination_auditing_in_forecasting_time_series_foundation_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/time_series/tsfmaudit_data_contamination_auditing_in_forecasting_time_series_foundation_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TSFMAudit: Data Contamination Auditing in Forecasting Time Series Foundation Models
 
 **会议**: ICLR 2027  
 **arXiv**: [2605.26161](https://arxiv.org/abs/2605.26161)  
 **代码**: [https://github.com/kkevin117/TSFMAudit](https://github.com/kkevin117/TSFMAudit)  
 **领域**: 时间序列  
-**关键词**: 时间序列基础模型, 数据污染审计, 微调探针动态, 参照模型去偏, 零误报校准
+**关键词**: 时间序列基础模型, 数据污染审计, 微调探针动态, 参照模型去偏, 零误报校准  
+**网页版**: [https://papernotes.org/ICLR2027/time_series/tsfmaudit_data_contamination_auditing_in_forecasting_time_series_foundation_mode/](https://papernotes.org/ICLR2027/time_series/tsfmaudit_data_contamination_auditing_in_forecasting_time_series_foundation_mode/)  
 
 ## 一句话总结
 针对时间序列基础模型（TSFM）预训练数据污染难以检测的问题，本文提出 TSFMAudit，通过短程微调探针提取“损失下降快而主干参数位移小”的适应效率信号，并借助无时序预训练暴露的参照模型组消除数据集固有难度偏差，在 6 个 TSFM 和 187 个数据集上显著优于 10 个迁移自 LLM 的审计基线。

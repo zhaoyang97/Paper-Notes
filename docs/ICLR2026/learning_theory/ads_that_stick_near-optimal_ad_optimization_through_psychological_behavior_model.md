@@ -15,13 +15,17 @@ tags:
   - "算子条件作用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/ads_that_stick_near-optimal_ad_optimization_through_psychological_behavior_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/ads_that_stick_near-optimal_ad_optimization_through_psychological_behavior_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ads that Stick: Near-Optimal Ad Optimization through Psychological Behavior Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=A8wfXZkoMs](https://openreview.net/forum?id=A8wfXZkoMs)  
 **代码**: https://anonymous.4open.science/r/Ads-that-Stick-5E13  
 **领域**: 学习理论 / 在线优化 / 计算广告  
-**关键词**: 广告调度, 心理行为模型, 近最优算法, 凸优化, 算子条件作用
+**关键词**: 广告调度, 心理行为模型, 近最优算法, 凸优化, 算子条件作用  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/ads_that_stick_near-optimal_ad_optimization_through_psychological_behavior_model/](https://papernotes.org/ICLR2026/learning_theory/ads_that_stick_near-optimal_ad_optimization_through_psychological_behavior_model/)  
 
 ## 一句话总结
 本文把"mere exposure / hedonic adaptation / operant conditioning"三种心理学效应写进一个连续时间的广告奖励模型，证明在广告数固定时最优排期只由"算子条件作用"的衰减损失决定，并给出一个拟线性时间、误差指数级小的近最优排期算法，揭示了"均匀间隔"这种常用启发式在很多场景下其实并非最优。

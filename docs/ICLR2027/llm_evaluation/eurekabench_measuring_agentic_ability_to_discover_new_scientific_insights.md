@@ -13,12 +13,16 @@ tags:
   - "长程实验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_evaluation/eurekabench_measuring_agentic_ability_to_discover_new_scientific_insights/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/eurekabench_measuring_agentic_ability_to_discover_new_scientific_insights/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EurekaBench: Measuring Agentic Ability to Discover New Scientific Insights
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.00492](https://arxiv.org/abs/2610.00492)  
 **领域**: LLM 评测  
-**关键词**: 科学发现基准, 智能体评测, 机制发现, 科学洞察, 长程实验
+**关键词**: 科学发现基准, 智能体评测, 机制发现, 科学洞察, 长程实验  
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/eurekabench_measuring_agentic_ability_to_discover_new_scientific_insights/](https://papernotes.org/ICLR2027/llm_evaluation/eurekabench_measuring_agentic_ability_to_discover_new_scientific_insights/)  
 
 ## 一句话总结
 本文提出跨领域科学发现基准 EurekaBench（覆盖 6 大学科、26 个长程实验任务与 306 个专家核验科学洞察问题），揭示当前前沿 AI 智能体虽在预测精度上逼近人类科学家（47.4% vs 48.8%），但在满足基础科学约束与产出可外推科学洞察上仍大幅落后（综合条件得分最高仅 29.8%，远低于人类的 63.7%）。

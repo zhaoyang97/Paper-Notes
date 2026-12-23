@@ -12,13 +12,17 @@ tags:
   - "GLUE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/feature_learning_beyond_the_lazy-rich_dichotomy_insights_from_representational_g/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/feature_learning_beyond_the_lazy-rich_dichotomy_insights_from_representational_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Feature Learning beyond the Lazy-Rich Dichotomy: Insights from Representational Geometry
 
 **会议**: ICML2025 (Spotlight)  
 **arXiv**: [2503.18114](https://arxiv.org/abs/2503.18114)  
 **代码**: [GitHub](https://github.com/chung-neuroai-lab/feature-learning-geometry)  
 **领域**: 特征学习理论  
-**关键词**: feature learning, lazy-rich regime, manifold capacity, representational geometry, GLUE
+**关键词**: feature learning, lazy-rich regime, manifold capacity, representational geometry, GLUE  
+**网页版**: [https://papernotes.org/ICML2025/others/feature_learning_beyond_the_lazy-rich_dichotomy_insights_from_representational_g/](https://papernotes.org/ICML2025/others/feature_learning_beyond_the_lazy-rich_dichotomy_insights_from_representational_g/)  
 
 ## 一句话总结
 

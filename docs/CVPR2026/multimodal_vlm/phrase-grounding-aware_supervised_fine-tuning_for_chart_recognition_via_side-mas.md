@@ -13,13 +13,17 @@ tags:
   - "logit 贡献"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/phrase-grounding-aware_supervised_fine-tuning_for_chart_recognition_via_side-mas/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/phrase-grounding-aware_supervised_fine-tuning_for_chart_recognition_via_side-mas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Phrase-Grounding-Aware Supervised Fine-Tuning for Chart Recognition via Side-Masked Attention
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ito_Phrase-Grounding-Aware_Supervised_Fine-Tuning_for_Chart_Recognition_via_Side-Masked_Attention_CVPR_2026_paper.html)  
 **代码**: https://github.com/jaxa/PGA-SFT （论文称即将开源）  
 **领域**: 多模态VLM  
-**关键词**: 图表识别, 短语定位, 监督微调, 掩码注意力, logit 贡献
+**关键词**: 图表识别, 短语定位, 监督微调, 掩码注意力, logit 贡献  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/phrase-grounding-aware_supervised_fine-tuning_for_chart_recognition_via_side-mas/](https://papernotes.org/CVPR2026/multimodal_vlm/phrase-grounding-aware_supervised_fine-tuning_for_chart_recognition_via_side-mas/)  
 
 ## 一句话总结
 在 VLM 微调阶段插入一个无新增参数的"侧掩码注意力模块"(SMAM)，把答案里每个短语对齐到图表上的文字区域、监督该区域的 logit 贡献，从而让模型在做图表问答时把生成"接地"到正确的视觉区域，在 ChartQA / C2T 等多个基准上稳定超过标准 SFT。

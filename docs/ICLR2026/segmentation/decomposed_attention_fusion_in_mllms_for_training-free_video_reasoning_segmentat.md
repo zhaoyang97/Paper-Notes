@@ -14,6 +14,9 @@ tags:
   - "referring VOS"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/segmentation/decomposed_attention_fusion_in_mllms_for_training-free_video_reasoning_segmentat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/decomposed_attention_fusion_in_mllms_for_training-free_video_reasoning_segmentat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decomposed Attention Fusion in MLLMs for Training-free Video Reasoning Segmentation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/HYUNJS/DecAF](https://github.com/HYUNJS/DecAF)  
 **领域**: 视频分割 / 多模态推理  
 **关键词**: video reasoning segmentation, MLLM, attention rollout, training-free, SAM2, referring VOS  
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/decomposed_attention_fusion_in_mllms_for_training-free_video_reasoning_segmentat/](https://papernotes.org/ICLR2026/segmentation/decomposed_attention_fusion_in_mllms_for_training-free_video_reasoning_segmentat/)  
 
 ## 一句话总结
 把视频推理分割重构成视频问答任务，直接从 MLLM 的注意力 rollout 中抽取定位线索，再用"对比式去背景 + 视频帧互补"两种融合把噪声注意力图提纯成干净的物体掩码，最后用注意力引导 SAM2 出精细掩码——全程不训练，效果逼近训练型方法。

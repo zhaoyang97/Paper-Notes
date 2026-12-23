@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/synthetic_curriculum_reinforces_compositional_text-to-image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/synthetic_curriculum_reinforces_compositional_text-to-image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synthetic Curriculum Reinforces Compositional Text-to-Image Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Synthetic_Curriculum_Reinforces_Compositional_Text-to-Image_Generation_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 扩散模型 / 文本生成图像 / 强化学习  
-**关键词**: 组合式生成, 课程学习, 场景图, MCMC 采样, GRPO
+**关键词**: 组合式生成, 课程学习, 场景图, MCMC 采样, GRPO  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/synthetic_curriculum_reinforces_compositional_text-to-image_generation/](https://papernotes.org/CVPR2026/image_generation/synthetic_curriculum_reinforces_compositional_text-to-image_generation/)  
 
 ## 一句话总结
 CompGen 用场景图的结构复杂度定义"组合难度"，再用自适应 MCMC 在指定难度区间内采样场景图、拼成训练 prompt，最后把"由易到难"的课程权重塞进 GRPO 的奖励里——**全程不需要任何 ground-truth 图像**，就把扩散模型和自回归 T2I 模型的组合生成能力平均提升了 7~12 个点。

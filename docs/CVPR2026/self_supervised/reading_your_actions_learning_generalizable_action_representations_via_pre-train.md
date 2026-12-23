@@ -13,13 +13,17 @@ tags:
   - "跨被试泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/reading_your_actions_learning_generalizable_action_representations_via_pre-train/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/reading_your_actions_learning_generalizable_action_representations_via_pre-train/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reading Your Actions: Learning Generalizable Action Representations via Pre-training AEMG
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Reading_Your_Actions_Learning_Generalizable_Action_Representations_via_Pre-training_AEMG_CVPR_2026_paper.html)  
 **代码**: https://github.com/AEMG-series/AEMG  
 **领域**: 自监督 / 表示学习（生理信号 EMG 基础模型）  
-**关键词**: 表面肌电(EMG)、自监督预训练、向量量化、掩码建模、跨被试泛化
+**关键词**: 表面肌电(EMG)、自监督预训练、向量量化、掩码建模、跨被试泛化  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/reading_your_actions_learning_generalizable_action_representations_via_pre-train/](https://papernotes.org/CVPR2026/self_supervised/reading_your_actions_learning_generalizable_action_representations_via_pre-train/)  
 
 ## 一句话总结
 AEMG 把表面肌电信号（EMG）当成一门"语言"——用能量驱动的分词器把肌肉收缩切成"词"、把多通道协同切成"句子"，再用向量量化码本 + 掩码重建做自监督预训练，得到一个跨设备、跨被试、跨任务通用的 EMG 基础模型，在最严格的留一被试（LOSO）零样本手势识别上比六个 SOTA 平均高 5.79–9.25%。

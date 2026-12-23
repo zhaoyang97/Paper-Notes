@@ -13,13 +13,17 @@ tags:
   - "连续光谱超分"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_restoration/phy-cosf_physics-guided_continuous_spectral_fields_reconstruction_and_super-reso/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_restoration/phy-cosf_physics-guided_continuous_spectral_fields_reconstruction_and_super-reso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Phy-CoSF: Physics-Guided Continuous Spectral Fields Reconstruction and Super-Resolution for Snapshot Compressive Imaging
 
 **会议**: ICML 2026  
 **arXiv**: [2605.13583](https://arxiv.org/abs/2605.13583)  
 **代码**: [github.com/PaiDii/Phy-CoSF](https://github.com/PaiDii/Phy-CoSF)  
 **领域**: 图像恢复 / 高光谱成像 / 隐式神经表征  
-**关键词**: CASSI, 高光谱重建, 深度展开网络, 隐式神经表征, 连续光谱超分
+**关键词**: CASSI, 高光谱重建, 深度展开网络, 隐式神经表征, 连续光谱超分  
+**网页版**: [https://papernotes.org/ICML2026/image_restoration/phy-cosf_physics-guided_continuous_spectral_fields_reconstruction_and_super-reso/](https://papernotes.org/ICML2026/image_restoration/phy-cosf_physics-guided_continuous_spectral_fields_reconstruction_and_super-reso/)  
 
 ## 一句话总结
 为单次曝光式压缩光谱成像 (CASSI) 设计一个 train-render 两阶段、按波长可任意查询的深度展开框架——在每个展开 stage 内塞入连续光谱场 (CoSF) 先验模块，由 Fourier-Mamba 驱动的三分支跨域特征混合器 + 随机频率编码 + 谱合成头组成，离散波长训练即可在推理时合成任意连续波长的高光谱图像，实现连续光谱重建与零样本光谱超分。

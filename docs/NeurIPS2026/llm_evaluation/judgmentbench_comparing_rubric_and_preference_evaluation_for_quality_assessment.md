@@ -13,6 +13,9 @@ tags:
   - "法律大模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_evaluation/judgmentbench_comparing_rubric_and_preference_evaluation_for_quality_assessment/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/judgmentbench_comparing_rubric_and_preference_evaluation_for_quality_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JudgmentBench: Comparing Rubric and Preference Evaluation for Quality Assessment
 
 **会议**: NeurIPS 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/liftlab-SLS/JudgmentBench](https://github.com/liftlab-SLS/JudgmentBench)  
 **领域**: LLM评测  
 **关键词**: 评测基准、评价准则、成对偏好、大语言模型评测、法律大模型  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/judgmentbench_comparing_rubric_and_preference_evaluation_for_quality_assessment/](https://papernotes.org/NeurIPS2026/llm_evaluation/judgmentbench_comparing_rubric_and_preference_evaluation_for_quality_assessment/)  
 
 ## 一句话总结
 本文构建了首个由资深执业律师对相同真实法律工作产物分别给出细粒度准则（Rubric）与成对偏好（Comparative Judgment）标注的高专业度基准 JudgmentBench，实验表明成对比较恢复预设质量阶梯的准确率显著优于细粒度准则且耗时缩减过半。

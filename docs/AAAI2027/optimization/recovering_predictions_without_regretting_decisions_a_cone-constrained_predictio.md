@@ -13,12 +13,16 @@ tags:
   - "最优性割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/optimization/recovering_predictions_without_regretting_decisions_a_cone-constrained_predictio/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/optimization/recovering_predictions_without_regretting_decisions_a_cone-constrained_predictio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Recovering Predictions without Regretting Decisions: A Cone-constrained Prediction Recovery for Decision-Focused Learning
 
 **会议**: AAAI2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.10859](https://arxiv.org/abs/2612.10859)  
 **领域**: 优化/理论  
 **关键词**: 决策导向学习、最优性锥、预测校正、凸二次规划、最优性割  
+**网页版**: [https://papernotes.org/AAAI2027/optimization/recovering_predictions_without_regretting_decisions_a_cone-constrained_predictio/](https://papernotes.org/AAAI2027/optimization/recovering_predictions_without_regretting_decisions_a_cone-constrained_predictio/)  
 
 ## 一句话总结
 锥约束预测恢复（CPR）用凸二次规划校正已训练的预测头，在校正集上保证平均平方预测误差不增，并在基准线性规划解唯一且采用严格锚定时保持原决策；测试中五种决策导向基线的预测误差下降，遗憾变化相对较小。

@@ -13,6 +13,9 @@ tags:
   - "贫瘠高原"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/layerwise_federated_learning_for_heterogeneous_quantum_clients_using_quorus/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/layerwise_federated_learning_for_heterogeneous_quantum_clients_using_quorus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Layerwise Federated Learning for Heterogeneous Quantum Clients using Quorus
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 量子机器学习 / 联邦学习  
 **关键词**: 量子联邦学习, 异构客户端, 分层损失, 反向蒸馏, 参数化量子电路, 贫瘠高原  
+**网页版**: [https://papernotes.org/ICLR2026/others/layerwise_federated_learning_for_heterogeneous_quantum_clients_using_quorus/](https://papernotes.org/ICLR2026/others/layerwise_federated_learning_for_heterogeneous_quantum_clients_using_quorus/)  
 
 ## 一句话总结
 针对不同客户端只能跑不同电路深度的量子联邦学习场景，Quorus 用分层损失 + 反向蒸馏让深浅不一的量子模型协同训练，并设计了四种 shot/qubit/中路测量/Hilbert 空间各有取舍的量子分类器，平均比 SOTA 提升 12.4% 测试精度。

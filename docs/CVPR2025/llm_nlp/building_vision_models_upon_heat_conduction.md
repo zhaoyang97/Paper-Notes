@@ -13,13 +13,17 @@ tags:
   - "vHeat"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_nlp/building_vision_models_upon_heat_conduction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_nlp/building_vision_models_upon_heat_conduction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Building Vision Models upon Heat Conduction
 
 **会议**: CVPR 2025  
 **arXiv**: [2405.16555](https://arxiv.org/abs/2405.16555)  
 **代码**: [https://github.com/MzeroMiko/vHeat](https://github.com/MzeroMiko/vHeat)  
 **领域**: LLM/NLP  
-**关键词**: vision backbone, heat conduction, DCT, efficient attention, vHeat
+**关键词**: vision backbone, heat conduction, DCT, efficient attention, vHeat  
+**网页版**: [https://papernotes.org/CVPR2025/llm_nlp/building_vision_models_upon_heat_conduction/](https://papernotes.org/CVPR2025/llm_nlp/building_vision_models_upon_heat_conduction/)  
 
 ## 一句话总结
 提出 vHeat 视觉 backbone，将图像 patch 建模为热源，利用物理热传导方程通过 DCT/IDCT 变换实现 $O(N^{1.5})$ 复杂度的信息传播，在 ImageNet-1K 上以 3 倍吞吐量和 80% 更少 GPU 显存达到 84.0% top-1 准确率。

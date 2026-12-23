@@ -13,13 +13,17 @@ tags:
   - "in-context scaling law"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/context_parroting_a_simple_but_tough-to-beat_baseline_for_foundation_models_in_s/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/context_parroting_a_simple_but_tough-to-beat_baseline_for_foundation_models_in_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Context parroting: A simple but tough-to-beat baseline for foundation models in scientific machine learning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=EUAXc9Hlvm](https://openreview.net/forum?id=EUAXc9Hlvm)  
 **代码**: https://github.com/y-z-zhang/parroting  
 **领域**: 时序基础模型 / 动力系统预测 / 科学机器学习  
-**关键词**: 上下文复读、零样本预测、混沌动力系统、时序基础模型、in-context scaling law
+**关键词**: 上下文复读、零样本预测、混沌动力系统、时序基础模型、in-context scaling law  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/context_parroting_a_simple_but_tough-to-beat_baseline_for_foundation_models_in_s/](https://papernotes.org/ICLR2026/time_series/context_parroting_a_simple_but_tough-to-beat_baseline_for_foundation_models_in_s/)  
 
 ## 一句话总结
 作者提出一个极简基线 "context parroting"（上下文复读）——直接在历史轨迹里找一段最相似的片段、把它后面的演化复制过来当预测——结果在低维混沌、湍流、耦合振子、心电图等一大批动力系统的零样本预测上，它的精度和长期吸引子重建都**胜过 Chronos / TimesFM / Time-MoE / Moirai / DynaMix 等领先时序基础模型，且推理成本低六个数量级**，从而暴露出当前基础模型并没有真正"学会物理"。

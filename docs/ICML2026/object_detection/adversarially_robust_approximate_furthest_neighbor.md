@@ -13,6 +13,9 @@ tags:
   - "高维几何"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/object_detection/adversarially_robust_approximate_furthest_neighbor/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/object_detection/adversarially_robust_approximate_furthest_neighbor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adversarially Robust Approximate Furthest Neighbor
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无公开代码  
 **领域**: 优化 / 理论算法  
 **关键词**: 近似最远邻, 自适应查询, 对抗鲁棒数据结构, 随机投影, 高维几何  
+**网页版**: [https://papernotes.org/ICML2026/object_detection/adversarially_robust_approximate_furthest_neighbor/](https://papernotes.org/ICML2026/object_detection/adversarially_robust_approximate_furthest_neighbor/)  
 
 ## 一句话总结
 这篇理论论文首次给出能抵抗自适应查询对手的近似最远邻数据结构，在保持与 Indyk 经典 oblivious 算法相近的 $n$ 依赖查询复杂度的同时，证明传统随机投影最远邻算法会被自适应查询击穿。

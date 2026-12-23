@@ -14,13 +14,17 @@ tags:
   - "Cross-Trajectory Abstraction"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/from_storage_to_experience_a_survey_on_the_evolution_of_llm_agent_memory_mechani/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/from_storage_to_experience_a_survey_on_the_evolution_of_llm_agent_memory_mechani/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Storage to Experience: A Survey on the Evolution of LLM Agent Memory Mechanisms
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.06716](https://arxiv.org/abs/2605.06716)  
 **代码**: https://github.com/FeishuLuo/Evolving-LLM-Agent-Memory-Survey  
 **领域**: LLM Agent / 记忆机制 / 综述 / Continual Learning  
-**关键词**: Agent Memory, Storage, Reflection, Experience, MDL, Cross-Trajectory Abstraction
+**关键词**: Agent Memory, Storage, Reflection, Experience, MDL, Cross-Trajectory Abstraction  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/from_storage_to_experience_a_survey_on_the_evolution_of_llm_agent_memory_mechani/](https://papernotes.org/ACL2026/llm_agent/from_storage_to_experience_a_survey_on_the_evolution_of_llm_agent_memory_mechani/)  
 
 ## 一句话总结
 本文用「Storage → Reflection → Experience」三阶段演化框架把 LLM Agent 记忆机制做系统综述，用形式化定义把三阶段对应为「轨迹保留 → 轨迹精化 → 跨轨迹抽象」三种 functional signature，并用"Why-How-What"三层 RQ 串起整个 storyline，重点展开 Experience 阶段的两大变革性机制 — Active Exploration 与 Cross-Trajectory Abstraction。

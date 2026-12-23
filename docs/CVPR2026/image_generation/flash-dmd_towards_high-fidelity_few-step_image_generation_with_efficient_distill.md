@@ -13,13 +13,17 @@ tags:
   - "强化学习对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/flash-dmd_towards_high-fidelity_few-step_image_generation_with_efficient_distill/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/flash-dmd_towards_high-fidelity_few-step_image_generation_with_efficient_distill/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flash-DMD: Towards High-Fidelity Few-Step Image Generation with Efficient Distillation and Joint Reinforcement Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Flash-DMD_Towards_High-Fidelity_Few-Step_Image_Generation_with_Efficient_Distillation_and_CVPR_2026_paper.html)  
 **代码**: 无（原文称"Codes are coming soon"）  
 **领域**: 图像生成 / 扩散模型蒸馏  
-**关键词**: 时间步蒸馏, 分布匹配蒸馏(DMD), 少步生成, 对抗训练, 强化学习对齐
+**关键词**: 时间步蒸馏, 分布匹配蒸馏(DMD), 少步生成, 对抗训练, 强化学习对齐  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/flash-dmd_towards_high-fidelity_few-step_image_generation_with_efficient_distill/](https://papernotes.org/CVPR2026/image_generation/flash-dmd_towards_high-fidelity_few-step_image_generation_with_efficient_distill/)  
 
 ## 一句话总结
 Flash-DMD 把分布匹配蒸馏（DMD）的两个损失按时间步解耦——高噪声步用 DM loss 学全局结构、低噪声步用基于 SAM 的 Pixel-GAN 抠真实感纹理，再把一套专为少步模型设计的偏好强化学习**和蒸馏同时进行**，结果只用 DMD2 约 2.1% 的训练成本就把 SDXL 蒸成 4 步生成器，人类偏好分还反超教师模型。

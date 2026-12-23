@@ -7,6 +7,9 @@ tags:
   - "多语言/翻译"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/translation_robustness/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/translation_robustness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Did Translation Models Get More Robust Without Anyone Even Noticing?
 
 - **会议**: ACL 2025
@@ -14,6 +17,7 @@ tags:
 - **代码**: [GitHub](https://github.com/utter-project/robust-mt)
 - **领域**: 多语言 / 机器翻译 / 鲁棒性
 - **关键词**: Machine Translation Robustness, Character Noise, LLM Translation, Social Media Text, Source Correction
+- **网页版**: [https://papernotes.org/ACL2025/multilingual_mt/translation_robustness/](https://papernotes.org/ACL2025/multilingual_mt/translation_robustness/)
 
 ## 一句话总结
 

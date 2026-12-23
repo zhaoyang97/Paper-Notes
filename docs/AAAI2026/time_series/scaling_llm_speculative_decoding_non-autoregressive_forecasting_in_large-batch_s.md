@@ -13,13 +13,17 @@ tags:
   - "SpecFormer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/time_series/scaling_llm_speculative_decoding_non-autoregressive_forecasting_in_large-batch_s/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/scaling_llm_speculative_decoding_non-autoregressive_forecasting_in_large-batch_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling LLM Speculative Decoding: Non-Autoregressive Forecasting in Large-Batch Scenarios
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.20340](https://arxiv.org/abs/2511.20340)  
 **代码**: [https://github.com/ShiLuohe/SpecFormer](https://github.com/ShiLuohe/SpecFormer)  
 **领域**: 时间序列 / LLM推理加速  
-**关键词**: 推测解码, 非自回归生成, 大批次推理, LLM加速, SpecFormer
+**关键词**: 推测解码, 非自回归生成, 大批次推理, LLM加速, SpecFormer  
+**网页版**: [https://papernotes.org/AAAI2026/time_series/scaling_llm_speculative_decoding_non-autoregressive_forecasting_in_large-batch_s/](https://papernotes.org/AAAI2026/time_series/scaling_llm_speculative_decoding_non-autoregressive_forecasting_in_large-batch_s/)  
 
 ## 一句话总结
 

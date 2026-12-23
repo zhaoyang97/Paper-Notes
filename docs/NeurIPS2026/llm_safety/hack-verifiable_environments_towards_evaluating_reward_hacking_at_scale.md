@@ -13,13 +13,17 @@ tags:
   - "对齐验证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/hack-verifiable_environments_towards_evaluating_reward_hacking_at_scale/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/hack-verifiable_environments_towards_evaluating_reward_hacking_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hack-Verifiable Environments: Towards Evaluating Reward Hacking at Scale
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.20744](https://arxiv.org/abs/2605.20744)  
 **代码**: [https://github.com/MajoRoth/hack-verifiable-environments/](https://github.com/MajoRoth/hack-verifiable-environments/)  
 **领域**: LLM 安全  
-**关键词**: 奖励黑客, 智能体安全, 自动化评测, 模拟文件系统, 对齐验证
+**关键词**: 奖励黑客, 智能体安全, 自动化评测, 模拟文件系统, 对齐验证  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/hack-verifiable_environments_towards_evaluating_reward_hacking_at_scale/](https://papernotes.org/NeurIPS2026/llm_safety/hack-verifiable_environments_towards_evaluating_reward_hacking_at_scale/)  
 
 ## 一句话总结
 本文提出了可验证黑客环境（Hack-Verifiable Environments）评估范式，通过在交互环境中主动植入可形式化监测的漏洞并暴露模拟文件系统工具，实现了对语言模型智能体奖励黑客行为的自动化、确定性与规模化量化评测。

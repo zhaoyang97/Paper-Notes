@@ -13,13 +13,17 @@ tags:
   - "互信息融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/assomem_scalable_memory_qa_with_multi-signal_associative_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/assomem_scalable_memory_qa_with_multi-signal_associative_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AssoMem: Scalable Memory QA with Multi-Signal Associative Retrieval
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ZCjWUBwCwE](https://openreview.net/forum?id=ZCjWUBwCwE)  
 **代码**: 待确认  
 **领域**: 信息检索 / 记忆问答 / RAG  
-**关键词**: 记忆问答, 联想记忆图, 多信号检索, 个性化PageRank, 互信息融合
+**关键词**: 记忆问答, 联想记忆图, 多信号检索, 个性化PageRank, 互信息融合  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/assomem_scalable_memory_qa_with_multi-signal_associative_retrieval/](https://papernotes.org/ICLR2026/information_retrieval/assomem_scalable_memory_qa_with_multi-signal_associative_retrieval/)  
 
 ## 一句话总结
 AssoMem 为大规模个人记忆问答构建了一张"线索—话语"联想记忆图，并把相关性、重要性、时间对齐三路信号用互信息自适应融合做排序，在多个 benchmark 上检索与生成都显著超过只靠语义相似度的 SOTA。

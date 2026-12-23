@@ -13,13 +13,17 @@ tags:
   - "奖励引导优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/graph_learning/ea-agent_a_structured_multi-step_reasoning_agent_for_entity_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/graph_learning/ea-agent_a_structured_multi-step_reasoning_agent_for_entity_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EA-Agent: A Structured Multi-Step Reasoning Agent for Entity Alignment
 
 **会议**: ACL 2026  
 **arXiv**: [2604.11686](https://arxiv.org/abs/2604.11686)  
 **代码**: [GitHub](https://github.com/YXNan0110/EA-Agent)  
 **领域**: LLM Agent  
-**关键词**: 实体对齐, 知识图谱, 多步推理, 工具规划, 奖励引导优化
+**关键词**: 实体对齐, 知识图谱, 多步推理, 工具规划, 奖励引导优化  
+**网页版**: [https://papernotes.org/ACL2026/graph_learning/ea-agent_a_structured_multi-step_reasoning_agent_for_entity_alignment/](https://papernotes.org/ACL2026/graph_learning/ea-agent_a_structured_multi-step_reasoning_agent_for_entity_alignment/)  
 
 ## 一句话总结
 提出 EA-Agent，将实体对齐（EA）分解为结构化多步推理过程，通过工具池（三元组选择器+对齐工具+反思器）的规划和执行实现可解释的对齐决策，配合奖励引导的离线策略优化持续改进规划能力，在 DBP15K 上 Hits@1 提升高达 3.17%，同时减少冗余三元组带来的效率问题。

@@ -13,13 +13,17 @@ tags:
   - "异步编排"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/vitsp_a_vision_language_models_guided_framework_for_solving_large-scale_travelin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/vitsp_a_vision_language_models_guided_framework_for_solving_large-scale_travelin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViTSP: 用视觉语言模型引导求解大规模旅行商问题
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2LoaiaGKuV](https://openreview.net/forum?id=2LoaiaGKuV)  
 **代码**: https://github.itap.purdue.edu/uSMART/ViTSP_ICLR2026  
 **领域**: 组合优化 / 视觉语言模型应用  
-**关键词**: 旅行商问题, 视觉语言模型, 问题分解, 精确求解器, 异步编排
+**关键词**: 旅行商问题, 视觉语言模型, 问题分解, 精确求解器, 异步编排  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/vitsp_a_vision_language_models_guided_framework_for_solving_large-scale_travelin/](https://papernotes.org/ICLR2026/optimization/vitsp_a_vision_language_models_guided_framework_for_solving_large-scale_travelin/)  
 
 ## 一句话总结
 ViTSP 把大规模 TSP 实例画成一张图喂给预训练 VLM，让 VLM "看图"框出有希望优化的小区域作为子问题，再交给现成精确求解器（Concorde）反复求解来改进全局解；在 1k–88k 节点的真实 TSPLIB 上平均最优性 gap 仅 0.24%，无需任何任务训练就超过了 LKH-3 和一众学习型求解器。

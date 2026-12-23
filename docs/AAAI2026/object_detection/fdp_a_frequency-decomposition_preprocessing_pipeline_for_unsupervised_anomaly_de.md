@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/object_detection/fdp_a_frequency-decomposition_preprocessing_pipeline_for_unsupervised_anomaly_de/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/object_detection/fdp_a_frequency-decomposition_preprocessing_pipeline_for_unsupervised_anomaly_de/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FDP: A Frequency-Decomposition Preprocessing Pipeline for Unsupervised Anomaly Detection in Brain MRI
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.12899](https://arxiv.org/abs/2511.12899)  
 **代码**: [github](https://github.com/ls1rius/MRI_FDP)  
 **领域**: 医学图像  
-**关键词**: 无监督异常检测, 脑MRI, 频域分析, 频率分解, 扩散模型
+**关键词**: 无监督异常检测, 脑MRI, 频域分析, 频率分解, 扩散模型  
+**网页版**: [https://papernotes.org/AAAI2026/object_detection/fdp_a_frequency-decomposition_preprocessing_pipeline_for_unsupervised_anomaly_de/](https://papernotes.org/AAAI2026/object_detection/fdp_a_frequency-decomposition_preprocessing_pipeline_for_unsupervised_anomaly_de/)  
 
 ## 一句话总结
 

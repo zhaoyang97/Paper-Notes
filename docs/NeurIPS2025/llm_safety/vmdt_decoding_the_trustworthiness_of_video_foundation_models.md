@@ -13,13 +13,17 @@ tags:
   - "对抗鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/vmdt_decoding_the_trustworthiness_of_video_foundation_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/vmdt_decoding_the_trustworthiness_of_video_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VMDT: Decoding the Trustworthiness of Video Foundation Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.05682](https://arxiv.org/abs/2511.05682)  
 **代码**: [有](https://sunblaze-ucb.github.io/VMDT-page/)  
 **领域**: 视频生成  
-**关键词**: 视频基础模型, 可信度评估, 安全性, 公平性, 对抗鲁棒性
+**关键词**: 视频基础模型, 可信度评估, 安全性, 公平性, 对抗鲁棒性  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/vmdt_decoding_the_trustworthiness_of_video_foundation_models/](https://papernotes.org/NeurIPS2025/llm_safety/vmdt_decoding_the_trustworthiness_of_video_foundation_models/)  
 
 ## 一句话总结
 提出 VMDT（Video-Modal DecodingTrust），首个统一评估 T2V 和 V2T 视频基础模型在安全、幻觉、公平、隐私和对抗鲁棒性五个维度上可信度的基准平台，涵盖 7 个 T2V 和 19 个 V2T 模型的大规模评测，揭示了模型规模与可信度之间的复杂关系。

@@ -13,6 +13,9 @@ tags:
   - "测试时扩展"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/bird-interact_re-imagining_text-to-sql_evaluation_via_lens_of_dynamic_interactio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/bird-interact_re-imagining_text-to-sql_evaluation_via_lens_of_dynamic_interactio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BIRD-INTERACT: Re-imagining Text-to-SQL Evaluation via Lens of Dynamic Interactions
 
 **会议**: ICLR2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [项目页](https://bird-interact.github.io)（BIRD Team）  
 **代码**: https://bird-interact.github.io （有）  
 **领域**: LLM评测 / Benchmark / Text-to-SQL  
-**关键词**: text-to-SQL, 交互式评测, benchmark, 用户模拟器, 测试时扩展
+**关键词**: text-to-SQL, 交互式评测, benchmark, 用户模拟器, 测试时扩展  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/bird-interact_re-imagining_text-to-sql_evaluation_via_lens_of_dynamic_interactio/](https://papernotes.org/ICLR2026/llm_evaluation/bird-interact_re-imagining_text-to-sql_evaluation_via_lens_of_dynamic_interactio/)  
 
 ## 一句话总结
 BIRD-INTERACT 把单轮 text-to-SQL 评测改造成一个带"会模拟用户提问、会管知识库、会跑测试用例"的动态交互环境，覆盖完整 CRUD 操作并故意往任务里注入歧义，用 c-Interact（协议引导对话）和 a-Interact（自主智能体）两种设置考察 LLM 的交互能力——结果连最强的 GPT-5 在 600 题全集上也只解出 8.67%（c）/17.00%（a），暴露出当前模型"会写 SQL 但不会通过交互把任务问清楚"的短板。

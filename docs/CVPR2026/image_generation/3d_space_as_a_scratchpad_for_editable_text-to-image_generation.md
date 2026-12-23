@@ -13,13 +13,17 @@ tags:
   - "可编辑生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/3d_space_as_a_scratchpad_for_editable_text-to-image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/3d_space_as_a_scratchpad_for_editable_text-to-image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D Space as a Scratchpad for Editable Text-to-Image Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Saha_3D_Space_as_a_Scratchpad_for_Editable_Text-to-Image_Generation_CVPR_2026_paper.html)  
 **代码**: https://oindrilasaha.github.io/3DScratchpad/ （项目主页，有）  
 **领域**: 扩散模型 / 图像生成 / 可控生成  
-**关键词**: 3D 空间推理、空间草稿本、智能体规划、组合生成、可编辑生成
+**关键词**: 3D 空间推理、空间草稿本、智能体规划、组合生成、可编辑生成  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/3d_space_as_a_scratchpad_for_editable_text-to-image_generation/](https://papernotes.org/CVPR2026/image_generation/3d_space_as_a_scratchpad_for_editable_text-to-image_generation/)  
 
 ## 一句话总结
 本文提出把一个可编辑的 **3D 场景当作文生图的"空间草稿本"**：用一组 LLM 智能体把文本 prompt 解析成主体网格、在 3D 里规划摆放/朝向/相机，再用身份保持的深度可控生成把这个 3D 布局渲染成图，在 GenAI-Bench 上文本对齐 **免训练提升 32%**，且支持在 3D 里改一下就能一致地反映到成图。

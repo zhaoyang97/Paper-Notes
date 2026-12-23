@@ -13,13 +13,17 @@ tags:
   - "运动生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/human_understanding/gazeinterpreter_parsing_eye_gaze_to_generate_eye-body-coordinated_narrations/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/human_understanding/gazeinterpreter_parsing_eye_gaze_to_generate_eye-body-coordinated_narrations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GazeInterpreter: Parsing Eye Gaze to Generate Eye-Body-Coordinated Narrations
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.16245](https://arxiv.org/abs/2511.16245)  
 **代码**: [https://github.com/EvergreenChang/GazeInterpreter](https://github.com/EvergreenChang/GazeInterpreter)  
 **领域**: LLM评测  
-**关键词**: 眼动分析, 人体行为理解, 大语言模型, 多模态融合, 运动生成
+**关键词**: 眼动分析, 人体行为理解, 大语言模型, 多模态融合, 运动生成  
+**网页版**: [https://papernotes.org/AAAI2026/human_understanding/gazeinterpreter_parsing_eye_gaze_to_generate_eye-body-coordinated_narrations/](https://papernotes.org/AAAI2026/human_understanding/gazeinterpreter_parsing_eye_gaze_to_generate_eye-body-coordinated_narrations/)  
 
 ## 一句话总结
 

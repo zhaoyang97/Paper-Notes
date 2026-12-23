@@ -13,13 +13,17 @@ tags:
   - "MMSE 最优性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/a_statistical_benchmark_for_diffusion-posterior-sampling_algorithms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/a_statistical_benchmark_for_diffusion-posterior-sampling_algorithms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Statistical Benchmark for Diffusion-Posterior-Sampling Algorithms
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=zDI2G8t0of](https://openreview.net/forum?id=zDI2G8t0of)  
 **代码**: https://github.com/zacmar/dps-benchmark  
 **领域**: 扩散模型 / 图像恢复 / 贝叶斯反问题 / Benchmark  
-**关键词**: 扩散后验采样, 线性反问题, Gibbs 采样, 后验校准, MMSE 最优性
+**关键词**: 扩散后验采样, 线性反问题, Gibbs 采样, 后验校准, MMSE 最优性  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/a_statistical_benchmark_for_diffusion-posterior-sampling_algorithms/](https://papernotes.org/ICLR2026/image_restoration/a_statistical_benchmark_for_diffusion-posterior-sampling_algorithms/)  
 
 ## 一句话总结
 这篇论文为扩散后验采样（DPS）算法造了一把"标准尺"：用可以精确 Gibbs 采样的 Lévy 过程信号作为测试分布，拿到分布级别的"金标准"后验样本，再用 MMSE 最优性差距和后验覆盖率两项指标，把主流 DPS 算法（C-DPS / DiffPIR / DPnP）放在去噪、去卷积、缺失填补、部分傅里叶重建四类反问题上系统评测，结论是这些算法普遍**没有校准**。

@@ -7,6 +7,9 @@ tags:
   - "LLM 其他"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_nlp/stem_efficient_relative_capability_evaluation_of_llms_through_structured_transit/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/stem_efficient_relative_capability_evaluation_of_llms_through_structured_transit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STEM: Efficient Relative Capability Evaluation of LLMs through Structured Transitive Evaluation Model
 
 - **会议**: AAAI 2026
@@ -14,6 +17,7 @@ tags:
 - **代码**: 未公开
 - **领域**: LLM评估 / 模型能力定位
 - **关键词**: LLM评估, 显著转换样本, 转换索引, 基准偏差, 数据污染, 缩放定律
+- **网页版**: [https://papernotes.org/AAAI2026/llm_nlp/stem_efficient_relative_capability_evaluation_of_llms_through_structured_transit/](https://papernotes.org/AAAI2026/llm_nlp/stem_efficient_relative_capability_evaluation_of_llms_through_structured_transit/)
 
 ## 一句话总结
 

@@ -14,6 +14,9 @@ tags:
   - "短时程优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/llms_as_rules_oracles_exploring_real-world_multimodal_reasoning_in_tabletop_stra/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/llms_as_rules_oracles_exploring_real-world_multimodal_reasoning_in_tabletop_stra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMs as Rules Oracles: Exploring Real-World Multimodal Reasoning in Tabletop Strategy Game Environments
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://huggingface.co/spaces/launch/LudoBench](https://huggingface.co/spaces/launch/LudoBench)  
 **领域**: 多模态推理 / 视觉语言模型评测 / Benchmark  
 **关键词**: LudoBench, 桌游推理, 情境化游戏理解, 多模态规则书, 视觉接地, 短时程优化  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/llms_as_rules_oracles_exploring_real-world_multimodal_reasoning_in_tabletop_stra/](https://papernotes.org/ICLR2026/vlm_reasoning/llms_as_rules_oracles_exploring_real-world_multimodal_reasoning_in_tabletop_stra/)  
 
 ## 一句话总结
 本文提出 **LudoBench**——一个把"真实桌游照片 + 完整规则书 + 情境化问题"配对的多模态游戏理解基准，发现前沿视觉语言模型在新手玩家最基础的"看懂一局新桌游"任务上全面崩盘（感知 63%、规则整合 36%、短时程优化仅 8%），暴露其跨模态规则接地与轻量前向模拟能力的根本缺陷。

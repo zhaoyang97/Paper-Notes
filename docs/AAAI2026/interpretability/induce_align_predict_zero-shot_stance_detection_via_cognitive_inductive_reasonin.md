@@ -13,13 +13,17 @@ tags:
   - "low-resource"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/interpretability/induce_align_predict_zero-shot_stance_detection_via_cognitive_inductive_reasonin/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/induce_align_predict_zero-shot_stance_detection_via_cognitive_inductive_reasonin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Induce, Align, Predict: Zero-Shot Stance Detection via Cognitive Inductive Reasoning
 
 **会议**: AAAI 2026  
 **arXiv**: [2506.13470](https://arxiv.org/abs/2506.13470)  
 **代码**: 无  
 **领域**: 可解释性  
-**关键词**: zero-shot stance detection, cognitive schema, first-order logic, graph kernel, low-resource
+**关键词**: zero-shot stance detection, cognitive schema, first-order logic, graph kernel, low-resource  
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/induce_align_predict_zero-shot_stance_detection_via_cognitive_inductive_reasonin/](https://papernotes.org/AAAI2026/interpretability/induce_align_predict_zero-shot_stance_detection_via_cognitive_inductive_reasonin/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "Stability-Plasticity"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/asymmetric_synthetic_data_update_for_domain_incremental_dataset_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/asymmetric_synthetic_data_update_for_domain_incremental_dataset_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Asymmetric Synthetic Data Update for Domain Incremental Dataset Distillation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 数据集蒸馏 / 持续学习 / 模型压缩  
 **关键词**: Dataset Distillation, Domain Incremental Learning, Catastrophic Forgetting, Bi-level Optimization, Stability-Plasticity  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/asymmetric_synthetic_data_update_for_domain_incremental_dataset_distillation/](https://papernotes.org/ICLR2026/model_compression/asymmetric_synthetic_data_update_for_domain_incremental_dataset_distillation/)  
 
 ## 一句话总结
 本文提出"域增量数据集蒸馏（DIDD）"新问题——把陆续到来的不同域数据持续蒸馏进**同一个固定大小**的合成集，并用基于元学习双层优化的**非对称合成数据更新**策略为每张合成图分别学习稳定性梯度与可塑性梯度的更新率，从而在固定存储预算下缓解灾难性遗忘。

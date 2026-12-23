@@ -13,13 +13,17 @@ tags:
   - "期望鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/robust_fine-tuning_from_non-robust_pretrained_models_mitigating_suboptimal_trans/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/robust_fine-tuning_from_non-robust_pretrained_models_mitigating_suboptimal_trans/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Fine-Tuning from Non-Robust Pretrained Models: Mitigating Suboptimal Transfer with Epsilon-Scheduling
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aIBFTh2ThF](https://openreview.net/forum?id=aIBFTh2ThF)  
 **代码**: https://github.com/ngnawejonas/EpsilonScheduling  
 **领域**: 安全  
-**关键词**: 鲁棒微调, 对抗训练, 次优迁移, 扰动调度, 期望鲁棒性
+**关键词**: 鲁棒微调, 对抗训练, 次优迁移, 扰动调度, 期望鲁棒性  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/robust_fine-tuning_from_non-robust_pretrained_models_mitigating_suboptimal_trans/](https://papernotes.org/ICLR2026/llm_safety/robust_fine-tuning_from_non-robust_pretrained_models_mitigating_suboptimal_trans/)  
 
 ## 一句话总结
 本文发现从**非鲁棒预训练模型**做鲁棒微调（RFT）时，哪怕用很小的对抗扰动也会出现"次优迁移"——干净精度大幅低于普通微调甚至接近随机；作者把根因归到"任务适应被延迟"，提出 **Epsilon-Scheduling**（训练扰动强度先 0、再线性爬升到目标值的两段铰链调度）来先适应任务再上鲁棒约束，并提出 **期望鲁棒性**指标更全面地刻画精度-鲁棒性权衡，在 6 个骨干 × 5 个数据集上一致改善。

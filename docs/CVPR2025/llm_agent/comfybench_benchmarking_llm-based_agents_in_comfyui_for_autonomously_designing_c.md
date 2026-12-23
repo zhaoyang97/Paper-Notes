@@ -13,13 +13,17 @@ tags:
   - "Benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_agent/comfybench_benchmarking_llm-based_agents_in_comfyui_for_autonomously_designing_c/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_agent/comfybench_benchmarking_llm-based_agents_in_comfyui_for_autonomously_designing_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ComfyBench: Benchmarking LLM-based Agents in ComfyUI for Autonomously Designing Collaborative AI Systems
 
 **会议**: CVPR 2025  
 **arXiv**: [2409.01392](https://arxiv.org/abs/2409.01392)  
 **代码**: [https://github.com/xxyQwQ/ComfyBench](https://github.com/xxyQwQ/ComfyBench)  
 **领域**: LLM Agent  
-**关键词**: LLM Agent, 工作流生成, ComfyUI, 协作AI系统, Benchmark
+**关键词**: LLM Agent, 工作流生成, ComfyUI, 协作AI系统, Benchmark  
+**网页版**: [https://papernotes.org/CVPR2025/llm_agent/comfybench_benchmarking_llm-based_agents_in_comfyui_for_autonomously_designing_c/](https://papernotes.org/CVPR2025/llm_agent/comfybench_benchmarking_llm-based_agents_in_comfyui_for_autonomously_designing_c/)  
 
 ## 一句话总结
 

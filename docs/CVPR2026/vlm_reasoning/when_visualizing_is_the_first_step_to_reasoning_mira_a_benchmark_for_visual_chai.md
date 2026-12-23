@@ -13,13 +13,17 @@ tags:
   - "中间视觉线索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/when_visualizing_is_the_first_step_to_reasoning_mira_a_benchmark_for_visual_chai/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/when_visualizing_is_the_first_step_to_reasoning_mira_a_benchmark_for_visual_chai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Visualizing is the First Step to Reasoning: MIRA, a Benchmark for Visual Chain-of-Thought
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_When_Visualizing_is_the_First_Step_to_Reasoning_MIRA_a_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 多模态VLM  
-**关键词**: 视觉思维链, 多模态推理, Benchmark, MLLM, 中间视觉线索
+**关键词**: 视觉思维链, 多模态推理, Benchmark, MLLM, 中间视觉线索  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/when_visualizing_is_the_first_step_to_reasoning_mira_a_benchmark_for_visual_chai/](https://papernotes.org/CVPR2026/vlm_reasoning/when_visualizing_is_the_first_step_to_reasoning_mira_a_benchmark_for_visual_chai/)  
 
 ## 一句话总结
 MIRA 是一个专为「必须先画出中间图才能推理」的题目设计的多模态基准：546 道横跨几何、物理、抽象谜题、因果变换四大领域的题目都配了人工标注的中间视觉线索，再用「直接输入 / 文字思维链 / 视觉思维链」三级诊断协议把视觉信息的贡献单独剥离出来——结果是连 GPT-5、Gemini 2.5 Pro、o3 在直接输入下都不到 20% 准确率，而喂入人工中间图后平均相对提升 33.7%，证明「画图来想」是当前 MLLM 缺的一项核心能力。

@@ -13,13 +13,17 @@ tags:
   - "组合动力学基元"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/segmentation/mechanistic_interpretability_of_rnns_emulating_hidden_markov_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/mechanistic_interpretability_of_rnns_emulating_hidden_markov_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mechanistic Interpretability of RNNs Emulating Hidden Markov Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.25674](https://arxiv.org/abs/2510.25674)  
 **代码**: [GitHub](https://github.com/EliaTorre/hmmrnn)  
 **领域**: 人体理解  
-**关键词**: RNN可解释性, 隐马尔可夫模型, 噪声驱动动力学, 随机共振, 组合动力学基元
+**关键词**: RNN可解释性, 隐马尔可夫模型, 噪声驱动动力学, 随机共振, 组合动力学基元  
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/mechanistic_interpretability_of_rnns_emulating_hidden_markov_models/](https://papernotes.org/NeurIPS2025/segmentation/mechanistic_interpretability_of_rnns_emulating_hidden_markov_models/)  
 
 ## 一句话总结
 

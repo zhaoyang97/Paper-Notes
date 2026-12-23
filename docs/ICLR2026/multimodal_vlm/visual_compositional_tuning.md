@@ -13,6 +13,9 @@ tags:
   - "组合泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/visual_compositional_tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/visual_compositional_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Compositional Tuning
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [https://princetonvisualai.github.io/compact/](https://princetonvisualai.github.io/compact/)  
 **代码**: 有项目页，代码未在缓存中确认  
 **领域**: 多模态VLM / 视觉指令微调 / 数据高效训练  
-**关键词**: 视觉组合调优, 多模态大模型, 指令微调, 数据合成, 组合泛化
+**关键词**: 视觉组合调优, 多模态大模型, 指令微调, 数据合成, 组合泛化  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/visual_compositional_tuning/](https://papernotes.org/ICLR2026/multimodal_vlm/visual_compositional_tuning/)  
 
 ## 一句话总结
 COMPACT 把视觉指令微调样本从“单一视觉能力问答”改造成“多个原子视觉能力自然组合的一问一答”，用 10% 的 LLaVA-665K 数据量达到甚至略超完整视觉指令微调的平均效果。

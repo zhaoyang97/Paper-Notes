@@ -13,6 +13,9 @@ tags:
   - "在线数据选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/interpretability/dattri-llm_a_unified_and_efficient_library_for_training_data_attribution_at_llm_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/dattri-llm_a_unified_and_efficient_library_for_training_data_attribution_at_llm_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # dattri-LLM: A Unified and Efficient Library for Training Data Attribution at LLM Scale
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=ZNW5wy0IXR](https://openreview.net/forum?id=ZNW5wy0IXR)  
 **代码**: [https://github.com/TRAIS-Lab/dattri-llm](https://github.com/TRAIS-Lab/dattri-llm)  
 **领域**: 可解释性  
-**关键词**: 训练数据归因, 大语言模型, 影响函数, FLOP感知路由, 在线数据选择
+**关键词**: 训练数据归因, 大语言模型, 影响函数, FLOP感知路由, 在线数据选择  
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/dattri-llm_a_unified_and_efficient_library_for_training_data_attribution_at_llm_/](https://papernotes.org/ICLR2027/interpretability/dattri-llm_a_unified_and_efficient_library_for_training_data_attribution_at_llm_/)  
 
 ## 一句话总结
 本文提出面向大模型尺度的统一训练数据归因库 dattri-LLM，通过精确的因子化/物化双梯度表示与 FLOP 感知路由、非侵入式 autograd 钩子捕获及双扩展接口，在 4 张 H200 上将多种归因方法扩展至 110B 参数规模并实现平均 3.2 倍吞吐加速。

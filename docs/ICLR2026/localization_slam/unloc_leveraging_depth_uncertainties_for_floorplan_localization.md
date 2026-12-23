@@ -13,13 +13,17 @@ tags:
   - "序列定位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/localization_slam/unloc_leveraging_depth_uncertainties_for_floorplan_localization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/localization_slam/unloc_leveraging_depth_uncertainties_for_floorplan_localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UnLoc: Leveraging Depth Uncertainties for Floorplan Localization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TNfjckDeh4](https://openreview.net/forum?id=TNfjckDeh4)  
 **代码**: https://github.com/matthias-wueest/UnLoc  
 **领域**: 几何匹配与定位  
-**关键词**: 楼层图定位、单目深度、不确定性建模、直方图滤波、序列定位
+**关键词**: 楼层图定位、单目深度、不确定性建模、直方图滤波、序列定位  
+**网页版**: [https://papernotes.org/ICLR2026/localization_slam/unloc_leveraging_depth_uncertainties_for_floorplan_localization/](https://papernotes.org/ICLR2026/localization_slam/unloc_leveraging_depth_uncertainties_for_floorplan_localization/)  
 
 ## 一句话总结
 UnLoc 把单目预测的"楼层图深度"显式建模成带不确定性的 Laplace 分布，再用现成的预训练单目深度模型（Depth Anything v2）替换掉逐场景训练的专用深度网络，在序列视觉楼层图定位上对 SOTA（F3Loc）实现大幅提升——在真实数据集 LaMAR HGE 的 15 帧短序列上召回率提升 42.2 倍。

@@ -13,13 +13,17 @@ tags:
   - "不确定性量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/graph_learning/solar-geco_perovskite_solar_cell_property_prediction_with_geometric-aware_co-att/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/solar-geco_perovskite_solar_cell_property_prediction_with_geometric-aware_co-att/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Solar-GECO: Perovskite Solar Cell Property Prediction with Geometric-Aware Co-Attention
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.19263](https://arxiv.org/abs/2511.19263)  
 **代码**: 暂无  
 **领域**: 图学习  
-**关键词**: 钙钛矿太阳能电池, 几何图神经网络, 多模态融合, 共注意力机制, 不确定性量化
+**关键词**: 钙钛矿太阳能电池, 几何图神经网络, 多模态融合, 共注意力机制, 不确定性量化  
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/solar-geco_perovskite_solar_cell_property_prediction_with_geometric-aware_co-att/](https://papernotes.org/NeurIPS2025/graph_learning/solar-geco_perovskite_solar_cell_property_prediction_with_geometric-aware_co-att/)  
 
 ## 一句话总结
 

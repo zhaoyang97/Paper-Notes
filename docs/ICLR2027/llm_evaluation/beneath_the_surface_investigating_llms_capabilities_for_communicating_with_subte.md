@@ -13,13 +13,17 @@ tags:
   - "心智理论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_evaluation/beneath_the_surface_investigating_llms_capabilities_for_communicating_with_subte/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/beneath_the_surface_investigating_llms_capabilities_for_communicating_with_subte/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beneath the Surface: Investigating LLMs' Capabilities for Communicating with Subtext
 
 **会议**: ICLR 2027  
 **arXiv**: [2604.05273](https://arxiv.org/abs/2604.05273)  
 **OpenReview**: [https://openreview.net/forum?id=ALEPcljEue](https://openreview.net/forum?id=ALEPcljEue)  
 **领域**: LLM评测  
-**关键词**: 潜台词, 语用推理, 多智能体沟通, 共同背景, 心智理论
+**关键词**: 潜台词, 语用推理, 多智能体沟通, 共同背景, 心智理论  
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/beneath_the_surface_investigating_llms_capabilities_for_communicating_with_subte/](https://papernotes.org/ICLR2027/llm_evaluation/beneath_the_surface_investigating_llms_capabilities_for_communicating_with_subte/)  
 
 ## 一句话总结
 本文提出了一套包含多智能体桌游与长文本寓言的四环境评测套件，系统量化了前沿大语言模型运用和理解「潜台词」的能力，发现当前模型普遍过度直白、难以隐式推断共同背景，且在信息不对称下的深度隐喻写作中成功率极低。

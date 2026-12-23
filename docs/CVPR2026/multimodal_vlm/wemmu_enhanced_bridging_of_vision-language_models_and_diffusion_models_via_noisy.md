@@ -13,13 +13,17 @@ tags:
   - "任务泛化坍缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/wemmu_enhanced_bridging_of_vision-language_models_and_diffusion_models_via_noisy/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/wemmu_enhanced_bridging_of_vision-language_models_and_diffusion_models_via_noisy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WeMMU: Enhanced Bridging of Vision-Language Models and Diffusion Models via Noisy Query Tokens
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_WeMMU_Enhanced_Bridging_of_Vision-Language_Models_and_Diffusion_Models_via_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 多模态VLM / 统一理解生成  
-**关键词**: 噪声查询 token、VLM-扩散桥接、持续学习、图像编辑、任务泛化坍缩
+**关键词**: 噪声查询 token、VLM-扩散桥接、持续学习、图像编辑、任务泛化坍缩  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/wemmu_enhanced_bridging_of_vision-language_models_and_diffusion_models_via_noisy/](https://papernotes.org/CVPR2026/multimodal_vlm/wemmu_enhanced_bridging_of_vision-language_models_and_diffusion_models_via_noisy/)  
 
 ## 一句话总结
 WeMMU 用一组每步从 $\mathcal{N}(0,I)$ 重采样的「噪声查询 token」把冻结的 VLM（Qwen2.5-VL）和可训扩散模型（Sana）桥接起来，再外挂一条 VAE 线性分支补回细节，从而治好了「固定可学查询」在迁移到新任务时的「任务泛化坍缩」，实现高效、可持续学习的统一多模态生成与编辑。

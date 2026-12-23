@@ -15,13 +15,17 @@ tags:
   - "对偶拟合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/revenue_guarantees_of_no-swap-regret_dynamics_in_first_price_auctions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/revenue_guarantees_of_no-swap-regret_dynamics_in_first_price_auctions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revenue Guarantees of No-Swap-Regret Dynamics in First Price Auctions
 
 **会议**: ICML2026  
 **arXiv**: [2606.06085](https://arxiv.org/abs/2606.06085)  
 **代码**: 无（理论论文）  
 **领域**: 学习理论 / 在线学习 / 算法博弈论  
-**关键词**: 一价拍卖, 无交换遗憾, 相关均衡, 收敛速率, 对偶拟合
+**关键词**: 一价拍卖, 无交换遗憾, 相关均衡, 收敛速率, 对偶拟合  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/revenue_guarantees_of_no-swap-regret_dynamics_in_first_price_auctions/](https://papernotes.org/ICML2026/learning_theory/revenue_guarantees_of_no-swap-regret_dynamics_in_first_price_auctions/)  
 
 ## 一句话总结
 在离散一价拍卖里证明：任意 $\epsilon$-近似相关均衡的收益至少是 $v_2-\Theta(1/k)-\Theta(\epsilon k^2)$（$v_2$ 是次高估值），由此首次给出无交换遗憾竞拍者在一价拍卖中收益的**多项式收敛速率**——若用最优 $O(\sqrt{kT})$ 交换遗憾算法，只需 $O(k^5/\epsilon^2)$ 轮就能让时均收益逼近次高估值，把此前的拟多项式界 $k^{O(\log k)}$ 大幅改进。

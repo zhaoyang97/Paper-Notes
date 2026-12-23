@@ -16,6 +16,9 @@ tags:
   - "自监督编码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/does_the_data_processing_inequality_reflect_practice_on_the_utility_of_low-level/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/does_the_data_processing_inequality_reflect_practice_on_the_utility_of_low-level/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Does the Data Processing Inequality Reflect Practice? On the Utility of Low-Level Tasks
 
 **会议**: ICLR 2026  
@@ -23,6 +26,7 @@ tags:
 **代码**: 待确认  
 **领域**: 学习理论 / 分类理论  
 **关键词**: 数据处理不等式, 低层处理, 贝叶斯分类器, 高斯混合模型, 降维, 去噪, 自监督编码  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/does_the_data_processing_inequality_reflect_practice_on_the_utility_of_low-level/](https://papernotes.org/ICLR2026/learning_theory/does_the_data_processing_inequality_reflect_practice_on_the_utility_of_low-level/)  
 
 ## 一句话总结
 本文用一个高斯混合二分类的可解析模型证明：尽管数据处理不等式说"预处理不会增加信息"，但对于**有限训练样本**的实用分类器，存在一种降维预处理总能严格降低分类错误率，并刻画了 SNR、样本量、类别不平衡如何影响这种增益。

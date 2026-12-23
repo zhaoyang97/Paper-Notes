@@ -13,13 +13,17 @@ tags:
   - "robustness"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/i-raven-x_benchmarking_generalization_and_robustness_of_analogical_and_mathemati/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/i-raven-x_benchmarking_generalization_and_robustness_of_analogical_and_mathemati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # I-RAVEN-X: Benchmarking Generalization and Robustness of Analogical and Mathematical Reasoning in Large Language and Reasoning Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.17496](https://arxiv.org/abs/2510.17496)  
 **代码**: [GitHub](https://github.com/IBM/raven-large-language-models)  
 **领域**: LLM推理  
-**关键词**: abstract reasoning, Raven's Progressive Matrices, LRM, analogical reasoning, robustness
+**关键词**: abstract reasoning, Raven's Progressive Matrices, LRM, analogical reasoning, robustness  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/i-raven-x_benchmarking_generalization_and_robustness_of_analogical_and_mathemati/](https://papernotes.org/NeurIPS2025/llm_reasoning/i-raven-x_benchmarking_generalization_and_robustness_of_analogical_and_mathemati/)  
 
 ## 一句话总结
 提出 I-RAVEN-X，一个增强版的符号化推理基准，通过增加操作数复杂度、属性范围和感知不确定性来评估 LLM 和 LRM 的类比推理与数学推理的泛化能力和鲁棒性，发现 LRM 在确定性推理上显著优于 LLM，但在不确定性推理下性能急剧下降。

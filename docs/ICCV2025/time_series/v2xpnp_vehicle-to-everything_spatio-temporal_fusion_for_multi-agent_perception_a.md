@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/time_series/v2xpnp_vehicle-to-everything_spatio-temporal_fusion_for_multi-agent_perception_a/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/time_series/v2xpnp_vehicle-to-everything_spatio-temporal_fusion_for_multi-agent_perception_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # V2XPnP: Vehicle-to-Everything Spatio-Temporal Fusion for Multi-Agent Perception and Prediction
 
 **会议**: ICCV 2025  
 **arXiv**: [2412.01812](https://arxiv.org/abs/2412.01812)  
 **代码**: [mobility-lab.seas.ucla.edu/v2xpnp](https://mobility-lab.seas.ucla.edu/v2xpnp)  
 **领域**: 时序预测 / 自动驾驶  
-**关键词**: 车路协同, 时空融合, 端到端感知预测, V2X数据集, Transformer
+**关键词**: 车路协同, 时空融合, 端到端感知预测, V2X数据集, Transformer  
+**网页版**: [https://papernotes.org/ICCV2025/time_series/v2xpnp_vehicle-to-everything_spatio-temporal_fusion_for_multi-agent_perception_a/](https://papernotes.org/ICCV2025/time_series/v2xpnp_vehicle-to-everything_spatio-temporal_fusion_for_multi-agent_perception_a/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "最大似然估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/on_the_global_optimality_of_policy_gradient_methods_in_general_utility_reinforce/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/on_the_global_optimality_of_policy_gradient_methods_in_general_utility_reinforce/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Global Optimality of Policy Gradient Methods in General Utility Reinforcement Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2410.04108](https://arxiv.org/abs/2410.04108)  
 **代码**: 无  
 **领域**: 强化学习理论  
-**关键词**: 一般效用强化学习, 策略梯度, 梯度支配不等式, 占据度量估计, 最大似然估计
+**关键词**: 一般效用强化学习, 策略梯度, 梯度支配不等式, 占据度量估计, 最大似然估计  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/on_the_global_optimality_of_policy_gradient_methods_in_general_utility_reinforce/](https://papernotes.org/NeurIPS2025/reinforcement_learning/on_the_global_optimality_of_policy_gradient_methods_in_general_utility_reinforce/)  
 
 ## 一句话总结
 

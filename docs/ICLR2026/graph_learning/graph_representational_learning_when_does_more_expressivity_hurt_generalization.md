@@ -14,6 +14,9 @@ tags:
   - "结构-标签相关性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/graph_representational_learning_when_does_more_expressivity_hurt_generalization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/graph_representational_learning_when_does_more_expressivity_hurt_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph Representational Learning: When Does More Expressivity Hurt Generalization?
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 已开源（GitHub，链接见原文）  
 **领域**: 图表示学习 / GNN 泛化理论  
 **关键词**: GNN 表达力, 泛化界, Tree Mover's Distance, 伪度量, PAC-Bayes, 结构-标签相关性  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/graph_representational_learning_when_does_more_expressivity_hurt_generalization/](https://papernotes.org/ICLR2026/graph_learning/graph_representational_learning_when_does_more_expressivity_hurt_generalization/)  
 
 ## 一句话总结
 本文提出一族由图不变量参数化的伪度量 ζ-TMD，推导出依赖"训练-测试图结构相似度 + 模型复杂度 + 训练集规模"的数据相关泛化界，从理论上解释了"更高表达力的 GNN 何时反而泛化更差"——只有当增加的表达力与任务的结构-标签相关性对齐时才有益，否则只会徒增复杂度并恶化泛化。

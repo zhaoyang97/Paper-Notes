@@ -13,13 +13,17 @@ tags:
   - "VLM 引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/p-flow_prompting_visual_effects_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/p-flow_prompting_visual_effects_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # P-Flow: Prompting Visual Effects Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_P-Flow_Prompting_Visual_Effects_Generation_CVPR_2026_paper.html)  
 **代码**: https://github.com/showlab/P-Flow  
 **领域**: 视频生成（动态视觉特效定制）  
-**关键词**: 视频特效生成、测试时 prompt 优化、免训练、流匹配反演、VLM 引导
+**关键词**: 视频特效生成、测试时 prompt 优化、免训练、流匹配反演、VLM 引导  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/p-flow_prompting_visual_effects_generation/](https://papernotes.org/CVPR2026/multimodal_vlm/p-flow_prompting_visual_effects_generation/)  
 
 ## 一句话总结
 针对「爆炸、挤压、坍塌等动态视觉特效难以靠一句文本 prompt 精确描述」的痛点，P-Flow 提出一个免训练框架：把文本 prompt 当作优化变量，用视觉语言模型（VLM）对比参考视频与生成视频的差异、迭代改写 prompt，配合噪声先验增强和历史轨迹维护，让冻结的视频生成模型在零微调下复现目标特效，在 T2V/I2V 上的 FID-VID、FVD、Dynamic Degree 及人评均超越基线。

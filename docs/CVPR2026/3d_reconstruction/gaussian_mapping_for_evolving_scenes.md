@@ -13,6 +13,9 @@ tags:
   - "新视角合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/gaussian_mapping_for_evolving_scenes/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/gaussian_mapping_for_evolving_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gaussian Mapping for Evolving Scenes
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://vladimiryugay.github.io/game （项目页，开源）  
 **领域**: 重建与渲染  
 **关键词**: 3D高斯泼溅, 稠密建图, 长期动态场景, 在线重建, 新视角合成  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/gaussian_mapping_for_evolving_scenes/](https://papernotes.org/CVPR2026/3d_reconstruction/gaussian_mapping_for_evolving_scenes/)  
 
 ## 一句话总结
 GaME 是首个面向「长期动态场景」（相机视野**外**发生的结构变化）的支持新视角合成的稠密建图系统，通过动态场景适配（Add/Remove 算子）持续把场景变化增量写入一张全局 3DGS，并用关键帧部分掩码丢弃过期观测，在合成与真实数据上把 PSNR 提升约 29.7%、深度 L1 误差降到约 1/3。

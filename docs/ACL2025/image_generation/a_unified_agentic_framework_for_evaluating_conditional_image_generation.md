@@ -12,13 +12,17 @@ tags:
   - "Agent Tuning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/image_generation/a_unified_agentic_framework_for_evaluating_conditional_image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/image_generation/a_unified_agentic_framework_for_evaluating_conditional_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Unified Agentic Framework for Evaluating Conditional Image Generation
 
 **会议**: ACL 2025  
 **arXiv**: [2504.07046](https://arxiv.org/abs/2504.07046)  
 **代码**: [https://github.com/HITsz-TMG/Agentic-CIGEval](https://github.com/HITsz-TMG/Agentic-CIGEval)  
 **领域**: Image Generation / Evaluation  
-**关键词**: Conditional Image Generation, LMM Agent, Evaluation Framework, Tool Augmentation, Agent Tuning
+**关键词**: Conditional Image Generation, LMM Agent, Evaluation Framework, Tool Augmentation, Agent Tuning  
+**网页版**: [https://papernotes.org/ACL2025/image_generation/a_unified_agentic_framework_for_evaluating_conditional_image_generation/](https://papernotes.org/ACL2025/image_generation/a_unified_agentic_framework_for_evaluating_conditional_image_generation/)  
 
 ## 一句话总结
 

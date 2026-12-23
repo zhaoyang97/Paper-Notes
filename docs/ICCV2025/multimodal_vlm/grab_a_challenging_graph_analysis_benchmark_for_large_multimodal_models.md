@@ -13,13 +13,17 @@ tags:
   - "视觉推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/grab_a_challenging_graph_analysis_benchmark_for_large_multimodal_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/grab_a_challenging_graph_analysis_benchmark_for_large_multimodal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GRAB: A Challenging GRaph Analysis Benchmark for Large Multimodal Models
 
 **会议**: ICCV 2025  
 **arXiv**: [2408.11817](https://arxiv.org/abs/2408.11817)  
 **代码**: [https://grab-benchmark.github.io](https://grab-benchmark.github.io)  
 **领域**: 多模态VLM  
-**关键词**: 图表分析, benchmark, 大型多模态模型, 合成数据, 视觉推理
+**关键词**: 图表分析, benchmark, 大型多模态模型, 合成数据, 视觉推理  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/grab_a_challenging_graph_analysis_benchmark_for_large_multimodal_models/](https://papernotes.org/ICCV2025/multimodal_vlm/grab_a_challenging_graph_analysis_benchmark_for_large_multimodal_models/)  
 
 ## 一句话总结
 

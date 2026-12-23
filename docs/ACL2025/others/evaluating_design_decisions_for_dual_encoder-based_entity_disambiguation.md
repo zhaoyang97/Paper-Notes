@@ -12,13 +12,17 @@ tags:
   - "ZELDA基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/evaluating_design_decisions_for_dual_encoder-based_entity_disambiguation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/evaluating_design_decisions_for_dual_encoder-based_entity_disambiguation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Design Decisions for Dual Encoder-based Entity Disambiguation
 
 **会议**: ACL 2025  
 **arXiv**: [2505.11683](https://arxiv.org/abs/2505.11683)  
 **代码**: 有（计划发布 VerbalizED 代码和标签语义化数据）  
 **领域**: 其他  
-**关键词**: 实体消歧, Dual Encoder, 标签语义化, 硬负采样, ZELDA基准
+**关键词**: 实体消歧, Dual Encoder, 标签语义化, 硬负采样, ZELDA基准  
+**网页版**: [https://papernotes.org/ACL2025/others/evaluating_design_decisions_for_dual_encoder-based_entity_disambiguation/](https://papernotes.org/ACL2025/others/evaluating_design_decisions_for_dual_encoder-based_entity_disambiguation/)  
 
 ## 一句话总结
 

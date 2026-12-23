@@ -13,13 +13,17 @@ tags:
   - "两阶段训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/unils_end-to-end_audio-driven_avatars_for_unified_listening_and_speaking/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/unils_end-to-end_audio-driven_avatars_for_unified_listening_and_speaking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniLS: End-to-End Audio-Driven Avatars for Unified Listening and Speaking
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.09327](https://arxiv.org/abs/2512.09327)  
 **代码**: 无  
 **领域**: 人体理解  
-**关键词**: 对话虚拟人, 说话-倾听统一生成, 音频驱动, 面部动画, 两阶段训练
+**关键词**: 对话虚拟人, 说话-倾听统一生成, 音频驱动, 面部动画, 两阶段训练  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/unils_end-to-end_audio-driven_avatars_for_unified_listening_and_speaking/](https://papernotes.org/CVPR2026/human_understanding/unils_end-to-end_audio-driven_avatars_for_unified_listening_and_speaking/)  
 
 ## 一句话总结
 提出首个端到端统一说话-倾听面部表情生成框架UniLS，通过两阶段训练范式（先学内在运动先验、再用双轨音频微调），仅需双方音频输入即可同时生成自然的说话和倾听面部动作，倾听指标提升高达44.1%。

@@ -13,13 +13,17 @@ tags:
   - "熵引导优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/learn_where_to_click_from_yourself_on_policy_self_distillation_for_gui_grou/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/learn_where_to_click_from_yourself_on_policy_self_distillation_for_gui_grou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learn where to Click from Yourself: On-Policy Self-Distillation for GUI Grounding
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.00642](https://arxiv.org/abs/2605.00642)  
 **代码**: [https://zhangyan-ucas.github.io/GUI-SD/](https://zhangyan-ucas.github.io/GUI-SD/)  
 **领域**: 多模态VLM  
-**关键词**: GUI 定位, 在线自蒸馏, 强化学习, 特权视觉上下文, 熵引导优化
+**关键词**: GUI 定位, 在线自蒸馏, 强化学习, 特权视觉上下文, 熵引导优化  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/learn_where_to_click_from_yourself_on_policy_self_distillation_for_gui_grou/](https://papernotes.org/NeurIPS2026/multimodal_vlm/learn_where_to_click_from_yourself_on_policy_self_distillation_for_gui_grou/)  
 
 ## 一句话总结
 针对基于强化学习的 GUI 定位依赖多重采样且易遭遇奖励稀疏的瓶颈，GUI-SD 提出首个面向 GUI 定位的在线自蒸馏框架，通过引入带高斯软掩码的视觉特权上下文与熵引导 token 级自适应加权，在单次生成下提供稠密监督，实现了大幅超越 GRPO 基线与近 4 倍的训练加速。

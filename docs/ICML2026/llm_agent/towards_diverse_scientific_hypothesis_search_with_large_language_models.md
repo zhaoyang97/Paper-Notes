@@ -13,13 +13,17 @@ tags:
   - "采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/towards_diverse_scientific_hypothesis_search_with_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/towards_diverse_scientific_hypothesis_search_with_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Diverse Scientific Hypothesis Search with Large Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2606.10587](https://arxiv.org/abs/2606.10587)  
 **代码**: https://github.com/zoom-wang112358/EvoDiverse  
 **领域**: LLM Agent / 科学发现 / 进化搜索  
-**关键词**: 科学假设搜索, 并行回火, 进化算法, 多样性坍缩, 采样
+**关键词**: 科学假设搜索, 并行回火, 进化算法, 多样性坍缩, 采样  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/towards_diverse_scientific_hypothesis_search_with_large_language_models/](https://papernotes.org/ICML2026/llm_agent/towards_diverse_scientific_hypothesis_search_with_large_language_models/)  
 
 ## 一句话总结
 把"用 LLM 搜科学假设"重新看成**在固定验证预算下高效产出一批多样且高质量假设的采样问题**，借鉴物理里的并行回火（Parallel Tempering）造了一个双温度池的进化框架 EvoDiverse，让高温池负责探索、低温池负责精炼、两池之间按 Metropolis-Hastings 规则交换样本，从而在分子/方程/算法三类发现任务上同时提升质量和多样性。

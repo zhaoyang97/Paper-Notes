@@ -13,13 +13,17 @@ tags:
   - "隐式贝叶斯性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/incremental_transformer_neural_processes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/incremental_transformer_neural_processes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Incremental Transformer Neural Processes
 
 **会议**: ICML 2026  
 **arXiv**: [2602.18955](https://arxiv.org/abs/2602.18955)  
 **代码**: https://github.com/philipmortimer/incTNP-code  
 **领域**: 时间序列 / 神经过程  
-**关键词**: 神经过程, 因果掩码, KV缓存, 流式推理, 隐式贝叶斯性
+**关键词**: 神经过程, 因果掩码, KV缓存, 流式推理, 隐式贝叶斯性  
+**网页版**: [https://papernotes.org/ICML2026/time_series/incremental_transformer_neural_processes/](https://papernotes.org/ICML2026/time_series/incremental_transformer_neural_processes/)  
 
 ## 一句话总结
 把大模型里的因果掩码 + KV 缓存搬进 Transformer 神经过程（TNP），让流式场景下每来一个新观测的更新代价从 $\mathcal{O}(N^2)$ 降到 $\mathcal{O}(N)$，配上一种「单次前向覆盖所有上下文长度」的稠密自回归训练，incTNP 不仅没掉点、反而常常超过标准 TNP，且预测规则的「隐式贝叶斯性」与排列不变的 TNP 相当。

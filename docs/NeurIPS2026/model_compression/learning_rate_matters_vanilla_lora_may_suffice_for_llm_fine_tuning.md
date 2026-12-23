@@ -13,13 +13,17 @@ tags:
   - "经验基准重估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/learning_rate_matters_vanilla_lora_may_suffice_for_llm_fine_tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/learning_rate_matters_vanilla_lora_may_suffice_for_llm_fine_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Rate Matters: Vanilla LoRA May Suffice for LLM Fine-Tuning
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.04998](https://arxiv.org/abs/2602.04998)  
 **代码**: [https://github.com/yuang-lee/lr-matters-lora](https://github.com/yuang-lee/lr-matters-lora)  
 **领域**: 模型压缩  
-**关键词**: 低秩适应, 学习率敏感度, 超参数调优, 损失曲率, 经验基准重估
+**关键词**: 低秩适应, 学习率敏感度, 超参数调优, 损失曲率, 经验基准重估  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/learning_rate_matters_vanilla_lora_may_suffice_for_llm_fine_tuning/](https://papernotes.org/NeurIPS2026/model_compression/learning_rate_matters_vanilla_lora_may_suffice_for_llm_fine_tuning/)  
 
 ## 一句话总结
 系统性审计 64 篇先进 LoRA 变体并展开多维网格搜索，证明只要针对性调优学习率，经典原始 LoRA 即可达到与各类前沿变体相差不到 1%–2% 的峰值性能，其最优学习率差异由损失 Hessian 最大特征值直接决定。

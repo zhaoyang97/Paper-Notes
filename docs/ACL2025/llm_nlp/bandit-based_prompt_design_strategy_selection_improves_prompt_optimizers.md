@@ -12,13 +12,17 @@ tags:
   - "BIG-Bench Hard"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/bandit-based_prompt_design_strategy_selection_improves_prompt_optimizers/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/bandit-based_prompt_design_strategy_selection_improves_prompt_optimizers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OPTS: Bandit-Based Prompt Design Strategy Selection Improves Prompt Optimizers
 
 **会议**: ACL 2025  
 **arXiv**: [2503.01163](https://arxiv.org/abs/2503.01163)  
 **代码**: [GitHub](https://github.com/shiralab/OPTS)  
 **领域**: LLM/NLP  
-**关键词**: Prompt策略选择, Thompson采样, 多臂老虎机, EvoPrompt, BIG-Bench Hard
+**关键词**: Prompt策略选择, Thompson采样, 多臂老虎机, EvoPrompt, BIG-Bench Hard  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/bandit-based_prompt_design_strategy_selection_improves_prompt_optimizers/](https://papernotes.org/ACL2025/llm_nlp/bandit-based_prompt_design_strategy_selection_improves_prompt_optimizers/)  
 
 ## 一句话总结
 

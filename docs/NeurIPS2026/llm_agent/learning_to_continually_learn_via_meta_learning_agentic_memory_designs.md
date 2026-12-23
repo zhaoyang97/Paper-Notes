@@ -13,13 +13,17 @@ tags:
   - "序贯决策"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/learning_to_continually_learn_via_meta_learning_agentic_memory_designs/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/learning_to_continually_learn_via_meta_learning_agentic_memory_designs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Continually Learn via Meta-Learning Agentic Memory Designs
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.07755](https://arxiv.org/abs/2602.07755)  
 **代码**: [https://github.com/zksha/alma.git](https://github.com/zksha/alma.git)  
 **领域**: LLM Agent  
-**关键词**: 连续学习, 智能体记忆, 元学习, 开放式探索, 序贯决策
+**关键词**: 连续学习, 智能体记忆, 元学习, 开放式探索, 序贯决策  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/learning_to_continually_learn_via_meta_learning_agentic_memory_designs/](https://papernotes.org/NeurIPS2026/llm_agent/learning_to_continually_learn_via_meta_learning_agentic_memory_designs/)  
 
 ## 一句话总结
 本文提出 ALMA 框架，通过大模型元智能体（Meta Agent）在可执行代码空间中展开开放式探索，自动为智能体元学习并演化出针对特定领域的外部记忆架构与检索更新逻辑，显著超越了所有主流手工设计记忆系统。

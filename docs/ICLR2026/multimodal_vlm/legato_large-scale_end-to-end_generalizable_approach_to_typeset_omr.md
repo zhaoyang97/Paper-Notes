@@ -14,6 +14,9 @@ tags:
   - "BPE 分词"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/legato_large-scale_end-to-end_generalizable_approach_to_typeset_omr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/legato_large-scale_end-to-end_generalizable_approach_to_typeset_omr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LEGATO: Large-scale End-to-end Generalizable Approach to Typeset OMR
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/guang-yng/legato](https://github.com/guang-yng/legato)  
 **领域**: 多模态 / 光学乐谱识别（OMR）  
 **关键词**: Optical Music Recognition、ABC notation、预训练视觉编码器、端到端、多页乐谱、BPE 分词  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/legato_large-scale_end-to-end_generalizable_approach_to_typeset_omr/](https://papernotes.org/ICLR2026/multimodal_vlm/legato_large-scale_end-to-end_generalizable_approach_to_typeset_omr/)  
 
 ## 一句话总结
 Legato 把一张（甚至多页）整版印刷乐谱图像直接喂给冻结的 Llama 视觉编码器 + 从零训练的 ABC 解码器，端到端转写成简洁的 ABC 符号文本，靠 21.4 万张合成数据成为首个能识别整版/多页 typeset 乐谱、且输出 ABC 的大规模预训练 OMR 模型，在最贴近真实的数据集上把 TEDn 和 OMR-NED 分别绝对降低 68% 和 47.6%。

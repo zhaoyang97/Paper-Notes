@@ -13,13 +13,17 @@ tags:
   - "分类体系发现"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/deep_taxonomic_networks_for_unsupervised_hierarchical_prototype_discovery/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/deep_taxonomic_networks_for_unsupervised_hierarchical_prototype_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Taxonomic Networks for Unsupervised Hierarchical Prototype Discovery
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.23602](https://arxiv.org/abs/2509.23602)  
 **代码**: 无（未提及公开代码）  
 **领域**: 无监督学习 / 层次聚类  
-**关键词**: 层次聚类, 原型学习, 变分推断, 二叉树先验, 分类体系发现
+**关键词**: 层次聚类, 原型学习, 变分推断, 二叉树先验, 分类体系发现  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/deep_taxonomic_networks_for_unsupervised_hierarchical_prototype_discovery/](https://papernotes.org/NeurIPS2025/optimization/deep_taxonomic_networks_for_unsupervised_hierarchical_prototype_discovery/)  
 
 ## 一句话总结
 Deep Taxonomic Networks 提出一种基于完全二叉树混合高斯先验的深度潜变量模型，通过变分推断自动从无标签数据中发现层次化分类体系和各级原型聚类，无需预设类别数量，并在多个数据集上大幅超越 TreeVAE 等基线。

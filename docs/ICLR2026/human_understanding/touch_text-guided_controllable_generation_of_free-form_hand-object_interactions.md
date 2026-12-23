@@ -13,6 +13,9 @@ tags:
   - "文本控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/touch_text-guided_controllable_generation_of_free-form_hand-object_interactions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/touch_text-guided_controllable_generation_of_free-form_hand-object_interactions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TOUCH: Text-guided Controllable Generation of Free-Form Hand-Object Interactions
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **项目页**: [https://guangyid.github.io/hoi123touch/](https://guangyid.github.io/hoi123touch/)  
 **代码**: 见项目页  
 **领域**: 人体理解 / 手物交互生成 / 3D 生成  
-**关键词**: 手物交互, 自由形态交互, 接触图, 多层级扩散, 文本控制
+**关键词**: 手物交互, 自由形态交互, 接触图, 多层级扩散, 文本控制  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/touch_text-guided_controllable_generation_of_free-form_hand-object_interactions/](https://papernotes.org/ICLR2026/human_understanding/touch_text-guided_controllable_generation_of_free-form_hand-object_interactions/)  
 
 ## 一句话总结
 本文提出"自由形态手物交互（Free-Form HOI）生成"新任务，配套从网络视频自动重建的 in-the-wild 3D 数据集 WildO2，并设计三阶段框架 TOUCH（接触图预测 → 多层级条件扩散 → 物理约束精修），让模型摆脱"稳定抓取"先验，能按细粒度文本指令生成推、戳、转等多样且物理合理的手部姿态。

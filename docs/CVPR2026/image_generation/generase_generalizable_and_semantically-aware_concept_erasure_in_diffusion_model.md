@@ -13,13 +13,17 @@ tags:
   - "释义泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/generase_generalizable_and_semantically-aware_concept_erasure_in_diffusion_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/generase_generalizable_and_semantically-aware_concept_erasure_in_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenErase: Generalizable and Semantically-Aware Concept Erasure in Diffusion Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Vardhana_GenErase_Generalizable_and_Semantically-Aware_Concept_Erasure_in_Diffusion_Models_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 扩散模型 / 概念擦除 / 生成安全  
-**关键词**: 概念擦除、训练无关、跨注意力值空间、几何门控、释义泛化
+**关键词**: 概念擦除、训练无关、跨注意力值空间、几何门控、释义泛化  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/generase_generalizable_and_semantically-aware_concept_erasure_in_diffusion_model/](https://papernotes.org/CVPR2026/image_generation/generase_generalizable_and_semantically-aware_concept_erasure_in_diffusion_model/)  
 
 ## 一句话总结
 GenErase 是一种**训练无关、纯推理期**的扩散模型概念擦除框架，它在跨注意力值（CA-V）空间里用「逐 token 保留投影 + 硬几何门控 + 正交擦除-回填」三件套，把目标概念（名人、版权角色、NSFW 等）从生成结果里精准抹掉，同时不伤无关内容，且对释义/别名/上下文变化的提示也能稳定生效。

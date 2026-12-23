@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/ares_multimodal_adaptive_reasoning_via_difficulty-aware_token-level_entropy_shap/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/ares_multimodal_adaptive_reasoning_via_difficulty-aware_token-level_entropy_shap/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARES: Multimodal Adaptive Reasoning via Difficulty-Aware Token-Level Entropy Shaping
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=2g945Ngc7l](https://openreview.net/forum?id=2g945Ngc7l)  
 **代码**: https://github.com/shawn0728/ARES  
 **领域**: 多模态VLM / LLM推理  
-**关键词**: 自适应推理, 窗口熵, 难度感知, 熵奖励塑形, 强化学习
+**关键词**: 自适应推理, 窗口熵, 难度感知, 熵奖励塑形, 强化学习  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/ares_multimodal_adaptive_reasoning_via_difficulty-aware_token-level_entropy_shap/](https://papernotes.org/ICLR2026/vlm_reasoning/ares_multimodal_adaptive_reasoning_via_difficulty-aware_token-level_entropy_shap/)  
 
 ## 一句话总结
 ARES 用"窗口熵"作为探索触发器、用难度感知的层级熵奖励控制探索深度，让多模态大推理模型在简单题上少想、难题上多想，从而在数学/逻辑/多模态基准上同时提升准确率和推理效率。

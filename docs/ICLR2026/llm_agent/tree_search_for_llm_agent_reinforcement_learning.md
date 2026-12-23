@@ -13,13 +13,17 @@ tags:
   - "多轮工具调用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/tree_search_for_llm_agent_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/tree_search_for_llm_agent_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tree Search for LLM Agent Reinforcement Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZpQwAFhU13](https://openreview.net/forum?id=ZpQwAFhU13)  
 **代码**: https://github.com/AMAP-ML/Tree-GRPO  
 **领域**: Agent / 强化学习  
-**关键词**: 智能体RL, 树搜索, 过程监督, GRPO, 多轮工具调用
+**关键词**: 智能体RL, 树搜索, 过程监督, GRPO, 多轮工具调用  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/tree_search_for_llm_agent_reinforcement_learning/](https://papernotes.org/ICLR2026/llm_agent/tree_search_for_llm_agent_reinforcement_learning/)  
 
 ## 一句话总结
 把多轮智能体 RL 的「链式独立采样」换成「智能体步级树搜索采样」，靠共享前缀在固定 token/工具调用预算下采到约 1.5× 的轨迹，并利用树的分支结构把稀疏的结果奖励自动转成步级过程监督信号（理论上等价于步级 DPO），在 11 个 QA 数据集上全面超过链式 GRPO。

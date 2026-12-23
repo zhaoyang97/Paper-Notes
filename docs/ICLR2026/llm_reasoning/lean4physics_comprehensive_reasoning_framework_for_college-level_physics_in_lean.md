@@ -13,13 +13,17 @@ tags:
   - "大学物理 Benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/lean4physics_comprehensive_reasoning_framework_for_college-level_physics_in_lean/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/lean4physics_comprehensive_reasoning_framework_for_college-level_physics_in_lean/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lean4PHYS: Comprehensive Reasoning Framework for College-level Physics in Lean4
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wQ2jyFz18H](https://openreview.net/forum?id=wQ2jyFz18H)  
 **代码**: https://github.com/ShirleyLIYuxin/Lean4PHYS (即将开源)  
 **领域**: LLM推理 / 形式化推理 / Benchmark  
-**关键词**: 形式化物理推理, Lean4, 单位系统, 定理库, 大学物理 Benchmark
+**关键词**: 形式化物理推理, Lean4, 单位系统, 定理库, 大学物理 Benchmark  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/lean4physics_comprehensive_reasoning_framework_for_college-level_physics_in_lean/](https://papernotes.org/ICLR2026/llm_reasoning/lean4physics_comprehensive_reasoning_framework_for_college-level_physics_in_lean/)  
 
 ## 一句话总结
 本文提出 Lean4PHYS——首个面向大学物理的 Lean4 形式化推理框架，它包含一个带单位系统的社区物理定理库 PhysLib 与一个含 200 道人工形式化题目的评测集 LeanPhysBench，并用实验揭示出"数学专家证明器在物理域上并不比通用大模型强"这一过拟合现象，同时证明把 PhysLib 放进上下文能让模型平均提升 11.90%。

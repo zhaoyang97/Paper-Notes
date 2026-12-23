@@ -13,13 +13,17 @@ tags:
   - "医学数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/multivariate_gaussian_representation_learning_for_medical_action_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/multivariate_gaussian_representation_learning_for_medical_action_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multivariate Gaussian Representation Learning for Medical Action Evaluation
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.10060](https://arxiv.org/abs/2511.10060)  
 **代码**: [https://github.com/HaoxianLiu/GaussMedAct](https://github.com/HaoxianLiu/GaussMedAct)  
 **领域**: 医学图像 / 动作识别  
-**关键词**: CPR评估, 高斯混合模型, 骨架动作识别, 时空表示, 医学数据集
+**关键词**: CPR评估, 高斯混合模型, 骨架动作识别, 时空表示, 医学数据集  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/multivariate_gaussian_representation_learning_for_medical_action_evaluation/](https://papernotes.org/AAAI2026/medical_imaging/multivariate_gaussian_representation_learning_for_medical_action_evaluation/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "量子机器学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/physics/structured_unitary_tensor_network_representations_for_circuit-efficient_quantum_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/physics/structured_unitary_tensor_network_representations_for_circuit-efficient_quantum_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structured Unitary Tensor Network Representations for Circuit-Efficient Quantum Data Encoding
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=aFs3FmmvmA](https://openreview.net/forum?id=aFs3FmmvmA)  
 **论文**: [https://arxiv.org/abs/2602.16266](https://arxiv.org/abs/2602.16266)  
 **领域**: 物理与科学计算  
-**关键词**: 量子数据编码, 张量网络, 量化张量列, 块酉变换, 量子机器学习
+**关键词**: 量子数据编码, 张量网络, 量化张量列, 块酉变换, 量子机器学习  
+**网页版**: [https://papernotes.org/NeurIPS2026/physics/structured_unitary_tensor_network_representations_for_circuit-efficient_quantum_/](https://papernotes.org/NeurIPS2026/physics/structured_unitary_tensor_network_representations_for_circuit-efficient_quantum_/)  
 
 ## 一句话总结
 提出基于结构化酉张量网络表示的量子数据编码框架 TNQE，将经典数据解耦为局部张量核并映射为浅层量子线路，不仅支持顺序与无纠缠并行的直接编译，还引入酉感知约束将张量核参数化为可直接优化的可学习块酉算子，在真实量子硬件与高分辨率图像上实现低至振幅编码 0.04 倍深度的保真编码。

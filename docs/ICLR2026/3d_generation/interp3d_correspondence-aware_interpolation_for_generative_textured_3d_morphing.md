@@ -14,6 +14,9 @@ tags:
   - "generative prior"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_generation/interp3d_correspondence-aware_interpolation_for_generative_textured_3d_morphing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/interp3d_correspondence-aware_interpolation_for_generative_textured_3d_morphing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interp3D: Correspondence-aware Interpolation for Generative Textured 3D Morphing
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/xiaolul2/Interp3D](https://github.com/xiaolul2/Interp3D)  
 **领域**: 3D生成与编辑  
 **关键词**: textured 3D morphing, training-free, correspondence-aware interpolation, TRELLIS, SLAT, generative prior  
+**网页版**: [https://papernotes.org/ICLR2026/3d_generation/interp3d_correspondence-aware_interpolation_for_generative_textured_3d_morphing/](https://papernotes.org/ICLR2026/3d_generation/interp3d_correspondence-aware_interpolation_for_generative_textured_3d_morphing/)  
 
 ## 一句话总结
 Interp3D 提出一个免训练框架，借助 TRELLIS 的 3D 生成先验，把"语义对齐→结构对齐→纹理对齐"的渐进式三阶段对应关系注入扩散生成过程，从而在两个带纹理 3D 资产之间生成结构连贯、外观合理、过渡平滑的形变序列。

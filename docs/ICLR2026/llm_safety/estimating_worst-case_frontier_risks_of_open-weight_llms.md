@@ -14,6 +14,9 @@ tags:
   - "Preparedness Framework"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/estimating_worst-case_frontier_risks_of_open-weight_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/estimating_worst-case_frontier_risks_of_open-weight_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Estimating Worst-Case Frontier Risks of Open-Weight LLMs
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 未开源（不释放 MFT 模型权重）  
 **领域**: LLM 安全 / 前沿风险评估  
 **关键词**: 开源权重模型, 恶意微调, 生物风险, 网络安全风险, 边际风险, Preparedness Framework  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/estimating_worst-case_frontier_risks_of_open-weight_llms/](https://papernotes.org/ICLR2026/llm_safety/estimating_worst-case_frontier_risks_of_open-weight_llms/)  
 
 ## 一句话总结
 OpenAI 在发布 gpt-oss 前，主动用"恶意微调（MFT）"把模型在生物和网络安全两个高危领域尽可能调到最强，以此估计开源权重释放的最坏情况风险，结论是即便对手全力压榨，gpt-oss 也跑不过闭源 o3、且没有实质性推高开源模型的能力前沿，因此释放带来的净新增危害有限。

@@ -13,13 +13,17 @@ tags:
   - "粗到细去噪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/design_your_ad_personalized_advertising_image_and_text_generation_with_unified_a/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/design_your_ad_personalized_advertising_image_and_text_generation_with_unified_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Design Your Ad: Personalized Advertising Image and Text Generation with Unified Autoregressive Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.12138](https://arxiv.org/abs/2605.12138)  
 **代码**: https://github.com/JD-GenX/Uni-AdGen (有)  
 **领域**: 图像生成 / 多模态 / 自回归生成 / 电商广告  
-**关键词**: 个性化广告生成, 统一自回归模型, 图文联合生成, 用户偏好建模, 粗到细去噪
+**关键词**: 个性化广告生成, 统一自回归模型, 图文联合生成, 用户偏好建模, 粗到细去噪  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/design_your_ad_personalized_advertising_image_and_text_generation_with_unified_a/](https://papernotes.org/CVPR2026/image_generation/design_your_ad_personalized_advertising_image_and_text_generation_with_unified_a/)  
 
 ## 一句话总结
 针对电商广告"图像和文案各用一套模型、且只靠群体 CTR 反映平均偏好"的问题，本文用一个统一自回归模型 Uni-AdGen 把广告图和广告文案放进同一个 next-token 预测流程里联合生成，再配一个"粗到细偏好理解模块"从用户带噪的多模态历史点击中抽取个性化兴趣，并构建了首个大规模个性化广告图文数据集 PAd1M 和背景敏感的 PBS 评测指标，在通用和个性化两种设定下都优于基线。

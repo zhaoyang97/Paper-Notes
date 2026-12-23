@@ -13,13 +13,17 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/make_it_count_text-to-image_generation_with_an_accurate_number_of_objects/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/make_it_count_text-to-image_generation_with_an_accurate_number_of_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Make It Count: Text-to-Image Generation with an Accurate Number of Objects
 
 **会议**: CVPR 2025  
 **arXiv**: [2406.10210](https://arxiv.org/abs/2406.10210)  
 **代码**: 有 (项目主页)  
 **领域**: 图像生成 / 扩散模型  
-**关键词**: 文本到图像生成, 计数准确性, 物体数量控制, 扩散模型, 注意力机制
+**关键词**: 文本到图像生成, 计数准确性, 物体数量控制, 扩散模型, 注意力机制  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/make_it_count_text-to-image_generation_with_an_accurate_number_of_objects/](https://papernotes.org/CVPR2025/image_generation/make_it_count_text-to-image_generation_with_an_accurate_number_of_objects/)  
 
 ## 一句话总结
 本文提出CountGen方法，通过在扩散模型去噪过程中识别承载物体身份信息的特征来分离和计数物体实例，并训练一个布局预测模型来修复数量不足的情况，实现了不依赖外部布局的计数准确文本到图像生成。

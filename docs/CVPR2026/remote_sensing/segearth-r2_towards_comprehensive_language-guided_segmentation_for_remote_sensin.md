@@ -13,13 +13,17 @@ tags:
   - "注意力监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/segearth-r2_towards_comprehensive_language-guided_segmentation_for_remote_sensin/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/segearth-r2_towards_comprehensive_language-guided_segmentation_for_remote_sensin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SegEarth-R2: Towards Comprehensive Language-guided Segmentation for Remote Sensing Images
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xin_SegEarth-R2_Towards_Comprehensive_Language-guided_Segmentation_for_Remote_Sensing_Images_CVPR_2026_paper.html)  
 **代码**: https://github.com/earth-insights/SegEarth-R2  
 **领域**: 遥感 / 语言引导分割 / 多模态VLM  
-**关键词**: 遥感分割, 推理分割, 语言引导, 多目标分割, 注意力监督
+**关键词**: 遥感分割, 推理分割, 语言引导, 多目标分割, 注意力监督  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/segearth-r2_towards_comprehensive_language-guided_segmentation_for_remote_sensin/](https://papernotes.org/CVPR2026/remote_sensing/segearth-r2_towards_comprehensive_language-guided_segmentation_for_remote_sensin/)  
 
 ## 一句话总结
 针对遥感场景里"小目标 + 多粒度 + 多目标 + 隐式指令"四类复杂语言引导分割需求，本文先造了第一个系统覆盖这四个维度的大规模数据集 LaSeRS（40k 掩码、122 类、30k QA 三元组），再提出仅 3B 参数的 MLLM 分割模型 SegEarth-R2，靠"空间注意力监督 + 灵活分割查询"两个机制在多个基准上超越 7B/8B 甚至 13B 大模型。

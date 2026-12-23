@@ -13,13 +13,17 @@ tags:
   - "跨平台泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/a0_affordance_aware_hierarchical_model_robotic_manipulation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/a0_affordance_aware_hierarchical_model_robotic_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A0: An Affordance-Aware Hierarchical Model for General Robotic Manipulation
 
 **会议**: ICCV 2025  
 **arXiv**: [2504.12636](https://arxiv.org/abs/2504.12636)  
 **代码**: [https://a-embodied.github.io/A0/](https://a-embodied.github.io/A0/)  
 **领域**: 图像生成  
-**关键词**: 机器人操作, 空间可供性, 分层模型, 扩散模型, 跨平台泛化
+**关键词**: 机器人操作, 空间可供性, 分层模型, 扩散模型, 跨平台泛化  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/a0_affordance_aware_hierarchical_model_robotic_manipulation/](https://papernotes.org/ICCV2025/image_generation/a0_affordance_aware_hierarchical_model_robotic_manipulation/)  
 
 ## 一句话总结
 提出 A₀，一个可供性感知的分层扩散模型，通过将操作任务分解为高层空间可供性理解（预测接触点和轨迹）和低层动作执行，在100万接触点数据上预训练后仅需少量任务数据微调即可跨平台(Franka/Kinova/Realman/Dobot)部署，在擦白板等复杂轨迹任务中成功率达45%。

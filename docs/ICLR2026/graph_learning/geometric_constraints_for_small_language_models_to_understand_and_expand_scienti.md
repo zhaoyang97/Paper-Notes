@@ -13,6 +13,9 @@ tags:
   - "自监督学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/geometric_constraints_for_small_language_models_to_understand_and_expand_scienti/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/geometric_constraints_for_small_language_models_to_understand_and_expand_scienti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometric Constraints for Small Language Models to Understand and Expand Scientific Taxonomies
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/LiriFang/SS-Mono](https://github.com/LiriFang/SS-Mono)  
 **领域**: 图学习 / 科学分类体系扩展 / 双曲几何 / 小模型知识蒸馏  
 **关键词**: Taxonomy Expansion, Hyperbolic Embedding, Entailment Cones, Small Language Model, Self-Supervised  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/geometric_constraints_for_small_language_models_to_understand_and_expand_scienti/](https://papernotes.org/ICLR2026/graph_learning/geometric_constraints_for_small_language_models_to_understand_and_expand_scienti/)  
 
 ## 一句话总结
 把"父→查询→子"的层级传递性约束编码到双曲空间，再用冻结 LLM 补语义上下文，让一个 110M 的 DistilBERT（SS-MONO）在科学分类体系扩展任务上全面超过 GPT-4o mini、Gemma-2-9B 等冻结大模型和领域专用基线。

@@ -13,13 +13,17 @@ tags:
   - "可信诊断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/medical_nlp/from_answers_to_arguments_toward_trustworthy_clinical_diagnostic_reasoning_with_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/from_answers_to_arguments_toward_trustworthy_clinical_diagnostic_reasoning_with_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Answers to Arguments: Toward Trustworthy Clinical Diagnostic Reasoning with Toulmin-Guided Curriculum Goal-Conditioned Learning
 
 **会议**: ACL 2026  
 **arXiv**: [2604.11137](https://arxiv.org/abs/2604.11137)  
 **代码**: [https://github.com/Leonard-zc/CGCL](https://github.com/Leonard-zc/CGCL)  
 **领域**: 医学NLP  
-**关键词**: 临床推理、Toulmin论证模型、课程学习、目标条件学习、可信诊断
+**关键词**: 临床推理、Toulmin论证模型、课程学习、目标条件学习、可信诊断  
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/from_answers_to_arguments_toward_trustworthy_clinical_diagnostic_reasoning_with_/](https://papernotes.org/ACL2026/medical_nlp/from_answers_to_arguments_toward_trustworthy_clinical_diagnostic_reasoning_with_/)  
 
 ## 一句话总结
 本文将Toulmin论证模型适配到临床诊断过程，提出CGCL三阶段课程训练框架（事实收集→假设检验→综合结论），配合T-Eval量化评估推理结构完整性，在无需RL的情况下实现与RL方法可比的诊断推理质量。

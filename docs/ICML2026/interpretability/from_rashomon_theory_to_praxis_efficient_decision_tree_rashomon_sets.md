@@ -13,13 +13,17 @@ tags:
   - "分支定界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/from_rashomon_theory_to_praxis_efficient_decision_tree_rashomon_sets/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/from_rashomon_theory_to_praxis_efficient_decision_tree_rashomon_sets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Rashomon Theory to PRAXIS: Efficient Decision Tree Rashomon Sets
 
 **会议**: ICML 2026  
 **arXiv**: [2606.00202](https://arxiv.org/abs/2606.00202)  
 **代码**: https://github.com/zakk-h/PRAXIS  
 **领域**: 可解释机器学习 / Rashomon Sets / 稀疏决策树  
-**关键词**: Rashomon 集、稀疏决策树、近似算法、代理优化、分支定界
+**关键词**: Rashomon 集、稀疏决策树、近似算法、代理优化、分支定界  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/from_rashomon_theory_to_praxis_efficient_decision_tree_rashomon_sets/](https://papernotes.org/ICML2026/interpretability/from_rashomon_theory_to_praxis_efficient_decision_tree_rashomon_sets/)  
 
 ## 一句话总结
 PRAXIS 用一个"快但近似"的代理算法（改良版 LicketySPLIT）来估计每个子问题的最优目标值，从而对稀疏决策树的 Rashomon 集做"按需展开"式剪枝搜索，把原本与树空间指数相关的运行时和内存压成"每棵输出树只花多项式时间"，在 11M 样本/472 特征级别仍能跑完且 recall ≥ 0.98。

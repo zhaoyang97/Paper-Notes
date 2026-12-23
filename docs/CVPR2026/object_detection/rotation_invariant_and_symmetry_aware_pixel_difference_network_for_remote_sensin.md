@@ -13,13 +13,17 @@ tags:
   - "极谐变换"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/rotation_invariant_and_symmetry_aware_pixel_difference_network_for_remote_sensin/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/rotation_invariant_and_symmetry_aware_pixel_difference_network_for_remote_sensin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rotation Invariant and Symmetry Aware Pixel Difference Network for Remote Sensing Object Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhan_Rotation_Invariant_and_Symmetry_Aware_Pixel_Difference_Network_for_Remote_CVPR_2026_paper.html)  
 **代码**: https://github.com/yuhua666/RIS-PiDiNet  
 **领域**: 遥感目标检测  
-**关键词**: 旋转不变性, 对称性建模, 像素差分卷积, SO(2)群, 极谐变换
+**关键词**: 旋转不变性, 对称性建模, 像素差分卷积, SO(2)群, 极谐变换  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/rotation_invariant_and_symmetry_aware_pixel_difference_network_for_remote_sensin/](https://papernotes.org/CVPR2026/object_detection/rotation_invariant_and_symmetry_aware_pixel_difference_network_for_remote_sensin/)  
 
 ## 一句话总结
 把"连续旋转不变性"和"结构对称性"两个几何先验直接焊进卷积核里，提出 RIS-PDC 算子（像素差分 + 极谐对称核 + SO(2) 八方向核旋转平均），即插即用地替换主流遥感检测器的卷积，在 DOTA-v1.0 单尺度拿到 78.53% mAP 且不增加参数量。

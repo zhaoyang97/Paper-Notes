@@ -13,13 +13,17 @@ tags:
   - "知识增强推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_generation/etva_evaluation_of_text-to-video_alignment_via_fine-grained_question_generation_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/etva_evaluation_of_text-to-video_alignment_via_fine-grained_question_generation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ETVA: Evaluation of Text-to-Video Alignment via Fine-Grained Question Generation and Answering
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.16867](https://arxiv.org/abs/2503.16867)  
 **代码**: [eftv-eval.github.io/etva-eval](https://eftv-eval.github.io/etva-eval)  
 **领域**: 视频生成  
-**关键词**: 文本-视频对齐评估, 问答框架, 场景图, 多智能体, 知识增强推理
+**关键词**: 文本-视频对齐评估, 问答框架, 场景图, 多智能体, 知识增强推理  
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/etva_evaluation_of_text-to-video_alignment_via_fine-grained_question_generation_/](https://papernotes.org/ICCV2025/video_generation/etva_evaluation_of_text-to-video_alignment_via_fine-grained_question_generation_/)  
 
 ## 一句话总结
 

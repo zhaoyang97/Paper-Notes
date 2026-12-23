@@ -13,13 +13,17 @@ tags:
   - "光照不变先验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/textfm_robust_semi-dense_feature_matching_with_language_guidance/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/textfm_robust_semi-dense_feature_matching_with_language_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TextFM: Robust Semi-dense Feature Matching with Language Guidance
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_TextFM_Robust_Semi-dense_Feature_Matching_with_Language_Guidance_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 几何匹配与定位  
-**关键词**: 特征匹配, 视觉语言模型, 域泛化, LoRA, 光照不变先验
+**关键词**: 特征匹配, 视觉语言模型, 域泛化, LoRA, 光照不变先验  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/textfm_robust_semi-dense_feature_matching_with_language_guidance/](https://papernotes.org/CVPR2026/localization_slam/textfm_robust_semi-dense_feature_matching_with_language_guidance/)  
 
 ## 一句话总结
 TextFM 是第一个把视觉语言模型（VLM）的文本语义引入半稠密特征匹配的框架——它用文本嵌入生成实例级查询给粗匹配注入域不变语义、用 LoRA 高效微调视觉基础模型（VFM）、再叠加光照不变物理先验，在跨域和昼夜变化下显著超过 EfficientLoFTR 等现有方法。

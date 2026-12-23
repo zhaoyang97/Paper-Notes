@@ -12,11 +12,15 @@ tags:
   - "情感极性翻转"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/causal_inference/counterfactual_explanations_for_aspect-based_sentiment_analysis/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/causal_inference/counterfactual_explanations_for_aspect-based_sentiment_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Counterfactual Explanations for Aspect-Based Sentiment Analysis
 
 **会议**: ACL 2025  
 **领域**: 因果推理  
-**关键词**: 反事实解释、方面情感分析、可解释AI、因果推理、情感极性翻转
+**关键词**: 反事实解释、方面情感分析、可解释AI、因果推理、情感极性翻转  
+**网页版**: [https://papernotes.org/ACL2025/causal_inference/counterfactual_explanations_for_aspect-based_sentiment_analysis/](https://papernotes.org/ACL2025/causal_inference/counterfactual_explanations_for_aspect-based_sentiment_analysis/)  
 
 ## 一句话总结
 本文提出一种为方面级情感分析（ABSA）生成反事实解释的方法，通过找到能翻转特定方面情感极性的最小文本修改，为 ABSA 模型的预测提供直观的因果解释。

@@ -13,13 +13,17 @@ tags:
   - "位置感知评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/inter-edit_first_benchmark_for_interactive_instruction-based_image_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/inter-edit_first_benchmark_for_interactive_instruction-based_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inter-Edit: First Benchmark for Interactive Instruction-Based Image Editing
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Inter-Edit_First_Benchmark_for_Interactive_Instruction-Based_Image_Editing_CVPR_2026_paper.html)  
 **代码**: https://github.com/Delong-liu-bupt/Inter-Edit  
 **领域**: 图像编辑 / 扩散模型 / 数据集与基准  
-**关键词**: 交互式图像编辑, 指令编辑, 涂鸦引导, 数据生成 pipeline, 位置感知评测
+**关键词**: 交互式图像编辑, 指令编辑, 涂鸦引导, 数据生成 pipeline, 位置感知评测  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/inter-edit_first_benchmark_for_interactive_instruction-based_image_editing/](https://papernotes.org/CVPR2026/image_generation/inter-edit_first_benchmark_for_interactive_instruction-based_image_editing/)  
 
 ## 一句话总结
 针对"纯文本说不准位置、精确 mask 又太累"的图像编辑困境，本文提出 I3E 任务（简洁指令 + 不精确空间涂鸦），构建了百万级自动合成训练集 Inter-Edit、6,250 条人工标注测试集和一套位置感知评测指标，并给出 RNI/CIA/CJT 三个基线，在交互式编辑上大幅超越现有 SOTA（含闭源系统）。

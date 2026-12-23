@@ -13,6 +13,9 @@ tags:
   - "用户画像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/instant_personalized_large_language_model_adaptation_via_hypernetwork/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/instant_personalized_large_language_model_adaptation_via_hypernetwork/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Instant Personalized Large Language Model Adaptation via Hypernetwork
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://zhaoxuan.info/p2p.github.io/  
 **领域**: LLM 个性化 / 参数高效微调  
 **关键词**: 个性化大语言模型, Hypernetwork, LoRA, PEFT, 用户画像  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/instant_personalized_large_language_model_adaptation_via_hypernetwork/](https://papernotes.org/ACL2026/llm_safety/instant_personalized_large_language_model_adaptation_via_hypernetwork/)  
 
 ## 一句话总结
 Profile-to-PEFT 用一个 hypernetwork 把用户画像直接映射成个性化 LoRA 参数，避免 OPPU 为每个用户重新训练 adapter，从而实现更快、更可扩展、可面向未见用户泛化的 LLM 个性化。

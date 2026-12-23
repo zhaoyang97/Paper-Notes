@@ -13,13 +13,17 @@ tags:
   - "引导采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/diffusion_integrated_gradients_controllable_path_generation_for_flexible_feature/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/diffusion_integrated_gradients_controllable_path_generation_for_flexible_feature/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Integrated Gradients: Controllable Path Generation for Flexible Feature Attribution
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.22314](https://arxiv.org/abs/2606.22314)  
 **代码**: 无  
 **领域**: 扩散模型 / XAI可解释性  
-**关键词**: 积分梯度, 扩散模型, 路径归因, 可解释AI, 引导采样
+**关键词**: 积分梯度, 扩散模型, 路径归因, 可解释AI, 引导采样  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/diffusion_integrated_gradients_controllable_path_generation_for_flexible_feature/](https://papernotes.org/ECCV2026/image_generation/diffusion_integrated_gradients_controllable_path_generation_for_flexible_feature/)  
 
 ## 一句话总结
 DiffIG 将积分梯度（IG）中的归因路径生成重铸为条件生成建模问题——用扩散模型学习 Stick-Breaking Process 生成的路径分布，推理时通过忠实度与复杂度双重引导采样，生成自适应的非线性积分路径，在 Oxford-IIIT Pet 和 Mini-ImageNet 上 DiffID 指标大幅超越现有路径归因方法。

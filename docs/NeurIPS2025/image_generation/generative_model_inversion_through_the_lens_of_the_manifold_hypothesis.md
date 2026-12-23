@@ -13,6 +13,9 @@ tags:
   - "隐私安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/generative_model_inversion_through_the_lens_of_the_manifold_hypothesis/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/generative_model_inversion_through_the_lens_of_the_manifold_hypothesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Model Inversion Through the Lens of the Manifold Hypothesis
 
 **会议**: NeurIPS 2025  
@@ -21,7 +24,8 @@ tags:
 **机构**: 香港浸会大学, 悉尼大学, 墨尔本大学, 德克萨斯大学奥斯汀分校
 **代码**: [tmlr-group/AlignMI](https://github.com/tmlr-group/AlignMI)  
 **领域**: 图像生成  
-**关键词**: 模型逆向攻击, 流形假说, 梯度-流形对齐, GAN, 隐私安全
+**关键词**: 模型逆向攻击, 流形假说, 梯度-流形对齐, GAN, 隐私安全  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/generative_model_inversion_through_the_lens_of_the_manifold_hypothesis/](https://papernotes.org/NeurIPS2025/image_generation/generative_model_inversion_through_the_lens_of_the_manifold_hypothesis/)  
 
 ## 一句话总结
 

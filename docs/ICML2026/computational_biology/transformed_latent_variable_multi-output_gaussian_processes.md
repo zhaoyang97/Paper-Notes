@@ -13,13 +13,17 @@ tags:
   - "谱归一化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/transformed_latent_variable_multi-output_gaussian_processes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/transformed_latent_variable_multi-output_gaussian_processes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transformed Latent Variable Multi-Output Gaussian Processes
 
 **会议**: ICML 2026  
 **arXiv**: [2605.05133](https://arxiv.org/abs/2605.05133)  
 **代码**: 论文未在正文给出明确仓库地址  
 **领域**: 计算生物  
-**关键词**: 多输出高斯过程、深度核、Lipschitz 正则、SVGP、谱归一化
+**关键词**: 多输出高斯过程、深度核、Lipschitz 正则、SVGP、谱归一化  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/transformed_latent_variable_multi-output_gaussian_processes/](https://papernotes.org/ICML2026/computational_biology/transformed_latent_variable_multi-output_gaussian_processes/)  
 
 ## 一句话总结
 本文提出 T-LVMOGP：把多输出 GP 的核心建模问题——跨输出协方差 $k_{p,p'}(x, x')$ 的构造——转化成"在 Lipschitz 正则的 RCNN 嵌入空间里用单个标量基核做内积"，并完整嵌入 SVGP 框架，使 MOGP 第一次能可扩展且高表达力地处理 $P > 10000$ 输出（含 ZINB 似然的空间转录组数据），同时全面胜过 SV-LMC / OILMM / GS-LVMOGP 等基线。

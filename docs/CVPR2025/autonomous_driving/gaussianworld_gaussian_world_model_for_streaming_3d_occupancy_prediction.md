@@ -13,13 +13,17 @@ tags:
   - "时序融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/gaussianworld_gaussian_world_model_for_streaming_3d_occupancy_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/gaussianworld_gaussian_world_model_for_streaming_3d_occupancy_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GaussianWorld: Gaussian World Model for Streaming 3D Occupancy Prediction
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.10373](https://arxiv.org/abs/2412.10373)  
 **代码**: [https://github.com/zuosc19/GaussianWorld](https://github.com/zuosc19/GaussianWorld)  
 **领域**: 自动驾驶 / 3D视觉  
-**关键词**: 3D占用预测, 世界模型, 3D高斯表示, 流式推理, 时序融合
+**关键词**: 3D占用预测, 世界模型, 3D高斯表示, 流式推理, 时序融合  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/gaussianworld_gaussian_world_model_for_streaming_3d_occupancy_prediction/](https://papernotes.org/CVPR2025/autonomous_driving/gaussianworld_gaussian_world_model_for_streaming_3d_occupancy_prediction/)  
 
 ## 一句话总结
 

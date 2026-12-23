@@ -13,13 +13,17 @@ tags:
   - "多语言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/social_computing/exploring_gender_bias_in_large_language_models_an_in-depth_dive_into_the_german_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/exploring_gender_bias_in_large_language_models_an_in-depth_dive_into_the_german_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Gender Bias in Large Language Models: An In-depth Dive into the German Language
 
 **会议**: ACL 2025 (GeBNLP Workshop)  
 **arXiv**: [2507.16557](https://arxiv.org/abs/2507.16557)  
 **代码**: [https://github.com/rwth-i6/Gender-Bias-in-German-LLMs](https://github.com/rwth-i6/Gender-Bias-in-German-LLMs)  
 **领域**: 社会计算  
-**关键词**: 性别偏见、德语、大语言模型、偏见评测、多语言
+**关键词**: 性别偏见、德语、大语言模型、偏见评测、多语言  
+**网页版**: [https://papernotes.org/ACL2025/social_computing/exploring_gender_bias_in_large_language_models_an_in-depth_dive_into_the_german_/](https://papernotes.org/ACL2025/social_computing/exploring_gender_bias_in_large_language_models_an_in-depth_dive_into_the_german_/)  
 
 ## 一句话总结
 

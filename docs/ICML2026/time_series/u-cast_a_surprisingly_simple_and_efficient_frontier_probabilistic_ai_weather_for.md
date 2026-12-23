@@ -13,13 +13,17 @@ tags:
   - "MC-Dropout"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/u-cast_a_surprisingly_simple_and_efficient_frontier_probabilistic_ai_weather_for/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/u-cast_a_surprisingly_simple_and_efficient_frontier_probabilistic_ai_weather_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # U-Cast: A Surprisingly Simple and Efficient Frontier Probabilistic AI Weather Forecasting
 
 **会议**: ICML 2026  
 **arXiv**: [2604.09041](https://arxiv.org/abs/2604.09041)  
 **代码**: 待确认  
 **领域**: 时间序列 / 气象预测 / 概率预报  
-**关键词**: 天气预报, 概率集合预报, U-Net, CRPS 损失, MC-Dropout
+**关键词**: 天气预报, 概率集合预报, U-Net, CRPS 损失, MC-Dropout  
+**网页版**: [https://papernotes.org/ICML2026/time_series/u-cast_a_surprisingly_simple_and_efficient_frontier_probabilistic_ai_weather_for/](https://papernotes.org/ICML2026/time_series/u-cast_a_surprisingly_simple_and_efficient_frontier_probabilistic_ai_weather_for/)  
 
 ## 一句话总结
 U-Cast 用**简单的 U-Net 主干** + **两阶段训练课程**（MAE 预训练 → CRPS 微调） + **MC-Dropout** 实现了与复杂专业模型（GenCast）相当的概率性天气预报能力，同时减少 10× 训练计算和推理延迟——颠覆"前沿性能必须复杂"的行业刻板印象。

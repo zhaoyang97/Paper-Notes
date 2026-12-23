@@ -13,13 +13,17 @@ tags:
   - "强化微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/vlm_reasoning/towards_spatial_trace_with_reasoning_in_vision-language_models_for_robotics/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_reasoning/towards_spatial_trace_with_reasoning_in_vision-language_models_for_robotics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Spatial Trace with Reasoning in Vision-Language Models for Robotics
 
 **会议**: ECCV 2026  
 **arXiv**: [2512.13660](https://arxiv.org/abs/2512.13660)  
 **代码**: [https://zhoues.github.io/RoboTracer](https://zhoues.github.io/RoboTracer) (项目页)  
 **领域**: 多模态VLM / 具身智能 / LLM推理  
-**关键词**: 空间轨迹, 空间推理, 3D 视觉语言模型, 度量感知, 强化微调
+**关键词**: 空间轨迹, 空间推理, 3D 视觉语言模型, 度量感知, 强化微调  
+**网页版**: [https://papernotes.org/ECCV2026/vlm_reasoning/towards_spatial_trace_with_reasoning_in_vision-language_models_for_robotics/](https://papernotes.org/ECCV2026/vlm_reasoning/towards_spatial_trace_with_reasoning_in_vision-language_models_for_robotics/)  
 
 ## 一句话总结
 提出 RoboTracer——一个 3D 感知的 VLM，用可回归监督的 scale decoder 与可插拔几何输入的 universal spatial encoder 学会「3D 空间指代 + 度量测量」，再用带度量敏感过程奖励的 GRPO 强化微调把它拔高到多步、度量落地的空间轨迹推理，在自建 TraceSpatial-Bench 上比 Gemini-2.5-Pro 高 36 个点，并能直接接运动规划驱动 UR5、G1 人形等真实机器人。

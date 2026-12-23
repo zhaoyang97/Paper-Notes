@@ -13,13 +13,17 @@ tags:
   - "Llama"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/causal_head_gating_a_framework_for_interpreting_roles_of_attention_heads_in_tran/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/causal_head_gating_a_framework_for_interpreting_roles_of_attention_heads_in_tran/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal Head Gating: A Framework for Interpreting Roles of Attention Heads in Transformers
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.13737](https://arxiv.org/abs/2505.13737)  
 **代码**: [https://github.com/andrewnam/causal_head_gating](https://github.com/andrewnam/causal_head_gating)  
 **领域**: 可解释性  
-**关键词**: mechanistic interpretability, attention head, causal taxonomy, circuit discovery, Llama
+**关键词**: mechanistic interpretability, attention head, causal taxonomy, circuit discovery, Llama  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/causal_head_gating_a_framework_for_interpreting_roles_of_attention_heads_in_tran/](https://papernotes.org/NeurIPS2025/interpretability/causal_head_gating_a_framework_for_interpreting_roles_of_attention_heads_in_tran/)  
 
 ## 一句话总结
 提出 Causal Head Gating (CHG)，通过对 Transformer 的每个 attention head 学习一个可微门控系数并结合正/负正则化，将 head 分为促进（facilitating）、干扰（interfering）、无关（irrelevant）三类，无需人工标签或 prompt 模板即可发现因果子电路，并扩展为对比 CHG 以分离 ICL 和指令遵循的独立电路。

@@ -13,13 +13,17 @@ tags:
   - "重要性加权回放"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/reinforced_sequential_monte_carlo_for_amortised_sampling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/reinforced_sequential_monte_carlo_for_amortised_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reinforced Sequential Monte Carlo for Amortised Sampling
 
 **会议**: ICML 2026  
 **arXiv**: [2510.11711](https://arxiv.org/abs/2510.11711)  
 **代码**: https://github.com/hyeok9855/ReinforcedSMC (有)  
 **领域**: 强化学习 / 概率推理 / 扩散模型 / 神经采样器  
-**关键词**: 摊销采样、SMC、MaxEnt RL、GFlowNet、重要性加权回放
+**关键词**: 摊销采样、SMC、MaxEnt RL、GFlowNet、重要性加权回放  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/reinforced_sequential_monte_carlo_for_amortised_sampling/](https://papernotes.org/ICML2026/reinforcement_learning/reinforced_sequential_monte_carlo_for_amortised_sampling/)  
 
 ## 一句话总结
 本文把分层变分推断、MaxEnt 强化学习与序列蒙特卡洛/退火重要性采样统一到一个框架下，让学到的策略与流函数同时充当 SMC 的提议核与扭曲目标，再反过来用 SMC 产生的近目标样本作为离策略行为策略训练神经采样器，并配合自适应权重温度和重要性加权经验回放，在多模目标与 alanine dipeptide 玻尔兹曼分布上同时改善了模式覆盖与训练稳定性。

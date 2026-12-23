@@ -13,13 +13,17 @@ tags:
   - "decoder-based 嵌入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/information_retrieval/ml-embed_inclusive_and_efficient_embeddings_for_a_multilingual_world/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/ml-embed_inclusive_and_efficient_embeddings_for_a_multilingual_world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ML-Embed: Inclusive and Efficient Embeddings for a Multilingual World
 
 **会议**: ICML 2026  
 **arXiv**: [2605.15081](https://arxiv.org/abs/2605.15081)  
 **代码**: https://github.com/codefuse-ai/CodeFuse-Embeddings  
 **领域**: 文本嵌入 / 多语言模型 / 高效训练  
-**关键词**: Matryoshka 表征学习, 多维嵌套, MTEB, 低资源语言, decoder-based 嵌入
+**关键词**: Matryoshka 表征学习, 多维嵌套, MTEB, 低资源语言, decoder-based 嵌入  
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/ml-embed_inclusive_and_efficient_embeddings_for_a_multilingual_world/](https://papernotes.org/ICML2026/information_retrieval/ml-embed_inclusive_and_efficient_embeddings_for_a_multilingual_world/)  
 
 ## 一句话总结
 ML-Embed 把 Matryoshka 思想从一维 (representation 维度) 扩展到**三维** —— 在 embedding 参数 (MEL)、模型深度 (MLL)、表征维度 (MRL) 上**全栈嵌套训练**, 同时构建 282 种自然语言 + 40 种编程语言、5000 万样本的多语训练集, 推出 140M-8B 一族开源模型, 在 17 个 MTEB benchmark 上 9 个拿第一, 波兰语 +22.89, 越南语 +6.88.

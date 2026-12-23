@@ -13,13 +13,17 @@ tags:
   - "隐私保护"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/reinforcement_unlearning_via_group_relative_policy_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/reinforcement_unlearning_via_group_relative_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PURGE: Reinforcement Unlearning via Group Relative Policy Optimization
 
 **会议**: ICLR 2026  
 **arXiv**: [2601.20568](https://arxiv.org/abs/2601.20568)  
 **代码**: 无  
 **领域**: LLM对齐  
-**关键词**: 机器遗忘, GRPO, 可验证奖励, LLM合规, 隐私保护
+**关键词**: 机器遗忘, GRPO, 可验证奖励, LLM合规, 隐私保护  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/reinforcement_unlearning_via_group_relative_policy_optimization/](https://papernotes.org/ICLR2026/llm_safety/reinforcement_unlearning_via_group_relative_policy_optimization/)  
 
 ## 一句话总结
 PURGE 将 LLM 遗忘（unlearning）重新定义为可验证的 RL 任务，使用 GRPO 框架 + 内在奖励信号（惩罚提及禁止概念）来实现安全一致的知识删除，token 消耗比 SOTA 低 46 倍，同时提升流畅度 +5.48% 和对抗鲁棒性 +12.02%。

@@ -12,13 +12,17 @@ tags:
   - "时间连续性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/learning_to_see_through_a_babys_eyes_early_visual_diets_enable_robust_visual_int/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/learning_to_see_through_a_babys_eyes_early_visual_diets_enable_robust_visual_int/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to See Through a Baby's Eyes: Early Visual Diets Enable Robust Visual Intelligence in Humans and Machines
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cai_Learning_to_See_Through_a_Babys_Eyes_Early_Visual_Diets_CVPR_2026_paper.html)  
 **代码**: 有（论文称代码/数据/模型在 GitHub 开源，⚠️ 具体地址以原文为准）  
 **领域**: 自监督学习 / 发展心理学启发 / 鲁棒视觉表征  
-**关键词**: 自监督学习, 视觉发育, 课程学习, 鲁棒性, 时间连续性
+**关键词**: 自监督学习, 视觉发育, 课程学习, 鲁棒性, 时间连续性  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/learning_to_see_through_a_babys_eyes_early_visual_diets_enable_robust_visual_int/](https://papernotes.org/CVPR2026/self_supervised/learning_to_see_through_a_babys_eyes_early_visual_diets_enable_robust_visual_int/)  
 
 ## 一句话总结
 作者把婴儿视觉发育的三条规律——灰度到彩色、模糊到清晰、保持时间连续——编成自监督训练的"视觉食谱"CATDiet，仅用物体中心视频训练就让 SSL 模型在十个数据集上的损坏图识别、形状偏好、深度感知都更鲁棒，还自发涌现出与猕猴 V1 突触密度、婴儿视崖行为一致的发育信号；进一步提出两阶段的 CombDiet，把它当 warm-up 接上标准 SSL，全面超过常规 SSL。

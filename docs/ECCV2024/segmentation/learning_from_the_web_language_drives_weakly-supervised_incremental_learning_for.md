@@ -13,13 +13,17 @@ tags:
   - "catastrophic forgetting"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/segmentation/learning_from_the_web_language_drives_weakly-supervised_incremental_learning_for/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/learning_from_the_web_language_drives_weakly-supervised_incremental_learning_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning from the Web: Language Drives Weakly-Supervised Incremental Learning for Semantic Segmentation
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.13363](https://arxiv.org/abs/2407.13363)  
 **代码**: [https://github.com/dota-109/Web-WILSS](https://github.com/dota-109/Web-WILSS)  
 **领域**: 语义分割 / 增量学习  
-**关键词**: weakly-supervised, incremental learning, web images, vision-language model, catastrophic forgetting
+**关键词**: weakly-supervised, incremental learning, web images, vision-language model, catastrophic forgetting  
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/learning_from_the_web_language_drives_weakly-supervised_incremental_learning_for/](https://papernotes.org/ECCV2024/segmentation/learning_from_the_web_language_drives_weakly-supervised_incremental_learning_for/)  
 
 ## 一句话总结
 首次提出完全使用网络图像（而非精心设计的数据集图像）进行弱监督增量语义分割，通过傅里叶域判别器筛选网络图像 + caption 驱动的 rehearsal 策略保持旧类知识，在 PASCAL VOC 15-5 设定下达到 73.4% mIoU。

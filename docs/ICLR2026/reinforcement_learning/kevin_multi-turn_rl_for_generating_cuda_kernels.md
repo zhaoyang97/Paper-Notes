@@ -14,6 +14,9 @@ tags:
   - "奖励攻击"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/kevin_multi-turn_rl_for_generating_cuda_kernels/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/kevin_multi-turn_rl_for_generating_cuda_kernels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Kevin: Multi-Turn RL for Generating CUDA Kernels
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 强化学习 / LLM 代码生成  
 **关键词**: 多轮 RL, CUDA Kernel 生成, GRPO, 可验证奖励, 测试时扩展, 奖励攻击  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/kevin_multi-turn_rl_for_generating_cuda_kernels/](https://papernotes.org/ICLR2026/reinforcement_learning/kevin_multi-turn_rl_for_generating_cuda_kernels/)  
 
 ## 一句话总结
 把"写 GPU kernel"这件天然迭代的工程任务建模成多轮 RL，让模型在每一轮生成—执行—改进的循环里都拿到信用分配，训出首个用多轮 RL 优化 CUDA kernel 的模型 Kevin，正确率从 56% 提到 82%、平均加速比从 0.53x 提到 1.10x，并超过 o4-mini 等前沿模型。

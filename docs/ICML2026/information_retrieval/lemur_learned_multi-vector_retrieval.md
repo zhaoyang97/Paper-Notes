@@ -13,6 +13,9 @@ tags:
   - "ColBERT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/information_retrieval/lemur_learned_multi-vector_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/lemur_learned_multi-vector_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LEMUR: Learned Multi-Vector Retrieval
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [github.com/ejaasaari/lemur](https://github.com/ejaasaari/lemur)  
 **领域**: 信息检索  
 **关键词**: 多向量检索, 近似最近邻搜索, MaxSim, 监督学习降维, ColBERT  
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/lemur_learned_multi-vector_retrieval/](https://papernotes.org/ICML2026/information_retrieval/lemur_learned_multi-vector_retrieval/)  
 
 ## 一句话总结
 Lemur 将多向量相似性搜索转化为监督学习问题，用一个两层 MLP 将 token 级嵌入映射到低维潜空间，再利用现有单向量 ANNS 索引完成检索，比 PLAID/MUVERA 等方法快一个数量级。

@@ -13,13 +13,17 @@ tags:
   - "Benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/hallucination/svhalluc_benchmarking_speech-vision_hallucination_in_audio-visual_large_language/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/svhalluc_benchmarking_speech-vision_hallucination_in_audio-visual_large_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SVHalluc: Benchmarking Speech-Vision Hallucination in Audio-Visual Large Language Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2606.02642](https://arxiv.org/abs/2606.02642)  
 **代码**: 项目页 https://chenshuang-zhang.github.io/projects/svhalluc/ （未见开源代码仓库）  
 **领域**: 多模态VLM / 幻觉评测  
-**关键词**: 语音-视觉幻觉、视听LLM、跨模态对齐、时序理解、Benchmark
+**关键词**: 语音-视觉幻觉、视听LLM、跨模态对齐、时序理解、Benchmark  
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/svhalluc_benchmarking_speech-vision_hallucination_in_audio-visual_large_language/](https://papernotes.org/CVPR2026/hallucination/svhalluc_benchmarking_speech-vision_hallucination_in_audio-visual_large_language/)  
 
 ## 一句话总结
 SVHalluc 是首个系统评测「视听大模型能否把**语音内容**与对应视觉信号对齐」的 benchmark，从语义和时序两个维度各设计 3 个由粗到细的任务（共 6 个、2405 条样本），实验揭示当前开源视听 LLM 在多数任务上接近随机猜测，而 Gemini 2.5 Pro 大幅领先——根因不是单模态感知差，而是跨模态整合能力缺失。

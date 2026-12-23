@@ -13,13 +13,17 @@ tags:
   - "掩码语言建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/modular_monolingual_adaptation_using_pretrained_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/modular_monolingual_adaptation_using_pretrained_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Modular Monolingual Adaptation using Pretrained Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2606.06738](https://arxiv.org/abs/2606.06738)  
 **代码**: https://github.com/knalin55/MMA-PLM  
 **领域**: 多语言 / 低资源语言建模  
-**关键词**: 低资源语言, 单语适配, 自定义分词器, 冻结嵌入, 掩码语言建模
+**关键词**: 低资源语言, 单语适配, 自定义分词器, 冻结嵌入, 掩码语言建模  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/modular_monolingual_adaptation_using_pretrained_language_models/](https://papernotes.org/ACL2026/multilingual_mt/modular_monolingual_adaptation_using_pretrained_language_models/)  
 
 ## 一句话总结
 针对低资源语言适配多语言预训练模型，作者主张「换上语言专属分词器 + 冻结输入/输出嵌入、只训练 Transformer 主体」这种模块化做法，在苏格兰盖尔语、爱尔兰语、克丘亚语的掩码填空 / NER / POS 任务上普遍优于全量微调，同时训练参数砍掉约 25%、显存和训练时间近乎减半。

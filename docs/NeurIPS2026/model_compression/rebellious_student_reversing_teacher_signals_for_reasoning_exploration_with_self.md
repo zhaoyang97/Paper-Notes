@@ -13,6 +13,9 @@ tags:
   - "优势重加权"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/rebellious_student_reversing_teacher_signals_for_reasoning_exploration_with_self/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/rebellious_student_reversing_teacher_signals_for_reasoning_exploration_with_self/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rebellious Student: Reversing Teacher Signals for Reasoning Exploration with Self-Distilled RLVR
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [https://arxiv.org/abs/2605.10781](https://arxiv.org/abs/2605.10781)  
 **代码**: [https://github.com/beanie00/self-distillation-analysis](https://github.com/beanie00/self-distillation-analysis)  
 **领域**: 模型压缩  
-**关键词**: 自蒸馏, 强化学习, 可验证奖励, 推理探索, 优势重加权
+**关键词**: 自蒸馏, 强化学习, 可验证奖励, 推理探索, 优势重加权  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/rebellious_student_reversing_teacher_signals_for_reasoning_exploration_with_self/](https://papernotes.org/NeurIPS2026/model_compression/rebellious_student_reversing_teacher_signals_for_reasoning_exploration_with_self/)  
 
 ## 一句话总结
 针对自蒸馏在正确轨迹上抹杀模型自主推理的弊端，本文提出 RLRT 算法，反向利用教师信号在正确样本上放大模型独立探索的高价值 token，在数学推理多基准上显著超越 GRPO 与传统自蒸馏。

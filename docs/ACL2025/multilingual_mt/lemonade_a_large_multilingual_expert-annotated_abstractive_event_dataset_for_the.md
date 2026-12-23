@@ -13,13 +13,17 @@ tags:
   - "conflict data"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/lemonade_a_large_multilingual_expert-annotated_abstractive_event_dataset_for_the/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/lemonade_a_large_multilingual_expert-annotated_abstractive_event_dataset_for_the/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LEMONADE: A Large Multilingual Expert-Annotated Abstractive Event Dataset for the Real World
 
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2506.00980](https://arxiv.org/abs/2506.00980)  
 **代码**: [GitHub](https://github.com/stanford-oval/Lemonade)  
 **领域**: 多语言翻译  
-**关键词**: event extraction, multilingual, entity linking, abstractive, conflict data
+**关键词**: event extraction, multilingual, entity linking, abstractive, conflict data  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/lemonade_a_large_multilingual_expert-annotated_abstractive_event_dataset_for_the/](https://papernotes.org/ACL2025/multilingual_mt/lemonade_a_large_multilingual_expert-annotated_abstractive_event_dataset_for_the/)  
 
 ## 一句话总结
 发布 Lemonade——基于 ACLED 冲突数据的大规模多语言专家标注事件数据集（39,786 事件，20 种语言，171 个国家，10,707 实体），提出 Abstractive Event Extraction (AEE) 新任务范式，事件参数不限于文本 span 而是归一化为数值/类别/实体，配套 Zest 零样本实体链接系统在 AEL 子任务上 F1=45.7% 大幅超越 baseline 的 23.7%。

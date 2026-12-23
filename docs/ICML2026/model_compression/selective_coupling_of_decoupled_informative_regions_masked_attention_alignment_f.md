@@ -13,13 +13,17 @@ tags:
   - "样本合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/selective_coupling_of_decoupled_informative_regions_masked_attention_alignment_f/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/selective_coupling_of_decoupled_informative_regions_masked_attention_alignment_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Selective Coupling of Decoupled Informative Regions: Masked Attention Alignment for Data-Free Quantization of Vision Transformers
 
 **会议**: ICML 2026  
 **arXiv**: [2606.04373](https://arxiv.org/abs/2606.04373)  
 **代码**: https://github.com/hfutqian/MaskAQ  
 **领域**: 模型压缩 / 数据无关量化 / ViT  
-**关键词**: 数据无关量化, ViT, 注意力对齐, 信息瓶颈, 样本合成
+**关键词**: 数据无关量化, ViT, 注意力对齐, 信息瓶颈, 样本合成  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/selective_coupling_of_decoupled_informative_regions_masked_attention_alignment_f/](https://papernotes.org/ICML2026/model_compression/selective_coupling_of_decoupled_informative_regions_masked_attention_alignment_f/)  
 
 ## 一句话总结
 MaskAQ 把 ViT 的数据无关量化重新定义为"在合成样本的稀疏 informative region 上对齐全精度模型 $P$ 与量化模型 $Q$ 的注意力"，用差分熵最大化解耦前景 patch、用自适应掩码对齐注意力、并以周期性刷新让样本跟随 $Q$ 演化，在 3-bit DeiT-T 上把 ImageNet Top-1 比此前最佳再抬 3.1%。

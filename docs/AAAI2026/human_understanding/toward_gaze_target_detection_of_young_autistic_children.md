@@ -13,6 +13,9 @@ tags:
   - "粗到细框架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/human_understanding/toward_gaze_target_detection_of_young_autistic_children/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/human_understanding/toward_gaze_target_detection_of_young_autistic_children/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Gaze Target Detection in Young Autistic Children
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [ShijianDeng/AGT](https://github.com/ShijianDeng/AGT)  
 **领域**: 信号通信  
 **关键词**: 注视目标检测, 自闭症谱系障碍, 类别不平衡, 多模态大语言模型, 粗到细框架  
+**网页版**: [https://papernotes.org/AAAI2026/human_understanding/toward_gaze_target_detection_of_young_autistic_children/](https://papernotes.org/AAAI2026/human_understanding/toward_gaze_target_detection_of_young_autistic_children/)  
 
 ## 一句话总结
 针对自闭症儿童注视目标检测中面部注视（6.6%）严重不足的类别不平衡问题，提出 Socially Aware Coarse-to-Fine (SACF) 框架，用微调的 Qwen2.5-VL 作为社交上下文感知门控，将输入路由到社交感知/社交无关两个专家模型，在首创的 AGT 数据集上显著提升了面部注视检测性能（Face L2 在 Sharingan 上降低 13.9%, F1 从 0.753 提升至 0.761）。

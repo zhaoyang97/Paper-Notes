@@ -15,6 +15,9 @@ tags:
   - "参考类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/boosting_for_predictive_sufficiency/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/boosting_for_predictive_sufficiency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosting for Predictive Sufficiency
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/gautam0707/Boosting_for_predictive_sufficiency](https://github.com/gautam0707/Boosting_for_predictive_sufficiency)  
 **领域**: learning theory / OOD generalization  
 **关键词**: 分布外泛化, 隐藏混杂偏移, 信息论, 梯度提升, 预测充分性, 参考类  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/boosting_for_predictive_sufficiency/](https://papernotes.org/ICLR2026/learning_theory/boosting_for_predictive_sufficiency/)  
 
 ## 一句话总结
 本文提出信息论概念 **α-预测充分性 (α-predictive sufficiency)**，从理论上证明 boosting 之所以在隐藏混杂偏移下的表格数据 OOD 任务上打败各种"专门"方法，是因为它能**隐式地把数据划分成与隐藏混杂变量对齐的"参考类/环境"**，并在每个环境内最大化预测信息。

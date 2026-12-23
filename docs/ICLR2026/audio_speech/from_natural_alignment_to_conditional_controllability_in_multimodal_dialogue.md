@@ -13,6 +13,9 @@ tags:
   - "MM-DIA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/from_natural_alignment_to_conditional_controllability_in_multimodal_dialogue/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/from_natural_alignment_to_conditional_controllability_in_multimodal_dialogue/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Natural Alignment to Conditional Controllability in Multimodal Dialogue
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/jessyjinzy/MM-Dia](https://github.com/jessyjinzy/MM-Dia)  
 **领域**: 多模态对话生成 / 语音合成 / 数据集与基准  
 **关键词**: 多模态对话, 可控语音合成, 影视数据标注, 跨模态风格一致性, MM-DIA  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/from_natural_alignment_to_conditional_controllability_in_multimodal_dialogue/](https://papernotes.org/ICLR2026/audio_speech/from_natural_alignment_to_conditional_controllability_in_multimodal_dialogue/)  
 
 ## 一句话总结
 本文提出从影视剧自动构建的大规模表现力多模态对话数据集 MM-DIA（360 小时、5.47 万段对话）及基准 MM-DIA-BENCH，并把"可控多模态对话生成（MDG）"形式化为一个统一的条件生成问题，覆盖显式提示控制与隐式跨模态控制三大任务。

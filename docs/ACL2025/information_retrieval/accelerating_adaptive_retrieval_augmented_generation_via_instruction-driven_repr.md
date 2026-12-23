@@ -13,13 +13,17 @@ tags:
   - "检索增强生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/accelerating_adaptive_retrieval_augmented_generation_via_instruction-driven_repr/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/accelerating_adaptive_retrieval_augmented_generation_via_instruction-driven_repr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerating Adaptive Retrieval Augmented Generation via Instruction-Driven Representation Reduction of Retrieval Overlaps
 
 **会议**: ACL 2025  
 **arXiv**: [2505.12731](https://arxiv.org/abs/2505.12731)  
 **代码**: 无  
 **领域**: 信息检索 / RAG加速  
-**关键词**: Adaptive-RAG, KV Cache共享, 推理加速, 推测解码, 检索增强生成
+**关键词**: Adaptive-RAG, KV Cache共享, 推理加速, 推测解码, 检索增强生成  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/accelerating_adaptive_retrieval_augmented_generation_via_instruction-driven_repr/](https://papernotes.org/ACL2025/information_retrieval/accelerating_adaptive_retrieval_augmented_generation_via_instruction-driven_repr/)  
 
 ## 一句话总结
 

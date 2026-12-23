@@ -13,13 +13,17 @@ tags:
   - "社交网络干预"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/online_minimization_of_polarization_and_disagreement_via_low-rank_matrix_bandits/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/online_minimization_of_polarization_and_disagreement_via_low-rank_matrix_bandits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Minimization of Polarization and Disagreement via Low-Rank Matrix Bandits
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.00803](https://arxiv.org/abs/2510.00803)  
 **代码**: [GitHub](https://github.com/FedericoCinus/online-min-pol)  
 **领域**: online learning, social network  
-**关键词**: 观点极化, Friedkin-Johnsen模型, 低秩矩阵bandit, 遗憾最小化, 社交网络干预
+**关键词**: 观点极化, Friedkin-Johnsen模型, 低秩矩阵bandit, 遗憾最小化, 社交网络干预  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/online_minimization_of_polarization_and_disagreement_via_low-rank_matrix_bandits/](https://papernotes.org/ICLR2026/reinforcement_learning/online_minimization_of_polarization_and_disagreement_via_low-rank_matrix_bandits/)  
 
 ## 一句话总结
 

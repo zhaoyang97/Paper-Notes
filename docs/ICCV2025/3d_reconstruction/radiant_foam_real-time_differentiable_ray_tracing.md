@@ -13,13 +13,17 @@ tags:
   - "实时渲染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_reconstruction/radiant_foam_real-time_differentiable_ray_tracing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/radiant_foam_real-time_differentiable_ray_tracing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Radiant Foam: Real-Time Differentiable Ray Tracing
 
 **会议**: ICCV 2025  
 **arXiv**: [2502.01157](https://arxiv.org/abs/2502.01157)  
 **代码**: 无  
 **领域**: 重建与渲染  
-**关键词**: 可微渲染, 光线追踪, 体素网格, 场景表示, 实时渲染
+**关键词**: 可微渲染, 光线追踪, 体素网格, 场景表示, 实时渲染  
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/radiant_foam_real-time_differentiable_ray_tracing/](https://papernotes.org/ICCV2025/3d_reconstruction/radiant_foam_real-time_differentiable_ray_tracing/)  
 
 ## 一句话总结
 

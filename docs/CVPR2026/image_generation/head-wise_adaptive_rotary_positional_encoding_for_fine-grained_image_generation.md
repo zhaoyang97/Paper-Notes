@@ -12,13 +12,17 @@ tags:
   - "注意力头专属化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/head-wise_adaptive_rotary_positional_encoding_for_fine-grained_image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/head-wise_adaptive_rotary_positional_encoding_for_fine-grained_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Head-wise Adaptive Rotary Positional Encoding for Fine-Grained Image Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Head-wise_Adaptive_Rotary_Positional_Encoding_for_Fine-Grained_Image_Generation_CVPR_2026_paper.html)  
 **代码**: https://github.com/Studentxll/HARoPE  
 **领域**: 图像生成 / 扩散模型  
-**关键词**: 旋转位置编码, RoPE, SVD, 图像生成, 注意力头专属化
+**关键词**: 旋转位置编码, RoPE, SVD, 图像生成, 注意力头专属化  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/head-wise_adaptive_rotary_positional_encoding_for_fine-grained_image_generation/](https://papernotes.org/CVPR2026/image_generation/head-wise_adaptive_rotary_positional_encoding_for_fine-grained_image_generation/)  
 
 ## 一句话总结
 HARoPE 在 Transformer 旋转位置编码（RoPE）的旋转映射**之前**为每个注意力头插入一个用 SVD 参数化的可学习线性变换 $A_h=U_h\Sigma_h V_h^\top$，在严格保留 RoPE「注意力只依赖相对偏移」性质的前提下，让旋转平面对齐语义子空间、允许跨轴耦合、并赋予每个头各自的位置感受野，作为即插即用替换显著提升细粒度图像生成（ImageNet、Flux、SD3）的空间关系、颜色与计数能力。

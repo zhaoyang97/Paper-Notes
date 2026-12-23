@@ -13,13 +13,17 @@ tags:
   - "结构化报告"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/medical_imaging/radgpt_constructing_3d_image-text_tumor_datasets/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/medical_imaging/radgpt_constructing_3d_image-text_tumor_datasets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RadGPT: Constructing 3D Image-Text Tumor Datasets
 
 **会议**: ICCV 2025  
 **arXiv**: [2501.04678](https://arxiv.org/abs/2501.04678)  
 **代码**: [https://github.com/MrGiovanni/RadGPT](https://github.com/MrGiovanni/RadGPT)  
 **领域**: 医学图像 / 报告生成  
-**关键词**: CT报告生成, 肿瘤数据集, 分割辅助报告, 腹部CT, 结构化报告
+**关键词**: CT报告生成, 肿瘤数据集, 分割辅助报告, 腹部CT, 结构化报告  
+**网页版**: [https://papernotes.org/ICCV2025/medical_imaging/radgpt_constructing_3d_image-text_tumor_datasets/](https://papernotes.org/ICCV2025/medical_imaging/radgpt_constructing_3d_image-text_tumor_datasets/)  
 
 ## 一句话总结
 本文提出 RadGPT——一个解剖感知的 VL AI 管线，通过将放射科医师修订的肿瘤分割 mask 经由确定性算法转化为结构化报告、再由 LLM 适配为叙述性报告，构建了首个大规模公开腹部 CT 图文肿瘤数据集 AbdomenAtlas 3.0（9,262 例 CT、每体素标注 + 报告），并证明分割辅助可显著提升 AI 报告中的肿瘤检测率。

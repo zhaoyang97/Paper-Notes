@@ -13,13 +13,17 @@ tags:
   - "单元测试"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_pretraining/benchmarking_phd-level_coding_in_3d_geometric_computer_vision/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_pretraining/benchmarking_phd-level_coding_in_3d_geometric_computer_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoCodeBench: Benchmarking PhD-Level Coding in 3D Geometric Computer Vision
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.30038](https://arxiv.org/abs/2603.30038)  
 **代码**: [https://geocodebench.github.io/](https://geocodebench.github.io/)  
 **领域**:预训练  
-**关键词**: 3D视觉代码生成, LLM评测, 几何算法实现, PhD级benchmark, 单元测试
+**关键词**: 3D视觉代码生成, LLM评测, 几何算法实现, PhD级benchmark, 单元测试  
+**网页版**: [https://papernotes.org/CVPR2026/llm_pretraining/benchmarking_phd-level_coding_in_3d_geometric_computer_vision/](https://papernotes.org/CVPR2026/llm_pretraining/benchmarking_phd-level_coding_in_3d_geometric_computer_vision/)  
 
 ## 一句话总结
 首个面向3D几何计算机视觉的PhD级代码生成基准GeoCodeBench，包含100个从2025年顶会论文+代码库中精选的函数补全任务，配套自动化多样化单元测试，最强模型GPT-5仅36.6%通过率，揭示LLM在科学级3D代码实现上的巨大差距。

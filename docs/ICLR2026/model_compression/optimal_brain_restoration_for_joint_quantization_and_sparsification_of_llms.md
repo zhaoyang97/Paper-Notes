@@ -13,13 +13,17 @@ tags:
   - "免训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/optimal_brain_restoration_for_joint_quantization_and_sparsification_of_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/optimal_brain_restoration_for_joint_quantization_and_sparsification_of_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimal Brain Restoration for Joint Quantization and Sparsification of LLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VQIvBpL5ag](https://openreview.net/forum?id=VQIvBpL5ag)  
 **代码**: https://github.com/csguoh/OBR  
 **领域**: 模型压缩  
-**关键词**: LLM压缩, 联合量化与剪枝, 二阶Hessian, 误差补偿, 免训练
+**关键词**: LLM压缩, 联合量化与剪枝, 二阶Hessian, 误差补偿, 免训练  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/optimal_brain_restoration_for_joint_quantization_and_sparsification_of_llms/](https://papernotes.org/ICLR2026/model_compression/optimal_brain_restoration_for_joint_quantization_and_sparsification_of_llms/)  
 
 ## 一句话总结
 本文提出免训练框架 OBR（Optimal Brain Restoration），用一个基于二阶 Hessian 的群组误差补偿闭式解，把剪枝和量化之间相互冲突的权重分布需求"调和"开来，首次实现 W4A4KV4 + 50% 稀疏的 LLM，在 Llama2-7B 上相对 FP16 稠密基线仅掉 1.4 困惑度，却带来最高 4.72× 加速与 6.4× 显存压缩。

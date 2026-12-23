@@ -15,13 +15,17 @@ tags:
   - "LayerNorm"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/mint_a_simple_testtime_adaptation_of_visionlanguage_models_a/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/mint_a_simple_testtime_adaptation_of_visionlanguage_models_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mint: A Simple Test-Time Adaptation of Vision-Language Models against Common Corruptions
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22127](https://arxiv.org/abs/2510.22127)  
 **代码**: [https://github.com/baowenxuan/Mint](https://github.com/baowenxuan/Mint)  
 **领域**: 多模态VLM  
-**关键词**: test-time adaptation, CLIP, corruption robustness, embedding variance collapse, inter-class variance, pseudo-label, LayerNorm
+**关键词**: test-time adaptation, CLIP, corruption robustness, embedding variance collapse, inter-class variance, pseudo-label, LayerNorm  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/mint_a_simple_testtime_adaptation_of_visionlanguage_models_a/](https://papernotes.org/NeurIPS2025/multimodal_vlm/mint_a_simple_testtime_adaptation_of_visionlanguage_models_a/)  
 
 ## 一句话总结
 发现 CLIP 在图像损坏下的性能退化根源在于**嵌入方差坍缩**——类内与类间方差同步缩小导致嵌入空间判别性丧失；提出 Mint，通过最大化伪标签类间方差（PL-inter）在线修复嵌入几何，仅凭均值累加器和梯度累加器两个极简组件即可在 BS=1 的在线场景下稳定提升 CLIP 在多种损坏基准上的分类精度，同时比最强 baseline 快 45 倍。

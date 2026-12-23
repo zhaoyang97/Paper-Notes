@@ -13,12 +13,16 @@ tags:
   - "白面卷尾猴"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/audio_speech/acoustic_individual_identification_of_white-faced_capuchin_monkeys_using_joint_m/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/acoustic_individual_identification_of_white-faced_capuchin_monkeys_using_joint_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Acoustic Individual Identification of White-Faced Capuchin Monkeys Using Joint Multi-Species Embeddings
 
 **会议**: ACL 2025 (Short Paper)  
 **代码**: 无  
 **领域**: 语音与音频  
-**关键词**: 动物个体识别, 跨物种迁移学习, 声学嵌入, 多物种表征, 白面卷尾猴
+**关键词**: 动物个体识别, 跨物种迁移学习, 声学嵌入, 多物种表征, 白面卷尾猴  
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/acoustic_individual_identification_of_white-faced_capuchin_monkeys_using_joint_m/](https://papernotes.org/ACL2025/audio_speech/acoustic_individual_identification_of_white-faced_capuchin_monkeys_using_joint_m/)  
 
 ## 一句话总结
 

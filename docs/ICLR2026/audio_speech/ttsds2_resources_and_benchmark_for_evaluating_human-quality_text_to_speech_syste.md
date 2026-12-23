@@ -13,13 +13,17 @@ tags:
   - "主观-客观相关性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/ttsds2_resources_and_benchmark_for_evaluating_human-quality_text_to_speech_syste/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/ttsds2_resources_and_benchmark_for_evaluating_human-quality_text_to_speech_syste/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TTSDS2: Resources and Benchmark for Evaluating Human-Quality Text to Speech Systems
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uGai5lYHlV](https://openreview.net/forum?id=uGai5lYHlV)  
 **代码**: https://github.com/ttsds/pipeline （有）  
 **领域**: 语音合成 / TTS 评测  
-**关键词**: TTS 评测, 分布相似度, Wasserstein 距离, 多语言 benchmark, 主观-客观相关性
+**关键词**: TTS 评测, 分布相似度, Wasserstein 距离, 多语言 benchmark, 主观-客观相关性  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/ttsds2_resources_and_benchmark_for_evaluating_human-quality_text_to_speech_syste/](https://papernotes.org/ICLR2026/audio_speech/ttsds2_resources_and_benchmark_for_evaluating_human-quality_text_to_speech_syste/)  
 
 ## 一句话总结
 针对现代 TTS 已逼近真人、传统 MOS/客观指标失效的问题，本文提出 TTSDS2——一个把语音切成四个感知因子、用 2-Wasserstein 距离衡量「合成分布离真实有多近、离噪声有多远」的无监督客观指标；它是 16 个对比指标里唯一在所有域、所有主观分上 Spearman 相关都 >0.5（平均 0.67）的指标，并配套发布了 1.1 万条主观评分、可防数据泄漏的多语言重建管线和覆盖 14 种语言的 benchmark。

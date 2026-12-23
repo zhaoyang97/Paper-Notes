@@ -14,13 +14,17 @@ tags:
   - "深度图像先验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/brain-it_image_reconstruction_from_fmri_via_brain-interaction_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/brain-it_image_reconstruction_from_fmri_via_brain-interaction_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Brain-IT: Image Reconstruction from fMRI via Brain-Interaction Transformer
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.25976](https://arxiv.org/abs/2510.25976)  
 **代码**: [项目页面](https://amitzalcher.github.io/Brain-IT/)  
 **领域**: 3D视觉  
-**关键词**: fMRI脑解码, 图像重建, 脑-交互Transformer, 跨被试迁移, 扩散模型, 深度图像先验
+**关键词**: fMRI脑解码, 图像重建, 脑-交互Transformer, 跨被试迁移, 扩散模型, 深度图像先验  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/brain-it_image_reconstruction_from_fmri_via_brain-interaction_transformer/](https://papernotes.org/ICLR2026/medical_imaging/brain-it_image_reconstruction_from_fmri_via_brain-interaction_transformer/)  
 
 ## 一句话总结
 

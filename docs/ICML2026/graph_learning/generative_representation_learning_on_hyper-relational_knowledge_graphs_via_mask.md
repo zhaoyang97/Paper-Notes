@@ -13,13 +13,17 @@ tags:
   - "链接预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/graph_learning/generative_representation_learning_on_hyper-relational_knowledge_graphs_via_mask/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/generative_representation_learning_on_hyper-relational_knowledge_graphs_via_mask/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Representation Learning on Hyper-relational Knowledge Graphs via Masked Discrete Diffusion
 
 **会议**: ICML 2026  
 **arXiv**: [2605.24064](https://arxiv.org/abs/2605.24064)  
 **代码**: https://github.com/bdi-lab/KREPE (有)  
 **领域**: 图学习 / 知识图谱表示 / 生成式建模  
-**关键词**: 超关系知识图谱, 事实生成, 掩码离散扩散, 上下文消息传递, 链接预测
+**关键词**: 超关系知识图谱, 事实生成, 掩码离散扩散, 上下文消息传递, 链接预测  
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/generative_representation_learning_on_hyper-relational_knowledge_graphs_via_mask/](https://papernotes.org/ICML2026/graph_learning/generative_representation_learning_on_hyper-relational_knowledge_graphs_via_mask/)  
 
 ## 一句话总结
 本文提出"事实生成"任务，把超关系知识图谱（HKG）补全从"填一个空"扩展到"从任意掩码模式甚至从零生成完整事实"，并给出首个生成式 HKG 表示学习方法 KREPE：用上下文消息传递编码事实内/事实间依赖，用掩码离散扩散建模缺失分量的联合条件分布，在三个 HKG 基准的链接预测上达 SOTA，并在事实生成任务上把基于 GPT-5.2 / Gemini 3 Pro 的强 LLM 基线大幅甩开（如 WikiPeople- 从零生成 0.855 vs LLM 最好 0.343）。

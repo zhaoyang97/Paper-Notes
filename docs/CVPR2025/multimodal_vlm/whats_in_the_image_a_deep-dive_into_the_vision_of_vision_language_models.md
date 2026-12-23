@@ -13,13 +13,17 @@ tags:
   - "提示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/whats_in_the_image_a_deep-dive_into_the_vision_of_vision_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/whats_in_the_image_a_deep-dive_into_the_vision_of_vision_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What's in the Image? A Deep-Dive into the Vision of Vision Language Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.17491](https://arxiv.org/abs/2411.17491)  
 **代码**: [https://vision-of-vlm.github.io/](https://vision-of-vlm.github.io/) (有项目页面)  
 **领域**: 多模态VLM  
-**关键词**: VLM可解释性, 注意力机制, 视觉信息压缩, 中间层分析, Image Re-prompting
+**关键词**: VLM可解释性, 注意力机制, 视觉信息压缩, 中间层分析, Image Re-prompting  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/whats_in_the_image_a_deep-dive_into_the_vision_of_vision_language_models/](https://papernotes.org/CVPR2025/multimodal_vlm/whats_in_the_image_a_deep-dive_into_the_vision_of_vision_language_models/)  
 
 ## 一句话总结
 本文通过 Attention Knockout 实验系统分析了 VLM（InternVL2-76B 和 LLaVA-1.5-7B）的视觉信息处理机制，揭示了三个关键发现：(1) query text token 充当全局图像描述器压缩高层视觉信息，(2) 中间层（约 25%）主导跨模态信息传递而早晚层贡献极少，(3) 细粒度物体细节通过空间局部化的方式从 image token 中提取。基于这些发现提出了 Image Re-prompting 应用，用仅 5% 的 image token 即可保持 96% 的 VQA 性能。

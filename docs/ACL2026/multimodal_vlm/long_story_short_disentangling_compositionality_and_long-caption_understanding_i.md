@@ -14,13 +14,17 @@ tags:
   - "双向迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/long_story_short_disentangling_compositionality_and_long-caption_understanding_i/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/long_story_short_disentangling_compositionality_and_long-caption_understanding_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Long Story Short: Disentangling Compositionality and Long-Caption Understanding in Contrastive VLMs
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2509.19207](https://arxiv.org/abs/2509.19207)  
 **代码**: 待确认  
 **领域**: 多模态 VLM / 评测  
-**关键词**: CLIP, 组合性推理, 长 caption 理解, 数据质量, 位置编码冻结, 双向迁移
+**关键词**: CLIP, 组合性推理, 长 caption 理解, 数据质量, 位置编码冻结, 双向迁移  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/long_story_short_disentangling_compositionality_and_long-caption_understanding_i/](https://papernotes.org/ACL2026/multimodal_vlm/long_story_short_disentangling_compositionality_and_long-caption_understanding_i/)  
 
 ## 一句话总结
 系统拆解了对比 VLM 里"组合性推理 (compositionality)"和"长 caption 理解 (long-caption understanding)" 这两项能力之间的关系——发现它俩是双向相互促进的，但这种迁移**对训练数据质量和优化策略极度敏感**：用 grounded + 高词表覆盖的长 caption 数据 + 全参数微调能同时拿满两个能力，而 DAC/DCI 的低质量合成 caption + LoRA 部分更新就会两头垮；LongCLIP 把前 20 个位置 embedding 冻结看似保护了通用对齐，实则限死了组合学习——作者的"control 模型" LSS 在原 77-token 上下文窗口内全参微调 ShareGPT4V，性能反超 LongCLIP。

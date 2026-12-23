@@ -13,13 +13,17 @@ tags:
   - "多模态表示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/biovita_biological_dataset_model_and_benchmark_for_visual-textual-acoustic_align/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/biovita_biological_dataset_model_and_benchmark_for_visual-textual-acoustic_align/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BioVITA: Biological Dataset, Model, and Benchmark for Visual-Textual-Acoustic Alignment
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.23883](https://arxiv.org/abs/2603.23883)  
 **代码**: [项目页面](https://dahlian00.github.io/BioVITA_Page/)  
 **领域**: 图像生成  
-**关键词**: 视觉-文本-声音对齐, 跨模态检索, 生物声学, 物种识别, 多模态表示学习
+**关键词**: 视觉-文本-声音对齐, 跨模态检索, 生物声学, 物种识别, 多模态表示学习  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/biovita_biological_dataset_model_and_benchmark_for_visual-textual-acoustic_align/](https://papernotes.org/CVPR2026/image_generation/biovita_biological_dataset_model_and_benchmark_for_visual-textual-acoustic_align/)  
 
 ## 一句话总结
 提出 BioVITA 框架，包含百万级三模态（图像-文本-音频）生物数据集、两阶段对齐模型和六方向跨模态物种级检索基准，首次实现生物领域视觉-文本-声音统一表示学习。

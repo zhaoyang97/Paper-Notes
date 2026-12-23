@@ -13,13 +13,17 @@ tags:
   - "模型可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/sequences_of_logits_reveal_the_low_rank_structure_of_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/sequences_of_logits_reveal_the_low_rank_structure_of_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sequences of Logits Reveal the Low Rank Structure of Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gdZ6J5hZzF](https://openreview.net/forum?id=gdZ6J5hZzF)  
 **代码**: 待确认  
 **领域**: 可解释性 / 语言模型理论  
-**关键词**: 低秩结构, 扩展 logit 矩阵, 线性表示, ISAN, 模型可解释性
+**关键词**: 低秩结构, 扩展 logit 矩阵, 线性表示, ISAN, 模型可解释性  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/sequences_of_logits_reveal_the_low_rank_structure_of_language_models/](https://papernotes.org/ICLR2026/interpretability/sequences_of_logits_reveal_the_low_rank_structure_of_language_models/)  
 
 ## 一句话总结
 本文提出以「扩展 logit 矩阵」作为模型无关的研究对象，实证发现现代自回归 LLM 的 logit 矩阵在长序列尺度上仍近似低秩（奇异值幂律指数 $\alpha$ 略大于 $1/2$），并据此设计了只用无关/无意义历史的线性组合就能生成目标续写的 LINGEN 程序，最后用「时变 ISAN」给出了与该低秩性等价的可证明学习理论。

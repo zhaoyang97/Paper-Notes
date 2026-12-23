@@ -13,13 +13,17 @@ tags:
   - "时空预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/remote_sensing/connecting_the_dots_a_machine_learning_ready_dataset_for_ionospheric_forecasting/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/remote_sensing/connecting_the_dots_a_machine_learning_ready_dataset_for_ionospheric_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Connecting the Dots: A Machine Learning Ready Dataset for Ionospheric Forecasting Models
 
 **会议**: NeurIPS 2025 (Workshop on ML for Physical Sciences)  
 **arXiv**: [2511.15743](https://arxiv.org/abs/2511.15743)  
 **代码**: [GitHub](https://github.com/FrontierDevelopmentLab/2025-HL-Ionosphere)  
 **领域**: 时间序列 / 空间天气 / 遥感  
-**关键词**: 电离层预测, TEC全球预报, 多源异构数据对齐, 空间天气ML数据集, 时空预测
+**关键词**: 电离层预测, TEC全球预报, 多源异构数据对齐, 空间天气ML数据集, 时空预测  
+**网页版**: [https://papernotes.org/NeurIPS2025/remote_sensing/connecting_the_dots_a_machine_learning_ready_dataset_for_ionospheric_forecasting/](https://papernotes.org/NeurIPS2025/remote_sensing/connecting_the_dots_a_machine_learning_ready_dataset_for_ionospheric_forecasting/)  
 
 ## 一句话总结
 

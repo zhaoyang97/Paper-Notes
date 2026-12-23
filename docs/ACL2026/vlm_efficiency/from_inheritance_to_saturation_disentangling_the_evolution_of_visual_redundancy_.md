@@ -13,13 +13,17 @@ tags:
   - "矩阵熵"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/vlm_efficiency/from_inheritance_to_saturation_disentangling_the_evolution_of_visual_redundancy_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_efficiency/from_inheritance_to_saturation_disentangling_the_evolution_of_visual_redundancy_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Inheritance to Saturation: Disentangling the Evolution of Visual Redundancy for Architecture-Aware MLLM Inference Acceleration
 
 **会议**: ACL 2026  
 **arXiv**: [2604.16462](https://arxiv.org/abs/2604.16462)  
 **代码**: [https://github.com/civilizwa/HalfV](https://github.com/civilizwa/HalfV)  
 **领域**: 多模态VLM / 推理加速  
-**关键词**: 视觉冗余, MLLM加速, 架构感知, token剪枝, 矩阵熵
+**关键词**: 视觉冗余, MLLM加速, 架构感知, token剪枝, 矩阵熵  
+**网页版**: [https://papernotes.org/ACL2026/vlm_efficiency/from_inheritance_to_saturation_disentangling_the_evolution_of_visual_redundancy_/](https://papernotes.org/ACL2026/vlm_efficiency/from_inheritance_to_saturation_disentangling_the_evolution_of_visual_redundancy_/)  
 
 ## 一句话总结
 

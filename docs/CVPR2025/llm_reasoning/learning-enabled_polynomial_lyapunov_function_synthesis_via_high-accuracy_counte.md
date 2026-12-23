@@ -13,12 +13,16 @@ tags:
   - "稳定性分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_reasoning/learning-enabled_polynomial_lyapunov_function_synthesis_via_high-accuracy_counte/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_reasoning/learning-enabled_polynomial_lyapunov_function_synthesis_via_high-accuracy_counte/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning-enabled Polynomial Lyapunov Function Synthesis via High-Accuracy Counterexample-Guided Framework
 
 **会议**: CVPR 2025  
 **代码**: 无  
 **领域**: 音频语音  
-**关键词**: Lyapunov函数, 多项式网络, 形式验证, 反例引导, 稳定性分析
+**关键词**: Lyapunov函数, 多项式网络, 形式验证, 反例引导, 稳定性分析  
+**网页版**: [https://papernotes.org/CVPR2025/llm_reasoning/learning-enabled_polynomial_lyapunov_function_synthesis_via_high-accuracy_counte/](https://papernotes.org/CVPR2025/llm_reasoning/learning-enabled_polynomial_lyapunov_function_synthesis_via_high-accuracy_counte/)  
 
 ## 一句话总结
 提出一种学习与验证结合的多项式 Lyapunov 函数合成方法，通过数据驱动的机器学习引导多项式形式选择，并利用高精度反例引导框架迭代优化，在灵活性和数学严格性之间取得平衡。

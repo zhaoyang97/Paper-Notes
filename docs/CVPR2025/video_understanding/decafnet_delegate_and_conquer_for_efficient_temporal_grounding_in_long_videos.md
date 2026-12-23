@@ -13,13 +13,17 @@ tags:
   - "多尺度时序精炼"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_understanding/decafnet_delegate_and_conquer_for_efficient_temporal_grounding_in_long_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/decafnet_delegate_and_conquer_for_efficient_temporal_grounding_in_long_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeCafNet: Delegate and Conquer for Efficient Temporal Grounding in Long Videos
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.16376](https://arxiv.org/abs/2505.16376)  
 **代码**: [https://github.com/ZijiaLewisLu/CVPR2025-DeCafNet](https://github.com/ZijiaLewisLu/CVPR2025-DeCafNet)  
 **领域**: 视频理解  
-**关键词**: 长视频时序定位, 高效推理, 双编码器, 显著性选择, 多尺度时序精炼
+**关键词**: 长视频时序定位, 高效推理, 双编码器, 显著性选择, 多尺度时序精炼  
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/decafnet_delegate_and_conquer_for_efficient_temporal_grounding_in_long_videos/](https://papernotes.org/CVPR2025/video_understanding/decafnet_delegate_and_conquer_for_efficient_temporal_grounding_in_long_videos/)  
 
 ## 一句话总结
 

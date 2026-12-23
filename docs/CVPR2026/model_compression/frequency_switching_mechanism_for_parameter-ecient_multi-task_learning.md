@@ -13,13 +13,17 @@ tags:
   - "LoRA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/frequency_switching_mechanism_for_parameter-ecient_multi-task_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/frequency_switching_mechanism_for_parameter-ecient_multi-task_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frequency Switching Mechanism for Parameter-Efficient Multi-Task Learning
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.21111](https://arxiv.org/abs/2603.21111)  
 **代码**: [https://casperliuliuliu.github.io/projects/Free-Sinewich](https://casperliuliuliu.github.io/projects/Free-Sinewich)  
 **领域**: 多任务学习 / 参数高效微调  
-**关键词**: 参数高效微调, 多任务学习, 频率切换, 正弦变换, LoRA
+**关键词**: 参数高效微调, 多任务学习, 频率切换, 正弦变换, LoRA  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/frequency_switching_mechanism_for_parameter-ecient_multi-task_learning/](https://papernotes.org/CVPR2026/model_compression/frequency_switching_mechanism_for_parameter-ecient_multi-task_learning/)  
 
 ## 一句话总结
 Free Sinewich 提出基于频率切换的参数高效多任务学习框架，通过对共享低秩基矩阵施加不同任务特定频率的正弦变换 $M_t = \sin(\omega_t \cdot M_{AWB})$，以接近零成本实现真正的参数复用和任务特化，在密集预测基准上以最少可训练参数达到SOTA。

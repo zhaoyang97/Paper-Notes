@@ -13,6 +13,9 @@ tags:
   - "专家协同"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/camouflage-aware_image-text_retrieval_via_expert_collaboration/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/camouflage-aware_image-text_retrieval_via_expert_collaboration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Camouflage-aware Image-Text Retrieval via Expert Collaboration
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/jiangyao-scu/CA-ITR  
 **领域**: 多模态VLM  
 **关键词**: 伪装场景理解, 图文检索, 跨模态对齐, 置信度图注意力, 专家协同  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/camouflage-aware_image-text_retrieval_via_expert_collaboration/](https://papernotes.org/CVPR2026/multimodal_vlm/camouflage-aware_image-text_retrieval_via_expert_collaboration/)  
 
 ## 一句话总结
 本文首次把"图文检索"搬到伪装场景，构建了 1.05 万样本的 CamoIT 数据集，并提出双分支 + 置信度条件图注意力（C2GA）的 CECNet：用一个 COD 专家把伪装目标从背景里"抠"出来单独编码，再有选择地融回全局表征，最终在伪装图文检索（CA-ITR）上把整体准确率拉高约 29%，超过 7 个主流检索模型。

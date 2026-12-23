@@ -13,13 +13,17 @@ tags:
   - "少重叠图像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/can_generative_video_models_help_pose_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/can_generative_video_models_help_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Generative Video Models Help Pose Estimation?
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.16155](https://arxiv.org/abs/2412.16155)  
 **代码**: [https://Inter-Pose.github.io](https://Inter-Pose.github.io) (项目页)  
 **领域**: 图像生成  
-**关键词**: 位姿估计, 视频生成模型, 帧插值, 自一致性评分, 少重叠图像
+**关键词**: 位姿估计, 视频生成模型, 帧插值, 自一致性评分, 少重叠图像  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/can_generative_video_models_help_pose_estimation/](https://papernotes.org/CVPR2025/image_generation/can_generative_video_models_help_pose_estimation/)  
 
 ## 一句话总结
 提出 InterPose，利用预训练视频生成模型在两张少/无重叠图像之间"幻想"中间帧，配合自一致性评分选择最佳视频，在 DUSt3R 基础上一致提升四个数据集的位姿估计精度。

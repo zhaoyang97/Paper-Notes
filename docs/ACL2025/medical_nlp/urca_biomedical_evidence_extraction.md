@@ -13,6 +13,9 @@ tags:
   - "forest plot"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/medical_nlp/urca_biomedical_evidence_extraction/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/urca_biomedical_evidence_extraction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Query-driven Document-level Scientific Evidence Extraction from Biomedical Studies
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待公开  
 **领域**: 医疗NLP  
 **关键词**: evidence extraction, systematic review, RAG, biomedical NLP, forest plot  
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/urca_biomedical_evidence_extraction/](https://papernotes.org/ACL2025/medical_nlp/urca_biomedical_evidence_extraction/)  
 
 ## 一句话总结
 本文提出 URCA（Uniform Retrieval Clustered Augmentation）框架，通过均匀检索+聚类+知识提取的 RAG 流程，从 RCT 研究全文中自动提取与临床问题相关的科学证据结论，在新构建的 CochraneForest 数据集上比最佳基线提升了 8.81% F1。

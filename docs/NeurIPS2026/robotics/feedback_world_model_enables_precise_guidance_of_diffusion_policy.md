@@ -13,13 +13,17 @@ tags:
   - "分布偏移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/feedback_world_model_enables_precise_guidance_of_diffusion_policy/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/feedback_world_model_enables_precise_guidance_of_diffusion_policy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Feedback World Model Enables Precise Guidance of Diffusion Policy
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.15705](https://arxiv.org/abs/2605.15705)  
 **代码**: [https://ntumars.github.io/Feedback_World_Model/](https://ntumars.github.io/Feedback_World_Model/)  
 **领域**: 机器人/具身智能  
-**关键词**: 世界模型, 扩散策略, 推理时引导, 反馈校正, 分布偏移
+**关键词**: 世界模型, 扩散策略, 推理时引导, 反馈校正, 分布偏移  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/feedback_world_model_enables_precise_guidance_of_diffusion_policy/](https://papernotes.org/NeurIPS2026/robotics/feedback_world_model_enables_precise_guidance_of_diffusion_policy/)  
 
 ## 一句话总结
 针对分布偏移下世界模型开环预测漂移误导策略采样的问题，提出维持轻量反馈状态在线吸收执行观测残差的反馈世界模型，并结合基于反事实方差的可控性加权引导能量，在无需重训与额外数据下大幅降低预测误差并提升扩散策略泛化成功率。

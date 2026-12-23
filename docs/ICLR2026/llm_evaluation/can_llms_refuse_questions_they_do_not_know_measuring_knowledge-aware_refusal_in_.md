@@ -13,6 +13,9 @@ tags:
   - "SimpleQA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/can_llms_refuse_questions_they_do_not_know_measuring_knowledge-aware_refusal_in_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/can_llms_refuse_questions_they_do_not_know_measuring_knowledge-aware_refusal_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can LLMs Refuse Questions They Do Not Know? Measuring Knowledge-Aware Refusal in Factual Tasks
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 评测 / 事实可靠性 / 拒答校准  
 **关键词**: Refusal Index、知识感知拒答、校准、幻觉评测、SimpleQA  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/can_llms_refuse_questions_they_do_not_know_measuring_knowledge-aware_refusal_in_/](https://papernotes.org/ICLR2026/llm_evaluation/can_llms_refuse_questions_they_do_not_know_measuring_knowledge-aware_refusal_in_/)  
 
 ## 一句话总结
 本文提出 **Refusal Index (RI)**——把"拒答概率"与"出错概率"之间的 Spearman 秩相关作为度量，用一个只需两遍标准评测的轻量流程，量化 LLM "对不会的问题主动拒答"这一被现有指标忽视的能力。

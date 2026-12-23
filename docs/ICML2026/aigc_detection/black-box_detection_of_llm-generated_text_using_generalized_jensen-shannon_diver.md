@@ -12,13 +12,17 @@ tags:
   - "广义 JS 散度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/aigc_detection/black-box_detection_of_llm-generated_text_using_generalized_jensen-shannon_diver/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/aigc_detection/black-box_detection_of_llm-generated_text_using_generalized_jensen-shannon_diver/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Black-Box Detection of LLM-Generated Text Using Generalized Jensen-Shannon Divergence
 
 **会议**: ICML 2026  
 **arXiv**: [2510.07500](https://arxiv.org/abs/2510.07500)  
 **代码**: 暂无公开  
 **领域**: AIGC 检测 / NLP / 假设检验  
-**关键词**: 黑盒 AI 文本检测, surprisal 离散化, Markov 状态转移, 广义 JS 散度
+**关键词**: 黑盒 AI 文本检测, surprisal 离散化, Markov 状态转移, 广义 JS 散度  
+**网页版**: [https://papernotes.org/ICML2026/aigc_detection/black-box_detection_of_llm-generated_text_using_generalized_jensen-shannon_diver/](https://papernotes.org/ICML2026/aigc_detection/black-box_detection_of_llm-generated_text_using_generalized_jensen-shannon_diver/)  
 
 ## 一句话总结
 SurpMark 把"AI 文本检测"重构成似然无关假设检验：用代理 LM 算 token surprisal 后 k-means 离散成 k 个状态，估计一阶 Markov 转移矩阵，再用广义 Jensen-Shannon 散度（GJS）和预先建好的"人写 / 机写"参考转移矩阵比较，单次前向就给出黑盒、无需重训、无需 per-instance 重采样的判别分数。

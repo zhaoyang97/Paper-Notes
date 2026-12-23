@@ -13,13 +13,17 @@ tags:
   - "机器人操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/learning_parameterized_skills_from_demonstrations/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/learning_parameterized_skills_from_demonstrations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Parameterized Skills from Demonstrations
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.24095](https://arxiv.org/abs/2510.24095)  
 **代码**: [GitHub](https://github.com/guptbot/DEPS)  
 **领域**: Optimization (机器人学习/技能发现)  
-**关键词**: 参数化技能, 示范学习, 层次策略, 变分推断, 机器人操作
+**关键词**: 参数化技能, 示范学习, 层次策略, 变分推断, 机器人操作  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/learning_parameterized_skills_from_demonstrations/](https://papernotes.org/NeurIPS2025/robotics/learning_parameterized_skills_from_demonstrations/)  
 
 ## 一句话总结
 

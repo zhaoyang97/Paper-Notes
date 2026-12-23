@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/scheduling_your_llm_reinforcement_learning_with_reasoning_trees/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/scheduling_your_llm_reinforcement_learning_with_reasoning_trees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scheduling Your LLM Reinforcement Learning with Reasoning Trees
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=V4zln7XiJj](https://openreview.net/forum?id=V4zln7XiJj)  
 **代码**: https://github.com/zz-haooo/Re-Schedule  
 **领域**: LLM推理 / 强化学习 / 课程学习  
-**关键词**: RLVR, 推理树, 数据调度, 课程学习, GRPO
+**关键词**: RLVR, 推理树, 数据调度, 课程学习, GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/scheduling_your_llm_reinforcement_learning_with_reasoning_trees/](https://papernotes.org/ICLR2026/reinforcement_learning/scheduling_your_llm_reinforcement_learning_with_reasoning_trees/)  
 
 ## 一句话总结
 本文提出用「推理树结构」而非「答题准确率」来衡量一道题对 LLM 的真实学习难度，定义了一个新指标 Reasoning Score（r-score），并据此设计课程式数据调度算法 Re-Schedule，在六个数学推理 benchmark 上把平均准确率最高提升 3.2%。

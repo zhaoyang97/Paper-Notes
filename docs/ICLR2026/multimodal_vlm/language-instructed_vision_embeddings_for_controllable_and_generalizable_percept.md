@@ -13,6 +13,9 @@ tags:
   - "LLM数据蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/language-instructed_vision_embeddings_for_controllable_and_generalizable_percept/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/language-instructed_vision_embeddings_for_controllable_and_generalizable_percept/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language-Instructed Vision Embeddings for Controllable and Generalizable Perception
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 暂未开源  
 **领域**: 多模态VLM / 语言指令视觉表征  
 **关键词**: 语言指令视觉编码器, 可控感知, 视觉幻觉, 零样本检索, LLM数据蒸馏  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/language-instructed_vision_embeddings_for_controllable_and_generalizable_percept/](https://papernotes.org/ICLR2026/multimodal_vlm/language-instructed_vision_embeddings_for_controllable_and_generalizable_percept/)  
 
 ## 一句话总结
 LIVE 把自然语言指令直接注入视觉编码器，让同一张图在不同问题下生成不同的任务中心视觉 embedding，并用 LLM 生成的图像-问题-答案三元组训练，使轻量视觉编码器在 MMVP、GQA 和跨数据集指令检索上显著超过静态视觉表征。

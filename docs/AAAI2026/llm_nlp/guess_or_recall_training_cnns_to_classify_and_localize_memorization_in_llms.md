@@ -13,13 +13,17 @@ tags:
   - "verbatim memorization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_nlp/guess_or_recall_training_cnns_to_classify_and_localize_memorization_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/guess_or_recall_training_cnns_to_classify_and_localize_memorization_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Guess or Recall? Training CNNs to Classify and Localize Memorization in LLMs
 
 **会议**: AAAI 2026  
 **arXiv**: [2508.02573](https://arxiv.org/abs/2508.02573)  
 **代码**: [https://github.com/orailix/cnn-4-llm-memo](https://github.com/orailix/cnn-4-llm-memo)  
 **领域**: LLM/NLP  
-**关键词**: memorization taxonomy, attention analysis, CNN classifier, LLM privacy, verbatim memorization
+**关键词**: memorization taxonomy, attention analysis, CNN classifier, LLM privacy, verbatim memorization  
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/guess_or_recall_training_cnns_to_classify_and_localize_memorization_in_llms/](https://papernotes.org/AAAI2026/llm_nlp/guess_or_recall_training_cnns_to_classify_and_localize_memorization_in_llms/)  
 
 ## 一句话总结
 在 LLM 注意力权重上训练 CNN 来评估记忆化分类法与实际注意力机制的对齐程度，提出新的三类分类法（Guess/Recall/Non-Memorized），最小 F1 从 64.7% 提升至 89.0%，并定位了不同记忆类型分别依赖低层（Guess）和高层（Recall）注意力。

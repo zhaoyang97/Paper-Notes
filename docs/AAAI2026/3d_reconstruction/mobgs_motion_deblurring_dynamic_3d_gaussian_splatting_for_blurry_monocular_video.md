@@ -13,6 +13,9 @@ tags:
   - "monocular video"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/3d_reconstruction/mobgs_motion_deblurring_dynamic_3d_gaussian_splatting_for_blurry_monocular_video/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_reconstruction/mobgs_motion_deblurring_dynamic_3d_gaussian_splatting_for_blurry_monocular_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoBGS: Motion Deblurring Dynamic 3D Gaussian Splatting for Blurry Monocular Video
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 重建与渲染  
 **关键词**: 3D Gaussian Splatting, motion deblurring, dynamic novel view synthesis, Neural ODE, monocular video  
+**网页版**: [https://papernotes.org/AAAI2026/3d_reconstruction/mobgs_motion_deblurring_dynamic_3d_gaussian_splatting_for_blurry_monocular_video/](https://papernotes.org/AAAI2026/3d_reconstruction/mobgs_motion_deblurring_dynamic_3d_gaussian_splatting_for_blurry_monocular_video/)  
 
 ## 一句话总结
 

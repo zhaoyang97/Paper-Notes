@@ -13,13 +13,17 @@ tags:
   - "传感器校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/revealing_after_overwriting_an_exponential_pomdp_ope_lower_bound_under_history-d/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/revealing_after_overwriting_an_exponential_pomdp_ope_lower_bound_under_history-d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revealing After Overwriting: An Exponential POMDP OPE Lower Bound under History-Dependent Logging
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.05063](https://arxiv.org/abs/2610.05063)  
 **OpenReview**: [https://openreview.net/forum?id=fHnt37QnF2](https://openreview.net/forum?id=fHnt37QnF2)  
 **领域**: 强化学习  
-**关键词**: 部分可观测马尔可夫决策过程, 离线策略评估, 历史依赖行为策略, 样本复杂度下界, 传感器校准
+**关键词**: 部分可观测马尔可夫决策过程, 离线策略评估, 历史依赖行为策略, 样本复杂度下界, 传感器校准  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/revealing_after_overwriting_an_exponential_pomdp_ope_lower_bound_under_history-d/](https://papernotes.org/ICLR2027/reinforcement_learning/revealing_after_overwriting_an_exponential_pomdp_ope_lower_bound_under_history-d/)  
 
 ## 一句话总结
 本文针对「历史依赖日志策略 + 多步可揭示」这一 POMDP 离线策略评估（OPE）开放问题，构造了仅含 4 动作、每层至多 4 状态的双模型反例，证明即便动作重叠、历史覆盖和纯观测可揭示系数均与视界 $H$ 无关，任意估计器仍需 $\Omega(4^{H-1})$ 条轨迹；同时给出基于历史条件价值表示的有限类多项式上界，以及预算受限的覆盖前读出与重置后传感器校准的紧匹配极小极大样本复杂度。

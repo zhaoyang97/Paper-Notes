@@ -13,13 +13,17 @@ tags:
   - "velocity regularization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/flowmotion_training-free_flow_guidance_for_video_motion_transfer/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/flowmotion_training-free_flow_guidance_for_video_motion_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowMotion: Training-Free Flow Guidance for Video Motion Transfer
 
 **会议**: CVPR2026  
 **arXiv**: [2603.06289](https://arxiv.org/abs/2603.06289)  
 **代码**: [HKUST-LongGroup/FlowMotion](https://github.com/HKUST-LongGroup/FlowMotion)  
 **领域**: 视频生成  
-**关键词**: video motion transfer, flow matching, training-free, latent prediction, velocity regularization
+**关键词**: video motion transfer, flow matching, training-free, latent prediction, velocity regularization  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/flowmotion_training-free_flow_guidance_for_video_motion_transfer/](https://papernotes.org/CVPR2026/video_generation/flowmotion_training-free_flow_guidance_for_video_motion_transfer/)  
 
 ## 一句话总结
 

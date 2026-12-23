@@ -13,13 +13,17 @@ tags:
   - "注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/time-specialized_event-image_alignment_for_blur-to-video_decomposition/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/time-specialized_event-image_alignment_for_blur-to-video_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Time-Specialized Event-Image Alignment for Blur-to-Video Decomposition
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Time-Specialized_Event-Image_Alignment_for_Blur-to-Video_Decomposition_CVPR_2026_paper.html)  
 **代码**: https://github.com/ZhijingS/TSANet （有）  
 **领域**: 图像恢复 / 事件相机 / 运动去模糊  
-**关键词**: 模糊分解, 事件相机, 时间对齐, 视频重建, 注意力
+**关键词**: 模糊分解, 事件相机, 时间对齐, 视频重建, 注意力  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/time-specialized_event-image_alignment_for_blur-to-video_decomposition/](https://papernotes.org/CVPR2026/image_restoration/time-specialized_event-image_alignment_for_blur-to-video_decomposition/)  
 
 ## 一句话总结
 TSANet 用事件相机辅助，把一张运动模糊图像「展开」成高帧率清晰视频——核心是先把事件特征和图像特征都「时间专门化」对齐到任意查询时刻 $t$，再做轻量融合，在 GoPro / HighREV / EBD 三个数据集上一致超过此前 SOTA。

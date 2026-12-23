@@ -13,13 +13,17 @@ tags:
   - "具身智能"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/vlm_reasoning/what_if_emulative_simulation_with_world_models_for_situated_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_reasoning/what_if_emulative_simulation_with_world_models_for_situated_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What if? Emulative Simulation with World Models for Situated Reasoning
 
 **会议**: ECCV2026  
 **arXiv**: [2603.06445](https://arxiv.org/abs/2603.06445)  
 **代码**: [https://github.com/RuipingL/WanderDream](https://github.com/RuipingL/WanderDream)  
 **领域**: 多模态VLM / 具身推理  
-**关键词**: 模拟性模拟, 情景推理, 世界模型, 全景视频, 具身智能
+**关键词**: 模拟性模拟, 情景推理, 世界模型, 全景视频, 具身智能  
+**网页版**: [https://papernotes.org/ECCV2026/vlm_reasoning/what_if_emulative_simulation_with_world_models_for_situated_reasoning/](https://papernotes.org/ECCV2026/vlm_reasoning/what_if_emulative_simulation_with_world_models_for_situated_reasoning/)  
 
 ## 一句话总结
 WanderDream 是首个大规模"模拟探索"（emulative simulation）数据集，包含 15.8K 全景轨迹视频和 158K 问答对，让 agent 无需物理移动就能通过世界模型想象前往目标情景的完整路径并回答空间"what-if"问题。

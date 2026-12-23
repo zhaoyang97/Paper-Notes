@@ -13,12 +13,16 @@ tags:
   - "自适应温度采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/thyme_think_beyond_images/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/thyme_think_beyond_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thyme: Think Beyond Images
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gCWLkqK45O](https://openreview.net/forum?id=gCWLkqK45O)  
 **领域**: 多模态VLM / LLM推理  
-**关键词**: 视觉思考, 代码执行, 图像操作, 强化学习, 自适应温度采样
+**关键词**: 视觉思考, 代码执行, 图像操作, 强化学习, 自适应温度采样  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/thyme_think_beyond_images/](https://papernotes.org/ICLR2026/vlm_reasoning/thyme_think_beyond_images/)  
 
 ## 一句话总结
 Thyme 让多模态大模型在推理过程中自主**生成并执行代码**来完成裁剪、旋转、对比度增强等图像操作和数学计算，通过「50 万 SFT 冷启动 + GRPO-ATS 强化学习」两阶段训练激活这一能力，在近 20 个 benchmark（尤其高分辨率感知与复杂推理）上稳定超过 Qwen2.5-VL 基线。

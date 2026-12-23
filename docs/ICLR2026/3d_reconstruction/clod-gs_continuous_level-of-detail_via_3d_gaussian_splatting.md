@@ -13,6 +13,9 @@ tags:
   - "LoD"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/clod-gs_continuous_level-of-detail_via_3d_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/clod-gs_continuous_level-of-detail_via_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLoD-GS: Continuous Level-of-Detail via 3D Gaussian Splatting
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 重建与渲染  
 **关键词**: 3D高斯泼溅, 连续细节层次, 实时渲染, 距离自适应不透明度, LoD  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/clod-gs_continuous_level-of-detail_via_3d_gaussian_splatting/](https://papernotes.org/ICLR2026/3d_reconstruction/clod-gs_continuous_level-of-detail_via_3d_gaussian_splatting/)  
 
 ## 一句话总结
 CLoD-GS 给每个 3D 高斯加一个可学习的"距离衰减因子"，让基元的不透明度随观察距离平滑下降，从而在**单个模型**里实现连续可调的细节层次（CLoD），既消除了传统离散 LoD 的多份存储与切换"跳变"，又顺带把基元数量和显存压了下来。

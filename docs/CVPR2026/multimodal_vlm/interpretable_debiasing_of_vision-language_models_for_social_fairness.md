@@ -13,13 +13,17 @@ tags:
   - "神经元调控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/interpretable_debiasing_of_vision-language_models_for_social_fairness/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/interpretable_debiasing_of_vision-language_models_for_social_fairness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interpretable Debiasing of Vision-Language Models for Social Fairness
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.24014](https://arxiv.org/abs/2602.24014)  
 **代码**: 待确认  
 **领域**: 多模态VLM  
-**关键词**: VLM去偏, 社会公平, 稀疏自编码器, 可解释性, 神经元调控
+**关键词**: VLM去偏, 社会公平, 稀疏自编码器, 可解释性, 神经元调控  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/interpretable_debiasing_of_vision-language_models_for_social_fairness/](https://papernotes.org/CVPR2026/multimodal_vlm/interpretable_debiasing_of_vision-language_models_for_social_fairness/)  
 
 ## 一句话总结
 提出 DeBiasLens，通过在 VLM 编码器上训练稀疏自编码器（SAE）来定位编码社会属性的"社会神经元"，然后在推理时选择性去激活这些神经元以缓解偏见，在 CLIP 上降低 Max Skew 9-16%，在 InternVL2 上降低性别偏差比例 40-50%，同时保持通用性能。

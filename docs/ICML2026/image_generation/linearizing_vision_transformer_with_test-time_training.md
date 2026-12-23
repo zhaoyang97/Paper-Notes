@@ -13,13 +13,17 @@ tags:
   - "DiT 加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/linearizing_vision_transformer_with_test-time_training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/linearizing_vision_transformer_with_test-time_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Linearizing Vision Transformer with Test-Time Training
 
 **会议**: ICML 2026  
 **arXiv**: [2605.02772](https://arxiv.org/abs/2605.02772)  
 **代码**: 暂未公开  
 **领域**: 图像生成 / 视觉 Transformer / 线性注意力 / Stable Diffusion 加速  
-**关键词**: Test-Time Training、Linear Attention、Weight Inheritance、Instance Normalization、DiT 加速
+**关键词**: Test-Time Training、Linear Attention、Weight Inheritance、Instance Normalization、DiT 加速  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/linearizing_vision_transformer_with_test-time_training/](https://papernotes.org/ICML2026/image_generation/linearizing_vision_transformer_with_test-time_training/)  
 
 ## 一句话总结
 作者发现两层 TTT 内模型在结构上等价于 Softmax 注意力（Softmax 可看作两层动态 MLP），由此实现 Q/K/V/MLP 的全权重直接继承，再通过 key Instance Normalization 处理 shift-invariance、depthwise conv on Q/K 补齐 locality，仅 1 小时微调就把 Stable Diffusion 3.5 线性化并加速 1.32×–1.47×。

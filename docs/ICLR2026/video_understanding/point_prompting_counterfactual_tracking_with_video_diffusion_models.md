@@ -13,6 +13,9 @@ tags:
   - "SDEdit"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/point_prompting_counterfactual_tracking_with_video_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/point_prompting_counterfactual_tracking_with_video_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Point Prompting: Counterfactual Tracking with Video Diffusion Models
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **项目页**: https://point-prompting.github.io  
 **代码**: 待确认  
 **领域**: 视频理解 / 点追踪 / 视频扩散模型  
-**关键词**: 点追踪, 视频扩散模型, 反事实建模, 零样本, SDEdit
+**关键词**: 点追踪, 视频扩散模型, 反事实建模, 零样本, SDEdit  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/point_prompting_counterfactual_tracking_with_video_diffusion_models/](https://papernotes.org/ICLR2026/video_understanding/point_prompting_counterfactual_tracking_with_video_diffusion_models/)  
 
 ## 一句话总结
 本文发现预训练的图像条件视频扩散模型自带"零样本点追踪"能力——只要在首帧目标点上画一个醒目的红点，再用 SDEdit 重新生成后续帧，红点会被传播到每一帧描出轨迹，配合"用原始帧作负提示"的反事实增强，在 TAP-Vid 上超过所有零样本基线、逼近自监督方法，并能穿越遮挡。

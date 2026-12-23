@@ -13,13 +13,17 @@ tags:
   - "Lipschitz robustness"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/object_detection/scalable_explainable_and_provably_robust_anomaly_detection_with_one-step_flow_ma/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/object_detection/scalable_explainable_and_provably_robust_anomaly_detection_with_one-step_flow_ma/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable, Explainable and Provably Robust Anomaly Detection with One-Step Flow Matching
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.18328](https://arxiv.org/abs/2510.18328)  
 **代码**: [ZhongLIFR/TCCM-NIPS](https://github.com/ZhongLIFR/TCCM-NIPS)  
 **领域**: 图像生成  
-**关键词**: 异常检测, flow matching, 表格数据, 可解释性, Lipschitz robustness
+**关键词**: 异常检测, flow matching, 表格数据, 可解释性, Lipschitz robustness  
+**网页版**: [https://papernotes.org/NeurIPS2025/object_detection/scalable_explainable_and_provably_robust_anomaly_detection_with_one-step_flow_ma/](https://papernotes.org/NeurIPS2025/object_detection/scalable_explainable_and_provably_robust_anomaly_detection_with_one-step_flow_ma/)  
 
 ## 一句话总结
 提出 TCCM（Time-Conditioned Contraction Matching），一种受 flow matching 启发的表格数据半监督异常检测方法，通过学习将正常数据收缩到原点的时间条件速度场，仅需单步前向推理即可计算异常分数，在 ADBench 47 个数据集上取得 AUROC 和 AUPRC 双第一，推理速度比 DTE 快 1573 倍。

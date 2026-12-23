@@ -13,13 +13,17 @@ tags:
   - "跨模态融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/textovsr_text-guided_real-world_opera_video_super-resolution/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/textovsr_text-guided_real-world_opera_video_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TextOVSR: Text-Guided Real-World Opera Video Super-Resolution
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chang_TextOVSR_Text-Guided_Real-World_Opera_Video_Super-Resolution_CVPR_2026_paper.html)  
 **代码**: https://github.com/ChangHua0/TextOVSR  
 **领域**: 图像恢复 / 视频超分辨率  
-**关键词**: 真实世界视频超分、戏曲视频、文本引导、退化建模、跨模态融合
+**关键词**: 真实世界视频超分、戏曲视频、文本引导、退化建模、跨模态融合  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/textovsr_text-guided_real-world_opera_video_super-resolution/](https://papernotes.org/CVPR2026/image_restoration/textovsr_text-guided_real-world_opera_video_super-resolution/)  
 
 ## 一句话总结
 针对老旧戏曲视频画质差、真实退化难建模的问题，TextOVSR 引入「退化描述文本」和「内容描述文本」两类提示，搭一个正/负双分支网络——负分支用退化文本约束解空间、正分支用内容文本补语义，再配一个退化鲁棒的跨模态融合模块（DRF）和一个吃文本语义的判别器（TED），在自建 OperaLQ 真实退化基准上把无参考画质指标刷到 SOTA。

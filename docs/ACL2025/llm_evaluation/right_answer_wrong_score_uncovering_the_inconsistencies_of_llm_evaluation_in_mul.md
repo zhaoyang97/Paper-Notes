@@ -13,6 +13,9 @@ tags:
   - "对抗性评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/right_answer_wrong_score_uncovering_the_inconsistencies_of_llm_evaluation_in_mul/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/right_answer_wrong_score_uncovering_the_inconsistencies_of_llm_evaluation_in_mul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Right Answer, Wrong Score: Uncovering the Inconsistencies of LLM Evaluation in Multiple-Choice QA
 
 **会议**: ACL 2025  
@@ -20,7 +23,8 @@ tags:
 **作者**: Francesco Maria Molfese, Luca Moroni, Luca Gioffré, Alessandro Scirè, Simone Conia, Roberto Navigli (Sapienza University of Rome / Babelscape)
 **代码**: [github.com/SapienzaNLP/mcqa-eval](https://github.com/SapienzaNLP/mcqa-eval)  
 **领域**: LLM评测  
-**关键词**: 多选问答评估, LLM评测一致性, 答案提取策略, CoT推理, 对抗性评估
+**关键词**: 多选问答评估, LLM评测一致性, 答案提取策略, CoT推理, 对抗性评估  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/right_answer_wrong_score_uncovering_the_inconsistencies_of_llm_evaluation_in_mul/](https://papernotes.org/ACL2025/llm_evaluation/right_answer_wrong_score_uncovering_the_inconsistencies_of_llm_evaluation_in_mul/)  
 
 ## 一句话总结
 

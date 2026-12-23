@@ -14,13 +14,17 @@ tags:
   - "真实信息量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/dd-ranking_rethinking_the_evaluation_of_dataset_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/dd-ranking_rethinking_the_evaluation_of_dataset_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DD-Ranking: Rethinking the Evaluation of Dataset Distillation
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2505.13300](https://arxiv.org/abs/2505.13300)  
 **代码**: [https://github.com/NUS-HPC-AI-Lab/DD-Ranking.git](https://github.com/NUS-HPC-AI-Lab/DD-Ranking.git)  
 **领域**: 模型压缩  
-**关键词**: 数据集蒸馏, 基准评测, 软标签, 数据增强, 真实信息量
+**关键词**: 数据集蒸馏, 基准评测, 软标签, 数据增强, 真实信息量  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/dd-ranking_rethinking_the_evaluation_of_dataset_distillation/](https://papernotes.org/NeurIPS2026/model_compression/dd-ranking_rethinking_the_evaluation_of_dataset_distillation/)  
 
 ## 一句话总结
 针对近年数据集蒸馏（DD）依靠复杂软标签与强数据增强人为虚标测试准确率的乱象，本文提出了统一解耦评测基准 DD-Ranking，引入标签鲁棒性得分（LRS）与数据增强鲁棒性得分（ARS），揭示出真实合成图像质量往往甚至落后于随机采样的严峻现状。

@@ -13,12 +13,16 @@ tags:
   - "遮挡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/mv-tap_tracking_any_point_in_multi-view_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/mv-tap_tracking_any_point_in_multi-view_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MV-TAP: Tracking Any Point in Multi-View Videos
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Koo_MV-TAP_Tracking_Any_Point_in_Multi-View_Videos_CVPR_2026_paper.html)  
 **领域**: 视频理解 / 点跟踪 / 多视图几何  
-**关键词**: 任意点跟踪, 多视图, 视角注意力, 相机几何编码, 遮挡
+**关键词**: 任意点跟踪, 多视图, 视角注意力, 相机几何编码, 遮挡  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/mv-tap_tracking_any_point_in_multi-view_videos/](https://papernotes.org/CVPR2026/video_understanding/mv-tap_tracking_any_point_in_multi-view_videos/)  
 
 ## 一句话总结
 MV-TAP 把"任意点跟踪"（Track Any Point）从单视图扩展到多视图同步视频，直接在 2D 像素空间建模，靠相机射线编码注入几何上下文、再用一层视角注意力跨视角交换信息，从而在单视角被遮挡/运动模糊处借助其他视角把轨迹补全，在 DexYCB / Panoptic Studio / Kubric / Harmony4D 上全面超过逐视角独立跟踪的单视图 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "可解释指标"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/geodiv_framework_for_measuring_geographical_diversity_in_text-to-image_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/geodiv_framework_for_measuring_geographical_diversity_in_text-to-image_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoDiv: Framework for Measuring Geographical Diversity in Text-to-Image Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.22120](https://arxiv.org/abs/2602.22120)  
 **代码**: [GitHub](https://github.com/moha23/geodiv)  
 **领域**: 文本到图像生成 / 公平性评估  
-**关键词**: 地理多样性, 文本到图像模型, 社会经济偏见, VLM评估, 可解释指标
+**关键词**: 地理多样性, 文本到图像模型, 社会经济偏见, VLM评估, 可解释指标  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/geodiv_framework_for_measuring_geographical_diversity_in_text-to-image_models/](https://papernotes.org/ICLR2026/image_generation/geodiv_framework_for_measuring_geographical_diversity_in_text-to-image_models/)  
 
 ## 一句话总结
 提出 GeoDiv 框架，利用 LLM 和 VLM 的世界知识，从社会经济视觉指数（SEVI）和视觉多样性指数（VDI）两个维度系统评估 T2I 模型的地理多样性，揭示了模型对印度、尼日利亚等国家存在系统性贫困化偏见。

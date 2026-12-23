@@ -13,6 +13,9 @@ tags:
   - "科学图像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/seeing_through_the_prism_compound_controllable_restoration_of_scientific_images/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/seeing_through_the_prism_compound_controllable_restoration_of_scientific_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing Through the PRISM: Compound & Controllable Restoration of Scientific Images
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 有（论文称已开源，缓存未给出具体链接）  
 **领域**: 图像恢复 / 科学图像恢复  
 **关键词**: 复合退化、可控图像恢复、条件扩散、对比解耦、科学图像  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/seeing_through_the_prism_compound_controllable_restoration_of_scientific_images/](https://papernotes.org/ICLR2026/image_restoration/seeing_through_the_prism_compound_controllable_restoration_of_scientific_images/)  
 
 ## 一句话总结
 PRISM 把复合退化样本、加权对比解耦的 CLIP 表征和文本条件扩散结合起来，让科学图像可以一次性恢复多种混合退化，也能按专家提示只修正指定退化，从而在保真指标、零样本复合退化和下游科学任务上都优于现有 all-in-one / diffusion / composite restoration 基线。

@@ -13,13 +13,17 @@ tags:
   - "progressive training"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/3d_reconstruction/arbitrary-scale_3d_gaussian_super-resolution/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_reconstruction/arbitrary-scale_3d_gaussian_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Arbitrary-Scale 3D Gaussian Super-Resolution
 
 **会议**: AAAI 2026  
 **arXiv**: [2508.16467](https://arxiv.org/abs/2508.16467)  
 **代码**: [https://github.com/huimin-zeng/Arbi-3DGSR](https://github.com/huimin-zeng/Arbi-3DGSR)  
 **领域**: 重建与渲染  
-**关键词**: 3DGS, arbitrary-scale super-resolution, scale-aware rendering, generative prior, progressive training
+**关键词**: 3DGS, arbitrary-scale super-resolution, scale-aware rendering, generative prior, progressive training  
+**网页版**: [https://papernotes.org/AAAI2026/3d_reconstruction/arbitrary-scale_3d_gaussian_super-resolution/](https://papernotes.org/AAAI2026/3d_reconstruction/arbitrary-scale_3d_gaussian_super-resolution/)  
 
 ## 一句话总结
 提出Arbi-3DGSR集成框架，通过尺度感知渲染、生成先验引导优化和渐进超分三个核心组件，首次实现单个3DGS模型支持任意（包括非整数）倍率的高分辨率渲染，在×5.7倍率下PSNR比3DGS提升6.59dB，且保持85 FPS实时速度。

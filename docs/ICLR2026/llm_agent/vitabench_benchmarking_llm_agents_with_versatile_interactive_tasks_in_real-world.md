@@ -13,13 +13,17 @@ tags:
   - "Rubric 评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/vitabench_benchmarking_llm_agents_with_versatile_interactive_tasks_in_real-world/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/vitabench_benchmarking_llm_agents_with_versatile_interactive_tasks_in_real-world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VitaBench: Benchmarking LLM Agents with Versatile Interactive Tasks in Real-world Applications
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rtcX9qOBaz](https://openreview.net/forum?id=rtcX9qOBaz)  
 **代码**: https://vitabench.github.io  
 **领域**: Agent / LLM 评测  
-**关键词**: Agent Benchmark, 工具调用, 多轮交互, 用户模拟器, Rubric 评估
+**关键词**: Agent Benchmark, 工具调用, 多轮交互, 用户模拟器, Rubric 评估  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/vitabench_benchmarking_llm_agents_with_versatile_interactive_tasks_in_real-world/](https://papernotes.org/ICLR2026/llm_agent/vitabench_benchmarking_llm_agents_with_versatile_interactive_tasks_in_real-world/)  
 
 ## 一句话总结
 VitaBench 把外卖、到店、在线旅行三大生活服务场景抽象成一个含 66 个工具、400 个任务的最复杂"生活服务"模拟环境，用工具依赖图取代领域策略文档让 agent 自主探索，再配一个 rubric 滑动窗口评估器来打分，结果发现即便最强模型在跨场景任务上也只有 30% 成功率。

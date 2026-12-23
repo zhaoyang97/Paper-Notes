@@ -13,13 +13,17 @@ tags:
   - "潜空间扩散"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/cross-chirality_generalization_by_axial_vectors_for_hetero-chiral_protein-peptid/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/cross-chirality_generalization_by_axial_vectors_for_hetero-chiral_protein-peptid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Chirality Generalization by Axial Vectors for Hetero-Chiral Protein-Peptide Interaction Design
 
 **会议**: ICML2026  
 **arXiv**: [2602.20176](https://arxiv.org/abs/2602.20176)  
 **代码**: https://github.com/YZY010418/PepMirror  
 **领域**: 科学计算 / 蛋白-多肽设计 / 等变神经网络  
-**关键词**: D-肽设计, 轴向量, $SE(3)$ 等变, 镜像对映体, 潜空间扩散
+**关键词**: D-肽设计, 轴向量, $SE(3)$ 等变, 镜像对映体, 潜空间扩散  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/cross-chirality_generalization_by_axial_vectors_for_hetero-chiral_protein-peptid/](https://papernotes.org/ICML2026/computational_biology/cross-chirality_generalization_by_axial_vectors_for_hetero-chiral_protein-peptid/)  
 
 ## 一句话总结
 本文提出 AFI（Axial Feature Injection），把轴向量特征以线性混合方式注入 $E(3)$-等变标量化模型的极向量通道，使其退化为 $SE(3)$-等变并对手性敏感；以此改造 UniMoMo 得到 PepMirror，仅用同手性（L-L）训练数据即可零样本生成异手性（D-L）多肽 binder，并通过湿实验在 CD38 靶点上验证为首个实验确证的 AI de novo D-肽设计框架。

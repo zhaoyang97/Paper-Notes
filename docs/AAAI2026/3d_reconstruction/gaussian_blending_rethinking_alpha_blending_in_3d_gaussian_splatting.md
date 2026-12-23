@@ -13,13 +13,17 @@ tags:
   - "像素内空间分布"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/3d_reconstruction/gaussian_blending_rethinking_alpha_blending_in_3d_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_reconstruction/gaussian_blending_rethinking_alpha_blending_in_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gaussian Blending: Rethinking Alpha Blending in 3D Gaussian Splatting
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.15102](https://arxiv.org/abs/2511.15102)  
 **代码**: 待公开  
 **领域**: 重建与渲染  
-**关键词**: 3D Gaussian Splatting, Alpha Blending, 抗锯齿, 多尺度渲染, 像素内空间分布
+**关键词**: 3D Gaussian Splatting, Alpha Blending, 抗锯齿, 多尺度渲染, 像素内空间分布  
+**网页版**: [https://papernotes.org/AAAI2026/3d_reconstruction/gaussian_blending_rethinking_alpha_blending_in_3d_gaussian_splatting/](https://papernotes.org/AAAI2026/3d_reconstruction/gaussian_blending_rethinking_alpha_blending_in_3d_gaussian_splatting/)  
 
 ## 一句话总结
 重新审视3DGS中的标量alpha blending，指出其忽略像素内空间变化是多尺度渲染伪影（放大erosion/缩小dilation）的根源，提出Gaussian Blending——将alpha和transmittance建模为像素内的空间分布（2D uniform window），实现实时抗锯齿且无需重训练，在多尺度Blender上PSNR从31.59→35.80。

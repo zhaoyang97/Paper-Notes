@@ -13,13 +13,17 @@ tags:
   - "频率分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/freescale_unleashing_the_resolution_of_diffusion_models_via_tuning-free_scale_fu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/freescale_unleashing_the_resolution_of_diffusion_models_via_tuning-free_scale_fu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreeScale: Unleashing the Resolution of Diffusion Models via Tuning-Free Scale Fusion
 
 **会议**: ICCV 2025  
 **arXiv**: [2412.09626](https://arxiv.org/abs/2412.09626)  
 **代码**: [http://haonanqiu.com/projects/FreeScale.html](http://haonanqiu.com/projects/FreeScale.html)  
 **领域**: 图像生成  
-**关键词**: 高分辨率生成, 扩散模型, 无需训练, 尺度融合, 频率分解
+**关键词**: 高分辨率生成, 扩散模型, 无需训练, 尺度融合, 频率分解  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/freescale_unleashing_the_resolution_of_diffusion_models_via_tuning-free_scale_fu/](https://papernotes.org/ICCV2025/image_generation/freescale_unleashing_the_resolution_of_diffusion_models_via_tuning-free_scale_fu/)  
 
 ## 一句话总结
 

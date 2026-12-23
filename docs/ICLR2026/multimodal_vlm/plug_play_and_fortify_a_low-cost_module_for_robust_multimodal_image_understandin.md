@@ -13,13 +13,17 @@ tags:
   - "鲁棒多模态理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/plug_play_and_fortify_a_low-cost_module_for_robust_multimodal_image_understandin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/plug_play_and_fortify_a_low-cost_module_for_robust_multimodal_image_understandin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Plug, Play, and Fortify: A Low-Cost Module for Robust Multimodal Image Understanding
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7KluEfmiXG](https://openreview.net/forum?id=7KluEfmiXG)  
 **代码**: https://github.com/a6103121/MWAM  
 **领域**: 多模态VLM  
-**关键词**: 缺失模态, 模态偏好, 频域分析, 即插即用, 鲁棒多模态理解
+**关键词**: 缺失模态, 模态偏好, 频域分析, 即插即用, 鲁棒多模态理解  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/plug_play_and_fortify_a_low-cost_module_for_robust_multimodal_image_understandin/](https://papernotes.org/ICLR2026/multimodal_vlm/plug_play_and_fortify_a_low-cost_module_for_robust_multimodal_image_understandin/)  
 
 ## 一句话总结
 针对多模态模型在推理时缺失某个模态就性能崩溃的问题，作者发现"哪个模态被偏爱"可以在频域里被量化，于是提出频率比度量（FRM）和一个即插即用、几乎零参数的权重分配模块（MWAM），在训练时给被冷落的模态加权、把优化拉平，让多种 CNN/ViT 骨干在各种模态缺失组合下都更鲁棒。

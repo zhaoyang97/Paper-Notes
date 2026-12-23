@@ -13,13 +13,17 @@ tags:
   - "生成效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/image_generation/mentor_efficient_multimodal-conditioned_tuning_for_autoregressive_vision_generat/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/image_generation/mentor_efficient_multimodal-conditioned_tuning_for_autoregressive_vision_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MENTOR: Efficient Autoregressive Image Generation with Balanced Multimodal Control
 
 **会议**: ACL2026 Findings  
 **arXiv**: [2507.09574](https://arxiv.org/abs/2507.09574)  
 **代码**: 项目页 https://haozhezhao.github.io/MENTOR.page（cache 未给出 GitHub 链接）  
 **领域**: 多模态条件图像生成 / 自回归生成  
-**关键词**: 自回归图像生成、多模态控制、两阶段训练、DreamBench++、生成效率
+**关键词**: 自回归图像生成、多模态控制、两阶段训练、DreamBench++、生成效率  
+**网页版**: [https://papernotes.org/ACL2026/image_generation/mentor_efficient_multimodal-conditioned_tuning_for_autoregressive_vision_generat/](https://papernotes.org/ACL2026/image_generation/mentor_efficient_multimodal-conditioned_tuning_for_autoregressive_vision_generat/)  
 
 ## 一句话总结
 MENTOR 用统一自回归 decoder 和两阶段多模态训练，把参考图像与文本指令对齐到同一生成前缀中，在仅 3M 训练数据和 8 张 A100 约 1.5 天训练预算下，取得了较好的概念保持与 prompt following 平衡。

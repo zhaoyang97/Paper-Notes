@@ -13,13 +13,17 @@ tags:
   - "特征再编码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/graph_learning/structure-centric_graph_foundation_model_via_geometric_bases/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/structure-centric_graph_foundation_model_via_geometric_bases/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structure-Centric Graph Foundation Model via Geometric Bases
 
 **会议**: ICML 2026  
 **arXiv**: [2605.08689](https://arxiv.org/abs/2605.08689)  
 **代码**: https://github.com/Xd-He/SCGFM  
 **领域**: 图基础模型 / 跨域迁移 / Gromov–Wasserstein / 度量几何  
-**关键词**: 结构中心 GFM、几何基、Sliced GW、结构坐标、特征再编码
+**关键词**: 结构中心 GFM、几何基、Sliced GW、结构坐标、特征再编码  
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/structure-centric_graph_foundation_model_via_geometric_bases/](https://papernotes.org/ICML2026/graph_learning/structure-centric_graph_foundation_model_via_geometric_bases/)  
 
 ## 一句话总结
 SCGFM 把跨域图基础模型重写为度量测度空间上的"三角测量"问题：学一组 $K$ 个可训练几何基 $\{B_k\}$，每个图用其与各基的 Gromov–Wasserstein 距离 $\delta_k$ softmax 得到一组结构坐标 $\mathbf{w}$，再用基上的 OT plan 把节点特征汇聚到统一维度，从而摆脱"必须对齐节点特征空间"的传统 GFM 桎梏，在 in-domain 与 OOD 少样本图/节点分类上都打过 baseline。

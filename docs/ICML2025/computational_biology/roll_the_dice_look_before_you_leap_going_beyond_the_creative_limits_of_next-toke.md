@@ -15,13 +15,17 @@ tags:
   - "algorithmic creativity"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/computational_biology/roll_the_dice_look_before_you_leap_going_beyond_the_creative_limits_of_next-toke/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/roll_the_dice_look_before_you_leap_going_beyond_the_creative_limits_of_next-toke/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Roll the Dice & Look Before You Leap: Going Beyond the Creative Limits of Next-Token Prediction
 
 **会议**: ICML2025 Oral  
 **arXiv**: [2504.15266](https://arxiv.org/abs/2504.15266)  
 **代码**: [chenwu98/algorithmic-creativity](https://github.com/chenwu98/algorithmic-creativity)  
 **领域**: LLM/NLP  
-**关键词**: next-token prediction, multi-token prediction, creativity, teacherless training, diffusion, seed-conditioning, algorithmic creativity
+**关键词**: next-token prediction, multi-token prediction, creativity, teacherless training, diffusion, seed-conditioning, algorithmic creativity  
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/roll_the_dice_look_before_you_leap_going_beyond_the_creative_limits_of_next-toke/](https://papernotes.org/ICML2025/computational_biology/roll_the_dice_look_before_you_leap_going_beyond_the_creative_limits_of_next-toke/)  
 
 ## 一句话总结
 

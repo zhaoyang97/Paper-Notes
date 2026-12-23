@@ -12,13 +12,17 @@ tags:
   - "Rademacher复杂度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/improved_learning_via_k-dtw_a_novel_dissimilarity_measure_for_curves/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/improved_learning_via_k-dtw_a_novel_dissimilarity_measure_for_curves/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improved Learning via k-DTW: A Novel Dissimilarity Measure for Curves
 
 **会议**: ICML2025  
 **arXiv**: [2505.23431](https://arxiv.org/abs/2505.23431)  
 **代码**: [akrivosija/kDTW](https://github.com/akrivosija/kDTW)  
 **领域**: 其他/距离度量  
-**关键词**: 动态时间规整, 曲线相似性, Fréchet距离, 学习理论, Rademacher复杂度
+**关键词**: 动态时间规整, 曲线相似性, Fréchet距离, 学习理论, Rademacher复杂度  
+**网页版**: [https://papernotes.org/ICML2025/others/improved_learning_via_k-dtw_a_novel_dissimilarity_measure_for_curves/](https://papernotes.org/ICML2025/others/improved_learning_via_k-dtw_a_novel_dissimilarity_measure_for_curves/)  
 
 ## 一句话总结
 

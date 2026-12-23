@@ -13,13 +13,17 @@ tags:
   - "序数对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/h2-surv_hierarchical_hyperbolic_multimodal_representation_learning_for_survival_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/h2-surv_hierarchical_hyperbolic_multimodal_representation_learning_for_survival_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # H2-Surv: Hierarchical Hyperbolic Multimodal Representation Learning for Survival Prediction
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_H2-Surv_Hierarchical_Hyperbolic_Multimodal_Representation_Learning_for_Survival_Prediction_CVPR_2026_paper.html)  
 **代码**: 暂未开源（原文称接收后发布）  
 **领域**: 医学图像  
-**关键词**: 生存预测、双曲几何、病理-基因组多模态、层次结构、序数对比学习
+**关键词**: 生存预测、双曲几何、病理-基因组多模态、层次结构、序数对比学习  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/h2-surv_hierarchical_hyperbolic_multimodal_representation_learning_for_survival_/](https://papernotes.org/CVPR2026/medical_imaging/h2-surv_hierarchical_hyperbolic_multimodal_representation_learning_for_survival_/)  
 
 ## 一句话总结
 H2-Surv 把病理 WSI 和基因组特征一起嵌入双曲（Poincaré 球）空间，用层次距离约束 + 跨模态蕴含锥建模"基因组比病理更抽象、且各自有 patient→WSI/pathway→patch/gene 的树状层次"，再用时间序数对比损失保住生存时间的连续序关系，在 TCGA/CPTAC 六个数据集上把平均 C-index 从 0.684 抬到 0.716。

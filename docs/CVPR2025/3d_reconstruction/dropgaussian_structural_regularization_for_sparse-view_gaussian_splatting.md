@@ -13,13 +13,17 @@ tags:
   - "无先验方法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/dropgaussian_structural_regularization_for_sparse-view_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/dropgaussian_structural_regularization_for_sparse-view_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DropGaussian: Structural Regularization for Sparse-view Gaussian Splatting
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.00773](https://arxiv.org/abs/2504.00773)  
 **代码**: [https://github.com/DCVL-3D/DropGaussian_release](https://github.com/DCVL-3D/DropGaussian_release)  
 **领域**: 重建与渲染  
-**关键词**: 稀疏视角新视角合成, 3D高斯泼溅, 过拟合正则化, Dropout, 无先验方法
+**关键词**: 稀疏视角新视角合成, 3D高斯泼溅, 过拟合正则化, Dropout, 无先验方法  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/dropgaussian_structural_regularization_for_sparse-view_gaussian_splatting/](https://papernotes.org/CVPR2025/3d_reconstruction/dropgaussian_structural_regularization_for_sparse-view_gaussian_splatting/)  
 
 ## 一句话总结
 DropGaussian 提出了一种无需额外先验的简单正则化方法，通过在 3DGS 训练中随机丢弃高斯并引入不透明度补偿因子，使被遮挡的远距离高斯获得更大梯度和可见性，并采用渐进式丢弃率策略有效缓解稀疏视角下的过拟合问题，在不增加计算复杂度的情况下达到与先验方法可比的性能。

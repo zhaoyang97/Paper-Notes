@@ -13,13 +13,17 @@ tags:
   - "组合优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/pathwise_planning_through_world_model_for_automated_heuristic_design_via_self-ev/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/pathwise_planning_through_world_model_for_automated_heuristic_design_via_self-ev/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PathWise: Planning through World Model for Automated Heuristic Design via Self-Evolving LLMs
 
 **会议**: ICML 2026  
 **arXiv**: [2601.20539](https://arxiv.org/abs/2601.20539)  
 **代码**: 待确认  
 **领域**: 优化 / LLM 用于组合优化 / 自动启发式设计  
-**关键词**: 自动启发式设计, 多智能体 LLM, 蕴含图, 世界模型, 组合优化
+**关键词**: 自动启发式设计, 多智能体 LLM, 蕴含图, 世界模型, 组合优化  
+**网页版**: [https://papernotes.org/ICML2026/optimization/pathwise_planning_through_world_model_for_automated_heuristic_design_via_self-ev/](https://papernotes.org/ICML2026/optimization/pathwise_planning_through_world_model_for_automated_heuristic_design_via_self-ev/)  
 
 ## 一句话总结
 PathWise 把 LLM 自动启发式设计（AHD）重新建模成一条在"蕴含图"上展开的序列决策过程，由策略 / 世界模型 / 双评价四个 LLM 智能体协作，用反思替代梯度更新，在 TSP、CVRP、KP、装箱等问题上以 50% 的评估预算超过 FunSearch、EoH、ReEvo、HSEvo、MCTS-AHD 等主流基线。

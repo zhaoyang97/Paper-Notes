@@ -13,13 +13,17 @@ tags:
   - "构象集合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/simplefold_folding_proteins_is_simpler_than_you_think/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/simplefold_folding_proteins_is_simpler_than_you_think/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SimpleFold: Folding Proteins is Simpler Than You Think
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0j0MmK7EMA](https://openreview.net/forum?id=0j0MmK7EMA)  
 **代码**: 无  
 **领域**: 计算生物学 / 蛋白质折叠 / 生成式建模  
-**关键词**: 蛋白质折叠, Flow Matching, 通用 Transformer, 生成式模型, 构象集合
+**关键词**: 蛋白质折叠, Flow Matching, 通用 Transformer, 生成式模型, 构象集合  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/simplefold_folding_proteins_is_simpler_than_you_think/](https://papernotes.org/ICLR2026/computational_biology/simplefold_folding_proteins_is_simpler_than_you_think/)  
 
 ## 一句话总结
 SimpleFold 把蛋白质折叠当成「氨基酸序列→全原子 3D 结构」的条件生成任务，仅用标准 Transformer 块 + flow-matching 目标训练，彻底丢掉 AlphaFold2 那套 MSA、配对表示、三角更新和等变模块，在 9M 蒸馏结构上把模型规模拉到 3B，在标准折叠基准上逼近 SOTA，并在构象集合生成上表现尤其突出。

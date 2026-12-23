@@ -13,13 +13,17 @@ tags:
   - "多元对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/cold-steer_steering_large_language_models_via_in-context_one-step_learning_dynam/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/cold-steer_steering_large_language_models_via_in-context_one-step_learning_dynam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COLD-Steer: Steering Large Language Models via In-Context One-step Learning Dynamics
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.06495](https://arxiv.org/abs/2603.06495)  
 **代码**: [https://github.com/Ksartik/cold-steer](https://github.com/Ksartik/cold-steer)  
 **领域**: 优化  
-**关键词**: 激活转向, 学习动力学, 无训练推理, 样本效率, 多元对齐
+**关键词**: 激活转向, 学习动力学, 无训练推理, 样本效率, 多元对齐  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/cold-steer_steering_large_language_models_via_in-context_one-step_learning_dynam/](https://papernotes.org/ICLR2026/optimization/cold-steer_steering_large_language_models_via_in-context_one-step_learning_dynam/)  
 
 ## 一句话总结
 提出 COLD-Steer，通过近似梯度下降在上下文示例上产生的表征变化来实现无训练的 LLM 激活转向，在仅用 50 分之一样本量的情况下达到 95% 的转向效果。

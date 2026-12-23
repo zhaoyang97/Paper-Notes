@@ -13,13 +13,17 @@ tags:
   - "姿态迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/model_compression/motionfollower_editing_video_motion_via_score-guided_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/motionfollower_editing_video_motion_via_score-guided_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MotionFollower: Editing Video Motion via Lightweight Score-Guided Diffusion
 
 **会议**: ICCV2025  
 **arXiv**: [2405.20325](https://arxiv.org/abs/2405.20325)  
 **代码**: [francis-rings/MotionFollower](https://francis-rings.github.io/MotionFollower/)  
 **领域**: 模型压缩  
-**关键词**: 视频运动编辑, 扩散模型, 分数引导, 轻量化控制器, 姿态迁移
+**关键词**: 视频运动编辑, 扩散模型, 分数引导, 轻量化控制器, 姿态迁移  
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/motionfollower_editing_video_motion_via_score-guided_diffusion/](https://papernotes.org/ICCV2025/model_compression/motionfollower_editing_video_motion_via_score-guided_diffusion/)  
 
 ## 一句话总结
 

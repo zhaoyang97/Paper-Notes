@@ -13,13 +13,17 @@ tags:
   - "具身智能"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/robotics/citywalker_learning_embodied_urban_navigation_from_web-scale_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/citywalker_learning_embodied_urban_navigation_from_web-scale_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CityWalker: Learning Embodied Urban Navigation from Web-Scale Videos
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.17820](https://arxiv.org/abs/2411.17820)  
 **代码**: [https://ai4ce.github.io/CityWalker/](https://ai4ce.github.io/CityWalker/)  
 **领域**: 具身导航 / 强化学习  
-**关键词**: 城市导航, 模仿学习, 视觉里程计, 网络视频训练, 具身智能
+**关键词**: 城市导航, 模仿学习, 视觉里程计, 网络视频训练, 具身智能  
+**网页版**: [https://papernotes.org/CVPR2025/robotics/citywalker_learning_embodied_urban_navigation_from_web-scale_videos/](https://papernotes.org/CVPR2025/robotics/citywalker_learning_embodied_urban_navigation_from_web-scale_videos/)  
 
 ## 一句话总结
 利用互联网上超过 2000 小时的城市步行和驾驶视频，通过视觉里程计 (VO) 自动提取动作标签进行大规模模仿学习，训练出能在复杂动态城市环境中导航的具身智能体，真实部署成功率达 77.3%，显著超越现有方法。

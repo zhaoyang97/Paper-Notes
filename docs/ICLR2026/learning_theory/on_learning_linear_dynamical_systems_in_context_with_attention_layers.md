@@ -15,13 +15,17 @@ tags:
   - "梯度下降等价"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/on_learning_linear_dynamical_systems_in_context_with_attention_layers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/on_learning_linear_dynamical_systems_in_context_with_attention_layers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On learning linear dynamical systems in context with attention layers
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=os7OLubIMI](https://openreview.net/forum?id=os7OLubIMI)  
 **代码**: https://github.com/XHZhang01/icl-for-lds-data  
 **领域**: 学习理论 / 上下文学习 / Transformer 表达力  
-**关键词**: in-context learning, 线性注意力, 线性动力系统, 系统辨识, 梯度下降等价
+**关键词**: in-context learning, 线性注意力, 线性动力系统, 系统辨识, 梯度下降等价  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/on_learning_linear_dynamical_systems_in_context_with_attention_layers/](https://papernotes.org/ICLR2026/learning_theory/on_learning_linear_dynamical_systems_in_context_with_attention_layers/)  
 
 ## 一句话总结
 本文给出单层线性注意力在「噪声线性动力系统（LDS）」上下文学习任务里的**最优权重显式解**，证明它在一阶自回归近似（AR(1)）下等价于对自回归最小二乘损失做一步梯度下降，并通过实验把 AR(s)（$s\ge2$）的最优解结构与预条件共轭梯度（PCG）方法联系起来，从而为「Transformer 预测精度能逼平 Kalman 滤波」这一经验现象提供了理论解释。

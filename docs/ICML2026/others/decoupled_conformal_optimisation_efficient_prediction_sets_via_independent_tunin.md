@@ -12,13 +12,17 @@ tags:
   - "效率–有效性解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/decoupled_conformal_optimisation_efficient_prediction_sets_via_independent_tunin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/decoupled_conformal_optimisation_efficient_prediction_sets_via_independent_tunin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoupled Conformal Optimisation: Efficient Prediction Sets via Independent Tuning and Calibration
 
 **会议**: ICML2026  
 **arXiv**: [2605.18354](https://arxiv.org/abs/2605.18354)  
 **代码**: 论文未提供公开链接  
 **领域**: 不确定性量化 / Conformal Prediction / 贝叶斯优化  
-**关键词**: 分裂保形预测、贝叶斯优化、边际覆盖、数据划分、效率–有效性解耦
+**关键词**: 分裂保形预测、贝叶斯优化、边际覆盖、数据划分、效率–有效性解耦  
+**网页版**: [https://papernotes.org/ICML2026/others/decoupled_conformal_optimisation_efficient_prediction_sets_via_independent_tunin/](https://papernotes.org/ICML2026/others/decoupled_conformal_optimisation_efficient_prediction_sets_via_independent_tunin/)  
 
 ## 一句话总结
 本文提出 DCO-Warmstart——一种 "训练–调参–校准" 三分式的贝叶斯保形优化范式：把效率搜索放在独立的 tuning split 上、把保形分位数留给一份未被触碰的 calibration split，从而在任意大小（甚至无穷）的候选结构类上无需置信参数 $\delta$ 也能拿到标准的有限样本边际覆盖保证，且实证上预测集尺寸通常小于 CRC/BQ 等耦合校准方法。

@@ -13,13 +13,17 @@ tags:
   - "persona-conditional fine-tuning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/model_compression/meeplelm_a_virtual_playtester_simulating_diverse_subjective_experiences/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/meeplelm_a_virtual_playtester_simulating_diverse_subjective_experiences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MeepleLM: A Virtual Playtester Simulating Diverse Subjective Experiences
 
 **会议**: ACL 2026  
 **arXiv**: [2601.07251](https://arxiv.org/abs/2601.07251)  
 **代码**: https://github.com/leroy9472/MeepleLM  
 **领域**: 人机协作 / LLM 仿真 / 桌游设计  
-**关键词**: 虚拟玩家测试, MDA 推理, 人格仿真, board game, persona-conditional fine-tuning
+**关键词**: 虚拟玩家测试, MDA 推理, 人格仿真, board game, persona-conditional fine-tuning  
+**网页版**: [https://papernotes.org/ACL2026/model_compression/meeplelm_a_virtual_playtester_simulating_diverse_subjective_experiences/](https://papernotes.org/ACL2026/model_compression/meeplelm_a_virtual_playtester_simulating_diverse_subjective_experiences/)  
 
 ## 一句话总结
 为桌游设计师做"虚拟玩家测试"——把官方规则书 + 5 类玩家人格送给一个微调过的 Qwen3-8B (MeepleLM)，让它先沿 Mechanics→Dynamics→Aesthetics (MDA) 三步推理再生成 rating + review，最终在 207 个游戏上超越 GPT-5.1 / Gemini3-Pro 在社区分布对齐 (Wasserstein 0.22 vs GPT-5.1 0.95)、内容多样性 (Div 4.34 vs 4.26) 和 Opinion Recovery (69.77 vs 63.44) 三项，并在盲测 A/B 中拿到 70%+ 用户偏好。

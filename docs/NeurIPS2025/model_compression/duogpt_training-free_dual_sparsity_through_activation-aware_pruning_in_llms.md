@@ -13,6 +13,9 @@ tags:
   - "LLM加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/duogpt_training-free_dual_sparsity_through_activation-aware_pruning_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/duogpt_training-free_dual_sparsity_through_activation-aware_pruning_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DuoGPT: Training-free Dual Sparsity through Activation-aware Pruning in LLMs
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/)（论文中提及）  
 **领域**: LLM推理效率 / 模型压缩  
 **关键词**: 双稀疏, 激活稀疏, 非结构化剪枝, OBC框架, LLM加速  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/duogpt_training-free_dual_sparsity_through_activation-aware_pruning_in_llms/](https://papernotes.org/NeurIPS2025/model_compression/duogpt_training-free_dual_sparsity_through_activation-aware_pruning_in_llms/)  
 
 ## 一句话总结
 提出 DuoGPT，一种将激活稀疏（activation sparsity）重新解释为动态结构化权重稀疏、并与非结构化权重剪枝相结合的双稀疏（dual-sparse）框架，通过扩展 OBC 框架引入激活感知校准和稠密模型输出残差修正项，在不需要重训练的情况下实现 LLM 解码阶段的显著加速与内存节省。

@@ -13,13 +13,17 @@ tags:
   - "深度隐写网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/interpretability/on_the_possible_detectability_of_image-in-image_steganography/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/interpretability/on_the_possible_detectability_of_image-in-image_steganography/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Possible Detectability of Image-in-Image Steganography
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.11876](https://arxiv.org/abs/2603.11876)  
 **代码**: 无  
 **领域**: 可解释性  
-**关键词**: 图像隐写术, 隐写分析, 独立成分分析, 小波分解, 深度隐写网络
+**关键词**: 图像隐写术, 隐写分析, 独立成分分析, 小波分解, 深度隐写网络  
+**网页版**: [https://papernotes.org/CVPR2025/interpretability/on_the_possible_detectability_of_image-in-image_steganography/](https://papernotes.org/CVPR2025/interpretability/on_the_possible_detectability_of_image-in-image_steganography/)  
 
 ## 一句话总结
 本文从理论和实验两个层面揭示了当下流行的基于深度学习的 image-in-image 隐写方案存在严重的可检测性漏洞——其嵌入过程本质是一个混合过程，可被独立成分分析（ICA）轻松识别，仅用小波域独立成分的前四阶矩构成的 8 维特征就能达到 84.6% 的检测准确率，而经典的 SRM+SVM 方法更是达到 99% 以上。

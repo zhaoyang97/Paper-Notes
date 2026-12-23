@@ -13,6 +13,9 @@ tags:
   - "蛋白序列生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/self-speculative_masked_diffusions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/self-speculative_masked_diffusions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Speculative Masked Diffusions
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无公开代码  
 **领域**: LLM效率  
 **关键词**: masked diffusion, speculative sampling, self-speculative decoding, 离散生成, 蛋白序列生成  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/self-speculative_masked_diffusions/](https://papernotes.org/ICLR2026/llm_efficiency/self-speculative_masked_diffusions/)  
 
 ## 一句话总结
 Self-Speculative Masked Diffusions 把 masked diffusion 的非因果并行草稿分布和任意顺序因果目标分布合进同一个 Transformer，用自 speculative sampling 在一次主要前向中验证多个 masked token，从而在文本建模和蛋白序列生成上以接近相同质量减少约 $2\times$ 网络前向次数。

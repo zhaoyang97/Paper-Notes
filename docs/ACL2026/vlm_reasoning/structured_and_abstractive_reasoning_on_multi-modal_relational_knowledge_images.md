@@ -13,6 +13,9 @@ tags:
   - "合成指令数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/vlm_reasoning/structured_and_abstractive_reasoning_on_multi-modal_relational_knowledge_images/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/structured_and_abstractive_reasoning_on_multi-modal_relational_knowledge_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structured and Abstractive Reasoning on Multi-modal Relational Knowledge Images
 
 **会议**: ACL2026 Findings  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/zjukg/STAR  
 **领域**: 多模态VLM / 知识图谱 / 结构化推理  
 **关键词**: MMRK图像, STAR任务, 多模态知识图谱, KGRPO, 合成指令数据  
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/structured_and_abstractive_reasoning_on_multi-modal_relational_knowledge_images/](https://papernotes.org/ACL2026/vlm_reasoning/structured_and_abstractive_reasoning_on_multi-modal_relational_knowledge_images/)  
 
 ## 一句话总结
 这篇论文提出面向多模态关系知识图像的 STAR 数据引擎和两阶段训练框架，用 STAR-64K 合成数据、CoT 标注与知识感知 KGRPO 显著提升 MLLM 对抽象结构化知识图像的理解和推理能力。

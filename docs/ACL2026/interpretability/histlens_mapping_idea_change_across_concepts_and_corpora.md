@@ -13,13 +13,17 @@ tags:
   - "隐式概念计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/histlens_mapping_idea_change_across_concepts_and_corpora/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/histlens_mapping_idea_change_across_concepts_and_corpora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HistLens: Mapping Idea Change across Concepts and Corpora
 
 **会议**: ACL 2026  
 **arXiv**: [2604.11749](https://arxiv.org/abs/2604.11749)  
 **代码**: [https://github.com/LeoJ-xy/HistLens](https://github.com/LeoJ-xy/HistLens)  
 **领域**: 人文计算 / 可解释性  
-**关键词**: 概念史分析, 稀疏自编码器, 历时语义变化, 跨语料比较, 隐式概念计算
+**关键词**: 概念史分析, 稀疏自编码器, 历时语义变化, 跨语料比较, 隐式概念计算  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/histlens_mapping_idea_change_across_concepts_and_corpora/](https://papernotes.org/ACL2026/interpretability/histlens_mapping_idea_change_across_concepts_and_corpora/)  
 
 ## 一句话总结
 提出 HistLens 框架，基于稀疏自编码器（SAE）将概念表示分解为可解释的语义基向量，在共享坐标系中追踪多概念、多语料的历时演化轨迹，支持隐式概念计算，为数字人文和概念史研究提供可量化、可比较的分析工具。

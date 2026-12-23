@@ -13,13 +13,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/wina_weight_informed_neuron_activation_for_accelerating_large_language_model_inf/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/wina_weight_informed_neuron_activation_for_accelerating_large_language_model_inf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WINA: Weight Informed Neuron Activation for Accelerating Large Language Model Inference
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=l7Vb3yxmuz](https://openreview.net/forum?id=l7Vb3yxmuz)  
 **代码**: https://github.com/microsoft/wina  
 **领域**: 模型压缩 / LLM效率  
-**关键词**: 稀疏激活, 免训练加速, 权重感知门控, 近似误差界, 推理加速
+**关键词**: 稀疏激活, 免训练加速, 权重感知门控, 近似误差界, 推理加速  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/wina_weight_informed_neuron_activation_for_accelerating_large_language_model_inf/](https://papernotes.org/ICLR2026/model_compression/wina_weight_informed_neuron_activation_for_accelerating_large_language_model_inf/)  
 
 ## 一句话总结
 WINA 在免训练稀疏激活中把"权重列范数"和"隐藏状态幅值"一起纳入门控判据——用 $|x_i \cdot c_i|$ 而非单纯的 $|x_i|$ 选 top-K 神经元，在理论上给出更紧的近似误差上界，并在 Llama/Mistral/Phi-4 上以相同稀疏度取得比 TEAL/CATS/R-Sparse 更高的精度，尤其在 65% 这种极端稀疏下优势显著。

@@ -13,13 +13,17 @@ tags:
   - "few-step generation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_generation/dollar_fewstep_video_generation_via_distillation_and_latent/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/dollar_fewstep_video_generation_via_distillation_and_latent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DOLLAR: Few-Step Video Generation via Distillation and Latent Reward Optimization
 
 **会议**: ICCV 2025  
 **arXiv**: [2412.15689](https://arxiv.org/abs/2412.15689)  
 **代码**: 无  
 **领域**: 视频生成 / 扩散模型加速  
-**关键词**: video generation, distillation, consistency distillation, latent reward, few-step generation
+**关键词**: video generation, distillation, consistency distillation, latent reward, few-step generation  
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/dollar_fewstep_video_generation_via_distillation_and_latent/](https://papernotes.org/ICCV2025/video_generation/dollar_fewstep_video_generation_via_distillation_and_latent/)  
 
 ## 一句话总结
 

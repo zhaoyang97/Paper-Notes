@@ -13,13 +13,17 @@ tags:
   - "工具变量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/causal_inference/causal_effect_identification_in_lvlingam_from_higher-order_cumulants/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/causal_inference/causal_effect_identification_in_lvlingam_from_higher-order_cumulants/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal Effect Identification in lvLiNGAM from Higher-Order Cumulants
 
 **会议**: ICML 2025  
 **arXiv**: [2506.05202](https://arxiv.org/abs/2506.05202)  
 **代码**: 无  
 **领域**: 因果推断  
-**关键词**: 因果效应识别, lvLiNGAM, 高阶累积量, 代理变量, 工具变量
+**关键词**: 因果效应识别, lvLiNGAM, 高阶累积量, 代理变量, 工具变量  
+**网页版**: [https://papernotes.org/ICML2025/causal_inference/causal_effect_identification_in_lvlingam_from_higher-order_cumulants/](https://papernotes.org/ICML2025/causal_inference/causal_effect_identification_in_lvlingam_from_higher-order_cumulants/)  
 
 ## 一句话总结
 在存在潜在混淆的线性非高斯无环模型（lvLiNGAM）中，利用高阶累积量（而非仅协方差矩阵）识别因果效应，解决了两个挑战性设置：(1) 单个可能影响处理的代理变量; (2) 工具变量数少于处理变量数的欠定工具变量问题。两种情况下均证明了可识别性并提供了一致估计方法。

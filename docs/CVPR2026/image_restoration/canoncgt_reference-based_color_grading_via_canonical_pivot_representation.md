@@ -13,13 +13,17 @@ tags:
   - "FiLM 调制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/canoncgt_reference-based_color_grading_via_canonical_pivot_representation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/canoncgt_reference-based_color_grading_via_canonical_pivot_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CanonCGT: Reference-Based Color Grading via Canonical Pivot Representation
 
 **会议**: CVPR 2026  
 **arXiv**: [2606.01638](https://arxiv.org/abs/2606.01638)  
 **代码**: https://github.com/Jinwon-Ko/CanonCGT （有）  
 **领域**: 图像恢复 / 色彩调色 / 风格迁移  
-**关键词**: 参考式调色、3D LUT、风格中性化、自监督、FiLM 调制
+**关键词**: 参考式调色、3D LUT、风格中性化、自监督、FiLM 调制  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/canoncgt_reference-based_color_grading_via_canonical_pivot_representation/](https://papernotes.org/CVPR2026/image_restoration/canoncgt_reference-based_color_grading_via_canonical_pivot_representation/)  
 
 ## 一句话总结
 CanonCGT 把"参考图调色"拆成两步——先用 canonicalizer 把输入图洗成一张"无风格"的中性图（canonical pivot），再用 grader 把参考图的色调贴上去；配合监督+自监督的双阶段训练（DP-CGT），在 6 个数据集上 PSNR 从次优的 18.62 拉到 28.99，明显更稳更自然。

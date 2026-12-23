@@ -13,6 +13,9 @@ tags:
   - "self-regularization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/towards_an_optimal_control_perspective_of_resnet_training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/towards_an_optimal_control_perspective_of_resnet_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards an Optimal Control Perspective of ResNet Training
 
 **会议**: ICML 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: -  
 **领域**: Theory / Neural Network Training  
 **关键词**: ResNet, optimal control, stage cost, layer pruning, self-regularization  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/towards_an_optimal_control_perspective_of_resnet_training/](https://papernotes.org/ICML2025/model_compression/towards_an_optimal_control_perspective_of_resnet_training/)  
 
 ## 一句话总结
 

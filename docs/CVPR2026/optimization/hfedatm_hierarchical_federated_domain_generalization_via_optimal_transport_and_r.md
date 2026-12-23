@@ -13,13 +13,17 @@ tags:
   - "RegMean"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/optimization/hfedatm_hierarchical_federated_domain_generalization_via_optimal_transport_and_r/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/hfedatm_hierarchical_federated_domain_generalization_via_optimal_transport_and_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HFedATM: Hierarchical Federated Domain Generalization via Optimal Transport and Regularized Mean Aggregation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nguyen_HFedATM_Hierarchical_Federated_Domain_Generalization_via_Optimal_Transport_and_Regularized_CVPR_2026_paper.html)  
 **代码**: 未提供  
 **领域**: 优化 / 联邦学习  
-**关键词**: 联邦学习, 域泛化, 最优传输, 分层聚合, RegMean
+**关键词**: 联邦学习, 域泛化, 最优传输, 分层聚合, RegMean  
+**网页版**: [https://papernotes.org/CVPR2026/optimization/hfedatm_hierarchical_federated_domain_generalization_via_optimal_transport_and_r/](https://papernotes.org/CVPR2026/optimization/hfedatm_hierarchical_federated_domain_generalization_via_optimal_transport_and_r/)  
 
 ## 一句话总结
 本文首次形式化「分层联邦域泛化（HFedDG）」并推导出按客户端/中转站/服务器三级分解的泛化误差界，据此提出 HFedATM——一个无需访问数据、只改服务器聚合步骤的即插即用方法：先用 Filter-wise Optimal Transport 把各中转站的卷积滤波器对齐，再用 Shrinkage-aware RegMean 闭式融合线性层，在视觉与 NLP 基准上稳定提升 FedAvg/FedProx/FedSR/FedIIR 等多种基线。

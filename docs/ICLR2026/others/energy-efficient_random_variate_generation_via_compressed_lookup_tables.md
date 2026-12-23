@@ -12,13 +12,17 @@ tags:
   - "精确采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/energy-efficient_random_variate_generation_via_compressed_lookup_tables/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/energy-efficient_random_variate_generation_via_compressed_lookup_tables/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Energy-Efficient Random Variate Generation via Compressed Lookup Tables
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hRY0ytSnM0](https://openreview.net/forum?id=hRY0ytSnM0)  
 **代码**: 无  
 **领域**: 高效采样 / 概率机器学习 / 系统与硬件能效  
-**关键词**: 随机变量生成, 压缩查找表, 能效, 熵最优采样, 精确采样
+**关键词**: 随机变量生成, 压缩查找表, 能效, 熵最优采样, 精确采样  
+**网页版**: [https://papernotes.org/ICLR2026/others/energy-efficient_random_variate_generation_via_compressed_lookup_tables/](https://papernotes.org/ICLR2026/others/energy-efficient_random_variate_generation_via_compressed_lookup_tables/)  
 
 ## 一句话总结
 本文提出 cLUT（compressed lookup table）方法：用一种对查找表做无损压缩的「几何频率」方案，把朴素查找表压成「高而窄」的二维数组，再配一个只需若干随机比特、单次内存查表的采样步骤，实现对任意有限离散分布的精确采样，速度比主流 Python 采样器快 10–100×，比 SOTA 的 C 实现省 25–50% 能耗。

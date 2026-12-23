@@ -13,13 +13,17 @@ tags:
   - "伪标签"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/segmentation/promerge_prompt_and_merge_for_unsupervised_instance_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/promerge_prompt_and_merge_for_unsupervised_instance_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProMerge: Prompt and Merge for Unsupervised Instance Segmentation
 
 **会议**: ECCV 2024  
 **arXiv**: [2409.18961](https://arxiv.org/abs/2409.18961)  
 **代码**: 无  
 **领域**: 分割 / 无监督学习  
-**关键词**: 无监督实例分割, 自监督特征, DINO, 分组合并, 伪标签
+**关键词**: 无监督实例分割, 自监督特征, DINO, 分组合并, 伪标签  
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/promerge_prompt_and_merge_for_unsupervised_instance_segmentation/](https://papernotes.org/ECCV2024/segmentation/promerge_prompt_and_merge_for_unsupervised_instance_segmentation/)  
 
 ## 一句话总结
 提出 ProMerge，利用自监督视觉特征（DINO）进行初始 patch 分组，再通过策略性合并和背景感知掩码裁剪实现无监督实例分割，推理速度远超 normalized-cut 方法，且用生成的伪标签训练检测器可超越现有无监督 SOTA。

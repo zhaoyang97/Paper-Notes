@@ -7,6 +7,9 @@ tags:
   - "图像生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/sana-sprint_one-step_diffusion_with_continuous-time_consistency_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/sana-sprint_one-step_diffusion_with_continuous-time_consistency_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SANA-Sprint: One-Step Diffusion with Continuous-Time Consistency Distillation
 
 ## 元信息
@@ -16,6 +19,7 @@ tags:
 - **机构**: NVIDIA, MIT, 清华大学, HuggingFace
 - **领域**: 图像生成 / 扩散模型蒸馏
 - **关键词**: 一步生成, 连续时间一致性模型 (sCM), 潜空间对抗蒸馏 (LADD), Flow Matching → TrigFlow 转换, 实时交互生成
+- **网页版**: [https://papernotes.org/ICCV2025/image_generation/sana-sprint_one-step_diffusion_with_continuous-time_consistency_distillation/](https://papernotes.org/ICCV2025/image_generation/sana-sprint_one-step_diffusion_with_continuous-time_consistency_distillation/)
 
 ## 一句话总结
 

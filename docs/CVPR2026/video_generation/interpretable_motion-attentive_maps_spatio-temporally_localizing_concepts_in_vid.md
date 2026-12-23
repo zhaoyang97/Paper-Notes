@@ -13,13 +13,17 @@ tags:
   - "显著性图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/interpretable_motion-attentive_maps_spatio-temporally_localizing_concepts_in_vid/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/interpretable_motion-attentive_maps_spatio-temporally_localizing_concepts_in_vid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # I'm a Map! Interpretable Motion-Attentive Maps: Spatio-Temporally Localizing Concepts in Video Diffusion Transformers
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.02919](https://arxiv.org/abs/2603.02919)  
 **代码**: [https://github.com/youngjun-jun/IMAP](https://github.com/youngjun-jun/IMAP)  
 **领域**: 视频生成  
-**关键词**: 视频扩散模型, 可解释性, 运动定位, 注意力分析, 显著性图
+**关键词**: 视频扩散模型, 可解释性, 运动定位, 注意力分析, 显著性图  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/interpretable_motion-attentive_maps_spatio-temporally_localizing_concepts_in_vid/](https://papernotes.org/CVPR2026/video_generation/interpretable_motion-attentive_maps_spatio-temporally_localizing_concepts_in_vid/)  
 
 ## 一句话总结
 提出IMAP(可解释运动注意力图)，通过GramCol空间定位和运动头选择时序定位两个无训练模块，从Video DiT中提取运动概念的时空显著性图，在运动定位和零样本视频语义分割上超越现有方法。

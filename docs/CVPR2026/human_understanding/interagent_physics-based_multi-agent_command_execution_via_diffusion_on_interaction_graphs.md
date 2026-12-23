@@ -13,13 +13,17 @@ tags:
   - "稀疏注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/interagent_physics-based_multi-agent_command_execution_via_diffusion_on_interaction_graphs/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/interagent_physics-based_multi-agent_command_execution_via_diffusion_on_interaction_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InterAgent: Physics-based Multi-agent Command Execution via Diffusion on Interaction Graphs
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_InterAgent_Physics-based_Multi-agent_Command_Execution_via_Diffusion_on_Interaction_Graphs_CVPR_2026_paper.html)  
 **代码**: 项目页 https://binlee26.github.io/InterAgent-Page （未明确开源代码）  
 **领域**: 人体理解 / 物理仿真 / 扩散模型  
-**关键词**: 多智能体交互、物理仿真人形控制、文本驱动动作生成、交互图、稀疏注意力
+**关键词**: 多智能体交互、物理仿真人形控制、文本驱动动作生成、交互图、稀疏注意力  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/interagent_physics-based_multi-agent_command_execution_via_diffusion_on_interaction_graphs/](https://papernotes.org/CVPR2026/human_understanding/interagent_physics-based_multi-agent_command_execution_via_diffusion_on_interaction_graphs/)  
 
 ## 一句话总结
 InterAgent 是第一个文本驱动、基于物理仿真的**双人形智能体**控制框架，用一个多流的自回归扩散 Transformer（Inter-DiT）把本体感知、外部感知、动作三路解耦建模，并用"交互图 + 稀疏边注意力"刻画关节到关节的细粒度交互关系，从而仅凭一句文本就能生成物理上合理、语义上忠实的双人互动行为。

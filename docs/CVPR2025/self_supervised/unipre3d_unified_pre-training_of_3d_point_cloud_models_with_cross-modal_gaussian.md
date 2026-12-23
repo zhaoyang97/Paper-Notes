@@ -13,13 +13,17 @@ tags:
   - "统一学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/self_supervised/unipre3d_unified_pre-training_of_3d_point_cloud_models_with_cross-modal_gaussian/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/self_supervised/unipre3d_unified_pre-training_of_3d_point_cloud_models_with_cross-modal_gaussian/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniPre3D: Unified Pre-training of 3D Point Cloud Models with Cross-Modal Gaussian Splatting
 
 **会议**: CVPR 2025  
 **arXiv**: [2506.09952](https://arxiv.org/abs/2506.09952)  
 **代码**: [https://github.com/wangzy22/UniPre3D](https://github.com/wangzy22/UniPre3D)  
 **领域**: 自监督学习  
-**关键词**: 3D预训练, 点云, 高斯溅射, 跨模态融合, 统一学习
+**关键词**: 3D预训练, 点云, 高斯溅射, 跨模态融合, 统一学习  
+**网页版**: [https://papernotes.org/CVPR2025/self_supervised/unipre3d_unified_pre-training_of_3d_point_cloud_models_with_cross-modal_gaussian/](https://papernotes.org/CVPR2025/self_supervised/unipre3d_unified_pre-training_of_3d_point_cloud_models_with_cross-modal_gaussian/)  
 
 ## 一句话总结
 

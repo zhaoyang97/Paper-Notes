@@ -13,13 +13,17 @@ tags:
   - "材料基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/latent_diffusion_pretraining_for_crystal_property_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/latent_diffusion_pretraining_for_crystal_property_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Diffusion Pretraining for Crystal Property Prediction
 
 **会议**: ICML2026  
 **arXiv**: [2606.00776](https://arxiv.org/abs/2606.00776)  
 **代码**: https://github.com/shrimonmuke0202/CrysLDNet.git  
 **领域**: 科学计算 / 材料科学 / 晶体属性预测 / 潜空间扩散预训练  
-**关键词**: 晶体性质预测, 潜空间扩散, 变分自编码器, GNoME 预训练, 材料基础模型
+**关键词**: 晶体性质预测, 潜空间扩散, 变分自编码器, GNoME 预训练, 材料基础模型  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/latent_diffusion_pretraining_for_crystal_property_prediction/](https://papernotes.org/ICML2026/image_generation/latent_diffusion_pretraining_for_crystal_property_prediction/)  
 
 ## 一句话总结
 CrysLDNet 把"扩散预训练"从原始晶体特征空间搬到 VAE 学到的平滑潜空间，让 PDDFormer 编码器在 38 万无标注 GNoME 晶体上学到更紧凑、更对称感知的结构语义，下游 JARVIS / MP 性质预测平均比强监督 SOTA 再降 4.26% / 4.90% MAE，且在低数据和实验数据校正场景下优势更大。

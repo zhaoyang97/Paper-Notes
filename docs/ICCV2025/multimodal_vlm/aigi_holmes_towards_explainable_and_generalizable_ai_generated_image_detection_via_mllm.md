@@ -13,12 +13,16 @@ tags:
   - "collaborative decoding"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/aigi_holmes_towards_explainable_and_generalizable_ai_generated_image_detection_via_mllm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/aigi_holmes_towards_explainable_and_generalizable_ai_generated_image_detection_via_mllm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AIGI-Holmes: Towards Explainable and Generalizable AI-Generated Image Detection via Multimodal Large Language Models
 
 **会议**: ICCV 2025  
 **代码**: [GitHub](https://github.com/wyczzy/AIGI-Holmes)  
 **领域**: 多模态VLM  
-**关键词**: AIGC detection, explainable AI, MLLM, DPO, collaborative decoding
+**关键词**: AIGC detection, explainable AI, MLLM, DPO, collaborative decoding  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/aigi_holmes_towards_explainable_and_generalizable_ai_generated_image_detection_via_mllm/](https://papernotes.org/ICCV2025/multimodal_vlm/aigi_holmes_towards_explainable_and_generalizable_ai_generated_image_detection_via_mllm/)  
 
 ## 一句话总结
 

@@ -12,6 +12,9 @@ tags:
   - "具身智能"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/world_models_as_group_actions/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/world_models_as_group_actions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # World Models as Group Actions
 
 **会议**: NeurIPS 2026  
@@ -19,7 +22,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=gHkKqoDxZm](https://openreview.net/forum?id=gHkKqoDxZm)  
 **论文**: [https://arxiv.org/abs/2605.24578](https://arxiv.org/abs/2605.24578)  
 **领域**: 机器人  
-**关键词**: 视频世界模型, 群作用, 动作保真度, 潜空间正则化, 具身智能
+**关键词**: 视频世界模型, 群作用, 动作保真度, 潜空间正则化, 具身智能  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/world_models_as_group_actions/](https://papernotes.org/NeurIPS2026/robotics/world_models_as_group_actions/)  
 
 ## 一句话总结
 将动作条件视频世界模型建模为状态空间上的代数群作用（如导航中的 $SE(2)$ 群），在潜空间施加单位元不变性、逆动作对消与复合一致性约束，在不损伤视觉质量的前提下显著消除自发漂移并提升长程自回归推演的动作一致性与稳定性。

@@ -13,6 +13,9 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/rethinking_causal_mask_attention_for_vision-language_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/rethinking_causal_mask_attention_for_vision-language_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Causal Mask Attention for Vision-Language Inference
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 多模态VLM  
 **关键词**: 因果注意力, VLM推理, 视觉token, future-aware mask, 推理加速  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/rethinking_causal_mask_attention_for_vision-language_inference/](https://papernotes.org/ICLR2026/multimodal_vlm/rethinking_causal_mask_attention_for_vision-language_inference/)  
 
 ## 一句话总结
 这篇论文重新审视 decoder-only VLM 直接继承 LLM causal mask 的合理性，发现视觉 token 在 prefill 阶段适度“看见”未来视觉/文本上下文能提升多图、视觉关系和文字密集问答，并提出把未来注意力压缩回前缀位置的轻量 future-aware attention，在保持因果解码和低延迟的同时保留大部分收益。

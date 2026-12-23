@@ -13,13 +13,17 @@ tags:
   - "高分辨率分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/high-precision_dichotomous_image_segmentation_via_depth_integrity-prior_and_fine/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/high-precision_dichotomous_image_segmentation_via_depth_integrity-prior_and_fine/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # High-Precision Dichotomous Image Segmentation via Depth Integrity-Prior and Fine-Grained Patch Strategy
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_High-Precision_Dichotomous_Image_Segmentation_via_Depth_Integrity-Prior_and_Fine-Grained_Patch_CVPR_2026_paper.html)  
 **代码**: https://tennine2077.github.io/PDFNet.github.io/ （有）  
 **领域**: 二分图像分割 / 高精度分割  
-**关键词**: 二分图像分割, 伪深度先验, 跨模态注意力, 细粒度分块, 高分辨率分割
+**关键词**: 二分图像分割, 伪深度先验, 跨模态注意力, 细粒度分块, 高分辨率分割  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/high-precision_dichotomous_image_segmentation_via_depth_integrity-prior_and_fine/](https://papernotes.org/CVPR2026/segmentation/high-precision_dichotomous_image_segmentation_via_depth_integrity-prior_and_fine/)  
 
 ## 一句话总结
 针对高精度二分图像分割（DIS）"非扩散模型快但语义弱、扩散模型准但又大又慢"的两难，本文发现深度图里完整目标呈现"低方差、内部平滑、边界锐利"而背景呈"高方差混乱"，把它命名为**深度完整性先验**，用现成单目深度估计模型（DAM-v2）产出伪深度作为新模态，配合跨模态融合网络 PDFNet、深度完整性损失和 8×8 细粒度分块策略，在 DIS-VD 上以不到扩散方法一半的参数量取得 $F^{max}_\beta=0.915$ 的 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "关键帧引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/renderflow_single-step_neural_rendering_via_flow_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/renderflow_single-step_neural_rendering_via_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RenderFlow: Single-Step Neural Rendering via Flow Matching
 
 **会议**: CVPR 2026  
 **arXiv**: [2601.06928](https://arxiv.org/abs/2601.06928)  
 **代码**: 无（Disney Research 内部项目）  
 **领域**: 扩散模型 / 图像生成 / 3D视觉  
-**关键词**: 神经渲染、流匹配、单步推理、G-buffer、关键帧引导
+**关键词**: 神经渲染、流匹配、单步推理、G-buffer、关键帧引导  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/renderflow_single-step_neural_rendering_via_flow_matching/](https://papernotes.org/CVPR2026/image_generation/renderflow_single-step_neural_rendering_via_flow_matching/)  
 
 ## 一句话总结
 提出 RenderFlow，将神经渲染重新建模为从 albedo 到全光照图像的单步条件流匹配问题，以 G-buffer 为条件、预训练视频 DiT 为骨干，实现了比扩散方法快 10 倍以上（~0.19s/帧）的确定性渲染，可选的稀疏关键帧引导进一步提升物理精度，还支持通过冻结骨干 + 轻量 adapter 实现逆渲染。

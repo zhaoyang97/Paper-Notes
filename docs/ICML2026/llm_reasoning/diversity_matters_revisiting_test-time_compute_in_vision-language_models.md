@@ -13,13 +13,17 @@ tags:
   - "预测多样性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/diversity_matters_revisiting_test-time_compute_in_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/diversity_matters_revisiting_test-time_compute_in_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diversity Matters: Revisiting Test-Time Compute in Vision-Language Models
 
 **会议**: ICML2026  
 **arXiv**: [2605.30713](https://arxiv.org/abs/2605.30713)  
 **代码**: https://github.com/nanfang-wuyu/Diversity-Matters  
 **领域**: LLM推理 / 多模态VLM  
-**关键词**: 测试时计算, 多数投票, 熵选择, VLM集成, 预测多样性
+**关键词**: 测试时计算, 多数投票, 熵选择, VLM集成, 预测多样性  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/diversity_matters_revisiting_test-time_compute_in_vision-language_models/](https://papernotes.org/ICML2026/llm_reasoning/diversity_matters_revisiting_test-time_compute_in_vision-language_models/)  
 
 ## 一句话总结
 本文系统研究了 test-time compute (TTC) 策略在视觉-语言模型上的有效性，从理论上证明多数投票的收益受预测多样性限制，并提出基于预测熵选最自信模型的 ETTC，使小模型能反过来增益大模型，在 7 个 VLM、6 个基准上平均比投票高 +2.8%、超过最强单模型。

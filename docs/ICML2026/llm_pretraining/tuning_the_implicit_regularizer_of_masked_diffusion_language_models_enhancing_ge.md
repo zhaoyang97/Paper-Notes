@@ -13,13 +13,17 @@ tags:
   - "信号丰富采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_pretraining/tuning_the_implicit_regularizer_of_masked_diffusion_language_models_enhancing_ge/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/tuning_the_implicit_regularizer_of_masked_diffusion_language_models_enhancing_ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tuning the Implicit Regularizer of Masked Diffusion Language Models: Enhancing Generalization via Insights from k-Parity
 
 **会议**: ICML 2026  
 **arXiv**: [2601.22450](https://arxiv.org/abs/2601.22450)  
 **代码**: 论文中未明示  
 **领域**: LLM 预训练 / 扩散语言模型 / 学习理论  
-**关键词**: 掩码扩散语言模型, 隐式正则化, k-parity, grokking, 信号丰富采样
+**关键词**: 掩码扩散语言模型, 隐式正则化, k-parity, grokking, 信号丰富采样  
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/tuning_the_implicit_regularizer_of_masked_diffusion_language_models_enhancing_ge/](https://papernotes.org/ICML2026/llm_pretraining/tuning_the_implicit_regularizer_of_masked_diffusion_language_models_enhancing_ge/)  
 
 ## 一句话总结
 本文用 $k$-parity 这一可解析任务把 Masked Diffusion Language Model（MDLM）的训练目标解构成"信号项 + 噪声项"，从理论上证明噪声项扮演**隐式正则器**抑制 grokking、避开记忆陷阱，并据此提出 **Signal-Rich Mask Sampling**——把训练时的掩码率 $t$ 从均匀 $\mathcal{U}[0,1]$ 收紧到中段窗口，在 50M 模型上显著降 perplexity、在 8B 模型上预训练提升 8.8%、SFT 提升 5.8%。

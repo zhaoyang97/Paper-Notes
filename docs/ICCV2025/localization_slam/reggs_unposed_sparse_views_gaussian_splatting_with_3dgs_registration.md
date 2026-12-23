@@ -13,13 +13,17 @@ tags:
   - "高斯配准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/localization_slam/reggs_unposed_sparse_views_gaussian_splatting_with_3dgs_registration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/reggs_unposed_sparse_views_gaussian_splatting_with_3dgs_registration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RegGS: Unposed Sparse Views Gaussian Splatting with 3DGS Registration
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.08136](https://arxiv.org/abs/2507.08136)  
 **代码**: [项目页面](https://3dagentworld.github.io/reggs/)  
 **领域**: 几何匹配与定位  
-**关键词**: 3D高斯泼溅, 无位姿重建, 稀疏视角, 最优传输, 高斯配准
+**关键词**: 3D高斯泼溅, 无位姿重建, 稀疏视角, 最优传输, 高斯配准  
+**网页版**: [https://papernotes.org/ICCV2025/localization_slam/reggs_unposed_sparse_views_gaussian_splatting_with_3dgs_registration/](https://papernotes.org/ICCV2025/localization_slam/reggs_unposed_sparse_views_gaussian_splatting_with_3dgs_registration/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "可解释取证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/aigc_detection/omni-iml_towards_unified_interpretable_image_manipulation_localization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/omni-iml_towards_unified_interpretable_image_manipulation_localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Omni-IML: Towards Unified Interpretable Image Manipulation Localization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jBJkP5Fv0m](https://openreview.net/forum?id=jBJkP5Fv0m)  
 **代码**: https://github.com/qcf-568/OmniIML  
 **领域**: 图像取证 / 篡改定位 / 多模态VLM  
-**关键词**: 图像篡改定位、通用模型、模态门控、动态权重、可解释取证
+**关键词**: 图像篡改定位、通用模型、模态门控、动态权重、可解释取证  
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/omni-iml_towards_unified_interpretable_image_manipulation_localization/](https://papernotes.org/ICLR2026/aigc_detection/omni-iml_towards_unified_interpretable_image_manipulation_localization/)  
 
 ## 一句话总结
 本文提出 Omni-IML——第一个能用**单个模型**同时在自然图像、文档、人脸、场景文字四大篡改定位（IML）任务上达到 SOTA 的通用模型，靠"模态门控编码器 + 动态权重解码器 + 异常增强"三个样本自适应模块解决联合训练掉点问题，并配套构建 Omni-273k 数据集与可解释模块，用自然语言描述篡改痕迹。

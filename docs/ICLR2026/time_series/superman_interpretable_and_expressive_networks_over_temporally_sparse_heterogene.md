@@ -13,13 +13,17 @@ tags:
   - "表达力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/superman_interpretable_and_expressive_networks_over_temporally_sparse_heterogene/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/superman_interpretable_and_expressive_networks_over_temporally_sparse_heterogene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SuperMAN: Interpretable and Expressive Networks over Temporally Sparse Heterogeneous Data
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1MVeSLvfxU](https://openreview.net/forum?id=1MVeSLvfxU)  
 **代码**: https://github.com/azerio/Super-Mixing-Additive-Networks---SuperMAN  
 **领域**: 时序学习 / 图神经网络 / 可解释性 / 临床预测  
-**关键词**: 不规则时序, 隐式图, 加性网络, 可解释性, 表达力
+**关键词**: 不规则时序, 隐式图, 加性网络, 可解释性, 表达力  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/superman_interpretable_and_expressive_networks_over_temporally_sparse_heterogene/](https://papernotes.org/ICLR2026/time_series/superman_interpretable_and_expressive_networks_over_temporally_sparse_heterogene/)  
 
 ## 一句话总结
 SuperMAN 把"多类型、采样间隔不规则、异步"的稀疏时序数据建模成"一组隐式图"，用一种扩展的图加性网络（ExtGNAN）+ 子集分组机制直接学习，既能给出节点/图/子集三个粒度的可解释贡献分数，又能在有领域先验时用"分组"换取更强表达力，在 Crohn 病发病预测、ICU 住院时长、假新闻检测上都拿到 SOTA。

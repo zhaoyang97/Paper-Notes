@@ -13,13 +13,17 @@ tags:
   - "协同迭代学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/duivrs-2_an_llm-based_interactive_voice_response_system_for_large-scale_poi_attr/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/duivrs-2_an_llm-based_interactive_voice_response_system_for_large-scale_poi_attr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DuIVRS-2: An LLM-based Interactive Voice Response System for Large-scale POI Attribute Acquisition
 
 **会议**: ACL 2026  
 **arXiv**: [2605.17900](https://arxiv.org/abs/2605.17900)  
 **代码**: 无公开代码（缓存未提供项目代码链接）  
 **领域**: 语音对话系统 / 工业 LLM Agent  
-**关键词**: IVR、POI 属性采集、任务型对话、选择式生成、协同迭代学习
+**关键词**: IVR、POI 属性采集、任务型对话、选择式生成、协同迭代学习  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/duivrs-2_an_llm-based_interactive_voice_response_system_for_large-scale_poi_attr/](https://papernotes.org/ACL2026/audio_speech/duivrs-2_an_llm-based_interactive_voice_response_system_for_large-scale_poi_attr/)  
 
 ## 一句话总结
 DuIVRS-2 将百度地图大规模 POI 属性采集的模块化电话 IVR 系统改造成 LLM 驱动的端到端对话系统，通过 FSM 数据增强、选择式生成和双评估器迭代学习，在生产中达到 83.9% TSR、130ms 平均响应和每天 0.4M 通话能力。

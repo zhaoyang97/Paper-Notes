@@ -13,13 +13,17 @@ tags:
   - "特征-动态覆盖"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/a_unifying_view_of_coverage_in_linear_off-policy_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/a_unifying_view_of_coverage_in_linear_off-policy_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Unifying View of Coverage in Linear Off-Policy Evaluation
 
 **会议**: ICLR 2026  
 **arXiv**: [2601.19030](https://arxiv.org/abs/2601.19030)  
 **代码**: 无  
 **领域**: 强化学习 / 离策略评估  
-**关键词**: 离策略评估, 覆盖性, 线性函数逼近, LSTDQ, 特征-动态覆盖
+**关键词**: 离策略评估, 覆盖性, 线性函数逼近, LSTDQ, 特征-动态覆盖  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/a_unifying_view_of_coverage_in_linear_off-policy_evaluation/](https://papernotes.org/ICLR2026/reinforcement_learning/a_unifying_view_of_coverage_in_linear_off-policy_evaluation/)  
 
 ## 一句话总结
 提出了一种新的覆盖性参数——**特征-动态覆盖**（feature-dynamics coverage），通过工具变量视角对经典算法 LSTDQ 进行新颖的有限样本分析，统一了线性离策略评估中各种不同覆盖性定义，解决了该领域长期存在的碎片化问题。

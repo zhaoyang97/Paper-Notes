@@ -13,13 +13,17 @@ tags:
   - "imbalanced learning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/ordinal_label-distribution_learning_with_constrained_asymmetric_priors_for_imbal/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/ordinal_label-distribution_learning_with_constrained_asymmetric_priors_for_imbal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ordinal Label-Distribution Learning with Constrained Asymmetric Priors for Imbalanced Retinal Grading
 
 **会议**: NeurIPS 2025 Workshop (GenAI for Health)  
 **arXiv**: [2509.26146](https://arxiv.org/abs/2509.26146)  
 **代码**: 无  
 **领域**: 医学影像 / 序数分类  
-**关键词**: diabetic retinopathy, ordinal classification, Wasserstein autoencoder, label distribution, imbalanced learning
+**关键词**: diabetic retinopathy, ordinal classification, Wasserstein autoencoder, label distribution, imbalanced learning  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/ordinal_label-distribution_learning_with_constrained_asymmetric_priors_for_imbal/](https://papernotes.org/NeurIPS2025/medical_imaging/ordinal_label-distribution_learning_with_constrained_asymmetric_priors_for_imbal/)  
 
 ## 一句话总结
 提出 CAP-WAE（Constrained Asymmetric Prior Wasserstein Autoencoder），通过非对称先验、序数边距正交紧凑损失和方向感知序数损失三重创新，解决糖尿病视网膜病变分级中长尾分布和序数结构的挑战，在多个 DR 基准上达到 SOTA。

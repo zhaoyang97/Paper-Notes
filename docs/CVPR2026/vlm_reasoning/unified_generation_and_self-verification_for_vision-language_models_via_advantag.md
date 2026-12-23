@@ -13,13 +13,17 @@ tags:
   - "best-of-N"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/unified_generation_and_self-verification_for_vision-language_models_via_advantag/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/unified_generation_and_self-verification_for_vision-language_models_via_advantag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified Generation and Self-Verification for Vision-Language Models via Advantage Decoupled Preference Optimization
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qiu_Unified_Generation_and_Self-Verification_for_Vision-Language_Models_via_Advantage_Decoupled_CVPR_2026_paper.html)  
 **代码**: https://github.com/ZJUSCL/ADPO  
 **领域**: 多模态VLM  
-**关键词**: 测试时扩展, 自验证, 偏好优化, GRPO, best-of-N
+**关键词**: 测试时扩展, 自验证, 偏好优化, GRPO, best-of-N  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/unified_generation_and_self-verification_for_vision-language_models_via_advantag/](https://papernotes.org/CVPR2026/vlm_reasoning/unified_generation_and_self-verification_for_vision-language_models_via_advantag/)  
 
 ## 一句话总结
 ADPO 用一套强化学习目标让**同一个 VLM 既生成答案、又给自己打验证分**，靠「偏好验证奖励」解决类别不平衡、靠「优势解耦优化」防止 reward hacking，使单模型的 best-of-N 选择在数学/视觉定位/手机 agent 三类任务上都超过传统「生成器+验证器」双模型，同时把推理延迟最多降 53.5%。

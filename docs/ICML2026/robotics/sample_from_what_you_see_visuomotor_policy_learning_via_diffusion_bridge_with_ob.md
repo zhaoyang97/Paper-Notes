@@ -13,13 +13,17 @@ tags:
   - "随机最优控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/sample_from_what_you_see_visuomotor_policy_learning_via_diffusion_bridge_with_ob/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/sample_from_what_you_see_visuomotor_policy_learning_via_diffusion_bridge_with_ob/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sample from What You See: Visuomotor Policy Learning via Diffusion Bridge with Observation-Embedded Stochastic Differential Equation
 
 **会议**: ICML2026  
 **arXiv**: [2512.07212](https://arxiv.org/abs/2512.07212)  
 **代码**: https://jianghcsr.github.io/BridgePolicy_page/  
 **领域**: 机器人 / 具身智能  
-**关键词**: 扩散桥, 视觉运动策略, 模仿学习, 模态对齐, 随机最优控制
+**关键词**: 扩散桥, 视觉运动策略, 模仿学习, 模态对齐, 随机最优控制  
+**网页版**: [https://papernotes.org/ICML2026/robotics/sample_from_what_you_see_visuomotor_policy_learning_via_diffusion_bridge_with_ob/](https://papernotes.org/ICML2026/robotics/sample_from_what_you_see_visuomotor_policy_learning_via_diffusion_bridge_with_ob/)  
 
 ## 一句话总结
 BridgePolicy 把扩散策略里"观测只当条件、采样从随机噪声起步"的做法，改成用扩散桥（diffusion bridge）把观测直接嵌进前向 SDE 的终点，让动作采样从一个"观测信息丰富的先验"出发；再用一个语义对齐器把异构观测压成和动作同形的表示，从而在 52 个仿真任务和 5 个真机任务上稳定超过现有生成式策略。

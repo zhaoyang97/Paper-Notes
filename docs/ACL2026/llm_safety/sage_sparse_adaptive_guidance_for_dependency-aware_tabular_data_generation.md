@@ -13,13 +13,17 @@ tags:
   - "合成数据质量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/sage_sparse_adaptive_guidance_for_dependency-aware_tabular_data_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/sage_sparse_adaptive_guidance_for_dependency-aware_tabular_data_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAGE: Sparse Adaptive Guidance for Dependency-Aware Tabular Data Generation
 
 **会议**: ACL2026  
 **arXiv**: [2604.24368](https://arxiv.org/abs/2604.24368)  
 **代码**: https://github.com/ShuoYangtum/SAGE  
 **领域**: 合成表格数据 / LLM 数据生成 / 依赖建模  
-**关键词**: 表格数据生成、稀疏依赖、互信息、动态引导、合成数据质量
+**关键词**: 表格数据生成、稀疏依赖、互信息、动态引导、合成数据质量  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/sage_sparse_adaptive_guidance_for_dependency-aware_tabular_data_generation/](https://papernotes.org/ACL2026/llm_safety/sage_sparse_adaptive_guidance_for_dependency-aware_tabular_data_generation/)  
 
 ## 一句话总结
 SAGE 把表格特征离散为 value-aware pseudo-features，并用互信息构建稀疏动态依赖图来引导 LLM 生成，从而提升合成表格数据的下游效用、约束一致性和真实感。

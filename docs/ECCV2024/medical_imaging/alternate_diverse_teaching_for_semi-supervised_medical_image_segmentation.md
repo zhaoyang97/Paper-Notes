@@ -13,13 +13,17 @@ tags:
   - "Conflict-Combating"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/medical_imaging/alternate_diverse_teaching_for_semi-supervised_medical_image_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/medical_imaging/alternate_diverse_teaching_for_semi-supervised_medical_image_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alternate Diverse Teaching for Semi-supervised Medical Image Segmentation
 
 **会议**: ECCV 2024  
 **arXiv**: [2311.17325](https://arxiv.org/abs/2311.17325)  
 **代码**: [https://github.com/zhenzhao/AD-MT](https://github.com/zhenzhao/AD-MT)  
 **领域**: 医学图像分割 / 半监督学习  
-**关键词**: Semi-supervised Segmentation, Mean Teacher, Confirmation Bias, Pseudo Label, Conflict-Combating
+**关键词**: Semi-supervised Segmentation, Mean Teacher, Confirmation Bias, Pseudo Label, Conflict-Combating  
+**网页版**: [https://papernotes.org/ECCV2024/medical_imaging/alternate_diverse_teaching_for_semi-supervised_medical_image_segmentation/](https://papernotes.org/ECCV2024/medical_imaging/alternate_diverse_teaching_for_semi-supervised_medical_image_segmentation/)  
 
 ## 一句话总结
 提出 AD-MT（Alternate Diverse Mean Teacher），通过随机周期性交替更新两个教师模型 + 基于熵的冲突调和策略，在半监督医学分割中解决 confirmation bias 问题，在 ACDC/LA/Pancreas 上全面超越 SOTA。

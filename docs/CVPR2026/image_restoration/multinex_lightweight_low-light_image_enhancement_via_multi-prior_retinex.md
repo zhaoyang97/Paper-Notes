@@ -13,13 +13,17 @@ tags:
   - "边缘部署"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/multinex_lightweight_low-light_image_enhancement_via_multi-prior_retinex/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/multinex_lightweight_low-light_image_enhancement_via_multi-prior_retinex/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multinex: Lightweight Low-light Image Enhancement via Multi-prior Retinex
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Brateanu_Multinex_Lightweight_Low-light_Image_Enhancement_via_Multi-prior_Retinex_CVPR_2026_paper.html)  
 **代码**: https://albrateanu.github.io/multinex （项目页）  
 **领域**: 图像恢复 / 低光增强  
-**关键词**: 低光增强, Retinex, 轻量化网络, 多先验融合, 边缘部署
+**关键词**: 低光增强, Retinex, 轻量化网络, 多先验融合, 边缘部署  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/multinex_lightweight_low-light_image_enhancement_via_multi-prior_retinex/](https://papernotes.org/CVPR2026/image_restoration/multinex_lightweight_low-light_image_enhancement_via_multi-prior_retinex/)  
 
 ## 一句话总结
 Multinex 把 Retinex 分解从「重建目标」改写成「加性残差先验」，再用一组解析计算出的多视角亮度/色度先验喂给两个超轻量融合网络，只用 45K（甚至 0.7K）参数就在 7 个低光基准上把同量级轻量 SOTA 全面压过、逼近百万级大模型。

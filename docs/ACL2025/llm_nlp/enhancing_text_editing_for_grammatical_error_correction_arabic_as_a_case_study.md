@@ -13,12 +13,16 @@ tags:
   - "序列标注"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/enhancing_text_editing_for_grammatical_error_correction_arabic_as_a_case_study/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/enhancing_text_editing_for_grammatical_error_correction_arabic_as_a_case_study/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Text Editing for Grammatical Error Correction: Arabic as a Case Study
 
 **会议**: ACL 2025  
 **arXiv**: [2503.00985](https://arxiv.org/abs/2503.00985)  
 **领域**: LLM 其他  
 **关键词**: 语法纠错, 文本编辑, 阿拉伯语, 编辑标签, 序列标注  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/enhancing_text_editing_for_grammatical_error_correction_arabic_as_a_case_study/](https://papernotes.org/ACL2025/llm_nlp/enhancing_text_editing_for_grammatical_error_correction_arabic_as_a_case_study/)  
 
 ## 一句话总结
 

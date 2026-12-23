@@ -13,13 +13,17 @@ tags:
   - "自动化数据构建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/process-level_trajectory_evaluation_for_environment_configuration_in_software_en/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/process-level_trajectory_evaluation_for_environment_configuration_in_software_en/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Process-Level Trajectory Evaluation for Environment Configuration in Software Engineering Agents
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Q8qgloDKUO](https://openreview.net/forum?id=Q8qgloDKUO)  
 **代码**: https://github.com/TencentYoutuResearch/EnConda-Bench  
 **领域**: 代码智能 / SWE Agent / 评测基准  
-**关键词**: 环境配置, 过程级评测, 软件工程智能体, README 错误注入, 自动化数据构建
+**关键词**: 环境配置, 过程级评测, 软件工程智能体, README 错误注入, 自动化数据构建  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/process-level_trajectory_evaluation_for_environment_configuration_in_software_en/](https://papernotes.org/ICLR2026/code_intelligence/process-level_trajectory_evaluation_for_environment_configuration_in_software_en/)  
 
 ## 一句话总结
 针对 SWE 智能体"装环境"这个最基础却最易卡壳的环节，本文提出 EnConda-Bench：通过往正确 README 里注入 6 类真实错误来自动造题，把传统只看"最后能不能 build/test 通过"的黑盒评测，拆解成对智能体**规划—感知—反馈—执行**四类能力的过程级诊断，发现当前智能体"能找到错却改不对错"是性能瓶颈。

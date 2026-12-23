@@ -13,13 +13,17 @@ tags:
   - "自我精炼"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/self-refining_language_model_anonymizers_via_adversarial_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/self-refining_language_model_anonymizers_via_adversarial_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Refining Language Model Anonymizers via Adversarial Distillation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.01420](https://arxiv.org/abs/2506.01420)  
 **代码**: [GitHub](https://github.com/kykim0/SEAL)  
 **领域**: AI安全  
-**关键词**: 隐私保护, 文本匿名化, 知识蒸馏, 对抗学习, 自我精炼
+**关键词**: 隐私保护, 文本匿名化, 知识蒸馏, 对抗学习, 自我精炼  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/self-refining_language_model_anonymizers_via_adversarial_distillation/](https://papernotes.org/NeurIPS2025/llm_safety/self-refining_language_model_anonymizers_via_adversarial_distillation/)  
 
 ## 一句话总结
 

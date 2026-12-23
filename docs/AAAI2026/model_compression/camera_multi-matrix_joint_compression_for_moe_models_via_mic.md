@@ -13,13 +13,17 @@ tags:
   - "training-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/model_compression/camera_multi-matrix_joint_compression_for_moe_models_via_mic/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/camera_multi-matrix_joint_compression_for_moe_models_via_mic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAMERA: Multi-Matrix Joint Compression for MoE Models via Micro-Expert Redundancy Analysis
 
 **会议**: AAAI 2026  
 **arXiv**: [2508.02322](https://arxiv.org/abs/2508.02322)  
 **代码**: [https://github.com/xuyuzhuang11/CAMERA](https://github.com/xuyuzhuang11/CAMERA)  
 **领域**: 模型压缩  
-**关键词**: MoE压缩, 微专家, 结构化剪枝, 混合精度量化, training-free
+**关键词**: MoE压缩, 微专家, 结构化剪枝, 混合精度量化, training-free  
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/camera_multi-matrix_joint_compression_for_moe_models_via_mic/](https://papernotes.org/AAAI2026/model_compression/camera_multi-matrix_joint_compression_for_moe_models_via_mic/)  
 
 ## 一句话总结
 提出"micro-expert"概念将MoE层的输出分解为跨矩阵（up/gate/down_proj）的微专家线性组合，基于能量排序进行结构化剪枝(Camera-P)和混合精度量化(Camera-Q)，在Deepseek-MoE-16B/Qwen2-57B/Qwen3-30B上20%-60%剪枝率全面超越NAEE和D²-MoE，且分析Qwen2-57B仅需单卡A100不到5分钟。

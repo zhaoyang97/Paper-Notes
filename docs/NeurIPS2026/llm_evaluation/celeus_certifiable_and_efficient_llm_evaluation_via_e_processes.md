@@ -13,13 +13,17 @@ tags:
   - "代理辅助估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_evaluation/celeus_certifiable_and_efficient_llm_evaluation_via_e_processes/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/celeus_certifiable_and_efficient_llm_evaluation_via_e_processes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Celeus: Certifiable and Efficient LLM Evaluation via e-Processes
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.20820](https://arxiv.org/abs/2606.20820)  
 **代码**: [https://github.com/zyecs/celeus](https://github.com/zyecs/celeus)  
 **领域**: LLM评测  
-**关键词**: 大模型评测、e-过程、随时有效置信区间、主动测试、代理辅助估计
+**关键词**: 大模型评测、e-过程、随时有效置信区间、主动测试、代理辅助估计  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/celeus_certifiable_and_efficient_llm_evaluation_via_e_processes/](https://papernotes.org/NeurIPS2026/llm_evaluation/celeus_certifiable_and_efficient_llm_evaluation_via_e_processes/)  
 
 ## 一句话总结
 针对大语言模型序贯评测中重复检验与自适应早停导致置信区间覆盖率失效（double dipping）的问题，Celeus 提出基于 e-过程的随时有效置信序列框架，结合不确定性引导采样与轻量代理模型辅助修正，在严格保障名义覆盖率的同时节省 54%–62% 的样本评估开销。

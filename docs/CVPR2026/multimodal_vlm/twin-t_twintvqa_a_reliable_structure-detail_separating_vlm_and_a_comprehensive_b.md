@@ -13,13 +13,17 @@ tags:
   - "评测基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/twin-t_twintvqa_a_reliable_structure-detail_separating_vlm_and_a_comprehensive_b/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/twin-t_twintvqa_a_reliable_structure-detail_separating_vlm_and_a_comprehensive_b/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Twin-T & TwintVQA: A Reliable Structure-Detail Separating VLM and a Comprehensive Benchmark for Chart and Table Tasks
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bao_Twin-T__TwintVQA_A_Reliable_Structure-Detail_Separating_VLM_and_a_CVPR_2026_paper.html)  
 **代码**: https://github.com/Samsara-1999/Twin-T-TwintVQA  
 **领域**: 多模态VLM  
-**关键词**: 图表理解, 表格问答, 双头视觉编码, 偏好学习, 评测基准
+**关键词**: 图表理解, 表格问答, 双头视觉编码, 偏好学习, 评测基准  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/twin-t_twintvqa_a_reliable_structure-detail_separating_vlm_and_a_comprehensive_b/](https://papernotes.org/CVPR2026/multimodal_vlm/twin-t_twintvqa_a_reliable_structure-detail_separating_vlm_and_a_comprehensive_b/)  
 
 ## 一句话总结
 Twin-T 用「双头图像编码器 + Schur 式融合」显式把图表的结构线索（坐标轴、网格、布局）与细节线索（数值、图例、文字）拆开再重组，再用 MINT 偏好学习专门强化数字与关键词的保真度，配套提出覆盖 17 种图表、11 类任务、3 种格式的 TwintVQA 基准；7B 模型在主流图表-表格榜上超过 GLM-4.5V-106B，逼近 GPT-4o 与 Gemini-2.5-Pro。

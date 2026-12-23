@@ -14,13 +14,17 @@ tags:
   - "逐分量分离"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/on_universality_of_deep_equivariant_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/on_universality_of_deep_equivariant_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Universality of Deep Equivariant Networks
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Q2D1PI6zY1](https://openreview.net/forum?id=Q2D1PI6zY1)  
 **代码**: 无（纯理论论文，无实验代码）  
 **领域**: 学习理论 / 等变网络 / 表达能力  
-**关键词**: 等变网络、不变网络、万能逼近、分离能力、逐分量分离
+**关键词**: 等变网络、不变网络、万能逼近、分离能力、逐分量分离  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/on_universality_of_deep_equivariant_networks/](https://papernotes.org/ICLR2026/learning_theory/on_universality_of_deep_equivariant_networks/)  
 
 ## 一句话总结
 这篇论文为深度不变 / 等变网络建立了"在分离约束下的万能逼近"定理，指出深度和读出层（readout）是达成万能性的决定性机制，并为等变情形引入了比标准分离更细的"逐分量分离"（entry-wise separability）判据，统一并推广了此前局限于浅层或特定架构的结论。

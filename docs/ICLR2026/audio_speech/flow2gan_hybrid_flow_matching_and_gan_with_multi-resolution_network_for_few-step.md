@@ -13,13 +13,17 @@ tags:
   - "少步推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/flow2gan_hybrid_flow_matching_and_gan_with_multi-resolution_network_for_few-step/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/flow2gan_hybrid_flow_matching_and_gan_with_multi-resolution_network_for_few-step/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow2GAN: Hybrid Flow Matching and GAN with Multi-Resolution Network for Few-step High-Fidelity Audio Generation
 
 **会议**: ICLR 2026  
 **arXiv**: [2512.23278](https://arxiv.org/abs/2512.23278)  
 **代码**: [GitHub](https://github.com/k2-fsa/Flow2GAN)  
 **领域**: 扩散模型/音频生成  
-**关键词**: Flow Matching, GAN, 音频生成, 多分辨率, 少步推理
+**关键词**: Flow Matching, GAN, 音频生成, 多分辨率, 少步推理  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/flow2gan_hybrid_flow_matching_and_gan_with_multi-resolution_network_for_few-step/](https://papernotes.org/ICLR2026/audio_speech/flow2gan_hybrid_flow_matching_and_gan_with_multi-resolution_network_for_few-step/)  
 
 ## 一句话总结
 提出两阶段训练框架Flow2GAN，先用改进的Flow Matching学习生成能力，再用GAN微调实现少步（1/2/4步）高保真音频生成，结合多分辨率网络架构处理不同时频分辨率的傅里叶系数。

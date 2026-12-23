@@ -14,6 +14,9 @@ tags:
   - "检索无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/cite_pretrain_retrieval-free_knowledge_attribution_for_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/cite_pretrain_retrieval-free_knowledge_attribution_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cite Pretrain: Retrieval-Free Knowledge Attribution for Large Language Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/kkkevinkkkkk/CitePretrain](https://github.com/kkkevinkkkkk/CitePretrain)  
 **领域**: LLM / NLP（知识归因 / 引用生成）  
 **关键词**: 内部引用, 知识归因, 持续预训练, 主动索引, 数据增强, 检索无关  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/cite_pretrain_retrieval-free_knowledge_attribution_for_large_language_models/](https://papernotes.org/ICLR2026/llm_nlp/cite_pretrain_retrieval-free_knowledge_attribution_for_large_language_models/)  
 
 ## 一句话总结
 通过在持续预训练阶段用"主动索引（Active Indexing）"把事实双向绑定到文档标识符，让 LLM 无需任何外部检索就能在闭卷状态下边回答边给出可验证的引用，引用精度最高提升 30.2%。

@@ -13,12 +13,16 @@ tags:
 date: 2026-11-08
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/reinforcement_learning/long_document_reconstruction_unlocks_scalable_long_context_rlvr/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/reinforcement_learning/long_document_reconstruction_unlocks_scalable_long_context_rlvr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Long Document Reconstruction Unlocks Scalable Long-Context RLVR
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.135/)  
 **领域**: 强化学习  
-**关键词**: 强化学习, 长文本理解, 文档重构, 可验证奖励, GRPO
+**关键词**: 强化学习, 长文本理解, 文档重构, 可验证奖励, GRPO  
+**网页版**: [https://papernotes.org/EMNLP2026/reinforcement_learning/long_document_reconstruction_unlocks_scalable_long_context_rlvr/](https://papernotes.org/EMNLP2026/reinforcement_learning/long_document_reconstruction_unlocks_scalable_long_context_rlvr/)  
 
 ## 一句话总结
 本文提出了一种完全无监督的长文本可验证奖励强化学习（RLVR）框架，通过遮蔽长文档中的段落并让大模型从打乱的候选池中重构正确顺序，利用文档自身固有的篇章结构提供自动化、可验证的稠密奖励与课程学习信号，无需人工问答标注或教师模型蒸馏即可显著提升大模型的长上下文检索与综合推理能力。

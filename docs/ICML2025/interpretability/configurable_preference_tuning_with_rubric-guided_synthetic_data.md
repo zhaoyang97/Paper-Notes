@@ -13,13 +13,17 @@ tags:
   - "系统提示控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/interpretability/configurable_preference_tuning_with_rubric-guided_synthetic_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/interpretability/configurable_preference_tuning_with_rubric-guided_synthetic_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Configurable Preference Tuning with Rubric-Guided Synthetic Data
 
 **会议**: ICML 2025  
 **arXiv**: [2506.11702](https://arxiv.org/abs/2506.11702)  
 **代码**: [https://github.com/vicgalle/configurable-preference-tuning](https://github.com/vicgalle/configurable-preference-tuning)  
 **领域**: 可解释性  
-**关键词**: 可配置偏好调优, DPO, 合成数据, 评分标准引导, 系统提示控制
+**关键词**: 可配置偏好调优, DPO, 合成数据, 评分标准引导, 系统提示控制  
+**网页版**: [https://papernotes.org/ICML2025/interpretability/configurable_preference_tuning_with_rubric-guided_synthetic_data/](https://papernotes.org/ICML2025/interpretability/configurable_preference_tuning_with_rubric-guided_synthetic_data/)  
 
 ## 一句话总结
 提出Configurable Preference Tuning (CPT)框架，通过基于细粒度rubric生成的合成偏好数据训练LLM，使模型能在推理时仅通过修改system prompt就动态调整行为风格，无需重新训练，在多个基座模型上准确率从0.52-0.68提升至0.76-0.83。

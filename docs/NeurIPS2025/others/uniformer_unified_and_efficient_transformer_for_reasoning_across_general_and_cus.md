@@ -12,13 +12,17 @@ tags:
   - "双分支注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/uniformer_unified_and_efficient_transformer_for_reasoning_across_general_and_cus/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/uniformer_unified_and_efficient_transformer_for_reasoning_across_general_and_cus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniFormer: Unified and Efficient Transformer for Reasoning Across General and Custom Computing
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.08135](https://arxiv.org/abs/2511.08135)  
 **代码**: 无  
 **领域**: 高效 Transformer, 硬件加速, 异构计算  
-**关键词**: 高效注意力, GPU-FPGA 跨平台, 矩阵乘法, Triton 内核, 双分支注意力
+**关键词**: 高效注意力, GPU-FPGA 跨平台, 矩阵乘法, Triton 内核, 双分支注意力  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/uniformer_unified_and_efficient_transformer_for_reasoning_across_general_and_cus/](https://papernotes.org/NeurIPS2025/others/uniformer_unified_and_efficient_transformer_for_reasoning_across_general_and_cus/)  
 
 ## 一句话总结
 提出 UniFormer，一种面向 GPU 和 FPGA 跨平台部署的统一高效 Transformer 架构，通过双分支注意力机制（全局线性注意力 + 局部块注意力）实现了高并行性和计算存储融合。

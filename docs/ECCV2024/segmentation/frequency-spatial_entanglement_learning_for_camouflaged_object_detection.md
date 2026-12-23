@@ -13,13 +13,17 @@ tags:
   - "傅里叶变换"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/segmentation/frequency-spatial_entanglement_learning_for_camouflaged_object_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/frequency-spatial_entanglement_learning_for_camouflaged_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frequency-Spatial Entanglement Learning for Camouflaged Object Detection
 
 **会议**: ECCV 2024  
 **arXiv**: [2409.01686](https://arxiv.org/abs/2409.01686)  
 **代码**: [有](https://github.com/CSYSI/FSEL)  
 **领域**: 图像分割  
-**关键词**: 伪装目标检测, 频率域学习, 空间-频率纠缠, Transformer, 傅里叶变换
+**关键词**: 伪装目标检测, 频率域学习, 空间-频率纠缠, Transformer, 傅里叶变换  
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/frequency-spatial_entanglement_learning_for_camouflaged_object_detection/](https://papernotes.org/ECCV2024/segmentation/frequency-spatial_entanglement_learning_for_camouflaged_object_detection/)  
 
 ## 一句话总结
 

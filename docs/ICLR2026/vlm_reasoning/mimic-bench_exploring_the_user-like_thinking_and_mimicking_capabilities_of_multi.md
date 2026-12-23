@@ -14,6 +14,9 @@ tags:
   - "Benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/mimic-bench_exploring_the_user-like_thinking_and_mimicking_capabilities_of_multi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/mimic-bench_exploring_the_user-like_thinking_and_mimicking_capabilities_of_multi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIMIC-Bench: Exploring the User-Like Thinking and Mimicking Capabilities of Multimodal Large Language Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待公开（论文发表后释出 MIMIC-Data / MIMIC-Bench / MIMIC-Chat）  
 **领域**: 多模态视频理解 / 人类对齐的 MLLM 评测基准  
 **关键词**: 多模态大模型, 视频理解, 用户生成内容, 评论模仿, 人类对齐, Benchmark  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/mimic-bench_exploring_the_user-like_thinking_and_mimicking_capabilities_of_multi/](https://papernotes.org/ICLR2026/vlm_reasoning/mimic-bench_exploring_the_user-like_thinking_and_mimicking_capabilities_of_multi/)  
 
 ## 一句话总结
 本文从真实社交平台抓取 15 万+ 用户视频构建 MIMIC-Data，并精选 4000 条高互动视频做成 MIMIC-Bench，把对 MLLM 的评测从"视频里发生了什么"转向"人类会怎么想、怎么评论"，还训练了一个能生成以假乱真评论的 MIMIC-Chat。

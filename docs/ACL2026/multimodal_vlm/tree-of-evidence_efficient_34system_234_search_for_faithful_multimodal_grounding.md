@@ -13,13 +13,17 @@ tags:
   - "概念瓶颈"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/tree-of-evidence_efficient_34system_234_search_for_faithful_multimodal_grounding/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/tree-of-evidence_efficient_34system_234_search_for_faithful_multimodal_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tree-of-Evidence: Efficient "System 2" Search for Faithful Multimodal Grounding
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.07692](https://arxiv.org/abs/2604.07692)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 多模态可解释性, 证据搜索, 临床预测, 束搜索, 概念瓶颈
+**关键词**: 多模态可解释性, 证据搜索, 临床预测, 束搜索, 概念瓶颈  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/tree-of-evidence_efficient_34system_234_search_for_faithful_multimodal_grounding/](https://papernotes.org/ACL2026/multimodal_vlm/tree-of-evidence_efficient_34system_234_search_for_faithful_multimodal_grounding/)  
 
 ## 一句话总结
 

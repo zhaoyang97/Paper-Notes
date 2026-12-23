@@ -13,13 +13,17 @@ tags:
   - "虚拟工具"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_agent/toolforge_a_data_synthesis_pipeline_for_multi_hop_tool_interaction_in_llm/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/toolforge_a_data_synthesis_pipeline_for_multi_hop_tool_interaction_in_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ToolForge: A Data Synthesis Pipeline for Multi-Hop Tool Interaction in LLM Agents
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1250/)  
 **代码**: [https://github.com/Buycar-arb/ToolForge](https://github.com/Buycar-arb/ToolForge)  
 **领域**: LLM Agent  
-**关键词**: 工具学习, 数据合成, 多跳推理, 自我反思, 虚拟工具
+**关键词**: 工具学习, 数据合成, 多跳推理, 自我反思, 虚拟工具  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/toolforge_a_data_synthesis_pipeline_for_multi_hop_tool_interaction_in_llm/](https://papernotes.org/EMNLP2026/llm_agent/toolforge_a_data_synthesis_pipeline_for_multi_hop_tool_interaction_in_llm/)  
 
 ## 一句话总结
 ToolForge 构建了一套无需大规模真实 API 调用的工具交互数据合成管线，通过 19 个基础虚拟工具与双门控变体扩展工具空间，结合四种交互范式、噪声检索模拟与多层验证机制（MLV），仅用 4,250 条合成样本微调 Qwen3-8B 就在 5 个域外 QA 基准上相对提升 21.6%，并在 BFCL 上超越基于 25k 样本训练的基线。

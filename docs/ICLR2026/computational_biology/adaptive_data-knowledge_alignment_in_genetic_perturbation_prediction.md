@@ -13,13 +13,17 @@ tags:
   - "知识精炼"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/adaptive_data-knowledge_alignment_in_genetic_perturbation_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/adaptive_data-knowledge_alignment_in_genetic_perturbation_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Data-Knowledge Alignment in Genetic Perturbation Prediction
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=CxLaZWbUjc](https://openreview.net/forum?id=CxLaZWbUjc)  
 **代码**: 待确认  
 **领域**: 计算生物学 / 神经符号学习 / 可解释机器学习  
-**关键词**: 基因扰动预测, 溯因学习, 神经符号对齐, 基因调控网络, 知识精炼
+**关键词**: 基因扰动预测, 溯因学习, 神经符号对齐, 基因调控网络, 知识精炼  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/adaptive_data-knowledge_alignment_in_genetic_perturbation_prediction/](https://papernotes.org/ICLR2026/computational_biology/adaptive_data-knowledge_alignment_in_genetic_perturbation_prediction/)  
 
 ## 一句话总结
 ALIGNED 把"数据驱动的神经网络"和"专家整理的基因调控知识库"放进同一个溯因学习（Abductive Learning）框架里，用一个无梯度训练的适配器逐基因决定该信谁，再反过来用预测去精炼调控知识库，在多个大规模扰动数据集上拿到了最高的"平衡一致性"，并且能重新发现有生物学意义的调控关系。

@@ -13,6 +13,9 @@ tags:
   - "状态接地交叉注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/cross_from_left_to_right_brain_adaptive_text_dreamer_for_vision-and-language_nav/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/cross_from_left_to_right_brain_adaptive_text_dreamer_for_vision-and-language_nav/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross from Left to Right Brain: Adaptive Text Dreamer for Vision-and-Language Navigation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待开源（原文称 "The code will be available"）  
 **领域**: 具身导航 / 视觉语言导航(VLN)  
 **关键词**: 视觉语言导航, LLM 想象, 左右脑双分支, 文本梦想家, 状态接地交叉注意力  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/cross_from_left_to_right_brain_adaptive_text_dreamer_for_vision-and-language_nav/](https://papernotes.org/CVPR2026/robotics/cross_from_left_to_right_brain_adaptive_text_dreamer_for_vision-and-language_nav/)  
 
 ## 一句话总结
 针对 VLN 中"部分可观测"导致的语言-感知对齐难题，本文用**语言（而非图像）来想象未来关键语义**，提出双分支左右脑结构 ATD——左脑 LLM 估计当前导航状态、右脑 LLM 文本化想象前方场景，再用状态接地想象（SGCA）过滤无关想象并以 decoder-free 潜向量注入图导航策略，在仅 1.5B 参数下于 R2R 上 val unseen SR/SPL 较基线提升 12%/11%。

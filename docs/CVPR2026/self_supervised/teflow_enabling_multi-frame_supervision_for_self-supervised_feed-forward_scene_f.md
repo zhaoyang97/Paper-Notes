@@ -14,13 +14,17 @@ tags:
   - "点云"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/teflow_enabling_multi-frame_supervision_for_self-supervised_feed-forward_scene_f/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/teflow_enabling_multi-frame_supervision_for_self-supervised_feed-forward_scene_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TeFlow: Enabling Multi-frame Supervision for Self-Supervised Feed-forward Scene Flow Estimation
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.19053](https://arxiv.org/abs/2602.19053)  
 **代码**: [github.com/KTH-RPL/OpenSceneFlow](https://github.com/KTH-RPL/OpenSceneFlow)  
 **领域**: 自监督学习 / 自动驾驶  
-**关键词**: 场景流, 自监督, 多帧监督, 时序集成, 前馈网络, 点云
+**关键词**: 场景流, 自监督, 多帧监督, 时序集成, 前馈网络, 点云  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/teflow_enabling_multi-frame_supervision_for_self-supervised_feed-forward_scene_f/](https://papernotes.org/CVPR2026/self_supervised/teflow_enabling_multi-frame_supervision_for_self-supervised_feed-forward_scene_f/)  
 
 ## 一句话总结
 

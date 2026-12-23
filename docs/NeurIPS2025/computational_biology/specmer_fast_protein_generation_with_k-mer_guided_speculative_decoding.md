@@ -13,13 +13,17 @@ tags:
   - "批量选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/computational_biology/specmer_fast_protein_generation_with_k-mer_guided_speculative_decoding/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/specmer_fast_protein_generation_with_k-mer_guided_speculative_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpecMER: Fast Protein Generation with K-mer Guided Speculative Decoding
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.21689](https://arxiv.org/abs/2509.21689)  
 **代码**: [https://github.com/amirgroup-codes/SpecMER.git](https://github.com/amirgroup-codes/SpecMER.git)  
 **领域**: 蛋白质生成 / 高效推理  
-**关键词**: 投机解码, K-mer引导, 蛋白质语言模型, MSA, 批量选择
+**关键词**: 投机解码, K-mer引导, 蛋白质语言模型, MSA, 批量选择  
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/specmer_fast_protein_generation_with_k-mer_guided_speculative_decoding/](https://papernotes.org/NeurIPS2025/computational_biology/specmer_fast_protein_generation_with_k-mer_guided_speculative_decoding/)  
 
 ## 一句话总结
 SpecMER 将投机解码引入蛋白质序列生成，用 K-mer 引导的批量选择策略从 draft 模型的多个候选中选取最符合进化保守性的序列供 target 模型验证，在保持分布一致性的同时实现 24-32% 加速，且生成序列的 NLL 和 pLDDT 结构置信度显著优于无引导的 baseline。

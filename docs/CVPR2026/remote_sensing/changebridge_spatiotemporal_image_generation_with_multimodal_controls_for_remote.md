@@ -12,13 +12,17 @@ tags:
   - "变化检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/changebridge_spatiotemporal_image_generation_with_multimodal_controls_for_remote/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/changebridge_spatiotemporal_image_generation_with_multimodal_controls_for_remote/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChangeBridge: Spatiotemporal Image Generation with Multimodal Controls for Remote Sensing
 
 **会议**: CVPR 2026  
 **arXiv**: [2507.04678](https://arxiv.org/abs/2507.04678)  
 **代码**: [https://github.com/zhenghuizhao/ChangeBridge](https://github.com/zhenghuizhao/ChangeBridge)  
 **领域**: 遥感 / 图像生成  
-**关键词**: 时空图像生成, 扩散桥, 异步漂移, 变化检测, 遥感
+**关键词**: 时空图像生成, 扩散桥, 异步漂移, 变化检测, 遥感  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/changebridge_spatiotemporal_image_generation_with_multimodal_controls_for_remote/](https://papernotes.org/CVPR2026/remote_sensing/changebridge_spatiotemporal_image_generation_with_multimodal_controls_for_remote/)  
 
 ## 一句话总结
 提出ChangeBridge，首个遥感条件时空图像生成模型，基于漂移异步扩散桥实现从前事态图像+多模态条件（坐标文本/语义掩码/实例布局）生成后事态图像，同时建模前景事件驱动变化和背景时间演化，并可作为下游变化检测任务的数据引擎。

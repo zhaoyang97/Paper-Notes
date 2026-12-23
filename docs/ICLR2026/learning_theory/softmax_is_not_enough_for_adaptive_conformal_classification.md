@@ -14,6 +14,9 @@ tags:
   - "OOD可靠性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/softmax_is_not_enough_for_adaptive_conformal_classification/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/softmax_is_not_enough_for_adaptive_conformal_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Softmax is not Enough (for Adaptive Conformal Classification)
 
 **会议**: ICLR2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: https://github.com/navidattar/Energy-Based-Conformal-Classification  
 **领域**: 学习理论 / 不确定性量化 / 自适应保形分类  
 **关键词**: 自适应保形分类, 非一致性分数, Helmholtz自由能, logit不确定性, OOD可靠性  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/softmax_is_not_enough_for_adaptive_conformal_classification/](https://papernotes.org/ICLR2026/learning_theory/softmax_is_not_enough_for_adaptive_conformal_classification/)  
 
 ## 一句话总结
 本文指出自适应保形分类若只依赖 softmax 概率会继承深度分类器的过度自信问题，并提出用 logit 空间的 Helmholtz free energy 对非一致性分数做样本级重加权，在保持保形预测覆盖保证的同时，让预测集合对简单、困难和 OOD 输入更有区分度。

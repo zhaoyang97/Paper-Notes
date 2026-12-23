@@ -13,13 +13,17 @@ tags:
   - "开放世界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/cinesrd_leveraging_visual_acoustic_and_linguistic_cues_for_open-world_visual_med/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/cinesrd_leveraging_visual_acoustic_and_linguistic_cues_for_open-world_visual_med/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CineSRD: Leveraging Visual, Acoustic, and Linguistic Cues for Open-World Visual Media Speaker Diarization
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.16966](https://arxiv.org/abs/2603.16966)  
 **代码**: [有](https://github.com/BSTLL/CineSRD)  
 **领域**: 视频理解  
-**关键词**: 说话人分离, 多模态融合, 视觉锚点聚类, 音频语言模型, 开放世界
+**关键词**: 说话人分离, 多模态融合, 视觉锚点聚类, 音频语言模型, 开放世界  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/cinesrd_leveraging_visual_acoustic_and_linguistic_cues_for_open-world_visual_med/](https://papernotes.org/CVPR2026/video_understanding/cinesrd_leveraging_visual_acoustic_and_linguistic_cues_for_open-world_visual_med/)  
 
 ## 一句话总结
 

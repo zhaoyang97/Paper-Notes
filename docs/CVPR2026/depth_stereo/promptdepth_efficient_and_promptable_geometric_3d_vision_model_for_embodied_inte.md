@@ -13,13 +13,17 @@ tags:
   - "实例感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/depth_stereo/promptdepth_efficient_and_promptable_geometric_3d_vision_model_for_embodied_inte/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/promptdepth_efficient_and_promptable_geometric_3d_vision_model_for_embodied_inte/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PromptDepth: Efficient and Promptable Geometric 3D Vision Model for Embodied Intelligence
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_PromptDepth_Efficient_and_Promptable_Geometric_3D_Vision_Model_for_Embodied_CVPR_2026_paper.html)  
 **代码**: https://promptdepth.github.io （项目页，承诺开源）  
 **领域**: 深度、法线与立体  
-**关键词**: 几何3D感知, 深度估计, 可提示模型, 具身智能, 实例感知
+**关键词**: 几何3D感知, 深度估计, 可提示模型, 具身智能, 实例感知  
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/promptdepth_efficient_and_promptable_geometric_3d_vision_model_for_embodied_inte/](https://papernotes.org/CVPR2026/depth_stereo/promptdepth_efficient_and_promptable_geometric_3d_vision_model_for_embodied_inte/)  
 
 ## 一句话总结
 PromptDepth 把"场景全景深度、实例深度、跟踪深度、立体深度"统一成一个**可提示**的稠密预测任务——一张前馈网络只学几何表示，靠不同的 task token / 点 / mask 提示就能切换输出，配合 ILDS 损失和 Gram Anchoring 解决全景与实例深度的训练冲突，仅用合成数据训练就在多个深度/分割/跟踪基准上达到 SOTA 且推理快一倍以上，专为具身智能体的实时 3D 理解设计。

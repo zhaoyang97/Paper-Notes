@@ -13,6 +13,9 @@ tags:
   - "执行级安全审计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/seeing_is_not_screening_multimodal_hidden_instruction_attacks_on_agent_skill_sca/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/seeing_is_not_screening_multimodal_hidden_instruction_attacks_on_agent_skill_sca/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing Is Not Screening: Multimodal Hidden Instruction Attacks on Agent Skill Scanners
 
 **会议**: NeurIPS 2026  
@@ -20,6 +23,7 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=TU6XyrLcIu](https://openreview.net/forum?id=TU6XyrLcIu)  
 **领域**: 多模态 VLM  
 **关键词**: 智能体技能安全, 多模态隐藏指令攻击, 技能扫描器, 跨模态提示注入, 执行级安全审计  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/seeing_is_not_screening_multimodal_hidden_instruction_attacks_on_agent_skill_sca/](https://papernotes.org/NeurIPS2026/multimodal_vlm/seeing_is_not_screening_multimodal_hidden_instruction_attacks_on_agent_skill_sca/)  
 
 ## 一句话总结
 论文揭示了现有智能体技能扫描器仅依赖文本与代码而忽视图像载体的严重安全盲区，提出了将恶意指令隐藏于技能图像并经文档自然锚定的攻击范式 SkillCamo，以及通过多模态工件分析与真实情境执行模拟防御该攻击的检测框架 ExecScan。

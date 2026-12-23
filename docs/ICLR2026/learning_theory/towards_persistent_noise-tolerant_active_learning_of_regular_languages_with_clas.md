@@ -15,13 +15,17 @@ tags:
   - "LLM 作为 Oracle"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/towards_persistent_noise-tolerant_active_learning_of_regular_languages_with_clas/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/towards_persistent_noise-tolerant_active_learning_of_regular_languages_with_clas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Persistent Noise-Tolerant Active Learning of Regular Languages with Class Query
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1XMUe2dGRr](https://openreview.net/forum?id=1XMUe2dGRr)  
 **代码**: https://github.com/lkwargs/CAPAL  
 **领域**: 学习理论 / 自动机学习 / 神经符号  
-**关键词**: DFA 主动学习, 持久性噪声, 类查询, 判别树, LLM 作为 Oracle
+**关键词**: DFA 主动学习, 持久性噪声, 类查询, 判别树, LLM 作为 Oracle  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/towards_persistent_noise-tolerant_active_learning_of_regular_languages_with_clas/](https://papernotes.org/ICLR2026/learning_theory/towards_persistent_noise-tolerant_active_learning_of_regular_languages_with_clas/)  
 
 ## 一句话总结
 本文提出 pMAT（概率最小充分教师）形式化框架，把"LLM 当作会持久犯错的成员查询 Oracle、模拟器/检查器当作精确等价查询 Oracle"的场景刻画清楚，并设计 CAPAL 算法——用统计式的"同态类查询"代替对单条 MQ 标签的盲信、用判别树压缩判别后缀集——在成员查询持续被翻转的噪声下仍能可证明地学到正确的 DFA，且把 LLM 调用量大幅降低（代码化 Oracle 下每个任务仅需 1 次调用）。

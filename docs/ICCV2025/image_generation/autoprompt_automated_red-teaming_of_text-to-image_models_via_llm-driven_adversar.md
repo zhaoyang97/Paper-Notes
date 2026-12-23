@@ -13,13 +13,17 @@ tags:
   - "Safety Evaluation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/autoprompt_automated_red-teaming_of_text-to-image_models_via_llm-driven_adversar/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/autoprompt_automated_red-teaming_of_text-to-image_models_via_llm-driven_adversar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoPrompt: Automated Red-Teaming of Text-to-Image Models via LLM-Driven Adversarial Prompts
 
 **会议**: ICCV 2025  
 **arXiv**: [2510.24034](https://arxiv.org/abs/2510.24034)  
 **代码**: 无  
 **领域**: 图像生成 / AI安全  
-**关键词**: Red-Teaming, text-to-image, Adversarial Prompts, LLM, Safety Evaluation
+**关键词**: Red-Teaming, text-to-image, Adversarial Prompts, LLM, Safety Evaluation  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/autoprompt_automated_red-teaming_of_text-to-image_models_via_llm-driven_adversar/](https://papernotes.org/ICCV2025/image_generation/autoprompt_automated_red-teaming_of_text-to-image_models_via_llm-driven_adversar/)  
 
 ## 一句话总结
 本文提出APT（AutoPrompT），一种基于LLM的黑盒红队测试框架，通过"优化-微调"交替训练管线和双规避策略，自动生成可被人类阅读且不被内容过滤器拦截的对抗性后缀，有效突破T2I模型的安全机制，并具有零样本跨提示迁移能力。

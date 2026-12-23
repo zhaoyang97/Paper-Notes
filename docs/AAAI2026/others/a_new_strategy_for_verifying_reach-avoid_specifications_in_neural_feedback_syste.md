@@ -12,13 +12,17 @@ tags:
   - "safety verification"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/a_new_strategy_for_verifying_reach-avoid_specifications_in_neural_feedback_syste/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/a_new_strategy_for_verifying_reach-avoid_specifications_in_neural_feedback_syste/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A New Strategy for Verifying Reach-Avoid Specifications in Neural Feedback Systems
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.08065](https://arxiv.org/abs/2601.08065)  
 **代码**: 无  
 **领域**: 形式化验证 / 安全关键系统  
-**关键词**: neural feedback systems, reach-avoid verification, backward reachability, forward reachability, safety verification
+**关键词**: neural feedback systems, reach-avoid verification, backward reachability, forward reachability, safety verification  
+**网页版**: [https://papernotes.org/AAAI2026/others/a_new_strategy_for_verifying_reach-avoid_specifications_in_neural_feedback_syste/](https://papernotes.org/AAAI2026/others/a_new_strategy_for_verifying_reach-avoid_specifications_in_neural_feedback_syste/)  
 
 ## 一句话总结
 

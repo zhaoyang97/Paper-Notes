@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/audio_speech/phalar_phasors_for_learned_musical_audio_representations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/phalar_phasors_for_learned_musical_audio_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhaLar: Phasors for Learned Musical Audio Representations
 
 **会议**: ICML 2026  
 **arXiv**: [2605.03929](https://arxiv.org/abs/2605.03929)  
 **代码**: 待确认  
 **领域**: 音频 / 音乐信息检索  
-**关键词**: 相位等变性, 复数值神经网络, 音频相干性, 茎检索, 对比学习
+**关键词**: 相位等变性, 复数值神经网络, 音频相干性, 茎检索, 对比学习  
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/phalar_phasors_for_learned_musical_audio_representations/](https://papernotes.org/ICML2026/audio_speech/phalar_phasors_for_learned_musical_audio_representations/)  
 
 ## 一句话总结
 PhaLar 通过把音频特征投影到复平面并利用相位等变性——核心是用 FFT 把时间对齐编码为相位旋转——在音乐茎检索任务上相对 SOTA 提升 70%、参数仅为对手 44%、训练 7× 加速；从"相位不变"到"相位等变"是建筑哲学的根本转变。

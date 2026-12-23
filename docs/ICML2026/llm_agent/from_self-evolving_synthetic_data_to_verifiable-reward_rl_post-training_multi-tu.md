@@ -13,13 +13,17 @@ tags:
   - "用户模拟器微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/from_self-evolving_synthetic_data_to_verifiable-reward_rl_post-training_multi-tu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/from_self-evolving_synthetic_data_to_verifiable-reward_rl_post-training_multi-tu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Self-Evolving Synthetic Data to Verifiable-Reward RL: Post-Training Multi-turn Interactive Tool-Using Agents
 
 **会议**: ICML 2026  
 **arXiv**: [2601.22607](https://arxiv.org/abs/2601.22607)  
 **代码**: https://github.com/inclusionAI/AReaL/tree/main/examples/tau2 (有)  
 **领域**: LLM Agent  
-**关键词**: 多轮工具调用、可验证奖励 RL、合成数据自演化、GRPO、用户模拟器微调
+**关键词**: 多轮工具调用、可验证奖励 RL、合成数据自演化、GRPO、用户模拟器微调  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/from_self-evolving_synthetic_data_to_verifiable-reward_rl_post-training_multi-tu/](https://papernotes.org/ICML2026/llm_agent/from_self-evolving_synthetic_data_to_verifiable-reward_rl_post-training_multi-tu/)  
 
 ## 一句话总结
 针对"多轮交互式工具调用 Agent"后训练里两大瓶颈——高质量数据贵 + 用户模拟噪声毁 RL 信号，作者提出"自演化多 agent 数据合成 (AReaL-SEA)"配套生成可执行 verifier 当奖励，再配上"先 SFT 用户模型再做大 batch + 动态过滤 GRPO"的 RL recipe，在 τ²-bench 上把 Qwen3-235B 推到 Airline 73.0 / Telecom 98.3 的 pass^1，全面达到或超过 Claude/Gemini/GPT-5。

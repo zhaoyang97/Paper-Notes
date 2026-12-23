@@ -13,6 +13,9 @@ tags:
   - "困惑度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/trustjudge_inconsistencies_of_llm-as-a-judge_and_how_to_alleviate_them/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/trustjudge_inconsistencies_of_llm-as-a-judge_and_how_to_alleviate_them/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TrustJudge: Inconsistencies of LLM-as-a-Judge and How to Alleviate Them
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/TrustJudge/TrustJudge  
 **领域**: LLM 评测 / LLM-as-a-Judge  
 **关键词**: LLM 评判, 评分不一致, 传递性, 概率化评分, 困惑度  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/trustjudge_inconsistencies_of_llm-as-a-judge_and_how_to_alleviate_them/](https://papernotes.org/ICLR2026/llm_evaluation/trustjudge_inconsistencies_of_llm-as-a-judge_and_how_to_alleviate_them/)  
 
 ## 一句话总结
 TrustJudge 系统性揭示了 LLM-as-a-judge 框架里两类被长期忽视的"自相矛盾"——打分和两两比较打架、两两比较成环——把根因归结为离散评分的信息损失和模糊平局，再用"分布敏感评分 + 似然感知聚合"两招无需训练地把不一致率大幅压低，同时保持甚至提升评测准确率。

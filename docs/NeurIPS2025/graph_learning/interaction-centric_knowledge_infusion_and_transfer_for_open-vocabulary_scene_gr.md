@@ -13,13 +13,17 @@ tags:
   - "伪监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/graph_learning/interaction-centric_knowledge_infusion_and_transfer_for_open-vocabulary_scene_gr/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/interaction-centric_knowledge_infusion_and_transfer_for_open-vocabulary_scene_gr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interaction-Centric Knowledge Infusion and Transfer for Open-Vocabulary Scene Graph Generation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.05935](https://arxiv.org/abs/2511.05935)  
 **代码**: [GitHub](https://github.com/HKUST-LongGroup/ACC)  
 **领域**: 图学习 / 场景图生成  
-**关键词**: 开放词汇场景图生成, 交互建模, 知识蒸馏, 视觉语言模型, 伪监督
+**关键词**: 开放词汇场景图生成, 交互建模, 知识蒸馏, 视觉语言模型, 伪监督  
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/interaction-centric_knowledge_infusion_and_transfer_for_open-vocabulary_scene_gr/](https://papernotes.org/NeurIPS2025/graph_learning/interaction-centric_knowledge_infusion_and_transfer_for_open-vocabulary_scene_gr/)  
 
 ## 一句话总结
 本文提出ACC框架，通过交互驱动范式（而非传统以对象为中心的范式）来解决开放词汇场景图生成中的关键匹配问题：在知识注入阶段用双向交互提示生成更准确的伪监督，在知识迁移阶段用交互引导的查询选择和交互一致性知识蒸馏来减少不匹配，在VG、GQA、PSG三个基准上达到SOTA。

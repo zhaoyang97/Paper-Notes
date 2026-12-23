@@ -13,6 +13,9 @@ tags:
   - "紧凑表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_reconstruction/a_compact_dynamic_3d_gaussian_representation_for_realtime_dy/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/a_compact_dynamic_3d_gaussian_representation_for_realtime_dy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Compact Dynamic 3D Gaussian Representation for Real-Time Dynamic View Synthesis
 
 **会议**: ECCV 2024  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/seoha-kim/Compact3D](https://github.com/seoha-kim/Compact3D)  
 **领域**: 重建与渲染  
 **关键词**: 3D Gaussian Splatting, 动态场景, Fourier逼近, 实时渲染, 紧凑表示  
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/a_compact_dynamic_3d_gaussian_representation_for_realtime_dy/](https://papernotes.org/ECCV2024/3d_reconstruction/a_compact_dynamic_3d_gaussian_representation_for_realtime_dy/)  
 
 ## 一句话总结
 将3DGS中的位置和旋转参数建模为时间的函数（位置用Fourier逼近、旋转用线性逼近），使动态场景的存储复杂度从O(TN)降低到O(LN)，在D-NeRF/DyNeRF/HyperNeRF三个数据集上实现了与NeRF方法匹敌的渲染质量，同时保持118+ FPS的实时渲染速度。

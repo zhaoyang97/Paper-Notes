@@ -13,6 +13,9 @@ tags:
   - "LocA-SAE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/the_price_of_amortized_inference_in_sparse_autoencoders/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/the_price_of_amortized_inference_in_sparse_autoencoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Price of Amortized inference in Sparse Autoencoders
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/wenjie1835/Local_Amotized_SAEs  
 **领域**: 可解释性 / 稀疏自编码器  
 **关键词**: 稀疏自编码器, 机制可解释性, 摊销推理, 单语义特征, LocA-SAE  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/the_price_of_amortized_inference_in_sparse_autoencoders/](https://papernotes.org/ICLR2026/interpretability/the_price_of_amortized_inference_in_sparse_autoencoders/)  
 
 ## 一句话总结
 本文指出 SAE 中很多死 latent、稠密 latent、特征拆分和特征吸收并不是孤立工程问题，而是共享 encoder 的摊销推理与单样本最优性冲突的结果，并提出按 angular variance 局部分组的 LocA-SAE 来在计算成本和单语义性之间折中。

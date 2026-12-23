@@ -13,13 +13,17 @@ tags:
   - "思维链推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/spatialreward_verifiable_spatial_reward_modeling_for_fine-grained_spatial_consis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/spatialreward_verifiable_spatial_reward_modeling_for_fine-grained_spatial_consis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpatialReward: Verifiable Spatial Reward Modeling for Fine-Grained Spatial Consistency in Text-to-Image Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_SpatialReward_Verifiable_Spatial_Reward_Modeling_for_Fine-Grained_Spatial_Consistency_in_CVPR_2026_paper.html)  
 **代码**: https://github.com/LivingFutureLab/SpatialReward  
 **领域**: 扩散模型 / 文生图 / 对齐RLHF  
-**关键词**: 文生图、空间一致性、可验证奖励、强化学习、思维链推理
+**关键词**: 文生图、空间一致性、可验证奖励、强化学习、思维链推理  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/spatialreward_verifiable_spatial_reward_modeling_for_fine-grained_spatial_consis/](https://papernotes.org/CVPR2026/image_generation/spatialreward_verifiable_spatial_reward_modeling_for_fine-grained_spatial_consis/)  
 
 ## 一句话总结
 SpatialReward 是一个面向文生图（T2I）的"可验证"空间奖励模型：它先把自由文本拆成结构化约束，再用目标检测/OCR 等专家模型对生成图做客观核验，最后让视觉语言模型基于这些已核验的事实做思维链推理给出空间奖励分；接入 Flow-GRPO 强化训练后，SD3.5-M 和 FLUX 在空间一致性上大幅提升（SpatRelBench overall 从 0.23→0.42、0.28→0.46）。

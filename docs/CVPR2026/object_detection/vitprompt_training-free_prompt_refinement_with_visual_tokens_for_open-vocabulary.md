@@ -13,13 +13,17 @@ tags:
   - "免训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/vitprompt_training-free_prompt_refinement_with_visual_tokens_for_open-vocabulary/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/vitprompt_training-free_prompt_refinement_with_visual_tokens_for_open-vocabulary/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViTPrompt: Training-Free Prompt Refinement with Visual Tokens for Open-Vocabulary Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qin_ViTPrompt_Training-Free_Prompt_Refinement_with_Visual_Tokens_for_Open-Vocabulary_Detection_CVPR_2026_paper.html)  
 **代码**: https://github.com/buerzlh/Test-timeAdaptation-for-Object-Detection (有)  
 **领域**: 目标检测  
-**关键词**: 开放词表检测, 测试时自适应, 视觉提示, Grounding DINO, 免训练
+**关键词**: 开放词表检测, 测试时自适应, 视觉提示, Grounding DINO, 免训练  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/vitprompt_training-free_prompt_refinement_with_visual_tokens_for_open-vocabulary/](https://papernotes.org/CVPR2026/object_detection/vitprompt_training-free_prompt_refinement_with_visual_tokens_for_open-vocabulary/)  
 
 ## 一句话总结
 针对开放词表检测在域偏移下"框歪了也没人修"的问题，ViTPrompt 把首遍检测里高置信目标的 RoI 视觉 token 拼进文本提示，再跑一遍 Grounding DINO，靠免训练的两阶段推理同时刷新边界框和分类分数，在多个 OOD 基准上拿到 SOTA。

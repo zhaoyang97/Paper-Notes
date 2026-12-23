@@ -13,13 +13,17 @@ tags:
   - "MusicGen"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/steering_autoregressive_music_generation_with_recursive_feature_machines/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/steering_autoregressive_music_generation_with_recursive_feature_machines/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Steering Autoregressive Music Generation with Recursive Feature Machines
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NaHzPMaCY9](https://openreview.net/forum?id=NaHzPMaCY9)  
 **代码**: https://github.com/astradzhao/music-rfm  
 **领域**: 音频/音乐生成  
-**关键词**: 可控音乐生成、激活空间引导、递归特征机、概念方向、MusicGen
+**关键词**: 可控音乐生成、激活空间引导、递归特征机、概念方向、MusicGen  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/steering_autoregressive_music_generation_with_recursive_feature_machines/](https://papernotes.org/ICLR2026/audio_speech/steering_autoregressive_music_generation_with_recursive_feature_machines/)  
 
 ## 一句话总结
 本文提出 MusicRFM，用递归特征机（RFM）在 MusicGen 的隐藏激活里抽出对应音符、和弦、调式等乐理概念的「概念方向」，推理时把这些方向直接注入残差流来实时引导生成——无需重训也无需逐步优化，就能把目标音符的命中率从 0.23 拉到 0.82，而文本对齐（CLAP）几乎不掉（与基线相差约 0.02）。

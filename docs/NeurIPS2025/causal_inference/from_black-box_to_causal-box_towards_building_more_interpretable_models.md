@@ -13,13 +13,17 @@ tags:
   - "interpretability-accuracy tradeoff"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/causal_inference/from_black-box_to_causal-box_towards_building_more_interpretable_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/causal_inference/from_black-box_to_causal-box_towards_building_more_interpretable_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Black-box to Causal-box: Towards Building More Interpretable Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21998](https://arxiv.org/abs/2510.21998)  
 **代码**: 待确认  
 **领域**: 因果推断 / 可解释AI  
-**关键词**: causal interpretability, counterfactual reasoning, concept-based models, structural causal models, interpretability-accuracy tradeoff
+**关键词**: causal interpretability, counterfactual reasoning, concept-based models, structural causal models, interpretability-accuracy tradeoff  
+**网页版**: [https://papernotes.org/NeurIPS2025/causal_inference/from_black-box_to_causal-box_towards_building_more_interpretable_models/](https://papernotes.org/NeurIPS2025/causal_inference/from_black-box_to_causal-box_towards_building_more_interpretable_models/)  
 
 ## 一句话总结
 提出"因果可解释性"（causal interpretability）的形式化定义，证明黑盒模型和概念瓶颈模型均不满足该性质，给出完整的图判据确定哪些模型架构能一致地回答反事实问题，揭示了因果可解释性与预测精度之间的根本性权衡。

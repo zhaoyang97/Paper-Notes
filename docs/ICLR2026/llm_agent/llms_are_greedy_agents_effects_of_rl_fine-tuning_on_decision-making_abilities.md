@@ -14,6 +14,9 @@ tags:
   - "knowing-doing gap"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/llms_are_greedy_agents_effects_of_rl_fine-tuning_on_decision-making_abilities/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/llms_are_greedy_agents_effects_of_rl_fine-tuning_on_decision-making_abilities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMs are Greedy Agents: Effects of RL Fine-tuning on Decision-Making Abilities
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: BanditBench 环境基于 Nie et al. (2024) 开源实现  
 **领域**: llm_agent  
 **关键词**: LLM agent, 决策制定, 探索-利用, RL 微调, Chain-of-Thought, 贪婪偏置, knowing-doing gap  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/llms_are_greedy_agents_effects_of_rl_fine-tuning_on_decision-making_abilities/](https://papernotes.org/ICLR2026/llm_agent/llms_are_greedy_agents_effects_of_rl_fine-tuning_on_decision-making_abilities/)  
 
 ## 一句话总结
 本文系统剖析了 LLM 在简单决策场景（多臂老虎机、上下文老虎机、井字棋）中表现欠佳的三种核心失败模式——贪婪、频率偏置、知行差距，并证明在自生成 CoT 推理上做 RL 微调（RLFT）能显著增加探索、缩小知行差距。

@@ -13,6 +13,9 @@ tags:
   - "training-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_pretraining/amo_sampler_enhancing_text_rendering_with_overshooting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_pretraining/amo_sampler_enhancing_text_rendering_with_overshooting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AMO Sampler: Enhancing Text Rendering with Overshooting
 
 **会议**: CVPR 2025  
@@ -21,7 +24,8 @@ tags:
 **机构**: Google, University of Texas at Austin
 **代码**: [https://github.com/hxixixh/amo-release](https://github.com/hxixixh/amo-release)  
 **领域**: 扩散模型/图像生成  
-**关键词**: text rendering, rectified flow, overshooting sampler, attention modulation, training-free
+**关键词**: text rendering, rectified flow, overshooting sampler, attention modulation, training-free  
+**网页版**: [https://papernotes.org/CVPR2025/llm_pretraining/amo_sampler_enhancing_text_rendering_with_overshooting/](https://papernotes.org/CVPR2025/llm_pretraining/amo_sampler_enhancing_text_rendering_with_overshooting/)  
 
 ## 一句话总结
 提出AMO（Attention-Modulated Overshooting）采样器，一种无需训练的推理时增强方法，通过在rectified flow模型的采样过程中引入过冲-噪声补偿的Langevin动力学校正，并利用文本-图像交叉注意力分数自适应控制过冲强度，显著提升文本渲染的准确率，同时保持生成图像的整体质量。

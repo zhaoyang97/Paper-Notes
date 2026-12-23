@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/blurguard_a_simple_approach_for_robustifying_image_protection_against_ai-powered/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/blurguard_a_simple_approach_for_robustifying_image_protection_against_ai-powered/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BlurGuard: A Simple Approach for Robustifying Image Protection Against AI-Powered Edit
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.00143](https://arxiv.org/abs/2511.00143)  
 **代码**: 有  
 **领域**: 图像安全 / 对抗扰动  
-**关键词**: 图像保护, 对抗扰动, AI编辑防御, 模糊预处理, 扩散模型
+**关键词**: 图像保护, 对抗扰动, AI编辑防御, 模糊预处理, 扩散模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/blurguard_a_simple_approach_for_robustifying_image_protection_against_ai-powered/](https://papernotes.org/NeurIPS2025/image_generation/blurguard_a_simple_approach_for_robustifying_image_protection_against_ai-powered/)  
 
 ## 一句话总结
 提出 BlurGuard——在生成对抗扰动之前先对图像做轻度模糊预处理，使扰动更鲁棒地抵御 JPEG 压缩、高斯噪声等后处理操作，从而更有效地保护图像不被 Stable Diffusion 等 AI 编辑工具篡改，在保护成功率上比不模糊基线提升 20%+。

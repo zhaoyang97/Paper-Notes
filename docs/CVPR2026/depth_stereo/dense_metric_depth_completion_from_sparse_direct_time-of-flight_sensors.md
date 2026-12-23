@@ -13,6 +13,9 @@ tags:
   - "跨模态融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/depth_stereo/dense_metric_depth_completion_from_sparse_direct_time-of-flight_sensors/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/dense_metric_depth_completion_from_sparse_direct_time-of-flight_sensors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dense Metric Depth Completion from Sparse Direct Time-of-Flight Sensors
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 作者承诺开源（论文与模型，附 project page），暂未给出仓库地址  
 **领域**: 深度、法线与立体  
 **关键词**: 深度补全, dToF传感器, 度量深度, 零样本泛化, 跨模态融合  
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/dense_metric_depth_completion_from_sparse_direct_time-of-flight_sensors/](https://papernotes.org/CVPR2026/depth_stereo/dense_metric_depth_completion_from_sparse_direct_time-of-flight_sensors/)  
 
 ## 一句话总结
 针对直接飞行时间（dToF）传感器输出"极稀疏 + 低分辨率 + 噪声大"的深度图，本文用一个**深度引导双分支 ViT 编码器 + masked joint attention**，让稀疏深度单向地去引导 RGB 特征而不被 RGB 污染，再配一个轻量 DPT 解码器直接出稠密度量深度；训练完全靠一套覆盖 flash / 旋转 dToF 的仿真管线合成数据，最终在 6 个数据集、3 种真实 dToF 设备上零样本泛化，精度与之前 SOTA 相当或更好，但推理快 20×、显存省 10×。

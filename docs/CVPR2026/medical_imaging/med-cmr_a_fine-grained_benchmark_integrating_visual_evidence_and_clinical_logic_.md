@@ -13,13 +13,17 @@ tags:
   - "长尾泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/med-cmr_a_fine-grained_benchmark_integrating_visual_evidence_and_clinical_logic_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/med-cmr_a_fine-grained_benchmark_integrating_visual_evidence_and_clinical_logic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Med-CMR: A Fine-Grained Benchmark Integrating Visual Evidence and Clinical Logic for Medical Complex Multimodal Reasoning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gong_Med-CMR_A_Fine-Grained_Benchmark_Integrating_Visual_Evidence_and_Clinical_Logic_CVPR_2026_paper.html)  
 **代码**: https://github.com/LsmnBmnc/Med-CMR  
 **领域**: 医学图像 / 多模态VLM / 评测基准  
-**关键词**: 医学多模态推理, VQA 基准, 能力分解, LLM-as-Judge, 长尾泛化
+**关键词**: 医学多模态推理, VQA 基准, 能力分解, LLM-as-Judge, 长尾泛化  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/med-cmr_a_fine-grained_benchmark_integrating_visual_evidence_and_clinical_logic_/](https://papernotes.org/CVPR2026/medical_imaging/med-cmr_a_fine-grained_benchmark_integrating_visual_evidence_and_clinical_logic_/)  
 
 ## 一句话总结
 Med-CMR 把"医学多模态复杂推理"拆成 3 个视觉维度 + 4 个推理维度共 7 类任务，用 20,653 条经人类专家与模型双重审核的 VQA（覆盖 11 个身体系统、12 种成像模态）评测 18 个主流 MLLM，发现 GPT-5 以 57.81% MCQ 准确率领跑、长尾泛化是公认最难项、而医学微调模型并不能稳定胜过通用大模型。

@@ -12,13 +12,17 @@ tags:
   - "统一框架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/symmetrical_flow_matching_unified_image_generation_segmentation_and_classificati/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/symmetrical_flow_matching_unified_image_generation_segmentation_and_classificati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Symmetrical Flow Matching: Unified Image Generation, Segmentation, and Classification with Score-Based Generative Models
 
 **会议**: AAAI 2026  
 **arXiv**: [2506.10634](https://arxiv.org/abs/2506.10634)  
 **代码**: [github.com/caetas/SymmetricFlow](https://github.com/caetas/SymmetricFlow)  
 **领域**: 分割  
-**关键词**: Flow Matching, 语义分割, 图像生成, 分类, 统一框架
+**关键词**: Flow Matching, 语义分割, 图像生成, 分类, 统一框架  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/symmetrical_flow_matching_unified_image_generation_segmentation_and_classificati/](https://papernotes.org/AAAI2026/image_generation/symmetrical_flow_matching_unified_image_generation_segmentation_and_classificati/)  
 
 ## 一句话总结
 

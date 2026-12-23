@@ -13,13 +13,17 @@ tags:
   - "记忆化检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/evaluating_the_representation_space_of_diffusion_models_via_self-supervised_prin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/evaluating_the_representation_space_of_diffusion_models_via_self-supervised_prin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating the Representation Space of Diffusion Models via Self-Supervised Principles
 
 **会议**: ICML2026  
 **arXiv**: [2606.09718](https://arxiv.org/abs/2606.09718)  
 **代码**: 待确认  
 **领域**: 扩散模型 / 表示评测  
-**关键词**: 扩散模型, 自监督原理, 不变-残差分解, ICR 指标, 记忆化检测
+**关键词**: 扩散模型, 自监督原理, 不变-残差分解, ICR 指标, 记忆化检测  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/evaluating_the_representation_space_of_diffusion_models_via_self-supervised_prin/](https://papernotes.org/ICML2026/image_generation/evaluating_the_representation_space_of_diffusion_models_via_self-supervised_prin/)  
 
 ## 一句话总结
 本文用自监督学习（SSL）的「不变性 + 扩张性」两条原理来审视扩散模型的内部表示，提出一个无标签标量指标 **ICR（Invariant Contamination Ratio，不变污染比）**——它能在不采样、不训分类器的情况下，预测哪个噪声层级的特征最适合下游分类、并在训练中提前预警过拟合/记忆化的到来。

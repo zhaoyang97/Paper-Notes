@@ -13,13 +13,17 @@ tags:
   - "DPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/playmate2_training-free_multi-character_audio-driven_animation_via_diffusion_tra/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/playmate2_training-free_multi-character_audio-driven_animation_via_diffusion_tra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Playmate2: Training-Free Multi-Character Audio-Driven Animation via Diffusion Transformer with Reward Feedback
 
 **会议**: AAAI 2026  
 **arXiv**: [2510.12089](https://arxiv.org/abs/2510.12089)  
 **代码**: [https://playmate111.github.io/Playmate2/](https://playmate111.github.io/Playmate2/)  
 **领域**: 图像生成  
-**关键词**: 音频驱动动画, 多角色动画, 扩散Transformer, 免训练推理, DPO
+**关键词**: 音频驱动动画, 多角色动画, 扩散Transformer, 免训练推理, DPO  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/playmate2_training-free_multi-character_audio-driven_animation_via_diffusion_tra/](https://papernotes.org/AAAI2026/image_generation/playmate2_training-free_multi-character_audio-driven_animation_via_diffusion_tra/)  
 
 ## 一句话总结
 

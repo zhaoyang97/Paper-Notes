@@ -13,13 +13,17 @@ tags:
   - "LLM 工具调用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/deliberate_evolution_agentic_reasoning_for_sample-efficient_symbolic_regression_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/deliberate_evolution_agentic_reasoning_for_sample-efficient_symbolic_regression_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deliberate Evolution: Agentic Reasoning for Sample-Efficient Symbolic Regression with LLMs
 
 **会议**: ICML 2026  
 **arXiv**: [2606.04360](https://arxiv.org/abs/2606.04360)  
 **代码**: https://github.com/Xinyu-Pang/Deliberate-Evolution (有)  
 **领域**: LLM推理 / Agent / 符号回归  
-**关键词**: 符号回归, 进化搜索, agentic reasoning, 样本效率, LLM 工具调用
+**关键词**: 符号回归, 进化搜索, agentic reasoning, 样本效率, LLM 工具调用  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/deliberate_evolution_agentic_reasoning_for_sample-efficient_symbolic_regression_/](https://papernotes.org/ICML2026/llm_reasoning/deliberate_evolution_agentic_reasoning_for_sample-efficient_symbolic_regression_/)  
 
 ## 一句话总结
 把 LLM 主导的符号回归"出招—打分"循环拆成"提案 vs. 导航"两层——再用自适应算子（方向）、诊断工具（残差/量纲）、反思记忆（轨迹经验）三路信号显式引导 LLM，只用 40% 评估预算就在 LLM-SRBench 上把 NMSE 平均压低 37–55%。

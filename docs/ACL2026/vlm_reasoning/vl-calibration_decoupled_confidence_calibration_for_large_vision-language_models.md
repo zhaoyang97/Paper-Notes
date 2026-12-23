@@ -13,13 +13,17 @@ tags:
   - "幻觉抑制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/vlm_reasoning/vl-calibration_decoupled_confidence_calibration_for_large_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/vl-calibration_decoupled_confidence_calibration_for_large_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VL-Calibration: Decoupled Confidence Calibration for Large Vision-Language Models Reasoning
 
 **会议**: ACL2026  
 **arXiv**: [2604.09529](https://arxiv.org/abs/2604.09529)  
 **代码**: https://github.com/Mr-Loevan/VL-Calibration  
 **领域**: 多模态VLM  
-**关键词**: 多模态校准, 置信度解耦, 视觉不确定性, 强化学习, 幻觉抑制
+**关键词**: 多模态校准, 置信度解耦, 视觉不确定性, 强化学习, 幻觉抑制  
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/vl-calibration_decoupled_confidence_calibration_for_large_vision-language_models/](https://papernotes.org/ACL2026/vlm_reasoning/vl-calibration_decoupled_confidence_calibration_for_large_vision-language_models/)  
 
 ## 一句话总结
 VL-Calibration 将 LVLM 的口头置信度拆成视觉置信度和推理置信度，并用图像扰动 KL、token 熵与 token 级优势重加权训练模型，在 13 个视觉推理基准上同时降低 ECE、提升准确率。

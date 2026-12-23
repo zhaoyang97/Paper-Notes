@@ -13,13 +13,17 @@ tags:
   - "退化鲁棒"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/segment_any-quality_images_with_generative_latent_space_enhancement/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/segment_any-quality_images_with_generative_latent_space_enhancement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GleSAM: Segment Any-Quality Images with Generative Latent Space Enhancement
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.12507](https://arxiv.org/abs/2503.12507)  
 **代码**: 即将开源  
 **领域**: 图像分割  
-**关键词**: SAM鲁棒性, 低质量图像分割, 潜在扩散模型, 特征增强, 退化鲁棒
+**关键词**: SAM鲁棒性, 低质量图像分割, 潜在扩散模型, 特征增强, 退化鲁棒  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/segment_any-quality_images_with_generative_latent_space_enhancement/](https://papernotes.org/CVPR2025/segmentation/segment_any-quality_images_with_generative_latent_space_enhancement/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_agent/raas_llm_agentic_system_architecture_search_with_grpo/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/raas_llm_agentic_system_architecture_search_with_grpo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAAS: LLM Agentic System Architecture Search with GRPO
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_RAAS_LLM_Agentic_System_Architecture_Search_with_GRPO_CVPR_2026_paper.html)  
 **代码**: https://github.com/ridlog/raas  
 **领域**: Agent  
-**关键词**: 多智能体架构搜索, Agentic Supernet, 群组相对评估, 评估稳定性, GRPO
+**关键词**: 多智能体架构搜索, Agentic Supernet, 群组相对评估, 评估稳定性, GRPO  
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/raas_llm_agentic_system_architecture_search_with_grpo/](https://papernotes.org/CVPR2026/llm_agent/raas_llm_agentic_system_architecture_search_with_grpo/)  
 
 ## 一句话总结
 RAAS 把"群组相对评估"思想引入 agentic supernet 的架构搜索：让一批候选架构在**同一道题**上对打（CAO）、每个架构跑**多次独立试验取截尾均值**（MTAS），用零中心化的相对优势信号去更新生成分布，从而把"架构好坏"和"题目难易/执行随机性"解耦，在 MATH、HumanEval、GAIA 等六个基准上稳定超过最强基线 MaAS（平均 +5.41）。

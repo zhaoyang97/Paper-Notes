@@ -15,13 +15,17 @@ tags:
   - "training-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/training-free_determination_of_network_width_via_neural_tangent_kernel/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/training-free_determination_of_network_width_via_neural_tangent_kernel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training-Free Determination of Network Width via Neural Tangent Kernel
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0elvad3gEu](https://openreview.net/forum?id=0elvad3gEu)  
 **代码**: https://github.com/Suna-D/cardinal-width  
 **领域**: 学习理论 / 神经正切核 / 网络宽度选择  
-**关键词**: Neural Tangent Kernel, 最小特征值, 泛化误差上界, 网络宽度, training-free
+**关键词**: Neural Tangent Kernel, 最小特征值, 泛化误差上界, 网络宽度, training-free  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/training-free_determination_of_network_width_via_neural_tangent_kernel/](https://papernotes.org/ICLR2026/learning_theory/training-free_determination_of_network_width_via_neural_tangent_kernel/)  
 
 ## 一句话总结
 本文用神经正切核（NTK）的**最小特征值** $\mu_{\min}$ 在理论上界定了无限宽与有限宽网络的测试误差，并据此提出一个**无需训练**的指标：在初始化时扫描不同宽度的 $\mu_{\min}$，找到它增长饱和的拐点作为"基数宽度（cardinal width）"，即再加宽也不再带来泛化收益的宽度。

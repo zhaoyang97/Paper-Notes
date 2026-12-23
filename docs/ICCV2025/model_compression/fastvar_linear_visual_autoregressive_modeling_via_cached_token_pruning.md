@@ -14,6 +14,9 @@ tags:
   - "cached token restoration"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/model_compression/fastvar_linear_visual_autoregressive_modeling_via_cached_token_pruning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/fastvar_linear_visual_autoregressive_modeling_via_cached_token_pruning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FastVAR: Linear Visual Autoregressive Modeling via Cached Token Pruning
 
 **会议**: ICCV 2025  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/csguoh/FastVAR](https://github.com/csguoh/FastVAR)  
 **领域**: 模型加速 / 视觉自回归 / Token 剪枝  
 **关键词**: Visual Autoregressive, next-scale prediction, token pruning, high-resolution generation, training-free acceleration, cached token restoration  
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/fastvar_linear_visual_autoregressive_modeling_via_cached_token_pruning/](https://papernotes.org/ICCV2025/model_compression/fastvar_linear_visual_autoregressive_modeling_via_cached_token_pruning/)  
 
 ## 一句话总结
 FastVAR 提出一种无需训练的后处理加速方法，通过观察 VAR 模型中大尺度步骤主要建模高频纹理且对剪枝鲁棒的特性，利用频域引导的关键 token 选择（PTS）仅保留高频 token 参与前向，并用缓存的早期尺度 token 恢复被剪枝的位置（CTR），在 FlashAttention 基础上实现额外 2.7× 加速且性能损失 <1%，并首次实现单张 3090 GPU 上 1.5 秒生成 2K 图像。

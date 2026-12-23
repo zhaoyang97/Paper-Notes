@@ -13,13 +13,17 @@ tags:
   - "置信度门控 MLLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/cocovideo_the_high-quality_commercial-model-based_contrastive_benchmark_for_ai-g/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/cocovideo_the_high-quality_commercial-model-based_contrastive_benchmark_for_ai-g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoCoVideo: The High-Quality Commercial-Model-Based Contrastive Benchmark for AI-Generated Video Detection
 
 **会议**: CVPR 2026  
 **arXiv**: [2606.00101](https://arxiv.org/abs/2606.00101)  
 **代码**: https://github.com/DonoToT/CoCoVideo (有)  
 **领域**: 视频理解 / AIGC 检测 / Benchmark  
-**关键词**: AIGC 视频检测, 商业生成模型, 对比学习, 配对真假数据, 置信度门控 MLLM
+**关键词**: AIGC 视频检测, 商业生成模型, 对比学习, 配对真假数据, 置信度门控 MLLM  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/cocovideo_the_high-quality_commercial-model-based_contrastive_benchmark_for_ai-g/](https://papernotes.org/CVPR2026/video_understanding/cocovideo_the_high-quality_commercial-model-based_contrastive_benchmark_for_ai-g/)  
 
 ## 一句话总结
 针对现有 AIGC 视频检测数据集普遍依赖低质量开源生成模型、难以泛化到高保真商业模型的问题，本文构建了覆盖 13 个商业生成模型、26K 段"语义对齐真假配对"的 CoCoVideo-26K 基准，并提出 CoCoDetect 框架——用 R3D-18 双头对比训练捕捉纹理级差异、再用置信度门控把不确定样本路由给 MLLM 做物理/语义推理，在自建集上平均 Acc 90.69%、AUC 95.93%，均超过现有方法。

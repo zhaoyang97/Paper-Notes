@@ -13,13 +13,17 @@ tags:
   - "最佳子集选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/differentially_private_high-dimensional_variable_selection_via_integer_programmi/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/differentially_private_high-dimensional_variable_selection_via_integer_programmi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentially Private High-dimensional Variable Selection via Integer Programming
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22062](https://arxiv.org/abs/2510.22062)  
 **代码**: [github.com/petrosprastakos/DP-variable-selection](https://github.com/petrosprastakos/DP-variable-selection)  
 **领域**: 安全  
-**关键词**: 差分隐私, 稀疏变量选择, 混合整数规划, 指数机制, 最佳子集选择
+**关键词**: 差分隐私, 稀疏变量选择, 混合整数规划, 指数机制, 最佳子集选择  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/differentially_private_high-dimensional_variable_selection_via_integer_programmi/](https://papernotes.org/NeurIPS2025/llm_safety/differentially_private_high-dimensional_variable_selection_via_integer_programmi/)  
 
 ## 一句话总结
 本文提出两种纯差分隐私的稀疏变量选择方法 (top-R 和 mistakes)，利用现代混合整数规划 (MIP) 技术高效探索非凸目标景观，在高维设置（p 达 10000）下实现 SOTA 支撑集恢复率，同时提供理论恢复保证。

@@ -13,13 +13,17 @@ tags:
   - "提示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/alignmmbench_evaluating_chinese_multimodal_alignment_in_large_vision-language_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/alignmmbench_evaluating_chinese_multimodal_alignment_in_large_vision-language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AlignMMBench: Evaluating Chinese Multimodal Alignment in Large Vision-Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2406.09295](https://arxiv.org/abs/2406.09295)  
 **代码**: [https://github.com/THUDM/AlignMMBench](https://github.com/THUDM/AlignMMBench)  
 **领域**: 多模态VLM / 评测基准  
-**关键词**: VLM评测, 中文多模态, alignment benchmark, CritiqueVLM, prompt鲁棒性
+**关键词**: VLM评测, 中文多模态, alignment benchmark, CritiqueVLM, prompt鲁棒性  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/alignmmbench_evaluating_chinese_multimodal_alignment_in_large_vision-language_mo/](https://papernotes.org/ACL2025/multimodal_vlm/alignmmbench_evaluating_chinese_multimodal_alignment_in_large_vision-language_mo/)  
 
 ## 一句话总结
 提出 AlignMMBench，首个面向中文视觉上下文的多模态对齐评测基准，涵盖 3 大类 13 项任务、1054 张图像和 4978 个 QA 对（含单轮/多轮对话），并训练了基于 ChatGLM3-6B 的评估器 CritiqueVLM，其评估一致性超过 GPT-4。

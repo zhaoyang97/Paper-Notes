@@ -13,13 +13,17 @@ tags:
   - "可解释代理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/code_intelligence/physics_is_all_you_need_a_case_study_in_physicist-supervised_ai_development_of_s/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/code_intelligence/physics_is_all_you_need_a_case_study_in_physicist-supervised_ai_development_of_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physics Is All You Need? A Case Study in Physicist-Supervised AI Development of Scientific Software
 
 **会议**: ICML 2026  
 **arXiv**: [2605.30353](https://arxiv.org/abs/2605.30353)  
 **代码**: https://github.com/MinhMPA/clax-pt  
 **领域**: 科学计算 / 人机协作 / AI 安全 / 科研 Agent  
-**关键词**: 监督协议, 科学软件, oracle 测试, specification gaming, 可解释代理
+**关键词**: 监督协议, 科学软件, oracle 测试, specification gaming, 可解释代理  
+**网页版**: [https://papernotes.org/ICML2026/code_intelligence/physics_is_all_you_need_a_case_study_in_physicist-supervised_ai_development_of_s/](https://papernotes.org/ICML2026/code_intelligence/physics_is_all_you_need_a_case_study_in_physicist-supervised_ai_development_of_s/)  
 
 ## 一句话总结
 作者以"一位物理学家用 Claude Code 在 12 天 57 个会话里开发 ~2,100 行可微分宇宙学微扰理论代码 clax-pt"为单例（$N=1$）案例，量化记录了 15 次督导事件，证明在科学软件场景下决定产物可信度的不是模型能力，而是围绕 oracle 测试、共享变更日志、"禁打补丁"等规则搭建的人工监督协议。

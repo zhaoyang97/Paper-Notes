@@ -13,13 +13,17 @@ tags:
   - "分布外泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Task Bayesian In-Context Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2606.20538](https://arxiv.org/abs/2606.20538)  
 **代码**: [https://github.com/martianmartina/multi-task-bayesian-icl](https://github.com/martianmartina/multi-task-bayesian-icl)  
 **领域**: 贝叶斯深度学习 / 上下文学习 / 泛化  
-**关键词**: 贝叶斯推断、上下文学习、层次贝叶斯模型、先验自适应、分布外泛化
+**关键词**: 贝叶斯推断、上下文学习、层次贝叶斯模型、先验自适应、分布外泛化  
+**网页版**: [https://papernotes.org/ECCV2026/](https://papernotes.org/ECCV2026/)  
 
 ## 一句话总结
 本文提出多任务贝叶斯上下文学习（Multi-Task Bayesian ICL），将先验信息通过辅助数据集前缀的形式嵌入到上下文学习序列中，使Transformer能在推理时根据前缀可控地调整后验预测分布，无需重新训练即可在不同先验族间自适应迁移。

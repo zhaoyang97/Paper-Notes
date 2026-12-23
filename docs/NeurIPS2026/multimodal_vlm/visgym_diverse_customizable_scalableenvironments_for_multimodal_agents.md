@@ -13,13 +13,17 @@ tags:
   - "启发式求解器监督微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/visgym_diverse_customizable_scalableenvironments_for_multimodal_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/visgym_diverse_customizable_scalableenvironments_for_multimodal_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisGym: Diverse, Customizable, Scalable Environments for Multimodal Agents
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.16973](https://arxiv.org/abs/2601.16973)  
 **代码**: [https://github.com/visgym/visgym](https://github.com/visgym/visgym)  
 **领域**: 多模态VLM  
-**关键词**: 多模态智能体、交互决策、视觉Gym环境、失败模式诊断、启发式求解器监督微调
+**关键词**: 多模态智能体、交互决策、视觉Gym环境、失败模式诊断、启发式求解器监督微调  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/visgym_diverse_customizable_scalableenvironments_for_multimodal_agents/](https://papernotes.org/NeurIPS2026/multimodal_vlm/visgym_diverse_customizable_scalableenvironments_for_multimodal_agents/)  
 
 ## 一句话总结
 VisGym 构建了包含 17 个长程视觉交互环境的基准测试与训练平台，通过参数化控制观测结构、动力学与反馈，对 12 款前沿多模态大模型进行跨领域受控诊断，揭示了长上下文反向缩放与视觉感知瓶颈，并通过显露信息的专家示范微调实现了显著的泛化提升。

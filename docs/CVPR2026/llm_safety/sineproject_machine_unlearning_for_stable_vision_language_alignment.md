@@ -13,13 +13,17 @@ tags:
   - "Jacobian条件数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/sineproject_machine_unlearning_for_stable_vision_language_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/sineproject_machine_unlearning_for_stable_vision_language_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SineProject: Machine Unlearning for Stable Vision–Language Alignment
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.18444](https://arxiv.org/abs/2511.18444)  
 **代码**: [有](https://github.com/arpit2412/SineProject)  
 **领域**: LLM安全  
-**关键词**: 机器遗忘, 多模态大模型, 视觉-语言对齐, 投影层稳定性, Jacobian条件数
+**关键词**: 机器遗忘, 多模态大模型, 视觉-语言对齐, 投影层稳定性, Jacobian条件数  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/sineproject_machine_unlearning_for_stable_vision_language_alignment/](https://papernotes.org/CVPR2026/llm_safety/sineproject_machine_unlearning_for_stable_vision_language_alignment/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "知识产权保护"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/remotely_detectable_robot_policy_watermarking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/remotely_detectable_robot_policy_watermarking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Remotely Detectable Robot Policy Watermarking
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=8s5jBVybhQ](https://openreview.net/forum?id=8s5jBVybhQ)  
 **代码**: [https://github.com/proroklab/RobotPolicyWatermarking](https://github.com/proroklab/RobotPolicyWatermarking)  
 **领域**: 机器人 / 强化学习 / AI 安全  
-**关键词**: 策略水印, 远程检测, 频域水印, 谱相干性, 知识产权保护
+**关键词**: 策略水印, 远程检测, 频域水印, 谱相干性, 知识产权保护  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/remotely_detectable_robot_policy_watermarking/](https://papernotes.org/ICLR2026/robotics/remotely_detectable_robot_policy_watermarking/)  
 
 ## 一句话总结
 针对"只能从视频/动捕等远程观测来验证机器人用的是谁的策略"这一现实场景，本文提出 CoNoCo——把强化学习策略原本用于探索的白噪声换成藏在秘密频带里的"有色噪声"，再用对系统动力学不敏感的谱相干性把它检测出来，在仿真和真实机器人上都能不损性能、不靠访问内部状态地完成策略溯源。

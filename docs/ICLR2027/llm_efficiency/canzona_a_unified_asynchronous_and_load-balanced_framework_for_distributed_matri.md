@@ -13,13 +13,17 @@ tags:
   - "张量并行"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_efficiency/canzona_a_unified_asynchronous_and_load-balanced_framework_for_distributed_matri/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/canzona_a_unified_asynchronous_and_load-balanced_framework_for_distributed_matri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Canzona: A Unified, Asynchronous, and Load-Balanced Framework for Distributed Matrix-based Optimizers
 
 **会议**: ICLR 2027  
 **arXiv**: [2602.06079](https://arxiv.org/abs/2602.06079)  
 **OpenReview**: [https://openreview.net/forum?id=Pi6m3hGMbz](https://openreview.net/forum?id=Pi6m3hGMbz)  
 **领域**: LLM效率  
-**关键词**: 矩阵优化器, 分布式训练, 负载均衡, ZeRO-1, 张量并行
+**关键词**: 矩阵优化器, 分布式训练, 负载均衡, ZeRO-1, 张量并行  
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/canzona_a_unified_asynchronous_and_load-balanced_framework_for_distributed_matri/](https://papernotes.org/ICLR2027/llm_efficiency/canzona_a_unified_asynchronous_and_load-balanced_framework_for_distributed_matri/)  
 
 ## 一句话总结
 Canzona 提出了一种将优化器逻辑任务分配与物理参数分布解耦的统一异步分布式框架，通过 DP 侧的 $\alpha$-均衡静态划分与 TP 侧的微组融合调度，在不改变优化器数学定义的前提下解决矩阵优化器与 Megatron 并行架构的原子性冲突，在 256 GPU 上训练 Qwen3-32B 时实现 1.57× 端到端加速与 5.8× 优化器步延迟降低。

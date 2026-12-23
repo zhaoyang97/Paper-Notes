@@ -13,13 +13,17 @@ tags:
   - "long-context interpretability"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/towards_long-horizon_interpretability_efficient_and_faithful_multi-token_attribu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/towards_long-horizon_interpretability_efficient_and_faithful_multi-token_attribu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Long-Horizon Interpretability: Efficient and Faithful Multi-Token Attribution for Reasoning LLMs
 
 **会议**: ICML 2026 Oral  
 **arXiv**: [2602.01914](https://arxiv.org/abs/2602.01914)  
 **代码**: https://github.com/wbopan/flashtrace  
 **领域**: 可解释性 / LLM 推理 / Token 归因  
-**关键词**: token attribution, reasoning LLM, span-wise aggregation, recursive attribution, long-context interpretability
+**关键词**: token attribution, reasoning LLM, span-wise aggregation, recursive attribution, long-context interpretability  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/towards_long-horizon_interpretability_efficient_and_faithful_multi-token_attribu/](https://papernotes.org/ICML2026/interpretability/towards_long-horizon_interpretability_efficient_and_faithful_multi-token_attribu/)  
 
 ## 一句话总结
 针对推理 LLM 长思维链场景下逐 token 归因 $\mathcal{O}(M\cdot N)$ 慢且归因质量被中间推理 token 吸光的问题，本文提出 FlashTrace：用 span-wise 聚合一次过算完整段目标 token 的归因，再用递归归因把重要性从输出经推理链回溯到原始输入，5k 目标 span 上比最强基线 IFR 快 130 倍以上，同时在 RULER / MATH / MoreHopQA 上 faithfulness 全面占优。

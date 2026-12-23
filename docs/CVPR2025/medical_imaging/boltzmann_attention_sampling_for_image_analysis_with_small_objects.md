@@ -13,13 +13,17 @@ tags:
   - "文本提示分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/medical_imaging/boltzmann_attention_sampling_for_image_analysis_with_small_objects/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/boltzmann_attention_sampling_for_image_analysis_with_small_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boltzmann Attention Sampling for Image Analysis with Small Objects
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.02841](https://arxiv.org/abs/2503.02841)  
 **代码**: [https://aka.ms/boltzformer](https://aka.ms/boltzformer)  
 **领域**: 医学图像 / 小目标分割  
-**关键词**: Boltzmann采样, 稀疏注意力, 小目标检测与分割, 退火温度调度, 文本提示分割
+**关键词**: Boltzmann采样, 稀疏注意力, 小目标检测与分割, 退火温度调度, 文本提示分割  
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/boltzmann_attention_sampling_for_image_analysis_with_small_objects/](https://papernotes.org/CVPR2025/medical_imaging/boltzmann_attention_sampling_for_image_analysis_with_small_objects/)  
 
 ## 一句话总结
 

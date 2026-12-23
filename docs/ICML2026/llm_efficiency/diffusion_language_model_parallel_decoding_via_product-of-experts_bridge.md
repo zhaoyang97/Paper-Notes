@@ -13,13 +13,17 @@ tags:
   - "重要性采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_efficiency/diffusion_language_model_parallel_decoding_via_product-of-experts_bridge/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/diffusion_language_model_parallel_decoding_via_product-of-experts_bridge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Language Model Parallel Decoding via Product-of-Experts Bridge
 
 **会议**: ICML2026  
 **arXiv**: [2606.08048](https://arxiv.org/abs/2606.08048)  
 **代码**: https://github.com/juntongshi48/poe-bridge  
 **领域**: LLM效率 / 扩散语言模型并行解码  
-**关键词**: 扩散语言模型、并行解码、Product-of-Experts、投机采样、重要性采样
+**关键词**: 扩散语言模型、并行解码、Product-of-Experts、投机采样、重要性采样  
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/diffusion_language_model_parallel_decoding_via_product-of-experts_bridge/](https://papernotes.org/ICML2026/llm_efficiency/diffusion_language_model_parallel_decoding_via_product-of-experts_bridge/)  
 
 ## 一句话总结
 扩散语言模型（DLM）能并行解码但质量差，直接用蒙特卡洛把 DLM 草稿校正到自回归（AR）目标又因分布差距太大而代价高昂；本文 PoE-Bridge 在 DLM 与 AR 之间插入一个 Product-of-Experts 中间桥分布，把「DLM→AR」这步难校正拆成「DLM→PoE→AR」两步易校正，配合混合温度采样与弹性拒绝窗口，在数学推理与代码任务上比标准 DLM 解码提速 5×、并恢复至少 95% 的 AR 精度。

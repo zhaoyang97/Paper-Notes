@@ -13,13 +13,17 @@ tags:
   - "少步生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/continuous_time_distribution_matching_for_few_step_diffusion_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/continuous_time_distribution_matching_for_few_step_diffusion_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous-Time Distribution Matching for Few-Step Diffusion Distillation
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.06376](https://arxiv.org/abs/2605.06376)  
 **代码**: [https://github.com/byliutao/cdm](https://github.com/byliutao/cdm)  
 **领域**: 模型压缩  
-**关键词**: 扩散模型蒸馏, 分布匹配, 连续时间优化, 截断误差修正, 少步生成
+**关键词**: 扩散模型蒸馏, 分布匹配, 连续时间优化, 截断误差修正, 少步生成  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/continuous_time_distribution_matching_for_few_step_diffusion_distillation/](https://papernotes.org/NeurIPS2026/model_compression/continuous_time_distribution_matching_for_few_step_diffusion_distillation/)  
 
 ## 一句话总结
 针对传统分布匹配蒸馏受限于离散时间锚点和积分截断漂移的问题，本文提出连续时间分布匹配（CDM），通过动态连续时间步调度与速度驱动的外推对齐目标，在无需 GAN 或奖励模型辅助的前提下实现了高质量 4 步文生图合成。

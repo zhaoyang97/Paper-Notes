@@ -13,6 +13,9 @@ tags:
   - "锚定效应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/multimodal_vlm/anchored_not_graded_vision-language_models_fail_at_slant-from-texture_perception/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/anchored_not_graded_vision-language_models_fail_at_slant-from-texture_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anchored, Not Graded: Vision-Language Models Fail at Slant-from-Texture Perception
 
 **会议**: ECCV 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 多模态VLM  
 **关键词**: 视觉语言模型、纹理感知、斜面感知、心理物理学、锚定效应  
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/anchored_not_graded_vision-language_models_fail_at_slant-from-texture_perception/](https://papernotes.org/ECCV2026/multimodal_vlm/anchored_not_graded_vision-language_models_fail_at_slant-from-texture_perception/)  
 
 ## 一句话总结
 本文系统评估了多种VLM在纹理驱动斜面感知任务上的表现，发现VLM的零样本预测严重锚定在少数离散值（0度、±25度、±45度）上，与人类和自监督CNN展现的连续有偏感知完全不同，且这种锚定来源于语言输出端的读取瓶颈而非视觉编码器的几何信息缺失。

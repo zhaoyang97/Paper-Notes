@@ -13,13 +13,17 @@ tags:
   - "非裔美式英语"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/audio_speech/aae_voice_chatbot/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/aae_voice_chatbot/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Finding A Voice: Exploring the Potential of African American Dialect and Voice Generation for Chatbots
 
 **会议**: ACL 2025  
 **arXiv**: [2501.03441](https://arxiv.org/abs/2501.03441)  
 **代码**: [https://github.com/emorynlp/AAVE-Chat](https://github.com/emorynlp/AAVE-Chat)  
 **领域**: 音频与语音 / 对话系统  
-**关键词**: 语音对话, 方言生成, 聊天机器人, 个性化, 非裔美式英语
+**关键词**: 语音对话, 方言生成, 聊天机器人, 个性化, 非裔美式英语  
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/aae_voice_chatbot/](https://papernotes.org/ACL2025/audio_speech/aae_voice_chatbot/)  
 
 ## 一句话总结
 对文本和语音两种模态下将非裔美式英语（AAE）融入聊天机器人进行系统研究，发现文本AAE反而损害用户体验，但配合非裔口音的语音机器人受到AAE使用者青睐，揭示了语言个性化中模态选择的关键作用。

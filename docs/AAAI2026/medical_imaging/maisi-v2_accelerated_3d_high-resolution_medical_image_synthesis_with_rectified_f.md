@@ -13,13 +13,17 @@ tags:
   - "数据增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/maisi-v2_accelerated_3d_high-resolution_medical_image_synthesis_with_rectified_f/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/maisi-v2_accelerated_3d_high-resolution_medical_image_synthesis_with_rectified_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAISI-v2: Accelerated 3D High-Resolution Medical Image Synthesis with Rectified Flow and Region-specific Contrastive Loss
 
 **会议**: AAAI 2026  
 **arXiv**: [2508.05772](https://arxiv.org/abs/2508.05772)  
 **代码**: [GitHub](https://github.com/NVIDIA-Medtech/NV-Generate-CTMR/tree/main)  
 **领域**: 医学图像合成 / 扩散模型  
-**关键词**: 3D医学图像合成, Rectified Flow, 区域特异性对比损失, 潜空间扩散模型, 数据增强
+**关键词**: 3D医学图像合成, Rectified Flow, 区域特异性对比损失, 潜空间扩散模型, 数据增强  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/maisi-v2_accelerated_3d_high-resolution_medical_image_synthesis_with_rectified_f/](https://papernotes.org/AAAI2026/medical_imaging/maisi-v2_accelerated_3d_high-resolution_medical_image_synthesis_with_rectified_f/)  
 
 ## 一句话总结
 

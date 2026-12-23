@@ -14,13 +14,17 @@ tags:
   - "AudioCOCO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/audio_speech/seeing_sound_hearing_sight_uncovering_modality_bias_and_conflict_of_ai_models_in/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/seeing_sound_hearing_sight_uncovering_modality_bias_and_conflict_of_ai_models_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing Sound, Hearing Sight: Uncovering Modality Bias and Conflict of AI Models in Sound Localization
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.11217](https://arxiv.org/abs/2505.11217)  
 **代码**: 论文声明公开（GitHub）  
 **领域**: 音频语音  
-**关键词**: Sound Source Localization, Modality Bias, Cross-modal Conflict, HRTF, Cochleagram, AudioCOCO
+**关键词**: Sound Source Localization, Modality Bias, Cross-modal Conflict, HRTF, Cochleagram, AudioCOCO  
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/seeing_sound_hearing_sight_uncovering_modality_bias_and_conflict_of_ai_models_in/](https://papernotes.org/NeurIPS2025/audio_speech/seeing_sound_hearing_sight_uncovering_modality_bias_and_conflict_of_ai_models_in/)  
 
 ## 一句话总结
 

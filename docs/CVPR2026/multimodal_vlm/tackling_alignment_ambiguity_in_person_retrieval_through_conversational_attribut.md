@@ -13,13 +13,17 @@ tags:
   - "置信度加权"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/tackling_alignment_ambiguity_in_person_retrieval_through_conversational_attribut/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/tackling_alignment_ambiguity_in_person_retrieval_through_conversational_attribut/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tackling Alignment Ambiguity in Person Retrieval through Conversational Attribute Mining
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zou_Tackling_Alignment_Ambiguity_in_Person_Retrieval_through_Conversational_Attribute_Mining_CVPR_2026_paper.html)  
 **代码**: https://github.com/sugelamyd123/CECA  
 **领域**: 多模态VLM / 文本-图像行人检索  
-**关键词**: 文本行人检索, 跨模态对齐, 多模态大模型, 对话式属性挖掘, 置信度加权
+**关键词**: 文本行人检索, 跨模态对齐, 多模态大模型, 对话式属性挖掘, 置信度加权  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/tackling_alignment_ambiguity_in_person_retrieval_through_conversational_attribut/](https://papernotes.org/CVPR2026/multimodal_vlm/tackling_alignment_ambiguity_in_person_retrieval_through_conversational_attribut/)  
 
 ## 一句话总结
 针对「文本-图像行人检索」里查询和图像对不齐的老大难问题，本文用多模态大模型以「多轮问答」方式从行人图里挖出细粒度属性并总结成一段描述，再用双向交叉注意力把这段总结和图像 token 互相精炼，最后用置信度加权损失压住大模型生成的噪声对话，在三个基准上把 Rank-1 刷到新高。

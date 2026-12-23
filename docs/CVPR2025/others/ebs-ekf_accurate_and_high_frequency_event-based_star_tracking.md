@@ -12,13 +12,17 @@ tags:
   - "姿态估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/others/ebs-ekf_accurate_and_high_frequency_event-based_star_tracking/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/others/ebs-ekf_accurate_and_high_frequency_event-based_star_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EBS-EKF: Accurate and High Frequency Event-based Star Tracking
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.20101](https://arxiv.org/abs/2503.20101)  
 **代码**: 有（开源代码和数据集）  
 **领域**: 视频理解 / 事件相机  
-**关键词**: 事件相机, 星跟踪, 扩展卡尔曼滤波, 低光信号建模, 姿态估计
+**关键词**: 事件相机, 星跟踪, 扩展卡尔曼滤波, 低光信号建模, 姿态估计  
+**网页版**: [https://papernotes.org/CVPR2025/others/ebs-ekf_accurate_and_high_frequency_event-based_star_tracking/](https://papernotes.org/CVPR2025/others/ebs-ekf_accurate_and_high_frequency_event-based_star_tracking/)  
 
 ## 一句话总结
 本文提出 EBS-EKF，通过建模事件相机在低光条件下的电路行为来获得亮度依赖的质心偏移校正，结合 3D 扩展卡尔曼滤波进行星跟踪，在真实夜空数据上比现有方法精确一个数量级。

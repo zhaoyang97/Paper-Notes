@@ -13,6 +13,9 @@ tags:
   - "MIPS"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/flow_matching_with_semidiscrete_couplings/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/flow_matching_with_semidiscrete_couplings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow Matching with Semidiscrete Couplings
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [OTT-JAX (ott-jax/ott)](https://github.com/ott-jax/ott)  
 **领域**: 图像生成 / 流匹配 / 最优传输  
 **关键词**: Flow Matching, Optimal Transport, Semidiscrete OT, Generative Models, MIPS  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/flow_matching_with_semidiscrete_couplings/](https://papernotes.org/ICLR2026/image_generation/flow_matching_with_semidiscrete_couplings/)  
 
 ## 一句话总结
 把 OT 引导的流匹配从"每个 batch 现算 n×n 最优传输"换成"一次性拟合一个 N 维对偶势向量、训练时用一次最大内积搜索把噪声分配给数据点"，在去掉 OT-FM 对 batch 大小 n 的二次依赖的同时，跨多个数据集、有条件/无条件、乃至 mean-flow 单步生成上全面超过 FM 和 OT-FM。

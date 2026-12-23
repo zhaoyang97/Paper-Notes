@@ -13,13 +13,17 @@ tags:
   - "测试时调度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/ddit_dynamic_patch_scheduling_for_efficient_diffusion_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/ddit_dynamic_patch_scheduling_for_efficient_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DDiT: Dynamic Patch Scheduling for Efficient Diffusion Transformers
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_DDiT_Dynamic_Patch_Scheduling_for_Efficient_Diffusion_Transformers_CVPR_2026_paper.html)  
 **代码**: 未公开  
 **领域**: 扩散模型 / 模型压缩  
-**关键词**: 扩散 Transformer, 动态 patch, 推理加速, LoRA, 测试时调度
+**关键词**: 扩散 Transformer, 动态 patch, 推理加速, LoRA, 测试时调度  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/ddit_dynamic_patch_scheduling_for_efficient_diffusion_transformers/](https://papernotes.org/CVPR2026/image_generation/ddit_dynamic_patch_scheduling_for_efficient_diffusion_transformers/)  
 
 ## 一句话总结
 DDiT 发现扩散 Transformer 在去噪早期只需粗粒度、晚期才需细粒度，于是给冻结的预训练 DiT 加一个轻量 LoRA 分支让它支持多种 patch size，再用一个训练无关的调度器按"潜变量演化的加速度"在每个时间步自动挑最大可用 patch，在 FLUX-1.Dev 上做到最高 3.52× 加速、FID 几乎不掉。

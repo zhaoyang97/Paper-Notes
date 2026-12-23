@@ -13,13 +13,17 @@ tags:
   - "低资源语言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/audio_speech/zero-shot_text-to-speech_for_vietnamese/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/zero-shot_text-to-speech_for_vietnamese/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Shot Text-to-Speech for Vietnamese
 
 **会议**: ACL 2025  
 **arXiv**: [2506.01322](https://arxiv.org/abs/2506.01322)  
 **代码**: [https://huggingface.co/datasets/thivux/phoaudiobook（数据集）](https://huggingface.co/datasets/thivux/phoaudiobook（数据集）)  
 **领域**: Audio & Speech / TTS  
-**关键词**: 零样本TTS, 越南语, PhoAudiobook, 语音合成, 低资源语言
+**关键词**: 零样本TTS, 越南语, PhoAudiobook, 语音合成, 低资源语言  
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/zero-shot_text-to-speech_for_vietnamese/](https://papernotes.org/ACL2025/audio_speech/zero-shot_text-to-speech_for_vietnamese/)  
 
 ## 一句话总结
 针对越南语零样本TTS缺乏高质量长音频数据集的问题，构建了941小时的PhoAudiobook数据集，并在VALL-E、VoiceCraft和XTTS-v2三个SOTA零样本TTS模型上进行系统实验，证明PhoAudiobook显著提升了模型性能，其中XTTS-v2在长句合成上全面超越基线viXTTS，而VALL-E和VoiceCraft在短句合成上更具鲁棒性。

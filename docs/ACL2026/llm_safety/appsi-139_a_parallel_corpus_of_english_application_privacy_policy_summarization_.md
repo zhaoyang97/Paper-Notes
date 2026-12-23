@@ -13,13 +13,17 @@ tags:
   - "法律 NLP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/appsi-139_a_parallel_corpus_of_english_application_privacy_policy_summarization_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/appsi-139_a_parallel_corpus_of_english_application_privacy_policy_summarization_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # APPSI-139: A Parallel Corpus of English Application Privacy Policy Summarization and Interpretation
 
 **会议**: ACL 2026  
 **arXiv**: [2604.27550](https://arxiv.org/abs/2604.27550)  
 **代码**: https://github.com/EnlightenedAI/APPSI-139  
 **领域**: LLM 安全 / 隐私 / 文本摘要  
-**关键词**: 隐私政策, 平行语料, 多任务学习, 摘要与解释, 法律 NLP
+**关键词**: 隐私政策, 平行语料, 多任务学习, 摘要与解释, 法律 NLP  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/appsi-139_a_parallel_corpus_of_english_application_privacy_policy_summarization_/](https://papernotes.org/ACL2026/llm_safety/appsi-139_a_parallel_corpus_of_english_application_privacy_policy_summarization_/)  
 
 ## 一句话总结
 APPSI-139 是首个由法律专家精细标注的英文应用隐私政策摘要与解释平行语料（139 篇政策 / 36,351 条标注 / 15,692 对改写），配套提出的 TCSI-pp-V2 框架用共享编码器 + 5 个交替训练的专家头实现"重要 / 风险 / 敏感 / 主题 / 改写"五子任务，相比 TCSI-pp v1 编码时间砍 73%、显存从 7.3GB 降到 2.7GB，可读性主观投票胜过 GPT-4o / Llama3-70b。

@@ -13,13 +13,17 @@ tags:
   - "空间音频"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/audio_speech/imvid_immersive_volumetric_videos_for_enhanced_vr_engagement/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/audio_speech/imvid_immersive_volumetric_videos_for_enhanced_vr_engagement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ImViD: Immersive Volumetric Videos for Enhanced VR Engagement
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.14359](https://arxiv.org/abs/2503.14359)  
 **代码**: 待公开  
 **领域**: 音频语音 / VR  
-**关键词**: 体积视频, VR沉浸, 多视角GoPro, 3DGS时序, 空间音频
+**关键词**: 体积视频, VR沉浸, 多视角GoPro, 3DGS时序, 空间音频  
+**网页版**: [https://papernotes.org/CVPR2025/audio_speech/imvid_immersive_volumetric_videos_for_enhanced_vr_engagement/](https://papernotes.org/CVPR2025/audio_speech/imvid_immersive_volumetric_videos_for_enhanced_vr_engagement/)  
 
 ## 一句话总结
 

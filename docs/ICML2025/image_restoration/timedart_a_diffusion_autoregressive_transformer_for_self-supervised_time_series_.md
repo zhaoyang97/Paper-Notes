@@ -13,13 +13,17 @@ tags:
   - "预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_restoration/timedart_a_diffusion_autoregressive_transformer_for_self-supervised_time_series_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_restoration/timedart_a_diffusion_autoregressive_transformer_for_self-supervised_time_series_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TimeDART: A Diffusion Autoregressive Transformer for Self-Supervised Time Series Representation
 
 **会议**: ICML2025  
 **arXiv**: [2410.05711](https://arxiv.org/abs/2410.05711)  
 **代码**: [GitHub](https://github.com/Melmaphother/TimeDART)  
 **领域**: 图像复原  
-**关键词**: 自监督学习, 时间序列表示学习, 扩散模型, 自回归Transformer, 预训练
+**关键词**: 自监督学习, 时间序列表示学习, 扩散模型, 自回归Transformer, 预训练  
+**网页版**: [https://papernotes.org/ICML2025/image_restoration/timedart_a_diffusion_autoregressive_transformer_for_self-supervised_time_series_/](https://papernotes.org/ICML2025/image_restoration/timedart_a_diffusion_autoregressive_transformer_for_self-supervised_time_series_/)  
 
 ## 一句话总结
 提出 TimeDART，将自回归建模与去噪扩散过程统一在一个自监督预训练框架中，通过因果 Transformer 编码器捕获长期动态演化、patch 级扩散去噪捕获细粒度局部模式，在预测和分类任务上均超越现有方法。

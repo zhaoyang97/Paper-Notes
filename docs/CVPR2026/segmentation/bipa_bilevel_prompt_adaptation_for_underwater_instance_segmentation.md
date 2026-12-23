@@ -13,6 +13,9 @@ tags:
   - "贝叶斯优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/bipa_bilevel_prompt_adaptation_for_underwater_instance_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/bipa_bilevel_prompt_adaptation_for_underwater_instance_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BiPA: Bilevel Prompt Adaptation for Underwater Instance Segmentation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/ZeAstra/BiPA  
 **领域**: 水下实例分割 / 分割  
 **关键词**: 水下实例分割, SAM 适配, 双层优化, 提示学习, 贝叶斯优化  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/bipa_bilevel_prompt_adaptation_for_underwater_instance_segmentation/](https://papernotes.org/CVPR2026/segmentation/bipa_bilevel_prompt_adaptation_for_underwater_instance_segmentation/)  
 
 ## 一句话总结
 BiPA 把 SAM 的 dense prompt 学习重新表述为一个「prompt 在上层、模型参数在下层」的双层优化问题，再用贝叶斯优化 + 两阶段训练策略把它做成可解，配上一个前景注意力注入模块补局部细节，从而把通用 SAM 高效迁移到严重退化的水下场景，在 UIIS / USIS10K 上 mAP 全面超过此前 SOTA。

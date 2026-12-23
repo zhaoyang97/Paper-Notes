@@ -13,13 +13,17 @@ tags:
   - "推理任务"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/sample_smart_not_hard_correctness-first_decoding_for_better_reasoning_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/sample_smart_not_hard_correctness-first_decoding_for_better_reasoning_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sample Smart, Not Hard: Correctness-First Decoding for Better Reasoning in LLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pNwCWIBHBC](https://openreview.net/forum?id=pNwCWIBHBC)  
 **代码**: https://github.com/xueyan-lii/Sample-Smart-Not-Hard  
 **领域**: LLM推理  
-**关键词**: 解码策略, 截断采样, 不确定性, 校准, 推理任务
+**关键词**: 解码策略, 截断采样, 不确定性, 校准, 推理任务  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/sample_smart_not_hard_correctness-first_decoding_for_better_reasoning_in_llms/](https://papernotes.org/ICLR2026/llm_reasoning/sample_smart_not_hard_correctness-first_decoding_for_better_reasoning_in_llms/)  
 
 ## 一句话总结
 这篇论文指出推理任务里"低置信度步骤=值得多探索"是一个错误直觉，主张解码截断应该按 token 的"正确率"而非"概率"来校准：在置信度极低时直接退化为贪心（Greedy-Threshold），并用一张无需训练的校准网格把概率映射到正确率来动态设截断阈值（Calibrated-TopK / Calibrated-ε），在多个推理 benchmark 上稳定涨点，AIME 最多提升约 6%。

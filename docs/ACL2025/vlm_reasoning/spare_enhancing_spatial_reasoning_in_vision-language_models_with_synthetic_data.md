@@ -13,13 +13,17 @@ tags:
   - "VLM微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/vlm_reasoning/spare_enhancing_spatial_reasoning_in_vision-language_models_with_synthetic_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/vlm_reasoning/spare_enhancing_spatial_reasoning_in_vision-language_models_with_synthetic_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpaRE: Enhancing Spatial Reasoning in Vision-Language Models with Synthetic Data
 
 **会议**: ACL 2025  
 **arXiv**: [2504.20648](https://arxiv.org/abs/2504.20648)  
 **代码**: 无  
 **领域**: 多模态VLM / 空间推理  
-**关键词**: 空间推理, 合成数据, 超详细描述, 视觉问答, VLM微调
+**关键词**: 空间推理, 合成数据, 超详细描述, 视觉问答, VLM微调  
+**网页版**: [https://papernotes.org/ACL2025/vlm_reasoning/spare_enhancing_spatial_reasoning_in_vision-language_models_with_synthetic_data/](https://papernotes.org/ACL2025/vlm_reasoning/spare_enhancing_spatial_reasoning_in_vision-language_models_with_synthetic_data/)  
 
 ## 一句话总结
 

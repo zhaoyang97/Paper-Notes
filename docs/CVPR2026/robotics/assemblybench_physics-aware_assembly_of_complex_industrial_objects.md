@@ -13,13 +13,17 @@ tags:
   - "点云"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/assemblybench_physics-aware_assembly_of_complex_industrial_objects/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/assemblybench_physics-aware_assembly_of_complex_industrial_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AssemblyBench: Physics-Aware Assembly of Complex Industrial Objects
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.12845](https://arxiv.org/abs/2605.12845)  
 **代码**: https://merl.com/research/highlights/assemblybench (项目页)  
 **领域**: 机器人  
-**关键词**: 工业装配, 6-DoF 轨迹预测, 多模态说明书, 物理仿真评测, 点云
+**关键词**: 工业装配, 6-DoF 轨迹预测, 多模态说明书, 物理仿真评测, 点云  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/assemblybench_physics-aware_assembly_of_complex_industrial_objects/](https://papernotes.org/CVPR2026/robotics/assemblybench_physics-aware_assembly_of_complex_industrial_objects/)  
 
 ## 一句话总结
 针对现有装配数据集只关注「最终位姿、IKEA 家具」的局限，本文造了一个含 2789 件复杂工业物体、带分步图文说明书与 6-DoF 装配轨迹的合成数据集 AssemblyBench，配套一个一次前向就同时预测装配顺序+各零件运动轨迹的 Transformer 模型 AssemblyDyno，并首次用物理仿真器执行预测轨迹来评测「物理可行性」——同样设定下 AssemblyDyno 在仿真器里的装配成功率约 33%，而此前 SOTA 只有约 3%。

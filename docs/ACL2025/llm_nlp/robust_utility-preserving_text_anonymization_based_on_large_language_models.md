@@ -13,13 +13,17 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/robust_utility-preserving_text_anonymization_based_on_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/robust_utility-preserving_text_anonymization_based_on_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Utility-Preserving Text Anonymization Based on Large Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2407.11770](https://arxiv.org/abs/2407.11770)  
 **代码**: [https://github.com/UKPLab/acl2025-rupta](https://github.com/UKPLab/acl2025-rupta)  
 **领域**: LLM/NLP  
-**关键词**: 文本匿名化, 隐私保护, LLM重识别, 多目标优化, 知识蒸馏
+**关键词**: 文本匿名化, 隐私保护, LLM重识别, 多目标优化, 知识蒸馏  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/robust_utility-preserving_text_anonymization_based_on_large_language_models/](https://papernotes.org/ACL2025/llm_nlp/robust_utility-preserving_text_anonymization_based_on_large_language_models/)  
 
 ## 一句话总结
 提出RUPTA框架，通过隐私评估器、效用评估器和优化器三个LLM组件协同工作，迭代编辑文本以实现防御LLM重识别攻击的同时保留下游任务效用，并通过DPO蒸馏将匿名化能力迁移到轻量模型。

@@ -12,13 +12,17 @@ tags:
   - "序数分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/a_large_and_balanced_corpus_for_fine-grained_arabic_readability_assessment/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/a_large_and_balanced_corpus_for_fine-grained_arabic_readability_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Barec: A Large and Balanced Corpus for Fine-grained Arabic Readability Assessment
 
 **会议**: ACL 2025  
 **arXiv**: [2502.13520](https://arxiv.org/abs/2502.13520)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 阿拉伯语可读性, 大规模语料库, 19级分级, 句子级标注, 序数分类
+**关键词**: 阿拉伯语可读性, 大规模语料库, 19级分级, 句子级标注, 序数分类  
+**网页版**: [https://papernotes.org/ACL2025/others/a_large_and_balanced_corpus_for_fine-grained_arabic_readability_assessment/](https://papernotes.org/ACL2025/others/a_large_and_balanced_corpus_for_fine-grained_arabic_readability_assessment/)  
 
 ## 一句话总结
 

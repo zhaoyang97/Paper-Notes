@@ -12,13 +12,17 @@ tags:
   - "几何精度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/others/pointer-cad_v2_plan-then-construct_cad_generation_with_dimension-aware_parametri/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/others/pointer-cad_v2_plan-then-construct_cad_generation_with_dimension-aware_parametri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pointer-CAD v2: Plan-Then-Construct CAD Generation with Dimension-Aware Parametric Precision
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.29301](https://arxiv.org/abs/2606.29301)  
 **代码**: [https://github.com/Snitro/Pointer-CAD-v2](https://github.com/Snitro/Pointer-CAD-v2) (有)  
 **领域**: 3D视觉  
-**关键词**: CAD生成, 参数化建模, Plan-Then-Construct, 指针机制, 几何精度
+**关键词**: CAD生成, 参数化建模, Plan-Then-Construct, 指针机制, 几何精度  
+**网页版**: [https://papernotes.org/ECCV2026/others/pointer-cad_v2_plan-then-construct_cad_generation_with_dimension-aware_parametri/](https://papernotes.org/ECCV2026/others/pointer-cad_v2_plan-then-construct_cad_generation_with_dimension-aware_parametri/)  
 
 ## 一句话总结
 Pointer-CAD v2 提出 Plan-Then-Construct 框架，将 CAD 生成解耦为「先规划维度参数、再通过指针检索参数构造几何」两个阶段，彻底消除传统命令序列方法中数值参数量化带来的精度损失，在顶点/边/面三级几何精度指标上大幅超越所有基线。

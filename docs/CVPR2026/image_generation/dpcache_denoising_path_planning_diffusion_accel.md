@@ -13,13 +13,17 @@ tags:
   - "training-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/dpcache_denoising_path_planning_diffusion_accel/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/dpcache_denoising_path_planning_diffusion_accel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Denoising as Path Planning: Training-Free Acceleration of Diffusion Models with DPCache
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.22654](https://arxiv.org/abs/2602.22654)  
 **代码**: [https://github.com/argsss/DPCache](https://github.com/argsss/DPCache)  
 **领域**: 扩散模型  
-**关键词**: 扩散模型加速, 特征缓存, 动态规划, 路径规划, training-free
+**关键词**: 扩散模型加速, 特征缓存, 动态规划, 路径规划, training-free  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/dpcache_denoising_path_planning_diffusion_accel/](https://papernotes.org/CVPR2026/image_generation/dpcache_denoising_path_planning_diffusion_accel/)  
 
 ## 一句话总结
 将扩散模型采样加速形式化为全局路径规划问题，通过构建路径感知代价张量 (PACT) 并使用动态规划选择最优关键时间步序列，实现 training-free 的 4.87× 加速且生成质量超越全步基线。

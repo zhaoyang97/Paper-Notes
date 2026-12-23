@@ -13,13 +13,17 @@ tags:
   - "泛化评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/remote_sensing/mfoghub_bridging_multi-regional_and_multi-satellite_data_for_global_marine_fog_d/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/remote_sensing/mfoghub_bridging_multi-regional_and_multi-satellite_data_for_global_marine_fog_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MFogHub: Bridging Multi-Regional and Multi-Satellite Data for Global Marine Fog Detection and Forecasting
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.10281](https://arxiv.org/abs/2505.10281)  
 **代码**: [https://github.com/kaka0910/MFogHub](https://github.com/kaka0910/MFogHub)  
 **领域**: 遥感  
-**关键词**: 海雾检测, 海雾预测, 多区域多卫星, 遥感数据集, 泛化评估
+**关键词**: 海雾检测, 海雾预测, 多区域多卫星, 遥感数据集, 泛化评估  
+**网页版**: [https://papernotes.org/CVPR2025/remote_sensing/mfoghub_bridging_multi-regional_and_multi-satellite_data_for_global_marine_fog_d/](https://papernotes.org/CVPR2025/remote_sensing/mfoghub_bridging_multi-regional_and_multi-satellite_data_for_global_marine_fog_d/)  
 
 ## 一句话总结
 MFogHub 构建了首个多区域（15个沿海区域）多卫星（6颗地球同步卫星）的全球海雾检测与预测数据集，包含超过68000个高分辨率样本和11600+像素级标注，通过16个基线模型的大规模实验揭示了区域差异和卫星变化对模型泛化能力的影响。

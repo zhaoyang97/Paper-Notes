@@ -13,12 +13,16 @@ tags:
   - "模型审计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_alignment/post-training_at_the_edge_of_detectability_a_game-theoretic_approach_to_fine-tun/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_alignment/post-training_at_the_edge_of_detectability_a_game-theoretic_approach_to_fine-tun/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Post-Training at the Edge of Detectability: A Game-Theoretic Approach to Fine-Tuning
 
 **会议**: ICLR 2027  
 **arXiv**: [2607.26358](https://arxiv.org/abs/2607.26358)  
 **领域**: LLM对齐  
-**关键词**: 博弈论微调, KL 正则化强化学习, 序贯假设检验, 随机二分法, 模型审计
+**关键词**: 博弈论微调, KL 正则化强化学习, 序贯假设检验, 随机二分法, 模型审计  
+**网页版**: [https://papernotes.org/ICLR2027/llm_alignment/post-training_at_the_edge_of_detectability_a_game-theoretic_approach_to_fine-tun/](https://papernotes.org/ICLR2027/llm_alignment/post-training_at_the_edge_of_detectability_a_game-theoretic_approach_to_fine-tun/)  
 
 ## 一句话总结
 本文将大语言模型的 KL 正则化强化学习微调建模为智能体与审计者之间的序贯检测博弈，证明其纳什均衡内生地确定了最优正则化系数 $\beta^\star$，并提出仅需 $O(\log(1/\epsilon))$ 次 RL 调用的随机二分算法，在持续学习与模型 API 审计任务中均展现出优异的权衡与检测效率。

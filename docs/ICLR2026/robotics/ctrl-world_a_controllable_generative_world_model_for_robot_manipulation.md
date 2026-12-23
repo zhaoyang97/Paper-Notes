@@ -14,6 +14,9 @@ tags:
   - "DROID"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/ctrl-world_a_controllable_generative_world_model_for_robot_manipulation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/ctrl-world_a_controllable_generative_world_model_for_robot_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ctrl-World: A Controllable Generative World Model for Robot Manipulation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **项目主页**: [https://ctrl-world.github.io](https://ctrl-world.github.io)  
 **领域**: 机器人 / 具身智能, 世界模型, 视频生成  
 **关键词**: World Model, VLA Policy, Multi-View Prediction, Action Conditioning, Policy Evaluation, DROID  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/ctrl-world_a_controllable_generative_world_model_for_robot_manipulation/](https://papernotes.org/ICLR2026/robotics/ctrl-world_a_controllable_generative_world_model_for_robot_manipulation/)  
 
 ## 一句话总结
 把预训练的被动视频扩散模型改造成一个**可控、多视角、长时一致**的机器人世界模型，让通用 VLA 策略能在"想象空间"里闭环 rollout，从而无需真机就能评估策略、并通过合成成功轨迹微调把策略成功率提升 44.7%。

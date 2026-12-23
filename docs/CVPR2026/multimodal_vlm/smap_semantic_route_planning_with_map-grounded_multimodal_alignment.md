@@ -13,13 +13,17 @@ tags:
   - "幻觉抑制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/smap_semantic_route_planning_with_map-grounded_multimodal_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/smap_semantic_route_planning_with_map-grounded_multimodal_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SMAP: Semantic Route Planning with Map-Grounded Multimodal Alignment
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_SMAP_Semantic_Route_Planning_with_Map-Grounded_Multimodal_Alignment_CVPR_2026_paper.html)  
 **代码**: 无（仅有项目页 https://amap-mobility-intelligence.github.io/SMAP/）  
 **领域**: 多模态VLM  
-**关键词**: 语义路线规划, 多模态对齐, 地图接地, 偏好优化, 幻觉抑制
+**关键词**: 语义路线规划, 多模态对齐, 地图接地, 偏好优化, 幻觉抑制  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/smap_semantic_route_planning_with_map-grounded_multimodal_alignment/](https://papernotes.org/CVPR2026/multimodal_vlm/smap_semantic_route_planning_with_map-grounded_multimodal_alignment/)  
 
 ## 一句话总结
 SMAP 把用户查询、POI 结构化元数据和一张「只标候选 POI 的正北朝上地图瓦片」一起喂给多模态大模型来做语义路线规划，并用「生成器画草稿、验证器照地图改错」自动造出偏好对，再用幻觉惩罚版 DPO（HDPO）训练，把一个 32B 开源模型在路线效率、时序合理性和整体质量上拉到与 GPT-5 持平甚至反超。

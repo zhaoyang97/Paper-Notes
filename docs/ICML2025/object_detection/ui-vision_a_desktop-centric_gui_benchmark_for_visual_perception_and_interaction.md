@@ -13,6 +13,9 @@ tags:
   - "action prediction"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/object_detection/ui-vision_a_desktop-centric_gui_benchmark_for_visual_perception_and_interaction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/object_detection/ui-vision_a_desktop-centric_gui_benchmark_for_visual_perception_and_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UI-Vision: A Desktop-centric GUI Benchmark for Visual Perception and Interaction
 
 **会议**: ICML 2025  
@@ -21,6 +24,7 @@ tags:
 **代码**: 开源（MIT License）  
 **领域**: 目标检测  
 **关键词**: GUI benchmark, desktop agent, element grounding, layout grounding, action prediction  
+**网页版**: [https://papernotes.org/ICML2025/object_detection/ui-vision_a_desktop-centric_gui_benchmark_for_visual_perception_and_interaction/](https://papernotes.org/ICML2025/object_detection/ui-vision_a_desktop-centric_gui_benchmark_for_visual_perception_and_interaction/)  
 
 ## 一句话总结
 

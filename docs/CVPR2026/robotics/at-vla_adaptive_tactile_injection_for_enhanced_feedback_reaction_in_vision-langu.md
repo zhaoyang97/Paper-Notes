@@ -13,13 +13,17 @@ tags:
   - "双流策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/at-vla_adaptive_tactile_injection_for_enhanced_feedback_reaction_in_vision-langu/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/at-vla_adaptive_tactile_injection_for_enhanced_feedback_reaction_in_vision-langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AT-VLA: Adaptive Tactile Injection for Enhanced Feedback Reaction in Vision-Language-Action Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_AT-VLA_Adaptive_Tactile_Injection_for_Enhanced_Feedback_Reaction_in_Vision-Language-Action_CVPR_2026_paper.html)  
 **代码**: [项目页](https://sites.google.com/view/at-vla)（暂无开源代码）  
 **领域**: 机器人 / 具身智能  
-**关键词**: VLA、触觉反馈、接触密集操作、自适应注入、双流策略
+**关键词**: VLA、触觉反馈、接触密集操作、自适应注入、双流策略  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/at-vla_adaptive_tactile_injection_for_enhanced_feedback_reaction_in_vision-langu/](https://papernotes.org/CVPR2026/robotics/at-vla_adaptive_tactile_injection_for_enhanced_feedback_reaction_in_vision-langu/)  
 
 ## 一句话总结
 AT-VLA 在预训练 VLA（GO-1）上引入一个可学习的触觉门控，只在机器人「接触物体」的瞬间才把触觉信号注入动作专家，避免新模态破坏预训练的视觉定位能力；并用慢视觉流 + 快触觉流的双频解耦实现 0.04s 闭环反应，在拉拉链、盖章、擦花瓶、拧瓶盖等真实接触密集任务上把平均成功率从 vanilla 的 0.22 提到 0.50。

@@ -13,6 +13,9 @@ tags:
   - "自标注"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/mini-cluster_guided_long-tailed_deep_clustering/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/mini-cluster_guided_long-tailed_deep_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mini-cluster Guided Long-tailed Deep Clustering
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/LZX-001/MiniClustering](https://github.com/LZX-001/MiniClustering)  
 **领域**: 自监督 / 深度聚类 / 长尾学习  
 **关键词**: 深度聚类, 长尾分布, 无监督重加权, mini-cluster, 自标注  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/mini-cluster_guided_long-tailed_deep_clustering/](https://papernotes.org/ICLR2026/self_supervised/mini-cluster_guided_long-tailed_deep_clustering/)  
 
 ## 一句话总结
 本文提出 MiniClustering，用一个"细粒度过度聚类"的额外聚类头估计出每个目标簇被多少个 mini-cluster 占据，以此在**完全无标签**的条件下推断各类的头/尾属性并重加权自训练损失，把监督长尾学习的 re-weighting 思想首次系统地引入深度聚类。

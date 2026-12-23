@@ -14,6 +14,9 @@ tags:
   - "AppWorld"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/group_verification-based_policy_optimization_for_interactive_coding_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/group_verification-based_policy_optimization_for_interactive_coding_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Group Verification-based Policy Optimization for Interactive Coding Agents
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 强化学习 / LLM 智能体 / 交互式代码智能体  
 **关键词**: RLVR, GRPO, 过程奖励, 优势塑形, 信用分配, AppWorld  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/group_verification-based_policy_optimization_for_interactive_coding_agents/](https://papernotes.org/ICLR2026/reinforcement_learning/group_verification-based_policy_optimization_for_interactive_coding_agents/)  
 
 ## 一句话总结
 GVPO 在 GRPO 的群组相对优势之上叠加一层"过程可验证"塑形项，把代码执行成功/失败这类确定性的中间反馈直接注入到逐步优势里，从而修正稀疏结果奖励带来的信用分配偏差，让 32B 智能体在 AppWorld 上超过 OpenAI o1。

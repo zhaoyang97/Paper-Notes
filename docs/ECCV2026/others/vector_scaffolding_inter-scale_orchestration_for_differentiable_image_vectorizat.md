@@ -12,13 +12,17 @@ tags:
   - "图像矢量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/others/vector_scaffolding_inter-scale_orchestration_for_differentiable_image_vectorizat/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/others/vector_scaffolding_inter-scale_orchestration_for_differentiable_image_vectorizat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vector Scaffolding: Inter-Scale Orchestration for Differentiable Image Vectorization
 
 **会议**: ECCV2026  
 **arXiv**: [2605.11913](https://arxiv.org/abs/2605.11913)  
 **代码**: 待确认  
 **领域**: 计算机图形学 / 可微渲染  
-**关键词**: 可微分向量化, 分层优化, 贝塞尔曲线, 拓扑坍塌, 图像矢量化
+**关键词**: 可微分向量化, 分层优化, 贝塞尔曲线, 拓扑坍塌, 图像矢量化  
+**网页版**: [https://papernotes.org/ECCV2026/others/vector_scaffolding_inter-scale_orchestration_for_differentiable_image_vectorizat/](https://papernotes.org/ECCV2026/others/vector_scaffolding_inter-scale_orchestration_for_differentiable_image_vectorizat/)  
 
 ## 一句话总结
 提出 Vector Scaffolding 分层优化框架，通过 Interior Gradient Aggregation 修复区域-边界梯度失衡、Progressive Stratification 按自然图像幂律由粗到细密化曲线、Rapid Inflation Scheduling 放大 50 倍学习率实现 2.5× 加速与 ~1.4dB PSNR 提升，将可微向量化从"平铺像素匹配"重构为"结构化拓扑构建"。

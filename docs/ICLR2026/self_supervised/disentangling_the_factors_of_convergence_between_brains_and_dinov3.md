@@ -13,13 +13,17 @@ tags:
   - "表征发育时序"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/disentangling_the_factors_of_convergence_between_brains_and_dinov3/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/disentangling_the_factors_of_convergence_between_brains_and_dinov3/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disentangling the Factors of Convergence between Brains and DINOv3
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=i99ccgfad8](https://openreview.net/forum?id=i99ccgfad8)  
 **代码**: 无（基于开源 DINOv3、THINGS-MEG、Natural Scenes Dataset）  
 **领域**: 自监督表示 / 神经科学对齐 / 视觉Transformer  
-**关键词**: 脑-模型对齐, DINOv3, 自监督, fMRI/MEG, 表征发育时序
+**关键词**: 脑-模型对齐, DINOv3, 自监督, fMRI/MEG, 表征发育时序  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/disentangling_the_factors_of_convergence_between_brains_and_dinov3/](https://papernotes.org/ICLR2026/self_supervised/disentangling_the_factors_of_convergence_between_brains_and_dinov3/)  
 
 ## 一句话总结
 作者从零训练一系列系统性变量受控的 DINOv3 自监督视觉模型，用「编码分数 / 空间分数 / 时间分数」三个互补指标把模型表征对齐到人脑 fMRI 与 MEG，定量解耦出「模型规模、训练量、图像类型」三个因子如何独立又交互地驱动模型变得「像大脑」，并发现这种相似性的涌现遵循一条与人类皮层发育高度吻合的时序。

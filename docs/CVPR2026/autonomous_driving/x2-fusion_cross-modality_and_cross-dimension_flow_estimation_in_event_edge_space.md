@@ -13,13 +13,17 @@ tags:
   - "边缘空间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/x2-fusion_cross-modality_and_cross-dimension_flow_estimation_in_event_edge_space/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/x2-fusion_cross-modality_and_cross-dimension_flow_estimation_in_event_edge_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # x2-Fusion: Cross-Modality and Cross-Dimension Flow Estimation in Event Edge Space
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.16671](https://arxiv.org/abs/2603.16671)  
 **代码**: 无  
 **领域**: 自动驾驶  
-**关键词**: 光流, 场景流, 事件相机, 多模态融合, 边缘空间
+**关键词**: 光流, 场景流, 事件相机, 多模态融合, 边缘空间  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/x2-fusion_cross-modality_and_cross-dimension_flow_estimation_in_event_edge_space/](https://papernotes.org/CVPR2026/autonomous_driving/x2-fusion_cross-modality_and_cross-dimension_flow_estimation_in_event_edge_space/)  
 
 ## 一句话总结
 

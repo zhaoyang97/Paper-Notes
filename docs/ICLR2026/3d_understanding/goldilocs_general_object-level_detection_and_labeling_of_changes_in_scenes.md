@@ -13,6 +13,9 @@ tags:
   - "多视角一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_understanding/goldilocs_general_object-level_detection_and_labeling_of_changes_in_scenes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/goldilocs_general_object-level_detection_and_labeling_of_changes_in_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GOLDILOCS: General Object-Level Detection and Labeling of Changes in Scenes
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待发布  
 **领域**: 3D表示与场景理解  
 **关键词**: 场景变化检测, 3D重建, 对象级变化, 零样本检测, 多视角一致性  
+**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/goldilocs_general_object-level_detection_and_labeling_of_changes_in_scenes/](https://papernotes.org/ICLR2026/3d_understanding/goldilocs_general_object-level_detection_and_labeling_of_changes_in_scenes/)  
 
 ## 一句话总结
 GOLDILOCS 把跨时间场景变化检测重新表述为“静态 3D 重建假设被破坏在哪里”的问题，用 MASt3R 的密集重建、深度冲突过滤、SAM2 掩码跟踪和 SSIM 结构差异，在零训练条件下同时检测并标注 added、removed、moved、warped 等对象级变化。

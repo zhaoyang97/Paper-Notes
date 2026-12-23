@@ -14,13 +14,17 @@ tags:
   - "参数调制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_nlp/hyperstyler_low_resource_authorship_style_transfer_via_context_aware_style_navig/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_nlp/hyperstyler_low_resource_authorship_style_transfer_via_context_aware_style_navig/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HyperStyler: Low-resource Authorship Style Transfer via Context-aware Style Navigation and Hypernetworks
 
 **会议**: EMNLP 2026  
 **论文**: https://aclanthology.org/2026.emnlp-main.1045/  
 **代码**: [https://github.com/JK-SHIN-PG/HyperStyler](https://github.com/JK-SHIN-PG/HyperStyler)  
 **领域**: LLM 其他  
-**关键词**: 作者风格迁移, 低资源风格迁移, 超网络, 风格导航, 参数调制
+**关键词**: 作者风格迁移, 低资源风格迁移, 超网络, 风格导航, 参数调制  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_nlp/hyperstyler_low_resource_authorship_style_transfer_via_context_aware_style_navig/](https://papernotes.org/EMNLP2026/llm_nlp/hyperstyler_low_resource_authorship_style_transfer_via_context_aware_style_navig/)  
 
 ## 一句话总结
 针对低资源作者风格迁移中多样参考样本被静态均值化、以及隐状态风格注入导致内容与风格严重缠结的两大痛点，HyperStyler 提出将任务解耦为“上下文感知风格导航”与“超网络参数调制”，在仅增加 2.4% 参数的开销下显著超越大模型与强基线。

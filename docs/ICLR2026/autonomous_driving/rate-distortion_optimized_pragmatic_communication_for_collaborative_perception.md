@@ -13,13 +13,17 @@ tags:
   - "多智能体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/rate-distortion_optimized_pragmatic_communication_for_collaborative_perception/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/rate-distortion_optimized_pragmatic_communication_for_collaborative_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rate-Distortion Optimized Pragmatic Communication for Collaborative Perception
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=920RxFvsMx](https://openreview.net/forum?id=920RxFvsMx)  
 **代码**: https://github.com/gjliu9/RDcomm  
 **领域**: 自动驾驶 / 协同感知  
-**关键词**: 协同感知, 率失真理论, 信息论, 通信压缩, 多智能体
+**关键词**: 协同感知, 率失真理论, 信息论, 通信压缩, 多智能体  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/rate-distortion_optimized_pragmatic_communication_for_collaborative_perception/](https://papernotes.org/ICLR2026/autonomous_driving/rate-distortion_optimized_pragmatic_communication_for_collaborative_perception/)  
 
 ## 一句话总结
 本文把 Shannon 经典率失真理论扩展成面向多智能体协同感知的"务实率失真理论"，推导出最优通信策略必须满足的两个条件——只传任务相关信息、不传与接收方观测重复的信息，并据此设计 RDcomm 框架（任务熵离散编码 + 互信息驱动的消息筛选），在 4 个数据集的 3D 检测与 BEV 分割上取得 SOTA 精度的同时把通信量压缩最多 108 倍。

@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/building_a_foundational_guardrail_for_general_agentic_systems_via_synthetic_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/building_a_foundational_guardrail_for_general_agentic_systems_via_synthetic_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Building a Foundational Guardrail for General Agentic Systems via Synthetic Data
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=M47SWYubR5](https://openreview.net/forum?id=M47SWYubR5)  
 **代码**: 待确认  
 **领域**: LLM Agent / Agent 安全 / 护栏  
-**关键词**: agentic safety, 预执行护栏, 合成数据, 风险检测, GRPO
+**关键词**: agentic safety, 预执行护栏, 合成数据, 风险检测, GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/building_a_foundational_guardrail_for_general_agentic_systems_via_synthetic_data/](https://papernotes.org/ICLR2026/llm_safety/building_a_foundational_guardrail_for_general_agentic_systems_via_synthetic_data/)  
 
 ## 一句话总结
 本文针对 LLM agent「执行前」这一最安全的干预时机，提出一套完整护栏方案：用可控合成数据引擎 AuraGen 造大规模带标注的风险轨迹，训练一个轻量 guardian 模型 Safiron（前接跨规划器 adapter 统一输入格式）来判定/分类/解释风险，并发布人工核验的 Pre-Exec Bench 基准；在该基准上四项指标全面超越 GPT-5、Claude-3.7 等强基线。

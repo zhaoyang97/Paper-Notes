@@ -13,13 +13,17 @@ tags:
   - "评测基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/grounded_chain-of-thought_for_multimodal_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/grounded_chain-of-thought_for_multimodal_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grounded Chain-of-Thought for Multimodal Large Language Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Grounded_Chain-of-Thought_for_Multimodal_Large_Language_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/DoubtedSteam/MM-GCoT  
 **领域**: 多模态VLM / 视觉幻觉 / 评测基准  
-**关键词**: 多模态大模型, 视觉幻觉, 接地推理, 链式思考, 评测基准
+**关键词**: 多模态大模型, 视觉幻觉, 接地推理, 链式思考, 评测基准  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/grounded_chain-of-thought_for_multimodal_large_language_models/](https://papernotes.org/CVPR2026/vlm_reasoning/grounded_chain-of-thought_for_multimodal_large_language_models/)  
 
 ## 一句话总结
 提出"接地链式思考（GCoT）"新任务和 MM-GCoT 基准：让多模态大模型在回答前逐步说出推理并给出每一步的坐标依据，再用"答案-接地一致性"指标量化视觉幻觉，结果发现 12 个先进 MLLM 普遍"答对但看错"，且幻觉与模型规模无关。

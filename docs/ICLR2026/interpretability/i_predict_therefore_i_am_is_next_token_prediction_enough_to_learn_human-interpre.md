@@ -13,13 +13,17 @@ tags:
   - "稀疏自编码器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/i_predict_therefore_i_am_is_next_token_prediction_enough_to_learn_human-interpre/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/i_predict_therefore_i_am_is_next_token_prediction_enough_to_learn_human-interpre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # I Predict Therefore I Am: Is Next Token Prediction Enough to Learn Human-Interpretable Concepts from Data?
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vVYD74U5KE](https://openreview.net/forum?id=vVYD74U5KE)  
 **论文**: [Project Page](https://sites.google.com/view/yuhangliu/projects/ntp)  
 **领域**: 可解释性 / 表示学习理论  
-**关键词**: 下一词预测, 可识别性, 线性表示假设, 潜变量模型, 稀疏自编码器
+**关键词**: 下一词预测, 可识别性, 线性表示假设, 潜变量模型, 稀疏自编码器  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/i_predict_therefore_i_am_is_next_token_prediction_enough_to_learn_human-interpre/](https://papernotes.org/ICLR2026/interpretability/i_predict_therefore_i_am_is_next_token_prediction_enough_to_learn_human-interpre/)  
 
 ## 一句话总结
 本文构建了一个把"人类可理解概念"形式化为离散潜变量的文本生成模型，并严格证明：仅靠下一词预测训练出来的 LLM 表示，在温和条件下近似等于这些潜在概念后验对数 $\log p(c\mid x)$ 的一个线性变换，从而为线性表示假设、steering vector、线性探针乃至稀疏自编码器（SAE）评估给出了统一的理论根基。

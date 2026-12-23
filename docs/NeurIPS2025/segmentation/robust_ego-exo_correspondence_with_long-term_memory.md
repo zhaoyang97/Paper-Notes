@@ -13,6 +13,9 @@ tags:
   - "长期记忆"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/segmentation/robust_ego-exo_correspondence_with_long-term_memory/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/robust_ego-exo_correspondence_with_long-term_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Ego-Exo Correspondence with Long-Term Memory
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/juneyeeHu/LM-EEC)  
 **领域**: 图像分割  
 **关键词**: 自中心-外中心对应, SAM2, MoE, 视频对象分割, 长期记忆  
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/robust_ego-exo_correspondence_with_long-term_memory/](https://papernotes.org/NeurIPS2025/segmentation/robust_ego-exo_correspondence_with_long-term_memory/)  
 
 ## 一句话总结
 提出LM-EEC，基于SAM 2的自中心-外中心(ego-exo)视频跨视角目标分割框架，通过Memory-View MoE自适应融合记忆特征与跨视角特征，配合双记忆库压缩策略保持长期信息，在EgoExo4D基准上大幅超越现有方法（Ego2Exo IoU 54.98 vs 38.26）。

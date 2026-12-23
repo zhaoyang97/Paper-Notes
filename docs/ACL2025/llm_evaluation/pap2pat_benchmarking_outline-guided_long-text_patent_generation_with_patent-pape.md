@@ -13,13 +13,17 @@ tags:
   - "分块生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/pap2pat_benchmarking_outline-guided_long-text_patent_generation_with_patent-pape/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/pap2pat_benchmarking_outline-guided_long-text_patent_generation_with_patent-pape/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pap2Pat: Benchmarking Outline-Guided Long-Text Patent Generation with Patent-Paper Pairs
 
 **会议**: ACL 2025  
 **arXiv**: [2410.07009](https://arxiv.org/abs/2410.07009)  
 **代码**: [有](https://github.com/boschresearch/Pap2Pat)  
 **领域**: LLM评测  
-**关键词**: 专利生成, 长文档生成, 大纲引导, Patent-Paper Pairs, 分块生成
+**关键词**: 专利生成, 长文档生成, 大纲引导, Patent-Paper Pairs, 分块生成  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/pap2pat_benchmarking_outline-guided_long-text_patent_generation_with_patent-pape/](https://papernotes.org/ACL2025/llm_evaluation/pap2pat_benchmarking_outline-guided_long-text_patent_generation_with_patent-pape/)  
 
 ## 一句话总结
 

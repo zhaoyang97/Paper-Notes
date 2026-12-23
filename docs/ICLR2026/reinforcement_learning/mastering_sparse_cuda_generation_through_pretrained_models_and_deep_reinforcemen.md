@@ -14,6 +14,9 @@ tags:
   - "稀疏矩阵嵌入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/mastering_sparse_cuda_generation_through_pretrained_models_and_deep_reinforcemen/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/mastering_sparse_cuda_generation_through_pretrained_models_and_deep_reinforcemen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mastering Sparse CUDA Generation through Pretrained Models and Deep Reinforcement Learning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/QiWu-NCIC/SparseRL](https://github.com/QiWu-NCIC/SparseRL)  
 **领域**: 强化学习 / 高性能代码生成  
 **关键词**: 稀疏 CUDA 代码生成, SpMV, 深度强化学习, PPO, 分层奖励, 稀疏矩阵嵌入  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/mastering_sparse_cuda_generation_through_pretrained_models_and_deep_reinforcemen/](https://papernotes.org/ICLR2026/reinforcement_learning/mastering_sparse_cuda_generation_through_pretrained_models_and_deep_reinforcemen/)  
 
 ## 一句话总结
 SparseRL 把预训练代码大模型当作随机策略、把编译器+执行器当作环境，用 PPO + 分层奖励（编译/正确/执行效率）端到端学习为每个动态输入稀疏矩阵生成高性能 SpMV/SpMM CUDA 代码，编译率提升约 20%、生成代码平均快 30%。

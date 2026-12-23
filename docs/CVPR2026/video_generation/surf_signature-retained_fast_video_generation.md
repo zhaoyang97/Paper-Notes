@@ -13,13 +13,17 @@ tags:
   - "签名保持"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/surf_signature-retained_fast_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/surf_signature-retained_fast_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SURF: Signature-Retained Fast Video Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ding_SURF_Signature-Retained_Fast_Video_Generation_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 视频生成 / 扩散模型加速  
-**关键词**: 视频生成加速, 分辨率动态, 噪声重移, 超分 Refiner, 签名保持
+**关键词**: 视频生成加速, 分辨率动态, 噪声重移, 超分 Refiner, 签名保持  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/surf_signature-retained_fast_video_generation/](https://papernotes.org/CVPR2026/video_generation/surf_signature-retained_fast_video_generation/)  
 
 ## 一句话总结
 SURF 把高分辨率视频生成拆成「预训练大模型出低分辨率预览 + 轻量 Refiner 上采样」两阶段，用免训练的 noise reshifting 让大模型在低分辨率下仍保住原模型的布局/语义/运动「签名」，对 Wan 2.1 生成 720p 视频实现 12.5× 加速且质量几乎不掉。

@@ -13,13 +13,17 @@ tags:
   - "探索引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/efficient_reinforcement_learning_by_guiding_world_models_with_non-curated_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/efficient_reinforcement_learning_by_guiding_world_models_with_non-curated_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Reinforcement Learning by Guiding World Models with Non-Curated Data
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oBXfPyi47m](https://openreview.net/forum?id=oBXfPyi47m)  
 **代码**: https://github.com/zhaoyi11/ncrl  
 **领域**: 强化学习 / 世界模型  
-**关键词**: 非策展离线数据, 世界模型, 样本高效强化学习, 离线到在线RL, 探索引导
+**关键词**: 非策展离线数据, 世界模型, 样本高效强化学习, 离线到在线RL, 探索引导  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/efficient_reinforcement_learning_by_guiding_world_models_with_non-curated_data/](https://papernotes.org/ICLR2026/reinforcement_learning/efficient_reinforcement_learning_by_guiding_world_models_with_non-curated_data/)  
 
 ## 一句话总结
 NCRL 先用无奖励、混合质量、多 embodiment 的非策展数据预训练任务无关世界模型，再在在线 RL 阶段通过检索式经验回放和行为克隆先验策略引导探索，显著缓解离线预训练分布与在线微调分布错配，在 72 个视觉运动控制任务上用 150k 交互步达到接近从头训练数倍样本预算的效果。

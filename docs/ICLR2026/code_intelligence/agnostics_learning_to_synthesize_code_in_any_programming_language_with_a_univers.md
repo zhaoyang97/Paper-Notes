@@ -13,6 +13,9 @@ tags:
   - "语言无关验证器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/agnostics_learning_to_synthesize_code_in_any_programming_language_with_a_univers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/agnostics_learning_to_synthesize_code_in_any_programming_language_with_a_univers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agnostics: Learning to Synthesize Code in Any Programming Language with a Universal Reinforcement Learning Environment
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [agnostics.abgru.me](https://agnostics.abgru.me)  
 **领域**: 代码智能 / 低资源编程语言 / RLVR  
 **关键词**: 代码生成, 低资源语言, 可验证奖励强化学习(RLVR), GRPO, 语言无关验证器  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/agnostics_learning_to_synthesize_code_in_any_programming_language_with_a_univers/](https://papernotes.org/ICLR2026/code_intelligence/agnostics_learning_to_synthesize_code_in_any_programming_language_with_a_univers/)  
 
 ## 一句话总结
 用"只看程序的标准输入/输出行为对不对"作为统一判分标准，做一个语言无关的代码执行沙箱 + GRPO 训练框架，让任意低资源编程语言的 RL 后训练只需写 4-5 行 YAML 配置，把 Qwen-3 4B 在 Lua/Julia/R/OCaml/Fortran 上的能力拉到媲美 16B–70B 模型。

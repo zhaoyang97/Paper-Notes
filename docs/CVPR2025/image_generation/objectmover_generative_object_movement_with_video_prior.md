@@ -13,13 +13,17 @@ tags:
   - "多任务学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/objectmover_generative_object_movement_with_video_prior/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/objectmover_generative_object_movement_with_video_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ObjectMover: Generative Object Movement with Video Prior
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.08037](https://arxiv.org/abs/2503.08037)  
 **代码**: 无（Todo）  
 **领域**: 扩散模型 / 图像编辑  
-**关键词**: 物体移动, 视频生成先验, 序列到序列, 游戏引擎合成数据, 多任务学习
+**关键词**: 物体移动, 视频生成先验, 序列到序列, 游戏引擎合成数据, 多任务学习  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/objectmover_generative_object_movement_with_video_prior/](https://papernotes.org/CVPR2025/image_generation/objectmover_generative_object_movement_with_video_prior/)  
 
 ## 一句话总结
 ObjectMover 将图像中物体移动任务建模为序列到序列问题，通过微调视频生成模型来利用其跨帧物体一致性知识，结合游戏引擎合成的高质量数据对和多任务学习策略，实现了在复杂真实场景中的光照重整、遮挡补全和阴影/反射同步编辑。

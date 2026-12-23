@@ -13,13 +13,17 @@ tags:
   - "焦点提示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/petar_localized_findings_generation_with_mask-aware_vision-language_modeling_for/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/petar_localized_findings_generation_with_mask-aware_vision-language_modeling_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PETAR: Localized Findings Generation with Mask-Aware Vision-Language Modeling for PET Automated Reporting
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Maqbool_PETAR_Localized_Findings_Generation_with_Mask-Aware_Vision-Language_Modeling_for_PET_CVPR_2026_paper.html)  
 **代码**: https://github.com/DanyalMaq/petar-release/  
 **领域**: 医学图像 / 多模态VLM / 报告生成  
-**关键词**: PET/CT 报告生成, 病灶级定位, 掩码感知, 3D 视觉语言模型, 焦点提示
+**关键词**: PET/CT 报告生成, 病灶级定位, 掩码感知, 3D 视觉语言模型, 焦点提示  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/petar_localized_findings_generation_with_mask-aware_vision-language_modeling_for/](https://papernotes.org/CVPR2026/medical_imaging/petar_localized_findings_generation_with_mask-aware_vision-language_modeling_for/)  
 
 ## 一句话总结
 针对 3D 全身 PET/CT 报告生成中「病灶极小（<0.1% 体积）、感兴趣区分散、且缺乏掩码-文本对齐数据集」三大难题，本文同时给出了首个病灶级对齐的公开数据集 PETARSeg-11K 和一个掩码感知的 3D 视觉语言模型 PETAR-4B，靠「掩码条件 + 焦点提示」把小病灶看清，在所有自动指标上大幅超越 2D/3D baseline，并通过首个 PET 报告人评研究（5 名核医学医师）验证了临床可用性。

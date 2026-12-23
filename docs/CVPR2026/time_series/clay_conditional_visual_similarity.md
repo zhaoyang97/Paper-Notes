@@ -13,13 +13,17 @@ tags:
   - "超球面几何"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/time_series/clay_conditional_visual_similarity/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/time_series/clay_conditional_visual_similarity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLAY: Conditional Visual Similarity Modulation in Vision-Language Embedding Space
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.11539](https://arxiv.org/abs/2604.11539)  
 **代码**: 无  
 **领域**: 时间序列  
-**关键词**: 条件图像检索, 视觉语言模型, 相似度调制, 免训练, 超球面几何
+**关键词**: 条件图像检索, 视觉语言模型, 相似度调制, 免训练, 超球面几何  
+**网页版**: [https://papernotes.org/CVPR2026/time_series/clay_conditional_visual_similarity/](https://papernotes.org/CVPR2026/time_series/clay_conditional_visual_similarity/)  
 
 ## 一句话总结
 CLAY 提出免训练的条件视觉相似度计算方法，通过在 VLM 嵌入空间中构建文本条件子空间来调制相似度，无需重新计算数据库特征即可适应不同检索条件，并支持多条件检索。

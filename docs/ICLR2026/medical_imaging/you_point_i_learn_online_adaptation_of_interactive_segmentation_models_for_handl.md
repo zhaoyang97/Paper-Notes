@@ -12,13 +12,17 @@ tags:
   - "伪标签"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/you_point_i_learn_online_adaptation_of_interactive_segmentation_models_for_handl/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/you_point_i_learn_online_adaptation_of_interactive_segmentation_models_for_handl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # You Point, I Learn: Online Adaptation of Interactive Segmentation Models for Handling Distribution Shifts in Medical Imaging
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=n0vHjCiLD2](https://openreview.net/forum?id=n0vHjCiLD2)  
 **代码**: https://github.com/WenTXuL/OAIMS （有）  
 **领域**: 医学图像 / 交互式分割 / 在线自适应  
-**关键词**: 交互式分割, 分布偏移, 在线学习, 伪标签, 医学图像
+**关键词**: 交互式分割, 分布偏移, 在线学习, 伪标签, 医学图像  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/you_point_i_learn_online_adaptation_of_interactive_segmentation_models_for_handl/](https://papernotes.org/ICLR2026/medical_imaging/you_point_i_learn_online_adaptation_of_interactive_segmentation_models_for_handl/)  
 
 ## 一句话总结
 针对医学图像部署后训练/测试分布不一致的问题，本文把交互式分割中"用户点完后的最终预测"当作伪真值，设计了一套精简的在线自适应框架 OAIMS（Post-Interaction + Mid-Interaction 两种更新 + Click-Centered Gaussian 损失），在 5 个眼底库与 4 个脑 MRI 库上一致超过现有方法，脑 MRI 上 Dice 提升超 10%。

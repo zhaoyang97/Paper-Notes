@@ -13,13 +13,17 @@ tags:
   - "数据集构建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/figma_towards_fine-grained_music_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/figma_towards_fine-grained_music_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FIGMA: Towards Fine-Grained Music Retrieval
 
 **会议**: ACL 2026  
 **arXiv**: [2606.06615](https://arxiv.org/abs/2606.06615)  
 **代码**: 项目页 https://nishitanand.github.io/figma-website  
 **领域**: 音频语音 / 跨模态检索  
-**关键词**: 细粒度音乐检索, 对比学习, 帧级对齐, 多视图损失, 数据集构建
+**关键词**: 细粒度音乐检索, 对比学习, 帧级对齐, 多视图损失, 数据集构建  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/figma_towards_fine-grained_music_retrieval/](https://papernotes.org/ACL2026/audio_speech/figma_towards_fine-grained_music_retrieval/)  
 
 ## 一句话总结
 针对 CLAP 类音乐检索模型"只用得上 caption 前 40–50 个 token、长描述坍缩成词袋"的毛病，FIGMA 在标准全局对比损失之外加了一条帧-token 级别的细粒度对比损失（多视图对比），并配套构建了 38 万对带乐理标注的 FGMCaps 数据集，让模型能按 tempo、调性、和弦、节拍这类精确属性检索音乐，相对提升最高达 73.3%。

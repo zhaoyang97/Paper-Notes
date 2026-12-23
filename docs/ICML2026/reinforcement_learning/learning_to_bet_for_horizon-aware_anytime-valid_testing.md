@@ -14,6 +14,9 @@ tags:
   - "有限期决策"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/learning_to_bet_for_horizon-aware_anytime-valid_testing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/learning_to_bet_for_horizon-aware_anytime-valid_testing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Bet for Horizon-Aware Anytime-Valid Testing
 
 **会议**: ICML 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: https://github.com/egetaga/learning-to-bet (有)  
 **领域**: 序贯假设检验 / Anytime-Valid Inference / 有限期最优控制  
 **关键词**: 测试鞅, Kelly 下注, 置信序列, 相图, DQN, 有限期决策  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/learning_to_bet_for_horizon-aware_anytime-valid_testing/](https://papernotes.org/ICML2026/reinforcement_learning/learning_to_bet_for_horizon-aware_anytime-valid_testing/)  
 
 ## 一句话总结
 本文把"在严格观测上限 $N$ 下设计 anytime-valid 序贯检验"重新表述为一个状态空间为 $(t,\log W_t)$ 的有限期最优控制问题，从理论上证明 Kelly 下注在"按时进度"的中间带最优、落后时该激进、超前时该保守，得到一张三区"相图"，并用一个在大量合成 Beta 分布上训练的统一 DQN agent 自动学到与相图一致的状态依赖策略，在合成与真实数据上同时拿到更高的 deadline-内拒绝率与更窄的置信序列，同时通过 Ville 不等式保持 anytime-validity。

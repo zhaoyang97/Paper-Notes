@@ -13,13 +13,17 @@ tags:
   - "可信AI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/reinforcement_learning/know_your_trajectory_--_trustworthy_reinforcement_learning_deployment_through_im/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/know_your_trajectory_--_trustworthy_reinforcement_learning_deployment_through_im/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Know your Trajectory -- Trustworthy Reinforcement Learning Deployment through Importance-Based Trajectory Analysis
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.06917](https://arxiv.org/abs/2512.06917)  
 **代码**: [github.com/clif-ford/XRL_Codebase](https://github.com/clif-ford/XRL_Codebase)  
 **领域**: 强化学习  
-**关键词**: 可解释RL, 轨迹分析, 状态重要性, 反事实解释, 可信AI
+**关键词**: 可解释RL, 轨迹分析, 状态重要性, 反事实解释, 可信AI  
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/know_your_trajectory_--_trustworthy_reinforcement_learning_deployment_through_im/](https://papernotes.org/AAAI2026/reinforcement_learning/know_your_trajectory_--_trustworthy_reinforcement_learning_deployment_through_im/)  
 
 ## 一句话总结
 

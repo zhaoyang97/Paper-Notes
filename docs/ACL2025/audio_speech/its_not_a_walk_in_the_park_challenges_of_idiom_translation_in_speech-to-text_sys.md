@@ -13,13 +13,17 @@ tags:
   - "比喻语言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/audio_speech/its_not_a_walk_in_the_park_challenges_of_idiom_translation_in_speech-to-text_sys/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/its_not_a_walk_in_the_park_challenges_of_idiom_translation_in_speech-to-text_sys/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # It's Not a Walk in the Park! Challenges of Idiom Translation in Speech-to-text Systems
 
 **会议**: ACL 2025  
 **arXiv**: [2506.02995](https://arxiv.org/abs/2506.02995)  
 **代码**: [有](https://github.com/IuliiaZaitova/idiom_s2t)  
 **领域**: 其他  
-**关键词**: 习语翻译, 语音到文本翻译, DecoderLens, 级联系统, 比喻语言
+**关键词**: 习语翻译, 语音到文本翻译, DecoderLens, 级联系统, 比喻语言  
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/its_not_a_walk_in_the_park_challenges_of_idiom_translation_in_speech-to-text_sys/](https://papernotes.org/ACL2025/audio_speech/its_not_a_walk_in_the_park_challenges_of_idiom_translation_in_speech-to-text_sys/)  
 
 ## 一句话总结
 

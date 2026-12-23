@@ -13,13 +13,17 @@ tags:
   - "异构模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/code_intelligence/pat_planning-after-trial_for_efficient_test-time_code_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/pat_planning-after-trial_for_efficient_test-time_code_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PaT: Planning-after-Trial for Efficient Test-Time Code Generation
 
 **会议**: ACL2026  
 **arXiv**: [2605.07248](https://arxiv.org/abs/2605.07248)  
 **代码**: 无公开代码（论文未给出）  
 **领域**: 代码智能  
-**关键词**: 测试时计算, 代码生成, 自适应规划, 执行验证, 异构模型
+**关键词**: 测试时计算, 代码生成, 自适应规划, 执行验证, 异构模型  
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/pat_planning-after-trial_for_efficient_test-time_code_generation/](https://papernotes.org/ACL2026/code_intelligence/pat_planning-after-trial_for_efficient_test-time_code_generation/)  
 
 ## 一句话总结
 PaT 将代码生成中的“先规划再尝试”改成“先尝试、失败后再规划”，用执行反馈触发昂贵的分解步骤，并用小模型生成、大模型规划的异构配置显著改善 Pass@1 与推理成本之间的折中。

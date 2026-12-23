@@ -13,13 +13,17 @@ tags:
   - "确定性 ODE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/time-gated_multi-scale_flow_matching_for_time-series_imputation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/time-gated_multi-scale_flow_matching_for_time-series_imputation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Time-Gated Multi-Scale Flow Matching for Time-Series Imputation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=txvc61ONbs](https://openreview.net/forum?id=txvc61ONbs)  
 **代码**: 无  
 **领域**: 时间序列 / 缺失值插补 / 流匹配  
-**关键词**: 时序插补, 流匹配, 多尺度速度场, 数据一致性投影, 确定性 ODE
+**关键词**: 时序插补, 流匹配, 多尺度速度场, 数据一致性投影, 确定性 ODE  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/time-gated_multi-scale_flow_matching_for_time-series_imputation/](https://papernotes.org/ICLR2026/time_series/time-gated_multi-scale_flow_matching_for_time-series_imputation/)  
 
 ## 一句话总结
 把多变量时序缺失值插补建模成一条「噪声→数据」的数据条件 ODE，用流匹配学速度场，靠可见性掩码注意力防泄漏、时间门控多尺度速度头调度「先粗后细」的频率内容、Heun+数据一致性投影把观测点钉死在直线桥上，从而在十个基准上以确定性、低算力拿到有竞争力或更优的插补精度。

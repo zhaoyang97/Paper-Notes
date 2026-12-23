@@ -13,6 +13,9 @@ tags:
   - "排序学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/learning_distributions_over_permutations_and_rankings_with_factorized_representa/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/learning_distributions_over_permutations_and_rankings_with_factorized_representa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Distributions over Permutations and Rankings with Factorized Representations
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 概率方法 / 排列分布学习  
 **关键词**: 排列分布, Lehmer 码, Fisher-Yates, 插入向量, 掩码语言建模, 排序学习  
+**网页版**: [https://papernotes.org/ICLR2026/others/learning_distributions_over_permutations_and_rankings_with_factorized_representa/](https://papernotes.org/ICLR2026/others/learning_distributions_over_permutations_and_rankings_with_factorized_representa/)  
 
 ## 一句话总结
 把排列换成与对称群一一对应的「因子化表示」（Lehmer 码 / Fisher-Yates 抽签 / 插入向量），就能用普通的掩码语言建模或自回归交叉熵训练出能表达**任意**排列分布、且采样时**永远产生合法排列**的模型，并可在不重训的前提下用前向次数换取表达力。

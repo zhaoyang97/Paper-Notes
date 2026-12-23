@@ -13,6 +13,9 @@ tags:
   - "LPIPS 感知隐私"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_safety/from_pixels_to_privacy-sensitive_features_an_information-theoretic_framework_for/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/from_pixels_to_privacy-sensitive_features_an_information-theoretic_framework_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Pixels to Privacy-Sensitive Features: An Information-Theoretic Framework for Reconstruction Bounds
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=SRoOGSmAlw](https://openreview.net/forum?id=SRoOGSmAlw)  
 **代码**: [https://github.com/h-0-0/info_reconstruction_bound](https://github.com/h-0-0/info_reconstruction_bound)  
 **领域**: 安全  
-**关键词**: 差分隐私, 数据重构下界, 率失真理论, 条件互信息, LPIPS 感知隐私
+**关键词**: 差分隐私, 数据重构下界, 率失真理论, 条件互信息, LPIPS 感知隐私  
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/from_pixels_to_privacy-sensitive_features_an_information-theoretic_framework_for/](https://papernotes.org/ICLR2027/llm_safety/from_pixels_to_privacy-sensitive_features_an_information-theoretic_framework_for/)  
 
 ## 一句话总结
 本文提出一个模块化信息论框架，将 DP-SGD 训练前即可计算的轨迹信息泄露上界与有限样本估计的源分布微分熵下置信界通过率失真理论结合，在像素空间与 LPIPS 感知特征空间给出覆盖任意有偏重构攻击的期望失真下界，并在 $\varepsilon>10$ 的常规“弱隐私”区间仍保持非平凡防护保证。

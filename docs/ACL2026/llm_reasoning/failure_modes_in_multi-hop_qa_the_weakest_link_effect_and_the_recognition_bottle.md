@@ -13,13 +13,17 @@ tags:
   - "System-2推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/failure_modes_in_multi-hop_qa_the_weakest_link_effect_and_the_recognition_bottle/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/failure_modes_in_multi-hop_qa_the_weakest_link_effect_and_the_recognition_bottle/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Failure Modes in Multi-Hop QA: The Weakest Link Effect and the Recognition Bottleneck
 
 **会议**: ACL 2026  
 **arXiv**: [2601.12499](https://arxiv.org/abs/2601.12499)  
 **代码**: [GitHub](https://github.com/cambridgeltl/weakest-link-effect)  
 **领域**: LLM推理 / 长上下文  
-**关键词**: 多跳问答, 位置偏差, 最弱链效应, 注意力引导, System-2推理
+**关键词**: 多跳问答, 位置偏差, 最弱链效应, 注意力引导, System-2推理  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/failure_modes_in_multi-hop_qa_the_weakest_link_effect_and_the_recognition_bottle/](https://papernotes.org/ACL2026/llm_reasoning/failure_modes_in_multi-hop_qa_the_weakest_link_effect_and_the_recognition_bottle/)  
 
 ## 一句话总结
 

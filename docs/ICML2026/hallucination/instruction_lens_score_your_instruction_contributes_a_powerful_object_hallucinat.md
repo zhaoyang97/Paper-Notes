@@ -13,13 +13,17 @@ tags:
   - "MLLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/hallucination/instruction_lens_score_your_instruction_contributes_a_powerful_object_hallucinat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/hallucination/instruction_lens_score_your_instruction_contributes_a_powerful_object_hallucinat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Instruction Lens Score: Your Instruction Contributes a Powerful Object Hallucination Detector for Multimodal Large Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2605.12258](https://arxiv.org/abs/2605.12258)  
 **代码**: https://github.com/Fraserlairh/Instruction-Lens-Score (有)  
 **领域**: 幻觉检测  
-**关键词**: 对象幻觉, 指令嵌入, Logit Lens, 训练无关检测, MLLM
+**关键词**: 对象幻觉, 指令嵌入, Logit Lens, 训练无关检测, MLLM  
+**网页版**: [https://papernotes.org/ICML2026/hallucination/instruction_lens_score_your_instruction_contributes_a_powerful_object_hallucinat/](https://papernotes.org/ICML2026/hallucination/instruction_lens_score_your_instruction_contributes_a_powerful_object_hallucinat/)  
 
 ## 一句话总结
 本文发现 MLLM 中 instruction token 的中间层嵌入能天然过滤视觉端引入的误导信息，据此提出训练无关的 InsLen 分数（Calibrated Local Score + Context Consistency Score），在 5 个 MLLM × 4 个基准上把对象幻觉检测的 AUROC 拉高最多 13.81%。

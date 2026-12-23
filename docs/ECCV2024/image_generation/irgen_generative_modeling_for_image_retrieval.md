@@ -13,13 +13,17 @@ tags:
   - "序列到序列"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/irgen_generative_modeling_for_image_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/irgen_generative_modeling_for_image_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IRGen: Generative Modeling for Image Retrieval
 
 **会议**: ECCV 2024  
 **arXiv**: [2303.10126](https://arxiv.org/abs/2303.10126)  
 **代码**: [GitHub](https://github.com/yakt00/IRGen)  
 **领域**: 图像生成  
-**关键词**: 图像检索, 自回归模型, 生成式检索, 语义分词器, 序列到序列
+**关键词**: 图像检索, 自回归模型, 生成式检索, 语义分词器, 序列到序列  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/irgen_generative_modeling_for_image_retrieval/](https://papernotes.org/ECCV2024/image_generation/irgen_generative_modeling_for_image_retrieval/)  
 
 ## 一句话总结
 

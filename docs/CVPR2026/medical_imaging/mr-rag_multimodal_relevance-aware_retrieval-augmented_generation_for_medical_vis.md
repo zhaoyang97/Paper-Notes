@@ -13,13 +13,17 @@ tags:
   - "LVLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/mr-rag_multimodal_relevance-aware_retrieval-augmented_generation_for_medical_vis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/mr-rag_multimodal_relevance-aware_retrieval-augmented_generation_for_medical_vis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MR-RAG: Multimodal Relevance-Aware Retrieval-Augmented Generation for Medical Visual Question Answering
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_MR-RAG_Multimodal_Relevance-Aware_Retrieval-Augmented_Generation_for_Medical_Visual_Question_Answering_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 医学图像 / 医学 VQA / 检索增强生成  
-**关键词**: 医学 VQA, 检索增强生成, 多模态相关性, 注意力调控, LVLM
+**关键词**: 医学 VQA, 检索增强生成, 多模态相关性, 注意力调控, LVLM  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/mr-rag_multimodal_relevance-aware_retrieval-augmented_generation_for_medical_vis/](https://papernotes.org/CVPR2026/medical_imaging/mr-rag_multimodal_relevance-aware_retrieval-augmented_generation_for_medical_vis/)  
 
 ## 一句话总结
 MR-RAG 在医学视觉问答的 RAG 流水线里同时改检索和生成两端：检索阶段用一个轻量 adapter 融合图-文、图-图、文-文三种相似度算出多模态相关性分数，生成阶段再把这个分数注入 LVLM 的注意力，让高相关文档的信息流被放大、噪声文档被抑制，在三个医学数据集上最高带来 6.4% 的准确率提升。

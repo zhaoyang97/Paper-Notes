@@ -13,13 +13,17 @@ tags:
   - "3D游戏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/beyond_the_rainbow_high_performance_deep_reinforcement_learning_on_a_desktop_pc/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/beyond_the_rainbow_high_performance_deep_reinforcement_learning_on_a_desktop_pc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond The Rainbow: High Performance Deep Reinforcement Learning on a Desktop PC
 
 **会议**: ICML 2025  
 **arXiv**: [2411.03820](https://arxiv.org/abs/2411.03820)  
 **代码**: [https://github.com/VIPTankz/BTR](https://github.com/VIPTankz/BTR)  
 **领域**: 强化学习  
-**关键词**: 深度强化学习, Rainbow DQN, Atari, 计算效率, 3D游戏
+**关键词**: 深度强化学习, Rainbow DQN, Atari, 计算效率, 3D游戏  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/beyond_the_rainbow_high_performance_deep_reinforcement_learning_on_a_desktop_pc/](https://papernotes.org/ICML2025/reinforcement_learning/beyond_the_rainbow_high_performance_deep_reinforcement_learning_on_a_desktop_pc/)  
 
 ## 一句话总结
 提出 BTR（Beyond The Rainbow）——整合 6 项 RL 改进到 Rainbow DQN 中，在单台桌面 PC 上 12 小时内训练 Atari-60 达到 IQM 7.4（Rainbow 为 1.9），并首次成功训练智能体玩马里奥银河、马里奥赛车和真人快打等 3D 游戏。

@@ -13,13 +13,17 @@ tags:
   - "电影语言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/stage_storyboard-anchored_generation_for_cinematic_multi-shot_narrative/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/stage_storyboard-anchored_generation_for_cinematic_multi-shot_narrative/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STAGE: Storyboard-Anchored Generation for Cinematic Multi-shot Narrative
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_STAGE_Storyboard-Anchored_Generation_for_Cinematic_Multi-shot_Narrative_CVPR_2026_paper.html)  
 **代码**: 待开源（论文称 code/dataset 将在录用后公开）  
 **领域**: 视频生成 / 多镜头叙事  
-**关键词**: 多镜头视频生成、故事板、起止帧对、镜头一致性、电影语言
+**关键词**: 多镜头视频生成、故事板、起止帧对、镜头一致性、电影语言  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/stage_storyboard-anchored_generation_for_cinematic_multi-shot_narrative/](https://papernotes.org/CVPR2026/video_generation/stage_storyboard-anchored_generation_for_cinematic_multi-shot_narrative/)  
 
 ## 一句话总结
 STAGE 把"关键帧式多镜头视频生成"重新表述成"为每个镜头预测一对起始帧/结束帧"的故事板锚定问题，用 STEP2 模型（多镜头记忆包 + 双编码 + 两阶段训练）迭代生成这些起止帧对，再交给现成 I2V 模型补全，从而在跨镜头一致性和电影化转场上显著超过现有端到端与关键帧方法。

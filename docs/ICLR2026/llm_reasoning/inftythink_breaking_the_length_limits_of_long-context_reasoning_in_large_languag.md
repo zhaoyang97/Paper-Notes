@@ -13,13 +13,17 @@ tags:
   - "推理范式"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/inftythink_breaking_the_length_limits_of_long-context_reasoning_in_large_languag/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/inftythink_breaking_the_length_limits_of_long-context_reasoning_in_large_languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InftyThink: Breaking the Length Limits of Long-Context Reasoning in Large Language Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2503.06692](https://arxiv.org/abs/2503.06692)  
 **代码**: [Project Page](https://zju-real.github.io/InftyThink)  
 **领域**: 模型压缩  
-**关键词**: 长上下文推理, 迭代推理, 摘要压缩, 计算效率, 推理范式
+**关键词**: 长上下文推理, 迭代推理, 摘要压缩, 计算效率, 推理范式  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/inftythink_breaking_the_length_limits_of_long-context_reasoning_in_large_languag/](https://papernotes.org/ICLR2026/llm_reasoning/inftythink_breaking_the_length_limits_of_long-context_reasoning_in_large_languag/)  
 
 ## 一句话总结
 提出 InftyThink，一种将整体式长推理转化为迭代式短推理+中间摘要的新范式，在不修改模型架构的前提下实现理论上无界的推理深度、显著降低计算成本，Qwen2.5-Math-7B 在 AIME24 上提升11%。

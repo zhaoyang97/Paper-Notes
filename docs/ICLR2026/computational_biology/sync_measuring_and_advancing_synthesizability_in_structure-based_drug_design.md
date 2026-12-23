@@ -13,13 +13,17 @@ tags:
   - "DPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/sync_measuring_and_advancing_synthesizability_in_structure-based_drug_design/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/sync_measuring_and_advancing_synthesizability_in_structure-based_drug_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SYNC: Measuring and Advancing Synthesizability in Structure-Based Drug Design
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=y1tPw4Uuzg](https://openreview.net/forum?id=y1tPw4Uuzg)  
 **代码**: https://github.com/XYxiyang/SYNC  
 **领域**: 计算生物 / 药物设计 / 扩散模型  
-**关键词**: 基于结构的药物设计, 可合成性, SE(3)不变, 引导扩散, DPO
+**关键词**: 基于结构的药物设计, 可合成性, SE(3)不变, 引导扩散, DPO  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/sync_measuring_and_advancing_synthesizability_in_structure-based_drug_design/](https://papernotes.org/ICLR2026/computational_biology/sync_measuring_and_advancing_synthesizability_in_structure-based_drug_design/)  
 
 ## 一句话总结
 这篇论文先用 8 个经典合成性指标在 11 个 SBDD 模型上做基准测试、揭示这些指标互相打架不可靠，进而提出一个轻量的 SE(3) 不变可合成性分类器 SYNC，并把它当作即插即用模块塞进扩散过程（引导扩散 + DPO），在几乎不损失结合亲和力的前提下让生成分子的可合成性大幅提升。

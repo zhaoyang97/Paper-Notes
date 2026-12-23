@@ -13,6 +13,9 @@ tags:
   - "图文冲突"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/amps_adaptive_modality_preference_steering_via_functional_entropy/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/amps_adaptive_modality_preference_steering_via_functional_entropy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AMPS: Adaptive Modality Preference Steering via Functional Entropy
 
 **会议**: NeurIPS 2026  
@@ -21,7 +24,8 @@ tags:
 **论文**: [https://arxiv.org/abs/2602.12533](https://arxiv.org/abs/2602.12533)  
 **代码**: 待确认  
 **领域**: 多模态VLM  
-**关键词**: 多模态大模型、模态偏好导向、泛函熵、激活引导、图文冲突
+**关键词**: 多模态大模型、模态偏好导向、泛函熵、激活引导、图文冲突  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/amps_adaptive_modality_preference_steering_via_functional_entropy/](https://papernotes.org/NeurIPS2026/multimodal_vlm/amps_adaptive_modality_preference_steering_via_functional_entropy/)  
 
 ## 一句话总结
 AMPS 针对多模态大语言模型在全局统一强度干预下易崩溃或导向不足的矛盾，基于连续泛函熵与对数索伯列夫不等式构建模态贡献率诊断指标，并利用轻量辅助网络自适应预测样本级缩放的导向向量，在大幅矫正模态偏好的同时维持推理生成的稳定性。

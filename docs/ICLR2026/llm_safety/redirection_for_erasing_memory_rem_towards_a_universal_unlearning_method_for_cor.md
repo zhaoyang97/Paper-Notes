@@ -13,13 +13,17 @@ tags:
   - "记忆化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/redirection_for_erasing_memory_rem_towards_a_universal_unlearning_method_for_cor/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/redirection_for_erasing_memory_rem_towards_a_universal_unlearning_method_for_cor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Redirection for Erasing Memory (REM): Towards a Universal Unlearning Method for Corrupted Data
 
 **会议**: ICLR 2026  
 **arXiv**: [2505.17730](https://arxiv.org/abs/2505.17730)  
 **代码**: [GitHub](https://github.com/google-deepmind/rem)  
 **领域**: LLM安全  
-**关键词**: 机器遗忘, 数据修复, 投毒防御, 分类器鲁棒性, 记忆化
+**关键词**: 机器遗忘, 数据修复, 投毒防御, 分类器鲁棒性, 记忆化  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/redirection_for_erasing_memory_rem_towards_a_universal_unlearning_method_for_cor/](https://papernotes.org/ICLR2026/llm_safety/redirection_for_erasing_memory_rem_towards_a_universal_unlearning_method_for_cor/)  
 
 ## 一句话总结
 

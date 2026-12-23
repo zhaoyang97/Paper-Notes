@@ -13,13 +13,17 @@ tags:
   - "neurodegenerative disease"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/characterizing_human_semantic_navigation_in_concept_production_as_trajectories_i/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/characterizing_human_semantic_navigation_in_concept_production_as_trajectories_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Characterizing Human Semantic Navigation in Concept Production as Trajectories in Embedding Space
 
 **会议**: ICLR2026  
 **arXiv**: [2602.05971](https://arxiv.org/abs/2602.05971)  
 **代码**: [https://github.com/jesuinovieira/semtraj-iclr2026](https://github.com/jesuinovieira/semtraj-iclr2026)  
 **领域**: 医学图像  
-**关键词**: semantic navigation, embedding trajectory, cognitive modeling, verbal fluency, neurodegenerative disease
+**关键词**: semantic navigation, embedding trajectory, cognitive modeling, verbal fluency, neurodegenerative disease  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/characterizing_human_semantic_navigation_in_concept_production_as_trajectories_i/](https://papernotes.org/ICLR2026/medical_imaging/characterizing_human_semantic_navigation_in_concept_production_as_trajectories_i/)  
 
 ## 一句话总结
 提出将人类概念产生过程建模为 Transformer 嵌入空间中的累积轨迹，定义 5 个运动学指标（距离、速度、加速度、熵、质心距离），在 4 个数据集（3 种语言、神经退行性疾病/脏话流畅性/属性列举）上成功区分临床组和概念类别，且不同嵌入模型产生高度一致的结果。

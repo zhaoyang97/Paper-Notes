@@ -13,13 +13,17 @@ tags:
   - "迭代恢复"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/restore_assess_repeat_a_unified_framework_for_iterative_image_restoration/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/restore_assess_repeat_a_unified_framework_for_iterative_image_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Restore, Assess, Repeat: A Unified Framework for Iterative Image Restoration
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Restore_Assess_Repeat_A_Unified_Framework_for_Iterative_Image_Restoration_CVPR_2026_paper.html)  
 **代码**: [项目页](https://restore-assess-repeat.github.io/)  
 **领域**: 图像恢复  
-**关键词**: 全能图像恢复, 复合退化, 图像质量评估, Flow Matching, 迭代恢复
+**关键词**: 全能图像恢复, 复合退化, 图像质量评估, Flow Matching, 迭代恢复  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/restore_assess_repeat_a_unified_framework_for_iterative_image_restoration/](https://papernotes.org/CVPR2026/image_restoration/restore_assess_repeat_a_unified_framework_for_iterative_image_restoration/)  
 
 ## 一句话总结
 RAR 把"图像质量评估（IQA）"和"图像恢复（IR）"塞进同一个潜空间、做成一个端到端可训练的模型，让它在潜空间里反复地"评估→恢复→再评估"，从而在未知/复合退化上又准又快（比 SOTA 快 11.27×）地把图像修干净。

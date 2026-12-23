@@ -13,13 +13,17 @@ tags:
   - "研究者自由度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/interpretable_semantic_gradients_in_ssd_a_pca_sweep_approach_and_a_case_study_on/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/interpretable_semantic_gradients_in_ssd_a_pca_sweep_approach_and_a_case_study_on/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interpretable Semantic Gradients in SSD: A PCA Sweep Approach and a Case Study on AI Discourse
 
 **会议**: ACL 2026  
 **arXiv**: [2603.13038](https://arxiv.org/abs/2603.13038)  
 **代码**: 待确认  
 **领域**: 可解释性 / 心理语言学 / 嵌入分析  
-**关键词**: Supervised Semantic Differential、PCA Sweep、语义梯度、自恋人格、研究者自由度
+**关键词**: Supervised Semantic Differential、PCA Sweep、语义梯度、自恋人格、研究者自由度  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/interpretable_semantic_gradients_in_ssd_a_pca_sweep_approach_and_a_case_study_on/](https://papernotes.org/ACL2026/interpretability/interpretable_semantic_gradients_in_ssd_a_pca_sweep_approach_and_a_case_study_on/)  
 
 ## 一句话总结
 本文给 Supervised Semantic Differential (SSD) 这种"用个体差异变量估计文本嵌入语义梯度"的方法提了一个 PCA sweep 程序——用可解释性 + 稳定性两个诊断（而非预测精度）联合挑选 PCA 维度 $K$，并在 349 条 AI 主题短文 + 自恋问卷上演示：sweep 选出的 $K=15$ 给出 Admiration 相关的"乐观协作 vs 不信任嘲讽"稳定语义梯度，而高 $K=120$ 的反事实方案得到混乱难解释的簇。

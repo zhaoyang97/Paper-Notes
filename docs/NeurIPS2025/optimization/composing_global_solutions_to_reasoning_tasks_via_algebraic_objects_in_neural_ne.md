@@ -14,6 +14,9 @@ tags:
   - "全局最优解构造"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/composing_global_solutions_to_reasoning_tasks_via_algebraic_objects_in_neural_ne/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/composing_global_solutions_to_reasoning_tasks_via_algebraic_objects_in_neural_ne/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Composing Global Solutions to Reasoning Tasks via Algebraic Objects in Neural Nets
 
 **会议**: NeurIPS 2025  
@@ -21,6 +24,7 @@ tags:
 **代码**: [facebookresearch/luckmatters](https://github.com/facebookresearch/luckmatters/tree/yuandong3/ssl/real-dataset)  
 **领域**: 优化  
 **关键词**: 代数结构, 模算术推理, 二层网络, Grokking, 权重空间半环, 全局最优解构造  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/composing_global_solutions_to_reasoning_tasks_via_algebraic_objects_in_neural_ne/](https://papernotes.org/NeurIPS2025/optimization/composing_global_solutions_to_reasoning_tasks_via_algebraic_objects_in_neural_ne/)  
 
 ## 一句话总结
 

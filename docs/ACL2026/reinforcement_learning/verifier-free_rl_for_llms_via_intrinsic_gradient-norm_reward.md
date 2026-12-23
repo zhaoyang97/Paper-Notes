@@ -13,6 +13,9 @@ tags:
   - "长度校正"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/reinforcement_learning/verifier-free_rl_for_llms_via_intrinsic_gradient-norm_reward/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/verifier-free_rl_for_llms_via_intrinsic_gradient-norm_reward/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Verifier-Free RL for LLMs via Intrinsic Gradient-Norm Reward
 
 **会议**: ACL2026 Findings  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/ZJUSCL/VIGOR  
 **领域**: 强化学习  
 **关键词**: verifier-free RL, GRPO, intrinsic reward, gradient norm, 长度校正  
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/verifier-free_rl_for_llms_via_intrinsic_gradient-norm_reward/](https://papernotes.org/ACL2026/reinforcement_learning/verifier-free_rl_for_llms_via_intrinsic_gradient-norm_reward/)  
 
 ## 一句话总结
 VIGOR 用每个 completion 在当前模型参数下的 teacher-forced NLL 梯度范数作为内在奖励，偏好低梯度范数输出，并通过 $\sqrt{T}$ 长度校正和组内 rank shaping 稳定 GRPO，从而在无需 gold answer 或外部 verifier 的情况下提升数学与代码推理。

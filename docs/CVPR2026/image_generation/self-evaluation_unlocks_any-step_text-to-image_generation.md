@@ -13,13 +13,17 @@ tags:
   - "少步采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/self-evaluation_unlocks_any-step_text-to-image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/self-evaluation_unlocks_any-step_text-to-image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Evaluation Unlocks Any-Step Text-to-Image Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_Self-Evaluation_Unlocks_Any-Step_Text-to-Image_Generation_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 任意步数生成、文生图、自评估、流匹配、少步采样
+**关键词**: 任意步数生成、文生图、自评估、流匹配、少步采样  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/self-evaluation_unlocks_any-step_text-to-image_generation/](https://papernotes.org/CVPR2026/image_generation/self-evaluation_unlocks_any-step_text-to-image_generation/)  
 
 ## 一句话总结
 本文提出 Self-Evaluating Model（Self-E），让一个文生图模型在从零训练时一边像流匹配那样从数据学局部速度场、一边用自己当前的打分给自己生成的图打分作为"动态自教师"，从而无需预训练教师、无需蒸馏就能训出一个支持任意步数推理的模型——2 步就能出高质量图、50 步又能与顶级流匹配模型掰手腕。

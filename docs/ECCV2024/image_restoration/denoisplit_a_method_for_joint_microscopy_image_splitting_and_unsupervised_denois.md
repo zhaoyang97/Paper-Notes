@@ -13,13 +13,17 @@ tags:
   - "噪声模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_restoration/denoisplit_a_method_for_joint_microscopy_image_splitting_and_unsupervised_denois/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/denoisplit_a_method_for_joint_microscopy_image_splitting_and_unsupervised_denois/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DenoiSplit: A Method for Joint Microscopy Image Splitting and Unsupervised Denoising
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.11854](https://arxiv.org/abs/2403.11854)  
 **代码**: [有 (GitHub)](https://github.com/juglab/denoiSplit)  
 **领域**: 图像修复  
-**关键词**: 图像分解, 无监督去噪, 荧光显微镜, 变分自编码器, 噪声模型
+**关键词**: 图像分解, 无监督去噪, 荧光显微镜, 变分自编码器, 噪声模型  
+**网页版**: [https://papernotes.org/ECCV2024/image_restoration/denoisplit_a_method_for_joint_microscopy_image_splitting_and_unsupervised_denois/](https://papernotes.org/ECCV2024/image_restoration/denoisplit_a_method_for_joint_microscopy_image_splitting_and_unsupervised_denois/)  
 
 ## 一句话总结
 

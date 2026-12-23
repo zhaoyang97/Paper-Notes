@@ -12,6 +12,9 @@ tags:
   - "retrieval robustness"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/when_should_dense_retrievers_be_updated_in_evolving_corpora_detecting_out-of-dis/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/when_should_dense_retrievers_be_updated_in_evolving_corpora_detecting_out-of-dis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Should Dense Retrievers Be Updated in Evolving Corpora? Detecting Out-of-Distribution Corpora Using GradNormIR
 
 **会议/期刊**: ACL 2025  
@@ -19,6 +22,7 @@ tags:
 **代码**: [GitHub](https://github.com/dayoon-ko/gradnormir)  
 **领域**: 信息检索 / OOD检测  
 **关键词**: dense retriever, out-of-distribution, gradient norm, corpus evolution, retrieval robustness  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/when_should_dense_retrievers_be_updated_in_evolving_corpora_detecting_out-of-dis/](https://papernotes.org/ACL2025/information_retrieval/when_should_dense_retrievers_be_updated_in_evolving_corpora_detecting_out-of-dis/)  
 
 ## 一句话总结
 

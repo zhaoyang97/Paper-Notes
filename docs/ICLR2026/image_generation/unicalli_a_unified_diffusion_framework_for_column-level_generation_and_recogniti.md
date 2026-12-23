@@ -13,6 +13,9 @@ tags:
   - "文化遗产数字化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/unicalli_a_unified_diffusion_framework_for_column-level_generation_and_recogniti/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/unicalli_a_unified_diffusion_framework_for_column-level_generation_and_recogniti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniCalli: A Unified Diffusion Framework for Column-Level Generation and Recognition of Chinese Calligraphy
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 作者承诺在论文发表后公开代码、数据集与预训练权重  
 **领域**: 扩散模型 / 图像生成 / 书法生成与识别  
 **关键词**: 中文书法生成、列级布局、扩散Transformer、书法识别、文化遗产数字化  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/unicalli_a_unified_diffusion_framework_for_column-level_generation_and_recogniti/](https://papernotes.org/ICLR2026/image_generation/unicalli_a_unified_diffusion_framework_for_column-level_generation_and_recogniti/)  
 
 ## 一句话总结
 UniCalli 把中文书法的列级生成与识别统一到一个多模态扩散 Transformer 中，通过非对称加噪、盒图空间先验和联合训练，让模型既能生成具有连笔与章法的整列书法，也能在长尾书家和字体上保持较好的识别能力。

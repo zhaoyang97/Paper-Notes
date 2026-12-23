@@ -13,13 +13,17 @@ tags:
   - "位置编码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/human_understanding/fish2mesh_transformer_3d_human_mesh_recovery_from_egocentric_vision/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/fish2mesh_transformer_3d_human_mesh_recovery_from_egocentric_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fish2Mesh Transformer: 3D Human Mesh Recovery from Egocentric Vision
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.06089](https://arxiv.org/abs/2503.06089)  
 **代码**: 有（项目网站）  
 **领域**: 人体理解  
-**关键词**: 第一人称视觉, 鱼眼纠偏, 人体mesh重建, SMPL, 位置编码
+**关键词**: 第一人称视觉, 鱼眼纠偏, 人体mesh重建, SMPL, 位置编码  
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/fish2mesh_transformer_3d_human_mesh_recovery_from_egocentric_vision/](https://papernotes.org/ICCV2025/human_understanding/fish2mesh_transformer_3d_human_mesh_recovery_from_egocentric_vision/)  
 
 ## 一句话总结
 本文提出Fish2Mesh，一个鱼眼感知的Transformer模型，通过等距矩形投影的自我中心位置编码（EPE）将鱼眼图像的球面几何信息嵌入Swin Transformer，实现从头戴鱼眼相机的第一人称视角准确恢复3D人体mesh。

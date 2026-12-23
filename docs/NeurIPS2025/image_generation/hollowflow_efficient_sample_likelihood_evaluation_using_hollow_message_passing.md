@@ -13,13 +13,17 @@ tags:
   - "似然计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/hollowflow_efficient_sample_likelihood_evaluation_using_hollow_message_passing/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/hollowflow_efficient_sample_likelihood_evaluation_using_hollow_message_passing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HollowFlow: Efficient Sample Likelihood Evaluation using Hollow Message Passing
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21542](https://arxiv.org/abs/2510.21542)  
 **代码**: 暂无  
 **领域**: 流模型 / 科学计算  
-**关键词**: 连续归一化流, Boltzmann生成器, 消息传递, 非回溯图神经网络, 似然计算
+**关键词**: 连续归一化流, Boltzmann生成器, 消息传递, 非回溯图神经网络, 似然计算  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/hollowflow_efficient_sample_likelihood_evaluation_using_hollow_message_passing/](https://papernotes.org/NeurIPS2025/image_generation/hollowflow_efficient_sample_likelihood_evaluation_using_hollow_message_passing/)  
 
 ## 一句话总结
 

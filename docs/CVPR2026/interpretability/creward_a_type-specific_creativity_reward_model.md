@@ -13,13 +13,17 @@ tags:
   - "LoRA slider"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/interpretability/creward_a_type-specific_creativity_reward_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/creward_a_type-specific_creativity_reward_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CREward: A Type-Specific Creativity Reward Model
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.19995](https://arxiv.org/abs/2511.19995)  
 **代码**: https://han-j-y.github.io/creward_prj/ (有)  
 **领域**: 可解释性 / 创造力评估 / 奖励模型 / 图像生成  
-**关键词**: 创造力度量, 类型化奖励模型, LVLM 标注, 偏好学习, LoRA slider
+**关键词**: 创造力度量, 类型化奖励模型, LVLM 标注, 偏好学习, LoRA slider  
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/creward_a_type-specific_creativity_reward_model/](https://papernotes.org/CVPR2026/interpretability/creward_a_type-specific_creativity_reward_model/)  
 
 ## 一句话总结
 本文把"视觉创造力"沿图像形成管线拆成 **几何 / 材质 / 纹理** 三个可解释的轴，先用专家两两比较建一个人类基准 CreBench、确认大型视觉语言模型（LVLM）的创造力判断与人类高度一致，再用 LVLM 生成的偏好标签蒸馏出一个轻量级类型化奖励模型 CREward（冻结视觉骨干 + MLP 头），并把它用于创造力评估、创意样本筛选 / LoRA slider 引导生成、以及 Grad-CAM 可解释三大应用。

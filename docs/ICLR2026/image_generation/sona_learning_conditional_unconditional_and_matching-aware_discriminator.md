@@ -13,13 +13,17 @@ tags:
   - "正交投影"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/sona_learning_conditional_unconditional_and_matching-aware_discriminator/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/sona_learning_conditional_unconditional_and_matching-aware_discriminator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SONA: Learning Conditional, Unconditional, and Matching-Aware Discriminator
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lymykMnKBS](https://openreview.net/forum?id=lymykMnKBS)  
 **代码**: 无  
 **领域**: 图像生成 / 条件 GAN / 判别器设计  
-**关键词**: 条件 GAN, 判别器, matching-aware, 自适应加权, 正交投影
+**关键词**: 条件 GAN, 判别器, matching-aware, 自适应加权, 正交投影  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/sona_learning_conditional_unconditional_and_matching-aware_discriminator/](https://papernotes.org/ICLR2026/image_generation/sona_learning_conditional_unconditional_and_matching-aware_discriminator/)  
 
 ## 一句话总结
 SONA 把条件 GAN 判别器拆成"自然度"和"对齐度"两个相互正交的投影项，分别用 SAN 损失和两类 Bradley–Terry 损失训练，再用一个带约束的自适应加权机制平衡三类目标，在类别条件与文生图任务上同时拿到更高的样本质量和更好的条件对齐。

@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/autonomous_driving/reliability_in_semantic_segmentation_can_we_use_synthetic_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/reliability_in_semantic_segmentation_can_we_use_synthetic_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reliability in Semantic Segmentation: Can We Use Synthetic Data?
 
 **会议**: ECCV 2024  
 **arXiv**: [2312.09231](https://arxiv.org/abs/2312.09231)  
 **代码**: 有  
 **领域**: 自动驾驶  
-**关键词**: 语义分割, 合成数据, 可靠性评估, OOD检测, Stable Diffusion
+**关键词**: 语义分割, 合成数据, 可靠性评估, OOD检测, Stable Diffusion  
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/reliability_in_semantic_segmentation_can_we_use_synthetic_data/](https://papernotes.org/ECCV2024/autonomous_driving/reliability_in_semantic_segmentation_can_we_use_synthetic_data/)  
 
 ## 一句话总结
 

@@ -14,13 +14,17 @@ tags:
   - "连续模糊场"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_restoration/cogsenet_blind_image_deblurring_with_blur-conditioned_semantic_routing_and_expli/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_restoration/cogsenet_blind_image_deblurring_with_blur-conditioned_semantic_routing_and_expli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CogSENet: Blind Image Deblurring with Blur-Conditioned Semantic Routing and Explicit Frequency Fusion
 
 **会议**: ECCV2026  
 **arXiv**: [2606.30030](https://arxiv.org/abs/2606.30030)  
 **代码**: 待确认  
 **领域**: 图像恢复  
-**关键词**: 盲图像去模糊，状态空间模型，语义路由，频率分解，CLIP先验，连续模糊场
+**关键词**: 盲图像去模糊，状态空间模型，语义路由，频率分解，CLIP先验，连续模糊场  
+**网页版**: [https://papernotes.org/ECCV2026/image_restoration/cogsenet_blind_image_deblurring_with_blur-conditioned_semantic_routing_and_expli/](https://papernotes.org/ECCV2026/image_restoration/cogsenet_blind_image_deblurring_with_blur-conditioned_semantic_routing_and_expli/)  
 
 ## 一句话总结
 

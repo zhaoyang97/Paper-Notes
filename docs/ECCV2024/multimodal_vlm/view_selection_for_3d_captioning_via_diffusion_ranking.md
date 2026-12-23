@@ -13,13 +13,17 @@ tags:
   - "Cap3D"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/multimodal_vlm/view_selection_for_3d_captioning_via_diffusion_ranking/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/view_selection_for_3d_captioning_via_diffusion_ranking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # View Selection for 3D Captioning via Diffusion Ranking
 
 **会议**: ECCV 2024  
 **arXiv**: [2404.07984](https://arxiv.org/abs/2404.07984)  
 **代码**: [HuggingFace](https://huggingface.co/datasets/tiange/Cap3D)  
 **领域**: 多模态VLM  
-**关键词**: 3D captioning, diffusion ranking, view selection, hallucination, Cap3D
+**关键词**: 3D captioning, diffusion ranking, view selection, hallucination, Cap3D  
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/view_selection_for_3d_captioning_via_diffusion_ranking/](https://papernotes.org/ECCV2024/multimodal_vlm/view_selection_for_3d_captioning_via_diffusion_ranking/)  
 
 ## 一句话总结
 

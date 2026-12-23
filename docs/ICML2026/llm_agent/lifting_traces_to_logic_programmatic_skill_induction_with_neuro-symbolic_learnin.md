@@ -13,13 +13,17 @@ tags:
   - "ALFWorld"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/lifting_traces_to_logic_programmatic_skill_induction_with_neuro-symbolic_learnin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/lifting_traces_to_logic_programmatic_skill_induction_with_neuro-symbolic_learnin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lifting Traces to Logic: Programmatic Skill Induction with Neuro-Symbolic Learning for Long-Horizon Agentic Tasks
 
 **会议**: ICML 2026  
 **arXiv**: [2605.01293](https://arxiv.org/abs/2605.01293)  
 **代码**: 无  
 **领域**: LLM Agent / 神经符号 / 长时程规划  
-**关键词**: 技能归纳, 一阶逻辑, 工作流图, 反思规划, ALFWorld
+**关键词**: 技能归纳, 一阶逻辑, 工作流图, 反思规划, ALFWorld  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/lifting_traces_to_logic_programmatic_skill_induction_with_neuro-symbolic_learnin/](https://papernotes.org/ICML2026/llm_agent/lifting_traces_to_logic_programmatic_skill_induction_with_neuro-symbolic_learnin/)  
 
 ## 一句话总结
 NSI 把 LLM agent 的交互轨迹 "提升" 为带显式条件分支和动态变量绑定的神经符号工作流图，使技能从无状态脚本进化成可状态感知的逻辑程序，在 ALFWorld / WebShop / TextCraft 上分别拿到 98.0 / 76.5 / 95.2 的成功率，全面碾压 ASI 和 AWM 等编程式技能基线。

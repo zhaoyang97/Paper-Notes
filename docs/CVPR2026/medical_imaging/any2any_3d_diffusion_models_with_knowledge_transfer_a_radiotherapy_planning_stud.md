@@ -13,13 +13,17 @@ tags:
   - "临床 Scorecard"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/any2any_3d_diffusion_models_with_knowledge_transfer_a_radiotherapy_planning_stud/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/any2any_3d_diffusion_models_with_knowledge_transfer_a_radiotherapy_planning_stud/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Any2Any 3D Diffusion Models with Knowledge Transfer: A Radiotherapy Planning Study
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.09622](https://arxiv.org/abs/2605.09622)  
 **代码**: 无（论文未公开）  
 **领域**: 医学图像 / 扩散模型  
-**关键词**: 放疗剂量预测, 3D 扩散先验迁移, Any2Any 条件生成, 强化学习后训练, 临床 Scorecard
+**关键词**: 放疗剂量预测, 3D 扩散先验迁移, Any2Any 条件生成, 强化学习后训练, 临床 Scorecard  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/any2any_3d_diffusion_models_with_knowledge_transfer_a_radiotherapy_planning_stud/](https://papernotes.org/CVPR2026/medical_imaging/any2any_3d_diffusion_models_with_knowledge_transfer_a_radiotherapy_planning_stud/)  
 
 ## 一句话总结
 把在自然视频（Wan 2.1）或公开 CT（MAISI）上预训练好的 3D 扩散模型迁移到放疗剂量预测，用一套「Any2Any」模态条件范式让任意模态都能当生成目标，再用临床 Scorecard 设计的强化学习后训练对齐机构偏好，在 GDP-HMM 挑战赛上把体素级 MAE 从 2.07 降到 1.93、刷新 SOTA。

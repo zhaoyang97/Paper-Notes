@@ -13,6 +13,9 @@ tags:
   - "梯度遮蔽"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/when_flatness_does_not_guarantee_adversarial_robustness/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/when_flatness_does_not_guarantee_adversarial_robustness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Flatness Does (Not) Guarantee Adversarial Robustness
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 安全  
 **关键词**: 对抗鲁棒性、平坦性、相对尖锐度、损失景观、梯度遮蔽  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/when_flatness_does_not_guarantee_adversarial_robustness/](https://papernotes.org/ICLR2026/llm_safety/when_flatness_does_not_guarantee_adversarial_robustness/)  
 
 ## 一句话总结
 这篇论文把“平坦极小值是否带来对抗鲁棒性”从经验直觉改写成可证明的问题，结论是平坦性确实能给单点附近的局部损失稳定性提供下界，但无法推出全局鲁棒性，因为对抗样本常会落入高置信、低曲率、但分类错误的平坦区域。

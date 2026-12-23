@@ -7,6 +7,9 @@ tags:
   - "VLM Reasoning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/vtool-r1_vlms_learn_to_think_with_images_via_reinforcement_learning_on_multimoda/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/vtool-r1_vlms_learn_to_think_with_images_via_reinforcement_learning_on_multimoda/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VTool-R1: VLMs Learn to Think with Images via Reinforcement Learning on Multimodal Tool Use
 
 ## 论文信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: [https://github.com/VTOOL-R1/vtool-r1](https://github.com/VTOOL-R1/vtool-r1)
 - **领域**: 视觉语言模型 / 强化学习微调 / 工具使用 / 多模态推理
 - **关键词**: RFT, VLM, 视觉推理, 工具使用, GRPO, 多模态思维链
+- **网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/vtool-r1_vlms_learn_to_think_with_images_via_reinforcement_learning_on_multimoda/](https://papernotes.org/ICLR2026/vlm_reasoning/vtool-r1_vlms_learn_to_think_with_images_via_reinforcement_learning_on_multimoda/)
 
 ## 一句话总结
 提出 VTool-R1，首个通过强化学习微调训练 VLM 生成交错文本和视觉中间推理步骤的框架，使模型学会"用图像思考"。

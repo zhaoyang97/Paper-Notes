@@ -13,13 +13,17 @@ tags:
   - "数据集重标注"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/segmentation/eaformer_scene_text_segmentation_with_edge-aware_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/eaformer_scene_text_segmentation_with_edge-aware_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EAFormer: Scene Text Segmentation with Edge-Aware Transformers
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.17020](https://arxiv.org/abs/2407.17020)  
 **代码**: [https://hyangyu.github.io/EAFormer/](https://hyangyu.github.io/EAFormer/)  
 **领域**: 图像分割  
-**关键词**: 场景文字分割, 边缘感知, Transformer, 对称交叉注意力, 数据集重标注
+**关键词**: 场景文字分割, 边缘感知, Transformer, 对称交叉注意力, 数据集重标注  
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/eaformer_scene_text_segmentation_with_edge-aware_transformers/](https://papernotes.org/ECCV2024/segmentation/eaformer_scene_text_segmentation_with_edge-aware_transformers/)  
 
 ## 一句话总结
 提出边缘感知Transformer（EAFormer），通过文本边缘提取器过滤非文本区域边缘、对称交叉注意力在编码器中融合文本边缘信息，显著提升文字边缘区域的分割精度，并重标注COCO_TS和MLT_S数据集以实现更公平评估。

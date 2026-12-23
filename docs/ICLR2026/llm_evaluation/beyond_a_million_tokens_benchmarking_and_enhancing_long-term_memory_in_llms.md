@@ -13,13 +13,17 @@ tags:
   - "RAG"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/beyond_a_million_tokens_benchmarking_and_enhancing_long-term_memory_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/beyond_a_million_tokens_benchmarking_and_enhancing_long-term_memory_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond a Million Tokens: Benchmarking and Enhancing Long-Term Memory in LLMs
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=y59hf5lrMn](https://openreview.net/forum?id=y59hf5lrMn)  
 **代码**: https://github.com/mohammadtavakoli78/BEAM  
 **领域**: LLM 评测 / 长期记忆 / 长上下文  
-**关键词**: 长期记忆, 对话评测, 合成数据, 记忆增强, RAG
+**关键词**: 长期记忆, 对话评测, 合成数据, 记忆增强, RAG  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/beyond_a_million_tokens_benchmarking_and_enhancing_long-term_memory_in_llms/](https://papernotes.org/ICLR2026/llm_evaluation/beyond_a_million_tokens_benchmarking_and_enhancing_long-term_memory_in_llms/)  
 
 ## 一句话总结
 针对现有长对话记忆评测「话题割裂、领域狭窄、只考简单召回」三大毛病，本文先用一套递归剧情规划的合成流水线造出 BEAM（100 段最长 10M token 的连贯对话 + 2000 道覆盖 10 种记忆能力的探针题），再提出受人类认知启发、把「情景记忆 + 工作记忆 + 草稿本」三套记忆系统拼在一起的 LIGHT 框架，在 BEAM 上相比最强 baseline 平均提升 3.5%–12.69%。

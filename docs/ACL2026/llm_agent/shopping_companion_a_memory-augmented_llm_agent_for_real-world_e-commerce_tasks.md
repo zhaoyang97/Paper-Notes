@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/shopping_companion_a_memory-augmented_llm_agent_for_real-world_e-commerce_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/shopping_companion_a_memory-augmented_llm_agent_for_real-world_e-commerce_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Shopping Companion: A Memory-Augmented LLM Agent for Real-World E-Commerce Tasks
 
 **会议**: ACL2026  
 **arXiv**: [2603.14864](https://arxiv.org/abs/2603.14864)  
 **代码**: 未公开  
 **领域**: LLM Agent / 电商推荐  
-**关键词**: 长期记忆、电商Agent、偏好识别、工具调用、强化学习
+**关键词**: 长期记忆、电商Agent、偏好识别、工具调用、强化学习  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/shopping_companion_a_memory-augmented_llm_agent_for_real-world_e-commerce_tasks/](https://papernotes.org/ACL2026/llm_agent/shopping_companion_a_memory-augmented_llm_agent_for_real-world_e-commerce_tasks/)  
 
 ## 一句话总结
 Shopping Companion 构建了一个带长期用户偏好记忆和真实商品库的电商任务基准，并用两阶段 agent 加双重奖励、工具级奖励联合优化偏好识别和商品推荐，使 4B 模型接近强闭源模型表现。

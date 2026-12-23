@@ -13,13 +13,17 @@ tags:
   - "LLM 环境生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/octax_accelerated_chip-8_arcade_environments_for_reinforcement_learning_in_jax/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/octax_accelerated_chip-8_arcade_environments_for_reinforcement_learning_in_jax/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OCTAX: Accelerated CHIP-8 Arcade Environments for Reinforcement Learning in JAX
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BdeUsYlyIf](https://openreview.net/forum?id=BdeUsYlyIf)  
 **代码**: https://github.com/riiswa/octax/ (有)  
 **领域**: 强化学习 / RL 环境基准 / JAX 加速  
-**关键词**: CHIP-8 仿真, GPU 向量化环境, 街机游戏, 端到端 JAX, LLM 环境生成
+**关键词**: CHIP-8 仿真, GPU 向量化环境, 街机游戏, 端到端 JAX, LLM 环境生成  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/octax_accelerated_chip-8_arcade_environments_for_reinforcement_learning_in_jax/](https://papernotes.org/ICLR2026/reinforcement_learning/octax_accelerated_chip-8_arcade_environments_for_reinforcement_learning_in_jax/)  
 
 ## 一句话总结
 OCTAX 用 JAX 把 1970 年代的 CHIP-8 虚拟机搬到 GPU 上做端到端向量化仿真，提供 21 款带图像观测的经典街机游戏作为 RL 环境，在消费级显卡上跑到 35 万 env-steps/s（140 万帧/s），比 CPU 方案 EnvPool 快 14×，并配套一条用 LLM 自动生成新 CHIP-8 游戏环境的流水线。

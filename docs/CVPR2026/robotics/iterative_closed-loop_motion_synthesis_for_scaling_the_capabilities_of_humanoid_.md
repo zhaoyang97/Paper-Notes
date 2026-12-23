@@ -13,13 +13,17 @@ tags:
   - "物理仿真"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/iterative_closed-loop_motion_synthesis_for_scaling_the_capabilities_of_humanoid_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/iterative_closed-loop_motion_synthesis_for_scaling_the_capabilities_of_humanoid_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Iterative Closed-Loop Motion Synthesis for Scaling the Capabilities of Humanoid Control
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Iterative_Closed-Loop_Motion_Synthesis_for_Scaling_the_Capabilities_of_Humanoid_CVPR_2026_paper.html)  
 **代码**: https://wesleyxu224.github.io/CLAIMS/ (项目页)  
 **领域**: 机器人/具身智能  
-**关键词**: 人形控制, 闭环数据生成, 动作扩散模型, 难度课程, 物理仿真
+**关键词**: 人形控制, 闭环数据生成, 动作扩散模型, 难度课程, 物理仿真  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/iterative_closed-loop_motion_synthesis_for_scaling_the_capabilities_of_humanoid_/](https://papernotes.org/CVPR2026/robotics/iterative_closed-loop_motion_synthesis_for_scaling_the_capabilities_of_humanoid_/)  
 
 ## 一句话总结
 本文提出 CLAIMS——一个让"动作数据合成"与"人形控制器训练"协同进化的闭环框架：用动作扩散模型从难度分级的语义模板提示词生成专业高动态动作、用物理 + VLM 双重过滤后训练物理仿真追踪器，再用物理指标 + VLM 反馈驱动 LLM 自动升难度，从而用仅约 AMASS 1/10 的数据量把 PHC 追踪器在 2201 段测试集上的平均失败率降低 45%。

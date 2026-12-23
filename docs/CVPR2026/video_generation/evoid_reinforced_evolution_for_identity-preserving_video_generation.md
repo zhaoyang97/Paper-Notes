@@ -13,13 +13,17 @@ tags:
   - "MLLM 动态加权"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/evoid_reinforced_evolution_for_identity-preserving_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/evoid_reinforced_evolution_for_identity-preserving_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EvoID: Reinforced Evolution for Identity-Preserving Video Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_EvoID_Reinforced_Evolution_for_Identity-Preserving_Video_Generation_CVPR_2026_paper.html)  
 **代码**: 未公开  
 **领域**: 视频生成 / 强化学习 / 扩散模型  
-**关键词**: 身份保持视频生成, 强化学习, 双路奖励, 师生框架, MLLM 动态加权
+**关键词**: 身份保持视频生成, 强化学习, 双路奖励, 师生框架, MLLM 动态加权  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/evoid_reinforced_evolution_for_identity-preserving_video_generation/](https://papernotes.org/CVPR2026/video_generation/evoid_reinforced_evolution_for_identity-preserving_video_generation/)  
 
 ## 一句话总结
 EvoID 把"身份保持视频生成"从模仿学习重写成一个用强化学习驱动的自演化过程：用一套"客观指标 + MLLM 整体偏好"的双路奖励当内在评委、用冻结的 T2V 教师锚住探索，让生成模型主动权衡身份保真、动作自然和时序连贯，在 OpenS2V-Eval 人物域上把 Total Score 刷到 0.704、超过开源 VACE-14B（0.658）和商用 Hailuo（0.653）。

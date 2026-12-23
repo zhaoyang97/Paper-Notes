@@ -13,11 +13,15 @@ tags:
   - "时序建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_alignment/video-coe_reinforcing_video_event_prediction_via_chain_of_events/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_alignment/video-coe_reinforcing_video_event_prediction_via_chain_of_events/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video-CoE: Reinforcing Video Event Prediction via Chain of Events
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Su_Video-CoE_Reinforcing_Video_Event_Prediction_via_Chain_of_Events_CVPR_2026_paper.html)  
-**关键词**: 视频事件预测, 多模态大模型, 事件链, GRPO, 时序建模
+**关键词**: 视频事件预测, 多模态大模型, 事件链, GRPO, 时序建模  
+**网页版**: [https://papernotes.org/CVPR2026/llm_alignment/video-coe_reinforcing_video_event_prediction_via_chain_of_events/](https://papernotes.org/CVPR2026/llm_alignment/video-coe_reinforcing_video_event_prediction_via_chain_of_events/)  
 
 ## 一句话总结
 针对多模态大模型在"看视频预测未来事件"（VEP）上既缺乏逻辑推理、又不看画面只猜选项的两大毛病，本文提出 Chain of Events（CoE）范式——让模型先把视频切成带时间戳的历史事件链、再基于事件链做因果推理，并用一套两阶段训练（CoE-SFT 注入推理 + CoE-GRPO 用稠密奖励强化事件链构造）把 Qwen2.5-VL-7B 在 FutureBench 上从 52.9% 拉到 75.0%，刷新 VEP 的 SOTA。

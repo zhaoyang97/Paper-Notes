@@ -13,6 +13,9 @@ tags:
   - "空间推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/circle-rope_cone-like_decoupled_rotary_positional_embedding_for_large_vision-lan/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/circle-rope_cone-like_decoupled_rotary_positional_embedding_for_large_vision-lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Circle-RoPE: Cone-like Decoupled Rotary Positional Embedding for Vision-Language Models
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/lose4578/CircleRoPE  
 **领域**: 多模态VLM  
 **关键词**: 位置编码, RoPE, 视觉语言模型, 跨模态解耦, 空间推理  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/circle-rope_cone-like_decoupled_rotary_positional_embedding_for_large_vision-lan/](https://papernotes.org/ICML2026/multimodal_vlm/circle-rope_cone-like_decoupled_rotary_positional_embedding_for_large_vision-lan/)  
 
 ## 一句话总结
 提出 Circle-RoPE，将图像 token 的 2D 坐标映射到与文本位置轴正交的环面上，形成锥体几何结构，使每个文本 token 到所有图像 token 的 RoPE 距离相等（PTD=0），消除跨模态伪位置偏置，同时通过逐层交替编码（AGE）保留图像内部空间结构。

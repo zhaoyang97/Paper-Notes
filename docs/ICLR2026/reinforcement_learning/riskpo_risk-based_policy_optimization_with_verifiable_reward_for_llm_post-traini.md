@@ -13,13 +13,17 @@ tags:
   - "推理能力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/riskpo_risk-based_policy_optimization_with_verifiable_reward_for_llm_post-traini/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/riskpo_risk-based_policy_optimization_with_verifiable_reward_for_llm_post-traini/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RiskPO: Risk-based Policy Optimization with Verifiable Reward for LLM Post-Training
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KjHB7rebQO](https://openreview.net/forum?id=KjHB7rebQO)  
 **代码**: https://github.com/RTkenny/RiskPO  
 **领域**: 强化学习 / LLM 后训练 / RLVR  
-**关键词**: RLVR, 风险度量, 熵坍缩, 策略优化, 推理能力
+**关键词**: RLVR, 风险度量, 熵坍缩, 策略优化, 推理能力  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/riskpo_risk-based_policy_optimization_with_verifiable_reward_for_llm_post-traini/](https://papernotes.org/ICLR2026/reinforcement_learning/riskpo_risk-based_policy_optimization_with_verifiable_reward_for_llm_post-traini/)  
 
 ## 一句话总结
 针对 GRPO 这类「优化平均奖励」的 RLVR 方法在训练早期熵坍缩、推理边界停滞的问题，本文提出 RiskPO，用混合风险价值（MVaR）目标替换均值目标，把梯度信号聚焦到奖励分布的左尾（难题），并配合把多道题打包（bundling）来把二值反馈变成连续分布；在数学/多模态/代码推理上 Pass@1 与 Pass@k 全面超过 GRPO 及其变体。

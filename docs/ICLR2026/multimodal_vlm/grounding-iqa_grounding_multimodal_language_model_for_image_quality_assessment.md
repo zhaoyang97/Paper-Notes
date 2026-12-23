@@ -13,13 +13,17 @@ tags:
   - "grounding"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/grounding-iqa_grounding_multimodal_language_model_for_image_quality_assessment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/grounding-iqa_grounding_multimodal_language_model_for_image_quality_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grounding-IQA: Grounding Multimodal Language Models for Image Quality Assessment
 
 **会议**: ICLR 2026  
 **arXiv**: [2411.17237](https://arxiv.org/abs/2411.17237)  
 **代码**: [https://github.com/zhengchen1999/Grounding-IQA](https://github.com/zhengchen1999/Grounding-IQA)  
 **领域**: 目标检测 / 多模态VLM / 图像质量评估  
-**关键词**: 图像质量评估, 空间定位, 多模态LLM, 细粒度感知, grounding
+**关键词**: 图像质量评估, 空间定位, 多模态LLM, 细粒度感知, grounding  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/grounding-iqa_grounding_multimodal_language_model_for_image_quality_assessment/](https://papernotes.org/ICLR2026/multimodal_vlm/grounding-iqa_grounding_multimodal_language_model_for_image_quality_assessment/)  
 
 ## 一句话总结
 将空间定位（referring + grounding）与图像质量评估结合，构建 GIQA-160K 数据集训练多模态 LLM 生成带有边界框的质量描述和空间 VQA，在细粒度质量感知上显著优于通用 MLLM。

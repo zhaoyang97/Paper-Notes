@@ -13,12 +13,16 @@ tags:
   - "空间稀疏奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/towards_fine-grained_attribution_instance-aware_preference_optimization_for_alig/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/towards_fine-grained_attribution_instance-aware_preference_optimization_for_alig/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Fine-Grained Attribution: Instance-Aware Preference Optimization for Aligning Diffusion Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Towards_Fine-Grained_Attribution_Instance-Aware_Preference_Optimization_for_Aligning_Diffusion_Models_CVPR_2026_paper.html)  
 **领域**: 扩散模型 / 偏好对齐  
-**关键词**: 扩散模型对齐, DPO, 实例级信用分配, 偏好优化, 空间稀疏奖励
+**关键词**: 扩散模型对齐, DPO, 实例级信用分配, 偏好优化, 空间稀疏奖励  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/towards_fine-grained_attribution_instance-aware_preference_optimization_for_alig/](https://papernotes.org/CVPR2026/image_generation/towards_fine-grained_attribution_instance-aware_preference_optimization_for_alig/)  
 
 ## 一句话总结
 针对扩散模型 DPO 对齐里「一张图只有一个偏好标签」导致的空间稀疏奖励问题，IAPO 用 VLM + 检测器自动标注出实例级偏好数据集，再用一个带动态重加权掩码的实例对齐损失，把信用分配从整图粒度细化到单个物体粒度，在多个 benchmark 上达到 SOTA 且训练效率比 InPO 高 3.27 倍。

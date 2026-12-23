@@ -13,6 +13,9 @@ tags:
   - "Kendall's τ"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/does_higher_interpretability_imply_better_utility_a_pairwise_analysis_on_sparse_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/does_higher_interpretability_imply_better_utility_a_pairwise_analysis_on_sparse_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Does Higher Interpretability Imply Better Utility? A Pairwise Analysis on Sparse Autoencoders
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/Xu0615/SAE4Steer](https://github.com/Xu0615/SAE4Steer)  
 **领域**: 可解释性 / SAE 特征引导 (Interpretability & Steering)  
 **关键词**: Sparse Autoencoder, LLM Steering, Interpretability-Utility Gap, Feature Selection, Kendall's τ  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/does_higher_interpretability_imply_better_utility_a_pairwise_analysis_on_sparse_/](https://papernotes.org/ICLR2026/interpretability/does_higher_interpretability_imply_better_utility_a_pairwise_analysis_on_sparse_/)  
 
 ## 一句话总结
 作者训练了 90 个 SAE 做系统对比，发现"特征更可解释"与"引导效果更好"之间只有弱正相关（τ_b≈0.30），并提出 **ΔToken Confidence** 特征筛选准则把引导分数提升 52.52%；而在筛出的高效特征上，可解释性与引导效用的相关性彻底消失甚至变负。

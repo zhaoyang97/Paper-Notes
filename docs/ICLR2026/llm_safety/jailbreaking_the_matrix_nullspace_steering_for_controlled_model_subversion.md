@@ -13,6 +13,9 @@ tags:
   - "闭环攻击"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/jailbreaking_the_matrix_nullspace_steering_for_controlled_model_subversion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/jailbreaking_the_matrix_nullspace_steering_for_controlled_model_subversion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Jailbreaking the Matrix: Nullspace Steering for Controlled Model Subversion
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/VishalPramanik/Jailbreaking-the-Matrix.git](https://github.com/VishalPramanik/Jailbreaking-the-Matrix.git)  
 **领域**: LLM 安全 / 越狱攻击 / 机理可解释性  
 **关键词**: 越狱攻击, 注意力头归因, 零空间引导, 残差流干预, 闭环攻击  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/jailbreaking_the_matrix_nullspace_steering_for_controlled_model_subversion/](https://papernotes.org/ICLR2026/llm_safety/jailbreaking_the_matrix_nullspace_steering_for_controlled_model_subversion/)  
 
 ## 一句话总结
 HMNS 把机理可解释性工具反过来用作攻击：先用 KL 散度定位对"拒答"最负责的注意力头，把它们的输出投影列清零，再往被屏蔽子空间的**正交补（零空间）**里注入一个扰动，从而绕开安全对齐路由，以约 2 次外部查询就拿到 SOTA 越狱成功率。

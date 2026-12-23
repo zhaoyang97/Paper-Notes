@@ -15,13 +15,17 @@ tags:
   - "视频语义分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/segmentation/spikevideoformer_an_efficient_spike-driven_video_transformer_with_hamming_attent/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/segmentation/spikevideoformer_an_efficient_spike-driven_video_transformer_with_hamming_attent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpikeVideoFormer: An Efficient Spike-Driven Video Transformer with Hamming Attention and $\mathcal{O}(T)$ Complexity
 
 **会议**: ICML2025  
 **arXiv**: [2505.10352](https://arxiv.org/abs/2505.10352)  
 **代码**: [JimmyZou/SpikeVideoFormer](https://github.com/JimmyZou/SpikeVideoFormer)  
 **领域**: SNN视频 / 脉冲神经网络 / 视频Transformer  
-**关键词**: Spiking Neural Network, Video Transformer, Hamming Attention, 线性时间复杂度, 视频分类, 人体姿态追踪, 视频语义分割
+**关键词**: Spiking Neural Network, Video Transformer, Hamming Attention, 线性时间复杂度, 视频分类, 人体姿态追踪, 视频语义分割  
+**网页版**: [https://papernotes.org/ICML2025/segmentation/spikevideoformer_an_efficient_spike-driven_video_transformer_with_hamming_attent/](https://papernotes.org/ICML2025/segmentation/spikevideoformer_an_efficient_spike-driven_video_transformer_with_hamming_attent/)  
 
 ## 一句话总结
 

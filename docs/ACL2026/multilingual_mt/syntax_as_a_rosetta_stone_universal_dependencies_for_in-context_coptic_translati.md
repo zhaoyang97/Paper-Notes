@@ -13,13 +13,17 @@ tags:
   - "句法增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/syntax_as_a_rosetta_stone_universal_dependencies_for_in-context_coptic_translati/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/syntax_as_a_rosetta_stone_universal_dependencies_for_in-context_coptic_translati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Syntax as a Rosetta Stone: Universal Dependencies for In-Context Coptic Translation
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.18758](https://arxiv.org/abs/2604.18758)  
 **代码**: [GitHub](https://github.com/gucorpling/in-context-coptic-translation)  
 **领域**: 低资源机器翻译 / 多语言NLP  
-**关键词**: 低资源机器翻译, 科普特语, Universal Dependencies, 上下文学习, 句法增强
+**关键词**: 低资源机器翻译, 科普特语, Universal Dependencies, 上下文学习, 句法增强  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/syntax_as_a_rosetta_stone_universal_dependencies_for_in-context_coptic_translati/](https://papernotes.org/ACL2026/multilingual_mt/syntax_as_a_rosetta_stone_universal_dependencies_for_in-context_coptic_translati/)  
 
 ## 一句话总结
 

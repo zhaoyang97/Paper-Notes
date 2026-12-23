@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/gogo_group-wise_granularity-ordered_codec_for_stable_and_efficient_speech_genera/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/gogo_group-wise_granularity-ordered_codec_for_stable_and_efficient_speech_genera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gogo: Group-wise Granularity-ordered Codec for Stable and Efficient Speech Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JbLmIoWwDC](https://openreview.net/forum?id=JbLmIoWwDC)  
 **代码**: Demo 页 https://happycolor.github.io/gogo （无开源仓库）  
 **领域**: 语音生成 / 语音编解码器 / 语音语言模型  
-**关键词**: 语音 codec、粒度有序量化、两阶段 TTS、token 自适应分配、GRPO
+**关键词**: 语音 codec、粒度有序量化、两阶段 TTS、token 自适应分配、GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/gogo_group-wise_granularity-ordered_codec_for_stable_and_efficient_speech_genera/](https://papernotes.org/ICLR2026/audio_speech/gogo_group-wise_granularity-ordered_codec_for_stable_and_efficient_speech_genera/)  
 
 ## 一句话总结
 本文提出 Gogo——一种把连续若干帧打成「组」、并在组内把 token 按「从粗到细」排序的语音编解码器：粗 token 编码高层语义、细 token 逐步补回声学细节；在此之上构建两阶段语音语言模型 GogoSpeech（先用极低 token 率搭骨架、再补细节）和一个 GRPO 训练的 token 分配器（按各组复杂度动态分配预算），在 47 Hz 的极低 token 率下取得 SOTA 重建质量，并在长语音零样本 TTS 上做到更稳更省。

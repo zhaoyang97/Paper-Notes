@@ -13,6 +13,9 @@ tags:
   - "基准数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/object_detection/aerialmind_towards_referring_multi-object_tracking_in_uav_sc/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/object_detection/aerialmind_towards_referring_multi-object_tracking_in_uav_sc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AerialMind: Towards Referring Multi-Object Tracking in UAV Scenarios
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [有 (数据集)](https://github.com/shawnliang420/AerialMind)  
 **领域**: 目标检测 / 多目标跟踪 / 视觉-语言  
 **关键词**: RMOT, 无人机, 视觉-语言融合, 多目标跟踪, 基准数据集  
+**网页版**: [https://papernotes.org/AAAI2026/object_detection/aerialmind_towards_referring_multi-object_tracking_in_uav_sc/](https://papernotes.org/AAAI2026/object_detection/aerialmind_towards_referring_multi-object_tracking_in_uav_sc/)  
 
 ## 一句话总结
 构建了首个面向无人机场景的大规模 Referring Multi-Object Tracking（RMOT）基准数据集 AerialMind，并提出 HawkEyeTrack（HETrack）方法，通过视觉-语言共进化融合编码器和尺度自适应上下文精炼模块，在无人机航拍场景中实现语言引导的多目标跟踪。

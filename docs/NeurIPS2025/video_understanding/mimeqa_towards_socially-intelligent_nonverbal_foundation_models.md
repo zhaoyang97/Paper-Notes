@@ -13,13 +13,17 @@ tags:
   - "社会认知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/video_understanding/mimeqa_towards_socially-intelligent_nonverbal_foundation_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/mimeqa_towards_socially-intelligent_nonverbal_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MimeQA: Towards Socially-Intelligent Nonverbal Foundation Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.16671](https://arxiv.org/abs/2502.16671)  
 **代码**: [GitHub](https://github.com/MIT-MI/MimeQA)  
 **领域**: Video Understanding  
-**关键词**: 非语言社交智能, 哑剧理解, 视频问答, 多模态基础模型, 社会认知
+**关键词**: 非语言社交智能, 哑剧理解, 视频问答, 多模态基础模型, 社会认知  
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/mimeqa_towards_socially-intelligent_nonverbal_foundation_models/](https://papernotes.org/NeurIPS2025/video_understanding/mimeqa_towards_socially-intelligent_nonverbal_foundation_models/)  
 
 ## 一句话总结
 

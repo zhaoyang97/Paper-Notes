@@ -13,6 +13,9 @@ tags:
   - "两阶段训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/gen2balance_generative_balancing_for_long-tailed_video_action_recognition/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/gen2balance_generative_balancing_for_long-tailed_video_action_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gen2Balance: Generative Balancing for Long-Tailed Video Action Recognition
 
 **会议**: ECCV 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [https://prajwalgatti.github.io/gen2balance/](https://prajwalgatti.github.io/gen2balance/)  
 **代码**: 无  
 **领域**: 视频理解  
-**关键词**: 长尾学习, 视频动作识别, 生成式数据增强, 文生视频, 两阶段训练
+**关键词**: 长尾学习, 视频动作识别, 生成式数据增强, 文生视频, 两阶段训练  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/gen2balance_generative_balancing_for_long-tailed_video_action_recognition/](https://papernotes.org/ECCV2026/image_generation/gen2balance_generative_balancing_for_long-tailed_video_action_recognition/)  
 
 ## 一句话总结
 Gen2Balance 用文生视频模型（WAN 2.1）为长尾视频动作识别合成尾部类样本，通过 VLM（Gemini 2.5 Pro）驱动的三层提示管线（多样化 + Action Profile 消歧 + In-Context Exemplars 锚定）保证生成视频的多样性和语义正确性，再配合两阶段训练策略（合成+真实数据学特征，纯真实数据校准），在 K100-LT 和 UCF-LT 上分别超越最强长尾基线 7.0% 和 5.1%，在 RareAct 稀有动作上提升 31.9%。

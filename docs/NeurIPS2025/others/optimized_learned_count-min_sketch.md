@@ -12,13 +12,17 @@ tags:
   - "KKT条件"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/optimized_learned_count-min_sketch/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/optimized_learned_count-min_sketch/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimized Learned Count-Min Sketch
 
 **会议**: NeurIPS 2025 (Workshop: ML for Systems)  
 **arXiv**: [2512.12252](https://arxiv.org/abs/2512.12252)  
 **代码**: 无  
 **领域**: 数据结构 / 学习增强系统  
-**关键词**: Count-Min Sketch, 频率估计, 学习型数据结构, 动态规划, KKT条件
+**关键词**: Count-Min Sketch, 频率估计, 学习型数据结构, 动态规划, KKT条件  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/optimized_learned_count-min_sketch/](https://papernotes.org/NeurIPS2025/others/optimized_learned_count-min_sketch/)  
 
 ## 一句话总结
 

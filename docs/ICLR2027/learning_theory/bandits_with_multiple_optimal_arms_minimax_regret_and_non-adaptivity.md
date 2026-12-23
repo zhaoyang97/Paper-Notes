@@ -13,13 +13,17 @@ tags:
   - "乘性测度变换"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/learning_theory/bandits_with_multiple_optimal_arms_minimax_regret_and_non-adaptivity/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/bandits_with_multiple_optimal_arms_minimax_regret_and_non-adaptivity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bandits with Multiple Optimal Arms: Minimax Regret and Non-Adaptivity
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.38659](https://arxiv.org/abs/2609.38659)  
 **OpenReview**: [https://openreview.net/forum?id=ImZpSvoiEO](https://openreview.net/forum?id=ImZpSvoiEO)  
 **领域**: 学习理论  
-**关键词**: 多臂老虎机, 多最优臂, 极小极大遗憾, 非自适应性, 乘性测度变换
+**关键词**: 多臂老虎机, 多最优臂, 极小极大遗憾, 非自适应性, 乘性测度变换  
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/bandits_with_multiple_optimal_arms_minimax_regret_and_non-adaptivity/](https://papernotes.org/ICLR2027/learning_theory/bandits_with_multiple_optimal_arms_minimax_regret_and_non-adaptivity/)  
 
 ## 一句话总结
 本文针对含 $A$ 个最优臂的 $K$ 臂多臂老虎机问题，通过精细化子采样分析与基于全等参考实例的乘性测度变换下界，在全区间 $1\le A\le K-1$ 内刻画了 $\widetilde{\Theta}\!\left(\frac{K-A}{\sqrt{KA}}\sqrt{T}\right)$ 的近极小极大遗憾，并证明了突破 $A+B\le K$ 限制的跨区间自适应性同样不可能。

@@ -13,13 +13,17 @@ tags:
   - "神经正切核"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/discern_truth_from_falsehood_reducing_over-refusal_via_contrastive_refinement/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/discern_truth_from_falsehood_reducing_over-refusal_via_contrastive_refinement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discern Truth from Falsehood: Reducing Over-Refusal via Contrastive Refinement
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=GXcN0MuN1q](https://openreview.net/forum?id=GXcN0MuN1q)  
 **代码**: 待确认  
 **领域**: LLM 安全对齐 / 过度拒答  
-**关键词**: 过度拒答, 安全对齐, 对比学习, 学习动力学, 神经正切核
+**关键词**: 过度拒答, 安全对齐, 对比学习, 学习动力学, 神经正切核  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/discern_truth_from_falsehood_reducing_over-refusal_via_contrastive_refinement/](https://papernotes.org/ICLR2026/llm_safety/discern_truth_from_falsehood_reducing_over-refusal_via_contrastive_refinement/)  
 
 ## 一句话总结
 本文发现 LLM 安全对齐后的"过度拒答"根源在于模型内部把"看似有害但其实无害"的 prompt 和"真有害"的 prompt 表示得太像（梯度核相似度高），于是在标准 SFT 安全对齐之前加一个对比精炼阶段 DCR，用 Circle loss 在中间层把两类 prompt 推开，从而在几乎不损失防御成功率和通用能力的前提下大幅降低过度拒答。

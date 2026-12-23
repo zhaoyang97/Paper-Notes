@@ -13,13 +13,17 @@ tags:
   - "移动 CPU"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/segmentation/lightavseg_lightweight_audio-visual_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/segmentation/lightavseg_lightweight_audio-visual_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LightAVSeg: Lightweight Audio-Visual Segmentation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.08805](https://arxiv.org/abs/2605.08805)  
 **代码**: 无  
 **领域**: 视听分割 / 移动端推理 / 跨模态交互  
-**关键词**: AVS, 通道调制, 线性复杂度, SeaFormer, 移动 CPU
+**关键词**: AVS, 通道调制, 线性复杂度, SeaFormer, 移动 CPU  
+**网页版**: [https://papernotes.org/ICML2026/segmentation/lightavseg_lightweight_audio-visual_segmentation/](https://papernotes.org/ICML2026/segmentation/lightavseg_lightweight_audio-visual_segmentation/)  
 
 ## 一句话总结
 LightAVSeg 通过解耦 "语义筛选 (what)" 和 "空间定位 (where)"，用全局通道调制替换 $\mathcal{O}(N^2)$ 的跨模态注意力，让 AVS 模型在 20.5M 参数下达到 50.4 mIoU (MS3)，并在 Snapdragon 8 Elite 上做到 163.4 ms 的端侧延迟，比 AVSegFormer-R50 快约 $8\times$。

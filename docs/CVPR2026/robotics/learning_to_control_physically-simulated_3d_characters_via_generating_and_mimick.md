@@ -13,13 +13,17 @@ tags:
   - "分层控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/learning_to_control_physically-simulated_3d_characters_via_generating_and_mimick/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/learning_to_control_physically-simulated_3d_characters_via_generating_and_mimick/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Control Physically-simulated 3D Characters via Generating and Mimicking 2D Motions
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Learning_to_Control_Physically-simulated_3D_Characters_via_Generating_and_Mimicking_CVPR_2026_paper.html)  
 **代码**: https://jiannli.github.io/mimic2dm/ （项目主页）  
 **领域**: 机器人 / 物理仿真角色控制  
-**关键词**: 物理仿真角色控制, 强化学习, 2D 动作模仿, 视角无关策略, 分层控制
+**关键词**: 物理仿真角色控制, 强化学习, 2D 动作模仿, 视角无关策略, 分层控制  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/learning_to_control_physically-simulated_3d_characters_via_generating_and_mimick/](https://papernotes.org/CVPR2026/robotics/learning_to_control_physically-simulated_3d_characters_via_generating_and_mimick/)  
 
 ## 一句话总结
 Mimic2DM 把"从视频学物理可控角色"重新表述成纯 2D 重投影追踪问题——只用从野外视频抽出的 2D 关键点、靠物理仿真当先验过滤不可行姿态，训练一个视角无关的追踪策略；再通过多视角特征聚合零样本扩展到 3D 追踪，并接上一个自回归 2D 动作生成器构成分层控制器，能合成跳舞、足球盘带、四足动物运动等物理可信动作，全程不碰任何显式 3D 动作数据。

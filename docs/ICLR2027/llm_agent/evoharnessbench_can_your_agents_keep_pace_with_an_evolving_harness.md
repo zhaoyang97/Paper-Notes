@@ -13,6 +13,9 @@ tags:
   - "多智能体协作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/evoharnessbench_can_your_agents_keep_pace_with_an_evolving_harness/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/evoharnessbench_can_your_agents_keep_pace_with_an_evolving_harness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EvoHarnessBench: Can Your Agents Keep Pace with an Evolving Harness?
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=tNNCBiSaC9](https://openreview.net/forum?id=tNNCBiSaC9)  
 **论文**: [Project Page](https://mas-orchestra.salesforceresearch.ai/evoharness/)  
 **领域**: LLM Agent  
-**关键词**: Harness 演化, 持续学习基准, 自演化智能体, 工具与技能调用, 多智能体协作
+**关键词**: Harness 演化, 持续学习基准, 自演化智能体, 工具与技能调用, 多智能体协作  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/evoharnessbench_can_your_agents_keep_pace_with_an_evolving_harness/](https://papernotes.org/ICLR2027/llm_agent/evoharnessbench_can_your_agents_keep_pace_with_an_evolving_harness/)  
 
 ## 一句话总结
 本文提出 EvoHarnessBench，首次将非平稳性置于外部供给的智能体 Harness（工具、技能、专家智能体三轴）本身，通过 17 条确定性多阶段演化流系统揭示了前沿智能体在 Harness 扩张下的遗忘现象、自演化收益不稳定以及保持与适应之间的张力。

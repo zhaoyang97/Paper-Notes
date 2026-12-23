@@ -13,13 +13,17 @@ tags:
   - "物理攻击"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/out_of_sight_out_of_track_adversarial_attacks_on_propagation-based_multi-object_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/out_of_sight_out_of_track_adversarial_attacks_on_propagation-based_multi-object_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Out of Sight, Out of Track: Adversarial Attacks on Propagation-based Multi-Object Trackers via Query State Manipulation
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.00452](https://arxiv.org/abs/2604.00452)  
 **代码**: 无  
 **领域**: 视频理解 / 多目标跟踪 / 对抗攻击  
-**关键词**: 多目标跟踪, 对抗攻击, 查询传播, 时序记忆腐蚀, 物理攻击
+**关键词**: 多目标跟踪, 对抗攻击, 查询传播, 时序记忆腐蚀, 物理攻击  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/out_of_sight_out_of_track_adversarial_attacks_on_propagation-based_multi-object_/](https://papernotes.org/CVPR2026/video_understanding/out_of_sight_out_of_track_adversarial_attacks_on_propagation-based_multi-object_/)  
 
 ## 一句话总结
 

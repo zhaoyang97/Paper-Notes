@@ -13,13 +13,17 @@ tags:
   - "page sampling"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/towards_scalable_web_accessibility_audit_with_mllms_as_copilots/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/towards_scalable_web_accessibility_audit_with_mllms_as_copilots/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Scalable Web Accessibility Audit with MLLMs as Copilots
 
 **会议**: AAAI2026  
 **arXiv**: [2511.03471](https://arxiv.org/abs/2511.03471)  
 **代码**: [eaglelab-zju/AAA](https://github.com/eaglelab-zju/AAA)  
 **领域**: 多模态VLM  
-**关键词**: web accessibility, WCAG-EM, multimodal LLM, graph neural network, page sampling
+**关键词**: web accessibility, WCAG-EM, multimodal LLM, graph neural network, page sampling  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/towards_scalable_web_accessibility_audit_with_mllms_as_copilots/](https://papernotes.org/AAAI2026/multimodal_vlm/towards_scalable_web_accessibility_audit_with_mllms_as_copilots/)  
 
 ## 一句话总结
 提出 AAA 框架，通过 GRASP（基于图的多模态页面采样）和 MaC（MLLM 作为 Copilot）两大创新，将 WCAG-EM 标准操作化，实现可扩展的端到端网页无障碍审计。

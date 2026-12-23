@@ -12,13 +12,17 @@ tags:
   - "跨尺度泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/lightgts_a_lightweight_general_time_series_forecasting_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/lightgts_a_lightweight_general_time_series_forecasting_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LightGTS: A Lightweight General Time Series Forecasting Model
 
 **会议**: ICML2025  
 **arXiv**: [2506.06005](https://arxiv.org/abs/2506.06005)  
 **代码**: [decisionintelligence/LightGTS](https://github.com/decisionintelligence/LightGTS)  
 **领域**: 时间序列  
-**关键词**: 时间序列基础模型, 周期性分词, 轻量级预测, 跨尺度泛化
+**关键词**: 时间序列基础模型, 周期性分词, 轻量级预测, 跨尺度泛化  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/lightgts_a_lightweight_general_time_series_forecasting_model/](https://papernotes.org/ICML2025/model_compression/lightgts_a_lightweight_general_time_series_forecasting_model/)  
 
 ## 一句话总结
 

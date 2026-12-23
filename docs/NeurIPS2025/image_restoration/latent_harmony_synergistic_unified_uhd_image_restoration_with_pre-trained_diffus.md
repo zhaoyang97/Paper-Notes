@@ -7,6 +7,9 @@ tags:
   - "图像恢复"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_restoration/latent_harmony_synergistic_unified_uhd_image_restoration_with_pre-trained_diffus/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_restoration/latent_harmony_synergistic_unified_uhd_image_restoration_with_pre-trained_diffus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Harmony: Synergistic Unified UHD Image Restoration via Latent Space Regularization and Controllable Refinement
 
 ## 基本信息
@@ -16,6 +19,7 @@ tags:
 - **作者**: Yidi Liu, Xueyang Fu, Jie Huang, Jie Xiao, Dong Li, Wenlong Zhang, Lei Bai, Zheng-Jun Zha
 - **机构**: 中国科学技术大学, 上海AI实验室
 - **代码**: https://github.com/lyd-2022/Latent-Harmony
+- **网页版**: [https://papernotes.org/NeurIPS2025/image_restoration/latent_harmony_synergistic_unified_uhd_image_restoration_with_pre-trained_diffus/](https://papernotes.org/NeurIPS2025/image_restoration/latent_harmony_synergistic_unified_uhd_image_restoration_with_pre-trained_diffus/)
 
 ## 一句话总结
 

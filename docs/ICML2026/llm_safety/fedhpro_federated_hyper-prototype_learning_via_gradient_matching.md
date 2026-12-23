@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/fedhpro_federated_hyper-prototype_learning_via_gradient_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/fedhpro_federated_hyper-prototype_learning_via_gradient_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedHPro: Federated Hyper-Prototype Learning via Gradient Matching
 
 **会议**: ICML 2026  
 **arXiv**: [2605.13475](https://arxiv.org/abs/2605.13475)  
 **代码**: https://github.com/mala-lab/FedHPro (有)  
 **领域**: 安全  
-**关键词**: 联邦学习, 数据异质性, 超原型, 梯度匹配, 对比学习
+**关键词**: 联邦学习, 数据异质性, 超原型, 梯度匹配, 对比学习  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/fedhpro_federated_hyper-prototype_learning_via_gradient_matching/](https://papernotes.org/ICML2026/llm_safety/fedhpro_federated_hyper-prototype_learning_via_gradient_matching/)  
 
 ## 一句话总结
 针对原型类联邦学习中"对局部原型直接平均会继承客户端偏差"的问题，本文用一组可学习的全局超原型 (hyper-prototypes)，通过梯度匹配在服务器侧模拟集中式训练得到的原型，再配合客户端对比学习与对齐损失显著提升异质场景下的精度。

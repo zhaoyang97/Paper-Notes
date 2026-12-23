@@ -13,12 +13,16 @@ tags:
   - "偏好优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_safety/safe_at_one_loop_risky_at_another_aligning_safety_across_recurrent_depths_in_loo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/safe_at_one_loop_risky_at_another_aligning_safety_across_recurrent_depths_in_loo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Safe at One Loop, Risky at Another: Aligning Safety Across Recurrent Depths in Looped Language Models
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.10625](https://arxiv.org/abs/2610.10625)  
 **领域**: LLM 安全  
-**关键词**: 循环语言模型, 越狱防御, 安全对齐, 跨深度迁移, 偏好优化
+**关键词**: 循环语言模型, 越狱防御, 安全对齐, 跨深度迁移, 偏好优化  
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/safe_at_one_loop_risky_at_another_aligning_safety_across_recurrent_depths_in_loo/](https://papernotes.org/ICLR2027/llm_safety/safe_at_one_loop_risky_at_another_aligning_safety_across_recurrent_depths_in_loo/)  
 
 ## 一句话总结
 本文系统揭示了循环语言模型（LoopLM）在越狱攻击下的深度间安全波动与跨深度攻击迁移两大隐患，并提出仅需 0.02% 额外参数的跨深度安全对齐方法 SafeBridge，在 Ouro-1.4B/2.6B 上将综合越狱攻击成功率分别从 DPO 的 21.06%/44.93% 压低至 4.56%/9.85%，同时提升了通用推理与代码能力。

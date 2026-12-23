@@ -14,13 +14,17 @@ tags:
   - "多次遍历融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/rtmap_real-time_recursive_mapping_with_change_detection_and_localization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/rtmap_real-time_recursive_mapping_with_change_detection_and_localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RTMap: Real-Time Recursive Mapping with Change Detection and Localization
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.00980](https://arxiv.org/abs/2507.00980)  
 **代码**: [github.com/CN-ADLab/RTMap](https://github.com/CN-ADLab/RTMap)  
 **领域**: Autonomous Driving / 在线高精地图构建  
-**关键词**: HD Map, 众包地图, 变化检测, 地图定位, 不确定性建模, 多次遍历融合
+**关键词**: HD Map, 众包地图, 变化检测, 地图定位, 不确定性建模, 多次遍历融合  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/rtmap_real-time_recursive_mapping_with_change_detection_and_localization/](https://papernotes.org/ICCV2025/autonomous_driving/rtmap_real-time_recursive_mapping_with_change_detection_and_localization/)  
 
 ## 一句话总结
 

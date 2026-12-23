@@ -13,12 +13,16 @@ tags:
   - "Agent评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_agent/sketchtopia_a_dataset_and_foundational_agents_for_benchmarking_asynchronous_mult/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_agent/sketchtopia_a_dataset_and_foundational_agents_for_benchmarking_asynchronous_mult/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sketchtopia: A Dataset and Foundational Agents for Benchmarking Asynchronous Multimodal Communication with Iconic Feedback
 
 **会议**: CVPR 2025  
 **代码**: [https://sketchtopia25.github.io/](https://sketchtopia25.github.io/)  
 **领域**: LLM Agent  
-**关键词**: 草图, 多模态通信, 异步交互, Pictionary, Agent评估
+**关键词**: 草图, 多模态通信, 异步交互, Pictionary, Agent评估  
+**网页版**: [https://papernotes.org/CVPR2025/llm_agent/sketchtopia_a_dataset_and_foundational_agents_for_benchmarking_asynchronous_mult/](https://papernotes.org/CVPR2025/llm_agent/sketchtopia_a_dataset_and_foundational_agents_for_benchmarking_asynchronous_mult/)  
 
 ## 一句话总结
 提出 Sketchtopia 大规模数据集（20K+ 游戏会话、263K 草图、916 名玩家）和三组件 Agent 框架（ActionDecider + DRAWBOT + GUESSBOT），在 Pictionary 场景下研究异步、目标驱动的多模态协作通信，引入 AAO/FRS/MATS 三个新评估指标。

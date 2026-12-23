@@ -13,13 +13,17 @@ tags:
   - "长上下文推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/lookaheadkv_fast_and_accurate_kv_cache_eviction_by_glimpsing_into_the_future_wit/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/lookaheadkv_fast_and_accurate_kv_cache_eviction_by_glimpsing_into_the_future_wit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LookaheadKV: Fast and Accurate KV Cache Eviction by Glimpsing into the Future without Generation
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.10899](https://arxiv.org/abs/2603.10899)  
 **代码**: [GitHub](https://github.com/SamsungLabs/LookaheadKV)  
 **领域**: 模型压缩  
-**关键词**: KV缓存压缩, 注意力重要性预测, LoRA, 前瞻token, 长上下文推理
+**关键词**: KV缓存压缩, 注意力重要性预测, LoRA, 前瞻token, 长上下文推理  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/lookaheadkv_fast_and_accurate_kv_cache_eviction_by_glimpsing_into_the_future_wit/](https://papernotes.org/ICLR2026/model_compression/lookaheadkv_fast_and_accurate_kv_cache_eviction_by_glimpsing_into_the_future_wit/)  
 
 ## 一句话总结
 提出 LookaheadKV，通过可学习的前瞻token和选择性激活的LoRA模块预测真实响应的注意力重要性分数，实现无需生成草稿的快速精确KV缓存淘汰，在多个长上下文基准上超越现有方法，驱逐开销降低最高14.5倍。

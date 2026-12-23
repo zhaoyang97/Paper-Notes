@@ -13,6 +13,9 @@ tags:
   - "中英双语应用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_agent/probench_benchmarking_gui_agents_with_accurate_process_infor/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/probench_benchmarking_gui_agents_with_accurate_process_infor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProBench: Benchmarking GUI Agents with Accurate Process Information
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（基于 adbutils）  
 **领域**: LLM Agent / GUI Agent / Benchmark  
 **关键词**: GUI Agent评估, 过程信息, 移动端Benchmark, Process Provider, 中英双语应用  
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/probench_benchmarking_gui_agents_with_accurate_process_infor/](https://papernotes.org/AAAI2026/llm_agent/probench_benchmarking_gui_agents_with_accurate_process_infor/)  
 
 ## 一句话总结
 提出 ProBench，首个同时评估"最终状态"和"操作过程"的移动端 GUI Agent benchmark：200+ 挑战性任务覆盖 34 个中英文主流 App，通过 Process Provider（Structure Description Converter + MLLM Summarizer）自动捕获精确的中间过程信息，评估发现最强模型 Gemini 2.5 Pro 也仅完成 40.1% 任务，暴露了 grounding 不足、历史操作感知差、任务规划过于简化三大普遍问题。

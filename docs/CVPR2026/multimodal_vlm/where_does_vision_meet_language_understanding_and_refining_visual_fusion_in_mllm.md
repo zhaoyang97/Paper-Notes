@@ -13,13 +13,17 @@ tags:
   - "免训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/where_does_vision_meet_language_understanding_and_refining_visual_fusion_in_mllm/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/where_does_vision_meet_language_understanding_and_refining_visual_fusion_in_mllm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Where Does Vision Meet Language? Understanding and Refining Visual Fusion in MLLMs via Contrastive Attention
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Song_Where_Does_Vision_Meet_Language_Understanding_and_Refining_Visual_Fusion_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 多模态VLM  
-**关键词**: MLLM 可解释性, 视觉-文本融合, 逐层掩码, 对比注意力, 免训练
+**关键词**: MLLM 可解释性, 视觉-文本融合, 逐层掩码, 对比注意力, 免训练  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/where_does_vision_meet_language_understanding_and_refining_visual_fusion_in_mllm/](https://papernotes.org/CVPR2026/multimodal_vlm/where_does_vision_meet_language_understanding_and_refining_visual_fusion_in_mllm/)  
 
 ## 一句话总结
 这篇论文先用「逐层视觉掩码」拆解 MLLM 内部视觉信息究竟在哪几层被融合进语言流（发现融合集中在浅-中层、深层会"回看"），再据此提出一个**免训练**的对比注意力方法——拿"预融合层"和最终层的注意力做差来抠出真正与任务相关的图像区域、重新喂回模型做二次推理，在 7 个 MLLM、多个 VQA benchmark 上稳定涨点。

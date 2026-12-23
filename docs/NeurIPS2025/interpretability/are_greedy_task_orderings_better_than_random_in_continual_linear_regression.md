@@ -13,13 +13,17 @@ tags:
   - "贪心策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/are_greedy_task_orderings_better_than_random_in_continual_linear_regression/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/are_greedy_task_orderings_better_than_random_in_continual_linear_regression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are Greedy Task Orderings Better Than Random in Continual Linear Regression?
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.19941](https://arxiv.org/abs/2510.19941)  
 **代码**: 无  
 **领域**: 持续学习 / 优化理论  
-**关键词**: 持续学习, 任务排序, 线性回归, Kaczmarz方法, 贪心策略
+**关键词**: 持续学习, 任务排序, 线性回归, Kaczmarz方法, 贪心策略  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/are_greedy_task_orderings_better_than_random_in_continual_linear_regression/](https://papernotes.org/NeurIPS2025/interpretability/are_greedy_task_orderings_better_than_random_in_continual_linear_regression/)  
 
 ## 一句话总结
 

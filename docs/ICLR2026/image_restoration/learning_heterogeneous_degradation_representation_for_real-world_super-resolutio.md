@@ -13,6 +13,9 @@ tags:
   - "空间异质退化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/learning_heterogeneous_degradation_representation_for_real-world_super-resolutio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/learning_heterogeneous_degradation_representation_for_real-world_super-resolutio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Heterogeneous Degradation Representation for Real-World Super-Resolution
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 图像恢复 / 真实世界超分辨率  
 **关键词**: 真实世界超分、退化表示、变分推断、互信息抑制、空间异质退化  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/learning_heterogeneous_degradation_representation_for_real-world_super-resolutio/](https://papernotes.org/ICLR2026/image_restoration/learning_heterogeneous_degradation_representation_for_real-world_super-resolutio/)  
 
 ## 一句话总结
 本文提出 SAVL（空间摊销变分学习），把每个像素的退化建模成从局部邻域推断出的「空间变化高斯分布」，并用互信息抑制项把退化从图像内容里剥离开，得到既能刻画空间异质退化、又高度判别退化因子的隐式表示，再用后验的「均值（通道调制）+ 方差（空间调制）」双路引导超分网络重建。

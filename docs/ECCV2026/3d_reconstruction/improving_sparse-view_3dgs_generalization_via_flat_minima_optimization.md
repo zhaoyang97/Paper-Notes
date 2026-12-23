@@ -13,13 +13,17 @@ tags:
   - "参数重初始化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/3d_reconstruction/improving_sparse-view_3dgs_generalization_via_flat_minima_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_reconstruction/improving_sparse-view_3dgs_generalization_via_flat_minima_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Sparse-View 3DGS Generalization via Flat Minima Optimization
 
 **会议**: ECCV 2026  
 **arXiv**: [2607.00885](https://arxiv.org/abs/2607.00885)  
 **代码**: 无  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯泼溅, 稀疏视图新视角合成, 平坦极小值优化, 尺度自适应扰动, 参数重初始化
+**关键词**: 3D高斯泼溅, 稀疏视图新视角合成, 平坦极小值优化, 尺度自适应扰动, 参数重初始化  
+**网页版**: [https://papernotes.org/ECCV2026/3d_reconstruction/improving_sparse-view_3dgs_generalization_via_flat_minima_optimization/](https://papernotes.org/ECCV2026/3d_reconstruction/improving_sparse-view_3dgs_generalization_via_flat_minima_optimization/)  
 
 ## 一句话总结
 本文从平坦极小值（Flat Minima）优化的视角解决稀疏视图 3DGS 的过拟合问题：通过尺度自适应的位置扰动（SAP）+ 随机施加 + 幅度调度 + 周期性非位置参数重初始化，在不改变网络架构的前提下使 3DGS 收敛到更平坦的损失景观区域，在 LLFF 和 Mip-NeRF360 上稀疏视图设定下取得 SOTA 或接近 SOTA 的渲染质量。

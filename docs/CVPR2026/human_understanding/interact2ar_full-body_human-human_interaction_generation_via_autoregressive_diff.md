@@ -13,13 +13,17 @@ tags:
   - "文本驱动动作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/interact2ar_full-body_human-human_interaction_generation_via_autoregressive_diff/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/interact2ar_full-body_human-human_interaction_generation_via_autoregressive_diff/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interact2Ar: Full-Body Human-Human Interaction Generation via Autoregressive Diffusion Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ruiz-Ponce_Interact2Ar_Full-Body_Human-Human_Interaction_Generation_via_Autoregressive_Diffusion_Models_CVPR_2026_paper.html)  
 **代码**: 项目页 https://pabloruizponce.com/papers/Interact2Ar （代码仓未明确公布）  
 **领域**: 人体理解 / 人体动作生成 / 扩散模型  
-**关键词**: 人人交互生成, 自回归扩散, 全身手部动作, 混合记忆, 文本驱动动作
+**关键词**: 人人交互生成, 自回归扩散, 全身手部动作, 混合记忆, 文本驱动动作  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/interact2ar_full-body_human-human_interaction_generation_via_autoregressive_diff/](https://papernotes.org/CVPR2026/human_understanding/interact2ar_full-body_human-human_interaction_generation_via_autoregressive_diff/)  
 
 ## 一句话总结
 Interact2Ar 是首个文本条件下、端到端的**自回归扩散**模型，用「协作去噪器 + 身体/手部/轨迹专用头」生成带细致手部动作的全身**双人交互**，再用一套「混合记忆」自回归管线把整段动作拆成子片段逐步生成，从而在 Inter-X 基准上刷新 SOTA，并解锁时序拼接、扰动适应、多人交互等下游能力。

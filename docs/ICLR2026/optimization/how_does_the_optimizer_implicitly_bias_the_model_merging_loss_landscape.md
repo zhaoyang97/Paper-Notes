@@ -14,6 +14,9 @@ tags:
   - "任务算术"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/how_does_the_optimizer_implicitly_bias_the_model_merging_loss_landscape/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/how_does_the_optimizer_implicitly_bias_the_model_merging_loss_landscape/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How does the optimizer implicitly bias the model merging loss landscape?
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: optimization  
 **关键词**: 模型合并, 损失景观, 优化隐式偏置, 有效噪声尺度, 线性模式连接, 任务算术  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/how_does_the_optimizer_implicitly_bias_the_model_merging_loss_landscape/](https://papernotes.org/ICLR2026/optimization/how_does_the_optimizer_implicitly_bias_the_model_merging_loss_landscape/)  
 
 ## 一句话总结
 本文提出用单一物理量「有效噪声尺度」统一刻画学习率、权重衰减、批大小、动量、数据增强等优化超参对**模型合并**的影响，证明合并收益是该噪声的**非单调**函数（存在最优临界点），从而把优化器的隐式偏置从「单个极小点的平坦性」推广到「不同解之间的全局损失景观几何」。

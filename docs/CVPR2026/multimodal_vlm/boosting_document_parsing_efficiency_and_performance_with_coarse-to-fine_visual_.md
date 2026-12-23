@@ -13,6 +13,9 @@ tags:
   - "阅读顺序"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/boosting_document_parsing_efficiency_and_performance_with_coarse-to-fine_visual_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/boosting_document_parsing_efficiency_and_performance_with_coarse-to-fine_visual_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosting Document Parsing Efficiency and Performance with Coarse-to-Fine Visual Processing
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/PaddlePaddle/PaddleOCR  
 **领域**: 多模态VLM  
 **关键词**: 文档解析, 粗到细, 视觉token压缩, 版面分析, 阅读顺序  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/boosting_document_parsing_efficiency_and_performance_with_coarse-to-fine_visual_/](https://papernotes.org/CVPR2026/multimodal_vlm/boosting_document_parsing_efficiency_and_performance_with_coarse-to-fine_visual_/)  
 
 ## 一句话总结
 PaddleOCR-VL 用一个轻量"先定位有效区域、再逐块精识别"的粗到细两阶段框架，把高分辨率文档里大量冗余背景挡在 VLM 之外——只用 0.9B 参数和约 2.5k 视觉 token，就在 OmniDocBench v1.5 上拿到 92.62 的总分 SOTA，同时吞吐量比最强基线再高 50%。

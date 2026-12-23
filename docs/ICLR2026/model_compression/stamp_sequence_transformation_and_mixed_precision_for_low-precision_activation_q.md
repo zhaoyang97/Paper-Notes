@@ -13,13 +13,17 @@ tags:
   - "能量集中"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/stamp_sequence_transformation_and_mixed_precision_for_low-precision_activation_q/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/stamp_sequence_transformation_and_mixed_precision_for_low-precision_activation_q/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STaMP: Sequence Transformation and Mixed Precision for Low-Precision Activation Quantization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=suB4wYViDt](https://openreview.net/forum?id=suB4wYViDt)  
 **代码**: https://github.com/Qualcomm-AI-research/stamp-quantization  
 **领域**: 模型压缩 / 量化  
-**关键词**: 激活量化, 后训练量化, 序列变换, 混合精度, 能量集中
+**关键词**: 激活量化, 后训练量化, 序列变换, 混合精度, 能量集中  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/stamp_sequence_transformation_and_mixed_precision_for_low-precision_activation_q/](https://papernotes.org/ICLR2026/model_compression/stamp_sequence_transformation_and_mixed_precision_for_low-precision_activation_q/)  
 
 ## 一句话总结
 STaMP 提出沿**序列维度**做可逆线性变换（用 DCT/小波把激活能量集中到少数 token），再给这些高能量 token 分配更高比特，从而在固定平均比特预算下大幅降低低比特激活量化误差；它与现有沿特征维度的变换（Hadamard/QuaRot）正交互补，在 LLM 与 LVM 上即插即用地改善 W4A4 量化。

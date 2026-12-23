@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/why_mean_pooling_works_quantifying_second-order_collapse_in_text_embeddings/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/why_mean_pooling_works_quantifying_second-order_collapse_in_text_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Mean Pooling Works: Quantifying Second-Order Collapse in Text Embeddings
 
 **会议**: ACL2026  
 **arXiv**: [2604.27398](https://arxiv.org/abs/2604.27398)  
 **代码**: 未提及  
 **领域**: 信息检索 / 文本嵌入  
-**关键词**: Mean Pooling、文本嵌入、二阶统计、SOCM、对比学习
+**关键词**: Mean Pooling、文本嵌入、二阶统计、SOCM、对比学习  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/why_mean_pooling_works_quantifying_second-order_collapse_in_text_embeddings/](https://papernotes.org/ACL2026/information_retrieval/why_mean_pooling_works_quantifying_second-order_collapse_in_text_embeddings/)  
 
 ## 一句话总结
 本文指出 mean pooling 理论上会丢失 token embedding 的二阶结构，并提出 SOCM 指标量化这种二阶坍缩；实验证明现代对比微调文本编码器的 token embedding 更集中，因此比基座模型更不容易发生坍缩，且低 SOCM 与更高 MTEB 表现相关。

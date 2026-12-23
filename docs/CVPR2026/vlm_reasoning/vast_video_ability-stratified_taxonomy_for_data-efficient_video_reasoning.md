@@ -13,13 +13,17 @@ tags:
   - "MLLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/vast_video_ability-stratified_taxonomy_for_data-efficient_video_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/vast_video_ability-stratified_taxonomy_for_data-efficient_video_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VAST: Video Ability-Stratified Taxonomy for Data-Efficient Video Reasoning
 
 **会议**: CVPR 2026  
 **代码**: [zhongan-wang.github.io/VAST](https://zhongan-wang.github.io/VAST)  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_VAST_Video_Ability-Stratified_Taxonomy_for_Data-Efficient_Video_Reasoning_CVPR_2026_paper.html)  
 **领域**: 视频理解 / 视频推理 / 强化学习  
-**关键词**: 视频推理, 能力分层taxonomy, 数据高效RL, 一致性奖励, MLLM
+**关键词**: 视频推理, 能力分层taxonomy, 数据高效RL, 一致性奖励, MLLM  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/vast_video_ability-stratified_taxonomy_for_data-efficient_video_reasoning/](https://papernotes.org/CVPR2026/vlm_reasoning/vast_video_ability-stratified_taxonomy_for_data-efficient_video_reasoning/)  
 
 ## 一句话总结
 VAST 主张按"底层推理能力"而非"任务格式"来组织视频推理训练数据，提出 Perception/Reasoning/Cognition 三层认知 taxonomy 与配套 VAST-15K/VAST-Bench，并用只加一致性奖励、不改架构的 Video-VAST 强化学习框架，在 MVBench 上以 66.3% 超过 Video-R1 的 62.7%，却省下约 72% GPU 时与 96% 训练样本。

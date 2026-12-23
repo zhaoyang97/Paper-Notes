@@ -14,13 +14,17 @@ tags:
   - "错误分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_efficiency/ref-long_benchmarking_the_long-context_referencing_capability_of_long-context_la/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/ref-long_benchmarking_the_long-context_referencing_capability_of_long-context_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ref-Long: Benchmarking the Long-Context Referencing Capability of Long-Context Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2507.09506](https://arxiv.org/abs/2507.09506)  
 **代码**: [github.com/wujunjie1998/Ref-Long](https://github.com/wujunjie1998/Ref-Long)  
 **领域**: LLM效率 / 长上下文评估  
-**关键词**: 长上下文引用, benchmark, 文档索引识别, 人类对比, LCLM评估, 错误分析
+**关键词**: 长上下文引用, benchmark, 文档索引识别, 人类对比, LCLM评估, 错误分析  
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/ref-long_benchmarking_the_long-context_referencing_capability_of_long-context_la/](https://papernotes.org/ACL2025/llm_efficiency/ref-long_benchmarking_the_long-context_referencing_capability_of_long-context_la/)  
 
 ## 一句话总结
 

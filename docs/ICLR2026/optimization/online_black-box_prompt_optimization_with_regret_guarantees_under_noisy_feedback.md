@@ -13,13 +13,17 @@ tags:
   - "不确定性尺度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/online_black-box_prompt_optimization_with_regret_guarantees_under_noisy_feedback/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/online_black-box_prompt_optimization_with_regret_guarantees_under_noisy_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Black-Box Prompt Optimization with Regret Guarantees under Noisy Feedback
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7MzaG8dHRv](https://openreview.net/forum?id=7MzaG8dHRv)  
 **代码**: https://github.com/fangjj2000/ICLR_AOZPT_2026  
 **领域**: 零阶优化 / 在线学习 / 黑盒提示优化  
-**关键词**: 黑盒提示调优, 零阶优化, 在线学习, 局部 regret, 不确定性尺度
+**关键词**: 黑盒提示调优, 零阶优化, 在线学习, 局部 regret, 不确定性尺度  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/online_black-box_prompt_optimization_with_regret_guarantees_under_noisy_feedback/](https://papernotes.org/ICLR2026/optimization/online_black-box_prompt_optimization_with_regret_guarantees_under_noisy_feedback/)  
 
 ## 一句话总结
 本文提出 AOZPT，首个把黑盒提示优化放进**在线学习 + 含噪反馈**场景的零阶方法：用一个自适应不确定性尺度调整机制压住「生成模型输出噪声 + 零阶梯度高方差」这两类不确定性，并在非凸设定下证明可达到**亚线性 regret**，在文本和图像生成任务上比离线/在线基线更稳更好。

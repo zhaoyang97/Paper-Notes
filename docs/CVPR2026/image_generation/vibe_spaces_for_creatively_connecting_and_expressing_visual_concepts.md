@@ -13,12 +13,16 @@ tags:
   - "IP-Adapter"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/vibe_spaces_for_creatively_connecting_and_expressing_visual_concepts/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/vibe_spaces_for_creatively_connecting_and_expressing_visual_concepts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vibe Spaces for Creatively Connecting and Expressing Visual Concepts
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Vibe_Spaces_for_Creatively_Connecting_and_Expressing_Visual_Concepts_CVPR_2026_paper.html)  
 **领域**: 图像生成 / 创意混合  
-**关键词**: 图像混合, 流形几何, 图扩散映射, 创意度量, IP-Adapter
+**关键词**: 图像混合, 流形几何, 图扩散映射, 创意度量, IP-Adapter  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/vibe_spaces_for_creatively_connecting_and_expressing_visual_concepts/](https://papernotes.org/CVPR2026/image_generation/vibe_spaces_for_creatively_connecting_and_expressing_visual_concepts/)  
 
 ## 一句话总结
 本文提出 **Vibe Blending** 任务（把两张图按"最相关的共享属性"——所谓"vibe"——融成连贯杂交体）和 **Vibe Space** 方法：用图扩散映射在 CLIP/DINO 特征空间里学一个低维"小世界"流形，让原本弯曲的测地线变成可线性插值的路径，从而生成比 GPT、Gemini 更被人类认可的创意混合图。

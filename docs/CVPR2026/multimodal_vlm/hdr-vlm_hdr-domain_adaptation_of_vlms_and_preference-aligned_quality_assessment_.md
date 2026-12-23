@@ -13,13 +13,17 @@ tags:
   - "GRPO课程奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/hdr-vlm_hdr-domain_adaptation_of_vlms_and_preference-aligned_quality_assessment_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/hdr-vlm_hdr-domain_adaptation_of_vlms_and_preference-aligned_quality_assessment_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HDR-VLM: HDR-Domain Adaptation of VLMs and Preference-Aligned Quality Assessment for HDR Video Color Grading
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yuan_HDR-VLM_HDR-Domain_Adaptation_of_VLMs_and_Preference-Aligned_Quality_Assessment_for_CVPR_2026_paper.html)  
 **代码**: 待确认（论文称录用后随数据集/脚本一并开源）  
 **领域**: 多模态VLM / HDR视频质量评估  
-**关键词**: HDR调色, 视频质量评估, VLM领域适配, HLG编码, GRPO课程奖励
+**关键词**: HDR调色, 视频质量评估, VLM领域适配, HLG编码, GRPO课程奖励  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/hdr-vlm_hdr-domain_adaptation_of_vlms_and_preference-aligned_quality_assessment_/](https://papernotes.org/CVPR2026/multimodal_vlm/hdr-vlm_hdr-domain_adaptation_of_vlms_and_preference-aligned_quality_assessment_/)  
 
 ## 一句话总结
 HDR-VLM 是首个把只见过 SDR 的预训练 VLM 适配到 HDR 域、用于评估 HDR 视频调色质量的方法：第一阶段用 **HLG 统一编码 + 渐进解冻**补上 HDR 感知，第二阶段用**带课程式奖励的 GRPO** 把模型打分对齐到含噪的人类主观偏好，在真实产线 HDR 数据集上 PLCC 0.9033 / SROCC 0.8667，且能给出可解释的扣分理由。

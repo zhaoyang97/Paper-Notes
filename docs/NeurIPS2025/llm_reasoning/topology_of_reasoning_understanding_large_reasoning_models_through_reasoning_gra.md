@@ -13,13 +13,17 @@ tags:
   - "chain-of-thought"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/topology_of_reasoning_understanding_large_reasoning_models_through_reasoning_gra/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/topology_of_reasoning_understanding_large_reasoning_models_through_reasoning_gra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Topology of Reasoning: Understanding Large Reasoning Models through Reasoning Graph Properties
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.05744](https://arxiv.org/abs/2506.05744)  
 **代码**: [GitHub](https://github.com/gouki510/Topology_of_Reasoning)  
 **领域**: LLM推理 / 可解释性 / 图论分析  
-**关键词**: reasoning graph, induction heads, small-world, cycle detection, chain-of-thought
+**关键词**: reasoning graph, induction heads, small-world, cycle detection, chain-of-thought  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/topology_of_reasoning_understanding_large_reasoning_models_through_reasoning_gra/](https://papernotes.org/NeurIPS2025/llm_reasoning/topology_of_reasoning_understanding_large_reasoning_models_through_reasoning_gra/)  
 
 ## 一句话总结
 提出"推理图"概念——通过对 LLM 隐藏状态聚类构建有向图，从环路密度、直径和小世界指标三个图论维度分析大推理模型（如 DeepSeek-R1 蒸馏系列），发现推理模型的推理图具有显著更多环路（~5/样本）、更大直径和更强小世界特性（~6倍），且这些特性随任务难度和模型规模增长。

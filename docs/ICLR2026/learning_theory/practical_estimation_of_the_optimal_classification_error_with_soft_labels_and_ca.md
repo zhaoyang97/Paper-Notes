@@ -15,13 +15,17 @@ tags:
   - "偏差分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/practical_estimation_of_the_optimal_classification_error_with_soft_labels_and_ca/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/practical_estimation_of_the_optimal_classification_error_with_soft_labels_and_ca/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Practical Estimation of the Optimal Classification Error with Soft Labels and Calibration
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1Q85tfZaOa](https://openreview.net/forum?id=1Q85tfZaOa)  
 **代码**: https://github.com/RyotaUshio/bayes-error-estimation  
 **领域**: 学习理论 / 贝叶斯误差估计 / 统计一致性  
-**关键词**: 贝叶斯误差、软标签、校准、等渗回归、偏差分析
+**关键词**: 贝叶斯误差、软标签、校准、等渗回归、偏差分析  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/practical_estimation_of_the_optimal_classification_error_with_soft_labels_and_ca/](https://papernotes.org/ICLR2026/learning_theory/practical_estimation_of_the_optimal_classification_error_with_soft_labels_and_ca/)  
 
 ## 一句话总结
 本文在二分类的贝叶斯误差（最优错误率）估计上做了两件事：一是给出比前人紧得多、且会随两类分布"分得开不开"而自适应加速的偏差界；二是提出在软标签被污染时先用等渗校准再代入估计公式，只要软标签的"序"没乱就能得到统计一致的估计。

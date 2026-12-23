@@ -13,6 +13,9 @@ tags:
   - "多模态大模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/osmo_open-vocabulary_self-emotion_tracking/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/osmo_open-vocabulary_self-emotion_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OSMO: Open-vocabulary Self-eMOtion Tracking
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 项目页 https://osmo-emos.github.io  
 **领域**: 人体理解 / 情感计算 / 第一人称多模态  
 **关键词**: 自我情绪追踪, 智能眼镜, 第一人称, 开放词表情绪, 多模态大模型  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/osmo_open-vocabulary_self-emotion_tracking/](https://papernotes.org/CVPR2026/human_understanding/osmo_open-vocabulary_self-emotion_tracking/)  
 
 ## 一句话总结
 本文提出"第一人称自我情绪追踪"新任务——从智能眼镜的多模态流（语音、视觉环境、对话文本、眼动）推断佩戴者随时间演变的情绪，并配套发布 OSMO 数据集（110 小时、首个带逐主体情绪时间线的最大第一人称情绪数据集）、OSMO 基准（5 个任务）和 OSIRIS 模型（首个联合视频/音频/对话/眼动红外、用情绪历史做时序推理的情绪 LMM），在各项指标上大幅刷新 SOTA。

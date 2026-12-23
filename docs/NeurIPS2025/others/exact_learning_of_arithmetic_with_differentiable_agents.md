@@ -12,13 +12,17 @@ tags:
   - "Turing-complete"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/exact_learning_of_arithmetic_with_differentiable_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/exact_learning_of_arithmetic_with_differentiable_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exact Learning of Arithmetic with Differentiable Agents
 
 **会议**: NeurIPS 2025 (MATH-AI Workshop)  
 **arXiv**: [2511.22751](https://arxiv.org/abs/2511.22751)  
 **代码**: [GitHub](https://github.com/dngfra/differentiable-exact-algorithmic-learner)  
 **领域**: 神经符号计算 / 长度泛化  
-**关键词**: differentiable FST, exact learning, arithmetic, length generalization, Turing-complete
+**关键词**: differentiable FST, exact learning, arithmetic, length generalization, Turing-complete  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/exact_learning_of_arithmetic_with_differentiable_agents/](https://papernotes.org/NeurIPS2025/others/exact_learning_of_arithmetic_with_differentiable_agents/)  
 
 ## 一句话总结
 提出可微有限状态转换器（DFST），一种图灵完备且端到端可微的模型族，在 2D 符号网格上通过观察专家算术计算的中间步骤（Policy-Trajectory Observations）训练，仅用 20 个样本（最长 3 位数加法）即可完美泛化到 3850 位二进制加法、2450 位十进制加法，未发现任何错误。

@@ -13,13 +13,17 @@ tags:
   - "预测解码器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/east_early_action_prediction_sampling_strategy_with_token_masking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/east_early_action_prediction_sampling_strategy_with_token_masking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EAST: Early Action Prediction Sampling Strategy with Token Masking
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=3Genv8DQgf](https://openreview.net/forum?id=3Genv8DQgf)  
 **代码**: https://github.com/ivasovic/east  
 **领域**: 视频理解 / 早期动作预测  
-**关键词**: 早期动作预测, 观测比例采样, Token 掩码, ViT 视频编码器, 预测解码器
+**关键词**: 早期动作预测, 观测比例采样, Token 掩码, ViT 视频编码器, 预测解码器  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/east_early_action_prediction_sampling_strategy_with_token_masking/](https://papernotes.org/ICLR2026/video_understanding/east_early_action_prediction_sampling_strategy_with_token_masking/)  
 
 ## 一句话总结
 EAST 用一个随机采样观测比例 $\rho$ 的训练策略，让**单个模型**就能在所有观测比例下做早期动作预测，再配上「present + future 双重分类的复合损失」和「按时序冗余度删一半 token 的差异掩码」，在 NTU60 / SSv2 / UCF101 上分别比此前最好方法高 10.1、7.7、3.9 个百分点，同时训练显存和时间砍半。

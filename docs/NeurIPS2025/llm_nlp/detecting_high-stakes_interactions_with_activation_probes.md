@@ -13,13 +13,17 @@ tags:
   - "LLM安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_nlp/detecting_high-stakes_interactions_with_activation_probes/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/detecting_high-stakes_interactions_with_activation_probes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detecting High-Stakes Interactions with Activation Probes
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.10805](https://arxiv.org/abs/2506.10805)  
 **代码**: [GitHub](https://github.com/arrrlex/models-under-pressure)  
 **领域**: AI安全 / LLM监控  
-**关键词**: activation probes, 高风险检测, 级联监控, 合成数据, LLM安全
+**关键词**: activation probes, 高风险检测, 级联监控, 合成数据, LLM安全  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/detecting_high-stakes_interactions_with_activation_probes/](https://papernotes.org/NeurIPS2025/llm_nlp/detecting_high-stakes_interactions_with_activation_probes/)  
 
 ## 一句话总结
 用线性激活探针（在 LLM 内部表示上训练的轻量分类器）检测用户的"高风险交互"，在合成数据上训练后跨 6 个真实数据集 AUROC 达 0.88-0.92，匹敌 8-12B 微调 LLM但计算成本低 6 个数量级，级联架构（探针初筛+LLM 精判）进一步超越单独使用任一方法。

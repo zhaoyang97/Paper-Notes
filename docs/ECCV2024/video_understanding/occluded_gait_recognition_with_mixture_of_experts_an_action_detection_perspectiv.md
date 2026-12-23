@@ -13,12 +13,16 @@ tags:
   - "步态数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/video_understanding/occluded_gait_recognition_with_mixture_of_experts_an_action_detection_perspectiv/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/occluded_gait_recognition_with_mixture_of_experts_an_action_detection_perspectiv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Occluded Gait Recognition with Mixture of Experts: An Action Detection Perspective
 
 **会议**: ECCV 2024  
 **代码**: [https://github.com/BNU-IVC/OccGait](https://github.com/BNU-IVC/OccGait)  
 **领域**: 视频理解 / 行人识别  
-**关键词**: 步态识别, 遮挡处理, 混合专家, 动作检测, 步态数据集
+**关键词**: 步态识别, 遮挡处理, 混合专家, 动作检测, 步态数据集  
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/occluded_gait_recognition_with_mixture_of_experts_an_action_detection_perspectiv/](https://papernotes.org/ECCV2024/video_understanding/occluded_gait_recognition_with_mixture_of_experts_an_action_detection_perspectiv/)  
 
 ## 一句话总结
 本文从动作检测的视角重新审视遮挡步态识别问题，提出GaitMoE方法通过时序专家混合(MTE)自适应构建动作锚点和动作专家混合(MAE)生成动作提议，仅使用ID标签进行端到端训练即可有效应对各种遮挡场景，并构建了首个统一的遮挡步态数据库OccGait。

@@ -13,13 +13,17 @@ tags:
   - "多模态大模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/hallucination/stop_learning_it_all_to_mitigate_visual_hallucination_focus_on_the_hallucination/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/hallucination/stop_learning_it_all_to_mitigate_visual_hallucination_focus_on_the_hallucination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stop Learning It All to Mitigate Visual Hallucination, Focus on the Hallucination Target
 
 **会议**: CVPR 2025  
 **arXiv**: [2506.11417](https://arxiv.org/abs/2506.11417)  
 **代码**: 未公开  
 **领域**: 幻觉检测  
-**关键词**: 视觉幻觉, 目标学习, DPO, 偏好优化, 多模态大模型
+**关键词**: 视觉幻觉, 目标学习, DPO, 偏好优化, 多模态大模型  
+**网页版**: [https://papernotes.org/CVPR2025/hallucination/stop_learning_it_all_to_mitigate_visual_hallucination_focus_on_the_hallucination/](https://papernotes.org/CVPR2025/hallucination/stop_learning_it_all_to_mitigate_visual_hallucination_focus_on_the_hallucination/)  
 
 ## 一句话总结
 

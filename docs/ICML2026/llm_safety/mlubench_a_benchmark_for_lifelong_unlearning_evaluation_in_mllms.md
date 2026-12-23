@@ -13,13 +13,17 @@ tags:
   - "LoRA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/mlubench_a_benchmark_for_lifelong_unlearning_evaluation_in_mllms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/mlubench_a_benchmark_for_lifelong_unlearning_evaluation_in_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MLUBench: A Benchmark for Lifelong Unlearning Evaluation in MLLMs
 
 **会议**: ICML2026  
 **arXiv**: [2606.12809](https://arxiv.org/abs/2606.12809)  
 **代码**: 已开源（论文中给出仓库链接）  
 **领域**: 安全  
-**关键词**: 机器遗忘, 终身遗忘, 多模态对齐, MoE, LoRA
+**关键词**: 机器遗忘, 终身遗忘, 多模态对齐, MoE, LoRA  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/mlubench_a_benchmark_for_lifelong_unlearning_evaluation_in_mllms/](https://papernotes.org/ICML2026/llm_safety/mlubench_a_benchmark_for_lifelong_unlearning_evaluation_in_mllms/)  
 
 ## 一句话总结
 针对"多模态大模型（MLLM）需要按时间顺序不断删除特定数据"这一真实场景，本文构建了大规模终身遗忘基准 MLUBench（127 个真实实体、5105 张图、15414 个 VQA 对），系统揭示出现有遗忘方法会随任务累积而崩塌、且崩塌的根因是破坏了多模态对齐，并提出用"一个遗忘任务一套可切换 LoRA 专家 + 门控路由"的 LUMoE 方法，把遗忘修改与稳定主干隔离开，从而在长序列遗忘下同时守住遗忘质量与模型可用性。

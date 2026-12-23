@@ -13,13 +13,17 @@ tags:
   - "graph classification"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/graph_tokenization_for_bridging_graphs_and_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/graph_tokenization_for_bridging_graphs_and_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph Tokenization for Bridging Graphs and Transformers
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.11099](https://arxiv.org/abs/2603.11099)  
 **代码**: 有（补充材料中提供）  
 **领域**: 图学习  
-**关键词**: graph tokenization, BPE, graph serialization, Transformer, graph classification
+**关键词**: graph tokenization, BPE, graph serialization, Transformer, graph classification  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/graph_tokenization_for_bridging_graphs_and_transformers/](https://papernotes.org/ICLR2026/graph_learning/graph_tokenization_for_bridging_graphs_and_transformers/)  
 
 ## 一句话总结
 提出 GraphTokenizer 框架，将图通过可逆的频率引导序列化转换为符号序列，再用 BPE 学习图子结构词汇表，使标准 Transformer（如 BERT/GTE）无需任何架构修改即可直接处理图数据，在 14 个 benchmark 上达到 SOTA。

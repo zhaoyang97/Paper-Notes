@@ -14,6 +14,9 @@ tags:
   - 相机位姿估计
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/efficiently_reconstructing_dynamic_scenes_one_d4rt_at_a_time/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/efficiently_reconstructing_dynamic_scenes_one_d4rt_at_a_time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficiently Reconstructing Dynamic Scenes One D4RT at a Time
 
 **会议**: CVPR 2026  
@@ -21,7 +24,8 @@ tags:
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Efficiently_Reconstructing_Dynamic_Scenes_One_D4RT_at_a_Time_CVPR_2026_paper.html)  
 **代码**: [项目页 (d4rt-paper.github.io)](https://d4rt-paper.github.io/)  
 **领域**: 重建与渲染  
-**关键词**: 动态4D重建, 点轨迹跟踪, 前馈Transformer, 按需查询解码, 相机位姿估计
+**关键词**: 动态4D重建, 点轨迹跟踪, 前馈Transformer, 按需查询解码, 相机位姿估计  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/efficiently_reconstructing_dynamic_scenes_one_d4rt_at_a_time/](https://papernotes.org/CVPR2026/3d_reconstruction/efficiently_reconstructing_dynamic_scenes_one_d4rt_at_a_time/)  
 
 ## 一句话总结
 D4RT 用一个统一的 encoder-decoder Transformer 先把视频编码为固定的全局场景表征，再以「独立查询任意时空点的 3D 位置」这一单一解码接口同时导出深度、点云、3D 点轨迹与相机内外参，在动态 4D 重建与跟踪上全面刷新 SOTA，位姿估计达 200+ FPS（比 VGGT 快约 9×、比 MegaSaM 快约 100×），3D 跟踪吞吐比对手高 18–300×。

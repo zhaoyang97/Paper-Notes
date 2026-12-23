@@ -13,13 +13,17 @@ tags:
   - "变分推断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/audio_speech/the_silent_thought_modeling_internal_cognition_in_full-duplex_spoken_dialogue_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/the_silent_thought_modeling_internal_cognition_in_full-duplex_spoken_dialogue_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Silent Thought: Modeling Internal Cognition in Full-Duplex Spoken Dialogue Models via Latent Reasoning
 
 **会议**: ICML 2026  
 **arXiv**: [2603.17837](https://arxiv.org/abs/2603.17837)  
 **代码**: 待确认  
 **领域**: 语音对话 / Full-duplex SDLM / 隐式推理  
-**关键词**: 全双工语音对话, 隐式思考, ELBO, 边听边想, 变分推断
+**关键词**: 全双工语音对话, 隐式思考, ELBO, 边听边想, 变分推断  
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/the_silent_thought_modeling_internal_cognition_in_full-duplex_spoken_dialogue_mo/](https://papernotes.org/ICML2026/audio_speech/the_silent_thought_modeling_internal_cognition_in_full-duplex_spoken_dialogue_mo/)  
 
 ## 一句话总结
 本文提出 FLAIR：让全双工口语对话模型（SDLM）在"听用户说话"的同时，把通常用来填 `<SIL>` 的步骤改成连续的隐式推理——通过一个 ELBO 训练目标 + 非因果"全局专家"提供后验，让因果 LLM 学会用一串嵌入向量"边听边想"，从而显著提升问答质量却不引入任何推理延迟。

@@ -13,13 +13,17 @@ tags:
   - "高效推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/pixel_to_gaussian_ultra-fast_continuous_super-resolution_with_2d_gaussian_modeli/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/pixel_to_gaussian_ultra-fast_continuous_super-resolution_with_2d_gaussian_modeli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pixel to Gaussian: Ultra-Fast Continuous Super-Resolution with 2D Gaussian Modeling
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SZvhmFntRA](https://openreview.net/forum?id=SZvhmFntRA)  
 **代码**: https://github.com/peylnog/ContinuousSR  
 **领域**: 图像恢复 / 任意尺度超分辨率  
-**关键词**: 任意尺度超分, 2D 高斯, 高斯泼溅, 连续信号重建, 高效推理
+**关键词**: 任意尺度超分, 2D 高斯, 高斯泼溅, 连续信号重建, 高效推理  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/pixel_to_gaussian_ultra-fast_continuous_super-resolution_with_2d_gaussian_modeli/](https://papernotes.org/ICLR2026/image_restoration/pixel_to_gaussian_ultra-fast_continuous_super-resolution_with_2d_gaussian_modeli/)  
 
 ## 一句话总结
 本文提出 ContinuousSR，用「像素到高斯」范式把低分辨率图像一次性显式重建成一张连续的 2D 高斯场，之后任意放大倍数都只靠一次约 1ms 的快速渲染完成，在七个基准上质量超过 SOTA（Manga109 上 +0.18 dB）的同时，连续放大 40 个尺度时整体加速 19.5×。

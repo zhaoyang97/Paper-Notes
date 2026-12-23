@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_reasoning/firescope_wildfire_risk_raster_prediction_with_a_chain-of-thought_oracle/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_reasoning/firescope_wildfire_risk_raster_prediction_with_a_chain-of-thought_oracle/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FireScope: Wildfire Risk Raster Prediction with a Chain-of-Thought Oracle
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.17171](https://arxiv.org/abs/2511.17171)  
 **代码**: https://firescope.ai/research （项目页，无开源仓库链接）  
 **领域**: LLM推理 / 多模态VLM / 遥感地理空间  
-**关键词**: 野火风险预测、思维链推理、栅格生成、跨洲泛化、GRPO
+**关键词**: 野火风险预测、思维链推理、栅格生成、跨洲泛化、GRPO  
+**网页版**: [https://papernotes.org/CVPR2026/llm_reasoning/firescope_wildfire_risk_raster_prediction_with_a_chain-of-thought_oracle/](https://papernotes.org/CVPR2026/llm_reasoning/firescope_wildfire_risk_raster_prediction_with_a_chain-of-thought_oracle/)  
 
 ## 一句话总结
 用一个 GRPO 微调、会写思维链的 VLM（Oracle）先把卫星图+气候推理成一个标量野火风险分，再用 FiLM 把这个分喂给轻量视觉 Encoder-Decoder 去生成高分辨率连续风险栅格——在「美国训练、欧洲测试」的跨洲设定下，显式语言推理显著提升了分布外泛化，且推理痕迹可被野火专家复原、可解释。

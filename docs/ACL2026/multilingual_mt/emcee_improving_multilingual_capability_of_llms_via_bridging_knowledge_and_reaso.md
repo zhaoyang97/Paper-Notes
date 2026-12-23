@@ -13,13 +13,17 @@ tags:
   - "cultural knowledge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/emcee_improving_multilingual_capability_of_llms_via_bridging_knowledge_and_reaso/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/emcee_improving_multilingual_capability_of_llms_via_bridging_knowledge_and_reaso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EMCEE: Improving Multilingual Capability of LLMs via Bridging Knowledge and Reasoning with Extracted Synthetic Multilingual Context
 
 **会议**: ACL2026  
 **arXiv**: [2503.05846](https://arxiv.org/abs/2503.05846)  
 **代码**: https://github.com/hamin2065/EMCEE  
 **领域**: 多语言LLM / Prompting  
-**关键词**: multilingual prompting, synthetic context, LLM-as-a-Judge, low-resource languages, cultural knowledge
+**关键词**: multilingual prompting, synthetic context, LLM-as-a-Judge, low-resource languages, cultural knowledge  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/emcee_improving_multilingual_capability_of_llms_via_bridging_knowledge_and_reaso/](https://papernotes.org/ACL2026/multilingual_mt/emcee_improving_multilingual_capability_of_llms_via_bridging_knowledge_and_reaso/)  
 
 ## 一句话总结
 EMCEE 让 LLM 先从自身参数中抽取与非英语 query 相关的合成多语言上下文，再把上下文增强回答与 CoT 推理回答交给 LLM-as-a-Judge 合并，在四个多语言任务上显著提升低资源语言表现。

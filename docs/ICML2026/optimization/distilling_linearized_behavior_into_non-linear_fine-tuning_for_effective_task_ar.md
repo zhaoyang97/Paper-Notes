@@ -13,13 +13,17 @@ tags:
   - "EK-FAC"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/distilling_linearized_behavior_into_non-linear_fine-tuning_for_effective_task_ar/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/distilling_linearized_behavior_into_non-linear_fine-tuning_for_effective_task_ar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distilling Linearized Behavior into Non-Linear Fine-Tuning for Effective Task Arithmetic
 
 **会议**: ICML 2026  
 **arXiv**: [2605.18993](https://arxiv.org/abs/2605.18993)  
 **代码**: https://github.com/apanariello4/merge-and-rebase  
 **领域**: 模型合并 / 模型压缩 / Task Arithmetic  
-**关键词**: task arithmetic, linearization, knowledge distillation, weight disentanglement, EK-FAC
+**关键词**: task arithmetic, linearization, knowledge distillation, weight disentanglement, EK-FAC  
+**网页版**: [https://papernotes.org/ICML2026/optimization/distilling_linearized_behavior_into_non-linear_fine-tuning_for_effective_task_ar/](https://papernotes.org/ICML2026/optimization/distilling_linearized_behavior_into_non-linear_fine-tuning_for_effective_task_ar/)  
 
 ## 一句话总结
 本文提出 DELTA：在线把"切空间线性化教师"的中间激活蒸馏到普通非线性学生 + EK-FAC 曲率正则 + 沿插值路径采样，让常规非线性 fine-tune 出来的 task vector 也具备线性化模型那种"可叠加、低干扰、对缩放鲁棒"的性质，同时不引入任何推理开销。

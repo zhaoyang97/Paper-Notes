@@ -14,13 +14,17 @@ tags:
   - "robust models"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/stretching_beyond_the_obvious_a_gradient-free_framework_to_unveil_the_hidden_lan/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/stretching_beyond_the_obvious_a_gradient-free_framework_to_unveil_the_hidden_lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stretching Beyond the Obvious: A Gradient-Free Framework to Unveil the Hidden Landscape of Visual Invariance
 
 **会议**: ICLR 2026  
 **arXiv**: [2506.17040](https://arxiv.org/abs/2506.17040)  
 **代码**: [GitHub](https://github.com/zoccolan-lab/SnS)  
 **领域**: 可解释性  
-**关键词**: visual invariance, gradient-free optimization, adversarial examples, feature visualization, CNN interpretability, robust models
+**关键词**: visual invariance, gradient-free optimization, adversarial examples, feature visualization, CNN interpretability, robust models  
+**网页版**: [https://papernotes.org/ICLR2026/physics/stretching_beyond_the_obvious_a_gradient-free_framework_to_unveil_the_hidden_lan/](https://papernotes.org/ICLR2026/physics/stretching_beyond_the_obvious_a_gradient-free_framework_to_unveil_the_hidden_lan/)  
 
 ## 一句话总结
 

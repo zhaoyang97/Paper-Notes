@@ -13,13 +13,17 @@ tags:
   - "LLM推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/representation_consistency_for_accurate_and_coherent_llm_answer_aggregation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/representation_consistency_for_accurate_and_coherent_llm_answer_aggregation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Representation Consistency for Accurate and Coherent LLM Answer Aggregation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.21590](https://arxiv.org/abs/2506.21590)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: 测试时扩展, 答案聚合, 内部表示一致性, 稀疏自编码器, LLM推理
+**关键词**: 测试时扩展, 答案聚合, 内部表示一致性, 稀疏自编码器, LLM推理  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/representation_consistency_for_accurate_and_coherent_llm_answer_aggregation/](https://papernotes.org/NeurIPS2025/interpretability/representation_consistency_for_accurate_and_coherent_llm_answer_aggregation/)  
 
 ## 一句话总结
 提出 Representation Consistency (RC)，通过分析 LLM 生成多个候选答案时内部激活的一致性来改进答案聚合：同一答案的多条推理路径如果内部表示高度一致则更可能正确，结合稀疏自编码器的稀疏变体 RC-S 效果最优，在 4 个 LLM 和 4 个推理数据集上一致优于 Self-Consistency。

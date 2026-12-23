@@ -13,6 +13,9 @@ tags:
   - "开放集时序检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/impact_influence_modeling_for_open-set_time_series_anomaly_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/impact_influence_modeling_for_open-set_time_series_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IMPACT: Influence Modeling for Open-Set Time Series Anomaly Detection
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/mala-lab/IMPACT  
 **领域**: 时序异常检测 / 开放集异常检测  
 **关键词**: 影响函数、伪异常生成、标签翻转、污染纠正、开放集时序检测  
+**网页版**: [https://papernotes.org/ICML2026/time_series/impact_influence_modeling_for_open-set_time_series_anomaly_detection/](https://papernotes.org/ICML2026/time_series/impact_influence_modeling_for_open-set_time_series_anomaly_detection/)  
 
 ## 一句话总结
 IMPACT 把"影响函数"同时拿来当探照灯和手术刀——先用一个多通道偏差损失训出初始模型并算出每个训练样本对验证风险的影响分数，再在风险下降的理论保证下，把高影响的污染未标样本一键翻成有标异常、把对风险贡献最小的"边界正常样本"沿梯度方向扰动成"未见过的伪异常"，最后用双头网络分别学已见与未见两类异常，在 8 个真实时序基准上稳定超越十多个无监督与开放集基线。

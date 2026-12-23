@@ -14,13 +14,17 @@ tags:
   - "fast matrix multiplication"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/discrepancy_minimization_in_input-sparsity_time/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/discrepancy_minimization_in_input-sparsity_time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discrepancy Minimization in Input-Sparsity Time
 
 **会议**: ICML2025  
 **arXiv**: [2210.12468](https://arxiv.org/abs/2210.12468)  
 **代码**: 无（纯理论工作）  
 **领域**: 其他/理论（组合优化、随机线性代数）  
-**关键词**: discrepancy minimization, input-sparsity time, leverage score sampling, sketching, Edge-Walk, partial coloring, fast matrix multiplication
+**关键词**: discrepancy minimization, input-sparsity time, leverage score sampling, sketching, Edge-Walk, partial coloring, fast matrix multiplication  
+**网页版**: [https://papernotes.org/ICML2025/others/discrepancy_minimization_in_input-sparsity_time/](https://papernotes.org/ICML2025/others/discrepancy_minimization_in_input-sparsity_time/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "最差组准确率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/image_generation/sage_subpopulation-aware_generative_enhancement_for_mitigating_spurious_correlat/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/image_generation/sage_subpopulation-aware_generative_enhancement_for_mitigating_spurious_correlat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAGE: Subpopulation-Aware Generative Enhancement for Mitigating Spurious Correlations
 
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/luoym-lym/SAGE](https://github.com/luoym-lym/SAGE)  
 **领域**: 图像生成  
 **关键词**: 虚假相关、潜在子群、扩散模型、数据增强、最差组准确率  
+**网页版**: [https://papernotes.org/AAAI2027/image_generation/sage_subpopulation-aware_generative_enhancement_for_mitigating_spurious_correlat/](https://papernotes.org/AAAI2027/image_generation/sage_subpopulation-aware_generative_enhancement_for_mitigating_spurious_correlat/)  
 
 ## 一句话总结
 

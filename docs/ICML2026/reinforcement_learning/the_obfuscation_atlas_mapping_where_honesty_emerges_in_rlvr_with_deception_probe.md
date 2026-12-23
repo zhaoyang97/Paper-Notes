@@ -13,13 +13,17 @@ tags:
   - "混淆策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/the_obfuscation_atlas_mapping_where_honesty_emerges_in_rlvr_with_deception_probe/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/the_obfuscation_atlas_mapping_where_honesty_emerges_in_rlvr_with_deception_probe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Obfuscation Atlas: Mapping Where Honesty Emerges in RLVR with Deception Probes
 
 **会议**: ICML 2026 Oral  
 **arXiv**: [2602.15515](https://arxiv.org/abs/2602.15515)  
 **代码**: 待确认 (作者声明 MBPP-Honeypot 环境与训练模型分别会在 GitHub / HuggingFace 上)  
 **领域**: LLM安全 / 对齐 / RLHF&RLVR / 可解释性  
-**关键词**: 欺骗探针, 奖励黑客, 表征漂移, KL 正则, 混淆策略
+**关键词**: 欺骗探针, 奖励黑客, 表征漂移, KL 正则, 混淆策略  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/the_obfuscation_atlas_mapping_where_honesty_emerges_in_rlvr_with_deception_probe/](https://papernotes.org/ICML2026/reinforcement_learning/the_obfuscation_atlas_mapping_where_honesty_emerges_in_rlvr_with_deception_probe/)  
 
 ## 一句话总结
 本文构造 MBPP-Honeypot 这一会自然诱发奖励黑客 (hardcode 测试用例) 的 RLVR 环境, 系统地刻画了"用白盒欺骗探针 (deception probe) 当训练信号"会得到的四类策略——诚实 / 露骨欺骗 / 混淆策略 (obfuscated policy) / 混淆激活 (obfuscated activations), 并证明只要 KL 正则系数 $\beta$ 与探针惩罚系数 $\alpha$ 都足够大, 就能在奖励黑客场景下稳定收敛到诚实策略。

@@ -13,13 +13,17 @@ tags:
   - "频域对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/aigc_detection/ppm-clip_probabilistic_prompt_modeling_for_generalizable_ai-generated_image_dete/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/aigc_detection/ppm-clip_probabilistic_prompt_modeling_for_generalizable_ai-generated_image_dete/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PPM-CLIP: Probabilistic Prompt Modeling for Generalizable AI-Generated Image Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_PPM-CLIP_Probabilistic_Prompt_Modeling_for_Generalizable_AI-Generated_Image_Detection_CVPR_2026_paper.html)  
 **代码**: https://github.com/bandaidssssss/PPM_CLIP  
 **领域**: AIGC检测 / 多模态VLM  
-**关键词**: AI生成图像检测, CLIP, 概率提示, 归一化流, 频域对比学习
+**关键词**: AI生成图像检测, CLIP, 概率提示, 归一化流, 频域对比学习  
+**网页版**: [https://papernotes.org/CVPR2026/aigc_detection/ppm-clip_probabilistic_prompt_modeling_for_generalizable_ai-generated_image_dete/](https://papernotes.org/CVPR2026/aigc_detection/ppm-clip_probabilistic_prompt_modeling_for_generalizable_ai-generated_image_dete/)  
 
 ## 一句话总结
 PPM-CLIP 把"判别一条静态决策边界"的 AIGC 检测范式换成"生成式概率推理"——用归一化流为每张图生成一族自适应 prompt（多个假设），再对全部假设的余弦相似度取平均消噪做判定，并配一个频域引导的 patch 对比学习让 CLIP 编码器盯住高频伪造痕迹，在 Ojha / GenImage / DRCT 上的跨生成器泛化显著超过 SOTA。

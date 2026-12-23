@@ -12,13 +12,17 @@ tags:
   - "Nyström 近似"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/interpretable_self-supervised_learning_via_representer_landmarks_and_nyström_app/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/interpretable_self-supervised_learning_via_representer_landmarks_and_nyström_app/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interpretable Self-Supervised Learning via Representer Landmarks and Nyström Approximation
 
 **会议**: ICML 2026  
 **arXiv**: [2509.24467](https://arxiv.org/abs/2509.24467)  
 **代码**: 待确认  
 **领域**: 可解释性 / 自监督学习  
-**关键词**: 自监督学习, 可解释性, Representer Theorem, eNTK, Nyström 近似
+**关键词**: 自监督学习, 可解释性, Representer Theorem, eNTK, Nyström 近似  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/interpretable_self-supervised_learning_via_representer_landmarks_and_nyström_app/](https://papernotes.org/ICML2026/interpretability/interpretable_self-supervised_learning_via_representer_landmarks_and_nyström_app/)  
 
 ## 一句话总结
 KREPES 用 eNTK 把任意 SSL 模型近似成核模型，再借 Representer 定理把表征写成"地标样本"的核加权组合，用 Nyström + 单步 GGN-Newton 把 SimCLR/BYOL/VICReg/Barlow Twins 等非凸目标的影响系数解析地解出来，从而无监督地审计 SSL 隐空间并扩展到 1M+ 数据集。

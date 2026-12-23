@@ -13,6 +13,9 @@ tags:
   - "数据高效"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/from_panel_to_pixel_zoom-in_vision-language_pretraining_from_biomedical_scientif/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/from_panel_to_pixel_zoom-in_vision-language_pretraining_from_biomedical_scientif/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Panel to Pixel: Zoom-In Vision-Language Pretraining from Biomedical Scientific Literature
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 医学图像 / 多模态VLM  
 **关键词**: 生物医学视觉语言预训练, 层级监督, 面板解构, 区域级对齐, 数据高效  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/from_panel_to_pixel_zoom-in_vision-language_pretraining_from_biomedical_scientif/](https://papernotes.org/CVPR2026/medical_imaging/from_panel_to_pixel_zoom-in_vision-language_pretraining_from_biomedical_scientif/)  
 
 ## 一句话总结
 针对生物医学文献图通常是「多面板 + 标注箭头」的复合图、而现有 VLP 却把整张图压成一对粗粒度图文对的问题，本文提出 Panel2Patch 数据流水线，用现成 LVLM 把文献图自动拆成「整图—单面板—局部区域」三级对齐图文对，再配一个跨层消息传递的 zoom-in 预训练框架，仅用前作 1/6 的数据就在多个生物医学基准上取得 SOTA。

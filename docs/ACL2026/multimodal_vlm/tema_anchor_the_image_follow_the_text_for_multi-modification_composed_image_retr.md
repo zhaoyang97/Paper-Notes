@@ -13,13 +13,17 @@ tags:
   - "视觉语言预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/tema_anchor_the_image_follow_the_text_for_multi-modification_composed_image_retr/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/tema_anchor_the_image_follow_the_text_for_multi-modification_composed_image_retr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TEMA: Anchor the Image, Follow the Text for Multi-Modification Composed Image Retrieval
 
 **会议**: ACL 2026  
 **arXiv**: [2604.21806](https://arxiv.org/abs/2604.21806)  
 **代码**: [https://github.com/lee-zixu/ACL26-TEMA/](https://github.com/lee-zixu/ACL26-TEMA/)  
 **领域**: 图像检索 / 多模态  
-**关键词**: 组合图像检索, 多修改文本, 实体映射, 细粒度检索, 视觉语言预训练
+**关键词**: 组合图像检索, 多修改文本, 实体映射, 细粒度检索, 视觉语言预训练  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/tema_anchor_the_image_follow_the_text_for_multi-modification_composed_image_retr/](https://papernotes.org/ACL2026/multimodal_vlm/tema_anchor_the_image_follow_the_text_for_multi-modification_composed_image_retr/)  
 
 ## 一句话总结
 

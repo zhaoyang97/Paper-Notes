@@ -13,13 +13,17 @@ tags:
   - "图像去模糊"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_restoration/urwkv_unified_rwkv_model_with_multi-state_perspective_for_low-light_image_restor/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/urwkv_unified_rwkv_model_with_multi-state_perspective_for_low-light_image_restor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # URWKV: Unified RWKV Model with Multi-State Perspective for Low-Light Image Restoration
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.23068](https://arxiv.org/abs/2505.23068)  
 **代码**: [https://github.com/FZU-N/URWKV](https://github.com/FZU-N/URWKV)  
 **领域**: 图像复原 / 低光图像增强  
-**关键词**: 低光图像增强, RWKV, 多状态机制, 统一模型, 图像去模糊
+**关键词**: 低光图像增强, RWKV, 多状态机制, 统一模型, 图像去模糊  
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/urwkv_unified_rwkv_model_with_multi-state_perspective_for_low-light_image_restor/](https://papernotes.org/CVPR2025/image_restoration/urwkv_unified_rwkv_model_with_multi-state_perspective_for_low-light_image_restor/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "隐空间扩散生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/proteinae_protein_diffusion_autoencoders_for_structure_encoding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/proteinae_protein_diffusion_autoencoders_for_structure_encoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProteinAE: Protein Diffusion Autoencoders for Structure Encoding
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tYLCkzHAM2](https://openreview.net/forum?id=tYLCkzHAM2)  
 **代码**: [https://github.com/OnlyLoveKFC/ProteinAE_v1](https://github.com/OnlyLoveKFC/ProteinAE_v1)  
 **领域**: 蛋白质结构编码 / 扩散模型 / 表示学习 / AI for Science  
-**关键词**: 蛋白质自编码器、流匹配、连续隐空间、非等变 Transformer、隐空间扩散生成
+**关键词**: 蛋白质自编码器、流匹配、连续隐空间、非等变 Transformer、隐空间扩散生成  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/proteinae_protein_diffusion_autoencoders_for_structure_encoding/](https://papernotes.org/ICLR2026/computational_biology/proteinae_protein_diffusion_autoencoders_for_structure_encoding/)  
 
 ## 一句话总结
 ProteinAE 用一个非等变的 Diffusion Transformer，把蛋白质骨架坐标直接在 E(3) 空间压成连续紧凑的隐表示，只靠单一流匹配损失端到端训练，重建精度（Cα RMSD）大幅超越现有离散 tokenizer，并在此隐空间上搭建出可与结构域扩散模型抗衡、却快近 10 倍的蛋白质生成模型。

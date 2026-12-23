@@ -13,13 +13,17 @@ tags:
   - "端到端驾驶"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/drivex_omni_scene_modeling_for_learning_generalizable_world_knowledge_in_autonom/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/drivex_omni_scene_modeling_for_learning_generalizable_world_knowledge_in_autonom/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DriveX: Omni Scene Modeling for Learning Generalizable World Knowledge in Autonomous Driving
 
 **会议**: ICCV 2025  
 **arXiv**: [2505.19239](https://arxiv.org/abs/2505.19239)  
 **代码**: 无  
 **领域**: 自动驾驶  
-**关键词**: 世界模型, 自监督学习, BEV表示, 点云预测, 端到端驾驶
+**关键词**: 世界模型, 自监督学习, BEV表示, 点云预测, 端到端驾驶  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/drivex_omni_scene_modeling_for_learning_generalizable_world_knowledge_in_autonom/](https://papernotes.org/ICCV2025/autonomous_driving/drivex_omni_scene_modeling_for_learning_generalizable_world_knowledge_in_autonom/)  
 
 ## 一句话总结
 

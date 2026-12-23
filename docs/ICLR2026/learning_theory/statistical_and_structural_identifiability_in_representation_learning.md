@@ -13,12 +13,16 @@ tags:
   - "近等距"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/statistical_and_structural_identifiability_in_representation_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/statistical_and_structural_identifiability_in_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Statistical and Structural Identifiability in Representation Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Wa3cfE3Iay](https://openreview.net/forum?id=Wa3cfE3Iay)  
 **领域**: 表示学习理论 / 可辨识性  
-**关键词**: 可辨识性、表示学习、ICA、解耦、近等距
+**关键词**: 可辨识性、表示学习、ICA、解耦、近等距  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/statistical_and_structural_identifiability_in_representation_learning/](https://papernotes.org/ICLR2026/learning_theory/statistical_and_structural_identifiability_in_representation_learning/)  
 
 ## 一句话总结
 本文把"表示稳定性"拆成两个独立概念——统计可辨识性（多次重训得到一致表示）与结构可辨识性（表示对齐到真实生成因子），提出带误差容忍 $\epsilon$ 的"近可辨识"定义，证明了一类带非线性解码器模型（MAE、监督学习器、GPT 中间层）的统计 $\epsilon$-近可辨识，并指出用线性 ICA 后处理潜空间即可消除剩余线性不确定性，得到一个极简的解耦"配方"，在合成解耦基准上用 vanilla autoencoder 就达到 SOTA，在细胞显微的基础模型上把生物变异与批次效应分开。

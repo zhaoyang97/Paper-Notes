@@ -13,13 +13,17 @@ tags:
   - "网络安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_evaluation/enigma_interactive_tools_substantially_assist_lm_agents_in_finding_security_vuln/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_evaluation/enigma_interactive_tools_substantially_assist_lm_agents_in_finding_security_vuln/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EnIGMA: Interactive Tools Substantially Assist LM Agents in Finding Security Vulnerabilities
 
 **会议**: ICML 2025  
 **arXiv**: [2409.16165](https://arxiv.org/abs/2409.16165)  
 **代码**: [https://github.com/SWE-agent/SWE-agent/tree/v0.7](https://github.com/SWE-agent/SWE-agent/tree/v0.7)  
 **领域**: LLM评测  
-**关键词**: LLM Agent, CTF挑战, 安全漏洞, 交互式工具, 网络安全
+**关键词**: LLM Agent, CTF挑战, 安全漏洞, 交互式工具, 网络安全  
+**网页版**: [https://papernotes.org/ICML2025/llm_evaluation/enigma_interactive_tools_substantially_assist_lm_agents_in_finding_security_vuln/](https://papernotes.org/ICML2025/llm_evaluation/enigma_interactive_tools_substantially_assist_lm_agents_in_finding_security_vuln/)  
 
 ## 一句话总结
 EnIGMA 是一个用于自主解决 Capture The Flag (CTF) 挑战的 LM agent，通过引入新型交互式 Agent 工具（调试器和服务器连接工具），首次使 LM agent 能够运行交互式终端程序，在 4 个基准的 390 个 CTF 挑战上取得 SOTA，并发现了 "soliloquizing" 这一新的幻觉现象。

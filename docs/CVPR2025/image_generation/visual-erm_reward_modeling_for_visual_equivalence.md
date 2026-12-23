@@ -14,13 +14,17 @@ tags:
   - "测试时缩放"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/visual-erm_reward_modeling_for_visual_equivalence/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/visual-erm_reward_modeling_for_visual_equivalence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual-ERM: Reward Modeling for Visual Equivalence
 
 **会议**: CVPR2025  
 **arXiv**: [2603.13224](https://arxiv.org/abs/2603.13224)  
 **代码**: [GitHub](https://github.com/InternLM/Visual-ERM)  
 **领域**: 图像生成  
-**关键词**: 奖励模型, vision-to-code, 强化学习, visual equivalence, chart-to-code, 测试时缩放
+**关键词**: 奖励模型, vision-to-code, 强化学习, visual equivalence, chart-to-code, 测试时缩放  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/visual-erm_reward_modeling_for_visual_equivalence/](https://papernotes.org/CVPR2025/image_generation/visual-erm_reward_modeling_for_visual_equivalence/)  
 
 ## 一句话总结
 提出 Visual-ERM，一个多模态生成式奖励模型，在视觉空间中直接评估 vision-to-code 任务的渲染质量，提供细粒度、可解释、任务无关的奖励信号，用于 RL 训练和测试时缩放。

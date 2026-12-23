@@ -13,13 +13,17 @@ tags:
   - "RLAIF"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/reverse_constitutional_ai_a_framework_for_controllable_toxic_data_generation_via/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/reverse_constitutional_ai_a_framework_for_controllable_toxic_data_generation_via/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reverse Constitutional AI: A Framework for Controllable Toxic Data Generation via Probability-Clamped RLAIF
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.17769](https://arxiv.org/abs/2604.17769)  
 **代码**: [https://github.com/ZeroLoss-Lab/R-CAI](https://github.com/ZeroLoss-Lab/R-CAI)  
 **领域**: 安全  
-**关键词**: 红队对抗, 对抗数据合成, 逆宪法AI, 概率截断, RLAIF
+**关键词**: 红队对抗, 对抗数据合成, 逆宪法AI, 概率截断, RLAIF  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/reverse_constitutional_ai_a_framework_for_controllable_toxic_data_generation_via/](https://papernotes.org/ACL2026/llm_safety/reverse_constitutional_ai_a_framework_for_controllable_toxic_data_generation_via/)  
 
 ## 一句话总结
 

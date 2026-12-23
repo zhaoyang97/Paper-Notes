@@ -13,13 +13,17 @@ tags:
   - "DARPA Triage Challenge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/multimodal_bayesian_network_for_robust_assessment_of_casualties_in_autonomous_tr/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/multimodal_bayesian_network_for_robust_assessment_of_casualties_in_autonomous_tr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Bayesian Network for Robust Assessment of Casualties in Autonomous Triage
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.18908](https://arxiv.org/abs/2512.18908)  
 **代码**: 无  
 **领域**: 医学AI/概率图模型/自主分诊  
-**关键词**: 贝叶斯网络, 大规模伤亡事件, 多模态融合, 自主分诊, DARPA Triage Challenge
+**关键词**: 贝叶斯网络, 大规模伤亡事件, 多模态融合, 自主分诊, DARPA Triage Challenge  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/multimodal_bayesian_network_for_robust_assessment_of_casualties_in_autonomous_tr/](https://papernotes.org/NeurIPS2025/medical_imaging/multimodal_bayesian_network_for_robust_assessment_of_casualties_in_autonomous_tr/)  
 
 ## 一句话总结
 

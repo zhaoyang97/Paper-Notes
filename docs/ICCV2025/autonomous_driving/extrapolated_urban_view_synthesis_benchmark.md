@@ -12,13 +12,17 @@ tags:
   - "extrapolation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/extrapolated_urban_view_synthesis_benchmark/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/extrapolated_urban_view_synthesis_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Extrapolated Urban View Synthesis Benchmark
 
 **会议**: ICCV2025  
 **arXiv**: [2412.05256](https://arxiv.org/abs/2412.05256)  
 **代码**: [项目主页](https://ai4ce.github.io/EUVS-Benchmark)  
 **领域**: 自动驾驶  
-**关键词**: novel view synthesis, 3D Gaussian Splatting, benchmark, extrapolation, autonomous driving
+**关键词**: novel view synthesis, 3D Gaussian Splatting, benchmark, extrapolation, autonomous driving  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/extrapolated_urban_view_synthesis_benchmark/](https://papernotes.org/ICCV2025/autonomous_driving/extrapolated_urban_view_synthesis_benchmark/)  
 
 ## 一句话总结
 

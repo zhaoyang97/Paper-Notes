@@ -13,13 +13,17 @@ tags:
   - "自适应学习率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/ttt3r_3d_reconstruction_as_test-time_training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/ttt3r_3d_reconstruction_as_test-time_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TTT3R: 3D Reconstruction as Test-Time Training
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aMs6FtNaY5](https://openreview.net/forum?id=aMs6FtNaY5)  
 **代码**: https://rover-xingyu.github.io/TTT3R  
 **领域**: 其他  
-**关键词**: 在线3D重建, 测试时训练, 循环神经网络, 长度泛化, 自适应学习率
+**关键词**: 在线3D重建, 测试时训练, 循环神经网络, 长度泛化, 自适应学习率  
+**网页版**: [https://papernotes.org/ICLR2026/others/ttt3r_3d_reconstruction_as_test-time_training/](https://papernotes.org/ICLR2026/others/ttt3r_3d_reconstruction_as_test-time_training/)  
 
 ## 一句话总结
 把循环式 3D 重建模型 CUT3R 的状态更新重新解读为一个测试时在线学习问题，用记忆状态与新观测之间的对齐置信度推导出一个闭式的、逐 token 的自适应学习率来门控状态更新，从而在不训练、不加参数的前提下大幅缓解长序列遗忘——全局位姿精度比基线提升 2×，同时仍保持 20 FPS、6 GB 显存处理上千张图像。

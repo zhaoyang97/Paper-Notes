@@ -13,6 +13,9 @@ tags:
   - "显存预算分配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/3d_reconstruction/ghost_geometry-hierarchical_online_streaming_token_eviction_for_efficient_3d_rec/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/3d_reconstruction/ghost_geometry-hierarchical_online_streaming_token_eviction_for_efficient_3d_rec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GHOST: Geometry-Hierarchical Online Streaming Token Eviction for Efficient 3D Reconstruction
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=qhHNkQs6l0](https://openreview.net/forum?id=qhHNkQs6l0)  
 **代码**: [https://github.com/lokiniuniu/GHOST](https://github.com/lokiniuniu/GHOST)  
 **领域**: 重建与渲染  
-**关键词**: 流式3D重建, KV Cache压缩, 几何层级打分, Token驱逐, 显存预算分配
+**关键词**: 流式3D重建, KV Cache压缩, 几何层级打分, Token驱逐, 显存预算分配  
+**网页版**: [https://papernotes.org/NeurIPS2026/3d_reconstruction/ghost_geometry-hierarchical_online_streaming_token_eviction_for_efficient_3d_rec/](https://papernotes.org/NeurIPS2026/3d_reconstruction/ghost_geometry-hierarchical_online_streaming_token_eviction_for_efficient_3d_rec/)  
 
 ## 一句话总结
 针对长序列单目流式3D重建中KV Cache线性膨胀的显存瓶颈，GHOST提出一种无需训练的几何层级Token驱逐框架，利用模型自身的位姿、深度与点图置信度进行双尺度动态淘汰，结合特殊标记特权保护与余弦相似度层间预算分配，在显存削减近半的同时实现1.75倍推理加速且重建精度无损。

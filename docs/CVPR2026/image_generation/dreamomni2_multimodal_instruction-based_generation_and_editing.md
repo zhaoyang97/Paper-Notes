@@ -13,13 +13,17 @@ tags:
   - "统一生成编辑模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/dreamomni2_multimodal_instruction-based_generation_and_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/dreamomni2_multimodal_instruction-based_generation_and_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DreamOmni2: Multimodal Instruction-based Generation and Editing
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xia_DreamOmni2_Multimodal_Instruction-based_Generation_and_Editing_CVPR_2026_paper.html)  
 **代码**: https://github.com/dvlab-research/DreamOmni2 (有)  
 **领域**: 图像生成 / 扩散模型  
-**关键词**: 多模态指令编辑, 主体驱动生成, 抽象属性, 特征混合数据合成, 统一生成编辑模型
+**关键词**: 多模态指令编辑, 主体驱动生成, 抽象属性, 特征混合数据合成, 统一生成编辑模型  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/dreamomni2_multimodal_instruction-based_generation_and_editing/](https://papernotes.org/CVPR2026/image_generation/dreamomni2_multimodal_instruction-based_generation_and_editing/)  
 
 ## 一句话总结
 DreamOmni2 把"指令编辑"和"主体驱动生成"升级成**带参考图的多模态指令任务**，既能引用具体物体也能引用材质/姿态/发型/风格这类抽象属性；它用一套三阶段合成数据流水线造出训练对，再给统一编辑模型 Flux Kontext 加上 index encoding + 位置编码偏移和 VLM 联合训练，使其支持多参考图输入并读懂复杂口语指令，在自建 benchmark 上人评胜过 GPT-4o / Nano Banana。

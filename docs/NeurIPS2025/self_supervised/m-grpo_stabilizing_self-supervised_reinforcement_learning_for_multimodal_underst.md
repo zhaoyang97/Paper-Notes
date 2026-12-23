@@ -14,13 +14,17 @@ tags:
   - "伪标签"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/self_supervised/m-grpo_stabilizing_self-supervised_reinforcement_learning_for_multimodal_underst/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/m-grpo_stabilizing_self-supervised_reinforcement_learning_for_multimodal_underst/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # M-GRPO: Stabilizing Self-Supervised Reinforcement Learning for Large Language Models with Momentum-Anchored Policy Optimization
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.13070](https://arxiv.org/abs/2512.13070)  
 **代码**: [https://github.com/M_GRPO](https://github.com/M_GRPO)  
 **领域**: 自监督  
-**关键词**: 自监督强化学习, 策略崩溃, 动量锚定, GRPO, 熵过滤, 伪标签
+**关键词**: 自监督强化学习, 策略崩溃, 动量锚定, GRPO, 熵过滤, 伪标签  
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/m-grpo_stabilizing_self-supervised_reinforcement_learning_for_multimodal_underst/](https://papernotes.org/NeurIPS2025/self_supervised/m-grpo_stabilizing_self-supervised_reinforcement_learning_for_multimodal_underst/)  
 
 ## 一句话总结
 

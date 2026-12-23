@@ -12,6 +12,9 @@ tags:
   - "Weakly Supervised"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/audio_speech/label-anticipated_event_disentanglement_for_audio-visual_video_parsing/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/audio_speech/label-anticipated_event_disentanglement_for_audio-visual_video_parsing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Label-Anticipated Event Disentanglement for Audio-Visual Video Parsing
 
 **会议**: ECCV2024  
@@ -19,7 +22,8 @@ tags:
 **作者**: Jinxing Zhou, Dan Guo, Yuxin Mao, Yiran Zhong, Xiaojun Chang, Meng Wang (合肥工业大学, 西北工业大学, 上海AI Lab, 中科大, MBZUAI)
 **代码**: 待确认  
 **领域**: 音频语音  
-**关键词**: Audio-Visual Video Parsing, Event Disentanglement, Label Semantic Projection, Weakly Supervised
+**关键词**: Audio-Visual Video Parsing, Event Disentanglement, Label Semantic Projection, Weakly Supervised  
+**网页版**: [https://papernotes.org/ECCV2024/audio_speech/label-anticipated_event_disentanglement_for_audio-visual_video_parsing/](https://papernotes.org/ECCV2024/audio_speech/label-anticipated_event_disentanglement_for_audio-visual_video_parsing/)  
 
 ## 一句话总结
 

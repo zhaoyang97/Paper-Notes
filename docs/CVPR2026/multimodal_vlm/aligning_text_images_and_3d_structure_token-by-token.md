@@ -13,13 +13,17 @@ tags:
   - "统一token空间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/aligning_text_images_and_3d_structure_token-by-token/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/aligning_text_images_and_3d_structure_token-by-token/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning Text, Images and 3D Structure Token-by-Token
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sahoo_Aligning_Text_Images_and_3D_Structure_Token-by-Token_CVPR_2026_paper.html)  
 **代码**: https://glab-caltech.github.io/kyvo （项目页，承诺开源代码与数据）  
 **领域**: 多模态VLM  
-**关键词**: 结构化3D模态, 自回归多模态LLM, 3D token化, 单图3D重建, 统一token空间
+**关键词**: 结构化3D模态, 自回归多模态LLM, 3D token化, 单图3D重建, 统一token空间  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/aligning_text_images_and_3d_structure_token-by-token/](https://papernotes.org/CVPR2026/multimodal_vlm/aligning_text_images_and_3d_structure_token-by-token/)  
 
 ## 一句话总结
 本文提出 Kyvo——一个把"结构化 3D 场景"当作第三种模态、和文本/图像放进同一 token 空间的 decoder-only 自回归 LLM（基于 Llama-3.2-1B），并通过一本"cookbook"系统给出 3D 形状 token 化、坐标编码、序列设计等关键配方，使单个模型就能做渲染、单图 3D 重建/识别、指令编辑、问答四类 3D 任务。

@@ -13,6 +13,9 @@ tags:
   - "GenBlemish-27K"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/agentic_retoucher_for_texttoimage_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/agentic_retoucher_for_texttoimage_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agentic Retoucher for Text-To-Image Generation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 图像生成 / Agent / 图像质量评估  
 **关键词**: T2I后处理, 感知-推理-行动循环, 扭曲检测, 局部修复, GenBlemish-27K  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/agentic_retoucher_for_texttoimage_generation/](https://papernotes.org/CVPR2026/image_generation/agentic_retoucher_for_texttoimage_generation/)  
 
 ## 一句话总结
 Agentic Retoucher 将 T2I 生成后的缺陷修复重构为"感知→推理→行动"的人类式闭环决策过程，用三个协作 agent 分别做上下文感知的扭曲检测、人类对齐的诊断推理和自适应局部修复，在 GenBlemish-27K 上 plausibility 提升 2.89 分，83.2% 的结果被人类评为优于原图。

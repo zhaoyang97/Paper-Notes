@@ -13,13 +13,17 @@ tags:
   - "maximum return relabeling"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/self-improving_skill_learning_for_robust_skill-based_meta-reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/self-improving_skill_learning_for_robust_skill-based_meta-reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Improving Skill Learning for Robust Skill-based Meta-Reinforcement Learning
 
 **会议**: ICLR 2026  
 **arXiv**: [2502.03752](https://arxiv.org/abs/2502.03752)  
 **代码**: [github.com/epsilog/SISL](https://github.com/epsilog/SISL)  
 **领域**: 强化学习 / 元学习 / 技能学习  
-**关键词**: meta-RL, skill learning, noisy demonstrations, self-improvement, maximum return relabeling
+**关键词**: meta-RL, skill learning, noisy demonstrations, self-improvement, maximum return relabeling  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/self-improving_skill_learning_for_robust_skill-based_meta-reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/self-improving_skill_learning_for_robust_skill-based_meta-reinforcement_learning/)  
 
 ## 一句话总结
 

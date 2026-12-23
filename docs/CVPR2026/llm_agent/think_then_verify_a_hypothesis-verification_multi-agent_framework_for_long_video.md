@@ -13,13 +13,17 @@ tags:
   - "证据推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_agent/think_then_verify_a_hypothesis-verification_multi-agent_framework_for_long_video/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/think_then_verify_a_hypothesis-verification_multi-agent_framework_for_long_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Think, Then Verify: A Hypothesis-Verification Multi-Agent Framework for Long Video Understanding
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.04977](https://arxiv.org/abs/2603.04977)  
 **代码**: [GitHub](https://github.com/Haorane/VideoHV-Agent)  
 **领域**: LLM Agent  
-**关键词**: 长视频理解, 多智能体, 假设验证, VideoQA, 证据推理
+**关键词**: 长视频理解, 多智能体, 假设验证, VideoQA, 证据推理  
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/think_then_verify_a_hypothesis-verification_multi-agent_framework_for_long_video/](https://papernotes.org/CVPR2026/llm_agent/think_then_verify_a_hypothesis-verification_multi-agent_framework_for_long_video/)  
 
 ## 一句话总结
 提出 VideoHV-Agent，将长视频问答重新建模为"假设-验证"过程：Thinker 将答案选项改写为可测试假设，Judge 提取区分性线索，Verifier 在视频中定位证据进行验证，Answer 综合证据给出最终答案，在 EgoSchema/NextQA/IntentQA 三个基准上取得 SOTA，同时推理效率优于现有 Agent 方法。

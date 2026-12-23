@@ -13,13 +13,17 @@ tags:
   - "联合信念估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/reinforcement_learning/efficient_multiagent_planning_via_shared_action_suggestions/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/efficient_multiagent_planning_via_shared_action_suggestions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Multiagent Planning via Shared Action Suggestions
 
 **会议**: AAAI 2026  
 **arXiv**: [2412.11430](https://arxiv.org/abs/2412.11430)  
 **代码**: [github.com/sisl/MCAS](https://github.com/sisl/MCAS)  
 **领域**: 强化学习  
-**关键词**: Dec-POMDP, 多智能体规划, 动作建议通信, 信念推断, 联合信念估计
+**关键词**: Dec-POMDP, 多智能体规划, 动作建议通信, 信念推断, 联合信念估计  
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/efficient_multiagent_planning_via_shared_action_suggestions/](https://papernotes.org/AAAI2026/reinforcement_learning/efficient_multiagent_planning_via_shared_action_suggestions/)  
 
 ## 一句话总结
 

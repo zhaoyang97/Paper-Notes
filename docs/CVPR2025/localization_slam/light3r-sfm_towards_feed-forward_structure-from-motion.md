@@ -13,13 +13,17 @@ tags:
   - "点图回归"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/localization_slam/light3r-sfm_towards_feed-forward_structure-from-motion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/light3r-sfm_towards_feed-forward_structure-from-motion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Light3R-SfM: Towards Feed-forward Structure-from-Motion
 
 **会议**: CVPR 2025  
 **arXiv**: [2501.14914](https://arxiv.org/abs/2501.14914)  
 **代码**: 无  
 **领域**: 几何匹配与定位  
-**关键词**: 前馈SfM, 全局对齐, 注意力机制, 最短路径树, 点图回归
+**关键词**: 前馈SfM, 全局对齐, 注意力机制, 最短路径树, 点图回归  
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/light3r-sfm_towards_feed-forward_structure-from-motion/](https://papernotes.org/CVPR2025/localization_slam/light3r-sfm_towards_feed-forward_structure-from-motion/)  
 
 ## 一句话总结
 

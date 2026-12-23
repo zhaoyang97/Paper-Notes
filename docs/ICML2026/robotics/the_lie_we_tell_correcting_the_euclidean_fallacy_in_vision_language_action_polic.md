@@ -13,13 +13,17 @@ tags:
   - "CALVIN"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/the_lie_we_tell_correcting_the_euclidean_fallacy_in_vision_language_action_polic/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/the_lie_we_tell_correcting_the_euclidean_fallacy_in_vision_language_action_polic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Lie We Tell: Correcting the Euclidean Fallacy in Vision-Language-Action Policies via Score Matching on Tangent Space
 
 **会议**: ICML 2026  
 **arXiv**: [2606.01847](https://arxiv.org/abs/2606.01847)  
 **代码**: 论文未声明（仅 NSTC/NVIDIA 致谢，未给仓库链接）  
 **领域**: 机器人 / VLA 策略 / 扩散模型  
-**关键词**: SE(3) 流形, Lie 群扩散, 左不变 SDE, 切空间 score matching, CALVIN
+**关键词**: SE(3) 流形, Lie 群扩散, 左不变 SDE, 切空间 score matching, CALVIN  
+**网页版**: [https://papernotes.org/ICML2026/robotics/the_lie_we_tell_correcting_the_euclidean_fallacy_in_vision_language_action_polic/](https://papernotes.org/ICML2026/robotics/the_lie_we_tell_correcting_the_euclidean_fallacy_in_vision_language_action_polic/)  
 
 ## 一句话总结
 Lie Diffuser Actor (LDA) 把扩散过程从把 SE(3) 位姿展平成 $\mathbb{R}^{12}$ 的"欧氏谎言"修正回流形原生：通过左不变 SDE 在李代数 $\mathfrak{se}(3)$ 中注入噪声、用指数映射回拉到流形、tangent-space 预测 score，理论上同时获得流形闭合、坐标系等变与测地线最优性，在 CALVIN ABC→D 上把平均任务长度从 3.27 推到 3.51。

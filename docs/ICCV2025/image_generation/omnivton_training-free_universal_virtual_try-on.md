@@ -13,6 +13,9 @@ tags:
   - "pose alignment"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/omnivton_training-free_universal_virtual_try-on/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/omnivton_training-free_universal_virtual_try-on/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniVTON: Training-Free Universal Virtual Try-On
 
 **会议**: ICCV2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/Jerome-Young/OmniVTON)  
 **领域**: 图像生成  
 **关键词**: virtual try-on, training-free, diffusion model, garment warping, pose alignment  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/omnivton_training-free_universal_virtual_try-on/](https://papernotes.org/ICCV2025/image_generation/omnivton_training-free_universal_virtual_try-on/)  
 
 ## 一句话总结
 

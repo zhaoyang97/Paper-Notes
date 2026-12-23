@@ -13,13 +13,17 @@ tags:
   - "未见评测任务"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/duet_optimizing_llm_training_data_mixtures_via_noisy_feedback_from_unseen_downst/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/duet_optimizing_llm_training_data_mixtures_via_noisy_feedback_from_unseen_downst/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DUET: Optimizing LLM Training Data Mixtures via Noisy Feedback from Unseen, Downstream Evaluation Tasks
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=9QpBwvTfBh](https://openreview.net/forum?id=9QpBwvTfBh)  
 **代码**: https://github.com/chenzhiliang94/BO-for-LLMs  
 **领域**: LLM预训练 / 数据混合 / 贝叶斯优化  
-**关键词**: 数据混合, 数据选择, 贝叶斯优化, 影响函数, 未见评测任务
+**关键词**: 数据混合, 数据选择, 贝叶斯优化, 影响函数, 未见评测任务  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/duet_optimizing_llm_training_data_mixtures_via_noisy_feedback_from_unseen_downst/](https://papernotes.org/ICLR2026/llm_pretraining/duet_optimizing_llm_training_data_mixtures_via_noisy_feedback_from_unseen_downst/)  
 
 ## 一句话总结
 DUET 面对"评测任务数据看不见、只能拿到多轮粗糙噪声反馈"的现实场景，用"全局贝叶斯优化调数据域配比 + 局部影响函数挑高质量样本"交替迭代的方式优化 LLM 训练数据混合，并给出收敛性证明，在多个语言任务上显著超过 DoReMi、LESS 等需要细粒度数据信息的方法。

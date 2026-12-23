@@ -15,6 +15,9 @@ tags:
   - "PDHG"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/a_memory-efficient_hierarchical_algorithm_for_large-scale_optimal_transport_prob/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/a_memory-efficient_hierarchical_algorithm_for_large-scale_optimal_transport_prob/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Memory-Efficient Hierarchical Algorithm for Large-scale Optimal Transport Problems
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: optimization  
 **关键词**: 最优传输, Wasserstein 距离, 线性规划, 多尺度算法, 内存高效, GPU 并行, PDHG  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/a_memory-efficient_hierarchical_algorithm_for_large-scale_optimal_transport_prob/](https://papernotes.org/ICLR2026/optimization/a_memory-efficient_hierarchical_algorithm_for_large-scale_optimal_transport_prob/)  
 
 ## 一句话总结
 提出 HALO——一个面向大规模最优传输（OT）问题的多尺度分层求解框架，用"粗到细 warm-start + 活跃支撑集剪枝 + factorization-free 一阶 LP 求解器"把内存压到 $O(n)$，在 $1024^2$ 像素图像上相比最强基线实现 8.9× 提速、70.5% 显存削减，并给出一个尺度无关的迭代复杂度上界。

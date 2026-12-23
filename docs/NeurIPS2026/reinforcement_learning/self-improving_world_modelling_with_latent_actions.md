@@ -12,6 +12,9 @@ tags:
   - "变分互信息"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/reinforcement_learning/self-improving_world_modelling_with_latent_actions/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/self-improving_world_modelling_with_latent_actions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Improving World Modelling with Latent Actions
 
 **会议**: NeurIPS 2026  
@@ -19,7 +22,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=4ow6O2MFtV](https://openreview.net/forum?id=4ow6O2MFtV)  
 **代码**: [https://github.com/yfqiu-nlp/swirl](https://github.com/yfqiu-nlp/swirl)  
 **领域**: 强化学习  
-**关键词**: 世界模型、强化学习、潜动作、自进化、变分互信息
+**关键词**: 世界模型、强化学习、潜动作、自进化、变分互信息  
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/self-improving_world_modelling_with_latent_actions/](https://papernotes.org/NeurIPS2026/reinforcement_learning/self-improving_world_modelling_with_latent_actions/)  
 
 ## 一句话总结
 提出自进化世界模型框架 SWIRL，将动作视为潜变量，通过前向世界模型与逆动力学模型在 GRPO 下交替充当策略与奖励进行对偶强化学习，仅凭无动作标注的状态转移序列即可实现世界动力学预测能力的自主提升。

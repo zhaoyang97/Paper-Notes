@@ -13,13 +13,17 @@ tags:
   - "OCR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/florence-vl_enhancing_vision-language_models_with_generative_vision_encoder_and_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/florence-vl_enhancing_vision-language_models_with_generative_vision_encoder_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Florence-VL: Enhancing Vision-Language Models with Generative Vision Encoder and Depth-Breadth Fusion
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.04424](https://arxiv.org/abs/2412.04424)  
 **代码**: [https://github.com/JiuhaiChen/Florence-VL](https://github.com/JiuhaiChen/Florence-VL)  
 **领域**: 多模态VLM  
-**关键词**: 生成式视觉编码器、Florence-2、深度-广度融合、多任务特征提取、OCR增强
+**关键词**: 生成式视觉编码器、Florence-2、深度-广度融合、多任务特征提取、OCR增强  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/florence-vl_enhancing_vision-language_models_with_generative_vision_encoder_and_/](https://papernotes.org/CVPR2025/multimodal_vlm/florence-vl_enhancing_vision-language_models_with_generative_vision_encoder_and_/)  
 
 ## 一句话总结
 用生成式视觉基础模型 Florence-2 替换 CLIP 作为 VLM 视觉编码器，通过"深度-广度融合"（DBFusion）整合底层 DaViT 特征和三种任务提示（描述/OCR/定位）的高层特征，以单编码器 576 token 实现超越多编码器方案的性能。

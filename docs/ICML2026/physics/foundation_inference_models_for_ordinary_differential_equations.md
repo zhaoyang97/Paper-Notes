@@ -13,13 +13,17 @@ tags:
   - "向量场"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/physics/foundation_inference_models_for_ordinary_differential_equations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/physics/foundation_inference_models_for_ordinary_differential_equations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Foundation Inference Models for Ordinary Differential Equations
 
 **会议**: ICML2026  
 **arXiv**: [2602.08733](https://arxiv.org/abs/2602.08733)  
 **代码**: https://fim4science.github.io/OpenFIM/intro.html  
 **领域**: 科学机器学习 / 动力系统  
-**关键词**: ODE 推断, 基础推断模型, 神经算子, 零样本, 向量场
+**关键词**: ODE 推断, 基础推断模型, 神经算子, 零样本, 向量场  
+**网页版**: [https://papernotes.org/ICML2026/physics/foundation_inference_models_for_ordinary_differential_equations/](https://papernotes.org/ICML2026/physics/foundation_inference_models_for_ordinary_differential_equations/)  
 
 ## 一句话总结
 FIM-ODE 把"从含噪轨迹反推常微分方程向量场"这件事一次性摊销到预训练里：用一个只在低次多项式 ODE 先验上预训练的 8M 参数 Transformer 神经算子，单次前向就能零样本预测向量场，在 ODEBench 上以约 1/10 的参数、1/80 的训练数据匹配甚至超过符号回归基线 ODEFormer。

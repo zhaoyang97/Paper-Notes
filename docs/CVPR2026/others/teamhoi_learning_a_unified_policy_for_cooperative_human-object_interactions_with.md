@@ -12,13 +12,17 @@ tags:
   - "对抗运动先验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/teamhoi_learning_a_unified_policy_for_cooperative_human-object_interactions_with/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/teamhoi_learning_a_unified_policy_for_cooperative_human-object_interactions_with/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TeamHOI: Learning a Unified Policy for Cooperative Human-Object Interactions with Any Team Size
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.07988](https://arxiv.org/abs/2603.07988)  
 **代码**: [项目主页](https://splionar.github.io/TeamHOI)  
 **领域**: 其他  
-**关键词**: 多智能体协作, 基于物理的人体控制, 人-物交互, Transformer策略网络, 对抗运动先验
+**关键词**: 多智能体协作, 基于物理的人体控制, 人-物交互, Transformer策略网络, 对抗运动先验  
+**网页版**: [https://papernotes.org/CVPR2026/others/teamhoi_learning_a_unified_policy_for_cooperative_human-object_interactions_with/](https://papernotes.org/CVPR2026/others/teamhoi_learning_a_unified_policy_for_cooperative_human-object_interactions_with/)  
 
 ## 一句话总结
 

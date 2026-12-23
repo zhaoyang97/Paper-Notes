@@ -12,13 +12,17 @@ tags:
   - "LLM推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/improve_rule_retrieval_and_reasoning_with_self-induction_and_relevance_reestimat/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/improve_rule_retrieval_and_reasoning_with_self-induction_and_relevance_reestimat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improve Rule Retrieval and Reasoning with Self-Induction and Relevance ReEstimate
 
 **会议**: ACL 2025  
 **arXiv**: [2505.10870](https://arxiv.org/abs/2505.10870)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 规则检索, 语义对齐, 自归纳, 重排序, LLM推理
+**关键词**: 规则检索, 语义对齐, 自归纳, 重排序, LLM推理  
+**网页版**: [https://papernotes.org/ACL2025/others/improve_rule_retrieval_and_reasoning_with_self-induction_and_relevance_reestimat/](https://papernotes.org/ACL2025/others/improve_rule_retrieval_and_reasoning_with_self-induction_and_relevance_reestimat/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "轨迹稳定调度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/meancache_from_instantaneous_to_average_velocity_for_accelerating_flow_matching_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/meancache_from_instantaneous_to_average_velocity_for_accelerating_flow_matching_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MeanCache: From Instantaneous to Average Velocity for Accelerating Flow Matching Inference
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [UnicomAI/MeanCache](https://github.com/UnicomAI/MeanCache)  
 **领域**: 图像生成 / 扩散加速  
 **关键词**: Flow Matching, 训练无关缓存, 平均速度, JVP, 轨迹稳定调度  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/meancache_from_instantaneous_to_average_velocity_for_accelerating_flow_matching_/](https://papernotes.org/ICLR2026/image_generation/meancache_from_instantaneous_to_average_velocity_for_accelerating_flow_matching_/)  
 
 ## 一句话总结
 MeanCache 把扩散/Flow Matching 的特征缓存从"瞬时速度"视角搬到"区间平均速度"视角，用缓存的雅可比-向量积（JVP）从瞬时速度重建更平滑的平均速度，并用一个预算约束下的"峰值抑制最短路"调度决定何时缓存、复用多长，从而在 FLUX.1、Qwen-Image、HunyuanVideo 上分别达到 4.12×、4.56×、3.59× 加速且画质优于现有缓存方法。

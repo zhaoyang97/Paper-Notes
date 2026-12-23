@@ -13,13 +13,17 @@ tags:
   - "工具调用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/visionleaf_entropy-guided_leaf-first_reasoning_for_efficient_and_accurate_think-/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/visionleaf_entropy-guided_leaf-first_reasoning_for_efficient_and_accurate_think-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisionLeaf: Entropy-Guided Leaf-First Reasoning for Efficient and Accurate Think-with-Image
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gui_VisionLeaf_Entropy-Guided_Leaf-First_Reasoning_for_Efficient_and_Accurate_Think-with-Image_CVPR_2026_paper.html)  
 **代码**: 待开源（作者称 All our code will be released）  
 **领域**: 多模态VLM / 视觉强化学习 / Think-with-Image  
-**关键词**: think-with-image、GRPO、熵引导、树状采样、工具调用
+**关键词**: think-with-image、GRPO、熵引导、树状采样、工具调用  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/visionleaf_entropy-guided_leaf-first_reasoning_for_efficient_and_accurate_think-/](https://papernotes.org/CVPR2026/vlm_reasoning/visionleaf_entropy-guided_leaf-first_reasoning_for_efficient_and_accurate_think-/)  
 
 ## 一句话总结
 VisionLeaf 把 think-with-image 的多轮工具调用看成一棵推理树，不再像普通 GRPO 那样从根节点一路单链 rollout 到叶子，而是"叶优先"地在熵最高的节点上分裂出多条分支，从而在不改模型、不改训练数据的前提下，让 Qwen2.5-VL-7B 在 VStar / HR-Bench 上提点约 4.2%，同时把推理工具调用次数砍掉近一半。

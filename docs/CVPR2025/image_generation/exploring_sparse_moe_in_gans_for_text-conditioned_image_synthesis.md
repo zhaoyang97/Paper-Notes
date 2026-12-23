@@ -13,13 +13,17 @@ tags:
   - "快速推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/exploring_sparse_moe_in_gans_for_text-conditioned_image_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/exploring_sparse_moe_in_gans_for_text-conditioned_image_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Sparse MoE in GANs for Text-conditioned Image Synthesis
 
 **会议**: CVPR 2025  
 **arXiv**: [2309.03904](https://arxiv.org/abs/2309.03904)  
 **代码**: [https://github.com/zhujiapeng/Aurora](https://github.com/zhujiapeng/Aurora)  
 **领域**: 扩散模型  
-**关键词**: 文本生成图像, GAN, 稀疏混合专家, 大规模训练, 快速推理
+**关键词**: 文本生成图像, GAN, 稀疏混合专家, 大规模训练, 快速推理  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/exploring_sparse_moe_in_gans_for_text-conditioned_image_synthesis/](https://papernotes.org/CVPR2025/image_generation/exploring_sparse_moe_in_gans_for_text-conditioned_image_synthesis/)  
 
 ## 一句话总结
 本文提出 Aurora，一种基于稀疏混合专家（Sparse MoE）的 GAN 文本生成图像模型，通过在生成器中引入多个专家网络和文本感知的稀疏路由器来扩大模型容量，在 64×64 分辨率上以远快于扩散模型的推理速度，在 MS COCO 上达到 6.2 的零样本 FID。

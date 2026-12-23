@@ -13,6 +13,9 @@ tags:
   - "CT 重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/medgmae_gaussian_masked_autoencoders_for_medical_volumetric_representation_learn/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/medgmae_gaussian_masked_autoencoders_for_medical_volumetric_representation_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedGMAE: Gaussian Masked Autoencoders for Medical Volumetric Representation Learning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/windrise/MedGMAE](https://github.com/windrise/MedGMAE)  
 **领域**: 医学影像 / 自监督表征学习 / 3D Gaussian Splatting  
 **关键词**: 掩码自编码器, 3D 高斯基元, 体数据预训练, 零样本初始化, CT 重建  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/medgmae_gaussian_masked_autoencoders_for_medical_volumetric_representation_learn/](https://papernotes.org/ICLR2026/medical_imaging/medgmae_gaussian_masked_autoencoders_for_medical_volumetric_representation_learn/)  
 
 ## 一句话总结
 MedGMAE 把 3D 医学影像 MIM 预训练的目标从"重建离散体素强度"换成"预测一组连续的 3D 高斯基元再渲染回体积"，既学到更符合解剖连续性的编码器表征，又让解码器变成可迁移的、能给 3DGS-CT 重建做零样本初始化的"几何先验"。

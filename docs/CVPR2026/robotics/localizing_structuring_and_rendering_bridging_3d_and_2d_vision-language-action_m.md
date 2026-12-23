@@ -13,6 +13,9 @@ tags:
   - "3D-2D 桥接"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/localizing_structuring_and_rendering_bridging_3d_and_2d_vision-language-action_m/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/localizing_structuring_and_rendering_bridging_3d_and_2d_vision-language-action_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Localizing, Structuring, and Rendering: Bridging 3D and 2D Vision-Language-Action Models for Robotic Manipulation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/zyl123456aB/DIFFVLA  
 **领域**: 机器人 / 具身智能 / Vision-Language-Action  
 **关键词**: VLA、可微渲染、机器人操作、空间推理、3D-2D 桥接  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/localizing_structuring_and_rendering_bridging_3d_and_2d_vision-language-action_m/](https://papernotes.org/CVPR2026/robotics/localizing_structuring_and_rendering_bridging_3d_and_2d_vision-language-action_m/)  
 
 ## 一句话总结
 DiffRender-VLA 用「可微渲染」当桥梁，把点云里的 3D 空间关系编码成带颜色光束的可微图像喂给 2D VLA，让 2D VLA 的动作损失能反传回 3D 表征里去优化目标定位和视角，从而在遮挡/杂乱/复杂空间操作任务上平均涨点 +12.1%。

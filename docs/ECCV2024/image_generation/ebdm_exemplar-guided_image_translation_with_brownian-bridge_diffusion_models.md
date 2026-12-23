@@ -13,13 +13,17 @@ tags:
   - "风格控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/ebdm_exemplar-guided_image_translation_with_brownian-bridge_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/ebdm_exemplar-guided_image_translation_with_brownian-bridge_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EBDM: Exemplar-guided Image Translation with Brownian-bridge Diffusion Models
 
 **会议**: ECCV 2024  
 **arXiv**: [2410.09802](https://arxiv.org/abs/2410.09802)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: 样例引导图像翻译, 布朗桥扩散模型, 纹理迁移, 条件图像生成, 风格控制
+**关键词**: 样例引导图像翻译, 布朗桥扩散模型, 纹理迁移, 条件图像生成, 风格控制  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/ebdm_exemplar-guided_image_translation_with_brownian-bridge_diffusion_models/](https://papernotes.org/ECCV2024/image_generation/ebdm_exemplar-guided_image_translation_with_brownian-bridge_diffusion_models/)  
 
 ## 一句话总结
 

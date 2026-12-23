@@ -13,6 +13,9 @@ tags:
   - "图级异常检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/graph_learning/learnable_kernel_density_estimation_for_graphs_and_its_application_to_graph-leve/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/learnable_kernel_density_estimation_for_graphs_and_its_application_to_graph-leve/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learnable Kernel Density Estimation for Graphs and Its Application to Graph-Level Anomaly Detection
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 图学习 / 图异常检测  
 **关键词**: 图密度估计、核密度估计、深度 MMD、谱扰动、图级异常检测  
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/learnable_kernel_density_estimation_for_graphs_and_its_application_to_graph-leve/](https://papernotes.org/ICML2026/graph_learning/learnable_kernel_density_estimation_for_graphs_and_its_application_to_graph-leve/)  
 
 ## 一句话总结
 LGKDE 用一个可学习的深度 MMD 度量把每个图嵌成"节点分布"，再在该度量空间上叠加多尺度核密度估计，并通过"正常图密度高于其结构感知扰动版本"这一自监督对比信号端到端训练，从而首次为图级密度估计提供了既有一致性、收敛速率、鲁棒性、泛化界等理论保证、又在十余个图异常检测基准上稳定超越 GNN/对比/单类等强基线的统一框架。

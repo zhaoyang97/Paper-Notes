@@ -13,13 +13,17 @@ tags:
   - "共形预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/coopertrim_adaptive_data_selection_for_uncertainty-aware_cooperative_perception/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/coopertrim_adaptive_data_selection_for_uncertainty-aware_cooperative_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COOPERTRIM: Adaptive Data Selection for Uncertainty-Aware Cooperative Perception
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.13287](https://arxiv.org/abs/2602.13287)  
 **代码**: [https://cisl.ucr.edu/CooperTrim](https://cisl.ucr.edu/CooperTrim)  
 **领域**: 自动驾驶  
-**关键词**: 协同感知, 带宽优化, 时序不确定性, 特征选择, 共形预测
+**关键词**: 协同感知, 带宽优化, 时序不确定性, 特征选择, 共形预测  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/coopertrim_adaptive_data_selection_for_uncertainty-aware_cooperative_perception/](https://papernotes.org/ICLR2026/autonomous_driving/coopertrim_adaptive_data_selection_for_uncertainty-aware_cooperative_perception/)  
 
 ## 一句话总结
 提出 CooperTrim 自适应特征选择框架，通过共形时序不确定性度量评估特征相关性，并用数据驱动机制动态决定共享数量，在协同语义分割中实现 80.28% 带宽降低且性能可比，首次将选择性共享应用于协同分割任务。

@@ -13,12 +13,16 @@ tags:
   - "Branch-and-Cut-and-Price"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/autonomous_driving/hybrid_quantum-classical_multi-agent_pathfinding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/autonomous_driving/hybrid_quantum-classical_multi-agent_pathfinding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hybrid Quantum-Classical Multi-Agent Pathfinding
 
 **会议**: ICML 2025  
 **arXiv**: [2501.14568](https://arxiv.org/abs/2501.14568)  
 **领域**: 自动驾驶  
 **关键词**: MAPF, QUBO, 量子计算, 列生成, Branch-and-Cut-and-Price  
+**网页版**: [https://papernotes.org/ICML2025/autonomous_driving/hybrid_quantum-classical_multi-agent_pathfinding/](https://papernotes.org/ICML2025/autonomous_driving/hybrid_quantum-classical_multi-agent_pathfinding/)  
 
 ## 一句话总结
 

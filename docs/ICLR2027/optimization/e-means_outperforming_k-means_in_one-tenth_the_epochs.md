@@ -13,6 +13,9 @@ tags:
   - "均衡聚类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/e-means_outperforming_k-means_in_one-tenth_the_epochs/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/e-means_outperforming_k-means_in_one-tenth_the_epochs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # e-means: Outperforming k-means (in one-tenth the epochs)
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=pt14gnV3dl](https://openreview.net/forum?id=pt14gnV3dl)  
 **论文**: [Project Page](https://e-means.github.io)  
 **领域**: 优化/理论  
-**关键词**: k-means 聚类, 指数移动平均, 缩放律, 近似最近邻检索, 均衡聚类
+**关键词**: k-means 聚类, 指数移动平均, 缩放律, 近似最近邻检索, 均衡聚类  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/e-means_outperforming_k-means_in_one-tenth_the_epochs/](https://papernotes.org/ICLR2027/optimization/e-means_outperforming_k-means_in_one-tenth_the_epochs/)  
 
 ## 一句话总结
 本文提出基于指数移动平均（EMA）的小批量聚类算法 `e-means`，结合余弦步长退火、基于移除代价的死簇复活、训练/测试双收尾策略以及免调参的超参缩放律，仅需 0.7–1.6 个 epoch（约 Lloyd 算法的十分之一）即可在多种嵌入数据集上取得低于 25 轮 Lloyd 乃至 greedy k-means++ 的测试 MSE，并在 H100 GPU 上实现 12–102× 加速。

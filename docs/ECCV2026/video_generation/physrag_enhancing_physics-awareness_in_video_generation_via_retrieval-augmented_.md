@@ -13,13 +13,17 @@ tags:
   - "可学习查询"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/video_generation/physrag_enhancing_physics-awareness_in_video_generation_via_retrieval-augmented_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/physrag_enhancing_physics-awareness_in_video_generation_via_retrieval-augmented_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhysRAG: Enhancing Physics-Awareness in Video Generation via Retrieval-Augmented Generation
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.26916](https://arxiv.org/abs/2606.26916)  
 **代码**: [https://github.com/sediment1024/PhysRAG](https://github.com/sediment1024/PhysRAG)  
 **领域**: 视频生成  
-**关键词**: 物理感知视频生成, 检索增强生成, 视频扩散模型, 物理先验注入, 可学习查询
+**关键词**: 物理感知视频生成, 检索增强生成, 视频扩散模型, 物理先验注入, 可学习查询  
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/physrag_enhancing_physics-awareness_in_video_generation_via_retrieval-augmented_/](https://papernotes.org/ECCV2026/video_generation/physrag_enhancing_physics-awareness_in_video_generation_via_retrieval-augmented_/)  
 
 ## 一句话总结
 PhysRAG 将检索增强生成（RAG）引入视频扩散模型：先从手工构建的物理视频数据库中检索与输入 prompt 物理属性最相关的参考视频，再用 VideoMAE V2 编码其时空特征，最后通过一组可学习查询（learnable queries）作为信息瓶颈选择性提取物理先验并注入 DiT 去噪过程，在 PhyGenBench 物理常识基准上以平均分 0.58 达到 SOTA，同时推理开销仅增加 1.24%。

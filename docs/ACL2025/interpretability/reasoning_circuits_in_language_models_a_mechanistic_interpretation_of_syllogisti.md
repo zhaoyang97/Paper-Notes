@@ -13,13 +13,17 @@ tags:
   - "中间项抑制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/interpretability/reasoning_circuits_in_language_models_a_mechanistic_interpretation_of_syllogisti/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/interpretability/reasoning_circuits_in_language_models_a_mechanistic_interpretation_of_syllogisti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning Circuits in Language Models: A Mechanistic Interpretation of Syllogistic Inference
 
 **会议**: ACL 2025  
 **arXiv**: [2408.08590](https://arxiv.org/abs/2408.08590)  
 **代码**: [https://github.com/neuro-symbolic-ai/Mechanistic-Interpretation-Syllogism](https://github.com/neuro-symbolic-ai/Mechanistic-Interpretation-Syllogism)  
 **领域**: LLM可解释性 / 逻辑推理  
-**关键词**: 机械可解释性, 三段论推理, 注意力电路, 激活补丁, 中间项抑制
+**关键词**: 机械可解释性, 三段论推理, 注意力电路, 激活补丁, 中间项抑制  
+**网页版**: [https://papernotes.org/ACL2025/interpretability/reasoning_circuits_in_language_models_a_mechanistic_interpretation_of_syllogisti/](https://papernotes.org/ACL2025/interpretability/reasoning_circuits_in_language_models_a_mechanistic_interpretation_of_syllogisti/)  
 
 ## 一句话总结
 用机械可解释性技术（激活补丁 + Logit Lens + 电路消融）发现语言模型中实现三段论推理的完整电路：三阶段机制——长归纳偏差→中间项抑制（h11.10）→传递项移动，该电路在符号输入上既充分又必要，可迁移到自然语言输入，且跨 GPT-2/Pythia/LLaMA/Qwen 四种架构存在兼容模式。

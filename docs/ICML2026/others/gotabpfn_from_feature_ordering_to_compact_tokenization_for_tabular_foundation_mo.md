@@ -12,13 +12,17 @@ tags:
   - "子单元压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/gotabpfn_from_feature_ordering_to_compact_tokenization_for_tabular_foundation_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/gotabpfn_from_feature_ordering_to_compact_tokenization_for_tabular_foundation_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GOTabPFN: From Feature Ordering to Compact Tokenization for Tabular Foundation Models on High-Dimensional Data
 
 **会议**: ICML 2026  
 **arXiv**: [2606.05441](https://arxiv.org/abs/2606.05441)  
 **代码**: 待确认  
 **领域**: 表格基础模型 / 高维数据 / 特征排序 / 紧凑 tokenization  
-**关键词**: TabPFN、HDLSS、特征排序、MinLA、子单元压缩
+**关键词**: TabPFN、HDLSS、特征排序、MinLA、子单元压缩  
+**网页版**: [https://papernotes.org/ICML2026/others/gotabpfn_from_feature_ordering_to_compact_tokenization_for_tabular_foundation_mo/](https://papernotes.org/ICML2026/others/gotabpfn_from_feature_ordering_to_compact_tokenization_for_tabular_foundation_mo/)  
 
 ## 一句话总结
 针对"特征远多于样本"（HDLSS）的高维表格任务，本文不动 TabPFN 主干，而是先用图引导的特征排序（GO-LR）把相关特征排到相邻位置，再用神经启发的子单元压缩（NSC）把相邻特征段池化成少量 meta-feature，从而把成千上万维表格塞进 TabPFN 能吃的特征预算里，在 8 个基因/图像类 HDLSS 数据集上取得平均排名第一。

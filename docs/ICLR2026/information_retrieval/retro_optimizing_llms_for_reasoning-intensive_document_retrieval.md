@@ -13,13 +13,17 @@ tags:
   - "复合奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/retro_optimizing_llms_for_reasoning-intensive_document_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/retro_optimizing_llms_for_reasoning-intensive_document_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retro*: Optimizing LLMs for Reasoning-Intensive Document Retrieval
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0WGl8PNMSA](https://openreview.net/forum?id=0WGl8PNMSA)  
 **代码**: https://github.com/VectorSpaceLab/agentic-search/tree/main/Retro-star  
 **领域**: 信息检索 / 推理增强 IR / LLM 重排  
-**关键词**: 推理密集检索, 评分量规, 测试时扩展, 强化学习, 复合奖励
+**关键词**: 推理密集检索, 评分量规, 测试时扩展, 强化学习, 复合奖励  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/retro_optimizing_llms_for_reasoning-intensive_document_retrieval/](https://papernotes.org/ICLR2026/information_retrieval/retro_optimizing_llms_for_reasoning-intensive_document_retrieval/)  
 
 ## 一句话总结
 Retro* 把"判断 query 和文档是否相关"重写成一个 **逐文档（pointwise）、依据明确量规打 0–100 分的推理任务**，再用测试时多次采样取分数积分、以及一套专为分数机制定制的 SFT + RL 训练策略，在推理密集检索基准 BRIGHT 上做到 SOTA，同时因为 pointwise 天生可并行而比 listwise/setwise 方法快很多。

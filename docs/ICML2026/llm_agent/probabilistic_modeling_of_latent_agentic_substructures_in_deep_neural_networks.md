@@ -13,13 +13,17 @@ tags:
   - "对齐理论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/probabilistic_modeling_of_latent_agentic_substructures_in_deep_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/probabilistic_modeling_of_latent_agentic_substructures_in_deep_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probabilistic Modeling of Latent Agentic Substructures in Deep Neural Networks
 
 **会议**: ICML 2026  
 **arXiv**: [2509.06701](https://arxiv.org/abs/2509.06701)  
 **代码**: 无（理论论文）  
 **领域**: LLM Agent / AI 对齐 / 概率建模  
-**关键词**: 子代理结构、对数池化、认知效用、Waluigi 效应、对齐理论
+**关键词**: 子代理结构、对数池化、认知效用、Waluigi 效应、对齐理论  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/probabilistic_modeling_of_latent_agentic_substructures_in_deep_neural_networks/](https://papernotes.org/ICML2026/llm_agent/probabilistic_modeling_of_latent_agentic_substructures_in_deep_neural_networks/)  
 
 ## 一句话总结
 作者把神经网络（特别是 LLM）形式化为多个隐式子代理（每个是 outcome 上的概率分布）通过对数加权池化合成的复合代理，并在认知效用 $W_i(o)=\log P_i(o)$ 框架下证明了 "严格一致受益（strict unanimity）" 在线性池化或二元 outcome 下不可能、但 $|\mathcal O|\ge 3$ 下可行，进而推出"显式让 Waluigi 先显形再压制"严格优于"只强化 Luigi"的对齐原则。

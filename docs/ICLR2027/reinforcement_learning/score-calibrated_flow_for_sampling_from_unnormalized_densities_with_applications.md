@@ -13,13 +13,17 @@ tags:
   - "最大熵强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/score-calibrated_flow_for_sampling_from_unnormalized_densities_with_applications/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/score-calibrated_flow_for_sampling_from_unnormalized_densities_with_applications/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Score-Calibrated Flow for Sampling from Unnormalized Densities with Applications to Generative Online Reinforcement Learning
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.04696](https://arxiv.org/abs/2610.04696)  
 **OpenReview**: [https://openreview.net/forum?id=RSjldMHjsr](https://openreview.net/forum?id=RSjldMHjsr)  
 **领域**: 强化学习  
-**关键词**: 得分校准流, 流匹配, 未归一化密度采样, 生成式在线强化学习, 最大熵强化学习
+**关键词**: 得分校准流, 流匹配, 未归一化密度采样, 生成式在线强化学习, 最大熵强化学习  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/score-calibrated_flow_for_sampling_from_unnormalized_densities_with_applications/](https://papernotes.org/ICLR2027/reinforcement_learning/score-calibrated_flow_for_sampling_from_unnormalized_densities_with_applications/)  
 
 ## 一句话总结
 本文提出 Score-Calibrated Flow (SCF)，通过建立流匹配速度场的得分校准自洽不动点条件并用自生成样本构造 stop-gradient 回归目标，无需重要性采样或沿采样轨迹反向传播即可从未知归一化常数的玻尔兹曼密度采样，在连续控制和人形机器人在线强化学习上达到或超越主流生成式策略基线且显著降低每步训练耗时。

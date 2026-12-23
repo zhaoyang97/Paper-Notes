@@ -13,13 +13,17 @@ tags:
   - "基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/fsfm_a_generalizable_face_security_foundation_model_via_self-supervised_facial_r/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/fsfm_a_generalizable_face_security_foundation_model_via_self-supervised_facial_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FSFM: A Generalizable Face Security Foundation Model via Self-Supervised Facial Representation Learning
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.12032](https://arxiv.org/abs/2412.12032)  
 **代码**: [https://fsfm-3c.github.io](https://fsfm-3c.github.io)  
 **领域**: 人体理解  
-**关键词**: 人脸安全, 自监督预训练, 掩码图像建模, 实例判别, 基础模型
+**关键词**: 人脸安全, 自监督预训练, 掩码图像建模, 实例判别, 基础模型  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/fsfm_a_generalizable_face_security_foundation_model_via_self-supervised_facial_r/](https://papernotes.org/CVPR2025/human_understanding/fsfm_a_generalizable_face_security_foundation_model_via_self-supervised_facial_r/)  
 
 ## 一句话总结
 FSFM 提出首个面向人脸安全任务的自监督预训练框架，通过 CRFR-P 面部掩码策略 + MIM/ID 双任务协同学习真实人脸的 3C 表示（区域内一致性、区域间连贯性、局部到全局对应性），在深伪检测、活体检测和扩散伪造检测三大任务上超越任务专用 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "模型约简"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/automatic_and_structure-aware_sparsification_of_hybrid_neural_odes_with_applicat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/automatic_and_structure-aware_sparsification_of_hybrid_neural_odes_with_applicat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automatic and Structure-Aware Sparsification of Hybrid Neural ODEs with Application to Glucose Prediction
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QBzFrjEF59](https://openreview.net/forum?id=QBzFrjEF59)  
 **代码**: 待确认（论文称随补充材料提交）  
 **领域**: 计算生物 / 混合神经 ODE / 模型约简 / 时间序列预测  
-**关键词**: 机理神经ODE, 图稀疏化, L1/L2正则, 血糖预测, 模型约简
+**关键词**: 机理神经ODE, 图稀疏化, L1/L2正则, 血糖预测, 模型约简  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/automatic_and_structure-aware_sparsification_of_hybrid_neural_odes_with_applicat/](https://papernotes.org/ICLR2026/computational_biology/automatic_and_structure-aware_sparsification_of_hybrid_neural_odes_with_applicat/)  
 
 ## 一句话总结
 针对"机理模型嵌进神经 ODE 后潜变量太多、小数据下过拟合"的痛点，本文提出三步混合图稀疏化算法 HGS（合并强连通分量→加捷径→L1/L2 正则剪边），自动选出既稀疏又保持机理可解释的子图，在合成数据和真实 T1D 血糖预测上用更少参数拿到更好、更鲁棒的预测。

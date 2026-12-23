@@ -13,13 +13,17 @@ tags:
   - "层次化组合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/computational_biology/chemamp_amplified_chemistry_tools_via_composable_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/computational_biology/chemamp_amplified_chemistry_tools_via_composable_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChemAmp: Amplified Chemistry Tools via Composable Agents
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2505.21569](https://arxiv.org/abs/2505.21569)  
 **代码**: [GitHub](https://github.com/Chang-pw/ChemAmp)  
 **领域**: 科学AI/化学  
-**关键词**: 工具放大, 可组合智能体, 化学AI, 多智能体系统, 层次化组合
+**关键词**: 工具放大, 可组合智能体, 化学AI, 多智能体系统, 层次化组合  
+**网页版**: [https://papernotes.org/ACL2026/computational_biology/chemamp_amplified_chemistry_tools_via_composable_agents/](https://papernotes.org/ACL2026/computational_biology/chemamp_amplified_chemistry_tools_via_composable_agents/)  
 
 ## 一句话总结
 

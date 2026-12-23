@@ -13,6 +13,9 @@ tags:
   - "Hallucination Reduction"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/importance_sampling_for_multi-negative_multimodal_direct_preference_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/importance_sampling_for_multi-negative_multimodal_direct_preference_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Importance Sampling for Multi-Negative Multimodal Direct Preference Optimization
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 多模态对齐 / 视觉语言模型 / 偏好优化  
 **关键词**: Multimodal DPO, Plackett-Luce, Sparse Autoencoder, Importance Sampling, Hallucination Reduction  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/importance_sampling_for_multi-negative_multimodal_direct_preference_optimization/](https://papernotes.org/ICLR2026/multimodal_vlm/importance_sampling_for_multi-negative_multimodal_direct_preference_optimization/)  
 
 ## 一句话总结
 MISP-DPO 把多模态 DPO 从"一正一负"扩展到"一正多负"：用稀疏自编码器在 CLIP 空间挖出可解释的视觉偏差因子来挑选语义多样的负图，再用 Plackett-Luce 目标 + 重要性采样高效训练，把 VLM 的幻觉显著压下去。

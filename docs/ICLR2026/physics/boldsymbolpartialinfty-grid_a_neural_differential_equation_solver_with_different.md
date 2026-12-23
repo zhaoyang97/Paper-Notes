@@ -14,6 +14,9 @@ tags:
   - "PINN"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/boldsymbolpartialinfty-grid_a_neural_differential_equation_solver_with_different/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/boldsymbolpartialinfty-grid_a_neural_differential_equation_solver_with_different/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # $\partial^\infty$-Grid: A Neural Differential Equation Solver with Differentiable Feature Grids
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码/项目页**: [https://4dqv.mpi-inf.mpg.de/DInf-Grid/](https://4dqv.mpi-inf.mpg.de/DInf-Grid/)  
 **领域**: 物理信息机器学习 / 神经场 / PDE 求解  
 **关键词**: 神经微分方程求解器, 特征网格, 径向基函数插值, 高阶可微, 多分辨率网格, PINN  
+**网页版**: [https://papernotes.org/ICLR2026/physics/boldsymbolpartialinfty-grid_a_neural_differential_equation_solver_with_different/](https://papernotes.org/ICLR2026/physics/boldsymbolpartialinfty-grid_a_neural_differential_equation_solver_with_different/)  
 
 ## 一句话总结
 用无限可微的径向基函数（RBF）插值替换特征网格里常用的线性插值，让原本只为"拟合信号"设计的快速网格表示第一次能稳定地算出高阶导数，从而把求解 Poisson/Helmholtz/Kirchhoff-Love 等微分方程的训练时间从几小时压到几秒到几分钟（5–20× 加速），精度还与 Siren 相当。

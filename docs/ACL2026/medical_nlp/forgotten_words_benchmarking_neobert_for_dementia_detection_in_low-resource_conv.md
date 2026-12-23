@@ -13,6 +13,9 @@ tags:
   - "双语微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/medical_nlp/forgotten_words_benchmarking_neobert_for_dementia_detection_in_low-resource_conv/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/forgotten_words_benchmarking_neobert_for_dementia_detection_in_low-resource_conv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Forgotten Words: Benchmarking NeoBERT for Dementia Detection in Low-Resource Conversational Filipino and English Speech
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/rezsam09/Filipino-English-Dementia-Classification  
 **领域**: 临床 NLP / 低资源语言  
 **关键词**: 痴呆检测, Filipino-English, NeoBERT, 跨语言迁移, 双语微调  
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/forgotten_words_benchmarking_neobert_for_dementia_detection_in_low-resource_conv/](https://papernotes.org/ACL2026/medical_nlp/forgotten_words_benchmarking_neobert_for_dementia_detection_in_low-resource_conv/)  
 
 ## 一句话总结
 这篇论文用 4000 条英菲平行 DementiaBank 对话转写系统评测 TF-IDF、BERT、NeoBERT、XLM-R 和 RoBERTa-Tagalog，发现痴呆检测的跨语言鲁棒性主要来自训练阶段的语言覆盖，而不是更现代的编码器架构。

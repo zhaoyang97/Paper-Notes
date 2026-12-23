@@ -13,12 +13,16 @@ tags:
   - "标签效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_alignment/morphseek_fine-grained_latent_representation-level_policy_optimization_for_defor/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_alignment/morphseek_fine-grained_latent_representation-level_policy_optimization_for_defor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MorphSeek: Fine-grained Latent Representation-Level Policy Optimization for Deformable Image Registration
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_MorphSeek_Fine-grained_Latent_Representation-Level_Policy_Optimization_for_Deformable_Image_Registration_CVPR_2026_paper.html)  
 **领域**: 医学图像配准 / 强化学习  
-**关键词**: 可变形配准, GRPO, 隐空间策略优化, 弱监督, 标签效率
+**关键词**: 可变形配准, GRPO, 隐空间策略优化, 弱监督, 标签效率  
+**网页版**: [https://papernotes.org/CVPR2026/llm_alignment/morphseek_fine-grained_latent_representation-level_policy_optimization_for_defor/](https://papernotes.org/CVPR2026/llm_alignment/morphseek_fine-grained_latent_representation-level_policy_optimization_for_defor/)  
 
 ## 一句话总结
 MorphSeek 把可变形医学图像配准重新定义为「在编码器隐空间里做策略优化」——在 U-Net 编码器顶层接一个高斯策略头把隐特征当作可采样的动作，先无监督 warm-up 稳定隐空间，再用 GRPO 做多轨迹多步弱监督微调，配合 LDVN 让上万维隐空间里的策略梯度稳定下来，在三个 3D 配准基准上用极少标签把 Dice 提了 2–4%、把折叠率（NJD）降了 30–60%。

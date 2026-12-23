@@ -13,13 +13,17 @@ tags:
   - "LoRA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/layer-specific_fine-tuning_for_improved_negation_handling_in_medical_vision-lang/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/layer-specific_fine-tuning_for_improved_negation_handling_in_medical_vision-lang/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Layer-Specific Fine-Tuning for Improved Negation Handling in Medical Vision-Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2602.12498](https://arxiv.org/abs/2602.12498)  
 **代码**: https://github.com/healthylaife/NAST  
 **领域**: 多模态 VLM / 医学影像 / 可解释性引导训练  
-**关键词**: 医学 CLIP、否定理解、因果追踪、层级化微调、LoRA
+**关键词**: 医学 CLIP、否定理解、因果追踪、层级化微调、LoRA  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/layer-specific_fine-tuning_for_improved_negation_handling_in_medical_vision-lang/](https://papernotes.org/ICML2026/multimodal_vlm/layer-specific_fine-tuning_for_improved_negation_handling_in_medical_vision-lang/)  
 
 ## 一句话总结
 NAST 用因果追踪 (causal tracing) 算出 CLIP 文本编码器各层对否定理解的因果贡献度 (CTE)，再以这些 CTE 做层级化梯度缩放微调 LoRA，让医学 VLM 在区分"有 / 没有某症状"时的语义敏感度大幅提升，并把肯定-否定准确率差距从 21.6% 缩到 4.2%。

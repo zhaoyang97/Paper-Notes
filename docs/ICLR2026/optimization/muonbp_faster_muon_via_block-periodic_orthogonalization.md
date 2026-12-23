@@ -14,6 +14,9 @@ tags:
   - "分布式优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/muonbp_faster_muon_via_block-periodic_orthogonalization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/muonbp_faster_muon_via_block-periodic_orthogonalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MuonBP: Faster Muon via Block-Periodic Orthogonalization
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: optimization  
 **关键词**: Muon, 梯度正交化, 模型并行, 通信效率, LLM 预训练, 分布式优化  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/muonbp_faster_muon_via_block-periodic_orthogonalization/](https://papernotes.org/ICLR2026/optimization/muonbp_faster_muon_via_block-periodic_orthogonalization/)  
 
 ## 一句话总结
 MuonBP 在张量并行下让每张卡只对本地分片做正交化、每隔 P 步才做一次全局正交化，并用「块步」「全步」两个不同学习率，把 Muon 因正交化跨卡通信带来的吞吐损失抹平——8B 模型上比 Muon 提速约 8% 且效果不降反升。

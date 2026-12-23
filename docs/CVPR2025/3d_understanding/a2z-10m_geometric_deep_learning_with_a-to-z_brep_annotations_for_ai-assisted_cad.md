@@ -14,13 +14,17 @@ tags:
   - "大规模数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_understanding/a2z-10m_geometric_deep_learning_with_a-to-z_brep_annotations_for_ai-assisted_cad/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/a2z-10m_geometric_deep_learning_with_a-to-z_brep_annotations_for_ai-assisted_cad/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A2Z-10M+: Geometric Deep Learning with A-to-Z BRep Annotations for AI-Assisted CAD Modeling and Reverse Engineering
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12605](https://arxiv.org/abs/2603.12605)  
 **代码**: 待确认  
 **领域**: 3D表示与场景理解  
-**关键词**: CAD逆向工程, 边界表示(BRep), 多模态标注, 几何深度学习, 3D扫描, 大规模数据集
+**关键词**: CAD逆向工程, 边界表示(BRep), 多模态标注, 几何深度学习, 3D扫描, 大规模数据集  
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/a2z-10m_geometric_deep_learning_with_a-to-z_brep_annotations_for_ai-assisted_cad/](https://papernotes.org/CVPR2025/3d_understanding/a2z-10m_geometric_deep_learning_with_a-to-z_brep_annotations_for_ai-assisted_cad/)  
 
 ## 一句话总结
 

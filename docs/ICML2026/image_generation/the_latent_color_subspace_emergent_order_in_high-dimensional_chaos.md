@@ -13,13 +13,17 @@ tags:
   - "免训练干预"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/the_latent_color_subspace_emergent_order_in_high-dimensional_chaos/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/the_latent_color_subspace_emergent_order_in_high-dimensional_chaos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Latent Color Subspace: Emergent Order in High-Dimensional Chaos
 
 **会议**: ICML2026  
 **arXiv**: [2603.12261](https://arxiv.org/abs/2603.12261)  
 **代码**: https://github.com/ExplainableML/LCS  
 **领域**: 扩散模型 / 图像生成 / 机制可解释性  
-**关键词**: Flow Matching, FLUX, VAE 隐空间, 颜色控制, 免训练干预
+**关键词**: Flow Matching, FLUX, VAE 隐空间, 颜色控制, 免训练干预  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/the_latent_color_subspace_emergent_order_in_high-dimensional_chaos/](https://papernotes.org/ICML2026/image_generation/the_latent_color_subspace_emergent_order_in_high-dimensional_chaos/)  
 
 ## 一句话总结
 作者发现 FLUX.1 的 VAE 隐空间里"颜色"只占据一个三维子空间（Latent Color Subspace, LCS），其几何形状几乎就是 HSL 颜色模型的双锥体，并据此提出一套**完全免训练、纯闭式隐空间变换**的方法，既能在生成中途直接"读出"将要生成的颜色，又能把指定物体精确改成目标颜色。

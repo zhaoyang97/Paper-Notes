@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/structured_reasoning_for_llms_a_unified_framework_for_efficiency_and_explainabil/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/structured_reasoning_for_llms_a_unified_framework_for_efficiency_and_explainabil/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structured Reasoning for LLMs: A Unified Framework for Efficiency and Explainability
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TIu1RM84P0](https://openreview.net/forum?id=TIu1RM84P0)  
 **代码**: 项目页 Structured-Reasoning（论文未给 GitHub 链接）  
 **领域**: LLM推理  
-**关键词**: 结构化推理, 推理图, 最大流奖励, LCS奖励, GRPO
+**关键词**: 结构化推理, 推理图, 最大流奖励, LCS奖励, GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/structured_reasoning_for_llms_a_unified_framework_for_efficiency_and_explainabil/](https://papernotes.org/ICLR2026/llm_reasoning/structured_reasoning_for_llms_a_unified_framework_for_efficiency_and_explainabil/)  
 
 ## 一句话总结
 这篇论文把 LLM 的推理过程显式拆成带标签的「步骤」并建模成一张有向图，再用「最大流奖励」和「最长公共子序列奖励」两个结构感知的算法去扩展 GRPO，让 DeepSeek-R1-Distill-Qwen-1.5B/7B 在更短上下文下推理得更简洁、更稳、更可解释，且超过 GRPO 等调过参的基线。

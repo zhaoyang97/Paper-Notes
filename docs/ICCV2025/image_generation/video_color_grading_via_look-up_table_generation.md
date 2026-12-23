@@ -14,13 +14,17 @@ tags:
   - "风格迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/video_color_grading_via_look-up_table_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/video_color_grading_via_look-up_table_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video Color Grading via Look-Up Table Generation
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.00548](https://arxiv.org/abs/2508.00548)  
 **代码**: [GitHub](https://github.com/seunghyuns98/VideoColorGrading)  
 **领域**: 图像生成 / 视频编辑  
-**关键词**: 视频调色, LUT生成, 扩散模型, 色彩分级, 参考图像, 风格迁移
+**关键词**: 视频调色, LUT生成, 扩散模型, 色彩分级, 参考图像, 风格迁移  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/video_color_grading_via_look-up_table_generation/](https://papernotes.org/ICCV2025/image_generation/video_color_grading_via_look-up_table_generation/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "motion blending"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/beyond_screenshots_evaluating_vlms_understanding_of_ui_animations/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/beyond_screenshots_evaluating_vlms_understanding_of_ui_animations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Screenshots: Evaluating VLMs' Understanding of UI Animations
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.26148](https://arxiv.org/abs/2604.26148)  
 **代码**: <https://github.com/publicationacc/AniMINT>  
 **领域**: 多模态 VLM / UI 理解 / 评测  
-**关键词**: UI 动画、VLM 评测、AniMINT、修辞结构、motion blending
+**关键词**: UI 动画、VLM 评测、AniMINT、修辞结构、motion blending  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/beyond_screenshots_evaluating_vlms_understanding_of_ui_animations/](https://papernotes.org/ACL2026/multimodal_vlm/beyond_screenshots_evaluating_vlms_understanding_of_ui_animations/)  
 
 ## 一句话总结
 构建首个 UI 动画理解评测集 AniMINT（300 段密集标注的动画视频 + 3 位专家 + 300 用户标注），系统测试 9 个 SOTA VLM 后发现：基础运动效果能识别，但动画用途分类和高层语义解读与人类差距巨大，进一步用 Motion-Context-Perceptual Cue (MCPC) 增强能在 Gemini-2.5-Flash 上同时提升分类和解读性能。

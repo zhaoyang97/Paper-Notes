@@ -13,13 +13,17 @@ tags:
   - "人脸识别"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/human_understanding/switchable_token-specific_codebook_quantization_for_face_image_compression/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/human_understanding/switchable_token-specific_codebook_quantization_for_face_image_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Switchable Token-Specific Codebook Quantization for Face Image Compression
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22943](https://arxiv.org/abs/2510.22943)  
 **代码**: 暂无  
 **领域**: 人体理解  
-**关键词**: 人脸图像压缩, 向量量化, 码本学习, 低比特率, 人脸识别
+**关键词**: 人脸图像压缩, 向量量化, 码本学习, 低比特率, 人脸识别  
+**网页版**: [https://papernotes.org/NeurIPS2025/human_understanding/switchable_token-specific_codebook_quantization_for_face_image_compression/](https://papernotes.org/NeurIPS2025/human_understanding/switchable_token-specific_codebook_quantization_for_face_image_compression/)  
 
 ## 一句话总结
 

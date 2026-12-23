@@ -13,13 +13,17 @@ tags:
   - "双曲神经网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/sparse_spectral_training_and_inference_on_euclidean_and_hyperbolic_neural_networ/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/sparse_spectral_training_and_inference_on_euclidean_and_hyperbolic_neural_networ/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparse Spectral Training and Inference on Euclidean and Hyperbolic Neural Networks
 
 **会议**: ICML2025  
 **arXiv**: [2405.15481](https://arxiv.org/abs/2405.15481)  
 **代码**: [GitHub](https://github.com/biomedical-cybernetics/sparse-spectral-training)  
 **领域**: 稀疏训练 / 参数高效预训练  
-**关键词**: 稀疏谱训练, SVD, 低秩适配, 预训练, 双曲神经网络
+**关键词**: 稀疏谱训练, SVD, 低秩适配, 预训练, 双曲神经网络  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/sparse_spectral_training_and_inference_on_euclidean_and_hyperbolic_neural_networ/](https://papernotes.org/ICML2025/model_compression/sparse_spectral_training_and_inference_on_euclidean_and_hyperbolic_neural_networ/)  
 
 ## 一句话总结
 

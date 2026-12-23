@@ -13,6 +13,9 @@ tags:
   - "高效模型设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/efficient_degradation-agnostic_image_restoration_via_channel-wise_functional_dec/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/efficient_degradation-agnostic_image_restoration_via_channel-wise_functional_dec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Degradation-agnostic Image Restoration via Channel-Wise Functional Decomposition and Manifold Regularization
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Amazingren/MIRAGE（有）  
 **领域**: 图像恢复 / All-in-One Restoration  
 **关键词**: 退化无关恢复、通道功能分解、SPD流形对比学习、混合退化、高效模型设计  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/efficient_degradation-agnostic_image_restoration_via_channel-wise_functional_dec/](https://papernotes.org/ICLR2026/image_restoration/efficient_degradation-agnostic_image_restoration_via_channel-wise_functional_dec/)  
 
 ## 一句话总结
 MIRAGE 通过“按通道拆分注意力特征给 CNN/Attention/MLP 三分支各司其职 + 在 SPD 协方差空间做浅层-深层对比对齐”，在 all-in-one 图像恢复里同时拿到更高精度和更低计算开销。

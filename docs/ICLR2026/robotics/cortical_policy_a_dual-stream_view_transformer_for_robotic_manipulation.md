@@ -13,13 +13,17 @@ tags:
   - "自我中心注视估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/cortical_policy_a_dual-stream_view_transformer_for_robotic_manipulation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/cortical_policy_a_dual-stream_view_transformer_for_robotic_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cortical Policy: A Dual-Stream View Transformer for Robotic Manipulation
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=eWe8zqGvs5](https://openreview.net/forum?id=eWe8zqGvs5)  
 **代码**: 待确认（补充材料含匿名源码）  
 **领域**: 机器人 / 具身操作  
-**关键词**: 视图 Transformer, 双流架构, 模仿学习, 跨视图几何一致性, 自我中心注视估计
+**关键词**: 视图 Transformer, 双流架构, 模仿学习, 跨视图几何一致性, 自我中心注视估计  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/cortical_policy_a_dual-stream_view_transformer_for_robotic_manipulation/](https://papernotes.org/ICLR2026/robotics/cortical_policy_a_dual-stream_view_transformer_for_robotic_manipulation/)  
 
 ## 一句话总结
 受人脑视觉皮层"腹侧通路看静态场景、背侧通路看动态运动"的分工启发，本文提出 Cortical Policy——一个静态流（用 VGGT 监督跨视图几何一致性补 3D 空间推理）与动态流（用预训练注视估计模型从腕部动态视角预测末端执行器位置）并行的双流视图 Transformer，在 RLBench、COLOSSEUM 和真机任务上显著超越 RVT-2 等 SOTA（RLBench 平均成功率 81.0% vs 77.5%，COLOSSEUM +9.4%，动态扰动下真机 80% vs 静态法 0%）。

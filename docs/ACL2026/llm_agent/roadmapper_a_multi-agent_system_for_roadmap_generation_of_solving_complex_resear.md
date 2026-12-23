@@ -12,13 +12,17 @@ tags:
   - "RoadMap基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/roadmapper_a_multi-agent_system_for_roadmap_generation_of_solving_complex_resear/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/roadmapper_a_multi-agent_system_for_roadmap_generation_of_solving_complex_resear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoadMapper: A Multi-Agent System for Roadmap Generation of Solving Complex Research Problems
 
 **会议**: ACL2026 Findings  
 **arXiv**: [2604.27616](https://arxiv.org/abs/2604.27616)  
 **代码**: https://github.com/BUPT-Reasoning-Lab/RoadMapper  
 **领域**: LLM Agent  
-**关键词**: 研究路线图生成, 多智能体, DPO评估器, 结构化内容生成, RoadMap基准
+**关键词**: 研究路线图生成, 多智能体, DPO评估器, 结构化内容生成, RoadMap基准  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/roadmapper_a_multi-agent_system_for_roadmap_generation_of_solving_complex_resear/](https://papernotes.org/ACL2026/llm_agent/roadmapper_a_multi-agent_system_for_roadmap_generation_of_solving_complex_resear/)  
 
 ## 一句话总结
 本文提出 RoadMap 研究路线图生成基准和 RoadMapper 多智能体系统，用知识检索、逻辑/粒度批评、修订与 DPO 评估器组成闭环，在中英文复杂科研问题上比直接提示平均提升约 7-9 分，并显著降低专家设计路线图的时间成本。

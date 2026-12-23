@@ -13,6 +13,9 @@ tags:
   - "大模型部署"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/nanoquant_efficient_sub-1-bit_quantization_of_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/nanoquant_efficient_sub-1-bit_quantization_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NanoQuant: Efficient Sub-1-Bit Quantization of Large Language Models
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 暂未公开  
 **领域**: 模型压缩 / LLM 量化  
 **关键词**: 后训练量化, 亚 1 比特, 低秩二值分解, ADMM, 大模型部署  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/nanoquant_efficient_sub-1-bit_quantization_of_large_language_models/](https://papernotes.org/ICML2026/model_compression/nanoquant_efficient_sub-1-bit_quantization_of_large_language_models/)  
 
 ## 一句话总结
 NanoQuant 把权重量化重新表述为「低秩二值分解」问题，用 Hessian 感知的 ADMM 精确初始化 $\pm 1$ 因子和浮点尺度，再做块级 STE 重建与全局尺度 KL 校准，在仅 0.26M token 校准数据和单卡 H100 上首次让 PTQ 把 LLM 压到真正的 1-bit 乃至亚 1-bit，把 Llama2-70B 从 138 GB 压到 5.35 GB 并能跑在 8 GB 消费级 GPU 上。

@@ -13,12 +13,16 @@ tags:
   - "critical batch size"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/seesaw_accelerating_training_by_balancing_batch_size_and_learning_rate_schedulin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/seesaw_accelerating_training_by_balancing_batch_size_and_learning_rate_schedulin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seesaw: Accelerating Training by Balancing Learning Rate and Batch Size Scheduling
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Nj0XBF2o7z](https://openreview.net/forum?id=Nj0XBF2o7z)  
 **领域**: LLM效率 / 优化器与训练加速  
-**关键词**: batch size 调度, 学习率衰减, 训练加速, normalized SGD, critical batch size
+**关键词**: batch size 调度, 学习率衰减, 训练加速, normalized SGD, critical batch size  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/seesaw_accelerating_training_by_balancing_batch_size_and_learning_rate_schedulin/](https://papernotes.org/ICLR2026/optimization/seesaw_accelerating_training_by_balancing_batch_size_and_learning_rate_schedulin/)  
 
 ## 一句话总结
 本文从理论上证明了「学习率衰减」与「batch size 增大」在 SGD（及作为 Adam 代理的 normalized SGD）下的有限样本等价性，并据此提出即插即用的 Seesaw 调度器——每当余弦调度本应把学习率减半时，改为把学习率乘以 $1/\sqrt{2}$ 同时把 batch size 翻倍，在等 FLOPs 下匹配余弦衰减的 loss 曲线，却把串行墙钟时间缩短约 36%。

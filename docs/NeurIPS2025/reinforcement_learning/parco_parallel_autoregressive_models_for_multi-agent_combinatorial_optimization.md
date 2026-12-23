@@ -13,13 +13,17 @@ tags:
   - "Vehicle Routing"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/parco_parallel_autoregressive_models_for_multi-agent_combinatorial_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/parco_parallel_autoregressive_models_for_multi-agent_combinatorial_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PARCO: Parallel AutoRegressive Models for Multi-Agent Combinatorial Optimization
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2409.03811](https://arxiv.org/abs/2409.03811)  
 **代码**: [有](https://github.com/ai4co/parco)  
 **领域**: 组合优化 / 多智能体强化学习  
-**关键词**: 组合优化, 自回归模型, 多智能体, 并行解码, Vehicle Routing
+**关键词**: 组合优化, 自回归模型, 多智能体, 并行解码, Vehicle Routing  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/parco_parallel_autoregressive_models_for_multi-agent_combinatorial_optimization/](https://papernotes.org/NeurIPS2025/reinforcement_learning/parco_parallel_autoregressive_models_for_multi-agent_combinatorial_optimization/)  
 
 ## 一句话总结
 

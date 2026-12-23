@@ -14,12 +14,16 @@ tags:
   - "梯度动力学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/robustness_of_probabilistic_models_to_low-quality_data_a_multi-perspective_analy/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/robustness_of_probabilistic_models_to_low-quality_data_a_multi-perspective_analy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robustness of Probabilistic Models to Low-Quality Data: A Multi-Perspective Analysis
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZFZhV7Snf4](https://openreview.net/forum?id=ZFZhV7Snf4)  
 **领域**: 学习理论 / 噪声鲁棒性分析  
-**关键词**: 低质量数据, 噪声鲁棒性, 信息论, PAC 学习, 梯度动力学
+**关键词**: 低质量数据, 噪声鲁棒性, 信息论, PAC 学习, 梯度动力学  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/robustness_of_probabilistic_models_to_low-quality_data_a_multi-perspective_analy/](https://papernotes.org/ICLR2026/learning_theory/robustness_of_probabilistic_models_to_low-quality_data_a_multi-perspective_analy/)  
 
 ## 一句话总结
 这篇论文通过受控加噪实验发现"不同概率模型对低质量数据的鲁棒性差异极大"（自回归语言模型几乎免疫、类条件扩散模型灾难性崩溃、分类器居中且随数据规模增大而变强），并用信息论、PAC 学习、梯度动力学三个视角把这种差异统一归结为两条原则——**条件信息的丰富度**和**训练数据的绝对信息量**。

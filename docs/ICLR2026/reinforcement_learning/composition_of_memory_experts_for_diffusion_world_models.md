@@ -13,13 +13,17 @@ tags:
   - "测试时微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/composition_of_memory_experts_for_diffusion_world_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/composition_of_memory_experts_for_diffusion_world_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Composition of Memory Experts for Diffusion World Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=sUEdpZCHdp](https://openreview.net/forum?id=sUEdpZCHdp)  
 **代码**: 待确认  
 **领域**: 强化学习 / 世界模型  
-**关键词**: 世界模型, 扩散模型, 记忆机制, 专家乘积, 测试时微调
+**关键词**: 世界模型, 扩散模型, 记忆机制, 专家乘积, 测试时微调  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/composition_of_memory_experts_for_diffusion_world_models/](https://papernotes.org/ICLR2026/reinforcement_learning/composition_of_memory_experts_for_diffusion_world_models/)  
 
 ## 一句话总结
 针对世界模型"长上下文越准但算力越爆"的结构性矛盾，本文不再让单一骨干网络扛下所有记忆负担，而是把短期、长期、空间长期三类记忆做成各自独立的扩散专家，再用一种"对比专家乘积"（PoCE）在采样时把它们融合起来，从而在 500+ 帧上保持时序与空间一致性，且训练/推理成本远低于暴力堆 attention。

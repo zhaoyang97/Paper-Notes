@@ -13,13 +13,17 @@ tags:
   - "视觉骨干网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/onesparse_a_unified_framework_for_sparse_activation_layers_in_vision_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/onesparse_a_unified_framework_for_sparse_activation_layers_in_vision_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OneSparse: A Unified Framework for Sparse Activation Layers in Vision Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_OneSparse_A_Unified_Framework_for_Sparse_Activation_Layers_in_Vision_CVPR_2026_paper.html)  
 **代码**: https://github.com/Adlith/OneSparse  
 **领域**: 模型压缩 / 稀疏激活  
-**关键词**: 稀疏激活, Mixture-of-Experts, 记忆模块, 统一路由, 视觉骨干网络
+**关键词**: 稀疏激活, Mixture-of-Experts, 记忆模块, 统一路由, 视觉骨干网络  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/onesparse_a_unified_framework_for_sparse_activation_layers_in_vision_models/](https://papernotes.org/CVPR2026/model_compression/onesparse_a_unified_framework_for_sparse_activation_layers_in_vision_models/)  
 
 ## 一句话总结
 OneSparse 把 MoE 和记忆模块这两类原本各走各路的稀疏激活层，统一到「dispatch–process–combine」同一套抽象里，并据此设计了混合稀疏层 Nexus Layer——用记忆单元廉价地给所有 token 打底、只让专家单元精修语义关键区域，在 ImageNet / COCO / ADE20K 上以更低算力刷出比纯 MoE、纯记忆更好的精度–效率前沿。

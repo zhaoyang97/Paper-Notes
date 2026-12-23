@@ -13,13 +13,17 @@ tags:
   - "身份重识别"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/ar2-4fv_anchored_referring_and_re-identification_for_long-term_grounding_in_fixe/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/ar2-4fv_anchored_referring_and_re-identification_for_long-term_grounding_in_fixe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AR²-4FV: Anchored Referring and Re-identification for Long-Term Grounding in Fixed-View Videos
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.07758](https://arxiv.org/abs/2603.07758)  
 **代码**: 待确认  
 **领域**: 目标检测 / 视频理解 / 语言引导目标定位  
-**关键词**: 长时间referring, 固定视角视频, 背景锚点, 重入检测, 身份重识别
+**关键词**: 长时间referring, 固定视角视频, 背景锚点, 重入检测, 身份重识别  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/ar2-4fv_anchored_referring_and_re-identification_for_long-term_grounding_in_fixe/](https://papernotes.org/CVPR2026/object_detection/ar2-4fv_anchored_referring_and_re-identification_for_long-term_grounding_in_fixe/)  
 
 ## 一句话总结
 

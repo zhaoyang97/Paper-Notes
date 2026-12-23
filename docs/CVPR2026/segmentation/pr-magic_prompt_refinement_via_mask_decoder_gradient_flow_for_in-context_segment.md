@@ -13,13 +13,17 @@ tags:
   - "测试时精炼"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/pr-magic_prompt_refinement_via_mask_decoder_gradient_flow_for_in-context_segment/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/pr-magic_prompt_refinement_via_mask_decoder_gradient_flow_for_in-context_segment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PR-MaGIC: Prompt Refinement Via Mask Decoder Gradient Flow For In-Context Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_PR-MaGIC_Prompt_Refinement_Via_Mask_Decoder_Gradient_Flow_For_In-Context_CVPR_2026_paper.html)  
 **代码**: [项目主页](https://postech-minjaelee.github.io/PR-MaGIC/)  
 **领域**: 语义分割 / 上下文分割 / 提示精炼  
-**关键词**: in-context segmentation, SAM, 自动提示, 梯度流, 测试时精炼
+**关键词**: in-context segmentation, SAM, 自动提示, 梯度流, 测试时精炼  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/pr-magic_prompt_refinement_via_mask_decoder_gradient_flow_for_in-context_segment/](https://papernotes.org/CVPR2026/segmentation/pr-magic_prompt_refinement_via_mask_decoder_gradient_flow_for_in-context_segment/)  
 
 ## 一句话总结
 PR-MaGIC 是一个**免训练、测试时**的提示精炼框架，把 SAM mask decoder 的梯度当作"判别器梯度流"反传到 query 图像嵌入上，迭代地把自动生成的劣质提示点"挪到"更对的位置，再用 top-1 相似度从多步候选里挑出最稳的掩码，作为即插即用模块给 PerSAM-F、Matcher 这类 one/few-shot 分割框架稳定涨点。

@@ -13,13 +13,17 @@ tags:
   - "餐厅点餐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_nlp/agentic_persona_control_and_task_state_tracking_for_realistic_user_simulation_in/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/agentic_persona_control_and_task_state_tracking_for_realistic_user_simulation_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agentic Persona Control and Task State Tracking for Realistic User Simulation
 
 **会议**: NeurIPS 2025 (Workshop on SEA)  
 **arXiv**: [2601.15290](https://arxiv.org/abs/2601.15290)  
 **代码**: 无  
 **领域**: LLM 其他  
-**关键词**: 多agent框架, 用户模拟, persona控制, 状态追踪, 餐厅点餐
+**关键词**: 多agent框架, 用户模拟, persona控制, 状态追踪, 餐厅点餐  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/agentic_persona_control_and_task_state_tracking_for_realistic_user_simulation_in/](https://papernotes.org/NeurIPS2025/llm_nlp/agentic_persona_control_and_task_state_tracking_for_realistic_user_simulation_in/)  
 
 ## 一句话总结
 提出三 agent 协作框架用于逼真的用户模拟——User Agent（协调）+ State Tracking Agent（结构化任务状态）+ Message Attributes Generation Agent（基于 persona 和状态的行为属性控制），在餐厅点餐场景中综合仿真质量（CRRS）提升 102.6%，persona 保持度 +19.9%，行为自然度 +284.5%，且核心发现：无状态感知的行为控制导致 BVS=0（完全刚性）。

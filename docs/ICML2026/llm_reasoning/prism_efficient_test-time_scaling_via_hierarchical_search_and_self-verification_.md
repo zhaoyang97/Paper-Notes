@@ -13,13 +13,17 @@ tags:
   - "部分 remask"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/prism_efficient_test-time_scaling_via_hierarchical_search_and_self-verification_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/prism_efficient_test-time_scaling_via_hierarchical_search_and_self-verification_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prism: Efficient Test-Time Scaling via Hierarchical Search and Self-Verification for Discrete Diffusion Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2602.01842](https://arxiv.org/abs/2602.01842)  
 **代码**: https://github.com/viiika/Prism  
 **领域**: LLM 推理 / 测试时算力扩展 / 离散扩散语言模型  
-**关键词**: dLLM、test-time scaling、层级轨迹搜索、自验证、部分 remask
+**关键词**: dLLM、test-time scaling、层级轨迹搜索、自验证、部分 remask  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/prism_efficient_test-time_scaling_via_hierarchical_search_and_self-verification_/](https://papernotes.org/ICML2026/llm_reasoning/prism_efficient_test-time_scaling_via_hierarchical_search_and_self-verification_/)  
 
 ## 一句话总结
 作者把"为离散扩散语言模型（dLLM）做高效 test-time scaling"这一问题拆成三件事——按"探索→渐进剪枝→精修"的层级时间表分配计算（HTS）、用部分 remask 做局部分支保住高置信"逻辑骨架"、把 dLLM 自己当 Yes/No 验证器（SVF），最终在 4 个数学/代码基准、3 个 dLLM 上以远少于 best-of-$N$ 的 NFE 达到相近甚至更好的精度。

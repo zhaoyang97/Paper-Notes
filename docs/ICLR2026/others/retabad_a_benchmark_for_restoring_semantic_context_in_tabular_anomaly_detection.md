@@ -13,13 +13,17 @@ tags:
   - "可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/retabad_a_benchmark_for_restoring_semantic_context_in_tabular_anomaly_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/retabad_a_benchmark_for_restoring_semantic_context_in_tabular_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReTabAD: A Benchmark for Restoring Semantic Context in Tabular Anomaly Detection
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UFwgg44VZq](https://openreview.net/forum?id=UFwgg44VZq)  
 **代码**: https://yoonsanghyu.github.io/ReTabAD/  
 **领域**: 其他  
-**关键词**: 表格异常检测、语义上下文、文本元数据、零样本 LLM、可解释性
+**关键词**: 表格异常检测、语义上下文、文本元数据、零样本 LLM、可解释性  
+**网页版**: [https://papernotes.org/ICLR2026/others/retabad_a_benchmark_for_restoring_semantic_context_in_tabular_anomaly_detection/](https://papernotes.org/ICLR2026/others/retabad_a_benchmark_for_restoring_semantic_context_in_tabular_anomaly_detection/)  
 
 ## 一句话总结
 ReTabAD 是首个"上下文感知"的表格异常检测 benchmark：它把传统基准里被丢弃的文本语义（特征描述、领域知识、类别原文）重新还原回 20 个精选数据集，配齐 20 个跨经典/深度/LLM 的算法实现，并提出一个无需训练的零样本 LLM 框架，实验证明语义上下文能把检测 AUROC 平均提升 7.6 个百分点，让零样本 LLM 逼近 SOTA 训练方法。

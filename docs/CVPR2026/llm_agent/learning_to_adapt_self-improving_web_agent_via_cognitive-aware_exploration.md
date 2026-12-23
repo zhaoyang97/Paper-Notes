@@ -13,13 +13,17 @@ tags:
   - "自改进"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_agent/learning_to_adapt_self-improving_web_agent_via_cognitive-aware_exploration/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/learning_to_adapt_self-improving_web_agent_via_cognitive-aware_exploration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Adapt: Self-Improving Web Agent via Cognitive-Aware Exploration
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Learning_to_Adapt_Self-Improving_Web_Agent_via_Cognitive-Aware_Exploration_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: Agent / 多模态VLM / 自监督  
-**关键词**: 网页 Agent、自驱动探索、认知边界、自对抗学习、自改进
+**关键词**: 网页 Agent、自驱动探索、认知边界、自对抗学习、自改进  
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/learning_to_adapt_self-improving_web_agent_via_cognitive-aware_exploration/](https://papernotes.org/CVPR2026/llm_agent/learning_to_adapt_self-improving_web_agent_via_cognitive-aware_exploration/)  
 
 ## 一句话总结
 针对网页 Agent 依赖人工流水线或昂贵专家轨迹、难以适应动态网页的问题，作者提出 SCALE——让同一个 MLLM 扮演选择器/预测器/裁判三个对抗角色，通过"预测失误"自动发现并扩展自身认知边界，再用 SCALE-Hop 图探索做全局规划，最终为 InternVL2.5-8B 和 Qwen2.5-VL-7B 分别带来 231.8% 和 176.3% 的平均任务成功率提升，并产出 2 万条 SCALE-20k 数据集。

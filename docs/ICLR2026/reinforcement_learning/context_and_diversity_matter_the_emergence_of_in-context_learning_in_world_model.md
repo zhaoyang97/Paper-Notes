@@ -15,6 +15,9 @@ tags:
   - "自适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/context_and_diversity_matter_the_emergence_of_in-context_learning_in_world_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/context_and_diversity_matter_the_emergence_of_in-context_learning_in_world_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Context and Diversity Matter: The Emergence of In-Context Learning in World Models
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/airs-cuhk/airsoul/tree/main/projects/MazeWorld](https://github.com/airs-cuhk/airsoul/tree/main/projects/MazeWorld)  
 **领域**: 强化学习 / 世界模型 / 上下文学习  
 **关键词**: 世界模型, In-Context Learning, 环境识别(ER), 环境学习(EL), 长上下文, 线性注意力, 自适应  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/context_and_diversity_matter_the_emergence_of_in-context_learning_in_world_model/](https://papernotes.org/ICLR2026/reinforcement_learning/context_and_diversity_matter_the_emergence_of_in-context_learning_in_world_model/)  
 
 ## 一句话总结
 本文把"世界模型的自适应"重新表述为一个上下文学习(ICL)问题，把它拆成"环境识别(ER)"与"环境学习(EL)"两种机制，推导出二者的误差上界，并据此论证：只有**足够长的上下文 + 足够多样的环境**才能催生真正的 EL，进而用线性注意力长上下文世界模型 L2World 在 cart-pole 和室内导航上实证验证了这套理论。

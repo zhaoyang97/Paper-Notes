@@ -12,13 +12,17 @@ tags:
   - "taxonomy expansion"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/polaris_coupled_orbital_polar_embeddings_for_hierarchical_concept_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/polaris_coupled_orbital_polar_embeddings_for_hierarchical_concept_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Polaris: Coupled Orbital Polar Embeddings for Hierarchical Concept Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2605.00265](https://arxiv.org/abs/2605.00265)  
 **代码**: 无  
 **领域**: 表示学习 / 层次概念学习 / 分类法扩展 / 球面嵌入  
-**关键词**: 极坐标嵌入, 单位超球面, vMF 分布, Stein 变分梯度, taxonomy expansion
+**关键词**: 极坐标嵌入, 单位超球面, vMF 分布, Stein 变分梯度, taxonomy expansion  
+**网页版**: [https://papernotes.org/ICML2026/others/polaris_coupled_orbital_polar_embeddings_for_hierarchical_concept_learning/](https://papernotes.org/ICML2026/others/polaris_coupled_orbital_polar_embeddings_for_hierarchical_concept_learning/)  
 
 ## 一句话总结
 Polaris 把概念表示拆成"方向（语义）+ 轨道势能（层级）"两个解耦信号，全部学到单位超球面上：用切空间投影 + 指数映射保证流形封闭，用各向异性球面 SVGD 防止赤道聚集，用 vMF KL 散度实现不对称的"父类应比子类更高熵"约束，在 taxonomy expansion 任务上把 top-K 召回提升最多 19 点、mean rank 降低 60%。

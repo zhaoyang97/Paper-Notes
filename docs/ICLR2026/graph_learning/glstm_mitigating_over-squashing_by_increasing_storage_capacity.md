@@ -14,6 +14,9 @@ tags:
   - "消息传递"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/glstm_mitigating_over-squashing_by_increasing_storage_capacity/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/glstm_mitigating_over-squashing_by_increasing_storage_capacity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # gLSTM: Mitigating Over-Squashing by Increasing Storage Capacity
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 论文承诺开源（PyG GraphGym 框架，配置+绘图代码随附）  
 **领域**: 图神经网络 / 图表示学习  
 **关键词**: over-squashing, 存储容量, 关联记忆, xLSTM, fast weight programmers, 消息传递  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/glstm_mitigating_over-squashing_by_increasing_storage_capacity/](https://papernotes.org/ICLR2026/graph_learning/glstm_mitigating_over-squashing_by_increasing_storage_capacity/)  
 
 ## 一句话总结
 本文把 GNN 的 over-squashing 拆成"灵敏度受限"和"存储容量饱和"两个独立失效模式，提出能单独度量容量瓶颈的 NAR 合成任务，并把 xLSTM 的关联记忆/门控机制搬进消息传递，构造出显式扩大节点存储容量的 gLSTM 架构。

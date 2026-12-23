@@ -13,6 +13,9 @@ tags:
   - "奖励黑客"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/an_information-theoretic_criterion_for_efficient_data_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/an_information-theoretic_criterion_for_efficient_data_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Information-Theoretic Criterion for Efficient Data Synthesis
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: LLM预训练  
 **关键词**: 合成数据、信息论、数据处理不等式、外部验证器、奖励黑客  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/an_information-theoretic_criterion_for_efficient_data_synthesis/](https://papernotes.org/ICML2026/llm_reasoning/an_information-theoretic_criterion_for_efficient_data_synthesis/)  
 
 ## 一句话总结
 这篇论文用数据处理不等式解释合成数据为何有时有效、有时导致模型坍塌：只有当训练闭环持续引入稳定外部信号时，合成数据才是 information-open；而高 meta-level 的验证信号比实例级模仿更高效、更容易泛化。

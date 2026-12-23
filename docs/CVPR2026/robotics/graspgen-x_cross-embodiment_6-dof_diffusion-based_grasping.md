@@ -13,6 +13,9 @@ tags:
   - "程序化生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/graspgen-x_cross-embodiment_6-dof_diffusion-based_grasping/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/graspgen-x_cross-embodiment_6-dof_diffusion-based_grasping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GraspGen-X: Cross-Embodiment 6-DOF Diffusion-based Grasping
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://graspgenx.github.io （项目页，宣布开源模型/代码/3.95 亿抓取数据集）  
 **领域**: 机器人抓取 / 具身智能  
 **关键词**: 6-DOF 抓取, 跨形态(cross-embodiment), 扩散模型, 夹爪表征(Swept Volume), 程序化生成  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/graspgen-x_cross-embodiment_6-dof_diffusion-based_grasping/](https://papernotes.org/CVPR2026/robotics/graspgen-x_cross-embodiment_6-dof_diffusion-based_grasping/)  
 
 ## 一句话总结
 GraspGen-X 把扩散式 6-DOF 抓取模型额外条件化在「夹爪表征」上——用一个 12 维的 Swept Volume（扫掠体）启发式描述夹爪闭合时手指扫过的空间，再用程序化生成的 25 个夹爪 + 3.95 亿次仿真抓取来训练，从而第一次实现了对**未见过的真实夹爪 + 未见过物体**的零样本 6-DOF 抓取，真机成功率 79%，显著超过抓取位姿重定向等基线。

@@ -13,13 +13,17 @@ tags:
   - "对抗防御"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_safety/pisanitizer_preventing_prompt_injection_to_long_context_llms_via_prompt_sanitiza/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/pisanitizer_preventing_prompt_injection_to_long_context_llms_via_prompt_sanitiza/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PISanitizer: Preventing Prompt Injection to Long-Context LLMs via Prompt Sanitization
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.942/)  
 **代码**: [https://github.com/sleeepeer/PISanitizer](https://github.com/sleeepeer/PISanitizer)  
 **领域**: 安全  
-**关键词**: 提示词注入攻击、长上下文大模型、提示词净化、注意力机制、对抗防御
+**关键词**: 提示词注入攻击、长上下文大模型、提示词净化、注意力机制、对抗防御  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/pisanitizer_preventing_prompt_injection_to_long_context_llms_via_prompt_sanitiza/](https://papernotes.org/EMNLP2026/llm_safety/pisanitizer_preventing_prompt_injection_to_long_context_llms_via_prompt_sanitiza/)  
 
 ## 一句话总结
 针对长上下文大语言模型容易被微小比例的恶意注入指令劫持的问题，本文提出 PISanitizer，利用故意引导模型遵循上下文所有指令的净化 Prompt，通过层级降噪注意力聚合与连续 Token 峰值滤波精准定位并剔除恶意注入片段，在长文本与 Agent 场景下将攻击成功率降至接近零且保持任务效用。

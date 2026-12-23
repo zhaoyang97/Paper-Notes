@@ -13,6 +13,9 @@ tags:
   - "FLUX"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/laytrol_preserving_pretrained_knowledge_in_layout_control_fo/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/laytrol_preserving_pretrained_knowledge_in_layout_control_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Laytrol: Preserving Pretrained Knowledge in Layout Control for Multimodal Diffusion Transformers
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/HHHHStar/Laytrol](https://github.com/HHHHStar/Laytrol)  
 **领域**: 图像生成 / 可控生成  
 **关键词**: 布局控制, 多模态扩散Transformer, 参数复制, ControlNet, FLUX  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/laytrol_preserving_pretrained_knowledge_in_layout_control_fo/](https://papernotes.org/AAAI2026/image_generation/laytrol_preserving_pretrained_knowledge_in_layout_control_fo/)  
 
 ## 一句话总结
 通过从 MM-DiT 复制参数初始化布局控制网络、设计专用初始化方案（布局编码器初始化为纯文本编码器 + 输出零初始化）、并用 FLUX 自己生成的图像构建 LaySyn 数据集来缓解分布偏移，实现了在 FLUX 上高质量的布局到图像生成。

@@ -13,13 +13,17 @@ tags:
   - "多元价值聚合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/recommender/prompts_for_public-sector_llms_should_be_governed_as_commons/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/recommender/prompts_for_public-sector_llms_should_be_governed_as_commons/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prompts for Public-Sector LLMs Should Be Governed as Commons
 
 **会议**: ICML 2026  
 **arXiv**: [2606.00873](https://arxiv.org/abs/2606.00873)  
 **代码**: 无（position paper + pilot 数据集）  
 **领域**: AI 治理 / Position Paper  
-**关键词**: 提示词治理, 公共部门, commons, 城市 AI, 多元价值聚合
+**关键词**: 提示词治理, 公共部门, commons, 城市 AI, 多元价值聚合  
+**网页版**: [https://papernotes.org/ICML2026/recommender/prompts_for_public-sector_llms_should_be_governed_as_commons/](https://papernotes.org/ICML2026/recommender/prompts_for_public-sector_llms_should_be_governed_as_commons/)  
 
 ## 一句话总结
 这是一篇 position paper：作者主张公共部门用的 LLM 提示词应当像开源 commons 一样被版本化、有出处、可审计、可否决，并用一座北美城市的 443 条社区提示词（增强到 3,317 条）跑了一个含五种治理状态的 pilot benchmark，给出可证伪的三个预测——治理化提示能改变输出分布、提升可审计性、缩短故障修复时延。

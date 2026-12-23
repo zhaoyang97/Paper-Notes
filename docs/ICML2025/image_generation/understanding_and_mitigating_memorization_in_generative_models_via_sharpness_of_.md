@@ -14,6 +14,9 @@ tags:
   - "隐私"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/understanding_and_mitigating_memorization_in_generative_models_via_sharpness_of_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/understanding_and_mitigating_memorization_in_generative_models_via_sharpness_of_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding and Mitigating Memorization in Generative Models via Sharpness of Probability Landscapes
 
 **会议**: ICML2025 Spotlight  
@@ -21,7 +24,8 @@ tags:
 **代码**: [GitHub](https://github.com/Dongjae0324/sharpness_memorization_diffusion)  
 **作者**: Dongjae Jeon, Dueun Kim, Albert No
 **领域**: 图像生成  
-**关键词**: 扩散模型, 记忆, sharpness, Hessian, score function, 隐私
+**关键词**: 扩散模型, 记忆, sharpness, Hessian, score function, 隐私  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/understanding_and_mitigating_memorization_in_generative_models_via_sharpness_of_/](https://papernotes.org/ICML2025/image_generation/understanding_and_mitigating_memorization_in_generative_models_via_sharpness_of_/)  
 
 ## 一句话总结
 

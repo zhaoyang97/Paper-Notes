@@ -13,12 +13,16 @@ tags:
   - "shortcut 问题"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/evaluating_cross-modal_reasoning_ability_and_problem_characteristics_with_multim/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/evaluating_cross-modal_reasoning_ability_and_problem_characteristics_with_multim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Cross-Modal Reasoning Ability and Problem Characteristics with Multimodal Item Response Theory
 
 **会议**: ICLR 2026  
 **代码**: [CyberAgentAILab/M3IRT](https://github.com/CyberAgentAILab/M3IRT)  
 **领域**: 多模态评测 / VLM 跨模态推理 / 项目反应理论  
 **关键词**: Item Response Theory, 跨模态推理, 基准精炼, 计算机自适应测验, shortcut 问题  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/evaluating_cross-modal_reasoning_ability_and_problem_characteristics_with_multim/](https://papernotes.org/ICLR2026/vlm_reasoning/evaluating_cross-modal_reasoning_ability_and_problem_characteristics_with_multim/)  
 
 ## 一句话总结
 把经典项目反应理论（IRT）扩展成"模态分解"版本（M2IRT / M3IRT），将 VLM 的能力和题目的难度都拆成「图像-only / 文本-only / 跨模态整合」三部分，从而识别真正需要跨模态推理的题目、剔除只用单模态就能蒙对的 shortcut 题，并用 1%~10% 的小子集就能还原原基准的模型排名。

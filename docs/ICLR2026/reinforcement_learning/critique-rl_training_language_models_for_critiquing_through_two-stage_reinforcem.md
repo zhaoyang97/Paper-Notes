@@ -14,6 +14,9 @@ tags:
   - "actor-critic"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/critique-rl_training_language_models_for_critiquing_through_two-stage_reinforcem/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/critique-rl_training_language_models_for_critiquing_through_two-stage_reinforcem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Critique-RL: Training Language Models for Critiquing Through Two-Stage Reinforcement Learning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/WooooDyy/Critique-RL](https://github.com/WooooDyy/Critique-RL)  
 **领域**: 强化学习 / LLM 可扩展监督  
 **关键词**: critique model, scalable oversight, two-stage RL, discriminability, helpfulness, actor-critic  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/critique-rl_training_language_models_for_critiquing_through_two-stage_reinforcem/](https://papernotes.org/ICLR2026/reinforcement_learning/critique-rl_training_language_models_for_critiquing_through_two-stage_reinforcem/)  
 
 ## 一句话总结
 Critique-RL 用一个不依赖更强监督者标注的在线 RL 方案训练「批评模型」，先用直接的规则奖励把判别力（discriminability）练好，再用基于改写正确率的间接奖励提升有用性（helpfulness）并加正则保住判别力，从而让弱模型也能产出又准又有用的反馈。

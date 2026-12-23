@@ -13,13 +13,17 @@ tags:
   - "推理时计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_efficiency/longbench_v2_towards_deeper_understanding_and_reasoning_on_realistic_long-contex/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/longbench_v2_towards_deeper_understanding_and_reasoning_on_realistic_long-contex/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LongBench v2: Towards Deeper Understanding and Reasoning on Realistic Long-context Multitasks
 
 **会议**: ACL 2025  
 **arXiv**: [2412.15204](https://arxiv.org/abs/2412.15204)  
 **代码**: [GitHub](https://github.com/THUDM/LongBench)  
 **领域**: LLM效率 / 长文本评测  
-**关键词**: 长上下文基准, 深层理解, 推理评测, 多任务, 推理时计算
+**关键词**: 长上下文基准, 深层理解, 推理评测, 多任务, 推理时计算  
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/longbench_v2_towards_deeper_understanding_and_reasoning_on_realistic_long-contex/](https://papernotes.org/ACL2025/llm_efficiency/longbench_v2_towards_deeper_understanding_and_reasoning_on_realistic_long-contex/)  
 
 ## 一句话总结
 

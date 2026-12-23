@@ -16,6 +16,9 @@ tags:
   - "VLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/know_when_to_abstain_optimal_selective_classification_with_likelihood_ratios/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/know_when_to_abstain_optimal_selective_classification_with_likelihood_ratios/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Know When to Abstain: Optimal Selective Classification with Likelihood Ratios
 
 **会议**: ICLR 2026  
@@ -23,6 +26,7 @@ tags:
 **代码**: [https://github.com/clear-nus/sc-likelihood-ratios](https://github.com/clear-nus/sc-likelihood-ratios)  
 **领域**: 选择性分类 / 不确定性估计 / 学习理论  
 **关键词**: Selective Classification, Neyman–Pearson Lemma, Likelihood Ratio, Covariate Shift, OOD Detection, VLM  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/know_when_to_abstain_optimal_selective_classification_with_likelihood_ratios/](https://papernotes.org/ICLR2026/learning_theory/know_when_to_abstain_optimal_selective_classification_with_likelihood_ratios/)  
 
 ## 一句话总结
 本文用统计学经典的 Neyman–Pearson 引理把"模型该不该弃权"重新表述成一个似然比检验，证明 MSP/RLog 等现有打分器其实都是这条似然比的近似，并据此设计出两个对"正确/错误预测"分别建模的距离打分器 ∆-MDS 与 ∆-KNN，在协变量偏移下显著降低选择性风险。

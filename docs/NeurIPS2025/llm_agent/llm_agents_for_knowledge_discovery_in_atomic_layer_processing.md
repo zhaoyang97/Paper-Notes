@@ -12,13 +12,17 @@ tags:
   - "tool-augmented reasoning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_agent/llm_agents_for_knowledge_discovery_in_atomic_layer_processing/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/llm_agents_for_knowledge_discovery_in_atomic_layer_processing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM Agents for Knowledge Discovery in Atomic Layer Processing
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.26201](https://arxiv.org/abs/2509.26201)  
 **代码**: [https://github.com/awwerbro/ALDReactor](https://github.com/awwerbro/ALDReactor)  
 **领域**: LLM Agent  
-**关键词**: LLM agent, knowledge discovery, atomic layer processing, scientific exploration, tool-augmented reasoning
+**关键词**: LLM agent, knowledge discovery, atomic layer processing, scientific exploration, tool-augmented reasoning  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/llm_agents_for_knowledge_discovery_in_atomic_layer_processing/](https://papernotes.org/NeurIPS2025/llm_agent/llm_agents_for_knowledge_discovery_in_atomic_layer_processing/)  
 
 ## 一句话总结
 通过让 LLM Agent 控制模拟化学反应器（黑盒函数），证明 Agent 能在无先验知识下通过试错探索、发现并总结未知化学系统的规则，揭示了 Agent 进行开放式科学发现的能力与局限。

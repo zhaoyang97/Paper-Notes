@@ -13,13 +13,17 @@ tags:
   - "低秩适配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/model_compression/tlora_task-aware_low_rank_adaptation_of_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/tlora_task-aware_low_rank_adaptation_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TLoRA: Task-aware Low Rank Adaptation of Large Language Models
 
 **会议**: ACL2026  
 **arXiv**: [2604.18124](https://arxiv.org/abs/2604.18124)  
 **代码**: https://github.com/Rambo-Yi/TLora/tree/main  
 **领域**: 代码智能 / 参数高效微调 / LLM适配  
-**关键词**: LoRA, PEFT, 任务感知初始化, 自适应秩分配, 低秩适配
+**关键词**: LoRA, PEFT, 任务感知初始化, 自适应秩分配, 低秩适配  
+**网页版**: [https://papernotes.org/ACL2026/model_compression/tlora_task-aware_low_rank_adaptation_of_large_language_models/](https://papernotes.org/ACL2026/model_compression/tlora_task-aware_low_rank_adaptation_of_large_language_models/)  
 
 ## 一句话总结
 TLoRA 用训练样本激活协方差来初始化并冻结 LoRA 的 $A$ 矩阵，再按模块重要性自适应分配 rank 和 scaling factor，使 LLM 在 NLU、常识推理、数学、代码生成和聊天任务上用约一半可训练参数达到或超过主流 LoRA 变体。

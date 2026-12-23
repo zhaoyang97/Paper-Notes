@@ -13,6 +13,9 @@ tags:
   - "tool-use evaluation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/dice-bench_evaluating_the_tool-use_capabilities_of_large_language_models_in_mult/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/dice-bench_evaluating_the_tool-use_capabilities_of_large_language_models_in_mult/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DICE-Bench: Evaluating the Tool-Use Capabilities of Large Language Models in Multi-Round, Multi-Party Dialogues
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [snuhcc/DICE-Bench](https://github.com/snuhcc/DICE-Bench)  
 **领域**: LLM / NLP  
 **关键词**: function-calling, benchmark, multi-party dialogue, multi-round, tool-use evaluation  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/dice-bench_evaluating_the_tool-use_capabilities_of_large_language_models_in_mult/](https://papernotes.org/ACL2025/llm_nlp/dice-bench_evaluating_the_tool-use_capabilities_of_large_language_models_in_mult/)  
 
 ## 一句话总结
 

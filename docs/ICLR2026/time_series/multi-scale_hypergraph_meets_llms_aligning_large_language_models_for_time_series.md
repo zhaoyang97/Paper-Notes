@@ -13,6 +13,9 @@ tags:
   - "时序预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/multi-scale_hypergraph_meets_llms_aligning_large_language_models_for_time_series/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/multi-scale_hypergraph_meets_llms_aligning_large_language_models_for_time_series/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Scale Hypergraph Meets LLMs: Aligning Large Language Models for Time Series Analysis
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 时间序列分析 / LLM 跨模态对齐  
 **关键词**: LLM4TS, 多尺度对齐, 超图, 混合提示, 时序预测  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/multi-scale_hypergraph_meets_llms_aligning_large_language_models_for_time_series/](https://papernotes.org/ICLR2026/time_series/multi-scale_hypergraph_meets_llms_aligning_large_language_models_for_time_series/)  
 
 ## 一句话总结
 MSH-LLM 用「可学习超边」给时间序列补语义、用跨模态注意力在多个尺度上把时序特征对齐到 LLM 词原型、再用「混合提示」激活 LLM 的时序推理能力，在 27 个数据集 5 类任务上拿下 SOTA。

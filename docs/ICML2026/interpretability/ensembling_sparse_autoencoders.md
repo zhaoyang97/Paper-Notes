@@ -13,13 +13,17 @@ tags:
   - "特征可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/ensembling_sparse_autoencoders/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/ensembling_sparse_autoencoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ensembling Sparse Autoencoders
 
 **会议**: ICML2026  
 **arXiv**: [2505.16077](https://arxiv.org/abs/2505.16077)  
 **代码**: 随补充材料提交（论文脚注说明）  
 **领域**: 可解释性 / 机制可解释性  
-**关键词**: 稀疏自编码器, 集成学习, Bagging, Boosting, 特征可解释性
+**关键词**: 稀疏自编码器, 集成学习, Bagging, Boosting, 特征可解释性  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/ensembling_sparse_autoencoders/](https://papernotes.org/ICML2026/interpretability/ensembling_sparse_autoencoders/)  
 
 ## 一句话总结
 单个稀疏自编码器（SAE）只能捕获激活空间里有限的一部分特征，这篇论文把监督学习里的 bagging 和 boosting 搬到 SAE 上，证明「集成多个 SAE 的重建」在数学上等价于「拼接它们的特征字典」，并用 naive bagging 和 boosting 两种实现同时改善了重建质量、特征稳定性与下游任务表现。

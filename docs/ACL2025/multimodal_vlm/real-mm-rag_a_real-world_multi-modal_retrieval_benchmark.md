@@ -13,13 +13,17 @@ tags:
   - "文档检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/real-mm-rag_a_real-world_multi-modal_retrieval_benchmark/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/real-mm-rag_a_real-world_multi-modal_retrieval_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REAL-MM-RAG: A Real-World Multi-Modal Retrieval Benchmark
 
 **会议**: ACL 2025  
 **arXiv**: [2502.12342](https://arxiv.org/abs/2502.12342)  
 **代码**: 无  
 **领域**: 信息检索  
-**关键词**: 多模态检索, RAG, 检索增强生成, 查询改写鲁棒性, 文档检索
+**关键词**: 多模态检索, RAG, 检索增强生成, 查询改写鲁棒性, 文档检索  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/real-mm-rag_a_real-world_multi-modal_retrieval_benchmark/](https://papernotes.org/ACL2025/multimodal_vlm/real-mm-rag_a_real-world_multi-modal_retrieval_benchmark/)  
 
 ## 一句话总结
 

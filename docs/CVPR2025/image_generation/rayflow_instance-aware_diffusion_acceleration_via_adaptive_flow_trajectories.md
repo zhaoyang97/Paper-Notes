@@ -13,13 +13,17 @@ tags:
   - "采样稳定性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/rayflow_instance-aware_diffusion_acceleration_via_adaptive_flow_trajectories/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/rayflow_instance-aware_diffusion_acceleration_via_adaptive_flow_trajectories/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RayFlow: Instance-Aware Diffusion Acceleration via Adaptive Flow Trajectories
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.07699](https://arxiv.org/abs/2503.07699)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: 扩散模型加速, 流匹配, 实例感知路径, 重要性采样, 采样稳定性
+**关键词**: 扩散模型加速, 流匹配, 实例感知路径, 重要性采样, 采样稳定性  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/rayflow_instance-aware_diffusion_acceleration_via_adaptive_flow_trajectories/](https://papernotes.org/CVPR2025/image_generation/rayflow_instance-aware_diffusion_acceleration_via_adaptive_flow_trajectories/)  
 
 ## 一句话总结
 

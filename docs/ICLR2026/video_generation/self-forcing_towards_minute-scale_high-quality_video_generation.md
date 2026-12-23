@@ -13,6 +13,9 @@ tags:
   - "视觉稳定性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/self-forcing_towards_minute-scale_high-quality_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/self-forcing_towards_minute-scale_high-quality_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Forcing++: Towards Minute-Scale High-Quality Video Generation
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [https://openreview.net/forum?id=DzvPiqh23f](https://openreview.net/forum?id=DzvPiqh23f)  
 **代码**: 有项目页，论文中给出 long-horizon demo；代码未在缓存中明确列出  
 **领域**: 视频生成 / 长视频生成  
-**关键词**: 长视频生成, 自回归视频扩散, 分布匹配蒸馏, Rolling KV Cache, 视觉稳定性
+**关键词**: 长视频生成, 自回归视频扩散, 分布匹配蒸馏, Rolling KV Cache, 视觉稳定性  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/self-forcing_towards_minute-scale_high-quality_video_generation/](https://papernotes.org/ICLR2026/video_generation/self-forcing_towards_minute-scale_high-quality_video_generation/)  
 
 ## 一句话总结
 Self-Forcing++把短视频双向扩散 teacher 用作“短窗口纠错器”，在 student 自己生成的长视频轨迹上随机抽取退化片段做扩展 DMD 训练，并配合 rolling KV cache 与光流奖励，让 1.3B 自回归视频模型从 5 秒扩展到 100 秒乃至 4 分钟级生成，同时显著缓解过曝、变暗、停滞和误差累积。

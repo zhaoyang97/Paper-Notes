@@ -13,12 +13,16 @@ tags:
   - "状态化推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/the_pensieve_paradigm_stateful_language_models_mastering_their_own_context/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/the_pensieve_paradigm_stateful_language_models_mastering_their_own_context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Pensieve Paradigm: Stateful Language Models Mastering Their Own Context
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GymjF88oGQ](https://openreview.net/forum?id=GymjF88oGQ)  
 **领域**: LLM效率  
-**关键词**: 长上下文, 自主上下文工程, 记忆管理, 工具调用, 状态化推理
+**关键词**: 长上下文, 自主上下文工程, 记忆管理, 工具调用, 状态化推理  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/the_pensieve_paradigm_stateful_language_models_mastering_their_own_context/](https://papernotes.org/ICLR2026/llm_efficiency/the_pensieve_paradigm_stateful_language_models_mastering_their_own_context/)  
 
 ## 一句话总结
 本文提出 StateLM——一类被赋予"自己动手编辑上下文"能力的基础模型：它通过一套记忆工具（删除上下文、建索引、做笔记）在多轮推理中读一段、记要点、删原文，把上下文长度维持成"锯齿状"而非单调累积，从而在长文档 QA、对话记忆、深度检索三类任务上只用 1/4 的活跃上下文就大幅超过标准 LLM。

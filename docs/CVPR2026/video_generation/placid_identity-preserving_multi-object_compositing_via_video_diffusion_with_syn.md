@@ -13,13 +13,17 @@ tags:
   - "商品图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/placid_identity-preserving_multi-object_compositing_via_video_diffusion_with_syn/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/placid_identity-preserving_multi-object_compositing_via_video_diffusion_with_syn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PLACID: Identity-Preserving Multi-Object Compositing via Video Diffusion with Synthetic Trajectories
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tarres_PLACID_Identity-Preserving_Multi-Object_Compositing_via_Video_Diffusion_with_Synthetic_Trajectories_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://gemmact.github.io/placid/ ）  
 **领域**: 视频生成 / 扩散模型 / 图像合成  
-**关键词**: 多物体合成、图生视频、身份保持、合成轨迹、商品图
+**关键词**: 多物体合成、图生视频、身份保持、合成轨迹、商品图  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/placid_identity-preserving_multi-object_compositing_via_video_diffusion_with_syn/](https://papernotes.org/CVPR2026/video_generation/placid_identity-preserving_multi-object_compositing_via_video_diffusion_with_syn/)  
 
 ## 一句话总结
 PLACID 把多物体"摆台"合成（multi-object compositing）重新表述成一个图生视频（I2V）任务：让随机散落的多个物体沿合成轨迹"走"到最终布局，用视频扩散模型最后一帧作为合成图，从而借视频时序先验同时守住每个物体的身份、背景与颜色，并显著减少漏物 / 重复。

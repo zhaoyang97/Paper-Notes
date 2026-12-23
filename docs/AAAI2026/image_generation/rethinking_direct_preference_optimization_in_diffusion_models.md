@@ -13,13 +13,17 @@ tags:
   - "T2I偏好对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/rethinking_direct_preference_optimization_in_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/rethinking_direct_preference_optimization_in_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Direct Preference Optimization in Diffusion Models
 
 **会议**: AAAI 2026 (Oral)  
 **arXiv**: [2505.18736](https://arxiv.org/abs/2505.18736)  
 **代码**: 有  
 **领域**: 对齐RLHF / 扩散模型  
-**关键词**: DPO, 扩散模型, 参考模型更新, 时间步感知, T2I偏好对齐
+**关键词**: DPO, 扩散模型, 参考模型更新, 时间步感知, T2I偏好对齐  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/rethinking_direct_preference_optimization_in_diffusion_models/](https://papernotes.org/AAAI2026/image_generation/rethinking_direct_preference_optimization_in_diffusion_models/)  
 
 ## 一句话总结
 提出两个正交且可插拔的改进策略来增强扩散模型的偏好优化：稳定参考模型更新（放松冻结+正则化锚点）和时间步感知训练（自适应权重平衡奖励尺度），两者可嵌入 DPO/IPO 等多种偏好优化算法并在人类偏好评估基准上取得 SOTA。

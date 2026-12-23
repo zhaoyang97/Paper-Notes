@@ -13,13 +13,17 @@ tags:
   - "反对称矩阵"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/divergence-free_neural_networks_with_application_to_image_denoising/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/divergence-free_neural_networks_with_application_to_image_denoising/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Divergence-Free Neural Networks with Application to Image Denoising
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=a5lL1ygtkG](https://openreview.net/forum?id=a5lL1ygtkG)  
 **代码**: https://github.com/sherbret/divergence_free_nn  
 **领域**: 图像恢复 / 自监督学习 / 图像去噪  
-**关键词**: 散度自由网络, SURE, 自监督去噪, 表示定理, 反对称矩阵
+**关键词**: 散度自由网络, SURE, 自监督去噪, 表示定理, 反对称矩阵  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/divergence-free_neural_networks_with_application_to_image_denoising/](https://papernotes.org/ICLR2026/image_restoration/divergence-free_neural_networks_with_application_to_image_denoising/)  
 
 ## 一句话总结
 本文提出一种"设计上散度恒为零"的神经网络参数化方法 CENSURE：先用一个 representer 定理把散度自由向量场写成「反对称矩阵 × 保守场梯度」的结构化组合，再做稀疏近似让它在图像这种高维问题上可算，从而在噪声水平 $\sigma$ 未知且逐样本变化的自监督去噪场景下，比 Noise2Self、UNSURE 等约束类方法更稳更准。

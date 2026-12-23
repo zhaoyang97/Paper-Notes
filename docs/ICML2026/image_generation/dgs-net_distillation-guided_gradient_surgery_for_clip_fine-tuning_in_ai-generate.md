@@ -13,13 +13,17 @@ tags:
   - "蒸馏对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/dgs-net_distillation-guided_gradient_surgery_for_clip_fine-tuning_in_ai-generate/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/dgs-net_distillation-guided_gradient_surgery_for_clip_fine-tuning_in_ai-generate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DGS-Net: Distillation-Guided Gradient Surgery for CLIP Fine-Tuning in AI-Generated Image Detection
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2511.13108](https://arxiv.org/abs/2511.13108)  
 **代码**: https://horizontel.github.io/DGS-Net/  
 **领域**: AI 生成图像检测 / CLIP 微调 / 梯度操控  
-**关键词**: AIGI 检测, CLIP LoRA, 灾难性遗忘, 梯度正交投影, 蒸馏对齐
+**关键词**: AIGI 检测, CLIP LoRA, 灾难性遗忘, 梯度正交投影, 蒸馏对齐  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/dgs-net_distillation-guided_gradient_surgery_for_clip_fine-tuning_in_ai-generate/](https://papernotes.org/ICML2026/image_generation/dgs-net_distillation-guided_gradient_surgery_for_clip_fine-tuning_in_ai-generate/)  
 
 ## 一句话总结
 论文针对"CLIP 微调到 AI 生成图像检测时灾难性遗忘破坏可迁移先验"的问题，提出 DGS-Net：把分类损失的梯度按坐标拆成有害正分量 $g^+$ 与有益负分量 $g^-$，让训练网络的图像梯度先正交投影到冻结 CLIP **文本梯度有害方向**的补空间（Orthogonal Suppression，剔除任务无关语义），再额外对齐到冻结 CLIP **图像梯度有益方向**（Prior Alignment，保住预训练先验），从而在 50 个生成模型上的平均检测精度比 SOTA 高 6.6%。

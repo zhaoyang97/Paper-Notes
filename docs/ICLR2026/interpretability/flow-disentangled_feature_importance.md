@@ -13,6 +13,9 @@ tags:
   - "相关性失真"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/flow-disentangled_feature_importance/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/flow-disentangled_feature_importance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow-Disentangled Feature Importance
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 可解释机器学习 / 特征重要性  
 **关键词**: 特征重要性, 流匹配, 解耦表示, 半参数推断, 相关性失真  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/flow-disentangled_feature_importance/](https://papernotes.org/ICLR2026/interpretability/flow-disentangled_feature_importance/)  
 
 ## 一句话总结
 FDFI 用流匹配（flow matching）学一个把相关特征解耦成独立潜变量的可逆映射，在潜空间里算每个方向的重要性、再用雅可比平方权重把分数"归还"给原始特征，从而把只能用于 ℓ2 损失的 DFI 推广到任意可微损失（含分类），并配上半参数有效估计与有效的置信区间/假设检验。

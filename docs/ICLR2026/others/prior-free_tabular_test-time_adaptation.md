@@ -12,13 +12,17 @@ tags:
   - "prior-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/prior-free_tabular_test-time_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/prior-free_tabular_test-time_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prior-Free Tabular Test-Time Adaptation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BgSDPE24pa](https://openreview.net/forum?id=BgSDPE24pa)  
 **代码**: https://github.com/rundohe/PFT3A  
 **领域**: 表格数据 / 测试时自适应 / 分布偏移  
-**关键词**: 表格数据、测试时自适应、标签偏移、特征偏移、prior-free
+**关键词**: 表格数据、测试时自适应、标签偏移、特征偏移、prior-free  
+**网页版**: [https://papernotes.org/ICLR2026/others/prior-free_tabular_test-time_adaptation/](https://papernotes.org/ICLR2026/others/prior-free_tabular_test-time_adaptation/)  
 
 ## 一句话总结
 PFT3A 针对表格数据的测试时自适应，在**既不能访问源数据、也不知道任何源域先验**的严苛设定下，用三个模块（类先验估计、鲁棒特征学习、代表性子空间探索）同时缓解标签偏移和特征偏移，在 5 个 TableShift 数据集、3 种 backbone 上稳定超过现有 SOTA。

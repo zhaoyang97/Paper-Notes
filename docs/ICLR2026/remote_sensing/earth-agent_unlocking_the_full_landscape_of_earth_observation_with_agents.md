@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/remote_sensing/earth-agent_unlocking_the_full_landscape_of_earth_observation_with_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/remote_sensing/earth-agent_unlocking_the_full_landscape_of_earth_observation_with_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Earth-Agent: Unlocking the Full Landscape of Earth Observation with Agents
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.23141](https://arxiv.org/abs/2509.23141)  
 **代码**: [opendatalab/Earth-Agent](https://github.com/opendatalab/Earth-Agent)  
 **领域**: 遥感 / LLM Agent  
-**关键词**: 地球观测, Agent框架, MCP工具生态, 多模态遥感, benchmark
+**关键词**: 地球观测, Agent框架, MCP工具生态, 多模态遥感, benchmark  
+**网页版**: [https://papernotes.org/ICLR2026/remote_sensing/earth-agent_unlocking_the_full_landscape_of_earth_observation_with_agents/](https://papernotes.org/ICLR2026/remote_sensing/earth-agent_unlocking_the_full_landscape_of_earth_observation_with_agents/)  
 
 ## 一句话总结
 Earth-Agent是首个基于MCP工具生态的地球观测Agent框架，统一了RGB和光谱遥感数据，通过动态调用104个专家工具实现跨模态、多步骤、定量时空推理，配套提出的Earth-Bench基准包含248个专家任务和13,729张图像，实验证明Earth-Agent远超通用Agent和遥感MLLM。

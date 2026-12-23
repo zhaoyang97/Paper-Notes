@@ -13,13 +13,17 @@ tags:
   - "评审多样性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/stop_automating_peer_review_without_rigorous_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/stop_automating_peer_review_without_rigorous_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stop Automating Peer Review Without Rigorous Evaluation
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.03202](https://arxiv.org/abs/2605.03202)  
 **代码**: 无  
 **领域**: LLM / NLP / AI 治理 / 同行评审  
-**关键词**: AI 审稿、Hivemind 效应、Paper Laundering、算法单一化、评审多样性
+**关键词**: AI 审稿、Hivemind 效应、Paper Laundering、算法单一化、评审多样性  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/stop_automating_peer_review_without_rigorous_evaluation/](https://papernotes.org/ICML2026/llm_nlp/stop_automating_peer_review_without_rigorous_evaluation/)  
 
 ## 一句话总结
 这是一篇立场论文：作者通过对 ICLR 2026 真实评审和 60 篇模拟评审的实证测量，发现当前 LLM 审稿存在 hivemind（高度趋同）+ paper laundering（零样本改写就能涨 0.45 分）两大失效，因此论证「在没有严格评估之前，不应让 LLM 直接生成审稿意见」，并呼吁建立一门"审稿自动化的科学"。

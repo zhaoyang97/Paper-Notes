@@ -13,13 +13,17 @@ tags:
   - "提示调优"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/discrete_latent_features_ablate_adversarial_attack_a_robust_prompt_tuning_framew/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/discrete_latent_features_ablate_adversarial_attack_a_robust_prompt_tuning_framew/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discrete Latent Features Ablate Adversarial Attack: A Robust Prompt Tuning Framework for VLMs
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=lZgORA63ew](https://openreview.net/forum?id=lZgORA63ew)  
 **代码**: https://github.com/cheny02/DEFEAT-ICLR2026  
 **领域**: 安全  
-**关键词**: 对抗鲁棒、CLIP、VQ-VAE、离散表示、提示调优
+**关键词**: 对抗鲁棒、CLIP、VQ-VAE、离散表示、提示调优  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/discrete_latent_features_ablate_adversarial_attack_a_robust_prompt_tuning_framew/](https://papernotes.org/ICLR2026/llm_safety/discrete_latent_features_ablate_adversarial_attack_a_robust_prompt_tuning_framew/)  
 
 ## 一句话总结
 DEFEAT 发现「把 CLIP 的图像潜在特征离散化」能天然削弱对抗扰动，于是在提示调优框架里插入一个基于 VQ-VAE 的 PerturbShield 模块来重建 grid 特征，再用 logits 融合在鲁棒与干净精度间取平衡，15 个数据集上对抗少样本分类的鲁棒/精度调和均值比此前 SOTA 平均提升 13.76%。

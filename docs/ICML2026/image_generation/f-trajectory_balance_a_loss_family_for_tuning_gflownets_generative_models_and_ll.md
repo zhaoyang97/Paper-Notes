@@ -13,13 +13,17 @@ tags:
   - "LLM RLHF"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/f-trajectory_balance_a_loss_family_for_tuning_gflownets_generative_models_and_ll/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/f-trajectory_balance_a_loss_family_for_tuning_gflownets_generative_models_and_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # $f$-Trajectory Balance: A Loss Family for Tuning GFlowNets, Generative Models, and LLMs with Off- and On-Policy Data
 
 **会议**: ICML2026  
 **arXiv**: [2605.15417](https://arxiv.org/abs/2605.15417)  
 **代码**: 待确认  
 **领域**: 强化学习 / GFlowNets / 生成模型微调  
-**关键词**: f-散度, 轨迹平衡, GFlowNets, off-policy, LLM RLHF
+**关键词**: f-散度, 轨迹平衡, GFlowNets, off-policy, LLM RLHF  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/f-trajectory_balance_a_loss_family_for_tuning_gflownets_generative_models_and_ll/](https://papernotes.org/ICML2026/image_generation/f-trajectory_balance_a_loss_family_for_tuning_gflownets_generative_models_and_ll/)  
 
 ## 一句话总结
 把 GFlowNet/Kimi 里"对 log-prob 差取平方"的 $\mathbb{KL}_{sq}$ 代理损失推广到整族 $f$-散度，得到一族同时具备"on-policy 梯度等于对应 $f$-散度真梯度、off-policy 仍有同一全局最优"的可调控 mode-seeking↔mode-covering 损失，并在合成网格、SynFlowNet 分子生成、扩散模型条件采样和异步 LLM RL（GSM8k / MATH）上验证。

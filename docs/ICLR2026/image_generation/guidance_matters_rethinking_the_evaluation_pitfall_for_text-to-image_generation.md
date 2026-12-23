@@ -13,6 +13,9 @@ tags:
   - "扩散采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/guidance_matters_rethinking_the_evaluation_pitfall_for_text-to-image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/guidance_matters_rethinking_the_evaluation_pitfall_for_text-to-image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Guidance Matters: Rethinking the Evaluation Pitfall for Text-to-Image Generation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/Maxwells-Demons/Guidance-Matters](https://github.com/Maxwells-Demons/Guidance-Matters)  
 **领域**: image_generation / diffusion guidance / 评估方法  
 **关键词**: Classifier-Free Guidance、人类偏好模型、评估偏置、有效引导尺度、扩散采样  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/guidance_matters_rethinking_the_evaluation_pitfall_for_text-to-image_generation/](https://papernotes.org/ICLR2026/image_generation/guidance_matters_rethinking_the_evaluation_pitfall_for_text-to-image_generation/)  
 
 ## 一句话总结
 本文揭露了一个被忽视的评估陷阱——HPSv2、ImageReward 等人类偏好指标对大引导尺度有强烈偏好，单纯调大 CFG 即可刷分；并提出"有效引导尺度校准"的 GA-Eval 框架做公平比较，结果发现近期八种扩散引导方法的"提升"大多只是在偷大引导尺度的红利。

@@ -13,12 +13,16 @@ tags:
   - "受控退化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/video_understanding/beyond_missing_modalities_a_dynamic_target-evidence_degradation_benchmark_and_ob/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/video_understanding/beyond_missing_modalities_a_dynamic_target-evidence_degradation_benchmark_and_ob/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Missing Modalities: A Dynamic Target-Evidence Degradation Benchmark and Observability-Tempered State Innovation Diffusion for RGB-T Tracking
 
 **会议**: AAAI 2027（录用仅据作者自报，未独立核验）  
 **arXiv**: [2612.08791](https://arxiv.org/abs/2612.08791)  
 **领域**: 视频理解  
 **关键词**: 多模态鲁棒性、可观测性、状态估计、创新量、受控退化  
+**网页版**: [https://papernotes.org/AAAI2027/video_understanding/beyond_missing_modalities_a_dynamic_target-evidence_degradation_benchmark_and_ob/](https://papernotes.org/AAAI2027/video_understanding/beyond_missing_modalities_a_dynamic_target-evidence_degradation_benchmark_and_ob/)  
 
 ## 一句话总结
 RGBT-TED 将观测可用性与证据质量分开评测，OTSID 用证据强度调节时序预测的修正量，在 LasHeR-TED 的 Extreme 条件下保留作者报告的 96.2% 标准成功率。

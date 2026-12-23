@@ -13,13 +13,17 @@ tags:
   - "视频-文本对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/cva_context-aware_video-text_alignment_for_video_temporal_grounding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/cva_context-aware_video-text_alignment_for_video_temporal_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CVA: Context-aware Video-text Alignment for Video Temporal Grounding
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.24934](https://arxiv.org/abs/2603.24934)  
 **代码**: [https://byeol3325.github.io/projects/CVA/](https://byeol3325.github.io/projects/CVA/)  
 **领域**: 视频理解 / 时序定位  
-**关键词**: 视频时序定位, 数据增强, 对比学习, 上下文不变性, 视频-文本对齐
+**关键词**: 视频时序定位, 数据增强, 对比学习, 上下文不变性, 视频-文本对齐  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/cva_context-aware_video-text_alignment_for_video_temporal_grounding/](https://papernotes.org/CVPR2026/video_understanding/cva_context-aware_video-text_alignment_for_video_temporal_grounding/)  
 
 ## 一句话总结
 提出 CVA（Context-aware Video-text Alignment）框架，通过 Query-aware Context Diversification（QCD）、Context-invariant Boundary Discrimination（CBD）损失和 Context-enhanced Transformer Encoder（CTE）三个协同组件，解决视频时序定位中的假阴性和背景关联问题，在 QVHighlights 上 R1@0.7 提升约 5 个点。

@@ -13,13 +13,17 @@ tags:
   - "平均场变分推断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/singular_bayesian_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/singular_bayesian_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Singular Bayesian Neural Networks
 
 **会议**: ICML 2026  
 **arXiv**: [2602.00387](https://arxiv.org/abs/2602.00387)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 低秩分解, 奇异后验, PAC-Bayes, OOD 检测, 平均场变分推断
+**关键词**: 低秩分解, 奇异后验, PAC-Bayes, OOD 检测, 平均场变分推断  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/singular_bayesian_neural_networks/](https://papernotes.org/ICML2026/llm_safety/singular_bayesian_neural_networks/)  
 
 ## 一句话总结
 本文把权重矩阵直接参数化为 $W=AB^\top$ 而不是对 $W$ 本身做平均场分布，从而诱导出一个**关于 Lebesgue 测度奇异的低秩后验**，参数量从 $O(mn)$ 降到 $O(r(m+n))$，PAC-Bayes 复杂度从 $\sqrt{mn}$ 收到 $\sqrt{r(m+n)}$，并在 MLP/LSTM/Transformer 三类架构上实现 OOD 检测胜过 5-成员 Deep Ensemble 同时参数少 $33\times$。

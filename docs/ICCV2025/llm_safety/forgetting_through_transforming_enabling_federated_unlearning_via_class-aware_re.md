@@ -13,13 +13,17 @@ tags:
   - "Non-IID"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_safety/forgetting_through_transforming_enabling_federated_unlearning_via_class-aware_re/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/forgetting_through_transforming_enabling_federated_unlearning_via_class-aware_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Forgetting Through Transforming: Enabling Federated Unlearning via Class-Aware Representation Transformation
 
 **会议**: ICCV2025  
 **arXiv**: [2410.06848](https://arxiv.org/abs/2410.06848)  
 **代码**: 待确认  
 **领域**: 联邦学习 / 机器遗忘 / 隐私保护  
-**关键词**: federated unlearning, class-aware representation, contrastive learning, transformation alignment, Non-IID
+**关键词**: federated unlearning, class-aware representation, contrastive learning, transformation alignment, Non-IID  
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/forgetting_through_transforming_enabling_federated_unlearning_via_class-aware_re/](https://papernotes.org/ICCV2025/llm_safety/forgetting_through_transforming_enabling_federated_unlearning_via_class-aware_re/)  
 
 ## 一句话总结
 

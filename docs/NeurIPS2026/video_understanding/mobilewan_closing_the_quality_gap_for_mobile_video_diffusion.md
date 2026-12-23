@@ -13,13 +13,17 @@ tags:
   - "步骤蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/video_understanding/mobilewan_closing_the_quality_gap_for_mobile_video_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_understanding/mobilewan_closing_the_quality_gap_for_mobile_video_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MobileWan: Closing the Quality Gap for Mobile Video Diffusion
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.06173](https://arxiv.org/abs/2607.06173)  
 **代码**: [https://qualcomm-ai-research.github.io/MobileWan](https://qualcomm-ai-research.github.io/MobileWan)  
 **领域**: 视频理解  
-**关键词**: 视频扩散模型、移动端部署、循环蒸馏、注意力头剪枝、步骤蒸馏
+**关键词**: 视频扩散模型、移动端部署、循环蒸馏、注意力头剪枝、步骤蒸馏  
+**网页版**: [https://papernotes.org/NeurIPS2026/video_understanding/mobilewan_closing_the_quality_gap_for_mobile_video_diffusion/](https://papernotes.org/NeurIPS2026/video_understanding/mobilewan_closing_the_quality_gap_for_mobile_video_diffusion/)  
 
 ## 一句话总结
 MobileWan 通过可学习高噪声偏置注意力头剪枝、因果线性混合注意力循环蒸馏、少步采样蒸馏及扩展时序感受野 VAE 解码器，首次将 50 亿参数服务端级视频扩散模型（Wan2.2-5B）部署于商用移动端 NPU，以 20 秒端到端延迟生成 5 秒 480×832 高质量视频。

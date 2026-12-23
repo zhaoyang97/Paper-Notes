@@ -13,13 +13,17 @@ tags:
   - "CMDP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/automaton_constrained_q-learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/automaton_constrained_q-learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automaton Constrained Q-Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.05061](https://arxiv.org/abs/2510.05061)  
 **代码**: 无  
 **领域**: 强化学习 / 安全RL  
-**关键词**: LTL, 自动机, 安全约束, 目标条件RL, CMDP
+**关键词**: LTL, 自动机, 安全约束, 目标条件RL, CMDP  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/automaton_constrained_q-learning/](https://papernotes.org/NeurIPS2025/robotics/automaton_constrained_q-learning/)  
 
 ## 一句话总结
 

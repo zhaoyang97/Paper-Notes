@@ -13,6 +13,9 @@ tags:
   - "MLLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/visual_jigsaw_post-training_improves_mllms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/visual_jigsaw_post-training_improves_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Jigsaw Post-Training Improves MLLMs
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [Project Page](https://penghao-wu.github.io/visual_jigsaw/)  
 **代码**: 见项目主页  
 **领域**: 多模态VLM  
-**关键词**: 自监督后训练, RLVR, 拼图任务, 视觉感知, MLLM
+**关键词**: 自监督后训练, RLVR, 拼图任务, 视觉感知, MLLM  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/visual_jigsaw_post-training_improves_mllms/](https://papernotes.org/ICLR2026/multimodal_vlm/visual_jigsaw_post-training_improves_mllms/)  
 
 ## 一句话总结
 把"打乱再排序"的经典拼图任务搬进 MLLM 的强化学习后训练阶段，让模型在不改架构、不加生成模块、不需任何标注的情况下，通过自监督的可验证奖励显著增强对图像、视频、3D 三种视觉模态的细粒度感知、时序理解与空间理解能力。

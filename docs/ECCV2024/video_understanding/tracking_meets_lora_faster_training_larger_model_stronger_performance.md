@@ -13,13 +13,17 @@ tags:
   - "位置编码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/video_understanding/tracking_meets_lora_faster_training_larger_model_stronger_performance/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/tracking_meets_lora_faster_training_larger_model_stronger_performance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tracking Meets LoRA: Faster Training, Larger Model, Stronger Performance
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.05231](https://arxiv.org/abs/2403.05231)  
 **代码**: [https://github.com/LitingLin/LoRAT](https://github.com/LitingLin/LoRAT)  
 **领域**: 视频理解  
-**关键词**: 视觉目标跟踪, LoRA, 参数高效微调, Vision Transformer, 位置编码
+**关键词**: 视觉目标跟踪, LoRA, 参数高效微调, Vision Transformer, 位置编码  
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/tracking_meets_lora_faster_training_larger_model_stronger_performance/](https://papernotes.org/ECCV2024/video_understanding/tracking_meets_lora_faster_training_larger_model_stronger_performance/)  
 
 ## 一句话总结
 

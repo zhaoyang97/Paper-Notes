@@ -13,13 +13,17 @@ tags:
   - "单目重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/medical_imaging/thin-shell-sft_fine-grained_monocular_non-rigid_3d_surface_tracking_with_neural_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/thin-shell-sft_fine-grained_monocular_non-rigid_3d_surface_tracking_with_neural_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thin-Shell-SfT: Fine-Grained Monocular Non-Rigid 3D Surface Tracking with Neural Deformation Fields
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.19976](https://arxiv.org/abs/2503.19976)  
 **代码**: [https://4dqv.mpi-inf.mpg.de/ThinShellSfT](https://4dqv.mpi-inf.mpg.de/ThinShellSfT) (项目页面)  
 **领域**: 3D视觉  
-**关键词**: 非刚性表面跟踪, 薄壳力学, 神经变形场, 高斯泼溅, 单目重建
+**关键词**: 非刚性表面跟踪, 薄壳力学, 神经变形场, 高斯泼溅, 单目重建  
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/thin-shell-sft_fine-grained_monocular_non-rigid_3d_surface_tracking_with_neural_/](https://papernotes.org/CVPR2025/medical_imaging/thin-shell-sft_fine-grained_monocular_non-rigid_3d_surface_tracking_with_neural_/)  
 
 ## 一句话总结
 

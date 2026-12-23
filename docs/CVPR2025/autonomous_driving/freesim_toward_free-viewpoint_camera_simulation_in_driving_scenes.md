@@ -14,13 +14,17 @@ tags:
   - "驾驶仿真"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/freesim_toward_free-viewpoint_camera_simulation_in_driving_scenes/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/freesim_toward_free-viewpoint_camera_simulation_in_driving_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreeSim: Toward Free-Viewpoint Camera Simulation in Driving Scenes
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.03566](https://arxiv.org/abs/2412.03566)  
 **代码**: [drive-sim.github.io/freesim](https://drive-sim.github.io/freesim)  
 **领域**: 自动驾驶  
-**关键词**: 自由视角仿真, 3D高斯溅射, 扩散模型, 渐进式重建, 图像增强, 驾驶仿真
+**关键词**: 自由视角仿真, 3D高斯溅射, 扩散模型, 渐进式重建, 图像增强, 驾驶仿真  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/freesim_toward_free-viewpoint_camera_simulation_in_driving_scenes/](https://papernotes.org/CVPR2025/autonomous_driving/freesim_toward_free-viewpoint_camera_simulation_in_driving_scenes/)  
 
 ## 一句话总结
 

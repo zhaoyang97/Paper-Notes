@@ -14,6 +14,9 @@ tags:
   - "接触丰富操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/efficient_differentiable_contact_model_with_long-range_influence/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/efficient_differentiable_contact_model_with_long-range_influence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Differentiable Contact Model with Long-range Influence
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 可微物理仿真 / 机器人控制  
 **关键词**: 可微仿真, 接触模型, 长程梯度, 障碍势函数, 包围球层级(BSH), 接触丰富操作  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/efficient_differentiable_contact_model_with_long-range_influence/](https://papernotes.org/ICLR2026/robotics/efficient_differentiable_contact_model_with_long-range_influence/)  
 
 ## 一句话总结
 本文系统刻画了"良态接触模型"必须满足的四条性质（无穿透、二阶光滑、非抓持、梯度不消失），并设计了一个用包围球层级（BSH）高效求值、即便物体相距很远也能提供非零梯度的可微接触势函数，让梯度优化器从平凡初值就能发现复杂的接触丰富运动。

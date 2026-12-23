@@ -13,13 +13,17 @@ tags:
   - "视觉语言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/head_pursuit_probing_attention_specialization_in_multimodal/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/head_pursuit_probing_attention_specialization_in_multimodal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Head Pursuit: Probing Attention Specialization in Multimodal Transformers
 
 **会议**: NeurIPS2025 Spotlight  
 **arXiv**: [2510.21518](https://arxiv.org/abs/2510.21518)  
 **代码**: [GitHub](https://github.com/lorenzobasile/HeadPursuit)  
 **领域**: 图像生成  
-**关键词**: [attention head specialization, Matching Pursuit, Logit Lens, model editing, vision-language model]
+**关键词**: [attention head specialization, Matching Pursuit, Logit Lens, model editing, vision-language model]  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/head_pursuit_probing_attention_specialization_in_multimodal/](https://papernotes.org/NeurIPS2025/image_generation/head_pursuit_probing_attention_specialization_in_multimodal/)  
 
 ## 一句话总结
 

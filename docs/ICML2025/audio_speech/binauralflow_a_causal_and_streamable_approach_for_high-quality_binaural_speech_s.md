@@ -13,13 +13,17 @@ tags:
   - "空间音频"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/audio_speech/binauralflow_a_causal_and_streamable_approach_for_high-quality_binaural_speech_s/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/audio_speech/binauralflow_a_causal_and_streamable_approach_for_high-quality_binaural_speech_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BinauralFlow: A Causal and Streamable Approach for High-Quality Binaural Speech Synthesis with Flow Matching Models
 
 **会议**: ICML 2025  
 **arXiv**: [2505.22865](https://arxiv.org/abs/2505.22865)  
 **代码**: [项目页面](https://liangsusan-git.github.io/project/binauralflow/)  
 **领域**: 图像生成  
-**关键词**: Flow Matching, 双耳音频合成, 因果U-Net, 流式推理, 空间音频
+**关键词**: Flow Matching, 双耳音频合成, 因果U-Net, 流式推理, 空间音频  
+**网页版**: [https://papernotes.org/ICML2025/audio_speech/binauralflow_a_causal_and_streamable_approach_for_high-quality_binaural_speech_s/](https://papernotes.org/ICML2025/audio_speech/binauralflow_a_causal_and_streamable_approach_for_high-quality_binaural_speech_s/)  
 
 ## 一句话总结
 

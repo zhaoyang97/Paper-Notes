@@ -13,13 +13,17 @@ tags:
   - "低资源语言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/social_computing/detection_of_human_and_machine-authored_fake_news_in_urdu/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/detection_of_human_and_machine-authored_fake_news_in_urdu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detection of Human and Machine-Authored Fake News in Urdu
 
 **会议**: ACL 2025  
 **arXiv**: [2410.19517](https://arxiv.org/abs/2410.19517)  
 **代码**: [GitHub](https://github.com/zainali93/UrduHMFND2024)  
 **领域**: 虚假新闻检测 / 低资源语言NLP  
-**关键词**: 假新闻检测, 乌尔都语, 机器生成文本, 层次化分类, 低资源语言
+**关键词**: 假新闻检测, 乌尔都语, 机器生成文本, 层次化分类, 低资源语言  
+**网页版**: [https://papernotes.org/ACL2025/social_computing/detection_of_human_and_machine-authored_fake_news_in_urdu/](https://papernotes.org/ACL2025/social_computing/detection_of_human_and_machine-authored_fake_news_in_urdu/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "图像合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/generative_image_layer_decomposition_with_visual_effects/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/generative_image_layer_decomposition_with_visual_effects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Image Layer Decomposition with Visual Effects
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.17864](https://arxiv.org/abs/2411.17864)  
 **代码**: [https://rayjryang.github.io/LayerDecomp](https://rayjryang.github.io/LayerDecomp) (项目页)  
 **领域**: 图像生成 / 图像编辑  
-**关键词**: 图层分解, 视觉效果保留, 扩散模型, 阴影反射, 图像合成
+**关键词**: 图层分解, 视觉效果保留, 扩散模型, 阴影反射, 图像合成  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/generative_image_layer_decomposition_with_visual_effects/](https://papernotes.org/CVPR2025/image_generation/generative_image_layer_decomposition_with_visual_effects/)  
 
 ## 一句话总结
 LayerDecomp 提出了一个基于 Diffusion Transformer 的图像图层分解框架，将输入图像分解为干净的 RGB 背景层和带有透明视觉效果（阴影、反射）的 RGBA 前景层，通过一致性损失在无标注数据上也能学到正确的前景表示，大幅超越现有物体移除和空间编辑方法。

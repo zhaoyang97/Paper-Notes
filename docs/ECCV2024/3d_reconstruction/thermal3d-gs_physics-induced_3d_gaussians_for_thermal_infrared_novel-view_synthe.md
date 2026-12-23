@@ -13,13 +13,17 @@ tags:
   - "大气传输"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_reconstruction/thermal3d-gs_physics-induced_3d_gaussians_for_thermal_infrared_novel-view_synthe/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/thermal3d-gs_physics-induced_3d_gaussians_for_thermal_infrared_novel-view_synthe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thermal3D-GS: Physics-induced 3D Gaussians for Thermal Infrared Novel-view Synthesis
 
 **会议**: ECCV 2024  
 **arXiv**: [2409.08042](https://arxiv.org/abs/2409.08042)  
 **代码**: [项目页面](https://github.com/Thermal3DGS)  
 **领域**: 重建与渲染  
-**关键词**: 热红外成像, 新视角合成, 3D高斯溅射, 物理建模, 大气传输
+**关键词**: 热红外成像, 新视角合成, 3D高斯溅射, 物理建模, 大气传输  
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/thermal3d-gs_physics-induced_3d_gaussians_for_thermal_infrared_novel-view_synthe/](https://papernotes.org/ECCV2024/3d_reconstruction/thermal3d-gs_physics-induced_3d_gaussians_for_thermal_infrared_novel-view_synthe/)  
 
 ## 一句话总结
 

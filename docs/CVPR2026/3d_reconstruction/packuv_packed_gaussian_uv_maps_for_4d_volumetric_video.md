@@ -13,13 +13,17 @@ tags:
   - "时序一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/packuv_packed_gaussian_uv_maps_for_4d_volumetric_video/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/packuv_packed_gaussian_uv_maps_for_4d_volumetric_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PackUV: Packed Gaussian UV Maps for 4D Volumetric Video
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Rai_PackUV_Packed_Gaussian_UV_Maps_for_4D_Volumetric_Video_CVPR_2026_paper.html)  
 **代码**: [项目主页](https://ivl.cs.brown.edu/packuv)  
 **领域**: 重建与渲染  
-**关键词**: 体三维视频, 3D高斯, UV图集, 视频编码, 时序一致性
+**关键词**: 体三维视频, 3D高斯, UV图集, 视频编码, 时序一致性  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/packuv_packed_gaussian_uv_maps_for_4d_volumetric_video/](https://papernotes.org/CVPR2026/3d_reconstruction/packuv_packed_gaussian_uv_maps_for_4d_volumetric_video/)  
 
 ## 一句话总结
 PackUV 把 4D 高斯（3DGS 序列）的全部属性"打包"成一段结构化的多尺度 2D UV 图集，再配上一个直接在 UV 域里拟合、用光流关键帧+动静分离稳住长序列的方法 PackUV-GS，让体三维视频第一次可以无损地用 HEVC / FFV1 等标准视频编码器存储和流式传输，在最长 30 分钟、大运动、频繁遮挡消失的场景里渲染质量超过现有所有 baseline。

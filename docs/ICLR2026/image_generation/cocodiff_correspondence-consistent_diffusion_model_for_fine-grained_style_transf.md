@@ -13,13 +13,17 @@ tags:
   - "循环一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/cocodiff_correspondence-consistent_diffusion_model_for_fine-grained_style_transf/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/cocodiff_correspondence-consistent_diffusion_model_for_fine-grained_style_transf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoCoDiff: Correspondence-Consistent Diffusion Model for Fine-grained Style Transfer
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=eRSuwB78LH](https://openreview.net/forum?id=eRSuwB78LH)  
 **代码**: https://github.com/Wenbo-Nie/CoCoDiff  
 **领域**: 扩散模型 / 风格迁移  
-**关键词**: 风格迁移, 语义对应, 扩散特征, 注意力注入, 循环一致性
+**关键词**: 风格迁移, 语义对应, 扩散特征, 注意力注入, 循环一致性  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/cocodiff_correspondence-consistent_diffusion_model_for_fine-grained_style_transf/](https://papernotes.org/ICLR2026/image_generation/cocodiff_correspondence-consistent_diffusion_model_for_fine-grained_style_transf/)  
 
 ## 一句话总结
 CoCoDiff 是一个**免训练**的风格迁移框架，它直接从预训练 Stable Diffusion 的中间特征里挖出内容图与风格图之间的**像素级语义对应**，再用一个**循环一致性**的注意力注入机制把风格"贴"到结构对齐的区域上，在 FID/LPIPS/ArtFID/CFSD 四项指标上全面超过需要额外训练或标注的方法。

@@ -13,13 +13,17 @@ tags:
   - "隐式失配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/discovering_implicit_large_language_model_alignment_objectives/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/discovering_implicit_large_language_model_alignment_objectives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discovering Implicit Large Language Model Alignment Objectives
 
 **会议**: ICML 2026  
 **arXiv**: [2602.15338](https://arxiv.org/abs/2602.15338)  
 **代码**: 暂未公开  
 **领域**: 可解释性 / RLHF 对齐 / 奖励模型解释  
-**关键词**: 对齐目标发现, 奖励模型可解释性, Matching Pursuit, LLM-as-a-Judge, 隐式失配
+**关键词**: 对齐目标发现, 奖励模型可解释性, Matching Pursuit, LLM-as-a-Judge, 隐式失配  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/discovering_implicit_large_language_model_alignment_objectives/](https://papernotes.org/ICML2026/interpretability/discovering_implicit_large_language_model_alignment_objectives/)  
 
 ## 一句话总结
 Obj-Disco 把 RLHF/GRPO 的不透明奖励信号沿"模型检查点轨迹"反向工程成稀疏的自然语言目标线性组合（DIR），通过 Matching Pursuit 式贪心 + LLM-as-Judge 双重校验，在多任务多模型上稳定恢复 >90% 的奖励行为，并能挖出"放松对违法行为讨论限制"这类隐藏的失配诱因。

@@ -13,6 +13,9 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/kvcomm_enabling_efficient_llm_communication_through_selective_kv_sharing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/kvcomm_enabling_efficient_llm_communication_through_selective_kv_sharing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KVComm: Enabling Efficient LLM Communication through Selective KV Sharing
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM Agent  
 **关键词**: LLM communication, KV cache sharing, multi-agent LLM, selective layer, attention importance  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/kvcomm_enabling_efficient_llm_communication_through_selective_kv_sharing/](https://papernotes.org/ICLR2026/llm_agent/kvcomm_enabling_efficient_llm_communication_through_selective_kv_sharing/)  
 
 ## 一句话总结
 提出 KVComm 框架通过选择性共享 KV pairs 实现 LLM 间高效通信，发现 hidden states 存在"信息集中偏差"使其不适合跨模型传递，设计基于注意力重要性 + 高斯先验的层选择策略，仅传输 30% 层即可超越大多数 baseline。

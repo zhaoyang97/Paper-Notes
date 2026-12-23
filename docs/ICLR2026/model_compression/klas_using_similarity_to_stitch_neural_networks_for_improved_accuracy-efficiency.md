@@ -13,6 +13,9 @@ tags:
   - "linear probe"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/klas_using_similarity_to_stitch_neural_networks_for_improved_accuracy-efficiency/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/klas_using_similarity_to_stitch_neural_networks_for_improved_accuracy-efficiency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KLAS: Using Similarity to Stitch Neural Networks for Improved Accuracy-Efficiency Tradeoffs
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 模型压缩 / 模型缝合 / 神经架构搜索  
 **关键词**: model stitching, KL divergence, accuracy-efficiency tradeoff, many-to-many NAS, linear probe  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/klas_using_similarity_to_stitch_neural_networks_for_improved_accuracy-efficiency/](https://papernotes.org/ICLR2026/model_compression/klas_using_similarity_to_stitch_neural_networks_for_improved_accuracy-efficiency/)  
 
 ## 一句话总结
 KLAS 用 **KL 散度** 度量预训练模型中间表示的相似性，自动从 $O(k^2n^2)$ 种缝合配置里挑出最优的"锚点+块对"，在与基线相同的微调成本下把缝合网络的精度-效率曲线整体抬高（ImageNet-1K 同算力下 +1.21% top-1，或同精度下省 1.33× FLOPs）。

@@ -13,13 +13,17 @@ tags:
   - "数据增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/rethinking_driving_world_model_as_synthetic_data_generator_for_perception_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/rethinking_driving_world_model_as_synthetic_data_generator_for_perception_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Driving World Model as Synthetic Data Generator for Perception Tasks
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=z3cFADf6zZ](https://openreview.net/forum?id=z3cFADf6zZ)  
 **代码**: https://wm-research.github.io/Dream4Drive/ (项目页)  
 **领域**: 自动驾驶 / 世界模型 / 合成数据  
-**关键词**: 驾驶世界模型, 合成数据, 3D 感知, 视频编辑, 数据增强
+**关键词**: 驾驶世界模型, 合成数据, 3D 感知, 视频编辑, 数据增强  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/rethinking_driving_world_model_as_synthetic_data_generator_for_perception_tasks/](https://papernotes.org/ICLR2026/autonomous_driving/rethinking_driving_world_model_as_synthetic_data_generator_for_perception_tasks/)  
 
 ## 一句话总结
 本文指出过去用驾驶世界模型造合成数据的实验"训练 epoch 不公平"，并提出 Dream4Drive——把真实视频拆成稠密的 3D-aware 引导图、再把 3D 资产渲染进去微调世界模型生成多视角编辑视频，在 epoch 对齐的公平比较下，只加不到 2% 的合成样本就能稳定提升 3D 检测与跟踪。

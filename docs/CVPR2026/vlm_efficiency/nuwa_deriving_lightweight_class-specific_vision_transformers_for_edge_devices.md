@@ -13,13 +13,17 @@ tags:
   - "边缘部署"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/nuwa_deriving_lightweight_class-specific_vision_transformers_for_edge_devices/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/nuwa_deriving_lightweight_class-specific_vision_transformers_for_edge_devices/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NuWa: Deriving Lightweight Class-Specific Vision Transformers for Edge Devices
 
 **会议**: CVPR 2026  
 **arXiv**: [2504.03118](https://arxiv.org/abs/2504.03118)  
 **代码**: https://github.com/CGCL-codes/NuWa (有)  
 **领域**: 模型压缩  
-**关键词**: 结构化剪枝、类特定模型、闭式解、免训练剪枝、边缘部署
+**关键词**: 结构化剪枝、类特定模型、闭式解、免训练剪枝、边缘部署  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/nuwa_deriving_lightweight_class-specific_vision_transformers_for_edge_devices/](https://papernotes.org/CVPR2026/vlm_efficiency/nuwa_deriving_lightweight_class-specific_vision_transformers_for_edge_devices/)  
 
 ## 一句话总结
 针对「边缘设备只关心几个类别」这一被忽视的场景，NuWa 先用自知识净化（SKP）学一组二值 mask 删掉「对目标类有害的权重」，再把 MHA/MLP 的剪枝写成可求闭式解的优化问题，从而**无需重训练**就能从大 ViT 派生出比原模型在目标类上**还更准**、且推理更快的小 ViT，剪枝速度比最好的训练依赖方法快 33.69×、成本降低最多 99.83%。

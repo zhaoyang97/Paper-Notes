@@ -13,6 +13,9 @@ tags:
   - "长上下文"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/beyond_single_images_a_comprehensive_benchmark_for_album-level_vision-language_u/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/beyond_single_images_a_comprehensive_benchmark_for_album-level_vision-language_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Single Images: A Comprehensive Benchmark for Album-Level Vision-Language Understanding
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://byu-vision.github.io/albumbench/ (项目页)  
 **领域**: 多模态VLM  
 **关键词**: 相册理解, VLM多图基准, 用户意图, 图像分组, 长上下文  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/beyond_single_images_a_comprehensive_benchmark_for_album-level_vision-language_u/](https://papernotes.org/CVPR2026/multimodal_vlm/beyond_single_images_a_comprehensive_benchmark_for_album-level_vision-language_u/)  
 
 ## 一句话总结
 本文提出 AlbumBench——首个面向"相册整理"的综合基准，把相册操作拆成意图选片、意图打分、分组标注、分组聚类四类任务，用 27,051 张图 / 641 个相册评测 20 种主流 VLM 配置，发现开源与闭源差距明显、思考模式能大幅提升分组任务但成本高昂、且 VLM 在相册任务上几乎不比"只看一句相册描述"强多少。

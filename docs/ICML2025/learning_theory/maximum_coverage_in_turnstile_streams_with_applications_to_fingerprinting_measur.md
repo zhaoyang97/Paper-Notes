@@ -14,13 +14,17 @@ tags:
   - "submodular maximization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/learning_theory/maximum_coverage_in_turnstile_streams_with_applications_to_fingerprinting_measur/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/learning_theory/maximum_coverage_in_turnstile_streams_with_applications_to_fingerprinting_measur/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Maximum Coverage in Turnstile Streams with Applications to Fingerprinting Measures
 
 **会议**: ICML2025  
 **arXiv**: [2504.18394](https://arxiv.org/abs/2504.18394)  
 **代码**: 无  
 **领域**: 流算法 / 子模优化 / 隐私风险度量  
-**关键词**: maximum coverage, turnstile streaming, linear sketch, fingerprinting, frequency moment, submodular maximization
+**关键词**: maximum coverage, turnstile streaming, linear sketch, fingerprinting, frequency moment, submodular maximization  
+**网页版**: [https://papernotes.org/ICML2025/learning_theory/maximum_coverage_in_turnstile_streams_with_applications_to_fingerprinting_measur/](https://papernotes.org/ICML2025/learning_theory/maximum_coverage_in_turnstile_streams_with_applications_to_fingerprinting_measur/)  
 
 ## 一句话总结
 

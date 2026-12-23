@@ -13,13 +13,17 @@ tags:
   - "接收端协调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/whispernet_a_scalable_solution_for_bandwidth-efficient_collaboration/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/whispernet_a_scalable_solution_for_bandwidth-efficient_collaboration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WhisperNet: A Scalable Solution for Bandwidth-Efficient Collaboration
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_WhisperNet_A_Scalable_Solution_for_Bandwidth-Efficient_Collaboration_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 自动驾驶 / 协同感知  
-**关键词**: 协同感知, V2X 通信, 带宽效率, 通道冗余, 接收端协调
+**关键词**: 协同感知, V2X 通信, 带宽效率, 通道冗余, 接收端协调  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/whispernet_a_scalable_solution_for_bandwidth-efficient_collaboration/](https://papernotes.org/CVPR2026/autonomous_driving/whispernet_a_scalable_solution_for_bandwidth-efficient_collaboration/)  
 
 ## 一句话总结
 WhisperNet 把协同感知的通信策略从"发送方各自挑空间区域"翻转成"接收方统一调度"，让接收车基于各方上报的轻量元数据，同时决定"在哪里(空间)、传哪些(通道)"，在 OPV2V 上只用 0.5% 通信量就把 AP@0.7 提升 2.4%。

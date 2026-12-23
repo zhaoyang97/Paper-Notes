@@ -13,13 +13,17 @@ tags:
   - "自回归序列建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_pretraining/decoupling_the_what_and_where_with_polar_coordinate_positional_embeddings/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/decoupling_the_what_and_where_with_polar_coordinate_positional_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoupling the "What" and "Where" With Polar Coordinate Positional Embeddings
 
 **会议**: ICML2026  
 **arXiv**: [2509.10534](https://arxiv.org/abs/2509.10534)  
 **代码**: https://github.com/agopal42/pope  
 **领域**: LLM预训练 / 位置编码  
-**关键词**: 位置编码, RoPE, 极坐标, 长度外推, 自回归序列建模
+**关键词**: 位置编码, RoPE, 极坐标, 长度外推, 自回归序列建模  
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/decoupling_the_what_and_where_with_polar_coordinate_positional_embeddings/](https://papernotes.org/ICML2026/llm_pretraining/decoupling_the_what_and_where_with_polar_coordinate_positional_embeddings/)  
 
 ## 一句话总结
 作者指出主流位置编码 RoPE 把"内容(what)"和"位置(where)"耦合进了同一个相位里，从而在需要"按位置找内容 / 按内容定位置"的任务上表现糟糕；他们提出 PoPE，用 softplus 把幅度(管 what)和纯位置相位(管 where)拆开，仅是 RoPE 的小改动，却在诊断任务、音乐/基因组/语言建模上一致更优，并且**零微调就能外推到 10 倍训练长度**，超过专门做外推的 YaRN。

@@ -13,13 +13,17 @@ tags:
   - "恶劣光照"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/re-vlm_event-augmented_vision-language_model_for_scene_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/re-vlm_event-augmented_vision-language_model_for_scene_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RE-VLM: Event-Augmented Vision-Language Model for Scene Understanding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_RE-VLM_Event-Augmented_Vision-Language_Model_for_Scene_Understanding_CVPR_2026_paper.html)  
 **代码**: https://github.com/bupt-ai-cz/RE-VLM  
 **领域**: 多模态VLM  
-**关键词**: 事件相机, RGB-Event 融合, 视觉语言模型, 场景图数据生成, 恶劣光照
+**关键词**: 事件相机, RGB-Event 融合, 视觉语言模型, 场景图数据生成, 恶劣光照  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/re-vlm_event-augmented_vision-language_model_for_scene_understanding/](https://papernotes.org/CVPR2026/multimodal_vlm/re-vlm_event-augmented_vision-language_model_for_scene_understanding/)  
 
 ## 一句话总结
 针对"常规 RGB 在低光/高动态/快速运动下退化、纯事件流又缺颜色纹理"的痛点，本文提出首个 RGB-Event 双流视觉语言模型 RE-VLM，用并行 RGB/事件编码器 + 三阶段渐进对齐把异构视觉特征对到语言空间，并用图驱动、退化自适应的数据管线把同步 RGB-Event 流转成可核验的场景图来批量合成字幕与问答，在字幕与 VQA 上优于参数相当甚至更大的 RGB-only / event-only 模型，恶劣光照下增益尤其明显。

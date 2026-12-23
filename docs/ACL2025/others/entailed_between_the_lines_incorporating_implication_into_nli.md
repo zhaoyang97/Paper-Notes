@@ -13,6 +13,9 @@ tags:
   - "INLI数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/entailed_between_the_lines_incorporating_implication_into_nli/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/entailed_between_the_lines_incorporating_implication_into_nli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Entailed Between the Lines: Incorporating Implication into NLI
 
 **会议**: ACL 2025  
@@ -21,7 +24,8 @@ tags:
 **作者**: Shreya Havaldar, Hamidreza Alvari, John Palowitch, Mohammad Javad Hosseini, Senaka Buthpitiya, Alex Fabrikant
 **机构**: University of Pennsylvania, Google DeepMind
 **领域**: 其他  
-**关键词**: 隐含蕴涵, NLI, 语用推理, 显式vs隐式蕴涵, 四分类NLI, INLI数据集
+**关键词**: 隐含蕴涵, NLI, 语用推理, 显式vs隐式蕴涵, 四分类NLI, INLI数据集  
+**网页版**: [https://papernotes.org/ACL2025/others/entailed_between_the_lines_incorporating_implication_into_nli/](https://papernotes.org/ACL2025/others/entailed_between_the_lines_incorporating_implication_into_nli/)  
 
 ## 一句话总结
 

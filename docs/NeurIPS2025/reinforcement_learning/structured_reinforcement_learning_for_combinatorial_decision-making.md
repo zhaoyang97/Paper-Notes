@@ -13,13 +13,17 @@ tags:
   - "primal-dual algorithm"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/structured_reinforcement_learning_for_combinatorial_decision-making/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/structured_reinforcement_learning_for_combinatorial_decision-making/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structured Reinforcement Learning for Combinatorial Decision-Making
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.19053](https://arxiv.org/abs/2505.19053)  
 **代码**: [GitHub](https://github.com/tumBAIS/Structured-RL)  
 **领域**: 强化学习 / 组合优化 / 运筹学  
-**关键词**: combinatorial MDP, structured actor, Fenchel-Young loss, COAML pipeline, primal-dual algorithm
+**关键词**: combinatorial MDP, structured actor, Fenchel-Young loss, COAML pipeline, primal-dual algorithm  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/structured_reinforcement_learning_for_combinatorial_decision-making/](https://papernotes.org/NeurIPS2025/reinforcement_learning/structured_reinforcement_learning_for_combinatorial_decision-making/)  
 
 ## 一句话总结
 提出 Structured Reinforcement Learning (SRL)，将组合优化求解器作为可微层嵌入 actor-critic 的 actor 中，通过 Fenchel-Young 损失 + 高斯扰动实现端到端梯度传播，纯在线学习、无需专家数据，在6个工业级组合决策问题上匹配模仿学习、超越无结构 RL 最高 92%。

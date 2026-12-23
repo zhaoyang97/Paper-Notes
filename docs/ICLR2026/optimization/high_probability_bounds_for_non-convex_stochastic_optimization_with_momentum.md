@@ -13,13 +13,17 @@ tags:
   - "重尾噪声"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/high_probability_bounds_for_non-convex_stochastic_optimization_with_momentum/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/high_probability_bounds_for_non-convex_stochastic_optimization_with_momentum/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # High Probability Bounds for Non-Convex Stochastic Optimization with Momentum
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KirKWFPYJA](https://openreview.net/forum?id=KirKWFPYJA)  
 **代码**: 无（未公开）  
 **领域**: 非凸随机优化 / 学习理论  
-**关键词**: SGDM、高概率界、非凸优化、泛化界、重尾噪声
+**关键词**: SGDM、高概率界、非凸优化、泛化界、重尾噪声  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/high_probability_bounds_for_non-convex_stochastic_optimization_with_momentum/](https://papernotes.org/ICLR2026/optimization/high_probability_bounds_for_non-convex_stochastic_optimization_with_momentum/)  
 
 ## 一句话总结
 本文为带动量的随机梯度下降（SGDM）在非凸设定下补齐了**高概率**的收敛界与泛化界：通过把噪声放宽到 sub-Weibull 重尾、并逐级叠加 PL 与 Bernstein 结构假设，得到一条从 $\tilde O(1/\sqrt T)$、$\tilde O(1/T)$ 到维度无关 $\tilde O(1/n^2)$ 的完整界层级，其中 SGDM 的泛化界属业界首次。

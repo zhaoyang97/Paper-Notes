@@ -13,13 +13,17 @@ tags:
   - "量化交易"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_agent/orchestration_framework_for_financial_agents_from_algorithmic_trading_to_agentic/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/orchestration_framework_for_financial_agents_from_algorithmic_trading_to_agentic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Orchestration Framework for Financial Agents: From Algorithmic Trading to Agentic Trading
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.02227](https://arxiv.org/abs/2512.02227)  
 **代码**: [GitHub](https://github.com/)  
 **领域**: LLM Agent  
-**关键词**: 金融智能体, 算法交易, 多智能体编排, MCP协议, 量化交易
+**关键词**: 金融智能体, 算法交易, 多智能体编排, MCP协议, 量化交易  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/orchestration_framework_for_financial_agents_from_algorithmic_trading_to_agentic/](https://papernotes.org/NeurIPS2025/llm_agent/orchestration_framework_for_financial_agents_from_algorithmic_trading_to_agentic/)  
 
 ## 一句话总结
 

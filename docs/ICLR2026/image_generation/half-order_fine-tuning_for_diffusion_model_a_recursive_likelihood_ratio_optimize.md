@@ -13,6 +13,9 @@ tags:
   - "无偏低方差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/half-order_fine-tuning_for_diffusion_model_a_recursive_likelihood_ratio_optimize/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/half-order_fine-tuning_for_diffusion_model_a_recursive_likelihood_ratio_optimize/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Half-order Fine-Tuning for Diffusion Model: A Recursive Likelihood Ratio Optimizer
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/RTkenny/RLR-Optimizer](https://github.com/RTkenny/RLR-Optimizer)  
 **领域**: 图像生成 / 扩散模型微调 / 梯度估计  
 **关键词**: 扩散模型对齐, 似然比梯度估计, 半阶优化, 奖励微调, 无偏低方差  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/half-order_fine-tuning_for_diffusion_model_a_recursive_likelihood_ratio_optimize/](https://papernotes.org/ICLR2026/image_generation/half-order_fine-tuning_for_diffusion_model_a_recursive_likelihood_ratio_optimize/)  
 
 ## 一句话总结
 本文提出 **Recursive Likelihood Ratio (RLR)** 优化器，把扩散链的每一步梯度估计统一进「一阶（FO）+ 半阶（HO）+ 零阶（ZO）」的设计空间，利用扩散模型自带的随机噪声做似然比估计，得到一个**无偏、低方差、内存可控**的扩散微调梯度估计器，同时解决了截断 BP 的结构性偏差与 RL 的高方差问题。

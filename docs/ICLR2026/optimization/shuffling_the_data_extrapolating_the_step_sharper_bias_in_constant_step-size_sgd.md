@@ -13,12 +13,16 @@ tags:
   - "偏差分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/shuffling_the_data_extrapolating_the_step_sharper_bias_in_constant_step-size_sgd/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/shuffling_the_data_extrapolating_the_step_sharper_bias_in_constant_step-size_sgd/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Shuffling the Data, Stretching the Step-Size: Sharper Bias in Constant Step-Size SGD
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QQZ53UtXgf](https://openreview.net/forum?id=QQZ53UtXgf)  
 **领域**: 优化理论 / 随机优化  
-**关键词**: 常步长SGD, 随机重排, Richardson-Romberg外推, 变分不等式, 偏差分析
+**关键词**: 常步长SGD, 随机重排, Richardson-Romberg外推, 变分不等式, 偏差分析  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/shuffling_the_data_extrapolating_the_step_sharper_bias_in_constant_step-size_sgd/](https://papernotes.org/ICLR2026/optimization/shuffling_the_data_extrapolating_the_step_sharper_bias_in_constant_step-size_sgd/)  
 
 ## 一句话总结
 本文把两个经典启发式——**随机重排（Random Reshuffling, RR1）** 与 **Richardson–Romberg 外推（RR2）**——首次严格地组合进一个统一算法，证明在拟强单调变分不等式（VIP）上二者协同可以把常步长 SGD 的渐近偏差从 $O(\gamma)$ 一路压到 $O(\gamma^3)$，同时保持 RR1 带来的 $O(\gamma^2)$ 均方误差，理论与实验都验证了这种"1+1>2"的协同。

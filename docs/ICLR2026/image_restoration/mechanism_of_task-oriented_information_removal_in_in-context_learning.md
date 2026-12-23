@@ -13,13 +13,17 @@ tags:
   - "low-rank filter"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/mechanism_of_task-oriented_information_removal_in_in-context_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/mechanism_of_task-oriented_information_removal_in_in-context_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mechanism of Task-oriented Information Removal in In-context Learning
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.21012](https://arxiv.org/abs/2509.21012)  
 **代码**: 无  
 **领域**: 图像复原  
-**关键词**: in-context learning, information removal, denoising heads, mechanistic interpretability, low-rank filter
+**关键词**: in-context learning, information removal, denoising heads, mechanistic interpretability, low-rank filter  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/mechanism_of_task-oriented_information_removal_in_in-context_learning/](https://papernotes.org/ICLR2026/image_restoration/mechanism_of_task-oriented_information_removal_in_in-context_learning/)  
 
 ## 一句话总结
 从"信息移除"的新视角解释 In-context Learning（ICL）的内部机制：发现 LM 在零样本时将查询编码为包含所有可能任务信息的"非选择性表征"（导致随机输出），而 few-shot ICL 的核心作用是模拟一种"任务导向的信息移除"过程——通过识别出的"Denoising Heads"（去噪注意力头）从纠缠的表征中选择性移除冗余任务信息，引导模型聚焦目标任务。消融实验证实阻断去噪头后 ICL 准确率显著下降。

@@ -13,13 +13,17 @@ tags:
   - "遥感"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/object_detection/spwood_sparse_partial_weakly-supervised_oriented_object_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/spwood_sparse_partial_weakly-supervised_oriented_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPWOOD: Sparse Partial Weakly-Supervised Oriented Object Detection
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.03634](https://arxiv.org/abs/2602.03634)  
 **代码**: 无  
 **领域**: 目标检测 / 遥感  
-**关键词**: 旋转目标检测, 弱监督, 稀疏标注, 半监督, 遥感
+**关键词**: 旋转目标检测, 弱监督, 稀疏标注, 半监督, 遥感  
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/spwood_sparse_partial_weakly-supervised_oriented_object_detection/](https://papernotes.org/ICLR2026/object_detection/spwood_sparse_partial_weakly-supervised_oriented_object_detection/)  
 
 ## 一句话总结
 提出首个统一处理"稀疏标注 + 弱标注（HBox/Point）"的旋转目标检测框架 SPWOOD：用 SOS-Student 在一个学生模型里并联补齐未标注、缺角度、缺尺度三股信号，再以多层级伪标签筛选（MPF）从无标注数据自训练，在 DOTA-v1.0/v1.5、DIOR 上以混合标注（RBox:HBox:Point=1:1:1）达到接近全监督的性能。

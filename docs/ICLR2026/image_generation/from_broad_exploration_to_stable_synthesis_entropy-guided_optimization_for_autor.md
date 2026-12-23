@@ -13,13 +13,17 @@ tags:
   - "Chain-of-Thought"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/from_broad_exploration_to_stable_synthesis_entropy-guided_optimization_for_autor/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/from_broad_exploration_to_stable_synthesis_entropy-guided_optimization_for_autor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Broad Exploration to Stable Synthesis: Entropy-Guided Optimization for Autoregressive Image Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NCLjpR2MDq](https://openreview.net/forum?id=NCLjpR2MDq)  
 **代码**: https://github.com/minebetter/EG-GRPO  
 **领域**: 图像生成 / 自回归 T2I / 强化学习对齐  
-**关键词**: 文本生成图像, 自回归生成, GRPO, 熵, Chain-of-Thought
+**关键词**: 文本生成图像, 自回归生成, GRPO, 熵, Chain-of-Thought  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/from_broad_exploration_to_stable_synthesis_entropy-guided_optimization_for_autor/](https://papernotes.org/ICLR2026/image_generation/from_broad_exploration_to_stable_synthesis_entropy-guided_optimization_for_autor/)  
 
 ## 一句话总结
 本文先用「熵」这把尺子量化 CoT 与 RL 在自回归文生图里的分工——CoT 把生成探索空间撑大、RL 再把它收缩到高奖励区，并发现奖励与图像 token 熵的均值/方差都强负相关；据此提出 EG-GRPO：在 GRPO 基础上按 token 熵重新分配优化预算（低熵 token 只走 KL 保稳、高熵 token 加熵奖励促结构化探索），在 T2I-CompBench 和 WISE 上取得 SOTA。

@@ -14,6 +14,9 @@ tags:
   - "推理先验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/generalization_of_rlvr_using_causal_reasoning_as_a_testbed/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/generalization_of_rlvr_using_causal_reasoning_as_a_testbed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalization of RLVR Using Causal Reasoning as a Testbed
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/zhichul/rlcausal](https://github.com/zhichul/rlcausal)  
 **领域**: 强化学习 / RLVR 泛化  
 **关键词**: RLVR, GRPO, 因果推断, 泛化, SFT 对比, 推理先验  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/generalization_of_rlvr_using_causal_reasoning_as_a_testbed/](https://papernotes.org/ICLR2026/reinforcement_learning/generalization_of_rlvr_using_causal_reasoning_as_a_testbed/)  
 
 ## 一句话总结
 本文用"在因果图模型上做概率推断"这一可严格验证的任务当显微镜，系统拆解 RLVR（可验证奖励强化学习）相比 SFT 的泛化优势到底何时出现，结论是：RLVR 的好处只在模型已具备足够初始推理能力时才浮现，并集中体现为改善边缘化策略、减少中间概率推导与计算错误。

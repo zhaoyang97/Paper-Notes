@@ -13,13 +13,17 @@ tags:
   - "KV 注入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/cross-controlnet_training-free_fusion_of_multiple_conditions_for_text-to-image_g/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/cross-controlnet_training-free_fusion_of_multiple_conditions_for_text-to-image_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-ControlNet: Training-Free Fusion of Multiple Conditions for Text-to-Image Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=89j1hUxOiF](https://openreview.net/forum?id=89j1hUxOiF)  
 **代码**: 无  
 **领域**: 扩散模型 / 可控图像生成  
-**关键词**: 多条件可控生成, ControlNet, 免训练融合, 特征方差, KV 注入
+**关键词**: 多条件可控生成, ControlNet, 免训练融合, 特征方差, KV 注入  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/cross-controlnet_training-free_fusion_of_multiple_conditions_for_text-to-image_g/](https://papernotes.org/ICLR2026/image_generation/cross-controlnet_training-free_fusion_of_multiple_conditions_for_text-to-image_g/)  
 
 ## 一句话总结
 本文提出 Cross-ControlNet，一个**完全免训练**的多条件文生图框架：利用不同 ControlNet 分支中间特征「空间天然对齐 + 条件强度可由方差度量」两个观察，用 PixFusion（像素级方差引导融合）、ChannelFusion（通道级一致性比门控融合）和 KV-Injection（前景/背景解耦的 key-value 注入）三个模块在推理时融合多路控制信号，在冲突条件下 mIoU 比最强免训练基线提升约 5.4%，并可零成本迁移到 DiT 架构的 FLUX。

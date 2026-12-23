@@ -13,13 +13,17 @@ tags:
   - "效用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/grounding_and_enhancing_informativeness_and_utility_in_dataset_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/grounding_and_enhancing_informativeness_and_utility_in_dataset_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grounding and Enhancing Informativeness and Utility in Dataset Distillation
 
 **会议**: ICLR 2026  
 **arXiv**: [2601.21296](https://arxiv.org/abs/2601.21296)  
 **代码**: 无  
 **领域**: 数据集蒸馏  
-**关键词**: Dataset Distillation, Shapley Value, 梯度范数, 信息量, 效用
+**关键词**: Dataset Distillation, Shapley Value, 梯度范数, 信息量, 效用  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/grounding_and_enhancing_informativeness_and_utility_in_dataset_distillation/](https://papernotes.org/ICLR2026/model_compression/grounding_and_enhancing_informativeness_and_utility_in_dataset_distillation/)  
 
 ## 一句话总结
 提出InfoUtil框架，用博弈论Shapley Value最大化样本信息量（找到最重要的patch），用梯度范数最大化样本效用（选择对训练最有价值的样本），在ImageNet-1K上比前SOTA提升6.1%。

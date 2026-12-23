@@ -16,6 +16,9 @@ tags:
   - "Zipf 分布"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/larger_datasets_can_be_repeated_more_a_theoretical_analysis_of_multi-epoch_scali/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/larger_datasets_can_be_repeated_more_a_theoretical_analysis_of_multi-epoch_scali/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Larger Datasets Can Be Repeated More: A Theoretical Analysis of Multi-Epoch Scaling in Linear Regression
 
 **会议**: ICLR 2026  
@@ -23,6 +26,7 @@ tags:
 **代码**: 待确认  
 **领域**: 学习理论 / 数据缩放律  
 **关键词**: 缩放律, 多轮训练, 数据复用, SGD, 线性回归, 强凸, Zipf 分布  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/larger_datasets_can_be_repeated_more_a_theoretical_analysis_of_multi-epoch_scali/](https://papernotes.org/ICLR2026/learning_theory/larger_datasets_can_be_repeated_more_a_theoretical_analysis_of_multi-epoch_scali/)  
 
 ## 一句话总结
 本文在线性回归 + 多轮 SGD 的可解析设定下，定义并刻画了"有效复用率" $E(K,N)$——把同一份 $N$ 样本数据训练 $K$ 轮，等价于一次过训练多大的数据集——并证明 $E(K,N)$ 不只依赖轮数 $K$，还随数据集规模 $N$ 增大而增大（强凸下饱和点 $\Theta(\log N)$，Zipf 下为 $N$ 的幂），即"**数据集越大，越能多次重复**"，从而修正了 Muennighoff et al. (2023) 中 $E(K,N)\approx K$（与 $N$ 无关）的隐含假设。

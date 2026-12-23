@@ -13,13 +13,17 @@ tags:
   - "最小二乘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/ls-vit_least-squares_hessian_based_block_reconstruction_for_low-bit_post-trainin/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/ls-vit_least-squares_hessian_based_block_reconstruction_for_low-bit_post-trainin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LS-ViT: Least-Squares Hessian Based Block Reconstruction for Low-Bit Post-Training Quantization of Vision Transformers
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hwang_LS-ViT_Least-Squares_Hessian_Based_Block_Reconstruction_for_Low-Bit_Post-Training_Quantization_CVPR_2026_paper.html)  
 **代码**: https://github.com/hhh7748/LS-ViT  
 **领域**: 模型压缩 / 量化  
-**关键词**: 训练后量化, Vision Transformer, 块重建, Hessian 近似, 最小二乘
+**关键词**: 训练后量化, Vision Transformer, 块重建, Hessian 近似, 最小二乘  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/ls-vit_least-squares_hessian_based_block_reconstruction_for_low-bit_post-trainin/](https://papernotes.org/CVPR2026/vlm_efficiency/ls-vit_least-squares_hessian_based_block_reconstruction_for_low-bit_post-trainin/)  
 
 ## 一句话总结
 LS-ViT 把 ViT 块重建里"代表性 Hessian"的估计重新表述成一个最小二乘问题——用整个校准集上的 $(g, \Delta z)$ 对去拟合一个共享 Hessian，从而显式补回此前方法因"样本独立假设"而丢掉的协方差项，在 W2/A3、W2/A4 等超低比特下刷新 SOTA，且每个块只需一次反向传播，训练速度比 FIMA-Q 快 1.8–2.7 倍。

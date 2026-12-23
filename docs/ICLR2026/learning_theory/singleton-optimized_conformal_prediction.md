@@ -14,13 +14,17 @@ tags:
   - "拉格朗日松弛"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/singleton-optimized_conformal_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/singleton-optimized_conformal_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Singleton-Optimized Conformal Prediction
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mO3nEGibLA](https://openreview.net/forum?id=mO3nEGibLA)  
 **代码**: 有（论文 Reproducibility Statement 提供 GitHub 仓库）  
 **领域**: 学习理论 / 共形预测 (Conformal Prediction)  
-**关键词**: 共形预测, 非一致性分数, 单点集合, 凸包, 拉格朗日松弛
+**关键词**: 共形预测, 非一致性分数, 单点集合, 凸包, 拉格朗日松弛  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/singleton-optimized_conformal_prediction/](https://papernotes.org/ICLR2026/learning_theory/singleton-optimized_conformal_prediction/)  
 
 ## 一句话总结
 本文针对共形预测里"集合太大、需要人工介入"的痛点，提出一个直接优化**单点集合概率**（而非平均长度）的非一致性分数 SOCOP，通过把每个样本的拉格朗日子问题几何化成"求 $K$ 个二维点的下凸包"，在 $O(K)$ 时间内算出分数，在图像分类和 LLM 选择题上把非单点率最高降低 20% 而几乎不增大平均集合尺寸。

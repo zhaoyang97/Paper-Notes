@@ -13,13 +13,17 @@ tags:
   - "SMPL-X"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/human_understanding/mdd_a_dataset_for_text-and-music_conditioned_duet_dance_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/mdd_a_dataset_for_text-and-music_conditioned_duet_dance_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MDD: A Dataset for Text-and-Music Conditioned Duet Dance Generation
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.16911](https://arxiv.org/abs/2508.16911)  
 **代码**: [https://gprerit96.github.io/mdd-page](https://gprerit96.github.io/mdd-page)  
 **领域**: 人体运动理解 / 舞蹈生成  
-**关键词**: 双人舞蹈生成, 多模态数据集, 文本控制运动生成, 动作捕捉, SMPL-X
+**关键词**: 双人舞蹈生成, 多模态数据集, 文本控制运动生成, 动作捕捉, SMPL-X  
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/mdd_a_dataset_for_text-and-music_conditioned_duet_dance_generation/](https://papernotes.org/ICCV2025/human_understanding/mdd_a_dataset_for_text-and-music_conditioned_duet_dance_generation/)  
 
 ## 一句话总结
 

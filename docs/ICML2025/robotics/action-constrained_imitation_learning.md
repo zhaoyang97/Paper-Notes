@@ -13,13 +13,17 @@ tags:
   - "MPC"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/robotics/action-constrained_imitation_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/robotics/action-constrained_imitation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Action-Constrained Imitation Learning
 
 **会议**: ICML2025  
 **arXiv**: [2508.14379](https://arxiv.org/abs/2508.14379)  
 **代码**: [GitHub - ACRL-Baselines](https://github.com/NYCU-RL-Bandits-Lab/ACRL-Baselines)  
 **领域**: 强化学习  
-**关键词**: 模仿学习, 动作约束, 动态时间规整, 轨迹对齐, MPC
+**关键词**: 模仿学习, 动作约束, 动态时间规整, 轨迹对齐, MPC  
+**网页版**: [https://papernotes.org/ICML2025/robotics/action-constrained_imitation_learning/](https://papernotes.org/ICML2025/robotics/action-constrained_imitation_learning/)  
 
 ## 一句话总结
 形式化了"动作约束模仿学习(ACIL)"新问题——受限Agent从无约束专家学习，提出DTWIL通过MPC+DTW距离生成替代性约束轨迹来消除占用度量失配，在多种机器人任务上显著优于基线。

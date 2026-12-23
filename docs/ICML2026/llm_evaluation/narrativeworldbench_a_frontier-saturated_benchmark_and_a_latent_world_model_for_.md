@@ -13,13 +13,17 @@ tags:
   - "跨文化本地化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_evaluation/narrativeworldbench_a_frontier-saturated_benchmark_and_a_latent_world_model_for_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/narrativeworldbench_a_frontier-saturated_benchmark_and_a_latent_world_model_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NarrativeWorldBench: A Frontier-Saturated Benchmark and a Latent World Model for Long-Horizon Co-Creative Audio Drama
 
 **会议**: ICML 2026  
 **arXiv**: [2606.17391](https://arxiv.org/abs/2606.17391)  
 **代码**: 待确认（作者称将发布 benchmark / 模型权重 / harness / Cultural Transfer Function）  
 **领域**: LLM 评测 / 长程叙事生成 / 状态空间模型  
-**关键词**: 长程叙事、剧情节拍、世界模型、Mamba-2、跨文化本地化
+**关键词**: 长程叙事、剧情节拍、世界模型、Mamba-2、跨文化本地化  
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/narrativeworldbench_a_frontier-saturated_benchmark_and_a_latent_world_model_for_/](https://papernotes.org/ICML2026/llm_evaluation/narrativeworldbench_a_frontier-saturated_benchmark_and_a_latent_world_model_for_/)  
 
 ## 一句话总结
 作者构建了一个专测「长程连载剧本续写」结构一致性的 9 指标基准 NarrativeWorldBench，发现 21 个前沿大模型在剧情节拍 F1 上集体卡在 $[0.78,0.81]$ 天花板、且 horizon 拉到 200 集会齐刷刷掉 $-0.20$，随后提出用 Mamba-2 维护一个 256 维显式叙事潜状态的世界模型 N-VSSM，以 4 倍更低算力把 F1 稳在 $\geq 0.84$ 并被专业编剧 71% 概率更偏好。

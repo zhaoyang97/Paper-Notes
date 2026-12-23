@@ -14,13 +14,17 @@ tags:
   - "Vision Foundation Model"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/frame2freq_spectral_adapters_for_fine-grained_video_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/frame2freq_spectral_adapters_for_fine-grained_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frame2Freq: Spectral Adapters for Fine-Grained Video Understanding
 
 **会议**: CVPR2026  
 **arXiv**: [2602.18977](https://arxiv.org/abs/2602.18977)  
 **代码**: [th-nesh/Frame2Freq](https://github.com/th-nesh/Frame2Freq)  
 **领域**: 视频理解  
-**关键词**: 频域适配器, 参数高效微调, 图像-视频迁移, 细粒度动作识别, 快速傅里叶变换, Vision Foundation Model
+**关键词**: 频域适配器, 参数高效微调, 图像-视频迁移, 细粒度动作识别, 快速傅里叶变换, Vision Foundation Model  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/frame2freq_spectral_adapters_for_fine-grained_video_understanding/](https://papernotes.org/CVPR2026/video_understanding/frame2freq_spectral_adapters_for_fine-grained_video_understanding/)  
 
 ## 一句话总结
 

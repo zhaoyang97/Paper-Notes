@@ -14,6 +14,9 @@ tags:
   - "模型扩展"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/manzano_a_simple_and_scalable_unified_multimodal_model_with_a_hybrid_vision_toke/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/manzano_a_simple_and_scalable_unified_multimodal_model_with_a_hybrid_vision_toke/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Manzano: A Simple and Scalable Unified Multimodal Model with a Hybrid Vision Tokenizer
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 多模态 / 统一理解与生成  
 **关键词**: 统一多模态模型, 混合视觉 tokenizer, 自回归, 扩散解码器, 任务冲突, 模型扩展  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/manzano_a_simple_and_scalable_unified_multimodal_model_with_a_hybrid_vision_toke/](https://papernotes.org/ICLR2026/multimodal_vlm/manzano_a_simple_and_scalable_unified_multimodal_model_with_a_hybrid_vision_toke/)  
 
 ## 一句话总结
 Manzano 用一个共享视觉编码器 + 两个轻量适配器（连续 token 给理解、离散 token 给生成）的混合 tokenizer，让统一自回归 LLM 在同一语义空间里同时学理解和生成，再外挂扩散解码器渲染像素，从而几乎消除了理解-生成之间的任务冲突，并验证了从 300M 扩到 30B 的可扩展性。

@@ -13,13 +13,17 @@ tags:
   - "退化感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_restoration/vision-language_gradient_descent-driven_all-in-one_deep_unfolding_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/vision-language_gradient_descent-driven_all-in-one_deep_unfolding_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision-Language Gradient Descent-driven All-in-One Deep Unfolding Networks
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.16930](https://arxiv.org/abs/2503.16930)  
 **代码**: [GitHub](https://github.com/xianggkl/VLU-Net)  
 **领域**: 图像复原  
-**关键词**: 深度展开网络, 视觉语言模型, 全合一图像复原, CLIP, 退化感知
+**关键词**: 深度展开网络, 视觉语言模型, 全合一图像复原, CLIP, 退化感知  
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/vision-language_gradient_descent-driven_all-in-one_deep_unfolding_networks/](https://papernotes.org/CVPR2025/image_restoration/vision-language_gradient_descent-driven_all-in-one_deep_unfolding_networks/)  
 
 ## 一句话总结
 

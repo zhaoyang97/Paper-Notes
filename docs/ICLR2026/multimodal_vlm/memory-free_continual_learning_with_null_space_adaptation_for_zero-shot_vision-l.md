@@ -14,6 +14,9 @@ tags:
   - "无记忆缓冲"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/memory-free_continual_learning_with_null_space_adaptation_for_zero-shot_vision-l/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/memory-free_continual_learning_with_null_space_adaptation_for_zero-shot_vision-l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memory-Free Continual Learning with Null Space Adaptation for Zero-Shot Vision-Language Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 多模态 VLM / 持续学习 / 参数高效微调  
 **关键词**: CLIP, 持续学习, 零样本泛化, 零空间, 低秩适配, 无记忆缓冲  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/memory-free_continual_learning_with_null_space_adaptation_for_zero-shot_vision-l/](https://papernotes.org/ICLR2026/multimodal_vlm/memory-free_continual_learning_with_null_space_adaptation_for_zero-shot_vision-l/)  
 
 ## 一句话总结
 NuSA-CL 通过 SVD 把 CLIP 当前权重的"低能量零空间"挖出来，再把每个新任务的低秩更新严格锁死在这个零空间里训练后直接合并回主干，从而在零存储、零参数增长、零额外模型的前提下持续学习新任务又几乎不损失原有的零样本能力。

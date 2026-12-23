@@ -13,13 +13,17 @@ tags:
   - "LLM协作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_nlp/icl-router_in-context_learned_model_representations_for_llm_routing/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/icl-router_in-context_learned_model_representations_for_llm_routing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ICL-Router: In-Context Learned Model Representations for LLM Routing
 
 **会议**: AAAI 2026  
 **arXiv**: [2510.09719](https://arxiv.org/abs/2510.09719)  
 **代码**: [GitHub](https://github.com/lalalamdbf/ICL-Router)  
 **领域**: LLM路由 / 模型选择  
-**关键词**: 模型路由, in-context向量, 能力画像, 可扩展性, LLM协作
+**关键词**: 模型路由, in-context向量, 能力画像, 可扩展性, LLM协作  
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/icl-router_in-context_learned_model_representations_for_llm_routing/](https://papernotes.org/AAAI2026/llm_nlp/icl-router_in-context_learned_model_representations_for_llm_routing/)  
 
 ## 一句话总结
 

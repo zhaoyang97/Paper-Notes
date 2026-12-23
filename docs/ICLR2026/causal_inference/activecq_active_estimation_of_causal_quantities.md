@@ -13,13 +13,17 @@ tags:
   - "贝叶斯实验设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/activecq_active_estimation_of_causal_quantities/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/activecq_active_estimation_of_causal_quantities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ActiveCQ: Active Estimation of Causal Quantities
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CWpQsAubxy](https://openreview.net/forum?id=CWpQsAubxy)  
 **代码**: 待确认  
 **领域**: 因果推断 / 主动学习  
-**关键词**: 因果量估计、主动学习、高斯过程、条件均值嵌入、贝叶斯实验设计
+**关键词**: 因果量估计、主动学习、高斯过程、条件均值嵌入、贝叶斯实验设计  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/activecq_active_estimation_of_causal_quantities/](https://papernotes.org/ICLR2026/causal_inference/activecq_active_estimation_of_causal_quantities/)  
 
 ## 一句话总结
 ActiveCQ 把"用尽量少的标注样本估准某个因果量（CATE/ATE/ATT/分布漂移下的 ATE）"这件事统一成一个主动学习问题：发现绝大多数因果量都可以写成"回归函数对某个分布求积分"的形式，于是用高斯过程（GP）建模回归函数、用 RKHS 里的条件均值嵌入（CME）建模那个积分用的分布，再从因果量后验不确定性里解析地推出采集函数（信息增益 / 全方差缩减），在多个模拟与半合成数据集上以更少标注显著超过随机、BALD、Coreset 等基线。

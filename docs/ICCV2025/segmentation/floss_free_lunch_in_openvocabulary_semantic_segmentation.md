@@ -14,13 +14,17 @@ tags:
   - "training-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/segmentation/floss_free_lunch_in_openvocabulary_semantic_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/floss_free_lunch_in_openvocabulary_semantic_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FLOSS: Free Lunch in Open-vocabulary Semantic Segmentation
 
 **会议**: ICCV 2025  
 **arXiv**: [2504.10487](https://arxiv.org/abs/2504.10487)  
 **代码**: [https://github.com/yasserben/FLOSS](https://github.com/yasserben/FLOSS)  
 **领域**: 分割 / 开放词汇 / 文本提示  
-**关键词**: open-vocabulary segmentation, template selection, class-expert, entropy, plug-and-play, training-free
+**关键词**: open-vocabulary segmentation, template selection, class-expert, entropy, plug-and-play, training-free  
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/floss_free_lunch_in_openvocabulary_semantic_segmentation/](https://papernotes.org/ICCV2025/segmentation/floss_free_lunch_in_openvocabulary_semantic_segmentation/)  
 
 ## 一句话总结
 挑战OVSS中"平均80个模板"的默认做法，发现每个类别存在特定的"专家模板"（class-expert）远优于平均分类器，提出用预测熵无监督选择专家模板+融合专家预测的FLOSS方法，在不需要标签和训练的情况下一致提升现有OVSS方法。

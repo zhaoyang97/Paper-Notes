@@ -12,13 +12,17 @@ tags:
   - "正交核"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/breaking_gradient_temporal_collinearity_for_robust_spiking_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/breaking_gradient_temporal_collinearity_for_robust_spiking_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking Gradient Temporal Collinearity for Robust Spiking Neural Networks
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=udTDFAshNM](https://openreview.net/forum?id=udTDFAshNM)  
 **代码**: https://github.com/Apple26419/SNN_STOD  
 **领域**: 脉冲神经网络 / 对抗鲁棒性  
-**关键词**: 脉冲神经网络, 直接编码, 对抗鲁棒性, 梯度时间共线性, 正交核
+**关键词**: 脉冲神经网络, 直接编码, 对抗鲁棒性, 梯度时间共线性, 正交核  
+**网页版**: [https://papernotes.org/ICLR2026/others/breaking_gradient_temporal_collinearity_for_robust_spiking_neural_networks/](https://papernotes.org/ICLR2026/others/breaking_gradient_temporal_collinearity_for_robust_spiking_neural_networks/)  
 
 ## 一句话总结
 针对直接编码（direct encoding）脉冲神经网络（SNN）鲁棒性差的问题，本文提出"梯度时间共线性"（GTC）这一可量化指标解释了它为什么不如速率编码（rate encoding）耐攻击，并设计 STOD——在输入层为每个时间步插入参数化正交核 + 全局正交正则，从结构上打散跨时间步的梯度方向，使 CIFAR/ImageNet/DVS 上 FGSM、PGD 等攻击下的精度大幅领先现有 SOTA，且推理几乎零额外开销。

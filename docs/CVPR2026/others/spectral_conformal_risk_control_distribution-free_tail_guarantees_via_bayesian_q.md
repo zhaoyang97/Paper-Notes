@@ -12,13 +12,17 @@ tags:
   - "贝叶斯求积"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/spectral_conformal_risk_control_distribution-free_tail_guarantees_via_bayesian_q/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/spectral_conformal_risk_control_distribution-free_tail_guarantees_via_bayesian_q/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spectral Conformal Risk Control: Distribution-Free Tail Guarantees via Bayesian Quadrature
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Esfeh_Spectral_Conformal_Risk_Control_Distribution-Free_Tail_Guarantees_via_Bayesian_Quadrature_CVPR_2026_paper.html)  
 **代码**: https://github.com/MohammadMahdiKazemi/BQ_SRC (将公开)  
 **领域**: 保形风险控制 / 不确定性量化 / 安全部署理论  
-**关键词**: 保形预测, 谱风险, CVaR, 二项置信下界, 贝叶斯求积
+**关键词**: 保形预测, 谱风险, CVaR, 二项置信下界, 贝叶斯求积  
+**网页版**: [https://papernotes.org/CVPR2026/others/spectral_conformal_risk_control_distribution-free_tail_guarantees_via_bayesian_q/](https://papernotes.org/CVPR2026/others/spectral_conformal_risk_control_distribution-free_tail_guarantees_via_bayesian_q/)  
 
 ## 一句话总结
 本文提出 BQ-SRC，把保形风险控制从「只管平均损失」推广到「管尾部高代价错误」的谱风险（如 CVaR），用贝叶斯求积视角构造分布无关的风险上包络，并用二项精确置信下界替代 DKW 充气把蒙特卡洛保守性砍掉约 3 倍，在合成回归、多标签分类、语义分割等任务上以更小的预测集维持有限样本的尾部风险保证。

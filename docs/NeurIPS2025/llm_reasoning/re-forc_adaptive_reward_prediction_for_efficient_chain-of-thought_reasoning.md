@@ -14,13 +14,17 @@ tags:
   - "Gittins index"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/re-forc_adaptive_reward_prediction_for_efficient_chain-of-thought_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/re-forc_adaptive_reward_prediction_for_efficient_chain-of-thought_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Re-FORC: Adaptive Reward Prediction for Efficient Chain-of-Thought Reasoning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.02130](https://arxiv.org/abs/2511.02130)  
 **代码**: 有  
 **领域**: LLM推理  
-**关键词**: chain-of-thought, 推理效率, 奖励预测, 自适应计算, 测试时计算分配, Gittins index
+**关键词**: chain-of-thought, 推理效率, 奖励预测, 自适应计算, 测试时计算分配, Gittins index  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/re-forc_adaptive_reward_prediction_for_efficient_chain-of-thought_reasoning/](https://papernotes.org/NeurIPS2025/llm_reasoning/re-forc_adaptive_reward_prediction_for_efficient_chain-of-thought_reasoning/)  
 
 ## 一句话总结
 提出Re-FORC，一个轻量级adapter在CoT推理过程中实时预测未来期望奖励 $\psi(t|x,z,\pi)$，将推理计算分配建模为Pandora's box问题，实现自适应早停（节省26%计算）、模型+计算联合选择（同等计算下+4%准确率或同等准确率-55%计算）和测试时计算伸缩（+11%准确率），且用户可通过代价系数 $\lambda$ 在推理时自由调控精度-效率权衡，无需重训。

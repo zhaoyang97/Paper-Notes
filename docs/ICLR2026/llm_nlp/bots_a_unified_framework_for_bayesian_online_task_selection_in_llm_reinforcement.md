@@ -13,13 +13,17 @@ tags:
   - "课程学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/bots_a_unified_framework_for_bayesian_online_task_selection_in_llm_reinforcement/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/bots_a_unified_framework_for_bayesian_online_task_selection_in_llm_reinforcement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BOTS: A Unified Framework for Bayesian Online Task Selection in LLM Reinforcement Finetuning
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.26374](https://arxiv.org/abs/2510.26374)  
 **代码**: [GitHub](https://github.com/modelscope/Trinity-RFT/tree/main/examples/bots)  
 **领域**: LLM/NLP  
-**关键词**: 强化微调, 在线任务选择, 贝叶斯推断, Thompson采样, 课程学习
+**关键词**: 强化微调, 在线任务选择, 贝叶斯推断, Thompson采样, 课程学习  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/bots_a_unified_framework_for_bayesian_online_task_selection_in_llm_reinforcement/](https://papernotes.org/ICLR2026/llm_nlp/bots_a_unified_framework_for_bayesian_online_task_selection_in_llm_reinforcement/)  
 
 ## 一句话总结
 

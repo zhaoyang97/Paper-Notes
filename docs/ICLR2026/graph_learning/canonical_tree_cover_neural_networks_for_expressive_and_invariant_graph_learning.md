@@ -13,13 +13,17 @@ tags:
   - "距离失真"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/canonical_tree_cover_neural_networks_for_expressive_and_invariant_graph_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/canonical_tree_cover_neural_networks_for_expressive_and_invariant_graph_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Canonical Tree Cover Neural Networks for Expressive and Invariant Graph Learning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=yumDmlGCc9](https://openreview.net/forum?id=yumDmlGCc9)  
 **代码**: https://github.com/MLD3/CanonicalTreeNNs  
 **领域**: 图学习 / GNN 表达力  
-**关键词**: 图正则化, 生成树覆盖, GNN 表达力, 同构不变性, 距离失真
+**关键词**: 图正则化, 生成树覆盖, GNN 表达力, 同构不变性, 距离失真  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/canonical_tree_cover_neural_networks_for_expressive_and_invariant_graph_learning/](https://papernotes.org/ICLR2026/graph_learning/canonical_tree_cover_neural_networks_for_expressive_and_invariant_graph_learning/)  
 
 ## 一句话总结
 针对"把图压成单条序列做正则化（canonicalization）会扭曲图上距离、且表达力被节点标注器卡死"这两个老毛病，本文提出 CTNN：把图表示成**一组规范化的生成树覆盖**（canonical spanning tree cover），每棵树用表达力强的递归树编码器处理再聚合，理论上既保不变性、又更好地保距离、还严格强于序列正则化，在稀疏分子/蛋白图分类上稳定超过不变 GNN 和序列正则化基线。

@@ -13,13 +13,17 @@ tags:
   - "木材流变学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/physics-guided_multistep_deformation_reversal_for_ancient_bamboo_slip_restoratio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/physics-guided_multistep_deformation_reversal_for_ancient_bamboo_slip_restoratio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physics-Guided Multistep Deformation Reversal for Ancient Bamboo Slip Restoration
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_Physics-Guided_Multistep_Deformation_Reversal_for_Ancient_Bamboo_Slip_Restoration_CVPR_2026_paper.html)  
 **代码**: https://github.com/VillanelleQQ/PGDR-BambooSlips  
 **领域**: 图像恢复 / 3D视觉 / 数字考古  
-**关键词**: 竹简修复, 物理引导, 形变逆向, 控制点位移场, 木材流变学
+**关键词**: 竹简修复, 物理引导, 形变逆向, 控制点位移场, 木材流变学  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/physics-guided_multistep_deformation_reversal_for_ancient_bamboo_slip_restoratio/](https://papernotes.org/CVPR2026/image_restoration/physics-guided_multistep_deformation_reversal_for_ancient_bamboo_slip_restoratio/)  
 
 ## 一句话总结
 针对出土古竹简因脱水应力产生的复杂非线性形变，本文用木材流变学建立一套可计算的"前向物理形变引擎"无配对地造数据，再训一个 ControlPointUNet 逐步预测**逆向位移场**把竹简一步步"拗"回原状，在文字保真度（TRQ）与形变物理合理性（DCI）上显著超过 CycleGAN / DewarpNet / DDRM 等数据驱动方法。

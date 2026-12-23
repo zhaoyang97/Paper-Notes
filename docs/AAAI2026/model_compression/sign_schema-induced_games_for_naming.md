@@ -13,13 +13,17 @@ tags:
   - "多智能体协调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/model_compression/sign_schema-induced_games_for_naming/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/sign_schema-induced_games_for_naming/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SIGN: Schema-Induced Games for Naming
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2510.21855](https://arxiv.org/abs/2510.21855)  
 **代码**: [github.com/ryanzhangofficial/llm-naming-game-steering](https://github.com/ryanzhangofficial/llm-naming-game-steering)  
 **领域**: 模型压缩  
-**关键词**: 命名博弈, LLM多智能体, 约定形成, Schema引导, 多智能体协调
+**关键词**: 命名博弈, LLM多智能体, 约定形成, Schema引导, 多智能体协调  
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/sign_schema-induced_games_for_naming/](https://papernotes.org/AAAI2026/model_compression/sign_schema-induced_games_for_naming/)  
 
 ## 一句话总结
 SIGN 提出在LLM多智能体命名博弈中引入轻量级消息Schema（如 `@say {name: Ck}`），发现结构化先验可将群体约定一致性提升5.8×，收敛所需Token减少一个数量级，为高效多智能体协调提供了简单可控的"调节旋钮"。

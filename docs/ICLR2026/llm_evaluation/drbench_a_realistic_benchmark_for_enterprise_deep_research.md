@@ -14,6 +14,9 @@ tags:
   - "LLM-as-a-judge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/drbench_a_realistic_benchmark_for_enterprise_deep_research/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/drbench_a_realistic_benchmark_for_enterprise_deep_research/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DRBench: A Realistic Benchmark for Enterprise Deep Research
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/ServiceNow/drbench](https://github.com/ServiceNow/drbench)  
 **领域**: LLM 评测 / Agent 评测 / Deep Research  
 **关键词**: 深度研究, 企业 Agent, 基准测试, Insight Recall, 多源检索, LLM-as-a-judge  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/drbench_a_realistic_benchmark_for_enterprise_deep_research/](https://papernotes.org/ICLR2026/llm_evaluation/drbench_a_realistic_benchmark_for_enterprise_deep_research/)  
 
 ## 一句话总结
 DRBench 构造了第一个面向企业场景的 deep research 基准——要求 Agent 同时从公开网页和私有企业数据（邮件、聊天、PPT、表格、PDF）中挖掘并综合关键洞察，用 Insight Recall / Factuality / Distractor Avoidance / Report Quality 四个维度评估，揭示出当下 Agent 在企业洞察召回上严重不足（最强的 GPT-5 也只有 ~37%）。

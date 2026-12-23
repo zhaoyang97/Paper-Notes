@@ -13,13 +13,17 @@ tags:
   - "LLM图理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/graph_learning/from_sequence_to_structure_uncovering_substructure_reasoning_in_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/from_sequence_to_structure_uncovering_substructure_reasoning_in_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Sequence to Structure: Uncovering Substructure Reasoning in Transformers
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.10435](https://arxiv.org/abs/2507.10435)  
 **代码**: [https://github.com/DDigimon/From_Sequence_to_Structure](https://github.com/DDigimon/From_Sequence_to_Structure)  
 **领域**: 图学习  
-**关键词**: Transformer可解释性, 子结构提取, 图推理, 诱导子图过滤, LLM图理解
+**关键词**: Transformer可解释性, 子结构提取, 图推理, 诱导子图过滤, LLM图理解  
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/from_sequence_to_structure_uncovering_substructure_reasoning_in_transformers/](https://papernotes.org/NeurIPS2025/graph_learning/from_sequence_to_structure_uncovering_substructure_reasoning_in_transformers/)  
 
 ## 一句话总结
 本文通过实证和理论分析揭示 decoder-only Transformer 如何从文本序列中理解图结构，提出"诱导子图过滤"（ISF）解释子结构逐层识别机制，并扩展到 LLM 验证一致性、复合图推理（Thinking-in-Substructures）和属性图（分子图）子结构提取。

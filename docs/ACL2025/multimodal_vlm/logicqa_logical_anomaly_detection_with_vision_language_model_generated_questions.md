@@ -13,13 +13,17 @@ tags:
   - "少样本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/logicqa_logical_anomaly_detection_with_vision_language_model_generated_questions/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/logicqa_logical_anomaly_detection_with_vision_language_model_generated_questions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LogicQA: Logical Anomaly Detection with Vision Language Model Generated Questions
 
 **会议**: ACL 2025  
 **arXiv**: [2503.20252](https://arxiv.org/abs/2503.20252)  
 **代码**: 无  
 **领域**: 多模态VLM / 异常检测  
-**关键词**: 逻辑异常检测, VLM, 问答式检测, 可解释性, 少样本
+**关键词**: 逻辑异常检测, VLM, 问答式检测, 可解释性, 少样本  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/logicqa_logical_anomaly_detection_with_vision_language_model_generated_questions/](https://papernotes.org/ACL2025/multimodal_vlm/logicqa_logical_anomaly_detection_with_vision_language_model_generated_questions/)  
 
 ## 一句话总结
 

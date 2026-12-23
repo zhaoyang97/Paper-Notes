@@ -13,13 +13,17 @@ tags:
   - "训练免费"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/cachequant_comprehensively_accelerated_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/cachequant_comprehensively_accelerated_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CacheQuant: Comprehensively Accelerated Diffusion Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.01323](https://arxiv.org/abs/2503.01323)  
 **代码**: 已开源（论文中提到）  
 **领域**: 扩散模型 / 模型压缩  
-**关键词**: 扩散模型加速, 模型缓存, 量化, 动态规划, 训练免费
+**关键词**: 扩散模型加速, 模型缓存, 量化, 动态规划, 训练免费  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/cachequant_comprehensively_accelerated_diffusion_models/](https://papernotes.org/CVPR2025/image_generation/cachequant_comprehensively_accelerated_diffusion_models/)  
 
 ## 一句话总结
 提出 CacheQuant，一种无需训练的范式，通过联合优化模型缓存（temporal level）和量化（structural level）来全面加速扩散模型，在 Stable Diffusion 上实现 5.18× 加速和 4× 压缩，CLIP score 仅损失 0.02。

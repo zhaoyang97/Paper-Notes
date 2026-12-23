@@ -13,13 +13,17 @@ tags:
   - "零样本评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/3dcs_datasets_and_benchmark_for_evaluating_conformational_sensitivity_in_molecul/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/3dcs_datasets_and_benchmark_for_evaluating_conformational_sensitivity_in_molecul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3DCS: Datasets and Benchmark for Evaluating Conformational Sensitivity in Molecular Representations
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=JAb0y8lkqL](https://openreview.net/forum?id=JAb0y8lkqL)  
 **代码**: https://github.com/ComDec/3DCS  
 **领域**: 计算生物 / 分子表示 / Benchmark  
-**关键词**: 分子表示、构象敏感性、手性、势能面、零样本评测
+**关键词**: 分子表示、构象敏感性、手性、势能面、零样本评测  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/3dcs_datasets_and_benchmark_for_evaluating_conformational_sensitivity_in_molecul/](https://papernotes.org/ICLR2026/computational_biology/3dcs_datasets_and_benchmark_for_evaluating_conformational_sensitivity_in_molecul/)  
 
 ## 一句话总结
 作者构建了首个专测「同一分子不同构象」表示敏感性的基准 3DCS：用 >1M 分子、~10M 构象覆盖几何/手性/能量三个维度，配一套 Geometry–Chirality–Energy（GCE）评测框架，揭示现代 3D 分子表示模型几何很敏感、但手性时好时坏、能量几乎对不上。

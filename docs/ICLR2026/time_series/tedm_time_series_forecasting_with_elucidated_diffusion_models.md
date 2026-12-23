@@ -13,13 +13,17 @@ tags:
   - "概率预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/tedm_time_series_forecasting_with_elucidated_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/tedm_time_series_forecasting_with_elucidated_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TEDM: 用阐明化扩散模型做时间序列预测
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kQee8MObMc](https://openreview.net/forum?id=kQee8MObMc)  
 **代码**: https://gitlab.com/dlr-dw/tedm  
 **领域**: 扩散模型 / 时间序列预测  
-**关键词**: 扩散预测, EDM, 数据驱动噪声调度, 自回归, 概率预测
+**关键词**: 扩散预测, EDM, 数据驱动噪声调度, 自回归, 概率预测  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/tedm_time_series_forecasting_with_elucidated_diffusion_models/](https://papernotes.org/ICLR2026/time_series/tedm_time_series_forecasting_with_elucidated_diffusion_models/)  
 
 ## 一句话总结
 TEDM 把图像生成里的 EDM（Elucidated Diffusion Models）框架移植到多变量时间序列预测，关键是让**扩散时间轴和物理时间轴重合**，并用**从数据里经验估计的噪声/尺度调度**取代人为预设的调度，从而把采样复杂度从 $O(SH)$ 降到 $O(H)$，在多个长序列预测基准上用一个轻量网络刷出 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "终身学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/memp_exploring_agent_procedural_memory/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/memp_exploring_agent_procedural_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mem^p: Exploring Agent Procedural Memory
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2508.06433](https://arxiv.org/abs/2508.06433)  
 **代码**: [GitHub](https://github.com/zjunlp/MemP)  
 **领域**: 模型压缩  
-**关键词**: 程序性记忆, Agent学习, 轨迹蒸馏, 记忆更新, 终身学习
+**关键词**: 程序性记忆, Agent学习, 轨迹蒸馏, 记忆更新, 终身学习  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/memp_exploring_agent_procedural_memory/](https://papernotes.org/ACL2026/llm_agent/memp_exploring_agent_procedural_memory/)  
 
 ## 一句话总结
 

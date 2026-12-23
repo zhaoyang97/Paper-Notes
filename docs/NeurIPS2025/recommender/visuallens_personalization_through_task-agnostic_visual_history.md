@@ -13,13 +13,17 @@ tags:
   - "用户画像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/recommender/visuallens_personalization_through_task-agnostic_visual_history/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/recommender/visuallens_personalization_through_task-agnostic_visual_history/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisualLens: Personalization through Task-Agnostic Visual History
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2411.16034](https://arxiv.org/abs/2411.16034)  
 **代码**: 无  
 **领域**: 推荐系统  
-**关键词**: 多模态推荐, 视觉历史, 个性化, MLLM, 用户画像
+**关键词**: 多模态推荐, 视觉历史, 个性化, MLLM, 用户画像  
+**网页版**: [https://papernotes.org/NeurIPS2025/recommender/visuallens_personalization_through_task-agnostic_visual_history/](https://papernotes.org/NeurIPS2025/recommender/visuallens_personalization_through_task-agnostic_visual_history/)  
 
 ## 一句话总结
 提出VisualLens框架，利用用户日常拍摄的与任务无关的视觉历史(task-agnostic visual history)，通过频谱用户画像(spectrum user profile)和多模态大模型实现跨领域个性化推荐，在新建的Google Review-V和Yelp-V数据集上Hit@3超越GPT-4o 2-5%。

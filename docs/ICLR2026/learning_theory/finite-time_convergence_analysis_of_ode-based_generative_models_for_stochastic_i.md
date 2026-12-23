@@ -15,6 +15,9 @@ tags:
   - "扩散模型理论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/finite-time_convergence_analysis_of_ode-based_generative_models_for_stochastic_i/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/finite-time_convergence_analysis_of_ode-based_generative_models_for_stochastic_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Finite-Time Convergence Analysis of ODE-based Generative Models for Stochastic Interpolants
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: 学习理论 / 生成模型采样收敛分析  
 **关键词**: 随机插值, ODE 采样, 有限时间收敛, 迭代复杂度, Heun 方法, 扩散模型理论  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/finite-time_convergence_analysis_of_ode-based_generative_models_for_stochastic_i/](https://papernotes.org/ICLR2026/learning_theory/finite-time_convergence_analysis_of_ode-based_generative_models_for_stochastic_i/)  
 
 ## 一句话总结
 本文首次给出随机插值（stochastic interpolant）框架下 ODE 数值求解器的有限时间收敛分析，为一阶前向 Euler 和二阶 Heun 方法建立了离散时间 TV 误差界与迭代复杂度（$O(\varepsilon^{-1}d^2)$ 与 $O(\varepsilon^{-1/2}d^{3/2})$），并在退化到扩散模型时在光滑性假设和维度依赖上超越了已有结果。

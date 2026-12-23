@@ -13,13 +13,17 @@ tags:
   - "最优传输"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/distribution_alignment_for_one-shot_federated_learning_via_optimal_transport/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/distribution_alignment_for_one-shot_federated_learning_via_optimal_transport/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distribution Alignment for One-Shot Federated Learning via Optimal Transport
 
 **会议**: ICML2026  
 **arXiv**: [2606.16655](https://arxiv.org/abs/2606.16655)  
 **代码**: https://github.com/daniebera/SLOT-Align  
 **领域**: 联邦学习 / 最优传输 / 分布对齐  
-**关键词**: 单轮联邦学习, 分布对齐, 域偏移, 标签偏移, 最优传输
+**关键词**: 单轮联邦学习, 分布对齐, 域偏移, 标签偏移, 最优传输  
+**网页版**: [https://papernotes.org/ICML2026/optimization/distribution_alignment_for_one-shot_federated_learning_via_optimal_transport/](https://papernotes.org/ICML2026/optimization/distribution_alignment_for_one-shot_federated_learning_via_optimal_transport/)  
 
 ## 一句话总结
 本文提出 SLOT-Align，一个免训练、单轮的联邦特征对齐框架：各客户端用共享冻结编码器算出特征的一二阶统计量，服务器用 Bures–Wasserstein 重心聚成全局参考，客户端再用高斯间的闭式最优传输映射把本地特征对齐到该参考，在域偏移叠加标签偏移的极端 one-shot 联邦场景下稳定提升精度。

@@ -13,13 +13,17 @@ tags:
   - "Policy Gradient"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/ultra-fast_language_generation_via_discrete_diffusion_divergence_instruct/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/ultra-fast_language_generation_via_discrete_diffusion_divergence_instruct/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ultra-Fast Language Generation via Discrete Diffusion Divergence Instruct
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.25035](https://arxiv.org/abs/2509.25035)  
 **代码**: [https://github.com/haoyangzheng-ai/didi-instruct](https://github.com/haoyangzheng-ai/didi-instruct)  
 **领域**: LLM效率  
-**关键词**: Discrete Diffusion, Distillation, Masked Diffusion Model, KL Divergence, Few-Step Generation, Policy Gradient
+**关键词**: Discrete Diffusion, Distillation, Masked Diffusion Model, KL Divergence, Few-Step Generation, Policy Gradient  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/ultra-fast_language_generation_via_discrete_diffusion_divergence_instruct/](https://papernotes.org/ICLR2026/computational_biology/ultra-fast_language_generation_via_discrete_diffusion_divergence_instruct/)  
 
 ## 一句话总结
 

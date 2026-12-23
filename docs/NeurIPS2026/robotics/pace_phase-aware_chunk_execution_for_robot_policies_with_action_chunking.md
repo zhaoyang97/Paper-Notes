@@ -13,6 +13,9 @@ tags:
   - "具身智能"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/pace_phase-aware_chunk_execution_for_robot_policies_with_action_chunking/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/pace_phase-aware_chunk_execution_for_robot_policies_with_action_chunking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PACE: Phase-Aware Chunk Execution for Robot Policies with Action Chunking
 
 **会议**: NeurIPS 2026  
@@ -20,6 +23,7 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=mjYg599A94](https://openreview.net/forum?id=mjYg599A94)  
 **领域**: 机器人/具身智能  
 **关键词**: 动作分块、执行时界、运动学速度剖面、相位感知重规划、具身智能  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/pace_phase-aware_chunk_execution_for_robot_policies_with_action_chunking/](https://papernotes.org/NeurIPS2026/robotics/pace_phase-aware_chunk_execution_for_robot_policies_with_action_chunking/)  
 
 ## 一句话总结
 PACE 提出了一种免训练的测试期执行策略，直接从预测动作分块的运动学速度谷底中自适应识别操作相位转换点，在线决定重规划时界，在 RoboTwin2.0 仿真与真实 ALOHA/Franka 机器人上显著超越固定时界基线。

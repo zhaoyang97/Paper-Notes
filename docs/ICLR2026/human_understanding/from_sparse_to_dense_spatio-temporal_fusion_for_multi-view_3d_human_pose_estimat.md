@@ -14,6 +14,9 @@ tags:
   - "时序补全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/from_sparse_to_dense_spatio-temporal_fusion_for_multi-view_3d_human_pose_estimat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/from_sparse_to_dense_spatio-temporal_fusion_for_multi-view_3d_human_pose_estimat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Sparse to Dense: Spatio-Temporal Fusion for Multi-View 3D Human Pose Estimation with DenseWarper
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/lingli1724/DenseWarper-ICLR2026](https://github.com/lingli1724/DenseWarper-ICLR2026)  
 **领域**: 多视角 3D 人体姿态估计 / 时空融合  
 **关键词**: 多视角 3D 姿态估计, 稀疏交错输入, 对极几何, 热图融合, 可变形卷积, 时序补全  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/from_sparse_to_dense_spatio-temporal_fusion_for_multi-view_3d_human_pose_estimat/](https://papernotes.org/ICLR2026/human_understanding/from_sparse_to_dense_spatio-temporal_fusion_for_multi-view_3d_human_pose_estimat/)  
 
 ## 一句话总结
 本文提出"稀疏交错输入"这一新范式——让 N 个相机在不同时刻各采一帧而非同步采全帧，再用 DenseWarper 框架（对极几何空间融合 + 可变形卷积时序补全）把稀疏交错热图还原成稠密时空一致的姿态序列，仅用 1/N 的数据量就反超传统同步多视角输入，并把有效输出帧率提升 N 倍。

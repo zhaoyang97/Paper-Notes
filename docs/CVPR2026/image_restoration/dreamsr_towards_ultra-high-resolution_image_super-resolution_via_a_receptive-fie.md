@@ -13,6 +13,9 @@ tags:
   - "分块推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/dreamsr_towards_ultra-high-resolution_image_super-resolution_via_a_receptive-fie/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/dreamsr_towards_ultra-high-resolution_image_super-resolution_via_a_receptive-fie/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DreamSR: Towards Ultra-High-Resolution Image Super-Resolution via a Receptive-Field Enhanced Diffusion Transformer
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/jerrydong0219/DreamSR  
 **领域**: 图像恢复 / 扩散模型  
 **关键词**: 真实世界超分辨率, 超高清(4K), 扩散 Transformer, ControlNet, 分块推理  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/dreamsr_towards_ultra-high-resolution_image_super-resolution_via_a_receptive-fie/](https://papernotes.org/CVPR2026/image_restoration/dreamsr_towards_ultra-high-resolution_image_super-resolution_via_a_receptive-fie/)  
 
 ## 一句话总结
 DreamSR 用一个"全局 + 局部"双分支的 MM-ControlNet 给基于 FLUX(DiT) 的超分模型注入 patch 级文本提示，配合一步去退化 LoRA 和感受野增强训练，专门解决超高清(≥4K)图像分块推理时"全局 prompt 和局部 patch 语义错配导致的过度生成 (over-generation)"，在多个真实数据集的无参考指标上达到 SOTA。

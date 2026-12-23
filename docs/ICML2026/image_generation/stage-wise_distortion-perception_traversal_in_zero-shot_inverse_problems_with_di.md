@@ -12,13 +12,17 @@ tags:
   - "MAP estimation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/stage-wise_distortion-perception_traversal_in_zero-shot_inverse_problems_with_di/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/stage-wise_distortion-perception_traversal_in_zero-shot_inverse_problems_with_di/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stage-wise Distortion-Perception Traversal in Zero-shot Inverse Problems with Diffusion Models
 
 **会议**: ICML 2026  
 **arXiv**: [2605.28711](https://arxiv.org/abs/2605.28711)  
 **代码**: https://github.com/weigerzan/MAP_RPS (有)  
 **领域**: 扩散模型 / 图像恢复 / 逆问题  
-**关键词**: distortion-perception tradeoff, zero-shot inverse problem, diffusion posterior sampling, MAP estimation, latent diffusion
+**关键词**: distortion-perception tradeoff, zero-shot inverse problem, diffusion posterior sampling, MAP estimation, latent diffusion  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/stage-wise_distortion-perception_traversal_in_zero-shot_inverse_problems_with_di/](https://papernotes.org/ICML2026/image_generation/stage-wise_distortion-perception_traversal_in_zero-shot_inverse_problems_with_di/)  
 
 ## 一句话总结
 提出 MAP-RPS 两阶段框架：先用扩散模型的 score 做 MAP 估计逼近 MMSE 解（低失真起点），再把 MAP 结果 re-noise 到时刻 $t_0$ 后做后验采样（沿 D-P 曲线滑向高感知质量），单一预训练扩散模型就能在推理时灵活遍历 distortion-perception trade-off，并扩展到 latent diffusion 后在 MS-COCO 上多任务 SOTA。

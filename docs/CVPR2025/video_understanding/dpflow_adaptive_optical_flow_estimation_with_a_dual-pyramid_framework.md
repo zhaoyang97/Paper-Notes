@@ -13,13 +13,17 @@ tags:
   - "Cross-Gated Unit"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_understanding/dpflow_adaptive_optical_flow_estimation_with_a_dual-pyramid_framework/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/dpflow_adaptive_optical_flow_estimation_with_a_dual-pyramid_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DPFlow: Adaptive Optical Flow Estimation with a Dual-Pyramid Framework
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.14880](https://arxiv.org/abs/2503.14880)  
 **代码**: [https://github.com/hmorimitsu/ptlflow/tree/main/ptlflow/models/dpflow](https://github.com/hmorimitsu/ptlflow/tree/main/ptlflow/models/dpflow)  
 **领域**: 视频理解  
-**关键词**: 光流估计, 高分辨率泛化, 双金字塔编码器, 循环网络, Cross-Gated Unit
+**关键词**: 光流估计, 高分辨率泛化, 双金字塔编码器, 循环网络, Cross-Gated Unit  
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/dpflow_adaptive_optical_flow_estimation_with_a_dual-pyramid_framework/](https://papernotes.org/CVPR2025/video_understanding/dpflow_adaptive_optical_flow_estimation_with_a_dual-pyramid_framework/)  
 
 ## 一句话总结
 

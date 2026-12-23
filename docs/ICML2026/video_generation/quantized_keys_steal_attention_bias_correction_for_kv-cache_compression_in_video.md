@@ -12,13 +12,17 @@ tags:
   - "Jensen 不等式"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_generation/quantized_keys_steal_attention_bias_correction_for_kv-cache_compression_in_video/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/quantized_keys_steal_attention_bias_correction_for_kv-cache_compression_in_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantized Keys Steal Attention: Bias Correction for KV-Cache Compression in Video Generation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.26266](https://arxiv.org/abs/2605.26266)  
 **代码**: 待确认  
 **领域**: 视频生成 / 模型压缩  
-**关键词**: KV 缓存量化, 注意力偏差, 扩散模型, Jensen 不等式
+**关键词**: KV 缓存量化, 注意力偏差, 扩散模型, Jensen 不等式  
+**网页版**: [https://papernotes.org/ICML2026/video_generation/quantized_keys_steal_attention_bias_correction_for_kv-cache_compression_in_video/](https://papernotes.org/ICML2026/video_generation/quantized_keys_steal_attention_bias_correction_for_kv-cache_compression_in_video/)  
 
 ## 一句话总结
 本文发现分块自回归视频扩散模型中 KV 缓存量化导致**注意力权重发生系统性偏移**（"量化键窃取注意力"），通过推导出基于 Jensen 不等式的逐分数纠正项，在 INT2 激进量化下恢复接近 BF16 的视频质量（VBench 78.02 vs 78.27），节省 50% 内存。

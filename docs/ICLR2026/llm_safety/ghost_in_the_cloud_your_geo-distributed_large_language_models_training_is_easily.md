@@ -14,6 +14,9 @@ tags:
   - "Fisher 信息矩阵"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/ghost_in_the_cloud_your_geo-distributed_large_language_models_training_is_easily/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/ghost_in_the_cloud_your_geo-distributed_large_language_models_training_is_easily/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ghost in the Cloud: Your Geo-Distributed Large Language Models Training is Easily Manipulated
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 安全 / 越狱攻击 / 联邦学习与地理分布式训练  
 **关键词**: 越狱攻击, 后门触发器, 地理分布式训练, 联邦学习, 安全对齐, Fisher 信息矩阵  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/ghost_in_the_cloud_your_geo-distributed_large_language_models_training_is_easily/](https://papernotes.org/ICLR2026/llm_safety/ghost_in_the_cloud_your_geo-distributed_large_language_models_training_is_easily/)  
 
 ## 一句话总结
 本文揭示了在地理分布式 / 联邦训练大模型的场景下，单个恶意客户端就能用一套带"隐藏触发器 + 伪对比安全对齐 + 下游性能保护"的攻击（CloudGhost），把越狱后门悄悄注入全局模型，在 74–93% 攻击成功率的同时让服务端两类防御几乎完全失效（检测真阳率 <5%）。

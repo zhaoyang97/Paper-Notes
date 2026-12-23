@@ -12,13 +12,17 @@ tags:
   - "数据生成者权益"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/a_sustainable_ai_economy_needs_data_deals_that_work_for_gene/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/a_sustainable_ai_economy_needs_data_deals_that_work_for_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Sustainable AI Economy Needs Data Deals That Work for Generators
 
 **会议**: NeurIPS 2025 (Position Paper Track)  
 **arXiv**: [2601.09966](https://arxiv.org/abs/2601.09966)  
 **代码**: 无  
 **领域**: AI经济 / 数据市场  
-**关键词**: 数据市场, 数据估值, 经济数据处理不等式, EDVEX框架, 数据生成者权益
+**关键词**: 数据市场, 数据估值, 经济数据处理不等式, EDVEX框架, 数据生成者权益  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/a_sustainable_ai_economy_needs_data_deals_that_work_for_gene/](https://papernotes.org/NeurIPS2025/others/a_sustainable_ai_economy_needs_data_deals_that_work_for_gene/)  
 
 ## 一句话总结
 

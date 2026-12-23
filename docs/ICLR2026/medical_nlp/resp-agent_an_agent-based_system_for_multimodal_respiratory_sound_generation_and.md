@@ -14,13 +14,17 @@ tags:
   - "数据增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_nlp/resp-agent_an_agent-based_system_for_multimodal_respiratory_sound_generation_and/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_nlp/resp-agent_an_agent-based_system_for_multimodal_respiratory_sound_generation_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Resp-Agent: An Agent-Based System for Multimodal Respiratory Sound Generation and Disease Diagnosis
 
 **会议**: ICLR2026  
 **arXiv**: [2602.15909](https://arxiv.org/abs/2602.15909)  
 **代码**: [github.com/zpforlove/Resp-Agent](https://github.com/zpforlove/Resp-Agent)  
 **领域**: 医学图像  
-**关键词**: 呼吸音分析, 多模态融合, 可控音频生成, 主动对抗课程学习, 流匹配, 数据增强
+**关键词**: 呼吸音分析, 多模态融合, 可控音频生成, 主动对抗课程学习, 流匹配, 数据增强  
+**网页版**: [https://papernotes.org/ICLR2026/medical_nlp/resp-agent_an_agent-based_system_for_multimodal_respiratory_sound_generation_and/](https://papernotes.org/ICLR2026/medical_nlp/resp-agent_an_agent-based_system_for_multimodal_respiratory_sound_generation_and/)  
 
 ## 一句话总结
 

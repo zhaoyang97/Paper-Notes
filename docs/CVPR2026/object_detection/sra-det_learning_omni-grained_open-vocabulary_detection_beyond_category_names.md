@@ -13,13 +13,17 @@ tags:
   - "属性增强数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/sra-det_learning_omni-grained_open-vocabulary_detection_beyond_category_names/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/sra-det_learning_omni-grained_open-vocabulary_detection_beyond_category_names/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SRA-Det: Learning Omni-Grained Open-Vocabulary Detection Beyond Category Names
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_SRA-Det_Learning_Omni-Grained_Open-Vocabulary_Detection_Beyond_Category_Names_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 目标检测 / 开放词表检测  
-**关键词**: 开放词表检测, 细粒度识别, 语义检索, 软最小匹配, 属性增强数据
+**关键词**: 开放词表检测, 细粒度识别, 语义检索, 软最小匹配, 属性增强数据  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/sra-det_learning_omni-grained_open-vocabulary_detection_beyond_category_names/](https://papernotes.org/CVPR2026/object_detection/sra-det_learning_omni-grained_open-vocabulary_detection_beyond_category_names/)  
 
 ## 一句话总结
 针对开放词表检测只会按"类别名"匹配、对颜色/材质/图案等细粒度属性不敏感的问题，SRA-Det 用一组可学习检索查询从文本 token 里抽出多个语义面（facet），再用 soft-min 匹配让它们像"逻辑与"一样必须全部满足，配合一条用 LLM 自动生成属性、用 CLIP 双重核验的数据流水线扩充监督，零样本下在 FG-OVD 上拿到 54.9 mAP、在 LVIS 上保持 40.4 AP。

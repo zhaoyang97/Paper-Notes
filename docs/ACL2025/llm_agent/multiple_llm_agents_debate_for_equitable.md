@@ -13,13 +13,17 @@ tags:
   - "parity"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_agent/multiple_llm_agents_debate_for_equitable/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/multiple_llm_agents_debate_for_equitable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multiple LLM Agents Debate for Equitable Cultural Alignment
 
 **会议**: ACL 2025  
 **arXiv**: [2505.24671](https://arxiv.org/abs/2505.24671)  
 **代码**: [https://github.com/dayeonki/cultural_debate](https://github.com/dayeonki/cultural_debate)  
 **领域**: Agent  
-**关键词**: multi-agent debate, cultural alignment, social norms, LLM collaboration, parity
+**关键词**: multi-agent debate, cultural alignment, social norms, LLM collaboration, parity  
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/multiple_llm_agents_debate_for_equitable/](https://papernotes.org/ACL2025/llm_agent/multiple_llm_agents_debate_for_equitable/)  
 
 ## 一句话总结
 提出 Multi-Agent Debate 框架，让两个 LLM agent 围绕文化场景进行辩论并由 judge LLM 仲裁，在 NormAd-eti 基准上显著提升文化适应准确率和跨文化群体公平性，使 7-9B 小模型达到 27B 模型的性能水平。

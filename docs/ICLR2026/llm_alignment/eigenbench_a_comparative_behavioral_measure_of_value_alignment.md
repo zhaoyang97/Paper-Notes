@@ -13,6 +13,9 @@ tags:
   - "Bradley-Terry"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/eigenbench_a_comparative_behavioral_measure_of_value_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/eigenbench_a_comparative_behavioral_measure_of_value_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EigenBench: A Comparative Behavioral Measure of Value Alignment
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/jchang153/EigenBench  
 **领域**: 对齐RLHF  
 **关键词**: 价值对齐, 评测基准, 同行评判, EigenTrust, Bradley-Terry  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/eigenbench_a_comparative_behavioral_measure_of_value_alignment/](https://papernotes.org/ICLR2026/llm_alignment/eigenbench_a_comparative_behavioral_measure_of_value_alignment/)  
 
 ## 一句话总结
 EigenBench 提出一种黑盒、无需真值标签的价值对齐度量方法：让一群语言模型互相评判彼此在给定"宪法"（价值准则）下的回答，用 EigenTrust 把这些两两评判聚合成一个共识打分向量，使得"越对齐的模型其评判权重越高"，最终输出每个模型对该价值体系的对齐 Elo 排名。

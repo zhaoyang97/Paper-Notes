@@ -14,13 +14,17 @@ tags:
   - "LLM 元数据提取"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/paper_copilot_tracking_the_evolution_of_peer_review_in_ai_conferences/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/paper_copilot_tracking_the_evolution_of_peer_review_in_ai_conferences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Paper Copilot: Tracking the Evolution of Peer Review in AI Conferences
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.13201](https://arxiv.org/abs/2510.13201)  
 **代码**: [项目页面](https://papercopilot.com)  
 **领域**: 科学计量 / 评审分析  
-**关键词**: 同行评审, 评分动态, 决策熵, 会议统计, 数据集, LLM 元数据提取
+**关键词**: 同行评审, 评分动态, 决策熵, 会议统计, 数据集, LLM 元数据提取  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/paper_copilot_tracking_the_evolution_of_peer_review_in_ai_conferences/](https://papernotes.org/ICLR2026/model_compression/paper_copilot_tracking_the_evolution_of_peer_review_in_ai_conferences/)  
 
 ## 一句话总结
 

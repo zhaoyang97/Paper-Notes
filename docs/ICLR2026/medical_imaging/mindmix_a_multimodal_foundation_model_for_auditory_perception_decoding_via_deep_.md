@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/mindmix_a_multimodal_foundation_model_for_auditory_perception_decoding_via_deep_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/mindmix_a_multimodal_foundation_model_for_auditory_perception_decoding_via_deep_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MindMix: A Multimodal Foundation Model for Auditory Perception Decoding via Deep Neural-Acoustic Alignment
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1ifQzlETeG](https://openreview.net/forum?id=1ifQzlETeG)  
 **代码**: https://github.com/CookieMikeLiu/MindMix  
 **领域**: 医学图像 / 脑机接口 / 多模态对齐  
-**关键词**: EEG 解码, 听觉感知, 神经-声学对齐, 基础模型, 对比学习
+**关键词**: EEG 解码, 听觉感知, 神经-声学对齐, 基础模型, 对比学习  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/mindmix_a_multimodal_foundation_model_for_auditory_perception_decoding_via_deep_/](https://papernotes.org/ICLR2026/medical_imaging/mindmix_a_multimodal_foundation_model_for_auditory_perception_decoding_via_deep_/)  
 
 ## 一句话总结
 MindMix 用「先在 3500+ 小时无标签 EEG 上预训练一个高容量脑电编码器、再用 100+ 小时 EEG-音频配对数据通过 CALRA 跨模态对齐模块做对比学习」的两阶段策略，造出第一个面向听觉感知解码的多模态基础模型，在听觉注意力解码、情绪识别、音乐检索三类任务上大幅超越现有单模态 EEG 基础模型与任务专用 SOTA（KUL 上准确率 99.82%）。

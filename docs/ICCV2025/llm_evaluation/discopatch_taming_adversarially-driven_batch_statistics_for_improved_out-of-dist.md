@@ -13,13 +13,17 @@ tags:
   - "Patch策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_evaluation/discopatch_taming_adversarially-driven_batch_statistics_for_improved_out-of-dist/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/discopatch_taming_adversarially-driven_batch_statistics_for_improved_out-of-dist/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DisCoPatch: Taming Adversarially-driven Batch Statistics for Improved Out-of-Distribution Detection
 
 **会议**: ICCV 2025  
 **arXiv**: [2501.08005](https://arxiv.org/abs/2501.08005)  
 **代码**: [https://github.com/caetas/DisCoPatch](https://github.com/caetas/DisCoPatch)  
 **领域**: LLM评测  
-**关键词**: 分布外检测, 批归一化, 对抗性VAE, 协变量偏移, Patch策略
+**关键词**: 分布外检测, 批归一化, 对抗性VAE, 协变量偏移, Patch策略  
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/discopatch_taming_adversarially-driven_batch_statistics_for_improved_out-of-dist/](https://papernotes.org/ICCV2025/llm_evaluation/discopatch_taming_adversarially-driven_batch_statistics_for_improved_out-of-dist/)  
 
 ## 一句话总结
 提出DisCoPatch框架，利用对抗性VAE中BatchNorm对批统计量的内在偏向性来区分ID和OOD样本，通过推理时将同一图像的多个patch组成batch来保证分布一致性，在协变量偏移OOD检测（ImageNet-1K(-C) 95.5% AUROC）和近分布OOD检测（95.0% AUROC）上达到SOTA，模型仅25MB且延迟低一个数量级。

@@ -14,13 +14,17 @@ tags:
   - "连续控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/wimle_uncertainty-aware_world_models_with_imle_for_sample-efficient_continuous_c/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/wimle_uncertainty-aware_world_models_with_imle_for_sample-efficient_continuous_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WIMLE: Uncertainty-Aware World Models with IMLE for Sample-Efficient Continuous Control
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.14351](https://arxiv.org/abs/2602.14351)  
 **代码**: 无（Apex Lab, SFU）  
 **领域**: 强化学习  
-**关键词**: 基于模型的强化学习, IMLE, 不确定性估计, 多模态世界模型, 样本效率, 连续控制
+**关键词**: 基于模型的强化学习, IMLE, 不确定性估计, 多模态世界模型, 样本效率, 连续控制  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/wimle_uncertainty-aware_world_models_with_imle_for_sample-efficient_continuous_c/](https://papernotes.org/ICLR2026/reinforcement_learning/wimle_uncertainty-aware_world_models_with_imle_for_sample-efficient_continuous_c/)  
 
 ## 一句话总结
 WIMLE将隐式最大似然估计（IMLE）扩展到model-based RL，学习能捕获多模态转移动力学的随机世界模型，通过ensemble+latent采样估计预测不确定性，用不确定性加权合成数据的RL目标，在40个连续控制任务上实现超越模型-free和model-based强基线的样本效率和渐近性能。

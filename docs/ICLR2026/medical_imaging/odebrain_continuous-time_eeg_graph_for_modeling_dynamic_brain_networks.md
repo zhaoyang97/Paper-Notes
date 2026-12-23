@@ -13,13 +13,17 @@ tags:
   - "癫痫检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/odebrain_continuous-time_eeg_graph_for_modeling_dynamic_brain_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/odebrain_continuous-time_eeg_graph_for_modeling_dynamic_brain_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ODEBRAIN: Continuous-Time EEG Graph for Modeling Dynamic Brain Networks
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9EjZGs8ube](https://openreview.net/forum?id=9EjZGs8ube)  
 **代码**: https://github.com/HHJIAnmo/ODEBRAIN (有)  
 **领域**: 医学信号 / 脑电EEG / 动态脑网络建模  
-**关键词**: Neural ODE, 脑网络, 连续时间建模, 时序图, 癫痫检测
+**关键词**: Neural ODE, 脑网络, 连续时间建模, 时序图, 癫痫检测  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/odebrain_continuous-time_eeg_graph_for_modeling_dynamic_brain_networks/](https://papernotes.org/ICLR2026/medical_imaging/odebrain_continuous-time_eeg_graph_for_modeling_dynamic_brain_networks/)  
 
 ## 一句话总结
 ODEBRAIN 用神经常微分方程（NODE）把多通道 EEG 显式建模成"连续时间动态系统"，通过双编码器构造抗噪的初始状态 + 自适应时空向量场求解隐空间轨迹 + 图结构多步预测损失，在 TUSZ/TUAB 癫痫与异常 EEG 任务上显著超过离散循环类基线（F1 提升 6.0%、ACC 提升 8.1%）。

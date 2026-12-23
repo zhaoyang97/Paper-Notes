@@ -13,13 +13,17 @@ tags:
   - "全局先验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/content-aware_mamba_for_learned_image_compression/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/content-aware_mamba_for_learned_image_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Content-Aware Mamba for Learned Image Compression
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=WwDNiisZQm](https://openreview.net/forum?id=WwDNiisZQm)  
 **代码**: https://github.com/UnoC-727/CMIC  
 **领域**: 图像压缩 / 低层视觉  
-**关键词**: 学习式图像压缩, 状态空间模型, Mamba, 内容自适应扫描, 全局先验
+**关键词**: 学习式图像压缩, 状态空间模型, Mamba, 内容自适应扫描, 全局先验  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/content-aware_mamba_for_learned_image_compression/](https://papernotes.org/ICLR2026/image_restoration/content-aware_mamba_for_learned_image_compression/)  
 
 ## 一句话总结
 针对 Mamba 在学习式图像压缩里"固定光栅扫描 + 严格因果"两大硬伤，本文提出内容感知 Mamba（CAM）：用基于码本聚类的 token 重排把内容相似的 token 排到一起扫描，再用冗余感知的 prompt 字典把全局先验注入 SSM 输出投影来打破因果性；最终 CMIC 模型在 Kodak/Tecnick/CLIC 上以 BD-rate −15.91%/−21.34%/−17.58% 全面超越 VTM-21.0，且显存比同类 Mamba 方法低近 80%。

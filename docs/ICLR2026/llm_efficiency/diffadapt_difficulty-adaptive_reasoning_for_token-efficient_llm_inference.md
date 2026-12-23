@@ -13,13 +13,17 @@ tags:
   - "隐状态探针"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/diffadapt_difficulty-adaptive_reasoning_for_token-efficient_llm_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/diffadapt_difficulty-adaptive_reasoning_for_token-efficient_llm_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffAdapt: Difficulty-Adaptive Reasoning for Token-Efficient LLM Inference
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=644FH1vVIl](https://openreview.net/forum?id=644FH1vVIl)  
 **代码**: 待确认（作者承诺论文发表后开源）  
 **领域**: LLM 推理效率  
-**关键词**: 推理大模型、过度思考、Token 预算、难度自适应、隐状态探针
+**关键词**: 推理大模型、过度思考、Token 预算、难度自适应、隐状态探针  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/diffadapt_difficulty-adaptive_reasoning_for_token-efficient_llm_inference/](https://papernotes.org/ICLR2026/llm_efficiency/diffadapt_difficulty-adaptive_reasoning_for_token-efficient_llm_inference/)  
 
 ## 一句话总结
 作者先发现推理大模型在不同难度题目上呈现"U 形熵曲线"——简单题答得对却熵很高（过度思考），于是训练一个只读取模型隐状态的轻量探针，为每道题动态选择 Easy/Normal/Hard 三套推理策略，在不微调主模型的前提下把 token 消耗最多降 22.4%、端到端延迟降到原来的 1/6，同时准确率持平甚至更高。

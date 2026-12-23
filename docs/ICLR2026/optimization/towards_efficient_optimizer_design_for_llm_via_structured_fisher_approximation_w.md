@@ -13,13 +13,17 @@ tags:
   - "LLaMA 预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/towards_efficient_optimizer_design_for_llm_via_structured_fisher_approximation_w/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/towards_efficient_optimizer_design_for_llm_via_structured_fisher_approximation_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Efficient Optimizer Design for LLM via Structured Fisher Approximation with a Low-Rank Extension
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KUFZXdem5R](https://openreview.net/forum?id=KUFZXdem5R)  
 **代码**: 无  
 **领域**: LLM效率 / 优化器设计  
-**关键词**: Fisher 信息矩阵, 内存高效优化器, 自然梯度, 低秩扩展, LLaMA 预训练
+**关键词**: Fisher 信息矩阵, 内存高效优化器, 自然梯度, 低秩扩展, LLaMA 预训练  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/towards_efficient_optimizer_design_for_llm_via_structured_fisher_approximation_w/](https://papernotes.org/ICLR2026/optimization/towards_efficient_optimizer_design_for_llm_via_structured_fisher_approximation_w/)  
 
 ## 一句话总结
 把 Adam、Shampoo、SOAP 等一众优化器统一解释成「对 Fisher 信息矩阵 (FIM) 做不同结构假设下的 Frobenius 最优近似」，并据此给出两条设计准则——精选结构与低秩扩展——分别导出两个新的内存高效优化器 RACS 与 Alice，在 LLaMA 预训练（最大 1.3B）上比 Adam 收敛快 2 倍以上且几乎不增加显存。

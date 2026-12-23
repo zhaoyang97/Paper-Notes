@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/self_supervised/catformer_when_continual_learning_meets_spiking_transformers_with_dynamic_thresh/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/self_supervised/catformer_when_continual_learning_meets_spiking_transformers_with_dynamic_thresh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CATFormer: When Continual Learning Meets Spiking Transformers With Dynamic Thresholds
 
 **会议**: AAAI 2026 (Neuro for AI & AI for Neuro Workshop, PMLR)  
 **arXiv**: [2603.15184](https://arxiv.org/abs/2603.15184)  
 **代码**: 无  
 **领域**: LLM安全  
-**关键词**: 脉冲神经网络, 持续学习, 动态阈值, 类增量学习, Vision Transformer
+**关键词**: 脉冲神经网络, 持续学习, 动态阈值, 类增量学习, Vision Transformer  
+**网页版**: [https://papernotes.org/AAAI2026/self_supervised/catformer_when_continual_learning_meets_spiking_transformers_with_dynamic_thresh/](https://papernotes.org/AAAI2026/self_supervised/catformer_when_continual_learning_meets_spiking_transformers_with_dynamic_thresh/)  
 
 ## 一句话总结
 

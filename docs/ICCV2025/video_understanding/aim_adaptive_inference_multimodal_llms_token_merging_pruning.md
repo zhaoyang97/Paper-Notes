@@ -13,13 +13,17 @@ tags:
   - "视频理解效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_understanding/aim_adaptive_inference_multimodal_llms_token_merging_pruning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/aim_adaptive_inference_multimodal_llms_token_merging_pruning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AIM: Adaptive Inference of Multi-Modal LLMs via Token Merging and Pruning
 
 **会议**: ICCV 2025  
 **arXiv**: [2412.03248](https://arxiv.org/abs/2412.03248)  
 **代码**: [https://github.com/LaVi-Lab/AIM](https://github.com/LaVi-Lab/AIM)  
 **领域**: 视频理解  
-**关键词**: 多模态LLM, 自适应推理, token合并, token剪枝, 视频理解效率
+**关键词**: 多模态LLM, 自适应推理, token合并, token剪枝, 视频理解效率  
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/aim_adaptive_inference_multimodal_llms_token_merging_pruning/](https://papernotes.org/ICCV2025/video_understanding/aim_adaptive_inference_multimodal_llms_token_merging_pruning/)  
 
 ## 一句话总结
 提出 AIM，一种无需训练的多模态LLM自适应推理方法，通过LLM前基于相似度的视觉token迭代合并和LLM层内基于PageRank重要性的渐进token剪枝，实现6.8倍FLOPs削减同时保持性能，在长视频理解上同等计算量下甚至超越SOTA (+4.6 MLVU)。

@@ -13,13 +13,17 @@ tags:
   - "意识指标"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/recon-ipsundrum_an_inspectable_recurrent_persistence_loop_agent_with_affect-coup/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/recon-ipsundrum_an_inspectable_recurrent_persistence_loop_agent_with_affect-coup/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReCoN-Ipsundrum: An Inspectable Recurrent Persistence Loop Agent with Affect-Coupled Cognition
 
 **会议**: AAAI 2026  
 **arXiv**: [2602.23232](https://arxiv.org/abs/2602.23232)  
 **代码**: [GitHub](https://github.com/xcellect/recips)  
 **领域**: 人工意识 / 认知架构 / AI安全与伦理  
-**关键词**: 机器意识, 感知循环, 情感耦合, 因果消融, 意识指标
+**关键词**: 机器意识, 感知循环, 情感耦合, 因果消融, 意识指标  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/recon-ipsundrum_an_inspectable_recurrent_persistence_loop_agent_with_affect-coup/](https://papernotes.org/AAAI2026/medical_imaging/recon-ipsundrum_an_inspectable_recurrent_persistence_loop_agent_with_affect-coup/)  
 
 ## 一句话总结
 

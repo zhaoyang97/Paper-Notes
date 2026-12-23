@@ -13,13 +13,17 @@ tags:
   - "场景理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_understanding/masked_point-entity_contrast_for_open-vocabulary_3d_scene_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/masked_point-entity_contrast_for_open-vocabulary_3d_scene_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Masked Point-Entity Contrast for Open-Vocabulary 3D Scene Understanding
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.19500](https://arxiv.org/abs/2504.19500)  
 **代码**: [https://mpec-3d.github.io](https://mpec-3d.github.io)  
 **领域**: 3D表示与场景理解  
-**关键词**: 开放词汇3D分割, 对比学习, 点云, 实体感知, 场景理解
+**关键词**: 开放词汇3D分割, 对比学习, 点云, 实体感知, 场景理解  
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/masked_point-entity_contrast_for_open-vocabulary_3d_scene_understanding/](https://papernotes.org/CVPR2025/3d_understanding/masked_point-entity_contrast_for_open-vocabulary_3d_scene_understanding/)  
 
 ## 一句话总结
 

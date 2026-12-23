@@ -13,6 +13,9 @@ tags:
   - "隐式心电场"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/nef-net_v2_adapting_electrocardio_panorama_in_the_wild/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/nef-net_v2_adapting_electrocardio_panorama_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nef-Net v2: Adapting Electrocardio Panorama in the Wild
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/HKUSTGZ-ML4Health-Lab/NEFNET-v2](https://github.com/HKUSTGZ-ML4Health-Lab/NEFNET-v2)  
 **领域**: 医学信号生成 / ECG 新视角合成  
 **关键词**: Electrocardio Panorama, ECG 视角合成, 几何注意力, 跨设备校准, 隐式心电场  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/nef-net_v2_adapting_electrocardio_panorama_in_the_wild/](https://papernotes.org/ICLR2026/medical_imaging/nef-net_v2_adapting_electrocardio_panorama_in_the_wild/)  
 
 ## 一句话总结
 把"任意视角心电图合成"从理想实验室假设搬到真实临床：用几何视角 Transformer 做直接的视角到视角映射，配合三阶段（预训练→设备校准→即时校准）流程，解决长时程、跨设备、电极偏移三大落地难题，PSNR 比上一代 Nef-Net 高约 6 dB。

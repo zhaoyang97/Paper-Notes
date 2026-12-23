@@ -14,6 +14,9 @@ tags:
   - "Riemannian manifold"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/graph_learning/geometric_imbalance_in_semi-supervised_node_classification/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/geometric_imbalance_in_semi-supervised_node_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometric Imbalance in Semi-Supervised Node Classification
 
 **会议**: NeurIPS 2025  
@@ -21,7 +24,8 @@ tags:
 **作者**: Liang Yan, Shengzhong Zhang, Bisheng Li, Menglin Yang, Chen Yang, Min Zhou, Weiyang Ding, Yutong Xie, Zengfeng Huang (Fudan University, HKUST(GZ), MBZUAI, Logs AI)
 **代码**: [yanliang3612/UNREAL](https://github.com/yanliang3612/UNREAL)  
 **领域**: 图学习  
-**关键词**: geometric imbalance, semi-supervised node classification, self-training, pseudo-label, GNN, Riemannian manifold
+**关键词**: geometric imbalance, semi-supervised node classification, self-training, pseudo-label, GNN, Riemannian manifold  
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/geometric_imbalance_in_semi-supervised_node_classification/](https://papernotes.org/NeurIPS2025/graph_learning/geometric_imbalance_in_semi-supervised_node_classification/)  
 
 ## 一句话总结
 

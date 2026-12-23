@@ -15,13 +15,17 @@ tags:
   - "特征缓存"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/sada_stability-guided_adaptive_diffusion_acceleration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/sada_stability-guided_adaptive_diffusion_acceleration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SADA: Stability-guided Adaptive Diffusion Acceleration
 
 **会议**: ICML2025  
 **arXiv**: [2507.17135](https://arxiv.org/abs/2507.17135)  
 **代码**: [GitHub](https://github.com/Ting-Justin-Jiang/sada-icml)  
 **领域**: 扩散加速 / Diffusion Acceleration  
-**关键词**: 扩散模型加速, ODE求解器, 稳定性准则, 自适应稀疏, 无训练加速, Token剪枝, 特征缓存
+**关键词**: 扩散模型加速, ODE求解器, 稳定性准则, 自适应稀疏, 无训练加速, Token剪枝, 特征缓存  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/sada_stability-guided_adaptive_diffusion_acceleration/](https://papernotes.org/ICML2025/image_generation/sada_stability-guided_adaptive_diffusion_acceleration/)  
 
 ## 一句话总结
 

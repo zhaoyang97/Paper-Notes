@@ -13,13 +13,17 @@ tags:
   - "文本到图像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/pixeldit_pixel_diffusion_transformers_for_image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/pixeldit_pixel_diffusion_transformers_for_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PixelDiT: Pixel Diffusion Transformers for Image Generation
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.20645](https://arxiv.org/abs/2511.20645)  
 **代码**: [https://github.com/](https://github.com/)  
 **领域**: 图像生成  
-**关键词**: 像素扩散, 双层Transformer, 端到端生成, 像素建模, 文本到图像
+**关键词**: 像素扩散, 双层Transformer, 端到端生成, 像素建模, 文本到图像  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/pixeldit_pixel_diffusion_transformers_for_image_generation/](https://papernotes.org/CVPR2026/image_generation/pixeldit_pixel_diffusion_transformers_for_image_generation/)  
 
 ## 一句话总结
 PixelDiT 提出完全基于Transformer的双层像素空间扩散模型：patch级DiT捕捉全局语义 + pixel级DiT细化纹理细节，无需VAE即可在ImageNet上达到1.61 FID，并直接在1024分辨率像素空间训练文本到图像模型。

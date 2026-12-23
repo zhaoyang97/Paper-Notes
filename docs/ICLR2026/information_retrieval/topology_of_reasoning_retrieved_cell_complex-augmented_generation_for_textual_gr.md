@@ -13,13 +13,17 @@ tags:
   - "高维结构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/topology_of_reasoning_retrieved_cell_complex-augmented_generation_for_textual_gr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/topology_of_reasoning_retrieved_cell_complex-augmented_generation_for_textual_gr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 推理的拓扑结构：用检索到的胞腔复形增强生成解决文本图问答
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TiX4Oz0PrQ](https://openreview.net/forum?id=TiX4Oz0PrQ)  
 **代码**: https://github.com/Snnzhao/TopoRAG  
 **领域**: 信息检索 / GraphRAG / 知识图谱问答  
-**关键词**: 检索增强生成, 文本图问答, 胞腔复形, 拓扑深度学习, 高维结构
+**关键词**: 检索增强生成, 文本图问答, 胞腔复形, 拓扑深度学习, 高维结构  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/topology_of_reasoning_retrieved_cell_complex-augmented_generation_for_textual_gr/](https://papernotes.org/ICLR2026/information_retrieval/topology_of_reasoning_retrieved_cell_complex-augmented_generation_for_textual_gr/)  
 
 ## 一句话总结
 TopoRAG 把文本图"提升"成胞腔复形（cell complex），让节点、边、环分别成为 0/1/2-cell，再用拓扑感知的子复形检索 + 多维消息传递把含环的高阶依赖喂给 LLM，从而在三个图问答数据集上稳定超过 G-Retriever、SubgraphRAG 等 GraphRAG 基线。

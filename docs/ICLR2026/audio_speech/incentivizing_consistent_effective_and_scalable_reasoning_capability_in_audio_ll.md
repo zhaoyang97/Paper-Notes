@@ -13,12 +13,16 @@ tags:
   - "反向缩放"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/incentivizing_consistent_effective_and_scalable_reasoning_capability_in_audio_ll/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/incentivizing_consistent_effective_and_scalable_reasoning_capability_in_audio_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Incentivizing Consistent, Effective and Scalable Reasoning Capability in Audio LLMs via Reasoning Process Rewards
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DUr48hxO2h](https://openreview.net/forum?id=DUr48hxO2h)  
 **领域**: 音频语音 / LLM推理  
-**关键词**: 音频大模型, 推理过程奖励, GRPO, 测试时缩放, 反向缩放
+**关键词**: 音频大模型, 推理过程奖励, GRPO, 测试时缩放, 反向缩放  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/incentivizing_consistent_effective_and_scalable_reasoning_capability_in_audio_ll/](https://papernotes.org/ICLR2026/audio_speech/incentivizing_consistent_effective_and_scalable_reasoning_capability_in_audio_ll/)  
 
 ## 一句话总结
 针对音频 LLM「让它思考反而越想越差」（test-time inverse scaling）的怪象，本文用 GRPO 在线强化学习配上一套**奖励推理过程本身**（一致性 / 结构化模式 / 因果逻辑 / 领域知识 / 过度思考惩罚）的多面奖励，把推理从负担变成增益，在 MMAU、MMSU 上刷到 SOTA 并超过 GPT-4o Audio 与 Gemini 2.5 Pro。

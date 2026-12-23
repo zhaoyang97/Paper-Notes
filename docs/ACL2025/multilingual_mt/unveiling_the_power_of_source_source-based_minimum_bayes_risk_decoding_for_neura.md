@@ -13,6 +13,9 @@ tags:
   - "paraphrasing"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/unveiling_the_power_of_source_source-based_minimum_bayes_risk_decoding_for_neura/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/unveiling_the_power_of_source_source-based_minimum_bayes_risk_decoding_for_neura/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unveiling the Power of Source: Source-based Minimum Bayes Risk Decoding for Neural Machine Translation
 
 **会议**: ACL2025  
@@ -21,7 +24,8 @@ tags:
 **机构**: Institute of Science Tokyo, Nara Institute of Science and Technology
 **代码**: [vlaks425/sMBR](https://github.com/vlaks425/sMBR)  
 **领域**: 多语言翻译  
-**关键词**: MBR decoding, quality estimation, neural machine translation, reranking, paraphrasing
+**关键词**: MBR decoding, quality estimation, neural machine translation, reranking, paraphrasing  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/unveiling_the_power_of_source_source-based_minimum_bayes_risk_decoding_for_neura/](https://papernotes.org/ACL2025/multilingual_mt/unveiling_the_power_of_source_source-based_minimum_bayes_risk_decoding_for_neura/)  
 
 ## 一句话总结
 

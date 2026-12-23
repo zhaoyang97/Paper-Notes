@@ -14,13 +14,17 @@ tags:
   - "测量理论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/understanding_and_meeting_practitioner_needs_when_measuring_representational_har/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/understanding_and_meeting_practitioner_needs_when_measuring_representational_har/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding and Meeting Practitioner Needs When Measuring Representational Harms Caused by LLM-Based Systems
 
 **会议**: ACL2025  
 **arXiv**: [2506.04482](https://arxiv.org/abs/2506.04482)  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: 表征性伤害, LLM评估, 测量工具, 半结构化访谈, 实践者需求, 测量理论
+**关键词**: 表征性伤害, LLM评估, 测量工具, 半结构化访谈, 实践者需求, 测量理论  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/understanding_and_meeting_practitioner_needs_when_measuring_representational_har/](https://papernotes.org/ACL2025/llm_nlp/understanding_and_meeting_practitioner_needs_when_measuring_representational_har/)  
 
 ## 一句话总结
 

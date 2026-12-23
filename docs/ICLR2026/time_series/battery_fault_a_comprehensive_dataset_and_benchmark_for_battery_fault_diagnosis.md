@@ -13,6 +13,9 @@ tags:
   - "基准数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/battery_fault_a_comprehensive_dataset_and_benchmark_for_battery_fault_diagnosis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/battery_fault_a_comprehensive_dataset_and_benchmark_for_battery_fault_diagnosis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Battery Fault: A Comprehensive Dataset and Benchmark for Battery Fault Diagnosis
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/CH-BatteryGen/dataset-warehouse](https://github.com/CH-BatteryGen/dataset-warehouse)  
 **领域**: 时间序列 / 数据集与基准 / 电池故障诊断  
 **关键词**: 电池故障诊断, 时间序列, 生成式数据增强, 电动汽车, LFP/NCM, 基准数据集  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/battery_fault_a_comprehensive_dataset_and_benchmark_for_battery_fault_diagnosis/](https://papernotes.org/ICLR2026/time_series/battery_fault_a_comprehensive_dataset_and_benchmark_for_battery_fault_diagnosis/)  
 
 ## 一句话总结
 本文构建了首个面向真实运行工况的电动汽车电池系统故障诊断数据集 CH-BatteryGen，用"真实车载数据 + 机理约束生成模型"兼顾真实性与规模，覆盖 1000 辆车、两种主流化学体系、四类故障标签与三级严重度，并配套故障分类与故障分级两个基准任务。

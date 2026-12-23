@@ -13,13 +13,17 @@ tags:
   - "对比特征对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/fedcart_tackling_long-tailed_distributions_in_federated_adversarial_training_via/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/fedcart_tackling_long-tailed_distributions_in_federated_adversarial_training_via/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedCART: Tackling Long-Tailed Distributions in Federated Adversarial Training via Classifier Refinement
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qin_FedCART_Tackling_Long-Tailed_Distributions_in_Federated_Adversarial_Training_via_Classifier_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 联邦对抗训练, 长尾分布, 分类器校准, 梯度原型, 对比特征对齐
+**关键词**: 联邦对抗训练, 长尾分布, 分类器校准, 梯度原型, 对比特征对齐  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/fedcart_tackling_long-tailed_distributions_in_federated_adversarial_training_via/](https://papernotes.org/CVPR2026/llm_safety/fedcart_tackling_long-tailed_distributions_in_federated_adversarial_training_via/)  
 
 ## 一句话总结
 针对联邦对抗训练（FAT）在长尾数据下崩盘的问题，FedCART 把全局模型拆成「共享特征提取器 + 双分类器」，客户端用对比损失对齐自然/对抗特征以保鲁棒，服务端用聚合后的梯度原型合成类别均衡的虚拟特征、再训练一个辅助分类器来消偏，在 CIFAR/SVHN/FMNIST 的长尾变体上自然精度与鲁棒精度同时超过 CalFAT 等 SOTA。

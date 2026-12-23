@@ -13,13 +13,17 @@ tags:
   - "流匹配扩散"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/prismaudio_decomposed_chain-of-thought_and_multi-dimensional_rewards_for_video-t/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/prismaudio_decomposed_chain-of-thought_and_multi-dimensional_rewards_for_video-t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PrismAudio: Decomposed Chain-of-Thought and Multi-dimensional Rewards for Video-to-Audio Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cIfDKEbAky](https://openreview.net/forum?id=cIfDKEbAky)  
 **代码**: 项目页 https://PrismAudio.github.io （代码待确认）  
 **领域**: 视频到音频生成 / 多模态  
-**关键词**: 视频配音, 思维链分解, 多维奖励, GRPO, 流匹配扩散
+**关键词**: 视频配音, 思维链分解, 多维奖励, GRPO, 流匹配扩散  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/prismaudio_decomposed_chain-of-thought_and_multi-dimensional_rewards_for_video-t/](https://papernotes.org/ICLR2026/audio_speech/prismaudio_decomposed_chain-of-thought_and_multi-dimensional_rewards_for_video-t/)  
 
 ## 一句话总结
 PrismAudio 把视频配音（V2A）拆成语义、时序、美学、空间四条专门的思维链（CoT），每条 CoT 配一个对应的奖励函数，再用高效的 Fast-GRPO 做多维强化学习对齐，在 VGGSound 和自建的 AudioCanvas 上四个感知维度同时刷到 SOTA，且参数更少、推理更快。

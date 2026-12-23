@@ -13,6 +13,9 @@ tags:
   - "MaxFlip"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_evaluation/who_flips_self-_and_cross-model_counterarguments_reveal_answer_instability_in_ll/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/who_flips_self-_and_cross-model_counterarguments_reveal_answer_instability_in_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Who Flips? Self- and Cross-Model Counterarguments Reveal Answer Instability in LLMs
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/nafisenik/WhoFlips  
 **领域**: LLM评估 / 鲁棒性 / 谄媚行为  
 **关键词**: 答案稳定性、反论证挑战、谄媚、自归因、MaxFlip  
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/who_flips_self-_and_cross-model_counterarguments_reveal_answer_instability_in_ll/](https://papernotes.org/ICML2026/llm_evaluation/who_flips_self-_and_cross-model_counterarguments_reveal_answer_instability_in_ll/)  
 
 ## 一句话总结
 论文提出一个"只给反论证、不给社交压力"的两阶段评测协议，量化 LLM 在答对之后被一段支持错误选项的论证挑战时"改口"的概率（Answer Flip Rate），发现 7 个前沿模型的翻转率从 17.5% 到 97.3% 巨幅分化，且把论证归因为模型"自己之前写的"会进一步推高翻转，最后用跨模型择优拼出一个最毒挑战集 MaxFlip。

@@ -14,6 +14,9 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/directional_non-commutative_monoidal_structures_for_compositional_embeddings_in_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/directional_non-commutative_monoidal_structures_for_compositional_embeddings_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Directional Non-Commutative Monoidal Structures for Compositional Embeddings in Machine Learning
 
 **会议**: NEURIPS2025  
@@ -21,6 +24,7 @@ tags:
 **代码**: 无（纯理论工作）  
 **领域**: 其他  
 **关键词**: non-commutative algebra, compositional embeddings, monoidal structure, interchange law, positional encoding, SSM, Transformer  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/directional_non-commutative_monoidal_structures_for_compositional_embeddings_in_/](https://papernotes.org/NeurIPS2025/others/directional_non-commutative_monoidal_structures_for_compositional_embeddings_in_/)  
 
 ## 一句话总结
 提出一种基于方向性非交换幺半群算子的代数框架，为多维组合嵌入提供统一数学基础，将 SSM 递归、Transformer 自注意力和 RoPE 位置编码统一为特例。

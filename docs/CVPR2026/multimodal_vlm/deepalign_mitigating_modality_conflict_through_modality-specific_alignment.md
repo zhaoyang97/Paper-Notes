@@ -9,6 +9,9 @@ tags:
   - "模态冲突 / 表征干预 / 结构诱导蒸馏 / MLLM后训练 / DINOv2"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/deepalign_mitigating_modality_conflict_through_modality-specific_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/deepalign_mitigating_modality_conflict_through_modality-specific_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepAlign: Mitigating Modality Conflict through Modality-Specific Alignment
 
 **会议**: CVPR 2026  
@@ -16,6 +19,7 @@ tags:
 **代码**: 无  
 **领域**: 多模态VLM  
 **关键词**: 模态冲突 / 表征干预 / 结构诱导蒸馏 / MLLM后训练 / DINOv2  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/deepalign_mitigating_modality_conflict_through_modality-specific_alignment/](https://papernotes.org/CVPR2026/multimodal_vlm/deepalign_mitigating_modality_conflict_through_modality-specific_alignment/)  
 
 ## 一句话总结
 针对多模态大模型里"视觉一接进来反而把语言能力拖累、又抓不住图里细节"的模态冲突，DeepAlign 用一个即插即用的后训练框架——一边用分类器梯度把视觉表征里的"模态特异成分"挑出来、推向 LLM 的文本嵌入空间，一边把 DINOv2 的 patch 结构关系蒸馏进 MLLM 的视觉隐状态——只训练插入的 adapter（200M 参数），就在三种主流 MLLM 上跨十余个 benchmark 稳定涨点，还顺带激活了多模态上下文学习等涌现能力。

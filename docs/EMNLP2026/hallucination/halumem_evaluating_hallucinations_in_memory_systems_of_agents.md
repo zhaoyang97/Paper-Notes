@@ -13,12 +13,16 @@ tags:
 date: 2026-11-08
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/hallucination/halumem_evaluating_hallucinations_in_memory_systems_of_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/hallucination/halumem_evaluating_hallucinations_in_memory_systems_of_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HaluMem: Evaluating Hallucinations in Memory Systems of Agents
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.220/)  
 **领域**: 幻觉检测  
 **关键词**: 记忆系统、智能体幻觉、细粒度评测、操作级基准、长上下文交互  
+**网页版**: [https://papernotes.org/EMNLP2026/hallucination/halumem_evaluating_hallucinations_in_memory_systems_of_agents/](https://papernotes.org/EMNLP2026/hallucination/halumem_evaluating_hallucinations_in_memory_systems_of_agents/)  
 
 ## 一句话总结
 HaluMem 提出了首个针对大模型智能体记忆系统的操作级幻觉评测基准，将传统黑盒问答解耦为记忆抽取、记忆更新与记忆问答三大独立阶段，通过六阶段构建长达百万 token 的多轮动态交互轨迹，揭示了上游记忆抽取遗漏向上向下游级联放大的核心规律。

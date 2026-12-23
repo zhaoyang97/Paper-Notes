@@ -13,13 +13,17 @@ tags:
   - "半稠密匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/scalable_feature_matching_via_state_space_modeling_and_sparse_correlation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/scalable_feature_matching_via_state_space_modeling_and_sparse_correlation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Feature Matching via State Space Modeling and Sparse Correlation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Choo_Scalable_Feature_Matching_via_State_Space_Modeling_and_Sparse_Correlation_CVPR_2026_paper.html)  
 **代码**: https://github.com/Band-127/SLiM  
 **领域**: 几何匹配与定位  
-**关键词**: 特征匹配, 状态空间模型(Mamba), 稀疏关联, 高分辨率可扩展, 半稠密匹配
+**关键词**: 特征匹配, 状态空间模型(Mamba), 稀疏关联, 高分辨率可扩展, 半稠密匹配  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/scalable_feature_matching_via_state_space_modeling_and_sparse_correlation/](https://papernotes.org/CVPR2026/localization_slam/scalable_feature_matching_via_state_space_modeling_and_sparse_correlation/)  
 
 ## 一句话总结
 SLiM 用「Conv-Mamba 线性复杂度主干 + L2 范数引导的稀疏关联 + 轻量循环坐标精修」三件套，把半稠密特征匹配从随分辨率二次膨胀的开销里解放出来，在 MegaDepth 上以 5.9M 参数拿到 AUC@5°=57.9（比 Efficient LoFTR 高 1.5 分），同时在 1200×1200 高分辨率下比 JamMa 省 45% 显存、比 Efficient LoFTR 快 1.8×。

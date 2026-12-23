@@ -13,13 +13,17 @@ tags:
   - "少样本学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/raemollm_retrieval_augmented_llms_for_cross-domain_misinformation_detection_usin/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/raemollm_retrieval_augmented_llms_for_cross-domain_misinformation_detection_usin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAEmoLLM: Retrieval Augmented LLMs for Cross-Domain Misinformation Detection Using In-Context Learning Based on Emotional Information
 
 **会议**: ACL2025  
 **arXiv**: [2406.11093](https://arxiv.org/abs/2406.11093)  
 **代码**: [lzw108/RAEmoLLM](https://github.com/lzw108/RAEmoLLM)  
 **领域**: 信息检索  
-**关键词**: 跨域虚假信息检测, 检索增强生成, 情感信息, 上下文学习, 少样本学习
+**关键词**: 跨域虚假信息检测, 检索增强生成, 情感信息, 上下文学习, 少样本学习  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/raemollm_retrieval_augmented_llms_for_cross-domain_misinformation_detection_usin/](https://papernotes.org/ACL2025/information_retrieval/raemollm_retrieval_augmented_llms_for_cross-domain_misinformation_detection_usin/)  
 
 ## 一句话总结
 

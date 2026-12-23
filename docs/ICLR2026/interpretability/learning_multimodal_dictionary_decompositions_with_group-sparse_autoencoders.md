@@ -15,6 +15,9 @@ tags:
   - "概念可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/learning_multimodal_dictionary_decompositions_with_group-sparse_autoencoders/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/learning_multimodal_dictionary_decompositions_with_group-sparse_autoencoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Multimodal Dictionary Decompositions with Group-Sparse Autoencoders
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: 可解释性 / 多模态表示 / 稀疏字典学习  
 **关键词**: 稀疏自编码器, 多模态对齐, 字典学习, 组稀疏, CLIP, CLAP, 概念可解释性  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/learning_multimodal_dictionary_decompositions_with_group-sparse_autoencoders/](https://papernotes.org/ICLR2026/interpretability/learning_multimodal_dictionary_decompositions_with_group-sparse_autoencoders/)  
 
 ## 一句话总结
 标准稀疏自编码器（SAE）在 CLIP/CLAP 这类对齐多模态嵌入上会学出"模态分裂字典"——大多数概念只对单一模态激活；本文用**跨模态随机掩码 + 组稀疏正则**强迫成对样本共享稀疏支撑，学出真正多模态的概念字典，同时减少死神经元、提升语义性与跨模态零样本表现。

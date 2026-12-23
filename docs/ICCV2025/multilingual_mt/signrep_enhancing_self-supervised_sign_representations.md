@@ -14,12 +14,16 @@ tags:
   - "字典检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multilingual_mt/signrep_enhancing_self-supervised_sign_representations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multilingual_mt/signrep_enhancing_self-supervised_sign_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SignRep: Enhancing Self-Supervised Sign Representations
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.08529](https://arxiv.org/abs/2503.08529)  
 **领域**: Sign Language Understanding / Self-Supervised Learning  
-**关键词**: 手语表征学习, 自监督学习, 掩码自编码器, 骨架先验, 对抗风格损失, 字典检索
+**关键词**: 手语表征学习, 自监督学习, 掩码自编码器, 骨架先验, 对抗风格损失, 字典检索  
+**网页版**: [https://papernotes.org/ICCV2025/multilingual_mt/signrep_enhancing_self-supervised_sign_representations/](https://papernotes.org/ICCV2025/multilingual_mt/signrep_enhancing_self-supervised_sign_representations/)  
 
 ## 一句话总结
 

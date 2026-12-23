@@ -13,12 +13,16 @@ tags:
   - "多专家协作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/lens_multi-level_evaluation_of_multimodal_reasoning_with_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/lens_multi-level_evaluation_of_multimodal_reasoning_with_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LENS: Multi-level Evaluation of Multimodal Reasoning with Large Language Models
 
 **会议**: ICLR 2026  
 **代码**: [https://github.com/Lens4MLLMs/lens](https://github.com/Lens4MLLMs/lens)  
 **领域**: 多模态推理 / 评测基准  
 **关键词**: 多模态大模型, 评测基准, 层级化推理, 感知-理解-推理, 多专家协作  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/lens_multi-level_evaluation_of_multimodal_reasoning_with_large_language_models/](https://papernotes.org/ICLR2026/vlm_reasoning/lens_multi-level_evaluation_of_multimodal_reasoning_with_large_language_models/)  
 
 ## 一句话总结
 Lens 用同一批 3.4K 张当代社交媒体图像配 60K+ 人工问题，构建「感知—理解—推理」三层八任务的统一分布基准，专门量化低层感知对高层推理的协同效应，并提出无需外部工具的自驱动多专家协作框架 SMEC 来提升复杂推理表现。

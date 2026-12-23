@@ -13,13 +13,17 @@ tags:
   - "reward model"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/aligning_vlm_assistants_with_personalized_situated/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/aligning_vlm_assistants_with_personalized_situated/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning VLM Assistants with Personalized Situated Cognition
 
 **会议**: ACL 2025  
 **arXiv**: [2506.00930](https://arxiv.org/abs/2506.00930)  
 **代码**: [https://github.com/NLPGM/PCogAlign](https://github.com/NLPGM/PCogAlign)  
 **领域**: 多模态VLM  
-**关键词**: personalized alignment, situated cognition, Role-Set, VLM assistant, reward model
+**关键词**: personalized alignment, situated cognition, Role-Set, VLM assistant, reward model  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/aligning_vlm_assistants_with_personalized_situated/](https://papernotes.org/ACL2025/multimodal_vlm/aligning_vlm_assistants_with_personalized_situated/)  
 
 ## 一句话总结
 基于社会学"角色集合"(Role-Set) 概念刻画用户多样性，提出 PCogAlign 框架，通过认知感知的动作导向奖励模型来为 VLM 助手生成个性化回复，使不同角色的用户在相同视觉场景下获得最适合自身需求的建议。

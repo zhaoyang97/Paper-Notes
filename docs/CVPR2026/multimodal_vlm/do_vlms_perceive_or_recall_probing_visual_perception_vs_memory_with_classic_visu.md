@@ -13,13 +13,17 @@ tags:
   - "反事实一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/do_vlms_perceive_or_recall_probing_visual_perception_vs_memory_with_classic_visu/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/do_vlms_perceive_or_recall_probing_visual_perception_vs_memory_with_classic_visu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do VLMs Perceive or Recall? Probing Visual Perception vs. Memory with Classic Visual Illusions
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Do_VLMs_Perceive_or_Recall_Probing_Visual_Perception_vs._Memory_CVPR_2026_paper.html)  
 **代码**: 暂未公开（论文称数据与代码将发布于 "VI-Probe Website"，未给出具体链接 ⚠️ 以原文为准）  
 **领域**: 多模态VLM  
-**关键词**: 视觉错觉, 感知 vs 记忆, 可控探针, VLM评测, 反事实一致性
+**关键词**: 视觉错觉, 感知 vs 记忆, 可控探针, VLM评测, 反事实一致性  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/do_vlms_perceive_or_recall_probing_visual_perception_vs_memory_with_classic_visu/](https://papernotes.org/CVPR2026/multimodal_vlm/do_vlms_perceive_or_recall_probing_visual_perception_vs_memory_with_classic_visu/)  
 
 ## 一句话总结
 针对「VLM 在经典视觉错觉上答得对、但把诱发因子反转后仍答原样」的现象，本文做了一个可控错觉探针框架 VI-Probe——对图像做分级扰动+配对控制、对提问做极性翻转+指令变体，再用 PFC/TFI/幻觉乘数 R 等指标把「真感知」和「靠记忆背模板」拆开，发现不同模型家族的「答案僵化」其实来自记忆覆盖、感知-记忆竞争、视觉处理瓶颈等异质机制，而非过去认为的单一「语言先验」。

@@ -13,13 +13,17 @@ tags:
   - "DINOv2"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/block_recurrent_dynamics_in_vision_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/block_recurrent_dynamics_in_vision_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Block Recurrent Dynamics in Vision Transformers
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=gH3HhnfWLC](https://openreview.net/forum?id=gH3HhnfWLC)  
 **代码**: https://kempnerinstitute.github.io/raptor  
 **领域**: interpretability and explainable AI  
-**关键词**: ViT 机制可解释、块循环、动力学系统、知识蒸馏、DINOv2
+**关键词**: ViT 机制可解释、块循环、动力学系统、知识蒸馏、DINOv2  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/block_recurrent_dynamics_in_vision_transformers/](https://papernotes.org/ICLR2026/interpretability/block_recurrent_dynamics_in_vision_transformers/)  
 
 ## 一句话总结
 本文提出"块循环假设"（BRH）：训练好的 ViT 的 $L$ 层深度其实只用 $k \ll L$ 个权重共享的块循环展开就能近似，作者用一套蒸馏方法 Raptor 把 DINOv2 压成 2-3 个循环块仍保住 96%-98% 的 ImageNet 线性探针精度，并据此把 ViT 当作离散时间动力学系统来解释其逐层计算。

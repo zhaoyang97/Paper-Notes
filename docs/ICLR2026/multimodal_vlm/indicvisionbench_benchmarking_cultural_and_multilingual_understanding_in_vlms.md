@@ -14,6 +14,9 @@ tags:
   - "文化 VQA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/indicvisionbench_benchmarking_cultural_and_multilingual_understanding_in_vlms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/indicvisionbench_benchmarking_cultural_and_multilingual_understanding_in_vlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IndicVisionBench: Benchmarking Cultural and Multilingual Understanding in VLMs
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码/数据**: [https://huggingface.co/datasets/krutrim-ai-labs/IndicVisionBench](https://huggingface.co/datasets/krutrim-ai-labs/IndicVisionBench)  
 **领域**: 多模态 VLM / 文化与多语种评测基准  
 **关键词**: VLM 评测、文化理解、印度语种、OCR、多模态翻译、文化 VQA  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/indicvisionbench_benchmarking_cultural_and_multilingual_understanding_in_vlms/](https://papernotes.org/ICLR2026/multimodal_vlm/indicvisionbench_benchmarking_cultural_and_multilingual_understanding_in_vlms/)  
 
 ## 一句话总结
 IndicVisionBench 是首个聚焦印度次大陆的大规模文化—多语种 VLM 评测基准，覆盖英语 + 10 种印度语、3 个多模态任务（VQA / OCR / MMT）、5K 图像与 37K+ QA，系统揭示了当前 VLM 在文化多样语境下的显著性能缺口。

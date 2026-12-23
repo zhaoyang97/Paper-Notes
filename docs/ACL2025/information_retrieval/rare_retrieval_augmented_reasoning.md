@@ -13,13 +13,17 @@ tags:
   - "常识推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/rare_retrieval_augmented_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/rare_retrieval_augmented_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RARE: Retrieval-Augmented Reasoning Enhancement for Large Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2412.02830](https://arxiv.org/abs/2412.02830)  
 **代码**: [https://github.com/fatebreaker/RARE](https://github.com/fatebreaker/RARE)  
 **领域**: 信息检索  
-**关键词**: 检索增强推理, MCTS, 事实性评分, 医学问答, 常识推理
+**关键词**: 检索增强推理, MCTS, 事实性评分, 医学问答, 常识推理  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/rare_retrieval_augmented_reasoning/](https://papernotes.org/ACL2025/information_retrieval/rare_retrieval_augmented_reasoning/)  
 
 ## 一句话总结
 提出 RARE，在 rStar 的 MCTS 推理框架中引入两个检索增强动作（A6: 基于原始问题生成搜索查询并检索，A7: 对子问题进行检索并重新回答），并用检索增强的事实性评分器（RAFS）替代原始判别器，使 LLaMA 3.1 在医学和常识推理任务上达到甚至超越 GPT-4o 的水平。

@@ -12,13 +12,17 @@ tags:
   - "Smoothness-Generalization Dilemma"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/graph_learning/making_classic_gnns_strong_baselines_across_varying_homophily_a_smoothness-gener/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/making_classic_gnns_strong_baselines_across_varying_homophily_a_smoothness-gener/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Making Classic GNNs Strong Baselines Across Varying Homophily: A Smoothness-Generalization Perspective
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2412.09805](https://arxiv.org/abs/2412.09805)  
 **代码**: [https://github.com/galogm/IGNN](https://github.com/galogm/IGNN)  
 **领域**: 图学习 / 节点分类  
-**关键词**: GNN, Homophily, Heterophily, Smoothness-Generalization Dilemma, IGNN
+**关键词**: GNN, Homophily, Heterophily, Smoothness-Generalization Dilemma, IGNN  
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/making_classic_gnns_strong_baselines_across_varying_homophily_a_smoothness-gener/](https://papernotes.org/NeurIPS2025/graph_learning/making_classic_gnns_strong_baselines_across_varying_homophily_a_smoothness-gener/)  
 
 ## 一句话总结
 从理论上揭示了 GNN 消息传递中平滑性（smoothness）与泛化性（generalization）之间的两难困境，提出 IGNN 框架通过三个简约设计原则（分离邻域变换、感知聚合、邻域关系学习）缓解该困境，在 30 个基线中表现最优且具备跨同质/异质图的通用性。

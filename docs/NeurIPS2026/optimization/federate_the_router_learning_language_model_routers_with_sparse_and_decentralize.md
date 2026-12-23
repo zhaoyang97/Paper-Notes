@@ -12,13 +12,17 @@ tags:
   - "非参数化路由器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/optimization/federate_the_router_learning_language_model_routers_with_sparse_and_decentralize/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/federate_the_router_learning_language_model_routers_with_sparse_and_decentralize/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Federate the Router: Learning Language Model Routers with Sparse and Decentralized Evaluations
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.22318](https://arxiv.org/abs/2601.22318)  
 **OpenReview**: [https://openreview.net/forum?id=MABQINnqfs](https://openreview.net/forum?id=MABQINnqfs)  
 **领域**: 优化/理论  
-**关键词**: 大语言模型路由, 联邦学习, 稀疏评估, 参数化路由器, 非参数化路由器
+**关键词**: 大语言模型路由, 联邦学习, 稀疏评估, 参数化路由器, 非参数化路由器  
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/federate_the_router_learning_language_model_routers_with_sparse_and_decentralize/](https://papernotes.org/NeurIPS2026/optimization/federate_the_router_learning_language_model_routers_with_sparse_and_decentralize/)  
 
 ## 一句话总结
 本文提出了首个用于大语言模型（LLM）查询路由的联邦学习框架，使各客户端能够在私有查询和稀疏、偏置的模型评估数据不出本地的前提下，协同训练参数化 MLP 路由器与非参数化 K-Means 路由器，显著提升了准确率与推理成本的帕累托前沿。

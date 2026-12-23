@@ -13,13 +13,17 @@ tags:
   - "链式推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/medical_nlp/measuring_what_matters_assessing_therapeutic_principles_in_mental-health_convers/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/measuring_what_matters_assessing_therapeutic_principles_in_mental-health_convers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measuring What Matters!! Assessing Therapeutic Principles in Mental-Health Conversation
 
 **会议**: ACL 2026  
 **arXiv**: [2604.05795](https://arxiv.org/abs/2604.05795)  
 **代码**: [https://github.com/](https://github.com/)  
 **领域**: 医学NLP  
-**关键词**: 心理健康对话评估, 治疗原则对齐, 序数分类, 知识蒸馏, 链式推理
+**关键词**: 心理健康对话评估, 治疗原则对齐, 序数分类, 知识蒸馏, 链式推理  
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/measuring_what_matters_assessing_therapeutic_principles_in_mental-health_convers/](https://papernotes.org/ACL2026/medical_nlp/measuring_what_matters_assessing_therapeutic_principles_in_mental-health_convers/)  
 
 ## 一句话总结
 本文提出 CARE 框架和 FAITH-M 基准数据集，通过对话上下文编码与对比范例检索+知识蒸馏链式推理（KD-CoT），对 AI 生成的心理治疗对话进行六个治疗原则维度的细粒度序数评估，加权 F1 达 63.34，比最强基线 Qwen3 提升 64.26%。

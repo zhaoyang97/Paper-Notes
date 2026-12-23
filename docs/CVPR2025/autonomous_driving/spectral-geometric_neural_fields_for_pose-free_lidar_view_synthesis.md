@@ -13,13 +13,17 @@ tags:
   - "点云"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/spectral-geometric_neural_fields_for_pose-free_lidar_view_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/spectral-geometric_neural_fields_for_pose-free_lidar_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spectral-Geometric Neural Fields for Pose-Free LiDAR View Synthesis
 
 **会议**: CVPR2025  
 **arXiv**: [2603.12903](https://arxiv.org/abs/2603.12903)  
 **代码**: 待确认  
 **领域**: 自动驾驶  
-**关键词**: LiDAR view synthesis, NeRF, pose estimation, spectral embedding, point cloud reconstruction
+**关键词**: LiDAR view synthesis, NeRF, pose estimation, spectral embedding, point cloud reconstruction  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/spectral-geometric_neural_fields_for_pose-free_lidar_view_synthesis/](https://papernotes.org/CVPR2025/autonomous_driving/spectral-geometric_neural_fields_for_pose-free_lidar_view_synthesis/)  
 
 ## 一句话总结
 SG-NLF 提出一种无需精确位姿的 LiDAR NeRF 框架，通过混合频谱-几何表征重建平滑几何、置信度感知位姿图实现全局对齐、对抗学习增强跨帧一致性，在低频 LiDAR 场景下重建质量和位姿精度分别超越 SOTA 35.8% 和 68.8%。

@@ -15,6 +15,9 @@ tags:
   - "早停"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/why_diffusion_models_dont_memorize_the_role_of_implicit_dynamical_regularization/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/why_diffusion_models_dont_memorize_the_role_of_implicit_dynamical_regularization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Diffusion Models Don't Memorize: The Role of Implicit Dynamical Regularization in Training
 
 **会议**: NeurIPS2025 Oral  
@@ -22,7 +25,8 @@ tags:
 **作者**: Tony Bonnaire, Raphaël Urfin, Giulio Biroli, Marc Mézard (LPENS/PSL Paris, Bocconi University)
 **代码**: 未公开  
 **领域**: 图像生成  
-**关键词**: 扩散模型, 记忆化, 泛化, 隐式正则化, 训练动力学, 随机特征, 早停
+**关键词**: 扩散模型, 记忆化, 泛化, 隐式正则化, 训练动力学, 随机特征, 早停  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/why_diffusion_models_dont_memorize_the_role_of_implicit_dynamical_regularization/](https://papernotes.org/NeurIPS2025/image_generation/why_diffusion_models_dont_memorize_the_role_of_implicit_dynamical_regularization/)  
 
 ## 一句话总结
 

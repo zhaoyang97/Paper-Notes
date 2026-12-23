@@ -13,13 +13,17 @@ tags:
   - "LRM 安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/autoran_automated_hijacking_of_safety_reasoning_in_large_reasoning_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/autoran_automated_hijacking_of_safety_reasoning_in_large_reasoning_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoRAN: Automated Hijacking of Safety Reasoning in Large Reasoning Models
 
 **会议**: ACL 2026  
 **arXiv**: [2505.10846](https://arxiv.org/abs/2505.10846)  
 **代码**: https://github.com/JACKPURCELL/AutoRAN-public  
 **领域**: LLM 推理 / 安全攻击 / Jailbreak  
-**关键词**: 推理劫持, Weak-to-Strong 攻击, 执行模拟, 反馈精炼, LRM 安全
+**关键词**: 推理劫持, Weak-to-Strong 攻击, 执行模拟, 反馈精炼, LRM 安全  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/autoran_automated_hijacking_of_safety_reasoning_in_large_reasoning_models/](https://papernotes.org/ACL2026/llm_safety/autoran_automated_hijacking_of_safety_reasoning_in_large_reasoning_models/)  
 
 ## 一句话总结
 本文提出首个自动化攻击 LRM 内部安全推理的框架 AutoRAN：用一个**弱但少对齐**的小模型先模拟目标 LRM 的「执行推理」生成叙事性 prompt，再根据目标拒绝时泄露的 CoT 反馈迭代精炼，在 gpt-o3 / o4-mini / Gemini-2.5-Flash 上对 AdvBench、HarmBench、StrongReject 达到**接近 100% 的攻击成功率**，且常常只需 1 轮。

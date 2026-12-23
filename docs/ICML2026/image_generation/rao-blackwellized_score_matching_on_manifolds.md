@@ -13,13 +13,17 @@ tags:
   - "外蕴曲率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/rao-blackwellized_score_matching_on_manifolds/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/rao-blackwellized_score_matching_on_manifolds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rao-Blackwellized Score Matching on Manifolds
 
 **会议**: ICML 2026  
 **arXiv**: [2605.25567](https://arxiv.org/abs/2605.25567)  
 **代码**: 待确认  
 **领域**: 扩散模型 / 流形上的 score matching / 生成式建模理论  
-**关键词**: 去噪 score matching, 流形假设, Rao-Blackwell, 黎曼 score, 外蕴曲率
+**关键词**: 去噪 score matching, 流形假设, Rao-Blackwell, 黎曼 score, 外蕴曲率  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/rao-blackwellized_score_matching_on_manifolds/](https://papernotes.org/ICML2026/image_generation/rao-blackwellized_score_matching_on_manifolds/)  
 
 ## 一句话总结
 当数据分布落在嵌入流形 $M\subset\mathbb{R}^D$ 上时，环境空间高斯加噪做 DSM 学到的切向目标含有方差以 $d/\sigma^2$ 发散的法向噪声通道；本文证明对最近点投影 $\pi(X)$ 做一次 Rao-Blackwell 条件化即可干净地去掉这个奇异通道，并把剩下的目标精确展开为「内蕴 Riemannian score + $\sigma^2$ 阶 Tweedie 校正 + $\sigma^2$ 阶 Weingarten/Ricci 外蕴曲率校正」。

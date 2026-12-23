@@ -14,13 +14,17 @@ tags:
   - "低资源语言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/audio_speech/eurospeech_a_multilingual_speech_corpus/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/eurospeech_a_multilingual_speech_corpus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EuroSpeech: A Multilingual Speech Corpus
 
 **会议**: NeurIPS2025  
 **arXiv**: [2510.00514](https://arxiv.org/abs/2510.00514)  
 **代码**: [disco-eth/EuroSpeech](https://huggingface.co/datasets/disco-eth/EuroSpeech)  
 **领域**: 语音处理 / 多语言数据集  
-**关键词**: 多语言语音, 议会录音, ASR, 语音-文本对齐, 数据集构建, 低资源语言
+**关键词**: 多语言语音, 议会录音, ASR, 语音-文本对齐, 数据集构建, 低资源语言  
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/eurospeech_a_multilingual_speech_corpus/](https://papernotes.org/NeurIPS2025/audio_speech/eurospeech_a_multilingual_speech_corpus/)  
 
 ## 一句话总结
 

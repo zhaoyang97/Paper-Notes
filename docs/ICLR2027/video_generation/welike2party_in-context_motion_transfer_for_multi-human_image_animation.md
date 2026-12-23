@@ -13,13 +13,17 @@ tags:
   - "旋转位置编码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/video_generation/welike2party_in-context_motion_transfer_for_multi-human_image_animation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/welike2party_in-context_motion_transfer_for_multi-human_image_animation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WeLike2Party! In-Context Motion Transfer for Multi-Human Image Animation
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.36937](https://arxiv.org/abs/2609.36937)  
 **OpenReview**: [https://openreview.net/forum?id=Na7wmY7P95](https://openreview.net/forum?id=Na7wmY7P95)  
 **领域**: 视频生成  
-**关键词**: 多人图像动画, 上下文运动迁移, 视频扩散 Transformer, 身份绑定监督, 旋转位置编码
+**关键词**: 多人图像动画, 上下文运动迁移, 视频扩散 Transformer, 身份绑定监督, 旋转位置编码  
+**网页版**: [https://papernotes.org/ICLR2027/video_generation/welike2party_in-context_motion_transfer_for_multi-human_image_animation/](https://papernotes.org/ICLR2027/video_generation/welike2party_in-context_motion_transfer_for_multi-human_image_animation/)  
 
 ## 一句话总结
 本文提出多人图像动画框架 WeLike2Party (WL2P)，无需推理时提取姿态或网格，直接将参考图像与驱动视频作为上下文输入视频扩散 Transformer，并借助参考非对称旋转位置编码 (RARC)、身份绑定监督 (IBS) 与 14.4K 跨身份合成视频对数据集 MotionTwin，在多人严重遮挡场景下显著提升主体视觉保真度与身份-运动绑定准确率。

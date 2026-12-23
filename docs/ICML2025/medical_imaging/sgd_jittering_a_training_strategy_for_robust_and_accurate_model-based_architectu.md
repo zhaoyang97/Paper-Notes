@@ -15,13 +15,17 @@ tags:
   - "MRI reconstruction"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/medical_imaging/sgd_jittering_a_training_strategy_for_robust_and_accurate_model-based_architectu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/medical_imaging/sgd_jittering_a_training_strategy_for_robust_and_accurate_model-based_architectu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SGD Jittering: A Training Strategy for Robust and Accurate Model-Based Architectures
 
 **会议**: ICML2025  
 **arXiv**: [2410.14667](https://arxiv.org/abs/2410.14667)  
 **代码**: 待确认  
 **领域**: 模型鲁棒性 / 逆问题  
-**关键词**: SGD jittering, model-based architecture, loop unrolling, 鲁棒性, 泛化, 逆问题, MRI reconstruction
+**关键词**: SGD jittering, model-based architecture, loop unrolling, 鲁棒性, 泛化, 逆问题, MRI reconstruction  
+**网页版**: [https://papernotes.org/ICML2025/medical_imaging/sgd_jittering_a_training_strategy_for_robust_and_accurate_model-based_architectu/](https://papernotes.org/ICML2025/medical_imaging/sgd_jittering_a_training_strategy_for_robust_and_accurate_model-based_architectu/)  
 
 ## 一句话总结
 

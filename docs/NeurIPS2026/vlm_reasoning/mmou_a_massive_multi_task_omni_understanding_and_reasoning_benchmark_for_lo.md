@@ -13,6 +13,9 @@ tags:
   - "开放式生成评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/vlm_reasoning/mmou_a_massive_multi_task_omni_understanding_and_reasoning_benchmark_for_lo/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/mmou_a_massive_multi_task_omni_understanding_and_reasoning_benchmark_for_lo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMOU: A Massive Multi-Task Omni Understanding and Reasoning Benchmark for Long and Complex Real-World Videos
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=i7REhEhgfx](https://openreview.net/forum?id=i7REhEhgfx)  
 **代码**: [https://mmou.pages.dev/](https://mmou.pages.dev/)  
 **领域**: VLM Reasoning  
-**关键词**: 全模态理解, 多模态长视频推理, 音视频跨模态对齐, 评测基准, 开放式生成评测
+**关键词**: 全模态理解, 多模态长视频推理, 音视频跨模态对齐, 评测基准, 开放式生成评测  
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/mmou_a_massive_multi_task_omni_understanding_and_reasoning_benchmark_for_lo/](https://papernotes.org/NeurIPS2026/vlm_reasoning/mmou_a_massive_multi_task_omni_understanding_and_reasoning_benchmark_for_lo/)  
 
 ## 一句话总结
 针对现有 MLLM 缺乏长时程音视频联合推理评测的问题，本文提出了包含 20,000 道专家标注多选题与开放式问答、涵盖 11,877 段真实长视频（最长 121 分钟）与 13 种基础推理技能的大规模全模态理解基准 MMOU，揭示当前最强闭源模型仅获 64.2% 准确率、开源模型仅 46.8% 的严峻能力鸿沟。

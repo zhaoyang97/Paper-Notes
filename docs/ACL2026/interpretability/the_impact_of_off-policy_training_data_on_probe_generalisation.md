@@ -13,6 +13,9 @@ tags:
   - "分布偏移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/the_impact_of_off-policy_training_data_on_probe_generalisation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/the_impact_of_off-policy_training_data_on_probe_generalisation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Impact of Off-Policy Training Data on Probe Generalisation
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/SamDower/LASR-probe-gen  
 **领域**: 可解释性 / 安全监控  
 **关键词**: 激活探针、off-policy 数据、泛化、欺骗检测、分布偏移  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/the_impact_of_off-policy_training_data_on_probe_generalisation/](https://papernotes.org/ACL2026/interpretability/the_impact_of_off-policy_training_data_on_probe_generalisation/)  
 
 ## 一句话总结
 这篇论文系统比较 on-policy natural、on-policy incentivised、on-policy prompted 和 off-policy 四类训练数据对 LLM 激活探针泛化的影响，发现文本表面可见行为较稳健，而欺骗、迎合、sandbagging 等“意图型”行为极易受领域偏移影响，并提出用 on-policy incentivised 测试集预判真实监控中的泛化失败。

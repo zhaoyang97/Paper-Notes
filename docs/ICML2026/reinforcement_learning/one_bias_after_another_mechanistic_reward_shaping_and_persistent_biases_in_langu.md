@@ -13,13 +13,17 @@ tags:
   - "RM 偏置"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/one_bias_after_another_mechanistic_reward_shaping_and_persistent_biases_in_langu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/one_bias_after_another_mechanistic_reward_shaping_and_persistent_biases_in_langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Bias After Another: Mechanistic Reward Shaping and Persistent Biases in Language Reward Models
 
 **会议**: ICML 2026  
 **arXiv**: [2603.03291](https://arxiv.org/abs/2603.03291)  
 **代码**: https://github.com/drfein/OneBiasAfterAnother (有)  
 **领域**: 对齐RLHF / AI 安全  
-**关键词**: 奖励模型, 奖励黑客, 线性探针, 零空间投影, RM 偏置
+**关键词**: 奖励模型, 奖励黑客, 线性探针, 零空间投影, RM 偏置  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/one_bias_after_another_mechanistic_reward_shaping_and_persistent_biases_in_langu/](https://papernotes.org/ICML2026/reinforcement_learning/one_bias_after_another_mechanistic_reward_shaping_and_persistent_biases_in_langu/)  
 
 ## 一句话总结
 本文系统测量五个高质量 RM（含 SOTA Skywork-Reward-V2）的长度、不确定性、位置、谄媚、模型风格五类偏置，把它们划分为"低复杂度（线性可修）"和"高复杂度（线性不可修）"两类，并提出 mechanistic reward shaping —— 用 DiffMean 线性探针在最后一层隐藏态上做零空间投影 —— 在不掉 RewardBench2 准确率的前提下显著缓解前三类偏置且能 OOD 泛化到 best-of-N。

@@ -13,13 +13,17 @@ tags:
   - "学习排序"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/mds-vqa_model-informed_data_selection_for_video_quality_assessment/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/mds-vqa_model-informed_data_selection_for_video_quality_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MDS-VQA: Model-Informed Data Selection for Video Quality Assessment
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zou_MDS-VQA_Model-Informed_Data_Selection_for_Video_Quality_Assessment_CVPR_2026_paper.html)  
 **代码**: https://github.com/Multimedia-Analytics-Laboratory/MDS-VQA  
 **领域**: 视频理解 / 视频质量评估 / 主动学习  
-**关键词**: 视频质量评估, 模型驱动数据选择, 失败预测, 主动微调, 学习排序
+**关键词**: 视频质量评估, 模型驱动数据选择, 失败预测, 主动微调, 学习排序  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/mds-vqa_model-informed_data_selection_for_video_quality_assessment/](https://papernotes.org/CVPR2026/video_understanding/mds-vqa_model-informed_data_selection_for_video_quality_assessment/)  
 
 ## 一句话总结
 MDS-VQA 让 VQA 模型"自己指出哪些视频它评不准"，用一个排序式失败预测器估计难度、再叠加内容多样性做贪心选择，只标注 5% 的"难且多样"子集做主动微调，就把多目标域平均 SRCC 从 0.651 提到 0.722 并拿到 gMAD 竞赛第一。

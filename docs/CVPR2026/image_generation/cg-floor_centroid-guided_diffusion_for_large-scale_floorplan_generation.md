@@ -13,6 +13,9 @@ tags:
   - "大规模布局"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/cg-floor_centroid-guided_diffusion_for_large-scale_floorplan_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/cg-floor_centroid-guided_diffusion_for_large-scale_floorplan_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CG-Floor: Centroid-Guided Diffusion for Large-Scale Floorplan Generation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://cic.tju.edu.cn/faculty/likun/projects/CG-Floor （项目页，代码开放）  
 **领域**: 扩散模型 / 图像生成  
 **关键词**: 户型图生成, 质心引导扩散, VQ-VAE 码本, 拓扑-几何解耦, 大规模布局  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/cg-floor_centroid-guided_diffusion_for_large-scale_floorplan_generation/](https://papernotes.org/CVPR2026/image_generation/cg-floor_centroid-guided_diffusion_for_large-scale_floorplan_generation/)  
 
 ## 一句话总结
 CG-Floor 用「先定位、后画形」的层级框架做大规模户型图生成：先用图 Transformer 一次性预测所有房间的质心与尺寸、编码成「尺寸感知语义质心热力图」（SASCH）锚定全局拓扑，再用 VQ-VAE 码本 + 向量量化扩散 Transformer 在 SASCH 引导下画出非曼哈顿（非矩形）房间形状，在大规模 MSD 数据集上把 FID 从 79.7 压到 16.0。

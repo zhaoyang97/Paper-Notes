@@ -15,13 +15,17 @@ tags:
   - "可微排序"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/computational_biology/multivariate_conformal_selection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/multivariate_conformal_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multivariate Conformal Selection
 
 **会议**: ICML2025  
 **arXiv**: [2505.00917](https://arxiv.org/abs/2505.00917)  
 **代码**: 无  
 **领域**: 优化/理论  
-**关键词**: Conformal Selection, 多变量响应, FDR 控制, 非一致性分数, BH 过程, 区域单调性, 可微排序
+**关键词**: Conformal Selection, 多变量响应, FDR 控制, 非一致性分数, BH 过程, 区域单调性, 可微排序  
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/multivariate_conformal_selection/](https://papernotes.org/ICML2025/computational_biology/multivariate_conformal_selection/)  
 
 ## 一句话总结
 

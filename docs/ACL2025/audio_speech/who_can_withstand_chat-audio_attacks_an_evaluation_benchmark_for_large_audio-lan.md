@@ -12,6 +12,9 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/audio_speech/who_can_withstand_chat-audio_attacks_an_evaluation_benchmark_for_large_audio-lan/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/who_can_withstand_chat-audio_attacks_an_evaluation_benchmark_for_large_audio-lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Who Can Withstand Chat-Audio Attacks? An Evaluation Benchmark for Large Audio-Language Models
 
 **会议**: ACL2025  
@@ -19,7 +22,8 @@ tags:
 **作者**: Wanqi Yang, Yanda Li, Meng Fang, Yunchao Wei, Ling Chen (UTS, Liverpool, 北京交通大学)
 **代码**: [CAA Benchmark](https://github.com/YanqiYang/CAA)  
 **领域**: 音频语音  
-**关键词**: 对抗音频攻击, 大型音频语言模型, 鲁棒性评估, benchmark
+**关键词**: 对抗音频攻击, 大型音频语言模型, 鲁棒性评估, benchmark  
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/who_can_withstand_chat-audio_attacks_an_evaluation_benchmark_for_large_audio-lan/](https://papernotes.org/ACL2025/audio_speech/who_can_withstand_chat-audio_attacks_an_evaluation_benchmark_for_large_audio-lan/)  
 
 ## 一句话总结
 

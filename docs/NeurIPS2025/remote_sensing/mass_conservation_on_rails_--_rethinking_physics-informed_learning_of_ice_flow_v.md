@@ -13,13 +13,17 @@ tags:
   - "向量场插值"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/remote_sensing/mass_conservation_on_rails_--_rethinking_physics-informed_learning_of_ice_flow_v/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/remote_sensing/mass_conservation_on_rails_--_rethinking_physics-informed_learning_of_ice_flow_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mass Conservation on Rails – Rethinking Physics-Informed Learning of Ice Flow Vector Fields
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.06286](https://arxiv.org/abs/2510.06286)  
 **代码**: [GitHub](https://github.com/kimbente/mass_conservation_on_rails)  
 **领域**: 遥感 / 物理信息机器学习  
-**关键词**: 散度无关神经网络, 物理信息神经网络, 冰流建模, 质量守恒, 向量场插值
+**关键词**: 散度无关神经网络, 物理信息神经网络, 冰流建模, 质量守恒, 向量场插值  
+**网页版**: [https://papernotes.org/NeurIPS2025/remote_sensing/mass_conservation_on_rails_--_rethinking_physics-informed_learning_of_ice_flow_v/](https://papernotes.org/NeurIPS2025/remote_sensing/mass_conservation_on_rails_--_rethinking_physics-informed_learning_of_ice_flow_v/)  
 
 ## 一句话总结
 

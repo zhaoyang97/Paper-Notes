@@ -13,13 +13,17 @@ tags:
   - "视频大模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/svlta_benchmarking_vision-language_temporal_alignment_via_synthetic_video_situat/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/svlta_benchmarking_vision-language_temporal_alignment_via_synthetic_video_situat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SVLTA: Benchmarking Vision-Language Temporal Alignment via Synthetic Video Situation
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.05925](https://arxiv.org/abs/2504.05925)  
 **代码**: [https://svlta-ai.github.io/SVLTA](https://svlta-ai.github.io/SVLTA)  
 **领域**: 多模态VLM  
-**关键词**: 视觉-语言时序对齐, 合成视频, 时序偏差, 基准测试, 视频大模型
+**关键词**: 视觉-语言时序对齐, 合成视频, 时序偏差, 基准测试, 视频大模型  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/svlta_benchmarking_vision-language_temporal_alignment_via_synthetic_video_situat/](https://papernotes.org/CVPR2025/multimodal_vlm/svlta_benchmarking_vision-language_temporal_alignment_via_synthetic_video_situat/)  
 
 ## 一句话总结
 

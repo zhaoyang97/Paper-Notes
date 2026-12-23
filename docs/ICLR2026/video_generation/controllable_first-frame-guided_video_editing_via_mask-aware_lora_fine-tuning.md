@@ -13,13 +13,17 @@ tags:
   - "I2V 扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/controllable_first-frame-guided_video_editing_via_mask-aware_lora_fine-tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/controllable_first-frame-guided_video_editing_via_mask-aware_lora_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Controllable First-Frame-Guided Video Editing via Mask-Aware LoRA Fine-Tuning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=xkRMJ1Y7Um](https://openreview.net/forum?id=xkRMJ1Y7Um)  
 **代码**: https://cjeen.github.io/LoRAEdit （项目主页，含代码与视频）  
 **领域**: 视频编辑 / 扩散模型 / 图生视频  
-**关键词**: 视频编辑, 首帧引导, 时空掩码, LoRA 微调, I2V 扩散模型
+**关键词**: 视频编辑, 首帧引导, 时空掩码, LoRA 微调, I2V 扩散模型  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/controllable_first-frame-guided_video_editing_via_mask-aware_lora_fine-tuning/](https://papernotes.org/ICLR2026/video_generation/controllable_first-frame-guided_video_editing_via_mask-aware_lora_fine-tuning/)  
 
 ## 一句话总结
 本文把预训练图生视频（I2V）模型里原本只用来"保首帧、生后续帧"的时空掩码重新挖掘成一个空间可变的"保留/重生成"指令，配合在单条输入视频上做的 LoRA 微调，让模型既能学到源视频的运动、又能从参考帧学到目标外观，从而把"只改第一帧"的编辑可控地传播到整段视频，在首帧引导编辑上全面超过 AnyV2V / I2VEdit / Go-with-the-Flow。

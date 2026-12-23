@@ -13,13 +13,17 @@ tags:
   - "softmax"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_pretraining/benign_overfitting_in_token_selection_of_attention_mechanism/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_pretraining/benign_overfitting_in_token_selection_of_attention_mechanism/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benign Overfitting in Token Selection of Attention Mechanism
 
 **会议**: ICML 2025  
 **arXiv**: [2409.17625](https://arxiv.org/abs/2409.17625)  
 **代码**: 有（GitHub，实验代码）  
 **领域**: LLM预训练  
-**关键词**: benign overfitting, attention mechanism, token selection, generalization theory, softmax
+**关键词**: benign overfitting, attention mechanism, token selection, generalization theory, softmax  
+**网页版**: [https://papernotes.org/ICML2025/llm_pretraining/benign_overfitting_in_token_selection_of_attention_mechanism/](https://papernotes.org/ICML2025/llm_pretraining/benign_overfitting_in_token_selection_of_attention_mechanism/)  
 
 ## 一句话总结
 本文首次从理论上证明了注意力机制中 token 选择的良性过拟合现象，表明一层注意力网络通过梯度下降可以完美拟合含噪标签的训练数据，同时在信号学习与噪声记忆之间保持平衡时仍能泛化。

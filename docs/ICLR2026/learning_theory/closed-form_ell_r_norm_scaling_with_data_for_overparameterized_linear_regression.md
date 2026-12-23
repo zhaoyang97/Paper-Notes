@@ -15,13 +15,17 @@ tags:
   - "隐式偏置"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/closed-form_ell_r_norm_scaling_with_data_for_overparameterized_linear_regression/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/closed-form_ell_r_norm_scaling_with_data_for_overparameterized_linear_regression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Closed-form $\ell_r$ norm scaling with data for overparameterized linear regression and diagonal linear networks under $\ell_p$ bias
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=qPKTDOJ5Xs](https://openreview.net/forum?id=qPKTDOJ5Xs)  
 **代码**: 待确认  
 **领域**: 学习理论 / 过参数化线性回归  
-**关键词**: 过参数化, 最小 $\ell_p$ 插值, 范数缩放律, 对偶射线分析, 对角线性网络, 隐式偏置
+**关键词**: 过参数化, 最小 $\ell_p$ 插值, 范数缩放律, 对偶射线分析, 对角线性网络, 隐式偏置  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/closed-form_ell_r_norm_scaling_with_data_for_overparameterized_linear_regression/](https://papernotes.org/ICLR2026/learning_theory/closed-form_ell_r_norm_scaling_with_data_for_overparameterized_linear_regression/)  
 
 ## 一句话总结
 对过参数化线性回归（各向同性高斯设计、最小 $\ell_p$ 插值，$p\in(1,2]$），本文用一个简单的"对偶射线"分析，给出整族参数范数 $\{\|\hat w_p\|_r\}_{r\in[1,p]}$ 随样本量 $n$ 缩放的**闭式高概率刻画**：存在一个数据相关的转折点 $n^\star$（"肘点"）和一个普适阈值 $r^\star=2(p-1)$，把会随 $n$ 饱和的范数和会继续增长的范数一刀切开；并把同一套规律迁移到由梯度下降训练的对角线性网络（DLN）。

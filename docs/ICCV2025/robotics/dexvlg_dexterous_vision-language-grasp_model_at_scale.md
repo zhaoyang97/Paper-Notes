@@ -13,13 +13,17 @@ tags:
   - "大规模数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/robotics/dexvlg_dexterous_vision-language-grasp_model_at_scale/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/robotics/dexvlg_dexterous_vision-language-grasp_model_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DexVLG: Dexterous Vision-Language-Grasp Model at Scale
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.02747](https://arxiv.org/abs/2507.02747)  
 **代码**: 无  
 **领域**: 机器人 / 灵巧抓取  
-**关键词**: 灵巧抓取, 视觉语言模型, Flow Matching, 语义部件抓取, 大规模数据集
+**关键词**: 灵巧抓取, 视觉语言模型, Flow Matching, 语义部件抓取, 大规模数据集  
+**网页版**: [https://papernotes.org/ICCV2025/robotics/dexvlg_dexterous_vision-language-grasp_model_at_scale/](https://papernotes.org/ICCV2025/robotics/dexvlg_dexterous_vision-language-grasp_model_at_scale/)  
 
 ## 一句话总结
 提出DexVLG——首个大规模视觉-语言-灵巧抓取模型，构建了包含174K物体、1.7亿抓取姿态的DexGraspNet 3.0数据集（带部件级语义标注），结合VLM和Flow Matching姿态预测头，在仿真中实现76%+零样本执行成功率，并在真实世界中完成语义对齐的灵巧抓取。

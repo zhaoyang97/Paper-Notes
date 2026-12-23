@@ -16,6 +16,9 @@ tags:
   - "EEG"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/riemannian_flow_matching_for_brain_connectivity_matrices_via_pullback_geometry/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/riemannian_flow_matching_for_brain_connectivity_matrices_via_pullback_geometry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Riemannian Flow Matching for Brain Connectivity Matrices via Pullback Geometry
 
 **会议**: NeurIPS 2025  
@@ -24,6 +27,7 @@ tags:
 **代码**: [github.com/antoinecollas/DiffeoCFM](https://github.com/antoinecollas/DiffeoCFM)  
 **领域**: 图像生成  
 **关键词**: 脑连接矩阵, 黎曼流匹配, 拉回几何, 条件流匹配, 对称正定矩阵, 相关矩阵, fMRI, EEG  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/riemannian_flow_matching_for_brain_connectivity_matrices_via_pullback_geometry/](https://papernotes.org/NeurIPS2025/medical_imaging/riemannian_flow_matching_for_brain_connectivity_matrices_via_pullback_geometry/)  
 
 ## 一句话总结
 

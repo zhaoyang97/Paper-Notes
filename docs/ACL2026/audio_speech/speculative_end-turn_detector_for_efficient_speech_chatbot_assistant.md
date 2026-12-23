@@ -13,13 +13,17 @@ tags:
   - "低延迟"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/speculative_end-turn_detector_for_efficient_speech_chatbot_assistant/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/speculative_end-turn_detector_for_efficient_speech_chatbot_assistant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Speculative End-Turn Detector for Efficient Speech Chatbot Assistant
 
 **会议**: ACL2026  
 **arXiv**: [2503.23439](https://arxiv.org/abs/2503.23439)  
 **代码**: 论文说明释放处理代码和 OpenETD 数据脚本，正文未给出完整仓库 URL  
 **领域**: 语音对话 / End-Turn Detection / 高效推理  
-**关键词**: 端点检测、语音聊天、OpenETD、协同推理、低延迟
+**关键词**: 端点检测、语音聊天、OpenETD、协同推理、低延迟  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/speculative_end-turn_detector_for_efficient_speech_chatbot_assistant/](https://papernotes.org/ACL2026/audio_speech/speculative_end-turn_detector_for_efficient_speech_chatbot_assistant/)  
 
 ## 一句话总结
 论文构建首个公开 end-turn detection 数据集 OpenETD，并提出 SpeculativeETD，让端侧 GRU 持续检测 speaking/non-speaking，只有遇到 200 ms 静音时才调用服务端 Wav2Vec2 区分 Gap 与 Pause，从而在真实语音上以 38 倍更低 FLOPs 和亚毫秒端侧延迟换取接近大模型的实时 turn-taking 效果。

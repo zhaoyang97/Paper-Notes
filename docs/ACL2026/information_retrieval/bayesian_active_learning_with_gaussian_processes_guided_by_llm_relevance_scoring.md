@@ -13,13 +13,17 @@ tags:
   - "贝叶斯优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/bayesian_active_learning_with_gaussian_processes_guided_by_llm_relevance_scoring/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/bayesian_active_learning_with_gaussian_processes_guided_by_llm_relevance_scoring/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bayesian Active Learning with Gaussian Processes Guided by LLM Relevance Scoring
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.17906](https://arxiv.org/abs/2604.17906)  
 **代码**: [GitHub](https://github.com/junieberry/BAGEL)  
 **领域**: Information Retrieval  
-**关键词**: 段落检索, 高斯过程, 主动学习, LLM重排序, 贝叶斯优化
+**关键词**: 段落检索, 高斯过程, 主动学习, LLM重排序, 贝叶斯优化  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/bayesian_active_learning_with_gaussian_processes_guided_by_llm_relevance_scoring/](https://papernotes.org/ACL2026/information_retrieval/bayesian_active_learning_with_gaussian_processes_guided_by_llm_relevance_scoring/)  
 
 ## 一句话总结
 

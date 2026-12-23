@@ -13,6 +13,9 @@ tags:
   - "I2V"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_generation/realcam-i2v_real-world_image-to-video_generation_with_interactive_complex_camera/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/realcam-i2v_real-world_image-to-video_generation_with_interactive_complex_camera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RealCam-I2V: Real-World Image-to-Video Generation with Interactive Complex Camera Control
 
 **会议**: ICCV 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://zgctroy.github.io/RealCam-I2V](https://zgctroy.github.io/RealCam-I2V)  
 **领域**: 3D视觉 / 可控视频生成 / 相机控制  
 **关键词**: Camera Control, Metric Depth, Video Diffusion, Noise Shaping, I2V  
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/realcam-i2v_real-world_image-to-video_generation_with_interactive_complex_camera/](https://papernotes.org/ICCV2025/video_generation/realcam-i2v_real-world_image-to-video_generation_with_interactive_complex_camera/)  
 
 ## 一句话总结
 提出 RealCam-I2V，通过集成单目度量深度估计构建3D场景实现度量尺度对齐训练，并提供交互式3D场景轨迹绘制界面和场景约束噪声整形机制，解决了现有轨迹引导I2V方法的尺度不一致和真实世界可用性问题。

@@ -12,13 +12,17 @@ tags:
   - "跨模态对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/social_computing/ido_incongruity-aware_distribution_optimization_for_multimodal_fake_news_detecti/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/social_computing/ido_incongruity-aware_distribution_optimization_for_multimodal_fake_news_detecti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IDO: Incongruity-Aware Distribution Optimization for Multimodal Fake News Detection
 
 **会议**: ICML 2026  
 **arXiv**: [2605.29116](https://arxiv.org/abs/2605.29116)  
 **代码**: 待确认  
 **领域**: 社会计算 / 多模态学习 / 假新闻检测  
-**关键词**: 多模态假新闻, 模态间不一致, 分布优化, 跨模态对齐
+**关键词**: 多模态假新闻, 模态间不一致, 分布优化, 跨模态对齐  
+**网页版**: [https://papernotes.org/ICML2026/social_computing/ido_incongruity-aware_distribution_optimization_for_multimodal_fake_news_detecti/](https://papernotes.org/ICML2026/social_computing/ido_incongruity-aware_distribution_optimization_for_multimodal_fake_news_detecti/)  
 
 ## 一句话总结
 IDO 通过**显式建模模态间不一致性**作为可学习的分布优化目标——同时拉近真新闻的多模态嵌入并扩大假新闻的不一致，在 Weibo / Twitter / Fakeddit 上 F1 较 SOTA 提升 3-7%、对未见过的假新闻泛化能力显著提升。

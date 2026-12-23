@@ -13,13 +13,17 @@ tags:
   - "社会行为建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/resonance_learning_to_predict_social-aware_pedestrian_trajectories_as_co-vibrati/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/resonance_learning_to_predict_social-aware_pedestrian_trajectories_as_co-vibrati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Resonance: Learning to Predict Social-Aware Pedestrian Trajectories as Co-Vibrations
 
 **会议**: ICCV 2025  
 **arXiv**: [2412.02447](https://arxiv.org/abs/2412.02447)  
 **代码**: [https://github.com/cocoon2wong/Re](https://github.com/cocoon2wong/Re)  
 **领域**: 自动驾驶 / 行人轨迹预测  
-**关键词**: 行人轨迹预测, 振动分解, 共振交互, 频谱表示, 社会行为建模
+**关键词**: 行人轨迹预测, 振动分解, 共振交互, 频谱表示, 社会行为建模  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/resonance_learning_to_predict_social-aware_pedestrian_trajectories_as_co-vibrati/](https://papernotes.org/ICCV2025/autonomous_driving/resonance_learning_to_predict_social-aware_pedestrian_trajectories_as_co-vibrati/)  
 
 ## 一句话总结
 本文提出 Resonance (Re) 模型，将行人轨迹预测分解为多个"振动"的叠加——线性基底、自偏置（self-bias）和共振偏置（resonance-bias），利用轨迹频谱的相似性模拟社会交互中的"共振"现象，在 ETH-UCY、SDD、NBA、nuScenes 等数据集上验证了方法的有效性。

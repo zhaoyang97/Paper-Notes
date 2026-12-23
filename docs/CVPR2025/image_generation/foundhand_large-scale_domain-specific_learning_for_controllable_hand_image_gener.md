@@ -13,13 +13,17 @@ tags:
   - "新视角合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/foundhand_large-scale_domain-specific_learning_for_controllable_hand_image_gener/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/foundhand_large-scale_domain-specific_learning_for_controllable_hand_image_gener/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FoundHand: Large-Scale Domain-Specific Learning for Controllable Hand Image Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.02690](https://arxiv.org/abs/2412.02690)  
 **代码**: [https://ivl.cs.brown.edu/research/foundhand.html](https://ivl.cs.brown.edu/research/foundhand.html)  
 **领域**: 扩散模型 / 图像生成 / 3D视觉  
-**关键词**: 手部图像生成, 领域专用扩散模型, 2D关键点控制, 手势迁移, 新视角合成
+**关键词**: 手部图像生成, 领域专用扩散模型, 2D关键点控制, 手势迁移, 新视角合成  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/foundhand_large-scale_domain-specific_learning_for_controllable_hand_image_gener/](https://papernotes.org/CVPR2025/image_generation/foundhand_large-scale_domain-specific_learning_for_controllable_hand_image_gener/)  
 
 ## 一句话总结
 提出 FoundHand，一个在千万级手部数据集（FoundHand-10M）上训练的领域专用扩散模型，以 2D 关键点热力图为通用控制表示，实现精确的手部姿态/视角控制和外观保持，并展现出修复畸形手、视频生成、手物交互视频等零样本涌现能力。

@@ -13,13 +13,17 @@ tags:
   - "几何处理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/volumetric_functional_maps/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/volumetric_functional_maps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Volumetric Functional Maps
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Maggioli_Volumetric_Functional_Maps_CVPR_2026_paper.html)  
 **代码**: https://github.com/filthynobleman/vol-fmaps  
 **领域**: 几何匹配与定位  
-**关键词**: 函数映射, 体积对应, 拉普拉斯谱, 四面体网格, 几何处理
+**关键词**: 函数映射, 体积对应, 拉普拉斯谱, 四面体网格, 几何处理  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/volumetric_functional_maps/](https://papernotes.org/CVPR2026/localization_slam/volumetric_functional_maps/)  
 
 ## 一句话总结
 本文首次把表面几何处理里成熟的 functional maps（函数映射）框架搬到 3D 体积（四面体网格）上：用体积拉普拉斯算子的特征函数构造一个与离散化无关的函数空间，从而在体内部建立稠密对应，支持连通性迁移、分割迁移、实体纹理等应用，并且反过来还能让经典的表面形状匹配更准。

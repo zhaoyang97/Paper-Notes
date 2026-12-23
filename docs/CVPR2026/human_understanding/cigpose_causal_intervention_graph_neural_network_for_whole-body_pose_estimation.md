@@ -13,13 +13,17 @@ tags:
   - "反事实干预"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/cigpose_causal_intervention_graph_neural_network_for_whole-body_pose_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/cigpose_causal_intervention_graph_neural_network_for_whole-body_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CIGPose: Causal Intervention Graph Neural Network for Whole-Body Pose Estimation
 
 **会议**: CVPR2026  
 **arXiv**: [2603.09418](https://arxiv.org/abs/2603.09418)  
 **代码**: [53mins/CIGPose](https://github.com/53mins/CIGPose)  
 **领域**: 人体理解  
-**关键词**: 全身姿态估计, 因果推断, 图神经网络, 结构因果模型, 反事实干预
+**关键词**: 全身姿态估计, 因果推断, 图神经网络, 结构因果模型, 反事实干预  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/cigpose_causal_intervention_graph_neural_network_for_whole-body_pose_estimation/](https://papernotes.org/CVPR2026/human_understanding/cigpose_causal_intervention_graph_neural_network_for_whole-body_pose_estimation/)  
 
 ## 一句话总结
 

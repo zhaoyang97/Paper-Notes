@@ -13,13 +13,17 @@ tags:
   - "真实性对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/hallucination/cat-po_cross-modal_adaptive_token-rewards_for_preference_optimization_in_truthfu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/cat-po_cross-modal_adaptive_token-rewards_for_preference_optimization_in_truthfu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cat-PO: Cross-modal Adaptive Token-rewards for Preference Optimization in Truthful Multimodal LLMs
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=iIbe6qDN0A](https://openreview.net/forum?id=iIbe6qDN0A)  
 **代码**: https://github.com/gavinzzx/CatPO  
 **领域**: 多模态VLM / 幻觉抑制 / 偏好优化  
-**关键词**: 多模态幻觉, DPO, token 级奖励, 跨模态注意力, 真实性对齐
+**关键词**: 多模态幻觉, DPO, token 级奖励, 跨模态注意力, 真实性对齐  
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/cat-po_cross-modal_adaptive_token-rewards_for_preference_optimization_in_truthfu/](https://papernotes.org/ICLR2026/hallucination/cat-po_cross-modal_adaptive_token-rewards_for_preference_optimization_in_truthfu/)  
 
 ## 一句话总结
 针对多模态大模型的幻觉问题，本文提出 Cat-PO：在 DPO 偏好优化中，仅靠模型自身的跨模态注意力与相似度，为每个回答 token 计算全局/局部/语义三层视觉相关性，融合成一个平滑的 token 奖励来重新加权 DPO 损失并加上 token 级 KL 正则，从而对幻觉 token 做细粒度纠偏，在 AMBER-Generation、MM-Hal 等基准上比现有 SOTA 高 7%–15%。

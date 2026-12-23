@@ -13,6 +13,9 @@ tags:
   - "渐进式课程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/atoken_a_unified_tokenizer_for_vision/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/atoken_a_unified_tokenizer_for_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AToken: A Unified Tokenizer for Vision
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（Apple，未公布）  
 **领域**: 多模态VLM / 视觉 tokenizer  
 **关键词**: 统一视觉 tokenizer, 4D 表示, 重建与理解, 无对抗训练, 渐进式课程  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/atoken_a_unified_tokenizer_for_vision/](https://papernotes.org/CVPR2026/multimodal_vlm/atoken_a_unified_tokenizer_for_vision/)  
 
 ## 一句话总结
 AToken 把图像、视频、3D 资产统一编码进一个共享的稀疏 4D latent 空间，用一套纯 Transformer + 无对抗 Gram 损失同时做到高保真重建和语义理解，单模型在三种模态上都拿到接近专用方法的成绩（图像 0.21 rFID / 82.2% ImageNet，视频 3.01 rFVD，3D 28.3 PSNR / 90.9%）。

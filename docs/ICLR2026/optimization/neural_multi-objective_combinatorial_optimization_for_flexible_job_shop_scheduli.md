@@ -14,6 +14,9 @@ tags:
   - "PPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/neural_multi-objective_combinatorial_optimization_for_flexible_job_shop_scheduli/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/neural_multi-objective_combinatorial_optimization_for_flexible_job_shop_scheduli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Multi-Objective Combinatorial Optimization for Flexible Job Shop Scheduling Problems
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/ai-for-decision-making-tue/Neural_Multi-Objective_CO_for_FJSP](https://github.com/ai-for-decision-making-tue/Neural_Multi-Objective_CO_for_FJSP)  
 **领域**: optimization  
 **关键词**: 神经组合优化, 柔性作业车间调度, 多目标优化, 分解策略, 偏好条件注意力, PPO  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/neural_multi-objective_combinatorial_optimization_for_flexible_job_shop_scheduli/](https://papernotes.org/ICLR2026/optimization/neural_multi-objective_combinatorial_optimization_for_flexible_job_shop_scheduli/)  
 
 ## 一句话总结
 用**单个**偏好条件化的注意力网络 + 分解式 PPO，一次训练就能为多目标柔性作业车间调度（MOFJSP）生成覆盖各种 trade-off 的整条 Pareto 前沿，效果和速度都远超进化算法。

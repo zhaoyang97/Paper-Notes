@@ -15,13 +15,17 @@ tags:
   - "时序定位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/task_preference_optimization_improving_multimodal_large_language_models_with_vis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/task_preference_optimization_improving_multimodal_large_language_models_with_vis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task Preference Optimization: Improving Multimodal Large Language Models with Vision Task Alignment
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.19326](https://arxiv.org/abs/2412.19326)  
 **代码**: [https://github.com/OpenGVLab/TPO](https://github.com/OpenGVLab/TPO)  
 **领域**: LLM对齐  
-**关键词**: MLLM, 多任务学习, 任务对齐, 视觉感知头, 视频理解, 目标跟踪, 时序定位
+**关键词**: MLLM, 多任务学习, 任务对齐, 视觉感知头, 视频理解, 目标跟踪, 时序定位  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/task_preference_optimization_improving_multimodal_large_language_models_with_vis/](https://papernotes.org/CVPR2025/multimodal_vlm/task_preference_optimization_improving_multimodal_large_language_models_with_vis/)  
 
 ## 一句话总结
 提出 Task Preference Optimization（TPO），通过可学习的任务 token 将视觉任务专用头（区域定位/时序定位/分割）接入 MLLM，利用视觉任务标注作为"任务偏好"反向优化 MLLM，在不损害对话能力的前提下大幅提升细粒度视觉理解，VideoChat 基线上平均提升 14.6%。

@@ -13,6 +13,9 @@ tags:
   - "事实准确性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_alignment/logu_longform_gen_uncertainty/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/logu_longform_gen_uncertainty/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoGU: Long-form Generation with Uncertainty Expressions
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/rhyang2021/LoGU](https://github.com/rhyang2021/LoGU)  
 **领域**: 其他  
 **关键词**: 不确定性表达, 长文本生成, 幻觉缓解, SFT+DPO, 事实准确性  
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/logu_longform_gen_uncertainty/](https://papernotes.org/ACL2025/llm_alignment/logu_longform_gen_uncertainty/)  
 
 ## 一句话总结
 定义"长文本不确定性生成"（LoGU）任务，识别不确定性抑制和不确定性错位两个子挑战，提出基于分解的数据构造框架和 SFT+DPO 两阶段训练流水线，使 LLM 在长文本生成中对不确定事实显式表达不确定性，在三个数据集上将 Llama3-8B 的事实准确率从 51.9% 提升到 71.6%，错误声明数从 20.4 降到 5.81。

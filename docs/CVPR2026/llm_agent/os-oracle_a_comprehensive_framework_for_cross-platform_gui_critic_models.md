@@ -13,13 +13,17 @@ tags:
   - "跨平台基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_agent/os-oracle_a_comprehensive_framework_for_cross-platform_gui_critic_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/os-oracle_a_comprehensive_framework_for_cross-platform_gui_critic_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OS-Oracle: A Comprehensive Framework for Cross-Platform GUI Critic Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_OS-Oracle_A_Comprehensive_Framework_for_Cross-Platform_GUI_Critic_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/numbmelon/OS-Oracle  
 **领域**: Agent  
-**关键词**: GUI Agent, Critic Model, 硬负样本合成, GRPO, 跨平台基准
+**关键词**: GUI Agent, Critic Model, 硬负样本合成, GRPO, 跨平台基准  
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/os-oracle_a_comprehensive_framework_for_cross-platform_gui_critic_models/](https://papernotes.org/CVPR2026/llm_agent/os-oracle_a_comprehensive_framework_for_cross-platform_gui_critic_models/)  
 
 ## 一句话总结
 针对"看屏幕操作电脑"的 GUI agent 缺乏可靠的逐步判错器这一痛点，OS-Oracle 用一条从正样本轨迹自动伪造四类典型错误动作的数据流水线造出 31 万条 critic 样本，再用 SFT + 一致性保持的 CP-GRPO 两阶段训练出 7B critic 模型，并配套首个覆盖移动/网页/桌面的人工标注 critic 基准 OS-Critic Bench，开源模型里拿到 SOTA 并能实测提升 UI-TARS 的任务成功率。

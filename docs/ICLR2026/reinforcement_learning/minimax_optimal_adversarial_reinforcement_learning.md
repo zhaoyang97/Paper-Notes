@@ -14,6 +14,9 @@ tags:
   - "次线性 regret"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/minimax_optimal_adversarial_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/minimax_optimal_adversarial_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Minimax Optimal Adversarial Reinforcement Learning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 未提供（理论论文）  
 **领域**: 强化学习 / 在线学习 / 对抗 MDP  
 **关键词**: 对抗转移核, 历史依赖策略, FTRL, 轨迹占用测度, minimax 最优, 次线性 regret  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/minimax_optimal_adversarial_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/minimax_optimal_adversarial_reinforcement_learning/)  
 
 ## 一句话总结
 本文首次证明：在转移核被对手任意选择（fully adversarial）的 episodic MDP 中，仍可达到次线性 regret，提出 AD-FTRL 算法把 regret 压到 $\tilde{O}(\sqrt{(|S||A|)^K T})$，并构造匹配下界证明其 minimax 最优。

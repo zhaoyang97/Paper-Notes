@@ -13,6 +13,9 @@ tags:
   - "自动化智能体优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/rrsi_regularized_recursive_self-improvement_of_agent_harnesses/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/rrsi_regularized_recursive_self-improvement_of_agent_harnesses/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RRSI: Regularized Recursive Self-Improvement of Agent Harnesses
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=75PPLZgaUM](https://openreview.net/forum?id=75PPLZgaUM)  
 **代码**: [https://github.com/google-research/rrsi](https://github.com/google-research/rrsi)  
 **领域**: LLM Agent  
-**关键词**: Agent Harness, 递归自我改进, 正则化, 分布外泛化, 自动化智能体优化
+**关键词**: Agent Harness, 递归自我改进, 正则化, 分布外泛化, 自动化智能体优化  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/rrsi_regularized_recursive_self-improvement_of_agent_harnesses/](https://papernotes.org/ICLR2027/llm_agent/rrsi_regularized_recursive_self-improvement_of_agent_harnesses/)  
 
 ## 一句话总结
 本文提出面向智能体脚手架（Agent Harness）递归自我改进的正则化框架 RRSI，通过在候选提议侧施加退火稀疏预算与历史证据探索、在候选筛选侧施加泄露审查、噪声容忍下界、复杂度感知准入和结构剪枝，在不限制可编辑空间的前提下，在三大领域八个基准上实现了最高 +6.0 的演化集提升和最高 +4.3 的分布外泛化提升，同时将推理策略 token 消耗比无正则演化降低 30% 以上。

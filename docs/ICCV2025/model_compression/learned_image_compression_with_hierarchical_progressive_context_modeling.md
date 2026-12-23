@@ -13,13 +13,17 @@ tags:
   - "渐进融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/model_compression/learned_image_compression_with_hierarchical_progressive_context_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/learned_image_compression_with_hierarchical_progressive_context_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learned Image Compression with Hierarchical Progressive Context Modeling
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.19125](https://arxiv.org/abs/2507.19125)  
 **代码**: [github.com/lyq133/LIC-HPCM](https://github.com/lyq133/LIC-HPCM)  
 **领域**: 图像压缩  
-**关键词**: 学习图像压缩, 上下文建模, 熵编码, 层次编码, 渐进融合
+**关键词**: 学习图像压缩, 上下文建模, 熵编码, 层次编码, 渐进融合  
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/learned_image_compression_with_hierarchical_progressive_context_modeling/](https://papernotes.org/ICCV2025/model_compression/learned_image_compression_with_hierarchical_progressive_context_modeling/)  
 
 ## 一句话总结
 

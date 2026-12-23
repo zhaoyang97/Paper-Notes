@@ -13,13 +13,17 @@ tags:
   - "文本相机控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/3d-aware_implicit_motion_control_for_view-adaptive_human_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/3d-aware_implicit_motion_control_for_view-adaptive_human_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D-Aware Implicit Motion Control for View-Adaptive Human Video Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fang_3D-Aware_Implicit_Motion_Control_for_View-Adaptive_Human_Video_Generation_CVPR_2026_paper.html)  
 **代码**: [项目主页](https://hjrphoebus.github.io/3DiMo)（暂未见代码仓库）  
 **领域**: 视频生成 / 扩散模型 / 人体动画  
-**关键词**: 人体运动控制、隐式运动表示、3D 感知、视频扩散、文本相机控制
+**关键词**: 人体运动控制、隐式运动表示、3D 感知、视频扩散、文本相机控制  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/3d-aware_implicit_motion_control_for_view-adaptive_human_video_generation/](https://papernotes.org/CVPR2026/video_generation/3d-aware_implicit_motion_control_for_view-adaptive_human_video_generation/)  
 
 ## 一句话总结
 3DiMo 把人体运动控制从「依赖外部 SMPL 重建」改成「与视频生成器联合端到端学一套视角无关的隐式运动 token」，靠跨注意力语义注入 + 多视角富数据监督让模型从 2D 驱动帧里恢复真正的 3D 运动，从而在忠实复现动作的同时支持文本自由控制相机视角，运动保真度和画质都显著超过 2D 姿态与 SMPL 基线。

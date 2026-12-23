@@ -13,13 +13,17 @@ tags:
   - "可分离路由"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/smolora_exploring_and_defying_dual_catastrophic_forgetting_in_continual_visual_i/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/smolora_exploring_and_defying_dual_catastrophic_forgetting_in_continual_visual_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SMoLoRA: Exploring and Defying Dual Catastrophic Forgetting in Continual Visual Instruction Tuning
 
 **会议**: ICCV 2025  
 **arXiv**: [2411.13949](https://arxiv.org/abs/2411.13949)  
 **代码**: [https://github.com/Minato-Zackie/SMoLoRA](https://github.com/Minato-Zackie/SMoLoRA)  
 **领域**: 多模态VLM  
-**关键词**: 持续学习, 视觉指令微调, 灾难性遗忘, 混合专家LoRA, 可分离路由
+**关键词**: 持续学习, 视觉指令微调, 灾难性遗忘, 混合专家LoRA, 可分离路由  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/smolora_exploring_and_defying_dual_catastrophic_forgetting_in_continual_visual_i/](https://papernotes.org/ICCV2025/multimodal_vlm/smolora_exploring_and_defying_dual_catastrophic_forgetting_in_continual_visual_i/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "色彩映射"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_restoration/learning_pixel-adaptive_multi-layer_perceptrons_for_real-time_image_enhancement/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_restoration/learning_pixel-adaptive_multi-layer_perceptrons_for_real-time_image_enhancement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Pixel-adaptive Multi-layer Perceptrons for Real-time Image Enhancement
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.12135](https://arxiv.org/abs/2507.12135)  
 **代码**: [GitHub](https://github.com/LabShuHangGU/BPAM)  
 **领域**: 图像修复  
-**关键词**: 图像增强, 双边网格, 像素自适应MLP, 实时处理, 色彩映射
+**关键词**: 图像增强, 双边网格, 像素自适应MLP, 实时处理, 色彩映射  
+**网页版**: [https://papernotes.org/ICCV2025/image_restoration/learning_pixel-adaptive_multi-layer_perceptrons_for_real-time_image_enhancement/](https://papernotes.org/ICCV2025/image_restoration/learning_pixel-adaptive_multi-layer_perceptrons_for_real-time_image_enhancement/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "即插即用课程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/toward_diffusible_high-dimensional_latent_spaces_a_frequency_perspective/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/toward_diffusible_high-dimensional_latent_spaces_a_frequency_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Diffusible High-Dimensional Latent Spaces: A Frequency Perspective
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lai_Toward_Diffusible_High-Dimensional_Latent_Spaces_A_Frequency_Perspective_CVPR_2026_paper.html)  
 **代码**: 项目页 https://bolinlai.github.io/projects/FreqWarm （未见正式代码仓）  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 潜在扩散, 高维潜空间, 频率分析, 自编码器, 即插即用课程
+**关键词**: 潜在扩散, 高维潜空间, 频率分析, 自编码器, 即插即用课程  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/toward_diffusible_high-dimensional_latent_spaces_a_frequency_perspective/](https://papernotes.org/CVPR2026/image_generation/toward_diffusible_high-dimensional_latent_spaces_a_frequency_perspective/)  
 
 ## 一句话总结
 作者用频率扰动实验拆开了潜在扩散里"重建越好、生成反而越差"的高维 trade-off——根因是解码器极度依赖高频潜在分量、而编码器恰恰会丢掉高频——并据此提出 FreqWarm：训练早期先用低通滤波后的图像喂扩散模型做高频"热身"、再切回全频微调，不动任何自编码器就把多个高维 VAE 的 gFID 降了 4~14 分。

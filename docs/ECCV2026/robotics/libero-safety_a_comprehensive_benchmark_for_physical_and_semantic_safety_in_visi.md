@@ -13,6 +13,9 @@ tags:
   - "数据生成管线"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/robotics/libero-safety_a_comprehensive_benchmark_for_physical_and_semantic_safety_in_visi/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/robotics/libero-safety_a_comprehensive_benchmark_for_physical_and_semantic_safety_in_visi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LIBERO-Safety: A Comprehensive Benchmark for Physical and Semantic Safety in Vision-Language-Action Models
 
 **会议**: ECCV 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [Project Page](https://libero-safety.github.io/)  
 **代码**: [https://github.com/LIBERO-SAFETY/LIBERO-Safety](https://github.com/LIBERO-SAFETY/LIBERO-Safety)  
 **领域**: robotics  
-**关键词**: VLA安全, 机器人基准测试, 碰撞避免, 语义安全, 数据生成管线
+**关键词**: VLA安全, 机器人基准测试, 碰撞避免, 语义安全, 数据生成管线  
+**网页版**: [https://papernotes.org/ECCV2026/robotics/libero-safety_a_comprehensive_benchmark_for_physical_and_semantic_safety_in_visi/](https://papernotes.org/ECCV2026/robotics/libero-safety_a_comprehensive_benchmark_for_physical_and_semantic_safety_in_visi/)  
 
 ## 一句话总结
 本文提出 LIBERO-Safety，一个通过参数化场景定义语言（UBDDL）程序化生成安全性关键场景、以 keypose 驱动的大规模无碰撞演示数据管线（19664 条）、以及五维安全任务分类体系（75 个任务）来系统评估 VLA 模型物理安全与语义安全的全面基准，揭示了当前 VLA 模型在泛化能力与安全执行之间存在根本性张力——高多样性训练虽能提升安全轨迹质量，但任务成功率仍受制于次优轨迹合成与语义错配。

@@ -13,13 +13,17 @@ tags:
   - "课程学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/zipvoice-dialog_non-autoregressive_spoken_dialogue_generation_with_flow_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/zipvoice-dialog_non-autoregressive_spoken_dialogue_generation_with_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ZipVoice-Dialog: Non-Autoregressive Spoken Dialogue Generation with Flow Matching
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2507.09318](https://arxiv.org/abs/2507.09318)  
 **代码**: [https://github.com/k2-fsa/ZipVoice](https://github.com/k2-fsa/ZipVoice)  
 **领域**: 图像生成  
-**关键词**: 对话语音生成, 非自回归, 流匹配, 说话人轮次, 课程学习
+**关键词**: 对话语音生成, 非自回归, 流匹配, 说话人轮次, 课程学习  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/zipvoice-dialog_non-autoregressive_spoken_dialogue_generation_with_flow_matching/](https://papernotes.org/ACL2026/audio_speech/zipvoice-dialog_non-autoregressive_spoken_dialogue_generation_with_flow_matching/)  
 
 ## 一句话总结
 

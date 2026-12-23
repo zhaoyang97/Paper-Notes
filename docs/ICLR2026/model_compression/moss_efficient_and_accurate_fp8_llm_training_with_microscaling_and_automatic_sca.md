@@ -14,6 +14,9 @@ tags:
   - "LLM 预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/moss_efficient_and_accurate_fp8_llm_training_with_microscaling_and_automatic_sca/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/moss_efficient_and_accurate_fp8_llm_training_with_microscaling_and_automatic_sca/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MOSS: Efficient and Accurate FP8 LLM Training with Microscaling and Automatic Scaling
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 模型压缩 / FP8 低精度训练  
 **关键词**: FP8 训练, 微缩放 (Microscaling), MXFP8, 自动缩放, 量化, LLM 预训练  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/moss_efficient_and_accurate_fp8_llm_training_with_microscaling_and_automatic_sca/](https://papernotes.org/ICLR2026/model_compression/moss_efficient_and_accurate_fp8_llm_training_with_microscaling_and_automatic_sca/)  
 
 ## 一句话总结
 MOSS 用「两级微缩放」量化敏感激活、用「自动缩放」预测权重缩放因子，让 7B 模型的 FP8 训练在精度无损追平 BF16 的同时把吞吐拉高到 1.34×。

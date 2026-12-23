@@ -13,13 +13,17 @@ tags:
   - "依赖图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/goat_a_training_framework_for_goal-oriented_agent_with_tools/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/goat_a_training_framework_for_goal-oriented_agent_with_tools/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GOAT: A Training Framework for Goal-Oriented Agent with Tools
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2510.12218](https://arxiv.org/abs/2510.12218)  
 **代码**: https://github.com/KU-MIIL/GOAT (有)  
 **领域**: LLM Agent / 工具使用  
-**关键词**: 目标导向、API 调用、合成数据、call-first 生成、依赖图
+**关键词**: 目标导向、API 调用、合成数据、call-first 生成、依赖图  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/goat_a_training_framework_for_goal-oriented_agent_with_tools/](https://papernotes.org/ACL2026/llm_agent/goat_a_training_framework_for_goal-oriented_agent_with_tools/)  
 
 ## 一句话总结
 GOAT 通过从 API 文档自动构建"依赖图 + call-first 合成数据"的流水线，让开源小模型在无需人工标注的情况下学会把高层目标拆成一串相互依赖的 API 调用，在 RestBench / API-Bank / 自建的 GOATBench 上把开源模型推到 SOTA，部分场景甚至超过闭源大模型。

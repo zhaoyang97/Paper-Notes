@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_safety/temporal_unlearnable_examples_preventing_personal_video_data_from_unauthorized_e/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/temporal_unlearnable_examples_preventing_personal_video_data_from_unauthorized_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Unlearnable Examples: Preventing Personal Video Data from Unauthorized Exploitation
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.07483](https://arxiv.org/abs/2507.07483)  
 **代码**: 无  
 **领域**: LLM安全  
-**关键词**: 视频数据隐私, 不可学习样本, 视觉目标跟踪, 生成式扰动, 对比学习
+**关键词**: 视频数据隐私, 不可学习样本, 视觉目标跟踪, 生成式扰动, 对比学习  
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/temporal_unlearnable_examples_preventing_personal_video_data_from_unauthorized_e/](https://papernotes.org/ICCV2025/llm_safety/temporal_unlearnable_examples_preventing_personal_video_data_from_unauthorized_e/)  
 
 ## 一句话总结
 本文首次研究防止视频数据被深度跟踪器未授权使用的问题，提出基于 DiT 的生成式框架生成时序不可学习样本（TUE），通过时间对比损失使跟踪器依赖扰动噪声进行时序匹配而非学习真实数据结构，实现了跨模型、跨数据集和跨任务的强可迁移性。

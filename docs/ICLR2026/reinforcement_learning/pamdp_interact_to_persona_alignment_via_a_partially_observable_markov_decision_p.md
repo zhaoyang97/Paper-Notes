@@ -13,13 +13,17 @@ tags:
   - "多轮对话"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/pamdp_interact_to_persona_alignment_via_a_partially_observable_markov_decision_p/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/pamdp_interact_to_persona_alignment_via_a_partially_observable_markov_decision_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PAMDP: Interact to Persona Alignment via a Partially Observable Markov Decision Process
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tNWZVoVPzZ](https://openreview.net/forum?id=tNWZVoVPzZ)  
 **代码**: 待确认  
 **领域**: 强化学习 / 对齐 / 个性化对话  
-**关键词**: 人格对齐, POMDP, 双 Critic, 连续隐动作, 多轮对话
+**关键词**: 人格对齐, POMDP, 双 Critic, 连续隐动作, 多轮对话  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/pamdp_interact_to_persona_alignment_via_a_partially_observable_markov_decision_p/](https://papernotes.org/ICLR2026/reinforcement_learning/pamdp_interact_to_persona_alignment_via_a_partially_observable_markov_decision_p/)  
 
 ## 一句话总结
 把"在多轮交互中逐步对齐到用户人格"这件事建模成一个用户画像不可观测的部分可观测马尔可夫决策过程（PAMDP），用一个连续隐空间动作的轻量 Actor 加上"部分状态 + 全状态"的双 Critic 做无偏优势估计，在离线数据集和在线模拟器上都拿到了更高的对齐胜率与累计回报。

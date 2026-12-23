@@ -13,6 +13,9 @@ tags:
   - "收敛加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/late-to-early_training_let_llms_learn_earlier_so_faster_and_better/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/late-to-early_training_let_llms_learn_earlier_so_faster_and_better/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Late-to-Early Training: 让 LLM 更早学到后期知识，从而更快更好
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 预训练 / 训练加速  
 **关键词**: 预训练加速, 表示对齐, 知识蒸馏, 模型成长, 收敛加速  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/late-to-early_training_let_llms_learn_earlier_so_faster_and_better/](https://papernotes.org/ICLR2026/llm_pretraining/late-to-early_training_let_llms_learn_earlier_so_faster_and_better/)  
 
 ## 一句话总结
 LET 用一个小很多（最多 10×）的开源预训练模型的**末层表示**去对齐目标大模型**早期训练步的早层表示**，让大模型在预训练初期就"提前"学到后期才会形成的知识，从而在 1.4B/7B 上实现约 1.6× 加速且下游准确率提升近 5%。

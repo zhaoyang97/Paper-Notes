@@ -13,13 +13,17 @@ tags:
   - "室内场景理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_understanding/go-n3rdet_geometry_optimized_nerf-enhanced_3d_object_detector/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/go-n3rdet_geometry_optimized_nerf-enhanced_3d_object_detector/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GO-N3RDet: Geometry Optimized NeRF-enhanced 3D Object Detector
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.15211](https://arxiv.org/abs/2503.15211)  
 **代码**: [https://github.com/ZechuanLi/GO-N3RDet](https://github.com/ZechuanLi/GO-N3RDet)  
 **领域**: 3D表示与场景理解  
-**关键词**: 多视图3D目标检测, NeRF, 体素优化, 不透明度估计, 室内场景理解
+**关键词**: 多视图3D目标检测, NeRF, 体素优化, 不透明度估计, 室内场景理解  
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/go-n3rdet_geometry_optimized_nerf-enhanced_3d_object_detector/](https://papernotes.org/CVPR2025/3d_understanding/go-n3rdet_geometry_optimized_nerf-enhanced_3d_object_detector/)  
 
 ## 一句话总结
 提出GO-N3RDet，通过位置信息嵌入的体素优化模块（PEOM）、双重重要性采样（DIS）和不透明度优化模块（OOM）三个协同模块，解决基于NeRF的多视图3D检测中缺乏3D位置信息和场景几何感知不足的问题，在ScanNet和ARKitScenes上建立了新SOTA。

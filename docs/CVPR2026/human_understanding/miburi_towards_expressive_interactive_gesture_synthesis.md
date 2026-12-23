@@ -13,13 +13,17 @@ tags:
   - "残差向量量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/miburi_towards_expressive_interactive_gesture_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/miburi_towards_expressive_interactive_gesture_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Miburi: Towards Expressive Interactive Gesture Synthesis
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.03282](https://arxiv.org/abs/2603.03282)  
 **代码**: [项目主页](https://vcai.mpi-inf.mpg.de/projects/MIBURI)  
 **领域**: 人体理解  
-**关键词**: 共语手势生成, 具身对话代理, 因果自回归, 实时生成, 残差向量量化
+**关键词**: 共语手势生成, 具身对话代理, 因果自回归, 实时生成, 残差向量量化  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/miburi_towards_expressive_interactive_gesture_synthesis/](https://papernotes.org/CVPR2026/human_understanding/miburi_towards_expressive_interactive_gesture_synthesis/)  
 
 ## 一句话总结
 

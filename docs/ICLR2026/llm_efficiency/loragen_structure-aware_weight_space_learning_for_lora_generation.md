@@ -13,6 +13,9 @@ tags:
   - "零样本适配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/loragen_structure-aware_weight_space_learning_for_lora_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/loragen_structure-aware_weight_space_learning_for_lora_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoRAGen: Structure-Aware Weight Space Learning for LoRA Generation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/tsinghua-fib-lab/LoRAGen](https://github.com/tsinghua-fib-lab/LoRAGen)  
 **领域**: LLM 高效适配 / 参数生成 / LoRA  
 **关键词**: LoRA 生成, 权重空间学习, 隐扩散模型, MoE, 零样本适配  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/loragen_structure-aware_weight_space_learning_for_lora_generation/](https://papernotes.org/ICLR2026/llm_efficiency/loragen_structure-aware_weight_space_learning_for_lora_generation/)  
 
 ## 一句话总结
 LoRAGen 从「LoRA 参数空间本身的结构特性」出发，用作用在**完整适配矩阵 $\Delta W$ 上的权重空间损失** + **模块感知 MoE 解码器**，让隐扩散模型直接从自然语言任务描述生成 LoRA 参数，在分布内逼近任务专属 LoRA、在未见任务上零样本超越基线近 5 个点。

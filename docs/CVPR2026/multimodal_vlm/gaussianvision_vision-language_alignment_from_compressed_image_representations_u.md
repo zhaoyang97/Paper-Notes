@@ -13,6 +13,9 @@ tags:
   - "视觉token压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/gaussianvision_vision-language_alignment_from_compressed_image_representations_u/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/gaussianvision_vision-language_alignment_from_compressed_image_representations_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GaussianVision: Vision-Language Alignment from Compressed Image Representations using 2D Gaussian Splatting
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Tambe-Lab/GaussianVision  
 **领域**: 多模态VLM  
 **关键词**: 2D高斯泼溅, 视觉-语言对齐, CLIP, 图像压缩表示, 视觉token压缩  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/gaussianvision_vision-language_alignment_from_compressed_image_representations_u/](https://papernotes.org/CVPR2026/multimodal_vlm/gaussianvision_vision-language_alignment_from_compressed_image_representations_u/)  
 
 ## 一句话总结
 用一组各向异性 2D 高斯（位置+协方差+颜色）作为图像的紧凑替代表示喂给视觉-语言模型，通过"复用冻结的 RGB ViT 主干 + 轻量 splat 输入头 + 两阶段迁移训练"，在 12.8M DataComp 上把视觉输入压缩 3–23.5×、加载提速最高 31×，仍保住 RGB 基线 90–98% 的 38 数据集零样本精度，接入 LLaVA 后甚至在 6 个 VQA benchmark 上反超 RGB。

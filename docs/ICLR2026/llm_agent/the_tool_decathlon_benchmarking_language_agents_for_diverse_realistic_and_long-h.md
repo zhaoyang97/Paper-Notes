@@ -15,13 +15,17 @@ tags:
   - "执行式评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/the_tool_decathlon_benchmarking_language_agents_for_diverse_realistic_and_long-h/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/the_tool_decathlon_benchmarking_language_agents_for_diverse_realistic_and_long-h/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Tool Decathlon: Benchmarking Language Agents for Diverse, Realistic, and Long-Horizon Task Execution
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.25726](https://arxiv.org/abs/2510.25726)  
 **代码**: 待确认 (基于 MCP 服务器)  
 **领域**: LLM Agent / Benchmark / 工具使用  
-**关键词**: language agent, benchmark, MCP, tool calling, long-horizon, 多应用交互, 执行式评估
+**关键词**: language agent, benchmark, MCP, tool calling, long-horizon, 多应用交互, 执行式评估  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/the_tool_decathlon_benchmarking_language_agents_for_diverse_realistic_and_long-h/](https://papernotes.org/ICLR2026/llm_agent/the_tool_decathlon_benchmarking_language_agents_for_diverse_realistic_and_long-h/)  
 
 ## 一句话总结
 提出 Toolathlon，一个覆盖 32 个软件应用、604 个工具和 108 个任务的语言 Agent 基准，强调真实多样的环境状态和长程多步交互（平均约 20 轮工具调用），最强模型 Claude-4.5-Sonnet 仅达 38.6% 成功率。

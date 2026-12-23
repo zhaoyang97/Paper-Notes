@@ -13,6 +13,9 @@ tags:
   - "对比学习检索器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_reasoning/actishade_activating_overshadowed_knowledge_to_guide_multi-h/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/actishade_activating_overshadowed_knowledge_to_guide_multi-h/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ActiShade: Activating Overshadowed Knowledge to Guide Multi-Hop Reasoning in Large Language Models
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 暂无  
 **领域**: AIGC检测  
 **关键词**: 知识遮蔽、多跳推理、检索增强生成、高斯扰动检测、对比学习检索器  
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/actishade_activating_overshadowed_knowledge_to_guide_multi-h/](https://papernotes.org/AAAI2026/llm_reasoning/actishade_activating_overshadowed_knowledge_to_guide_multi-h/)  
 
 ## 一句话总结
 提出ActiShade框架，通过高斯噪声扰动检测LLM在多跳推理中被"遮蔽"的关键短语，结合定制对比学习检索器获取补充文档，迭代重构查询以减少知识遮蔽导致的错误累积，在HotpotQA/2WikiMQA/MuSiQue上显著超越DRAGIN等SOTA。

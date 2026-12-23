@@ -13,12 +13,16 @@ tags:
   - "视觉语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/memory_matters_boosting_training-free_zero-shot_temporal_action_localization_wit/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/memory_matters_boosting_training-free_zero-shot_temporal_action_localization_wit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memory Matters: Boosting Training-Free Zero-Shot Temporal Action Localization with a Learnable Lookup Table
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_Memory_Matters_Boosting_Training-Free_Zero-Shot_Temporal_Action_Localization_with_a_CVPR_2026_paper.html)  
 **领域**: 视频理解  
-**关键词**: 零样本时序动作定位、训练无关、测试时自适应、可学习查找表、视觉语言模型
+**关键词**: 零样本时序动作定位、训练无关、测试时自适应、可学习查找表、视觉语言模型  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/memory_matters_boosting_training-free_zero-shot_temporal_action_localization_wit/](https://papernotes.org/CVPR2026/video_understanding/memory_matters_boosting_training-free_zero-shot_temporal_action_localization_wit/)  
 
 ## 一句话总结
 针对"训练无关零样本时序动作定位（TF ZS-TAL）逐视频独立适配、用完即丢、无法积累历史知识"的问题，本文用一张**按动作类别维护、随测试流在线更新的可学习查找表（LLT）**把高置信度"易判帧"聚合成类别原型，再配一个轻量残差模块把查找项和文本原型对齐到当前视频，从而在不微调 VLM 的前提下让训练无关 ZS-TAL 跨视频复用知识，在 THUMOS'14（75/25 划分）上把平均 mAP 从 T3AL 的 9.2 提到 12.8（相对 +40%）。

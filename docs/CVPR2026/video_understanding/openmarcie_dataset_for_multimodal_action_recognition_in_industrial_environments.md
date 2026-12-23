@@ -13,13 +13,17 @@ tags:
   - "跨模态对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/openmarcie_dataset_for_multimodal_action_recognition_in_industrial_environments/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/openmarcie_dataset_for_multimodal_action_recognition_in_industrial_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenMarcie: Dataset for Multimodal Action Recognition in Industrial Environments
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.02390](https://arxiv.org/abs/2603.02390)  
 **代码**: 有（OpenMarcie 官网提供数据集与代码）  
 **领域**: 视频理解  
-**关键词**: 多模态数据集, 人体动作识别, 工业制造, 可穿戴传感器, 跨模态对齐
+**关键词**: 多模态数据集, 人体动作识别, 工业制造, 可穿戴传感器, 跨模态对齐  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/openmarcie_dataset_for_multimodal_action_recognition_in_industrial_environments/](https://papernotes.org/CVPR2026/video_understanding/openmarcie_dataset_for_multimodal_action_recognition_in_industrial_environments/)  
 
 ## 一句话总结
 

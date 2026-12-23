@@ -13,13 +13,17 @@ tags:
   - "Trellis"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/morphany3d_unleashing_the_power_of_structured_latent_in_3d_morphing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/morphany3d_unleashing_the_power_of_structured_latent_in_3d_morphing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MorphAny3D: Unleashing the Power of Structured Latent in 3D Morphing
 
 **会议**: CVPR 2026  
 **arXiv**: [2601.00204](https://arxiv.org/abs/2601.00204)  
 **代码**: [https://xiaokunsun.github.io/MorphAny3D.github.io/](https://xiaokunsun.github.io/MorphAny3D.github.io/)  
 **领域**: 图像生成 / 3D视觉  
-**关键词**: 3D变形, SLAT, 注意力机制, 无训练, Trellis
+**关键词**: 3D变形, SLAT, 注意力机制, 无训练, Trellis  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/morphany3d_unleashing_the_power_of_structured_latent_in_3d_morphing/](https://papernotes.org/CVPR2026/image_generation/morphany3d_unleashing_the_power_of_structured_latent_in_3d_morphing/)  
 
 ## 一句话总结
 提出 MorphAny3D，首个基于 Structured Latent（SLAT）表示的无训练 3D 变形框架，通过 Morphing Cross-Attention（MCA）融合源/目标信息保证结构合理、Temporal-Fused Self-Attention（TFSA）增强时序一致性、方向校正策略消除突变，在跨类别 3D 变形中实现了 SOTA 质量。

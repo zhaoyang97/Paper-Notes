@@ -13,6 +13,9 @@ tags:
   - "Multi-Perspective Decoding"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/3d_occupancy_prediction_with_low-resolution_queries_via_prototype-aware_view_tra/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/3d_occupancy_prediction_with_low-resolution_queries_via_prototype-aware_view_tra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProtoOcc: 3D Occupancy Prediction with Low-Resolution Queries via Prototype-aware View Transformation
 
 **会议**: CVPR 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://kuai-lab.github.io/cvpr2025protoocc](https://kuai-lab.github.io/cvpr2025protoocc)  
 **领域**: 自动驾驶 / 3D占用预测 / 视角变换  
 **关键词**: Occupancy Prediction, Prototype, View Transformation, Low-Resolution, Multi-Perspective Decoding  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/3d_occupancy_prediction_with_low-resolution_queries_via_prototype-aware_view_tra/](https://papernotes.org/CVPR2025/autonomous_driving/3d_occupancy_prediction_with_low-resolution_queries_via_prototype-aware_view_tra/)  
 
 ## 一句话总结
 提出ProtoOcc，通过**原型感知视角变换**将2D图像聚类原型映射到3D体素查询空间来增强低分辨率体素的上下文信息，配合**多视角占用解码**策略从增强的体素中重建高分辨率3D占用场景，用75%更小的体素分辨率仍能达到与高分辨率方法竞争的性能（Occ3D mIoU 37.80 vs PanoOcc 38.11）。

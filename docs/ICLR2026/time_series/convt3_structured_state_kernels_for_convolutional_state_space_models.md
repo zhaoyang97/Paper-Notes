@@ -13,13 +13,17 @@ tags:
   - "时空建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/convt3_structured_state_kernels_for_convolutional_state_space_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/convt3_structured_state_kernels_for_convolutional_state_space_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConvT3: Structured State Kernels for Convolutional State Space Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=w7csRoB5CO](https://openreview.net/forum?id=w7csRoB5CO)  
 **代码**: https://github.com/voltwin-dev/ConvT3 （有）  
 **领域**: 时间序列 / 动力系统 / 状态空间模型  
-**关键词**: 卷积状态空间模型, 三对角 Toeplitz 张量, 3×3 状态核, 并行扫描, 时空建模
+**关键词**: 卷积状态空间模型, 三对角 Toeplitz 张量, 3×3 状态核, 并行扫描, 时空建模  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/convt3_structured_state_kernels_for_convolutional_state_space_models/](https://papernotes.org/ICLR2026/time_series/convt3_structured_state_kernels_for_convolutional_state_space_models/)  
 
 ## 一句话总结
 ConvT3 把卷积状态空间模型（ConvSSM）里被迫退化成 $1\times1$ 的状态核扩展成等价的 $3\times3$ 卷积，做法是用"可对角化 SSM 矩阵 + 比例约束三对角 Toeplitz 张量"来构造状态张量，使其在保持线性时间并行扫描可训练的同时拥有更强的空间建模能力，在长程视频生成（Moving-MNIST）和物理系统（PDEBench）建模上取得 SOTA，且训练比 ConvS5 更稳定。

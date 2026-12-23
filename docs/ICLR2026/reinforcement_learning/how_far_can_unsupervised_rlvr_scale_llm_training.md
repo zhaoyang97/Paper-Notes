@@ -13,13 +13,17 @@ tags:
   - "test-time training"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/how_far_can_unsupervised_rlvr_scale_llm_training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/how_far_can_unsupervised_rlvr_scale_llm_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Far Can Unsupervised RLVR Scale LLM Training?
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.08660](https://arxiv.org/abs/2603.08660)  
 **代码**: [PRIME-RL/TTRL](https://github.com/PRIME-RL/TTRL)  
 **领域**: Reinforcement Learning  
-**关键词**: unsupervised RLVR, model collapse, intrinsic rewards, sharpening mechanism, test-time training
+**关键词**: unsupervised RLVR, model collapse, intrinsic rewards, sharpening mechanism, test-time training  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/how_far_can_unsupervised_rlvr_scale_llm_training/](https://papernotes.org/ICLR2026/reinforcement_learning/how_far_can_unsupervised_rlvr_scale_llm_training/)  
 
 ## 一句话总结
 

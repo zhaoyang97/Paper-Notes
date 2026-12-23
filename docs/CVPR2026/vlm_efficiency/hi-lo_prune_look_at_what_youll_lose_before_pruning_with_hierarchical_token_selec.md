@@ -13,13 +13,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/hi-lo_prune_look_at_what_youll_lose_before_pruning_with_hierarchical_token_selec/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/hi-lo_prune_look_at_what_youll_lose_before_pruning_with_hierarchical_token_selec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hi-Lo Prune: Look at What You'll Lose before Pruning with Hierarchical Token Selection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Hi-Lo_Prune_Look_at_What_Youll_Lose_before_Pruning_with_CVPR_2026_paper.html)  
 **代码**: https://github.com/sealost/Hi-Lo_Prune  
 **领域**: 模型压缩 / 多模态VLM / 推理加速  
-**关键词**: 视觉 token 剪枝, 免训练, 多模态大模型, 注意力融合, 推理加速
+**关键词**: 视觉 token 剪枝, 免训练, 多模态大模型, 注意力融合, 推理加速  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/hi-lo_prune_look_at_what_youll_lose_before_pruning_with_hierarchical_token_selec/](https://papernotes.org/CVPR2026/vlm_efficiency/hi-lo_prune_look_at_what_youll_lose_before_pruning_with_hierarchical_token_selec/)  
 
 ## 一句话总结
 本文针对多模态大模型（MLLM）视觉 token 过多导致推理昂贵的问题，提出免训练剪枝方法 Hi-Lo Prune——核心理念"剪之前先看看你会丢什么"：先用粗到细的分层选择定出保留 token 集和"最值得保留的待剪 token"候选集，再用 Prune-Aware Fusion 在浅层把候选集的信息迁移进保留 token，最后在指定层一次性删除其余 token，在 Qwen2/2.5/3-VL 与 LLaVA 上即便剪掉 90% token 仍稳超现有剪枝方法。

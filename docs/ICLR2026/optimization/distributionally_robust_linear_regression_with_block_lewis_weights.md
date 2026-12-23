@@ -14,6 +14,9 @@ tags:
   - "ℓ∞/ℓp 回归"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/distributionally_robust_linear_regression_with_block_lewis_weights/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/distributionally_robust_linear_regression_with_block_lewis_weights/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distributionally Robust Linear Regression with Block Lewis Weights
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 论文附带 Jupyter notebook（合成实验）  
 **领域**: optimization  
 **关键词**: 群体分布鲁棒优化, 最小最大回归, Block Lewis Weights, 加速近端方法, 准自和谐, ℓ∞/ℓp 回归  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/distributionally_robust_linear_regression_with_block_lewis_weights/](https://papernotes.org/ICLR2026/optimization/distributionally_robust_linear_regression_with_block_lewis_weights/)  
 
 ## 一句话总结
 本文为"经验群体分布鲁棒最小二乘"（即 min-max 群体回归）设计了一个迭代复杂度仅为 $\tilde{O}(\min\{\mathrm{rank}(A),m\}^{1/3}\varepsilon^{-2/3})$ 的二阶算法，关键是用 **block Lewis weights** 构造一个最优逼近椭球几何，配合加速近端方法，使迭代次数几乎不依赖群体数 $m$。

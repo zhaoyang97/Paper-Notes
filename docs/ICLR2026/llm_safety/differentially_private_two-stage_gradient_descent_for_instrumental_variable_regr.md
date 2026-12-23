@@ -13,13 +13,17 @@ tags:
   - "有限样本收敛"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/differentially_private_two-stage_gradient_descent_for_instrumental_variable_regr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/differentially_private_two-stage_gradient_descent_for_instrumental_variable_regr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentially Private Two-Stage Gradient Descent for Instrumental Variable Regression
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=XQDy4obYLZ](https://openreview.net/forum?id=XQDy4obYLZ)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 差分隐私, 工具变量回归, 两阶段最小二乘, 梯度扰动, 有限样本收敛
+**关键词**: 差分隐私, 工具变量回归, 两阶段最小二乘, 梯度扰动, 有限样本收敛  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/differentially_private_two-stage_gradient_descent_for_instrumental_variable_regr/](https://papernotes.org/ICLR2026/llm_safety/differentially_private_two-stage_gradient_descent_for_instrumental_variable_regr/)  
 
 ## 一句话总结
 本文提出 DP-2S-GD——第一个面向工具变量回归（IVaR）的差分隐私算法：把经典的两阶段最小二乘（2SLS）改写成两阶段梯度下降，在每步梯度更新里做逐样本裁剪并注入校准好的高斯噪声，从而满足 $\rho$-zCDP，并给出了显式刻画"优化—隐私—采样"三方权衡的有限样本收敛率。

@@ -13,6 +13,9 @@ tags:
   - "输入一致重构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/icdiffad_implicit_conditioning_diffusion_model_for_time_series_anomaly_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/icdiffad_implicit_conditioning_diffusion_model_for_time_series_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ICDiffAD: Implicit Conditioning Diffusion Model for Time Series Anomaly Detection
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 时间序列异常检测 / 扩散模型  
 **关键词**: 时间序列异常检测, 扩散模型, SNR 噪声调度, 隐式条件生成, 输入一致重构  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/icdiffad_implicit_conditioning_diffusion_model_for_time_series_anomaly_detection/](https://papernotes.org/ICLR2026/time_series/icdiffad_implicit_conditioning_diffusion_model_for_time_series_anomaly_detection/)  
 
 ## 一句话总结
 针对扩散模型用于时间序列异常检测时"从高斯噪声里随机重构、把正弦重建成余弦"的固有随机性问题，ICDiffAD 用一个基于信噪比（SNR）的噪声调度器和一个按样本估计最优腐蚀强度的隐式条件机制，让逆扩散从"部分腐蚀的输入"而非纯噪声出发，在保持生成灵活性的同时实现输入一致重构，把误报率砍掉 60%。

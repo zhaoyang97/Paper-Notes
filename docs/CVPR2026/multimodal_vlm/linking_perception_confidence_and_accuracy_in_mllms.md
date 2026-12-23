@@ -13,13 +13,17 @@ tags:
   - "视觉感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/linking_perception_confidence_and_accuracy_in_mllms/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/linking_perception_confidence_and_accuracy_in_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Linking Perception, Confidence and Accuracy in MLLMs
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.12149](https://arxiv.org/abs/2603.12149)  
 **代码**: [https://github.com/anotherbricki/CA-TTS](https://github.com/anotherbricki/CA-TTS)  
 **领域**: 多模态VLM  
-**关键词**: 多模态大模型, 置信度校准, 强化学习, 测试时缩放, 视觉感知
+**关键词**: 多模态大模型, 置信度校准, 强化学习, 测试时缩放, 视觉感知  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/linking_perception_confidence_and_accuracy_in_mllms/](https://papernotes.org/CVPR2026/multimodal_vlm/linking_perception_confidence_and_accuracy_in_mllms/)  
 
 ## 一句话总结
 揭示 MLLM 的严重置信度失校准问题（视觉输入退化时准确率暴跌但置信度不变），提出 CDRL（基于原始-噪声图像对的置信度驱动 RL）进行感知敏感性训练，并利用校准后的置信度实现自适应测试时缩放（CA-TTS），在四个基准上平均提升 8.8%。

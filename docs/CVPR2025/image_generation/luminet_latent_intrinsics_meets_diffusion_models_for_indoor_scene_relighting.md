@@ -16,13 +16,17 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/luminet_latent_intrinsics_meets_diffusion_models_for_indoor_scene_relighting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/luminet_latent_intrinsics_meets_diffusion_models_for_indoor_scene_relighting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LumiNet: Latent Intrinsics Meets Diffusion Models for Indoor Scene Relighting
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.00177](https://arxiv.org/abs/2412.00177)  
 **代码**: [https://luminet-relight.github.io](https://luminet-relight.github.io)  
 **领域**: 图像生成  
-**关键词**: relighting, latent intrinsics, diffusion model, ControlNet, StyleGAN, indoor scene, light transfer, cross-attention
+**关键词**: relighting, latent intrinsics, diffusion model, ControlNet, StyleGAN, indoor scene, light transfer, cross-attention  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/luminet_latent_intrinsics_meets_diffusion_models_for_indoor_scene_relighting/](https://papernotes.org/CVPR2025/image_generation/luminet_latent_intrinsics_meets_diffusion_models_for_indoor_scene_relighting/)  
 
 ## 一句话总结
 

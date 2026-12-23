@@ -13,6 +13,9 @@ tags:
   - "点云"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/from_cheap_geometry_to_expensive_physics_a_physics-agnostic_pretraining_framewor/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/from_cheap_geometry_to_expensive_physics_a_physics-agnostic_pretraining_framewor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Cheap Geometry to Expensive Physics: A Physics-agnostic Pretraining Framework for Neural Operators
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/zzzwoniu/Physics-agnostic-Operator-Pretraining](https://github.com/zzzwoniu/Physics-agnostic-Operator-Pretraining)  
 **领域**: 科学计算 / 神经算子 / 自监督预训练  
 **关键词**: Neural Operator, PDE Surrogate, Physics-agnostic Pretraining, Occupancy Field, Point Cloud VAE  
+**网页版**: [https://papernotes.org/ICLR2026/physics/from_cheap_geometry_to_expensive_physics_a_physics-agnostic_pretraining_framewor/](https://papernotes.org/ICLR2026/physics/from_cheap_geometry_to_expensive_physics_a_physics-agnostic_pretraining_framewor/)  
 
 ## 一句话总结
 用大量"只有几何、没有物理标签"的廉价网格数据，通过占据场（occupancy）重建这一物理无关的自监督代理任务预训练一个点云 VAE，再把学到的几何隐表示喂给 Transformer 神经算子，在稀缺 PDE 标签下显著提升求解精度。

@@ -13,13 +13,17 @@ tags:
   - "推理增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/reinforcement_learning/less_noise_more_voice_reinforcement_learning_for_reasoning_via_instruction_purif/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/less_noise_more_voice_reinforcement_learning_for_reasoning_via_instruction_purif/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LENS: Less Noise, More Voice — Reinforcement Learning for Reasoning via Instruction Purification
 
 **会议**: ACL 2026  
 **arXiv**: [2601.21244](https://arxiv.org/abs/2601.21244)  
 **代码**: [https://github.com/RUCBM/LENS](https://github.com/RUCBM/LENS)  
 **领域**: 强化学习 / LLM 推理  
-**关键词**: RLVR, 干扰token, 指令纯化, rollout效率, 推理增强
+**关键词**: RLVR, 干扰token, 指令纯化, rollout效率, 推理增强  
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/less_noise_more_voice_reinforcement_learning_for_reasoning_via_instruction_purif/](https://papernotes.org/ACL2026/reinforcement_learning/less_noise_more_voice_reinforcement_learning_for_reasoning_via_instruction_purif/)  
 
 ## 一句话总结
 

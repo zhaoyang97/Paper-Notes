@@ -13,6 +13,9 @@ tags:
   - "KV 缓存"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/video_understanding/cotac_codec-prior-guided_token_triage_and_compression_for_streaming_video_unders/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/video_understanding/cotac_codec-prior-guided_token_triage_and_compression_for_streaming_video_unders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoTAC: Codec-Prior-Guided Token Triage and Compression for Streaming Video Understanding
 
 **会议**: AAAI 2027（作者自报录用）  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/Yinghao-Pro/CoTAC](https://github.com/Yinghao-Pro/CoTAC)  
 **领域**: 视频理解  
 **关键词**: 流式视频理解、编解码先验、非均匀采样、视觉 token、KV 缓存  
+**网页版**: [https://papernotes.org/AAAI2027/video_understanding/cotac_codec-prior-guided_token_triage_and_compression_for_streaming_video_unders/](https://papernotes.org/AAAI2027/video_understanding/cotac_codec-prior-guided_token_triage_and_compression_for_streaming_video_unders/)  
 
 ## 一句话总结
 

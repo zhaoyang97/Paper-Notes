@@ -13,13 +13,17 @@ tags:
   - "大语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/lsa_layer-wise_sparsity_allocation_for_large_language_model_pruning_based_on_min/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/lsa_layer-wise_sparsity_allocation_for_large_language_model_pruning_based_on_min/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LSA: Layer-wise Sparsity Allocation for Large Language Model Pruning Based on Minimal Linear Reconstruction Error
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xq3lza5IjN](https://openreview.net/forum?id=xq3lza5IjN)  
 **代码**: [https://github.com/BeiYazi0/LSA](https://github.com/BeiYazi0/LSA)  
 **领域**: 模型压缩 / LLM 剪枝  
-**关键词**: 层级稀疏分配, 线性重建误差, 非均匀稀疏, 无重训剪枝, 大语言模型
+**关键词**: 层级稀疏分配, 线性重建误差, 非均匀稀疏, 无重训剪枝, 大语言模型  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/lsa_layer-wise_sparsity_allocation_for_large_language_model_pruning_based_on_min/](https://papernotes.org/ICLR2026/model_compression/lsa_layer-wise_sparsity_allocation_for_large_language_model_pruning_based_on_min/)  
 
 ## 一句话总结
 LSA 用「假设剪掉每层 50% 最不重要权重后的最小线性重建误差」直接刻画各 Transformer 层的冗余度，从而免去 Wanda 式权重打分和人工 reduce 函数，给不同层（乃至 block/projection）分配非均匀稀疏率，在 70% 高稀疏下超越 OWL、DLP 等方法。

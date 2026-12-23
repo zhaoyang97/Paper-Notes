@@ -13,13 +13,17 @@ tags:
   - "无目标检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/interpretability/viro_robust_and_efficient_neuro-symbolic_reasoning_with_verification_for_referri/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/viro_robust_and_efficient_neuro-symbolic_reasoning_with_verification_for_referri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VIRO: Robust and Efficient Neuro-Symbolic Reasoning with Verification for Referring Expression Comprehension
 
 **会议**: CVPR 2026  
 **arXiv**: [2601.12781](https://arxiv.org/abs/2601.12781)  
 **代码**: [https://github.com/ml-postech/VIRO-neuro-symbolic-reasoning-with-verification](https://github.com/ml-postech/VIRO-neuro-symbolic-reasoning-with-verification)  
 **领域**: 可解释性  
-**关键词**: 指代表达理解, 神经符号推理, 算子级验证, 零样本学习, 无目标检测
+**关键词**: 指代表达理解, 神经符号推理, 算子级验证, 零样本学习, 无目标检测  
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/viro_robust_and_efficient_neuro-symbolic_reasoning_with_verification_for_referri/](https://papernotes.org/CVPR2026/interpretability/viro_robust_and_efficient_neuro-symbolic_reasoning_with_verification_for_referri/)  
 
 ## 一句话总结
 VIRO在神经符号REC管道中嵌入轻量算子级验证机制（CLIP不确定性验证+空间逻辑验证），使每个推理步骤能自我验证并在无目标时提前终止，在零样本设置下以61.1%平衡准确率大幅超越组合推理baselines，同时保持0.3%以下的程序失败率和高效推理速度。

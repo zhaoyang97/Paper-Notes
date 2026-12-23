@@ -12,13 +12,17 @@ tags:
   - "鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/time_series/revisiting_llms_as_zero-shot_time_series_forecasters_small_noise_can_break_large/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/time_series/revisiting_llms_as_zero-shot_time_series_forecasters_small_noise_can_break_large/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting LLMs as Zero-Shot Time-Series Forecasters: Small Noise Can Break Large Models
 
 **会议**: ACL 2025 (Short Paper)  
 **arXiv**: [2506.00457](https://arxiv.org/abs/2506.00457)  
 **代码**: [GitHub](https://github.com/junwoopark92/revisiting-LLMs-zeroshot-forecaster)  
 **领域**: 时间序列  
-**关键词**: 大语言模型、零样本预测、时间序列、噪声敏感性、鲁棒性
+**关键词**: 大语言模型、零样本预测、时间序列、噪声敏感性、鲁棒性  
+**网页版**: [https://papernotes.org/ACL2025/time_series/revisiting_llms_as_zero-shot_time_series_forecasters_small_noise_can_break_large/](https://papernotes.org/ACL2025/time_series/revisiting_llms_as_zero-shot_time_series_forecasters_small_noise_can_break_large/)  
 
 ## 一句话总结
 

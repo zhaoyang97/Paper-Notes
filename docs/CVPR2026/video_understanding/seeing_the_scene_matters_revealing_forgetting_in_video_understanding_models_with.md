@@ -13,13 +13,17 @@ tags:
   - "视觉语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/seeing_the_scene_matters_revealing_forgetting_in_video_understanding_models_with/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/seeing_the_scene_matters_revealing_forgetting_in_video_understanding_models_with/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing the Scene Matters: Revealing Forgetting in Video Understanding Models with a Scene-Aware Long-Video Benchmark
 
 **会议**: CVPR 2026 (Highlight)  
 **arXiv**: [2603.27259](https://arxiv.org/abs/2603.27259)  
 **代码**: 待确认  
 **领域**: 视频理解  
-**关键词**: 长视频理解, 场景级基准, 上下文遗忘, 检索增强生成, 视觉语言模型
+**关键词**: 长视频理解, 场景级基准, 上下文遗忘, 检索增强生成, 视觉语言模型  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/seeing_the_scene_matters_revealing_forgetting_in_video_understanding_models_with/](https://papernotes.org/CVPR2026/video_understanding/seeing_the_scene_matters_revealing_forgetting_in_video_understanding_models_with/)  
 
 > ⚠️ 本笔记基于 arXiv 摘要撰写（投稿时全文 HTML 尚未开放），方法与实验的具体细节标注 ⚠️ 处请以原文为准。
 

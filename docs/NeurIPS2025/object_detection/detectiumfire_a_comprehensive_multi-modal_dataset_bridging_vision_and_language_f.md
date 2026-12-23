@@ -13,13 +13,17 @@ tags:
   - "视觉语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/object_detection/detectiumfire_a_comprehensive_multi-modal_dataset_bridging_vision_and_language_f/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/object_detection/detectiumfire_a_comprehensive_multi-modal_dataset_bridging_vision_and_language_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DetectiumFire: A Comprehensive Multi-modal Dataset Bridging Vision and Language for Fire Understanding
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.02495](https://arxiv.org/abs/2511.02495)  
 **代码**: [https://kaggle.com/datasets/detectiumfire](https://kaggle.com/datasets/detectiumfire)  
 **领域**: 数据集 / 多模态  
-**关键词**: 火灾检测, 多模态数据集, 合成数据, RLHF, 视觉语言模型
+**关键词**: 火灾检测, 多模态数据集, 合成数据, RLHF, 视觉语言模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/object_detection/detectiumfire_a_comprehensive_multi-modal_dataset_bridging_vision_and_language_f/](https://papernotes.org/NeurIPS2025/object_detection/detectiumfire_a_comprehensive_multi-modal_dataset_bridging_vision_and_language_f/)  
 
 ## 一句话总结
 DetectiumFire 构建了最大的多模态火灾理解数据集——14.5K 真实图像 + 2.5K 视频 + 8K 合成图像 + 12K RLHF 偏好对，低重复率（0.03 PHash vs D-Fire 0.15），配合 4 级严重性分类标准和详细场景描述，微调 YOLOv11m 达 mAP 43.74，微调 LLaMA-3.2-11B 火灾严重性分类 83.84%。

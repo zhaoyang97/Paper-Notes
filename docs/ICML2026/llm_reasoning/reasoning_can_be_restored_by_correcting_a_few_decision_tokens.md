@@ -13,13 +13,17 @@ tags:
   - "推理时协作解码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/reasoning_can_be_restored_by_correcting_a_few_decision_tokens/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/reasoning_can_be_restored_by_correcting_a_few_decision_tokens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning Can Be Restored by Correcting a Few Decision Tokens
 
 **会议**: ICML 2026  
 **arXiv**: [2605.16874](https://arxiv.org/abs/2605.16874)  
 **代码**: https://github.com/AlphaLab-USTC/RRTokenIntervention  
 **领域**: LLM推理  
-**关键词**: 推理模型差距、token级干预、稀疏控制、规划token、推理时协作解码
+**关键词**: 推理模型差距、token级干预、稀疏控制、规划token、推理时协作解码  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/reasoning_can_be_restored_by_correcting_a_few_decision_tokens/](https://papernotes.org/ICML2026/llm_reasoning/reasoning_can_be_restored_by_correcting_a_few_decision_tokens/)  
 
 ## 一句话总结
 作者用 token 级分布散度量化 base LLM 与 reasoning LRM 的差异，发现差距高度集中在早期、规划相关、且 base 自身不确定的少量 token 上（占比 ~8%），据此提出"分歧门控的一令牌接管"——仅在分歧尖峰处让 LRM 出一个 token 然后立刻交还 base，用 ~4-13% 干预预算即可恢复甚至超越同尺寸 thinking 模型。

@@ -13,13 +13,17 @@ tags:
   - "困惑度最小化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/one_protein_is_all_you_need/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/one_protein_is_all_you_need/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Protein Is All You Need
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5zAde2jch7](https://openreview.net/forum?id=5zAde2jch7)  
 **代码**: https://github.com/anton-bushuiev/ProteinTTT  
 **领域**: 计算生物学 / 蛋白质语言模型 / 测试时训练  
-**关键词**: 蛋白质语言模型, 测试时训练, 自监督定制, 结构预测, 困惑度最小化
+**关键词**: 蛋白质语言模型, 测试时训练, 自监督定制, 结构预测, 困惑度最小化  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/one_protein_is_all_you_need/](https://papernotes.org/ICLR2026/computational_biology/one_protein_is_all_you_need/)  
 
 ## 一句话总结
 本文提出 ProteinTTT，把测试时训练搬到蛋白质语言模型上——给定一条待测蛋白序列，在推理前用掩码语言建模目标在这一条序列上对骨干网络做几十步自监督微调，使模型对该序列的困惑度下降、表示变好，从而在不改动任何下游任务头的前提下提升结构、适应度、功能三类预测，并在 ProteinGym 上刷新 SOTA。

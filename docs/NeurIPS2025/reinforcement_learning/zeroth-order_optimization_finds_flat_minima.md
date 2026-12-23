@@ -14,6 +14,9 @@ tags:
   - "锐度感知最小化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/zeroth-order_optimization_finds_flat_minima/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/zeroth-order_optimization_finds_flat_minima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zeroth-Order Optimization Finds Flat Minima
 
 **会议**: NeurIPS 2025  
@@ -22,6 +25,7 @@ tags:
 **代码**: [Liang137/FlatZero](https://github.com/Liang137/FlatZero)  
 **领域**: 强化学习  
 **关键词**: 零阶优化, 隐式正则化, Hessian迹, 平坦极小值, 语言模型微调, 锐度感知最小化  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/zeroth-order_optimization_finds_flat_minima/](https://papernotes.org/NeurIPS2025/reinforcement_learning/zeroth-order_optimization_finds_flat_minima/)  
 
 ## 一句话总结
 

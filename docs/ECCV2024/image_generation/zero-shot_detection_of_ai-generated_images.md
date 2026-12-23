@@ -13,13 +13,17 @@ tags:
   - "图像取证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/zero-shot_detection_of_ai-generated_images/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/zero-shot_detection_of_ai-generated_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Shot Detection of AI-Generated Images
 
 **会议**: ECCV 2024  
 **arXiv**: [2409.15875](https://arxiv.org/abs/2409.15875)  
 **代码**: [https://grip-unina.github.io/ZED/](https://grip-unina.github.io/ZED/)  
 **领域**: 目标检测 / 图像取证  
-**关键词**: AI生成图像检测, 零样本检测, 熵估计, 无损编码器, 图像取证
+**关键词**: AI生成图像检测, 零样本检测, 熵估计, 无损编码器, 图像取证  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/zero-shot_detection_of_ai-generated_images/](https://papernotes.org/ECCV2024/image_generation/zero-shot_detection_of_ai-generated_images/)  
 
 ## 一句话总结
 

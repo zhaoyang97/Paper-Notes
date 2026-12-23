@@ -13,13 +13,17 @@ tags:
   - "多模态统一跟踪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/tgtrack_temporal_generative_learning_for_unified_single_object_tracking/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/tgtrack_temporal_generative_learning_for_unified_single_object_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TGTrack: Temporal Generative Learning for Unified Single Object Tracking
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Geng_TGTrack_Temporal_Generative_Learning_for_Unified_Single_Object_Tracking_CVPR_2026_paper.html)  
 **代码**: https://github.com/wtg1/TGTrack  
 **领域**: 视频理解 / 单目标跟踪  
-**关键词**: 单目标跟踪, 时序建模, 生成式学习, 自回归预测, 多模态统一跟踪
+**关键词**: 单目标跟踪, 时序建模, 生成式学习, 自回归预测, 多模态统一跟踪  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/tgtrack_temporal_generative_learning_for_unified_single_object_tracking/](https://papernotes.org/CVPR2026/video_understanding/tgtrack_temporal_generative_learning_for_unified_single_object_tracking/)  
 
 ## 一句话总结
 TGTrack 给统一单目标跟踪框架加了一条"预测下一帧"的并行生成式监督任务——用带门控融合的自回归生成解码器和极坐标时间令牌，把以往隐式、被动的时序建模变成显式、主动的时序学习，在 5 种模态 11 个 benchmark 上刷新 SOTA（LaSOT AUC 75.3%）。

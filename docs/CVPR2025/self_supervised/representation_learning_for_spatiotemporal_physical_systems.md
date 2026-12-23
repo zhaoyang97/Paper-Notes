@@ -14,13 +14,17 @@ tags:
   - "物理建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/self_supervised/representation_learning_for_spatiotemporal_physical_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/self_supervised/representation_learning_for_spatiotemporal_physical_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Representation Learning for Spatiotemporal Physical Systems
 
 **会议**: CVPR2025  
 **arXiv**: [2603.13227](https://arxiv.org/abs/2603.13227)  
 **代码**: [GitHub](https://github.com/helenqu/physical-representation-learning)  
 **领域**: 自监督  
-**关键词**: 自监督学习, 时空物理系统, JEPA, 表征学习, 参数估计, 掩码自编码器, 物理建模
+**关键词**: 自监督学习, 时空物理系统, JEPA, 表征学习, 参数估计, 掩码自编码器, 物理建模  
+**网页版**: [https://papernotes.org/CVPR2025/self_supervised/representation_learning_for_spatiotemporal_physical_systems/](https://papernotes.org/CVPR2025/self_supervised/representation_learning_for_spatiotemporal_physical_systems/)  
 
 ## 一句话总结
 系统评估通用自监督方法在时空物理系统上学习物理相关表征的能力，发现在潜空间做预测的 JEPA 显著优于像素级重建的 MAE 和自回归模型，接近专用物理建模方法 DISCO。

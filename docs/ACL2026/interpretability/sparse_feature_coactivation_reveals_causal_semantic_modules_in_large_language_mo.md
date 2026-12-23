@@ -13,13 +13,17 @@ tags:
   - "模型控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/sparse_feature_coactivation_reveals_causal_semantic_modules_in_large_language_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/sparse_feature_coactivation_reveals_causal_semantic_modules_in_large_language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparse Feature Coactivation Reveals Causal Semantic Modules in Large Language Models
 
 **会议**: ACL2026  
 **arXiv**: [2506.18141](https://arxiv.org/abs/2506.18141)  
 **代码**: https://github.com/shanestorks/SAE-Semantic-Modules  
 **领域**: LLM可解释性 / 机制解释 / 知识表示  
-**关键词**: 稀疏自编码器、特征共激活、语义模块、因果干预、模型控制
+**关键词**: 稀疏自编码器、特征共激活、语义模块、因果干预、模型控制  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/sparse_feature_coactivation_reveals_causal_semantic_modules_in_large_language_mo/](https://papernotes.org/ACL2026/interpretability/sparse_feature_coactivation_reveals_causal_semantic_modules_in_large_language_mo/)  
 
 ## 一句话总结
 论文用少量 prompt 中 SAE 特征的跨层共激活图自动发现 LLM 中表示概念和关系的语义模块，并证明对这些模块进行消融和放大能在最高 98% 的单概念/关系场景、最高 90% 的组合场景中可预测地操控 Gemma 2 2B 的关系推理输出。

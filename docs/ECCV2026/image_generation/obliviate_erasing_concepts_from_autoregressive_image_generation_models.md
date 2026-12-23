@@ -13,13 +13,17 @@ tags:
   - "教师引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/obliviate_erasing_concepts_from_autoregressive_image_generation_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/obliviate_erasing_concepts_from_autoregressive_image_generation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Obliviate: Erasing Concepts from Autoregressive Image Generation Models
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.28643](https://arxiv.org/abs/2606.28643)  
 **代码**: 无（论文提及附录，未给出仓库链接）  
 **领域**: 图像生成 / AI安全 / 概念擦除  
-**关键词**: 概念擦除, 自回归图像生成, KL 分布监督, 全轨迹训练, 教师引导
+**关键词**: 概念擦除, 自回归图像生成, KL 分布监督, 全轨迹训练, 教师引导  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/obliviate_erasing_concepts_from_autoregressive_image_generation_models/](https://papernotes.org/ECCV2026/image_generation/obliviate_erasing_concepts_from_autoregressive_image_generation_models/)  
 
 ## 一句话总结
 把扩散模型里成熟的「负向引导概念擦除」搬到自回归图像生成模型上，通过共享视觉前缀对齐条件/伪无条件两路预测、在整条 token 轨迹上做 KL 分布监督，在几乎不损伤模型效用的前提下把裸露、血腥、品牌 logo 等概念擦干净（Liquid 上 RAB 裸露检测率从 91.58 降到 3.15）。

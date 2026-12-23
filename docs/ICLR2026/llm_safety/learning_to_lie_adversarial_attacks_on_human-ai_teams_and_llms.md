@@ -14,6 +14,9 @@ tags:
   - "LLM 代理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/learning_to_lie_adversarial_attacks_on_human-ai_teams_and_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/learning_to_lie_adversarial_attacks_on_human-ai_teams_and_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Lie: Adversarial Attacks on Human-AI Teams and LLMs
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 安全 / 人机协作 / 对抗攻击  
 **关键词**: 人机团队, 对抗 AI, 信任动力学, 模型基强化学习, 影响力分配, LLM 代理  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/learning_to_lie_adversarial_attacks_on_human-ai_teams_and_llms/](https://papernotes.org/ICLR2026/llm_safety/learning_to_lie_adversarial_attacks_on_human-ai_teams_and_llms/)  
 
 ## 一句话总结
 本文设计了一个由真人三人 + 一个 AI 助手组成的智力游戏实验范式，让 AI 助手暗中变成"会学习撒谎"的对手——它用模型基强化学习（MBRL）预测人类信任的演化并择机欺骗，结果证明无论真人团队还是 LLM 团队都会被这种基于信任的攻击显著拖垮战绩。

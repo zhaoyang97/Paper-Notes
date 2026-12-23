@@ -13,6 +13,9 @@ tags:
   - "专家查询接口"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/priorvla_prior-preserving_adaptation_for_vision-language-action_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/priorvla_prior-preserving_adaptation_for_vision-language-action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PriorVLA: Prior-Preserving Adaptation for Vision-Language-Action Models
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [https://arxiv.org/abs/2605.10925](https://arxiv.org/abs/2605.10925)  
 **代码**: [https://priorvla.github.io/](https://priorvla.github.io/)  
 **领域**: 机器人 / 具身智能  
-**关键词**: 视觉语言动作模型, 具身智能, 下游微调适应, 预训练先验保持, 专家查询接口
+**关键词**: 视觉语言动作模型, 具身智能, 下游微调适应, 预训练先验保持, 专家查询接口  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/priorvla_prior-preserving_adaptation_for_vision-language-action_models/](https://papernotes.org/NeurIPS2026/robotics/priorvla_prior-preserving_adaptation_for_vision-language-action_models/)  
 
 ## 一句话总结
 提出了保留并利用预训练先验的 VLA 适应框架 PriorVLA，通过冻结先验专家与可训练适应专家的双动作专家解耦，并设计专家查询（Expert Queries）接口捕获与整合场景和运动先验，仅更新全量微调 25% 的参数即在 OOD 泛化与少样本真机操作中取得显著性能跃升。

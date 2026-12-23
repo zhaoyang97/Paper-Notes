@@ -13,13 +13,17 @@ tags:
   - "模型仓库搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/interpretability/learning_on_model_weights_using_tree_experts/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/interpretability/learning_on_model_weights_using_tree_experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning on Model Weights using Tree Experts
 
 **会议**: CVPR 2025  
 **arXiv**: [2410.13569](https://arxiv.org/abs/2410.13569)  
 **代码**: [https://horwitz.ai/probex/](https://horwitz.ai/probex/)  
 **领域**: 可解释性  
-**关键词**: 权重空间学习, Model Tree, Probing Expert, 零样本模型分类, 模型仓库搜索
+**关键词**: 权重空间学习, Model Tree, Probing Expert, 零样本模型分类, 模型仓库搜索  
+**网页版**: [https://papernotes.org/CVPR2025/interpretability/learning_on_model_weights_using_tree_experts/](https://papernotes.org/CVPR2025/interpretability/learning_on_model_weights_using_tree_experts/)  
 
 ## 一句话总结
 发现公开模型大多属于少数 Model Tree（从共同祖先微调而来），在同一 Tree 内学习权重远比跨 Tree 简单；提出 ProbeX——首个针对单隐藏层权重的轻量 probing 方法，通过 Tucker 张量分解实现参数量 30 倍压缩，并首次实现了将模型权重与文本表示对齐的零样本模型分类（89.8% 准确率）。

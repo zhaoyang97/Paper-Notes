@@ -13,13 +13,17 @@ tags:
   - "强化学习后训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/search_more_think_less_rethinking_long-horizon_agentic_search_for_efficiency_and/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/search_more_think_less_rethinking_long-horizon_agentic_search_for_efficiency_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Search More, Think Less: Rethinking Long-Horizon Agentic Search for Efficiency and Generalization
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.22675](https://arxiv.org/abs/2602.22675)  
 **代码**: [https://github.com/WoooooGen/SMTL](https://github.com/WoooooGen/SMTL)  
 **领域**: LLM Agent  
-**关键词**: 深度搜索智能体, 检索与推理效率, 并行智能体工作流, 图结构数据合成, 强化学习后训练
+**关键词**: 深度搜索智能体, 检索与推理效率, 并行智能体工作流, 图结构数据合成, 强化学习后训练  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/search_more_think_less_rethinking_long-horizon_agentic_search_for_efficiency_and/](https://papernotes.org/NeurIPS2026/llm_agent/search_more_think_less_rethinking_long-horizon_agentic_search_for_efficiency_and/)  
 
 ## 一句话总结
 针对传统深度研究智能体依赖单线长链推理导致延迟高与泛化差的痛点，本文提出 SMTL 框架，以并行证据获取与动态规划重置替代串行思考，结合跨确定性检索与开放式研究的子图数据合成及 RLOO 强化学习，在 BrowseComp 等基准上大幅减少交互轮次并取得 SOTA 表现。

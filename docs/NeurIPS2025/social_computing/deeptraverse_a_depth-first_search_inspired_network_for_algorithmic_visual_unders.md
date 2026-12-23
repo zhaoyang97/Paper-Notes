@@ -13,13 +13,17 @@ tags:
   - "parameter efficiency"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/social_computing/deeptraverse_a_depth-first_search_inspired_network_for_algorithmic_visual_unders/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/social_computing/deeptraverse_a_depth-first_search_inspired_network_for_algorithmic_visual_unders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepTraverse: A Depth-First Search Inspired Network for Algorithmic Visual Understanding
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.10084](https://arxiv.org/abs/2506.10084)  
 **代码**: 无  
 **领域**: 社会计算  
-**关键词**: vision backbone, DFS inspired, recursive exploration, channel recalibration, parameter efficiency
+**关键词**: vision backbone, DFS inspired, recursive exploration, channel recalibration, parameter efficiency  
+**网页版**: [https://papernotes.org/NeurIPS2025/social_computing/deeptraverse_a_depth-first_search_inspired_network_for_algorithmic_visual_unders/](https://papernotes.org/NeurIPS2025/social_computing/deeptraverse_a_depth-first_search_inspired_network_for_algorithmic_visual_unders/)  
 
 ## 一句话总结
 受深度优先搜索（DFS）算法启发，设计了 DeepTraverse 视觉骨干网络，通过参数共享的递归探索模块和自适应通道校准模块，在极少参数下实现高竞争力的图像分类性能。

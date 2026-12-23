@@ -13,13 +13,17 @@ tags:
   - "良性遗忘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/llm_safety/towards_benign_memory_forgetting_for_selective_multimodal_large_language_model_u/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/llm_safety/towards_benign_memory_forgetting_for_selective_multimodal_large_language_model_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Benign Memory Forgetting for Selective Multimodal Large Language Model Unlearning
 
 **会议**: ECCV 2026  
 **arXiv**: [2511.20196](https://arxiv.org/abs/2511.20196)  
 **代码**: [https://github.com/zeng-zhen/S-MLLMUn](https://github.com/zeng-zhen/S-MLLMUn)  
 **领域**: LLM安全 / 多模态遗忘  
-**关键词**: 机器遗忘、多模态大模型、隐私保护、选择性遗忘、良性遗忘
+**关键词**: 机器遗忘、多模态大模型、隐私保护、选择性遗忘、良性遗忘  
+**网页版**: [https://papernotes.org/ECCV2026/llm_safety/towards_benign_memory_forgetting_for_selective_multimodal_large_language_model_u/](https://papernotes.org/ECCV2026/llm_safety/towards_benign_memory_forgetting_for_selective_multimodal_large_language_model_u/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "评测基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/medical_nlp/medmemorybench_benchmarking_agent_memory_in_personalized_healthcare/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/medical_nlp/medmemorybench_benchmarking_agent_memory_in_personalized_healthcare/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedMemoryBench: Benchmarking Agent Memory in Personalized Healthcare
 
 **会议**: NeurIPS 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/AQ-MedAI/MedMemoryBench](https://github.com/AQ-MedAI/MedMemoryBench)  
 **领域**: 医疗 LLM  
 **关键词**: 智能体记忆, 个性化医疗, 慢性病管理, 记忆饱和, 评测基准  
+**网页版**: [https://papernotes.org/NeurIPS2026/medical_nlp/medmemorybench_benchmarking_agent_memory_in_personalized_healthcare/](https://papernotes.org/NeurIPS2026/medical_nlp/medmemorybench_benchmarking_agent_memory_in_personalized_healthcare/)  
 
 ## 一句话总结
 针对个性化医疗智能体在长时程多轮交互中的记忆挑战，构建了基于真实慢病病程轨迹与临床高危陷阱事件的基准 MedMemoryBench，并提出动态流式边建边评协议，首次系统揭示了记忆饱和导致推理崩溃的瓶颈。

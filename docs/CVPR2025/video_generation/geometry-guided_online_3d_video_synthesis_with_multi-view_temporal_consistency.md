@@ -13,13 +13,17 @@ tags:
   - "TSDF"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/geometry-guided_online_3d_video_synthesis_with_multi-view_temporal_consistency/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/geometry-guided_online_3d_video_synthesis_with_multi-view_temporal_consistency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry-guided Online 3D Video Synthesis with Multi-View Temporal Consistency
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.18932](https://arxiv.org/abs/2505.18932)  
 **代码**: 无  
 **领域**: 视频生成  
-**关键词**: 在线视频合成, 多视角一致性, 时序一致性, 深度引导, TSDF
+**关键词**: 在线视频合成, 多视角一致性, 时序一致性, 深度引导, TSDF  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/geometry-guided_online_3d_video_synthesis_with_multi-view_temporal_consistency/](https://papernotes.org/CVPR2025/video_generation/geometry-guided_online_3d_video_synthesis_with_multi-view_temporal_consistency/)  
 
 ## 一句话总结
 本文提出了一种几何引导的在线视频视角合成方法，通过渐进式深度图优化和截断有符号距离场（TSDF）累积来构建视角和时序一致的深度表示，再用该深度引导预训练的图像融合网络，实现了高效且一致的新视角视频合成。

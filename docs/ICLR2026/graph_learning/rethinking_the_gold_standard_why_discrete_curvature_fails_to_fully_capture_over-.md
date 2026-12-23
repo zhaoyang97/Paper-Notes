@@ -13,13 +13,17 @@ tags:
   - "MinHash"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/rethinking_the_gold_standard_why_discrete_curvature_fails_to_fully_capture_over-/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/rethinking_the_gold_standard_why_discrete_curvature_fails_to_fully_capture_over-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking the Gold Standard: Why Discrete Curvature Fails to Fully Capture Over-squashing in GNNs?
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QYtmqCoilk](https://openreview.net/forum?id=QYtmqCoilk)  
 **代码**: 论文附录提供匿名链接（待确认）  
 **领域**: 图学习 / GNN 理论 / 离散曲率 / 过度挤压  
-**关键词**: over-squashing、离散曲率、Forman 曲率、图重连、MinHash
+**关键词**: over-squashing、离散曲率、Forman 曲率、图重连、MinHash  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/rethinking_the_gold_standard_why_discrete_curvature_fails_to_fully_capture_over-/](https://papernotes.org/ICLR2026/graph_learning/rethinking_the_gold_standard_why_discrete_curvature_fails_to_fully_capture_over-/)  
 
 ## 一句话总结
 这篇论文系统反驳了"高负曲率 = 过度挤压"这个图学习领域的金标准：通过构造反例图族证明高负曲率只是过度挤压的**充分非必要**条件，提出 MOSR 指标量化曲率漏检了 30%~40% 的挤压边，并给出新的加权曲率 WAF3 及其线性时间 MinHash 近似算法（500 万边图上 23.6 秒，比现有最快曲率快 133.7 倍）。

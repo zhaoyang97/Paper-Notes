@@ -12,13 +12,17 @@ tags:
   - "DINO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/mufasa_a_multi-layer_framework_for_slot_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/mufasa_a_multi-layer_framework_for_slot_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MUFASA: A Multi-Layer Framework for Slot Attention
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bock_MUFASA_A_Multi-Layer_Framework_for_Slot_Attention_CVPR_2026_paper.html)  
 **代码**: https://visinf.github.io/mufasa/ （项目页，有）  
 **领域**: 对象中心表示 / 自监督表示学习  
-**关键词**: 槽注意力, 对象中心学习, 无监督物体分割, 多层特征融合, DINO
+**关键词**: 槽注意力, 对象中心学习, 无监督物体分割, 多层特征融合, DINO  
+**网页版**: [https://papernotes.org/CVPR2026/others/mufasa_a_multi-layer_framework_for_slot_attention/](https://papernotes.org/CVPR2026/others/mufasa_a_multi-layer_framework_for_slot_attention/)  
 
 ## 一句话总结
 MUFASA 是一个即插即用的多层槽注意力框架：它不再只拿预训练 DINO ViT 最后一层的特征做槽注意力，而是同时在末尾若干层上各跑一套槽注意力、用匈牙利匹配把跨层的槽对齐后再融合成一组统一的对象中心表示，把 DINOSAUR/SPOT 等方法在 VOC/COCO/MOVi-C 上的无监督分割刷到新 SOTA，同时还显著加快了训练收敛、只带来很小的推理开销。

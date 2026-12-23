@@ -13,13 +13,17 @@ tags:
   - "Wasserstein 距离"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/paradigm_shift_of_gnn_explainer_from_label_space_to_prototypical_representation_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/paradigm_shift_of_gnn_explainer_from_label_space_to_prototypical_representation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Paradigm Shift of GNN Explainer from Label Space to Prototypical Representation Space
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=X7eYISNf01](https://openreview.net/forum?id=X7eYISNf01)  
 **代码**: https://github.com/Esperanto-mega/IDEA  
 **领域**: 可解释AI / 图神经网络 / 图表示学习  
-**关键词**: GNN 解释器, 原型表示空间, 结构解耦, 向量量化, Wasserstein 距离
+**关键词**: GNN 解释器, 原型表示空间, 结构解耦, 向量量化, Wasserstein 距离  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/paradigm_shift_of_gnn_explainer_from_label_space_to_prototypical_representation_/](https://papernotes.org/ICLR2026/interpretability/paradigm_shift_of_gnn_explainer_from_label_space_to_prototypical_representation_/)  
 
 ## 一句话总结
 针对后验实例级 GNN 解释器长期在「图标签空间」对齐导致结构信息利用不足的问题，IDEA 首次把解释器优化从标签空间迁移到「原型表示空间」，用层次化图 tokenizer 解耦出解释性子结构、再用 Wasserstein 距离对齐输入图与解释子图的原型分配分布，平均把 ROC-AUC 提升 4.45%、precision 提升 48.71%，并能即插即用地增强多种现有解释器。

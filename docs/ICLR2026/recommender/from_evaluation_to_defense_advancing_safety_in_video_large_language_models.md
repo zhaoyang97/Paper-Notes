@@ -13,13 +13,17 @@ tags:
   - "safety alignment"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/recommender/from_evaluation_to_defense_advancing_safety_in_video_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/from_evaluation_to_defense_advancing_safety_in_video_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Evaluation to Defense: Advancing Safety in Video Large Language Models
 
 **会议**: ICLR2026  
 **arXiv**: [2505.16643](https://arxiv.org/abs/2505.16643)  
 **代码**: 待确认  
 **领域**: 推荐系统  
-**关键词**: video LLM safety, benchmark, alarm token, GRPO, safety alignment
+**关键词**: video LLM safety, benchmark, alarm token, GRPO, safety alignment  
+**网页版**: [https://papernotes.org/ICLR2026/recommender/from_evaluation_to_defense_advancing_safety_in_video_large_language_models/](https://papernotes.org/ICLR2026/recommender/from_evaluation_to_defense_advancing_safety_in_video_large_language_models/)  
 
 ## 一句话总结
 构建 VideoSafetyEval（11.4k 视频-查询对覆盖 19 种风险类别）揭示视频模态使安全性能下降 34.2%，提出 VideoSafety-R1 三阶段框架（报警 Token+SFT+Safety-guided GRPO）在 VSE-HH 上提升 71.1% 防御成功率。

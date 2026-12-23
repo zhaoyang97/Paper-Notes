@@ -13,13 +13,17 @@ tags:
   - "路径剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/graph_learning/dtkg_dual-track_knowledge_graph-verified_reasoning_framework_for_multi-hop_qa/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/dtkg_dual-track_knowledge_graph-verified_reasoning_framework_for_multi-hop_qa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DTKG: Dual-Track Knowledge Graph-Verified Reasoning Framework for Multi-Hop QA
 
 **会议**: ICML 2026  
 **arXiv**: [2510.16302](https://arxiv.org/abs/2510.16302)  
 **代码**: https://anonymous.4open.science/r/DTKG-621F  
 **领域**: 图学习 / 知识图谱 / 多跳问答 / RAG  
-**关键词**: 知识图谱、多跳推理、双过程理论、事实核验、路径剪枝
+**关键词**: 知识图谱、多跳推理、双过程理论、事实核验、路径剪枝  
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/dtkg_dual-track_knowledge_graph-verified_reasoning_framework_for_multi-hop_qa/](https://papernotes.org/ICML2026/graph_learning/dtkg_dual-track_knowledge_graph-verified_reasoning_framework_for_multi-hop_qa/)  
 
 ## 一句话总结
 DTKG 把多跳问答按"并行事实核验 vs 链式推理"二分，先用 few-shot 分类器把问题路由到合适的分支，并行分支用 KG 三元组核验原子事实，链式分支在 Wikidata 上做 DFS 路径扩展+评分剪枝，外加一套"任务感知"去噪，在 6 个数据集上比 KGR / ToG 等单策略 baseline 提升 5%–29.5%。

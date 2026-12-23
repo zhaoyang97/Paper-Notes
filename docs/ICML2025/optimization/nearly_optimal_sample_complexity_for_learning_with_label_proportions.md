@@ -13,13 +13,17 @@ tags:
   - "variance reduction"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/optimization/nearly_optimal_sample_complexity_for_learning_with_label_proportions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/nearly_optimal_sample_complexity_for_learning_with_label_proportions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nearly Optimal Sample Complexity for Learning with Label Proportions
 
 **会议**: ICML 2025  
 **arXiv**: [2505.05355](https://arxiv.org/abs/2505.05355)  
 **代码**: 无  
 **领域**: 优化  
-**关键词**: learning from label proportions, sample complexity, ERM, SGD, variance reduction
+**关键词**: learning from label proportions, sample complexity, ERM, SGD, variance reduction  
+**网页版**: [https://papernotes.org/ICML2025/optimization/nearly_optimal_sample_complexity_for_learning_with_label_proportions/](https://papernotes.org/ICML2025/optimization/nearly_optimal_sample_complexity_for_learning_with_label_proportions/)  
 
 ## 一句话总结
 本文研究从标签比例学习（LLP）的样本复杂度，在平方损失下给出了近最优的样本复杂度上下界，并设计了基于 ERM 和 SGD 的算法，在关于 bag size 的依赖关系上显著改进了现有结果。

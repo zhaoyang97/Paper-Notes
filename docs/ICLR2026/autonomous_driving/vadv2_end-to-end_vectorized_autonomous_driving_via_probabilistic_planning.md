@@ -13,13 +13,17 @@ tags:
   - "模仿学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/vadv2_end-to-end_vectorized_autonomous_driving_via_probabilistic_planning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/vadv2_end-to-end_vectorized_autonomous_driving_via_probabilistic_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VADv2: End-to-End Vectorized Autonomous Driving via Probabilistic Planning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0a4dA6eUHN](https://openreview.net/forum?id=0a4dA6eUHN)  
 **代码**: https://github.com/hustvl/VAD (有)  
 **领域**: 自动驾驶 / 端到端规划  
-**关键词**: 端到端驾驶, 概率式规划, 规划词表, 概率场, 模仿学习
+**关键词**: 端到端驾驶, 概率式规划, 规划词表, 概率场, 模仿学习  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/vadv2_end-to-end_vectorized_autonomous_driving_via_probabilistic_planning/](https://papernotes.org/ICLR2026/autonomous_driving/vadv2_end-to-end_vectorized_autonomous_driving_via_probabilistic_planning/)  
 
 ## 一句话总结
 VADv2 把端到端驾驶的规划从"回归一条轨迹"改写成"学动作空间上的概率分布"：先用最远轨迹采样把连续动作空间离散成一个 4096 词的规划词表，再用受 NeRF 启发的概率场 + 级联 Transformer 把每个候选动作打成概率，最后从分布里采样一条来控车——仅用相机就在 CARLA Town05 拿到 85.1 的 Driving Score，并在 Bench2Drive、NAVSIM、3DGS 等多个基准上领先。

@@ -14,6 +14,9 @@ tags:
   - "VLM-as-Judge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/flux-reason-6m_prism-bench_a_million-scale_text-to-image_reasoning_dataset_and_c/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/flux-reason-6m_prism-bench_a_million-scale_text-to-image_reasoning_dataset_and_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FLUX-Reason-6M & PRISM-Bench: A Million-Scale Text-to-Image Reasoning Dataset and Comprehensive Benchmark
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/rongyaofang/prism-bench](https://github.com/rongyaofang/prism-bench)  
 **领域**: 图像生成 / 文生图数据集与评测  
 **关键词**: 文生图、推理数据集、生成思维链 (GCoT)、评测基准、双语、VLM-as-Judge  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/flux-reason-6m_prism-bench_a_million-scale_text-to-image_reasoning_dataset_and_c/](https://papernotes.org/ICLR2026/image_generation/flux-reason-6m_prism-bench_a_million-scale_text-to-image_reasoning_dataset_and_c/)  
 
 ## 一句话总结
 本文构建了 600 万张 FLUX 生成图 + 2000 万双语描述的推理导向文生图数据集 FLUX-Reason-6M（核心是"生成思维链 GCoT"标注），并配套提出七赛道、用先进 VLM 当裁判的细粒度评测基准 PRISM-Bench，揭示开源与闭源文生图模型在文字渲染、长文本指令跟随等维度上的真实差距。

@@ -14,6 +14,9 @@ tags:
   - "DFT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/learning_from_the_electronic_structure_of_molecules_across_the_periodic_table/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/learning_from_the_electronic_structure_of_molecules_across_the_periodic_table/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning from the Electronic Structure of Molecules across the Periodic Table
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: AI for Science / 量子化学 / 机器学习原子间势  
 **关键词**: Hamiltonian prediction, MLIP, electronic structure, equivariant GNN, pretraining, DFT  
+**网页版**: [https://papernotes.org/ICLR2026/physics/learning_from_the_electronic_structure_of_molecules_across_the_periodic_table/](https://papernotes.org/ICLR2026/physics/learning_from_the_electronic_structure_of_molecules_across_the_periodic_table/)  
 
 ## 一句话总结
 本文提出 HELM——首个能扩展到 100+ 原子、58 种元素、含弥散函数大基组的"通用"哈密顿量矩阵预测模型，并配套发布迄今最大的分子哈密顿量数据集 OMol CSH 58k，进而把哈密顿量预训练得到的共享表示迁移到能量预测，在低数据场景下实现最高约 2× 的能量预测精度提升。

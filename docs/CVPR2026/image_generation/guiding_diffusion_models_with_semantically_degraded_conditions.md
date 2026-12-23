@@ -13,13 +13,17 @@ tags:
   - "组合生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/guiding_diffusion_models_with_semantically_degraded_conditions/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/guiding_diffusion_models_with_semantically_degraded_conditions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Guiding Diffusion Models with Semantically Degraded Conditions
 
 **会议**: CVPR2026  
 **arXiv**: [2603.10780](https://arxiv.org/abs/2603.10780)  
 **代码**: [Ming-321/Classifier-Degradation-Guidance](https://github.com/Ming-321/Classifier-Degradation-Guidance)  
 **领域**: 图像生成  
-**关键词**: Classifier-Free Guidance, 条件退化引导, 文本到图像, 扩散模型, 组合生成
+**关键词**: Classifier-Free Guidance, 条件退化引导, 文本到图像, 扩散模型, 组合生成  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/guiding_diffusion_models_with_semantically_degraded_conditions/](https://papernotes.org/CVPR2026/image_generation/guiding_diffusion_models_with_semantically_degraded_conditions/)  
 
 ## 一句话总结
 

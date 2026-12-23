@@ -13,13 +13,17 @@ tags:
   - "去中心化训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/optimization/asyncmesh_fully_asynchronous_optimization_for_data_and_pipeline_parallelism/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/asyncmesh_fully_asynchronous_optimization_for_data_and_pipeline_parallelism/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AsyncMesh: Fully Asynchronous Optimization for Data and Pipeline Parallelism
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.22442](https://arxiv.org/abs/2601.22442)  
 **代码**: [https://github.com/PluralisResearch/AsyncMesh](https://github.com/PluralisResearch/AsyncMesh)  
 **领域**: 优化/理论  
-**关键词**: 异步优化, 稀疏参数平均, 流水线并行, 数据并行, 去中心化训练
+**关键词**: 异步优化, 稀疏参数平均, 流水线并行, 数据并行, 去中心化训练  
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/asyncmesh_fully_asynchronous_optimization_for_data_and_pipeline_parallelism/](https://papernotes.org/NeurIPS2026/optimization/asyncmesh_fully_asynchronous_optimization_for_data_and_pipeline_parallelism/)  
 
 ## 一句话总结
 AsyncMesh 在 2D 网格拓扑下同时将数据并行与流水线并行完全异步化，结合前向外推与基于指数移动平均的稀疏平均延迟校正机制，在消除分布式通信停顿的同时实现完全一致的收敛精度。

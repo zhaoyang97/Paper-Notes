@@ -13,13 +13,17 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_restoration/mobileie_an_extremely_lightweight_and_effective_convnet_for_real-time_image_enha/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_restoration/mobileie_an_extremely_lightweight_and_effective_convnet_for_real-time_image_enha/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MobileIE: An Extremely Lightweight and Effective ConvNet for Real-Time Image Enhancement on Mobile Devices
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.01838](https://arxiv.org/abs/2507.01838)  
 **代码**: [https://github.com/AVC2-UESTC/MobileIE.git](https://github.com/AVC2-UESTC/MobileIE.git)  
 **领域**: 图像增强 / 图像恢复  
-**关键词**: 移动端图像增强, 重参数化, 轻量级CNN, 实时推理, 注意力机制
+**关键词**: 移动端图像增强, 重参数化, 轻量级CNN, 实时推理, 注意力机制  
+**网页版**: [https://papernotes.org/ICCV2025/image_restoration/mobileie_an_extremely_lightweight_and_effective_convnet_for_real-time_image_enha/](https://papernotes.org/ICCV2025/image_restoration/mobileie_an_extremely_lightweight_and_effective_convnet_for_real-time_image_enha/)  
 
 ## 一句话总结
 

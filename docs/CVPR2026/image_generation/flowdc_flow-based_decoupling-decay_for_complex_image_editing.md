@@ -13,6 +13,9 @@ tags:
   - "Rectified Flow"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/flowdc_flow-based_decoupling-decay_for_complex_image_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/flowdc_flow-based_decoupling-decay_for_complex_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowDC: Flow-Based Decoupling-Decay for Complex Image Editing
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 扩散模型 / 图像编辑  
 **关键词**: 复杂图像编辑, Flow Matching, 速度解耦, 正交衰减, Rectified Flow  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/flowdc_flow-based_decoupling-decay_for_complex_image_editing/](https://papernotes.org/CVPR2026/image_generation/flowdc_flow-based_decoupling-decay_for_complex_image_editing/)  
 
 ## 一句话总结
 FlowDC 把含多个编辑目标的复杂文本拆成一串递进式子 prompt，沿平行编辑轨迹算出各目标的"编辑方向"并正交化成一组基，再把原始编辑速度投影到这组基上、**保留落在子空间内的成分、衰减正交于编辑方向的成分**，从而在**单轮**内同时做到多目标语义对齐与源图一致性。

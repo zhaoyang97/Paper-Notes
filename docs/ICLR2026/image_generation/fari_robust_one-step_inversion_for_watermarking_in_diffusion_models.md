@@ -15,6 +15,9 @@ tags:
   - "鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/fari_robust_one-step_inversion_for_watermarking_in_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/fari_robust_one-step_inversion_for_watermarking_in_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FARI: Robust One-Step Inversion for Watermarking in Diffusion Models
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 见补充材料（论文 Reproducibility Statement 承诺开源）  
 **领域**: 图像生成 / 扩散模型水印  
 **关键词**: 扩散模型水印, DDIM 反演, 一步反演, 轨迹蒸馏, 对抗训练, LoRA, 鲁棒性  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/fari_robust_one-step_inversion_for_watermarking_in_diffusion_models/](https://papernotes.org/ICLR2026/image_generation/fari_robust_one-step_inversion_for_watermarking_in_diffusion_models/)  
 
 ## 一句话总结
 FARI 发现「反演轨迹的曲率远低于生成轨迹」这一几何不对称性，据此把多步 DDIM 反演蒸馏成一步，再用轻量对抗 LoRA 微调专门强化水印提取的鲁棒性——单卡 A6000 微调 20 分钟，一步反演就在水印验证鲁棒性上超过 50 步 DDIM。

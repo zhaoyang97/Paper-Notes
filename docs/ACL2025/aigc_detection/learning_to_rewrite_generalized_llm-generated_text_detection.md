@@ -13,13 +13,17 @@ tags:
   - "LoRA微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/aigc_detection/learning_to_rewrite_generalized_llm-generated_text_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/aigc_detection/learning_to_rewrite_generalized_llm-generated_text_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Rewrite: Generalized LLM-Generated Text Detection
 
 **会议**: ACL 2025  
 **arXiv**: [2408.04237](https://arxiv.org/abs/2408.04237)  
 **代码**: 无  
 **领域**: AIGC检测  
-**关键词**: AI文本检测, 改写距离, 域外泛化, 对抗鲁棒性, LoRA微调
+**关键词**: AI文本检测, 改写距离, 域外泛化, 对抗鲁棒性, LoRA微调  
+**网页版**: [https://papernotes.org/ACL2025/aigc_detection/learning_to_rewrite_generalized_llm-generated_text_detection/](https://papernotes.org/ACL2025/aigc_detection/learning_to_rewrite_generalized_llm-generated_text_detection/)  
 
 ## 一句话总结
 

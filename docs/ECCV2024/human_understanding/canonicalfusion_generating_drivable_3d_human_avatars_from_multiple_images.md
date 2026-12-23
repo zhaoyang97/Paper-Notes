@@ -13,13 +13,17 @@ tags:
   - "LBS权重压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/human_understanding/canonicalfusion_generating_drivable_3d_human_avatars_from_multiple_images/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/canonicalfusion_generating_drivable_3d_human_avatars_from_multiple_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CanonicalFusion: Generating Drivable 3D Human Avatars from Multiple Images
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.04345](https://arxiv.org/abs/2407.04345)  
 **代码**: [有](https://github.com/jsshin98/CanonicalFusion)  
 **领域**: 人体理解  
-**关键词**: 可驱动3D人体, 规范空间融合, 前向蒙皮, 可微渲染, LBS权重压缩
+**关键词**: 可驱动3D人体, 规范空间融合, 前向蒙皮, 可微渲染, LBS权重压缩  
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/canonicalfusion_generating_drivable_3d_human_avatars_from_multiple_images/](https://papernotes.org/ECCV2024/human_understanding/canonicalfusion_generating_drivable_3d_human_avatars_from_multiple_images/)  
 
 ## 一句话总结
 

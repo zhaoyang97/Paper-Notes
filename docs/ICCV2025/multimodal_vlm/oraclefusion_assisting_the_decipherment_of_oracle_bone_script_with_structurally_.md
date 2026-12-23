@@ -14,6 +14,9 @@ tags:
   - "score distillation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/oraclefusion_assisting_the_decipherment_of_oracle_bone_script_with_structurally_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/oraclefusion_assisting_the_decipherment_of_oracle_bone_script_with_structurally_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OracleFusion: Assisting the Decipherment of Oracle Bone Script with Structurally Constrained Semantic Typography
 
 **会议**: ICCV 2025  
@@ -21,6 +24,7 @@ tags:
 **代码**: [GitHub](https://github.com/lcs0215/OracleFusion)  
 **领域**: 多模态VLM / 甲骨文解读 / 语义字体排印  
 **关键词**: oracle bone script, semantic typography, MLLM, vector graphics generation, spatial awareness reasoning, score distillation  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/oraclefusion_assisting_the_decipherment_of_oracle_bone_script_with_structurally_/](https://papernotes.org/ICCV2025/multimodal_vlm/oraclefusion_assisting_the_decipherment_of_oracle_bone_script_with_structurally_/)  
 
 ## 一句话总结
 提出OracleFusion，一个两阶段语义字体排印框架：第一阶段利用MLLM增强的空间感知推理（SAR）分析甲骨文字形结构并定位关键部件；第二阶段提出Structural Oracle Vector Fusion（SOVF），通过字形结构约束和骨架保持损失生成语义丰富的矢量字体，在保持原始字形完整性的同时传达语义，辅助专家解读未释甲骨文。

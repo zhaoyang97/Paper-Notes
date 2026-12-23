@@ -14,13 +14,17 @@ tags:
   - "语言特征分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/stress-testing_machine_generated_text_detection_shifting_language_models_writing/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/stress-testing_machine_generated_text_detection_shifting_language_models_writing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stress-testing Machine Generated Text Detection: Shifting Language Models Writing Style to Fool Detectors
 
 **会议**: ACL2025  
 **arXiv**: [2505.24523](https://arxiv.org/abs/2505.24523)  
 **代码**: [gpucce/control_mgt](https://github.com/gpucce/control_mgt)  
 **领域**: LLM/NLP  
-**关键词**: 机器生成文本检测, 对抗攻击, DPO, 语言风格迁移, 鲁棒性评估, 语言特征分析
+**关键词**: 机器生成文本检测, 对抗攻击, DPO, 语言风格迁移, 鲁棒性评估, 语言特征分析  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/stress-testing_machine_generated_text_detection_shifting_language_models_writing/](https://papernotes.org/ACL2025/llm_nlp/stress-testing_machine_generated_text_detection_shifting_language_models_writing/)  
 
 ## 一句话总结
 通过 DPO 微调将 LLM 的写作风格对齐到人类文本的语言特征分布，生成更难被检测的机器文本，揭示了现有 MGT 检测器对浅层语言线索的过度依赖。

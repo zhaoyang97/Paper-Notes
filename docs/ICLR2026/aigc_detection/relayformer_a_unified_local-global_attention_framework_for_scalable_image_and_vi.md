@@ -13,13 +13,17 @@ tags:
   - "参数高效"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/aigc_detection/relayformer_a_unified_local-global_attention_framework_for_scalable_image_and_vi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/relayformer_a_unified_local-global_attention_framework_for_scalable_image_and_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RelayFormer: A Unified Local-Global Attention Framework for Scalable Image and Video Manipulation Localization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=e61YQdLIam](https://openreview.net/forum?id=e61YQdLIam)  
 **代码**: https://github.com/WenOOI/RelayFormer  
 **领域**: AIGC检测 / 篡改定位 / 高效注意力  
-**关键词**: 视觉篡改定位, 局部-全局接力注意力, 分辨率自适应, 图像视频统一建模, 参数高效
+**关键词**: 视觉篡改定位, 局部-全局接力注意力, 分辨率自适应, 图像视频统一建模, 参数高效  
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/relayformer_a_unified_local-global_attention_framework_for_scalable_image_and_vi/](https://papernotes.org/ICLR2026/aigc_detection/relayformer_a_unified_local-global_attention_framework_for_scalable_image_and_vi/)  
 
 ## 一句话总结
 RelayFormer 把任意分辨率的图像/视频切成固定大小的子图，用一小撮 [GLR] 接力 token 在子图之间传递场景级的全局一致性线索，从而在不做插值、不堆全分辨率注意力的前提下，用同一套架构同时完成图像和视频的篡改区域定位，并在多个 benchmark 上拿到 SOTA 且 FLOPs 可随输入动态伸缩。

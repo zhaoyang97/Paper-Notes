@@ -13,13 +13,17 @@ tags:
   - "LLM评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/information_retrieval/unable_to_forget_proactive_interference_reveals_working_memory_limits_in_llms_be/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/information_retrieval/unable_to_forget_proactive_interference_reveals_working_memory_limits_in_llms_be/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unable to Forget: Proactive Interference Reveals Working Memory Limits in LLMs Beyond Context Length
 
 **会议**: ICML 2025  
 **arXiv**: [2506.08184](https://arxiv.org/abs/2506.08184)  
 **代码**: [有](https://github.com/zhuangziGiantfish/Unable-to-Forget)  
 **领域**: 机器人  
-**关键词**: 前摄干扰, 工作记忆, 信息检索, 上下文长度, LLM评测
+**关键词**: 前摄干扰, 工作记忆, 信息检索, 上下文长度, LLM评测  
+**网页版**: [https://papernotes.org/ICML2025/information_retrieval/unable_to_forget_proactive_interference_reveals_working_memory_limits_in_llms_be/](https://papernotes.org/ICML2025/information_retrieval/unable_to_forget_proactive_interference_reveals_working_memory_limits_in_llms_be/)  
 
 ## 一句话总结
 

@@ -14,6 +14,9 @@ tags:
   - "token extraction"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/audio_speech/lyra_an_efficient_and_speechcentric_framework_for_omnicognit/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/audio_speech/lyra_an_efficient_and_speechcentric_framework_for_omnicognit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lyra: An Efficient and Speech-Centric Framework for Omni-Cognition
 
 **会议**: ICCV 2025  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/dvlab-research/Lyra](https://github.com/dvlab-research/Lyra)  
 **领域**: 多模态VLM / 全模态理解 / 语音模态  
 **关键词**: omni-cognition, speech-centric, multi-modality LoRA, latent cross-modality regularizer, long speech, token extraction  
+**网页版**: [https://papernotes.org/ICCV2025/audio_speech/lyra_an_efficient_and_speechcentric_framework_for_omnicognit/](https://papernotes.org/ICCV2025/audio_speech/lyra_an_efficient_and_speechcentric_framework_for_omnicognit/)  
 
 ## 一句话总结
 提出Lyra，一个以语音为中心的全模态MLLM框架，通过三大核心组件（DTW-based跨模态正则化器、多模态LoRA、Latent多模态提取器）和首个12K长语音SFT数据集，在仅用2.7M数据和少量训练的情况下，同时在视觉-语言、视觉-语音、语音-语言benchmark上达到SOTA，并能处理长达2小时的语音输入。

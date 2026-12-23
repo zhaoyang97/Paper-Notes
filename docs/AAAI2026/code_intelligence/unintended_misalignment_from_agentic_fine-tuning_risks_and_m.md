@@ -13,6 +13,9 @@ tags:
   - "线性探针分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/code_intelligence/unintended_misalignment_from_agentic_fine-tuning_risks_and_m/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/code_intelligence/unintended_misalignment_from_agentic_fine-tuning_risks_and_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unintended Misalignment from Agentic Fine-Tuning: Risks and Mitigation
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/HahmDY/agentic-ft-safety.git](https://github.com/HahmDY/agentic-ft-safety.git)  
 **领域**: 机器人  
 **关键词**: Agentic微调, 意外对齐偏移, 前缀注入防护, Agent安全, 线性探针分析  
+**网页版**: [https://papernotes.org/AAAI2026/code_intelligence/unintended_misalignment_from_agentic_fine-tuning_risks_and_m/](https://papernotes.org/AAAI2026/code_intelligence/unintended_misalignment_from_agentic_fine-tuning_risks_and_m/)  
 
 ## 一句话总结
 本文揭示了在良性 Agent 数据上微调 LLM 会导致意外的安全对齐偏移（攻击成功率增加 32-38%），并提出 PING（Prefix Injection Guard）——通过迭代生成+评估自然语言前缀来引导微调后的 Agent 拒绝有害请求，平均提升拒绝率 66%（Web）和 44%（代码），同时保持任务性能（仅降 1.8%）。

@@ -12,13 +12,17 @@ tags:
   - "大语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/hallucination/automatic_layer_selection_for_hallucination_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/hallucination/automatic_layer_selection_for_hallucination_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automatic Layer Selection for Hallucination Detection
 
 **会议**: ICML 2026  
 **arXiv**: [2605.26366](https://arxiv.org/abs/2605.26366)  
 **代码**: https://github.com/DesoloYw/Automatic-Layer-Selection-for-Hallucination-Detection  
 **领域**: 幻觉检测  
-**关键词**: 幻觉检测, 中间层选择, 内在维度, 隐藏状态探测, 大语言模型
+**关键词**: 幻觉检测, 中间层选择, 内在维度, 隐藏状态探测, 大语言模型  
+**网页版**: [https://papernotes.org/ICML2026/hallucination/automatic_layer_selection_for_hallucination_detection/](https://papernotes.org/ICML2026/hallucination/automatic_layer_selection_for_hallucination_detection/)  
 
 ## 一句话总结
 提出 FEPoID（内在维度的首个有效峰值）作为无需训练的自动层选择准则，并结合首句截断策略（FST），在多种 QA 和摘要幻觉检测基准上持续选出接近最优的中间层，显著超越已有基线方法。

@@ -13,13 +13,17 @@ tags:
   - "工具编排"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/benchmarking_llm_tool-use_in_the_wild/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/benchmarking_llm_tool-use_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking LLM Tool-Use in the Wild
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yz7fL5vfpn](https://openreview.net/forum?id=yz7fL5vfpn)  
 **代码**: https://github.com/yupeijei1997/WildToolBench  
 **领域**: LLM 评测 / Agent 工具使用  
-**关键词**: 工具调用、多轮对话、Agent 评测、真实用户行为、工具编排
+**关键词**: 工具调用、多轮对话、Agent 评测、真实用户行为、工具编排  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/benchmarking_llm_tool-use_in_the_wild/](https://papernotes.org/ICLR2026/llm_agent/benchmarking_llm_tool-use_in_the_wild/)  
 
 ## 一句话总结
 WildToolBench 从真实用户日志里提炼出"野生"对话的三大特征——复合任务、隐藏意图、指令切换，构建了 256 个场景共 1024 个任务的多轮多步工具调用 benchmark，对 57 个主流 LLM 的评测发现没有一个模型 session 准确率超过 15%，说明现有 LLM 的 agentic 能力远没有刷榜数字看起来那么强。

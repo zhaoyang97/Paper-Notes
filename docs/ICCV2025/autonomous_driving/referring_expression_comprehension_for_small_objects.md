@@ -13,13 +13,17 @@ tags:
   - "GroundingDINO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/referring_expression_comprehension_for_small_objects/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/referring_expression_comprehension_for_small_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Referring Expression Comprehension for Small Objects
 
 **会议**: ICCV 2025  
 **arXiv**: [2510.03701](https://arxiv.org/abs/2510.03701)  
 **代码**: [GitHub](https://github.com/mmaiLab/sorec)  
 **领域**: 自动驾驶  
-**关键词**: 指称表达理解, 小目标检测, 参数高效微调, 渐进缩放, GroundingDINO
+**关键词**: 指称表达理解, 小目标检测, 参数高效微调, 渐进缩放, GroundingDINO  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/referring_expression_comprehension_for_small_objects/](https://papernotes.org/ICCV2025/autonomous_driving/referring_expression_comprehension_for_small_objects/)  
 
 ## 一句话总结
 

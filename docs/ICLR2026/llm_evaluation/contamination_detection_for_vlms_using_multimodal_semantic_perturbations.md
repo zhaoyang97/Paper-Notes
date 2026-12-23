@@ -13,13 +13,17 @@ tags:
   - "泛化检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/contamination_detection_for_vlms_using_multimodal_semantic_perturbations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/contamination_detection_for_vlms_using_multimodal_semantic_perturbations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contamination Detection for VLMs Using Multi-Modal Semantic Perturbations
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gk6OC3XIZW](https://openreview.net/forum?id=gk6OC3XIZW)  
 **代码**: https://github.com/jadenpark0/mm-perturb （有）  
 **领域**: 多模态VLM / 评测与基准 / 数据污染检测  
-**关键词**: 数据污染, 测试集泄漏, 视觉语言模型, 语义扰动, 泛化检测
+**关键词**: 数据污染, 测试集泄漏, 视觉语言模型, 语义扰动, 泛化检测  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/contamination_detection_for_vlms_using_multimodal_semantic_perturbations/](https://papernotes.org/ICLR2026/llm_evaluation/contamination_detection_for_vlms_using_multimodal_semantic_perturbations/)  
 
 ## 一句话总结
 针对"VLM 在公开 benchmark 上的高分可能源于训练集泄漏而非真实推理"这一隐患，本文提出**多模态语义扰动**检测法：用 LLM + 扩散模型微改图片语义、同时把正确答案换掉，再比较模型在原始 vs 扰动 benchmark 上的准确率落差——干净模型两边都答对，被污染（记忆题库）的模型在扰动版上崩盘，从而在无需访问任何"干净参照模型"的情况下可靠地标记污染。

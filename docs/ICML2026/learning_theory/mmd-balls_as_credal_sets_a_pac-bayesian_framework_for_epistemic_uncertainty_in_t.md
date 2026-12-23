@@ -13,13 +13,17 @@ tags:
   - "认知不确定性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/mmd-balls_as_credal_sets_a_pac-bayesian_framework_for_epistemic_uncertainty_in_t/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/mmd-balls_as_credal_sets_a_pac-bayesian_framework_for_epistemic_uncertainty_in_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMD-Balls as Credal Sets: A PAC-Bayesian Framework for Epistemic Uncertainty in Test-Time Adaptation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.21783](https://arxiv.org/abs/2605.21783)  
 **代码**: 论文未公开  
 **领域**: 测试时自适应 / PAC-Bayes 理论 / 不确定性量化  
-**关键词**: PAC-Bayes 界, MMD, credal set, 测试时自适应, 认知不确定性
+**关键词**: PAC-Bayes 界, MMD, credal set, 测试时自适应, 认知不确定性  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/mmd-balls_as_credal_sets_a_pac-bayesian_framework_for_epistemic_uncertainty_in_t/](https://papernotes.org/ICML2026/learning_theory/mmd-balls_as_credal_sets_a_pac-bayesian_framework_for_epistemic_uncertainty_in_t/)  
 
 ## 一句话总结
 论文为 test-time adaptation 提供了第一份"目标风险 ≤ 源经验风险 + KL 复杂度 + MMD 分布偏移项"的 PAC-Bayes 上界，并把 MMD-球解读为 Walley 意义下的 credal set，从而用"上下风险区间"自然分离 aleatoric 与 epistemic 不确定性，给出"何时应当 adapt、何时该 abstain"的可计算判据。

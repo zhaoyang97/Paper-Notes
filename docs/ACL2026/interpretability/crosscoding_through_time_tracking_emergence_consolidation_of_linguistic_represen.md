@@ -13,13 +13,17 @@ tags:
   - "句法概念涌现"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/crosscoding_through_time_tracking_emergence_consolidation_of_linguistic_represen/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/crosscoding_through_time_tracking_emergence_consolidation_of_linguistic_represen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Crosscoding Through Time: Tracking Emergence & Consolidation Of Linguistic Representations Throughout LLM Pretraining
 
 **会议**: ACL 2026  
 **arXiv**: [2509.05291](https://arxiv.org/abs/2509.05291)  
 **代码**: [github.com/bayazitdeniz/crosscoding-through-time](https://github.com/bayazitdeniz/crosscoding-through-time)  
 **领域**: LLM 可解释性 / 训练动态 / 表征学习  
-**关键词**: sparse crosscoder, pretraining dynamics, RelIE, 因果归因, 句法概念涌现
+**关键词**: sparse crosscoder, pretraining dynamics, RelIE, 因果归因, 句法概念涌现  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/crosscoding_through_time_tracking_emergence_consolidation_of_linguistic_represen/](https://papernotes.org/ACL2026/interpretability/crosscoding_through_time_tracking_emergence_consolidation_of_linguistic_represen/)  
 
 ## 一句话总结
 用 sparse crosscoder 在同一 LLM 的多个 pretraining checkpoint 间训练一个共享特征字典，并提出 Relative Indirect Effect (RelIE) 度量逐特征的因果重要性如何在 token 数量推移中"涌现/维持/消失"，从而首次在 Pythia/OLMo/BLOOM 上观察到 LLM 从"特定子词检测器"逐步内化为"抽象句法/跨语言检测器"的概念级演化轨迹。

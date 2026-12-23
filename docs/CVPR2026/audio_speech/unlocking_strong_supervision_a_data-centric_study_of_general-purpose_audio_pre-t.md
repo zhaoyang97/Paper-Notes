@@ -13,13 +13,17 @@ tags:
   - "跨域泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/audio_speech/unlocking_strong_supervision_a_data-centric_study_of_general-purpose_audio_pre-t/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/audio_speech/unlocking_strong_supervision_a_data-centric_study_of_general-purpose_audio_pre-t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlocking Strong Supervision: A Data-Centric Study of General-Purpose Audio Pre-Training Methods
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.25767](https://arxiv.org/abs/2603.25767)  
 **代码**: [https://github.com/AudenAI/Auden/tree/main/examples/uts](https://github.com/AudenAI/Auden/tree/main/examples/uts)  
 **领域**: 音频语音  
-**关键词**: 音频预训练、统一标签系统、数据中心、标签质量、跨域泛化
+**关键词**: 音频预训练、统一标签系统、数据中心、标签质量、跨域泛化  
+**网页版**: [https://papernotes.org/CVPR2026/audio_speech/unlocking_strong_supervision_a_data-centric_study_of_general-purpose_audio_pre-t/](https://papernotes.org/CVPR2026/audio_speech/unlocking_strong_supervision_a_data-centric_study_of_general-purpose_audio_pre-t/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "多任务学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/model_compression/task_vector_quantization_for_memory-efficient_model_merging/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/task_vector_quantization_for_memory-efficient_model_merging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task Vector Quantization for Memory-Efficient Model Merging
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.06921](https://arxiv.org/abs/2503.06921)  
 **代码**: [https://aim-skku.github.io/TVQ/](https://aim-skku.github.io/TVQ/)  
 **领域**: 模型压缩  
-**关键词**: 模型合并, 任务向量量化, 低精度存储, 残差量化, 多任务学习
+**关键词**: 模型合并, 任务向量量化, 低精度存储, 残差量化, 多任务学习  
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/task_vector_quantization_for_memory-efficient_model_merging/](https://papernotes.org/ICCV2025/model_compression/task_vector_quantization_for_memory-efficient_model_merging/)  
 
 ## 一句话总结
 本文提出对任务向量（fine-tuned 与 pre-trained 权重之差）而非 fine-tuned 权重本身进行量化，利用任务向量更窄的数值范围实现低至 3-bit 的量化而不损失精度；进一步提出残差任务向量量化（RTVQ），将任务向量分解为共享高精度基向量和低精度偏移量，在仅用 8% 原始存储的情况下维持甚至提升模型合并性能。

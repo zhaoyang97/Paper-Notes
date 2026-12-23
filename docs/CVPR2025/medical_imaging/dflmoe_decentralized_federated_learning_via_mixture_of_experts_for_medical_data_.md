@@ -13,13 +13,17 @@ tags:
   - "privacy"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/medical_imaging/dflmoe_decentralized_federated_learning_via_mixture_of_experts_for_medical_data_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/dflmoe_decentralized_federated_learning_via_mixture_of_experts_for_medical_data_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DFLMoE: Decentralized Federated Learning via Mixture of Experts for Medical Data
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.10412](https://arxiv.org/abs/2503.10412)  
 **代码**: 无  
 **领域**: 医学图像  
-**关键词**: federated learning, mixture of experts, decentralized, medical data, privacy
+**关键词**: federated learning, mixture of experts, decentralized, medical data, privacy  
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/dflmoe_decentralized_federated_learning_via_mixture_of_experts_for_medical_data_/](https://papernotes.org/CVPR2025/medical_imaging/dflmoe_decentralized_federated_learning_via_mixture_of_experts_for_medical_data_/)  
 
 ## 一句话总结
 提出 DFLMoE 在去中心化联邦学习中使用混合专家（MoE）机制处理医疗数据异质性，无需中心服务器即可在保护隐私的前提下协同训练

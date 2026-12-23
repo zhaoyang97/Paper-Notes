@@ -14,13 +14,17 @@ tags:
   - "数字孪生"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/information_retrieval/enginuity_building_an_open_multi-domain_dataset_of_complex_engineering_diagrams/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/information_retrieval/enginuity_building_an_open_multi-domain_dataset_of_complex_engineering_diagrams/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enginuity: Building an Open Multi-Domain Dataset of Complex Engineering Diagrams
 
 **会议**: NeurIPS 2025 (AI4Science Workshop)  
 **arXiv**: [2601.13299](https://arxiv.org/abs/2601.13299)  
 **代码**: 无  
 **领域**: 数据集 / 工程图理解 / 多模态推理  
-**关键词**: 工程图解析, 数据集, 汽车零件图, 结构化标注, 多模态大模型, 数字孪生
+**关键词**: 工程图解析, 数据集, 汽车零件图, 结构化标注, 多模态大模型, 数字孪生  
+**网页版**: [https://papernotes.org/NeurIPS2025/information_retrieval/enginuity_building_an_open_multi-domain_dataset_of_complex_engineering_diagrams/](https://papernotes.org/NeurIPS2025/information_retrieval/enginuity_building_an_open_multi-domain_dataset_of_complex_engineering_diagrams/)  
 
 ## 一句话总结
 

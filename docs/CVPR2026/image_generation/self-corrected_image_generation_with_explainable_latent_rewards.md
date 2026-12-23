@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/self-corrected_image_generation_with_explainable_latent_rewards/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/self-corrected_image_generation_with_explainable_latent_rewards/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Corrected Image Generation with Explainable Latent Rewards
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.24965](https://arxiv.org/abs/2603.24965)  
 **代码**: [https://yinyiluo.github.io/xLARD/](https://yinyiluo.github.io/xLARD/)  
 **领域**: 图像生成 / 扩散模型  
-**关键词**: 文生图自修正, 潜空间奖励, 可解释生成, 语义对齐, 强化学习
+**关键词**: 文生图自修正, 潜空间奖励, 可解释生成, 语义对齐, 强化学习  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/self-corrected_image_generation_with_explainable_latent_rewards/](https://papernotes.org/CVPR2026/image_generation/self-corrected_image_generation_with_explainable_latent_rewards/)  
 
 ## 一句话总结
 

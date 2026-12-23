@@ -13,6 +13,9 @@ tags:
   - "概念向量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/conceptpose_training-free_zero-shot_object_pose_estimation_using_concept_vectors/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/conceptpose_training-free_zero-shot_object_pose_estimation_using_concept_vectors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConceptPose: Training-Free Zero-Shot Object Pose Estimation using Concept Vectors
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [项目主页 stevenlk.xyz/conceptpose](https://stevenlk.xyz/conceptpose)（论文给的是 project page，代码链接待确认 ⚠️）  
 **领域**: 几何匹配与定位  
 **关键词**: 6D位姿估计, 零样本, 训练无关, 视觉语言模型, 概念向量  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/conceptpose_training-free_zero-shot_object_pose_estimation_using_concept_vectors/](https://papernotes.org/CVPR2026/localization_slam/conceptpose_training-free_zero-shot_object_pose_estimation_using_concept_vectors/)  
 
 ## 一句话总结
 ConceptPose 把"给物体的 6D 位姿"这件事彻底变成了语义匹配：用 LLM 给物体类别自动生成一串文字"概念"，再用 VLM 的可解释性热力图（GradCAM）把每个概念在两张图上定位、反投到 3D，得到每个点的"概念向量"，最后靠跨视角的概念向量匹配 + RANSAC 直接算相对位姿——全程**不训练、不需要 CAD 模型**，却在四个真实 RGB-D 基准上把最强 baseline 的 ADD(-S) 平均拉高了 **62.8%**。

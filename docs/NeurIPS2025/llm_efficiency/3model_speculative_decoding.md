@@ -12,13 +12,17 @@ tags:
   - "LLM推理优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_efficiency/3model_speculative_decoding/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/3model_speculative_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3-Model Speculative Decoding (PyramidSD)
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.12966](https://arxiv.org/abs/2510.12966)  
 **代码**: 无  
 **领域**: LLM效率  
-**关键词**: 推测解码, 推测解码, 多模型级联, 模糊接受准则, LLM推理优化
+**关键词**: 推测解码, 推测解码, 多模型级联, 模糊接受准则, LLM推理优化  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/3model_speculative_decoding/](https://papernotes.org/NeurIPS2025/llm_efficiency/3model_speculative_decoding/)  
 
 ## 一句话总结
 在标准的draft-target两模型推测解码的中间插入一个"qualifier"模型，构成三层金字塔式解码架构（PyramidSD），利用模型家族天然的熵梯度来分级过滤token，以模糊接受准则放宽匹配阈值，实现最高1.91×的速度提升（在RTX 4090上达到124 tok/s）。

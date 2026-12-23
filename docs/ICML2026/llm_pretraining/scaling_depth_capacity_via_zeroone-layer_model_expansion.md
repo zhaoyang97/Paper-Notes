@@ -13,13 +13,17 @@ tags:
   - "muP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_pretraining/scaling_depth_capacity_via_zeroone-layer_model_expansion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/scaling_depth_capacity_via_zeroone-layer_model_expansion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Depth Capacity via Zero/One-Layer Model Expansion
 
 **会议**: ICML 2026  
 **arXiv**: [2511.04981](https://arxiv.org/abs/2511.04981)  
 **代码**: 无  
 **领域**: LLM预训练 / 高效训练 / 模型扩展  
-**关键词**: progressive training, 深度扩展, zero/one-layer, WSD schedule, muP
+**关键词**: progressive training, 深度扩展, zero/one-layer, WSD schedule, muP  
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/scaling_depth_capacity_via_zeroone-layer_model_expansion/](https://papernotes.org/ICML2026/llm_pretraining/scaling_depth_capacity_via_zeroone-layer_model_expansion/)  
 
 ## 一句话总结
 本文提出"零层/一层渐进式训练"——先训一个几乎没有 Transformer 层的极浅模型，再在训练后期（≈80% iterations）一次性把深度扩展到目标层数，配合 WSD 学习率和 muP 超参传递，可在 GPT2/LLAMA3/DeepSeekV3 上节省约 80% 计算（≈5× 加速）且最终 loss 几乎不掉。

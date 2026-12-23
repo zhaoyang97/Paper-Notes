@@ -13,13 +13,17 @@ tags:
   - "资产-渲染器联合设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/near_coupled_neural_asset-renderer_stack/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/near_coupled_neural_asset-renderer_stack/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeAR: Coupled Neural Asset–Renderer Stack
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.18600](https://arxiv.org/abs/2511.18600)  
 **代码**: [https://near-project.github.io/](https://near-project.github.io/) (项目页)  
 **领域**: 重建与渲染  
-**关键词**: 神经渲染, 光照均匀化, 3D高斯溅射, 可重光照, 资产-渲染器联合设计
+**关键词**: 神经渲染, 光照均匀化, 3D高斯溅射, 可重光照, 资产-渲染器联合设计  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/near_coupled_neural_asset-renderer_stack/](https://papernotes.org/CVPR2026/3d_reconstruction/near_coupled_neural_asset-renderer_stack/)  
 
 ## 一句话总结
 NeAR 提出将神经资产创作和神经渲染联合设计为一个耦合栈，通过光照均匀化的结构化 3D 潜变量（LH-SLAT）消除输入图像中的烘焙光照，再用光照感知的神经解码器实时合成可重光照的 3D 高斯场，在前向渲染、重建、重光照和新视角重光照四类任务上超越现有方法。

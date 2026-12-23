@@ -13,13 +13,17 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/one_mask_to_rule_them_all_on_hidden_facts_after_editing_and_how_to_find_them/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/one_mask_to_rule_them_all_on_hidden_facts_after_editing_and_how_to_find_them/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Mask to Rule Them All: On Hidden Facts after Editing and How to Find Them
 
 **会议**: ACL2026 Findings  
 **arXiv**: [2605.28839](https://arxiv.org/abs/2605.28839)  
 **代码**: https://github.com/holmov1/one-mask-ke  
 **领域**: LLM 其他  
-**关键词**: ROME, MEMIT, knowledge editing, binary mask, overattention
+**关键词**: ROME, MEMIT, knowledge editing, binary mask, overattention  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/one_mask_to_rule_them_all_on_hidden_facts_after_editing_and_how_to_find_them/](https://papernotes.org/ACL2026/llm_nlp/one_mask_to_rule_them_all_on_hidden_facts_after_editing_and_how_to_find_them/)  
 
 ## 一句话总结
 这篇论文发现 ROME / MEMIT 并没有真正覆盖旧知识，而是通过共享的过度注意力机制压制旧知识；一个稀疏二值 mask 就能反转多数编辑，并把新编辑成功率从 98% 降到 38%。

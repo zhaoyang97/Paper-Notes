@@ -13,13 +13,17 @@ tags:
   - "分布类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/causal_inference/towards_a_holistic_understanding_of_selection_bias_for_causal_effect_identificat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/causal_inference/towards_a_holistic_understanding_of_selection_bias_for_causal_effect_identificat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards a Holistic Understanding of Selection Bias for Causal Effect Identification
 
 **会议**: ICML 2026  
 **arXiv**: [2605.13430](https://arxiv.org/abs/2605.13430)  
 **代码**: https://github.com/EvieQ01/causal_effect_id_selection_bias  
 **领域**: 因果推断 / 选择偏差 / ATE 可识别性  
-**关键词**: 选择偏差, ATE 可识别性, 截断统计, 倾向得分, 分布类
+**关键词**: 选择偏差, ATE 可识别性, 截断统计, 倾向得分, 分布类  
+**网页版**: [https://papernotes.org/ICML2026/causal_inference/towards_a_holistic_understanding_of_selection_bias_for_causal_effect_identificat/](https://papernotes.org/ICML2026/causal_inference/towards_a_holistic_understanding_of_selection_bias_for_causal_effect_identificat/)  
 
 ## 一句话总结
 本文给出一个统一的"分布类"框架，刻画了在选择偏差下平均处理效应 (ATE) 全人群可识别的充要条件 (Condition 1)，并证明在 c-overlap 倾向得分 + 多项式指数族 / Gaussian / Laplace / Pareto / Log-normal 等常见分布下都满足该条件，配套提出 MLE 与 Score Matching 两种带选择函数 $\beta(x,y,t)$ 校正的估计器，在合成与 All of Us 半合成实验上显著优于 IPW 与多项式回归。

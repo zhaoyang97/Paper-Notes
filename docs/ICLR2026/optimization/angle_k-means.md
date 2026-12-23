@@ -13,6 +13,9 @@ tags:
   - "无超参数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/angle_k-means/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/angle_k-means/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Angle k-means：用角度关系加速精确 k-means
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 论文补充材料提供 C/C++ 实现 + Python 接口  
 **领域**: 聚类 / 优化算法 / 加速精确 k-means  
 **关键词**: k-means 加速, 精确聚类, 几何剪枝, 角度关系, 无超参数  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/angle_k-means/](https://papernotes.org/ICLR2026/optimization/angle_k-means/)  
 
 ## 一句话总结
 本文提出 **Angle k-means**，通过预计算簇心之间的距离与角度，在赋值步骤里用一个仅含角度比较的几何不等式剪掉大量远处候选簇心，从而在不引入任何超参数、不改变聚类结果的前提下，把精确 k-means 跑得比 Ball k-means、Exp-ns 等 SOTA 更快。

@@ -13,13 +13,17 @@ tags:
   - "参数调优"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/simulation-based_inference_for_neutrino_interaction_model_parameter_tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/simulation-based_inference_for_neutrino_interaction_model_parameter_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Simulation-Based Inference for Neutrino Interaction Model Parameter Tuning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.07454](https://arxiv.org/abs/2510.07454)  
 **代码**: [GitHub](https://github.com/karlaTame/Neutrino_SBI/) (开源)  
 **领域**: 物理学  
-**关键词**: simulation-based inference, 中微子散射, 神经后验估计, GENIE, 参数调优
+**关键词**: simulation-based inference, 中微子散射, 神经后验估计, GENIE, 参数调优  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/simulation-based_inference_for_neutrino_interaction_model_parameter_tuning/](https://papernotes.org/NeurIPS2025/physics/simulation-based_inference_for_neutrino_interaction_model_parameter_tuning/)  
 
 ## 一句话总结
 首次将基于仿真的推断（SBI）应用于中微子相互作用模型参数调优，使用神经后验估计（NPE）从200K个GENIE模拟的58-bin直方图中学习4个物理参数的后验分布，在MicroBooNE Tune的mock数据上准确恢复了真实参数值。

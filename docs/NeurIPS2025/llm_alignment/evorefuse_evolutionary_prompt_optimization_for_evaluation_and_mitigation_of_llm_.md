@@ -13,13 +13,17 @@ tags:
   - "安全对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_alignment/evorefuse_evolutionary_prompt_optimization_for_evaluation_and_mitigation_of_llm_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/evorefuse_evolutionary_prompt_optimization_for_evaluation_and_mitigation_of_llm_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EvoRefuse: Evolutionary Prompt Optimization for Evaluation and Mitigation of LLM Over-Refusal to Pseudo-Malicious Instructions
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.23473](https://arxiv.org/abs/2505.23473)  
 **代码**: https://github.com/FishT0ucher/EVOREFUSE  
 **领域**: LLM对齐  
-**关键词**: 过度拒绝、伪恶意指令、进化式提示优化、变分下界(ELBO)、安全对齐
+**关键词**: 过度拒绝、伪恶意指令、进化式提示优化、变分下界(ELBO)、安全对齐  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/evorefuse_evolutionary_prompt_optimization_for_evaluation_and_mitigation_of_llm_/](https://papernotes.org/NeurIPS2025/llm_alignment/evorefuse_evolutionary_prompt_optimization_for_evaluation_and_mitigation_of_llm_/)  
 
 ## 一句话总结
 本文提出 EvoRefuse——一个以 LLM 拒绝概率的证据下界(ELBO)为适应度的进化式提示优化算法，自动生成"看着像坏话、其实无害"的伪恶意指令；用它造出评测集 EvoRefuse-Test(582 条，平均拒绝触发率比最强基线高 85.34%)和对齐集 EvoRefuse-Align(3000 条)，后者微调 LLaMA3.1-8B 后过度拒绝最多降 45.96% 且不牺牲安全。

@@ -13,13 +13,17 @@ tags:
   - "token级加权"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/on-policy_rl_meets_off-policy_experts_harmonizing_supervised_fine-tuning_and_rei/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/on-policy_rl_meets_off-policy_experts_harmonizing_supervised_fine-tuning_and_rei/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On-Policy RL Meets Off-Policy Experts: Harmonizing Supervised Fine-Tuning and Reinforcement Learning via Dynamic Weighting
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dCm9bBrk5d](https://openreview.net/forum?id=dCm9bBrk5d)  
 **代码**: 有（论文声明已开源实现）  
 **领域**: 对齐RLHF / LLM推理  
-**关键词**: SFT与RL融合, on-policy/off-policy, 动态加权, GRPO, token级加权
+**关键词**: SFT与RL融合, on-policy/off-policy, 动态加权, GRPO, token级加权  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/on-policy_rl_meets_off-policy_experts_harmonizing_supervised_fine-tuning_and_rei/](https://papernotes.org/ICLR2026/reinforcement_learning/on-policy_rl_meets_off-policy_experts_harmonizing_supervised_fine-tuning_and_rei/)  
 
 ## 一句话总结
 本文提出 CHORD，把 SFT 从一个独立训练阶段重构为 on-policy RL 过程里**动态加权的辅助目标**，再用「全局系数 $\mu$ + token 级加权函数 $\phi(\cdot)$」的双控机制平滑吸收专家数据，在数学推理和工具调用任务上稳定超过 SFT-then-RL 等基线。

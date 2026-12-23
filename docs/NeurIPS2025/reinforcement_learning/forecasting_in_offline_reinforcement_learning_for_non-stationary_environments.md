@@ -13,13 +13,17 @@ tags:
   - "状态估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/forecasting_in_offline_reinforcement_learning_for_non-stationary_environments/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/forecasting_in_offline_reinforcement_learning_for_non-stationary_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Forecasting in Offline Reinforcement Learning for Non-stationary Environments
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.01987](https://arxiv.org/abs/2512.01987)  
 **代码**: 无  
 **领域**: 强化学习  
-**关键词**: 离线强化学习, 非平稳环境, 扩散模型, 时序预测, 状态估计
+**关键词**: 离线强化学习, 非平稳环境, 扩散模型, 时序预测, 状态估计  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/forecasting_in_offline_reinforcement_learning_for_non-stationary_environments/](https://papernotes.org/NeurIPS2025/reinforcement_learning/forecasting_in_offline_reinforcement_learning_for_non-stationary_environments/)  
 
 ## 一句话总结
 提出 Forl 框架，将条件扩散模型生成的多模态候选状态与零样本时序基础模型的偏移预测通过维度最近匹配（DCM）融合，在测试时无需重训练即可应对观测函数随 episode 非平稳变化的离线 RL 部署场景，在 D4RL 标准基准上平均提升数十分。

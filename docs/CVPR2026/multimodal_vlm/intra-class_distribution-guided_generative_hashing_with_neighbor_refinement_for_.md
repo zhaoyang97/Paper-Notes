@@ -13,13 +13,17 @@ tags:
   - "协方差精修"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/intra-class_distribution-guided_generative_hashing_with_neighbor_refinement_for_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/intra-class_distribution-guided_generative_hashing_with_neighbor_refinement_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intra-class Distribution-guided Generative Hashing with Neighbor Refinement for Cross-modal Retrieval
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Intra-class_Distribution-guided_Generative_Hashing_with_Neighbor_Refinement_for_Cross-modal_Retrieval_CVPR_2026_paper.html)  
 **代码**: https://github.com/QinLab-WFU/IDGH  
 **领域**: 信息检索 / 跨模态哈希 / 样本生成  
-**关键词**: 跨模态检索, 深度哈希, 类内分布估计, 样本生成, 协方差精修
+**关键词**: 跨模态检索, 深度哈希, 类内分布估计, 样本生成, 协方差精修  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/intra-class_distribution-guided_generative_hashing_with_neighbor_refinement_for_/](https://papernotes.org/CVPR2026/multimodal_vlm/intra-class_distribution-guided_generative_hashing_with_neighbor_refinement_for_/)  
 
 ## 一句话总结
 IDGH 不再用复杂生成器或简单插值来扩充跨模态哈希的训练样本，而是直接估计每个类别的"类内特征分布"（均值+协方差），再借相邻类信息把估计不准的协方差精修一遍，最后沿这些分布方向平移特征生成语义丰富的合成样本——即插即用、几乎零额外开销，就把哈希码的判别力做上去了。

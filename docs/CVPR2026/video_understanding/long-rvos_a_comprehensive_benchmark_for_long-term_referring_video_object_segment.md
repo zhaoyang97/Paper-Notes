@@ -13,13 +13,17 @@ tags:
   - "SAM2"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/long-rvos_a_comprehensive_benchmark_for_long-term_referring_video_object_segment/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/long-rvos_a_comprehensive_benchmark_for_long-term_referring_video_object_segment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Long-RVOS: A Comprehensive Benchmark for Long-term Referring Video Object Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liang_Long-RVOS_A_Comprehensive_Benchmark_for_Long-term_Referring_Video_Object_Segmentation_CVPR_2026_paper.html)  
 **代码**: https://isee-laboratory.github.io/Long-RVOS （有）  
 **领域**: 视频理解 / 语义分割  
-**关键词**: 指代视频对象分割、长视频基准、时序一致性、运动信息、SAM2
+**关键词**: 指代视频对象分割、长视频基准、时序一致性、运动信息、SAM2  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/long-rvos_a_comprehensive_benchmark_for_long-term_referring_video_object_segment/](https://papernotes.org/CVPR2026/video_understanding/long-rvos_a_comprehensive_benchmark_for_long-term_referring_video_object_segment/)  
 
 ## 一句话总结
 针对现有指代视频对象分割（RVOS）数据集都只有几秒短片、目标几乎全程可见的问题，作者构建了首个分钟级长视频基准 Long-RVOS（2,193 段平均 60 秒、含频繁遮挡/消失重现/镜头切换的视频，附静态/动态/混合三类描述与 tIoU、vIoU 两个新指标），并提出运动增强的基线 ReferMo（用 MPEG-4 关键帧+运动矢量做"局部感知→全局交互"，只在关键帧上监督、推理时由 SAM2 传播），在长视频场景下显著超过 7 个 SOTA 方法。

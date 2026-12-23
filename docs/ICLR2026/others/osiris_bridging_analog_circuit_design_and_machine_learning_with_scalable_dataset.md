@@ -12,13 +12,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/osiris_bridging_analog_circuit_design_and_machine_learning_with_scalable_dataset/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/osiris_bridging_analog_circuit_design_and_machine_learning_with_scalable_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OSIRIS: Bridging Analog Circuit Design and Machine Learning with Scalable Dataset Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TIDaHgj0Yj](https://openreview.net/forum?id=TIDaHgj0Yj)  
 **代码**: https://huggingface.co/datasets/hardware-fab/osiris  
 **领域**: 数据集与基准 / ML for EDA  
-**关键词**: 模拟电路、版图自动化、寄生效应、数据集生成、强化学习
+**关键词**: 模拟电路、版图自动化、寄生效应、数据集生成、强化学习  
+**网页版**: [https://papernotes.org/ICLR2026/others/osiris_bridging_analog_circuit_design_and_machine_learning_with_scalable_dataset/](https://papernotes.org/ICLR2026/others/osiris_bridging_analog_circuit_design_and_machine_learning_with_scalable_dataset/)  
 
 ## 一句话总结
 OSIRIS 是一个面向模拟集成电路**后端版图**的可扩展数据集生成流水线，它通过系统性地枚举晶体管 finger 排列与组件位置扰动，自动产出大量 DRC 干净、LVS 验证通过且带寄生感知性能标注的版图，并公开了 87,100 个版图变体的数据集，同时给出一个基于强化学习的版图优化基线。

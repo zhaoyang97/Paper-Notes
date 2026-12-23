@@ -13,13 +13,17 @@ tags:
   - "Mathlib"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/drift_decompose_retrieve_illustrate_then_formalize_theorems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/drift_decompose_retrieve_illustrate_then_formalize_theorems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DRIFT: Decompose, Retrieve, Illustrate, then Formalize Theorems
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=IGEs577RFz](https://openreview.net/forum?id=IGEs577RFz)  
 **代码**: https://github.com/Formal-Math-Reasoning/DRIFT  
 **领域**: LLM推理 / 自动形式化 / 定理证明  
-**关键词**: 自动形式化, 依赖检索, 查询分解, Lean, Mathlib
+**关键词**: 自动形式化, 依赖检索, 查询分解, Lean, Mathlib  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/drift_decompose_retrieve_illustrate_then_formalize_theorems/](https://papernotes.org/ICLR2026/llm_reasoning/drift_decompose_retrieve_illustrate_then_formalize_theorems/)  
 
 ## 一句话总结
 DRIFT 把"把自然语言数学命题翻译成 Lean 形式语句"这件事拆成"分解→检索→举例→形式化"四步：先让 LLM 把信息密集的非形式命题拆成一个个聚焦单一概念的原子子查询，逐个检索 Mathlib 里精确的形式定义，再用贪心算法挑几条真正用到这些定义的示例定理把"用法"补上，最后喂给 formalizer 生成形式语句，在 ProofNet 上把依赖检索 F1 几乎翻倍、在 OOD 的 ConNF 上 BEq+@10 暴涨 55 个点甚至反超 oracle。

@@ -13,13 +13,17 @@ tags:
   - "无数据蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/model_compression/condensed_data_expansion_using_model_inversion_for_knowledge_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/condensed_data_expansion_using_model_inversion_for_knowledge_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Condensed Data Expansion Using Model Inversion for Knowledge Distillation
 
 **会议**: AAAI 2026  
 **arXiv**: [2408.13850](https://arxiv.org/abs/2408.13850)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: 知识蒸馏, 数据集浓缩, 模型反演, 特征对齐, 无数据蒸馏
+**关键词**: 知识蒸馏, 数据集浓缩, 模型反演, 特征对齐, 无数据蒸馏  
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/condensed_data_expansion_using_model_inversion_for_knowledge_distillation/](https://papernotes.org/AAAI2026/model_compression/condensed_data_expansion_using_model_inversion_for_knowledge_distillation/)  
 
 ## 一句话总结
 提出用浓缩数据集作为原型指导模型反演（MI）过程，通过特征对齐判别器使生成的合成数据与浓缩样本分布一致，从而扩展浓缩数据集用于知识蒸馏，在 CIFAR/ImageNet 上比标准 MI 蒸馏提升高达 11.4%。

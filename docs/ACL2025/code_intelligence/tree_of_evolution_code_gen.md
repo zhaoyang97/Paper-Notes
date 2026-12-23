@@ -13,12 +13,16 @@ tags:
   - "Data Quality"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/code_intelligence/tree_of_evolution_code_gen/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/code_intelligence/tree_of_evolution_code_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tree-of-Evolution: Tree-Structured Instruction Evolution for Code Generation in Large Language Models
 
 **会议**: ACL 2025 (Long Paper)  
 **代码**: 无  
 **领域**: 代码生成 / 数据合成 / 指令微调  
 **关键词**: Code Instruction Synthesis, Tree-Structured Evolution, Optimization-Driven Generation, Code LLM, Data Quality  
+**网页版**: [https://papernotes.org/ACL2025/code_intelligence/tree_of_evolution_code_gen/](https://papernotes.org/ACL2025/code_intelligence/tree_of_evolution_code_gen/)  
 
 ## 一句话总结
 提出Tree-of-Evolution (ToE)——一种树结构代码指令合成框架，通过多路径进化和质量驱动优化克服Code Evol-Instruct和OSS-Instruct的单向合成与随机生成限制，仅用75K合成数据微调base model即可达到或超越Qwen2.5-Coder-Instruct（数百万样本微调）的性能。

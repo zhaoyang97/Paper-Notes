@@ -13,6 +13,9 @@ tags:
   - "LLM 微调与预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/llm-jepa_large_language_models_meet_joint_embedding_predictive_architectures/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/llm-jepa_large_language_models_meet_joint_embedding_predictive_architectures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM-JEPA: Large Language Models Meet Joint Embedding Predictive Architectures
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/galilai-group/llm-jepa](https://github.com/galilai-group/llm-jepa)  
 **领域**: LLM 预训练 / 表示学习 / 自监督  
 **关键词**: JEPA, 嵌入空间训练, 联合嵌入预测, 多视图, LLM 微调与预训练  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/llm-jepa_large_language_models_meet_joint_embedding_predictive_architectures/](https://papernotes.org/ICLR2026/llm_pretraining/llm-jepa_large_language_models_meet_joint_embedding_predictive_architectures/)  
 
 ## 一句话总结
 把视觉里大获成功的 JEPA（联合嵌入预测架构）首次搬到 LLM 上：在标准 next-token 重构损失之外，再加一项"用 Text 的嵌入预测 Code 的嵌入"的隐空间目标，在不牺牲生成能力、且抗过拟合的前提下，跨四个模型家族、四个数据集显著超过标准微调与预训练。

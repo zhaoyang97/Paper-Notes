@@ -13,12 +13,16 @@ tags:
   - "DPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/hft_half_fine-tuning_for_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/hft_half_fine-tuning_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HFT: Half Fine-Tuning for Large Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2404.18466](https://arxiv.org/abs/2404.18466)  
 **领域**: LLM 微调 / 灾难性遗忘  
 **关键词**: Half Fine-Tuning, 灾难性遗忘, 参数选择, 持续学习, DPO  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/hft_half_fine-tuning_for_large_language_models/](https://papernotes.org/ACL2025/llm_nlp/hft_half_fine-tuning_for_large_language_models/)  
 
 ## 一句话总结
 

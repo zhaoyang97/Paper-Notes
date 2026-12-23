@@ -13,13 +13,17 @@ tags:
   - "公平性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/social_computing/confident_calibrated_or_complicit_safety_alignment_and_ideological_bias_in_llm_h/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/confident_calibrated_or_complicit_safety_alignment_and_ideological_bias_in_llm_h/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Confident, Calibrated, or Complicit: Safety Alignment and Ideological Bias in LLM Hate Speech Detection
 
 **会议**: ACL 2026  
 **arXiv**: [2509.00673](https://arxiv.org/abs/2509.00673)  
 **代码**: 无（数据 + 复现 bundle 见论文附录）  
 **领域**: LLM 安全 / 对齐 RLHF / 内容审核  
-**关键词**: 仇恨言论检测、安全对齐、政治 persona、校准、公平性
+**关键词**: 仇恨言论检测、安全对齐、政治 persona、校准、公平性  
+**网页版**: [https://papernotes.org/ACL2026/social_computing/confident_calibrated_or_complicit_safety_alignment_and_ideological_bias_in_llm_h/](https://papernotes.org/ACL2026/social_computing/confident_calibrated_or_complicit_safety_alignment_and_ideological_bias_in_llm_h/)  
 
 ## 一句话总结
 作者在 Latent Hatred 基准上让 5 个 LLM（强对齐 vs 弱对齐）戴着 4 种政治 persona 跑零样本仇恨言论分类，发现强对齐模型严格准确率 69.0% 反而高于弱对齐的 64.1%、且对 persona 几乎免疫，但所有模型在反讽、目标群体公平性、置信度校准三方面都出现系统性失败。

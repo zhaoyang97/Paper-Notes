@@ -13,13 +13,17 @@ tags:
   - "元素级推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/slideagent_hierarchical_agentic_framework_for_multi-page_visual_document_underst/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/slideagent_hierarchical_agentic_framework_for_multi-page_visual_document_underst/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SlideAgent: Hierarchical Agentic Framework for Multi-Page Visual Document Understanding
 
 **会议**: ACL 2026  
 **arXiv**: [2510.26615](https://arxiv.org/abs/2510.26615)  
 **代码**: [SlideAgent](https://SlideAgent.github.io/)  
 **领域**: Information Retrieval / Document Understanding  
-**关键词**: 多页文档理解, 层次化智能体, 视觉文档问答, 幻灯片理解, 元素级推理
+**关键词**: 多页文档理解, 层次化智能体, 视觉文档问答, 幻灯片理解, 元素级推理  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/slideagent_hierarchical_agentic_framework_for_multi-page_visual_document_underst/](https://papernotes.org/ACL2026/multimodal_vlm/slideagent_hierarchical_agentic_framework_for_multi-page_visual_document_underst/)  
 
 ## 一句话总结
 

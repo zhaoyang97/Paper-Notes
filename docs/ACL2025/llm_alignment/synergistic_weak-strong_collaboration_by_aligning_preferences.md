@@ -13,13 +13,17 @@ tags:
   - "LLM 协作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_alignment/synergistic_weak-strong_collaboration_by_aligning_preferences/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/synergistic_weak-strong_collaboration_by_aligning_preferences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synergistic Weak-Strong Collaboration by Aligning Preferences
 
 **会议**: ACL 2025  
 **arXiv**: [2504.15188](https://arxiv.org/abs/2504.15188)  
 **代码**: 公开可用（论文声明）  
 **领域**: 其他  
-**关键词**: 弱强模型协作, 偏好对齐, DPO, 知识互补, LLM 协作
+**关键词**: 弱强模型协作, 偏好对齐, DPO, 知识互补, LLM 协作  
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/synergistic_weak-strong_collaboration_by_aligning_preferences/](https://papernotes.org/ACL2025/llm_alignment/synergistic_weak-strong_collaboration_by_aligning_preferences/)  
 
 ## 一句话总结
 

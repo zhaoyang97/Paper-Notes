@@ -13,13 +13,17 @@ tags:
   - "自适应权重"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_nlp/breaking_silos_adaptive_model_fusion_unlocks_better_time_series_forecasting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/breaking_silos_adaptive_model_fusion_unlocks_better_time_series_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking Silos: Adaptive Model Fusion Unlocks Better Time Series Forecasting
 
 **会议**: ICML 2025  
 **arXiv**: [2505.18442](https://arxiv.org/abs/2505.18442)  
 **代码**: [https://github.com/ZhiningLiu1998/TimeFuse](https://github.com/ZhiningLiu1998/TimeFuse)  
 **领域**: 时间序列  
-**关键词**: 时间序列预测, 模型融合, 元学习, 集成方法, 自适应权重
+**关键词**: 时间序列预测, 模型融合, 元学习, 集成方法, 自适应权重  
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/breaking_silos_adaptive_model_fusion_unlocks_better_time_series_forecasting/](https://papernotes.org/ICML2025/llm_nlp/breaking_silos_adaptive_model_fusion_unlocks_better_time_series_forecasting/)  
 
 ## 一句话总结
 提出 TimeFuse——一个样本级自适应模型融合框架，通过元特征描述输入时间序列特征并训练可学习融合器预测最优模型组合权重，在多个预测基准上对 SOTA 模型实现近乎普遍的改进（95.1% 样本优于最佳单模型）。

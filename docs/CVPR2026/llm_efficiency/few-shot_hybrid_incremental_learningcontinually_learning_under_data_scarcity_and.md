@@ -13,13 +13,17 @@ tags:
   - "自扩展原型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_efficiency/few-shot_hybrid_incremental_learningcontinually_learning_under_data_scarcity_and/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_efficiency/few-shot_hybrid_incremental_learningcontinually_learning_under_data_scarcity_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Few-Shot Hybrid Incremental Learning: Continually Learning under Data Scarcity and Task Uncertainty
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Few-Shot_Hybrid_Incremental_LearningContinually_Learning_under_Data_Scarcity_and_Task_CVPR_2026_paper.html)  
 **代码**: 未公开  
 **领域**: 小样本增量学习 / 持续学习  
-**关键词**: 小样本增量学习, 稳定性-可塑性, 混合专家, 元学习扩展, 自扩展原型
+**关键词**: 小样本增量学习, 稳定性-可塑性, 混合专家, 元学习扩展, 自扩展原型  
+**网页版**: [https://papernotes.org/CVPR2026/llm_efficiency/few-shot_hybrid_incremental_learningcontinually_learning_under_data_scarcity_and/](https://papernotes.org/CVPR2026/llm_efficiency/few-shot_hybrid_incremental_learningcontinually_learning_under_data_scarcity_and/)  
 
 ## 一句话总结
 本文提出"小样本混合增量学习（FSHIL）"这一更贴近现实的新范式——数据稀缺且任务类型（新类/新域/二者皆有）随机出现，并用「条件元扩展混合专家（CME-MoE）」在特征层调和稳定与可塑、用「自扩展原型分类器（SEPC）」在分类层建模多分布边界，在 5 个数据集、3 种增量设定上全面超过现有 FSIL 与 HIL 方法。

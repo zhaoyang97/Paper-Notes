@@ -13,13 +13,17 @@ tags:
   - "函数库"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/financereasoning_benchmarking_financial_numerical_reasoning_more/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/financereasoning_benchmarking_financial_numerical_reasoning_more/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FinanceReasoning: Benchmarking Financial Numerical Reasoning More Credible, Comprehensive and Challenging
 
 **会议**: ACL 2025  
 **arXiv**: [2506.05828](https://arxiv.org/abs/2506.05828)  
 **代码**: [https://github.com/BUPT-Reasoning-Lab/FinanceReasoning](https://github.com/BUPT-Reasoning-Lab/FinanceReasoning)  
 **领域**: 金融推理 / Benchmark  
-**关键词**: 金融数值推理, benchmark, 大推理模型, 知识增强, 函数库
+**关键词**: 金融数值推理, benchmark, 大推理模型, 知识增强, 函数库  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/financereasoning_benchmarking_financial_numerical_reasoning_more/](https://papernotes.org/ACL2025/llm_evaluation/financereasoning_benchmarking_financial_numerical_reasoning_more/)  
 
 ## 一句话总结
 

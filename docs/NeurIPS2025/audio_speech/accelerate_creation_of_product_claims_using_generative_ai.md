@@ -13,13 +13,17 @@ tags:
   - "consumer simulation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/audio_speech/accelerate_creation_of_product_claims_using_generative_ai/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/accelerate_creation_of_product_claims_using_generative_ai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerate Creation of Product Claims Using Generative AI
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.20652](https://arxiv.org/abs/2509.20652)  
 **代码**: 有 (GitHub)  
 **领域**: 音频语音  
-**关键词**: product claims, in-context learning, LoRA fine-tuning, MaxDiff, consumer simulation
+**关键词**: product claims, in-context learning, LoRA fine-tuning, MaxDiff, consumer simulation  
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/accelerate_creation_of_product_claims_using_generative_ai/](https://papernotes.org/NeurIPS2025/audio_speech/accelerate_creation_of_product_claims_using_generative_ai/)  
 
 ## 一句话总结
 开发 Claim Advisor 平台，利用 LLM 的 in-context learning 和 LoRA 微调加速消费品产品宣称的搜索、生成、优化和排序，通过模仿 MaxDiff 研究方法论让微调的 Phi-3 14B 模型在宣称排序上超越 GPT-4o（仅用 1 个示例 vs GPT 的 100 个示例），三轮迭代后 100% 的生成宣称达到"高吸引力"级别。

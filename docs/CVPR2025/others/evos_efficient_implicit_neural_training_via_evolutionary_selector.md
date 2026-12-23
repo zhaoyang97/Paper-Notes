@@ -12,13 +12,17 @@ tags:
   - "稀疏训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/others/evos_efficient_implicit_neural_training_via_evolutionary_selector/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/others/evos_efficient_implicit_neural_training_via_evolutionary_selector/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EVOS: Efficient Implicit Neural Training via EVOlutionary Selector
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.10153](https://arxiv.org/abs/2412.10153)  
 **代码**: [https://weixiang-zhang.github.io/proj-evos/](https://weixiang-zhang.github.io/proj-evos/)  
 **领域**: 其他  
-**关键词**: 隐式神经表示、进化采样、频率引导、训练加速、稀疏训练
+**关键词**: 隐式神经表示、进化采样、频率引导、训练加速、稀疏训练  
+**网页版**: [https://papernotes.org/CVPR2025/others/evos_efficient_implicit_neural_training_via_evolutionary_selector/](https://papernotes.org/CVPR2025/others/evos_efficient_implicit_neural_training_via_evolutionary_selector/)  
 
 ## 一句话总结
 提出EVOS方法，通过进化选择范式（稀疏适应度评估+频率引导交叉+增强无偏变异）对INR训练样本进行智能稀疏采样，在保持甚至提升重建质量（PSNR 37.81 vs 标准37.10）的同时将训练时间减少48-66%（180秒→97秒）。

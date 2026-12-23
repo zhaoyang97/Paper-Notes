@@ -13,13 +13,17 @@ tags:
   - "免训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/casteer_cross-attention_steering_for_controllable_concept_erasure/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/casteer_cross-attention_steering_for_controllable_concept_erasure/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CASteer: Cross-Attention Steering for Controllable Concept Erasure
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=6D5Odqol1B](https://openreview.net/forum?id=6D5Odqol1B)  
 **代码**: https://github.com/Atmyre/CASteer  
 **领域**: 扩散模型 / AI 安全  
-**关键词**: 概念擦除, 扩散模型, 引导向量, 交叉注意力, 免训练
+**关键词**: 概念擦除, 扩散模型, 引导向量, 交叉注意力, 免训练  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/casteer_cross-attention_steering_for_controllable_concept_erasure/](https://papernotes.org/ICLR2026/image_generation/casteer_cross-attention_steering_for_controllable_concept_erasure/)  
 
 ## 一句话总结
 CASteer 是一个**免训练**的扩散模型概念擦除框架：先用成对正/负提示词预计算每个概念在交叉注意力层的「引导向量」，推理时按当前激活与该向量的投影大小动态地把这个方向减掉，从而只在概念真正出现的图块上精准抹除它（裸露、暴力、特定角色/画风都行），同时几乎不动其他内容，在多个基准上超过所有需要训练的 SOTA。

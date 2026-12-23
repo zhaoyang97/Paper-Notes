@@ -14,6 +14,9 @@ tags:
   - "视觉语言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/imagine_how_to_change_explicit_procedure_modeling_for_change_captioning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/imagine_how_to_change_explicit_procedure_modeling_for_change_captioning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Imagine How To Change: Explicit Procedure Modeling for Change Captioning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [GitHub](https://github.com/BlueberryOreo/ProCap)  
 **领域**: LLM预训练  
 **关键词**: 变化描述, 过程建模, 帧插值, 掩码重建, 可学习查询, 视觉语言  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/imagine_how_to_change_explicit_procedure_modeling_for_change_captioning/](https://papernotes.org/ICLR2026/llm_pretraining/imagine_how_to_change_explicit_procedure_modeling_for_change_captioning/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "标注自动生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/mobilekgqa_on-device_kgqa_system_on_dynamic_mobile_environments/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/mobilekgqa_on-device_kgqa_system_on_dynamic_mobile_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MobileKGQA: On-Device KGQA System on Dynamic Mobile Environments
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/jyahn215/mobileKGQA](https://github.com/jyahn215/mobileKGQA)  
 **领域**: 图学习 / 知识图谱问答 / 端侧推理  
 **关键词**: KGQA, 端侧训练, embedding hashing, 分布漂移, 标注自动生成  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/mobilekgqa_on-device_kgqa_system_on_dynamic_mobile_environments/](https://papernotes.org/ICLR2026/graph_learning/mobilekgqa_on-device_kgqa_system_on_dynamic_mobile_environments/)  
 
 ## 一句话总结
 MobileKGQA 把高维 LLM embedding 压成二进制哈希码喂给 GNN 推理模块，再配一套逐步推理的标注自动生成方法，让知识图谱问答系统第一次能在手机/边缘设备上**直接训练并适应不断累积的用户数据**，在 Jetson Orin Nano 上以 30.4% 的能耗换来 20.3% 的性能提升。

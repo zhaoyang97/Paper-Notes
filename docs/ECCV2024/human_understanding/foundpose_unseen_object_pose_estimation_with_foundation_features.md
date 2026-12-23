@@ -13,13 +13,17 @@ tags:
   - "模板匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/human_understanding/foundpose_unseen_object_pose_estimation_with_foundation_features/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/foundpose_unseen_object_pose_estimation_with_foundation_features/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FoundPose: Unseen Object Pose Estimation with Foundation Features
 
 **会议**: ECCV 2024  
 **arXiv**: [2311.18809](https://arxiv.org/abs/2311.18809)  
 **代码**: 有 (evinpinar.github.io/foundpose)  
 **领域**: 人体理解 / 物体姿态估计  
-**关键词**: 6D位姿估计, DINOv2, 基础模型, 无训练, 模板匹配
+**关键词**: 6D位姿估计, DINOv2, 基础模型, 无训练, 模板匹配  
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/foundpose_unseen_object_pose_estimation_with_foundation_features/](https://papernotes.org/ECCV2024/human_understanding/foundpose_unseen_object_pose_estimation_with_foundation_features/)  
 
 ## 一句话总结
 

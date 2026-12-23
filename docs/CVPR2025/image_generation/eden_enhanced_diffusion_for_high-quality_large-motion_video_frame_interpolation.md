@@ -14,13 +14,17 @@ tags:
   - "时序注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/eden_enhanced_diffusion_for_high-quality_large-motion_video_frame_interpolation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/eden_enhanced_diffusion_for_high-quality_large-motion_video_frame_interpolation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EDEN: Enhanced Diffusion for High-quality Large-motion Video Frame Interpolation
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.15831](https://arxiv.org/abs/2503.15831)  
 **代码**: [https://github.com/bbldCVer/EDEN](https://github.com/bbldCVer/EDEN)  
 **领域**: 图像/视频生成  
-**关键词**: 视频帧插值, 扩散模型, DiT, Transformer tokenizer, 大运动, 时序注意力
+**关键词**: 视频帧插值, 扩散模型, DiT, Transformer tokenizer, 大运动, 时序注意力  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/eden_enhanced_diffusion_for_high-quality_large-motion_video_frame_interpolation/](https://papernotes.org/CVPR2025/image_generation/eden_enhanced_diffusion_for_high-quality_large-motion_video_frame_interpolation/)  
 
 ## 一句话总结
 

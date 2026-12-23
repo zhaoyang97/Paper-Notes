@@ -13,13 +13,17 @@ tags:
   - "实时目标检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/object_detection/yolov9_learning_what_you_want_to_learn_using_programmable_gradient_information/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/object_detection/yolov9_learning_what_you_want_to_learn_using_programmable_gradient_information/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # YOLOv9: Learning What You Want to Learn Using Programmable Gradient Information
 
 **会议**: ECCV 2024  
 **arXiv**: [2402.13616](https://arxiv.org/abs/2402.13616)  
 **代码**: [https://github.com/WongKinYiu/yolov9](https://github.com/WongKinYiu/yolov9)  
 **领域**: 目标检测  
-**关键词**: YOLO, 可编程梯度信息, 信息瓶颈, 轻量级网络, 实时目标检测
+**关键词**: YOLO, 可编程梯度信息, 信息瓶颈, 轻量级网络, 实时目标检测  
+**网页版**: [https://papernotes.org/ECCV2024/object_detection/yolov9_learning_what_you_want_to_learn_using_programmable_gradient_information/](https://papernotes.org/ECCV2024/object_detection/yolov9_learning_what_you_want_to_learn_using_programmable_gradient_information/)  
 
 ## 一句话总结
 

@@ -13,12 +13,16 @@ tags:
   - "instruction tuning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/latentqa_teaching_llms_to_decode_activations_into_natural_language/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/latentqa_teaching_llms_to_decode_activations_into_natural_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LatentQA: Teaching LLMs to Decode Activations Into Natural Language
 
 **会议**: ICLR 2026  
 **代码**: https://latentqa.github.io  
 **领域**: 可解释性 / 表征探测  
 **关键词**: LatentQA, 激活解码, 表征探测, 模型引导, 可解释性, instruction tuning  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/latentqa_teaching_llms_to_decode_activations_into_natural_language/](https://papernotes.org/ICLR2026/interpretability/latentqa_teaching_llms_to_decode_activations_into_natural_language/)  
 
 ## 一句话总结
 本文把"读懂模型激活"重塑成一个开放式问答任务 LatentQA——给定激活和一个自然语言问题，让一个微调过的 decoder LLM 直接用自然语言作答；这既能"看懂"激活（监控），又能用自然语言描述的损失反传梯度来"改写"激活（引导）。

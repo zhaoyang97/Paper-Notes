@@ -13,13 +13,17 @@ tags:
   - "测试时训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_nlp/product_of_experts_with_llms_boosting_performance_on_arc_is_a_matter_of_perspect/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/product_of_experts_with_llms_boosting_performance_on_arc_is_a_matter_of_perspect/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Product of Experts with LLMs: Boosting Performance on ARC Is a Matter of Perspective
 
 **会议**: ICML 2025  
 **arXiv**: [2505.07859](https://arxiv.org/abs/2505.07859)  
 **代码**: [GitHub](https://github.com/da-fr/Product-of-Experts-ARC-Paper)  
 **领域**: LLM/NLP  
-**关键词**: Product-of-Experts, ARC-AGI, 深度优先搜索, 数据增强, 测试时训练
+**关键词**: Product-of-Experts, ARC-AGI, 深度优先搜索, 数据增强, 测试时训练  
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/product_of_experts_with_llms_boosting_performance_on_arc_is_a_matter_of_perspect/](https://papernotes.org/ICML2025/llm_nlp/product_of_experts_with_llms_boosting_performance_on_arc_is_a_matter_of_perspect/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "LexEcho 双视图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/milco_learned_sparse_retrieval_across_languages_via_a_multilingual_connector/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/milco_learned_sparse_retrieval_across_languages_via_a_multilingual_connector/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MILCO: Learned Sparse Retrieval Across Languages via a Multilingual Connector
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Z6dVYEqurT](https://openreview.net/forum?id=Z6dVYEqurT)  
 **代码**: [https://github.com/thongnt99/milco](https://github.com/thongnt99/milco)  
 **领域**: 信息检索 / 学习稀疏检索 / 多语言与跨语言检索  
-**关键词**: Learned Sparse Retrieval, 多语言连接器, 英语词表枢轴, 稀疏对齐预训练, LexEcho 双视图
+**关键词**: Learned Sparse Retrieval, 多语言连接器, 英语词表枢轴, 稀疏对齐预训练, LexEcho 双视图  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/milco_learned_sparse_retrieval_across_languages_via_a_multilingual_connector/](https://papernotes.org/ICLR2026/information_retrieval/milco_learned_sparse_retrieval_across_languages_via_a_multilingual_connector/)  
 
 ## 一句话总结
 MILCO 用一个"多语言连接器 + 英语 MLM 头"把 39 种语言的文本统一投影到共享的英语词表稀疏空间，配合"稀疏对齐预训练"防止语义坍塌、用 LexEcho 双视图找回被翻译丢失的稀有实体，让单个 560M 稀疏模型在多语言与跨语言检索上同时超过 BGE-M3、Qwen3-Embed 等稠密/稀疏/多向量基线。

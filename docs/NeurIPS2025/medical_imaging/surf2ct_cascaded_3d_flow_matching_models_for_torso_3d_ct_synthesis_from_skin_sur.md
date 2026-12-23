@@ -13,13 +13,17 @@ tags:
   - "非侵入式成像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/surf2ct_cascaded_3d_flow_matching_models_for_torso_3d_ct_synthesis_from_skin_sur/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/surf2ct_cascaded_3d_flow_matching_models_for_torso_3d_ct_synthesis_from_skin_sur/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Surf2CT: Cascaded 3D Flow Matching Models for Torso 3D CT Synthesis from Skin Surface
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.22511](https://arxiv.org/abs/2505.22511)  
 **代码**: 暂无  
 **领域**: 医学图像 / CT 合成  
-**关键词**: Flow Matching, CT 合成, 体表扫描, 3D 生成, 非侵入式成像
+**关键词**: Flow Matching, CT 合成, 体表扫描, 3D 生成, 非侵入式成像  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/surf2ct_cascaded_3d_flow_matching_models_for_torso_3d_ct_synthesis_from_skin_sur/](https://papernotes.org/NeurIPS2025/medical_imaging/surf2ct_cascaded_3d_flow_matching_models_for_torso_3d_ct_synthesis_from_skin_sur/)  
 
 ## 一句话总结
 

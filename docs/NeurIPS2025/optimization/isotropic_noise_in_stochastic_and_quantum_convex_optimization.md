@@ -13,13 +13,17 @@ tags:
   - "quantum optimization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/isotropic_noise_in_stochastic_and_quantum_convex_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/isotropic_noise_in_stochastic_and_quantum_convex_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Isotropic Noise in Stochastic and Quantum Convex Optimization
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20745](https://arxiv.org/abs/2510.20745)  
 **代码**: 无  
 **领域**: 优化  
-**关键词**: stochastic convex optimization, isotropic noise, cutting plane, sub-exponential distribution, quantum optimization
+**关键词**: stochastic convex optimization, isotropic noise, cutting plane, sub-exponential distribution, quantum optimization  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/isotropic_noise_in_stochastic_and_quantum_convex_optimization/](https://papernotes.org/NeurIPS2025/optimization/isotropic_noise_in_stochastic_and_quantum_convex_optimization/)  
 
 ## 一句话总结
 本文引入各向同性随机梯度预言机（ISGO）概念——噪声在每个方向上都以高概率有界——并设计随机切平面算法达到 $\tilde{O}(R^2\sigma_I^2/\epsilon^2 + d)$ 的查询复杂度，较 SGD 在某些参数区间改进 $d$ 倍，作为推论获得了 sub-exponential 噪声下的新 SOTA 复杂度，并通过量子各向同性化子程序改进了量子随机凸优化的维度依赖。

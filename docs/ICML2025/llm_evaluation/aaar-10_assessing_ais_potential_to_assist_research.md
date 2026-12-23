@@ -13,13 +13,17 @@ tags:
   - "研究能力评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_evaluation/aaar-10_assessing_ais_potential_to_assist_research/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_evaluation/aaar-10_assessing_ais_potential_to_assist_research/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AAAR-1.0: Assessing AI's Potential to Assist Research
 
 **会议**: ICML 2025  
 **arXiv**: [2410.22394](https://arxiv.org/abs/2410.22394)  
 **代码**: [https://renzelou.github.io/AAAR-1.0/](https://renzelou.github.io/AAAR-1.0/)  
 **领域**: 人类理解  
-**关键词**: LLM评测基准, AI辅助科研, 论文审稿, 实验设计, 研究能力评估
+**关键词**: LLM评测基准, AI辅助科研, 论文审稿, 实验设计, 研究能力评估  
+**网页版**: [https://papernotes.org/ICML2025/llm_evaluation/aaar-10_assessing_ais_potential_to_assist_research/](https://papernotes.org/ICML2025/llm_evaluation/aaar-10_assessing_ais_potential_to_assist_research/)  
 
 ## 一句话总结
 

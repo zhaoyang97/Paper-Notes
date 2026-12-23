@@ -13,13 +13,17 @@ tags:
   - "Token 互信息"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/your_var_model_is_secretly_an_efficient_and_explainable_generative_classifier/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/your_var_model_is_secretly_an_efficient_and_explainable_generative_classifier/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Your VAR Model is Secretly an Efficient and Explainable Generative Classifier
 
 **会议**: ICLR 2026  
 **论文**: [OpenReview / ICLR 2026 Proceedings](https://openreview.net/)（具体链接以原文为准）  
 **代码**: https://github.com/Yi-Chung-Chen/A-VARC （有）  
 **领域**: 可解释性 / 生成式分类器 / 视觉自回归  
-**关键词**: 生成式分类器, 视觉自回归 VAR, 似然平滑, 候选剪枝, Token 互信息
+**关键词**: 生成式分类器, 视觉自回归 VAR, 似然平滑, 候选剪枝, Token 互信息  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/your_var_model_is_secretly_an_efficient_and_explainable_generative_classifier/](https://papernotes.org/ICLR2026/interpretability/your_var_model_is_secretly_an_efficient_and_explainable_generative_classifier/)  
 
 ## 一句话总结
 把视觉自回归（VAR）模型的可计算似然直接当成生成式分类器用，再用「似然平滑 + 部分尺度候选剪枝 + CCA 微调」组成 A-VARC+，在 ImageNet-100 上达到与 DiT 扩散分类器相当的精度（差距 <1%）却省了 89× 计算量，顺带白送 token 级互信息的视觉可解释性和无需回放的类增量学习能力。

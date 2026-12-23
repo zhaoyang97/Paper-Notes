@@ -13,13 +13,17 @@ tags:
   - "长文本推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/model_compression/nosa_native_and_offloadable_sparse_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/model_compression/nosa_native_and_offloadable_sparse_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NOSA: Native and Offloadable Sparse Attention
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.279.pdf)  
 **代码**: [https://github.com/thunlp/NOSA](https://github.com/thunlp/NOSA)  
 **领域**: 模型压缩  
-**关键词**: 稀疏注意力, KV Cache Offloading, 局部性约束, 系统算法协同设计, 长文本推理
+**关键词**: 稀疏注意力, KV Cache Offloading, 局部性约束, 系统算法协同设计, 长文本推理  
+**网页版**: [https://papernotes.org/EMNLP2026/model_compression/nosa_native_and_offloadable_sparse_attention/](https://papernotes.org/EMNLP2026/model_compression/nosa_native_and_offloadable_sparse_attention/)  
 
 ## 一句话总结
 针对传统训练无关 KV 缓存卸载所导致的训练-推理不一致，以及可训练稀疏注意力因访存无序导致 PCIe 通信瓶颈的难题，NOSA 提出了首个具备原生卸载约束的可训练稀疏注意力机制与专用推理系统 NOSI，将解码吞吐提升至最高 5.04 倍且无损长文本推理质量。

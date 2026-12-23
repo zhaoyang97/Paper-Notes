@@ -13,13 +13,17 @@ tags:
   - "参数高效微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/lt-soups_bridging_head_and_tail_classes_via_subsampled_model_soups/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/lt-soups_bridging_head_and_tail_classes_via_subsampled_model_soups/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LT-Soups: Bridging Head and Tail Classes via Subsampled Model Soups
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.10683](https://arxiv.org/abs/2511.10683)  
 **代码**: [GitHub](https://github.com/Masseeh/LT-Soups)  
 **领域**: 模型压缩与高效学习 (Model Compression)  
-**关键词**: 长尾分布, 模型融合, CLIP微调, 类别不平衡, 参数高效微调
+**关键词**: 长尾分布, 模型融合, CLIP微调, 类别不平衡, 参数高效微调  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/lt-soups_bridging_head_and_tail_classes_via_subsampled_model_soups/](https://papernotes.org/NeurIPS2025/model_compression/lt-soups_bridging_head_and_tail_classes_via_subsampled_model_soups/)  
 
 ## 一句话总结
 

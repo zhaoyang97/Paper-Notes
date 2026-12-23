@@ -13,13 +13,17 @@ tags:
   - "factorized learning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_understanding/factorized_learning_for_temporally_grounded_video-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/factorized_learning_for_temporally_grounded_video-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Factorized Learning for Temporally Grounded Video-Language Models
 
 **会议**: ICCV 2025  
 **arXiv**: [2512.24097](https://arxiv.org/abs/2512.24097)  
 **代码**: [https://github.com/nusnlp/d2vlm](https://github.com/nusnlp/d2vlm)  
 **领域**: 视频理解  
-**关键词**: video-language model, temporal grounding, preference optimization, evidence token, factorized learning
+**关键词**: video-language model, temporal grounding, preference optimization, evidence token, factorized learning  
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/factorized_learning_for_temporally_grounded_video-language_models/](https://papernotes.org/ICCV2025/video_understanding/factorized_learning_for_temporally_grounded_video-language_models/)  
 
 ## 一句话总结
 

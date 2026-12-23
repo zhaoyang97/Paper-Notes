@@ -12,13 +12,17 @@ tags:
   - "跨模态层次结构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/hyper-icl_attention_calibration_with_hyperbolic_anchor_distillation_for_multimod/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/hyper-icl_attention_calibration_with_hyperbolic_anchor_distillation_for_multimod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hyper-ICL: Attention Calibration with Hyperbolic Anchor Distillation for Multimodal ICL
 
 **会议**: ICML 2026  
 **arXiv**: [2605.29103](https://arxiv.org/abs/2605.29103)  
 **代码**: 待确认  
 **领域**: 多模态 / 视觉语言模型 / 上下文学习  
-**关键词**: 多模态 ICL, 双曲嵌入, 注意力校准, 跨模态层次结构
+**关键词**: 多模态 ICL, 双曲嵌入, 注意力校准, 跨模态层次结构  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/hyper-icl_attention_calibration_with_hyperbolic_anchor_distillation_for_multimod/](https://papernotes.org/ICML2026/multimodal_vlm/hyper-icl_attention_calibration_with_hyperbolic_anchor_distillation_for_multimod/)  
 
 ## 一句话总结
 Hyper-ICL 通过将 **CLIP 嵌入提升到双曲空间**形成结构化"超球面锚"，结合**层次感知蒸馏注意力**为多模态 LVLM 上下文学习提供结构先验——在 VQA / Captioning / Caption Editing 等任务上稳定超越传统 demo 选择策略。

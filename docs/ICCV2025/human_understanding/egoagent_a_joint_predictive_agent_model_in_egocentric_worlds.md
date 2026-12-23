@@ -13,13 +13,17 @@ tags:
   - "joint embedding predictive architecture"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/human_understanding/egoagent_a_joint_predictive_agent_model_in_egocentric_worlds/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/egoagent_a_joint_predictive_agent_model_in_egocentric_worlds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoAgent: A Joint Predictive Agent Model in Egocentric Worlds
 
 **会议**: ICCV 2025  
 **arXiv**: [2502.05857](https://arxiv.org/abs/2502.05857)  
 **代码**: [https://github.com/zju3dv/EgoAgent](https://github.com/zju3dv/EgoAgent)  
 **领域**: 人体理解  
-**关键词**: egocentric vision, agent model, world model, 3D human motion prediction, joint embedding predictive architecture
+**关键词**: egocentric vision, agent model, world model, 3D human motion prediction, joint embedding predictive architecture  
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/egoagent_a_joint_predictive_agent_model_in_egocentric_worlds/](https://papernotes.org/ICCV2025/human_understanding/egoagent_a_joint_predictive_agent_model_in_egocentric_worlds/)  
 
 ## 一句话总结
 

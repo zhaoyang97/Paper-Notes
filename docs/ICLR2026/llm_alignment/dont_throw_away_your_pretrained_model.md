@@ -13,13 +13,17 @@ tags:
   - "推理时路由"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/dont_throw_away_your_pretrained_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/dont_throw_away_your_pretrained_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Don't Throw Away Your Pretrained Model
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=1TTeOEufHz](https://openreview.net/forum?id=1TTeOEufHz)  
 **代码**: https://github.com/BunsenFeng/model_collaboration  
 **领域**: LLM对齐 / 模型协作 / 推理时融合  
-**关键词**: 模型协作, 对齐权衡, 切换生成, 检查点融合, 推理时路由
+**关键词**: 模型协作, 对齐权衡, 切换生成, 检查点融合, 推理时路由  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/dont_throw_away_your_pretrained_model/](https://papernotes.org/ICLR2026/llm_alignment/dont_throw_away_your_pretrained_model/)  
 
 ## 一句话总结
 论文提出 SWITCH GENERATION：训练一个小型「切换器」LM，在生成一条回答的过程中按 token 片段动态挑选预训练 / 微调 / 对齐三个检查点轮流「发言」，让对齐丢失的基座能力（创造力、校准、多元性）和对齐获得的能力（推理、指令遵循）互补，在 18 个数据集上比单模型平均提升 31%、比 8 类协作基线再提升 12.9%。

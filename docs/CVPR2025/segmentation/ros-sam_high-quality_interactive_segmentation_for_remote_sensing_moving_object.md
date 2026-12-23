@@ -13,13 +13,17 @@ tags:
   - "域适配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/ros-sam_high-quality_interactive_segmentation_for_remote_sensing_moving_object/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/ros-sam_high-quality_interactive_segmentation_for_remote_sensing_moving_object/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ROS-SAM: High-Quality Interactive Segmentation for Remote Sensing Moving Object
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.12006](https://arxiv.org/abs/2503.12006)  
 **代码**: [github.com/ShanZard/ROS-SAM](https://github.com/ShanZard/ROS-SAM)  
 **领域**: 图像分割  
-**关键词**: 遥感视频, 交互分割, SAM微调, 高质量分割, 域适配
+**关键词**: 遥感视频, 交互分割, SAM微调, 高质量分割, 域适配  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/ros-sam_high-quality_interactive_segmentation_for_remote_sensing_moving_object/](https://papernotes.org/CVPR2025/segmentation/ros-sam_high-quality_interactive_segmentation_for_remote_sensing_moving_object/)  
 
 ## 一句话总结
 

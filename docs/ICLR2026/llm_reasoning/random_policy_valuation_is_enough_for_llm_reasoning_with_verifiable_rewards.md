@@ -13,13 +13,17 @@ tags:
   - "数学推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/random_policy_valuation_is_enough_for_llm_reasoning_with_verifiable_rewards/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/random_policy_valuation_is_enough_for_llm_reasoning_with_verifiable_rewards/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Random Policy Valuation is Enough for LLM Reasoning with Verifiable Rewards
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ujLgLz6QQa](https://openreview.net/forum?id=ujLgLz6QQa)  
 **代码**: https://github.com/tinnerhrhe/ROVER  
 **领域**: LLM推理 / 可验证奖励RL  
-**关键词**: RLVR, 随机策略评估, 均值算子, 推理多样性, 数学推理
+**关键词**: RLVR, 随机策略评估, 均值算子, 推理多样性, 数学推理  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/random_policy_valuation_is_enough_for_llm_reasoning_with_verifiable_rewards/](https://papernotes.org/ICLR2026/llm_reasoning/random_policy_valuation_is_enough_for_llm_reasoning_with_verifiable_rewards/)  
 
 ## 一句话总结
 作者发现数学推理的 RLVR 其实是一个"确定性转移 + 树状结构 + 二值终局奖励"的简化 MDP，在这种结构下只需评估一个**固定的均匀随机策略**的 Q 值、再按 softmax 采样，就能跳过 PPO/GRPO 那套"评估-改进"循环和一堆启发式 trick，得到既高质量（pass@1 +8.2、pass@256 +16.8）又高多样性（+20.5%）的推理策略。

@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/learning_transferable_temporal_primitives_for_video_reasoning_via_synthetic_vide/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/learning_transferable_temporal_primitives_for_video_reasoning_via_synthetic_vide/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Transferable Temporal Primitives for Video Reasoning via Synthetic Videos
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_Learning_Transferable_Temporal_Primitives_for_Video_Reasoning_via_Synthetic_Videos_CVPR_2026_paper.html)  
 **代码**: https://github.com/jiangsongtao/Synthetic-Video  
 **领域**: 视频理解 / 多模态VLM  
-**关键词**: 时序推理, 合成视频, 时序基元, 数据高效, GRPO
+**关键词**: 时序推理, 合成视频, 时序基元, 数据高效, GRPO  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/learning_transferable_temporal_primitives_for_video_reasoning_via_synthetic_vide/](https://papernotes.org/CVPR2026/vlm_reasoning/learning_transferable_temporal_primitives_for_video_reasoning_via_synthetic_vide/)  
 
 ## 一句话总结
 本文提出 SynRL：用纯代码程序化生成的合成视频（几何形状的运动/状态变化）教 VLM 学会"时序基元"（方向、速度、状态追踪等），核心发现是这些从抽象合成视频学到的基本时序技能能**直接迁移**到真实世界视频，仅用约 7.7K 合成 CoT 样本就在 15 个基准上全面提升，甚至胜过 Video-R1 的 165K 真实样本（约 21× 数据效率）。

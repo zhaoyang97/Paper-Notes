@@ -13,13 +13,17 @@ tags:
   - "图结构检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/when_to_use_graphs_in_rag_a_comprehensive_analysis_for_graph_retrieval-augmented/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/when_to_use_graphs_in_rag_a_comprehensive_analysis_for_graph_retrieval-augmented/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When to use Graphs in RAG: A Comprehensive Analysis for Graph Retrieval-Augmented Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=i9q9xDMjG7](https://openreview.net/forum?id=i9q9xDMjG7)  
 **代码**: https://github.com/GraphRAG-Bench/GraphRAG-Benchmark  
 **领域**: 信息检索 / 检索增强生成（RAG） / GraphRAG / 评测基准  
-**关键词**: GraphRAG, 检索增强生成, 评测基准, 多跳推理, 图结构检索
+**关键词**: GraphRAG, 检索增强生成, 评测基准, 多跳推理, 图结构检索  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/when_to_use_graphs_in_rag_a_comprehensive_analysis_for_graph_retrieval-augmented/](https://papernotes.org/ICLR2026/information_retrieval/when_to_use_graphs_in_rag_a_comprehensive_analysis_for_graph_retrieval-augmented/)  
 
 ## 一句话总结
 本文针对"GraphRAG 在很多真实任务上反而打不过普通 RAG"这一矛盾，提出了一个覆盖图构建—检索—生成全链路、且按难度分四级任务的基准 GraphRAG-Bench，系统性地回答了"什么时候该用图、为什么用图有效"——结论是：简单事实检索用普通 RAG 就够，图结构只在复杂多跳推理、上下文综述等需要拼接分散概念的任务上才带来实打实收益，但要付出数倍的 token 开销。

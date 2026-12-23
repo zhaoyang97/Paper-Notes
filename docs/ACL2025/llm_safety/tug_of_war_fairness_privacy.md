@@ -13,6 +13,9 @@ tags:
   - "无训练方法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_safety/tug_of_war_fairness_privacy/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/tug_of_war_fairness_privacy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Tug of War Within: Mitigating the Fairness-Privacy Conflicts in Large Language Models
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/ChnQ/SPIN](https://github.com/ChnQ/SPIN)  
 **领域**: AI 安全  
 **关键词**: 公平性, 隐私, 神经元解耦, 信息论, 无训练方法  
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/tug_of_war_fairness_privacy/](https://papernotes.org/ACL2025/llm_safety/tug_of_war_fairness_privacy/)  
 
 ## 一句话总结
 发现 LLM 通过 SFT 增强隐私意识会显著降低公平性意识（trade-off），提出无训练方法 SPIN（抑制公平-隐私耦合神经元），基于信息论解耦两种意识，在 Qwen2-7B 上同时提升公平性 12.2% 和隐私意识 14.0%。

@@ -13,13 +13,17 @@ tags:
   - "时间一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/e-3dpsm_a_state_machine_for_event-based_egocentric_3d_human_pose_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/e-3dpsm_a_state_machine_for_event-based_egocentric_3d_human_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # E-3DPSM: A State Machine for Event-Based Egocentric 3D Human Pose Estimation
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.08543](https://arxiv.org/abs/2604.08543)  
 **代码**: [https://4dqv.mpi-inf.mpg.de/E-3DPSM/](https://4dqv.mpi-inf.mpg.de/E-3DPSM/)  
 **领域**: Human Understanding  
-**关键词**: 事件相机, 自我中心姿态估计, 状态空间模型, 3D人体姿态, 时间一致性
+**关键词**: 事件相机, 自我中心姿态估计, 状态空间模型, 3D人体姿态, 时间一致性  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/e-3dpsm_a_state_machine_for_event-based_egocentric_3d_human_pose_estimation/](https://papernotes.org/CVPR2026/human_understanding/e-3dpsm_a_state_machine_for_event-based_egocentric_3d_human_pose_estimation/)  
 
 ## 一句话总结
 

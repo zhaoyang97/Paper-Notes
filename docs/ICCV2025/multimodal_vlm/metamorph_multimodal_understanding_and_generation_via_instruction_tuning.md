@@ -7,6 +7,9 @@ tags:
   - "多模态VLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/metamorph_multimodal_understanding_and_generation_via_instruction_tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/metamorph_multimodal_understanding_and_generation_via_instruction_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MetaMorph: Multimodal Understanding and Generation via Instruction Tuning
 
 ## 元信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: [tsb0601.github.io/metamorph](https://tsb0601.github.io/metamorph)
 - **领域**: Multimodal / Vision-Language Model
 - **关键词**: Unified Model, Visual Generation, Visual Understanding, Instruction Tuning, LLM, Multimodal, Diffusion Model
+- **网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/metamorph_multimodal_understanding_and_generation_via_instruction_tuning/](https://papernotes.org/ICCV2025/multimodal_vlm/metamorph_multimodal_understanding_and_generation_via_instruction_tuning/)
 
 ## 一句话总结
 

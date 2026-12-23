@@ -13,13 +13,17 @@ tags:
   - "DiT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/hifi-inpaint_towards_high-fidelity_reference-based_inpainting_for_generating_det/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/hifi-inpaint_towards_high-fidelity_reference-based_inpainting_for_generating_det/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiFi-Inpaint: Towards High-Fidelity Reference-Based Inpainting for Generating Detail-Preserving Human-Product Images
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.02210](https://arxiv.org/abs/2603.02210)  
 **代码**: [项目页面](https://correr-zhou.github.io/HiFi-Inpaint)  
 **领域**: 扩散模型/图像生成  
-**关键词**: 参考图像修复, 高保真细节保持, 人-产品图像生成, 高频信息引导, DiT
+**关键词**: 参考图像修复, 高保真细节保持, 人-产品图像生成, 高频信息引导, DiT  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/hifi-inpaint_towards_high-fidelity_reference-based_inpainting_for_generating_det/](https://papernotes.org/CVPR2026/image_generation/hifi-inpaint_towards_high-fidelity_reference-based_inpainting_for_generating_det/)  
 
 ## 一句话总结
 

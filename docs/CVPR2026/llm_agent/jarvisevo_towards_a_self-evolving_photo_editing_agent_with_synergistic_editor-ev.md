@@ -13,13 +13,17 @@ tags:
   - "编辑器-评估器协同"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_agent/jarvisevo_towards_a_self-evolving_photo_editing_agent_with_synergistic_editor-ev/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/jarvisevo_towards_a_self-evolving_photo_editing_agent_with_synergistic_editor-ev/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JarvisEvo: Towards a Self-Evolving Photo Editing Agent with Synergistic Editor-Evaluator Optimization
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_JarvisEvo_Towards_a_Self-Evolving_Photo_Editing_Agent_with_Synergistic_Editor-Evaluator_CVPR_2026_paper.html)  
 **代码**: [项目页 jarvisevo.vercel.app](https://jarvisevo.vercel.app/)  
 **领域**: Agent / 图像编辑 / 强化学习  
-**关键词**: 图像编辑 Agent, 交错多模态 CoT, 自奖励 RL, reward hacking, 编辑器-评估器协同
+**关键词**: 图像编辑 Agent, 交错多模态 CoT, 自奖励 RL, reward hacking, 编辑器-评估器协同  
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/jarvisevo_towards_a_self-evolving_photo_editing_agent_with_synergistic_editor-ev/](https://papernotes.org/CVPR2026/llm_agent/jarvisevo_towards_a_self-evolving_photo_editing_agent_with_synergistic_editor-ev/)  
 
 ## 一句话总结
 JarvisEvo 把"会修图的设计师"做成一个单模型 Agent：它一边调用 Lightroom 工具迭代修图、一边对中间结果做视觉自评、再据此反思纠错，并用一套"编辑器自奖励 + 评估器人标校准"的双环 RL（SEPO）让它**不靠外部奖励模型就能自进化**，在 ArtEdit-Bench 上像素保真度比 Nano-Banana 高 44.96%。

@@ -13,13 +13,17 @@ tags:
   - "合成数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/model_compression/tgdd_trajectory_guided_dataset_distillation_with_balanced_distribution/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/tgdd_trajectory_guided_dataset_distillation_with_balanced_distribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TGDD: Trajectory Guided Dataset Distillation with Balanced Distribution
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.02469](https://arxiv.org/abs/2512.02469)  
 **代码**: [github.com/FlyFinley/TGDD](https://github.com/FlyFinley/TGDD)  
 **领域**: 模型压缩  
-**关键词**: 数据集蒸馏, 分布匹配, 专家轨迹, 分布约束, 合成数据
+**关键词**: 数据集蒸馏, 分布匹配, 专家轨迹, 分布约束, 合成数据  
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/tgdd_trajectory_guided_dataset_distillation_with_balanced_distribution/](https://papernotes.org/AAAI2026/model_compression/tgdd_trajectory_guided_dataset_distillation_with_balanced_distribution/)  
 
 ## 一句话总结
 

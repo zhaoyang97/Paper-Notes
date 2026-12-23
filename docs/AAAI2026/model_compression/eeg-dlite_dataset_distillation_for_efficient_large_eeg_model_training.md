@@ -13,13 +13,17 @@ tags:
   - "预训练效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/model_compression/eeg-dlite_dataset_distillation_for_efficient_large_eeg_model_training/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/eeg-dlite_dataset_distillation_for_efficient_large_eeg_model_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EEG-DLite: Dataset Distillation for Efficient Large EEG Model Training
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.12210](https://arxiv.org/abs/2512.12210)  
 **代码**: [github](https://github.com/t170815518/EEG-DLite)  
 **领域**: 模型压缩  
-**关键词**: 数据蒸馏, EEG基础模型, 自监督学习, 核心集选择, 预训练效率
+**关键词**: 数据蒸馏, EEG基础模型, 自监督学习, 核心集选择, 预训练效率  
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/eeg-dlite_dataset_distillation_for_efficient_large_eeg_model_training/](https://papernotes.org/AAAI2026/model_compression/eeg-dlite_dataset_distillation_for_efficient_large_eeg_model_training/)  
 
 ## 一句话总结
 提出 EEG-DLite 数据蒸馏框架，通过自监督编码+异常值过滤+多样性采样，将2500小时 EEG 数据集压缩至仅5%即可达到甚至超越全数据集预训练的基础模型性能，GPU预训练时间从30小时降至2小时。

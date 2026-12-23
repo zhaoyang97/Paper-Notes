@@ -13,13 +13,17 @@ tags:
   - "V* bench"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/adatooler-v_adaptive_tool-use_for_images_and_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/adatooler-v_adaptive_tool-use_for_images_and_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaTooler-V: Adaptive Tool-Use for Images and Videos
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2512.16918](https://arxiv.org/abs/2512.16918)  
 **代码**: https://github.com/CYWang735/AdaTooler-V  
 **领域**: 多模态 VLM / 工具调用 / 强化学习  
-**关键词**: 多模态推理, 自适应工具调用, AT-GRPO, Tool Benefit Score, V* bench
+**关键词**: 多模态推理, 自适应工具调用, AT-GRPO, Tool Benefit Score, V* bench  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/adatooler-v_adaptive_tool-use_for_images_and_videos/](https://papernotes.org/ACL2026/multimodal_vlm/adatooler-v_adaptive_tool-use_for_images_and_videos/)  
 
 ## 一句话总结
 本文指出现有"thinking with images" MLLM 普遍存在**盲目工具调用**问题——所有视觉问题都强行 zoom-in/抽帧，反而 overthinking 降准、增推理成本；为此提出 AdaTooler-V，引入 AT-GRPO 强化学习算法用样本级 Tool Benefit Score 动态调节奖励尺度（工具有效时鼓励、无效时惩罚），让 7B 模型在 V* 高分辨率基准上达到 89.8%，超过 GPT-4o 与 Gemini 1.5 Pro。

@@ -13,13 +13,17 @@ tags:
   - "Classifier-Free Guidance"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/enhancing_privacy-utility_trade-offs_to_mitigate_memorization_in_diffusion_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/enhancing_privacy-utility_trade-offs_to_mitigate_memorization_in_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Privacy-Utility Trade-offs to Mitigate Memorization in Diffusion Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.18032](https://arxiv.org/abs/2504.18032)  
 **代码**: 无  
 **领域**: 扩散模型  
-**关键词**: 扩散模型记忆化, 隐私保护, Prompt重锚定, 语义提示搜索, Classifier-Free Guidance
+**关键词**: 扩散模型记忆化, 隐私保护, Prompt重锚定, 语义提示搜索, Classifier-Free Guidance  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/enhancing_privacy-utility_trade-offs_to_mitigate_memorization_in_diffusion_model/](https://papernotes.org/CVPR2025/image_generation/enhancing_privacy-utility_trade-offs_to_mitigate_memorization_in_diffusion_model/)  
 
 ## 一句话总结
 本文提出 PRSS 方法，通过 Prompt Re-anchoring（将记忆化 prompt 重新用作 CFG 的锚点引导生成偏离记忆内容）和 Semantic Prompt Search（用 LLM 搜索语义相似但不触发记忆的替代 prompt）两个策略，在不修改模型和不需要训练数据的推理阶段改进 CFG 方程，实现了扩散模型记忆化缓解中的最优隐私-效用平衡。

@@ -7,6 +7,9 @@ tags:
   - "医疗NLP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_nlp/position_thematic_analysis_of_unstructured_clinical_transcripts_with_large_langu/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_nlp/position_thematic_analysis_of_unstructured_clinical_transcripts_with_large_langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Thematic Analysis of Unstructured Clinical Transcripts with Large Language Models
 
 ## 元信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: 暂无
 - **领域**: 医学NLP
 - **关键词**: 主题分析, 大语言模型, 临床转录文本, 评估框架, 定性研究
+- **网页版**: [https://papernotes.org/NeurIPS2025/medical_nlp/position_thematic_analysis_of_unstructured_clinical_transcripts_with_large_langu/](https://papernotes.org/NeurIPS2025/medical_nlp/position_thematic_analysis_of_unstructured_clinical_transcripts_with_large_langu/)
 
 ## 一句话总结
 这篇立场论文系统综述了LLM在非结构化临床转录文本主题分析中的应用现状，发现评估方法高度碎片化，并提出以有效性(Validity)、可靠性(Reliability)、可解释性(Interpretability)三维度为核心的标准化评估框架。

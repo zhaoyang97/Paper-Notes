@@ -13,13 +13,17 @@ tags:
   - "隐式机制发现"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_evaluation/ecogym_evaluating_llms_for_long_horizon_plan_and_execute_in_interactive_economie/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/ecogym_evaluating_llms_for_long_horizon_plan_and_execute_in_interactive_economie/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EcoGym: Evaluating LLMs for Long-Horizon Plan-and-Execute in Interactive Economies
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.09514](https://arxiv.org/abs/2602.09514)  
 **代码**: [https://github.com/OPPO-PersonalAI/EcoGym](https://github.com/OPPO-PersonalAI/EcoGym)  
 **领域**: LLM评测  
-**关键词**: 大语言模型智能体, 长程规划, 交互式经济环境, 评测基准, 隐式机制发现
+**关键词**: 大语言模型智能体, 长程规划, 交互式经济环境, 评测基准, 隐式机制发现  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/ecogym_evaluating_llms_for_long_horizon_plan_and_execute_in_interactive_economie/](https://papernotes.org/NeurIPS2026/llm_evaluation/ecogym_evaluating_llms_for_long_horizon_plan_and_execute_in_interactive_economie/)  
 
 ## 一句话总结
 提出了交互式经济长程决策评测基准 EcoGym，构建零售售货机、自由职业众包与数字内容运营三大无限步长仿真环境，揭示了前沿大语言模型在宏观长线战略与高频执行效率上的系统性脱节。

@@ -13,12 +13,16 @@ tags:
   - "随机舍入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/optimization/approximation_algorithms_for_facility_activation_sequencing/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/optimization/approximation_algorithms_for_facility_activation_sequencing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Approximation Algorithms for Facility Activation Sequencing
 
 **会议**: AAAI 2027（录用据作者声明）  
 **arXiv**: [2612.08916](https://arxiv.org/abs/2612.08916)  
 **领域**: 优化/理论  
 **关键词**: 设施启用排序、近似算法、单机调度、线性规划、随机舍入  
+**网页版**: [https://papernotes.org/AAAI2027/optimization/approximation_algorithms_for_facility_activation_sequencing/](https://papernotes.org/AAAI2027/optimization/approximation_algorithms_for_facility_activation_sequencing/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "经验过滤"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/a_snapshot_of_influence_a_local_data_attribution_framework_f/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/a_snapshot_of_influence_a_local_data_attribution_framework_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Snapshot of Influence: A Local Data Attribution Framework for Online Reinforcement Learning
 
 **会议**: NeurIPS 2025 Oral  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/LDAORL/LDA-ORL](https://github.com/LDAORL/LDA-ORL)  
 **领域**: 机器人  
 **关键词**: 数据归因, 在线强化学习, PPO, 影响力函数, 经验过滤  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/a_snapshot_of_influence_a_local_data_attribution_framework_f/](https://papernotes.org/NeurIPS2025/robotics/a_snapshot_of_influence_a_local_data_attribution_framework_f/)  
 
 ## 一句话总结
 首次将数据归因（data attribution）引入在线强化学习，提出局部归因框架量化每条训练记录对策略更新的贡献，并基于此设计了迭代影响力过滤算法（IIF），在经典RL基准和LLM的RLHF上均显著提升了样本效率和最终性能。

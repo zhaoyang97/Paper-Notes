@@ -13,13 +13,17 @@ tags:
   - "机器人操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/two_by_two_learning_multi-task_pairwise_objects_assembly_for_generalizable_robot/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/two_by_two_learning_multi-task_pairwise_objects_assembly_for_generalizable_robot/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Two by Two: Learning Multi-Task Pairwise Objects Assembly for Generalizable Robot Manipulation
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.06961](https://arxiv.org/abs/2504.06961)  
 **代码**: [https://tea-lab.github.io/TwoByTwo/](https://tea-lab.github.io/TwoByTwo/)  
 **领域**: 人体/物体理解  
-**关键词**: 3D组装, 成对物体装配, SE(3)位姿估计, 等变特征, 机器人操作
+**关键词**: 3D组装, 成对物体装配, SE(3)位姿估计, 等变特征, 机器人操作  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/two_by_two_learning_multi-task_pairwise_objects_assembly_for_generalizable_robot/](https://papernotes.org/CVPR2025/human_understanding/two_by_two_learning_multi-task_pairwise_objects_assembly_for_generalizable_robot/)  
 
 ## 一句话总结
 

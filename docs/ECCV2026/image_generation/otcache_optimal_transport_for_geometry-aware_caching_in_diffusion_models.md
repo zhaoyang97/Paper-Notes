@@ -13,13 +13,17 @@ tags:
   - "免训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/otcache_optimal_transport_for_geometry-aware_caching_in_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/otcache_optimal_transport_for_geometry-aware_caching_in_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OTCache: Optimal Transport for Geometry-Aware Caching in Diffusion Models
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.31026](https://arxiv.org/abs/2606.31026)  
 **代码**: [https://github.com/UnicomAI/OTCache](https://github.com/UnicomAI/OTCache)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 最优传输, 扩散模型加速, 缓存调度, Flow Matching, 免训练
+**关键词**: 最优传输, 扩散模型加速, 缓存调度, Flow Matching, 免训练  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/otcache_optimal_transport_for_geometry-aware_caching_in_diffusion_models/](https://papernotes.org/ECCV2026/image_generation/otcache_optimal_transport_for_geometry-aware_caching_in_diffusion_models/)  
 
 ## 一句话总结
 OTCache 提出免训练的扩散模型加速框架，通过最优传输理论将不同推理预算下的缓存调度建模为策略空间的连续演化轨迹，以高预算图搜索参考调度和低预算黑盒搜索锚点为两端点，在 Wasserstein 空间中通过分位数插值预测任意目标预算的调度方案，在 FLUX.1、Qwen-Image 和 HunyuanVideo 上分别实现 4.5x、4.7x 和 3.66x 加速，同时一致优于现有图搜索缓存基线。

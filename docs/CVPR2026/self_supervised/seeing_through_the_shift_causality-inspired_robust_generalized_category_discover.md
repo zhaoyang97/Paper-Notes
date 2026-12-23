@@ -13,13 +13,17 @@ tags:
   - "流形约束"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/seeing_through_the_shift_causality-inspired_robust_generalized_category_discover/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/seeing_through_the_shift_causality-inspired_robust_generalized_category_discover/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing Through the Shift: Causality-Inspired Robust Generalized Category Discovery
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Feng_Seeing_Through_the_Shift_Causality-Inspired_Robust_Generalized_Category_Discovery_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 自监督 / 表示学习  
-**关键词**: 广义类别发现, 跨域泛化, 因果推断, 反事实风险, 流形约束
+**关键词**: 广义类别发现, 跨域泛化, 因果推断, 反事实风险, 流形约束  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/seeing_through_the_shift_causality-inspired_robust_generalized_category_discover/](https://papernotes.org/CVPR2026/self_supervised/seeing_through_the_shift_causality-inspired_robust_generalized_category_discover/)  
 
 ## 一句话总结
 CausalGCD 把"跨域广义类别发现"重新建模成一个结构因果问题：用因果依赖风险（CDR）压住域相关的虚假捷径、再用因果几何流形约束（CGMC）锁住已知类与新类之间跨域不变的几何关系，在 SSB-C 与 DomainNet 两个含域偏移的基准上稳定超过 FREE、HiLo 等 SOTA 约 2 个百分点。

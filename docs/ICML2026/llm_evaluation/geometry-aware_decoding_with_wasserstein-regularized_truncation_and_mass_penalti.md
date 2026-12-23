@@ -13,13 +13,17 @@ tags:
   - "高温稳健性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_evaluation/geometry-aware_decoding_with_wasserstein-regularized_truncation_and_mass_penalti/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/geometry-aware_decoding_with_wasserstein-regularized_truncation_and_mass_penalti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Top-W: Geometry-Aware Decoding with Wasserstein-Regularized Truncation and Mass Penalties for LLMs
 
 **会议**: ICML 2026  
 **arXiv**: [2602.10346](https://arxiv.org/abs/2602.10346)  
 **代码**: https://github.com/arashgholami/top-w-decoding (有)  
 **领域**: LLM 解码 / 评测 / 推理时控制  
-**关键词**: 截断解码, Wasserstein 距离, token embedding 几何, 熵约束, 高温稳健性
+**关键词**: 截断解码, Wasserstein 距离, token embedding 几何, 熵约束, 高温稳健性  
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/geometry-aware_decoding_with_wasserstein-regularized_truncation_and_mass_penalti/](https://papernotes.org/ICML2026/llm_evaluation/geometry-aware_decoding_with_wasserstein-regularized_truncation_and_mass_penalti/)  
 
 ## 一句话总结
 Top-W 把 next-token 截断写成"考虑 token embedding 几何的 Wasserstein-熵-质量"三项最小化问题，理论证明最优解要么是单 token、要么是按 $f(i)+\lambda\log p_i$ 排序的前缀，工程实现只是 $O(n\log n)$ 的扫描；在 GSM8K、GPQA、AlpacaEval、MT-Bench 上 15 个 (T, model) 组合多数胜出，高温下 GSM8K 比 Top-H 最多再提 33.7%。

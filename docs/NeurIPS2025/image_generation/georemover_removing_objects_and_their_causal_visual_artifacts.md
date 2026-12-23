@@ -14,6 +14,9 @@ tags:
   - "DPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/georemover_removing_objects_and_their_causal_visual_artifacts/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/georemover_removing_objects_and_their_causal_visual_artifacts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoRemover: Removing Objects and Their Causal Visual Artifacts
 
 **会议**: NeurIPS2025 Spotlight  
@@ -21,6 +24,7 @@ tags:
 **代码**: [项目页面](https://buxiangzhiren.github.io/GeoRemover)  
 **领域**: 图像生成  
 **关键词**: 目标移除, 因果视觉伪影, 几何感知, 深度图, 扩散模型, DPO  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/georemover_removing_objects_and_their_causal_visual_artifacts/](https://papernotes.org/NeurIPS2025/image_generation/georemover_removing_objects_and_their_causal_visual_artifacts/)  
 
 ## 一句话总结
 提出几何感知的两阶段框架 GeoRemover，将目标移除解耦为几何移除（深度域）与外观渲染（RGB域），通过修改场景几何表示来隐式消除被移除物体的阴影和反射等因果视觉伪影。

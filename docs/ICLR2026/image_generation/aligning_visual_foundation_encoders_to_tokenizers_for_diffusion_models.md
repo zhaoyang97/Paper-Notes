@@ -13,13 +13,17 @@ tags:
   - "语义保持"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/aligning_visual_foundation_encoders_to_tokenizers_for_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/aligning_visual_foundation_encoders_to_tokenizers_for_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning Visual Foundation Encoders to Tokenizers for Diffusion Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ajnBafpqmE](https://openreview.net/forum?id=ajnBafpqmE)  
 **代码**: [aligntok.github.io](https://aligntok.github.io)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 视觉 tokenizer、预训练编码器对齐、潜空间扩散、DINOv2、语义保持
+**关键词**: 视觉 tokenizer、预训练编码器对齐、潜空间扩散、DINOv2、语义保持  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/aligning_visual_foundation_encoders_to_tokenizers_for_diffusion_models/](https://papernotes.org/ICLR2026/image_generation/aligning_visual_foundation_encoders_to_tokenizers_for_diffusion_models/)  
 
 ## 一句话总结
 本文提出 AlignTok——不再从零训练 VAE、也不靠语义正则化"逼"编码器学语义，而是把一个已经富含语义的预训练视觉基础编码器（DINOv2）通过三阶段渐进对齐改造成连续 tokenizer，得到既语义结构良好、又能精确重建的潜空间；在 ImageNet 256×256 上让扩散模型仅 64 epoch 就达到 gFID 1.90，收敛速度约为 VA-VAE 的 5 倍。

@@ -13,13 +13,17 @@ tags:
   - "SFT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/evolm_in_search_of_lost_language_model_training_dynamics/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/evolm_in_search_of_lost_language_model_training_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EvoLM: In Search of Lost Language Model Training Dynamics
 
 **会议**: NeurIPS 2025 Oral  
 **arXiv**: [2506.16029](https://arxiv.org/abs/2506.16029)  
 **代码**: 有（模型、数据、训练和评估 pipeline 全部开源）  
 **领域**: 强化学习  
-**关键词**: training dynamics, scaling law, continued pre-training, reinforcement-learning, SFT
+**关键词**: training dynamics, scaling law, continued pre-training, reinforcement-learning, SFT  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/evolm_in_search_of_lost_language_model_training_dynamics/](https://papernotes.org/NeurIPS2025/reinforcement_learning/evolm_in_search_of_lost_language_model_training_dynamics/)  
 
 ## 一句话总结
 

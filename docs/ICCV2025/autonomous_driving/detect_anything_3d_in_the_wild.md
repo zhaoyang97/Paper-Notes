@@ -13,13 +13,17 @@ tags:
   - "开放世界检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/detect_anything_3d_in_the_wild/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/detect_anything_3d_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detect Anything 3D in the Wild
 
 **会议**: ICCV 2025  
 **arXiv**: [2504.07958](https://arxiv.org/abs/2504.07958)  
 **代码**: [https://github.com/OpenDriveLab/DetAny3D](https://github.com/OpenDriveLab/DetAny3D)  
 **领域**: 自动驾驶 / 3D目标检测  
-**关键词**: 3D检测基础模型, 零样本泛化, 单目3D检测, 2D-to-3D知识迁移, 开放世界检测
+**关键词**: 3D检测基础模型, 零样本泛化, 单目3D检测, 2D-to-3D知识迁移, 开放世界检测  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/detect_anything_3d_in_the_wild/](https://papernotes.org/ICCV2025/autonomous_driving/detect_anything_3d_in_the_wild/)  
 
 ## 一句话总结
 

@@ -14,13 +14,17 @@ tags:
   - "MCMC采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/autonomous_driving/goirl_graph-oriented_inverse_reinforcement_learning_for_multimodal_trajectory_pr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/autonomous_driving/goirl_graph-oriented_inverse_reinforcement_learning_for_multimodal_trajectory_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GoIRL: Graph-Oriented Inverse Reinforcement Learning for Multimodal Trajectory Prediction
 
 **会议**: ICML 2025  
 **arXiv**: [2506.21121](https://arxiv.org/abs/2506.21121)  
 **代码**: 无  
 **领域**: 自动驾驶 / 轨迹预测  
-**关键词**: 逆强化学习, MaxEnt IRL, 向量化表示, 多模态轨迹预测, Bézier曲线, MCMC采样
+**关键词**: 逆强化学习, MaxEnt IRL, 向量化表示, 多模态轨迹预测, Bézier曲线, MCMC采样  
+**网页版**: [https://papernotes.org/ICML2025/autonomous_driving/goirl_graph-oriented_inverse_reinforcement_learning_for_multimodal_trajectory_pr/](https://papernotes.org/ICML2025/autonomous_driving/goirl_graph-oriented_inverse_reinforcement_learning_for_multimodal_trajectory_pr/)  
 
 ## 一句话总结
 

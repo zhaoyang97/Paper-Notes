@@ -13,13 +13,17 @@ tags:
   - "身份偏见"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/can_llms_reason_soundly_in_law_auditing_inference_patterns_for_legal_judgment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/can_llms_reason_soundly_in_law_auditing_inference_patterns_for_legal_judgment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can LLMs Reason Soundly in Law? Auditing Inference Patterns for Legal Judgment
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=5T0BXtJxzN](https://openreview.net/forum?id=5T0BXtJxzN)  
 **代码**: 待确认  
 **领域**: 可解释性 / 法律 LLM 审计  
-**关键词**: 交互作用解释, AND-OR 逻辑模型, 法律判决, 推理可靠性, 身份偏见
+**关键词**: 交互作用解释, AND-OR 逻辑模型, 法律判决, 推理可靠性, 身份偏见  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/can_llms_reason_soundly_in_law_auditing_inference_patterns_for_legal_judgment/](https://papernotes.org/ICLR2026/interpretability/can_llms_reason_soundly_in_law_auditing_inference_patterns_for_legal_judgment/)  
 
 ## 一句话总结
 这篇论文不再只看法律 LLM 的判决"答案对不对"，而是把模型对每个判决的打分**忠实拆解成一组输入短语之间的 AND/OR 交互模式**，再让 16 位法律专家把短语标注为"相关 / 无关 / 禁用"，从而量化出"模型到底是凭哪些逻辑下判断的"；结果发现即便四个主流（含法律专用）LLM 的判决结果正确，**超过一半的推理交互其实是无关甚至错误的依据**——比如把别人的犯罪行为算到被告头上、或被职业身份带偏。

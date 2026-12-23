@@ -14,13 +14,17 @@ tags:
   - "非渐近界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/sampling_complexity_of_td_and_ppo_in_rkhs/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/sampling_complexity_of_td_and_ppo_in_rkhs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sampling Complexity of TD and PPO in RKHS
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5gUMhTUDi0](https://openreview.net/forum?id=5gUMhTUDi0)  
 **代码**: https://github.com/conniemessi/TD-and-PPO-in-RKHS  
 **领域**: 学习理论 / 强化学习理论  
-**关键词**: RKHS、时序差分、PPO/NPG、样本复杂度、非渐近界
+**关键词**: RKHS、时序差分、PPO/NPG、样本复杂度、非渐近界  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/sampling_complexity_of_td_and_ppo_in_rkhs/](https://papernotes.org/ICLR2026/learning_theory/sampling_complexity_of_td_and_ppo_in_rkhs/)  
 
 ## 一句话总结
 本文在再生核希尔伯特空间（RKHS）这一统一函数空间里，把策略评估（核化 TD critic）与策略改进（KL 正则的近端/自然梯度更新）解耦分析，给出依赖 RKHS 熵的非渐近、实例自适应的收敛界，并推导出保证 $O(k^{-1/2})$ 收敛所需的每轮采样规则，在 CartPole、Acrobot、HalfCheetah 上验证了理论预测的步长调度。

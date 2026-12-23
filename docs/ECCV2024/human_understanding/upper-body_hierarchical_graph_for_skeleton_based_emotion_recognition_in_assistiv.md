@@ -13,13 +13,17 @@ tags:
   - "层次图结构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/human_understanding/upper-body_hierarchical_graph_for_skeleton_based_emotion_recognition_in_assistiv/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/upper-body_hierarchical_graph_for_skeleton_based_emotion_recognition_in_assistiv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Upper-Body Hierarchical Graph for Skeleton Based Emotion Recognition in Assistive Driving
 
 **会议**: ECCV 2024  
 **PDF**: [ECVA](https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/03697.pdf)
 **代码**: [https://github.com/jerry-wjh/UbH-GCN](https://github.com/jerry-wjh/UbH-GCN)  
 **领域**: 人体理解  
-**关键词**: 情感识别, 骨骼序列, 图卷积网络, 辅助驾驶, 层次图结构
+**关键词**: 情感识别, 骨骼序列, 图卷积网络, 辅助驾驶, 层次图结构  
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/upper-body_hierarchical_graph_for_skeleton_based_emotion_recognition_in_assistiv/](https://papernotes.org/ECCV2024/human_understanding/upper-body_hierarchical_graph_for_skeleton_based_emotion_recognition_in_assistiv/)  
 
 ## 一句话总结
 

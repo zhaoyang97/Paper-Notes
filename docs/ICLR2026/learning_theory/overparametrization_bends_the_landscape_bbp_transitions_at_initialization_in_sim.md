@@ -14,13 +14,17 @@ tags:
   - "随机矩阵理论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/overparametrization_bends_the_landscape_bbp_transitions_at_initialization_in_sim/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/overparametrization_bends_the_landscape_bbp_transitions_at_initialization_in_sim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Overparametrization bends the landscape: BBP transitions at initialization in simple Neural Networks
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xDLE5n3x9Y](https://openreview.net/forum?id=xDLE5n3x9Y)  
 **代码**: 待确认  
 **领域**: 学习理论 / 损失景观 / 统计物理  
-**关键词**: 损失景观, BBP 转变, 过参数化, 相位恢复, 随机矩阵理论
+**关键词**: 损失景观, BBP 转变, 过参数化, 相位恢复, 随机矩阵理论  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/overparametrization_bends_the_landscape_bbp_transitions_at_initialization_in_sim/](https://papernotes.org/ICLR2026/learning_theory/overparametrization_bends_the_landscape_bbp_transitions_at_initialization_in_sim/)  
 
 ## 一句话总结
 把经典相位恢复推广成"宽度任意的两层平方激活师生网络"，用场论方法解析算出**初始化时损失 Hessian 的谱**，发现谱里出现离群本征值（携带教师信号信息）的 BBP 转变阈值会随过参数化而降低——学生越宽，越少的数据就能让信号在随机初始点的曲率里浮现，极限情况下甚至触到信息论上的弱恢复下界 $p^*/2$。

@@ -13,13 +13,17 @@ tags:
   - "离线校验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/toolace-mt_non-autoregressive_generation_for_agentic_multi-turn_interaction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/toolace-mt_non-autoregressive_generation_for_agentic_multi-turn_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ToolACE-MT: Non-Autoregressive Generation for Agentic Multi-Turn Interaction
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KznJt9Fhjc](https://openreview.net/forum?id=KznJt9Fhjc)  
 **代码**: 无  
 **领域**: Agent / LLM 工具调用 / 数据合成  
-**关键词**: 智能体数据合成, 多轮工具调用, 非自回归生成, 掩码-填充, 离线校验
+**关键词**: 智能体数据合成, 多轮工具调用, 非自回归生成, 掩码-填充, 离线校验  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/toolace-mt_non-autoregressive_generation_for_agentic_multi-turn_interaction/](https://papernotes.org/ICLR2026/llm_agent/toolace-mt_non-autoregressive_generation_for_agentic_multi-turn_interaction/)  
 
 ## 一句话总结
 ToolACE-MT 把多智能体仿真"逐轮自回归"造多轮工具调用数据的范式，换成"先搭骨架、再迭代精修、最后离线校验"的非自回归流水线，用更少的 API 调用造出连贯性和多样性都更高的智能体对话数据，训出来的 8B 模型在 BFCL-v3 多轮准确率从 9.25% 提到 40.25%。

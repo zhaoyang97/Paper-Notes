@@ -13,13 +13,17 @@ tags:
   - "单目视频"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/computational_biology/towards_spatio-temporal_world_scene_graph_generation_from_monocular_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/computational_biology/towards_spatio-temporal_world_scene_graph_generation_from_monocular_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Spatio-Temporal World Scene Graph Generation from Monocular Videos
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.13185](https://arxiv.org/abs/2603.13185)  
 **代码**: [https://github.com/rohithpeddi/WorldSGG](https://github.com/rohithpeddi/WorldSGG)  
 **领域**: 计算生物  
-**关键词**: 场景图生成, 4D场景理解, 物体永恒性, 世界状态建模, 单目视频
+**关键词**: 场景图生成, 4D场景理解, 物体永恒性, 世界状态建模, 单目视频  
+**网页版**: [https://papernotes.org/CVPR2025/computational_biology/towards_spatio-temporal_world_scene_graph_generation_from_monocular_videos/](https://papernotes.org/CVPR2025/computational_biology/towards_spatio-temporal_world_scene_graph_generation_from_monocular_videos/)  
 
 ## 一句话总结
 本文提出 World Scene Graph Generation (WSGG) 任务和 ActionGenome4D 数据集，将视频场景图从以帧为中心的 2D 表示升级为以世界为中心的 4D 表示，要求模型对所有物体（包括被遮挡或离开视野的不可见物体）在世界坐标系中进行 3D 定位和关系预测，并提出三种互补方法（PWG/MWAE/4DST）探索不同的不可见物体推理归纳偏置。

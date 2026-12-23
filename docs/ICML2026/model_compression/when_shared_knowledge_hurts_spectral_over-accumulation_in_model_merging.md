@@ -13,13 +13,17 @@ tags:
   - "数据无关后处理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/when_shared_knowledge_hurts_spectral_over-accumulation_in_model_merging/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/when_shared_knowledge_hurts_spectral_over-accumulation_in_model_merging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Shared Knowledge Hurts: Spectral Over-Accumulation in Model Merging
 
 **会议**: ICML2026  
 **arXiv**: [2602.05536](https://arxiv.org/abs/2602.05536)  
 **代码**: https://github.com/lyymuwu/SVC  
 **领域**: 优化  
-**关键词**: 模型合并, 谱校准, 奇异值, 任务向量, 数据无关后处理
+**关键词**: 模型合并, 谱校准, 奇异值, 任务向量, 数据无关后处理  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/when_shared_knowledge_hurts_spectral_over-accumulation_in_model_merging/](https://papernotes.org/ICML2026/model_compression/when_shared_knowledge_hurts_spectral_over-accumulation_in_model_merging/)  
 
 ## 一句话总结
 这篇论文指出模型合并不仅会有任务冲突，还会把跨任务共享的谱方向重复累加成过大的奇异值，并提出无需训练和数据的 Singular Value Calibration，在不改奇异向量的情况下重标定奇异值，从而稳定提升视觉与语言任务的合并效果。

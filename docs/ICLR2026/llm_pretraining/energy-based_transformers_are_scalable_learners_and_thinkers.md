@@ -14,6 +14,9 @@ tags:
   - "可扩展性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/energy-based_transformers_are_scalable_learners_and_thinkers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/energy-based_transformers_are_scalable_learners_and_thinkers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Energy-Based Transformers are Scalable Learners and Thinkers
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [github.com/alexiglad/EBT](https://github.com/alexiglad/EBT)（项目页 energy-based-transformers.github.io）  
 **领域**: LLM 预训练 / 能量模型 / System 2 推理  
 **关键词**: Energy-Based Models, Transformer, 推理时计算, System 2 Thinking, 无监督学习, 可扩展性  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/energy-based_transformers_are_scalable_learners_and_thinkers/](https://papernotes.org/ICLR2026/llm_pretraining/energy-based_transformers_are_scalable_learners_and_thinkers/)  
 
 ## 一句话总结
 本文把"预测"重新表述为"对一个学到的验证器（能量函数）做梯度下降优化"，提出一类可扩展的能量模型 Energy-Based Transformers (EBTs)，让模型仅靠无监督预训练就涌现出跨模态、跨任务的 System 2 思考能力（动态分配算力 + 自我验证），在语言与图像上同时超越 Transformer++ 和 DiT。

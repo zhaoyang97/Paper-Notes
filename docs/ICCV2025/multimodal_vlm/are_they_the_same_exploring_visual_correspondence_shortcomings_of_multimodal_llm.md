@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/are_they_the_same_exploring_visual_correspondence_shortcomings_of_multimodal_llm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/are_they_the_same_exploring_visual_correspondence_shortcomings_of_multimodal_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are They the Same? Exploring Visual Correspondence Shortcomings of Multimodal LLMs
 
 **会议**: ICCV 2025  
 **arXiv**: [2501.04670](https://arxiv.org/abs/2501.04670)  
 **代码**: [https://zhouyiks.github.io/projects/CoLVA/](https://zhouyiks.github.io/projects/CoLVA/)  
 **领域**: Multimodal VLM  
-**关键词**: 视觉对应, 多模态大模型, 对比学习, 视觉匹配, benchmark
+**关键词**: 视觉对应, 多模态大模型, 对比学习, 视觉匹配, benchmark  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/are_they_the_same_exploring_visual_correspondence_shortcomings_of_multimodal_llm/](https://papernotes.org/ICCV2025/multimodal_vlm/are_they_the_same_exploring_visual_correspondence_shortcomings_of_multimodal_llm/)  
 
 ## 一句话总结
 

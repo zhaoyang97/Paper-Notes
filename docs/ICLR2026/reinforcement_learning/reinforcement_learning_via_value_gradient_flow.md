@@ -13,13 +13,17 @@ tags:
   - "测试时缩放"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/reinforcement_learning_via_value_gradient_flow/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/reinforcement_learning_via_value_gradient_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reinforcement Learning via Value Gradient Flow
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JLL4VNVhM9](https://openreview.net/forum?id=JLL4VNVhM9)  
 **代码**: https://ryanxhr.github.io/vgf  
 **领域**: 强化学习 / 离线RL / RLHF  
-**关键词**: 行为正则化, 最优传输, 梯度流, 隐式策略, 测试时缩放
+**关键词**: 行为正则化, 最优传输, 梯度流, 隐式策略, 测试时缩放  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/reinforcement_learning_via_value_gradient_flow/](https://papernotes.org/ICLR2026/reinforcement_learning/reinforcement_learning_via_value_gradient_flow/)  
 
 ## 一句话总结
 本文提出 Value Gradient Flow（VGF），把"行为正则化 RL"重写成一个从参考分布到价值诱导最优分布的最优传输问题，用粒子梯度流让初始动作沿价值梯度一步步迁移，无需显式策略参数化也无需显式正则项，靠"传输预算"隐式控制偏离程度，在 D4RL、OGBench 和 RLHF 上都拿到 SOTA。

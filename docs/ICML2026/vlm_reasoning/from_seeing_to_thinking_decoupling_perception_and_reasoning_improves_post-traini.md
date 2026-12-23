@@ -13,13 +13,17 @@ tags:
   - "视觉数学推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/vlm_reasoning/from_seeing_to_thinking_decoupling_perception_and_reasoning_improves_post-traini/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/from_seeing_to_thinking_decoupling_perception_and_reasoning_improves_post-traini/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Seeing to Thinking: Decoupling Perception and Reasoning Improves Post-Training of Vision-Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2605.20177](https://arxiv.org/abs/2605.20177)  
 **代码**: https://ucsc-vlaa.github.io/VLM-CapCurriculum/ (项目主页)  
 **领域**: 多模态VLM  
-**关键词**: 视觉感知、分阶段后训练、能力维度课程、RLVR、视觉数学推理
+**关键词**: 视觉感知、分阶段后训练、能力维度课程、RLVR、视觉数学推理  
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/from_seeing_to_thinking_decoupling_perception_and_reasoning_improves_post-traini/](https://papernotes.org/ICML2026/vlm_reasoning/from_seeing_to_thinking_decoupling_perception_and_reasoning_improves_post-traini/)  
 
 ## 一句话总结
 本文指出当前 VLM 后训练过度强调"长链推理"而忽视感知瓶颈，把后训练显式拆成"视觉感知 → 文本推理 → 视觉推理"三个独立阶段，并用 RLVR（而非 caption SFT）单独打磨感知，使 Qwen3-VL-8B 在视觉数学和感知 benchmark 上分别相对基线提升约 +5.9% 和 +1.2%，同时把推理 trace 缩短 20.8%。

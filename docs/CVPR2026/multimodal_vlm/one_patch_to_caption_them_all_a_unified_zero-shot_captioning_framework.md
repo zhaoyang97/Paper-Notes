@@ -13,13 +13,17 @@ tags:
   - "模态间隙"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/one_patch_to_caption_them_all_a_unified_zero-shot_captioning_framework/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/one_patch_to_caption_them_all_a_unified_zero-shot_captioning_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Patch to Caption Them All: A Unified Zero-Shot Captioning Framework
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bianchi_One_Patch_to_Caption_Them_All_A_Unified_Zero-Shot_Captioning_CVPR_2026_paper.html)  
 **代码**: https://paciosoft.com/Patch-ioner/  
 **领域**: 多模态VLM  
-**关键词**: 零样本描述, 区域级captioning, patch聚合, DINOv2, 模态间隙
+**关键词**: 零样本描述, 区域级captioning, patch聚合, DINOv2, 模态间隙  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/one_patch_to_caption_them_all_a_unified_zero-shot_captioning_framework/](https://papernotes.org/CVPR2026/multimodal_vlm/one_patch_to_caption_them_all_a_unified_zero-shot_captioning_framework/)  
 
 ## 一句话总结
 把零样本图像描述从"以整图为单位"改成"以 patch 为原子单位"，用冻结的稠密视觉骨干（DINOv2 系）抽 patch 特征、按区域做无参聚合、再喂给纯文本训练的解码器，从而在不用任何区域级标注的前提下，用一个统一框架同时干掉单 patch / 框 / 鼠标轨迹 / 整图等多粒度描述任务。

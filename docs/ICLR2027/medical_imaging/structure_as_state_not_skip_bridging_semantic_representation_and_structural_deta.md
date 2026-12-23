@@ -13,6 +13,9 @@ tags:
   - "跳跃连接"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/medical_imaging/structure_as_state_not_skip_bridging_semantic_representation_and_structural_deta/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/medical_imaging/structure_as_state_not_skip_bridging_semantic_representation_and_structural_deta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structure as State, Not Skip: Bridging Semantic Representation and Structural Detail for 3D Medical Image Segmentation
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=U1IsCTzxjN](https://openreview.net/forum?id=U1IsCTzxjN)  
 **代码**: [https://github.com/Hooorace-S/Flumina](https://github.com/Hooorace-S/Flumina)  
 **领域**: 医学图像  
-**关键词**: 3D医学图像分割, Vision Transformer, 多流网络, 持久状态, 跳跃连接
+**关键词**: 3D医学图像分割, Vision Transformer, 多流网络, 持久状态, 跳跃连接  
+**网页版**: [https://papernotes.org/ICLR2027/medical_imaging/structure_as_state_not_skip_bridging_semantic_representation_and_structural_deta/](https://papernotes.org/ICLR2027/medical_imaging/structure_as_state_not_skip_bridging_semantic_representation_and_structural_deta/)  
 
 ## 一句话总结
 本文提出多流架构 Flumina，彻底移除编码器-解码器跳跃连接，转而将多尺度结构特征作为持久状态在共享 Vision Transformer 骨干中以恒等残差路径维持并通过非对称动态读写门控交互，在 5 个 3D 医学分割基准上全面超越强卷积及 Transformer 基线。

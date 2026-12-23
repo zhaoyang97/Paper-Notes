@@ -13,13 +13,17 @@ tags:
   - "RAG"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/information_retrieval/cog-rag_cognitive-inspired_dual-hypergraph_with_theme_alignment_retrieval-augmen/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/information_retrieval/cog-rag_cognitive-inspired_dual-hypergraph_with_theme_alignment_retrieval-augmen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cog-RAG: Cognitive-Inspired Dual-Hypergraph with Theme Alignment Retrieval-Augmented Generation
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.13201](https://arxiv.org/abs/2511.13201)  
 **代码**: 无  
 **领域**: 检索增强生成 (RAG)  
-**关键词**: 超图, 双超图索引, 主题对齐, 认知启发检索, RAG
+**关键词**: 超图, 双超图索引, 主题对齐, 认知启发检索, RAG  
+**网页版**: [https://papernotes.org/AAAI2026/information_retrieval/cog-rag_cognitive-inspired_dual-hypergraph_with_theme_alignment_retrieval-augmen/](https://papernotes.org/AAAI2026/information_retrieval/cog-rag_cognitive-inspired_dual-hypergraph_with_theme_alignment_retrieval-augmen/)  
 
 ## 一句话总结
 提出 Cog-RAG，用主题超图和实体超图构建双超图索引，模拟人类"自顶向下"的认知过程进行两阶段检索（先主题后细节），实现从全局语义到局部信息的对齐生成。

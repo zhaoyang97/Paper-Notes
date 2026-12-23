@@ -12,13 +12,17 @@ tags:
   - "计算复杂度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/data_complexity_of_querying_description_logic_knowledge_bases_under_cost-based_s/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/data_complexity_of_querying_description_logic_knowledge_bases_under_cost-based_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data Complexity of Querying Description Logic Knowledge Bases under Cost-Based Semantics
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.07095](https://arxiv.org/abs/2511.07095)  
 **代码**: 无  
 **领域**: 其他（知识表示与推理/描述逻辑）  
-**关键词**: 描述逻辑, 代价语义, 不一致性容忍, 本体查询应答, 计算复杂度
+**关键词**: 描述逻辑, 代价语义, 不一致性容忍, 本体查询应答, 计算复杂度  
+**网页版**: [https://papernotes.org/AAAI2026/others/data_complexity_of_querying_description_logic_knowledge_bases_under_cost-based_s/](https://papernotes.org/AAAI2026/others/data_complexity_of_querying_description_logic_knowledge_bases_under_cost-based_s/)  
 
 ## 一句话总结
 

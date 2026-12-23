@@ -15,6 +15,9 @@ tags:
   - "OOD 泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/memorizing_long-tail_data_can_help_generalization_through_composition/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/memorizing_long-tail_data_can_help_generalization_through_composition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memorizing Long-tail Data Can Help Generalization Through Composition
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/mhy-666/long-tail-memorization-composition](https://github.com/mhy-666/long-tail-memorization-composition)  
 **领域**: 学习理论 / 泛化理论  
 **关键词**: 记忆化, 长尾数据, 组合泛化, 过参数化, 最小范数解, OOD 泛化  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/memorizing_long-tail_data_can_help_generalization_through_composition/](https://papernotes.org/ICLR2026/learning_theory/memorizing_long-tail_data_can_help_generalization_through_composition/)  
 
 ## 一句话总结
 在一个过参数化的线性模型里证明：记忆只出现过一次的长尾特征，配合模型自带的"组合"能力，就能对训练中从未同时见过的长尾特征组合做出正确预测——并在改造版 MNIST/Omniglot 上验证这一直觉对神经网络也成立，且组合能力依赖网络架构。

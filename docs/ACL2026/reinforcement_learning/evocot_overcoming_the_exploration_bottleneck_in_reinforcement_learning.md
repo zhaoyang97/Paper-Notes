@@ -13,13 +13,17 @@ tags:
   - "稀疏奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/reinforcement_learning/evocot_overcoming_the_exploration_bottleneck_in_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/evocot_overcoming_the_exploration_bottleneck_in_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EvoCoT: Overcoming the Exploration Bottleneck in Reinforcement Learning for LLMs
 
 **会议**: ACL 2026  
 **arXiv**: [2508.07809](https://arxiv.org/abs/2508.07809)  
 **代码**: <https://github.com/gtxygyzb/EvoCoT>  
 **领域**: 强化学习 / LLM 推理 / 课程学习  
-**关键词**: RLVR、Chain-of-Thought、课程学习、自我进化、稀疏奖励
+**关键词**: RLVR、Chain-of-Thought、课程学习、自我进化、稀疏奖励  
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/evocot_overcoming_the_exploration_bottleneck_in_reinforcement_learning/](https://papernotes.org/ACL2026/reinforcement_learning/evocot_overcoming_the_exploration_bottleneck_in_reinforcement_learning/)  
 
 ## 一句话总结
 本文提出 EvoCoT，一个两阶段自我进化的课程学习框架：先用最终答案约束 LLM 自生成可验证的 CoT 轨迹，再渐进地从尾部删除推理步骤，逐步扩大探索空间，从而在 sparse reward 的硬题上稳定训练 RLVR，不依赖任何教师模型或人写 CoT，就让 R1-Qwen-1.5B 在 MATH 训练集上的硬题正确率从 55.7 飙升到 87.8。

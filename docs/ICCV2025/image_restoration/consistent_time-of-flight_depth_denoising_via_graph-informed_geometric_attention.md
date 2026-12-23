@@ -13,13 +13,17 @@ tags:
   - "时序一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_restoration/consistent_time-of-flight_depth_denoising_via_graph-informed_geometric_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_restoration/consistent_time-of-flight_depth_denoising_via_graph-informed_geometric_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Consistent Time-of-Flight Depth Denoising via Graph-Informed Geometric Attention
 
 **会议**: ICCV 2025  
 **arXiv**: [2506.23542](https://arxiv.org/abs/2506.23542)  
 **代码**: [github.com/davidweidawang/GIGA-ToF](https://github.com/davidweidawang/GIGA-ToF)  
 **领域**: 深度图去噪 / 计算成像  
-**关键词**: ToF深度去噪, 图信号处理, 几何注意力, 算法展开, 时序一致性
+**关键词**: ToF深度去噪, 图信号处理, 几何注意力, 算法展开, 时序一致性  
+**网页版**: [https://papernotes.org/ICCV2025/image_restoration/consistent_time-of-flight_depth_denoising_via_graph-informed_geometric_attention/](https://papernotes.org/ICCV2025/image_restoration/consistent_time-of-flight_depth_denoising_via_graph-informed_geometric_attention/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "多模态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/locateandfocus_enhancing_terminology_translation_in_speech/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/locateandfocus_enhancing_terminology_translation_in_speech/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Locate-and-Focus: Enhancing Terminology Translation in Speech Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2507.18263](https://arxiv.org/abs/2507.18263)  
 **代码**: [https://github.com/DeepLearnXMU/Locate_and_Focus_ST](https://github.com/DeepLearnXMU/Locate_and_Focus_ST)  
 **领域**: LLM/NLP  
-**关键词**: speech translation, terminology translation, speech LLM, sliding retrieval, multi-modal knowledge
+**关键词**: speech translation, terminology translation, speech LLM, sliding retrieval, multi-modal knowledge  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/locateandfocus_enhancing_terminology_translation_in_speech/](https://papernotes.org/ACL2025/llm_nlp/locateandfocus_enhancing_terminology_translation_in_speech/)  
 
 ## 一句话总结
 

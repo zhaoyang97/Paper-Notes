@@ -13,13 +13,17 @@ tags:
   - "频域扩散"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/thermal_diffusion_matters_infrared_spatial-temporal_video_super-resolution_throu/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/thermal_diffusion_matters_infrared_spatial-temporal_video_super-resolution_throu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thermal Diffusion Matters: Infrared Spatial-Temporal Video Super-Resolution through Heat Conduction Priors
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_Thermal_Diffusion_Matters_Infrared_Spatial-Temporal_Video_Super-Resolution_through_Heat_Conduction_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 视频超分辨率 / 图像恢复  
-**关键词**: 红外视频, 时空超分辨率, 热传导先验, 状态空间模型, 频域扩散
+**关键词**: 红外视频, 时空超分辨率, 热传导先验, 状态空间模型, 频域扩散  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/thermal_diffusion_matters_infrared_spatial-temporal_video_super-resolution_throu/](https://papernotes.org/CVPR2026/video_generation/thermal_diffusion_matters_infrared_spatial-temporal_video_super-resolution_throu/)  
 
 ## 一句话总结
 THERIS 把红外视频的逐像素灰度序列当成满足热传导方程的温度场，用频域热扩散核做帧插值（TDIM）、用带"热提示"调制的 Mamba 模块做时空细节恢复（TSSM），再加一个强制满足离散热方程的损失（TFM Loss），在红外时空视频超分上拿到 SOTA。

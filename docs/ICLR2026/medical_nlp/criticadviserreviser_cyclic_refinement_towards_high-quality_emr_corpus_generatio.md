@@ -13,13 +13,17 @@ tags:
   - "隐私保护"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_nlp/criticadviserreviser_cyclic_refinement_towards_high-quality_emr_corpus_generatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_nlp/criticadviserreviser_cyclic_refinement_towards_high-quality_emr_corpus_generatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Critic-Adviser-Reviser Cyclic Refinement: Towards High-Quality EMR Corpus Generation with LLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7y11BdJIOp](https://openreview.net/forum?id=7y11BdJIOp)  
 **代码**: 无  
 **领域**: 医学NLP / LLM多智能体 / 合成数据生成  
-**关键词**: 电子病历合成, 循环精炼, 多智能体, 临床质量, 隐私保护
+**关键词**: 电子病历合成, 循环精炼, 多智能体, 临床质量, 隐私保护  
+**网页版**: [https://papernotes.org/ICLR2026/medical_nlp/criticadviserreviser_cyclic_refinement_towards_high-quality_emr_corpus_generatio/](https://papernotes.org/ICLR2026/medical_nlp/criticadviserreviser_cyclic_refinement_towards_high-quality_emr_corpus_generatio/)  
 
 ## 一句话总结
 针对 LLM 直接生成电子病历（EMR）"只会模仿、分布失真、缺少质量约束"的问题，本文提出 LLM-CARe——一个按"语料→章节→文档"三级粒度、每级由 Critic/Adviser/Reviser 三个智能体循环精炼的框架，在完全不接触任何真实 EMR 文本的前提下，把合成病历的质量和下游临床任务表现都显著推到 SOTA 之上。

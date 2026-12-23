@@ -13,13 +13,17 @@ tags:
   - "无平行数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/trans-zero_self-play_incentivizes_large_language_models_for_multilingual_transla/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/trans-zero_self-play_incentivizes_large_language_models_for_multilingual_transla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trans-Zero: Self-Play Incentivizes Large Language Models for Multilingual Translation
 
 **会议**: ACL2025  
 **arXiv**: [2504.14669](https://arxiv.org/abs/2504.14669)  
 **代码**: [NJUNLP/trans0](https://github.com/NJUNLP/trans0)  
 **领域**: 多语言翻译  
-**关键词**: 多语言翻译, 自博弈, Monte-Carlo Tree Search, 偏好优化, 无平行数据
+**关键词**: 多语言翻译, 自博弈, Monte-Carlo Tree Search, 偏好优化, 无平行数据  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/trans-zero_self-play_incentivizes_large_language_models_for_multilingual_transla/](https://papernotes.org/ACL2025/multilingual_mt/trans-zero_self-play_incentivizes_large_language_models_for_multilingual_transla/)  
 
 ## 一句话总结
 提出 Trans-Zero 自博弈框架，仅使用单语数据，通过遗传蒙特卡洛树搜索（G-MCTS）在多语言翻译过程中探索语义一致的候选翻译，结合偏好优化实现无平行数据的多语言翻译训练，性能可媲美大规模监督微调方法。

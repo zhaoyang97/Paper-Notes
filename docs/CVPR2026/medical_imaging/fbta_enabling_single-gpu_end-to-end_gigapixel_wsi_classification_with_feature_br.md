@@ -13,6 +13,9 @@ tags:
   - "特征翻译"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/fbta_enabling_single-gpu_end-to-end_gigapixel_wsi_classification_with_feature_br/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/fbta_enabling_single-gpu_end-to-end_gigapixel_wsi_classification_with_feature_br/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FBTA: Enabling Single-GPU End-to-End Gigapixel WSI Classification with Feature Bridging and Translation Alignment
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待开源（原文称 "The code will be available"）  
 **领域**: 医学图像  
 **关键词**: 计算病理, 全切片图像(WSI), 多示例学习(MIL), 端到端训练, 特征翻译  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/fbta_enabling_single-gpu_end-to-end_gigapixel_wsi_classification_with_feature_br/](https://papernotes.org/CVPR2026/medical_imaging/fbta_enabling_single-gpu_end-to-end_gigapixel_wsi_classification_with_feature_br/)  
 
 ## 一句话总结
 FBTA 用「伪包代理 + 特征翻译 + 三视图一致性约束」三招，把动辄上亿像素的全切片图像（WSI）的多示例学习（MIL）压进单张 24GB GPU 做真正的端到端训练，相比直接全图端到端提速 100× 以上，并能即插即用地给三种 MIL 架构、两种特征提取器一致涨点（ABMIL 在 STAD 上准确率 +15.8%）。

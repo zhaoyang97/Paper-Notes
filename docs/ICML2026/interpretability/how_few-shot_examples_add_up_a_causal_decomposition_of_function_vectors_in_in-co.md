@@ -13,13 +13,17 @@ tags:
   - "QK/V 因果分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/how_few-shot_examples_add_up_a_causal_decomposition_of_function_vectors_in_in-co/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/how_few-shot_examples_add_up_a_causal_decomposition_of_function_vectors_in_in-co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Few-Shot Examples Add Up: A Causal Decomposition of Function Vectors in In-Context Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2605.16591](https://arxiv.org/abs/2605.16591)  
 **代码**: 无  
 **领域**: 可解释性 / In-Context Learning 机制 / Function Vector  
-**关键词**: function vector, in-context learning, 线性叠加, attention 重加权, QK/V 因果分解
+**关键词**: function vector, in-context learning, 线性叠加, attention 重加权, QK/V 因果分解  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/how_few-shot_examples_add_up_a_causal_decomposition_of_function_vectors_in_in-co/](https://papernotes.org/ICML2026/interpretability/how_few-shot_examples_add_up_a_causal_decomposition_of_function_vectors_in_in-co/)  
 
 ## 一句话总结
 本文从 prompt 粒度因果分析 n-shot prompt 的 function vector（FV）形成机制，证明 FV 可线性叠加为各 example 子 FV 的加权和，且权重由 FV-head attention 决定；并通过 2×2 QK/V 因果干预表明，contextualization 主要通过 QK 路径（而非 V）让模型把注意力集中到无歧义的 demonstration 上，从而提升 FV 质量。

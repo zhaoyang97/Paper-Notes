@@ -13,6 +13,9 @@ tags:
   - "混合主动系统"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/collaborative_gym_a_framework_for_enabling_and_evaluating_human-agent_collaborat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/collaborative_gym_a_framework_for_enabling_and_evaluating_human-agent_collaborat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Collaborative Gym: A Framework for Enabling and Evaluating Human-Agent Collaboration
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/SALT-NLP/collaborative-gym](https://github.com/SALT-NLP/collaborative-gym)  
 **领域**: llm_agent  
 **关键词**: 人机协作, 双控环境, 非轮流交互, 智能体评测, 混合主动系统  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/collaborative_gym_a_framework_for_enabling_and_evaluating_human-agent_collaborat/](https://papernotes.org/ICLR2026/llm_agent/collaborative_gym_a_framework_for_enabling_and_evaluating_human-agent_collaborat/)  
 
 ## 一句话总结
 提出 Collaborative Gym（Co-Gym）——首个支持人与 LM 智能体在共享任务环境中**双向通信、非轮流协作**的开放框架，并配套一套同时考核协作结果与协作过程的评测套件。

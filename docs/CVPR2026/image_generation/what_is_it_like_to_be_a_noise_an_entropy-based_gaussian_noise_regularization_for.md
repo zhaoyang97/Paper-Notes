@@ -13,13 +13,17 @@ tags:
   - "奖励引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/what_is_it_like_to_be_a_noise_an_entropy-based_gaussian_noise_regularization_for/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/what_is_it_like_to_be_a_noise_an_entropy-based_gaussian_noise_regularization_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Is It Like to Be a Noise? An Entropy-based Gaussian Noise Regularization for Diffusion Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chang_What_Is_It_Like_to_Be_a_Noise_An_Entropy-based_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 噪声正则化, 推理时优化, 马尔可夫随机场, KL 散度, 奖励引导
+**关键词**: 噪声正则化, 推理时优化, 马尔可夫随机场, KL 散度, 奖励引导  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/what_is_it_like_to_be_a_noise_an_entropy-based_gaussian_noise_regularization_for/](https://papernotes.org/CVPR2026/image_generation/what_is_it_like_to_be_a_noise_an_entropy-based_gaussian_noise_regularization_for/)  
 
 ## 一句话总结
 针对"推理时优化扩散初始噪声会让 latent 偏离真实高斯统计、引发伪影与 reward hacking"的问题，本文把"一个样本到底像不像高斯噪声"重新定义为分布匹配问题：把单个样本提升为由其局部统计诱导的经验分布、用成对马尔可夫随机场（MRF）建模，再用 Bethe–Kikuchi 近似得到一个可微的高斯性正则项（含 1D 边缘熵 + 2D 空间熵 + 多尺度项），显著提升了 latent 优化的稳定性与生成质量。

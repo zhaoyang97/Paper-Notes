@@ -13,13 +13,17 @@ tags:
   - "社区检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/a_comprehensive_graph_framework_for_question_answering_with_mode-seeking_prefere/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/a_comprehensive_graph_framework_for_question_answering_with_mode-seeking_prefere/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Comprehensive Graph Framework for Question Answering with Mode-Seeking Preference Alignment
 
 **会议**: ACL 2025 Findings  
 **arXiv**: [2506.17951](https://arxiv.org/abs/2506.17951)  
 **代码**: [https://github.com/tangquanwei/GraphMPA](https://github.com/tangquanwei/GraphMPA)  
 **领域**: LLM 其他  
-**关键词**: RAG, 层次化文档图, 偏好对齐, Mode-Seeking, 社区检测
+**关键词**: RAG, 层次化文档图, 偏好对齐, Mode-Seeking, 社区检测  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/a_comprehensive_graph_framework_for_question_answering_with_mode-seeking_prefere/](https://papernotes.org/ACL2025/llm_nlp/a_comprehensive_graph_framework_for_question_answering_with_mode-seeking_prefere/)  
 
 ## 一句话总结
 提出GraphMPA框架，通过构建基于通用相似度度量的层次化文档图实现全局文档理解，并引入mode-seeking偏好优化替代传统DPO实现更精准的人类偏好对齐，在6个QA数据集上全面超越现有RAG方法。

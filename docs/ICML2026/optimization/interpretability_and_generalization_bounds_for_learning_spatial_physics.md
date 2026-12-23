@@ -13,6 +13,9 @@ tags:
   - "PINN"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/interpretability_and_generalization_bounds_for_learning_spatial_physics/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/interpretability_and_generalization_bounds_for_learning_spatial_physics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interpretability and Generalization Bounds for Learning Spatial Physics
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 科学计算 / SciML / 泛化理论  
 **关键词**: 神经算子、Green 函数、泛化界、机械可解释性、PINN  
+**网页版**: [https://papernotes.org/ICML2026/optimization/interpretability_and_generalization_bounds_for_learning_spatial_physics/](https://papernotes.org/ICML2026/optimization/interpretability_and_generalization_bounds_for_learning_spatial_physics/)  
 
 ## 一句话总结
 论文用数值分析工具证明：在线性 PDE（1D Poisson 等）上学到的解算子 $\mathbf{W}$ 只会收敛到真算子 $\mathbf{A}$ 在训练函数空间上的投影 $\mathbf{A}\mathbf{U}\mathbf{U}^\top$，所以**函数空间本身**——而非数据量或网格细度——决定 OOD 泛化；并提出一种把权重矩阵作用在 one-hot 上即可看出"是否学到 Green 函数结构"的机械可解释技术，用 25×25 跨数据集 cross-evaluation 把 8 类 SciML 模型（含 PINN/DeepONet/FNO/PI-DeepONet）的失败模式逐个标出来。

@@ -13,13 +13,17 @@ tags:
   - "多模态对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/audio_speech/echoes_over_time_unlocking_length_generalization_in_video-to-audio_generation_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/audio_speech/echoes_over_time_unlocking_length_generalization_in_video-to-audio_generation_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Echoes Over Time: Unlocking Length Generalization in Video-to-Audio Generation Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.20981](https://arxiv.org/abs/2602.20981)  
 **代码**: 无（项目页面：[https://echoesovertime.github.io](https://echoesovertime.github.io)）  
 **领域**: 语音/音频  
-**关键词**: 视频转音频, 长序列生成, 层级网络, Mamba, 多模态对齐
+**关键词**: 视频转音频, 长序列生成, 层级网络, Mamba, 多模态对齐  
+**网页版**: [https://papernotes.org/CVPR2026/audio_speech/echoes_over_time_unlocking_length_generalization_in_video-to-audio_generation_mo/](https://papernotes.org/CVPR2026/audio_speech/echoes_over_time_unlocking_length_generalization_in_video-to-audio_generation_mo/)  
 
 ## 一句话总结
 提出 MMHNet，一种基于层级结构和非因果 Mamba-2 的多模态层级网络，实现了在短片段（8秒）上训练、在长视频（5分钟以上）上生成高质量对齐音频的长度泛化能力，在 UnAV100 和 LongVale 基准上大幅超越现有方法。

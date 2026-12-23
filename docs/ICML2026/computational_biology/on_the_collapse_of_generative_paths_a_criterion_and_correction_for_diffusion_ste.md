@@ -13,13 +13,17 @@ tags:
   - "异质噪声调度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/on_the_collapse_of_generative_paths_a_criterion_and_correction_for_diffusion_ste/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/on_the_collapse_of_generative_paths_a_criterion_and_correction_for_diffusion_ste/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Collapse of Generative Paths: A Criterion and Correction for Diffusion Steering
 
 **会议**: ICML 2026  
 **arXiv**: [2512.10339](https://arxiv.org/abs/2512.10339)  
 **代码**: https://ziseoklee.github.io/projects/ACE/ （有，项目页）  
 **领域**: 计算生物  
-**关键词**: 边际路径塌缩, 路径存在性判据, 自适应指数修正, Feynman–Kac 引导, 异质噪声调度
+**关键词**: 边际路径塌缩, 路径存在性判据, 自适应指数修正, Feynman–Kac 引导, 异质噪声调度  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/on_the_collapse_of_generative_paths_a_criterion_and_correction_for_diffusion_ste/](https://papernotes.org/ICML2026/computational_biology/on_the_collapse_of_generative_paths_a_criterion_and_correction_for_diffusion_ste/)  
 
 ## 一句话总结
 本文指出"用 ratio-of-densities 组合多个异质扩散/流模型"的推理时引导会出现 **Marginal Path Collapse（MPC）**——中间时刻的复合密度变得不可归一化，进而提出一个充要的 **Path Existence Criterion (PEC)** $C(t)>0$ 来诊断塌缩，并设计 **ACE** 通过对指数 $\gamma_i(t)$ 加 bump 函数来动态修正路径，把 Feynman–Kac 修正器推广到时变指数情形，在合成 Checkerboard、柔性 pose scaffold decoration（DN/CONF/SBDD 三专家组合）以及 COCO-MIG 多属性生成上都显著优于 NR/FKC 等常数指数基线。

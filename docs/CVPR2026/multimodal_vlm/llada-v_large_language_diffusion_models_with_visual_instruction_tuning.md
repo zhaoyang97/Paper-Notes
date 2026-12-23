@@ -13,13 +13,17 @@ tags:
   - "双向注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/llada-v_large_language_diffusion_models_with_visual_instruction_tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/llada-v_large_language_diffusion_models_with_visual_instruction_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLaDA-V: Large Language Diffusion Models with Visual Instruction Tuning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/You_LLaDA-V_Large_Language_Diffusion_Models_with_Visual_Instruction_Tuning_CVPR_2026_paper.html)  
 **代码**: https://github.com/ML-GSAI/LLaDA-V  
 **领域**: 多模态VLM / 扩散模型  
-**关键词**: 扩散语言模型, 多模态大模型, 视觉指令微调, 掩码扩散, 双向注意力
+**关键词**: 扩散语言模型, 多模态大模型, 视觉指令微调, 掩码扩散, 双向注意力  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/llada-v_large_language_diffusion_models_with_visual_instruction_tuning/](https://papernotes.org/CVPR2026/multimodal_vlm/llada-v_large_language_diffusion_models_with_visual_instruction_tuning/)  
 
 ## 一句话总结
 针对"当前多模态大模型几乎全是自回归范式、扩散路线尚未被验证"的空白，本文把视觉指令微调嫁接到掩码扩散语言模型 LLaDA 上，做出纯扩散的多模态大模型 LLaDA-V——靠双向注意力更好地捕捉视觉空间关系，在 18 个基准上不仅刷新纯扩散 MLLM 的 SOTA，还在相同训练数据下于 11 个任务上超过自回归基线 LLaMA3-V。

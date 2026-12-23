@@ -13,13 +13,17 @@ tags:
 
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_pretraining/model-aware_tokenizer_transfer/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_pretraining/model-aware_tokenizer_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Model-Aware Tokenizer Transfer
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.21954](https://arxiv.org/abs/2510.21954)  
 **代码**: [https://github.com/Goader/matt](https://github.com/Goader/matt)  
 **领域**: 预训练  
-**关键词**: 分词器迁移, 注意力影响建模, 嵌入初始化, 低资源语言适应, 知识蒸馏
+**关键词**: 分词器迁移, 注意力影响建模, 嵌入初始化, 低资源语言适应, 知识蒸馏  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_pretraining/model-aware_tokenizer_transfer/](https://papernotes.org/NeurIPS2026/llm_pretraining/model-aware_tokenizer_transfer/)  
 
 ## 一句话总结
 提出模型感知分词器迁移方法（MATT），通过注意力影响建模（AIM）将原模型的跨 token 注意力交互动态蒸馏至新分词器模型，在极低算力开销下高效恢复大语言模型在目标语言上的生成与判别能力。

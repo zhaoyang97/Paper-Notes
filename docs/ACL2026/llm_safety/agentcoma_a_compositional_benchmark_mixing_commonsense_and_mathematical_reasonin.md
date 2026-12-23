@@ -13,6 +13,9 @@ tags:
   - "模型脆弱性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/agentcoma_a_compositional_benchmark_mixing_commonsense_and_mathematical_reasonin/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/agentcoma_a_compositional_benchmark_mixing_commonsense_and_mathematical_reasonin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentCoMa: A Compositional Benchmark Mixing Commonsense and Mathematical Reasoning in Real-World Scenarios
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://agentcoma.github.io  
 **领域**: LLM安全 / LLM推理评测  
 **关键词**: 混合类型组合推理、常识推理、数学推理、Agent评测、模型脆弱性  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/agentcoma_a_compositional_benchmark_mixing_commonsense_and_mathematical_reasonin/](https://papernotes.org/ACL2026/llm_safety/agentcoma_a_compositional_benchmark_mixing_commonsense_and_mathematical_reasonin/)  
 
 ## 一句话总结
 AgentCoMa 构造了一个把常识选择和单步数学运算强制组合起来的 agentic benchmark，并在 61 个 LLM 上发现：模型通常能分别做对两个子问题，但组合后平均准确率从“两个子步都能独立答对”的 80% 掉到 51%，暴露出混合类型组合推理中的显著脆弱性。

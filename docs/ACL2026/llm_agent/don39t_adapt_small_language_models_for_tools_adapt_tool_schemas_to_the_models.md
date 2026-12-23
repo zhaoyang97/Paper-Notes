@@ -13,13 +13,17 @@ tags:
   - "无训练优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/don39t_adapt_small_language_models_for_tools_adapt_tool_schemas_to_the_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/don39t_adapt_small_language_models_for_tools_adapt_tool_schemas_to_the_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Don't Adapt Small Language Models for Tools; Adapt Tool Schemas to the Models
 
 **会议**: ACL 2026  
 **arXiv**: [2510.07248](https://arxiv.org/abs/2510.07248)  
 **代码**: [GitHub](https://github.com/holi-lab/PA-Tool)  
 **领域**: LLM/NLP  
-**关键词**: 小语言模型, 工具调用, Schema对齐, 预训练知识, 无训练优化
+**关键词**: 小语言模型, 工具调用, Schema对齐, 预训练知识, 无训练优化  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/don39t_adapt_small_language_models_for_tools_adapt_tool_schemas_to_the_models/](https://papernotes.org/ACL2026/llm_agent/don39t_adapt_small_language_models_for_tools_adapt_tool_schemas_to_the_models/)  
 
 ## 一句话总结
 

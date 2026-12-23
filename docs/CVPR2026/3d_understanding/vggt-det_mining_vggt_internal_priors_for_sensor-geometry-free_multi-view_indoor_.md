@@ -13,6 +13,9 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/vggt-det_mining_vggt_internal_priors_for_sensor-geometry-free_multi-view_indoor_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/vggt-det_mining_vggt_internal_priors_for_sensor-geometry-free_multi-view_indoor_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VGGT-Det: Mining VGGT Internal Priors for Sensor-Geometry-Free Multi-View Indoor 3D Object Detection
 
 **会议**: CVPR2026  
@@ -20,7 +23,8 @@ tags:
 **作者**: Yang Cao, Feize Wu, Dave Zhenyu Chen, Yingji Zhong, Lanqing Hong, Dan Xu (HKUST, Huawei, 中山大学)
 **代码**: GitHub (论文中提及已开源)  
 **领域**: 3D表示与场景理解  
-**关键词**: 多视图3D目标检测, 室内场景理解, 无传感器几何, VGGT, Transformer
+**关键词**: 多视图3D目标检测, 室内场景理解, 无传感器几何, VGGT, Transformer  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/vggt-det_mining_vggt_internal_priors_for_sensor-geometry-free_multi-view_indoor_/](https://papernotes.org/CVPR2026/3d_understanding/vggt-det_mining_vggt_internal_priors_for_sensor-geometry-free_multi-view_indoor_/)  
 
 ## 一句话总结
 

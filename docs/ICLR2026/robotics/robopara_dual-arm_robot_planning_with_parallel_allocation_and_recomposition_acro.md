@@ -13,13 +13,17 @@ tags:
   - "多任务调度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/robopara_dual-arm_robot_planning_with_parallel_allocation_and_recomposition_acro/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/robopara_dual-arm_robot_planning_with_parallel_allocation_and_recomposition_acro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoboPARA: Dual-Arm Robot Planning with Parallel Allocation and Recomposition Across Tasks
 
 **会议**: ICLR 2026  
 **arXiv**: [2506.06683](https://arxiv.org/abs/2506.06683)  
 **代码**: [https://github.com/AiDuanshiying/RoboPARA](https://github.com/AiDuanshiying/RoboPARA)  
 **领域**: 机器人 / 任务规划  
-**关键词**: 双臂机器人, 并行任务规划, DAG依赖图, LLM规划, 多任务调度
+**关键词**: 双臂机器人, 并行任务规划, DAG依赖图, LLM规划, 多任务调度  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/robopara_dual-arm_robot_planning_with_parallel_allocation_and_recomposition_acro/](https://papernotes.org/ICLR2026/robotics/robopara_dual-arm_robot_planning_with_parallel_allocation_and_recomposition_acro/)  
 
 ## 一句话总结
 提出 RoboPARA 框架，通过依赖图构建和图重遍历两阶段优化双臂机器人的任务并行性，在多场景基准上实现相比现有方法 30-50% 的执行时间缩减和 34% 的成功率提升。

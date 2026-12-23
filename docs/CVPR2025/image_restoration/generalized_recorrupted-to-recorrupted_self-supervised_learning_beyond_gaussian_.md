@@ -13,13 +13,17 @@ tags:
   - "Recorrupted-to-Recorrupted"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_restoration/generalized_recorrupted-to-recorrupted_self-supervised_learning_beyond_gaussian_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/generalized_recorrupted-to-recorrupted_self-supervised_learning_beyond_gaussian_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalized Recorrupted-to-Recorrupted: Self-Supervised Learning Beyond Gaussian Noise
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.04648](https://arxiv.org/abs/2412.04648)  
 **代码**: [https://github.com/bemc22/GeneralizedR2R](https://github.com/bemc22/GeneralizedR2R)  
 **领域**: 图像复原  
-**关键词**: 自监督去噪, 非高斯噪声, 自然指数族, 无偏估计, Recorrupted-to-Recorrupted
+**关键词**: 自监督去噪, 非高斯噪声, 自然指数族, 无偏估计, Recorrupted-to-Recorrupted  
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/generalized_recorrupted-to-recorrupted_self-supervised_learning_beyond_gaussian_/](https://papernotes.org/CVPR2025/image_restoration/generalized_recorrupted-to-recorrupted_self-supervised_learning_beyond_gaussian_/)  
 
 ## 一句话总结
 本文提出Generalized R2R (GR2R)，将原始R2R自监督去噪框架从高斯噪声推广到自然指数族（NEF）分布——包括Poisson/Gamma/Binomial噪声，证明GR2R损失是有监督损失的无偏估计，并且SURE可视为其特例，在低光成像和SAR等应用中达到接近监督学习的性能。

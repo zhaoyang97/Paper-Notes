@@ -12,13 +12,17 @@ tags:
   - "语义漂移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/why_do_dit_editors_drift_plug-and-play_low_frequency_alignment_in_vae_latent_spa/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/why_do_dit_editors_drift_plug-and-play_low_frequency_alignment_in_vae_latent_spa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Do DiT Editors Drift? Plug-and-Play Low Frequency Alignment in VAE Latent Space
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.08250](https://arxiv.org/abs/2605.08250)  
 **论文**: [https://arxiv.org/abs/2605.08250](https://arxiv.org/abs/2605.08250)  
 **领域**: 图像生成  
-**关键词**: 图像编辑, 扩散变换器, VAE潜空间, 低频对齐, 语义漂移
+**关键词**: 图像编辑, 扩散变换器, VAE潜空间, 低频对齐, 语义漂移  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/why_do_dit_editors_drift_plug-and-play_low_frequency_alignment_in_vae_latent_spa/](https://papernotes.org/NeurIPS2026/image_generation/why_do_dit_editors_drift_plug-and-play_low_frequency_alignment_in_vae_latent_spa/)  
 
 ## 一句话总结
 针对基于扩散变换器（DiT）的多轮图像编辑中累积语义漂移与画质退化问题，本文从频域解构发现漂移主因在于 DiT 引入的低频偏差累积，进而提出无需训练且即插即用的 VAE 潜空间低频对齐方法（VAE-LFA），在保持编辑能力的同时显著提升多轮一致性。

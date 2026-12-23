@@ -13,13 +13,17 @@ tags:
   - "视觉语言模型评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/video_generation/socialdirector_training-free_social_interaction_control_for_multi-person_video_g/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/socialdirector_training-free_social_interaction_control_for_multi-person_video_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SocialDirector: Training-Free Social Interaction Control for Multi-Person Video Generation
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.10079](https://arxiv.org/abs/2605.10079)  
 **OpenReview**: [https://openreview.net/forum?id=9HlJW88mEe](https://openreview.net/forum?id=9HlJW88mEe)  
 **领域**: 视频生成  
-**关键词**: 多人视频生成、社交互动控制、免训练注意力调制、跨模态注意力泄漏、视觉语言模型评测
+**关键词**: 多人视频生成、社交互动控制、免训练注意力调制、跨模态注意力泄漏、视觉语言模型评测  
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/socialdirector_training-free_social_interaction_control_for_multi-person_video_g/](https://papernotes.org/NeurIPS2026/video_generation/socialdirector_training-free_social_interaction_control_for_multi-person_video_g/)  
 
 ## 一句话总结
 针对多人视频生成中动作主体错配与交互目标偏离等注意力泄漏难题，提出免训练控制器 SocialDirector，通过时空掩码与方向性重加权调制跨模态注意力图，以不到 3% 的微小计算开销实现高保真社交互动控制。

@@ -13,13 +13,17 @@ tags:
   - "亲和度加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/personalized_collaborative_learning_with_affinity-based_variance_reduction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/personalized_collaborative_learning_with_affinity-based_variance_reduction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Personalized Collaborative Learning with Affinity-Based Variance Reduction
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.16232](https://arxiv.org/abs/2510.16232)  
 **代码**: 无  
 **领域**: 优化  
-**关键词**: 个性化联邦学习, 协作学习, 方差缩减, 异质性, 亲和度加速
+**关键词**: 个性化联邦学习, 协作学习, 方差缩减, 异质性, 亲和度加速  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/personalized_collaborative_learning_with_affinity-based_variance_reduction/](https://papernotes.org/ICLR2026/optimization/personalized_collaborative_learning_with_affinity-based_variance_reduction/)  
 
 ## 一句话总结
 

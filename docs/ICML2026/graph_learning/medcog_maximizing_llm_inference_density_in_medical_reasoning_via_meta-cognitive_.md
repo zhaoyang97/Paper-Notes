@@ -13,13 +13,17 @@ tags:
   - "按需推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/graph_learning/medcog_maximizing_llm_inference_density_in_medical_reasoning_via_meta-cognitive_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/medcog_maximizing_llm_inference_density_in_medical_reasoning_via_meta-cognitive_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedCoG: Maximizing LLM Inference Density in Medical Reasoning via Meta-Cognitive Regulation
 
 **会议**: ICML 2026  
 **arXiv**: [2602.07905](https://arxiv.org/abs/2602.07905)  
 **代码**: 未公开  
 **领域**: 医学推理 / LLM Agent / 元认知  
-**关键词**: 元认知调节、医学推理、知识图谱、推理密度、按需推理
+**关键词**: 元认知调节、医学推理、知识图谱、推理密度、按需推理  
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/medcog_maximizing_llm_inference_density_in_medical_reasoning_via_meta-cognitive_/](https://papernotes.org/ICML2026/graph_learning/medcog_maximizing_llm_inference_density_in_medical_reasoning_via_meta-cognitive_/)  
 
 ## 一句话总结
 MedCoG 让 LLM 先对医学问题做"复杂度 / 熟悉度 / 知识密度"三维自评，再按需调用 SCoT、记忆和知识图谱三类知识，把推理密度（达到同等精度所需的理论开销/实际开销）拉到 6.2×，同时在 5 个 MedQA 系列 hard set 上把平均准确率从 AFlow 的 34.5 提到 37.5。

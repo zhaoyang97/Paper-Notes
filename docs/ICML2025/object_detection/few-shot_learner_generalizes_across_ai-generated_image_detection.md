@@ -13,13 +13,17 @@ tags:
   - "deepfake detection"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/object_detection/few-shot_learner_generalizes_across_ai-generated_image_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/object_detection/few-shot_learner_generalizes_across_ai-generated_image_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Few-Shot Learner Generalizes Across AI-Generated Image Detection
 
 **会议**: ICML 2025  
 **arXiv**: [2501.08763](https://arxiv.org/abs/2501.08763)  
 **代码**: [GitHub](https://github.com/teheperinko541/Few-Shot-AIGI-Detector)  
 **领域**: 目标检测  
-**关键词**: AI-generated image detection, few-shot learning, prototypical network, domain generalization, deepfake detection
+**关键词**: AI-generated image detection, few-shot learning, prototypical network, domain generalization, deepfake detection  
+**网页版**: [https://papernotes.org/ICML2025/object_detection/few-shot_learner_generalizes_across_ai-generated_image_detection/](https://papernotes.org/ICML2025/object_detection/few-shot_learner_generalizes_across_ai-generated_image_detection/)  
 
 ## 一句话总结
 

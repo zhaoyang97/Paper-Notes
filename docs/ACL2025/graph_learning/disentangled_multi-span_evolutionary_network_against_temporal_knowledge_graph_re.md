@@ -13,13 +13,17 @@ tags:
   - "多跨度演化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/graph_learning/disentangled_multi-span_evolutionary_network_against_temporal_knowledge_graph_re/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/graph_learning/disentangled_multi-span_evolutionary_network_against_temporal_knowledge_graph_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disentangled Multi-span Evolutionary Network against Temporal Knowledge Graph Reasoning
 
 **会议**: ACL 2025 Findings  
 **arXiv**: [2505.14020](https://arxiv.org/abs/2505.14020)  
 **代码**: 未提供  
 **领域**: 图学习  
-**关键词**: 时序知识图谱, 外推推理, 图神经网络, 解耦表示, 多跨度演化
+**关键词**: 时序知识图谱, 外推推理, 图神经网络, 解耦表示, 多跨度演化  
+**网页版**: [https://papernotes.org/ACL2025/graph_learning/disentangled_multi-span_evolutionary_network_against_temporal_knowledge_graph_re/](https://papernotes.org/ACL2025/graph_learning/disentangled_multi-span_evolutionary_network_against_temporal_knowledge_graph_re/)  
 
 ## 一句话总结
 

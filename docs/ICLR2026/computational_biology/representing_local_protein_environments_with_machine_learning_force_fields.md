@@ -13,13 +13,17 @@ tags:
   - "不确定度估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/representing_local_protein_environments_with_machine_learning_force_fields/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/representing_local_protein_environments_with_machine_learning_force_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Representing Local Protein Environments with Machine Learning Force Fields
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9ZogcRkhoG](https://openreview.net/forum?id=9ZogcRkhoG)  
 **代码**: https://github.com/mb012/MLFF_representation  
 **领域**: 计算生物学 / 表示学习 / 蛋白质建模  
-**关键词**: 机器学习力场, 局部蛋白质环境, 表示学习, NMR 化学位移, 不确定度估计
+**关键词**: 机器学习力场, 局部蛋白质环境, 表示学习, NMR 化学位移, 不确定度估计  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/representing_local_protein_environments_with_machine_learning_force_fields/](https://papernotes.org/ICLR2026/computational_biology/representing_local_protein_environments_with_machine_learning_force_fields/)  
 
 ## 一句话总结
 这篇论文把原本只用来预测能量和受力的机器学习力场（MLFF）的中间层嵌入，重新当作蛋白质局部环境的通用表示来用——只要从冻结的预训练 MLFF 里抽出以某个残基为中心、5Å 邻域内原子的特征，就能零样本地组织出二级结构、氨基酸身份、质子化状态等生化信息，并在 pKa、NMR 化学位移等下游任务上做到 SOTA，还顺带能算似然来给预测打不确定度。

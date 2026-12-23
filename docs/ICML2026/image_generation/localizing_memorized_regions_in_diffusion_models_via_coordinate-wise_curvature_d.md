@@ -13,13 +13,17 @@ tags:
   - "Fisher 信息"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/localizing_memorized_regions_in_diffusion_models_via_coordinate-wise_curvature_d/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/localizing_memorized_regions_in_diffusion_models_via_coordinate-wise_curvature_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Localizing Memorized Regions in Diffusion Models via Coordinate-Wise Curvature Differences
 
 **会议**: ICML 2026  
 **arXiv**: [2605.26756](https://arxiv.org/abs/2605.26756)  
 **代码**: https://github.com/Gwangho99/mem-curv-diff  
 **领域**: AI 安全 / 扩散模型记忆 / 隐私版权  
-**关键词**: 扩散模型记忆, 局部记忆定位, 曲率差, score difference, Fisher 信息
+**关键词**: 扩散模型记忆, 局部记忆定位, 曲率差, score difference, Fisher 信息  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/localizing_memorized_regions_in_diffusion_models_via_coordinate-wise_curvature_d/](https://papernotes.org/ICML2026/image_generation/localizing_memorized_regions_in_diffusion_models_via_coordinate-wise_curvature_d/)  
 
 ## 一句话总结
 本文把"扩散模型局部记忆"刻画为对数密度在某些坐标上的**方差崩塌（高曲率）**，并用"条件模型 − 欠拟合基线（无条件模型或早期 checkpoint）"的**坐标级曲率差**，把单纯由数据流形固有低方差引起的"伪记忆"扣掉，只保留**过拟合驱动的记忆区域**，在 Stable Diffusion 的 ground-truth 记忆掩码上把定位 IoU 从 BE 的 0.75 提到约 0.92。

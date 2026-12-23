@@ -13,13 +13,17 @@ tags:
   - "自动驾驶仿真"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/autonomous_driving/x-scene_large-scale_driving_scene_generation_with_high_fidelity_and_flexible_con/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/x-scene_large-scale_driving_scene_generation_with_high_fidelity_and_flexible_con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # X-Scene: Large-Scale Driving Scene Generation with High Fidelity and Flexible Controllability
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.13558](https://arxiv.org/abs/2506.13558)  
 **代码**: [https://x-scene.github.io/](https://x-scene.github.io/)  
 **领域**: Autonomous Driving / Scene Generation  
-**关键词**: 大规模场景生成, 多粒度控制, Occupancy生成, 3DGS重建, 自动驾驶仿真
+**关键词**: 大规模场景生成, 多粒度控制, Occupancy生成, 3DGS重建, 自动驾驶仿真  
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/x-scene_large-scale_driving_scene_generation_with_high_fidelity_and_flexible_con/](https://papernotes.org/NeurIPS2025/autonomous_driving/x-scene_large-scale_driving_scene_generation_with_high_fidelity_and_flexible_con/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "知识冲突"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_nlp/c2prompt_class-aware_client_knowledge_interaction_for_federated_continual_learni/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/c2prompt_class-aware_client_knowledge_interaction_for_federated_continual_learni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # C²Prompt: Class-aware Client Knowledge Interaction for Federated Continual Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.19674](https://arxiv.org/abs/2509.19674)  
 **代码**: [https://github.com/zhoujiahuan1991/NeurIPS2025-C2Prompt](https://github.com/zhoujiahuan1991/NeurIPS2025-C2Prompt)  
 **领域**: LLM/NLP  
-**关键词**: 联邦持续学习, prompt学习, 类感知聚合, 分布补偿, 知识冲突
+**关键词**: 联邦持续学习, prompt学习, 类感知聚合, 分布补偿, 知识冲突  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/c2prompt_class-aware_client_knowledge_interaction_for_federated_continual_learni/](https://papernotes.org/NeurIPS2025/llm_nlp/c2prompt_class-aware_client_knowledge_interaction_for_federated_continual_learni/)  
 
 ## 一句话总结
 针对联邦持续学习中prompt通信时的类级知识不一致问题，提出C²Prompt方法，通过局部类分布补偿（LCDC）和类感知prompt聚合（CPA）两个机制显式增强跨客户端的类级知识一致性，在ImageNet-R上Avg准确率达87.20%，超出SOTA Powder 2.51%。

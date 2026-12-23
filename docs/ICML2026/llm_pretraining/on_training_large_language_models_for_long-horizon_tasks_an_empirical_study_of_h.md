@@ -13,13 +13,17 @@ tags:
   - "horizon generalization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_pretraining/on_training_large_language_models_for_long-horizon_tasks_an_empirical_study_of_h/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/on_training_large_language_models_for_long-horizon_tasks_an_empirical_study_of_h/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Training Large Language Models for Long-Horizon Tasks: An Empirical Study of Horizon Length
 
 **会议**: ICML 2026  
 **arXiv**: [2605.02572](https://arxiv.org/abs/2605.02572)  
 **代码**: 未公开  
 **领域**: LLM Agent / 强化学习 / Long-Horizon  
-**关键词**: horizon reduction, REINFORCE, macro action, subgoal, horizon generalization
+**关键词**: horizon reduction, REINFORCE, macro action, subgoal, horizon generalization  
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/on_training_large_language_models_for_long-horizon_tasks_an_empirical_study_of_h/](https://papernotes.org/ICML2026/llm_pretraining/on_training_large_language_models_for_long-horizon_tasks_an_empirical_study_of_h/)  
 
 ## 一句话总结
 本文用一套精心控制"推理难度恒定、只变 horizon 长度"的 Sudoku/Rush Hour 任务，系统证明**任务 horizon 本身就是 LLM agent RL 训练崩溃的独立根因**，并提出 macro action 与 subgoal decomposition 两种 horizon-reduction 机制——它们不仅稳住训练，还让模型在更长 horizon 上实现强 zero-shot 泛化（horizon generalization）。

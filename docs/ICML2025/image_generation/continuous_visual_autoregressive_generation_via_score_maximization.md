@@ -13,13 +13,17 @@ tags:
   - "无量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/continuous_visual_autoregressive_generation_via_score_maximization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/continuous_visual_autoregressive_generation_via_score_maximization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous Visual Autoregressive Generation via Score Maximization
 
 **会议**: ICML 2025  
 **arXiv**: [2505.07812](https://arxiv.org/abs/2505.07812)  
 **代码**: [GitHub](https://github.com/shaochenze/EAR)  
 **领域**: 图像生成  
-**关键词**: 连续自回归, 评分规则, 能量分数, 视觉生成, 无量化
+**关键词**: 连续自回归, 评分规则, 能量分数, 视觉生成, 无量化  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/continuous_visual_autoregressive_generation_via_score_maximization/](https://papernotes.org/ICML2025/image_generation/continuous_visual_autoregressive_generation_via_score_maximization/)  
 
 ## 一句话总结
 提出连续视觉自回归框架——基于严格适当评分规则理论，用能量分数作为无似然训练目标，替代向量量化实现连续token自回归图像生成，EAR-H达到FID 1.97且推理速度比扩散损失方法MAR快约10倍。

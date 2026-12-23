@@ -12,13 +12,17 @@ tags:
   - "跨设备"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/witta-bench_benchmarking_test-time_adaptation_for_wifi_sensing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/witta-bench_benchmarking_test-time_adaptation_for_wifi_sensing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WiTTA-Bench: Benchmarking Test-Time Adaptation for WiFi Sensing
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_WiTTA-Bench_Benchmarking_Test-Time_Adaptation_for_WiFi_Sensing_CVPR_2026_paper.html)  
 **代码**: https://github.com/BdLI-group/WiTTABench  
 **领域**: WiFi感知 / 测试时适应 / Benchmark  
-**关键词**: WiFi感知, 测试时适应, 域偏移, 人体活动识别, 跨设备
+**关键词**: WiFi感知, 测试时适应, 域偏移, 人体活动识别, 跨设备  
+**网页版**: [https://papernotes.org/CVPR2026/others/witta-bench_benchmarking_test-time_adaptation_for_wifi_sensing/](https://papernotes.org/CVPR2026/others/witta-bench_benchmarking_test-time_adaptation_for_wifi_sensing/)  
 
 ## 一句话总结
 WiTTA-Bench 是第一个系统评测「WiFi 感知测试时适应（TTA）」的基准：它把 WiFi 信道状态信息（CSI）的域偏移拆成跨环境、跨人、跨设备三类物理诱导偏移，在线（OTTA）与离线（TTDA）两套协议下统一跑了 20 个代表性 TTA 方法，并自采了一套配对的跨设备数据集 WiHAR-Dual，得出「CE < CS < CD 的难度分层、OTTA 与 TTDA 互补、视觉里好用的一致性方法在 WiFi 上反而失灵」等一批 WiFi 独有结论。

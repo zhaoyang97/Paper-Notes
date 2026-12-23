@@ -13,6 +13,9 @@ tags:
   - "3D理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/depth_stereo/depthlm_metric_depth_from_vision_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/depth_stereo/depthlm_metric_depth_from_vision_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DepthLM: Metric Depth from Vision Language Models
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/facebookresearch/DepthLM_Official  
 **领域**: 深度、法线与立体  
 **关键词**: metric depth, VLM, 视觉提示, 相机内参, 3D理解  
+**网页版**: [https://papernotes.org/ICLR2026/depth_stereo/depthlm_metric_depth_from_vision_language_models/](https://papernotes.org/ICLR2026/depth_stereo/depthlm_metric_depth_from_vision_language_models/)  
 
 ## 一句话总结
 DepthLM 证明标准 VLM 不需要 dense prediction head 或专门深度损失，只靠视觉标记、相机内参条件的数据增强和文本式 SFT，就能在像素级 metric depth 上首次接近甚至超过多种专家型纯视觉深度模型。

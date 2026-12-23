@@ -13,13 +13,17 @@ tags:
   - "LLM 部署"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/neuqi_near-optimal_uniform_quantization_parameter_initialization_for_low-bit_llm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/neuqi_near-optimal_uniform_quantization_parameter_initialization_for_low-bit_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeUQI: Near-Optimal Uniform Quantization Parameter Initialization for Low-Bit LLMs
 
 **会议**: ICML 2026  
 **arXiv**: [2505.17595](https://arxiv.org/abs/2505.17595)  
 **代码**: 暂无公开（推理可通过 BitBLAS 支持浮点 zero-point）  
 **领域**: 模型压缩 / 低比特量化 / PTQ  
-**关键词**: 后训练量化, 均匀量化, 量化参数初始化, scale-zero point 优化, LLM 部署
+**关键词**: 后训练量化, 均匀量化, 量化参数初始化, scale-zero point 优化, LLM 部署  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/neuqi_near-optimal_uniform_quantization_parameter_initialization_for_low-bit_llm/](https://papernotes.org/ICML2026/model_compression/neuqi_near-optimal_uniform_quantization_parameter_initialization_for_low-bit_llm/)  
 
 ## 一句话总结
 本文指出主流后训练量化 (PTQ) 方法都沿用了 Min-Max 公式来初始化 scale 与 zero-point，而这套老公式隐含了"由极值决定参数 + zero-point 必须是整数"两个被长期忽视的约束；作者提出 NeUQI，用"给定 scale 解析地求最优 zero-point + 由粗到细搜 scale"两步把约束打掉，在 LLaMA-2 7B 2-bit 通道量化下把 C4 困惑度从 SOTA 的 47.55 (MagR) 砍到 17.50，并使轻量蒸馏后超越成本高得多的 PV-tuning。

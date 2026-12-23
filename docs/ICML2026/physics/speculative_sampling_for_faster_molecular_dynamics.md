@@ -13,13 +13,17 @@ tags:
   - "并行验证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/physics/speculative_sampling_for_faster_molecular_dynamics/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/physics/speculative_sampling_for_faster_molecular_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Speculative Sampling for Faster Molecular Dynamics
 
 **会议**: ICML2026  
 **arXiv**: [2606.02455](https://arxiv.org/abs/2606.02455)  
 **代码**: https://github.com/facebookresearch/LSD  
 **领域**: 科学计算 / 分子动力学 / 机器学习势函数 (MLIP)  
-**关键词**: 投机采样, Langevin 动力学, MLIP 加速, 反射最大耦合, 并行验证
+**关键词**: 投机采样, Langevin 动力学, MLIP 加速, 反射最大耦合, 并行验证  
+**网页版**: [https://papernotes.org/ICML2026/physics/speculative_sampling_for_faster_molecular_dynamics/](https://papernotes.org/ICML2026/physics/speculative_sampling_for_faster_molecular_dynamics/)  
 
 ## 一句话总结
 本文把语言模型里的投机采样迁移到二阶 Langevin 分子动力学，提出 LSD：用快草稿势函数串行外推、慢目标势函数并行验证，通过反射最大耦合保证轨迹分布与目标模型严格一致，在 FCC 铜等系统上获得 3–9× 无误差加速。

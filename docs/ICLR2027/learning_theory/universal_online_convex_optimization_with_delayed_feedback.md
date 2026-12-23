@@ -13,13 +13,17 @@ tags:
   - "指数凹损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/learning_theory/universal_online_convex_optimization_with_delayed_feedback/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/universal_online_convex_optimization_with_delayed_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Universal Online Convex Optimization With Delayed Feedback
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.28058](https://arxiv.org/abs/2610.28058)  
 **OpenReview**: [https://openreview.net/forum?id=zUJXO6EKSo](https://openreview.net/forum?id=zUJXO6EKSo)  
 **领域**: 学习理论  
-**关键词**: 在线凸优化, 延迟反馈, 通用算法, 二阶元学习, 指数凹损失
+**关键词**: 在线凸优化, 延迟反馈, 通用算法, 二阶元学习, 指数凹损失  
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/universal_online_convex_optimization_with_delayed_feedback/](https://papernotes.org/ICLR2027/learning_theory/universal_online_convex_optimization_with_delayed_feedback/)  
 
 ## 一句话总结
 本文提出首个面向延迟反馈场景的通用在线凸优化框架，在无需预知损失曲率类别或参数的前提下，通过支持二阶超额损失界的 Delayed ML-Prod 元算法与改进的 Delay-Accounting ONS 基学习器，同时在一般凸、强凸和指数凹三类损失上达到近最优（至多差双对数因子）的后悔界，并将指数凹损失的对数分支延迟依赖从 $d_{\max}$ 改进为更紧的 $\sigma_{\max}$。

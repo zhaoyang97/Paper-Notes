@@ -13,13 +13,17 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/tar_token-aware_refinement_for_fine-grained_generalized_category_discovery/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/tar_token-aware_refinement_for_fine-grained_generalized_category_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TAR: Token-Aware Refinement for Fine-grained Generalized Category Discovery
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_TAR_Token-Aware_Refinement_for_Fine-grained_Generalized_Category_Discovery_CVPR_2026_paper.html)  
 **代码**: https://github.com/VectorYangYiStar/TAR  
 **领域**: 自监督 / 表示学习  
-**关键词**: 广义类别发现, 细粒度识别, 注意力伪影, Token 重加权, 即插即用
+**关键词**: 广义类别发现, 细粒度识别, 注意力伪影, Token 重加权, 即插即用  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/tar_token-aware_refinement_for_fine-grained_generalized_category_discovery/](https://papernotes.org/CVPR2026/self_supervised/tar_token-aware_refinement_for_fine-grained_generalized_category_discovery/)  
 
 ## 一句话总结
 针对细粒度广义类别发现（GCD）里 ViT 的「注意力伪影」（少数高范数 token 把注意力吸走、让 [CLS] 过度依赖全局语义而忽略局部判别线索）问题，TAR 用一个即插即用的三模块流水线——先无参重加权剔除高范数 token，再按与 [CLS] 的一致性采样可靠局部 token，最后用门控把局部细节注入 [CLS]——在 CUB / Cars / Aircraft 等多个细粒度基准上稳定涨点。

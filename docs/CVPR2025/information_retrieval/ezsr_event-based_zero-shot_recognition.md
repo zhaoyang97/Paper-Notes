@@ -13,13 +13,17 @@ tags:
   - "数据合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/information_retrieval/ezsr_event-based_zero-shot_recognition/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/information_retrieval/ezsr_event-based_zero-shot_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EZSR: Event-based Zero-Shot Recognition
 
 **会议**: CVPR 2025  
 **arXiv**: [2407.21616](https://arxiv.org/abs/2407.21616)  
 **代码**: [https://yan98.github.io/EZSR/](https://yan98.github.io/EZSR/)  
 **领域**: 信息检索  
-**关键词**: 事件相机, 零样本识别, CLIP蒸馏, 标量调制, 数据合成
+**关键词**: 事件相机, 零样本识别, CLIP蒸馏, 标量调制, 数据合成  
+**网页版**: [https://papernotes.org/CVPR2025/information_retrieval/ezsr_event-based_zero-shot_recognition/](https://papernotes.org/CVPR2025/information_retrieval/ezsr_event-based_zero-shot_recognition/)  
 
 ## 一句话总结
 提出 EZSR 框架用于事件相机数据的零样本物体识别，通过标量级调制（scalar-wise modulation）策略解决事件嵌入与 CLIP 文本嵌入之间的语义错位问题，并通过从静态 RGB 图像大规模合成事件数据来突破训练数据稀缺限制，在 N-ImageNet 上以 ViT-B/16 达到 47.84% 零样本准确率。

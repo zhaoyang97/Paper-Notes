@@ -13,13 +13,17 @@ tags:
   - "时空掩码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/mind_the_generative_details_direct_localized_detail_preference_optimization_for_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/mind_the_generative_details_direct_localized_detail_preference_optimization_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LocalDPO: Direct Localized Detail Preference Optimization for Video Diffusion Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2601.04068](https://arxiv.org/abs/2601.04068)  
 **代码**: 有  
 **领域**: 视频生成  
-**关键词**: 视频扩散模型, DPO偏好优化, 局部腐蚀, 区域感知损失, 时空掩码
+**关键词**: 视频扩散模型, DPO偏好优化, 局部腐蚀, 区域感知损失, 时空掩码  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/mind_the_generative_details_direct_localized_detail_preference_optimization_for_/](https://papernotes.org/CVPR2026/video_generation/mind_the_generative_details_direct_localized_detail_preference_optimization_for_/)  
 
 ## 一句话总结
 提出LocalDPO，通过对真实高质量视频进行随机时空Bézier掩码的局部腐蚀生成负样本（单次推理、无需外部排序），配合区域感知DPO损失在局部细节级别进行偏好对齐，在Wan2.1和CogVideoX上一致超越传统DPO和SFT的视频质量。

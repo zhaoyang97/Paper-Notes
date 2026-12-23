@@ -13,13 +13,17 @@ tags:
   - "统一生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/uni-cot_towards_unified_chain-of-thought_reasoning_across_text_and_vision/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/uni-cot_towards_unified_chain-of-thought_reasoning_across_text_and_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uni-CoT: Towards Unified Chain-of-Thought Reasoning Across Text and Vision
 
 **会议**: ICLR2026  
 **arXiv**: [2508.05606](https://arxiv.org/abs/2508.05606)  
 **代码**: [https://github.com/Fr0zenCrane/UniCoT](https://github.com/Fr0zenCrane/UniCoT)  
 **领域**: LLM推理  
-**关键词**: 多模态思维链, 文图交织推理, 宏微分层, MDP自反思, 统一生成
+**关键词**: 多模态思维链, 文图交织推理, 宏微分层, MDP自反思, 统一生成  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/uni-cot_towards_unified_chain-of-thought_reasoning_across_text_and_vision/](https://papernotes.org/ICLR2026/llm_reasoning/uni-cot_towards_unified_chain-of-thought_reasoning_across_text_and_vision/)  
 
 ## 一句话总结
 提出 Uni-CoT 分层宏-微推理框架，将多模态 CoT 分解为宏观任务规划（将复杂任务分解为子目标）和微观子任务执行（MDP 式自反思迭代优化），通过注意力掩码设计将 $O(T^2)$ 复杂度降至 $O(T)$，在 GenEval 上超越 BAGEL 基线 +0.02，实现了文本-图像交织的统一推理。

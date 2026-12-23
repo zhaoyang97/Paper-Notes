@@ -12,13 +12,17 @@ tags:
   - "鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_agent/from_biased_chatbots_to_biased_agents_examining_role_assignment_effects_on_llm_a/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/from_biased_chatbots_to_biased_agents_examining_role_assignment_effects_on_llm_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Biased Chatbots to Biased Agents: Examining Role Assignment Effects on LLM Agent Robustness
 
 **会议**: AAAI 2026  
 **arXiv**: [2602.12285](https://arxiv.org/abs/2602.12285)  
 **代码**: 无  
 **领域**: LLM Agent / AI Safety  
-**关键词**: LLM Agent, 隐性偏见, persona, 人口统计偏差, 鲁棒性
+**关键词**: LLM Agent, 隐性偏见, persona, 人口统计偏差, 鲁棒性  
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/from_biased_chatbots_to_biased_agents_examining_role_assignment_effects_on_llm_a/](https://papernotes.org/AAAI2026/llm_agent/from_biased_chatbots_to_biased_agents_examining_role_assignment_effects_on_llm_a/)  
 
 ## 一句话总结
 首个系统性案例研究，揭示基于人口统计学的 persona 分配会导致 LLM Agent 在 5 个操作领域的任务执行中出现最高 26.2% 的性能下降，证明 persona 诱导的偏见从文本生成延伸到了行动决策层面。

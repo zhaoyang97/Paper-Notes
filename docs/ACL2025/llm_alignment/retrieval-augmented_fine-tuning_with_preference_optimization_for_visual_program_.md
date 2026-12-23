@@ -13,13 +13,17 @@ tags:
   - "工业自动化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_alignment/retrieval-augmented_fine-tuning_with_preference_optimization_for_visual_program_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/retrieval-augmented_fine-tuning_with_preference_optimization_for_visual_program_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retrieval-Augmented Fine-Tuning With Preference Optimization For Visual Program Generation
 
 **会议**: ACL 2025  
 **arXiv**: [2502.16529](https://arxiv.org/abs/2502.16529)  
 **代码**: 无  
 **领域**: 对齐RLHF  
-**关键词**: 视觉编程语言、梯形图生成、检索增强微调、偏好优化、工业自动化
+**关键词**: 视觉编程语言、梯形图生成、检索增强微调、偏好优化、工业自动化  
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/retrieval-augmented_fine-tuning_with_preference_optimization_for_visual_program_/](https://papernotes.org/ACL2025/llm_alignment/retrieval-augmented_fine-tuning_with_preference_optimization_for_visual_program_/)  
 
 ## 一句话总结
 

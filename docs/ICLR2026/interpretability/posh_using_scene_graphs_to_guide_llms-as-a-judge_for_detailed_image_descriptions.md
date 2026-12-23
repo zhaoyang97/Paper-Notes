@@ -13,13 +13,17 @@ tags:
   - "assistive text"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/posh_using_scene_graphs_to_guide_llms-as-a-judge_for_detailed_image_descriptions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/posh_using_scene_graphs_to_guide_llms-as-a-judge_for_detailed_image_descriptions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PoSh: Using Scene Graphs to Guide LLMs-as-a-Judge for Detailed Image Descriptions
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.19060](https://arxiv.org/abs/2510.19060)  
 **代码**: [GitHub](https://github.com/amith-ananthram/posh)  
 **领域**: 可解释性  
-**关键词**: detailed image description, scene graph, LLM-as-Judge, fine-grained evaluation, assistive text
+**关键词**: detailed image description, scene graph, LLM-as-Judge, fine-grained evaluation, assistive text  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/posh_using_scene_graphs_to_guide_llms-as-a-judge_for_detailed_image_descriptions/](https://papernotes.org/ICLR2026/interpretability/posh_using_scene_graphs_to_guide_llms-as-a-judge_for_detailed_image_descriptions/)  
 
 ## 一句话总结
 提出PoSh评估指标，通过从生成描述和参考描述中提取场景图 $G(d) = \langle O(d), E(d), K(d) \rangle$ 作为结构化rubric，引导开源14B LLM（Qwen3-14B）进行QA式细粒度错误定位，在DOCENT艺术品基准和CapArena上以+0.05 Spearman ρ超越GPT-4o-as-Judge，且完全可复现。

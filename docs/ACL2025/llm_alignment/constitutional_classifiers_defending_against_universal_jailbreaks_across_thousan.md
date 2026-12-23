@@ -13,13 +13,17 @@ tags:
   - "对抗鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_alignment/constitutional_classifiers_defending_against_universal_jailbreaks_across_thousan/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/constitutional_classifiers_defending_against_universal_jailbreaks_across_thousan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constitutional Classifiers: Defending Against Universal Jailbreaks Across Thousands of Hours of Red Teaming
 
 **会议**: ACL 2025  
 **arXiv**: [2501.18837](https://arxiv.org/abs/2501.18837)  
 **代码**: 无  
 **领域**: LLM对齐  
-**关键词**: 越狱防御, 宪法分类器, 红队测试, LLM安全, 对抗鲁棒性
+**关键词**: 越狱防御, 宪法分类器, 红队测试, LLM安全, 对抗鲁棒性  
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/constitutional_classifiers_defending_against_universal_jailbreaks_across_thousan/](https://papernotes.org/ACL2025/llm_alignment/constitutional_classifiers_defending_against_universal_jailbreaks_across_thousan/)  
 
 ## 一句话总结
 Anthropic提出"宪法分类器"（Constitutional Classifiers），通过从自然语言安全规则（宪法）出发生成合成训练数据来训练输入/输出安全分类器，在超过3000小时的红队测试中未被发现通用越狱攻击，同时仅增加0.38%的误拒率和23.7%的推理开销。

@@ -13,13 +13,17 @@ tags:
   - "数据高效学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/physics/scale-split_neural_operator_for_memory-_and_data-efficient_3d_turbulence_predict/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/scale-split_neural_operator_for_memory-_and_data-efficient_3d_turbulence_predict/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scale-Split Neural Operator for Memory- and Data-Efficient 3D Turbulence Prediction
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.38977](https://arxiv.org/abs/2609.38977)  
 **OpenReview**: [https://openreview.net/forum?id=PWAAPtzrmu](https://openreview.net/forum?id=PWAAPtzrmu)  
 **领域**: 物理/科学计算  
-**关键词**: 三维湍流预测, 神经算子, 多尺度分解, 显存高效训练, 数据高效学习
+**关键词**: 三维湍流预测, 神经算子, 多尺度分解, 显存高效训练, 数据高效学习  
+**网页版**: [https://papernotes.org/ICLR2027/physics/scale-split_neural_operator_for_memory-_and_data-efficient_3d_turbulence_predict/](https://papernotes.org/ICLR2027/physics/scale-split_neural_operator_for_memory-_and_data-efficient_3d_turbulence_predict/)  
 
 ## 一句话总结
 本文提出尺度分离神经算子 ScaleSplit-NO，将三维高分辨率湍流演化拆分为粗网格全局预测（Parent）与局部全分辨率块预测（Child）两个独立监督的傅里叶神经算子，在 $256^3$ 湍流基准上将预测误差相对最强基线降低 53%，同时将训练显存压低 79% 至 3.0 GiB。

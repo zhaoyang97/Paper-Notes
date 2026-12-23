@@ -13,6 +13,9 @@ tags:
   - "推理混合时间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_reasoning/reasoning_with_sampling_cutting_at_decision_points/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/reasoning_with_sampling_cutting_at_decision_points/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning with Sampling: Cutting at Decision Points
 
 **会议**: NeurIPS 2026  
@@ -20,6 +23,7 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=Mp3rA04Yjp](https://openreview.net/forum?id=Mp3rA04Yjp)  
 **领域**: 其他  
 **关键词**: 幂分布采样, Metropolis-Hastings, 熵跃变, 决策点, 推理混合时间  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/reasoning_with_sampling_cutting_at_decision_points/](https://papernotes.org/NeurIPS2026/llm_reasoning/reasoning_with_sampling_cutting_at_decision_points/)  
 
 ## 一句话总结
 针对基础语言模型无须后训练即可通过幂分布采样激发推理能力但现有 MCMC 采样混合极慢的难题，本文提出了决策点熵跃变 Metropolis–Hastings 采样算法（Entropy-Cut MH），利用下一个 token 的正向熵跃变自适应定位关键决策分叉并重采后缀，从理论上将马尔可夫链混合时间由依赖全文 token 长度的 $\mathcal{O}(T)$ 降至仅依赖语义决策深度的 $\mathcal{O}(k)$，在数学、代码与科学推理基准上全面超越现有采样基线与等预算 Best-of-N。

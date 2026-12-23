@@ -13,13 +13,17 @@ tags:
   - "几何条件"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/perceptual_3d_simulation_with_physical_world_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/perceptual_3d_simulation_with_physical_world_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # P3Sim：基于物理世界建模的感知式 3D 模拟
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_Perceptual_3D_Simulation_With_Physical_World_Modeling_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 重建与渲染  
-**关键词**: 感知式3D模拟, 世界模型, 概率图模型, 自回归序列建模, 几何条件
+**关键词**: 感知式3D模拟, 世界模型, 概率图模型, 自回归序列建模, 几何条件  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/perceptual_3d_simulation_with_physical_world_modeling/](https://papernotes.org/CVPR2026/3d_reconstruction/perceptual_3d_simulation_with_physical_world_modeling/)  
 
 ## 一句话总结
 P3Sim 把"从单张图像预测 3D 场景变换后会变成什么样"建模成对多模态场景变量（RGB / 深度 / 光流）的概率推断，用一个带指针-值序列的 7B 自回归 Transformer 做随机访问解码，再配上几何条件模块与持久场景记忆，统一支持新视角合成、刚体/形变操作、碰撞与多智能体预测等任务，并在 NVS 与 3D 物体操作两个 benchmark 上超过专用基线。

@@ -13,13 +13,17 @@ tags:
   - "对抗鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/reducing_information_dependency_does_not_cause_training_data_privacy_adversarial/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/reducing_information_dependency_does_not_cause_training_data_privacy_adversarial/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reducing Information Dependency Does Not Cause Training Data Privacy. Adversarially Non-Robust Features Do.
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BnEG8pn3pK](https://openreview.net/forum?id=BnEG8pn3pK)  
 **代码**: https://github.com/BreuerLabs/Anti-Adversarial-Training  
 **领域**: 安全  
-**关键词**: 模型逆向攻击, 训练数据重建, 信息依赖, 非鲁棒特征, 对抗鲁棒性
+**关键词**: 模型逆向攻击, 训练数据重建, 信息依赖, 非鲁棒特征, 对抗鲁棒性  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/reducing_information_dependency_does_not_cause_training_data_privacy_adversarial/](https://papernotes.org/ICLR2026/llm_safety/reducing_information_dependency_does_not_cause_training_data_privacy_adversarial/)  
 
 ## 一句话总结
 本文用三个反直觉实验推翻了"降低训练数据-模型信息依赖能防止重建攻击"这一主流假设，证明模型逆向攻击（MIA）下的隐私其实来自"对抗非鲁棒特征"，并据此提出反向对抗训练 AT-AT，把 ResNet-152 的重建率从 84% 压到 6.5%，同时精度高于现有 SOTA 防御。

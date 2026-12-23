@@ -13,13 +13,17 @@ tags:
   - "长上下文位置偏置"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_agent/bridgeeqa_virtual_embodied_agents_for_real_bridge_inspections/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/bridgeeqa_virtual_embodied_agents_for_real_bridge_inspections/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BridgeEQA: Virtual Embodied Agents for Real Bridge Inspections
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Varghese_BridgeEQA_Virtual_Embodied_Agents_for_Real_Bridge_Inspections_CVPR_2026_paper.html)  
 **代码**: https://drags99.github.io/bridge-eqa/  
 **领域**: 具身智能体 / 多模态VLM / Embodied QA  
-**关键词**: 具身问答, 桥梁检测, 图像场景图, MDP智能体, 长上下文位置偏置
+**关键词**: 具身问答, 桥梁检测, 图像场景图, MDP智能体, 长上下文位置偏置  
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/bridgeeqa_virtual_embodied_agents_for_real_bridge_inspections/](https://papernotes.org/CVPR2026/llm_agent/bridgeeqa_virtual_embodied_agents_for_real_bridge_inspections/)  
 
 ## 一句话总结
 本文把基础设施巡检抽象成一类新的具身问答任务（Inspection EQA），发布了 2,200 条专家标注的桥梁巡检问答基准 BridgeEQA，并提出 EMVR 方法——把"一次性塞全部图片"的长上下文问答重构成"智能体在以图片为节点的场景图上按 MDP 主动导航取证"，从而缓解长上下文"中间信息丢失"，在条件评级准确率、图像引用相关性、答案正确率上都显著超过非导航基线。

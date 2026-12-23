@@ -14,6 +14,9 @@ tags:
   - "噪声鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/geometry_of_uncertainty_learning_metric_spaces_for_multimodal_state_estimation_i/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/geometry_of_uncertainty_learning_metric_spaces_for_multimodal_state_estimation_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry of Uncertainty: Learning Metric Spaces for Multimodal State Estimation in RL
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/reichlin/MetricMultiModal](https://github.com/reichlin/MetricMultiModal)  
 **领域**: reinforcement learning  
 **关键词**: 状态表示学习, 多模态传感融合, 度量空间, 不确定性估计, POMDP, 噪声鲁棒性  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/geometry_of_uncertainty_learning_metric_spaces_for_multimodal_state_estimation_i/](https://papernotes.org/ICLR2026/reinforcement_learning/geometry_of_uncertainty_learning_metric_spaces_for_multimodal_state_estimation_i/)  
 
 ## 一句话总结
 把"不确定性估计"重新表述为度量空间里的几何问题——构造一个让欧氏距离等于"两状态间最少动作数"的潜空间，再用反距离加权融合多模态传感，从而无需任何噪声假设、也无需在噪声下训练，就实现了对未见传感损坏的鲁棒状态估计。

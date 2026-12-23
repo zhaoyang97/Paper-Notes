@@ -13,13 +13,17 @@ tags:
   - "认知差距"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/speaking_while_listening_a_survey_and_empirical_audit_of_full-duplex_spoken_dial/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/speaking_while_listening_a_survey_and_empirical_audit_of_full-duplex_spoken_dial/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Speaking While Listening: A Survey and Empirical Audit of Full-Duplex Spoken Dialogue Systems
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1126/)  
 **代码**: [https://github.com/MM-Speech/DuplexSurvey](https://github.com/MM-Speech/DuplexSurvey)  
 **领域**: LLM推理  
-**关键词**: 全双工语音对话, 决策状态机, 交互本体, 架构层级, 认知差距
+**关键词**: 全双工语音对话, 决策状态机, 交互本体, 架构层级, 认知差距  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/speaking_while_listening_a_survey_and_empirical_audit_of_full-duplex_spoken_dial/](https://papernotes.org/EMNLP2026/llm_reasoning/speaking_while_listening_a_survey_and_empirical_audit_of_full-duplex_spoken_dial/)  
 
 ## 一句话总结
 本文针对全双工语音对话系统（FD-SDS）术语混乱与机理模糊的瓶颈，提出 L0–L3 架构层级、T×I×R 交互本体与五状态决策有限状态机三大统一框架，并通过统一基准独立实测与跨系统审计揭示了架构可行性与实际行为严重脱节的“实现差距”（Realization Gap）。

@@ -14,13 +14,17 @@ tags:
   - "Mixture-of-Experts"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/multimodal_vlm/mm1_methods_analysis_and_insights_from_multimodal_llm_pre-training/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/mm1_methods_analysis_and_insights_from_multimodal_llm_pre-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MM1: Methods, Analysis & Insights from Multimodal LLM Pre-training
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.09611](https://arxiv.org/abs/2403.09611)  
 **代码**: 无（Apple 内部实现，使用 AXLearn 框架）  
 **领域**: 多模态VLM  
-**关键词**: 多模态大语言模型, 预训练, 消融实验, 视觉编码器, 数据配方, Mixture-of-Experts
+**关键词**: 多模态大语言模型, 预训练, 消融实验, 视觉编码器, 数据配方, Mixture-of-Experts  
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/mm1_methods_analysis_and_insights_from_multimodal_llm_pre-training/](https://papernotes.org/ECCV2024/multimodal_vlm/mm1_methods_analysis_and_insights_from_multimodal_llm_pre-training/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "隐私保护"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_safety/manu_modality_aware_unlearning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/manu_modality_aware_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Modality-Aware Neuron Pruning for Unlearning in Multimodal Large Language Models
 
 **会议**: ACL 2025 (Long Paper)  
 **arXiv**: [2502.15910](https://arxiv.org/abs/2502.15910)  
 **代码**: [GitHub](https://github.com/franciscoliu/MANU)  
 **领域**: AI安全 / 多模态VLM  
-**关键词**: 机器遗忘, MLLM, 神经元剪枝, 模态感知, 隐私保护
+**关键词**: 机器遗忘, MLLM, 神经元剪枝, 模态感知, 隐私保护  
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/manu_modality_aware_unlearning/](https://papernotes.org/ACL2025/llm_safety/manu_modality_aware_unlearning/)  
 
 ## 一句话总结
 

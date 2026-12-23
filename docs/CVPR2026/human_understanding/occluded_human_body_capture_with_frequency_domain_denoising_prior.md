@@ -13,13 +13,17 @@ tags:
   - "运动捕捉"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/occluded_human_body_capture_with_frequency_domain_denoising_prior/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/occluded_human_body_capture_with_frequency_domain_denoising_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Occluded Human Body Capture with Frequency Domain Denoising Prior
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Occluded_Human_Body_Capture_with_Frequency_Domain_Denoising_Prior_CVPR_2026_paper.html)  
 **代码**: https://github.com/boycehbz/FreqMotion  
 **领域**: 人体理解 / 3D视觉  
-**关键词**: 遮挡人体重建, 频域去噪, 离散小波变换, 扩散模型, 运动捕捉
+**关键词**: 遮挡人体重建, 频域去噪, 离散小波变换, 扩散模型, 运动捕捉  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/occluded_human_body_capture_with_frequency_domain_denoising_prior/](https://papernotes.org/CVPR2026/human_understanding/occluded_human_body_capture_with_frequency_domain_denoising_prior/)  
 
 ## 一句话总结
 把单目遮挡视频下的 3D 人体运动捕捉重新建模成「小波系数选择」问题：先用高斯分布刻画遮挡关键点的不确定性，再用频域扩散先验在离散小波域里挑出可信系数，从而在长时遮挡下恢复出连贯且保留周期性的人体运动。

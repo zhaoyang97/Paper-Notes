@@ -13,13 +13,17 @@ tags:
   - "RAG检索去重"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/information_retrieval/lotusfilter_fast_diverse_nearest_neighbor_search_via_a_learned_cutoff_table/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/information_retrieval/lotusfilter_fast_diverse_nearest_neighbor_search_via_a_learned_cutoff_table/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LotusFilter: Fast Diverse Nearest Neighbor Search via a Learned Cutoff Table
 
 **会议**: CVPR 2025  
 **arXiv**: [2506.04790](https://arxiv.org/abs/2506.04790)  
 **代码**: [https://github.com/matsui528/lotf](https://github.com/matsui528/lotf)  
 **领域**: 向量检索 / 多样化搜索  
-**关键词**: 多样化最近邻搜索、截断表、OrderedSet数据结构、超参数学习、RAG检索去重
+**关键词**: 多样化最近邻搜索、截断表、OrderedSet数据结构、超参数学习、RAG检索去重  
+**网页版**: [https://papernotes.org/CVPR2025/information_retrieval/lotusfilter_fast_diverse_nearest_neighbor_search_via_a_learned_cutoff_table/](https://papernotes.org/CVPR2025/information_retrieval/lotusfilter_fast_diverse_nearest_neighbor_search_via_a_learned_cutoff_table/)  
 
 ## 一句话总结
 提出LotusFilter，通过离线预计算每个向量的邻近关系构建截断表(cutoff table)，在线阶段用贪心集合删除实现多样化过滤，将传统 $O(DS^2)$ 的多样化搜索降至 $O(T+S+KL)$，过滤仅需0.02ms/query，内存仅为传统方法的1/40。

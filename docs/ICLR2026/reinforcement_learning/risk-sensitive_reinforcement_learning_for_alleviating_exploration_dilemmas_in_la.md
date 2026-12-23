@@ -13,12 +13,16 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/risk-sensitive_reinforcement_learning_for_alleviating_exploration_dilemmas_in_la/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/risk-sensitive_reinforcement_learning_for_alleviating_exploration_dilemmas_in_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Risk-Sensitive Reinforcement Learning for Alleviating Exploration Dilemmas in Large Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7kC8ORye4l](https://openreview.net/forum?id=7kC8ORye4l)  
 **领域**: 强化学习 / LLM 推理  
-**关键词**: 风险敏感强化学习, RLVR, 探索困境, pass@k, GRPO
+**关键词**: 风险敏感强化学习, RLVR, 探索困境, pass@k, GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/risk-sensitive_reinforcement_learning_for_alleviating_exploration_dilemmas_in_la/](https://papernotes.org/ICLR2026/reinforcement_learning/risk-sensitive_reinforcement_learning_for_alleviating_exploration_dilemmas_in_la/)  
 
 ## 一句话总结
 针对可验证奖励强化学习（RLVR）只会把预训练 LLM 已有的少数解强化、导致解多样性（pass@k）停滞甚至倒退的「探索困境」，本文用指数效用构造一个在「平均奖励」和「最大奖励」之间平滑插值的风险寻求目标，推导出只需改动优势函数的 RS-GRPO 算法，在 6 个数学推理基准、5-6 个 LLM 上同时提升 pass@k 与保持/提升 pass@1。

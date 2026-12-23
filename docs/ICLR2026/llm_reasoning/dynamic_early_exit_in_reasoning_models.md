@@ -14,6 +14,9 @@ tags:
   - "测试时计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/dynamic_early_exit_in_reasoning_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/dynamic_early_exit_in_reasoning_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Early Exit in Reasoning Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/iie-ycx/DEER](https://github.com/iie-ycx/DEER)  
 **领域**: LLM 推理 / 高效推理  
 **关键词**: 大推理模型, 长链思维, 过度思考, 动态早停, 训练无关, 测试时计算  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/dynamic_early_exit_in_reasoning_models/](https://papernotes.org/ICLR2026/llm_reasoning/dynamic_early_exit_in_reasoning_models/)  
 
 ## 一句话总结
 DEER 让大推理模型在思维链的"思路切换点"试着提前作答，用试探答案的置信度判断是否已经"想够了"，从而无需训练即可动态早停，在 11 个模型、10 个基准上把 CoT 长度平均压缩 19.1%~80.1% 的同时还提升了 0.3%~5.0% 的准确率。

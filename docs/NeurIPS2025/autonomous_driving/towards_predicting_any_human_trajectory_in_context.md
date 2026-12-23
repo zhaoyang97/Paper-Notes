@@ -13,13 +13,17 @@ tags:
   - "示例选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/autonomous_driving/towards_predicting_any_human_trajectory_in_context/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/towards_predicting_any_human_trajectory_in_context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Predicting Any Human Trajectory in Context
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.00871](https://arxiv.org/abs/2506.00871)  
 **代码**: 有（Project Page）  
 **领域**: Autonomous Driving  
-**关键词**: 行人轨迹预测, 上下文学习, 跨域适应, 合成数据, 示例选择
+**关键词**: 行人轨迹预测, 上下文学习, 跨域适应, 合成数据, 示例选择  
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/towards_predicting_any_human_trajectory_in_context/](https://papernotes.org/NeurIPS2025/autonomous_driving/towards_predicting_any_human_trajectory_in_context/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "占据预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_understanding/boosting_multiview_indoor_3d_object_detection_via_adaptive_3/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/boosting_multiview_indoor_3d_object_detection_via_adaptive_3/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosting Multi-View Indoor 3D Object Detection via Adaptive 3D Volume Construction
 
 **会议**: ICCV 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/RM-Zhang/SGCDet](https://github.com/RM-Zhang/SGCDet)  
 **领域**: 3D表示与场景理解  
 **关键词**: 多视角3D目标检测, 室内场景, 稀疏体素构建, 可变形注意力, 占据预测  
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/boosting_multiview_indoor_3d_object_detection_via_adaptive_3/](https://papernotes.org/ICCV2025/3d_understanding/boosting_multiview_indoor_3d_object_detection_via_adaptive_3/)  
 
 ## 一句话总结
 

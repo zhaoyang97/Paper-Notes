@@ -13,13 +13,17 @@ tags:
   - "分子模拟"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/physics/grand_canonical_generators/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/grand_canonical_generators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grand Canonical Generators
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.00683](https://arxiv.org/abs/2610.00683)  
 **OpenReview**: [https://openreview.net/forum?id=1rjUGTgKvy](https://openreview.net/forum?id=1rjUGTgKvy)  
 **领域**: 物理/科学计算  
-**关键词**: 巨正则系综, 玻尔兹曼生成器, 流匹配, 重要性采样, 分子模拟
+**关键词**: 巨正则系综, 玻尔兹曼生成器, 流匹配, 重要性采样, 分子模拟  
+**网页版**: [https://papernotes.org/ICLR2027/physics/grand_canonical_generators/](https://papernotes.org/ICLR2027/physics/grand_canonical_generators/)  
 
 ## 一句话总结
 本文提出首个无需晶格约束且具备可计算联合似然的巨正则系综生成框架 Grand Canonical Generators (GCG)，通过将分布因子分解为解析化学势倾斜的粒子数模型与周期性条件流匹配玻尔兹曼生成器，在 Lennard-Jones 流体与 MFI 沸石甲烷吸附任务上准确复现热力学观测量、实现跨化学势外推，并通过分层重要性采样将达到同等精度的能量评估次数比传统 GCMC 降低 25 至 92 倍。

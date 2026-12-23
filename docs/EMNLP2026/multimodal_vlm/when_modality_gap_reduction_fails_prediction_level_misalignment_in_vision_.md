@@ -13,12 +13,16 @@ tags:
   - "决策边界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/multimodal_vlm/when_modality_gap_reduction_fails_prediction_level_misalignment_in_vision_/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/when_modality_gap_reduction_fails_prediction_level_misalignment_in_vision_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Modality Gap Reduction Fails: Prediction-Level Misalignment in Vision-Language Models
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1002/)  
 **领域**: 多模态 VLM  
-**关键词**: 模态差距, 零样本分类, 预测级集聚, CLIP, 决策边界
+**关键词**: 模态差距, 零样本分类, 预测级集聚, CLIP, 决策边界  
+**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/when_modality_gap_reduction_fails_prediction_level_misalignment_in_vision_/](https://papernotes.org/EMNLP2026/multimodal_vlm/when_modality_gap_reduction_fails_prediction_level_misalignment_in_vision_/)  
 
 ## 一句话总结
 揭示模态差距缩小并不必然提升零样本分类精度的深层机制，证明差距消除引入的类别偏置会导致预测标签向少数类别坍缩（预测级集聚效应），并给出严格的边际分析与诊断干预。

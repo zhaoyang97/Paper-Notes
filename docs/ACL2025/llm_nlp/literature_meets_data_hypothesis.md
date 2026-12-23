@@ -13,6 +13,9 @@ tags:
   - "human evaluation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/literature_meets_data_hypothesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/literature_meets_data_hypothesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Literature Meets Data: A Synergistic Approach to Hypothesis Generation
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/ChicagoHAI/hypothesis-generation](https://github.com/ChicagoHAI/hypothesis-generation)  
 **领域**: 其他  
 **关键词**: hypothesis generation, LLM, literature-based, data-driven, human evaluation  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/literature_meets_data_hypothesis/](https://papernotes.org/ACL2025/llm_nlp/literature_meets_data_hypothesis/)  
 
 ## 一句话总结
 提出首个将文献驱动和数据驱动假设生成进行协同整合的方法，通过 Refinement 和 Union 两种策略让 LLM 从论文摘要和观测数据中联合生成更具泛化性的假设，在五个社会科学分类任务的 OOD 数据集上比纯数据驱动方法平均提升 3.37%，并首次通过人类实验证明 LLM 生成的假设能显著改善人类决策准确率（+7.44% / +14.19%）。

@@ -13,6 +13,9 @@ tags:
   - "相机控制视频生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/video_generation/proxy2world_learning_to_generate_worlds_from_lightweight_proxies_without_seeing_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/proxy2world_learning_to_generate_worlds_from_lightweight_proxies_without_seeing_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Proxy2World: Learning to Generate Worlds from Lightweight Proxies without Seeing Them
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=O7c0HJVxh3](https://openreview.net/forum?id=O7c0HJVxh3)  
 **论文**: [Project Page](https://dumdumgura.github.io/proxy2world/)  
 **领域**: 视频生成  
-**关键词**: 世界模型, 轻量场景代理, 跨模态流匹配, 混合去噪, 相机控制视频生成
+**关键词**: 世界模型, 轻量场景代理, 跨模态流匹配, 混合去噪, 相机控制视频生成  
+**网页版**: [https://papernotes.org/ICLR2027/video_generation/proxy2world_learning_to_generate_worlds_from_lightweight_proxies_without_seeing_/](https://papernotes.org/ICLR2027/video_generation/proxy2world_learning_to_generate_worlds_from_lightweight_proxies_without_seeing_/)  
 
 ## 一句话总结
 Proxy2World 仅用带相机位姿的普通 RGBD 视频联合学习深度到 RGB 与联合 RGBD 两种流匹配生成能力，并在推理阶段通过「先代理深度锚定、后联合 RGBD 精修」的混合去噪策略，无需任何配对的代理-视频训练数据即可将粗糙轻量场景代理转化为结构对齐且视觉细腻的动态世界视频，在新建基准 ProxyBench 上取得人工偏好第一名与 77.96% 的精修胜率。

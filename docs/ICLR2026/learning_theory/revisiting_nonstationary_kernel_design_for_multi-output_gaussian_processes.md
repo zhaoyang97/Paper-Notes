@@ -14,6 +14,9 @@ tags:
   - "不确定性建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/revisiting_nonstationary_kernel_design_for_multi-output_gaussian_processes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/revisiting_nonstationary_kernel_design_for_multi-output_gaussian_processes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Nonstationary Kernel Design for Multi-Output Gaussian Processes
 
 **会议**: ICLR2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: https://github.com/KrnteXu/MO-LRN  
 **领域**: Gaussian processes / probabilistic ML  
 **关键词**: 多输出高斯过程、非平稳核函数、谱-核对偶、低秩谱密度、不确定性建模  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/revisiting_nonstationary_kernel_design_for_multi-output_gaussian_processes/](https://papernotes.org/ICLR2026/learning_theory/revisiting_nonstationary_kernel_design_for_multi-output_gaussian_processes/)  
 
 ## 一句话总结
 本文从谱域重新审视多输出高斯过程的非平稳核设计，提出更一般的多输出谱-核对偶，并用低秩矩阵值谱密度构造 MO-LRN 核，在保持线性参数规模的同时显著提升回归、插值和缺失补全效果。

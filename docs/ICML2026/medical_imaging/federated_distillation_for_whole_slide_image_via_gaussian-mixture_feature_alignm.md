@@ -13,13 +13,17 @@ tags:
   - "课程学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/medical_imaging/federated_distillation_for_whole_slide_image_via_gaussian-mixture_feature_alignm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/federated_distillation_for_whole_slide_image_via_gaussian-mixture_feature_alignm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Federated Distillation for Whole Slide Image via Gaussian-Mixture Feature Alignment and Curriculum Integration
 
 **会议**: ICML 2026  
 **arXiv**: [2605.00578](https://arxiv.org/abs/2605.00578)  
 **代码**: 无公开链接  
 **领域**: 联邦学习 / 病理学 / 数据集蒸馏  
-**关键词**: WSI, 多实例学习, Gaussian Mixture, 联邦蒸馏, 课程学习
+**关键词**: WSI, 多实例学习, Gaussian Mixture, 联邦蒸馏, 课程学习  
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/federated_distillation_for_whole_slide_image_via_gaussian-mixture_feature_alignm/](https://papernotes.org/ICML2026/medical_imaging/federated_distillation_for_whole_slide_image_via_gaussian-mixture_feature_alignm/)  
 
 ## 一句话总结
 本文提出 FedHD：在异构联邦病理学场景下，用 Gaussian-mixture 特征对齐做「一对一」WSI 特征级蒸馏，再通过课程学习把跨机构合成特征逐步注入本地训练，使各机构能在不共享原始数据、不交换模型参数的前提下协作，且兼容异构 MIL 架构与特征提取器，在 TCGA-IDH / CAMELYON16 / CAMELYON17 上全面超越现有联邦与蒸馏基线。

@@ -13,6 +13,9 @@ tags:
   - "预训练ViT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/exemplar-free_class_incremental_learning_via_preserving_class-discriminative_str/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/exemplar-free_class_incremental_learning_via_preserving_class-discriminative_str/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exemplar-Free Class Incremental Learning via Preserving Class-Discriminative Structure
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/lambor9973/cds  
 **领域**: 持续学习 / 类增量学习  
 **关键词**: 无样例类增量学习, 灾难性遗忘, 类判别结构, 原型校正, 预训练ViT  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/exemplar-free_class_incremental_learning_via_preserving_class-discriminative_str/](https://papernotes.org/CVPR2026/self_supervised/exemplar-free_class_incremental_learning_via_preserving_class-discriminative_str/)  
 
 ## 一句话总结
 本文指出无样例类增量学习（EFCIL）中灾难性遗忘的本质是"类判别结构"塌缩，提出用 APR 校正旧类原型的均值+协方差（保类内结构）、用 SCC 约束新样本对旧原型的角度关系（保类间结构），在 6 个 benchmark 上超过 SSIAT/SLCA 等方法，细粒度数据集上提升尤为明显。

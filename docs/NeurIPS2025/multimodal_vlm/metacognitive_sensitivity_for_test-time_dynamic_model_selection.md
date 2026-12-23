@@ -13,6 +13,9 @@ tags:
   - "signal detection theory"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/metacognitive_sensitivity_for_test-time_dynamic_model_selection/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/metacognitive_sensitivity_for_test-time_dynamic_model_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Metacognitive Sensitivity for Test-Time Dynamic Model Selection
 
 **会议**: NeurIPS 2025 (CogInterp Workshop)  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 多模态VLM / 模型选择 / AI元认知  
 **关键词**: metacognition, meta-d', dynamic model selection, contextual bandit, signal detection theory  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/metacognitive_sensitivity_for_test-time_dynamic_model_selection/](https://papernotes.org/NeurIPS2025/multimodal_vlm/metacognitive_sensitivity_for_test-time_dynamic_model_selection/)  
 
 ## 一句话总结
 借鉴人类认知科学中的元认知灵敏度（meta-d'）概念，提出一种测试时动态模型选择框架：用 meta-d' 量化模型"知道自己知不知道"的能力，结合即时置信度构成上下文向量，通过 contextual bandit 在线选择最优模型，在多数据集上超越单模型性能。

@@ -14,6 +14,9 @@ tags:
   - "人类被试验证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/multi-turn_evaluation_of_anthropomorphic_behaviours_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/multi-turn_evaluation_of_anthropomorphic_behaviours_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-turn Evaluation of Anthropomorphic Behaviours in Large Language Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/google-deepmind/anthro-benchmark](https://github.com/google-deepmind/anthro-benchmark)  
 **领域**: LLM 评测 / AI 安全 / 人机交互  
 **关键词**: 拟人化、多轮评测、用户模拟、LLM-as-Judge、构念效度、人类被试验证  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/multi-turn_evaluation_of_anthropomorphic_behaviours_in_large_language_models/](https://papernotes.org/ICLR2026/llm_evaluation/multi-turn_evaluation_of_anthropomorphic_behaviours_in_large_language_models/)  
 
 ## 一句话总结
 本文提出 **AnthroBench**——一个用 LLM 模拟用户、自动跑多轮对话、再用多个 LLM 评委标注 14 种拟人化行为的可扩展评测基准，并用 N=1101 的真人实验证明：这些自动测出来的行为确实能预测真人对 AI 的拟人化感知，且超过一半的拟人化行为只在第 2-5 轮才首次出现。

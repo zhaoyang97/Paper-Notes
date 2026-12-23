@@ -13,13 +13,17 @@ tags:
   - "流匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/saga_learning_signal-aligned_distributions_for_improved_text-to-image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/saga_learning_signal-aligned_distributions_for_improved_text-to-image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAGA: Learning Signal-Aligned Distributions for Improved Text-to-Image Generation
 
 **会议**: AAAI 2026  
 **arXiv**: [2508.13866](https://arxiv.org/abs/2508.13866)  
 **代码**: [GitHub](https://github.com/grimalPaul/gsn-factory)  
 **领域**: 扩散模型 / 文本到图像生成  
-**关键词**: 扩散模型, 文本对齐, 高斯分布学习, 无训练方法, 流匹配
+**关键词**: 扩散模型, 文本对齐, 高斯分布学习, 无训练方法, 流匹配  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/saga_learning_signal-aligned_distributions_for_improved_text-to-image_generation/](https://papernotes.org/AAAI2026/image_generation/saga_learning_signal-aligned_distributions_for_improved_text-to-image_generation/)  
 
 ## 一句话总结
 提出SAGA方法，通过学习与提示词对齐的高斯分布来改进文本到图像生成模型的语义对齐，无需重新训练且支持文本和空间双条件生成，在SD 1.4和SD 3上大幅提升对齐性能（TIAM-3从8.4%提升到50.7%）。

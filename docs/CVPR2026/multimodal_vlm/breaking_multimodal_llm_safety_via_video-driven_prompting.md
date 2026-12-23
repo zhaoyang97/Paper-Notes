@@ -13,13 +13,17 @@ tags:
   - "AI安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/breaking_multimodal_llm_safety_via_video-driven_prompting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/breaking_multimodal_llm_safety_via_video-driven_prompting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking Multimodal LLM Safety via Video-Driven Prompting
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Breaking_Multimodal_LLM_Safety_via_Video-Driven_Prompting_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 多模态VLM / AI安全  
-**关键词**: MLLM越狱, 视频模态, 排版攻击, 二分图匹配, AI安全
+**关键词**: MLLM越狱, 视频模态, 排版攻击, 二分图匹配, AI安全  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/breaking_multimodal_llm_safety_via_video-driven_prompting/](https://papernotes.org/CVPR2026/multimodal_vlm/breaking_multimodal_llm_safety_via_video-driven_prompting/)  
 
 ## 一句话总结
 本文揭示视频模态比图像模态更容易越狱多模态大模型，并提出 SPTV：把有害排版图通过二分图匹配编织成一段"在表征空间里贴近安全数据、帧间又足够多样"的视频，在 16 类安全策略、5 个开闭源 MLLM 上把越狱成功率刷到 SOTA（平均 36.4%），同时给出一个有效的视频感知系统提示防御。

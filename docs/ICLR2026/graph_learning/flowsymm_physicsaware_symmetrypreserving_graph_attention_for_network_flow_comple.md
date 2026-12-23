@@ -14,6 +14,9 @@ tags:
   - "Tikhonov 正则"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/flowsymm_physicsaware_symmetrypreserving_graph_attention_for_network_flow_comple/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/flowsymm_physicsaware_symmetrypreserving_graph_attention_for_network_flow_comple/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowSymm: Physics–Aware, Symmetry–Preserving Graph Attention for Network Flow Completion
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 图学习 / 物理信息机器学习  
 **关键词**: 网络流补全, 守恒约束, 群作用, 图注意力 (GATv2), 隐式双层优化, Tikhonov 正则  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/flowsymm_physicsaware_symmetrypreserving_graph_attention_for_network_flow_comple/](https://papernotes.org/ICLR2026/graph_learning/flowsymm_physicsaware_symmetrypreserving_graph_attention_for_network_flow_comple/)  
 
 ## 一句话总结
 把"缺失流补全"这个反问题拆成两半——先用一组**保持节点守恒、且不动已观测边**的代数群作用张成可行解子空间，再用图注意力在这个物理合法的基里挑选修正方向，最后用一个可微的 Tikhonov 凸求解器吸收噪声，从而在补全缺失流的同时严格不破坏物理守恒律。

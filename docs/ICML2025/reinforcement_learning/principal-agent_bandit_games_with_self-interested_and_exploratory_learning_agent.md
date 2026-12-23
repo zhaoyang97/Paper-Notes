@@ -13,13 +13,17 @@ tags:
   - "exploration"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/principal-agent_bandit_games_with_self-interested_and_exploratory_learning_agent/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/principal-agent_bandit_games_with_self-interested_and_exploratory_learning_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Principal-Agent Bandit Games with Self-Interested and Exploratory Learning Agents
 
 **会议**: ICML 2025  
 **arXiv**: [2412.16318](https://arxiv.org/abs/2412.16318)  
 **代码**: 无  
 **领域**: 强化学习 / 博弈论  
-**关键词**: principal-agent, multi-armed bandits, incentive design, regret bound, exploration
+**关键词**: principal-agent, multi-armed bandits, incentive design, regret bound, exploration  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/principal-agent_bandit_games_with_self-interested_and_exploratory_learning_agent/](https://papernotes.org/ICML2025/reinforcement_learning/principal-agent_bandit_games_with_self-interested_and_exploratory_learning_agent/)  
 
 ## 一句话总结
 本文研究重复委托-代理赌臂博弈中，代理基于经验均值做决策（而非已知真实均值）且可能随机探索时，如何设计委托人的激励算法使后悔界达到 $\tilde{O}(\sqrt{T})$ 或 $\tilde{O}(T^{2/3})$，显著优于先前 $\tilde{O}(T^{11/12})$ 的结果。

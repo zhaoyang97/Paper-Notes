@@ -13,6 +13,9 @@ tags:
   - "相机位姿估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/medical_imaging/scope-4d_endoscopic_4d_geometry_foundation_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/medical_imaging/scope-4d_endoscopic_4d_geometry_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCOPE-4D: Endoscopic 4D Geometry Foundation Models
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=Y0HJnuGgus](https://openreview.net/forum?id=Y0HJnuGgus)  
 **论文**: [Project Page](https://chaoyizh.github.io/SCOPE-4D-page/)  
 **领域**: 医学图像  
-**关键词**: 内窥镜 4D 重建, 几何基础模型, 组织形变跟踪, 公共-残差运动, 相机位姿估计
+**关键词**: 内窥镜 4D 重建, 几何基础模型, 组织形变跟踪, 公共-残差运动, 相机位姿估计  
+**网页版**: [https://papernotes.org/ICLR2027/medical_imaging/scope-4d_endoscopic_4d_geometry_foundation_models/](https://papernotes.org/ICLR2027/medical_imaging/scope-4d_endoscopic_4d_geometry_foundation_models/)  
 
 ## 一句话总结
 SCOPE-4D 是首个面向单目内窥镜视频的前馈 4D 几何基础模型，通过构建包含约 5,000 个片段的 SCOPE-5K 数据集并提出公共-残差运动（CRM）分解，在单次前向传播中联合预测相机参数、稠密 3D 几何与 3D 组织轨迹，在域内和跨域内窥镜基准上均显著刷新几何重建与跟踪精度。

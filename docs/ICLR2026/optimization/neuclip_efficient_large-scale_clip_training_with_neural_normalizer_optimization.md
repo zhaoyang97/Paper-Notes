@@ -14,6 +14,9 @@ tags:
   - "交替优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/neuclip_efficient_large-scale_clip_training_with_neural_normalizer_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/neuclip_efficient_large-scale_clip_training_with_neural_normalizer_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeuCLIP: Efficient Large-Scale CLIP Training with Neural Normalizer Optimization
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/Optimization-AI/NeuCLIP](https://github.com/Optimization-AI/NeuCLIP)  
 **领域**: 优化 / 对比学习 / CLIP 训练  
 **关键词**: 对比损失, 归一化项估计, 凸共轭, 变分分析, 神经归一化网络, 交替优化  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/neuclip_efficient_large-scale_clip_training_with_neural_normalizer_optimization/](https://papernotes.org/ICLR2026/optimization/neuclip_efficient_large-scale_clip_training_with_neural_normalizer_optimization/)  
 
 ## 一句话总结
 NeuCLIP 用凸共轭把对比损失改写成"带辅助变量的最小化问题"，再用变分分析把 $n$ 个逐样本辅助变量塌缩成一个轻量神经网络（NPN）来预测对数归一化项，从而摆脱 FastCLIP 那种随数据集/批量大小比例放大的优化误差，在百万到十亿规模 CLIP 训练上稳定超越现有方法。

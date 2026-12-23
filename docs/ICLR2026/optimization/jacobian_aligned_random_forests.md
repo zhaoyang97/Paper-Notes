@@ -13,6 +13,9 @@ tags:
   - "监督降维"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/jacobian_aligned_random_forests/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/jacobian_aligned_random_forests/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Jacobian Aligned Random Forests
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 表格学习 / 树集成 / 监督表示学习  
 **关键词**: 随机森林, 斜决策树, 期望雅可比外积(EJOP), 全局预条件, 监督降维  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/jacobian_aligned_random_forests/](https://papernotes.org/ICLR2026/optimization/jacobian_aligned_random_forests/)  
 
 ## 一句话总结
 JARF 用随机森林估计类概率梯度的期望雅可比外积(EJOP)，得到一个**全局共享的线性预条件矩阵**，把"该斜着切"的方向旋转到坐标轴上，从而让普通的轴对齐随机森林一次性获得斜决策树的精度，却几乎不增加训练成本。

@@ -13,13 +13,17 @@ tags:
   - "日语模糊发音"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/data-efficient_targeted_token-level_preference_optimization_for_llm-based_text-t/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/data-efficient_targeted_token-level_preference_optimization_for_llm-based_text-t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data-efficient Targeted Token-level Preference Optimization for LLM-based Text-to-Speech
 
 **会议**: ACL 2026  
 **arXiv**: [2510.05799](https://arxiv.org/abs/2510.05799)  
 **代码**: 论文未公开说明（缓存中未给出仓库链接）  
 **领域**: LLM 对齐 / TTS / 偏好优化  
-**关键词**: TKTO, KTO, 无配对偏好, token 级 reward, 日语模糊发音
+**关键词**: TKTO, KTO, 无配对偏好, token 级 reward, 日语模糊发音  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/data-efficient_targeted_token-level_preference_optimization_for_llm-based_text-t/](https://papernotes.org/ACL2026/audio_speech/data-efficient_targeted_token-level_preference_optimization_for_llm-based_text-t/)  
 
 ## 一句话总结
 针对 LLM-based TTS 中模糊发音（如日语「辛い」既可读 karai 也可读 tsurai）的对齐难题，作者提出 TKTO：先用两个标签对调训练的对比 KTO 模型估计每个 token 的重要度权重 $w_t$，再把 KTO 的 utterance 级 value function 拆到 token 级并加权聚合，实现「无需配对数据 + 自动定位目标 token」的双重升级，把日语发音准确率从 0.668 抬到 0.958（+39%），CER 降 54%。

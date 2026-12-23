@@ -13,13 +13,17 @@ tags:
   - "文本编码器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/circuit_mechanisms_for_spatial_relation_generation_in_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/circuit_mechanisms_for_spatial_relation_generation_in_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Circuit Mechanisms for Spatial Relation Generation in Diffusion Transformers
 
 **会议**: CVPR 2026  
 **arXiv**: [2601.06338](https://arxiv.org/abs/2601.06338)  
 **代码**: 无  
 **领域**: Image Generation / Mechanistic Interpretability  
-**关键词**: 扩散Transformer, 空间关系生成, 机械可解释性, 注意力电路, 文本编码器
+**关键词**: 扩散Transformer, 空间关系生成, 机械可解释性, 注意力电路, 文本编码器  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/circuit_mechanisms_for_spatial_relation_generation_in_diffusion_models/](https://papernotes.org/CVPR2026/image_generation/circuit_mechanisms_for_spatial_relation_generation_in_diffusion_models/)  
 
 ## 一句话总结
 

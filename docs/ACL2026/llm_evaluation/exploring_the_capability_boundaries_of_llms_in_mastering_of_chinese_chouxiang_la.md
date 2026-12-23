@@ -13,13 +13,17 @@ tags:
   - "跨文化理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/exploring_the_capability_boundaries_of_llms_in_mastering_of_chinese_chouxiang_la/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/exploring_the_capability_boundaries_of_llms_in_mastering_of_chinese_chouxiang_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring the Capability Boundaries of LLMs in Mastering of Chinese Chouxiang Language
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.15841](https://arxiv.org/abs/2604.15841)  
 **代码**: [GitHub](https://github.com/csdq777/Mouse)  
 **领域**: LLM评测  
-**关键词**: 抽象话, 互联网亚文化语言, LLM基准测试, 中文网络用语, 跨文化理解
+**关键词**: 抽象话, 互联网亚文化语言, LLM基准测试, 中文网络用语, 跨文化理解  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/exploring_the_capability_boundaries_of_llms_in_mastering_of_chinese_chouxiang_la/](https://papernotes.org/ACL2026/llm_evaluation/exploring_the_capability_boundaries_of_llms_in_mastering_of_chinese_chouxiang_la/)  
 
 ## 一句话总结
 本文将中文互联网亚文化语言"抽象话"引入 NLP 社区，构建首个评估基准 Mouse（含翻译、表征分类、意图识别、毒性检测、含义选择、完形填空六个任务），发现 SOTA LLM 在上下文语义理解上表现尚可但在其他任务上存在明显局限。

@@ -13,13 +13,17 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/one_image_is_worth_a_thousand_words_a_usability_preservable_text-image_collabora/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/one_image_is_worth_a_thousand_words_a_usability_preservable_text-image_collabora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Image is Worth a Thousand Words: A Usability Preservable Text-Image Collaborative Erasing Framework
 
 **会议**: ICML2025  
 **arXiv**: [2505.11131](https://arxiv.org/abs/2505.11131)  
 **代码**: [Ferry-Li/Co-Erasing](https://github.com/Ferry-Li/Co-Erasing)  
 **领域**: 扩散模型安全 / 概念擦除  
-**关键词**: Concept Erasing, Diffusion Model Safety, Text-Image Collaboration, Negative Guidance, Cross-Attention
+**关键词**: Concept Erasing, Diffusion Model Safety, Text-Image Collaboration, Negative Guidance, Cross-Attention  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/one_image_is_worth_a_thousand_words_a_usability_preservable_text-image_collabora/](https://papernotes.org/ICML2025/image_generation/one_image_is_worth_a_thousand_words_a_usability_preservable_text-image_collabora/)  
 
 ## 一句话总结
 

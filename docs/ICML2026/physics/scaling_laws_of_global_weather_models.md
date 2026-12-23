@@ -13,13 +13,17 @@ tags:
   - "ERA5"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/physics/scaling_laws_of_global_weather_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/physics/scaling_laws_of_global_weather_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Laws of Global Weather Models
 
 **会议**: ICML 2026  
 **arXiv**: [2602.22962](https://arxiv.org/abs/2602.22962)  
 **代码**: https://github.com/spcl/scaling-laws-weather-model  
 **领域**: 物理/科学计算  
-**关键词**: 天气预报模型, 缩放定律, 计算最优, 宽度优先, ERA5
+**关键词**: 天气预报模型, 缩放定律, 计算最优, 宽度优先, ERA5  
+**网页版**: [https://papernotes.org/ICML2026/physics/scaling_laws_of_global_weather_models/](https://papernotes.org/ICML2026/physics/scaling_laws_of_global_weather_models/)  
 
 ## 一句话总结
 本文在统一的训练/评测协议下，对 5 个主流数据驱动天气模型（Aurora、AIFS、Pangu、GraphCast、SFNO）做了首个跨模型的缩放定律分析，发现天气模型偏爱"加宽而非加深"、计算预算应优先投给更多训练数据而非更大模型，且不同气象变量的缩放行为差异巨大——这些规律与 NLP/视觉的缩放定律截然不同。

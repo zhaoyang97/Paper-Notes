@@ -13,13 +13,17 @@ tags:
   - "自监督学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/segmentation/dictas_a_framework_for_class-generalizable_few-shot_anomaly_segmentation_via_dic/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/dictas_a_framework_for_class-generalizable_few-shot_anomaly_segmentation_via_dic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DictAS: A Framework for Class-Generalizable Few-Shot Anomaly Segmentation via Dictionary Lookup
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.13560](https://arxiv.org/abs/2508.13560)  
 **代码**: [github.com/xiaozhen228/DictAS](https://github.com/xiaozhen228/DictAS)  
 **领域**: 医学图像  
-**关键词**: 异常检测, 少样本异常分割, 字典查询, CLIP, 自监督学习
+**关键词**: 异常检测, 少样本异常分割, 字典查询, CLIP, 自监督学习  
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/dictas_a_framework_for_class-generalizable_few-shot_anomaly_segmentation_via_dic/](https://papernotes.org/ICCV2025/segmentation/dictas_a_framework_for_class-generalizable_few-shot_anomaly_segmentation_via_dic/)  
 
 ## 一句话总结
 

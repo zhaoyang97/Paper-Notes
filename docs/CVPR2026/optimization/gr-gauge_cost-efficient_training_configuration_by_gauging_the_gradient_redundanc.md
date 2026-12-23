@@ -13,6 +13,9 @@ tags:
   - "训练即服务"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/optimization/gr-gauge_cost-efficient_training_configuration_by_gauging_the_gradient_redundanc/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/gr-gauge_cost-efficient_training_configuration_by_gauging_the_gradient_redundanc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GR-Gauge: Cost-efficient Training Configuration By Gauging the Gradient Redundancy
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 优化 / 超参数优化 / 高效训练  
 **关键词**: 超参数优化, 梯度冗余度, 学习率, batch size, 训练即服务  
+**网页版**: [https://papernotes.org/CVPR2026/optimization/gr-gauge_cost-efficient_training_configuration_by_gauging_the_gradient_redundanc/](https://papernotes.org/CVPR2026/optimization/gr-gauge_cost-efficient_training_configuration_by_gauging_the_gradient_redundanc/)  
 
 ## 一句话总结
 把模型训练看成"梯度在时间和样本两个维度上的投票过程"，提出梯度冗余度指标 GRT/GRS 作为一把跨模型通用的"健康度尺子"，用它来指导学习率和 batch size 的超参搜索、早停和状态复用，从而在不跑昂贵验证集的前提下把达到目标精度的总时间最多压掉 80%+。

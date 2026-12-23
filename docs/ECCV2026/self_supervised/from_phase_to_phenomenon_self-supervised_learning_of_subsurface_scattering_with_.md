@@ -12,13 +12,17 @@ tags:
   - "SimSiam"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/self_supervised/from_phase_to_phenomenon_self-supervised_learning_of_subsurface_scattering_with_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/self_supervised/from_phase_to_phenomenon_self-supervised_learning_of_subsurface_scattering_with_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Phase to Phenomenon: Self-Supervised Learning of Subsurface Scattering with Minimal Phase-shift Inputs
 
 **会议**: ECCV2026  
 **arXiv**: [2606.29461](https://arxiv.org/abs/2606.29461)  
 **代码**: 有（GitHub，论文内链接）  
 **领域**: 次表面散射 / 自监督学习  
-**关键词**: 次表面散射, 自监督学习, 重光照, 相移轮廓术, SimSiam
+**关键词**: 次表面散射, 自监督学习, 重光照, 相移轮廓术, SimSiam  
+**网页版**: [https://papernotes.org/ECCV2026/self_supervised/from_phase_to_phenomenon_self-supervised_learning_of_subsurface_scattering_with_/](https://papernotes.org/ECCV2026/self_supervised/from_phase_to_phenomenon_self-supervised_learning_of_subsurface_scattering_with_/)  
 
 ## 一句话总结
 

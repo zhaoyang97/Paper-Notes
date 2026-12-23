@@ -13,13 +13,17 @@ tags:
   - "无遗憾学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/convergence_of_regret_matching_in_potential_games_and_constrained_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/convergence_of_regret_matching_in_potential_games_and_constrained_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Convergence of Regret Matching in Potential Games and Constrained Optimization
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=EOV1q1U23N](https://openreview.net/forum?id=EOV1q1U23N)  
 **代码**: 待确认  
 **领域**: 优化理论 / 在线学习 / 博弈论  
-**关键词**: 遗憾匹配, 势博弈, 约束优化, 收敛性分析, 无遗憾学习
+**关键词**: 遗憾匹配, 势博弈, 约束优化, 收敛性分析, 无遗憾学习  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/convergence_of_regret_matching_in_potential_games_and_constrained_optimization/](https://papernotes.org/ICLR2026/optimization/convergence_of_regret_matching_in_potential_games_and_constrained_optimization/)  
 
 ## 一句话总结
 本文首次证明了遗憾匹配 +（RM+）在「单纯形乘积上的约束优化」（含势博弈作为特例）中是一个**可靠且快速的一阶优化器**——$O_\epsilon(1/\epsilon^4)$ 步收敛到 $\epsilon$-KKT 点；与此同时反向证明原始遗憾匹配（RM）在二人同利益博弈里都可能要指数步才能收敛，给出了 RM 与 RM+ 之间首个最坏情况（且是指数级）的分离。

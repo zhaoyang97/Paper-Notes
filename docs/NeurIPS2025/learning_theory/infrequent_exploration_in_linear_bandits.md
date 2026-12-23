@@ -12,13 +12,17 @@ tags:
   - "exploration-exploitation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/learning_theory/infrequent_exploration_in_linear_bandits/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/learning_theory/infrequent_exploration_in_linear_bandits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Infrequent Exploration in Linear Bandits
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.26000](https://arxiv.org/abs/2510.26000)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: linear bandits, infrequent exploration, greedy policy, regret bound, exploration-exploitation
+**关键词**: linear bandits, infrequent exploration, greedy policy, regret bound, exploration-exploitation  
+**网页版**: [https://papernotes.org/NeurIPS2025/learning_theory/infrequent_exploration_in_linear_bandits/](https://papernotes.org/NeurIPS2025/learning_theory/infrequent_exploration_in_linear_bandits/)  
 
 ## 一句话总结
 提出 INFEX 框架，按给定调度表在探索步执行基线算法（如 LinUCB/LinTS）、其余时刻贪心选臂，证明只要探索次数超过 $\omega(\log T)$ 即可达到与全时刻探索相同的多项对数 regret，同时大幅降低计算开销（80%-99% 时间步为贪心）。

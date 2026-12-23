@@ -13,13 +13,17 @@ tags:
   - "视觉语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/socialnav_training_human-inspired_foundation_model_for_socially-aware_embodied_n/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/socialnav_training_human-inspired_foundation_model_for_socially-aware_embodied_n/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SocialNav: Training Human-Inspired Foundation Model for Socially-Aware Embodied Navigation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_SocialNav_Training_Human-Inspired_Foundation_Model_for_Socially-Aware_Embodied_Navigation_CVPR_2026_paper.html)  
 **代码**: https://amap-eai.github.io/SocialNav/ (项目页)  
 **领域**: 机器人 / 具身导航  
-**关键词**: 社会化导航、具身智能、流匹配、强化学习、视觉语言模型
+**关键词**: 社会化导航、具身智能、流匹配、强化学习、视觉语言模型  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/socialnav_training_human-inspired_foundation_model_for_socially-aware_embodied_n/](https://papernotes.org/CVPR2026/robotics/socialnav_training_human-inspired_foundation_model_for_socially-aware_embodied_n/)  
 
 ## 一句话总结
 SocialNav 用「大脑(VLM 推理)+ 行动专家(流匹配轨迹生成)」的层次化基础模型，配上 700 万样本的认知—轨迹数据集和首个面向导航的 flow-based 强化学习 SAFE-GRPO，让机器人不只是走最短路，而是走得「合乎社会规范」——相比 SOTA 成功率 +38%、社会合规率 +46%。

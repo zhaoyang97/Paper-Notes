@@ -13,13 +13,17 @@ tags:
   - "鲁棒化 token"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_efficiency/harnessing_the_computation_redundancy_in_vits_to_boost_adversarial_transferabili/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/harnessing_the_computation_redundancy_in_vits_to_boost_adversarial_transferabili/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Harnessing the Computation Redundancy in ViTs to Boost Adversarial Transferability
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.10804](https://arxiv.org/abs/2504.10804)  
 **代码**: 无  
 **领域**: 机器人  
-**关键词**: 对抗迁移性, ViT 计算冗余, 注意力稀疏化, Ghost MoE, 鲁棒化 token
+**关键词**: 对抗迁移性, ViT 计算冗余, 注意力稀疏化, Ghost MoE, 鲁棒化 token  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/harnessing_the_computation_redundancy_in_vits_to_boost_adversarial_transferabili/](https://papernotes.org/NeurIPS2025/llm_efficiency/harnessing_the_computation_redundancy_in_vits_to_boost_adversarial_transferabili/)  
 
 ## 一句话总结
 深入挖掘 ViT 中数据级和模型级的计算冗余，提出注意力稀疏化、注意力头置换、干净 token 正则化、Ghost MoE 多样化和鲁棒化 token 五种技术，结合在线学习策略动态选择操作，在 ImageNet-1K 上以 86.9% 平均 fooling rate 大幅超越所有基线。

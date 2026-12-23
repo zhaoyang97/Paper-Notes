@@ -13,13 +13,17 @@ tags:
   - "DAG"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/hallucination/veritrail_closed-domain_hallucination_detection_with_traceable_evidence_synthes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/veritrail_closed-domain_hallucination_detection_with_traceable_evidence_synthes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VeriTrail: Closed-Domain Hallucination Detection with Traceability
 
 **会议**: ICLR2026  
 **arXiv**: [2505.21786](https://arxiv.org/abs/2505.21786)  
 **代码**: [数据集](https://aka.ms/veritrail-datasets)  
 **领域**: 幻觉检测  
-**关键词**: hallucination detection, faithfulness evaluation, traceability, multi-generative-step, DAG
+**关键词**: hallucination detection, faithfulness evaluation, traceability, multi-generative-step, DAG  
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/veritrail_closed-domain_hallucination_detection_with_traceable_evidence_synthes/](https://papernotes.org/ICLR2026/hallucination/veritrail_closed-domain_hallucination_detection_with_traceable_evidence_synthes/)  
 
 ## 一句话总结
 提出 VeriTrail——首个为多步生成过程（MGS）提供可追溯性的闭域幻觉检测方法，建模生成过程为 DAG 并沿路径逐层验证，同时构建了首批包含所有中间输出和人工标注的 MGS 数据集。

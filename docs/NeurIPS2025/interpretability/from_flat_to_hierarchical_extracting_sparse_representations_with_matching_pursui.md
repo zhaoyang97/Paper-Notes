@@ -12,13 +12,17 @@ tags:
   - "条件正交"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/from_flat_to_hierarchical_extracting_sparse_representations_with_matching_pursui/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/from_flat_to_hierarchical_extracting_sparse_representations_with_matching_pursui/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Flat to Hierarchical: Extracting Sparse Representations with Matching Pursuit
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.03093](https://arxiv.org/abs/2506.03093)  
 **代码**: 无  
 **领域**: 可解释性  
-**关键词**: 稀疏自编码器, Matching Pursuit, 层次表示, 可解释性, 条件正交
+**关键词**: 稀疏自编码器, Matching Pursuit, 层次表示, 可解释性, 条件正交  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/from_flat_to_hierarchical_extracting_sparse_representations_with_matching_pursui/](https://papernotes.org/NeurIPS2025/interpretability/from_flat_to_hierarchical_extracting_sparse_representations_with_matching_pursui/)  
 
 ## 一句话总结
 提出 MP-SAE，将经典 Matching Pursuit 算法展开为 SAE 的序列化编码器，通过残差引导的贪心特征选择实现条件正交性，能捕捉标准 SAE 无法发现的层次结构、非线性可及和跨模态特征，并天然支持推理时自适应稀疏度调节。

@@ -13,13 +13,17 @@ tags:
   - "IBD 诊断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/ilora_bayesian_low-rank_adaptation_with_latent_interaction_graphs_for_microbiome/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/ilora_bayesian_low-rank_adaptation_with_latent_interaction_graphs_for_microbiome/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # iLoRA: Bayesian Low-Rank Adaptation with Latent Interaction Graphs for Microbiome Diagnosis
 
 **会议**: ICML 2026  
 **arXiv**: [2605.30179](https://arxiv.org/abs/2605.30179)  
 **代码**: https://github.com/GoodGoodMaul/iLoRA (有)  
 **领域**: 科学计算 / 微生物组诊断 / 参数高效微调 / 贝叶斯深度学习  
-**关键词**: LoRA, 贝叶斯推断, 隐式交互图, 微生物组, IBD 诊断
+**关键词**: LoRA, 贝叶斯推断, 隐式交互图, 微生物组, IBD 诊断  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/ilora_bayesian_low-rank_adaptation_with_latent_interaction_graphs_for_microbiome/](https://papernotes.org/ICML2026/computational_biology/ilora_bayesian_low-rank_adaptation_with_latent_interaction_graphs_for_microbiome/)  
 
 ## 一句话总结
 iLoRA 用贝叶斯方法从每个微生物组样本里推断一张稀疏的菌群交互图（Poisson 边 → Laplace 稀疏化 → GNN 嵌入），再用这个图去生成 input-conditioned 的 LoRA 矩阵 $A$，让 LLM 在做 IBD 诊断的同时把"是哪些菌在 cross-talk"这件事和预测一起学出来。

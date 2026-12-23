@@ -13,13 +13,17 @@ tags:
   - "多头注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/identifiable_equivariant_networks_are_layerwise_equivariant/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/identifiable_equivariant_networks_are_layerwise_equivariant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Identifiable Equivariant Networks are Layerwise Equivariant
 
 **会议**: ICML2026  
 **arXiv**: [2601.21645](https://arxiv.org/abs/2601.21645)  
 **代码**: 无  
 **领域**: 等变神经网络 / 几何深度学习理论  
-**关键词**: 等变性, 可辨识性, 子模型, 隐空间对称, MLP, 多头注意力
+**关键词**: 等变性, 可辨识性, 子模型, 隐空间对称, MLP, 多头注意力  
+**网页版**: [https://papernotes.org/ICML2026/others/identifiable_equivariant_networks_are_layerwise_equivariant/](https://papernotes.org/ICML2026/others/identifiable_equivariant_networks_are_layerwise_equivariant/)  
 
 ## 一句话总结
 本文在一个架构无关的抽象框架下证明：只要参数满足"弱可辨识性"，端到端 $G$-等变的深度网络一定存在等价参数化，使得每一层都对某个潜在群作用等变；这从理论上解释了"端到端等变会自动塌缩为逐层等变"这一长期被实验观察到的现象。

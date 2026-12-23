@@ -13,13 +13,17 @@ tags:
   - "节点分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/graph_learning/fixed_aggregation_features_can_rival_gnns/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/fixed_aggregation_features_can_rival_gnns/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fixed Aggregation Features Can Rival GNNs
 
 **会议**: ICML2026  
 **arXiv**: [2601.19449](https://arxiv.org/abs/2601.19449)  
 **代码**: 未公开  
 **领域**: 图学习 / GNN / 表格学习  
-**关键词**: 固定聚合, 多跳特征拼接, Kolmogorov-Arnold, MLP baseline, 节点分类
+**关键词**: 固定聚合, 多跳特征拼接, Kolmogorov-Arnold, MLP baseline, 节点分类  
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/fixed_aggregation_features_can_rival_gnns/](https://papernotes.org/ICML2026/graph_learning/fixed_aggregation_features_can_rival_gnns/)  
 
 ## 一句话总结
 本文提出 Fixed Aggregation Features (FAF)：把多跳邻域用 mean/sum/max/min/std 等**不可训练**的聚合算子压成表格特征再喂给 MLP，在 14 个节点分类基准中有 12 个能与精调过的 GCN/GAT/GraphSAGE 乃至 Graph Transformer 打平甚至超越，从而对"GNN 的可训练邻域聚合到底有多必要"提出系统性质疑。

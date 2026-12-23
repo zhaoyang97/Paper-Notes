@@ -13,13 +13,17 @@ tags:
   - "多目标奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/prorl_effective_reinforcement_learning_for_proactive_recommendation_via_rectifie/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/prorl_effective_reinforcement_learning_for_proactive_recommendation_via_rectifie/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProRL: Effective Reinforcement Learning for Proactive Recommendation via Rectified Policy Gradient Estimation
 
 **会议**: ICML2026  
 **arXiv**: [2605.28293](https://arxiv.org/abs/2605.28293)  
 **代码**: https://github.com/hongruhou89/ProRL  
 **领域**: 强化学习 / 推荐系统  
-**关键词**: 主动推荐, 策略梯度, 长度捷径, 位置自适应优势, 多目标奖励
+**关键词**: 主动推荐, 策略梯度, 长度捷径, 位置自适应优势, 多目标奖励  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/prorl_effective_reinforcement_learning_for_proactive_recommendation_via_rectifie/](https://papernotes.org/ICML2026/reinforcement_learning/prorl_effective_reinforcement_learning_for_proactive_recommendation_via_rectifie/)  
 
 ## 一句话总结
 针对"主动推荐"任务中朴素策略梯度坍缩到"等长重复路径"的问题，作者从理论上把失败归因为路径级奖励分解后的正均值步级奖励所诱导的"长度捷径"和过高方差，并提出 ProRL：用 Stepwise Reward Centering 把每步期望奖励减去常值基线、消除长度偏置，再用 Position-Specific Advantage Estimation 按步位置做 GRPO 式分组基线降低方差，三个真实数据集上 IoI、IoR、CTR、Coherence 四指标全面超过启发式、监督式与 LLM 式 SOTA。

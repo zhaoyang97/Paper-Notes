@@ -13,13 +13,17 @@ tags:
   - "剪枝对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/cornerstones_or_stumbling_blocks_deciphering_the_rock_tokens_in_on_policy_distil/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/cornerstones_or_stumbling_blocks_deciphering_the_rock_tokens_in_on_policy_distil/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cornerstones or Stumbling Blocks? Deciphering the Rock Tokens in On-Policy Distillation
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.09253](https://arxiv.org/abs/2605.09253)  
 **代码**: [https://github.com/YuxuanJiang1/Rock-Token](https://github.com/YuxuanJiang1/Rock-Token)  
 **领域**: 模型压缩  
-**关键词**: 在线策略蒸馏, 高损失Token, Rock Tokens, 梯度稀疏化, 剪枝对齐
+**关键词**: 在线策略蒸馏, 高损失Token, Rock Tokens, 梯度稀疏化, 剪枝对齐  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/cornerstones_or_stumbling_blocks_deciphering_the_rock_tokens_in_on_policy_distil/](https://papernotes.org/NeurIPS2026/model_compression/cornerstones_or_stumbling_blocks_deciphering_the_rock_tokens_in_on_policy_distil/)  
 
 ## 一句话总结
 本文首次系统揭示了在线策略蒸馏（OPD）中高损失且难以收敛的“Rock Tokens”现象，通过因果干预证明其绝大多数为缺乏功能贡献的格式残差，提出选择性冻结策略实现 1.7 倍训练加速且保持推理性能无损。

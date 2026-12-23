@@ -13,13 +13,17 @@ tags:
   - "世界模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/envisioning_the_future_one_step_at_a_time/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/envisioning_the_future_one_step_at_a_time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Envisioning the Future, One Step at a Time
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.09527](https://arxiv.org/abs/2604.09527)  
 **代码**: [http://compvis.github.io/myriad](http://compvis.github.io/myriad)  
 **领域**: 视频理解/运动预测  
-**关键词**: 开放集运动预测, 稀疏轨迹, 自回归扩散模型, 未来预测, 世界模型
+**关键词**: 开放集运动预测, 稀疏轨迹, 自回归扩散模型, 未来预测, 世界模型  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/envisioning_the_future_one_step_at_a_time/](https://papernotes.org/CVPR2026/video_understanding/envisioning_the_future_one_step_at_a_time/)  
 
 ## 一句话总结
 

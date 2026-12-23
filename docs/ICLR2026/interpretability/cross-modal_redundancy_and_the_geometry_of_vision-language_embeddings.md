@@ -13,13 +13,17 @@ tags:
   - "VLM可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/cross-modal_redundancy_and_the_geometry_of_vision-language_embeddings/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/cross-modal_redundancy_and_the_geometry_of_vision-language_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Modal Redundancy and the Geometry of Vision-Language Embeddings
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.06218](https://arxiv.org/abs/2602.06218)  
 **代码**: [https://github.com/Parabrele/IsoEnergy](https://github.com/Parabrele/IsoEnergy)  
 **领域**: 可解释性  
-**关键词**: 模态间隙, 稀疏自编码器, 跨模态冗余, 等能量假设, VLM可解释性
+**关键词**: 模态间隙, 稀疏自编码器, 跨模态冗余, 等能量假设, VLM可解释性  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/cross-modal_redundancy_and_the_geometry_of_vision-language_embeddings/](https://papernotes.org/ICLR2026/interpretability/cross-modal_redundancy_and_the_geometry_of_vision-language_embeddings/)  
 
 ## 一句话总结
 提出 Iso-Energy 假设（真正跨模态共享的概念在不同模态中应具有相同的平均激活能量），并设计 Aligned SAE 作为分析工具，揭示 VLM 嵌入空间中双模态原子承载跨模态对齐信号、单模态原子完全解释模态间隙的几何结构。

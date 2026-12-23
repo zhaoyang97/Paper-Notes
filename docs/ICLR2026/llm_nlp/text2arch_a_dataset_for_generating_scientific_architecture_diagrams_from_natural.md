@@ -13,13 +13,17 @@ tags:
   - "图级评测指标"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/text2arch_a_dataset_for_generating_scientific_architecture_diagrams_from_natural/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/text2arch_a_dataset_for_generating_scientific_architecture_diagrams_from_natural/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TEXT2ARCH: A Dataset for Generating Scientific Architecture Diagrams from Natural Language Descriptions
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dHWtOTiceO](https://openreview.net/forum?id=dHWtOTiceO)  
 **代码**: https://github.com/shivank21/text2arch （含模型与数据集）  
 **领域**: NLP理解 / 代码生成 / 多模态  
-**关键词**: 文本生成图表、架构图、DOT 代码、数据集构建、图级评测指标
+**关键词**: 文本生成图表、架构图、DOT 代码、数据集构建、图级评测指标  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/text2arch_a_dataset_for_generating_scientific_architecture_diagrams_from_natural/](https://papernotes.org/ICLR2026/llm_nlp/text2arch_a_dataset_for_generating_scientific_architecture_diagrams_from_natural/)  
 
 ## 一句话总结
 本文提出 TEXT2ARCH——一个含 7.5 万条「架构图图像 + 干净文本描述 + DOT 代码」三元组的大规模数据集，把「文字描述→科学架构图」这一未被充分探索的任务形式化为「文字→中间 DOT 代码→编译成图」，并基于该数据微调出一批 7B–8B 小模型，结果显著超过 DiagramAgent、与 GPT-4o 的上下文学习持平。

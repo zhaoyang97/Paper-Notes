@@ -13,6 +13,9 @@ tags:
   - "英语教学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/gpt-4_as_a_homework_tutor_can_improve_student_engagement_and_learning_outcomes/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/gpt-4_as_a_homework_tutor_can_improve_student_engagement_and_learning_outcomes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GPT-4 as a Homework Tutor can Improve Student Engagement and Learning Outcomes
 
 **会议**: ACL 2025  
@@ -21,7 +24,8 @@ tags:
 **作者**: Alessandro Vanzo, Sankalan Pal Chowdhury, Mrinmaya Sachan  
 **机构**: ETH Zürich  
 **领域**: 其他  
-**关键词**: GPT-4, 作业辅导, 随机对照试验, 学习增益, 学生参与度, 英语教学
+**关键词**: GPT-4, 作业辅导, 随机对照试验, 学习增益, 学生参与度, 英语教学  
+**网页版**: [https://papernotes.org/ACL2025/others/gpt-4_as_a_homework_tutor_can_improve_student_engagement_and_learning_outcomes/](https://papernotes.org/ACL2025/others/gpt-4_as_a_homework_tutor_can_improve_student_engagement_and_learning_outcomes/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "级联训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/posterreward_unlocking_accurate_evaluation_for_high-quality_graphic_design_gener/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/posterreward_unlocking_accurate_evaluation_for_high-quality_graphic_design_gener/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PosterReward: Unlocking Accurate Evaluation for High-Quality Graphic Design Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lai_PosterReward_Unlocking_Accurate_Evaluation_for_High-Quality_Graphic_Design_Generation_CVPR_2026_paper.html)  
 **代码**: [项目页](https://alexlai2860.github.io/PosterReward/)  
 **领域**: 图像生成 / 奖励模型  
-**关键词**: 海报生成、奖励模型、图形设计评估、AI 偏好数据、级联训练
+**关键词**: 海报生成、奖励模型、图形设计评估、AI 偏好数据、级联训练  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/posterreward_unlocking_accurate_evaluation_for_high-quality_graphic_design_gener/](https://papernotes.org/CVPR2026/image_generation/posterreward_unlocking_accurate_evaluation_for_high-quality_graphic_design_gener/)  
 
 ## 一句话总结
 PosterReward 用多个 MLLM 共识自动构建了 70K 海报偏好数据集，再用「图像分析驱动」的四阶段级联训练，得到首个专门评估海报/图形设计生成质量的奖励模型，在自建及公开偏好基准上把准确率从基线的 40%~53% 拉到 86%。

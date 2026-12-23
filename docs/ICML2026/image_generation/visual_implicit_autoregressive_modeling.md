@@ -13,13 +13,17 @@ tags:
   - "自适应推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/visual_implicit_autoregressive_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/visual_implicit_autoregressive_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Implicit Autoregressive Modeling
 
 **会议**: ICML 2026  
 **arXiv**: [2605.01220](https://arxiv.org/abs/2605.01220)  
 **代码**: https://github.com/mobiushy/VIAR  
 **领域**: 图像生成 / 自回归生成 / 隐式深度模型  
-**关键词**: VAR, Deep Equilibrium, Jacobian-Free Backprop, Next-scale prediction, 自适应推理
+**关键词**: VAR, Deep Equilibrium, Jacobian-Free Backprop, Next-scale prediction, 自适应推理  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/visual_implicit_autoregressive_modeling/](https://papernotes.org/ICML2026/image_generation/visual_implicit_autoregressive_modeling/)  
 
 ## 一句话总结
 本文把 Deep Equilibrium（DEQ）隐式不动点层嵌进 VAR 的 next-scale 自回归框架，用 Jacobian-Free Backpropagation 实现常数显存训练，把 VAR-d30 的 20 亿参数压到 7.7 亿，同时在推理时把每个 scale 的迭代次数变成"可调旋钮"——在 ImageNet-256 上 FID 2.16/sFID 8.07 不变的同时，4090 单卡峰值显存从 19.24GB 降到 8.53GB、吞吐从 15.16 提到 32.08 img/s。

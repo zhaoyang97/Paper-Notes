@@ -13,13 +13,17 @@ tags:
   - "新视角合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/depth_stereo/infinidepth_arbitrary-resolution_and_fine-grained_depth_estimation_with_neural_i/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/infinidepth_arbitrary-resolution_and_fine-grained_depth_estimation_with_neural_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfiniDepth: Arbitrary-Resolution and Fine-Grained Depth Estimation with Neural Implicit Fields
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_InfiniDepth_Arbitrary-Resolution_and_Fine-Grained_Depth_Estimation_with_Neural_Implicit_Fields_CVPR_2026_paper.html)  
 **代码**: https://github.com/zju3dv/InfiniDepth  
 **领域**: 深度、法线与立体  
-**关键词**: 单目深度估计, 神经隐式场, 任意分辨率, 细粒度几何, 新视角合成
+**关键词**: 单目深度估计, 神经隐式场, 任意分辨率, 细粒度几何, 新视角合成  
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/infinidepth_arbitrary-resolution_and_fine-grained_depth_estimation_with_neural_i/](https://papernotes.org/CVPR2026/depth_stereo/infinidepth_arbitrary-resolution_and_fine-grained_depth_estimation_with_neural_i/)  
 
 ## 一句话总结
 InfiniDepth 把深度从"离散网格上的逐像素值"改成"连续 2D 坐标到深度的神经隐式场"，用一个多尺度局部隐式解码器在任意 $(x,y)$ 处查询深度，从而摆脱训练分辨率限制、直接预测任意分辨率且细节锐利的深度图，并配套一个按表面积分配采样预算的查询策略来改善大视角新视角合成。

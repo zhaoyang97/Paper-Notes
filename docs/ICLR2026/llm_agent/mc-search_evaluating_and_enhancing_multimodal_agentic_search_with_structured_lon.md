@@ -13,13 +13,17 @@ tags:
   - "检索增强推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/mc-search_evaluating_and_enhancing_multimodal_agentic_search_with_structured_lon/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/mc-search_evaluating_and_enhancing_multimodal_agentic_search_with_structured_lon/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MC-Search: Evaluating and Enhancing Multimodal Agentic Search with Structured Long Reasoning Chains
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.00873](https://arxiv.org/abs/2603.00873)  
 **代码**: [https://mc-search-project.github.io](https://mc-search-project.github.io)  
 **领域**: LLM Agent  
-**关键词**: 多模态RAG, Agentic Search, 多跳推理, 过程级评估, 检索增强推理
+**关键词**: 多模态RAG, Agentic Search, 多跳推理, 过程级评估, 检索增强推理  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/mc-search_evaluating_and_enhancing_multimodal_agentic_search_with_structured_lon/](https://papernotes.org/ICLR2026/llm_agent/mc-search_evaluating_and_enhancing_multimodal_agentic_search_with_structured_lon/)  
 
 ## 一句话总结
 提出 MC-Search，首个面向 agentic 多模态 RAG 的 benchmark，包含 3,333 个高质量样本（平均 3.7 跳），覆盖 5 种推理拓扑结构，通过 HAVE 验证确保每步必要性，并引入 Search-Align 过程监督微调框架使开源模型的检索规划能力大幅提升（Qwen2.5-VL-7B F1 提升 +13.7）。

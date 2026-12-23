@@ -13,13 +13,17 @@ tags:
   - "查询剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/segmentation/referdino_referring_video_object_segmentation_with_visual_grounding_foundations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/referdino_referring_video_object_segmentation_with_visual_grounding_foundations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReferDINO: Referring Video Object Segmentation with Visual Grounding Foundations
 
 **会议**: ICCV 2025  
 **arXiv**: [2501.14607](https://arxiv.org/abs/2501.14607)  
 **代码**: [项目页面](https://isee-laboratory.github.io/ReferDINO)  
 **领域**: 图像分割  
-**关键词**: 指代视频目标分割, 视觉定位, GroundingDINO, 可变形注意力, 查询剪枝
+**关键词**: 指代视频目标分割, 视觉定位, GroundingDINO, 可变形注意力, 查询剪枝  
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/referdino_referring_video_object_segmentation_with_visual_grounding_foundations/](https://papernotes.org/ICCV2025/segmentation/referdino_referring_video_object_segmentation_with_visual_grounding_foundations/)  
 
 ## 一句话总结
 

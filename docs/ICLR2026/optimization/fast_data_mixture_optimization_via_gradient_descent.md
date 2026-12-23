@@ -14,6 +14,9 @@ tags:
   - "数据中心"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/fast_data_mixture_optimization_via_gradient_descent/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/fast_data_mixture_optimization_via_gradient_descent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast Data Mixture Optimization via Gradient Descent
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 数据混合优化 / LLM 预训练与后训练 / 双层优化  
 **关键词**: 数据混合, 双层优化, 重参数化, 梯度优化, 代理模型, 数据中心  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/fast_data_mixture_optimization_via_gradient_descent/](https://papernotes.org/ICLR2026/optimization/fast_data_mixture_optimization_via_gradient_descent/)  
 
 ## 一句话总结
 FASTMIX 把"选数据混合比例"重参数化成"给各数据源的 loss 加权重"，从而让混合比例变得可微，只训练**一个**代理模型、用梯度下降同时优化模型和混合比例，把搜索成本从几百 GPU-hour 降到 1～2 GPU-hour 而性能反超。

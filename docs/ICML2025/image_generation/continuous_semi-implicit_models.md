@@ -13,13 +13,17 @@ tags:
   - "变分推断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/continuous_semi-implicit_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/continuous_semi-implicit_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous Semi-Implicit Models
 
 **会议**: ICML 2025  
 **arXiv**: [2506.06778](https://arxiv.org/abs/2506.06778)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: 半隐式分布, 扩散模型蒸馏, 连续时间, 多步生成, 变分推断
+**关键词**: 半隐式分布, 扩散模型蒸馏, 连续时间, 多步生成, 变分推断  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/continuous_semi-implicit_models/](https://papernotes.org/ICML2025/image_generation/continuous_semi-implicit_models/)  
 
 ## 一句话总结
 提出 CoSIM——将层级半隐式模型扩展为连续时间框架，通过连续转移核实现无仿真高效训练，并设计保持一致性的转移核实现分布级别的多步扩散模型蒸馏，在 ImageNet 512×512 上达到或超越现有扩散加速方法。

@@ -13,6 +13,9 @@ tags:
   - "多目标奖励解码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/enhancing_persona_following_at_decoding_time_via_dynamic_importance-guided_token/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/enhancing_persona_following_at_decoding_time_via_dynamic_importance-guided_token/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Persona Following at Decoding Time via Dynamic Importance-Guided Token Estimation for Role-Playing Agents
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: LLM/NLP  
 **关键词**: 角色扮演智能体, 人格跟随, 推理时对齐, 条件互信息, 多目标奖励解码  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/enhancing_persona_following_at_decoding_time_via_dynamic_importance-guided_token/](https://papernotes.org/ICLR2026/llm_nlp/enhancing_persona_following_at_decoding_time_via_dynamic_importance-guided_token/)  
 
 ## 一句话总结
 

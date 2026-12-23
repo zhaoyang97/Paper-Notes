@@ -15,6 +15,9 @@ tags:
   - "肌肉协同"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/musculoskeletal_simulation_of_limb_movement_biomechanics_in_drosophila_melanogas/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/musculoskeletal_simulation_of_limb_movement_biomechanics_in_drosophila_melanogas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Musculoskeletal simulation of limb movement biomechanics in Drosophila melanogaster
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: 计算生物学 / 神经科学 / 运动控制  
 **关键词**: Drosophila, 肌骨模型, Hill-type 肌肉, OpenSim, MuJoCo, 模仿学习, 肌肉协同  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/musculoskeletal_simulation_of_limb_movement_biomechanics_in_drosophila_melanogas/](https://papernotes.org/ICLR2026/computational_biology/musculoskeletal_simulation_of_limb_movement_biomechanics_in_drosophila_melanogas/)  
 
 ## 一句话总结
 首次为果蝇腿构建解剖学+生理学精确的 3D 肌骨模型（OpenSim + MuJoCo 双引擎），用 Hill-type 肌肉桥接运动神经元活动与关节运动，从真实行为数据反推肌肉协同，并证明被动关节属性（刚度/阻尼）能加速肌肉驱动控制的学习。

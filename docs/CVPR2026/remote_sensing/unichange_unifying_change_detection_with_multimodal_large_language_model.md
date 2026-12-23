@@ -13,13 +13,17 @@ tags:
   - "语义变化检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/unichange_unifying_change_detection_with_multimodal_large_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/unichange_unifying_change_detection_with_multimodal_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniChange: Unifying Change Detection with Multimodal Large Language Model
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_UniChange_Unifying_Change_Detection_with_Multimodal_Large_Language_Model_CVPR_2026_paper.html)  
 **代码**: https://github.com/NKU-HLT/UniChange  
 **领域**: 遥感 / 多模态VLM  
-**关键词**: 变化检测, 多模态大模型, 特殊 token, 多源联合训练, 语义变化检测
+**关键词**: 变化检测, 多模态大模型, 特殊 token, 多源联合训练, 语义变化检测  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/unichange_unifying_change_detection_with_multimodal_large_language_model/](https://papernotes.org/CVPR2026/remote_sensing/unichange_unifying_change_detection_with_multimodal_large_language_model/)  
 
 ## 一句话总结
 UniChange 把二值变化检测（BCD）和语义变化检测（SCD）统一进一个基于 MLLM 的框架，靠 `[T1]`、`[T2]`、`[CHANGE]` 三个特殊 token 的嵌入作为"查询"去驱动分割解码器，用文本提示替代固定分类头，从而能在类别定义互相冲突的多源遥感数据集上联合训练，在 WHU-CD、S2Looking、LEVIR-CD+、SECOND 四个基准上 IoU 分别达 90.41 / 53.04 / 78.87 / 57.62，全面刷新 SOTA。

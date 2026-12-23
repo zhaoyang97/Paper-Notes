@@ -13,13 +13,17 @@ tags:
   - "视频扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/facecam_portrait_video_camera_control_via_scale-aware_conditioning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/facecam_portrait_video_camera_control_via_scale-aware_conditioning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FaceCam: Portrait Video Camera Control via Scale-Aware Conditioning
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.05506](https://arxiv.org/abs/2603.05506)  
 **代码**: [有](https://weijielyu.github.io/FaceCam)  
 **领域**: 视频生成  
-**关键词**: 相机控制, 人像视频生成, 尺度感知, 面部地标, 视频扩散模型
+**关键词**: 相机控制, 人像视频生成, 尺度感知, 面部地标, 视频扩散模型  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/facecam_portrait_video_camera_control_via_scale-aware_conditioning/](https://papernotes.org/CVPR2026/video_generation/facecam_portrait_video_camera_control_via_scale-aware_conditioning/)  
 
 ## 一句话总结
 

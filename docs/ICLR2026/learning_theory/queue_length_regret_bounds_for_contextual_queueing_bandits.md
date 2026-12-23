@@ -15,13 +15,17 @@ tags:
   - "Logistic 赌博机"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/queue_length_regret_bounds_for_contextual_queueing_bandits/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/queue_length_regret_bounds_for_contextual_queueing_bandits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Queue Length Regret Bounds for Contextual Queueing Bandits
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bBPOcj5dOg](https://openreview.net/forum?id=bBPOcj5dOg)  
 **代码**: 待确认  
 **领域**: 学习理论 / 在线学习 / 排队赌博机  
-**关键词**: 上下文排队赌博机、队列长度遗憾、策略切换队列、耦合论证、Logistic 赌博机
+**关键词**: 上下文排队赌博机、队列长度遗憾、策略切换队列、耦合论证、Logistic 赌博机  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/queue_length_regret_bounds_for_contextual_queueing_bandits/](https://papernotes.org/ICLR2026/learning_theory/queue_length_regret_bounds_for_contextual_queueing_bandits/)  
 
 ## 一句话总结
 这篇论文提出"上下文排队赌博机"框架——在线学习未知服务率的同时给带异质上下文特征的任务做调度，并通过"策略切换队列 + 耦合"把队列长度遗憾分解开来，证明随机上下文下算法 CQB-ε 达到 $\tilde{O}(T^{-1/4})$ 的衰减遗憾、对抗上下文下 CQB-Opt 达到 $O(\log^2 T)$ 的多项式对数遗憾。

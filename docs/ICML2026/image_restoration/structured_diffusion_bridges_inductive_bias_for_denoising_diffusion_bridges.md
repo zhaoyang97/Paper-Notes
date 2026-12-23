@@ -13,13 +13,17 @@ tags:
   - "半成对训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_restoration/structured_diffusion_bridges_inductive_bias_for_denoising_diffusion_bridges/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_restoration/structured_diffusion_bridges_inductive_bias_for_denoising_diffusion_bridges/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structured Diffusion Bridges: Inductive Bias for Denoising Diffusion Bridges
 
 **会议**: ICML 2026  
 **arXiv**: [2605.02973](https://arxiv.org/abs/2605.02973)  
 **代码**: 无  
 **领域**: 扩散模型 / 模态翻译 / 图像超分 / 无成对学习  
-**关键词**: Latent diffusion bridge、Marginal matching、Cycle consistency、Winner-takes-all、半成对训练
+**关键词**: Latent diffusion bridge、Marginal matching、Cycle consistency、Winner-takes-all、半成对训练  
+**网页版**: [https://papernotes.org/ICML2026/image_restoration/structured_diffusion_bridges_inductive_bias_for_denoising_diffusion_bridges/](https://papernotes.org/ICML2026/image_restoration/structured_diffusion_bridges_inductive_bias_for_denoising_diffusion_bridges/)  
 
 ## 一句话总结
 SDB 把模态翻译重写为"在所有满足边缘约束的耦合集合 $\mathcal{P}$ 中挑一个"，在 LDDBM 之上叠加边缘匹配（WTA + 容量约束）+ 端点级 + 轨迹级双层 cycle consistency，把成对监督仅作为可选启发式之一，从而在零成对、半成对、全成对三种监督预算下都能跑，并且全成对时也比 paired-only 基线更好（FFHQ→CelebA-HQ PSNR 从 25.6 提到 25.9）。

@@ -12,6 +12,9 @@ tags:
   - "评测基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_reasoning/formal_conjectures_an_open_and_evolving_benchmark_for_verified_discovery_in_math/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/formal_conjectures_an_open_and_evolving_benchmark_for_verified_discovery_in_math/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Formal Conjectures: An Open and Evolving Benchmark for Verified Discovery in Mathematics
 
 **会议**: NeurIPS 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures)  
 **领域**: Reasoning  
 **关键词**: 形式化数学、自动定理证明、Lean 4、数学猜想发现、评测基准  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/formal_conjectures_an_open_and_evolving_benchmark_for_verified_discovery_in_math/](https://papernotes.org/NeurIPS2026/llm_reasoning/formal_conjectures_an_open_and_evolving_benchmark_for_verified_discovery_in_math/)  
 
 ## 一句话总结
 

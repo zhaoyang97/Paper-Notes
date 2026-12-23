@@ -8,11 +8,15 @@ tags:
   - "图像生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/textdiffuser-2_unleashing_the_power_of_language_models_for_text_rendering/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/textdiffuser-2_unleashing_the_power_of_language_models_for_text_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TextDiffuser-2: Unleashing the Power of Language Models for Text Rendering
 
 **会议**: ECCV 2024  
 **arXiv**: [2311.16465](https://arxiv.org/abs/2311.16465)  
-**领域**: 图像生成
+**领域**: 图像生成  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/textdiffuser-2_unleashing_the_power_of_language_models_for_text_rendering/](https://papernotes.org/ECCV2024/image_generation/textdiffuser-2_unleashing_the_power_of_language_models_for_text_rendering/)  
 
 ## 一句话总结
 

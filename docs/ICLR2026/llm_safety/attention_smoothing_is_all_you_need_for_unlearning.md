@@ -13,6 +13,9 @@ tags:
   - "知识遗忘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/attention_smoothing_is_all_you_need_for_unlearning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/attention_smoothing_is_all_you_need_for_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attention Smoothing Is All You Need For Unlearning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **作者**: Saleh Zare Zade, Xiangyu Zhou, Sijia Liu, Dongxiao Zhu (Wayne State University, Michigan State University)  
 **领域**: AI安全  
 **关键词**: LLM遗忘, 注意力平滑, 自蒸馏, 隐私保护, 知识遗忘  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/attention_smoothing_is_all_you_need_for_unlearning/](https://papernotes.org/ICLR2026/llm_safety/attention_smoothing_is_all_you_need_for_unlearning/)  
 
 ## 一句话总结
 提出Attention Smoothing Unlearning (ASU)，通过提高自注意力softmax温度构造forget-teacher，将遗忘问题转化为自蒸馏——平滑注意力分布以削弱词汇级和语义级关联，从而在擦除记忆知识的同时保持模型输出连贯性，在TOFU、MUSE、WMDP等多个基准上超越现有遗忘方法。

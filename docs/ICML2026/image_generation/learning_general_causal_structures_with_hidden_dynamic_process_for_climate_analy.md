@@ -13,13 +13,17 @@ tags:
   - "VAE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/learning_general_causal_structures_with_hidden_dynamic_process_for_climate_analy/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/learning_general_causal_structures_with_hidden_dynamic_process_for_climate_analy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning General Causal Structures with Hidden Dynamic Process for Climate Analysis
 
 **会议**: ICML 2026  
 **arXiv**: [2501.12500](https://arxiv.org/abs/2501.12500)  
 **代码**: https://github.com/MinghaoFu/CaDRe (有)  
 **领域**: 因果推断 / 因果表征学习 / 时序生成模型 / 气候建模  
-**关键词**: 因果发现, 因果表征学习, 隐变量动力系统, 非线性ICA, VAE
+**关键词**: 因果发现, 因果表征学习, 隐变量动力系统, 非线性ICA, VAE  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/learning_general_causal_structures_with_hidden_dynamic_process_for_climate_analy/](https://papernotes.org/ICML2026/image_generation/learning_general_causal_structures_with_hidden_dynamic_process_for_climate_analy/)  
 
 ## 一句话总结
 本文提出 CaDRe，用一个带结构约束的时序 VAE 把"观测变量之间的因果图"与"驱动观测的隐动力过程"放在同一个非参数框架下联合识别，并给出了从时序数据同时恢复二者的可识别性定理，在合成数据上验证理论、在 CESM2 气候数据上得到与领域专家一致的因果图与有竞争力的温度预测精度。

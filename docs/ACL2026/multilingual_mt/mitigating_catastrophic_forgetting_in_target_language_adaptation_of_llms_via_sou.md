@@ -13,13 +13,17 @@ tags:
   - "源知识保护"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/mitigating_catastrophic_forgetting_in_target_language_adaptation_of_llms_via_sou/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/mitigating_catastrophic_forgetting_in_target_language_adaptation_of_llms_via_sou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Catastrophic Forgetting in Target Language Adaptation of LLMs via Source-Shielded Updates
 
 **会议**: ACL 2026  
 **arXiv**: [2512.04844](https://arxiv.org/abs/2512.04844)  
 **代码**: [GitHub](https://github.com/gucci-j/ssu)  
 **领域**: LLM评测  
-**关键词**: 灾难性遗忘, 语言适配, 选择性参数更新, 列级冻结, 源知识保护
+**关键词**: 灾难性遗忘, 语言适配, 选择性参数更新, 列级冻结, 源知识保护  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/mitigating_catastrophic_forgetting_in_target_language_adaptation_of_llms_via_sou/](https://papernotes.org/ACL2026/multilingual_mt/mitigating_catastrophic_forgetting_in_target_language_adaptation_of_llms_via_sou/)  
 
 ## 一句话总结
 提出 Source-Shielded Updates (SSU)，一种基于源数据驱动参数重要性评分的列级冻结策略，在仅使用无标签目标语言数据进行持续预训练时，将源语言性能退化从全量微调的 20.3% 降低至 3.4%，同时保持与全量微调相当甚至更优的目标语言性能。

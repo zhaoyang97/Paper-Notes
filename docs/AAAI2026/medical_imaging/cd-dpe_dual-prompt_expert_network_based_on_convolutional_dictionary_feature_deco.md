@@ -13,13 +13,17 @@ tags:
   - "专家网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/cd-dpe_dual-prompt_expert_network_based_on_convolutional_dictionary_feature_deco/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/cd-dpe_dual-prompt_expert_network_based_on_convolutional_dictionary_feature_deco/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CD-DPE: Dual-Prompt Expert Network Based on Convolutional Dictionary Feature Decoupling for Multi-Contrast MRI Super-Resolution
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.14014](https://arxiv.org/abs/2511.14014)  
 **代码**: [有](https://github.com/xianming-gu/CD-DPE)  
 **领域**: 医学图像  
-**关键词**: 多对比度MRI超分辨率, 卷积字典, 特征解耦, 双提示, 专家网络
+**关键词**: 多对比度MRI超分辨率, 卷积字典, 特征解耦, 双提示, 专家网络  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/cd-dpe_dual-prompt_expert_network_based_on_convolutional_dictionary_feature_deco/](https://papernotes.org/AAAI2026/medical_imaging/cd-dpe_dual-prompt_expert_network_based_on_convolutional_dictionary_feature_deco/)  
 
 ## 一句话总结
 

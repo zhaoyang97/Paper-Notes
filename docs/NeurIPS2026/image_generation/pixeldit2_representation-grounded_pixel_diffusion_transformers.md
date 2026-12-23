@@ -13,12 +13,16 @@ tags:
   - "无分类器引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/pixeldit2_representation-grounded_pixel_diffusion_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/pixeldit2_representation-grounded_pixel_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PixelDiT2: Representation-Grounded Pixel Diffusion Transformers
 
 **会议**: NeurIPS2026  
 **arXiv**: [2609.24919](https://arxiv.org/abs/2609.24919)  
 **领域**: 图像生成  
 **关键词**: 像素空间扩散、表示锚定、冻结视觉编码器、空间自适应层归一化、无分类器引导  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/pixeldit2_representation-grounded_pixel_diffusion_transformers/](https://papernotes.org/NeurIPS2026/image_generation/pixeldit2_representation-grounded_pixel_diffusion_transformers/)  
 
 ## 一句话总结
 

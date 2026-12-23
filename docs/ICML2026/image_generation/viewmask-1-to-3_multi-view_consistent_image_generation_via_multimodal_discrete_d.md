@@ -12,13 +12,17 @@ tags:
   - "掩码预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/viewmask-1-to-3_multi-view_consistent_image_generation_via_multimodal_discrete_d/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/viewmask-1-to-3_multi-view_consistent_image_generation_via_multimodal_discrete_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViewMask-1-to-3: Multi-View Consistent Image Generation via Multimodal Discrete Diffusion Models
 
 **会议**: ICML 2026  
 **arXiv**: [2512.14099](https://arxiv.org/abs/2512.14099)  
 **代码**: 待确认  
 **领域**: 图像生成 / 扩散模型  
-**关键词**: 离散扩散, 多视图生成, 视觉 token 化, 掩码预测
+**关键词**: 离散扩散, 多视图生成, 视觉 token 化, 掩码预测  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/viewmask-1-to-3_multi-view_consistent_image_generation_via_multimodal_discrete_d/](https://papernotes.org/ICML2026/image_generation/viewmask-1-to-3_multi-view_consistent_image_generation_via_multimodal_discrete_d/)  
 
 ## 一句话总结
 通过离散扩散模型和视觉 token 化，将多视图生成建模为离散序列预测任务——利用简单的随机掩码策略结合自注意力自然地实现跨视图一致性，显著超越连续扩散方法。

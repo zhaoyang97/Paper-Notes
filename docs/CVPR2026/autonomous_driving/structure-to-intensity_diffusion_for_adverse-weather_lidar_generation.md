@@ -13,13 +13,17 @@ tags:
   - "数据增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/structure-to-intensity_diffusion_for_adverse-weather_lidar_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/structure-to-intensity_diffusion_for_adverse-weather_lidar_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structure-to-Intensity Diffusion for Adverse-Weather LiDAR Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ni_Structure-to-Intensity_Diffusion_for_Adverse-Weather_LiDAR_Generation_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 自动驾驶 / LiDAR 生成 / 扩散模型  
-**关键词**: 恶劣天气, LiDAR 点云生成, 扩散模型, 因果分解, 数据增强
+**关键词**: 恶劣天气, LiDAR 点云生成, 扩散模型, 因果分解, 数据增强  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/structure-to-intensity_diffusion_for_adverse-weather_lidar_generation/](https://papernotes.org/CVPR2026/autonomous_driving/structure-to-intensity_diffusion_for_adverse-weather_lidar_generation/)  
 
 ## 一句话总结
 SiD 把恶劣天气 LiDAR 生成的去噪过程在每一步显式拆成「先重建几何结构、再以结构为条件去噪反射强度」两支，配合一套用真实传感统计量合成退化数据的 RPWS 模块，在相近模型规模下把雾/雨/雪点云生成的多项分布指标大幅压低于此前 SOTA。

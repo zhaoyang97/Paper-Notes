@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/robotics/simplevln_towards_simple_and_frontier_vision-language_navigation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/simplevln_towards_simple_and_frontier_vision-language_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SimpleVLN: Towards Simple and Frontier Vision-Language Navigation
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.23203](https://arxiv.org/abs/2610.23203)  
 **OpenReview**: [https://openreview.net/forum?id=ROX7Rm99uU](https://openreview.net/forum?id=ROX7Rm99uU)  
 **领域**: 机器人/具身智能  
-**关键词**: 视觉语言导航, 原生多模态大模型, 动作块预测, 全局-局部记忆, 强化学习
+**关键词**: 视觉语言导航, 原生多模态大模型, 动作块预测, 全局-局部记忆, 强化学习  
+**网页版**: [https://papernotes.org/ICLR2027/robotics/simplevln_towards_simple_and_frontier_vision-language_navigation/](https://papernotes.org/ICLR2027/robotics/simplevln_towards_simple_and_frontier_vision-language_navigation/)  
 
 ## 一句话总结
 本文提出不修改模型结构的原生 MLLM 视觉语言导航框架 SimpleVLN，通过单轮固定预算全局-局部记忆、动作块预测以及渐进式 IL–DAgger–RL 训练管线，仅用单视角 RGB 输入就在 R2R-CE 和 RxR-CE 上分别取得 76.7% 和 80.1% 的成功率，大幅超越现有专用导航架构。

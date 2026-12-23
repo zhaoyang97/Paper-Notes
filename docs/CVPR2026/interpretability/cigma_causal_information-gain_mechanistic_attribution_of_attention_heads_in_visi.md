@@ -13,13 +13,17 @@ tags:
   - "免训练剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/interpretability/cigma_causal_information-gain_mechanistic_attribution_of_attention_heads_in_visi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/cigma_causal_information-gain_mechanistic_attribution_of_attention_heads_in_visi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CIGMA: Causal Information-Gain Mechanistic Attribution of Attention Heads in Vision Transformers
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Maliha_CIGMA_Causal_Information-Gain_Mechanistic_Attribution_of_Attention_Heads_in_Vision_CVPR_2026_paper.html)  
 **代码**: https://github.com/MaishaMaliha1/CIGMA.git  
 **领域**: 机制可解释性 / 注意力头归因  
-**关键词**: 注意力头归因, 虚假相关, 信息增益, 因果干预, 免训练剪枝
+**关键词**: 注意力头归因, 虚假相关, 信息增益, 因果干预, 免训练剪枝  
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/cigma_causal_information-gain_mechanistic_attribution_of_attention_heads_in_visi/](https://papernotes.org/CVPR2026/interpretability/cigma_causal_information-gain_mechanistic_attribution_of_attention_heads_in_visi/)  
 
 ## 一句话总结
 CIGMA 用「遮前景 / 遮背景」两次反事实编辑量化每个注意力头对背景捷径的贡献，再按因果信息增益排序、外科式地把 top-K 个"虚假头"清零，免训练地让 ViT/VLM 把注意力从背景拉回前景物体，分类准确率提升 7.6–24.8 个百分点、背景依赖度降低约 83%。

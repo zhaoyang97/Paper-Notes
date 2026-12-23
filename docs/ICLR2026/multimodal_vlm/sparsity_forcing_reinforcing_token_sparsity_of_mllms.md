@@ -13,12 +13,16 @@ tags:
   - "多预算探索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/sparsity_forcing_reinforcing_token_sparsity_of_mllms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/sparsity_forcing_reinforcing_token_sparsity_of_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparsity Forcing: Reinforcing Token Sparsity of MLLMs
 
 **会议**: ICLR 2026  
 **arXiv**: [2504.18579](https://arxiv.org/abs/2504.18579)  
 **领域**: 多模态VLM  
-**关键词**: token稀疏, RL后训练, GRPO, 效率-性能联合奖励, 多预算探索
+**关键词**: token稀疏, RL后训练, GRPO, 效率-性能联合奖励, 多预算探索  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/sparsity_forcing_reinforcing_token_sparsity_of_mllms/](https://papernotes.org/ICLR2026/multimodal_vlm/sparsity_forcing_reinforcing_token_sparsity_of_mllms/)  
 
 ## 一句话总结
 提出Sparsity Forcing——基于GRPO的RL后训练框架，将带稀疏注意力的MLLM作为策略模型、原始MLLM作为参考模型，通过多预算rollout探索不同token保留阈值$p$，以效率(token减少率)+性能(答案正确性)为联合奖励做组内对比优化，将Qwen2/2.5-VL的token减少率从20%提升至75%且精度损失极小，实现内存降3×、解码加速3.3×。

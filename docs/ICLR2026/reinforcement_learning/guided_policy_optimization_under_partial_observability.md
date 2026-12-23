@@ -14,6 +14,9 @@ tags:
   - "GPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/guided_policy_optimization_under_partial_observability/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/guided_policy_optimization_under_partial_observability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Guided Policy Optimization under Partial Observability
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 强化学习 / 部分可观测 RL  
 **关键词**: POMDP, 特权信息, 师生学习, 模仿差距, 策略镜像下降, GPO  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/guided_policy_optimization_under_partial_observability/](https://papernotes.org/ICLR2026/reinforcement_learning/guided_policy_optimization_under_partial_observability/)  
 
 ## 一句话总结
 针对"用特权信息训练老师再蒸馏给学生"时常出现的**模仿差距**问题，提出 GPO 框架：让 guider（用特权信息）和 learner（只看部分观测）**同时协同训练**，并通过"回溯"约束把 guider 始终拉回到 learner 能模仿的范围内，从理论上保证学生的监督学习等价于直接 RL，从而既榨干特权信息又不留下学不会的"过于优秀的老师"。

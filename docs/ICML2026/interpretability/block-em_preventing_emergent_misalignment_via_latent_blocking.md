@@ -12,13 +12,17 @@ tags:
   - "训练时干预"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/block-em_preventing_emergent_misalignment_via_latent_blocking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/block-em_preventing_emergent_misalignment_via_latent_blocking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BLOCK-EM: Preventing Emergent Misalignment via Latent Blocking
 
 **会议**: ICML 2026  
 **arXiv**: [2602.00767](https://arxiv.org/abs/2602.00767)  
 **代码**: https://github.com/ (论文页提到 GitHub)  
 **领域**: 机制可解释性 / LLM 对齐 / 安全  
-**关键词**: emergent misalignment, sparse autoencoder, latent blocking, 训练时干预
+**关键词**: emergent misalignment, sparse autoencoder, latent blocking, 训练时干预  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/block-em_preventing_emergent_misalignment_via_latent_blocking/](https://papernotes.org/ICML2026/interpretability/block-em_preventing_emergent_misalignment_via_latent_blocking/)  
 
 ## 一句话总结
 BLOCK-EM 用 SAE 找到一小撮"因果地控制 emergent misalignment"的内部 latent，然后在窄域 SFT 时加一个 one-sided 正则，禁止模型把这些 latent 朝"失对齐方向"放大——在 6 个 fine-tuning 域上把 emergent misalignment 平均砍掉 93%，同时几乎不损伤 in-domain 任务表现。

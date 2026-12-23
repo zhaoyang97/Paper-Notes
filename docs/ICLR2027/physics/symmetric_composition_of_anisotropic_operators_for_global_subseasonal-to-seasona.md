@@ -13,6 +13,9 @@ tags:
   - "气候预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/physics/symmetric_composition_of_anisotropic_operators_for_global_subseasonal-to-seasona/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/symmetric_composition_of_anisotropic_operators_for_global_subseasonal-to-seasona/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Symmetric Composition of Anisotropic Operators for Global Subseasonal-to-Seasonal Climate Forecasting
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=tU0NdZmxRD](https://openreview.net/forum?id=tU0NdZmxRD)  
 **代码**: [https://github.com/zhouziyu02/AnisoCast](https://github.com/zhouziyu02/AnisoCast)  
 **领域**: 物理/科学计算  
-**关键词**: 次季节到季节预报, 各向异性动力学, 算子分裂, 傅里叶谱混合, 气候预测
+**关键词**: 次季节到季节预报, 各向异性动力学, 算子分裂, 傅里叶谱混合, 气候预测  
+**网页版**: [https://papernotes.org/ICLR2027/physics/symmetric_composition_of_anisotropic_operators_for_global_subseasonal-to-seasona/](https://papernotes.org/ICLR2027/physics/symmetric_composition_of_anisotropic_operators_for_global_subseasonal-to-seasona/)  
 
 ## 一句话总结
 针对现有次季节到季节（S2S）气候预报模型未能显式区分并组织纬向与经向各向异性交互的问题，本文提出无注意力机制的 AnisoCast 架构，将纬圈整体嵌入与受 Strang 算子分裂启发的权重共享对称算子组合（$\mathcal{Z} \circ \mathcal{M} \circ \mathcal{Z}$）相结合，在 ERA5 全球 S2S 基准上全面刷新预测精度并实现 2 倍至 5 倍以上的推理加速。

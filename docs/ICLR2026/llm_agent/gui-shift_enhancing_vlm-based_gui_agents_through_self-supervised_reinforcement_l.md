@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/gui-shift_enhancing_vlm-based_gui_agents_through_self-supervised_reinforcement_l/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/gui-shift_enhancing_vlm-based_gui_agents_through_self-supervised_reinforcement_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GUI-Shift: Enhancing VLM-Based GUI Agents through Self-supervised Reinforcement Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NakMHPljT7](https://openreview.net/forum?id=NakMHPljT7)  
 **代码**: https://github.com/UbiquitousLearning/GUI-Shift (待开源)  
 **领域**: Agent / 多模态VLM  
-**关键词**: GUI Agent, 自监督学习, 逆动力学, GRPO, 强化学习
+**关键词**: GUI Agent, 自监督学习, 逆动力学, GRPO, 强化学习  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/gui-shift_enhancing_vlm-based_gui_agents_through_self-supervised_reinforcement_l/](https://papernotes.org/ICLR2026/llm_agent/gui-shift_enhancing_vlm-based_gui_agents_through_self-supervised_reinforcement_l/)  
 
 ## 一句话总结
 本文提出 **K-step GUI Transition** 这一自监督逆动力学任务——只给一对截图 $(S_t, S_{t+k})$ 让模型预测引发该跳转的首个动作，从而无需任何文本指令标注；再用 GRPO 强化学习框架 GUI-Shift 配合数据过滤来训练，仅用 2K 样本就让多个 VLM 在 GUI 自动化任务上最高提升 11.2%，并能零额外微调地迁移到 GUI grounding 任务。

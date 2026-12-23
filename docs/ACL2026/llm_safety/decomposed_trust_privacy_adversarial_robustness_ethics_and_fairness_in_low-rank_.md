@@ -14,13 +14,17 @@ tags:
   - "层级归因"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/decomposed_trust_privacy_adversarial_robustness_ethics_and_fairness_in_low-rank_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/decomposed_trust_privacy_adversarial_robustness_ethics_and_fairness_in_low-rank_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decomposed Trust: Privacy, Adversarial Robustness, Ethics, and Fairness in Low-Rank LLMs
 
 **会议**: ACL 2026 (Findings)  
 **arXiv**: [2511.22099](https://arxiv.org/abs/2511.22099)  
 **代码**: 待确认  
 **领域**: LLM 安全 / 模型压缩 / 可信 AI  
-**关键词**: 低秩分解、PII 泄漏、对抗鲁棒、伦理对齐、公平性、层级归因
+**关键词**: 低秩分解、PII 泄漏、对抗鲁棒、伦理对齐、公平性、层级归因  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/decomposed_trust_privacy_adversarial_robustness_ethics_and_fairness_in_low-rank_/](https://papernotes.org/ACL2026/llm_safety/decomposed_trust_privacy_adversarial_robustness_ethics_and_fairness_in_low-rank_/)  
 
 ## 一句话总结
 首篇系统评估**低秩分解 (SVD/FWSVD/BASEL)** 对 LLM 可信性影响的研究，发现"训练数据隐私 ↑、对抗鲁棒 ↑、PII 防护 ↓、伦理对齐 ↓、公平性 ↓"的非对称 trade-off，并用梯度归因把对抗脆弱性定位到 `embed_tokens` 与 `down_proj` 两个子层。

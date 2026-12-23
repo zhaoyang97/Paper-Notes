@@ -13,13 +13,17 @@ tags:
   - "后验分布"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/variational_autoencoder_with_normalizing_flow_for_x-ray_spectral_fitting/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/variational_autoencoder_with_normalizing_flow_for_x-ray_spectral_fitting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Variational Autoencoder with Normalizing Flow for X-ray Spectral Fitting
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2601.07440](https://arxiv.org/abs/2601.07440)  
 **代码**: [GitHub](https://github.com/fi-redmen/fspnet-var.git)  
 **领域**: 医学影像/天体物理, 变分推断, 光谱拟合  
-**关键词**: 变分自编码器, 归一化流, X 射线光谱, 黑洞 X 射线双星, 后验分布
+**关键词**: 变分自编码器, 归一化流, X 射线光谱, 黑洞 X 射线双星, 后验分布  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/variational_autoencoder_with_normalizing_flow_for_x-ray_spectral_fitting/](https://papernotes.org/NeurIPS2025/medical_imaging/variational_autoencoder_with_normalizing_flow_for_x-ray_spectral_fitting/)  
 
 ## 一句话总结
 将归一化流 (NF) 嵌入自编码器架构中，对黑洞 X 射线双星的 NICER 光谱数据进行快速物理参数推断和完整后验分布估计，比传统 MCMC 方法快约 2000 倍，且精度可比拟。

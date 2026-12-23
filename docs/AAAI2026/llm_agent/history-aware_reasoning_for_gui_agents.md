@@ -13,6 +13,9 @@ tags:
   - "历史感知推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_agent/history-aware_reasoning_for_gui_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/history-aware_reasoning_for_gui_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # History-Aware Reasoning for GUI Agents
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/BigTaige/HAR-GUI](https://github.com/BigTaige/HAR-GUI)  
 **领域**: Agent / GUI自动化  
 **关键词**: GUI Agent, 短期记忆, 强化学习, 反思学习, 历史感知推理  
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/history-aware_reasoning_for_gui_agents/](https://papernotes.org/AAAI2026/llm_agent/history-aware_reasoning_for_gui_agents/)  
 
 ## 一句话总结
 提出 HAR 框架，通过构建反思学习场景、合成纠错指南、设计混合 RL 奖励函数（含 Memory-Augmented Reward），将 GUI Agent 的推理模式从"历史无感知"转变为"历史感知"，3B 模型在 AITW/Mind2Web/GUI-Odyssey 等多个 benchmark 上超越更大模型。

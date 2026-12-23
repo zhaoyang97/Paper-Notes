@@ -14,6 +14,9 @@ tags:
   - "数据生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/segmentation/detective_sam_adaptive_ai-image_forgery_localization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/detective_sam_adaptive_ai-image_forgery_localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detective SAM: Adaptive AI-Image Forgery Localization
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 已开源（GitHub，含预训练权重 + AutoEditForge + 评测脚本）  
 **领域**: 图像伪造定位 / AIGC 篡改检测 / 分割  
 **关键词**: Image Forgery Localization, SAM2, Diffusion Edit, Adapter, 持续微调, 数据生成  
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/detective_sam_adaptive_ai-image_forgery_localization/](https://papernotes.org/ICLR2026/segmentation/detective_sam_adaptive_ai-image_forgery_localization/)  
 
 ## 一句话总结
 在 SAM2 之上挂一组轻量 adapter，把"扰动后特征分布漂移"这个取证线索自动转成热力图 prompt 去分割扩散编辑的篡改区域，再配一条 AutoEditForge 自动造数据流水线，让定位器能持续追上不断更新的图像编辑模型。

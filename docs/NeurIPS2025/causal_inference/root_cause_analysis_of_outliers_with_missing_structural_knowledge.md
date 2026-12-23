@@ -13,13 +13,17 @@ tags:
   - "Polytree"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/causal_inference/root_cause_analysis_of_outliers_with_missing_structural_knowledge/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/causal_inference/root_cause_analysis_of_outliers_with_missing_structural_knowledge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Root Cause Analysis of Outliers with Missing Structural Knowledge
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2406.05014](https://arxiv.org/abs/2406.05014)  
 **代码**: [amazon-science/RCAWithMissingStructuralKnowledgeCode](https://github.com/amazon-science/RCAWithMissingStructuralKnowledgeCode)  
 **领域**: 因果推理  
-**关键词**: Root Cause Analysis, 因果推断, 异常检测, 信息论异常分数, Polytree
+**关键词**: Root Cause Analysis, 因果推断, 异常检测, 信息论异常分数, Polytree  
+**网页版**: [https://papernotes.org/NeurIPS2025/causal_inference/root_cause_analysis_of_outliers_with_missing_structural_knowledge/](https://papernotes.org/NeurIPS2025/causal_inference/root_cause_analysis_of_outliers_with_missing_structural_knowledge/)  
 
 ## 一句话总结
 提出仅用**边际异常分数**即可做根因分析的两个简单高效算法——已知因果图时用 SMOOTH TRAVERSAL（沿因果路径找分数跳变最大的节点），未知因果图时用 SCORE ORDERING（按分数排序取 top-k），在 polytree 结构下给出非参数概率保证，仅需单个异常样本即可工作。

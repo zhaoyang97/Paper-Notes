@@ -13,13 +13,17 @@ tags:
   - "VAE 解码器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/latent_diffusion_inversion_requires_understanding_the_latent_space/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/latent_diffusion_inversion_requires_understanding_the_latent_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Diffusion Inversion Requires Understanding the Latent Space
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Rao_Latent_Diffusion_Inversion_Requires_Understanding_the_Latent_Space_CVPR_2026_paper.html)  
 **代码**: https://github.com/mx-ethan-rao/VAE2Diffusion.git  
 **领域**: 图像生成 / 扩散模型隐私  
-**关键词**: 潜空间扩散, 成员推断攻击, 记忆化, 黎曼几何, VAE 解码器
+**关键词**: 潜空间扩散, 成员推断攻击, 记忆化, 黎曼几何, VAE 解码器  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/latent_diffusion_inversion_requires_understanding_the_latent_space/](https://papernotes.org/CVPR2026/image_generation/latent_diffusion_inversion_requires_understanding_the_latent_space/)  
 
 ## 一句话总结
 本文指出潜空间扩散模型（LDM）的记忆化在隐空间里是**空间非均匀**的——VAE 解码器拉回度量（pullback metric）局部畸变越大的样本/维度被记得越牢，据此提出一个只依赖 VAE 几何的"按维度打分 + 掩掉低记忆维度"的过滤法，在六个数据集、四种成员推断攻击上一致把 AUROC 提升 1–4%、TPR@1%FPR 提升 1–32%。

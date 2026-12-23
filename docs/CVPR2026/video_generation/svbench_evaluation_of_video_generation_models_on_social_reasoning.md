@@ -13,13 +13,17 @@ tags:
   - "VLM 评判"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/svbench_evaluation_of_video_generation_models_on_social_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/svbench_evaluation_of_video_generation_models_on_social_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SVBench: Evaluation of Video Generation Models on Social Reasoning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Peng_SVBench_Evaluation_of_Video_Generation_Models_on_Social_Reasoning_CVPR_2026_paper.html)  
 **代码**: https://github.com/Gloria2tt/SVBench-Evaluation  
 **领域**: 视频生成 / Benchmark / 社会推理评测  
-**关键词**: 文本生成视频、社会推理、心智理论、智能体 pipeline、VLM 评判
+**关键词**: 文本生成视频、社会推理、心智理论、智能体 pipeline、VLM 评判  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/svbench_evaluation_of_video_generation_models_on_social_reasoning/](https://papernotes.org/CVPR2026/video_generation/svbench_evaluation_of_video_generation_models_on_social_reasoning/)  
 
 ## 一句话总结
 SVBench 是首个针对「视频生成模型社会推理能力」的评测基准：作者把发展与社会心理学里 30 个经典实验范式抽成 7 个社会认知维度，用一条全程免训练的四智能体流水线把抽象范式自动转成难度可控、不泄露答案的视频 prompt，再用高能力 VLM 沿 5 个二值维度打分，对 8 个主流文生视频模型做了首次系统评测，发现它们「画面看着对、社会逻辑普遍不对」。

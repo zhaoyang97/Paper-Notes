@@ -13,13 +13,17 @@ tags:
   - "神经正切核"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/weight_decay_and_neuron_condensation_a_three-stage_analysis_of_two-layer_relu_ne/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/weight_decay_and_neuron_condensation_a_three-stage_analysis_of_two-layer_relu_ne/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Weight Decay and Neuron Condensation: A Three-Stage Analysis of Two-Layer ReLU Networks
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.04533](https://arxiv.org/abs/2610.04533)  
 **OpenReview**: [https://openreview.net/forum?id=Gsk2rxmUh6](https://openreview.net/forum?id=Gsk2rxmUh6)  
 **领域**: 优化/理论  
-**关键词**: 权重衰减, 神经元凝聚, 训练动力学, 两层 ReLU 网络, 神经正切核
+**关键词**: 权重衰减, 神经元凝聚, 训练动力学, 两层 ReLU 网络, 神经正切核  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/weight_decay_and_neuron_condensation_a_three-stage_analysis_of_two-layer_relu_ne/](https://papernotes.org/ICLR2027/optimization/weight_decay_and_neuron_condensation_a_three-stage_analysis_of_two-layer_relu_ne/)  
 
 ## 一句话总结
 本文围绕大初始化下的两层 ReLU 回归网络，通过分析残差相关场的演化，将权重衰减驱动神经元凝聚的动力学完整拆解为快速拟合、幅值压缩与神经元凝聚三个阶段，证明了权重衰减不仅压缩参数范数，还能通过放大残差相关场并抑制极值漂移，促使神经元方向以指数速率收敛到离散吸引极值。

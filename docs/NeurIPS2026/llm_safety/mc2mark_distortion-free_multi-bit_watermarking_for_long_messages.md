@@ -13,6 +13,9 @@ tags:
   - "多通道重加权"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/mc2mark_distortion-free_multi-bit_watermarking_for_long_messages/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/mc2mark_distortion-free_multi-bit_watermarking_for_long_messages/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MC$^2$Mark: Distortion-Free Multi-Bit Watermarking for Long Messages
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=tAD91Biw8h](https://openreview.net/forum?id=tAD91Biw8h)  
 **论文**: [https://arxiv.org/abs/2602.14030](https://arxiv.org/abs/2602.14030)  
 **领域**: 安全  
-**关键词**: 大语言模型水印, 多比特水印, 无失真水印, 长消息溯源, 多通道重加权
+**关键词**: 大语言模型水印, 多比特水印, 无失真水印, 长消息溯源, 多通道重加权  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/mc2mark_distortion-free_multi-bit_watermarking_for_long_messages/](https://papernotes.org/NeurIPS2026/llm_safety/mc2mark_distortion-free_multi-bit_watermarking_for_long_messages/)  
 
 ## 一句话总结
 MC$^2$Mark 提出多通道着色重加权与多层序列加权框架，在严格保持大模型输出分布数学期望无偏的前提下，实现了长达 256/512 比特负载的高鲁棒、高准确率文本水印嵌入与免模型无损提取。

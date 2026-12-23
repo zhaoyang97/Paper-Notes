@@ -13,13 +13,17 @@ tags:
   - "注意力蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/rehyat_recurrent_hybrid_attention_for_video_diffusion_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/rehyat_recurrent_hybrid_attention_for_video_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReHyAt: Recurrent Hybrid Attention for Video Diffusion Transformers
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ghafoorian_ReHyAt_Recurrent_Hybrid_Attention_for_Video_Diffusion_Transformers_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 视频生成 / 扩散模型 / 高效注意力  
-**关键词**: 视频扩散, 线性注意力, 混合注意力, 循环重构, 注意力蒸馏
+**关键词**: 视频扩散, 线性注意力, 混合注意力, 循环重构, 注意力蒸馏  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/rehyat_recurrent_hybrid_attention_for_video_diffusion_transformers/](https://papernotes.org/CVPR2026/video_generation/rehyat_recurrent_hybrid_attention_for_video_diffusion_transformers/)  
 
 ## 一句话总结
 ReHyAt 把视频扩散 Transformer 里 $O(N^2)$ 的全 softmax 注意力，改造成「块内 softmax + 块外线性」的时间分块混合注意力，再因果化重构成 chunk-wise RNN（常数显存、线性算力），并用「注意力蒸馏 + 轻量微调」两阶段流程在约 160 GPU 小时内把 Wan2.1 1.3B 转成等质量、可上手机、能生成长视频的循环模型。

@@ -13,13 +13,17 @@ tags:
   - "医学图像分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/medical_imaging/a_mechanism-driven_theory_of_phase_transitions_in_active_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/medical_imaging/a_mechanism-driven_theory_of_phase_transitions_in_active_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Mechanism-Driven Theory of Phase Transitions in Active Learning
 
 **会议**: ECCV 2026  
 **arXiv**: [2607.00144](https://arxiv.org/abs/2607.00144)  
 **代码**: [https://github.com/juliamachnio/PALM](https://github.com/juliamachnio/PALM) (有)  
 **领域**: 医学图像  
-**关键词**: 主动学习, 相变, 泛化界, 采样策略, 医学图像分析
+**关键词**: 主动学习, 相变, 泛化界, 采样策略, 医学图像分析  
+**网页版**: [https://papernotes.org/ECCV2026/medical_imaging/a_mechanism-driven_theory_of_phase_transitions_in_active_learning/](https://papernotes.org/ECCV2026/medical_imaging/a_mechanism-driven_theory_of_phase_transitions_in_active_learning/)  
 
 ## 一句话总结
 本文提出一种机制驱动的主动学习相变理论：将 PAC 泛化界的四个分量（经验风险、分布差异、模型复杂度、置信项）重新解释为动态交互项，证明其主导地位沿标注轨迹必然发生切换，并用可测代理指标和分段回归识别出"数据驱动—过渡—模型驱动"三阶段分类法，解释了为什么代表性、覆盖性、不确定性策略在不同预算阶段各擅胜场。

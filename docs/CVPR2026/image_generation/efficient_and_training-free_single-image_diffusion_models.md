@@ -13,13 +13,17 @@ tags:
   - "coarse-to-fine"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/efficient_and_training-free_single-image_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/efficient_and_training-free_single-image_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient and Training-Free Single-Image Diffusion Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2606.04299](https://arxiv.org/abs/2606.04299)  
 **代码**: https://haojunqiu.github.io/efficient-SID/ (有)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 单图生成, 免训练扩散, 闭式去噪器, patch 先验, coarse-to-fine
+**关键词**: 单图生成, 免训练扩散, 闭式去噪器, patch 先验, coarse-to-fine  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/efficient_and_training-free_single-image_diffusion_models/](https://papernotes.org/CVPR2026/image_generation/efficient_and_training-free_single-image_diffusion_models/)  
 
 ## 一句话总结
 把"单张图片里所有 patch"当成一个有限数据集，证明在这个数据集上的去噪 score 有解析闭式解（一个类 non-local-means 的加权去噪器），从而把单图扩散模型彻底变成**零训练**——质量/多样性追平甚至超过要训几小时的 SinDDM/SinFusion，还能一秒生成百万像素、几分钟生成十亿像素。

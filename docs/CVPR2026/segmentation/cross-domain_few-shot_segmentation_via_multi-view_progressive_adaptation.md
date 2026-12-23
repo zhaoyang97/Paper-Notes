@@ -13,13 +13,17 @@ tags:
   - "双链预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/cross-domain_few-shot_segmentation_via_multi-view_progressive_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/cross-domain_few-shot_segmentation_via_multi-view_progressive_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Domain Few-Shot Segmentation via Multi-view Progressive Adaptation
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.05217](https://arxiv.org/abs/2602.05217)  
 **代码**: https://github.com/niejiahao1998/MPA (有)  
 **领域**: 语义分割 / 跨域小样本  
-**关键词**: 跨域小样本分割、渐进式自适应、多视图、累积数据增强、双链预测
+**关键词**: 跨域小样本分割、渐进式自适应、多视图、累积数据增强、双链预测  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/cross-domain_few-shot_segmentation_via_multi-view_progressive_adaptation/](https://papernotes.org/CVPR2026/segmentation/cross-domain_few-shot_segmentation_via_multi-view_progressive_adaptation/)  
 
 ## 一句话总结
 针对跨域小样本分割（CD-FSS）中"目标域样本少 + 域差距大导致源模型在目标域的小样本能力弱"两难，本文提出 Multi-view Progressive Adaptation（MPA），从**数据**和**策略**两个视角"由易到难"渐进自适应——用累积式强增强生成越来越复杂的多视图（HPA），再用串行+并行双链预测充分压榨这些视图的监督信号（DMP），在四个数据稀缺域上比 SOTA 平均高 7.0%（1-shot），且去掉源域训练也几乎不掉点、训练时间省 80%。

@@ -13,13 +13,17 @@ tags:
   - "long-context reasoning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_efficiency/loogle_v2_are_llms_ready_for_real_world_long_dependency_challenges/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/loogle_v2_are_llms_ready_for_real_world_long_dependency_challenges/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LooGLE v2: Are LLMs Ready for Real World Long Dependency Challenges?
 
 **会议**: NeurIPS 2025 (Datasets and Benchmarks Track)  
 **arXiv**: [2510.22548](https://arxiv.org/abs/2510.22548)  
 **代码**: [GitHub](https://github.com/MuLabPKU/LooGLE-v2)  
 **领域**: LLM效率  
-**关键词**: long dependency, real-world benchmark, domain-specific tasks, scalable annotation, long-context reasoning
+**关键词**: long dependency, real-world benchmark, domain-specific tasks, scalable annotation, long-context reasoning  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/loogle_v2_are_llms_ready_for_real_world_long_dependency_challenges/](https://papernotes.org/NeurIPS2025/llm_efficiency/loogle_v2_are_llms_ready_for_real_world_long_dependency_challenges/)  
 
 ## 一句话总结
 

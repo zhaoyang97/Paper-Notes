@@ -13,6 +13,9 @@ tags:
   - "CoT 退化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/hallucination/freak_a_fine-grained_hallucination_evaluation_benchmark_for_advanced_mllms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/freak_a_fine-grained_hallucination_evaluation_benchmark_for_advanced_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FREAK: A Fine-grained Hallucination Evaluation Benchmark for Advanced MLLMs
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 已开源（论文标注 GitHub，链接待确认）  
 **领域**: 多模态幻觉评测 / MLLM Benchmark  
 **关键词**: 细粒度幻觉、反常识图像、CCS、MLLM 评测、CoT 退化  
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/freak_a_fine-grained_hallucination_evaluation_benchmark_for_advanced_mllms/](https://papernotes.org/ICLR2026/hallucination/freak_a_fine-grained_hallucination_evaluation_benchmark_for_advanced_mllms/)  
 
 ## 一句话总结
 FREAK 用「先生成正常图、再局部编辑出反常识细节」的自动化管线造出 1,786 张照片级反常识图像与 1,799 道题，专门戳 SOTA 多模态大模型在细粒度视觉感知上的幻觉——最强模型也只有 45% 准确率，远低于人类的 86.71%，并实锤了 CoT 推理在这类任务上不升反降。

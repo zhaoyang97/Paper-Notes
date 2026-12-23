@@ -13,13 +13,17 @@ tags:
   - "T2I模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/image_generation/synthia_novel_concept_design_with_affordance_composition/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/image_generation/synthia_novel_concept_design_with_affordance_composition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synthia: Novel Concept Design with Affordance Composition
 
 **会议**: ACL 2025  
 **arXiv**: [2502.17793](https://arxiv.org/abs/2502.17793)  
 **代码**: 有 ([https://github.com/HyeonjeongHa/SYNTHIA](https://github.com/HyeonjeongHa/SYNTHIA))  
 **领域**: 其他  
-**关键词**: affordance, 概念设计, 课程学习, 对比学习, T2I模型
+**关键词**: affordance, 概念设计, 课程学习, 对比学习, T2I模型  
+**网页版**: [https://papernotes.org/ACL2025/image_generation/synthia_novel_concept_design_with_affordance_composition/](https://papernotes.org/ACL2025/image_generation/synthia_novel_concept_design_with_affordance_composition/)  
 
 ## 一句话总结
 

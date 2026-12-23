@@ -12,13 +12,17 @@ tags:
   - "数据策展"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/when_preference_labels_fall_short_aligning_diffusion_models_from_real_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/when_preference_labels_fall_short_aligning_diffusion_models_from_real_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Preference Labels Fall Short: Aligning Diffusion Models from Real Data
 
 **会议**: ICML2026  
 **arXiv**: [2605.19839](https://arxiv.org/abs/2605.19839)  
 **代码**: https://cwyxx.github.io/RealAlign  
 **领域**: 图像生成  
-**关键词**: 扩散模型, 偏好对齐, 真实图像, Diffusion-DPO, 数据策展
+**关键词**: 扩散模型, 偏好对齐, 真实图像, Diffusion-DPO, 数据策展  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/when_preference_labels_fall_short_aligning_diffusion_models_from_real_data/](https://papernotes.org/ICML2026/image_generation/when_preference_labels_fall_short_aligning_diffusion_models_from_real_data/)  
 
 ## 一句话总结
 这篇论文认为由生成图像组成的偏好标签容易把模型带向“相对更好但仍有缺陷”的样本，提出用真实图像及其可控退化版本自动构造偏好信号，在只用 512 对样本的情况下对齐 SD-1.5 和 SD-3.5-M，并取得接近或补充 Diffusion-DPO / FlowGRPO 的效果。

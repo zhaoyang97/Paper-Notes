@@ -13,6 +13,9 @@ tags:
   - "Intra-Inter Loss"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/from_few-way_to_many-way_rethinking_few-shot_fine-grained_image_classification/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/from_few-way_to_many-way_rethinking_few-shot_fine-grained_image_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Few-way to Many-way: Rethinking Few-shot Fine-grained Image Classification
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Legenddddd/SCEG  
 **领域**: 小样本学习 / 表示学习  
 **关键词**: 小样本细粒度分类, many-way 设定, 类判别指标, 多层特征协同, Intra-Inter Loss  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/from_few-way_to_many-way_rethinking_few-shot_fine-grained_image_classification/](https://papernotes.org/CVPR2026/self_supervised/from_few-way_to_many-way_rethinking_few-shot_fine-grained_image_classification/)  
 
 ## 一句话总结
 本文指出现有小样本细粒度分类（FSFG）只在 5-way 这种「少类」场景里训练评测，一旦面对「多类（many-way）」就失灵；作者用一个 Class Discriminative Index 的泛化界把失灵原因拆成三条可操作的指导原则，据此提出 SCEG——多层特征自增强+协同增强 + episodic/global 双尺度的 Intra-Inter Loss——在 4 个数据集的 few-way 和新提出的 many-way 设定下都显著领先。

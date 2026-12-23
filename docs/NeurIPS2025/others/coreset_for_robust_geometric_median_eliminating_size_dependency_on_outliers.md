@@ -12,12 +12,16 @@ tags:
   - "非逐分量误差分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/coreset_for_robust_geometric_median_eliminating_size_dependency_on_outliers/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/coreset_for_robust_geometric_median_eliminating_size_dependency_on_outliers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coreset for Robust Geometric Median: Eliminating Size Dependency on Outliers
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.24621](https://arxiv.org/abs/2510.24621)  
 **领域**: 其他  
-**关键词**: Coreset, 鲁棒几何中位数, 异常值, 聚类, 非逐分量误差分析
+**关键词**: Coreset, 鲁棒几何中位数, 异常值, 聚类, 非逐分量误差分析  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/coreset_for_robust_geometric_median_eliminating_size_dependency_on_outliers/](https://papernotes.org/NeurIPS2025/others/coreset_for_robust_geometric_median_eliminating_size_dependency_on_outliers/)  
 
 ## 一句话总结
 首次消除鲁棒几何中位数 coreset 大小对异常值数 $m$ 的依赖：在 $n \geq 4m$ 条件下，$d=1$ 时实现最优 coreset 大小 $\tilde{\Theta}(\varepsilon^{-1/2} + \frac{m}{n}\varepsilon^{-1})$，高维时实现 $\tilde{O}(\varepsilon^{-2}\min\{\varepsilon^{-2}, d\})$，核心技术是新颖的**非逐分量误差分析**。

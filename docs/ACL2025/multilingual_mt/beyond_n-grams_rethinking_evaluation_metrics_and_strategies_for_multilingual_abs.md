@@ -13,13 +13,17 @@ tags:
   - "summarization metrics"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/beyond_n-grams_rethinking_evaluation_metrics_and_strategies_for_multilingual_abs/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/beyond_n-grams_rethinking_evaluation_metrics_and_strategies_for_multilingual_abs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond N-Grams: Rethinking Evaluation Metrics and Strategies for Multilingual Abstractive Summarization
 
 **会议**: ACL 2025  
 **arXiv**: [2507.08342](https://arxiv.org/abs/2507.08342)  
 **代码**: [https://github.com/itaimondshine/Beyond_ngrams](https://github.com/itaimondshine/Beyond_ngrams)  
 **领域**: 多语言 / 机器翻译与评估  
-**关键词**: multilingual evaluation, ROUGE, COMET, morphological typology, summarization metrics
+**关键词**: multilingual evaluation, ROUGE, COMET, morphological typology, summarization metrics  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/beyond_n-grams_rethinking_evaluation_metrics_and_strategies_for_multilingual_abs/](https://papernotes.org/ACL2025/multilingual_mt/beyond_n-grams_rethinking_evaluation_metrics_and_strategies_for_multilingual_abs/)  
 
 ## 一句话总结
 系统评估了 n-gram 和神经网络评估指标在 8 种语言（4 个形态类型族）上与人类判断的相关性，发现 n-gram 指标在高融合语言（阿拉伯语、希伯来语）上与人类判断负相关，而专门训练的神经指标 COMET 在所有语言类型上一致优于其他方法。

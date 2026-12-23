@@ -13,13 +13,17 @@ tags:
   - "bilevel optimization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/reinforcement_learning/diffop_reinforcement_learning_of_optimization-based_control_policies_via_implici/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/diffop_reinforcement_learning_of_optimization-based_control_policies_via_implici/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffOP: Reinforcement Learning of Optimization-Based Control Policies via Implicit Policy Gradients
 
 **会议**: AAAI2026  
 **arXiv**: [2411.07484](https://arxiv.org/abs/2411.07484)  
 **代码**: [alwaysbyx/DiffOP](https://github.com/alwaysbyx/DiffOP)  
 **领域**: 强化学习  
-**关键词**: optimization-based control, implicit differentiation, policy gradient, model predictive control, bilevel optimization
+**关键词**: optimization-based control, implicit differentiation, policy gradient, model predictive control, bilevel optimization  
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/diffop_reinforcement_learning_of_optimization-based_control_policies_via_implici/](https://papernotes.org/AAAI2026/reinforcement_learning/diffop_reinforcement_learning_of_optimization-based_control_policies_via_implici/)  
 
 ## 一句话总结
 

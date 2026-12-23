@@ -13,6 +13,9 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/seeing_listening_remembering_and_reasoning_a_multimodal_agent_with_long-term_mem/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/seeing_listening_remembering_and_reasoning_a_multimodal_agent_with_long-term_mem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing, Listening, Remembering, and Reasoning: A Multimodal Agent with Long-Term Memory
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/ByteDance-Seed/m3-agent  
 **领域**: 多模态 Agent / 长期记忆 / 视频理解  
 **关键词**: 多模态智能体, 长期记忆, 记忆增强推理, 长视频问答, 强化学习  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/seeing_listening_remembering_and_reasoning_a_multimodal_agent_with_long-term_mem/](https://papernotes.org/ICLR2026/llm_agent/seeing_listening_remembering_and_reasoning_a_multimodal_agent_with_long-term_mem/)  
 
 ## 一句话总结
 M3-Agent 把实时视觉与音频流转成实体中心的多模态长期记忆，再用强化学习训练的控制模型多轮检索和推理，在 M3-Bench 与 VideoMME-long 上超过提示式闭源 agent 和在线长视频理解基线。

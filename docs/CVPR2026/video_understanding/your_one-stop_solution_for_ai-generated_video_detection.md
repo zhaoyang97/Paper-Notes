@@ -13,6 +13,9 @@ tags:
   - "跨生成器泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/your_one-stop_solution_for_ai-generated_video_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/your_one-stop_solution_for_ai-generated_video_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Your One-Stop Solution for AI-Generated Video Detection
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/LongMa-2025/AIGVDBench  
 **领域**: 视频理解 / AI生成视频检测 / 多媒体取证  
 **关键词**: AIGC 检测, 视频取证, Benchmark, 属性均衡, 跨生成器泛化  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/your_one-stop_solution_for_ai-generated_video_detection/](https://papernotes.org/CVPR2026/video_understanding/your_one-stop_solution_for_ai-generated_video_detection/)  
 
 ## 一句话总结
 作者构建了 AIGVDBench——一个覆盖 31 个最新视频生成模型、44 万+ 视频的 AI 生成视频检测大规模基准，配套一条"属性均衡 + 全面选型 + 去偏预处理"的标准化数据构建流水线，并在 33 个检测器上跑了 1500+ 次评测，提炼出 8 项分析和 4 个新发现（最关键的是"生成质量更高 ≠ 更难被检测"）。

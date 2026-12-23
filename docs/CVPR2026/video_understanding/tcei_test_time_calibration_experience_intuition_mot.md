@@ -13,13 +13,17 @@ tags:
   - "身份关联"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/tcei_test_time_calibration_experience_intuition_mot/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/tcei_test_time_calibration_experience_intuition_mot/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-level Adaptation for Multi-Object Tracking: Building Test-Time Calibration from Experience and Intuition
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.21629](https://arxiv.org/abs/2603.21629)  
 **代码**: [https://github.com/1941Zpf/TCEI](https://github.com/1941Zpf/TCEI)  
 **领域**: 视频理解  
-**关键词**: 多目标跟踪, 测试时自适应, 双系统理论, 分布偏移, 身份关联
+**关键词**: 多目标跟踪, 测试时自适应, 双系统理论, 分布偏移, 身份关联  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/tcei_test_time_calibration_experience_intuition_mot/](https://papernotes.org/CVPR2026/video_understanding/tcei_test_time_calibration_experience_intuition_mot/)  
 
 ## 一句话总结
 

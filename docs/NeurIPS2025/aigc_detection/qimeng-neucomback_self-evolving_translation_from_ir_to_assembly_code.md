@@ -13,13 +13,17 @@ tags:
   - "编译器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/aigc_detection/qimeng-neucomback_self-evolving_translation_from_ir_to_assembly_code/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/aigc_detection/qimeng-neucomback_self-evolving_translation_from_ir_to_assembly_code/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QiMeng-NeuComBack: Self-Evolving Translation from IR to Assembly Code
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.01183](https://arxiv.org/abs/2511.01183)  
 **代码**: [https://github.com/](https://github.com/) (未提供)  
 **领域**: 视频理解  
-**关键词**: 神经编译, LLM, IR到汇编翻译, 自进化提示优化, 编译器
+**关键词**: 神经编译, LLM, IR到汇编翻译, 自进化提示优化, 编译器  
+**网页版**: [https://papernotes.org/NeurIPS2025/aigc_detection/qimeng-neucomback_self-evolving_translation_from_ir_to_assembly_code/](https://papernotes.org/NeurIPS2025/aigc_detection/qimeng-neucomback_self-evolving_translation_from_ir_to_assembly_code/)  
 
 ## 一句话总结
 

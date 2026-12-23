@@ -13,13 +13,17 @@ tags:
   - "遗传算法优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/code_intelligence/diffbench_meets_diffagent_end-to-end_llm-driven_diffusion_ac/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/code_intelligence/diffbench_meets_diffagent_end-to-end_llm-driven_diffusion_ac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffBench Meets DiffAgent: End-to-End LLM-Driven Diffusion Acceleration Code Generation
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.03178](https://arxiv.org/abs/2601.03178)  
 **代码**: 未公开  
 **领域**: 代码智能  
-**关键词**: LLM Agent, 扩散模型加速, 代码生成, benchmark, 遗传算法优化
+**关键词**: LLM Agent, 扩散模型加速, 代码生成, benchmark, 遗传算法优化  
+**网页版**: [https://papernotes.org/AAAI2026/code_intelligence/diffbench_meets_diffagent_end-to-end_llm-driven_diffusion_ac/](https://papernotes.org/AAAI2026/code_intelligence/diffbench_meets_diffagent_end-to-end_llm-driven_diffusion_ac/)  
 
 ## 一句话总结
 提出DiffBench（604个扩散模型加速任务的评估基准，分5个难度等级）和DiffAgent（集成规划-编码-调试三Agent + 遗传算法选择器的闭环框架），在Claude Sonnet 4上将扩散加速代码生成通过率从54.30%提升到81.59%，复杂优化任务达成率68.27%。

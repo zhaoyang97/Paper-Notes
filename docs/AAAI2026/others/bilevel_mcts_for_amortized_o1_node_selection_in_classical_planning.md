@@ -14,13 +14,17 @@ tags:
   - "敏捷规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/bilevel_mcts_for_amortized_o1_node_selection_in_classical_planning/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/bilevel_mcts_for_amortized_o1_node_selection_in_classical_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bilevel MCTS for Amortized O(1) Node Selection in Classical Planning
 
 **会议**: AAAI 2026  
 **arXiv**: [2508.08385](https://arxiv.org/abs/2508.08385)  
 **代码**: [https://github.com/guicho271828/downward-mcts](https://github.com/guicho271828/downward-mcts)  
 **领域**: 经典规划 / 搜索算法  
-**关键词**: MCTS, 经典规划, O(1)节点选择, 树崩塌, UCB1-Normal2, IPC基准, 敏捷规划
+**关键词**: MCTS, 经典规划, O(1)节点选择, 树崩塌, UCB1-Normal2, IPC基准, 敏捷规划  
+**网页版**: [https://papernotes.org/AAAI2026/others/bilevel_mcts_for_amortized_o1_node_selection_in_classical_planning/](https://papernotes.org/AAAI2026/others/bilevel_mcts_for_amortized_o1_node_selection_in_classical_planning/)  
 
 ## 一句话总结
 

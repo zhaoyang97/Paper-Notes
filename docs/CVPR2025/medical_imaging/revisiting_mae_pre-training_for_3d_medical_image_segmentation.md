@@ -13,13 +13,17 @@ tags:
   - "nnU-Net"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/medical_imaging/revisiting_mae_pre-training_for_3d_medical_image_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/revisiting_mae_pre-training_for_3d_medical_image_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting MAE Pre-Training for 3D Medical Image Segmentation
 
 **会议**: CVPR 2025  
 **arXiv**: [2410.23132](https://arxiv.org/abs/2410.23132)  
 **代码**: 有（论文中提及公开代码和模型）  
 **领域**: 医学图像  
-**关键词**: 自监督学习, 掩码自编码器, 3D医学分割, CNN预训练, nnU-Net
+**关键词**: 自监督学习, 掩码自编码器, 3D医学分割, CNN预训练, nnU-Net  
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/revisiting_mae_pre-training_for_3d_medical_image_segmentation/](https://papernotes.org/CVPR2025/medical_imaging/revisiting_mae_pre-training_for_3d_medical_image_segmentation/)  
 
 ## 一句话总结
 

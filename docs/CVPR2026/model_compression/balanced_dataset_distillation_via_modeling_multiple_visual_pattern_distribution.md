@@ -13,13 +13,17 @@ tags:
   - "跨架构泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/balanced_dataset_distillation_via_modeling_multiple_visual_pattern_distribution/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/balanced_dataset_distillation_via_modeling_multiple_visual_pattern_distribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Balanced Dataset Distillation via Modeling Multiple Visual Pattern Distribution
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_Balanced_Dataset_Distillation_via_Modeling_Multiple_Visual_Pattern_Distribution_CVPR_2026_paper.html)  
 **代码**: https://github.com/BeCarefulOfYournaoke/BPS  
 **领域**: 模型压缩 / 数据集蒸馏  
-**关键词**: 数据集蒸馏, coreset 选择, 模式平衡, 多视觉模式建模, 跨架构泛化
+**关键词**: 数据集蒸馏, coreset 选择, 模式平衡, 多视觉模式建模, 跨架构泛化  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/balanced_dataset_distillation_via_modeling_multiple_visual_pattern_distribution/](https://papernotes.org/CVPR2026/model_compression/balanced_dataset_distillation_via_modeling_multiple_visual_pattern_distribution/)  
 
 ## 一句话总结
 本文指出现有数据集蒸馏方法普遍存在「模式失衡」（要么偏重类内主流的 class-general patterns、要么偏重边缘的 marginal patterns），提出 BPS 框架：先用层次语义结构把每个类建模成多个视觉模式的分布，再从每个模式的「中心」和「边缘」各取一半 IPC 预算构成模式平衡的 coreset，最后用知识蒸馏训练学生模型——在四个 benchmark 上全面超过此前 SOTA，且天然具备跨架构泛化和「一次建模、所有 IPC 复用」的效率优势。

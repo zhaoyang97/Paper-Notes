@@ -13,6 +13,9 @@ tags:
   - "Channel-wise Interpolation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/deep_global-sense_hard-negative_discriminative_generation_hashing_for_cross-moda/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/deep_global-sense_hard-negative_discriminative_generation_hashing_for_cross-moda/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Global-sense Hard-negative Discriminative Generation Hashing for Cross-modal Retrieval
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/QinLab-WFU/DGHDGH](https://github.com/QinLab-WFU/DGHDGH)  
 **领域**: 跨模态检索 / 跨模态哈希 / 困难负样本生成  
 **关键词**: Cross-modal Hashing, Hard Negative Generation, Graph Message Propagation, Hamming Co-space, Channel-wise Interpolation  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/deep_global-sense_hard-negative_discriminative_generation_hashing_for_cross-moda/](https://papernotes.org/ICLR2026/information_retrieval/deep_global-sense_hard-negative_discriminative_generation_hashing_for_cross-moda/)  
 
 ## 一句话总结
 DGHDGH 首次把"困难负样本生成"引入跨模态哈希，用一张跨模态结构图做双向迭代消息传播来感知**全局样本相关性**，再据此做**通道级、难度自适应**的锚-负样本插值，合成既贴近锚点又不越界到其它类别的硬负样本，从而把汉明共空间训得更有判别力。

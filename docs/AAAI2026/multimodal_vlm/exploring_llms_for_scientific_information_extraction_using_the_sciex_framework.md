@@ -13,13 +13,17 @@ tags:
   - "模块化框架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/exploring_llms_for_scientific_information_extraction_using_the_sciex_framework/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/exploring_llms_for_scientific_information_extraction_using_the_sciex_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring LLMs for Scientific Information Extraction using the SciEx Framework
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.10004](https://arxiv.org/abs/2512.10004)  
 **代码**: 无  
 **领域**: Multimodal / Information Extraction  
-**关键词**: 科学信息抽取, LLM, RAG, 多模态推理, 模块化框架
+**关键词**: 科学信息抽取, LLM, RAG, 多模态推理, 模块化框架  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/exploring_llms_for_scientific_information_extraction_using_the_sciex_framework/](https://papernotes.org/AAAI2026/multimodal_vlm/exploring_llms_for_scientific_information_extraction_using_the_sciex_framework/)  
 
 ## 一句话总结
 本文提出SciEx，一个模块化、可组合的科学信息抽取框架，将PDF解析、多模态检索、Schema引导的抽取和跨文档聚合解耦为独立组件，在医学和环境科学的143篇论文数据集上评估了GPT-4o和Gemini-2.5-Flash的抽取能力，揭示了当前LLM在跨模态推理、数值精度和领域泛化方面的系统性不足。

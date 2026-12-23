@@ -14,13 +14,17 @@ tags:
   - "奖励精度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/code_intelligence/co-evolving_llm_coder_and_unit_tester_via_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/code_intelligence/co-evolving_llm_coder_and_unit_tester_via_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Co-Evolving LLM Coder and Unit Tester via Reinforcement Learning
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.03136](https://arxiv.org/abs/2506.03136)  
 **代码**: [GitHub](https://github.com/Gen-Verse/CURE)  
 **领域**: 代码智能 / LLM推理  
-**关键词**: 自演化, 强化学习, 单元测试生成, 代码生成, 自博弈, 奖励精度
+**关键词**: 自演化, 强化学习, 单元测试生成, 代码生成, 自博弈, 奖励精度  
+**网页版**: [https://papernotes.org/NeurIPS2025/code_intelligence/co-evolving_llm_coder_and_unit_tester_via_reinforcement_learning/](https://papernotes.org/NeurIPS2025/code_intelligence/co-evolving_llm_coder_and_unit_tester_via_reinforcement_learning/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "SemlaFlow"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/interpolation-based_conditioning_of_flow_matching_models_for_bioisosteric_ligand/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/interpolation-based_conditioning_of_flow_matching_models_for_bioisosteric_ligand/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interpolation-Based Conditioning of Flow Matching Models for Bioisosteric Ligand Design
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/oxpig/cond-semla](https://github.com/oxpig/cond-semla)  
 **领域**: 计算生物学 / 3D 分子生成 / 药物设计  
 **关键词**: flow matching, 训练无关条件生成, 生物等排体设计, 药效团, SemlaFlow  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/interpolation-based_conditioning_of_flow_matching_models_for_bioisosteric_ligand/](https://papernotes.org/ICLR2026/computational_biology/interpolation-based_conditioning_of_flow_matching_models_for_bioisosteric_ligand/)  
 
 ## 一句话总结
 在预训练的 E(3)-等变 flow matching 分子生成模型上，提出两种**完全无需重训、只在推理时介入**的条件化策略——Interpolate–Integrate（软全局相似）和 Replacement Guidance（硬局部锚定），实现以参考配体/片段集为条件的生物等排体 3D 分子设计。

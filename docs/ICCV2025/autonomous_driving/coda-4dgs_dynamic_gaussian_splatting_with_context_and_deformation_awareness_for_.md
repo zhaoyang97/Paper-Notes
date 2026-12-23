@@ -13,13 +13,17 @@ tags:
   - "自动驾驶仿真"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/coda-4dgs_dynamic_gaussian_splatting_with_context_and_deformation_awareness_for_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/coda-4dgs_dynamic_gaussian_splatting_with_context_and_deformation_awareness_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoDa-4DGS: Dynamic Gaussian Splatting with Context and Deformation Awareness for Autonomous Driving
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.06744](https://arxiv.org/abs/2503.06744)  
 **代码**: 无  
 **领域**: 自动驾驶 / 3D重建  
-**关键词**: 4D高斯泼溅, 动态场景渲染, 语义自监督, 时序形变追踪, 自动驾驶仿真
+**关键词**: 4D高斯泼溅, 动态场景渲染, 语义自监督, 时序形变追踪, 自动驾驶仿真  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/coda-4dgs_dynamic_gaussian_splatting_with_context_and_deformation_awareness_for_/](https://papernotes.org/ICCV2025/autonomous_driving/coda-4dgs_dynamic_gaussian_splatting_with_context_and_deformation_awareness_for_/)  
 
 ## 一句话总结
 

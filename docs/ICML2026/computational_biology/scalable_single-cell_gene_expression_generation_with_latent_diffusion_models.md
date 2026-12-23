@@ -14,13 +14,17 @@ tags:
   - "多条件 CFG"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/scalable_single-cell_gene_expression_generation_with_latent_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/scalable_single-cell_gene_expression_generation_with_latent_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Single-Cell Gene Expression Generation with Latent Diffusion Models
 
 **会议**: ICML 2026  
 **arXiv**: [2511.02986](https://arxiv.org/abs/2511.02986)  
 **代码**: https://github.com/czi-ai/scldm (有)  
 **领域**: 计算生物学 / 单细胞转录组 / 潜在扩散模型 / Transformer VAE  
-**关键词**: 单细胞 RNA-seq, 可交换性 (exchangeability), 多头交叉注意力, 潜在扩散, 流匹配, 多条件 CFG
+**关键词**: 单细胞 RNA-seq, 可交换性 (exchangeability), 多头交叉注意力, 潜在扩散, 流匹配, 多条件 CFG  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/scalable_single-cell_gene_expression_generation_with_latent_diffusion_models/](https://papernotes.org/ICML2026/computational_biology/scalable_single-cell_gene_expression_generation_with_latent_diffusion_models/)  
 
 ## 一句话总结
 scLDM 用统一的多头交叉注意力块 (MCAB) 把可交换的基因表达数据编成固定长度、置换不变的潜变量集合，再用 DiT + 流匹配 + 联合多属性 classifier-free guidance 替代 Gaussian 先验，在多个 scRNA-seq 数据集上的重构、(有/无条件) 生成、扰动响应预测全面超过 scVI / scDiffusion / CFGen。

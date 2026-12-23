@@ -13,13 +13,17 @@ tags:
   - "高效预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/time_series/revitalizing_canonical_pre-alignment_for_irregular_multivariate_time_series_fore/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/revitalizing_canonical_pre-alignment_for_irregular_multivariate_time_series_fore/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revitalizing Canonical Pre-Alignment for Irregular Multivariate Time Series Forecasting
 
 **会议**: AAAI 2026  
 **arXiv**: [2508.01971](https://arxiv.org/abs/2508.01971)  
 **代码**: [github.com/zhouziyu02/KAFNet](https://github.com/zhouziyu02/KAFNet)  
 **领域**: 时间序列  
-**关键词**: 不规则多变量时间序列, 规范预对齐, 时间核聚合, 频域线性注意力, 高效预测
+**关键词**: 不规则多变量时间序列, 规范预对齐, 时间核聚合, 频域线性注意力, 高效预测  
+**网页版**: [https://papernotes.org/AAAI2026/time_series/revitalizing_canonical_pre-alignment_for_irregular_multivariate_time_series_fore/](https://papernotes.org/AAAI2026/time_series/revitalizing_canonical_pre-alignment_for_irregular_multivariate_time_series_fore/)  
 
 ## 一句话总结
 

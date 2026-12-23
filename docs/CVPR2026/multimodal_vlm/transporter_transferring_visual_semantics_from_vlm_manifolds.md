@@ -13,13 +13,17 @@ tags:
   - "文生视频"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/transporter_transferring_visual_semantics_from_vlm_manifolds/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/transporter_transferring_visual_semantics_from_vlm_manifolds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRANSPORTER: Transferring Visual Semantics from VLM Manifolds
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Stergiou_TRANSPORTER_Transferring_Visual_Semantics_from_VLM_Manifolds_CVPR_2026_paper.html)  
 **代码**: [项目页](https://alexandrosstergiou.github.io/TRANSPORTER)  
 **领域**: 模型可解释性 / 视频VLM / 生成式解释  
-**关键词**: VLM 可解释性, logits-to-video, 最优传输, 概念向量, 文生视频
+**关键词**: VLM 可解释性, logits-to-video, 最优传输, 概念向量, 文生视频  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/transporter_transferring_visual_semantics_from_vlm_manifolds/](https://papernotes.org/CVPR2026/multimodal_vlm/transporter_transferring_visual_semantics_from_vlm_manifolds/)  
 
 ## 一句话总结
 论文提出 logits-to-video（L2V）这一新的可解释性任务，并设计 VLM-无关的 TRANSPORTER：通过最优传输把文生视频生成器的视觉潜空间和 VLM 的语义嵌入空间耦合起来，再用一组可学习的"概念向量"把 VLM 两个对比 token（如 happy↔sad）之间的 logit 散度翻译成视频上的细粒度属性改变，从而用"生成的视频"直接、可视化地解释 VLM 到底在看什么。

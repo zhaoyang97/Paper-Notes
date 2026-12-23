@@ -7,6 +7,9 @@ tags:
   - "LLM 其他"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_nlp/structured_language_generation_model_loss_calibration_and_formatted_decoding_for/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/structured_language_generation_model_loss_calibration_and_formatted_decoding_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structured Language Generation Model: Loss Calibration and Formatted Decoding for Efficient Text
 
 - **会议**: AAAI 2026
@@ -14,6 +17,7 @@ tags:
 - **代码**: 未提供
 - **领域**: LLM评测
 - **关键词**: 结构化生成, 格式感知解码, 损失校准, 命名实体识别, 信息抽取, 低资源适配
+- **网页版**: [https://papernotes.org/AAAI2026/llm_nlp/structured_language_generation_model_loss_calibration_and_formatted_decoding_for/](https://papernotes.org/AAAI2026/llm_nlp/structured_language_generation_model_loss_calibration_and_formatted_decoding_for/)
 
 ## 一句话总结
 

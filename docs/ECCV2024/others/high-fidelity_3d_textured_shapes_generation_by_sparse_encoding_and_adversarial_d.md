@@ -12,12 +12,16 @@ tags:
   - "开放词汇"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/others/high-fidelity_3d_textured_shapes_generation_by_sparse_encoding_and_adversarial_d/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/others/high-fidelity_3d_textured_shapes_generation_by_sparse_encoding_and_adversarial_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # High-Fidelity 3D Textured Shapes Generation by Sparse Encoding and Adversarial Decoding
 
 **会议**: ECCV 2024  
 **代码**: 无（数据集发布于 [https://aigc3d.github.io/gobjaverse/](https://aigc3d.github.io/gobjaverse/)）  
 **领域**: 其他  
-**关键词**: 3D生成、纹理形状生成、稀疏编码、对抗解码、开放词汇
+**关键词**: 3D生成、纹理形状生成、稀疏编码、对抗解码、开放词汇  
+**网页版**: [https://papernotes.org/ECCV2024/others/high-fidelity_3d_textured_shapes_generation_by_sparse_encoding_and_adversarial_d/](https://papernotes.org/ECCV2024/others/high-fidelity_3d_textured_shapes_generation_by_sparse_encoding_and_adversarial_d/)  
 
 ## 一句话总结
 

@@ -14,13 +14,17 @@ tags:
   - "分水岭"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/object_detection/point2rbox-v3_self-bootstrapping_from_point_annotations_via_integrated_pseudo-la/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/point2rbox-v3_self-bootstrapping_from_point_annotations_via_integrated_pseudo-la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Point2RBox-v3: Self-Bootstrapping from Point Annotations via Integrated Pseudo-Label Refinement and Utilization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9vlS8PSGG7](https://openreview.net/forum?id=9vlS8PSGG7)  
 **代码**: https://github.com/VisionXLab/Point2RBox-v3  
 **领域**: 旋转目标检测 / 弱监督检测  
-**关键词**: 点监督, 旋转目标检测, 伪标签, 标签分配, SAM, 分水岭
+**关键词**: 点监督, 旋转目标检测, 伪标签, 标签分配, SAM, 分水岭  
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/point2rbox-v3_self-bootstrapping_from_point_annotations_via_integrated_pseudo-la/](https://papernotes.org/ICLR2026/object_detection/point2rbox-v3_self-bootstrapping_from_point_annotations_via_integrated_pseudo-la/)  
 
 ## 一句话总结
 针对"只用一个点标注训练旋转框检测器"这一弱监督任务，本文提出 Point2RBox-v3，用渐进式标签分配（PLA）把伪标签里的尺度信息喂给 FPN 多层标签分配、并用先验引导的动态掩码损失（PGDM-Loss）让 SAM 管稀疏场景、分水岭管密集场景，在 DOTA-v1.0 等六个遥感基准上把点监督旋转检测推到新 SOTA（DOTA-v1.0 两阶段 66.09%）。

@@ -13,13 +13,17 @@ tags:
   - "推理效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/autonomous_driving/expertad_enhancing_autonomous_driving_systems_with_mixture_of_experts/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/expertad_enhancing_autonomous_driving_systems_with_mixture_of_experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExpertAD: Enhancing Autonomous Driving Systems with Mixture of Experts
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.11740](https://arxiv.org/abs/2511.11740)  
 **代码**: 无  
 **领域**: 自动驾驶  
-**关键词**: 端到端自动驾驶, 混合专家, 感知适配, 稀疏注意力, 推理效率
+**关键词**: 端到端自动驾驶, 混合专家, 感知适配, 稀疏注意力, 推理效率  
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/expertad_enhancing_autonomous_driving_systems_with_mixture_of_experts/](https://papernotes.org/AAAI2026/autonomous_driving/expertad_enhancing_autonomous_driving_systems_with_mixture_of_experts/)  
 
 ## 一句话总结
 

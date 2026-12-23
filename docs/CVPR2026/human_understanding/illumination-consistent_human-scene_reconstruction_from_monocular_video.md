@@ -14,13 +14,17 @@ tags:
   - "光照体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/illumination-consistent_human-scene_reconstruction_from_monocular_video/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/illumination-consistent_human-scene_reconstruction_from_monocular_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Illumination-Consistent Human-Scene Reconstruction from Monocular Video
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_Illumination-Consistent_Human-Scene_Reconstruction_from_Monocular_Video_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 人体理解  
-**关键词**: 单目视频重建、人-场景联合、3D高斯泼溅、可重光照人体、阴影估计、光照体
+**关键词**: 单目视频重建、人-场景联合、3D高斯泼溅、可重光照人体、阴影估计、光照体  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/illumination-consistent_human-scene_reconstruction_from_monocular_video/](https://papernotes.org/CVPR2026/human_understanding/illumination-consistent_human-scene_reconstruction_from_monocular_video/)  
 
 ## 一句话总结
 本文用 3DGS 从单目视频联合重建可驱动人体与静态场景，核心是引入一个"光照体（light volume）"提供空间变化的局部光照线索做人体 PBR、再用隐式阴影模块把人投到场景上的软阴影解耦出来，从而做到人-场景在光照与阴影上一致，并支持重光照与跨场景合成。

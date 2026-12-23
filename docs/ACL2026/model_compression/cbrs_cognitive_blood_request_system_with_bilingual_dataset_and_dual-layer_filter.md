@@ -13,13 +13,17 @@ tags:
   - "信息提取"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/model_compression/cbrs_cognitive_blood_request_system_with_bilingual_dataset_and_dual-layer_filter/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/cbrs_cognitive_blood_request_system_with_bilingual_dataset_and_dual-layer_filter/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CBRS: Cognitive Blood Request System with Bilingual Dataset and Dual-Layer Filtering
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.16665](https://arxiv.org/abs/2604.16665)  
 **代码**: [GitHub](https://github.com/aaniksahaa/CBRS)  
 **领域**: 模型压缩  
-**关键词**: 血液捐献请求, 双语数据集, 双层过滤, 低资源语言, 信息提取
+**关键词**: 血液捐献请求, 双语数据集, 双层过滤, 低资源语言, 信息提取  
+**网页版**: [https://papernotes.org/ACL2026/model_compression/cbrs_cognitive_blood_request_system_with_bilingual_dataset_and_dual-layer_filter/](https://papernotes.org/ACL2026/model_compression/cbrs_cognitive_blood_request_system_with_bilingual_dataset_and_dual-layer_filter/)  
 
 ## 一句话总结
 CBRS 提出一个多平台框架，通过双层过滤架构（轻量分类器 + LLM）从社交媒体消息流中高效检测并解析血液捐献请求，构建了首个包含 11K 条孟加拉语-英语-转写孟加拉语的血液捐献请求数据集，LoRA 微调的 Llama-3.2-3B 在解析任务上达到 92% 零样本准确率。

@@ -13,13 +13,17 @@ tags:
   - "负余弦调度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/boosting_open_set_recognition_performance_through_modulated_representation_learn/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/boosting_open_set_recognition_performance_through_modulated_representation_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosting Open Set Recognition Performance through Modulated Representation Learning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=vpBKry7kL5](https://openreview.net/forum?id=vpBKry7kL5)  
 **代码**: https://github.com/amit31416/NegCosSch/  
 **领域**: 自监督 / 表示学习 / 开集识别  
-**关键词**: 开集识别, 温度调度, 表示学习, 对比损失, 负余弦调度
+**关键词**: 开集识别, 温度调度, 表示学习, 对比损失, 负余弦调度  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/boosting_open_set_recognition_performance_through_modulated_representation_learn/](https://papernotes.org/ICLR2026/self_supervised/boosting_open_set_recognition_performance_through_modulated_representation_learn/)  
 
 ## 一句话总结
 这篇论文指出几乎所有开集识别（OSR）方法都给 logits 用一个**固定温度** $\tau$，导致模型只能停在「实例级特征」和「类级特征」频谱的某一点；作者提出在训练过程中**调度温度**（核心是新颖的负余弦调度 NegCosSch），让模型先用低温画出粗决策边界、再升温把同类样本收紧，从而在不增加任何计算开销的前提下，把开集和闭集性能一起提升，尤其在更难的语义偏移基准（SSB）上收益最大。

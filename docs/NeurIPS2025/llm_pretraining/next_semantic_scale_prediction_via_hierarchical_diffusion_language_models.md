@@ -13,13 +13,17 @@ tags:
   - "CTMC"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_pretraining/next_semantic_scale_prediction_via_hierarchical_diffusion_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/next_semantic_scale_prediction_via_hierarchical_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Next Semantic Scale Prediction via Hierarchical Diffusion Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.08632](https://arxiv.org/abs/2510.08632)  
 **代码**: [https://github.com/zhouc20/HDLM](https://github.com/zhouc20/HDLM)  
 **领域**: Image Generation / Diffusion Language Model  
-**关键词**: 离散扩散模型, 层级词汇表, 语义尺度预测, 语言建模, CTMC
+**关键词**: 离散扩散模型, 层级词汇表, 语义尺度预测, 语言建模, CTMC  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/next_semantic_scale_prediction_via_hierarchical_diffusion_language_models/](https://papernotes.org/NeurIPS2025/llm_pretraining/next_semantic_scale_prediction_via_hierarchical_diffusion_language_models/)  
 
 ## 一句话总结
 

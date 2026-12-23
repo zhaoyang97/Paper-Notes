@@ -13,13 +13,17 @@ tags:
   - "提示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/reward_is_enough_llms_are_in-context_reinforcement_learners/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/reward_is_enough_llms_are_in-context_reinforcement_learners/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reward is Enough: LLMs are In-Context Reinforcement Learners
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=keCXNHOe4W](https://openreview.net/forum?id=keCXNHOe4W)  
 **代码**: 无  
 **领域**: 强化学习 / 测试时扩展 / LLM 推理  
-**关键词**: 上下文强化学习, ICRL, 测试时自我改进, 标量奖励, 多轮 prompting
+**关键词**: 上下文强化学习, ICRL, 测试时自我改进, 标量奖励, 多轮 prompting  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/reward_is_enough_llms_are_in-context_reinforcement_learners/](https://papernotes.org/ICLR2026/reinforcement_learning/reward_is_enough_llms_are_in-context_reinforcement_learners/)  
 
 ## 一句话总结
 本文发现 LLM 在推理阶段就能涌现出强化学习行为（in-context RL，ICRL）：只需把过去的回答和对应的标量奖励拼进上下文、反复多轮 prompting，模型的回答质量就会随上下文增长而单调提升，在 Game of 24、创意写作、ScienceWorld、AIME/HMMT 上显著超过 Self-Refine 和 Reflexion，且即使奖励由模型自己打分也依然有效。

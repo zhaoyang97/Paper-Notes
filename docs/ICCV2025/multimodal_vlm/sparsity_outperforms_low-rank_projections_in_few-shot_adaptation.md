@@ -13,13 +13,17 @@ tags:
   - "参数高效微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/sparsity_outperforms_low-rank_projections_in_few-shot_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/sparsity_outperforms_low-rank_projections_in_few-shot_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparsity Outperforms Low-Rank Projections in Few-Shot Adaptation
 
 **会议**: ICCV 2025  
 **arXiv**: [2504.12436](https://arxiv.org/abs/2504.12436)  
 **代码**: [https://github.com/nairouz/SO](https://github.com/nairouz/SO)  
 **领域**: 多模态VLM  
-**关键词**: 稀疏优化, 少样本适配, CLIP, 低秩分解, 参数高效微调
+**关键词**: 稀疏优化, 少样本适配, CLIP, 低秩分解, 参数高效微调  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/sparsity_outperforms_low-rank_projections_in_few-shot_adaptation/](https://papernotes.org/ICCV2025/multimodal_vlm/sparsity_outperforms_low-rank_projections_in_few-shot_adaptation/)  
 
 ## 一句话总结
 提出稀疏优化（SO）框架，通过动态稀疏梯度选择和基于重要性的动量剪枝来替代低秩适配方法（如LoRA），在11个数据集上的少样本VLM适配任务中实现了SOTA，同时降低了内存开销。

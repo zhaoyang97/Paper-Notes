@@ -13,13 +13,17 @@ tags:
   - "自适应学习率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/on_the_convergence_rate_of_lora_gradient_descent/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/on_the_convergence_rate_of_lora_gradient_descent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Convergence Rate of LoRA Gradient Descent
 
 **会议**: ICML 2026  
 **arXiv**: [2512.18248](https://arxiv.org/abs/2512.18248)  
 **代码**: https://github.com/siqiaomu/lora  
 **领域**: 优化理论 / LLM 高效微调 / LoRA  
-**关键词**: LoRA、收敛分析、非 Lipschitz 平滑、Burer-Monteiro、自适应学习率
+**关键词**: LoRA、收敛分析、非 Lipschitz 平滑、Burer-Monteiro、自适应学习率  
+**网页版**: [https://papernotes.org/ICML2026/optimization/on_the_convergence_rate_of_lora_gradient_descent/](https://papernotes.org/ICML2026/optimization/on_the_convergence_rate_of_lora_gradient_descent/)  
 
 ## 一句话总结
 本文首次在不假设 adapter 矩阵有界、不要求重参数化损失 Lipschitz 平滑的前提下，证明了原始 LoRA 梯度下降的最小梯度范数以 $O(1/\log T)$ 速率收敛（若参数范数有界则恢复经典 $O(1/T)$），并据此设计了与理论严格对应的自适应/归一化学习率，在 logistic regression、ResNet-18、TinyLlama 上验证了训练加速与稳定性提升。

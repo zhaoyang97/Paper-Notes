@@ -14,13 +14,17 @@ tags:
   - "自监督学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/autonomous_driving/dino-foresight_looking_into_the_future_with_dino/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/dino-foresight_looking_into_the_future_with_dino/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DINO-Foresight: Looking into the Future with DINO
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2412.11673](https://arxiv.org/abs/2412.11673)  
 **主页**: [https://dino-foresight.github.io/](https://dino-foresight.github.io/)
 **领域**: 自动驾驶  
-**关键词**: Future Prediction, VFM Feature Forecasting, DINOv2, Multi-Task Dense Prediction, Masked Feature Transformer, Self-Supervised Learning
+**关键词**: Future Prediction, VFM Feature Forecasting, DINOv2, Multi-Task Dense Prediction, Masked Feature Transformer, Self-Supervised Learning  
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/dino-foresight_looking_into_the_future_with_dino/](https://papernotes.org/NeurIPS2025/autonomous_driving/dino-foresight_looking_into_the_future_with_dino/)  
 
 ## 一句话总结
 

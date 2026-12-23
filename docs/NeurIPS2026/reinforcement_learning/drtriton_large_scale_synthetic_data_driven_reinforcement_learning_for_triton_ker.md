@@ -12,12 +12,16 @@ tags:
   - "解耦奖励策略优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/reinforcement_learning/drtriton_large_scale_synthetic_data_driven_reinforcement_learning_for_triton_ker/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/drtriton_large_scale_synthetic_data_driven_reinforcement_learning_for_triton_ker/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DRTriton: Large-Scale Synthetic Data Driven Reinforcement Learning for Triton Kernel Generation
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.21465](https://arxiv.org/abs/2603.21465)  
 **领域**: 强化学习  
-**关键词**: Triton算子生成, 强化学习, 合成数据, 约束满足问题, 解耦奖励策略优化
+**关键词**: Triton算子生成, 强化学习, 合成数据, 约束满足问题, 解耦奖励策略优化  
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/drtriton_large_scale_synthetic_data_driven_reinforcement_learning_for_triton_ker/](https://papernotes.org/NeurIPS2026/reinforcement_learning/drtriton_large_scale_synthetic_data_driven_reinforcement_learning_for_triton_ker/)  
 
 ## 一句话总结
 DRTriton 通过 CSP-DAG 算法大规模合成满足张量形状约束的 PyTorch 计算图，结合解耦正确性与加速比奖励的课程强化学习（DRPO）与测试期算子融合搜索，使 7B 语言模型在 KernelBench Level 2 任务上取得 92% 的算子加速率。

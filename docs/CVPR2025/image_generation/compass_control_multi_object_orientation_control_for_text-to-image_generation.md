@@ -13,13 +13,17 @@ tags:
   - "注意力约束"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/compass_control_multi_object_orientation_control_for_text-to-image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/compass_control_multi_object_orientation_control_for_text-to-image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compass Control: Multi Object Orientation Control for Text-to-Image Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.06752](https://arxiv.org/abs/2504.06752)  
 **代码**: 无  
 **领域**: 3D视觉 / 可控图像生成  
-**关键词**: 方向控制, 文本到图像生成, 扩散模型, 多物体场景, 注意力约束
+**关键词**: 方向控制, 文本到图像生成, 扩散模型, 多物体场景, 注意力约束  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/compass_control_multi_object_orientation_control_for_text-to-image_generation/](https://papernotes.org/CVPR2025/image_generation/compass_control_multi_object_orientation_control_for_text-to-image_generation/)  
 
 ## 一句话总结
 

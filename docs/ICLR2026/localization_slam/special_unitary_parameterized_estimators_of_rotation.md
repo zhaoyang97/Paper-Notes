@@ -13,13 +13,17 @@ tags:
   - "旋转表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/localization_slam/special_unitary_parameterized_estimators_of_rotation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/localization_slam/special_unitary_parameterized_estimators_of_rotation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Special Unitary Parameterized Estimators of Rotation
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=VaS6xcDrTb](https://openreview.net/forum?id=VaS6xcDrTb)  
 **代码**: https://github.com/akschion/SUPER  
 **领域**: 几何匹配与定位  
-**关键词**: 旋转估计, Wahba问题, SU(2), SO(3), 旋转表示
+**关键词**: 旋转估计, Wahba问题, SU(2), SO(3), 旋转表示  
+**网页版**: [https://papernotes.org/ICLR2026/localization_slam/special_unitary_parameterized_estimators_of_rotation/](https://papernotes.org/ICLR2026/localization_slam/special_unitary_parameterized_estimators_of_rotation/)  
 
 ## 一句话总结
 本文用特殊酉矩阵 $SU(2)$ 重新推导经典 Wahba 旋转估计问题，得到线性四元数约束、两点闭式解和两个面向神经网络的连续旋转表示，其中 2-vec 在同维度下通常优于 Gram-Schmidt，QuadMobius 在多个旋转学习任务上达到或接近最优结果。

@@ -13,13 +13,17 @@ tags:
   - "参数高效微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/reinforcement_learning/geora_geometry-aware_low-rank_adaptation_for_rlvr/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/geora_geometry-aware_low-rank_adaptation_for_rlvr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoRA: Geometry-Aware Low-Rank Adaptation for RLVR
 
 **会议**: ACL 2026  
 **arXiv**: [2601.09361](https://arxiv.org/abs/2601.09361)  
 **代码**: 无  
 **领域**: 参数高效微调 / 强化学习推理  
-**关键词**: 低秩适配, RLVR, 几何感知, SVD初始化, 参数高效微调
+**关键词**: 低秩适配, RLVR, 几何感知, SVD初始化, 参数高效微调  
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/geora_geometry-aware_low-rank_adaptation_for_rlvr/](https://papernotes.org/ACL2026/reinforcement_learning/geora_geometry-aware_low-rank_adaptation_for_rlvr/)  
 
 ## 一句话总结
 

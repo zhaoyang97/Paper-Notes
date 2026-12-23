@@ -13,13 +13,17 @@ tags:
   - "零样本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/orionedit_bridging_reference_and_source_images_for_generalized_cross-image_editi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/orionedit_bridging_reference_and_source_images_for_generalized_cross-image_editi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OrionEdit: Bridging Reference and Source Images for Generalized Cross-Image Editing
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_OrionEdit_Bridging_Reference_and_Source_Images_for_Generalized_Cross-Image_Editing_CVPR_2026_paper.html)  
 **代码**: https://github.com/cityuhkai/OrionEdit  
 **领域**: 图像生成 / 扩散模型 / 跨图像编辑  
-**关键词**: 跨图像编辑, 正交子空间解耦, 反向因果注意力, 多参考图编辑, 零样本
+**关键词**: 跨图像编辑, 正交子空间解耦, 反向因果注意力, 多参考图编辑, 零样本  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/orionedit_bridging_reference_and_source_images_for_generalized_cross-image_editi/](https://papernotes.org/CVPR2026/image_generation/orionedit_bridging_reference_and_source_images_for_generalized_cross-image_editi/)  
 
 ## 一句话总结
 OrionEdit 把"用一张图编辑另一张图"统一成**跨图像编辑（Cross-Image Editing）**范式——给定一张源图和一张或多张参考图，把参考的视觉属性（身份、纹理、风格）有选择地迁移到源图上，同时保住源图的结构与构图；它用**对称正交子空间解耦**让不同分支（源/参考/合成）各占互不干扰的低秩"房间"，再用**反向因果信息流掩码**强制信息只能沿 参考→源→合成 单向流动，从而在标准扩散骨干上实现零样本多参考编辑，开源指标接近 GPT-4o 这类闭源模型。

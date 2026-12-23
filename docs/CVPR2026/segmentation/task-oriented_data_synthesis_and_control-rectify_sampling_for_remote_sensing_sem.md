@@ -13,13 +13,17 @@ tags:
   - "流匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/task-oriented_data_synthesis_and_control-rectify_sampling_for_remote_sensing_sem/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/task-oriented_data_synthesis_and_control-rectify_sampling_for_remote_sensing_sem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task-Oriented Data Synthesis and Control-Rectify Sampling for Remote Sensing Semantic Segmentation
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.16740](https://arxiv.org/abs/2512.16740)  
 **代码**: [GitHub](https://github.com/Yunkai-Yang/crfm)  
 **领域**: 分割 / 遥感图像  
-**关键词**: 遥感语义分割, 数据合成, 可控生成, 扩散模型, 流匹配
+**关键词**: 遥感语义分割, 数据合成, 可控生成, 扩散模型, 流匹配  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/task-oriented_data_synthesis_and_control-rectify_sampling_for_remote_sensing_sem/](https://papernotes.org/CVPR2026/segmentation/task-oriented_data_synthesis_and_control-rectify_sampling_for_remote_sensing_sem/)  
 
 ## 一句话总结
 

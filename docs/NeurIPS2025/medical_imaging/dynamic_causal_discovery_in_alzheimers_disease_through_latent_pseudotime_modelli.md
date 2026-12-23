@@ -14,6 +14,9 @@ tags:
   - "生物标志物"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/dynamic_causal_discovery_in_alzheimers_disease_through_latent_pseudotime_modelli/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/dynamic_causal_discovery_in_alzheimers_disease_through_latent_pseudotime_modelli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Causal Discovery in Alzheimer's Disease through Latent Pseudotime Modelling
 
 **会议**: NEURIPS2025  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 医学图像  
 **关键词**: 因果发现, 阿尔茨海默病, 贝叶斯网络, 伪时间, 时变因果图, 生物标志物  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/dynamic_causal_discovery_in_alzheimers_disease_through_latent_pseudotime_modelli/](https://papernotes.org/NeurIPS2025/medical_imaging/dynamic_causal_discovery_in_alzheimers_disease_through_latent_pseudotime_modelli/)  
 
 ## 一句话总结
 将 BN-LTE（贝叶斯网络+潜在时间嵌入）应用于 ADNI 真实 AD 数据，推断随疾病伪时间演变的动态因果图，伪时间预测诊断 AUC 0.82 远超年龄 0.59，并揭示了新型生物标志物 NfL/GFAP 与传统 AD 标志物之间的动态因果关系。

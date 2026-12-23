@@ -13,12 +13,16 @@ tags:
   - "提示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/vocabulary_scaling_law_tuning_open-vocabulary_predictors_for_their_openness/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/vocabulary_scaling_law_tuning_open-vocabulary_predictors_for_their_openness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vocabulary Scaling Law: Tuning Open-vocabulary Predictors for Their Openness
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Vocabulary_Scaling_Law_Tuning_Open-vocabulary_Predictors_for_Their_Openness_CVPR_2026_paper.html)  
 **领域**: 多模态VLM  
-**关键词**: CLIP开放词表、词表缩放律、stability/extensibility、子模优化、prompt微调
+**关键词**: CLIP开放词表、词表缩放律、stability/extensibility、子模优化、prompt微调  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/vocabulary_scaling_law_tuning_open-vocabulary_predictors_for_their_openness/](https://papernotes.org/CVPR2026/multimodal_vlm/vocabulary_scaling_law_tuning_open-vocabulary_predictors_for_their_openness/)  
 
 ## 一句话总结
 本文把 CLIP 在「词表不断扩张」时维持旧类精度（stability）和零样本认新类能力（extensibility）这两件事，理论上证明它们都被「在完整开放词表宇宙 $U$ 上的预测置信度」所下界，由此推出三条调优原则（覆盖整个 $U$、只调类名嵌入、对训练/开放类名嵌入加正交约束），并落地为一个用子模贪心选小子集来近似 $U$ 的微调方法 SVFT，在 stability 和 extensibility 上同时显著超过现有微调方法。

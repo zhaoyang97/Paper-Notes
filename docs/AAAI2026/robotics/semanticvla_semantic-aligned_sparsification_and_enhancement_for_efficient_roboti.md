@@ -13,13 +13,17 @@ tags:
   - "高效推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/robotics/semanticvla_semantic-aligned_sparsification_and_enhancement_for_efficient_roboti/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/semanticvla_semantic-aligned_sparsification_and_enhancement_for_efficient_roboti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SemanticVLA: Semantic-Aligned Sparsification and Enhancement for Efficient Robotic Manipulation
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.10518](https://arxiv.org/abs/2511.10518)  
 **代码**: 无  
 **领域**: 机器人  
-**关键词**: VLA模型, 视觉稀疏化, 机器人操控, 语义对齐, 高效推理
+**关键词**: VLA模型, 视觉稀疏化, 机器人操控, 语义对齐, 高效推理  
+**网页版**: [https://papernotes.org/AAAI2026/robotics/semanticvla_semantic-aligned_sparsification_and_enhancement_for_efficient_roboti/](https://papernotes.org/AAAI2026/robotics/semanticvla_semantic-aligned_sparsification_and_enhancement_for_efficient_roboti/)  
 
 ## 一句话总结
 

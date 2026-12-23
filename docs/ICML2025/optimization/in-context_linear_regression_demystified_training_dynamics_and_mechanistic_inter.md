@@ -13,13 +13,17 @@ tags:
   - "机制可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/optimization/in-context_linear_regression_demystified_training_dynamics_and_mechanistic_inter/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/in-context_linear_regression_demystified_training_dynamics_and_mechanistic_inter/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In-Context Linear Regression Demystified: Training Dynamics and Mechanistic Interpretability of Multi-Head Softmax Attention
 
 **会议**: ICML 2025  
 **arXiv**: [2503.12734](https://arxiv.org/abs/2503.12734)  
 **代码**: 无  
 **领域**: 优化  
-**关键词**: 上下文学习, transformer, multi-head attention, 训练动态, 机制可解释性
+**关键词**: 上下文学习, transformer, multi-head attention, 训练动态, 机制可解释性  
+**网页版**: [https://papernotes.org/ICML2025/optimization/in-context_linear_regression_demystified_training_dynamics_and_mechanistic_inter/](https://papernotes.org/ICML2025/optimization/in-context_linear_regression_demystified_training_dynamics_and_mechanistic_inter/)  
 
 ## 一句话总结
 本文通过理论分析和大量实验揭示了多头 softmax attention 在线性回归 ICL 任务上训练后涌现出优雅的注意力模式（KQ 对角均匀、OV 仅关注最后一项且零和），进而证明这些结构使模型近似实现了去偏梯度下降预测器，接近贝叶斯最优。

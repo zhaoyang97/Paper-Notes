@@ -14,6 +14,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/optimization/the_symmetries_of_three-layer_relu_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/the_symmetries_of_three-layer_relu_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Symmetries of Three-Layer ReLU Networks
 
 **会议**: NeurIPS 2026  
@@ -21,7 +24,8 @@ date: 2026-10-30
 **OpenReview**: [https://openreview.net/forum?id=jEWygfjB4I](https://openreview.net/forum?id=jEWygfjB4I)  
 **论文**: [https://arxiv.org/abs/2605.18319](https://arxiv.org/abs/2605.18319)  
 **领域**: 其他  
-**关键词**: ReLU网络、参数对称性、参数纤维、可识别性、热带多面体几何
+**关键词**: ReLU网络、参数对称性、参数纤维、可识别性、热带多面体几何  
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/the_symmetries_of_three-layer_relu_networks/](https://papernotes.org/NeurIPS2026/optimization/the_symmetries_of_three-layer_relu_networks/)  
 
 ## 一句话总结
 本文用输出函数的断点几何刻画三层瓶颈 ReLU 网络的泛型参数纤维，找出置换和正缩放以外的跨层对称性，给出多项式时间的函数等价性判定，并区分哪些对称性会诱导梯度流的局部守恒量。

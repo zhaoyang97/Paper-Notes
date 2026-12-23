@@ -14,13 +14,17 @@ tags:
   - "CultureScore"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/recommender/culinary_crossroads_a_rag_framework_for_enhancing_diversity_in_cross-cultural_re/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/recommender/culinary_crossroads_a_rag_framework_for_enhancing_diversity_in_cross-cultural_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Culinary Crossroads: A RAG Framework for Enhancing Diversity in Cross-Cultural Recipe Adaptation
 
 **会议**: ACL 2026  
 **arXiv**: [2507.21934](https://arxiv.org/abs/2507.21934)  
 **代码**: <https://github.com/TenneyHu/CARRIAGE>  
 **领域**: 推荐 / RAG / 跨文化生成  
-**关键词**: 跨文化菜谱适配、RAG、多样性、MMR、对比上下文、CultureScore
+**关键词**: 跨文化菜谱适配、RAG、多样性、MMR、对比上下文、CultureScore  
+**网页版**: [https://papernotes.org/ACL2026/recommender/culinary_crossroads_a_rag_framework_for_enhancing_diversity_in_cross-cultural_re/](https://papernotes.org/ACL2026/recommender/culinary_crossroads_a_rag_framework_for_enhancing_diversity_in_cross-cultural_re/)  
 
 ## 一句话总结
 作者发现标准 RAG 在创意任务上"给了多样上下文也产出不多样"，于是设计 plug-and-play 的 CARRIAGE：查询重写 + diversity-aware MMR 重排 + sliding-window 动态上下文 + 对比性上下文注入，把"上下文多样性"真正传导到"输出多样性"，在西班牙语跨国菜谱适配上同时改善 lexical/semantic/ingredient diversity 与 CultureScore，对 closed-book LLM 达到 Pareto efficiency。

@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/rmnp_row-momentum_normalized_preconditioning_for_scalable_matrix-based_optimizat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/rmnp_row-momentum_normalized_preconditioning_for_scalable_matrix-based_optimizat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RMNP: Row-Momentum Normalized Preconditioning for Scalable Matrix-Based Optimization
 
 **会议**: ICML 2026  
 **arXiv**: [2603.20527](https://arxiv.org/abs/2603.20527)  
 **代码**: 论文正文提到「Our code is available at this link」  
 **领域**: 优化算法 / LLM 预训练  
-**关键词**: Preconditioning, Muon, Newton-Schulz, 行归一化, Transformer Hessian
+**关键词**: Preconditioning, Muon, Newton-Schulz, 行归一化, Transformer Hessian  
+**网页版**: [https://papernotes.org/ICML2026/optimization/rmnp_row-momentum_normalized_preconditioning_for_scalable_matrix-based_optimizat/](https://papernotes.org/ICML2026/optimization/rmnp_row-momentum_normalized_preconditioning_for_scalable_matrix-based_optimizat/)  
 
 ## 一句话总结
 本文基于 Transformer 层级 Hessian 的「行块对角占优」结构，把 Muon 优化器里昂贵的 Newton-Schulz 正交化换成一次行级 $\ell_2$ 归一化，将每步预条件复杂度从 $\mathcal{O}(mn\min(m,n))$ 降到 $\mathcal{O}(mn)$，在 GPT-2 / LLaMA 预训练上 wall-clock 提速 13–44×、ppl 不降反略升。

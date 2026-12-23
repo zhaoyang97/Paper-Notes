@@ -13,13 +13,17 @@ tags:
   - "隐空间采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/geosane_learning_geospatial_representations_from_models_not_data/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/geosane_learning_geospatial_representations_from_models_not_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoSANE: Learning Geospatial Representations from Models, Not Data
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hanna_GeoSANE_Learning_Geospatial_Representations_from_Models_Not_Data_CVPR_2026_paper.html)  
 **代码**: https://hsg-aiml.github.io/GeoSANE/  
 **领域**: 遥感 / 权重空间学习  
-**关键词**: 遥感基础模型, 权重空间学习, 模型铸造, 权重生成, 隐空间采样
+**关键词**: 遥感基础模型, 权重空间学习, 模型铸造, 权重生成, 隐空间采样  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/geosane_learning_geospatial_representations_from_models_not_data/](https://papernotes.org/CVPR2026/remote_sensing/geosane_learning_geospatial_representations_from_models_not_data/)  
 
 ## 一句话总结
 GeoSANE 把 103 个现成遥感模型的**权重本身**当成训练数据，用一个权重空间自编码器学到所有模型共享的隐表示，然后按目标架构从隐空间采样、解码出"开箱即可微调"的新模型权重——把遥感预训练从"从卫星数据学"转成了"从模型学"，生成的模型在分类/分割/检测十个数据集上稳超从头训练、匹敌甚至超过 SOTA 遥感基础模型。

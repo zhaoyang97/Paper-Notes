@@ -12,13 +12,17 @@ tags:
   - "Boltzmann 采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/metadns_enhancing_exploration_in_discrete_neural_samplers_via_well-tempered_meta/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/metadns_enhancing_exploration_in_discrete_neural_samplers_via_well-tempered_meta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MetaDNS: Enhancing Exploration in Discrete Neural Samplers via Well-Tempered Metadynamics
 
 **会议**: ICML 2026  
 **arXiv**: [2605.21722](https://arxiv.org/abs/2605.21722)  
 **代码**: https://github.com/xiaochendu/metadns  
 **领域**: 统计物理 / 神经采样器 / 增强采样  
-**关键词**: 离散扩散、Metadynamics、模式塌缩、自由能重构、Boltzmann 采样
+**关键词**: 离散扩散、Metadynamics、模式塌缩、自由能重构、Boltzmann 采样  
+**网页版**: [https://papernotes.org/ICML2026/others/metadns_enhancing_exploration_in_discrete_neural_samplers_via_well-tempered_meta/](https://papernotes.org/ICML2026/others/metadns_enhancing_exploration_in_discrete_neural_samplers_via_well-tempered_meta/)  
 
 ## 一句话总结
 把分子动力学里的「well-tempered metadynamics」搬进离散神经采样器，用一个沿低维 collective variable 累积的历史相关偏置势 $V_t(s)$ 推平已访问的能谷，强迫 MDNS 类模型跨越能垒、覆盖多模态 Boltzmann 分布，并用重要性重加权保留无偏估计。

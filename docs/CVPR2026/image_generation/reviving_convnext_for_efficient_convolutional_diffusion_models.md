@@ -12,6 +12,9 @@ tags:
   - "高效生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/reviving_convnext_for_efficient_convolutional_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/reviving_convnext_for_efficient_convolutional_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reviving ConvNeXt for Efficient Convolutional Diffusion Models
 
 **会议**: CVPR 2026  
@@ -19,7 +22,8 @@ tags:
 **代码**: 有（官方实现已公开）  
 **领域**: 图像生成  
 **关键词**: 扩散模型, ConvNeXt, 全卷积, 高效生成, 图像生成  
-**机构**: KAIST, ETH Zürich, ISTI-CNR, University of Pisa
+**机构**: KAIST, ETH Zürich, ISTI-CNR, University of Pisa  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/reviving_convnext_for_efficient_convolutional_diffusion_models/](https://papernotes.org/CVPR2026/image_generation/reviving_convnext_for_efficient_convolutional_diffusion_models/)  
 
 ## 一句话总结
 本文提出FCDM（Fully Convolutional Diffusion Model），将ConvNeXt架构适配为条件扩散模型backbone，仅用DiT-XL 50%的FLOPs即可在ImageNet上达到竞争性FID（2.03），且能在4块RTX 4090上训练XL模型，展示了全卷积架构在生成建模中被严重低估的效率优势。

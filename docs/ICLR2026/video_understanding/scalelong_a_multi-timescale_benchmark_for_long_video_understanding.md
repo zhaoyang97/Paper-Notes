@@ -13,13 +13,17 @@ tags:
   - "U 型曲线"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/scalelong_a_multi-timescale_benchmark_for_long_video_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/scalelong_a_multi-timescale_benchmark_for_long_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ScaleLong: A Multi-Timescale Benchmark for Long Video Understanding
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=95sD6KKq51](https://openreview.net/forum?id=95sD6KKq51)  
 **代码**: https://github.com/multimodal-art-projection/ScaleLong  
 **领域**: 视频理解  
-**关键词**: 长视频理解, 多时间尺度, MLLM 评测, 同视频内问答, U 型曲线
+**关键词**: 长视频理解, 多时间尺度, MLLM 评测, 同视频内问答, U 型曲线  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/scalelong_a_multi-timescale_benchmark_for_long_video_understanding/](https://papernotes.org/ICLR2026/video_understanding/scalelong_a_multi-timescale_benchmark_for_long_video_understanding/)  
 
 ## 一句话总结
 ScaleLong 提出首个把 Clip / Shot / Event / Story 四个时间尺度的问题**全部嵌入同一段长视频**的评测基准，从而在内容固定的前提下直接对比 MLLM 在不同时间粒度上的能力，并在 23 个模型上揭示出一条稳定的 U 型性能曲线（两端高、中间塌）。

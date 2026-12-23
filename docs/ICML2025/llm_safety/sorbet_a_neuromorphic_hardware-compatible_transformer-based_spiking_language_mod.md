@@ -13,13 +13,17 @@ tags:
   - "binary weight"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/sorbet_a_neuromorphic_hardware-compatible_transformer-based_spiking_language_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/sorbet_a_neuromorphic_hardware-compatible_transformer-based_spiking_language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sorbet: A Neuromorphic Hardware-Compatible Transformer-Based Spiking Language Model
 
 **会议**: ICML 2025  
 **arXiv**: [2409.15298](https://arxiv.org/abs/2409.15298)  
 **代码**: [github.com/Kaiwen-Tang/Sorbet](https://github.com/Kaiwen-Tang/Sorbet)  
 **领域**: AI安全 / 模型效率 / 脉冲神经网络  
-**关键词**: spiking neural network, neuromorphic hardware, transformer, energy efficiency, binary weight
+**关键词**: spiking neural network, neuromorphic hardware, transformer, energy efficiency, binary weight  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/sorbet_a_neuromorphic_hardware-compatible_transformer-based_spiking_language_mod/](https://papernotes.org/ICML2025/llm_safety/sorbet_a_neuromorphic_hardware-compatible_transformer-based_spiking_language_mod/)  
 
 ## 一句话总结
 

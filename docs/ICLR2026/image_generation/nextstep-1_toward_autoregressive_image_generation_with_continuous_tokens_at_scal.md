@@ -13,6 +13,9 @@ tags:
   - "文生图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/nextstep-1_toward_autoregressive_image_generation_with_continuous_tokens_at_scal/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/nextstep-1_toward_autoregressive_image_generation_with_continuous_tokens_at_scal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NextStep-1: Toward Autoregressive Image Generation with Continuous Tokens at Scale
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/stepfun-ai/NextStep-1](https://github.com/stepfun-ai/NextStep-1)  
 **领域**: 图像生成 / 自回归生成 / 多模态  
 **关键词**: 自回归图像生成, 连续 token, Flow Matching, 图像 tokenizer, 文生图  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/nextstep-1_toward_autoregressive_image_generation_with_continuous_tokens_at_scal/](https://papernotes.org/ICLR2026/image_generation/nextstep-1_toward_autoregressive_image_generation_with_continuous_tokens_at_scal/)  
 
 ## 一句话总结
 用一个 14B 因果 Transformer 直接对**连续图像 token**做 next-token prediction，配一个仅 157M 的轻量 flow matching 头当采样器，在不依赖重型扩散主干、也不做向量量化的前提下，把纯自回归文生图的质量做到了与顶级扩散模型同档。

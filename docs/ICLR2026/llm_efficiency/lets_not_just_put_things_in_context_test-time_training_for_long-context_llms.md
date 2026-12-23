@@ -14,6 +14,9 @@ tags:
   - "query-only TTT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/lets_not_just_put_things_in_context_test-time_training_for_long-context_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/lets_not_just_put_things_in_context_test-time_training_for_long-context_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Let's (not) just put things in Context: Test-time Training for Long-context LLMs
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 高效推理 / 长上下文 / 测试时训练  
 **关键词**: 长上下文, 测试时训练, 推理时计算, KV cache, score dilution, query-only TTT  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/lets_not_just_put_things_in_context_test-time_training_for_long-context_llms/](https://papernotes.org/ICLR2026/llm_efficiency/lets_not_just_put_things_in_context_test-time_training_for_long-context_llms/)  
 
 ## 一句话总结
 本文指出长上下文 LLM 的检索失败源于静态自注意力的 **score dilution**（干扰 token 稀释了对目标的注意力质量），并证明"思考 token"无法修复该问题；提出 **query-only 测试时训练（qTTT）**——只用一次 prefill 缓存 KV，然后在固定 KV 上只对 query 投影矩阵做几步梯度更新，在同等 FLOP 预算下显著超越思考 token，把推理时算力从"生成更多 token"重新分配到"少量针对性 query 更新"。

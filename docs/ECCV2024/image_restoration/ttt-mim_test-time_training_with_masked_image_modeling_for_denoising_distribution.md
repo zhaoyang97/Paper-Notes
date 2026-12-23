@@ -13,12 +13,16 @@ tags:
   - "自监督学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_restoration/ttt-mim_test-time_training_with_masked_image_modeling_for_denoising_distribution/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/ttt-mim_test-time_training_with_masked_image_modeling_for_denoising_distribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TTT-MIM: Test-Time Training with Masked Image Modeling for Denoising Distribution Shifts
 
 **会议**: ECCV 2024  
 **代码**: [https://github.com/MLI-lab/TTT_Denoising](https://github.com/MLI-lab/TTT_Denoising)  
 **领域**: 图像复原  
-**关键词**: 测试时训练, 掩码图像建模, 图像去噪, 分布偏移, 自监督学习
+**关键词**: 测试时训练, 掩码图像建模, 图像去噪, 分布偏移, 自监督学习  
+**网页版**: [https://papernotes.org/ECCV2024/image_restoration/ttt-mim_test-time_training_with_masked_image_modeling_for_denoising_distribution/](https://papernotes.org/ECCV2024/image_restoration/ttt-mim_test-time_training_with_masked_image_modeling_for_denoising_distribution/)  
 
 ## 一句话总结
 本文提出 TTT-MIM，在训练阶段联合优化监督去噪损失和自监督掩码图像建模（MIM）损失，在测试时通过最小化 MIM 自监督损失对单张噪声图像进行适应性微调，从而显著提升对分布外噪声（如真实相机噪声、显微镜噪声）的去噪性能，且速度远超零样本方法。

@@ -13,12 +13,16 @@ tags:
   - "直接偏好优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_alignment/mappo_maximum_a_posteriori_preference_optimization_with_prior_knowledge/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_alignment/mappo_maximum_a_posteriori_preference_optimization_with_prior_knowledge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MaPPO: Maximum a Posteriori Preference Optimization with Prior Knowledge
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2507.21183](https://arxiv.org/abs/2507.21183)  
 **领域**: 大模型对齐  
 **关键词**: 偏好优化, 最大后验估计, 先验奖励, 概率挤压效应, 直接偏好优化  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_alignment/mappo_maximum_a_posteriori_preference_optimization_with_prior_knowledge/](https://papernotes.org/NeurIPS2026/llm_alignment/mappo_maximum_a_posteriori_preference_optimization_with_prior_knowledge/)  
 
 ## 一句话总结
 针对直接偏好优化（DPO）基于最大似然估计（MLE）导致的概率挤压与高分响应过度惩罚问题，MaPPO将先验奖励差引入最大后验（MAP）目标，在无需新增超参数的情况下自适应调节负样本惩罚权重，显著提升策略校准与对齐性能。

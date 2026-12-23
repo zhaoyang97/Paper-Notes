@@ -14,13 +14,17 @@ tags:
   - "训练动力学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/two-layer_convolutional_autoencoders_trained_on_normal_data_provably_detect_unse/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/two-layer_convolutional_autoencoders_trained_on_normal_data_provably_detect_unse/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Two-Layer Convolutional Autoencoders Trained on Normal Data Provably Detect Unseen Anomalies
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FnbGlnKbIU](https://openreview.net/forum?id=FnbGlnKbIU)  
 **代码**: 无  
 **领域**: 学习理论 / 异常检测 / 特征学习  
-**关键词**: 重建式异常检测, 卷积自编码器, 特征学习, 锥集, 训练动力学
+**关键词**: 重建式异常检测, 卷积自编码器, 特征学习, 锥集, 训练动力学  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/two-layer_convolutional_autoencoders_trained_on_normal_data_provably_detect_unse/](https://papernotes.org/ICLR2026/learning_theory/two-layer_convolutional_autoencoders_trained_on_normal_data_provably_detect_unse/)  
 
 ## 一句话总结
 本文用特征学习（feature learning）的工具，对一个两层卷积自编码器在「只见过正常数据」时为什么能检出未见过的异常，给出了第一份可证明的理论解释：训练中卷积核会被正常特征的「锥集」吸收并对齐到这些特征方向，从而对替换进异常补丁的信号几乎没有响应，导致异常的重建误差显著高于正常数据。

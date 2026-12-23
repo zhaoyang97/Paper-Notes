@@ -13,13 +13,17 @@ tags:
   - "病理图像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/disco_densely-overlapping_cell_instance_segmentation_via_adjacency-aware_collabo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/disco_densely-overlapping_cell_instance_segmentation_via_adjacency-aware_collabo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DISCO: Densely-overlapping Cell Instance Segmentation via Adjacency-aware Collaborative Coloring
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.05420](https://arxiv.org/abs/2602.05420)  
 **代码**: [https://github.com/SR0920/Disco](https://github.com/SR0920/Disco)  
 **领域**: 医学图像 / 分割  
-**关键词**: 细胞实例分割, 图着色, 密集重叠, 邻接约束, 病理图像
+**关键词**: 细胞实例分割, 图着色, 密集重叠, 邻接约束, 病理图像  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/disco_densely-overlapping_cell_instance_segmentation_via_adjacency-aware_collabo/](https://papernotes.org/ICLR2026/medical_imaging/disco_densely-overlapping_cell_instance_segmentation_via_adjacency-aware_collabo/)  
 
 ## 一句话总结
 

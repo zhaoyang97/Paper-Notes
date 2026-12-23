@@ -14,6 +14,9 @@ tags:
   - "线性控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/from_embedding_to_control_representations_for_stochastic_multi-object_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/from_embedding_to_control_representations_for_stochastic_multi-object_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Embedding to Control: Representations for Stochastic Multi-Object Systems
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 随补充材料发布（论文未给独立仓库链接）  
 **领域**: 机器人控制 / 多体系统建模 / 表示学习  
 **关键词**: 可控嵌入, 再生核希尔伯特空间, 平均场近似, 图神经网络, 随机动力学, 线性控制  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/from_embedding_to_control_representations_for_stochastic_multi-object_systems/](https://papernotes.org/ICLR2026/robotics/from_embedding_to_control_representations_for_stochastic_multi-object_systems/)  
 
 ## 一句话总结
 本文提出 Graph Controllable Embeddings (GCE)，把随机多体系统的条件分布嵌入到再生核希尔伯特空间（RKHS）中使非线性动力学变线性，再结合图神经网络与平均场近似自适应建模非均匀交互，从而用简单的线性 LQR 控制器实现对随机、变拓扑多体系统的高效控制与少样本泛化。

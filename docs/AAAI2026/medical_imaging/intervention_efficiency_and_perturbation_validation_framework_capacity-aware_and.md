@@ -14,13 +14,17 @@ tags:
   - "临床部署"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/intervention_efficiency_and_perturbation_validation_framework_capacity-aware_and/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/intervention_efficiency_and_perturbation_validation_framework_capacity-aware_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intervention Efficiency and Perturbation Validation Framework: Capacity-Aware and Robust Clinical Model Selection under the Rashomon Effect
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.14317](https://arxiv.org/abs/2511.14317)  
 **代码**: [GitHub](https://github.com/YuwenZhang-Peter/PVF-IE)  
 **领域**: 医学图像 / 临床机器学习  
-**关键词**: Rashomon Effect, 模型选择, 干预效率, 扰动验证, 类别不平衡, 临床部署
+**关键词**: Rashomon Effect, 模型选择, 干预效率, 扰动验证, 类别不平衡, 临床部署  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/intervention_efficiency_and_perturbation_validation_framework_capacity-aware_and/](https://papernotes.org/AAAI2026/medical_imaging/intervention_efficiency_and_perturbation_validation_framework_capacity-aware_and/)  
 
 ## 一句话总结
 

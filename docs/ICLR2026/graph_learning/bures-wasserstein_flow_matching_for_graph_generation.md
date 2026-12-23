@@ -13,6 +13,9 @@ tags:
   - "马尔可夫随机场"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/bures-wasserstein_flow_matching_for_graph_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/bures-wasserstein_flow_matching_for_graph_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bures-Wasserstein Flow Matching for Graph Generation
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 图生成 / 流匹配  
 **关键词**: 图生成、流匹配、最优传输、Bures-Wasserstein、马尔可夫随机场  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/bures-wasserstein_flow_matching_for_graph_generation/](https://papernotes.org/ICLR2026/graph_learning/bures-wasserstein_flow_matching_for_graph_generation/)  
 
 ## 一句话总结
 针对现有图生成扩散/流模型「把节点和边拆开各自线性插值」导致概率路径不平滑、训练采样都难收敛的问题，本文用马尔可夫随机场（MRF）把图建模成一个相互耦合的彩色高斯系统，再用图分布之间的最优传输（Bures-Wasserstein）位移构造出一条平滑、闭式、仿真无关的概率路径，得到流匹配框架 BWFlow，在平面图与分子生成上取得更好性能、更快收敛和更高效采样。

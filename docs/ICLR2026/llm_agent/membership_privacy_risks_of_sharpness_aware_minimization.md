@@ -14,13 +14,17 @@ tags:
   - "code agent"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/membership_privacy_risks_of_sharpness_aware_minimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/membership_privacy_risks_of_sharpness_aware_minimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FeatureBench: Benchmarking Agentic Coding for Complex Feature Development
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.10975](https://arxiv.org/abs/2602.10975)  
 **代码**: [github.com/LiberCoders/FeatureBench](https://github.com/LiberCoders/FeatureBench)  
 **领域**: LLM Agent  
-**关键词**: agentic coding, benchmark, feature development, test-driven, SWE-bench, code agent
+**关键词**: agentic coding, benchmark, feature development, test-driven, SWE-bench, code agent  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/membership_privacy_risks_of_sharpness_aware_minimization/](https://papernotes.org/ICLR2026/llm_agent/membership_privacy_risks_of_sharpness_aware_minimization/)  
 
 ## 一句话总结
 提出 FeatureBench——面向特征级软件开发的代码智能体评测基准，通过测试驱动的自动化流水线从开源仓库中提取可验证的 feature 实现任务，最强 Claude Opus 4.5 仅解决 11.0%，揭示当前 Agent 在复杂特征开发上的巨大差距。

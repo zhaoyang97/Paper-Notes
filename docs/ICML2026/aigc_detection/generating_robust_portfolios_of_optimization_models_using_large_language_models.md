@@ -13,13 +13,17 @@ tags:
   - "覆盖率保证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/aigc_detection/generating_robust_portfolios_of_optimization_models_using_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/aigc_detection/generating_robust_portfolios_of_optimization_models_using_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generating Robust Portfolios of Optimization Models using Large Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2605.27013](https://arxiv.org/abs/2605.27013)  
 **代码**: 无  
 **领域**: 优化建模 / LLM-as-Generator / LLM-as-Judge  
-**关键词**: 优化建模、候选组合 (portfolio)、LLM 评审、人机协同、覆盖率保证
+**关键词**: 优化建模、候选组合 (portfolio)、LLM 评审、人机协同、覆盖率保证  
+**网页版**: [https://papernotes.org/ICML2026/aigc_detection/generating_robust_portfolios_of_optimization_models_using_large_language_models/](https://papernotes.org/ICML2026/aigc_detection/generating_robust_portfolios_of_optimization_models_using_large_language_models/)  
 
 ## 一句话总结
 本文提出一个轻量、无需训练的算法：用同一个 LLM 同时扮演"随机生成器"和"打分评审"两个角色，把生成概率前缀和达到 $1-\alpha$ 的候选优化模型打包成 portfolio，从理论上证明只要"生成器"或"评审"任一与人类偏好对齐，portfolio 就一定包含高质量优化模型，并在 NL4LP 上用 GPT 验证 portfolio 在最差情况下也稳定优于随机采样。

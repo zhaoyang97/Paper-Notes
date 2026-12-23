@@ -13,6 +13,9 @@ tags:
   - "鲁棒背书"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_safety/towards_safe_autonomy_for_computer_use/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/towards_safe_autonomy_for_computer_use/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Safe Autonomy for Computer Use
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=bHQSQoQIKS](https://openreview.net/forum?id=bHQSQoQIKS)  
 **代码**: [https://github.com/Dominik5431/SA-CUA](https://github.com/Dominik5431/SA-CUA)  
 **领域**: LLM 安全  
-**关键词**: 计算机使用智能体, 间接提示词注入, 信息流控制, 双 LLM 架构, 鲁棒背书
+**关键词**: 计算机使用智能体, 间接提示词注入, 信息流控制, 双 LLM 架构, 鲁棒背书  
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/towards_safe_autonomy_for_computer_use/](https://papernotes.org/ICLR2027/llm_safety/towards_safe_autonomy_for_computer_use/)  
 
 ## 一句话总结
 本文提出面向计算机使用智能体（CUA）的双 LLM 安全框架 SA-CUA，通过基于 AT-SPI 无障碍树的默认全遮罩与确定性可信区域揭罩机制，以及无需人工介入的鲁棒背书通道，在 WASP†、RTC† 和新建的值替换基准 RTC-value 上实现了 0% 攻击成功率，同时大幅保留了比 CaMeL-CUA 更高的任务实用性。

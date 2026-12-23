@@ -13,13 +13,17 @@ tags:
   - "隐式分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/unipart_part-level_3d_generation_with_unified_3d_geom-seg_latents/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/unipart_part-level_3d_generation_with_unified_3d_geom-seg_latents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniPart: Part-Level 3D Generation with Unified 3D Geom-Seg Latents
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_UniPart_Part-Level_3D_Generation_with_Unified_3D_Geom-Seg_Latents_CVPR_2026_paper.html)  
 **代码**: 未公开  
 **领域**: 3D生成与编辑  
-**关键词**: 部件级3D生成、几何-分割联合潜空间、VecSet、双空间扩散、隐式分割
+**关键词**: 部件级3D生成、几何-分割联合潜空间、VecSet、双空间扩散、隐式分割  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/unipart_part-level_3d_generation_with_unified_3d_geom-seg_latents/](https://papernotes.org/CVPR2026/3d_generation/unipart_part-level_3d_generation_with_unified_3d_geom-seg_latents/)  
 
 ## 一句话总结
 UniPart 提出 Geom-Seg VecSet——一种把整体几何和部件分割统一编码进同一潜空间的表示，并基于它搭了一个两阶段隐式扩散框架：第一阶段联合生成整体几何 + 部件潜分割，第二阶段用「全局坐标空间 + 归一化规范空间」双空间扩散逐部件生成高保真网格，在部件几何质量和分割可控性上超过 X-Part、OmniPart 等一众方法。

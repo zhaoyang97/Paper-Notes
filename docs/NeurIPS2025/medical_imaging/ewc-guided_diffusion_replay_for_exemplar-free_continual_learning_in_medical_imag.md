@@ -15,13 +15,17 @@ tags:
   - "灾难性遗忘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/ewc-guided_diffusion_replay_for_exemplar-free_continual_learning_in_medical_imag/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/ewc-guided_diffusion_replay_for_exemplar-free_continual_learning_in_medical_imag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EWC-Guided Diffusion Replay for Exemplar-Free Continual Learning in Medical Imaging
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.23906](https://arxiv.org/abs/2509.23906)  
 **代码**: 待确认  
 **领域**: 医学影像 / 持续学习  
-**关键词**: 持续学习, 扩散模型重放, EWC, 无样本存储, 医学影像, 隐私保护, 灾难性遗忘
+**关键词**: 持续学习, 扩散模型重放, EWC, 无样本存储, 医学影像, 隐私保护, 灾难性遗忘  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/ewc-guided_diffusion_replay_for_exemplar-free_continual_learning_in_medical_imag/](https://papernotes.org/NeurIPS2025/medical_imaging/ewc-guided_diffusion_replay_for_exemplar-free_continual_learning_in_medical_imag/)  
 
 ## 一句话总结
 

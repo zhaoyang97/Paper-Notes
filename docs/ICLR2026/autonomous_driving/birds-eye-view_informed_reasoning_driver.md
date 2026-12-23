@@ -14,6 +14,9 @@ tags:
   - "加权 SFT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/birds-eye-view_informed_reasoning_driver/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/birds-eye-view_informed_reasoning_driver/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bird's-eye-view Informed Reasoning Driver (BIRDriver)
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 自动驾驶 / VLM 运动规划  
 **关键词**: 自动驾驶, 运动规划, BEV, 视觉语言模型, 长尾场景, 关键点, 加权 SFT  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/birds-eye-view_informed_reasoning_driver/](https://papernotes.org/ICLR2026/autonomous_driving/birds-eye-view_informed_reasoning_driver/)  
 
 ## 一句话总结
 BIRDriver 把整个驾驶场景压缩成一张单帧 BEV 俯视图喂给 VLM，让 VLM 只输出不超过 3 个相对坐标关键点来表达驾驶意图，再由运动规划器据此生成轨迹，从而把 VLM 的常识推理能力低成本地嫁接到长尾驾驶场景上。

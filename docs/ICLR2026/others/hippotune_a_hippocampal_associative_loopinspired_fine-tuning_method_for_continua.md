@@ -13,6 +13,9 @@ tags:
   - "二阶预条件"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/hippotune_a_hippocampal_associative_loopinspired_fine-tuning_method_for_continua/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/hippotune_a_hippocampal_associative_loopinspired_fine-tuning_method_for_continua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HippoTune: A Hippocampal Associative Loop–Inspired Fine-Tuning Method for Continual Learning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/yan4xi1/HippoTune](https://github.com/yan4xi1/HippoTune)  
 **领域**: 持续学习 / 参数高效微调 / 类脑启发  
 **关键词**: Continual Learning, PEFT, 海马环路, 迭代检索, Krylov 子空间, 二阶预条件  
+**网页版**: [https://papernotes.org/ICLR2026/others/hippotune_a_hippocampal_associative_loopinspired_fine-tuning_method_for_continua/](https://papernotes.org/ICLR2026/others/hippotune_a_hippocampal_associative_loopinspired_fine-tuning_method_for_continua/)  
 
 ## 一句话总结
 HippoTune 把"提示池单步检索"升级为模仿海马 EC–DG–CA3–CA1 环路的**层内迭代式潜空间检索循环**，用几轮"查询—检索—反馈"深度激活旧任务记忆，在仅约一半 FLOPs 下把 buffer-free PEFT-CL 的精度提升 5–8%。

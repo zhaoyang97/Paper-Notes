@@ -13,13 +13,17 @@ tags:
   - "球面梯度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/depth_stereo/sce-depth_a_spherical_compound_eye_framework_for_wide_fov_depth_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/sce-depth_a_spherical_compound_eye_framework_for_wide_fov_depth_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCE-Depth: A Spherical Compound Eye Framework for Wide FOV Depth Estimation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_SCE-Depth_A_Spherical_Compound_Eye_Framework_for_Wide_FOV_Depth_CVPR_2026_paper.html)  
 **代码**: https://github.com/ZhuYi2000/SCE-Depth  
 **领域**: 深度、法线与立体  
-**关键词**: 宽视场深度估计, 仿生复眼相机, 球面神经网络, HEALPix, 球面梯度
+**关键词**: 宽视场深度估计, 仿生复眼相机, 球面神经网络, HEALPix, 球面梯度  
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/sce-depth_a_spherical_compound_eye_framework_for_wide_fov_depth_estimation/](https://papernotes.org/CVPR2026/depth_stereo/sce-depth_a_spherical_compound_eye_framework_for_wide_fov_depth_estimation/)  
 
 ## 一句话总结
 SCE-Depth 提出一套"仿生球面复眼相机 + 球面神经网络"的软硬件协同深度估计框架，直接在 HEALPix 球面网格上原生处理复眼图像以避免平面化带来的畸变，并利用相邻小眼重叠视场天然产生的"随距离衰减的深度敏感梯度"，用球面 Sobel 算子（SGFE）和球面梯度损失（SGL）显著降低宽视场深度误差，尤其在外围区域。

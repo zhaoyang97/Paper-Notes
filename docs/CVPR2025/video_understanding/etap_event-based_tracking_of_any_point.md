@@ -13,13 +13,17 @@ tags:
   - "运动鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_understanding/etap_event-based_tracking_of_any_point/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/etap_event-based_tracking_of_any_point/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ETAP: Event-based Tracking of Any Point
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.00133](https://arxiv.org/abs/2412.00133)  
 **代码**: [https://github.com/tub-rip/ETAP](https://github.com/tub-rip/ETAP)  
 **领域**: 视频理解  
-**关键词**: 事件相机, 任意点跟踪, 对比学习, 特征对齐, 运动鲁棒性
+**关键词**: 事件相机, 任意点跟踪, 对比学习, 特征对齐, 运动鲁棒性  
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/etap_event-based_tracking_of_any_point/](https://papernotes.org/CVPR2025/video_understanding/etap_event-based_tracking_of_any_point/)  
 
 ## 一句话总结
 本文提出首个纯事件相机的任意点跟踪（TAP）方法 ETAP，通过新颖的特征对齐对比损失解决事件数据运动依赖性问题，并基于新构建的合成数据集 EventKubric 训练，在多个数据集上大幅超越基线方法（AJ 指标提升 136%）。

@@ -13,13 +13,17 @@ tags:
   - "LLM推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_alignment/on_the_rejection_criterion_for_proxy-based_test-time_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/on_the_rejection_criterion_for_proxy-based_test-time_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Rejection Criterion for Proxy-Based Test-Time Alignment
 
 **会议**: ACL2026  
 **arXiv**: [2604.16146](https://arxiv.org/abs/2604.16146)  
 **代码**: https://github.com/ayoubhammal/knapsack-approximation-deferral  
 **领域**: LLM对齐 / 测试时对齐  
-**关键词**: 测试时对齐, 代理模型, 拒绝准则, guided decoding, LLM推理
+**关键词**: 测试时对齐, 代理模型, 拒绝准则, guided decoding, LLM推理  
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/on_the_rejection_criterion_for_proxy-based_test-time_alignment/](https://papernotes.org/ACL2026/llm_alignment/on_the_rejection_criterion_for_proxy-based_test-time_alignment/)  
 
 ## 一句话总结
 这篇论文把隐式奖励、Nudging 和 KAD 等 proxy-based test-time alignment 方法统一成一个“先采样再决定是否拒绝”的概率图模型，并提出用小对齐模型的最佳置信度作为参照的 conservative confidence bet，在多个数学与常识推理数据集上提升了混合解码精度。

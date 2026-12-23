@@ -13,6 +13,9 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/autonomous_driving/gsalign_geometric_and_semantic_alignment_network_for_aerial-ground_person_re-ide/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/gsalign_geometric_and_semantic_alignment_network_for_aerial-ground_person_re-ide/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GSAlign: Geometric and Semantic Alignment Network for Aerial-Ground Person Re-Identification
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 自动驾驶  
 **关键词**: Aerial-Ground Person Re-Identification, Thin Plate Spline, Geometric Alignment, Semantic Masking, Vision Transformer  
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/gsalign_geometric_and_semantic_alignment_network_for_aerial-ground_person_re-ide/](https://papernotes.org/NeurIPS2025/autonomous_driving/gsalign_geometric_and_semantic_alignment_network_for_aerial-ground_person_re-ide/)  
 
 ## 一句话总结
 

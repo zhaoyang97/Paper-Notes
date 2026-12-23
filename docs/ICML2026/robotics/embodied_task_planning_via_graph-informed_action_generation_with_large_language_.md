@@ -13,13 +13,17 @@ tags:
   - "经验检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/embodied_task_planning_via_graph-informed_action_generation_with_large_language_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/embodied_task_planning_via_graph-informed_action_generation_with_large_language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Embodied Task Planning via Graph-Informed Action Generation with Large Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2601.21841](https://arxiv.org/abs/2601.21841)  
 **代码**: 待确认  
 **领域**: 具身智能 / LLM Agent / 任务规划  
-**关键词**: 具身规划、图记忆、GNN 编码、Bounded Lookahead、经验检索
+**关键词**: 具身规划、图记忆、GNN 编码、Bounded Lookahead、经验检索  
+**网页版**: [https://papernotes.org/ICML2026/robotics/embodied_task_planning_via_graph-informed_action_generation_with_large_language_/](https://papernotes.org/ICML2026/robotics/embodied_task_planning_via_graph-informed_action_generation_with_large_language_/)  
 
 ## 一句话总结
 GiG 用"图中图"双层记忆（场景图 + 状态转移图）+ GNN 编码 + 1 步 lookahead 武装 LLM 规划器，让具身 agent 在 Robotouille 同步/异步以及 ALFWorld 上的 Pass@1 比 ReCAP 提高 6–37 个百分点。

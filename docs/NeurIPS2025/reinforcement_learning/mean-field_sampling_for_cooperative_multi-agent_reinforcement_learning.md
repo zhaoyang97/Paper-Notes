@@ -13,13 +13,17 @@ tags:
   - "cooperative"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/mean-field_sampling_for_cooperative_multi-agent_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/mean-field_sampling_for_cooperative_multi-agent_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mean-Field Sampling for Cooperative Multi-Agent Reinforcement Learning
 
 **会议**: NeurIPS 2025 Best Paper Spotlight  
 **arXiv**: [2412.00661](https://arxiv.org/abs/2412.00661)  
 **代码**: [emiletimothy/Mean-Field-Subsample-Q-Learning](https://github.com/emiletimothy/Mean-Field-Subsample-Q-Learning)  
 **领域**: 多智能体强化学习  
-**关键词**: MARL, mean-field, subsampling, Q-learning, cooperative
+**关键词**: MARL, mean-field, subsampling, Q-learning, cooperative  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/mean-field_sampling_for_cooperative_multi-agent_reinforcement_learning/](https://papernotes.org/NeurIPS2025/reinforcement_learning/mean-field_sampling_for_cooperative_multi-agent_reinforcement_learning/)  
 
 ## 一句话总结
 提出 SUBSAMPLE-MFQ 算法，通过从 $n$ 个智能体中随机采样 $k$ 个进行均场 Q 学习，将多智能体强化学习的样本复杂度从 $\text{poly}(n)$ 降低到 $\text{poly}(k)$，且性能差距仅为 $\tilde{O}(1/\sqrt{k})$（与 $n$ 无关），当 $k = O(\log n)$ 时实现相对均场 MARL 的指数加速。

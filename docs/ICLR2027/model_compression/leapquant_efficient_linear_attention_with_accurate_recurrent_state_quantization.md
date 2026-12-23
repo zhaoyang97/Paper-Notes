@@ -13,13 +13,17 @@ tags:
   - "离群值抑制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/model_compression/leapquant_efficient_linear_attention_with_accurate_recurrent_state_quantization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/leapquant_efficient_linear_attention_with_accurate_recurrent_state_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LeapQuant: Efficient Linear Attention with Accurate Recurrent State Quantization
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.38166](https://arxiv.org/abs/2609.38166)  
 **OpenReview**: [https://openreview.net/forum?id=9a4dEL5xo8](https://openreview.net/forum?id=9a4dEL5xo8)  
 **领域**: 模型压缩  
-**关键词**: 循环状态量化, 线性注意力, 训练后量化, 推理加速, 离群值抑制
+**关键词**: 循环状态量化, 线性注意力, 训练后量化, 推理加速, 离群值抑制  
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/leapquant_efficient_linear_attention_with_accurate_recurrent_state_quantization/](https://papernotes.org/ICLR2027/model_compression/leapquant_efficient_linear_attention_with_accurate_recurrent_state_quantization/)  
 
 ## 一句话总结
 LeapQuant 提出了一种无需训练、无需校准数据的线性注意力循环状态量化方法，通过按窗口量化、高精补偿 Token 与残差平滑协同消除误差累积与行列离群值，在 8-bit 乃至 6-bit 状态精度下追平 FP32 准确率，同时取得平均 2.05–3.70× 的核函数加速和 1.51× 的端到端推理加速。

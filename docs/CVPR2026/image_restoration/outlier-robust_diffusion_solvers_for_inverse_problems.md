@@ -13,13 +13,17 @@ tags:
   - "噪声估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/outlier-robust_diffusion_solvers_for_inverse_problems/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/outlier-robust_diffusion_solvers_for_inverse_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Outlier-Robust Diffusion Solvers for Inverse Problems
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.09477](https://arxiv.org/abs/2605.09477)  
 **代码**: 无  
 **领域**: 图像恢复 / 扩散模型 / 逆问题  
-**关键词**: 扩散逆问题, 离群值鲁棒, Huber 损失, 共轭梯度, 噪声估计
+**关键词**: 扩散逆问题, 离群值鲁棒, Huber 损失, 共轭梯度, 噪声估计  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/outlier-robust_diffusion_solvers_for_inverse_problems/](https://papernotes.org/CVPR2026/image_restoration/outlier-robust_diffusion_solvers_for_inverse_problems/)  
 
 ## 一句话总结
 针对真实测量中常见的离群值（outlier），本文给基于预训练扩散模型的逆问题求解器加了两道保险——先用显式噪声估计精炼测量，再把数据保真项从平方 $\ell_2$ 换成 Huber 损失的迭代重加权最小二乘，并分别用梯度下降（Robust-GD）和共轭梯度（Robust-CG）求解，在超分/修复/去模糊等线性与非线性任务上对离群污染显著比 DPS、DAPS 等近期方法更稳。

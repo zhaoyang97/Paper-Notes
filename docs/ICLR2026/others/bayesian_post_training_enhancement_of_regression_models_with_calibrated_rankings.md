@@ -12,6 +12,9 @@ tags:
   - "分子性质预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/bayesian_post_training_enhancement_of_regression_models_with_calibrated_rankings/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/bayesian_post_training_enhancement_of_regression_models_with_calibrated_rankings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bayesian Post Training Enhancement of Regression Models with Calibrated Rankings
 
 **会议**: ICLR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: [https://github.com/ktirta/regref](https://github.com/ktirta/regref)  
 **领域**: 回归增强 / 贝叶斯推断 / 排序学习  
 **关键词**: Bradley-Terry, 贝叶斯后处理, 成对排序, 温度校准, 分子性质预测  
+**网页版**: [https://papernotes.org/ICLR2026/others/bayesian_post_training_enhancement_of_regression_models_with_calibrated_rankings/](https://papernotes.org/ICLR2026/others/bayesian_post_training_enhancement_of_regression_models_with_calibrated_rankings/)  
 
 ## 一句话总结
 RANKREFINE++ 把"回归器预测"与"专家成对排序"通过贝叶斯推断融合成一个严格对数凹的后验，并用温度校准 + 准确率门控解决 Bradley-Terry 在大参考集下的尺度失配与曲率支配问题，在不重训回归器的前提下显著提升预测精度。

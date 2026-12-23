@@ -13,13 +13,17 @@ tags:
   - "特权知识"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/do_activation_verbalization_methods_convey_privileged_information/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/do_activation_verbalization_methods_convey_privileged_information/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Activation Verbalization Methods Convey Privileged Information?
 
 **会议**: ICML 2026  
 **arXiv**: [2509.13316](https://arxiv.org/abs/2509.13316)  
 **代码**: https://github.com/millicentli/verb_faithfulness  
 **领域**: 可解释性 / LLM 探针 / 评测基准批判  
-**关键词**: 激活语言化, Patchscopes, LIT, 忠实性, 特权知识
+**关键词**: 激活语言化, Patchscopes, LIT, 忠实性, 特权知识  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/do_activation_verbalization_methods_convey_privileged_information/](https://papernotes.org/ICML2026/interpretability/do_activation_verbalization_methods_convey_privileged_information/)  
 
 ## 一句话总结
 本文系统证明：当前流行的激活语言化方法（Patchscopes / LIT / SelfIE）在被用作 LLM 可解释性工具时，其性能完全可以由 "verbalizer 模型自己的知识" 解释，不需要任何 target 模型的内部激活——意味着这些工具在现有 benchmark 上看起来 work 是因为基准本身设计有缺陷，且当 verbalizer 知识超过 target 时会编造出 target 根本不具备的 "解释"。

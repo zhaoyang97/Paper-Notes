@@ -12,13 +12,17 @@ tags:
   - "LLM 重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/assembling_the_minds_mosaic_towards_eeg_semantic_intent_decoding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/assembling_the_minds_mosaic_towards_eeg_semantic_intent_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Assembling the Mind's Mosaic: Towards EEG Semantic Intent Decoding
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=8OgJ2uhiu8](https://openreview.net/forum?id=8OgJ2uhiu8)  
 **代码**: 待确认  
 **领域**: 脑机接口 / EEG 解码 / 神经科学应用  
-**关键词**: EEG 语义解码, 脑机接口, 集合匹配, 连续语义空间, LLM 重建
+**关键词**: EEG 语义解码, 脑机接口, 集合匹配, 连续语义空间, LLM 重建  
+**网页版**: [https://papernotes.org/ICLR2026/others/assembling_the_minds_mosaic_towards_eeg_semantic_intent_decoding/](https://papernotes.org/ICLR2026/others/assembling_the_minds_mosaic_towards_eeg_semantic_intent_decoding/)  
 
 ## 一句话总结
 本文提出语义意图解码框架 SID，把"脑信号→语言"重新定义为先把 EEG/SEEG 解码成一组无序的语义单元、再在连续语义空间里检索、最后用 LLM 重建成句子，并给出具体实现 BrainMosaic，在多语种 EEG 与临床 SEEG 数据上的概念级与句子级指标都大幅超过分类式和端到端生成式基线。

@@ -13,13 +13,17 @@ tags:
   - "帕累托最优部署"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/liftquant_continuous_bit-width_llm_via_dimensional_lifting_and_projection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/liftquant_continuous_bit-width_llm_via_dimensional_lifting_and_projection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiftQuant: Continuous Bit-Width LLM via Dimensional Lifting and Projection
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2606.04050](https://arxiv.org/abs/2606.04050)  
 **代码**: https://github.com/Heliulu/LiftQuant  
 **领域**: 模型压缩 / LLM 量化 / 部署优化  
-**关键词**: 连续 bit-width, lift-then-project, 高维投影, 1-bit lattice, 帕累托最优部署
+**关键词**: 连续 bit-width, lift-then-project, 高维投影, 1-bit lattice, 帕累托最优部署  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/liftquant_continuous_bit-width_llm_via_dimensional_lifting_and_projection/](https://papernotes.org/ICML2026/model_compression/liftquant_continuous_bit-width_llm_via_dimensional_lifting_and_projection/)  
 
 ## 一句话总结
 LiftQuant 通过"高维 1-bit lattice → 低维 weight 空间投影"的 lift-then-project 机制，把 LLM 量化 bit-width 从离散整数（2/3/4 bit）解耦为连续分数（如 2.4-bit），让 70B 模型精准塞进 24GB 显卡且 PPL 显著优于 2-bit baseline，整个解码路径只用线性变换 + 1-bit 均匀量化器，硬件友好。

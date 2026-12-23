@@ -14,6 +14,9 @@ tags:
   - "DINOv2"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/segmentation/humancrafter_synergizing_generalizable_human_reconstruction_and_semantic_3d_segm/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/humancrafter_synergizing_generalizable_human_reconstruction_and_semantic_3d_segm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HumanCrafter: Synergizing Generalizable Human Reconstruction and Semantic 3D Segmentation
 
 **会议**: NeurIPS 2025  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://paulpanwang.github.io/HumanCrafter](https://paulpanwang.github.io/HumanCrafter)  
 **领域**: 3D人体重建 / 3D语义分割  
 **关键词**: 3D Gaussian Splatting, 人体重建, 3D语义分割, 单图重建, 多任务学习, DINOv2  
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/humancrafter_synergizing_generalizable_human_reconstruction_and_semantic_3d_segm/](https://papernotes.org/NeurIPS2025/segmentation/humancrafter_synergizing_generalizable_human_reconstruction_and_semantic_3d_segm/)  
 
 ## 一句话总结
 提出HumanCrafter——首个统一单图3D人体重建与人体部位语义分割的前馈框架，通过人体几何先验引导的Transformer聚合多视角特征，结合DINOv2自监督语义先验构建3D特征场，在2K2K和THuman2.1上同时超越现有3D重建和分割SOTA。

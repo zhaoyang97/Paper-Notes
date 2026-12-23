@@ -13,13 +13,17 @@ tags:
   - "ViT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/segmentation/colormae_exploring_data-independent_masking_strategies_in_masked_autoencoders/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/colormae_exploring_data-independent_masking_strategies_in_masked_autoencoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ColorMAE: Exploring Data-Independent Masking Strategies in Masked AutoEncoders
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.13036](https://arxiv.org/abs/2407.13036)  
 **代码**: [GitHub](https://carloshinojosa.me/project/colormae)  
 **领域**: 自监督学习 / 分割  
-**关键词**: Masked AutoEncoders, 数据无关遮罩, 颜色噪声, 自监督预训练, ViT
+**关键词**: Masked AutoEncoders, 数据无关遮罩, 颜色噪声, 自监督预训练, ViT  
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/colormae_exploring_data-independent_masking_strategies_in_masked_autoencoders/](https://papernotes.org/ECCV2024/segmentation/colormae_exploring_data-independent_masking_strategies_in_masked_autoencoders/)  
 
 ## 一句话总结
 

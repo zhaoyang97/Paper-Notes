@@ -13,13 +13,17 @@ tags:
   - "宏块级控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_agent/rl-rc-dot_a_block-level_rl_agent_for_task-aware_video_compression/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_agent/rl-rc-dot_a_block-level_rl_agent_for_task-aware_video_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RL-RC-DoT: A Block-level RL Agent for Task-Aware Video Compression
 
 **会议**: CVPR 2025  
 **arXiv**: [2501.12216](https://arxiv.org/abs/2501.12216)  
 **代码**: 待确认  
 **领域**: LLM Agent  
-**关键词**: 视频压缩, 强化学习, 任务感知编码, 量化参数, 宏块级控制
+**关键词**: 视频压缩, 强化学习, 任务感知编码, 量化参数, 宏块级控制  
+**网页版**: [https://papernotes.org/CVPR2025/llm_agent/rl-rc-dot_a_block-level_rl_agent_for_task-aware_video_compression/](https://papernotes.org/CVPR2025/llm_agent/rl-rc-dot_a_block-level_rl_agent_for_task-aware_video_compression/)  
 
 ## 一句话总结
 提出 RL-RC-DoT，一个基于强化学习的宏块级量化参数（QP）控制 agent，用于任务感知视频压缩。通过将 QP 选择建模为 RL 的顺序决策问题，agent 学习在给定码率约束下为任务相关区域分配更多码率，在车辆检测和 ROI 显著性编码两个任务上显著提升性能。关键优势在于推理时不需要运行下游任务模型，适合边缘设备部署。

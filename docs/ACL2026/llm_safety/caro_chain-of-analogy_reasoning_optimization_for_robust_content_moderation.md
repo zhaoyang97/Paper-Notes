@@ -13,13 +13,17 @@ tags:
   - "决策捷径"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/caro_chain-of-analogy_reasoning_optimization_for_robust_content_moderation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/caro_chain-of-analogy_reasoning_optimization_for_robust_content_moderation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CarO: Chain-of-Analogy Reasoning Optimization for Robust Content Moderation
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.10504](https://arxiv.org/abs/2604.10504)  
 **代码**: 无  
 **领域**: 信息检索  
-**关键词**: 内容审核, 类比推理, 直接偏好优化, LLM推理, 决策捷径
+**关键词**: 内容审核, 类比推理, 直接偏好优化, LLM推理, 决策捷径  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/caro_chain-of-analogy_reasoning_optimization_for_robust_content_moderation/](https://papernotes.org/ACL2026/llm_safety/caro_chain-of-analogy_reasoning_optimization_for_robust_content_moderation/)  
 
 ## 一句话总结
 提出 CarO（Chain-of-Analogy Reasoning Optimization），一个两阶段训练框架，通过 RAG 引导生成类比推理链 + SFT + 定制 DPO 优化，使 LLM 在推理时自主生成类比参考案例进行内容审核，在模糊审核基准上 F1 平均提升 24.9%，显著超越推理模型（DeepSeek R1）和专用审核模型（LLaMA Guard）。

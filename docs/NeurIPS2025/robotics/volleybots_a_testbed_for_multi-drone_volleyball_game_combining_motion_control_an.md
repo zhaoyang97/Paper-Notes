@@ -13,13 +13,17 @@ tags:
   - "仿真到现实"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/volleybots_a_testbed_for_multi-drone_volleyball_game_combining_motion_control_an/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/volleybots_a_testbed_for_multi-drone_volleyball_game_combining_motion_control_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VolleyBots: A Testbed for Multi-Drone Volleyball Game Combining Motion Control and Strategic Play
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.01932](https://arxiv.org/abs/2502.01932)  
 **代码**: [https://github.com/thu-uav/VolleyBots](https://github.com/thu-uav/VolleyBots)  
 **领域**: 强化学习  
-**关键词**: 多无人机系统, 机器人运动, 多智能体强化学习, 博弈论, 仿真到现实
+**关键词**: 多无人机系统, 机器人运动, 多智能体强化学习, 博弈论, 仿真到现实  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/volleybots_a_testbed_for_multi-drone_volleyball_game_combining_motion_control_an/](https://papernotes.org/NeurIPS2025/robotics/volleybots_a_testbed_for_multi-drone_volleyball_game_combining_motion_control_an/)  
 
 ## 一句话总结
 本文提出 VolleyBots，一个多无人机排球竞技测试平台，融合了合作-对抗博弈、回合制交互与敏捷 3D 机动控制，基于 Isaac Sim 构建了从单体训练到多体竞技的任务课程体系，并通过分层策略在 3v3 任务中取得 69.5% 胜率，同时展示了零样本 sim-to-real 部署能力。

@@ -14,6 +14,9 @@ tags:
   - "探索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/graph-theoretic_intrinsic_reward_guiding_rl_with_effective_resistance/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/graph-theoretic_intrinsic_reward_guiding_rl_with_effective_resistance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph-Theoretic Intrinsic Reward: Guiding RL with Effective Resistance
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 强化学习 / 内在奖励 / 谱图论  
 **关键词**: 有效电阻, 内在奖励, 稀疏奖励, 目标条件 RL, 谱图论, 探索  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/graph-theoretic_intrinsic_reward_guiding_rl_with_effective_resistance/](https://papernotes.org/ICLR2026/reinforcement_learning/graph-theoretic_intrinsic_reward_guiding_rl_with_effective_resistance/)  
 
 ## 一句话总结
 把智能体的局部感知建成一张随时间演化的图，用图上"智能体节点—目标节点"之间的**有效电阻 (Effective Resistance)** 的变化作为稠密内在奖励，从谱图论角度给稀疏奖励探索提供了有理论保证、无需预训练的 on-policy 引导信号。

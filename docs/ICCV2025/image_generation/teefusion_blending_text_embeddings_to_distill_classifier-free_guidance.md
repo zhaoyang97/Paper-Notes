@@ -13,13 +13,17 @@ tags:
   - "DiT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/teefusion_blending_text_embeddings_to_distill_classifier-free_guidance/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/teefusion_blending_text_embeddings_to_distill_classifier-free_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TeEFusion: Blending Text Embeddings to Distill Classifier-Free Guidance
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.18192](https://arxiv.org/abs/2507.18192)  
 **代码**: [https://github.com/AIDC-AI/TeEFusion](https://github.com/AIDC-AI/TeEFusion)  
 **领域**: 扩散模型 / 图像生成 / 蒸馏  
-**关键词**: CFG蒸馏, 文本嵌入融合, 采样加速, Guidance Distillation, DiT
+**关键词**: CFG蒸馏, 文本嵌入融合, 采样加速, Guidance Distillation, DiT  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/teefusion_blending_text_embeddings_to_distill_classifier-free_guidance/](https://papernotes.org/ICCV2025/image_generation/teefusion_blending_text_embeddings_to_distill_classifier-free_guidance/)  
 
 ## 一句话总结
 

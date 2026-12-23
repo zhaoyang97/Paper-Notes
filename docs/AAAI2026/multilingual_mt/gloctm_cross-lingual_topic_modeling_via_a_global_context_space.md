@@ -13,13 +13,17 @@ tags:
   - "CKA对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multilingual_mt/gloctm_cross-lingual_topic_modeling_via_a_global_context_space/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multilingual_mt/gloctm_cross-lingual_topic_modeling_via_a_global_context_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GloCTM: Cross-Lingual Topic Modeling via a Global Context Space
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.11872](https://arxiv.org/abs/2601.11872)  
 **代码**: [https://github.com/tienphat140205/GloCTM](https://github.com/tienphat140205/GloCTM)  
 **领域**: 多语言翻译  
-**关键词**: 跨语言, 主题模型, VAE, 多语言嵌入, CKA对齐
+**关键词**: 跨语言, 主题模型, VAE, 多语言嵌入, CKA对齐  
+**网页版**: [https://papernotes.org/AAAI2026/multilingual_mt/gloctm_cross-lingual_topic_modeling_via_a_global_context_space/](https://papernotes.org/AAAI2026/multilingual_mt/gloctm_cross-lingual_topic_modeling_via_a_global_context_space/)  
 
 ## 一句话总结
 提出GloCTM，通过双路径VAE架构（局部语言路径+全局上下文路径）结合Polyglot Augmentation（跨语言近邻词扩充输入）、KL散度内部对齐、统一解码器结构对齐和CKA语义对齐四重机制，在3个跨语言数据集上全面超越现有方法的主题质量和跨语言对齐度。

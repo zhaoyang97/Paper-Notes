@@ -13,13 +13,17 @@ tags:
   - "奖励设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/native_reasoning_models_training_language_models_to_reason_on_unverifiable_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/native_reasoning_models_training_language_models_to_reason_on_unverifiable_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Native Reasoning Models: Training Language Models to Reason on Unverifiable Data
 
 **会议**: ICLR2026  
 **arXiv**: [2602.11549](https://arxiv.org/abs/2602.11549)  
 **代码**: 待确认  
 **领域**: LLM推理  
-**关键词**: 推理训练, 无验证器RL, 隐变量推理, GRPO, 奖励设计
+**关键词**: 推理训练, 无验证器RL, 隐变量推理, GRPO, 奖励设计  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/native_reasoning_models_training_language_models_to_reason_on_unverifiable_data/](https://papernotes.org/ICLR2026/llm_reasoning/native_reasoning_models_training_language_models_to_reason_on_unverifiable_data/)  
 
 ## 一句话总结
 提出 NRT（Native Reasoning Training）框架，将推理链视为隐变量，通过模型自身对参考答案的预测置信度作为内在奖励信号训练 LLM 推理能力，无需外部验证器或专家推理示范；在 Llama-3.1-8B 上 9 个基准平均提升 10.2 分（46.0→56.2），超越需要验证器的 RLPR +5.4 分。

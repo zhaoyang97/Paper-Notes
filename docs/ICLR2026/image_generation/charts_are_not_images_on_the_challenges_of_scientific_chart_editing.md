@@ -14,6 +14,9 @@ tags:
   - "指令编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/charts_are_not_images_on_the_challenges_of_scientific_chart_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/charts_are_not_images_on_the_challenges_of_scientific_chart_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Charts Are Not Images: On the Challenges of Scientific Chart Editing
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/adobe-research/figure-editing](https://github.com/adobe-research/figure-editing)  
 **领域**: 图像生成 / 科学图表编辑 / 多模态评测基准  
 **关键词**: 图表编辑, 结构化变换, 图形语法, 基准测试, 语义评测, 指令编辑  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/charts_are_not_images_on_the_challenges_of_scientific_chart_editing/](https://papernotes.org/ICLR2026/image_generation/charts_are_not_images_on_the_challenges_of_scientific_chart_editing/)  
 
 ## 一句话总结
 本文指出"图表不是图像"——图表是受图形语法约束的结构化数据渲染，编辑图表本质是结构化变换而非像素操作；据此提出 30K+ 规模、覆盖 10 种图表类型与五类渐进任务的 FigEdit 基准，并揭示主流图像编辑模型在像素指标上分数虚高、实际语义编辑却频繁失败。

@@ -13,13 +13,17 @@ tags:
   - "neural compressor"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_efficiency/proxy_compression_for_language_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/proxy_compression_for_language_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Proxy Compression for Language Modeling
 
 **会议**: ICML 2026  
 **arXiv**: [2602.04289](https://arxiv.org/abs/2602.04289)  
 **代码**: https://github.com/LZhengisme/proxy-compression (有)  
 **领域**: LLM 效率 / 字节级建模 / 分词替代  
-**关键词**: byte-level LM, tokenizer-free inference, mixed-representation training, arithmetic coding, neural compressor
+**关键词**: byte-level LM, tokenizer-free inference, mixed-representation training, arithmetic coding, neural compressor  
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/proxy_compression_for_language_modeling/](https://papernotes.org/ICML2026/llm_efficiency/proxy_compression_for_language_modeling/)  
 
 ## 一句话总结
 作者提出「proxy compression」——训练时把 90% 数据喂成 tokenizer / 神经压缩器产出的短序列、10% 喂原始 UTF-8 字节，配合 sentinel token 与短暂的 in-context translation warm-up；推理时丢掉所有压缩器，模型只看原始字节，却能在固定 compute 下显著超过纯字节模型，且在大规模下追平甚至超过 tokenizer baseline。

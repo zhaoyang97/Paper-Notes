@@ -13,13 +13,17 @@ tags:
   - "大规模基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/simbench_benchmarking_the_ability_of_large_language_models_to_simulate_human_beh/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/simbench_benchmarking_the_ability_of_large_language_models_to_simulate_human_beh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SimBench: Benchmarking the Ability of Large Language Models to Simulate Human Behaviors
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PL51SpN6ZJ](https://openreview.net/forum?id=PL51SpN6ZJ)  
 **代码**: 有（GitHub + HuggingFace，论文附 Project Website）  
 **领域**: LLM评测 / 社会模拟 / 行为科学  
-**关键词**: 人类行为模拟, 群体分布预测, 对齐-模拟权衡, 总变差距离, 大规模基准
+**关键词**: 人类行为模拟, 群体分布预测, 对齐-模拟权衡, 总变差距离, 大规模基准  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/simbench_benchmarking_the_ability_of_large_language_models_to_simulate_human_beh/](https://papernotes.org/ICLR2026/llm_evaluation/simbench_benchmarking_the_ability_of_large_language_models_to_simulate_human_beh/)  
 
 ## 一句话总结
 SimBench 把 20 个跨道德、经济、心理、政治的社会与行为科学数据集统一成「群体回答分布预测」任务，构建了首个大规模标准化的 LLM 人类行为模拟基准，并在 45 个模型上系统揭示：当前最强模型也只有 40.80/100 的中等保真度、模拟能力随规模对数线性增长但不随推理算力提升，且指令微调存在「对齐-模拟权衡」。

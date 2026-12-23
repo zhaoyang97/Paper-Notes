@@ -13,13 +13,17 @@ tags:
   - "自监督学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/dynamic_reflections_probing_video_representations_with_text_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/dynamic_reflections_probing_video_representations_with_text_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Reflections: Probing Video Representations with Text Alignment
 
 **会议**: ICLR 2026  
 **arXiv**: [2511.02767](https://arxiv.org/abs/2511.02767)  
 **代码**: [https://video-prh.github.io](https://video-prh.github.io)  
 **领域**: 可解释性 / 表示学习  
-**关键词**: 视频表示对齐, 柏拉图表示假说, 测试时缩放律, 跨模态对齐, 自监督学习
+**关键词**: 视频表示对齐, 柏拉图表示假说, 测试时缩放律, 跨模态对齐, 自监督学习  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/dynamic_reflections_probing_video_representations_with_text_alignment/](https://papernotes.org/ICLR2026/interpretability/dynamic_reflections_probing_video_representations_with_text_alignment/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "过程监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/does_faithfulness_guided_alignment_hurt_accuracy_unlocking_1447/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/does_faithfulness_guided_alignment_hurt_accuracy_unlocking_1447/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Does Faithfulness-Guided Alignment Hurt Accuracy? Unlocking Accurate and Faithful Post-Retrieval Reasoning
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1447/)  
 **代码**: [https://github.com/Ameame1/CRAFT](https://github.com/Ameame1/CRAFT)  
 **领域**: LLM 推理  
-**关键词**: 检索增强生成, 多跳问答, 忠实度对齐, 强化学习, 过程监督
+**关键词**: 检索增强生成, 多跳问答, 忠实度对齐, 强化学习, 过程监督  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/does_faithfulness_guided_alignment_hurt_accuracy_unlocking_1447/](https://papernotes.org/EMNLP2026/llm_reasoning/does_faithfulness_guided_alignment_hurt_accuracy_unlocking_1447/)  
 
 ## 一句话总结
 针对检索增强生成（RAG）多跳推理中“答对但推导不忠实”的捷径利用痛点，本文提出 CRAFT 强化学习框架，通过设计多级结构化审计轨迹与混合确定性规则及大模型评委的双重奖励机制，证明忠实度对齐不仅不会牺牲准确率，反而在 1.5B 及以上模型中协同促进准确率与忠实度双重跃升。

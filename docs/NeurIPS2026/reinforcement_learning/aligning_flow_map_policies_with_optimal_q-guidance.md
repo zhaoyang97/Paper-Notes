@@ -12,13 +12,17 @@ tags:
   - "$Q$引导采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/reinforcement_learning/aligning_flow_map_policies_with_optimal_q-guidance/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/aligning_flow_map_policies_with_optimal_q-guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning Flow Map Policies with Optimal $Q$-Guidance
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.12416](https://arxiv.org/abs/2605.12416)  
 **论文**: [https://arxiv.org/abs/2605.12416](https://arxiv.org/abs/2605.12416)  
 **领域**: 强化学习  
-**关键词**: 强化学习, 离线转在线, 流映射策略, 信任域优化, $Q$引导采样
+**关键词**: 强化学习, 离线转在线, 流映射策略, 信任域优化, $Q$引导采样  
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/aligning_flow_map_policies_with_optimal_q-guidance/](https://papernotes.org/NeurIPS2026/reinforcement_learning/aligning_flow_map_policies_with_optimal_q-guidance/)  
 
 ## 一句话总结
 本文提出流映射策略（Flow Map Policies）与基于一阶泰勒展开推导的闭式最优 $Q$ 引导目标 FMQ，结合基于信噪比重加噪与集束搜索的推断期算法 QGBS，在无需昂贵 ODE 积分与复杂蒸馏的前提下实现了高效单步动作生成与卓越的在线自适应性能。

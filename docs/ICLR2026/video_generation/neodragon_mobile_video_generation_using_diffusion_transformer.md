@@ -15,6 +15,9 @@ tags:
   - "DMD"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/neodragon_mobile_video_generation_using_diffusion_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/neodragon_mobile_video_generation_using_diffusion_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neodragon: Mobile Video Generation Using Diffusion Transformer
 
 **会议**: ICLR 2026  
@@ -23,6 +26,7 @@ tags:
 **代码**: 待确认  
 **领域**: 视频生成 / 端侧高效推理  
 **关键词**: 视频扩散模型, Diffusion Transformer, 端侧部署, 蒸馏, 块剪枝, 步数蒸馏, DMD  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/neodragon_mobile_video_generation_using_diffusion_transformer/](https://papernotes.org/ICLR2026/video_generation/neodragon_mobile_video_generation_using_diffusion_transformer/)  
 
 ## 一句话总结
 Neodragon 把一个视频 DiT（基于 Pyramidal-Flow）通过文本编码器蒸馏、非对称解码器蒸馏、MMDiT 块剪枝、以及扩展到金字塔流匹配的 DMD 步数蒸馏四套手术，端到端塞进手机/笔记本的 Qualcomm Hexagon NPU，在 ~6.7 秒内生成 49 帧 640×1024 视频，VBench 总分 81.61，刷新端侧视频生成 SOTA。

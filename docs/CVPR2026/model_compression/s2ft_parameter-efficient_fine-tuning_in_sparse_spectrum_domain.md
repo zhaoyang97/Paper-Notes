@@ -13,13 +13,17 @@ tags:
   - "权重变化建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/s2ft_parameter-efficient_fine-tuning_in_sparse_spectrum_domain/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/s2ft_parameter-efficient_fine-tuning_in_sparse_spectrum_domain/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # S2FT: Parameter-Efficient Fine-Tuning in Sparse Spectrum Domain
 
 **会议**: CVPR2026  
 **arXiv**: [2605.08589](https://arxiv.org/abs/2605.08589)  
 **代码**: 待确认  
 **领域**: 模型压缩 / 参数高效微调（PEFT）  
-**关键词**: PEFT, 傅里叶变换, 稀疏频谱, 行列重排, 权重变化建模
+**关键词**: PEFT, 傅里叶变换, 稀疏频谱, 行列重排, 权重变化建模  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/s2ft_parameter-efficient_fine-tuning_in_sparse_spectrum_domain/](https://papernotes.org/CVPR2026/model_compression/s2ft_parameter-efficient_fine-tuning_in_sparse_spectrum_domain/)  
 
 ## 一句话总结
 针对傅里叶类 PEFT 假设"权重变化 $\Delta W$ 频谱稀疏"实际不成立（频谱接近功率均匀分布）的问题，S2FT 先粗估 $\Delta W$，再用行列重排找到一个可逆变换把它映射成一个频谱真正稀疏的隐空间矩阵 $\Delta\bar W$，在这个稀疏频谱域上只训练少量频谱系数，用 0.08% 参数就超过 FourierFT 等基线。

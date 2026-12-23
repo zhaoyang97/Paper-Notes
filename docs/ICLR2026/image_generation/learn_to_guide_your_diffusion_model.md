@@ -13,6 +13,9 @@ tags:
   - "文本到图像生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/learn_to_guide_your_diffusion_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/learn_to_guide_your_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learn to Guide Your Diffusion Model
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 扩散模型 / 图像生成  
 **关键词**: classifier-free guidance, 自适应 guidance, 自一致性, MMD, 文本到图像生成  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/learn_to_guide_your_diffusion_model/](https://papernotes.org/ICLR2026/image_generation/learn_to_guide_your_diffusion_model/)  
 
 ## 一句话总结
 本文把 Classifier-Free Guidance 中手工设定的固定 guidance scale 学成一个依赖条件和去噪时间区间的函数，用自一致性分布匹配训练该函数，在 ImageNet、CelebA 和文本到图像生成中比固定 CFG 或有限区间 guidance 更好地权衡样本质量、分布匹配和提示词对齐。

@@ -13,13 +13,17 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_restoration/improving_diffusion-based_inverse_algorithms_under_few-step_constraint_via_learn/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_restoration/improving_diffusion-based_inverse_algorithms_under_few-step_constraint_via_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Diffusion-based Inverse Algorithms under Few-Step Constraint via Learnable Linear Extrapolation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.10103](https://arxiv.org/abs/2503.10103)  
 **代码**: 待确认  
 **领域**: 图像恢复 / 扩散模型  
-**关键词**: 扩散逆问题, 少步加速, 线性外推, 可学习系数, 即插即用
+**关键词**: 扩散逆问题, 少步加速, 线性外推, 可学习系数, 即插即用  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_restoration/improving_diffusion-based_inverse_algorithms_under_few-step_constraint_via_learn/](https://papernotes.org/NeurIPS2025/image_restoration/improving_diffusion-based_inverse_algorithms_under_few-step_constraint_via_learn/)  
 
 ## 一句话总结
 提出 Learnable Linear Extrapolation (LLE)——用可学习的线性组合系数将当前和历史 clean data estimate 组合，以增强任何符合 Sampler-Corrector-Noiser 范式的扩散逆问题算法在少步（3-5步）下的表现，仅需 50 个样本、几分钟训练，跨 9+ 算法 × 5 个任务一致提升。

@@ -13,13 +13,17 @@ tags:
   - "对话式搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/multi-faceted_self-consistent_preference_alignment_for_query_rewriting_in_conver/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/multi-faceted_self-consistent_preference_alignment_for_query_rewriting_in_conver/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Faceted Self-Consistent Preference Alignment for Query Rewriting in Conversational Search
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.06771](https://arxiv.org/abs/2604.06771)  
 **代码**: 无  
 **领域**: 信息检索  
-**关键词**: 对话式查询改写, 偏好对齐, 自一致性打分, 多维度DPO, 对话式搜索
+**关键词**: 对话式查询改写, 偏好对齐, 自一致性打分, 多维度DPO, 对话式搜索  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/multi-faceted_self-consistent_preference_alignment_for_query_rewriting_in_conver/](https://papernotes.org/ACL2026/information_retrieval/multi-faceted_self-consistent_preference_alignment_for_query_rewriting_in_conver/)  
 
 ## 一句话总结
 

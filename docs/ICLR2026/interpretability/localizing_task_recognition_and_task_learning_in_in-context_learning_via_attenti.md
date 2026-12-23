@@ -13,6 +13,9 @@ tags:
   - "ICL机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/localizing_task_recognition_and_task_learning_in_in-context_learning_via_attenti/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/localizing_task_recognition_and_task_learning_in_in-context_learning_via_attenti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Localizing Task Recognition and Task Learning in In-Context Learning via Attention Head Analysis
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/HLYang2001/Localizing_TR_TL  
 **领域**: 可解释性 / 机制解释 / In-Context Learning  
 **关键词**: 注意力头分析, 任务识别, 任务学习, TSLA, ICL机制  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/localizing_task_recognition_and_task_learning_in_in-context_learning_via_attenti/](https://papernotes.org/ICLR2026/interpretability/localizing_task_recognition_and_task_learning_in_in-context_learning_via_attenti/)  
 
 ## 一句话总结
 这篇论文提出 Task Subspace Logit Attribution（TSLA），把 in-context learning 中的任务识别（TR）和任务学习（TL）分别定位到不同注意力头，并用相关性、消融、输入扰动、task vector steering 与隐藏状态几何分析说明 TR 头负责把状态拉向任务标签子空间，TL 头负责在该子空间内转向正确标签。

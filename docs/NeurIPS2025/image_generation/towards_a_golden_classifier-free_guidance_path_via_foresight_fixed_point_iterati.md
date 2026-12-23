@@ -13,13 +13,17 @@ tags:
   - "推理时优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/towards_a_golden_classifier-free_guidance_path_via_foresight_fixed_point_iterati/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/towards_a_golden_classifier-free_guidance_path_via_foresight_fixed_point_iterati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards a Golden Classifier-Free Guidance Path via Foresight Fixed Point Iterations
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.21512](https://arxiv.org/abs/2510.21512)  
 **代码**: [GitHub](https://github.com/Ka1b0/Foresight-Guidance)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: Classifier-Free Guidance, 不动点迭代, 条件引导, 黄金路径, 推理时优化
+**关键词**: Classifier-Free Guidance, 不动点迭代, 条件引导, 黄金路径, 推理时优化  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/towards_a_golden_classifier-free_guidance_path_via_foresight_fixed_point_iterati/](https://papernotes.org/NeurIPS2025/image_generation/towards_a_golden_classifier-free_guidance_path_via_foresight_fixed_point_iterati/)  
 
 ## 一句话总结
 

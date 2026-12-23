@@ -13,13 +13,17 @@ tags:
   - "视觉 grounding"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/onetwovla_a_unified_vision-language-action_model_with_adaptive_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/onetwovla_a_unified_vision-language-action_model_with_adaptive_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OneTwoVLA: A Unified Vision-Language-Action Model with Adaptive Reasoning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tWMfhoP3as](https://openreview.net/forum?id=tWMfhoP3as)  
 **代码**: 暂未公开  
 **领域**: 机器人 / 具身智能  
-**关键词**: 视觉语言动作模型, 自适应推理, 长程操作, 人机交互, 视觉 grounding
+**关键词**: 视觉语言动作模型, 自适应推理, 长程操作, 人机交互, 视觉 grounding  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/onetwovla_a_unified_vision-language-action_model_with_adaptive_reasoning/](https://papernotes.org/ICLR2026/robotics/onetwovla_a_unified_vision-language-action_model_with_adaptive_reasoning/)  
 
 ## 一句话总结
 OneTwoVLA 把机器人里的快动作执行和慢语言推理统一到同一个 VLA 中，让模型在关键时刻用 `[BOR]` 触发推理、平时用 `[BOA]` 直接输出动作，从而在长程操作、错误恢复、人机交互和开放视觉 grounding 上明显优于无推理 VLA 与双系统方案。

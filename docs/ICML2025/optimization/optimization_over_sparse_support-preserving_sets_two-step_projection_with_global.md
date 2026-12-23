@@ -13,13 +13,17 @@ tags:
   - "two-step projection"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/optimization/optimization_over_sparse_support-preserving_sets_two-step_projection_with_global/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/optimization_over_sparse_support-preserving_sets_two-step_projection_with_global/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimization over Sparse Support-Preserving Sets: Two-Step Projection with Global Optimality Guarantees
 
 **会议**: ICML 2025  
 **arXiv**: [2506.08558](https://arxiv.org/abs/2506.08558)  
 **代码**: 无  
 **领域**: 优化  
-**关键词**: sparse optimization, IHT, l0 constraint, support-preserving, two-step projection
+**关键词**: sparse optimization, IHT, l0 constraint, support-preserving, two-step projection  
+**网页版**: [https://papernotes.org/ICML2025/optimization/optimization_over_sparse_support-preserving_sets_two-step_projection_with_global/](https://papernotes.org/ICML2025/optimization/optimization_over_sparse_support-preserving_sets_two-step_projection_with_global/)  
 
 ## 一句话总结
 针对带有额外支撑保持约束的稀疏优化问题，提出两步投影IHT算法（先硬阈值再投影凸集），在RSC/RSS条件下给出全局目标值保证（无系统误差），揭示稀疏度松弛与次优性间的新trade-off。

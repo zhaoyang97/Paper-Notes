@@ -13,13 +13,17 @@ tags:
   - "3D人体姿态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/clep_contrastive_language-pose_pretraining/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/clep_contrastive_language-pose_pretraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLEP: Contrastive Language-Pose Pretraining
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jia_CLEP_Contrastive_Language-Pose_Pretraining_CVPR_2026_paper.html)  
 **代码**: 未公开（原文未给出仓库链接）  
 **领域**: 多模态VLM / 人体理解  
-**关键词**: 姿态-语言对齐, 对比预训练, 分层姿态编码器, 跨尺度注意力, 3D人体姿态
+**关键词**: 姿态-语言对齐, 对比预训练, 分层姿态编码器, 跨尺度注意力, 3D人体姿态  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/clep_contrastive_language-pose_pretraining/](https://papernotes.org/CVPR2026/multimodal_vlm/clep_contrastive_language-pose_pretraining/)  
 
 ## 一句话总结
 CLEP 把 CLIP 式对比学习搬到「3D 人体姿态 ↔ 自然语言」上：用分层姿态编码器 HierFormer（关节/肢体/全身三级 + 跨尺度注意力融合 CSAF）配上自建的 200 万对 CLEP-2M 数据集做对比预训练，在 PoseScript-H 零样本检索上把 mRecall 从 5.9 拉到 34.8（近 6 倍），并在姿态生成、姿态编辑等下游任务上全面超越基线。

@@ -13,13 +13,17 @@ tags:
   - "通信效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/federated_in-context_learning_iterative_refinement_for_improved_answer_quality/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/federated_in-context_learning_iterative_refinement_for_improved_answer_quality/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Federated In-Context Learning: Iterative Refinement for Improved Answer Quality
 
 **会议**: ICML 2025  
 **arXiv**: [2506.07440](https://arxiv.org/abs/2506.07440)  
 **代码**: 无  
 **领域**: AI Safety  
-**关键词**: 联邦学习, 上下文学习, 问答, 迭代优化, 通信效率
+**关键词**: 联邦学习, 上下文学习, 问答, 迭代优化, 通信效率  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/federated_in-context_learning_iterative_refinement_for_improved_answer_quality/](https://papernotes.org/ICML2025/llm_safety/federated_in-context_learning_iterative_refinement_for_improved_answer_quality/)  
 
 ## 一句话总结
 本文提出 Fed-ICL，一种联邦 In-Context Learning 框架，通过客户端与服务端之间的多轮迭代协作，在不传输模型参数的情况下利用分散在各客户端的高质量示例逐步改善回答质量，并建立了收敛保证。

@@ -13,13 +13,17 @@ tags:
   - "子块划分"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/divide_and_contrast_learning_robust_temporal_features_without_augmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/divide_and_contrast_learning_robust_temporal_features_without_augmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Divide and Contrast: Learning Robust Temporal Features Without Augmentation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.21241](https://arxiv.org/abs/2605.21241)  
 **代码**: 待确认  
 **领域**: 时间序列 / 自监督学习  
-**关键词**: 时间序列表示学习, 对比学习, 自监督, 无增强, 子块划分
+**关键词**: 时间序列表示学习, 对比学习, 自监督, 无增强, 子块划分  
+**网页版**: [https://papernotes.org/ICML2026/time_series/divide_and_contrast_learning_robust_temporal_features_without_augmentation/](https://papernotes.org/ICML2026/time_series/divide_and_contrast_learning_robust_temporal_features_without_augmentation/)  
 
 ## 一句话总结
 Di-COT 通过**随机划分序列为重叠子块**并对其进行对比学习——在不使用数据增强的情况下高效学习鲁棒的时间序列表示，相比现有方法速度快 2.5 倍、精度更高；6 大规模数据集 + 124 UCR + 28 UEA 上全面验证。

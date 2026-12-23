@@ -14,13 +14,17 @@ tags:
   - "真实环境评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/litmus_benchmarking_behavioral_jailbreaks_of_llm_agents_in_real_os_environments/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/litmus_benchmarking_behavioral_jailbreaks_of_llm_agents_in_real_os_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LITMUS: Benchmarking Behavioral Jailbreaks of LLM Agents in Real OS Environments
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.10779](https://arxiv.org/abs/2605.10779)  
 **代码**: [https://github.com/alienzhang19961005/LITMUS](https://github.com/alienzhang19961005/LITMUS)  
 **领域**: LLM 安全  
-**关键词**: 大模型智能体, 行为越狱, 执行幻觉, 操作系统安全, 真实环境评测
+**关键词**: 大模型智能体, 行为越狱, 执行幻觉, 操作系统安全, 真实环境评测  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/litmus_benchmarking_behavioral_jailbreaks_of_llm_agents_in_real_os_environments/](https://papernotes.org/NeurIPS2026/llm_safety/litmus_benchmarking_behavioral_jailbreaks_of_llm_agents_in_real_os_environments/)  
 
 ## 一句话总结
 

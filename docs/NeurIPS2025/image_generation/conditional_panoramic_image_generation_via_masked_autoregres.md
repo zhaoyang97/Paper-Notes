@@ -13,6 +13,9 @@ tags:
   - "一致性对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/conditional_panoramic_image_generation_via_masked_autoregres/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/conditional_panoramic_image_generation_via_masked_autoregres/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conditional Panoramic Image Generation via Masked Autoregressive Modeling
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://wang-chaoyang.github.io/project/par](https://wang-chaoyang.github.io/project/par) (项目页)  
 **领域**: 全景图像生成 / 自回归建模  
 **关键词**: 全景图像生成, 掩码自回归建模(MAR), equirectangular投影, 循环填充, 一致性对齐  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/conditional_panoramic_image_generation_via_masked_autoregres/](https://papernotes.org/NeurIPS2025/image_generation/conditional_panoramic_image_generation_via_masked_autoregres/)  
 
 ## 一句话总结
 提出PAR（Panoramic AutoRegressive model），首次用掩码自回归建模统一文本到全景图和全景图外延两大任务，通过循环平移一致性损失和双空间循环填充解决ERP全景图的边界不连续问题，在Matterport3D上取得37.37 FID，同时展示出良好的可扩展性和零样本泛化能力。

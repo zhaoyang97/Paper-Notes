@@ -13,13 +13,17 @@ tags:
   - "太阳耀斑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/everest_a_transformer_for_probabilistic_rare-event_anomaly_detection_with_eviden/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/everest_a_transformer_for_probabilistic_rare-event_anomaly_detection_with_eviden/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EVEREST: A Transformer for Probabilistic Rare-Event Anomaly Detection with Evidential and Tail-Aware Uncertainty
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ScpCaOVGw1](https://openreview.net/forum?id=ScpCaOVGw1)  
 **代码**: 待确认  
 **领域**: 时间序列 / 稀有事件预测 / 不确定性估计  
-**关键词**: 稀有事件预测, 证据深度学习, 极值理论, 校准, 太阳耀斑
+**关键词**: 稀有事件预测, 证据深度学习, 极值理论, 校准, 太阳耀斑  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/everest_a_transformer_for_probabilistic_rare-event_anomaly_detection_with_eviden/](https://papernotes.org/ICLR2026/time_series/everest_a_transformer_for_probabilistic_rare-event_anomaly_detection_with_eviden/)  
 
 ## 一句话总结
 EVEREST 用一个紧凑的 Transformer 做多变量时间序列的稀有事件预测：在共享主干上挂三个**只在训练时生效**的辅助头（证据 NIG 头管校准、极值 EVT 头管尾部风险、前兆头管提前监督），推理时只留一个分类头、零额外开销；在十年太阳耀斑数据上把 C 级耀斑 24/48/72 小时的 TSS 做到 0.973/0.970/0.966，并能不改架构迁移到工业异常数据集 SKAB（F1=98.16%）。

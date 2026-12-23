@@ -13,13 +13,17 @@ tags:
   - "对抗训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_restoration/super-resolution_in_the_right_latent_space_a_frozen_vision-foundation_substrate/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_restoration/super-resolution_in_the_right_latent_space_a_frozen_vision-foundation_substrate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Super-Resolution in the Right Latent Space: A Frozen Vision-Foundation Substrate
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.04781](https://arxiv.org/abs/2610.04781)  
 **OpenReview**: [https://openreview.net/forum?id=TWHGQoKsP3](https://openreview.net/forum?id=TWHGQoKsP3)  
 **领域**: 图像恢复  
-**关键词**: 真实世界图像超分辨率, 表示自编码器, 冻结视觉基础模型, 多层特征融合, 对抗训练
+**关键词**: 真实世界图像超分辨率, 表示自编码器, 冻结视觉基础模型, 多层特征融合, 对抗训练  
+**网页版**: [https://papernotes.org/ICLR2027/image_restoration/super-resolution_in_the_right_latent_space_a_frozen_vision-foundation_substrate/](https://papernotes.org/ICLR2027/image_restoration/super-resolution_in_the_right_latent_space_a_frozen_vision-foundation_substrate/)  
 
 ## 一句话总结
 本文提出 RAESR，放弃传统的像素空间与 VAE 潜空间，直接以冻结 DINOv3-L 23 层融合特征作为潜空间基底，仅靠一个 415M 参数的 ViT 解码器与多层 DINOv3-B 相对论判别器实现单步真实世界超分，在 RealSR、DRealSR、LSDIR 和 DIV2K-Val 上取得当前最优的保真度-感知质量与效率-质量权衡，单张 $512\times 512$ 图像在单卡 H20 上仅需 37.2 ms。

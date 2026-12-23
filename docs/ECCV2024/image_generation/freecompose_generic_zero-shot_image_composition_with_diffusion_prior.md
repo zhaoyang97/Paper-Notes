@@ -13,13 +13,17 @@ tags:
   - "语义图像合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/freecompose_generic_zero-shot_image_composition_with_diffusion_prior/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/freecompose_generic_zero-shot_image_composition_with_diffusion_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreeCompose: Generic Zero-Shot Image Composition with Diffusion Prior
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.04947](https://arxiv.org/abs/2407.04947)  
 **代码**: [GitHub](https://github.com/aim-uofa/FreeCompose)  
 **领域**: 图像生成  
-**关键词**: 图像合成, 扩散先验, 零样本, 图像和谐化, 语义图像合成
+**关键词**: 图像合成, 扩散先验, 零样本, 图像和谐化, 语义图像合成  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/freecompose_generic_zero-shot_image_composition_with_diffusion_prior/](https://papernotes.org/ECCV2024/image_generation/freecompose_generic_zero-shot_image_composition_with_diffusion_prior/)  
 
 ## 一句话总结
 

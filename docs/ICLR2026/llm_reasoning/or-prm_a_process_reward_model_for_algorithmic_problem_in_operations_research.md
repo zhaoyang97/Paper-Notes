@@ -13,13 +13,17 @@ tags:
   - "生成式PRM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/or-prm_a_process_reward_model_for_algorithmic_problem_in_operations_research/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/or-prm_a_process_reward_model_for_algorithmic_problem_in_operations_research/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OR-PRM: A Process Reward Model for Algorithmic Problem in Operations Research
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tFEAzYdz92](https://openreview.net/forum?id=tFEAzYdz92)  
 **代码**: 无  
 **领域**: LLM推理  
-**关键词**: 过程奖励模型, 运筹优化, 步级监督, 数据合成, 生成式PRM
+**关键词**: 过程奖励模型, 运筹优化, 步级监督, 数据合成, 生成式PRM  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/or-prm_a_process_reward_model_for_algorithmic_problem_in_operations_research/](https://papernotes.org/ICLR2026/llm_reasoning/or-prm_a_process_reward_model_for_algorithmic_problem_in_operations_research/)  
 
 ## 一句话总结
 针对运筹优化（OR）建模任务，作者发现现有 OR 数据集超过 30% 的标注严重错误，导致直接训练的 PRM 几乎失效；他们先用三阶段校验清洗出干净种子数据，再用 MCTS + GPT-4o 构造首个带步级正误标注的 OR-ProcessQA 数据集，训练出首个面向 OR 的生成式过程奖励模型 OR-PRM，在 Best-of-N 设置下让基座模型平均提升约 12.5%。

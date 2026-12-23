@@ -13,13 +13,17 @@ tags:
   - "3D人体姿态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_understanding/expertaf_expert_actionable_feedback_from_video/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/expertaf_expert_actionable_feedback_from_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExpertAF: Expert Actionable Feedback from Video
 
 **会议**: CVPR 2025  
 **arXiv**: [2408.00672](https://arxiv.org/abs/2408.00672)  
 **代码**: 即将公开  
 **领域**: 视频理解  
-**关键词**: 技能评估, 可操作反馈, 多模态视频语言模型, 教练反馈, 3D人体姿态
+**关键词**: 技能评估, 可操作反馈, 多模态视频语言模型, 教练反馈, 3D人体姿态  
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/expertaf_expert_actionable_feedback_from_video/](https://papernotes.org/CVPR2025/video_understanding/expertaf_expert_actionable_feedback_from_video/)  
 
 ## 一句话总结
 

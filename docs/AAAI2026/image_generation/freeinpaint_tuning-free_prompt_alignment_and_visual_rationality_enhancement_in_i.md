@@ -13,13 +13,17 @@ tags:
   - "提示词对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/freeinpaint_tuning-free_prompt_alignment_and_visual_rationality_enhancement_in_i/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/freeinpaint_tuning-free_prompt_alignment_and_visual_rationality_enhancement_in_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreeInpaint: Tuning-free Prompt Alignment and Visual Rationality Enhancement in Image Inpainting
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.21104](https://arxiv.org/abs/2512.21104)  
 **代码**: [https://github.com/CharlesGong12/FreeInpaint](https://github.com/CharlesGong12/FreeInpaint)  
 **领域**: 图像生成  
-**关键词**: 图像修复, 扩散模型, 免训练引导, 初始噪声优化, 提示词对齐
+**关键词**: 图像修复, 扩散模型, 免训练引导, 初始噪声优化, 提示词对齐  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/freeinpaint_tuning-free_prompt_alignment_and_visual_rationality_enhancement_in_i/](https://papernotes.org/AAAI2026/image_generation/freeinpaint_tuning-free_prompt_alignment_and_visual_rationality_enhancement_in_i/)  
 
 ## 一句话总结
 

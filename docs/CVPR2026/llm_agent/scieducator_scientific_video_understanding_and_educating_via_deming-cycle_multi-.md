@@ -13,13 +13,17 @@ tags:
   - "科教内容生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_agent/scieducator_scientific_video_understanding_and_educating_via_deming-cycle_multi-/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/scieducator_scientific_video_understanding_and_educating_via_deming-cycle_multi-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SciEducator: Scientific Video Understanding and Educating via Deming-Cycle Multi-Agent System
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_SciEducator_Scientific_Video_Understanding_and_Educating_via_Deming-Cycle_Multi-Agent_System_CVPR_2026_paper.html)  
 **代码**: 待确认（论文称将开源）  
 **领域**: Agent / 视频理解 / 多模态VLM  
-**关键词**: 多智能体系统, 科学视频理解, 戴明环PDSA, 自进化工作流, 科教内容生成
+**关键词**: 多智能体系统, 科学视频理解, 戴明环PDSA, 自进化工作流, 科教内容生成  
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/scieducator_scientific_video_understanding_and_educating_via_deming-cycle_multi-/](https://papernotes.org/CVPR2026/llm_agent/scieducator_scientific_video_understanding_and_educating_via_deming-cycle_multi-/)  
 
 ## 一句话总结
 SciEducator 把管理学里的戴明环（Plan–Do–Study–Act）改造成一个会自我进化的多智能体闭环，让系统反复"规划—执行—复盘—改进"地读懂科学实验视频，并进一步生成图文音并茂的儿童科普电子手册，在自建的 SciVBench 上大幅超过 GPT-4o、Gemini 等闭源 MLLM 和现有视频 Agent。

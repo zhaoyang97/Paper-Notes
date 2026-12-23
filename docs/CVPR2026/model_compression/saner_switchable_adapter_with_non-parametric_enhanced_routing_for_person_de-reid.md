@@ -13,13 +13,17 @@ tags:
   - "测试时路由"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/saner_switchable_adapter_with_non-parametric_enhanced_routing_for_person_de-reid/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/saner_switchable_adapter_with_non-parametric_enhanced_routing_for_person_de-reid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SANER: Switchable Adapter with Non-parametric Enhanced Routing for Person De-Reidentification
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_SANER_Switchable_Adapter_with_Non-parametric_Enhanced_Routing_for_Person_De-Reidentification_CVPR_2026_paper.html)  
 **代码**: https://github.com/Yimin-Liu/SANER  
 **领域**: AI安全（隐私保护 / 机器遗忘）  
-**关键词**: 人物去重识别、机器遗忘、隐私保护、LoRA 适配器、测试时路由
+**关键词**: 人物去重识别、机器遗忘、隐私保护、LoRA 适配器、测试时路由  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/saner_switchable_adapter_with_non-parametric_enhanced_routing_for_person_de-reid/](https://papernotes.org/CVPR2026/model_compression/saner_switchable_adapter_with_non-parametric_enhanced_routing_for_person_de-reid/)  
 
 ## 一句话总结
 SANER 把"选择性遗忘特定行人"的去重识别（De-ReID）从单一特征空间里的矛盾优化拆成两个独立的低秩适配器（遗忘 / 保留），再用一个非参数的测试时路由算法按 query 与原型的相似度决定走哪条分支，从而在几乎不损伤其他身份识别精度的前提下彻底"忘掉"目标身份。

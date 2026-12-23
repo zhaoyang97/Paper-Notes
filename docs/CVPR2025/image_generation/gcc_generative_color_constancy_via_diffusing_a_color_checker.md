@@ -13,13 +13,17 @@ tags:
   - "跨相机泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/gcc_generative_color_constancy_via_diffusing_a_color_checker/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/gcc_generative_color_constancy_via_diffusing_a_color_checker/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GCC: Generative Color Constancy via Diffusing a Color Checker
 
 **会议**: CVPR 2025  
 **arXiv**: [2502.17435](https://arxiv.org/abs/2502.17435)  
 **代码**: 有（计划开源，含训练推理代码和预训练权重）  
 **领域**: 扩散模型  
-**关键词**: 颜色恒常性, 扩散模型, 色卡生成, 光照估计, 跨相机泛化
+**关键词**: 颜色恒常性, 扩散模型, 色卡生成, 光照估计, 跨相机泛化  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/gcc_generative_color_constancy_via_diffusing_a_color_checker/](https://papernotes.org/CVPR2025/image_generation/gcc_generative_color_constancy_via_diffusing_a_color_checker/)  
 
 ## 一句话总结
 GCC 利用预训练扩散模型的图像先验，通过 inpainting 生成反映场景光照的色卡来估计光照颜色，借助 Laplacian 分解保留色卡结构的同时适应光照变化，在跨相机场景中展现出优越的泛化能力。

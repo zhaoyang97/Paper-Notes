@@ -13,13 +13,17 @@ tags:
   - "免训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/pas_a_training-free_stabilizer_for_temporal_encoding_in_video_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/pas_a_training-free_stabilizer_for_temporal_encoding_in_video_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PAS: A Training-Free Stabilizer for Temporal Encoding in Video LLMs
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_PAS_A_Training-Free_Stabilizer_for_Temporal_Encoding_in_Video_LLMs_CVPR_2026_paper.html)  
 **代码**: https://github.com/Bowen-Sun-0728/PAS  
 **领域**: 多模态VLM / 视频理解  
-**关键词**: Video LLM, M-RoPE, 时间编码, 相位平滑, 免训练
+**关键词**: Video LLM, M-RoPE, 时间编码, 相位平滑, 免训练  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/pas_a_training-free_stabilizer_for_temporal_encoding_in_video_llms/](https://papernotes.org/CVPR2026/multimodal_vlm/pas_a_training-free_stabilizer_for_temporal_encoding_in_video_llms/)  
 
 ## 一句话总结
 PAS 把 Video LLM 时间编码的不稳定诊断成"对一条带高频纹波的逆傅里叶时间核采样"，提出免训练的多头反相相位平滑——给不同注意力头的 query 加上小幅相反的时间相位偏移再正常聚合，相当于做一次受控滑动平均把纹波抹平，在九个视频基准上稳定涨点且几乎零额外开销。

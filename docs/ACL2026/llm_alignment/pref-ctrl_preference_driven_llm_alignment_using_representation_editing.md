@@ -13,13 +13,17 @@ tags:
   - "RLHF"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_alignment/pref-ctrl_preference_driven_llm_alignment_using_representation_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/pref-ctrl_preference_driven_llm_alignment_using_representation_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pref-CTRL: Preference Driven LLM Alignment using Representation Editing
 
 **会议**: ACL2026  
 **arXiv**: [2604.23543](https://arxiv.org/abs/2604.23543)  
 **代码**: https://github.com/UTS-nlPUG/pref-ctrl  
 **领域**: 模型压缩 / 测试时对齐 / LLM对齐  
-**关键词**: 表示编辑、偏好学习、测试时对齐、价值函数、RLHF
+**关键词**: 表示编辑、偏好学习、测试时对齐、价值函数、RLHF  
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/pref-ctrl_preference_driven_llm_alignment_using_representation_editing/](https://papernotes.org/ACL2026/llm_alignment/pref-ctrl_preference_driven_llm_alignment_using_representation_editing/)  
 
 ## 一句话总结
 Pref-CTRL 在不更新大模型参数的测试时对齐框架 RE-Control 上，引入面向成对偏好数据的 margin loss 和 regularizer loss 来训练轻量价值函数，使表示编辑更符合人类偏好并在 SHP、HH-RLHF 与跨域数据上稳定优于 RE-Control。

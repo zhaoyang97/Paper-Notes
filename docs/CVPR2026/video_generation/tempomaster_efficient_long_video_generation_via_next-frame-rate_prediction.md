@@ -13,13 +13,17 @@ tags:
   - "多掩码条件"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/tempomaster_efficient_long_video_generation_via_next-frame-rate_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/tempomaster_efficient_long_video_generation_via_next-frame-rate_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TempoMaster: Efficient Long Video Generation via Next-Frame-Rate Prediction
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_TempoMaster_Efficient_Long_Video_Generation_via_Next-Frame-Rate_Prediction_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 视频生成 / 扩散模型  
-**关键词**: 长视频生成, 下一帧率预测, 扩散 Transformer, 并行推理, 多掩码条件
+**关键词**: 长视频生成, 下一帧率预测, 扩散 Transformer, 并行推理, 多掩码条件  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/tempomaster_efficient_long_video_generation_via_next-frame-rate_prediction/](https://papernotes.org/CVPR2026/video_generation/tempomaster_efficient_long_video_generation_via_next-frame-rate_prediction/)  
 
 ## 一句话总结
 TempoMaster 把长视频生成重新表述为「下一帧率预测」——先用双向注意力一次性生成低帧率的全局蓝图，再逐级提高帧率补细节，每一级内部的片段可并行生成，从而在长程时序一致性和推理效率之间同时取胜，在 Vbench-Long 和人类评测上都刷到 SOTA。

@@ -12,13 +12,17 @@ tags:
   - "越狱防御"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/reinforcement_learning/where_to_start_alignment_diffusion_large_language_model_may_demand_a_distinct_po/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/where_to_start_alignment_diffusion_large_language_model_may_demand_a_distinct_po/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Where to Start Alignment? Diffusion Large Language Model May Demand a Distinct Position
 
 **会议**: AAAI 2026 (Oral)  
 **arXiv**: [2508.12398](https://arxiv.org/abs/2508.12398)  
 **代码**: 无  
 **领域**: AI 安全 / 大语言模型对齐  
-**关键词**: 扩散语言模型, 安全对齐, 中间token, 越狱防御, 强化学习
+**关键词**: 扩散语言模型, 安全对齐, 中间token, 越狱防御, 强化学习  
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/where_to_start_alignment_diffusion_large_language_model_may_demand_a_distinct_po/](https://papernotes.org/AAAI2026/reinforcement_learning/where_to_start_alignment_diffusion_large_language_model_may_demand_a_distinct_po/)  
 
 ## 一句话总结
 

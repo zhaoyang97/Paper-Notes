@@ -13,13 +13,17 @@ tags:
   - "二阶优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/stabilizing_policy_gradients_for_sample-efficient_reinforcement_learning_in_llm_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/stabilizing_policy_gradients_for_sample-efficient_reinforcement_learning_in_llm_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stabilizing Policy Gradients for Sample-Efficient Reinforcement Learning in LLM Reasoning
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.00819](https://arxiv.org/abs/2510.00819)  
 **代码**: [https://github.com/luckeciano/stable-pg-llm](https://github.com/luckeciano/stable-pg-llm)  
 **领域**: LLM 推理  
-**关键词**: 策略梯度, 曲率感知, 样本效率, GRPO, 二阶优化
+**关键词**: 策略梯度, 曲率感知, 样本效率, GRPO, 二阶优化  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/stabilizing_policy_gradients_for_sample-efficient_reinforcement_learning_in_llm_/](https://papernotes.org/ICLR2026/llm_reasoning/stabilizing_policy_gradients_for_sample-efficient_reinforcement_learning_in_llm_/)  
 
 ## 一句话总结
 提出 CAPO（Curvature-Aware Policy Optimization），通过在 LM head 最后一层建模二阶优化几何来预测并过滤会导致策略崩溃的 token 更新，在激进超参数（5× 学习率、1/12 batch size）下仍保持训练稳定，实现 MATH 上相较标准 GRPO 的 30× 样本效率提升。

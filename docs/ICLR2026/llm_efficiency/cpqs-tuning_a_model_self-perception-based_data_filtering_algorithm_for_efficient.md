@@ -13,13 +13,17 @@ tags:
   - "高效训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/cpqs-tuning_a_model_self-perception-based_data_filtering_algorithm_for_efficient/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/cpqs-tuning_a_model_self-perception-based_data_filtering_algorithm_for_efficient/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CPQS-Tuning: A Model Self-Perception-Based Data Filtering Algorithm for Efficient Instruction Fine-Tuning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=d57KvqmcBA](https://openreview.net/forum?id=d57KvqmcBA)  
 **代码**: 待确认  
 **领域**: LLM效率 / 指令微调 / 数据筛选  
-**关键词**: 数据筛选, 指令微调, 隐藏状态, 对比感知质量分, 高效训练
+**关键词**: 数据筛选, 指令微调, 隐藏状态, 对比感知质量分, 高效训练  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/cpqs-tuning_a_model_self-perception-based_data_filtering_algorithm_for_efficient/](https://papernotes.org/ICLR2026/llm_efficiency/cpqs-tuning_a_model_self-perception-based_data_filtering_algorithm_for_efficient/)  
 
 ## 一句话总结
 本文提出 CPQS-Tuning：不再用外部评分模型或人工指标来筛指令微调数据，而是直接读取目标 LLM 自己的隐藏状态，用一个小 CNN 把"模型对这条数据的隐式评价"翻译成一个对比感知质量分（CPQS），据此挑出不到 10% 的高质量数据，训练效果反而超过用全量数据。

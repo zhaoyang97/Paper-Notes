@@ -13,6 +13,9 @@ tags:
   - "重定向"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/cross-hand_latent_representation_for_vision-language-action_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/cross-hand_latent_representation_for_vision-language-action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Hand Latent Representation for Vision-Language-Action Models
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://xl-vla.github.io （项目页）  
 **领域**: 机器人 / 具身智能  
 **关键词**: 视觉-语言-动作模型, 灵巧手, 跨本体, 潜在动作空间, 重定向  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/cross-hand_latent_representation_for_vision-language-action_models/](https://papernotes.org/CVPR2026/robotics/cross-hand_latent_representation_for_vision-language-action_models/)  
 
 ## 一句话总结
 XL-VLA 为四种结构各异的灵巧手训练了一个共享的、与本体无关的潜在动作空间，把它直接插进 π0 这样的 VLA 框架替换原来的关节状态 token，使单一手无关策略能同时控制多种灵巧手，在真机上把跨本体操作平均成功率从 0.55 提到 0.90。

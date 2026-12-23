@@ -13,13 +13,17 @@ tags:
   - "生成式情感分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/dot_absa_template/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/dot_absa_template/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Order Template Prediction for Generative Aspect-Based Sentiment Analysis
 
 **会议**: ACL 2025  
 **arXiv**: [2406.11130](https://arxiv.org/abs/2406.11130)  
 **代码**: [GitHub](https://github.com/imsongpasimin/DOT)  
 **领域**: LLM 其他  
-**关键词**: ABSA, 情感四元组, 动态模板, 多视角提示, 生成式情感分析
+**关键词**: ABSA, 情感四元组, 动态模板, 多视角提示, 生成式情感分析  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/dot_absa_template/](https://papernotes.org/ACL2025/llm_nlp/dot_absa_template/)  
 
 ## 一句话总结
 

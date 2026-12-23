@@ -13,13 +13,17 @@ tags:
   - "分布外泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/dynamic_diffusion_schrödinger_bridge_in_astrophysical_observational_inversions/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/dynamic_diffusion_schrödinger_bridge_in_astrophysical_observational_inversions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Diffusion Schrödinger Bridge in Astrophysical Observational Inversions
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.08065](https://arxiv.org/abs/2506.08065)  
 **代码**: [有](https://github.com/L-YeZhu/AstroDSB)  
 **领域**: 物理学  
-**关键词**: Schrödinger Bridge, 天文物理反问题, 巨分子云, 概率生成模型, 分布外泛化
+**关键词**: Schrödinger Bridge, 天文物理反问题, 巨分子云, 概率生成模型, 分布外泛化  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/dynamic_diffusion_schrödinger_bridge_in_astrophysical_observational_inversions/](https://papernotes.org/NeurIPS2025/image_generation/dynamic_diffusion_schrödinger_bridge_in_astrophysical_observational_inversions/)  
 
 ## 一句话总结
 

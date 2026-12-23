@@ -13,13 +13,17 @@ tags:
   - "跨模型同构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/on_entity_identification_in_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/on_entity_identification_in_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Entity Identification in Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2506.02701](https://arxiv.org/abs/2506.02701)  
 **代码**: [https://github.com/masaki-sakata/entity-identification](https://github.com/masaki-sakata/entity-identification)  
 **领域**: LLM/NLP  
-**关键词**: 实体识别, 内部表示, 线性可分性, 聚类评估, 跨模型同构
+**关键词**: 实体识别, 内部表示, 线性可分性, 聚类评估, 跨模型同构  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/on_entity_identification_in_language_models/](https://papernotes.org/ACL2025/llm_nlp/on_entity_identification_in_language_models/)  
 
 ## 一句话总结
 提出基于聚类的评估框架（Purity/Inverse Purity）分析 LLM 内部表示中的实体区分能力，发现实体信息在早期层（~归一化位置 0.2）的 20 维子空间中达到线性可分（F1~0.9），且不同大模型收敛到结构同构的实体编码——为"LLM 从纯文本训练中涌现离散知识结构"提供了系统性证据。

@@ -13,13 +13,17 @@ tags:
   - "无训练适配器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/order-level_attention_similarity_across_language_models_a_latent_commonality/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/order-level_attention_similarity_across_language_models_a_latent_commonality/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Order-Level Attention Similarity Across Language Models: A Latent Commonality
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.05064](https://arxiv.org/abs/2511.05064)  
 **代码**: [有](https://github.com/jinglin-liang/OLAS)  
 **领域**: 模型分析与压缩  
-**关键词**: 注意力机制, 语言模型相似性, 跨模型迁移, 句法知识, 无训练适配器
+**关键词**: 注意力机制, 语言模型相似性, 跨模型迁移, 句法知识, 无训练适配器  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/order-level_attention_similarity_across_language_models_a_latent_commonality/](https://papernotes.org/NeurIPS2025/model_compression/order-level_attention_similarity_across_language_models_a_latent_commonality/)  
 
 ## 一句话总结
 

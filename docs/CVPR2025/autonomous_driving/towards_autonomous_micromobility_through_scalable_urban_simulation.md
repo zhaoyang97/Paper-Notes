@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/towards_autonomous_micromobility_through_scalable_urban_simulation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/towards_autonomous_micromobility_through_scalable_urban_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Autonomous Micromobility through Scalable Urban Simulation
 
 **会议**: CVPR 2025 (Highlight)  
 **arXiv**: [2505.00690](https://arxiv.org/abs/2505.00690)  
 **代码**: 无（项目页面已下线）  
 **领域**: 自动驾驶 / 具身智能  
-**关键词**: 微出行, 城市仿真, 机器人学习, 具身智能体, benchmark
+**关键词**: 微出行, 城市仿真, 机器人学习, 具身智能体, benchmark  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/towards_autonomous_micromobility_through_scalable_urban_simulation/](https://papernotes.org/CVPR2025/autonomous_driving/towards_autonomous_micromobility_through_scalable_urban_simulation/)  
 
 ## 一句话总结
 本文提出 URBAN-SIM（高性能城市机器人学习仿真平台）和 URBAN-BENCH（8 项微出行任务 benchmark），通过层级化城市场景生成、交互式动态生成和异步场景采样三大模块，实现大规模多样化城市环境中的具身智能体训练与评测，是推动自主微出行领域的系统性仿真方案。

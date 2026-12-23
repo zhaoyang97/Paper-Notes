@@ -13,13 +13,17 @@ tags:
   - "错误模拟器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/robust_tool_use_via_fission-grpo_learning_to_recover_from_execution_errors/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/robust_tool_use_via_fission-grpo_learning_to_recover_from_execution_errors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Tool Use via Fission-GRPO: Learning to Recover from Execution Errors
 
 **会议**: ACL 2026  
 **arXiv**: [2601.15625](https://arxiv.org/abs/2601.15625)  
 **代码**: [GitHub](https://github.com/zxzadm/Fission-GRPO)  
 **领域**: LLM对齐  
-**关键词**: 工具调用, 错误恢复, 强化学习, GRPO, 错误模拟器
+**关键词**: 工具调用, 错误恢复, 强化学习, GRPO, 错误模拟器  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/robust_tool_use_via_fission-grpo_learning_to_recover_from_execution_errors/](https://papernotes.org/ACL2026/llm_agent/robust_tool_use_via_fission-grpo_learning_to_recover_from_execution_errors/)  
 
 ## 一句话总结
 

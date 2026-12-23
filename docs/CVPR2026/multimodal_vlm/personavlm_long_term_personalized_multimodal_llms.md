@@ -13,13 +13,17 @@ tags:
   - "智能体框架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/personavlm_long_term_personalized_multimodal_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/personavlm_long_term_personalized_multimodal_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PersonaVLM: Long-Term Personalized Multimodal LLMs
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.13074](https://arxiv.org/abs/2604.13074)  
 **代码**: [项目主页](https://PersonaVLM.github.io)  
 **领域**: 多模态VLM  
-**关键词**: 个性化, 长期记忆, 多模态助手, 大五人格, 智能体框架
+**关键词**: 个性化, 长期记忆, 多模态助手, 大五人格, 智能体框架  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/personavlm_long_term_personalized_multimodal_llms/](https://papernotes.org/CVPR2026/multimodal_vlm/personavlm_long_term_personalized_multimodal_llms/)  
 
 ## 一句话总结
 本文提出 PersonaVLM，一个面向长期个性化的多模态智能体框架，通过主动记忆管理（四类记忆数据库）、多步推理检索和动量式人格演化机制，将通用 MLLM 转化为能适应用户偏好变化的个性化助手，在 128K 上下文下超越 GPT-4o 5.2%。

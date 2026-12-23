@@ -13,6 +13,9 @@ tags:
   - "模态特异信息"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/beyond_whats_shared_recovering_lost_unique_information_from_intermediate_layers_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/beyond_whats_shared_recovering_lost_unique_information_from_intermediate_layers_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond What's Shared: Recovering Lost Unique Information from Intermediate Layers to Boost Multimodal Geo-Foundation Models
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 多模态VLM / 地理基础模型 / 对比学习  
 **关键词**: 地理基础模型, 对比学习, 信息瓶颈, 层级融合, 模态特异信息  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/beyond_whats_shared_recovering_lost_unique_information_from_intermediate_layers_/](https://papernotes.org/CVPR2026/multimodal_vlm/beyond_whats_shared_recovering_lost_unique_information_from_intermediate_layers_/)  
 
 ## 一句话总结
 作者发现多模态对比模型（如 SatCLIP）的**中间层保留了被最终对齐层丢掉的模态特异（unique）信息**，于是提出无需任何额外训练目标或外部模型的 BWS——把中间层和最终层表征做深度加权拼接，仅靠这一步就在 7 个地理空间下游任务上稳定涨点。

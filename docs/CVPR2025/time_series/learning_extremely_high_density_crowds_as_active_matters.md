@@ -13,13 +13,17 @@ tags:
   - "光流预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/time_series/learning_extremely_high_density_crowds_as_active_matters/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/time_series/learning_extremely_high_density_crowds_as_active_matters/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Extremely High Density Crowds as Active Matters
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.12168](https://arxiv.org/abs/2503.12168)  
 **代码**: 无  
 **领域**: 时序分析 / 人群动力学  
-**关键词**: 高密度人群, 主动物质, 物质点方法, 神经随机微分方程, 光流预测
+**关键词**: 高密度人群, 主动物质, 物质点方法, 神经随机微分方程, 光流预测  
+**网页版**: [https://papernotes.org/CVPR2025/time_series/learning_extremely_high_density_crowds_as_active_matters/](https://papernotes.org/CVPR2025/time_series/learning_extremely_high_density_crowds_as_active_matters/)  
 
 ## 一句话总结
 本文将极端高密度人群（≥5人/m²）建模为主动物质（active matter），提出一种结合新型"人群材料"应力模型与Toner-Tu主动力的神经随机微分方程系统，通过混合欧拉-拉格朗日的CrowdMPM框架直接从野外视频光流中学习并预测人群动力学。

@@ -15,13 +15,17 @@ tags:
   - "CC-BY-4.0"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multilingual_mt/helpsteer3-preference_open_human-annotated_preference_data_across_diverse_tasks_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multilingual_mt/helpsteer3-preference_open_human-annotated_preference_data_across_diverse_tasks_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HelpSteer3-Preference: Open Human-Annotated Preference Data across Diverse Tasks and Languages
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.11475](https://arxiv.org/abs/2505.11475)  
 **代码**: [https://huggingface.co/datasets/nvidia/HelpSteer3](https://huggingface.co/datasets/nvidia/HelpSteer3)  
 **领域**: 多语言翻译  
-**关键词**: Preference Dataset, Human Annotation, STEM, Code, Multilingual, Reward Models, CC-BY-4.0
+**关键词**: Preference Dataset, Human Annotation, STEM, Code, Multilingual, Reward Models, CC-BY-4.0  
+**网页版**: [https://papernotes.org/NeurIPS2025/multilingual_mt/helpsteer3-preference_open_human-annotated_preference_data_across_diverse_tasks_/](https://papernotes.org/NeurIPS2025/multilingual_mt/helpsteer3-preference_open_human-annotated_preference_data_across_diverse_tasks_/)  
 
 ## 一句话总结
 NVIDIA 发布的 40K+ 开源人工标注偏好数据集，覆盖通用/STEM/代码/多语言（13 种语言），训练的奖励模型在 RM-Bench 上达 82.4%（+10%），CC-BY-4.0 许可对商业友好。

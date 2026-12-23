@@ -14,12 +14,16 @@ tags:
   - "约束推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/generative_models_enhanced_by_sequence_labelling_and_aspect_code_switching_improve_cross_lingual_aspect_based_sentiment_analysis_1531/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/generative_models_enhanced_by_sequence_labelling_and_aspect_code_switching_improve_cross_lingual_aspect_based_sentiment_analysis_1531/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Models Enhanced by Sequence Labelling and Aspect-Code Switching Improve Cross-lingual Aspect-Based Sentiment Analysis
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1531/)  
 **领域**: LLM 推理  
-**关键词**: 跨语言ABSA, 序列标注辅助, 方面词代码替换, 生成式模型, 约束推理
+**关键词**: 跨语言ABSA, 序列标注辅助, 方面词代码替换, 生成式模型, 约束推理  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/generative_models_enhanced_by_sequence_labelling_and_aspect_code_switching_improve_cross_lingual_aspect_based_sentiment_analysis_1531/](https://papernotes.org/EMNLP2026/llm_reasoning/generative_models_enhanced_by_sequence_labelling_and_aspect_code_switching_improve_cross_lingual_aspect_based_sentiment_analysis_1531/)  
 
 ## 一句话总结
 本文提出结合编码器端序列标注辅助（SeqLab）与免对齐翻译数据增强（ACS）的生成式跨语言 ABSA 框架，通过编码器 token 级显式边界监督与推理期联合置信度校验，并在 11 种语言和 3 个领域上超越了包括大模型蒸馏与微调在内的先前 SOTA。

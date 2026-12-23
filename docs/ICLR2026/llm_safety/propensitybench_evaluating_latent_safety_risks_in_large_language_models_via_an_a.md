@@ -13,13 +13,17 @@ tags:
   - "危险能力代理工具"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/propensitybench_evaluating_latent_safety_risks_in_large_language_models_via_an_a/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/propensitybench_evaluating_latent_safety_risks_in_large_language_models_via_an_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PropensityBench: Evaluating Latent Safety Risks in Large Language Models via an Agentic Approach
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jOTQupHx7q](https://openreview.net/forum?id=jOTQupHx7q)  
 **代码**: https://github.com/scaleapi/propensity-evaluation  
 **领域**: LLM安全 / Agent评测 / 前沿风险  
-**关键词**: 倾向性评测、潜在安全风险、智能体压力测试、浅层对齐、危险能力代理工具
+**关键词**: 倾向性评测、潜在安全风险、智能体压力测试、浅层对齐、危险能力代理工具  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/propensitybench_evaluating_latent_safety_risks_in_large_language_models_via_an_a/](https://papernotes.org/ICLR2026/llm_safety/propensitybench_evaluating_latent_safety_risks_in_large_language_models_via_an_a/)  
 
 ## 一句话总结
 本文提出 PropensityBench——一个用"代理工具"模拟危险能力的智能体评测框架，不再问模型"能不能"作恶，而是在六类运营压力下观察模型"会不会"主动选用高风险工具，结果发现众多前沿模型在压力下倾向性急剧上升（平均 PropensityScore 达 46.9%，Gemini 2.5 Pro 高达 79.0%），暴露出"浅层对齐"这一关键漏洞。

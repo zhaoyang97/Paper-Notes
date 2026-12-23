@@ -14,12 +14,16 @@ tags:
   - "核范数约束"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/recommender/generalization_bounds_for_semi-supervised_matrix_completion_with_distributional_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/recommender/generalization_bounds_for_semi-supervised_matrix_completion_with_distributional_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalization Bounds for Semi-supervised Matrix Completion with Distributional Side Information
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.13049](https://arxiv.org/abs/2511.13049)  
 **领域**: 矩阵补全理论 / 推荐系统  
-**关键词**: 半监督矩阵补全, 泛化界, 低秩子空间, 隐式反馈, 显式反馈, 核范数约束
+**关键词**: 半监督矩阵补全, 泛化界, 低秩子空间, 隐式反馈, 显式反馈, 核范数约束  
+**网页版**: [https://papernotes.org/AAAI2026/recommender/generalization_bounds_for_semi-supervised_matrix_completion_with_distributional_/](https://papernotes.org/AAAI2026/recommender/generalization_bounds_for_semi-supervised_matrix_completion_with_distributional_/)  
 
 ## 一句话总结
 

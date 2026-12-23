@@ -13,13 +13,17 @@ tags:
   - "教育视频生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/video_generation/teachmaster_generative_teaching_via_code/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/video_generation/teachmaster_generative_teaching_via_code/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TeachMaster: Generative Teaching via Code
 
 **会议**: ACL2026  
 **arXiv**: [2601.04204](https://arxiv.org/abs/2601.04204)  
 **代码**: 无  
 **领域**: 视频生成 / 教育智能体 / 多模态内容生成  
-**关键词**: 生成式教学, 代码中间表示, 多智能体, Manim, 教育视频生成
+**关键词**: 生成式教学, 代码中间表示, 多智能体, Manim, 教育视频生成  
+**网页版**: [https://papernotes.org/ACL2026/video_generation/teachmaster_generative_teaching_via_code/](https://papernotes.org/ACL2026/video_generation/teachmaster_generative_teaching_via_code/)  
 
 ## 一句话总结
 TeachMaster 提出 Generative Teaching 范式，用代码作为教育视频的可解释中间表示，让规划、代码生成、配音、调试、同步和布局智能体协作生成完整课程视频，在接近人工质量的同时把 45 小时课程制作成本降到传统方式的约 0.3%。

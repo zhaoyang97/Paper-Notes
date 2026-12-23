@@ -13,6 +13,9 @@ tags:
   - "LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/mergopt_a_merge-aware_optimizer_for_robust_model_merging/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/mergopt_a_merge-aware_optimizer_for_robust_model_merging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MergOPT: A Merge-Aware Optimizer for Robust Model Merging
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 模型合并 / 模型压缩  
 **关键词**: 模型合并, 分布鲁棒优化, 任务向量, 合并感知微调, LLM  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/mergopt_a_merge-aware_optimizer_for_robust_model_merging/](https://papernotes.org/ICLR2026/model_compression/mergopt_a_merge-aware_optimizer_for_robust_model_merging/)  
 
 ## 一句话总结
 把"合并"提前到微调阶段考虑——MergOPT 在微调时把"将要被合并进来的其他专家"建模成权重空间里的对抗性扰动，用分布鲁棒优化训练出一个对合并更稳健的专家模型，几乎不增加训练成本就让后续合并涨点 3.5%（最高 9.5%）。

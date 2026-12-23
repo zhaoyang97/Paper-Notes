@@ -13,13 +13,17 @@ tags:
   - "生物信号保留"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/computational_biology/compressing_biology_evaluating_the_stable_diffusion_vae_for_phenotypic_drug_disc/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/compressing_biology_evaluating_the_stable_diffusion_vae_for_phenotypic_drug_disc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compressing Biology: Evaluating the Stable Diffusion VAE for Phenotypic Drug Discovery
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.19887](https://arxiv.org/abs/2510.19887)  
 **代码**: [GitHub](https://github.com/cropsal/compressing-biology)  
 **领域**: 计算生物  
-**关键词**: Cell Painting, Stable Diffusion VAE, 表型药物发现, 图像重建, 生物信号保留
+**关键词**: Cell Painting, Stable Diffusion VAE, 表型药物发现, 图像重建, 生物信号保留  
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/compressing_biology_evaluating_the_stable_diffusion_vae_for_phenotypic_drug_disc/](https://papernotes.org/NeurIPS2025/computational_biology/compressing_biology_evaluating_the_stable_diffusion_vae_for_phenotypic_drug_disc/)  
 
 ## 一句话总结
 首次系统评估 Stable Diffusion VAE（SD-VAE）在 Cell Painting 显微镜图像上的重建质量，发现 SD-VAE 在像素级和生物信号层面均能良好保留表型信息（FR 几乎无下降），且通用特征提取器 InceptionV3 在检索任务上与领域专用模型 OpenPhenom 持平甚至更优。

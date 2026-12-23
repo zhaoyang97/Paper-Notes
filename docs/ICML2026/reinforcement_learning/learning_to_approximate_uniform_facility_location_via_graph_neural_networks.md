@@ -13,13 +13,17 @@ tags:
   - "JL-style 分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/learning_to_approximate_uniform_facility_location_via_graph_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/learning_to_approximate_uniform_facility_location_via_graph_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Approximate Uniform Facility Location via Graph Neural Networks
 
 **会议**: ICML 2026  
 **arXiv**: [2602.13155](https://arxiv.org/abs/2602.13155)  
 **代码**: 未提及  
 **领域**: 神经组合优化 / MPNN / 学习型近似算法  
-**关键词**: Uniform Facility Location, MPNN, approximation guarantee, unsupervised, JL-style 分析
+**关键词**: Uniform Facility Location, MPNN, approximation guarantee, unsupervised, JL-style 分析  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/learning_to_approximate_uniform_facility_location_via_graph_neural_networks/](https://papernotes.org/ICML2026/reinforcement_learning/learning_to_approximate_uniform_facility_location_via_graph_neural_networks/)  
 
 ## 一句话总结
 本文为 Uniform Facility Location 设计了一个把经典近似算法 SimpleUniformFL 神经化的 MPNN，**既可用无监督期望成本损失端到端训练，也具备 $\mathcal{O}(\log n)$（递归版还能到 $\mathcal{O}(1)$）的可证明近似界**，实验上既打过 SimpleUniformFL 经典算法、也逼近 ILP 最优。

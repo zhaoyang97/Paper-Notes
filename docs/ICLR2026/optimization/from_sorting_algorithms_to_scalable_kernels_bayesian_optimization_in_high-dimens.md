@@ -14,6 +14,9 @@ tags:
   - "High-Dimensional"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/from_sorting_algorithms_to_scalable_kernels_bayesian_optimization_in_high-dimens/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/from_sorting_algorithms_to_scalable_kernels_bayesian_optimization_in_high-dimens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Sorting Algorithms to Scalable Kernels: Bayesian Optimization in High-Dimensional Permutation Spaces
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/XieZikai/MergeBO](https://github.com/XieZikai/MergeBO)  
 **领域**: 贝叶斯优化 / 排列空间优化 / 高斯过程核设计  
 **关键词**: Bayesian Optimization, Permutation Space, Mallows Kernel, Merge Sort, Gaussian Process, High-Dimensional  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/from_sorting_algorithms_to_scalable_kernels_bayesian_optimization_in_high-dimens/](https://papernotes.org/ICLR2026/optimization/from_sorting_algorithms_to_scalable_kernels_bayesian_optimization_in_high-dimens/)  
 
 ## 一句话总结
 把"比较型排序算法"重新解读为排列的特征生成器，从而把 SOTA 的 Mallows 核统一为枚举排序的特例，并用归并排序导出长度只有 $\Theta(n\log n)$ 的 **Merge Kernel**，在高维排列贝叶斯优化中以数量级更小的特征维度大幅超越 Mallows 核。

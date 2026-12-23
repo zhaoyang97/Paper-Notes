@@ -13,13 +13,17 @@ tags:
   - "个性化归因"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/saemark_steering_personalized_multilingual_llm_watermarks_with_sparse_autoencode/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/saemark_steering_personalized_multilingual_llm_watermarks_with_sparse_autoencode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAEMark: Steering Personalized Multilingual LLM Watermarks with Sparse Autoencoders
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.08211](https://arxiv.org/abs/2508.08211)  
 **代码**: [项目页面](https://zhuohaoyu.github.io/SAEMark)  
 **领域**: AI安全  
-**关键词**: LLM水印, 稀疏自编码器, 多语言水印, 黑盒水印, 个性化归因
+**关键词**: LLM水印, 稀疏自编码器, 多语言水印, 黑盒水印, 个性化归因  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/saemark_steering_personalized_multilingual_llm_watermarks_with_sparse_autoencode/](https://papernotes.org/NeurIPS2025/llm_safety/saemark_steering_personalized_multilingual_llm_watermarks_with_sparse_autoencode/)  
 
 ## 一句话总结
 

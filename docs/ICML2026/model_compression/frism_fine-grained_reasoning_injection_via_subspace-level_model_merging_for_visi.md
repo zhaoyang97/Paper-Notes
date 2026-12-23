@@ -13,13 +13,17 @@ tags:
   - "无标签自蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/frism_fine-grained_reasoning_injection_via_subspace-level_model_merging_for_visi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/frism_fine-grained_reasoning_injection_via_subspace-level_model_merging_for_visi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FRISM: Fine-Grained Reasoning Injection via Subspace-Level Model Merging for Vision–Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2601.21187](https://arxiv.org/abs/2601.21187)  
 **代码**: 无  
 **领域**: 多模态 VLM / 模型合并 / 推理注入  
-**关键词**: 模型合并、SVD 子空间、推理注入、视觉保持、无标签自蒸馏
+**关键词**: 模型合并、SVD 子空间、推理注入、视觉保持、无标签自蒸馏  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/frism_fine-grained_reasoning_injection_via_subspace-level_model_merging_for_visi/](https://papernotes.org/ICML2026/model_compression/frism_fine-grained_reasoning_injection_via_subspace-level_model_merging_for_visi/)  
 
 ## 一句话总结
 FRISM 把「VLM × LRM 合并」从层级粒度细化到 SVD 子空间粒度：用 LRM 任务向量的 SVD 子空间作为推理先验，再用一个仅含可学习门控的无标签自蒸馏（KL 保视觉 + 谱幅最大化吸收推理）找到最优注入强度，从而在不显著掉视觉的前提下显著提升 VL 推理性能。

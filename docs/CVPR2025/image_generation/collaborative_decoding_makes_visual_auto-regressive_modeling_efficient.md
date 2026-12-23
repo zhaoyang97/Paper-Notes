@@ -13,13 +13,17 @@ tags:
   - "KV缓存优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/collaborative_decoding_makes_visual_auto-regressive_modeling_efficient/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/collaborative_decoding_makes_visual_auto-regressive_modeling_efficient/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Collaborative Decoding Makes Visual Auto-Regressive Modeling Efficient
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.17787](https://arxiv.org/abs/2411.17787)  
 **代码**: [https://github.com/czg1225/CoDe](https://github.com/czg1225/CoDe)  
 **领域**: 扩散模型 / 模型压缩  
-**关键词**: 视觉自回归, 下一尺度预测, 协同解码, 推理加速, KV缓存优化
+**关键词**: 视觉自回归, 下一尺度预测, 协同解码, 推理加速, KV缓存优化  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/collaborative_decoding_makes_visual_auto-regressive_modeling_efficient/](https://papernotes.org/CVPR2025/image_generation/collaborative_decoding_makes_visual_auto-regressive_modeling_efficient/)  
 
 ## 一句话总结
 提出 CoDe（协同解码），将 VAR 的多尺度推理分解为大模型草稿（低频小尺度）+ 小模型精修（高频大尺度）的协作流程，实现 1.7× 加速、50% 显存降低，FID 仅从 1.95 微增至 1.98。

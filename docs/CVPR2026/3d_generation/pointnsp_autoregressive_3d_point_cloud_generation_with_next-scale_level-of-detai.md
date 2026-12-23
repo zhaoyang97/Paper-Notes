@@ -13,13 +13,17 @@ tags:
   - "Level-of-Detail"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/pointnsp_autoregressive_3d_point_cloud_generation_with_next-scale_level-of-detai/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/pointnsp_autoregressive_3d_point_cloud_generation_with_next-scale_level-of-detai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PointNSP: Autoregressive 3D Point Cloud Generation with Next-Scale Level-of-Detail Prediction
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Meng_PointNSP_Autoregressive_3D_Point_Cloud_Generation_with_Next-Scale_Level-of-Detail_Prediction_CVPR_2026_paper.html)  
 **代码**: https://pointnsp.pages.dev （项目主页）  
 **领域**: 3D生成与编辑  
-**关键词**: 点云生成, 自回归, 下一尺度预测, 置换不变性, Level-of-Detail
+**关键词**: 点云生成, 自回归, 下一尺度预测, 置换不变性, Level-of-Detail  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/pointnsp_autoregressive_3d_point_cloud_generation_with_next-scale_level-of-detai/](https://papernotes.org/CVPR2026/3d_generation/pointnsp_autoregressive_3d_point_cloud_generation_with_next-scale_level-of-detai/)  
 
 ## 一句话总结
 PointNSP 把自回归点云生成从"逐点预测"改成"下一尺度 LoD 预测"——先在低分辨率定全局结构、再逐尺度细化几何，用多尺度 VQVAE + 块状因果掩码的因果 Transformer 实现，从而保持点集的置换不变性，在 ShapeNet 上首次让自回归范式达到生成质量 SOTA，并在参数/训练/采样效率上超过强扩散基线。

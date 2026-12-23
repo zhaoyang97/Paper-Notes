@@ -13,13 +13,17 @@ tags:
   - "几何感知注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/redirector_creating_any-length_video_retakes_with_rotary_camera_encoding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/redirector_creating_any-length_video_retakes_with_rotary_camera_encoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReDirector: Creating Any-Length Video Retakes with Rotary Camera Encoding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Park_ReDirector_Creating_Any-Length_Video_Retakes_with_Rotary_Camera_Encoding_CVPR_2026_paper.html)  
 **代码**: [项目页](https://byeongjun-park.github.io/ReDirector/)（未见开源代码）  
 **领域**: 视频生成 / 相机可控视频  
-**关键词**: 视频重拍, 相机控制, 旋转位置编码, RoPE, 几何感知注意力
+**关键词**: 视频重拍, 相机控制, 旋转位置编码, RoPE, 几何感知注意力  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/redirector_creating_any-length_video_retakes_with_rotary_camera_encoding/](https://papernotes.org/CVPR2026/video_generation/redirector_creating_any-length_video_retakes_with_rotary_camera_encoding/)  
 
 ## 一句话总结
 ReDirector 把"相机参数"作为相位偏移注入视频扩散模型的 RoPE，对输入视频和目标重拍共享同一套 3D RoPE 来对齐时空位置，从而能对**任意长度、带剧烈相机运动**的视频做相机可控重拍（retake），在几何一致性、相机可控性和长序列泛化上显著超过此前的 warping 和隐式条件方法。

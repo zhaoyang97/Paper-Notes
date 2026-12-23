@@ -13,13 +13,17 @@ tags:
   - "定量预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/rned_rotary_number_encoding_and_decoding_for_medical_vlms/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/rned_rotary_number_encoding_and_decoding_for_medical_vlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RNED: Rotary Number Encoding and Decoding for Medical VLMs
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_RNED_Rotary_Number_Encoding_and_Decoding_for_Medical_VLMs_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 医学VLM, 数值编码, 旋转编码, score-matching, 定量预测
+**关键词**: 医学VLM, 数值编码, 旋转编码, score-matching, 定量预测  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/rned_rotary_number_encoding_and_decoding_for_medical_vlms/](https://papernotes.org/CVPR2026/multimodal_vlm/rned_rotary_number_encoding_and_decoding_for_medical_vlms/)  
 
 ## 一句话总结
 针对医学 VLM 在「数值预测」上的硬伤，本文提出 RNED：编码端仿照 RoPE 用一个「值相关的旋转矩阵」把标量旋进一个专用 `[NUM]` token（保范数、保序、宽量程），解码端用 score-matching 从隐状态里查回连续数值，在放射学测量估计和医学视觉定位两个任务上稳定超过现有 VLM 基线。

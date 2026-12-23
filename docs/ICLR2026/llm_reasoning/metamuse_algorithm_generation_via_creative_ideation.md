@@ -14,6 +14,9 @@ tags:
   - "在线装箱"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/metamuse_algorithm_generation_via_creative_ideation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/metamuse_algorithm_generation_via_creative_ideation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MetaMuse: Algorithm Generation via Creative Ideation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 推理 / 算法生成 / 系统算法设计  
 **关键词**: 创意构思, 可用性偏差, 自我反思, 路标推理, 缓存替换, 在线装箱  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/metamuse_algorithm_generation_via_creative_ideation/](https://papernotes.org/ICLR2026/llm_reasoning/metamuse_algorithm_generation_via_creative_ideation/)  
 
 ## 一句话总结
 针对 LLM 在生成系统算法时被"可用性偏差"困在 LRU/LFU 等经典启发式上的问题，MetaMuse 提出三条自我反思原则（在性能反馈空间度量多样性、用外部刺激而非内部随机性引导、用路标推理而非自由 CoT 落地），让 LLM 在不连续解空间中做"创意跃迁"，在云厂商真实负载上把缓存缺失最多降 35.76%、装箱用量最多降 30.93%。

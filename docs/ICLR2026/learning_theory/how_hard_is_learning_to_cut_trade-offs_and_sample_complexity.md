@@ -16,6 +16,9 @@ tags:
   - "fat-shattering 维"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/how_hard_is_learning_to_cut_trade-offs_and_sample_complexity/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/how_hard_is_learning_to_cut_trade-offs_and_sample_complexity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How hard is learning to cut? Trade-offs and sample complexity
 
 **会议**: ICLR 2026  
@@ -23,6 +26,7 @@ tags:
 **代码**: 未公开  
 **领域**: learning_theory  
 **关键词**: 学习理论, 样本复杂度, 学习割平面, 分支定界, 整数规划, Chvátal-Gomory cut, VC 维, fat-shattering 维  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/how_hard_is_learning_to_cut_trade-offs_and_sample_complexity/](https://papernotes.org/ICLR2026/learning_theory/how_hard_is_learning_to_cut_trade-offs_and_sample_complexity/)  
 
 ## 一句话总结
 本文为"学习割平面（learning-to-cut）"任务首次给出样本复杂度的**下界**，证明无论用 B&C 树规模还是 gap closed 作为评分函数，学习一个把实例映射到割平面的函数类，所需样本量都至少等于（在常数倍意义下）用同一函数类去拟合一个一般目标函数的样本量；下界与已知上界几乎吻合，说明两个评分在可学习性上难度相当，进而用 GNN 实验佐证 gap closed 是逼近 tree size 的好代理。

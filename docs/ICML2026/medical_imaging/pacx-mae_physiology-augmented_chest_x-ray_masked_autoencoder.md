@@ -13,13 +13,17 @@ tags:
   - "跨模态对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/medical_imaging/pacx-mae_physiology-augmented_chest_x-ray_masked_autoencoder/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/pacx-mae_physiology-augmented_chest_x-ray_masked_autoencoder/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PaCX-MAE: Physiology-Augmented Chest X-Ray Masked Autoencoder
 
 **会议**: ICML 2026  
 **arXiv**: [2606.01537](https://arxiv.org/abs/2606.01537)  
 **代码**: https://github.com/Lyce24/PACX-MAE (有)  
 **领域**: 医学图像 / 自监督表征 / 跨模态蒸馏  
-**关键词**: 胸片、MAE、生理信号蒸馏、ECG、跨模态对齐
+**关键词**: 胸片、MAE、生理信号蒸馏、ECG、跨模态对齐  
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/pacx-mae_physiology-augmented_chest_x-ray_masked_autoencoder/](https://papernotes.org/ICML2026/medical_imaging/pacx-mae_physiology-augmented_chest_x-ray_masked_autoencoder/)  
 
 ## 一句话总结
 PaCX-MAE 在 MAE 预训练的胸片 ViT 之上，用 LoRA 微调把 ECG 和实验室检验两类生理信号编码器作为冻结教师，通过 InfoNCE 对比 + 余弦回归的双重蒸馏，把"看不见的生理上下文"注入纯图像编码器，推理时只需胸片即可在 9 个下游基准上整体超越同架构 MAE 基线，对生理依赖性任务尤为明显（MedMod +2.7 AUROC、VinDr +6.5 F1）。

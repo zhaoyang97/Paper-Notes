@@ -13,13 +13,17 @@ tags:
   - "跨具身迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/vlbiman_vision-language_anchored_one-shot_demonstration_enables_generalizable_bi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/vlbiman_vision-language_anchored_one-shot_demonstration_enables_generalizable_bi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLBiMan: Vision-Language Anchored One-Shot Demonstration Enables Generalizable Bimanual Robotic Manipulation
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.21723](https://arxiv.org/abs/2509.21723)  
 **代码**: [项目页面](https://hnuzhy.github.io/projects/VLBiMan)  
 **领域**: 机器人操作/双臂操作  
-**关键词**: 双臂操作, 单次演示, VLM锚定, 技能分解, 跨具身迁移
+**关键词**: 双臂操作, 单次演示, VLM锚定, 技能分解, 跨具身迁移  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/vlbiman_vision-language_anchored_one-shot_demonstration_enables_generalizable_bi/](https://papernotes.org/ICLR2026/robotics/vlbiman_vision-language_anchored_one-shot_demonstration_enables_generalizable_bi/)  
 
 ## 一句话总结
 

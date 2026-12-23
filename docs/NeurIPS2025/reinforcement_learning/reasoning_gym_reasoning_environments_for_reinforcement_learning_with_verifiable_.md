@@ -14,13 +14,17 @@ tags:
   - "难度悬崖"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/reasoning_gym_reasoning_environments_for_reinforcement_learning_with_verifiable_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/reasoning_gym_reasoning_environments_for_reinforcement_learning_with_verifiable_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning Gym: Reasoning Environments for Reinforcement Learning with Verifiable Rewards
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.24760](https://arxiv.org/abs/2505.24760)  
 **代码**: [GitHub](https://github.com/open-thought/reasoning-gym/)  
 **领域**: LLM推理 / 强化学习  
-**关键词**: RLVR, 可验证奖励, 过程生成, 课程学习, 推理迁移, 难度悬崖
+**关键词**: RLVR, 可验证奖励, 过程生成, 课程学习, 推理迁移, 难度悬崖  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/reasoning_gym_reasoning_environments_for_reinforcement_learning_with_verifiable_/](https://papernotes.org/NeurIPS2025/reinforcement_learning/reasoning_gym_reasoning_environments_for_reinforcement_learning_with_verifiable_/)  
 
 ## 一句话总结
 发布包含100+过程生成推理任务的Reasoning Gym库，覆盖代数、算术、算法、逻辑、几何、图论、游戏等领域，每个任务支持无限数据生成和参数化难度控制，实验证明RLVR训练在域内/跨域均实现显著技能迁移且能提升MATH、GSM8K等外部基准表现。

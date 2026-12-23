@@ -13,13 +13,17 @@ tags:
   - "零样本泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/no_hard_negatives_required_concept_centric_learning_leads_to_compositionality_wi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/no_hard_negatives_required_concept_centric_learning_leads_to_compositionality_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # No Hard Negatives Required: Concept Centric Learning Leads to Compositionality without Degrading Zero-shot Capabilities of Contrastive Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.25722](https://arxiv.org/abs/2603.25722)  
 **代码**: [https://github.com/SamsungLabs/concept_centric_clip](https://github.com/SamsungLabs/concept_centric_clip)  
 **领域**: 多模态VLM / 对比学习  
-**关键词**: 组合性理解, 对比学习, CLIP微调, 名词短语, 零样本泛化
+**关键词**: 组合性理解, 对比学习, CLIP微调, 名词短语, 零样本泛化  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/no_hard_negatives_required_concept_centric_learning_leads_to_compositionality_wi/](https://papernotes.org/CVPR2026/multimodal_vlm/no_hard_negatives_required_concept_centric_learning_leads_to_compositionality_wi/)  
 
 ## 一句话总结
 

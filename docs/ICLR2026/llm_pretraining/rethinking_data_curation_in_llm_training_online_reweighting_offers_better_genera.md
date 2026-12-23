@@ -13,13 +13,17 @@ tags:
   - "逐样本学习率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/rethinking_data_curation_in_llm_training_online_reweighting_offers_better_genera/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/rethinking_data_curation_in_llm_training_online_reweighting_offers_better_genera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Data Curation in LLM Training: Online Reweighting Offers Better Generalization than Offline Methods
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UFwnsmFZ6R](https://openreview.net/forum?id=UFwnsmFZ6R)  
 **代码**: https://github.com/Ryan0v0/ADAPT  
 **领域**: LLM预训练 / 数据筛选  
-**关键词**: 数据筛选, 在线重加权, 隐式课程学习, 泛化, 逐样本学习率
+**关键词**: 数据筛选, 在线重加权, 隐式课程学习, 泛化, 逐样本学习率  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/rethinking_data_curation_in_llm_training_online_reweighting_offers_better_genera/](https://papernotes.org/ICLR2026/llm_pretraining/rethinking_data_curation_in_llm_training_online_reweighting_offers_better_genera/)  
 
 ## 一句话总结
 这篇论文把 LLM 的数据筛选（selection）、数据混合（mixing）统一成一个"在线重加权"问题，提出 ADAPT——在训练过程中用样本与验证集的语义相似度动态调整每个样本的逐样本学习率，不删一条数据，几乎零额外开销，却在指令微调和预训练上都比离线筛选/混合方法获得更强的跨基准泛化。

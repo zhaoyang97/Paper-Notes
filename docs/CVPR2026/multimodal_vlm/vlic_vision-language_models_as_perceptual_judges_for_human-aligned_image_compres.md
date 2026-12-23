@@ -13,12 +13,16 @@ tags:
   - "人类对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/vlic_vision-language_models_as_perceptual_judges_for_human-aligned_image_compres/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/vlic_vision-language_models_as_perceptual_judges_for_human-aligned_image_compres/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLIC: Vision-Language Models As Perceptual Judges for Human-Aligned Image Compression
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sargent_VLIC_Vision-Language_Models_As_Perceptual_Judges_for_Human-Aligned_Image_Compression_CVPR_2026_paper.html)  
 **领域**: 图像压缩 / 扩散模型  
-**关键词**: 感知压缩, VLM 判别, Diffusion DPO, 扩散自编码器, 人类对齐
+**关键词**: 感知压缩, VLM 判别, Diffusion DPO, 扩散自编码器, 人类对齐  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/vlic_vision-language_models_as_perceptual_judges_for_human-aligned_image_compres/](https://papernotes.org/CVPR2026/multimodal_vlm/vlic_vision-language_models_as_perceptual_judges_for_human-aligned_image_compres/)  
 
 ## 一句话总结
 作者发现现成的 VLM（Gemini 2.5-Flash）能零样本复现人类的两两偏好判断，于是把它当作"感知裁判"，用 Diffusion DPO 对一个基于 FlowMo 的扩散自编码器做后训练，得到与人类感知高度对齐、在多数感知指标上达到 SOTA 的图像压缩系统 VLIC。

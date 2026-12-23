@@ -13,13 +13,17 @@ tags:
   - "行为心理学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/time_series/context_aware_sentiment_forecasting_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/time_series/context_aware_sentiment_forecasting_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Context-Aware Sentiment Forecasting via LLM-based Multi-Perspective Role-Playing Agents
 
 **会议**: ACL 2025  
 **arXiv**: [2505.24331](https://arxiv.org/abs/2505.24331)  
 **代码**: [https://github.com/ManFanhang/Context-Aware-Sentiment-Forecasting-via-LLM-based-Multi-Perspective-Role-Playing-Agents](https://github.com/ManFanhang/Context-Aware-Sentiment-Forecasting-via-LLM-based-Multi-Perspective-Role-Playing-Agents)  
 **领域**: 时间序列  
-**关键词**: 情感预测, 角色扮演, 多智能体, 社交媒体, 行为心理学
+**关键词**: 情感预测, 角色扮演, 多智能体, 社交媒体, 行为心理学  
+**网页版**: [https://papernotes.org/ACL2025/time_series/context_aware_sentiment_forecasting_agents/](https://papernotes.org/ACL2025/time_series/context_aware_sentiment_forecasting_agents/)  
 
 ## 一句话总结
 提出一个基于 LLM 的多视角角色扮演框架（MPR），通过主观 Agent 模拟用户发帖、客观 Agent（微调的"心理学家"LLM）审查行为一致性，以迭代纠正的方式预测社交媒体用户对实时事件的未来情感反应，在宏观和微观层面均大幅超越传统方法。

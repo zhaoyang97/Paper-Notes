@@ -13,13 +13,17 @@ tags:
   - "clDice"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/topo-r1_detecting_topological_anomalies_via_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/topo-r1_detecting_topological_anomalies_via_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Topo-R1: Detecting Topological Anomalies via Vision-Language Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.13054](https://arxiv.org/abs/2603.13054)  
 **代码**: 即将发布  
 **领域**: 多模态VLM  
-**关键词**: 拓扑异常检测, 管状结构, 强化学习, GRPO, clDice
+**关键词**: 拓扑异常检测, 管状结构, 强化学习, GRPO, clDice  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/topo-r1_detecting_topological_anomalies_via_vision-language_models/](https://papernotes.org/CVPR2025/multimodal_vlm/topo-r1_detecting_topological_anomalies_via_vision-language_models/)  
 
 ## 一句话总结
 

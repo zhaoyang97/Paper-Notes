@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/medical_imaging/a_semi-supervised_framework_for_breast_ultrasound_segmentation_with_training-fre/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/a_semi-supervised_framework_for_breast_ultrasound_segmentation_with_training-fre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Semi-Supervised Framework for Breast Ultrasound Segmentation with Training-Free Pseudo-Label Generation and Label Refinement
 
 **会议**: CVPR2025  
 **arXiv**: [2603.06167](https://arxiv.org/abs/2603.06167)  
 **代码**: 待确认  
 **领域**: 医学图像  
-**关键词**: semi-supervised learning, breast ultrasound segmentation, pseudo label, vision-language model, contrastive learning
+**关键词**: semi-supervised learning, breast ultrasound segmentation, pseudo label, vision-language model, contrastive learning  
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/a_semi-supervised_framework_for_breast_ultrasound_segmentation_with_training-fre/](https://papernotes.org/CVPR2025/medical_imaging/a_semi-supervised_framework_for_breast_ultrasound_segmentation_with_training-fre/)  
 
 ## 一句话总结
 

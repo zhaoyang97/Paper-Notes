@@ -13,13 +13,17 @@ tags:
   - "医学多模态推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/octomed_data_recipes_for_state-of-the-art_multimodal_medical_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/octomed_data_recipes_for_state-of-the-art_multimodal_medical_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OctoMed: Data Recipes for State-of-the-Art Multimodal Medical Reasoning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ossowski_OctoMed_Data_Recipes_for_State-of-the-Art_Multimodal_Medical_Reasoning_CVPR_2026_paper.html)  
 **代码**: https://huggingface.co/OctoMed （数据与模型）  
 **领域**: 医学图像 / 多模态VLM / LLM推理  
-**关键词**: 数据配方、监督微调、知识蒸馏、拒绝采样、医学多模态推理
+**关键词**: 数据配方、监督微调、知识蒸馏、拒绝采样、医学多模态推理  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/octomed_data_recipes_for_state-of-the-art_multimodal_medical_reasoning/](https://papernotes.org/CVPR2026/medical_imaging/octomed_data_recipes_for_state-of-the-art_multimodal_medical_reasoning/)  
 
 ## 一句话总结
 不靠新架构、不靠更大的 backbone，而是系统研究"训练数据怎么配"——用强教师蒸馏 + 拒绝采样筛出 800 万条带结构化推理链的医学样本（68 亿 token），把一个 7B 学生模型（Qwen2.5-VL-7B）微调成 OctoMed，在多个分布外医学基准上取得开源 SOTA，且模型能在没有显式监督的情况下自适应调整推理链长度。

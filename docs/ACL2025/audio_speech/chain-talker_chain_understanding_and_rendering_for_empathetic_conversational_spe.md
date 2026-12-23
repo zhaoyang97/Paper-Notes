@@ -13,13 +13,17 @@ tags:
   - "语义编码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/audio_speech/chain-talker_chain_understanding_and_rendering_for_empathetic_conversational_spe/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/chain-talker_chain_understanding_and_rendering_for_empathetic_conversational_spe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chain-Talker: Chain Understanding and Rendering for Empathetic Conversational Speech Synthesis
 
 **会议**: ACL 2025  
 **arXiv**: [2505.12597](https://arxiv.org/abs/2505.12597)  
 **代码**: [https://github.com/AI-S2-Lab/Chain-Talker](https://github.com/AI-S2-Lab/Chain-Talker)  
 **领域**: 语音  
-**关键词**: 对话语音合成, 共情语音, 链式建模, 情感描述, 语义编码
+**关键词**: 对话语音合成, 共情语音, 链式建模, 情感描述, 语义编码  
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/chain-talker_chain_understanding_and_rendering_for_empathetic_conversational_spe/](https://papernotes.org/ACL2025/audio_speech/chain-talker_chain_understanding_and_rendering_for_empathetic_conversational_spe/)  
 
 ## 一句话总结
 

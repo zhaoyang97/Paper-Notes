@@ -13,13 +13,17 @@ tags:
   - "Token 驱逐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/model_compression/a_3_attention_aware_accurate_kv_cache_fusion_for_fast_large_language_model_servi/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/model_compression/a_3_attention_aware_accurate_kv_cache_fusion_for_fast_large_language_model_servi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A^3: Attention-Aware Accurate KV Cache Fusion for Fast Large Language Model Serving
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.113/)  
 **代码**: [https://github.com/yczhounlp/ragkv](https://github.com/yczhounlp/ragkv)  
 **领域**: 模型压缩  
-**关键词**: 大语言模型推理, KV Cache 重用, 跨请求融合, 注意力恢复, Token 驱逐
+**关键词**: 大语言模型推理, KV Cache 重用, 跨请求融合, 注意力恢复, Token 驱逐  
+**网页版**: [https://papernotes.org/EMNLP2026/model_compression/a_3_attention_aware_accurate_kv_cache_fusion_for_fast_large_language_model_servi/](https://papernotes.org/EMNLP2026/model_compression/a_3_attention_aware_accurate_kv_cache_fusion_for_fast_large_language_model_servi/)  
 
 ## 一句话总结
 针对长文本推理中跨请求 KV Cache 重用因位置错位与注意力缺失导致的性能衰退，提出基于浅层 Query 注意力引导重计算的 $A^3$ 融合算法，在保持 2 倍首字延迟加速的同时实现近乎无损的任务准确率。

@@ -13,13 +13,17 @@ tags:
   - "ArcRank loss"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/learning_patient-specific_disease_dynamics_with_latent_flow_matching_for_longitu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/learning_patient-specific_disease_dynamics_with_latent_flow_matching_for_longitu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Patient-Specific Disease Dynamics with Latent Flow Matching for Longitudinal Imaging Generation
 
 **会议**: ICLR 2026  
 **arXiv**: [2512.09185](https://arxiv.org/abs/2512.09185)  
 **代码**: 无  
 **领域**: 医学影像 / 疾病进展建模  
-**关键词**: disease progression, flow matching, patient-specific, longitudinal MRI, ArcRank loss
+**关键词**: disease progression, flow matching, patient-specific, longitudinal MRI, ArcRank loss  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/learning_patient-specific_disease_dynamics_with_latent_flow_matching_for_longitu/](https://papernotes.org/ICLR2026/medical_imaging/learning_patient-specific_disease_dynamics_with_latent_flow_matching_for_longitu/)  
 
 ## 一句话总结
 提出 Δ-LFM 框架：用 ArcRank 损失在潜在空间构建患者特异性时间对齐轨迹（角度一致 + 幅度单调递增），将流匹配时间范围从 [0,1] 扩展到 [0,T] 实际时间间隔实现任意时间点预测，在三个阿尔茨海默纵向 MRI 基准上全面超越 8 种基线方法，并提出进展专用指标 Δ-RMAE。

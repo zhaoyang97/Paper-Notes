@@ -13,12 +13,16 @@ tags:
   - "LVLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/towards_unified_human_perception_and_machine_understanding_token_flow_guided_com/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/towards_unified_human_perception_and_machine_understanding_token_flow_guided_com/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Unified Human Perception and Machine Understanding: Token Flow Guided Compression Framework
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Towards_Unified_Human_Perception_and_Machine_Understanding_Token_Flow_Guided_CVPR_2026_paper.html)  
 **领域**: 模型压缩 / 图像压缩  
-**关键词**: 图像压缩、机器视觉编码、1D token、可变码率、LVLM
+**关键词**: 图像压缩、机器视觉编码、1D token、可变码率、LVLM  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/towards_unified_human_perception_and_machine_understanding_token_flow_guided_com/](https://papernotes.org/CVPR2026/model_compression/towards_unified_human_perception_and_machine_understanding_token_flow_guided_com/)  
 
 ## 一句话总结
 TFGC 把图像压成 1D token 序列，用「token flow」现象做可变码率掩码 + 条件高斯预测来重建缺失 token，再用语义引导模块让 LVLM 直接吃压缩 token（不解码回图像），在 0.02–0.06 bpp 超低码率下同时兼顾人眼感知质量和机器理解任务（caption/grounding/VQA）。

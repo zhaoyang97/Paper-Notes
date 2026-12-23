@@ -13,13 +13,17 @@ tags:
   - "TOMATO-Star"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_pretraining/moose-star_unlocking_tractable_training_for_scientific_discovery_by_breaking_the/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/moose-star_unlocking_tractable_training_for_scientific_discovery_by_breaking_the/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MOOSE-Star: Unlocking Tractable Training for Scientific Discovery by Breaking the Complexity Barrier
 
 **会议**: ICML 2026  
 **arXiv**: [2603.03756](https://arxiv.org/abs/2603.03756)  
 **代码**: https://github.com/ZonglinY/MOOSE-Star (有)  
 **领域**: LLM 推理 / 科学发现 / 分解训练  
-**关键词**: 假设生成、灵感检索、分层搜索、可解可训、TOMATO-Star
+**关键词**: 假设生成、灵感检索、分层搜索、可解可训、TOMATO-Star  
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/moose-star_unlocking_tractable_training_for_scientific_discovery_by_breaking_the/](https://papernotes.org/ICML2026/llm_pretraining/moose-star_unlocking_tractable_training_for_scientific_discovery_by_breaking_the/)  
 
 ## 一句话总结
 MOOSE-Star 把"训练一个能直接生成科学假设的 LLM"这个原本要在 $\mathcal{O}(N^k)$ 组合空间里搜索的问题拆成"灵感检索 + 假设合成"两个序列子任务，再叠上层级树检索 + bounded composition + motivation 规划，把最优复杂度从指数级压到 $\mathcal{O}(\log N)$，并放出 108,717 篇带分解标注的 TOMATO-Star 数据集。

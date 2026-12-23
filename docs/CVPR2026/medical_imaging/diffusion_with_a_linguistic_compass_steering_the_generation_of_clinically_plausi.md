@@ -13,6 +13,9 @@ tags:
   - "自回归生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/diffusion_with_a_linguistic_compass_steering_the_generation_of_clinically_plausi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/diffusion_with_a_linguistic_compass_steering_the_generation_of_clinically_plausi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion with a Linguistic Compass: Steering the Generation of Clinically Plausible Future sMRI Representations for Early MCI Conversion Prediction
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（论文未公开）  
 **领域**: 医学图像 / 扩散模型  
 **关键词**: MCI转化预测, 纵向sMRI生成, 扩散模型, LLM临床合理性, 自回归生成  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/diffusion_with_a_linguistic_compass_steering_the_generation_of_clinically_plausi/](https://papernotes.org/CVPR2026/medical_imaging/diffusion_with_a_linguistic_compass_steering_the_generation_of_clinically_plausi/)  
 
 ## 一句话总结
 MCI-Diff 用一张基线 sMRI 就"脑补"出未来 6–36 个月的纵向影像特征：先用多任务序列重建训练扩散模型解决随访时间不规则的问题，再用一个微调过的 LLM 当"语言罗盘"，按临床生物标志物给候选特征打分、挑出最合理的那个引导自回归生成，从而在保持即时性的同时把早期 MCI 转化预测准确率提升 5–12%。

@@ -14,13 +14,17 @@ tags:
   - "tile级分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/thunder_tile-level_histopathology_image_understanding_benchmark/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/thunder_tile-level_histopathology_image_understanding_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # THUNDER: Tile-level Histopathology image UNDERstanding benchmark
 
 **会议**: NeurIPS 2025 Datasets and Benchmarks Track (Spotlight)  
 **arXiv**: [2507.07860](https://arxiv.org/abs/2507.07860)  
 **代码**: 有 ([https://github.com/MICS-Lab/thunder](https://github.com/MICS-Lab/thunder))  
 **领域**: 医学影像 / 数字病理学  
-**关键词**: 数字病理学, benchmark, 基础模型, 鲁棒性, 不确定性, tile级分析
+**关键词**: 数字病理学, benchmark, 基础模型, 鲁棒性, 不确定性, tile级分析  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/thunder_tile-level_histopathology_image_understanding_benchmark/](https://papernotes.org/NeurIPS2025/medical_imaging/thunder_tile-level_histopathology_image_understanding_benchmark/)  
 
 ## 一句话总结
 

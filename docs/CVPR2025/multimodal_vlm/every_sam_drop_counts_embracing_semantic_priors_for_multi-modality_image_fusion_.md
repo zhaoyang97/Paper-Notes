@@ -13,13 +13,17 @@ tags:
   - "轻量模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/every_sam_drop_counts_embracing_semantic_priors_for_multi-modality_image_fusion_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/every_sam_drop_counts_embracing_semantic_priors_for_multi-modality_image_fusion_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Every SAM Drop Counts: Embracing Semantic Priors for Multi-Modality Image Fusion and Beyond
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.01210](https://arxiv.org/abs/2503.01210)  
 **代码**: [https://github.com/RollingPlain/SAGE_IVIF](https://github.com/RollingPlain/SAGE_IVIF)  
 **领域**: 多模态VLM  
-**关键词**: 红外-可见光融合、SAM语义先验、知识蒸馏、双层优化、轻量模型
+**关键词**: 红外-可见光融合、SAM语义先验、知识蒸馏、双层优化、轻量模型  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/every_sam_drop_counts_embracing_semantic_priors_for_multi-modality_image_fusion_/](https://papernotes.org/CVPR2025/multimodal_vlm/every_sam_drop_counts_embracing_semantic_priors_for_multi-modality_image_fusion_/)  
 
 ## 一句话总结
 利用 SAM 的语义先验通过持久注意力模块增强红外-可见光图像融合，再通过双层优化知识蒸馏将语义知识转移到仅 0.136M 参数的轻量子网络，实现无需 SAM 的 10.47ms 推理，同时在分割任务上超越所有专用融合方法 3+ mIoU。

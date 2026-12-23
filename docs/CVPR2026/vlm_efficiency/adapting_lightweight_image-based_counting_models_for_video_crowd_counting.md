@@ -13,13 +13,17 @@ tags:
   - "时空一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/adapting_lightweight_image-based_counting_models_for_video_crowd_counting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/adapting_lightweight_image-based_counting_models_for_video_crowd_counting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adapting Lightweight Image-based Counting Models for Video Crowd Counting
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shu_Adapting_Lightweight_Image-based_Counting_Models_for_Video_Crowd_Counting_CVPR_2026_paper.html)  
 **代码**: https://github.com/wbshu/SR （论文标注 “will be available”，⚠️ 以官方为准）  
 **领域**: 模型压缩 / 高效推理  
-**关键词**: 视频人群计数, 轻量化, 统计正则器, 特征函数, 时空一致性
+**关键词**: 视频人群计数, 轻量化, 统计正则器, 特征函数, 时空一致性  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/adapting_lightweight_image-based_counting_models_for_video_crowd_counting/](https://papernotes.org/CVPR2026/vlm_efficiency/adapting_lightweight_image-based_counting_models_for_video_crowd_counting/)  
 
 ## 一句话总结
 这篇论文不给视频人群计数（VCC）加任何时序模块，而是把"相邻帧的人数变化应当有界"这一时空先验，解析地写成一个基于特征函数（ChF）频域的统计正则器，只在训练时约束一个轻量图像计数（ICC）模型，推理仍是单帧——在六个数据集上做到 SOTA 精度的同时把推理帧率拉到 99.5 fps。

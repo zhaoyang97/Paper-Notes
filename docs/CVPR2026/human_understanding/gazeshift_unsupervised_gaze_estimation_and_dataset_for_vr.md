@@ -13,13 +13,17 @@ tags:
   - "离轴数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/gazeshift_unsupervised_gaze_estimation_and_dataset_for_vr/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/gazeshift_unsupervised_gaze_estimation_and_dataset_for_vr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GazeShift: Unsupervised Gaze Estimation and Dataset for VR
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shapira_GazeShift_Unsupervised_Gaze_Estimation_and_Dataset_for_VR_CVPR_2026_paper.html)  
 **代码**: https://github.com/gazeshift3/gazeshift （有）  
 **领域**: 人体理解 / 注视估计  
-**关键词**: 无监督注视估计, VR 近眼成像, 注视重定向, 交叉注意力, 离轴数据集
+**关键词**: 无监督注视估计, VR 近眼成像, 注视重定向, 交叉注意力, 离轴数据集  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/gazeshift_unsupervised_gaze_estimation_and_dataset_for_vr/](https://papernotes.org/CVPR2026/human_understanding/gazeshift_unsupervised_gaze_estimation_and_dataset_for_vr/)  
 
 ## 一句话总结
 针对 VR 头显「离轴近眼红外相机 + 没有可靠标注」的困境，本文一边发布首个大规模离轴注视数据集 VRGaze（68 人、210 万张），一边提出 GazeShift——用「同一只眼睛不同时刻两帧之间的注视重定向」作为无监督代理任务，靠标准交叉注意力把注视和外观解耦，再用模型自身注意力图当软掩膜聚焦眼区，仅 34.2 万参数 / 55 MFLOPs、头显 GPU 上 5ms 推理，VRGaze 上达到 1.84° 误差，接近有监督水平。

@@ -7,6 +7,9 @@ tags:
   - "图像生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/ominicontrol_minimal_and_universal_control_for_diffusion_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/ominicontrol_minimal_and_universal_control_for_diffusion_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OminiControl: Minimal and Universal Control for Diffusion Transformer
 
 ## 元信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: [GitHub](https://github.com/Yuanshi9815/OminiControl)
 - **领域**: 扩散模型 · 可控生成
 - **关键词**: DiT, 图像条件控制, 统一序列处理, 动态位置编码, Subjects200K
+- **网页版**: [https://papernotes.org/ICCV2025/image_generation/ominicontrol_minimal_and_universal_control_for_diffusion_transformer/](https://papernotes.org/ICCV2025/image_generation/ominicontrol_minimal_and_universal_control_for_diffusion_transformer/)
 
 ## 一句话总结
 提出OminiControl，仅需0.1%额外参数即可在DiT架构上实现空间对齐和非对齐两类图像控制任务的统一处理，核心创新包括统一序列处理、动态位置编码和注意力偏置控制机制。

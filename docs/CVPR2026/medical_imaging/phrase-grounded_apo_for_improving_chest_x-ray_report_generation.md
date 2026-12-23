@@ -13,13 +13,17 @@ tags:
   - "事实核查"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/phrase-grounded_apo_for_improving_chest_x-ray_report_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/phrase-grounded_apo_for_improving_chest_x-ray_report_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Phrase-grounded APO for Improving Chest X-ray Report Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mahmood_Phrase-grounded_APO_for_Improving_Chest_X-ray_Report_Generation_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 医学图像 / 放射报告生成  
-**关键词**: 胸片报告生成, 推理时对齐, 自动偏好优化, 短语级定位, 事实核查
+**关键词**: 胸片报告生成, 推理时对齐, 自动偏好优化, 短语级定位, 事实核查  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/phrase-grounded_apo_for_improving_chest_x-ray_report_generation/](https://papernotes.org/CVPR2026/medical_imaging/phrase-grounded_apo_for_improving_chest_x-ray_report_generation/)  
 
 ## 一句话总结
 本文提出"短语级定位的自动偏好优化（APO）"：在推理阶段、无需任何额外真值的前提下，用事实核查模型 + LLM 纠错把放射报告生成器自己的输出改成"偏好/非偏好"对，再用一个把偏好对齐损失和短语定位损失结合的新 APO 损失轻量更新模型权重，在多机构胸片数据集上让 7 个 SOTA 报告生成器的报告质量平均提升约 30–40%。

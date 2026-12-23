@@ -7,6 +7,9 @@ tags:
   - "信息检索/RAG"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/reidentification_deidentified/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/reidentification_deidentified/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Re-identification of De-identified Documents with Autoregressive Infilling
 
 - **会议**: ACL 2025
@@ -14,6 +17,7 @@ tags:
 - **代码**: 未开源
 - **领域**: 其他
 - **关键词**: 去标识化, 重标识攻击, RAG, 文本填充, 隐私保护, ColBERT
+- **网页版**: [https://papernotes.org/ACL2025/information_retrieval/reidentification_deidentified/](https://papernotes.org/ACL2025/information_retrieval/reidentification_deidentified/)
 
 ## 一句话总结
 

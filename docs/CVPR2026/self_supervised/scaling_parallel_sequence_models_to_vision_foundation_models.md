@@ -13,13 +13,17 @@ tags:
   - "CLIP 预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/scaling_parallel_sequence_models_to_vision_foundation_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/scaling_parallel_sequence_models_to_vision_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Parallel Sequence Models to Vision Foundation Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_Scaling_Parallel_Sequence_Models_to_Vision_Foundation_Models_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 视觉基础模型 / 自监督表示学习  
-**关键词**: 次二次算子、空间传播网络、跨算子蒸馏、高分辨率编码器、CLIP 预训练
+**关键词**: 次二次算子、空间传播网络、跨算子蒸馏、高分辨率编码器、CLIP 预训练  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/scaling_parallel_sequence_models_to_vision_foundation_models/](https://papernotes.org/CVPR2026/self_supervised/scaling_parallel_sequence_models_to_vision_foundation_models/)  
 
 ## 一句话总结
 本文把线性复杂度的二维空间传播网络 GSPN 改造成压缩潜空间版本 C-GSPN，并用两阶段跨算子蒸馏从注意力教师迁移知识，第一次把次二次算子推到 CLIP 级别的视觉基础模型预训练——1K 分辨率下块级延迟比 FlashAttention 快 2 倍、分割涨 2.1%，零样本精度逼近注意力基线。

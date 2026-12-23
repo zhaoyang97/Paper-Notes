@@ -15,13 +15,17 @@ tags:
   - "算法多样性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/rethinking_code_similarity_for_automated_algorithm_design_with_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/rethinking_code_similarity_for_automated_algorithm_design_with_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Code Similarity for Automated Algorithm Design with LLMs
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.02787](https://arxiv.org/abs/2603.02787) ⚠️ arXiv 号与代码链接存疑，以原文为准  
 **代码**: [https://github.com/RayZhhh/behavesim](https://github.com/RayZhhh/behavesim)  
 **领域**: LLM / 自动算法设计 / 代码相似度  
-**关键词**: LLM-AAD, 代码相似度, 行为相似度, 动态时间规整, FunSearch, EoH, 算法多样性
+**关键词**: LLM-AAD, 代码相似度, 行为相似度, 动态时间规整, FunSearch, EoH, 算法多样性  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/rethinking_code_similarity_for_automated_algorithm_design_with_llms/](https://papernotes.org/ICLR2026/llm_nlp/rethinking_code_similarity_for_automated_algorithm_design_with_llms/)  
 
 ## 一句话总结
 提出 BehaveSim，一种基于"问题求解轨迹"（PSTrajs）和动态时间规整（DTW）的算法相似度度量方法，从执行行为层面而非语法或输出层面衡量算法差异，集成到 FunSearch/EoH 等 LLM-AAD 框架后显著提升性能。

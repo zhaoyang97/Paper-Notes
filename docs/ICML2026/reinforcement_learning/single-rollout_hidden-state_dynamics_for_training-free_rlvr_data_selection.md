@@ -13,6 +13,9 @@ tags:
   - "训练无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/single-rollout_hidden-state_dynamics_for_training-free_rlvr_data_selection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/single-rollout_hidden-state_dynamics_for_training-free_rlvr_data_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Single-Rollout Hidden-State Dynamics for Training-Free RLVR Data Selection
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/JianghaoWu/SHIFT  
 **领域**: 强化学习 / LLM 推理 / 数据选择  
 **关键词**: RLVR, 数据选择, 隐状态动力学, CoreSet, 训练无关  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/single-rollout_hidden-state_dynamics_for_training-free_rlvr_data_selection/](https://papernotes.org/ICML2026/reinforcement_learning/single-rollout_hidden-state_dynamics_for_training-free_rlvr_data_selection/)  
 
 ## 一句话总结
 SHIFT 用一次贪心解码下的"开始 token → 结束 token"隐状态差 $\Delta(x)=\mathbf{e}(x)-\mathbf{s}(x)$ 同时充当 RLVR 样本的效用代理和多样性特征，再用质量加权的最远优先 CoreSet 在大规模无标注池里挑出极少量样本，全过程不训练、不需要奖励或答案。

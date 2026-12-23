@@ -13,13 +13,17 @@ tags:
   - "非平稳性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/priors_in_time_missing_inductive_biases_for_language_model_interpretability/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/priors_in_time_missing_inductive_biases_for_language_model_interpretability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Priors in Time: Missing Inductive Biases for Language Model Interpretability
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4J2e3nWiC8](https://openreview.net/forum?id=4J2e3nWiC8)  
 **代码**: 待确认  
 **领域**: 可解释性 / 机制可解释性  
-**关键词**: 稀疏自编码器, 时间结构, 归纳偏置, 贝叶斯先验, 非平稳性
+**关键词**: 稀疏自编码器, 时间结构, 归纳偏置, 贝叶斯先验, 非平稳性  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/priors_in_time_missing_inductive_biases_for_language_model_interpretability/](https://papernotes.org/ICLR2026/interpretability/priors_in_time_missing_inductive_biases_for_language_model_interpretability/)  
 
 ## 一句话总结
 本文用贝叶斯视角揭示标准稀疏自编码器（SAE）隐含了"概念在时间上独立"的先验，而语言模型激活其实高度非平稳、随上下文累积维度，二者严重错配；据此提出 Temporal SAE，把每个时刻的激活分解为"可预测分量（来自上下文）+ 新颖分量（残差）"，只对新颖分量施加稀疏先验，从而能正确解析花园路径句、识别叙事事件边界，分离慢变与快变信息。

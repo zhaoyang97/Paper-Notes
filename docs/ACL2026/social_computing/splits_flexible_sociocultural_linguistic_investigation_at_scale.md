@@ -13,13 +13,17 @@ tags:
   - "人口统计学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/social_computing/splits_flexible_sociocultural_linguistic_investigation_at_scale/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/splits_flexible_sociocultural_linguistic_investigation_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Splits! Flexible Sociocultural Linguistic Investigation at Scale
 
 **会议**: ACL 2026  
 **arXiv**: [2504.04640](https://arxiv.org/abs/2504.04640)  
 **代码**: [GitHub](https://github.com/ecaplan/splits) (代码+数据+demo)  
 **领域**: 社会语言学 / 计算社会科学  
-**关键词**: 社会文化语言现象, Reddit数据集, 假设过滤, 词汇分析, 人口统计学
+**关键词**: 社会文化语言现象, Reddit数据集, 假设过滤, 词汇分析, 人口统计学  
+**网页版**: [https://papernotes.org/ACL2026/social_computing/splits_flexible_sociocultural_linguistic_investigation_at_scale/](https://papernotes.org/ACL2026/social_computing/splits_flexible_sociocultural_linguistic_investigation_at_scale/)  
 
 ## 一句话总结
 提出构建社会语言学"沙盒"的方法，从 Reddit 构建了按人口统计群体和讨论话题双重切分的 970 万帖子数据集 Splits!，并设计了基于 lift 和 triviality 的两阶段过滤流程，从 2.3 万条 LLM 生成的候选假设中高效筛选出值得深入研究的社会文化语言现象。

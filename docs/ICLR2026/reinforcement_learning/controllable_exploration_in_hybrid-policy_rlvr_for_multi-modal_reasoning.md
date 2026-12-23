@@ -13,13 +13,17 @@ tags:
   - "可控探索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/controllable_exploration_in_hybrid-policy_rlvr_for_multi-modal_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/controllable_exploration_in_hybrid-policy_rlvr_for_multi-modal_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Controllable Exploration in Hybrid-Policy RLVR for Multi-Modal Reasoning
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.20197](https://arxiv.org/abs/2602.20197)  
 **代码**: [https://github.com/zhh6425/CalibRL](https://github.com/zhh6425/CalibRL)  
 **领域**: 多模态VLM / 强化学习  
-**关键词**: RLVR, 混合策略优化, 多模态推理, 熵崩溃, 可控探索
+**关键词**: RLVR, 混合策略优化, 多模态推理, 熵崩溃, 可控探索  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/controllable_exploration_in_hybrid-policy_rlvr_for_multi-modal_reasoning/](https://papernotes.org/ICLR2026/reinforcement_learning/controllable_exploration_in_hybrid-policy_rlvr_for_multi-modal_reasoning/)  
 
 ## 一句话总结
 CalibRL 将专家数据重新定义为分布校准基线（而非严格模仿目标），通过 LeakyReLU 不对称激活 + 优势加权实现对 MLLM 推理训练中探索-利用平衡的精细控制，解决 RLVR 中的熵崩溃问题，在几何推理等任务上大幅超越 GRPO/DAPO。

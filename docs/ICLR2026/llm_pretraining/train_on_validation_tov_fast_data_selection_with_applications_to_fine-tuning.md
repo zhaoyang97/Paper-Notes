@@ -13,12 +13,16 @@ tags:
   - "前向损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/train_on_validation_tov_fast_data_selection_with_applications_to_fine-tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/train_on_validation_tov_fast_data_selection_with_applications_to_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Train on Validation (ToV): Fast Data Selection with Applications to Fine-Tuning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fWHd3yYicX](https://openreview.net/forum?id=fWHd3yYicX)  
 **领域**: LLM预训练 / 数据筛选  
-**关键词**: 数据选择, 指令微调, 影响函数, 训练-验证对称性, 前向损失
+**关键词**: 数据选择, 指令微调, 影响函数, 训练-验证对称性, 前向损失  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/train_on_validation_tov_fast_data_selection_with_applications_to_fine-tuning/](https://papernotes.org/ICLR2026/llm_pretraining/train_on_validation_tov_fast_data_selection_with_applications_to_fine-tuning/)  
 
 ## 一句话总结
 ToV 把"在训练池上估计每个样本对验证损失的影响"这件事，通过一阶泰勒展开揭示的训练-验证对称性，**反转**成"先在小验证集上微调一步、再看训练池里每个样本的损失变化最大"——只用前向损失评估、不需要逐样本梯度或 Hessian，就能在指令微调与 NER 上以 2–6× 的速度选出比 LESS 更好的微调数据。

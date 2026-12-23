@@ -13,13 +13,17 @@ tags:
   - "校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/do_time_series_foundation_model_benchmarks_hide_regime-dependent_failures_eviden/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/do_time_series_foundation_model_benchmarks_hide_regime-dependent_failures_eviden/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Time Series Foundation Model Benchmarks Hide Regime-Dependent Failures? Evidence from Traffic Speed Forecasting
 
 **会议**: ICML2026  
 **arXiv**: [2606.18367](https://arxiv.org/abs/2606.18367)  
 **代码**: 待确认  
 **领域**: 时间序列 / 基础模型评测  
-**关键词**: 时序基础模型, 概率预测, 状态切换, 基准评测, 校准
+**关键词**: 时序基础模型, 概率预测, 状态切换, 基准评测, 校准  
+**网页版**: [https://papernotes.org/ICML2026/time_series/do_time_series_foundation_model_benchmarks_hide_regime-dependent_failures_eviden/](https://papernotes.org/ICML2026/time_series/do_time_series_foundation_model_benchmarks_hide_regime-dependent_failures_eviden/)  
 
 ## 一句话总结
 这篇论文指出时序基础模型（TSFM）在交通速度预测上"平均指标好看、关键时刻失灵"——它用按交通状态分层的评测揭穿了聚合指标掩盖的灾难性失败，并提出无需重训的后处理方法 BMA，把"过渡态"的预测区间覆盖率拉回接近历史基线的水平。

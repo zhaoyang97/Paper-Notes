@@ -13,13 +13,17 @@ tags:
   - "扩散模型蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/rorem_training_a_robust_object_remover_with_human-in-the-loop/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/rorem_training_a_robust_object_remover_with_human-in-the-loop/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RORem: Training a Robust Object Remover with Human-in-the-Loop
 
 **会议**: CVPR 2025  
 **arXiv**: [2501.00740](https://arxiv.org/abs/2501.00740)  
 **代码**: [https://github.com/leeruibin/RORem](https://github.com/leeruibin/RORem)  
 **领域**: 图像生成  
-**关键词**: 目标移除, 人在回路中, 半监督学习, 图像修复, 扩散模型蒸馏
+**关键词**: 目标移除, 人在回路中, 半监督学习, 图像修复, 扩散模型蒸馏  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/rorem_training_a_robust_object_remover_with_human-in-the-loop/](https://papernotes.org/CVPR2025/image_generation/rorem_training_a_robust_object_remover_with_human-in-the-loop/)  
 
 ## 一句话总结
 RORem 通过"人在回路中"的半监督数据生成范式——先用初始模型生成移除结果，让人类标注筛选高质量样本，再训练判别器自动化后续筛选——迭代构建 200K+ 高质量目标移除配对数据集，使微调后的 SDXL 模型在移除成功率上超越先前方法 18%+，蒸馏后仅需 4 步（<1 秒）。

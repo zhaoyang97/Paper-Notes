@@ -13,6 +13,9 @@ tags:
   - "compositional generalization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/3d-aware_disentangled_representation_for_compositional_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/3d-aware_disentangled_representation_for_compositional_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D-aware Disentangled Representation for Compositional Reinforcement Learning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 强化学习 / 物体中心表示  
 **关键词**: object-centric representation, 3D disentanglement, block-slot attention, goal-conditioned RL, compositional generalization  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/3d-aware_disentangled_representation_for_compositional_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/3d-aware_disentangled_representation_for_compositional_reinforcement_learning/)  
 
 ## 一句话总结
 把"物体属性 → 离散 block"的结构化分解从 2D 搬到 3D 多视角空间，再用 block 级 cross-attention 的策略网络做目标条件强化学习，让机器人在没见过的属性组合、未见视角下仍能稳定地把物体推到目标位置。

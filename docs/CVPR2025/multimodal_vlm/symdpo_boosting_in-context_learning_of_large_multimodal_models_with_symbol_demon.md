@@ -13,13 +13,17 @@ tags:
   - "视觉上下文利用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/symdpo_boosting_in-context_learning_of_large_multimodal_models_with_symbol_demon/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/symdpo_boosting_in-context_learning_of_large_multimodal_models_with_symbol_demon/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SymDPO: Boosting In-Context Learning of Large Multimodal Models with Symbol Demonstration Direct Preference Optimization
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.11909](https://arxiv.org/abs/2411.11909)  
 **代码**: [https://github.com/APiaoG/SymDPO](https://github.com/APiaoG/SymDPO)  
 **领域**: 对齐RLHF  
-**关键词**: 上下文学习, 符号示例, DPO, 多模态大模型, 视觉上下文利用
+**关键词**: 上下文学习, 符号示例, DPO, 多模态大模型, 视觉上下文利用  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/symdpo_boosting_in-context_learning_of_large_multimodal_models_with_symbol_demon/](https://papernotes.org/CVPR2025/multimodal_vlm/symdpo_boosting_in-context_learning_of_large_multimodal_models_with_symbol_demon/)  
 
 ## 一句话总结
 

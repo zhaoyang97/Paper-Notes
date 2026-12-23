@@ -13,12 +13,16 @@ tags:
   - "碰撞概率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/sublinear_spectral_clustering_oracle_with_little_memory/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/sublinear_spectral_clustering_oracle_with_little_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sublinear Spectral Clustering Oracle with Little Memory
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0GpolO2auw](https://openreview.net/forum?id=0GpolO2auw)  
 **领域**: 学习理论 / 亚线性算法  
-**关键词**: 谱聚类预言机, 亚线性算法, 空间-时间权衡, 随机游走, 碰撞概率
+**关键词**: 谱聚类预言机, 亚线性算法, 空间-时间权衡, 随机游走, 碰撞概率  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/sublinear_spectral_clustering_oracle_with_little_memory/](https://papernotes.org/ICLR2026/learning_theory/sublinear_spectral_clustering_oracle_with_little_memory/)  
 
 ## 一句话总结
 本文为可聚类图设计了第一个"小内存"亚线性谱聚类预言机：用一种分批估计随机游走碰撞概率的新子程序，把构造数据结构所需的空间从过去铁打的 $\Omega(\sqrt{n})$ 一路压到可低于 $n^{0.01}$，换来一条 $S\cdot T=\tilde{O}(n)$ 的空间-时间权衡曲线，并证明这条曲线在一类自然方法下几乎最优。

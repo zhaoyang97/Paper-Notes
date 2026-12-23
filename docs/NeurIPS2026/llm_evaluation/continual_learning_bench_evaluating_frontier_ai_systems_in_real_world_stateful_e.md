@@ -13,13 +13,17 @@ tags:
   - "状态化环境"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_evaluation/continual_learning_bench_evaluating_frontier_ai_systems_in_real_world_stateful_e/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/continual_learning_bench_evaluating_frontier_ai_systems_in_real_world_stateful_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continual Learning Bench: Evaluating Frontier AI Systems in Real-World Stateful Environments
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.05661](https://arxiv.org/abs/2606.05661)  
 **代码**: [https://www.continual-learning-bench.com](https://www.continual-learning-bench.com)  
 **领域**: LLM评测  
-**关键词**: 持续学习, LLM智能体, 基准评测, 增益指标, 状态化环境
+**关键词**: 持续学习, LLM智能体, 基准评测, 增益指标, 状态化环境  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/continual_learning_bench_evaluating_frontier_ai_systems_in_real_world_stateful_e/](https://papernotes.org/NeurIPS2026/llm_evaluation/continual_learning_bench_evaluating_frontier_ai_systems_in_real_world_stateful_e/)  
 
 ## 一句话总结
 提出了首个涵盖六大真实世界领域的持续学习基准 CL-Bench，通过隐式先验与概念漂移设计，结合无状态基线增益指标，严格隔离并评测了前沿前沿大模型系统的在线自适应能力。

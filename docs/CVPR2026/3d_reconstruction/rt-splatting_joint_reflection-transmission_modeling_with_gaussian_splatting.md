@@ -13,13 +13,17 @@ tags:
   - "梯度门控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/rt-splatting_joint_reflection-transmission_modeling_with_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/rt-splatting_joint_reflection-transmission_modeling_with_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RT-Splatting: Joint Reflection-Transmission Modeling with Gaussian Splatting
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.18263](https://arxiv.org/abs/2605.18263)  
 **代码**: https://sjj118.github.io/RT-Splatting (项目主页)  
 **领域**: 重建与渲染  
-**关键词**: 高斯泼溅, 半透明表面, 反射-透射分解, 延迟着色, 梯度门控
+**关键词**: 高斯泼溅, 半透明表面, 反射-透射分解, 延迟着色, 梯度门控  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/rt-splatting_joint_reflection-transmission_modeling_with_gaussian_splatting/](https://papernotes.org/CVPR2026/3d_reconstruction/rt-splatting_joint_reflection-transmission_modeling_with_gaussian_splatting/)  
 
 ## 一句话总结
 RT-Splatting 把每个高斯基元的「几何占据」和「光学不透明度」解耦成两个独立属性，让单一套高斯既能当反射表面（延迟着色出高频镜面）又能当透射体（前向积分出清晰背景），并用「镜面感知梯度门控」抑制反射残差泄漏到透射分支造成的飘点，在车窗、塑料膜这类同时存在反射与透射的真实场景上取得 SOTA。

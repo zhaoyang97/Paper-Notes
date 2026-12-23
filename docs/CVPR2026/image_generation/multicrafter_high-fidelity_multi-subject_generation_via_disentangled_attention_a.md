@@ -13,12 +13,16 @@ tags:
   - "MoE-LoRA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/multicrafter_high-fidelity_multi-subject_generation_via_disentangled_attention_a/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/multicrafter_high-fidelity_multi-subject_generation_via_disentangled_attention_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MultiCrafter: High-Fidelity Multi-Subject Generation via Disentangled Attention and Identity-Aware Preference Alignment
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_MultiCrafter_High-Fidelity_Multi-Subject_Generation_via_Disentangled_Attention_and_Identity-Aware_Preference_CVPR_2026_paper.html)  
 **领域**: 图像生成 / 多主体定制  
-**关键词**: 多主体生成, 注意力解耦, 身份保持, 偏好对齐, MoE-LoRA
+**关键词**: 多主体生成, 注意力解耦, 身份保持, 偏好对齐, MoE-LoRA  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/multicrafter_high-fidelity_multi-subject_generation_via_disentangled_attention_a/](https://papernotes.org/CVPR2026/image_generation/multicrafter_high-fidelity_multi-subject_generation_via_disentangled_attention_a/)  
 
 ## 一句话总结
 MultiCrafter 把"多主体定制生成"拆成两个互不打架的训练阶段——预训练用显式位置监督把每个主体的注意力"框"到正确空间区域以根治属性串扰、用 MoE-LoRA 撑起复杂布局的容量，后训练再用一套以匈牙利匹配打分的在线强化学习把美学和文本对齐拉满，从而在主体保真度上大幅领先现有 In-Context-Learning（ICL）方法。

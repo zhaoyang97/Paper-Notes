@@ -13,13 +13,17 @@ tags:
   - "格点场论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/analytic_bijections_for_smooth_and_interpretable_normalizing_flows/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/analytic_bijections_for_smooth_and_interpretable_normalizing_flows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Analytic Bijections for Smooth and Interpretable Normalizing Flows
 
 **会议**: ICML2026  
 **arXiv**: [2601.10774](https://arxiv.org/abs/2601.10774)  
 **代码**: 待确认  
 **领域**: 归一化流 / 生成模型 / 密度估计 / 可解释性  
-**关键词**: 归一化流, 解析双射, 闭式可逆, 径向流, 格点场论
+**关键词**: 归一化流, 解析双射, 闭式可逆, 径向流, 格点场论  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/analytic_bijections_for_smooth_and_interpretable_normalizing_flows/](https://papernotes.org/ICML2026/interpretability/analytic_bijections_for_smooth_and_interpretable_normalizing_flows/)  
 
 ## 一句话总结
 本文构造了三族"全局光滑（$C^\infty$）、定义在整个 $\mathbb{R}$ 上、且有闭式解析逆"的标量双射，既能当 coupling flow 里 spline/affine 的即插替换，又催生出一种直接参数化、变换半径而保角方向的**径向流（radial flow）**——后者训练极稳、几何可解释，在有径向结构的目标上能用比 coupling flow 少三个数量级的参数达到相当质量。

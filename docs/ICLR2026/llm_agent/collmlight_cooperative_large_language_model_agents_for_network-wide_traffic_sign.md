@@ -13,13 +13,17 @@ tags:
   - "成本感知优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/collmlight_cooperative_large_language_model_agents_for_network-wide_traffic_sign/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/collmlight_cooperative_large_language_model_agents_for_network-wide_traffic_sign/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoLLMLight: Cooperative Large Language Model Agents for Network-Wide Traffic Signal Control
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=KeJqoEVOeY](https://openreview.net/forum?id=KeJqoEVOeY)  
 **代码**: 待确认  
 **领域**: 多智能体 / LLM Agent / 交通信号控制 / 强化学习  
-**关键词**: 协作式 LLM 智能体, 交通信号控制, 时空推理, 异步决策, 成本感知优化
+**关键词**: 协作式 LLM 智能体, 交通信号控制, 时空推理, 异步决策, 成本感知优化  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/collmlight_cooperative_large_language_model_agents_for_network-wide_traffic_sign/](https://papernotes.org/ICLR2026/llm_agent/collmlight_cooperative_large_language_model_agents_for_network-wide_traffic_sign/)  
 
 ## 一句话总结
 CoLLMLight 给路网里每个路口配一个 LLM 智能体，让它们通过"异步时空推理 + 实时决策"双模块互相协作（而非各管各的路口），再用"成本感知优化"（自适应推理链微调 + PPO 强化学习）把推理深度按交通复杂度自动伸缩，在四个真实路网上零样本超越所有传统、RL 和单体 LLM 基线，同时把决策延迟压到黄灯时长以内。

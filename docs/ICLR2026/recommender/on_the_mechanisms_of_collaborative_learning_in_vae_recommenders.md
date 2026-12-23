@@ -13,13 +13,17 @@ tags:
   - "锚点正则"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/recommender/on_the_mechanisms_of_collaborative_learning_in_vae_recommenders/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/on_the_mechanisms_of_collaborative_learning_in_vae_recommenders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Mechanisms of Collaborative Learning in VAE Recommenders
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uiTUuRbFsb](https://openreview.net/forum?id=uiTUuRbFsb)  
 **代码**: https://github.com/amazon-science/PIAVAE  
 **领域**: 推荐系统 / VAE 协同过滤  
-**关键词**: VAE 推荐, 协同过滤, 潜在共享半径, 输入掩码, 锚点正则
+**关键词**: VAE 推荐, 协同过滤, 潜在共享半径, 输入掩码, 锚点正则  
+**网页版**: [https://papernotes.org/ICLR2026/recommender/on_the_mechanisms_of_collaborative_learning_in_vae_recommenders/](https://papernotes.org/ICLR2026/recommender/on_the_mechanisms_of_collaborative_learning_in_vae_recommenders/)  
 
 ## 一句话总结
 本文从理论上揭示 VAE 协同过滤里"用户之间能否互相帮助"由潜在空间的距离（一个可推导的"共享半径"）决定，并指出干净输入只用得上局部协作、而 β-KL 与输入掩码各自有代价地促进全局协作；据此提出训练期专用的锚点正则 PIA，把掩码后的用户表示拉向其交互物品的锚点中心，稳住几何结构并促成语义对齐的全局协作，在三个公开数据集和 Amazon 流媒体平台的线上 A/B 测试中都拿到提升。

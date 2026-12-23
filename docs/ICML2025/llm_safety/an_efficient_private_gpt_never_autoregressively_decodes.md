@@ -13,13 +13,17 @@ tags:
   - "GPT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/an_efficient_private_gpt_never_autoregressively_decodes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/an_efficient_private_gpt_never_autoregressively_decodes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Efficient Private GPT Never Autoregressively Decodes
 
 **会议**: ICML 2025  
 **arXiv**: [2505.15252](https://arxiv.org/abs/2505.15252)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 隐私推理, 安全两方计算, 投机解码, 同态加密, GPT
+**关键词**: 隐私推理, 安全两方计算, 投机解码, 同态加密, GPT  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/an_efficient_private_gpt_never_autoregressively_decodes/](https://papernotes.org/ICML2025/llm_safety/an_efficient_private_gpt_never_autoregressively_decodes/)  
 
 ## 一句话总结
 提出 POST（Public decOding and Secure verificaTion）方法，利用公开 GPT 模型生成草稿 token 并通过私有模型安全验证，借助安全解码对输入长度不敏感的特性，实现 2.1×~6.0× 的隐私推理加速，同时保持与标准安全解码相同的隐私和生成质量。

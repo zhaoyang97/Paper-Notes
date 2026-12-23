@@ -14,13 +14,17 @@ tags:
   - "可解模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/theory_of_scaling_laws_for_in-context_regression_depth_width_context_and_time/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/theory_of_scaling_laws_for_in-context_regression_depth_width_context_and_time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Theory of Scaling Laws for In-Context Regression: Depth, Width, Context and Time
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qA42mWsnbl](https://openreview.net/forum?id=qA42mWsnbl)  
 **代码**: 待确认  
 **领域**: 学习理论 / 上下文学习 / Scaling Law  
-**关键词**: 上下文学习, 线性注意力, 神经标度律, 深度与宽度, 可解模型
+**关键词**: 上下文学习, 线性注意力, 神经标度律, 深度与宽度, 可解模型  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/theory_of_scaling_laws_for_in-context_regression_depth_width_context_and_time/](https://papernotes.org/ICLR2026/learning_theory/theory_of_scaling_laws_for_in-context_regression_depth_width_context_and_time/)  
 
 ## 一句话总结
 本文给出一个深度线性自注意力做上下文线性回归（ICL）的**可解理论模型**，在数据维度、上下文长度、残差流宽度按比例放大的联合极限下精确求出风险的渐近行为，揭示出「**深度何时有用**」完全取决于预训练任务的协方差结构，并由此推导出同时包含宽度、深度、时间、上下文长度四项的 Chinchilla 式标度律与计算最优的 $L \propto N^\nu$ 形状。

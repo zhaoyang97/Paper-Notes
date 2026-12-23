@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/shuffle-r1_efficient_rl_framework_for_multimodal_large_language_models_via_data-/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/shuffle-r1_efficient_rl_framework_for_multimodal_large_language_models_via_data-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Shuffle-R1: Efficient RL Framework for Multimodal Large Language Models via Data-centric Dynamic Shuffle
 
 **会议**: ICLR 2026  
 **arXiv**: [2508.05612](https://arxiv.org/abs/2508.05612)  
 **代码**: [https://xenozlh.github.io/Shuffle-R1](https://xenozlh.github.io/Shuffle-R1)  
 **领域**: 多模态VLM  
-**关键词**: 强化学习, 多模态推理, 数据中心优化, 轨迹采样, GRPO
+**关键词**: 强化学习, 多模态推理, 数据中心优化, 轨迹采样, GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/shuffle-r1_efficient_rl_framework_for_multimodal_large_language_models_via_data-/](https://papernotes.org/ICLR2026/multimodal_vlm/shuffle-r1_efficient_rl_framework_for_multimodal_large_language_models_via_data-/)  
 
 ## 一句话总结
 提出 Shuffle-R1 框架，通过 Pairwise Trajectory Sampling（选取高对比度轨迹对）和 Advantage-based Batch Shuffle（按优势值重分配训练批次），解决 RL 训练中的 Advantage Collapsing 和 Rollout Silencing 两大效率瓶颈，在 Geo3K 上比 baseline 提升 22%，MathVerse 上超越 GPT-4o。

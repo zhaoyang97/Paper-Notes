@@ -13,13 +13,17 @@ tags:
   - "几何原语"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_nlp/composing_linear_layers_from_irreducibles/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/composing_linear_layers_from_irreducibles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Composing Linear Layers from Irreducibles
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.11688](https://arxiv.org/abs/2507.11688)  
 **代码**: 待确认  
 **领域**: LLM/NLP  
-**关键词**: Clifford代数, 旋量分解, 参数高效, 线性层, 几何原语
+**关键词**: Clifford代数, 旋量分解, 参数高效, 线性层, 几何原语  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/composing_linear_layers_from_irreducibles/](https://papernotes.org/NeurIPS2025/llm_nlp/composing_linear_layers_from_irreducibles/)  
 
 ## 一句话总结
 利用Clifford代数，将线性层表示为二向量（bivector）的组合——即旋量（rotor）的三明治乘积——仅需 $O(\log^2 d)$ 参数即可替代 $d \times d$ 密集矩阵，应用于LLM注意力层的Q/K/V投影时性能接近原始模型和强基线。

@@ -13,13 +13,17 @@ tags:
   - "数据集审计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/data_leakage_detection_and_de-duplication_in_large_scale_geospatial_image_datase/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/data_leakage_detection_and_de-duplication_in_large_scale_geospatial_image_datase/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data Leakage Detection and De-duplication in Large Scale Geospatial Image Datasets
 
 **会议**: CVPR2026  
 **arXiv**: [2304.02296](https://arxiv.org/abs/2304.02296)  
 **代码**: https://github.com/yeshwanth95/Hash_and_search  
 **领域**: 遥感 / 数据集质量审计  
-**关键词**: 感知哈希, 数据泄漏, 去重, 建筑物足迹提取, 数据集审计
+**关键词**: 感知哈希, 数据泄漏, 去重, 建筑物足迹提取, 数据集审计  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/data_leakage_detection_and_de-duplication_in_large_scale_geospatial_image_datase/](https://papernotes.org/CVPR2026/remote_sensing/data_leakage_detection_and_de-duplication_in_large_scale_geospatial_image_datase/)  
 
 ## 一句话总结
 本文用感知哈希（perceptual hashing）对三个常用建筑物足迹遥感数据集做质量审计，发现 AICrowd Mapping Challenge 数据集存在严重的重复（约 89% 训练图为精确/增广重复）与跨切分泄漏（约 93% 验证图出现在训练集），并给出一条轻量、可复用的去重+泄漏检测流水线，揭示出大量"SOTA"方法实为过拟合到泄漏数据。

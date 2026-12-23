@@ -13,13 +13,17 @@ tags:
   - "室内场景"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/monocular_open_vocabulary_occupancy_prediction_for_indoor_scenes/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/monocular_open_vocabulary_occupancy_prediction_for_indoor_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Monocular Open Vocabulary Occupancy Prediction for Indoor Scenes (LegoOcc)
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.22667](https://arxiv.org/abs/2602.22667)  
 **代码**: [https://github.com/JuIvyy/LegoOcc](https://github.com/JuIvyy/LegoOcc)  
 **领域**: 自动驾驶 / 室内场景理解  
-**关键词**: 开放词汇占用预测, 3D高斯表示, Poisson聚合, 温度衰减, 室内场景
+**关键词**: 开放词汇占用预测, 3D高斯表示, Poisson聚合, 温度衰减, 室内场景  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/monocular_open_vocabulary_occupancy_prediction_for_indoor_scenes/](https://papernotes.org/CVPR2026/autonomous_driving/monocular_open_vocabulary_occupancy_prediction_for_indoor_scenes/)  
 
 ## 一句话总结
 

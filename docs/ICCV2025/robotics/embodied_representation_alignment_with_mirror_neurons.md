@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/robotics/embodied_representation_alignment_with_mirror_neurons/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/robotics/embodied_representation_alignment_with_mirror_neurons/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Embodied Representation Alignment with Mirror Neurons
 
 **会议**: ICCV 2025  
 **arXiv**: [2509.21136](https://arxiv.org/abs/2509.21136)  
 **代码**: 无  
 **领域**: 机器人学 / 具身智能  
-**关键词**: mirror neurons, representation alignment, embodied execution, action understanding, contrastive learning
+**关键词**: mirror neurons, representation alignment, embodied execution, action understanding, contrastive learning  
+**网页版**: [https://papernotes.org/ICCV2025/robotics/embodied_representation_alignment_with_mirror_neurons/](https://papernotes.org/ICCV2025/robotics/embodied_representation_alignment_with_mirror_neurons/)  
 
 ## 一句话总结
 本文受镜像神经元启发，通过对比学习将动作理解（观察他人行为）和具身执行（自主执行动作）的中间表征对齐到共享潜在空间，发现两类模型的表征存在自发对齐现象且与任务成功率相关，显式对齐后在动作识别（+3.3%）和机器人操作（+3.5%）上均获提升。

@@ -13,13 +13,17 @@ tags:
   - "先验保留"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/musicinfuser_making_video_diffusion_listen_and_dance/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/musicinfuser_making_video_diffusion_listen_and_dance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MusicInfuser: Making Video Diffusion Listen and Dance
 
 **会议**: CVPR 2026  
 **arXiv**: [2503.14505](https://arxiv.org/abs/2503.14505)  
 **代码**: 有（项目主页，University of Washington）  
 **领域**: 视频生成 / 扩散模型 / 多模态  
-**关键词**: 音乐驱动舞蹈生成、视频扩散适配、层可适配性、零初始化交叉注意力、先验保留
+**关键词**: 音乐驱动舞蹈生成、视频扩散适配、层可适配性、零初始化交叉注意力、先验保留  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/musicinfuser_making_video_diffusion_listen_and_dance/](https://papernotes.org/CVPR2026/video_generation/musicinfuser_making_video_diffusion_listen_and_dance/)  
 
 ## 一句话总结
 MusicInfuser 不从头训练音频-视频模型，而是给预训练文生视频扩散模型（Mochi）注入零初始化的音乐-视频模块，并用一个"层可适配性"准则只挑少数 DiT 层做交叉注意力适配，从而在单卡一天内让视频扩散模型"听音乐跳舞"，且保留原模型的文本控制与画质先验。

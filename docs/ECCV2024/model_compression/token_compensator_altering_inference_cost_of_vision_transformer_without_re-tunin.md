@@ -13,13 +13,17 @@ tags:
   - "推理效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/model_compression/token_compensator_altering_inference_cost_of_vision_transformer_without_re-tunin/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/model_compression/token_compensator_altering_inference_cost_of_vision_transformer_without_re-tunin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Token Compensator: Altering Inference Cost of Vision Transformer without Re-Tuning
 
 **会议**: ECCV 2024  
 **arXiv**: [2408.06798](https://arxiv.org/abs/2408.06798)  
 **代码**: [有](https://github.com/JieShibo/ToCom)  
 **领域**: 模型压缩  
-**关键词**: Token 压缩, Vision Transformer, 模型算术, 知识蒸馏, 推理效率
+**关键词**: Token 压缩, Vision Transformer, 模型算术, 知识蒸馏, 推理效率  
+**网页版**: [https://papernotes.org/ECCV2024/model_compression/token_compensator_altering_inference_cost_of_vision_transformer_without_re-tunin/](https://papernotes.org/ECCV2024/model_compression/token_compensator_altering_inference_cost_of_vision_transformer_without_re-tunin/)  
 
 ## 一句话总结
 

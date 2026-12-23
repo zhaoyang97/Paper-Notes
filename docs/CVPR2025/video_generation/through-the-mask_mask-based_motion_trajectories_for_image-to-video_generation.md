@@ -13,13 +13,17 @@ tags:
   - "多物体场景"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/through-the-mask_mask-based_motion_trajectories_for_image-to-video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/through-the-mask_mask-based_motion_trajectories_for_image-to-video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Through-The-Mask: Mask-based Motion Trajectories for Image-to-Video Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2501.03059](https://arxiv.org/abs/2501.03059)  
 **代码**: [https://guyyariv.github.io/TTM/](https://guyyariv.github.io/TTM/)  
 **领域**: 视频生成  
-**关键词**: 图像到视频生成, 运动轨迹, 语义分割掩码, 组合式生成, 多物体场景
+**关键词**: 图像到视频生成, 运动轨迹, 语义分割掩码, 组合式生成, 多物体场景  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/through-the-mask_mask-based_motion_trajectories_for_image-to-video_generation/](https://papernotes.org/CVPR2025/video_generation/through-the-mask_mask-based_motion_trajectories_for_image-to-video_generation/)  
 
 ## 一句话总结
 本文提出 Through-The-Mask（TTM），一种两阶段组合式 I2V 框架，以基于掩码的运动轨迹（mask-based motion trajectory）作为中间表示，将图像到视频的生成分解为"运动生成"和"视频生成"两个阶段，在多物体复杂运动场景中取得SOTA效果。

@@ -13,13 +13,17 @@ tags:
   - "omni model"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/audio_speech/vita-15_towards_gpt-4o_level_real-time_vision_and_speech_interaction/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/vita-15_towards_gpt-4o_level_real-time_vision_and_speech_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VITA-1.5: Towards GPT-4o Level Real-Time Vision and Speech Interaction
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2501.01957](https://arxiv.org/abs/2501.01957)  
 **代码**: [https://github.com/VITA-MLLM/VITA](https://github.com/VITA-MLLM/VITA)  
 **领域**: 多模态LLM / 语音交互  
-**关键词**: multimodal LLM, vision-speech interaction, end-to-end speech, three-stage training, omni model
+**关键词**: multimodal LLM, vision-speech interaction, end-to-end speech, three-stage training, omni model  
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/vita-15_towards_gpt-4o_level_real-time_vision_and_speech_interaction/](https://papernotes.org/NeurIPS2025/audio_speech/vita-15_towards_gpt-4o_level_real-time_vision_and_speech_interaction/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "医学影像基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/fetal-gauge_a_benchmark_for_assessing_vision-language_models_in_fetal_ultrasound/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/fetal-gauge_a_benchmark_for_assessing_vision-language_models_in_fetal_ultrasound/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fetal-Gauge: A Benchmark for Assessing Vision-Language Models in Fetal Ultrasound
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AHZuGrWZ0d](https://openreview.net/forum?id=AHZuGrWZ0d)  
 **代码**: 待确认（论文称 benchmark 已公开）  
 **领域**: 医学图像 / 多模态VLM / 评测基准  
-**关键词**: 胎儿超声、视觉问答、VLM 评测、Med-VQA、医学影像基准
+**关键词**: 胎儿超声、视觉问答、VLM 评测、Med-VQA、医学影像基准  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/fetal-gauge_a_benchmark_for_assessing_vision-language_models_in_fetal_ultrasound/](https://papernotes.org/ICLR2026/medical_imaging/fetal-gauge_a_benchmark_for_assessing_vision-language_models_in_fetal_ultrasound/)  
 
 ## 一句话总结
 Fetal-Gauge 整合 13 个公开胎儿超声数据集，构建出首个也是规模最大的胎儿超声视觉问答基准（4.2 万张图、9.3 万条问答、五大临床任务），系统评测 15 个主流 VLM，发现最强模型 GPT-5 也只有 55% 准确率，远低于临床可用门槛，暴露出当前 VLM 在胎儿超声上的系统性短板。

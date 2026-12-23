@@ -13,13 +13,17 @@ tags:
   - "类别不平衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/balanced_hierarchical_contrastive_learning_with_decoupled_queries_for_fine-grain/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/balanced_hierarchical_contrastive_learning_with_decoupled_queries_for_fine-grain/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Balanced Hierarchical Contrastive Learning with Decoupled Queries for Fine-grained Object Detection in Remote Sensing Images
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Balanced_Hierarchical_Contrastive_Learning_with_Decoupled_Queries_for_Fine-grained_Object_CVPR_2026_paper.html)  
 **代码**: https://github.com/chncdx/BHCL  
 **领域**: 目标检测 / 细粒度检测  
-**关键词**: 细粒度目标检测, 层级对比学习, DETR, 遥感, 类别不平衡
+**关键词**: 细粒度目标检测, 层级对比学习, DETR, 遥感, 类别不平衡  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/balanced_hierarchical_contrastive_learning_with_decoupled_queries_for_fine-grain/](https://papernotes.org/CVPR2026/object_detection/balanced_hierarchical_contrastive_learning_with_decoupled_queries_for_fine-grain/)  
 
 ## 一句话总结
 本文把遥感细粒度检测中的层级标签树嵌入 DETR 的表征空间，提出一个用可学习类原型做梯度均衡的「平衡层级对比损失」(BHCL)，再配一个把分类/定位 query 解耦的策略，让对比学习只作用于分类分支而不干扰定位，在三个层级标注的遥感数据集上刷到新 SOTA。

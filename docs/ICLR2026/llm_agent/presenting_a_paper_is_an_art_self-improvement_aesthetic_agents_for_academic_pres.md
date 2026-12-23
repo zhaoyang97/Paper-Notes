@@ -13,6 +13,9 @@ tags:
   - "自改进"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/presenting_a_paper_is_an_art_self-improvement_aesthetic_agents_for_academic_pres/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/presenting_a_paper_is_an_art_self-improvement_aesthetic_agents_for_academic_pres/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Presenting a Paper is an Art: Self-Improvement Aesthetic Agents for Academic Presentations
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **项目页**: [https://evopresent.github.io/](https://evopresent.github.io/)  
 **代码**: 待确认  
 **领域**: Agent / 多模态 / 强化学习  
-**关键词**: 学术演示生成, 多智能体, 美学评估, 多任务 GRPO, 自改进
+**关键词**: 学术演示生成, 多智能体, 美学评估, 多任务 GRPO, 自改进  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/presenting_a_paper_is_an_art_self-improvement_aesthetic_agents_for_academic_pres/](https://papernotes.org/ICLR2026/llm_agent/presenting_a_paper_is_an_art_self-improvement_aesthetic_agents_for_academic_pres/)  
 
 ## 一句话总结
 EvoPresent 用「讲故事—丰富内容—排版渲染—审美检查」四个智能体串成一条草稿—反馈—修订的自改进流水线，把论文一键变成有叙事、有美感、带虚拟讲解的演示视频；核心是一个用多任务强化学习训练的美学模型 PresAesth，给整条流水线提供可靠的打分、缺陷诊断与对比反馈，让系统能在很少标注数据下自我迭代。

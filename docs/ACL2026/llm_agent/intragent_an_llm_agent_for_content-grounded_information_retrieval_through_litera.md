@@ -13,13 +13,17 @@ tags:
   - "科学问答"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/intragent_an_llm_agent_for_content-grounded_information_retrieval_through_litera/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/intragent_an_llm_agent_for_content-grounded_information_retrieval_through_litera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IntrAgent: An LLM Agent for Content-Grounded Information Retrieval through Literature Review
 
 **会议**: ACL 2026  
 **arXiv**: [2604.22861](https://arxiv.org/abs/2604.22861)  
 **代码**: https://github.com/FengboMa/IntrAgent (有)  
 **领域**: LLM Agent / 科学文献检索  
-**关键词**: 内容定向检索, 章节排序, 迭代阅读, 充分性检查, 科学问答
+**关键词**: 内容定向检索, 章节排序, 迭代阅读, 充分性检查, 科学问答  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/intragent_an_llm_agent_for_content-grounded_information_retrieval_through_litera/](https://papernotes.org/ACL2026/llm_agent/intragent_an_llm_agent_for_content-grounded_information_retrieval_through_litera/)  
 
 ## 一句话总结
 IntrAgent 把"研究者读论文找信息"这件事拆成"先按结构排章节、再迭代读章节、读够就停"两段流水线，让 LLM 在不依赖向量检索的前提下，从一整篇科学论文里抽取出与查询忠实对齐的细粒度答案，在新基准 IntraBench 上跨五个 STEM 领域平均比 RAG/科研 agent 基线高出 13.2%。

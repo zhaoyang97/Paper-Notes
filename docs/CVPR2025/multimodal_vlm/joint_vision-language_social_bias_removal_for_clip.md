@@ -13,13 +13,17 @@ tags:
   - "公平性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/joint_vision-language_social_bias_removal_for_clip/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/joint_vision-language_social_bias_removal_for_clip/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Joint Vision-Language Social Bias Removal for CLIP
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.12785](https://arxiv.org/abs/2411.12785)  
 **代码**: [https://github.com/](https://github.com/) (有，论文中提及)  
 **领域**: 多模态VLM  
-**关键词**: CLIP去偏、社会偏见消除、视觉语言对齐、反事实去偏、公平性
+**关键词**: CLIP去偏、社会偏见消除、视觉语言对齐、反事实去偏、公平性  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/joint_vision-language_social_bias_removal_for_clip/](https://papernotes.org/CVPR2025/multimodal_vlm/joint_vision-language_social_bias_removal_for_clip/)  
 
 ## 一句话总结
 本文揭示了CLIP模型中图像和文本偏见分布不一致导致的"过度去偏"问题，提出一种双模态偏见对齐+反事实去偏的联合框架，在有效减少性别/年龄/种族偏见的同时保持视觉-语言对齐能力，并设计了ABLE指标综合评估去偏效果与下游性能。

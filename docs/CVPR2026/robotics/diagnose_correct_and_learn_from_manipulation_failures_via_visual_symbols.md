@@ -13,13 +13,17 @@ tags:
   - "真实世界数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/diagnose_correct_and_learn_from_manipulation_failures_via_visual_symbols/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/diagnose_correct_and_learn_from_manipulation_failures_via_visual_symbols/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diagnose, Correct, and Learn from Manipulation Failures via Visual Symbols
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.02787](https://arxiv.org/abs/2512.02787)  
 **代码**: [项目页面](https://vifailback.github.io/)  
 **领域**: 机器人  
-**关键词**: 机器人操作失败, 视觉符号, VLM失败诊断, VLA恢复, 真实世界数据集
+**关键词**: 机器人操作失败, 视觉符号, VLM失败诊断, VLA恢复, 真实世界数据集  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/diagnose_correct_and_learn_from_manipulation_failures_via_visual_symbols/](https://papernotes.org/CVPR2026/robotics/diagnose_correct_and_learn_from_manipulation_failures_via_visual_symbols/)  
 
 ## 一句话总结
 提出 ViFailback 框架，利用可视化符号（箭头、准星、标签等）高效标注真实世界机器人操作失败，构建 58,128 个 VQA 对的数据集，并训练 ViFailback-8B VLM 实现失败诊断和视觉+文本纠正指导，集成到 VLA 后实现 22.2% 的任务成功率提升。

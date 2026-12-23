@@ -13,12 +13,16 @@ tags:
   - "散乱点云"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/depth_stereo/variational_graph-based_normal_integration/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/variational_graph-based_normal_integration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Variational Graph-based Normal Integration
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Variational_Graph-based_Normal_Integration_CVPR_2026_paper.html)  
 **领域**: 深度、法线与立体  
-**关键词**: 法向积分, 深度不连续, 有向加权图, 变分推断, 散乱点云
+**关键词**: 法向积分, 深度不连续, 有向加权图, 变分推断, 散乱点云  
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/variational_graph-based_normal_integration/](https://papernotes.org/CVPR2026/depth_stereo/variational_graph-based_normal_integration/)  
 
 ## 一句话总结
 本文把"法向图 → 深度"的法向积分问题重写成有向加权图上的一个统一优化目标，用三元组 + 两分量高斯混合显式建模深度不连续，再用变分推断交替求解深度和图权重；它不仅在规则网格上超过当前 SOTA（BiNI），还能直接处理 BiNI 这类方法做不了的散乱点（scattered oriented points）。

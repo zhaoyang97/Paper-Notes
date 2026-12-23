@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/seeing_beyond_8bits_subjective_and_objective_quality_assessment_of_hdr-ugc_video/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/seeing_beyond_8bits_subjective_and_objective_quality_assessment_of_hdr-ugc_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing Beyond 8bits: Subjective and Objective Quality Assessment of HDR-UGC Videos
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Saini_Seeing_Beyond_8bits_Subjective_and_Objective_Quality_Assessment_of_HDR-UGC_CVPR_2026_paper.html)  
 **代码**: [项目页](https://shreshthsaini.github.io/Beynod8Bits)（仅项目页，未见代码仓）  
 **领域**: 视频理解 / 视频质量评估  
-**关键词**: HDR-UGC、视频质量评估(VQA)、多模态大模型、强化学习微调、GRPO
+**关键词**: HDR-UGC、视频质量评估(VQA)、多模态大模型、强化学习微调、GRPO  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/seeing_beyond_8bits_subjective_and_objective_quality_assessment_of_hdr-ugc_video/](https://papernotes.org/CVPR2026/video_understanding/seeing_beyond_8bits_subjective_and_objective_quality_assessment_of_hdr-ugc_video/)  
 
 ## 一句话总结
 为快速增长但被现有 SDR 质量评估模型忽视的 HDR 用户生成视频（HDR-UGC），作者构建了迄今最大的众包主观质量数据集 Beyond8Bits（约 4.4 万段视频、150 万+人工评分），并提出首个面向 HDR-UGC 的多模态大模型质量评估器 HDR-Q——靠一个"HDR 感知视觉编码器"和一套强化学习微调框架 HAPO（在 GRPO 上加 HDR–SDR 对比 KL、双熵正则与高熵 token 加权），把推理牢牢锚在 HDR 线索上，在三个数据集上把 PLCC/SRCC 推到 0.91/0.92 的 SOTA。

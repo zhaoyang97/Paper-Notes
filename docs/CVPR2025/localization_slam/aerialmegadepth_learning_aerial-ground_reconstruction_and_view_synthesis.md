@@ -13,13 +13,17 @@ tags:
   - "新视角合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/localization_slam/aerialmegadepth_learning_aerial-ground_reconstruction_and_view_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/aerialmegadepth_learning_aerial-ground_reconstruction_and_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AerialMegaDepth: Learning Aerial-Ground Reconstruction and View Synthesis
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.13157](https://arxiv.org/abs/2504.13157)  
 **代码**: [https://aerial-megadepth.github.io](https://aerial-megadepth.github.io)  
 **领域**: 几何匹配与定位  
-**关键词**: 地空联合重建, 跨视角匹配, 伪合成数据, 多视图几何, 新视角合成
+**关键词**: 地空联合重建, 跨视角匹配, 伪合成数据, 多视图几何, 新视角合成  
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/aerialmegadepth_learning_aerial-ground_reconstruction_and_view_synthesis/](https://papernotes.org/CVPR2025/localization_slam/aerialmegadepth_learning_aerial-ground_reconstruction_and_view_synthesis/)  
 
 ## 一句话总结
 本文提出AerialMegaDepth数据集生成框架，通过将Google Earth的伪合成航空渲染与MegaDepth的真实地面图像联合配准到统一坐标系中，构建了13.2万张混合高度图像的大规模训练数据，微调DUSt3R后将地空配对的相机旋转估计准确率从5%提升到56%，同时显著改善了新视角合成质量。

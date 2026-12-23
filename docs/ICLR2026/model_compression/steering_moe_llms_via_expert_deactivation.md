@@ -14,13 +14,17 @@ tags:
   - "推理时控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/steering_moe_llms_via_expert_deactivation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/steering_moe_llms_via_expert_deactivation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Steering MoE LLMs via Expert (De)Activation
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.09660](https://arxiv.org/abs/2509.09660)  
 **代码**: [github.com/adobe-research/SteerMoE](https://github.com/adobe-research/SteerMoE)  
 **领域**: 模型压缩 / 可解释性与安全  
-**关键词**: MoE, 专家路由, 行为引导, 安全性, 忠实性, 推理时控制
+**关键词**: MoE, 专家路由, 行为引导, 安全性, 忠实性, 推理时控制  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/steering_moe_llms_via_expert_deactivation/](https://papernotes.org/ICLR2026/model_compression/steering_moe_llms_via_expert_deactivation/)  
 
 ## 一句话总结
 

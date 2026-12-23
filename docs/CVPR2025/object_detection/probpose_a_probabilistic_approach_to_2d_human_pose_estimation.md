@@ -13,13 +13,17 @@ tags:
   - "标定概率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/object_detection/probpose_a_probabilistic_approach_to_2d_human_pose_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/probpose_a_probabilistic_approach_to_2d_human_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProbPose: A Probabilistic Approach to 2D Human Pose Estimation
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.02254](https://arxiv.org/abs/2412.02254)  
 **代码**: [https://MiraPurkrabek.github.io/ProbPose/](https://MiraPurkrabek.github.io/ProbPose/)  
 **领域**: 目标检测 / 人体姿态估计  
-**关键词**: 人体姿态估计, 概率图, 图像外关键点, OKS损失, 标定概率
+**关键词**: 人体姿态估计, 概率图, 图像外关键点, OKS损失, 标定概率  
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/probpose_a_probabilistic_approach_to_2d_human_pose_estimation/](https://papernotes.org/CVPR2025/object_detection/probpose_a_probabilistic_approach_to_2d_human_pose_estimation/)  
 
 ## 一句话总结
 

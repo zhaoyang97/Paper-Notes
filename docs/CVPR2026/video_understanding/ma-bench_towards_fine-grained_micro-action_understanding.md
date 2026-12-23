@@ -13,13 +13,17 @@ tags:
   - "视频问答"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/ma-bench_towards_fine-grained_micro-action_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/ma-bench_towards_fine-grained_micro-action_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MA-Bench: Towards Fine-grained Micro-Action Understanding
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.26586](https://arxiv.org/abs/2603.26586)  
 **代码**: [https://MA-Bench.github.io](https://MA-Bench.github.io)  
 **领域**: 视频理解 / 多模态VLM  
-**关键词**: 微动作理解, 细粒度动作识别, 多模态大模型评估, 情感分析, 视频问答
+**关键词**: 微动作理解, 细粒度动作识别, 多模态大模型评估, 情感分析, 视频问答  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/ma-bench_towards_fine-grained_micro-action_understanding/](https://papernotes.org/CVPR2026/video_understanding/ma-bench_towards_fine-grained_micro-action_understanding/)  
 
 ## 一句话总结
 

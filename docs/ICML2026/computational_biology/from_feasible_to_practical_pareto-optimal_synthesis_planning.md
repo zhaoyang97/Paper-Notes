@@ -12,13 +12,17 @@ tags:
   - "MCTS"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/from_feasible_to_practical_pareto-optimal_synthesis_planning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/from_feasible_to_practical_pareto-optimal_synthesis_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Feasible to Practical: Pareto-Optimal Synthesis Planning
 
 **会议**: ICML 2026  
 **arXiv**: [2605.29113](https://arxiv.org/abs/2605.29113)  
 **代码**: 待确认  
 **领域**: 优化 / 化学合成规划 / 多目标搜索  
-**关键词**: 多目标搜索, 帕累托优化, 合成规划, MCTS
+**关键词**: 多目标搜索, 帕累托优化, 合成规划, MCTS  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/from_feasible_to_practical_pareto-optimal_synthesis_planning/](https://papernotes.org/ICML2026/computational_biology/from_feasible_to_practical_pareto-optimal_synthesis_planning/)  
 
 ## 一句话总结
 PareSP 用**多目标 MCTS 搜索**联合优化合成路径的**成本 / 时间 / 可行性 / 环境影响**——找到完整帕累托前沿而非单一"最佳"路径，在 USPTO 和 ASKCOS 基准上较单目标方法节省 23% 成本、35% 时间，同时保持 ≥ 95% 化学可行性。

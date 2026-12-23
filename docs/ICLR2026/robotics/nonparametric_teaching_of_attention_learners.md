@@ -13,12 +13,16 @@ tags:
   - "核方法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/nonparametric_teaching_of_attention_learners/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/nonparametric_teaching_of_attention_learners/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nonparametric Teaching of Attention Learners
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.20461](https://arxiv.org/abs/2602.20461)  
 **领域**: 训练效率/学习理论  
-**关键词**: 非参教学, 注意力机制, 功能梯度, 训练加速, 核方法
+**关键词**: 非参教学, 注意力机制, 功能梯度, 训练加速, 核方法  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/nonparametric_teaching_of_attention_learners/](https://papernotes.org/ICLR2026/robotics/nonparametric_teaching_of_attention_learners/)  
 
 ## 一句话总结
 

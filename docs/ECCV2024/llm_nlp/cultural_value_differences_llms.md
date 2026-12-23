@@ -13,13 +13,17 @@ tags:
   - "模型行为分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/llm_nlp/cultural_value_differences_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_nlp/cultural_value_differences_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cultural Value Differences of LLMs: Prompt, Language, and Model Size
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.16891](https://arxiv.org/abs/2407.16891)  
 **代码**: 无  
 **领域**: LLM / NLP / AI安全  
-**关键词**: 文化价值观, 大语言模型, Hofstede, 多语言偏差, 模型行为分析
+**关键词**: 文化价值观, 大语言模型, Hofstede, 多语言偏差, 模型行为分析  
+**网页版**: [https://papernotes.org/ECCV2024/llm_nlp/cultural_value_differences_llms/](https://papernotes.org/ECCV2024/llm_nlp/cultural_value_differences_llms/)  
 
 ## 一句话总结
 

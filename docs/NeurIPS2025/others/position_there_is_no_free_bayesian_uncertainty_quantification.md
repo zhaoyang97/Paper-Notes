@@ -12,13 +12,17 @@ tags:
   - "预测区间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/position_there_is_no_free_bayesian_uncertainty_quantification/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/position_there_is_no_free_bayesian_uncertainty_quantification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: There Is No Free Bayesian Uncertainty Quantification
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.03670](https://arxiv.org/abs/2506.03670)  
 **代码**: 无  
 **领域**: 统计学习理论 / 不确定性量化  
-**关键词**: 贝叶斯推断, 不确定性量化, 频率学派, PAC-Bayes, 预测区间
+**关键词**: 贝叶斯推断, 不确定性量化, 频率学派, PAC-Bayes, 预测区间  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/position_there_is_no_free_bayesian_uncertainty_quantification/](https://papernotes.org/NeurIPS2025/others/position_there_is_no_free_bayesian_uncertainty_quantification/)  
 
 ## 一句话总结
 

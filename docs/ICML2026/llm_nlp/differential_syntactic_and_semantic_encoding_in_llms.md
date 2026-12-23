@@ -13,13 +13,17 @@ tags:
   - "表示几何"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/differential_syntactic_and_semantic_encoding_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/differential_syntactic_and_semantic_encoding_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differential Syntactic and Semantic Encoding in LLMs
 
 **会议**: ICML 2026  
 **arXiv**: [2601.04765](https://arxiv.org/abs/2601.04765)  
 **代码**: https://github.com/acevedo-s/syn-sem  
 **领域**: LLM 可解释性 / 表示学习 / 计算语言学  
-**关键词**: 句法-语义解耦, 线性编码, 质心消融, DeepSeek-V3, 表示几何
+**关键词**: 句法-语义解耦, 线性编码, 质心消融, DeepSeek-V3, 表示几何  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/differential_syntactic_and_semantic_encoding_in_llms/](https://papernotes.org/ICML2026/llm_nlp/differential_syntactic_and_semantic_encoding_in_llms/)  
 
 ## 一句话总结
 通过对共享句法结构或共享含义的句子做隐层表示平均得到"句法质心"和"语义质心"，作者证明 DeepSeek-V3 等大模型的句子向量中相当一部分句法/语义信息是被**线性叠加**编码的，并且这两类信息在层间分布和正交消融上都呈现明显的可分离性——支持"句法相对自治"的语言学假说。

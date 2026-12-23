@@ -13,13 +13,17 @@ tags:
   - "离线校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_efficiency/structuring_the_future_diffusion_llm_speculative_decoding_via_calibrated_draft_g/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/structuring_the_future_diffusion_llm_speculative_decoding_via_calibrated_draft_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structuring The Future: Diffusion LLM Speculative Decoding via Calibrated Draft Graphs
 
 **会议**: ICML2026  
 **arXiv**: [2509.18085](https://arxiv.org/abs/2509.18085)  
 **代码**: 待确认  
 **领域**: LLM效率  
-**关键词**: 扩散语言模型, 投机解码, 有向草稿图, 无损加速, 离线校准
+**关键词**: 扩散语言模型, 投机解码, 有向草稿图, 无损加速, 离线校准  
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/structuring_the_future_diffusion_llm_speculative_decoding_via_calibrated_draft_g/](https://papernotes.org/ICML2026/llm_efficiency/structuring_the_future_diffusion_llm_speculative_decoding_via_calibrated_draft_g/)  
 
 ## 一句话总结
 Spiffy 把投机解码搬到扩散语言模型（dLLM）上：不另训草稿模型，直接用目标模型自己的分布"自投机"，并把多步去噪状态组织成一张**有向草稿图**，再用离线校准的图结构最大化接受率，在 LLaDA / Dream / SDAR 上实现最高 8.6× 的模型推理次数削减和 6.3× 的 token 速率提升，且可证明保持输出分布无损。

@@ -13,6 +13,9 @@ tags:
   - "风格可控重绘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/omnitext_a_training-free_generalist_for_controllable_text-image_manipulation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/omnitext_a_training-free_generalist_for_controllable_text-image_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniText: A Training-Free Generalist for Controllable Text-Image Manipulation
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [Project Page](https://kaist-viclab.github.io/omnitext-site/)  
 **代码**: 待确认（项目页见上）  
 **领域**: 扩散模型 / 图像编辑 / 可控文本渲染  
-**关键词**: 文本图像操作、训练免费、注意力操控、文本擦除、风格可控重绘
+**关键词**: 文本图像操作、训练免费、注意力操控、文本擦除、风格可控重绘  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/omnitext_a_training-free_generalist_for_controllable_text-image_manipulation/](https://papernotes.org/ICLR2026/image_generation/omnitext_a_training-free_generalist_for_controllable_text-image_manipulation/)  
 
 ## 一句话总结
 OmniText 不训练任何参数，仅通过操控现成文本扩散模型 TextDiff-2 的自注意力与跨注意力，就把"文本擦除 + 内容可控 + 风格可控"统一进一个通才框架，覆盖擦除/编辑/插入/重缩放/重定位/风格迁移六类文本图像操作（TIM），在多项指标上超过同类文本合成方法、逼近各任务的专用模型。

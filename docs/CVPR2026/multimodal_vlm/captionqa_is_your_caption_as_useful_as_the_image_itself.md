@@ -13,6 +13,9 @@ tags:
   - "领域 taxonomy"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/captionqa_is_your_caption_as_useful_as_the_image_itself/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/captionqa_is_your_caption_as_useful_as_the_image_itself/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CaptionQA: Is Your Caption as Useful as the Image Itself?
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://captionqa.github.io/website/ （项目页，含开源构建 pipeline）  
 **领域**: 多模态VLM  
 **关键词**: 图像描述评测, 下游效用, QA-on-caption, 多模态基准, 领域 taxonomy  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/captionqa_is_your_caption_as_useful_as_the_image_itself/](https://papernotes.org/CVPR2026/multimodal_vlm/captionqa_is_your_caption_as_useful_as_the_image_itself/)  
 
 ## 一句话总结
 CaptionQA 把"图像描述好不好"重新定义为"这段 caption 能不能替图像撑起下游任务"，用一个纯文本 LLM 仅凭 caption 去答 33,027 道密集多选题，直接量出 caption 相对原图损失了多少可用信息——结果发现连最强闭源模型都掉 9–16%，开源模型在 Embodied AI 上甚至掉超过 40%。

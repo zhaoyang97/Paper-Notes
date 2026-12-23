@@ -13,13 +13,17 @@ tags:
   - "Teacher-Student"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_reasoning/unveiling_the_key_factors_for_distilling_chain-of-thought_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/unveiling_the_key_factors_for_distilling_chain-of-thought_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unveiling the Key Factors for Distilling Chain-of-Thought Reasoning
 
 **会议**: ACL 2025  
 **arXiv**: [2502.18001](https://arxiv.org/abs/2502.18001)  
 **代码**: [https://github.com/EIT-NLP/Distilling-CoT-Reasoning](https://github.com/EIT-NLP/Distilling-CoT-Reasoning)  
 **领域**: LLM Reasoning / CoT 蒸馏  
-**关键词**: Chain-of-Thought, knowledge distillation, Reasoning Granularity, Small Language Models, Teacher-Student
+**关键词**: Chain-of-Thought, knowledge distillation, Reasoning Granularity, Small Language Models, Teacher-Student  
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/unveiling_the_key_factors_for_distilling_chain-of-thought_reasoning/](https://papernotes.org/ACL2025/llm_reasoning/unveiling_the_key_factors_for_distilling_chain-of-thought_reasoning/)  
 
 ## 一句话总结
 系统研究影响 CoT 蒸馏的三大因素（粒度、格式、教师模型），发现 SLM 与粒度呈非单调关系、格式影响较小、强教师不总是更好。

@@ -12,13 +12,17 @@ tags:
   - "单步可微估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/disco_mitigating_bias_in_deep_learning_with_conditional_distance_correlation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/disco_mitigating_bias_in_deep_learning_with_conditional_distance_correlation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DISCO: Mitigating Bias in Deep Learning with Conditional Distance Correlation
 
 **会议**: ICML2026 Oral  
 **arXiv**: [2506.11653](https://arxiv.org/abs/2506.11653)  
 **代码**: https://github.com/yakamoz5/DISCO  
 **领域**: AI 安全 / 公平性与偏差缓解 / 因果表示学习  
-**关键词**: 反因果模型, 条件距离相关, 捷径学习, 因果稳定性, 单步可微估计
+**关键词**: 反因果模型, 条件距离相关, 捷径学习, 因果稳定性, 单步可微估计  
+**网页版**: [https://papernotes.org/ICML2026/others/disco_mitigating_bias_in_deep_learning_with_conditional_distance_correlation/](https://papernotes.org/ICML2026/others/disco_mitigating_bias_in_deep_learning_with_conditional_distance_correlation/)  
 
 ## 一句话总结
 用反因果图把混淆/对撞/中介三类偏差统一成一个条件独立准则 $\hat{Y} \perp \mathbf{B} \mid Y$，再设计 $O(n^2)$ 显存的单步可微估计器 sDISCO，作为正则项把条件距离相关惩罚塞进任何梯度训练的网络，从而缓解多种偏差且能扩展到多偏差场景。

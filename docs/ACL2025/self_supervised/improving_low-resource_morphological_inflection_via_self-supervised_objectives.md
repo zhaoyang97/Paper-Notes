@@ -12,13 +12,17 @@ tags:
   - "字符级序列到序列"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/self_supervised/improving_low-resource_morphological_inflection_via_self-supervised_objectives/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/self_supervised/improving_low-resource_morphological_inflection_via_self-supervised_objectives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Low-Resource Morphological Inflection via Self-Supervised Objectives
 
 **会议**: ACL 2025  
 **arXiv**: [2506.05227](https://arxiv.org/abs/2506.05227)  
 **代码**: 无  
 **领域**: 自监督学习 / 形态学  
-**关键词**: 形态变化, 自监督学习, 低资源语言, 掩码语言模型, 字符级序列到序列
+**关键词**: 形态变化, 自监督学习, 低资源语言, 掩码语言模型, 字符级序列到序列  
+**网页版**: [https://papernotes.org/ACL2025/self_supervised/improving_low-resource_morphological_inflection_via_self-supervised_objectives/](https://papernotes.org/ACL2025/self_supervised/improving_low-resource_morphological_inflection_via_self-supervised_objectives/)  
 
 ## 一句话总结
 系统探索 13 种自监督辅助目标（自编码、CMLM、T5-style 等）在极低资源形态变化任务中的效果，发现无标注数据极少时自编码最优，数据增多后字符级 MLM 更好，按形态素边界采样掩码是最有前景的方向。

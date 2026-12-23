@@ -13,13 +13,17 @@ tags:
   - "具身智能"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/vlm_reasoning/seqafford_sequential_3d_affordance_reasoning_via_multimodal_large_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/vlm_reasoning/seqafford_sequential_3d_affordance_reasoning_via_multimodal_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SeqAfford: Sequential 3D Affordance Reasoning via Multimodal Large Language Model
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.01550](https://arxiv.org/abs/2412.01550)  
 **代码**: [https://github.com/seq-afford](https://github.com/seq-afford)  
 **领域**: 多模态VLM  
-**关键词**: 3D affordance、序列推理、多模态大语言模型、点云分割、具身智能
+**关键词**: 3D affordance、序列推理、多模态大语言模型、点云分割、具身智能  
+**网页版**: [https://papernotes.org/CVPR2025/vlm_reasoning/seqafford_sequential_3d_affordance_reasoning_via_multimodal_large_language_model/](https://papernotes.org/CVPR2025/vlm_reasoning/seqafford_sequential_3d_affordance_reasoning_via_multimodal_large_language_model/)  
 
 ## 一句话总结
 

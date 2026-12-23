@@ -13,13 +13,17 @@ tags:
   - "冷启动RL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_alignment/compatibility-aware_dynamic_fine-tuning_for_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/compatibility-aware_dynamic_fine-tuning_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compatibility-Aware Dynamic Fine-Tuning for Large Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2606.11206](https://arxiv.org/abs/2606.11206)  
 **代码**: 待确认  
 **领域**: 对齐RLHF / LLM训练  
-**关键词**: 监督微调, 梯度方差控制, 样本级兼容性, DFT, 冷启动RL
+**关键词**: 监督微调, 梯度方差控制, 样本级兼容性, DFT, 冷启动RL  
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/compatibility-aware_dynamic_fine-tuning_for_large_language_models/](https://papernotes.org/ACL2026/llm_alignment/compatibility-aware_dynamic_fine-tuning_for_large_language_models/)  
 
 ## 一句话总结
 CADFT 在 token 级稳定化方法 DFT 的基础上，引入一个由模型自身似然算出的"样本级兼容性"信号去重加权监督梯度，再配一个延迟、低频的"兼容性引导重写"把顽固难学的样本改写成可学目标，从而在不引入任何奖励模型/RL 的前提下，把高方差梯度压下去，同时提升微调稳定性、泛化和冷启动 RL 初始化质量。

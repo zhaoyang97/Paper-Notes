@@ -13,13 +13,17 @@ tags:
   - "对象中心学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/audio_speech/sounding_that_object_interactive_object-aware_image_to_audio_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/audio_speech/sounding_that_object_interactive_object-aware_image_to_audio_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sounding that Object: Interactive Object-Aware Image to Audio Generation
 
 **会议**: ICML 2025  
 **arXiv**: [2506.04214](https://arxiv.org/abs/2506.04214)  
 **代码**: [项目主页](https://tinglok.netlify.app/files/avobject/)  
 **领域**: 分割/多模态  
-**关键词**: 对象感知音频生成, 条件潜扩散模型, 分割掩码, 视觉-音频学习, 对象中心学习
+**关键词**: 对象感知音频生成, 条件潜扩散模型, 分割掩码, 视觉-音频学习, 对象中心学习  
+**网页版**: [https://papernotes.org/ICML2025/audio_speech/sounding_that_object_interactive_object-aware_image_to_audio_generation/](https://papernotes.org/ICML2025/audio_speech/sounding_that_object_interactive_object-aware_image_to_audio_generation/)  
 
 ## 一句话总结
 

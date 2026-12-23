@@ -13,13 +13,17 @@ tags:
   - "拉格朗日乘子"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/cspo_constraint-sensitive_policy_optimization_for_safe_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/cspo_constraint-sensitive_policy_optimization_for_safe_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CSPO: Constraint-Sensitive Policy Optimization for Safe Reinforcement Learning
 
 **会议**: ICML2026  
 **arXiv**: [2606.14415](https://arxiv.org/abs/2606.14415)  
 **代码**: https://github.com/serval-uni-lu/CSPO  
 **领域**: 安全强化学习 / 约束策略优化  
-**关键词**: 安全RL, CMDP, 原始-对偶, 约束敏感, 拉格朗日乘子
+**关键词**: 安全RL, CMDP, 原始-对偶, 约束敏感, 拉格朗日乘子  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/cspo_constraint-sensitive_policy_optimization_for_safe_reinforcement_learning/](https://papernotes.org/ICML2026/reinforcement_learning/cspo_constraint-sensitive_policy_optimization_for_safe_reinforcement_learning/)  
 
 ## 一句话总结
 针对安全 RL 里原始-对偶方法"对偶滞后→约束修正延迟→在边界附近震荡"的老毛病，CSPO 把"到安全边界的最短带符号距离"作为约束敏感的修正项加进策略更新，按约束梯度范数自适应地调节纠偏力度，从而更快更稳地回到可行域，且不改变原约束问题的 KKT 解。

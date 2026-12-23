@@ -13,13 +13,17 @@ tags:
   - "概念引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/the_deleuzian_representation_hypothesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/the_deleuzian_representation_hypothesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Deleuzian Representation Hypothesis
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=10JEfJtiJM](https://openreview.net/forum?id=10JEfJtiJM)  
 **代码**: 待确认  
 **领域**: 机制可解释性 / 概念提取  
-**关键词**: 概念提取, 稀疏自编码器替代, 判别分析, 偏度加权聚类, 概念引导
+**关键词**: 概念提取, 稀疏自编码器替代, 判别分析, 偏度加权聚类, 概念引导  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/the_deleuzian_representation_hypothesis/](https://papernotes.org/ICLR2026/interpretability/the_deleuzian_representation_hypothesis/)  
 
 ## 一句话总结
 这篇论文提出用"对激活值的两两差异做聚类"来无监督地从神经网络中提取可解释概念，作为稀疏自编码器（SAE）的简单替代：它把概念建模为"差异"（呼应德勒兹"概念即差异"的哲学观），用判别分析给出理论依据，并用激活分布的逆偏度给聚类加权来提升概念多样性，在 5 个模型、3 种模态、20 个任务上的概念质量超过现有无监督 SAE 变体、逼近有监督 LDA。

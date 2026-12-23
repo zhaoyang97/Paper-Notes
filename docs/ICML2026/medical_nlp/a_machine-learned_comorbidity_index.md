@@ -13,6 +13,9 @@ tags:
   - "患者分层"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/medical_nlp/a_machine-learned_comorbidity_index/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/medical_nlp/a_machine-learned_comorbidity_index/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Machine-Learned Comorbidity Index
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 医学NLP / 临床风险建模 / 核依赖学习  
 **关键词**: 共病指数, ICD 诊断码, HSIC, 多结局学习, 患者分层  
+**网页版**: [https://papernotes.org/ICML2026/medical_nlp/a_machine-learned_comorbidity_index/](https://papernotes.org/ICML2026/medical_nlp/a_machine-learned_comorbidity_index/)  
 
 ## 一句话总结
 传统共病评分（Charlson、Elixhauser）是为死亡率手工调权的线性规则，换个临床结局就失准；本文用神经网络把一次住院的 ICD 诊断码压成一个标量分数，并通过**最大化该分数与多个临床结局之间的归一化 HSIC（核依赖）**来训练，使这一个分数能在死亡、再入院、住院时长、ICU 转入等多结局上给出一致的严重度排序，在 MIMIC-III/IV 上的依赖性指标显著超过传统指数与多种机器学习基线。

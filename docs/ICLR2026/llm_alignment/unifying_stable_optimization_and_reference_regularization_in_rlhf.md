@@ -13,13 +13,17 @@ tags:
   - "奖励黑客"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/unifying_stable_optimization_and_reference_regularization_in_rlhf/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/unifying_stable_optimization_and_reference_regularization_in_rlhf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unifying Stable Optimization and Reference Regularization in RLHF (DAR)
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.11523](https://arxiv.org/abs/2602.11523)  
 **代码**: [https://github.com/tmllab/2026_ICLR_DAR](https://github.com/tmllab/2026_ICLR_DAR)  
 **领域**: 对齐RLHF  
-**关键词**: RLHF, 双KL正则化, 优势回归, 参考策略插值, 奖励黑客
+**关键词**: RLHF, 双KL正则化, 优势回归, 参考策略插值, 奖励黑客  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/unifying_stable_optimization_and_reference_regularization_in_rlhf/](https://papernotes.org/ICLR2026/llm_alignment/unifying_stable_optimization_and_reference_regularization_in_rlhf/)  
 
 ## 一句话总结
 提出DAR(Dual-regularized Advantage Regression)：发现标准RLHF中参考模型正则化(防reward hacking)和策略稳定约束(防崩溃)会逐步冲突导致优化空间过度受限，通过双KL目标在对数空间插值参考策略+回归变换消除策略比率不稳定性，在直接AI对齐和标准RLHF设置中达到92.42%平均胜率，超GRPO 7.27%。

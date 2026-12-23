@@ -12,13 +12,17 @@ tags:
   - "拥堵博弈"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/learning_theory/efficient_kernelized_learning_in_polyhedral_games_beyond_full-information_from_c/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/learning_theory/efficient_kernelized_learning_in_polyhedral_games_beyond_full-information_from_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Kernelized Learning in Polyhedral Games Beyond Full-Information: From Colonel Blotto to Congestion Games
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.20919](https://arxiv.org/abs/2509.20919)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 多面体博弈, 核化方法, 粗关联均衡, Colonel Blotto, 拥堵博弈
+**关键词**: 多面体博弈, 核化方法, 粗关联均衡, Colonel Blotto, 拥堵博弈  
+**网页版**: [https://papernotes.org/NeurIPS2025/learning_theory/efficient_kernelized_learning_in_polyhedral_games_beyond_full-information_from_c/](https://papernotes.org/NeurIPS2025/learning_theory/efficient_kernelized_learning_in_polyhedral_games_beyond_full-information_from_c/)  
 
 ## 一句话总结
 

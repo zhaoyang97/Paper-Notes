@@ -13,13 +13,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/vlm_efficiency/vispec_accelerating_vision-language_models_with_vision-aware_speculative_decodin/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_efficiency/vispec_accelerating_vision-language_models_with_vision-aware_speculative_decodin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViSpec: Accelerating Vision-Language Models with Vision-Aware Speculative Decoding
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.15235](https://arxiv.org/abs/2509.15235)  
 **代码**: [GitHub](https://github.com/KangJialiang/ViSpec)  
 **领域**: 多模态VLM  
-**关键词**: 推测解码, VLM加速, 图像token压缩, 草稿模型, 推理加速
+**关键词**: 推测解码, VLM加速, 图像token压缩, 草稿模型, 推理加速  
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_efficiency/vispec_accelerating_vision-language_models_with_vision-aware_speculative_decodin/](https://papernotes.org/NeurIPS2025/vlm_efficiency/vispec_accelerating_vision-language_models_with_vision-aware_speculative_decodin/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "新被试泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/cross-subject_eeg-to-video_reconstruction_and_beyond/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/cross-subject_eeg-to-video_reconstruction_and_beyond/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Subject EEG-to-Video Reconstruction and Beyond
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Han_Cross-Subject_EEG-to-Video_Reconstruction_and_Beyond_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 视频生成 / 脑信号解码（EEG-to-Video）  
-**关键词**: EEG-to-Video、跨被试、对抗域对齐、脑区时序编码、新被试泛化
+**关键词**: EEG-to-Video、跨被试、对抗域对齐、脑区时序编码、新被试泛化  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/cross-subject_eeg-to-video_reconstruction_and_beyond/](https://papernotes.org/CVPR2026/video_generation/cross-subject_eeg-to-video_reconstruction_and_beyond/)  
 
 ## 一句话总结
 针对"不同被试的 EEG 语义分布天然不一致"导致跨被试视频重建崩溃的问题，本文提出 SAM-Net：用脑区+多尺度时序的 HRT 编码器提语义、用"以中心被试为起点、由近及远逐个加入的渐进式对抗（C-SA）"把所有被试拉到统一表征、再用 New2Source Mapper 把新被试 EEG 映射到已知被试分布，最后以关键帧引导的 SparseCtrl 生成连贯视频，在 SEED-DV 上的跨被试与新被试场景都优于 EEG2Video / DynaMind。

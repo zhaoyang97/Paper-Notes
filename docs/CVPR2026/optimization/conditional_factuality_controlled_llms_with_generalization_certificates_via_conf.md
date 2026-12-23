@@ -13,13 +13,17 @@ tags:
   - "PAC保证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/optimization/conditional_factuality_controlled_llms_with_generalization_certificates_via_conf/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/conditional_factuality_controlled_llms_with_generalization_certificates_via_conf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conditional Factuality Controlled LLMs with Generalization Certificates via Conformal Sampling
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.27403](https://arxiv.org/abs/2603.27403)  
 **代码**: [GitHub](https://github.com/) (论文中提及)  
 **领域**:优化  
-**关键词**: 保形预测, 条件覆盖率, LLM幻觉控制, 集值预测, PAC保证
+**关键词**: 保形预测, 条件覆盖率, LLM幻觉控制, 集值预测, PAC保证  
+**网页版**: [https://papernotes.org/CVPR2026/optimization/conditional_factuality_controlled_llms_with_generalization_certificates_via_conf/](https://papernotes.org/CVPR2026/optimization/conditional_factuality_controlled_llms_with_generalization_certificates_via_conf/)  
 
 ## 一句话总结
 

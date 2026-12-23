@@ -13,13 +13,17 @@ tags:
   - "Test-time Scaling"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/scaling_offline_rl_via_efficient_and_expressive_shortcut_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/scaling_offline_rl_via_efficient_and_expressive_shortcut_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Offline RL via Efficient and Expressive Shortcut Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.22866](https://arxiv.org/abs/2505.22866)  
 **代码**: [nico-espinosadice.github.io/projects/sorl](https://nico-espinosadice.github.io/projects/sorl)  
 **领域**: 图像生成  
-**关键词**: Offline RL, Shortcut Models, Flow Matching, Self-Consistency, Test-time Scaling
+**关键词**: Offline RL, Shortcut Models, Flow Matching, Self-Consistency, Test-time Scaling  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/scaling_offline_rl_via_efficient_and_expressive_shortcut_models/](https://papernotes.org/NeurIPS2025/image_generation/scaling_offline_rl_via_efficient_and_expressive_shortcut_models/)  
 
 ## 一句话总结
 

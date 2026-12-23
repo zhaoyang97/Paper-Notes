@@ -14,6 +14,9 @@ tags:
   - "指令微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/scalable_vision_language_model_training_via_high_quality_data_curation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/scalable_vision_language_model_training_via_high_quality_data_curation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Vision Language Model Training via High Quality Data Curation
 
 **会议**: ACL 2025  
@@ -22,6 +25,7 @@ tags:
 **代码**: [HuggingFace](https://huggingface.co/BytedanceDouyinContent)  
 **领域**: 多模态VLM  
 **关键词**: 视觉语言模型, 数据质量, 数据规模定律, 课程学习, 预训练扩展, 指令微调  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/scalable_vision_language_model_training_via_high_quality_data_curation/](https://papernotes.org/ACL2025/multimodal_vlm/scalable_vision_language_model_training_via_high_quality_data_curation/)  
 
 ## 一句话总结
 

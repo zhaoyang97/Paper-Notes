@@ -13,13 +13,17 @@ tags:
   - "实时推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/video_generation/liveedit_towards_real-time_diffusion-based_streaming_video_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/liveedit_towards_real-time_diffusion-based_streaming_video_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiveEdit: Towards Real-Time Diffusion-Based Streaming Video Editing
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.26740](https://arxiv.org/abs/2606.26740)  
 **代码**: 待确认（项目页 [https://live-edit.github.io](https://live-edit.github.io)）  
 **领域**: 视频生成 / 视频编辑  
-**关键词**: 流式视频编辑, 扩散模型蒸馏, 因果注意力, 掩码缓存, 实时推理
+**关键词**: 流式视频编辑, 扩散模型蒸馏, 因果注意力, 掩码缓存, 实时推理  
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/liveedit_towards_real-time_diffusion-based_streaming_video_editing/](https://papernotes.org/ECCV2026/video_generation/liveedit_towards_real-time_diffusion-based_streaming_video_editing/)  
 
 ## 一句话总结
 

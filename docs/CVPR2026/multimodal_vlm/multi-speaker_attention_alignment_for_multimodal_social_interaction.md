@@ -13,13 +13,17 @@ tags:
   - "MLLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/multi-speaker_attention_alignment_for_multimodal_social_interaction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/multi-speaker_attention_alignment_for_multimodal_social_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-speaker Attention Alignment for Multimodal Social Interaction
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ouyang_Multi-speaker_Attention_Alignment_for_Multimodal_Social_Interaction_CVPR_2026_paper.html)  
 **代码**: https://github.com/ut-vision/SocialInteraction  
 **领域**: 多模态VLM / 视频理解  
-**关键词**: 多人社交理解、跨模态注意力、说话人对齐、免训练干预、MLLM
+**关键词**: 多人社交理解、跨模态注意力、说话人对齐、免训练干预、MLLM  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/multi-speaker_attention_alignment_for_multimodal_social_interaction/](https://papernotes.org/CVPR2026/multimodal_vlm/multi-speaker_attention_alignment_for_multimodal_social_interaction/)  
 
 ## 一句话总结
 本文发现多模态大模型（MLLM）在多人对话场景里"说话人的文本 token 与其视觉区域"的跨模态注意力严重错位，于是提出一种**无需新增参数、无需改架构**的注意力对齐方法：先动态挑出真正负责视觉接地的注意力头，再往这些头里注入一个由说话人位置算出的自适应偏置，把同一说话人的视觉特征和台词"焊"在一起，在三个 MLLM、三个数据集上平均提升约 2~3% 并刷新多项 SOTA。

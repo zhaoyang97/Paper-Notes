@@ -12,13 +12,17 @@ tags:
   - "连续离散统一"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/neodiff_unified_text_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/neodiff_unified_text_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unifying Continuous and Discrete Text Diffusion with Non-simultaneous Diffusion Processes
 
 **会议**: ACL 2025  
 **arXiv**: [2505.22165](https://arxiv.org/abs/2505.22165)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 文本扩散模型, Poisson扩散过程, 非同步去噪, 时间预测器, 连续离散统一
+**关键词**: 文本扩散模型, Poisson扩散过程, 非同步去噪, 时间预测器, 连续离散统一  
+**网页版**: [https://papernotes.org/ACL2025/others/neodiff_unified_text_diffusion/](https://papernotes.org/ACL2025/others/neodiff_unified_text_diffusion/)  
 
 ## 一句话总结
 提出 NeoDiff，通过引入"外在时间"（句子级扩散进度）和"内在时间"（token 级扩散进度）的双时间框架，利用 Poisson 过程为每个 token 独立分配细粒度噪声水平，并用上下文感知的时间预测器自适应调节去噪进度，统一了离散和连续文本扩散模型的理论框架，在机器翻译、复述、文本简化等多个任务上超越现有扩散基线。

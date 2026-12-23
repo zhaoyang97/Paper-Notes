@@ -13,13 +13,17 @@ tags:
   - "链式推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/audio_speech/wavrag_audio-integrated_retrieval_augmented_generation_for_spoken_dialogue_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/wavrag_audio-integrated_retrieval_augmented_generation_for_spoken_dialogue_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WavRAG: Audio-Integrated Retrieval Augmented Generation for Spoken Dialogue Models
 
 **会议**: ACL 2025  
 **arXiv**: [2502.14727](https://arxiv.org/abs/2502.14727)  
 **代码**: 无  
 **领域**: 语音对话 / RAG  
-**关键词**: 检索增强生成, 语音对话, 多模态检索, 端到端音频, 链式推理
+**关键词**: 检索增强生成, 语音对话, 多模态检索, 端到端音频, 链式推理  
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/wavrag_audio-integrated_retrieval_augmented_generation_for_spoken_dialogue_model/](https://papernotes.org/ACL2025/audio_speech/wavrag_audio-integrated_retrieval_augmented_generation_for_spoken_dialogue_model/)  
 
 ## 一句话总结
 

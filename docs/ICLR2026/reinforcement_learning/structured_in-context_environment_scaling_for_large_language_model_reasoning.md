@@ -13,13 +13,17 @@ tags:
   - "泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/structured_in-context_environment_scaling_for_large_language_model_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/structured_in-context_environment_scaling_for_large_language_model_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structured In-context Environment Scaling for Large Language Model Reasoning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CicK2lJMUy](https://openreview.net/forum?id=CicK2lJMUy)  
 **代码**: https://github.com/PursuitYP/SIE_ICLR  
 **领域**: 强化学习 / LLM推理  
-**关键词**: RL 微调环境, 结构化数据, 知识图谱, 组合推理, 泛化
+**关键词**: RL 微调环境, 结构化数据, 知识图谱, 组合推理, 泛化  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/structured_in-context_environment_scaling_for_large_language_model_reasoning/](https://papernotes.org/ICLR2026/reinforcement_learning/structured_in-context_environment_scaling_for_large_language_model_reasoning/)  
 
 ## 一句话总结
 本文提出 **结构化 in-context 环境（SIE）** 框架，从大规模知识图谱自动构造可扩展、可泛化、可验证的 LLM 推理环境，把支撑子图当作 prompt 里的软约束，用 GRPO 做 RL 微调；不仅在结构化推理任务上大幅提升，学到的组合推理能力还能迁移到数学与逻辑推理等域外任务。

@@ -13,6 +13,9 @@ tags:
   - "cycle consistency"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/bootstrap_your_generator_unpaired_visual_editing_with_flow_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/bootstrap_your_generator_unpaired_visual_editing_with_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bootstrap Your Generator: Unpaired Visual Editing with Flow Matching
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://research.nvidia.com/labs/par/byg/ (项目页)  
 **领域**: 图像生成  
 **关键词**: 无配对训练, flow matching, 图像编辑, 视频编辑, cycle consistency  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/bootstrap_your_generator_unpaired_visual_editing_with_flow_matching/](https://papernotes.org/ICML2026/image_generation/bootstrap_your_generator_unpaired_visual_editing_with_flow_matching/)  
 
 ## 一句话总结
 提出 Bootstrap Your Generator (ByG)，一个无需配对数据的 flow matching 编辑训练框架，通过从冻结基础模型提取编辑方向先验 + cycle consistency 保持源结构 + 梯度路由弥合训练-推理差距，在图像和视频编辑上超越百万级配对数据训练的监督基线。

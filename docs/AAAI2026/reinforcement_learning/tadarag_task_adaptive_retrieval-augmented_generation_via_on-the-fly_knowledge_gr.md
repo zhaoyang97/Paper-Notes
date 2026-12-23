@@ -13,13 +13,17 @@ tags:
   - "长文本理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/reinforcement_learning/tadarag_task_adaptive_retrieval-augmented_generation_via_on-the-fly_knowledge_gr/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/tadarag_task_adaptive_retrieval-augmented_generation_via_on-the-fly_knowledge_gr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TAdaRAG: Task Adaptive Retrieval-Augmented Generation via On-the-Fly Knowledge Graph Construction
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.12520](https://arxiv.org/abs/2511.12520)  
 **代码**: [github.com/IAAR-Shanghai/TAdaRAG](https://github.com/IAAR-Shanghai/TAdaRAG)  
 **领域**: 强化学习  
-**关键词**: RAG, 知识图谱, 任务自适应, REINFORCE, 长文本理解
+**关键词**: RAG, 知识图谱, 任务自适应, REINFORCE, 长文本理解  
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/tadarag_task_adaptive_retrieval-augmented_generation_via_on-the-fly_knowledge_gr/](https://papernotes.org/AAAI2026/reinforcement_learning/tadarag_task_adaptive_retrieval-augmented_generation_via_on-the-fly_knowledge_gr/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "难负样本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/videonet_a_large-scale_dataset_for_domain-specific_action_recognition/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/videonet_a_large-scale_dataset_for_domain-specific_action_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoNet: A Large-Scale Dataset for Domain-Specific Action Recognition
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.02834](https://arxiv.org/abs/2605.02834)  
 **代码**: https://tanu.sh/research/videonet (项目主页，评测/标注代码待开源)  
 **领域**: 视频理解 / 多模态VLM  
-**关键词**: 动作识别, 领域专用动作, VLM基准, few-shot学习, 难负样本
+**关键词**: 动作识别, 领域专用动作, VLM基准, few-shot学习, 难负样本  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/videonet_a_large-scale_dataset_for_domain-specific_action_recognition/](https://papernotes.org/CVPR2026/video_understanding/videonet_a_large-scale_dataset_for_domain-specific_action_recognition/)  
 
 ## 一句话总结
 VideoNet 构建了一个覆盖 37 个领域、1000 个细粒度"领域专用动作"的视频动作识别基准（多选 + 二元 few-shot 两套协议），用全自动流水线收集近 50 万条 VQA 训练对，把领域专用动作识别这个"被遗忘的任务"重新拉回 VLM 评测视野——结果是开源 8B VLM 多选准确率不足 50%，而在该数据上微调的 4B 模型反超所有 8B 开源模型。

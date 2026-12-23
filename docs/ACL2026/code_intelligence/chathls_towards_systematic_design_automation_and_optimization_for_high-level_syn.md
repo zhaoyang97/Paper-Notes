@@ -13,13 +13,17 @@ tags:
   - "自动调试"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/code_intelligence/chathls_towards_systematic_design_automation_and_optimization_for_high-level_syn/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/chathls_towards_systematic_design_automation_and_optimization_for_high-level_syn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChatHLS: Towards Systematic Design Automation and Optimization for High-Level Synthesis
 
 **会议**: ACL 2026  
 **arXiv**: [2507.00642](https://arxiv.org/abs/2507.00642)  
 **代码**: 无  
 **领域**: LLM 辅助硬件设计  
-**关键词**: 高层综合, LLM辅助设计, 多智能体, 指令优化, 自动调试
+**关键词**: 高层综合, LLM辅助设计, 多智能体, 指令优化, 自动调试  
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/chathls_towards_systematic_design_automation_and_optimization_for_high-level_syn/](https://papernotes.org/ACL2026/code_intelligence/chathls_towards_systematic_design_automation_and_optimization_for_high-level_syn/)  
 
 ## 一句话总结
 

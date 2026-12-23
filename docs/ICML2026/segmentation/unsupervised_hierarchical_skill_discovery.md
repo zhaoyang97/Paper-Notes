@@ -13,13 +13,17 @@ tags:
   - "Minecraft"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/segmentation/unsupervised_hierarchical_skill_discovery/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/segmentation/unsupervised_hierarchical_skill_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 无监督层级技能发现
 
 **会议**: ICML 2026  
 **arXiv**: [2601.23156](https://arxiv.org/abs/2601.23156)  
 **代码**: https://github.com/dmhHarvey/hisd  
 **领域**: 强化学习  
-**关键词**: 技能发现, 层级结构, 无监督学习, 文法诱导, Minecraft
+**关键词**: 技能发现, 层级结构, 无监督学习, 文法诱导, Minecraft  
+**网页版**: [https://papernotes.org/ICML2026/segmentation/unsupervised_hierarchical_skill_discovery/](https://papernotes.org/ICML2026/segmentation/unsupervised_hierarchical_skill_discovery/)  
 
 ## 一句话总结
 HiSD 从无标签观测轨迹出发——通过最优传输进行技能分割，再用 Sequitur 文法诱导发现多层级技能层次，无需动作标签或奖励信号。

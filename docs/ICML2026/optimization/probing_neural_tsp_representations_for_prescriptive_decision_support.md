@@ -13,13 +13,17 @@ tags:
   - "迁移学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/probing_neural_tsp_representations_for_prescriptive_decision_support/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/probing_neural_tsp_representations_for_prescriptive_decision_support/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probing Neural TSP Representations for Prescriptive Decision Support
 
 **会议**: ICML 2026  
 **arXiv**: [2602.07216](https://arxiv.org/abs/2602.07216)  
 **代码**: https://github.com/ReubenNarad/tsp_prescriptive_probe  
 **领域**: 神经组合优化 / 表征探针 / 决策支持  
-**关键词**: TSP, neural CO, probing, sensitivity analysis, transfer learning
+**关键词**: TSP, neural CO, probing, sensitivity analysis, transfer learning  
+**网页版**: [https://papernotes.org/ICML2026/optimization/probing_neural_tsp_representations_for_prescriptive_decision_support/](https://papernotes.org/ICML2026/optimization/probing_neural_tsp_representations_for_prescriptive_decision_support/)  
 
 ## 一句话总结
 作者把训练好的 TSP 神经求解器视作"可迁移编码器",用冻结表征 + 轻量探针预测两类昂贵的运筹敏感性查询(节点移除与边禁用),系统证明探针准确率随求解器质量单调提升,可以与传统启发式集成达到 SOTA。

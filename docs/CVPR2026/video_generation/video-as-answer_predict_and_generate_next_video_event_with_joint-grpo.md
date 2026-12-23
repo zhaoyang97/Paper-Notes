@@ -12,13 +12,17 @@ tags:
   - "多模型协同"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/video-as-answer_predict_and_generate_next_video_event_with_joint-grpo/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/video-as-answer_predict_and_generate_next_video_event_with_joint-grpo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video-as-Answer: Predict and Generate Next Video Event with Joint-GRPO
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cheng_Video-as-Answer_Predict_and_Generate_Next_Video_Event_with_Joint-GRPO_CVPR_2026_paper.html)  
 **代码**: https://github.com/KlingTeam/VANS  
 **领域**: 视频生成 / 多模态推理 / 强化学习对齐  
-**关键词**: 视频下一事件预测, 视频生成, GRPO, VLM-VDM 对齐, 多模型协同
+**关键词**: 视频下一事件预测, 视频生成, GRPO, VLM-VDM 对齐, 多模型协同  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/video-as-answer_predict_and_generate_next_video_event_with_joint-grpo/](https://papernotes.org/CVPR2026/video_generation/video-as-answer_predict_and_generate_next_video_event_with_joint-grpo/)  
 
 ## 一句话总结
 把"下一事件预测"的答案从文字升级成视频：用 VLM 先推理出下一步该发生什么、再用视频扩散模型把它演出来，并提出 Joint-GRPO 两阶段强化学习把推理与生成两个独立模型用一个共享奖励拧成一股绳，在程序性与预测性两类基准上同时拿下文本预测和视频生成的 SOTA。

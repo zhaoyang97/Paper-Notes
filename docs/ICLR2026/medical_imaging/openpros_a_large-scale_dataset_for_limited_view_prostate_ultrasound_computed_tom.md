@@ -13,13 +13,17 @@ tags:
   - "逆问题基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/openpros_a_large-scale_dataset_for_limited_view_prostate_ultrasound_computed_tom/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/openpros_a_large-scale_dataset_for_limited_view_prostate_ultrasound_computed_tom/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenPros: A Large-Scale Dataset for Limited View Prostate Ultrasound Computed Tomography
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kcFEpBagea](https://openreview.net/forum?id=kcFEpBagea)  
 **代码**: https://open-pros.github.io/ （数据集与求解器开源）  
 **领域**: 医学图像 / 数据集与基准  
-**关键词**: 前列腺USCT, 有限角重建, 声速反演, 全波形仿真, 逆问题基准
+**关键词**: 前列腺USCT, 有限角重建, 声速反演, 全波形仿真, 逆问题基准  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/openpros_a_large-scale_dataset_for_limited_view_prostate_ultrasound_computed_tom/](https://papernotes.org/ICLR2026/medical_imaging/openpros_a_large-scale_dataset_for_limited_view_prostate_ultrasound_computed_tom/)  
 
 ## 一句话总结
 本文构建了首个面向有限角前列腺超声计算机断层（USCT）的大规模数据集 OpenPros——基于真实临床 MRI/CT 和离体前列腺测量造出解剖逼真的 3D 声速体，切片得到 28 万对 2D 声速图与全波形超声数据，并配套开源 FDTD 求解器与一套物理法/深度学习的反演基准，揭示出深度模型虽快且准但仍无法解析前列腺内部细结构、跨病人泛化也未解决。

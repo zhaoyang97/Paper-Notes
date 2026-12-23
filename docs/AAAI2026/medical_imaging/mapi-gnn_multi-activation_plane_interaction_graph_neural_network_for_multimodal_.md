@@ -13,13 +13,17 @@ tags:
   - "层次化融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/mapi-gnn_multi-activation_plane_interaction_graph_neural_network_for_multimodal_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/mapi-gnn_multi-activation_plane_interaction_graph_neural_network_for_multimodal_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAPI-GNN: Multi-Activation Plane Interaction Graph Neural Network for Multimodal Medical Diagnosis
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.20026](https://arxiv.org/abs/2512.20026)  
 **代码**: [GitHub](https://github.com/HecateBlair/MAPI-GNN)  
 **领域**: 医学影像分析 / 多模态融合  
-**关键词**: 图神经网络, 多模态医学诊断, 动态图构建, 特征判别器, 层次化融合
+**关键词**: 图神经网络, 多模态医学诊断, 动态图构建, 特征判别器, 层次化融合  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/mapi-gnn_multi-activation_plane_interaction_graph_neural_network_for_multimodal_/](https://papernotes.org/AAAI2026/medical_imaging/mapi-gnn_multi-activation_plane_interaction_graph_neural_network_for_multimodal_/)  
 
 ## 一句话总结
 提出 MAPI-GNN，通过多维特征判别器在语义子空间中动态构建多个激活图，再经层次化融合网络聚合样本内和样本间关系，在前列腺癌和冠心病两个多模态诊断任务上显著超越现有 SOTA（PI-CAI 上 ACC 0.9432，AUC 0.9838）。

@@ -13,13 +13,17 @@ tags:
   - "多模态融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/beyond_duality_a_hybrid_framework_of_leveraging_shared_and_private_features_for_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/beyond_duality_a_hybrid_framework_of_leveraging_shared_and_private_features_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Duality: A Hybrid Framework of Leveraging Shared and Private Features for RGB-Event Object Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Beyond_Duality_A_Hybrid_Framework_of_Leveraging_Shared_and_Private_CVPR_2026_paper.html)  
 **代码**: https://github.com/git-KeYw/SPFD  
 **领域**: 目标检测 / 多模态融合  
-**关键词**: RGB-Event 检测, 共享-私有特征解耦, 频域相干, DETR, 多模态融合
+**关键词**: RGB-Event 检测, 共享-私有特征解耦, 频域相干, DETR, 多模态融合  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/beyond_duality_a_hybrid_framework_of_leveraging_shared_and_private_features_for_/](https://papernotes.org/CVPR2026/object_detection/beyond_duality_a_hybrid_framework_of_leveraging_shared_and_private_features_for_/)  
 
 ## 一句话总结
 SPFD 把 RGB 和事件相机两路特征在**频域**按"谱相干"显式拆成"共享特征 + 各自私有特征"三股，再分别注入 DETR 的编码器（自适应门控融合两股私有特征）和解码器（逐层非对称注入私有特征），在 DSEC-Det 上把 mAP 从 SOTA 的 30.4 提到 34.6。

@@ -13,13 +13,17 @@ tags:
   - "CoT推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/causal_inference/itag_inverse_design_for_natural_text_generation_with_accurate_causal_graph_annot/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/causal_inference/itag_inverse_design_for_natural_text_generation_with_accurate_causal_graph_annot/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # iTAG: Inverse Design for Natural Text Generation with Accurate Causal Graph Annotations
 
 **会议**: ACL 2026  
 **arXiv**: [2604.06902](https://arxiv.org/abs/2604.06902)  
 **代码**: 有  
 **领域**: 因果推断 / 文本生成  
-**关键词**: 因果图标注, 逆向设计, 文本生成, 基准数据, CoT推理
+**关键词**: 因果图标注, 逆向设计, 文本生成, 基准数据, CoT推理  
+**网页版**: [https://papernotes.org/ACL2026/causal_inference/itag_inverse_design_for_natural_text_generation_with_accurate_causal_graph_annot/](https://papernotes.org/ACL2026/causal_inference/itag_inverse_design_for_natural_text_generation_with_accurate_causal_graph_annot/)  
 
 ## 一句话总结
 提出 iTAG 框架，通过逆向设计的三阶段流程（参数化因果图构建→基于 CoT 的概念赋值→结构保持的文本生成）生成同时具有极高因果图标注准确率和文本自然度的数据，可作为真实标注数据的实用替代品进行文本因果发现算法基准测试。

@@ -13,13 +13,17 @@ tags:
   - "LV-Haystack"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_understanding/re-thinking_temporal_search_for_long-form_video_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/re-thinking_temporal_search_for_long-form_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T*: Re-thinking Temporal Search for Long-Form Video Understanding
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.02259](https://arxiv.org/abs/2504.02259)  
 **代码**: [https://github.com/longvideohaystack/tstar](https://github.com/longvideohaystack/tstar)  
 **领域**: 视频理解  
-**关键词**: 长视频理解, 关键帧搜索, 时序定位, 自适应缩放, LV-Haystack
+**关键词**: 长视频理解, 关键帧搜索, 时序定位, 自适应缩放, LV-Haystack  
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/re-thinking_temporal_search_for_long-form_video_understanding/](https://papernotes.org/CVPR2025/video_understanding/re-thinking_temporal_search_for_long-form_video_understanding/)  
 
 ## 一句话总结
 

@@ -14,6 +14,9 @@ tags:
   - "In-Context RL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/fasta_fast-slow_toolpath_agent_with_subroutine_mining_for_efficient_multi-turn_i/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/fasta_fast-slow_toolpath_agent_with_subroutine_mining_for_efficient_multi-turn_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FaSTA*: Fast-Slow Toolpath Agent with Subroutine Mining for Efficient Multi-turn Image Editing
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 论文声明开源（Our code and data can be accessed here）  
 **领域**: LLM Agent / 神经符号工具调用 / 多轮图像编辑  
 **关键词**: 工具路径规划, 神经符号 Agent, A* 搜索, 子程序挖掘, 快慢思考, In-Context RL  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/fasta_fast-slow_toolpath_agent_with_subroutine_mining_for_efficient_multi-turn_i/](https://papernotes.org/ICLR2026/llm_agent/fasta_fast-slow_toolpath_agent_with_subroutine_mining_for_efficient_multi-turn_i/)  
 
 ## 一句话总结
 FaSTA* 把 LLM 的"快规划"和 A* 搜索的"慢规划"拼成一个会学习的神经符号 Agent：用归纳推理从历史成功工具路径里挖出可复用的符号化子程序当作"高级工具"，绝大多数子任务直接套子程序秒解，只有失败时才退回昂贵的 A* 搜索，在多轮图像编辑上相比 CoSTA* 省 49.3% 成本、质量只掉 3.2%。

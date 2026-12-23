@@ -13,13 +13,17 @@ tags:
   - "TC0"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/exact_expressive_power_of_transformers_with_padding/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/exact_expressive_power_of_transformers_with_padding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exact Expressive Power of Transformers with Padding
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.18948](https://arxiv.org/abs/2505.18948)  
 **代码**: 无  
 **领域**: LLM推理  
-**关键词**: Transformer表达能力, padding, looping, 电路复杂度, TC0
+**关键词**: Transformer表达能力, padding, looping, 电路复杂度, TC0  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/exact_expressive_power_of_transformers_with_padding/](https://papernotes.org/NeurIPS2025/llm_reasoning/exact_expressive_power_of_transformers_with_padding/)  
 
 ## 一句话总结
 本文精确刻画了带 padding 的 Transformer 的表达能力：固定深度 + 多项式 padding 恰好等于 $\mathsf{FO}$-uniform $\mathsf{TC}^0$，进一步结合 $O(\log^d n)$ looping 恰好等于 $\mathsf{FO}$-uniform $\mathsf{TC}^d$，polylog looping 收敛到 $\mathsf{NC}$，为 padding/looping 作为可并行推理时计算提供了完整理论基础。

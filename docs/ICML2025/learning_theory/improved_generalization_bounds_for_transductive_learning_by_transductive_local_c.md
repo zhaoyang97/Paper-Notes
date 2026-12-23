@@ -15,13 +15,17 @@ tags:
   - "无放回抽样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/learning_theory/improved_generalization_bounds_for_transductive_learning_by_transductive_local_c/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/learning_theory/improved_generalization_bounds_for_transductive_learning_by_transductive_local_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improved Generalization Bounds for Transductive Learning by Transductive Local Complexity and Its Applications
 
 **会议**: ICML2025  
 **arXiv**: [2309.16858](https://arxiv.org/abs/2309.16858)  
 **代码**: 无  
 **领域**: 学习理论  
-**关键词**: 转导学习, 泛化界, 局部Rademacher复杂度, VC维, 核学习, 集中不等式, 无放回抽样
+**关键词**: 转导学习, 泛化界, 局部Rademacher复杂度, VC维, 核学习, 集中不等式, 无放回抽样  
+**网页版**: [https://papernotes.org/ICML2025/learning_theory/improved_generalization_bounds_for_transductive_learning_by_transductive_local_c/](https://papernotes.org/ICML2025/learning_theory/improved_generalization_bounds_for_transductive_learning_by_transductive_local_c/)  
 
 ## 一句话总结
 

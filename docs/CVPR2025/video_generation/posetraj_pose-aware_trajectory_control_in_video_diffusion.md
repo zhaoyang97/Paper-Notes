@@ -13,13 +13,17 @@ tags:
   - "3D包围盒监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/posetraj_pose-aware_trajectory_control_in_video_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/posetraj_pose-aware_trajectory_control_in_video_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PoseTraj: Pose-Aware Trajectory Control in Video Diffusion
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.16068](https://arxiv.org/abs/2503.16068)  
 **代码**: [项目主页](https://robingg1.github.io/Pose-Traj/)  
 **领域**: 目标检测/视频生成  
-**关键词**: 轨迹引导视频生成, 6D姿态感知, 合成数据预训练, 相机运动解耦, 3D包围盒监督
+**关键词**: 轨迹引导视频生成, 6D姿态感知, 合成数据预训练, 相机运动解耦, 3D包围盒监督  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/posetraj_pose-aware_trajectory_control_in_video_diffusion/](https://papernotes.org/CVPR2025/video_generation/posetraj_pose-aware_trajectory_control_in_video_diffusion/)  
 
 ## 一句话总结
 

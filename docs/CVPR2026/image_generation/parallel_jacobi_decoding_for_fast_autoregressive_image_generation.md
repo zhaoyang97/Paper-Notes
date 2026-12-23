@@ -13,13 +13,17 @@ tags:
   - "自回归图像生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/parallel_jacobi_decoding_for_fast_autoregressive_image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/parallel_jacobi_decoding_for_fast_autoregressive_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parallel Jacobi Decoding for Fast Autoregressive Image Generation
 
 **会议**: CVPR 2026  
 **arXiv**: [2606.05703](https://arxiv.org/abs/2606.05703)  
 **代码**: https://boyaliao.github.io/PJD/ (项目页)  
 **领域**: 自回归图像生成 / 推理加速  
-**关键词**: Jacobi 解码、并行解码、训练无关加速、空间局部性、自回归图像生成
+**关键词**: Jacobi 解码、并行解码、训练无关加速、空间局部性、自回归图像生成  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/parallel_jacobi_decoding_for_fast_autoregressive_image_generation/](https://papernotes.org/CVPR2026/image_generation/parallel_jacobi_decoding_for_fast_autoregressive_image_generation/)  
 
 ## 一句话总结
 针对自回归（AR）图像生成"逐 token 串行、推理极慢"的瓶颈，本文提出训练无关的 **Parallel Jacobi Decoding（PJD）**，把原来在一维序列上展开的 Jacobi 草稿改成沿图像二维网格"按行并行"展开，并配一个行因果注意力掩码抑制误差累积，在 Lumina-mGPT / LlamaGen 上实现 4.8×–6.4× 加速且画质几乎不掉。

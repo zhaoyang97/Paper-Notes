@@ -14,13 +14,17 @@ tags:
   - "QLoRA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/sampling-aware_quantization_for_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/sampling-aware_quantization_for_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sampling-Aware Quantization for Diffusion Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zeng_Sampling-Aware_Quantization_for_Diffusion_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/TaylorJocelyn/Sampling-aware-Quantization  
 **领域**: 模型压缩 / 扩散模型 / 量化  
-**关键词**: 扩散模型量化, 高阶采样器, 概率流ODE, 轨迹对齐, PTQ, QLoRA
+**关键词**: 扩散模型量化, 高阶采样器, 概率流ODE, 轨迹对齐, PTQ, QLoRA  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/sampling-aware_quantization_for_diffusion_models/](https://papernotes.org/CVPR2026/model_compression/sampling-aware_quantization_for_diffusion_models/)  
 
 ## 一句话总结
 本文指出扩散模型的「快采样器」和「网络量化」两条加速路线一旦合用就会互相打架——量化噪声会扰动高阶采样器每一步的方向估计、把本应平滑的概率流 ODE 退化成方差爆炸的 SDE，于是提出「采样感知量化」，用一个混合阶轨迹对齐（Mixed-Order Trajectory Alignment）目标把量化后的一阶方向轨迹对齐到全精度高阶方向轨迹，让概率流更线性，从而在稀疏步数下同时拿到「采样加速 + 模型压缩」的双重加速而几乎不掉质。

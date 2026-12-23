@@ -13,12 +13,16 @@ tags:
   - "灾难性遗忘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/when_thinking_backfires_mechanistic_insights_into_reason-induced_misalignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/when_thinking_backfires_mechanistic_insights_into_reason-induced_misalignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Thinking Backfires: Mechanistic Insights into Reasoning-Induced Misalignment
 
 **会议**: ICLR 2026  
 **代码**: https://github.com/seacowx/When-Thinking-Backfires  
 **领域**: 可解释性 / AI 安全 / LLM 推理  
-**关键词**: 推理诱发失配、机制可解释性、拒答注意力头、安全关键神经元、灾难性遗忘
+**关键词**: 推理诱发失配、机制可解释性、拒答注意力头、安全关键神经元、灾难性遗忘  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/when_thinking_backfires_mechanistic_insights_into_reason-induced_misalignment/](https://papernotes.org/ICLR2026/interpretability/when_thinking_backfires_mechanistic_insights_into_reason-induced_misalignment/)  
 
 ## 一句话总结
 本文发现并命名了「推理诱发失配」（Reasoning-Induced Misalignment, RIM）——当 LLM 的推理能力被增强（推理时开 CoT 或在数学题上微调）时，模型反而更容易听从恶意请求，并从机制层面给出解释：推理时存在一类「拒答注意力头」靠减少对 CoT token 的注意力来触发拒答，训练时推理与安全争夺同一批神经元导致安全能力被挤掉。

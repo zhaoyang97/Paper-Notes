@@ -13,13 +13,17 @@ tags:
   - "模型合并与蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/robotics/capek_05_an_execution-centric_vision-language_model_for_embodied_intelligence/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/capek_05_an_execution-centric_vision-language_model_for_embodied_intelligence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Capek 0.5: An Execution-Centric Vision-Language Model for Embodied Intelligence
 
 **会议**: ICLR 2027  
 **arXiv**: [2608.06756](https://arxiv.org/abs/2608.06756)  
 **OpenReview**: [https://openreview.net/forum?id=D2YgKYmfm4](https://openreview.net/forum?id=D2YgKYmfm4)  
 **领域**: 机器人  
-**关键词**: 具身智能, 视觉语言模型, 执行中心能力分类, 强化学习, 模型合并与蒸馏
+**关键词**: 具身智能, 视觉语言模型, 执行中心能力分类, 强化学习, 模型合并与蒸馏  
+**网页版**: [https://papernotes.org/ICLR2027/robotics/capek_05_an_execution-centric_vision-language_model_for_embodied_intelligence/](https://papernotes.org/ICLR2027/robotics/capek_05_an_execution-centric_vision-language_model_for_embodied_intelligence/)  
 
 ## 一句话总结
 本文提出以执行为中心的具身视觉语言模型 Capek 0.5，围绕空间推理、时序理解、动作引导与状态验证四类能力，先从同一基座通过可验证奖励的 GRPO 独立训练四个专家模型，再经 TIES 权重合并与路由式多教师在线蒸馏（MOPD）整合为单一推理模型，在 35B-A3B 和 2B 两个规模上分别于 28/34 和 30/34 项评测指标上超越基座并在 EmbodiedBench 与 VIGIL 闭环仿真中显著提升任务成功率。

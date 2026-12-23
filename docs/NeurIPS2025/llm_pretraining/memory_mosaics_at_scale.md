@@ -13,6 +13,9 @@ tags:
   - "大规模扩展"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_pretraining/memory_mosaics_at_scale/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/memory_mosaics_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memory Mosaics at Scale
 
 **会议**: NeurIPS 2025 Oral  
@@ -20,7 +23,8 @@ tags:
 **代码**: [https://github.com/facebookresearch/MemoryMosaics](https://github.com/facebookresearch/MemoryMosaics)  
 **作者**: Jianyu Zhang, Léon Bottou (NYU & FAIR, Meta)
 **领域**: LLM预训练  
-**关键词**: 内存马赛克, 高斯核回归, 上下文学习, 组合性, 大规模扩展
+**关键词**: 内存马赛克, 高斯核回归, 上下文学习, 组合性, 大规模扩展  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/memory_mosaics_at_scale/](https://papernotes.org/NeurIPS2025/llm_pretraining/memory_mosaics_at_scale/)  
 
 ## 一句话总结
 Memory Mosaics v2 将关联存储网络扩展至 10B 参数、1T token 训练规模，在新任务学习和上下文学习上显著超越同规模甚至 8T token 训练的 Transformer。

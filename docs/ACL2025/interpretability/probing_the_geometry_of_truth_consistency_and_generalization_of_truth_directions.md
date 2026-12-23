@@ -13,6 +13,9 @@ tags:
   - "泛化性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/interpretability/probing_the_geometry_of_truth_consistency_and_generalization_of_truth_directions/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/interpretability/probing_the_geometry_of_truth_consistency_and_generalization_of_truth_directions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probing the Geometry of Truth: Consistency and Generalization of Truth Directions
 
 **会议**: ACL 2025  
@@ -20,7 +23,8 @@ tags:
 **作者**: Yuntai Bao, Xuhong Zhang, Tianyu Du, Xinkui Zhao, Zhengwen Feng, Hao Peng, Jianwei Yin (浙江大学, 浙江师范大学)
 **代码**: [GitHub](https://github.com/colored-dye/truthfulness_probe_generalization)  
 **领域**: 可解释性  
-**关键词**: 真值方向, 真实性探测, LLM内部表征, 线性探针, 泛化性
+**关键词**: 真值方向, 真实性探测, LLM内部表征, 线性探针, 泛化性  
+**网页版**: [https://papernotes.org/ACL2025/interpretability/probing_the_geometry_of_truth_consistency_and_generalization_of_truth_directions/](https://papernotes.org/ACL2025/interpretability/probing_the_geometry_of_truth_consistency_and_generalization_of_truth_directions/)  
 
 ## 一句话总结
 

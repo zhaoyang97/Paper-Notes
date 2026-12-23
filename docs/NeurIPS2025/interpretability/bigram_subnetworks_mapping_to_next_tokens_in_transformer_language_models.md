@@ -13,13 +13,17 @@ tags:
   - "最小电路"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/bigram_subnetworks_mapping_to_next_tokens_in_transformer_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/bigram_subnetworks_mapping_to_next_tokens_in_transformer_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bigram Subnetworks: Mapping to Next Tokens in Transformer Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.15471](https://arxiv.org/abs/2504.15471)  
 **代码**: [https://github.com/tylerachang/bigram-subnetworks](https://github.com/tylerachang/bigram-subnetworks)  
 **领域**: 可解释性  
-**关键词**: Bigram子网络, 机制可解释性, 连续稀疏化, 残差流, 最小电路
+**关键词**: Bigram子网络, 机制可解释性, 连续稀疏化, 残差流, 最小电路  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/bigram_subnetworks_mapping_to_next_tokens_in_transformer_language_models/](https://papernotes.org/NeurIPS2025/interpretability/bigram_subnetworks_mapping_to_next_tokens_in_transformer_language_models/)  
 
 ## 一句话总结
 通过连续稀疏化在Transformer语言模型中找到仅包含~10M参数的bigram子网络，它们集中在第一个MLP层，足以复现bigram预测（$r>0.95$），且被消融后模型性能大幅下降，证明这些子网络是语言模型中既必要又充分的最小next-token预测电路。

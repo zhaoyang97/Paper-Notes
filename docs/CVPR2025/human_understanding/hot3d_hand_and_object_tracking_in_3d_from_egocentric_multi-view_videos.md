@@ -13,13 +13,17 @@ tags:
   - "数据集基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/hot3d_hand_and_object_tracking_in_3d_from_egocentric_multi-view_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/hot3d_hand_and_object_tracking_in_3d_from_egocentric_multi-view_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HOT3D: Hand and Object Tracking in 3D from Egocentric Multi-View Videos
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.19167](https://arxiv.org/abs/2411.19167)  
 **代码**: [https://facebookresearch.github.io/hot3d](https://facebookresearch.github.io/hot3d)  
 **领域**: 人体理解  
-**关键词**: 手物交互, 自中心多视角, 3D手部追踪, 6DoF物体位姿, 数据集基准
+**关键词**: 手物交互, 自中心多视角, 3D手部追踪, 6DoF物体位姿, 数据集基准  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/hot3d_hand_and_object_tracking_in_3d_from_egocentric_multi-view_videos/](https://papernotes.org/CVPR2025/human_understanding/hot3d_hand_and_object_tracking_in_3d_from_egocentric_multi-view_videos/)  
 
 ## 一句话总结
 

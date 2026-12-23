@@ -13,6 +13,9 @@ tags:
   - "多模态数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/cinebrain_a_large-scale_multi-modal_audiovisual_brain_dataset_for_brain-conditio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/cinebrain_a_large-scale_multi-modal_audiovisual_brain_dataset_for_brain-conditio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CineBrain: A Large-Scale Multi-Modal Audiovisual Brain Dataset for Brain-Conditioned Video Generation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://jianxgao.github.io/CineBrain (项目页)  
 **领域**: 视频生成 / 脑信号解码  
 **关键词**: 脑解码, fMRI-EEG融合, 视听刺激, 视频重建, 多模态数据集  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/cinebrain_a_large-scale_multi-modal_audiovisual_brain_dataset_for_brain-conditio/](https://papernotes.org/CVPR2026/video_generation/cinebrain_a_large-scale_multi-modal_audiovisual_brain_dataset_for_brain-conditio/)  
 
 ## 一句话总结
 本文构建了首个把 fMRI 与 EEG 同步采集、且在自然视听（看《生活大爆炸》）条件下记录的大规模脑信号数据集 CineBrain，并提出 CineSync 框架——用双 Transformer 融合编码器对齐脑信号与视觉/文本语义、再用 LoRA 微调的视频扩散模型把脑信号解码成动态视频，在动态视频重建上达到 SOTA，并发现听觉皮层激活能提升视觉解码精度。

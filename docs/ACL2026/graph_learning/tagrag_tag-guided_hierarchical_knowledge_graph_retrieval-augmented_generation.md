@@ -13,13 +13,17 @@ tags:
   - "轻量 RAG"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/graph_learning/tagrag_tag-guided_hierarchical_knowledge_graph_retrieval-augmented_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/graph_learning/tagrag_tag-guided_hierarchical_knowledge_graph_retrieval-augmented_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TagRAG: Tag-guided Hierarchical Knowledge Graph Retrieval-Augmented Generation
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.05254](https://arxiv.org/abs/2601.05254)  
 **代码**: 无  
 **领域**: 图学习 / Graph RAG  
-**关键词**: GraphRAG, 层级标签链, 知识图谱检索, 增量更新, 轻量 RAG
+**关键词**: GraphRAG, 层级标签链, 知识图谱检索, 增量更新, 轻量 RAG  
+**网页版**: [https://papernotes.org/ACL2026/graph_learning/tagrag_tag-guided_hierarchical_knowledge_graph_retrieval-augmented_generation/](https://papernotes.org/ACL2026/graph_learning/tagrag_tag-guided_hierarchical_knowledge_graph_retrieval-augmented_generation/)  
 
 ## 一句话总结
 TagRAG 用“对象标签 + 领域标签链”替代 GraphRAG 中昂贵的实体社区划分和全图摘要，在保持全局知识整合能力的同时显著降低构图与检索成本，并在 UltraDomain 四个领域上以小模型 Qwen3-4B 获得高于 NaiveRAG、GraphRAG、LightRAG 和 MiniRAG 的胜率。

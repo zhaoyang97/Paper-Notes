@@ -13,13 +13,17 @@ tags:
   - "文档理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/bayesrag_probabilistic_mutual_evidence_corroboration_for_multimodal_retrieval-au/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/bayesrag_probabilistic_mutual_evidence_corroboration_for_multimodal_retrieval-au/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BayesRAG: Probabilistic Mutual Evidence Corroboration for Multimodal Retrieval-Augmented Generation
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.07329](https://arxiv.org/abs/2601.07329)  
 **代码**: [https://github.com/TioeAre/BayesRAG](https://github.com/TioeAre/BayesRAG)  
 **领域**: 多模态VLM  
-**关键词**: 多模态RAG, 证据理论, 贝叶斯推断, 跨模态互证, 文档理解
+**关键词**: 多模态RAG, 证据理论, 贝叶斯推断, 跨模态互证, 文档理解  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/bayesrag_probabilistic_mutual_evidence_corroboration_for_multimodal_retrieval-au/](https://papernotes.org/NeurIPS2026/multimodal_vlm/bayesrag_probabilistic_mutual_evidence_corroboration_for_multimodal_retrieval-au/)  
 
 ## 一句话总结
 针对富视觉文档检索中图文割裂与伪相关噪声问题，BayesRAG 将多模态检索重构为贝叶斯证据融合过程，结合 Dempster-Shafer 证据理论与图拓扑/版面先验动态惩罚模态冲突，大幅提升检索召回与下游问答精度。

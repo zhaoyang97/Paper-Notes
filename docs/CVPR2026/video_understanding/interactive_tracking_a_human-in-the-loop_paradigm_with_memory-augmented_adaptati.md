@@ -13,13 +13,17 @@ tags:
   - "基准 InteractTrack"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/interactive_tracking_a_human-in-the-loop_paradigm_with_memory-augmented_adaptati/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/interactive_tracking_a_human-in-the-loop_paradigm_with_memory-augmented_adaptati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interactive Tracking: A Human-in-the-Loop Paradigm with Memory-Augmented Adaptation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Interactive_Tracking_A_Human-in-the-Loop_Paradigm_with_Memory-Augmented_Adaptation_CVPR_2026_paper.html)  
 **代码**: 基准/结果/分析在论文页 URL 公开（具体地址⚠️以原文为准）  
 **领域**: 视频理解 / 视觉目标跟踪 / 人在回路  
-**关键词**: 交互式跟踪、人在回路、自然语言指令、记忆增强、基准 InteractTrack
+**关键词**: 交互式跟踪、人在回路、自然语言指令、记忆增强、基准 InteractTrack  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/interactive_tracking_a_human-in-the-loop_paradigm_with_memory-augmented_adaptati/](https://papernotes.org/CVPR2026/video_understanding/interactive_tracking_a_human-in-the-loop_paradigm_with_memory-augmented_adaptati/)  
 
 ## 一句话总结
 提出"交互式跟踪"新范式——用户可在视频任意时刻用自然语言指令引导/纠正跟踪器，配套发布首个大规模交互跟踪基准 InteractTrack（150 视频、14 万帧、四维评测协议）并实测 25 个 SOTA 跟踪器全部失效，再给出带正负记忆库的强基线 IMAT。

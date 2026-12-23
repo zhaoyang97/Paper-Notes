@@ -13,13 +13,17 @@ tags:
   - "Wasserstein距离"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/on_the_relation_between_rectified_flows_and_optimal_transport/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/on_the_relation_between_rectified_flows_and_optimal_transport/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Relation between Rectified Flows and Optimal Transport
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.19712](https://arxiv.org/abs/2505.19712)  
 **代码**: 暂无  
 **领域**: 扩散模型 / 流匹配 / 最优传输  
-**关键词**: Rectified Flow, 最优传输, Flow Matching, 反例构造, Wasserstein距离
+**关键词**: Rectified Flow, 最优传输, Flow Matching, 反例构造, Wasserstein距离  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/on_the_relation_between_rectified_flows_and_optimal_transport/](https://papernotes.org/NeurIPS2025/image_generation/on_the_relation_between_rectified_flows_and_optimal_transport/)  
 
 ## 一句话总结
 

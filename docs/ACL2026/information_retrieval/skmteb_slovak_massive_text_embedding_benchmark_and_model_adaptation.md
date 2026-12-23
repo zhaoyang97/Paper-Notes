@@ -13,13 +13,17 @@ tags:
   - "低资源NLP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/skmteb_slovak_massive_text_embedding_benchmark_and_model_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/skmteb_slovak_massive_text_embedding_benchmark_and_model_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SkMTEB: Slovak Massive Text Embedding Benchmark and Model Adaptation
 
 **会议**: ACL 2026  
 **arXiv**: [2606.13647](https://arxiv.org/abs/2606.13647)  
 **代码**: https://github.com/slovak-nlp/skmteb （含模型与数据集 HuggingFace 合集）  
 **领域**: 信息检索 / 文本嵌入 / 低资源多语言  
-**关键词**: 斯洛伐克语、文本嵌入、MTEB、词表裁剪、低资源NLP
+**关键词**: 斯洛伐克语、文本嵌入、MTEB、词表裁剪、低资源NLP  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/skmteb_slovak_massive_text_embedding_benchmark_and_model_adaptation/](https://papernotes.org/ACL2026/information_retrieval/skmteb_slovak_massive_text_embedding_benchmark_and_model_adaptation/)  
 
 ## 一句话总结
 论文为斯洛伐克语（约 500 万使用者的西斯拉夫语低资源语言）建了第一个 MTEB 风格的综合文本嵌入基准 SkMTEB（31 个数据集、7 类任务，深度接近现有多语言覆盖的 4 倍），评测了 31 个嵌入模型，并用**词表裁剪 + 定向微调**把 Multilingual E5 压成 45M/365M 的本地可部署斯洛伐克语嵌入模型，在缩小最多 62% 体积的同时追平商用 API。

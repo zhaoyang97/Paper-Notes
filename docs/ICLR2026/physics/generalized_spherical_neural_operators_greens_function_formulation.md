@@ -13,6 +13,9 @@ tags:
   - "多尺度建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/generalized_spherical_neural_operators_greens_function_formulation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/generalized_spherical_neural_operators_greens_function_formulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalized Spherical Neural Operators: Green's Function Formulation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/haot2025/GSNO](https://github.com/haot2025/GSNO)  
 **领域**: 神经算子 / 球面 PDE 求解 / 科学机器学习  
 **关键词**: Green's function, 球面神经算子, 球谐变换, 等变性与不变性, 多尺度建模  
+**网页版**: [https://papernotes.org/ICLR2026/physics/generalized_spherical_neural_operators_greens_function_formulation/](https://papernotes.org/ICLR2026/physics/generalized_spherical_neural_operators_greens_function_formulation/)  
 
 ## 一句话总结
 用"可设计的球面 Green's 函数"重新推导球面神经算子，把现有 SFNO 解释为相对位置 Green's 函数的特例，并通过引入绝对位置依赖项得到能灵活平衡等变与不变的 GSNO 算子与多尺度网络 SHNet，在弥散 MRI、浅水方程和全球天气预报上全面超越 SOTA。

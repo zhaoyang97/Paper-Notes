@@ -13,6 +13,9 @@ tags:
   - "CLIP微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/aggregating_diverse_cue_experts_for_ai-generated_image_detec/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/aggregating_diverse_cue_experts_for_ai-generated_image_detec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aggregating Diverse Cue Experts for AI-Generated Image Detection
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 图像取证 / AI生成图像检测  
 **关键词**: AI生成图像检测, 多线索融合, 色度不一致性, 混合专家, CLIP微调  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/aggregating_diverse_cue_experts_for_ai-generated_image_detec/](https://papernotes.org/AAAI2026/image_generation/aggregating_diverse_cue_experts_for_ai-generated_image_detec/)  
 
 ## 一句话总结
 提出Multi-Cue Aggregation Network (MCAN)，通过混合编码器适配器(MoEA)将原始图像、高频信息和新提出的色度不一致性(CI)三种互补线索统一融合，实现跨生成模型的鲁棒AI生成图像检测。

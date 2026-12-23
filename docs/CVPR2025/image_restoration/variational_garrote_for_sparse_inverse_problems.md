@@ -14,13 +14,17 @@ tags:
   - "信号去噪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_restoration/variational_garrote_for_sparse_inverse_problems/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/variational_garrote_for_sparse_inverse_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Variational Garrote for Sparse Inverse Problems
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12562](https://arxiv.org/abs/2603.12562)  
 **代码**: 无  
 **领域**: 图像复原 / 稀疏重建  
-**关键词**: 稀疏正则化, Variational Garrote, LASSO, 逆问题, CT重建, 信号去噪
+**关键词**: 稀疏正则化, Variational Garrote, LASSO, 逆问题, CT重建, 信号去噪  
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/variational_garrote_for_sparse_inverse_problems/](https://papernotes.org/CVPR2025/image_restoration/variational_garrote_for_sparse_inverse_problems/)  
 
 ## 一句话总结
 系统比较 $\ell_1$ 正则化 (LASSO) 与 Variational Garrote (VG, 概率 $\ell_0$ 近似) 在信号重采样、去噪和稀疏视角 CT 重建三种逆问题上的表现，发现 VG 在强欠定情况下（采样率低/角度稀疏）通常获得更低的泛化误差，因为 spike-and-slab 先验与真实稀疏分布更匹配。

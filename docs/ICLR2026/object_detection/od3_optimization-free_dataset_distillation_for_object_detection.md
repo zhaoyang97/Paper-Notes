@@ -12,13 +12,17 @@ tags:
   - "软标签"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/object_detection/od3_optimization-free_dataset_distillation_for_object_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/od3_optimization-free_dataset_distillation_for_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OD3: Optimization-Free Dataset Distillation for Object Detection
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=W6gbWvvovB](https://openreview.net/forum?id=W6gbWvvovB)  
 **代码**: https://github.com/VILA-Lab/OD3  
 **领域**: 目标检测 / 数据集蒸馏  
-**关键词**: 数据集蒸馏, 目标检测, 免优化合成, 知识蒸馏, 软标签
+**关键词**: 数据集蒸馏, 目标检测, 免优化合成, 知识蒸馏, 软标签  
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/od3_optimization-free_dataset_distillation_for_object_detection/](https://papernotes.org/ICLR2026/object_detection/od3_optimization-free_dataset_distillation_for_object_detection/)  
 
 ## 一句话总结
 OD3 把数据集蒸馏从图像分类拓展到目标检测，提出一套**完全不用梯度优化**的合成流程：从空白画布出发，迭代地把真实物体贴进去（候选选择）、再用一个预训练观察者模型把低置信度物体挑出来删掉（候选筛选），配合通道级软标签训练学生检测器——在 COCO 1% 压缩率下 mAP50 比此前唯一的检测蒸馏方法 DCOD 高出 14.8%。

@@ -13,13 +13,17 @@ tags:
   - "ISAC"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/rascene_high-fidelity_3d_scene_imaging_with_mmwave_communication_signals/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/rascene_high-fidelity_3d_scene_imaging_with_mmwave_communication_signals/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rascene: High-Fidelity 3D Scene Imaging with mmWave Communication Signals
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.02603](https://arxiv.org/abs/2604.02603)  
 **代码**: 无  
 **领域**: 自动驾驶 / 3D感知 / 集成感知与通信  
-**关键词**: 毫米波通信, 3D场景成像, OFDM信号, 多帧融合, ISAC
+**关键词**: 毫米波通信, 3D场景成像, OFDM信号, 多帧融合, ISAC  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/rascene_high-fidelity_3d_scene_imaging_with_mmwave_communication_signals/](https://papernotes.org/CVPR2026/autonomous_driving/rascene_high-fidelity_3d_scene_imaging_with_mmwave_communication_signals/)  
 
 ## 一句话总结
 

@@ -9,13 +9,17 @@ tags:
   - "待补充"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/vires_video_instance_repainting_via_sketch_and_text_guided_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/vires_video_instance_repainting_via_sketch_and_text_guided_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VIRES: Video Instance Repainting via Sketch and Text Guided Generation
 
 **会议**: CVPR 2025  
 **arXiv**: 见CVF  
 **代码**: 待确认  
 **领域**: LLM预训练  
-**关键词**: 待补充
+**关键词**: 待补充  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/vires_video_instance_repainting_via_sketch_and_text_guided_generation/](https://papernotes.org/CVPR2025/video_generation/vires_video_instance_repainting_via_sketch_and_text_guided_generation/)  
 
 ## 一句话总结
 > 基于摘要：We introduce VIRES, a video instance repainting method with sketch and text guidance, enabling video instance repainting, replacement, generation, and removal. Existing approaches struggle with temporal consistency and accurate alignment with the provided sketch sequence. VIRES leverages the generat

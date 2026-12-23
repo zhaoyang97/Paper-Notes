@@ -12,13 +12,17 @@ tags:
 - 隐私审计
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/synbench_a_benchmark_for_differentially_private_text_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/synbench_a_benchmark_for_differentially_private_text_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SynBench: A Benchmark for Differentially Private Text Generation
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2509.14594](https://arxiv.org/abs/2509.14594)  
 **论文**: [arXiv](https://arxiv.org/abs/2509.14594)  
 **领域**: 安全  
-**关键词**: 差分隐私, 合成文本生成, 成员推理攻击, 预训练污染, 隐私审计
+**关键词**: 差分隐私, 合成文本生成, 成员推理攻击, 预训练污染, 隐私审计  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/synbench_a_benchmark_for_differentially_private_text_generation/](https://papernotes.org/NeurIPS2026/llm_safety/synbench_a_benchmark_for_differentially_private_text_generation/)  
 
 ## 一句话总结
 针对差分隐私合成文本生成在长文本与垂直领域缺乏规范评估的问题，SynBench 构建了覆盖医疗、金融和法律 9 大高难度数据集的统一基准，通过黑盒离群点成员推理攻击揭示了公网预训练数据污染会虚假推高生成质量并导致名义 $(\epsilon,\delta)$-DP 隐私保证实证失效。

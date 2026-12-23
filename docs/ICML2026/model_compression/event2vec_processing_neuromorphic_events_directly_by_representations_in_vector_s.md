@@ -13,6 +13,9 @@ tags:
   - "K-Means 聚合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/event2vec_processing_neuromorphic_events_directly_by_representations_in_vector_s/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/event2vec_processing_neuromorphic_events_directly_by_representations_in_vector_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Event2Vec: Processing Neuromorphic Events Directly by Representations in Vector Space
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Intelligent-Computing-Lab-Panda/event2vec  
 **领域**: 神经形态计算 / 事件相机 / 表示学习  
 **关键词**: event camera, event2vec, Transformer, 空间嵌入, K-Means 聚合  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/event2vec_processing_neuromorphic_events_directly_by_representations_in_vector_s/](https://papernotes.org/ICML2026/model_compression/event2vec_processing_neuromorphic_events_directly_by_representations_in_vector_s/)  
 
 ## 一句话总结
 仿照 word2vec 的思路，把事件相机产生的稀疏异步事件 $(x,y,t,p)$ 直接嵌入到向量空间，用参数化空间嵌入 + 卷积时间嵌入 + K-Means++ 聚合，让标准 Transformer 既能保留事件的稀疏异步特性，又能在 GPU 上高吞吐运行，参数量只有以往 SOTA 的 $\tfrac{1}{2.8} \sim \tfrac{1}{816}$。

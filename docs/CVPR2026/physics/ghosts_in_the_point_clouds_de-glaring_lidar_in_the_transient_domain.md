@@ -13,13 +13,17 @@ tags:
   - "训练-free 去眩光"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/physics/ghosts_in_the_point_clouds_de-glaring_lidar_in_the_transient_domain/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/physics/ghosts_in_the_point_clouds_de-glaring_lidar_in_the_transient_domain/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ghosts in the Point Clouds: De-glaring LiDAR in the Transient Domain
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.24753](https://arxiv.org/abs/2605.24753)  
 **代码**: 无（项目页 wisionlab.com/project/deglaring-LiDAR）  
 **领域**: 物理/科学计算  
-**关键词**: 内部多径眩光、瞬态域、眩光扩散函数(GSF)、光子堆积(pileup)、训练-free 去眩光
+**关键词**: 内部多径眩光、瞬态域、眩光扩散函数(GSF)、光子堆积(pileup)、训练-free 去眩光  
+**网页版**: [https://papernotes.org/CVPR2026/physics/ghosts_in_the_point_clouds_de-glaring_lidar_in_the_transient_domain/](https://papernotes.org/CVPR2026/physics/ghosts_in_the_point_clouds_de-glaring_lidar_in_the_transient_domain/)  
 
 ## 一句话总结
 针对新一代固态单光子 LiDAR 因"相机化"产生的内部多径眩光（在点云里凭空冒出"幽灵"物体、又遮住真实物体），本文把眩光建模成一个**线性、与场景无关的眩光扩散函数(GSF)**，在点云形成之前、直接对每个像素的低层回波(echo)做处理：先用矩方法纠正光子堆积失真，再用 GSF 预测每个回波的眩光贡献，最后用一个二项分布置信度量判断该回波是真信号还是眩光——完全无需训练数据，可直接部署在未改装的商用传感器上。

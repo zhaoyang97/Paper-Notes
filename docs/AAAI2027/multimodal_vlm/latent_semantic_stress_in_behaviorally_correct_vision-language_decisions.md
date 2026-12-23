@@ -13,12 +13,16 @@ tags:
   - "激活干预"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/multimodal_vlm/latent_semantic_stress_in_behaviorally_correct_vision-language_decisions/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/multimodal_vlm/latent_semantic_stress_in_behaviorally_correct_vision-language_decisions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Semantic Stress in Behaviorally Correct Vision-Language Decisions
 
 **会议**: AAAI 2027（录用仅据作者自报，未独立核实）  
 **arXiv**: [2612.01531](https://arxiv.org/abs/2612.01531)  
 **领域**: 多模态VLM  
 **关键词**: 潜在语义压力、视觉语言模型、表征分析、选项顺序、激活干预  
+**网页版**: [https://papernotes.org/AAAI2027/multimodal_vlm/latent_semantic_stress_in_behaviorally_correct_vision-language_decisions/](https://papernotes.org/AAAI2027/multimodal_vlm/latent_semantic_stress_in_behaviorally_correct_vision-language_decisions/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "课程学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/eventflash_towards_efficient_mllms_for_event-based_vision/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/eventflash_towards_efficient_mllms_for_event-based_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EventFlash: Towards Efficient MLLMs for Event-Based Vision
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/XduSyL/EventFlash](https://github.com/XduSyL/EventFlash)  
 **领域**: 多模态大模型 / 事件相机视觉  
 **关键词**: 事件相机, 多模态大模型, 时空 token 稀疏化, 长序列理解, 课程学习  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/eventflash_towards_efficient_mllms_for_event-based_vision/](https://papernotes.org/ICLR2026/multimodal_vlm/eventflash_towards_efficient_mllms_for_event-based_vision/)  
 
 ## 一句话总结
 EventFlash 利用事件流天然的时空稀疏性，设计自适应时间窗聚合与密度引导注意力两个 token 稀疏化模块，把事件 MLLM 的推理吞吐提升 12.4×，并把可处理的事件 bin 数从 EventGPT 的 5 个扩展到 1000 个。

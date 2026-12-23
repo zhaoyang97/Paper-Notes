@@ -13,13 +13,17 @@ tags:
   - "企业部署"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/model_compression/routenlp_closed-loop_llm_routing_with_conformal_cascading_and_distillation_co-op/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/routenlp_closed-loop_llm_routing_with_conformal_cascading_and_distillation_co-op/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RouteNLP: Closed-Loop LLM Routing with Conformal Cascading and Distillation Co-Optimization
 
 **会议**: ACL2026  
 **arXiv**: [2604.23577](https://arxiv.org/abs/2604.23577)  
 **代码**: https://github.com/bettyguo/RouteNLP  
 **领域**: 模型压缩 / LLM路由 / 高效部署  
-**关键词**: LLM路由, conformal cascading, 知识蒸馏, 成本优化, 企业部署
+**关键词**: LLM路由, conformal cascading, 知识蒸馏, 成本优化, 企业部署  
+**网页版**: [https://papernotes.org/ACL2026/model_compression/routenlp_closed-loop_llm_routing_with_conformal_cascading_and_distillation_co-op/](https://papernotes.org/ACL2026/model_compression/routenlp_closed-loop_llm_routing_with_conformal_cascading_and_distillation_co-op/)  
 
 ## 一句话总结
 RouteNLP 是一个闭环 LLM 路由与级联框架，用任务感知路由器、 conformal 校准级联和失败簇定向蒸馏共同优化模型组合，在六任务企业基准上以 0.971 质量比达到 0.159 成本比，并在 8 周客服试点中节省 58% 推理成本、保持 91% 响应可接受率。

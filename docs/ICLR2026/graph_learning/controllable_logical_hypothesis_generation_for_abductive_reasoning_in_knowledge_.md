@@ -13,13 +13,17 @@ tags:
   - "强化学习（GRPO）"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/controllable_logical_hypothesis_generation_for_abductive_reasoning_in_knowledge_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/controllable_logical_hypothesis_generation_for_abductive_reasoning_in_knowledge_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Controllable Logical Hypothesis Generation for Abductive Reasoning in Knowledge Graphs
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=oTgJg0M9kY](https://openreview.net/forum?id=oTgJg0M9kY)  
 **代码**: https://github.com/HKUST-KnowComp/CtrlHGen  
 **领域**: 知识图谱推理 / 溯因推理 / 可控生成  
-**关键词**: 知识图谱、溯因推理、逻辑假设生成、可控生成、强化学习（GRPO）
+**关键词**: 知识图谱、溯因推理、逻辑假设生成、可控生成、强化学习（GRPO）  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/controllable_logical_hypothesis_generation_for_abductive_reasoning_in_knowledge_/](https://papernotes.org/ICLR2026/graph_learning/controllable_logical_hypothesis_generation_for_abductive_reasoning_in_knowledge_/)  
 
 ## 一句话总结
 本文提出 CtrlHGen，把知识图谱上的溯因推理（从观测实体反推合理逻辑假设）升级成"可控"任务——让用户能指定假设的语义方向和结构复杂度；通过子逻辑分解的数据增强缓解"长假设样本稀缺"、用 Dice/Overlap 平滑的语义奖励加上条件遵循奖励缓解"奖励过敏"，在三个 KG 数据集上既更服从控制信号、语义相似度也优于 baseline。

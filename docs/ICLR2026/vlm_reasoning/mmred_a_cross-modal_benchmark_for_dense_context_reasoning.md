@@ -13,6 +13,9 @@ tags:
   - "视觉语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/mmred_a_cross-modal_benchmark_for_dense_context_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/mmred_a_cross-modal_benchmark_for_dense_context_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMReD: A Cross-Modal Benchmark for Dense Context Reasoning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 多模态推理 / 长上下文评测  
 **关键词**: 长上下文推理, 稠密上下文, 多模态评测基准, NIAH, 视觉语言模型  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/mmred_a_cross-modal_benchmark_for_dense_context_reasoning/](https://papernotes.org/ICLR2026/vlm_reasoning/mmred_a_cross-modal_benchmark_for_dense_context_reasoning/)  
 
 ## 一句话总结
 MMReD 构造了一个「房间-角色」随机演化的视觉序列环境，把长上下文推理从"大海捞针式检索"升级为"必须均匀关注整段上下文"的稠密推理，揭示了从 GPT-4o 到推理专精模型在内的近 30 个 LLM/LVLM 都会随序列变长而系统性崩溃、SFT/GRPO 微调也救不回来。

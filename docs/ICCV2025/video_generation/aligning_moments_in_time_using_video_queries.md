@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_generation/aligning_moments_in_time_using_video_queries/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/aligning_moments_in_time_using_video_queries/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning Moments in Time using Video Queries
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.15439](https://arxiv.org/abs/2508.15439)  
 **代码**: [GitHub](https://github.com/vl2g/MATR)  
 **领域**: 视频生成  
-**关键词**: 视频时刻检索, 视频查询, 序列对齐, 自监督预训练, Transformer
+**关键词**: 视频时刻检索, 视频查询, 序列对齐, 自监督预训练, Transformer  
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/aligning_moments_in_time_using_video_queries/](https://papernotes.org/ICCV2025/video_generation/aligning_moments_in_time_using_video_queries/)  
 
 ## 一句话总结
 本文提出MATR（Moment Alignment TRansformer），通过双阶段序列对齐（soft-DTW）将目标视频表示条件化于查询视频特征，实现视频到视频的时刻检索（Vid2VidMR），并设计自监督预训练策略，在ActivityNet-VRL上R@1提升13.1%、mIoU提升8.1%。

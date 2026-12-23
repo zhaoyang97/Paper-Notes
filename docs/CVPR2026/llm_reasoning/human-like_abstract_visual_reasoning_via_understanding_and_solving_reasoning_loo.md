@@ -13,13 +13,17 @@ tags:
   - "小模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_reasoning/human-like_abstract_visual_reasoning_via_understanding_and_solving_reasoning_loo/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_reasoning/human-like_abstract_visual_reasoning_via_understanding_and_solving_reasoning_loo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Human-like Abstract Visual Reasoning via Understanding and Solving Reasoning Loop
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Human-like_Abstract_Visual_Reasoning_via_Understanding_and_Solving_Reasoning_Loop_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: LLM推理 / 抽象视觉推理  
-**关键词**: ARC-AGI, 抽象推理, 推理回环, 自适应停止, 小模型
+**关键词**: ARC-AGI, 抽象推理, 推理回环, 自适应停止, 小模型  
+**网页版**: [https://papernotes.org/CVPR2026/llm_reasoning/human-like_abstract_visual_reasoning_via_understanding_and_solving_reasoning_loo/](https://papernotes.org/CVPR2026/llm_reasoning/human-like_abstract_visual_reasoning_via_understanding_and_solving_reasoning_loo/)  
 
 ## 一句话总结
 把人类"理解—求解—再理解"的迭代认知拆成可循环交互的理解模块（UM）与求解模块（SM），辅以表征同构约束和自适应停止机制，让一个仅 7M 参数的小模型在 ARC-AGI-1 上达到 47.2% 准确率，超过 TRM 与一众通用大模型。

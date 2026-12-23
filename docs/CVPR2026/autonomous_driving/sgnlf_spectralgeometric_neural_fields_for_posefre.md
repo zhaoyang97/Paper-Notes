@@ -13,6 +13,9 @@ tags:
   - "对抗跨帧一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/sgnlf_spectralgeometric_neural_fields_for_posefre/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/sgnlf_spectralgeometric_neural_fields_for_posefre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SG-NLF: Spectral-Geometric Neural Fields for Pose-Free LiDAR View Synthesis
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 自动驾驶  
 **关键词**: 无位姿LiDAR, NeRF, 谱嵌入, 置信感知图优化, 对抗跨帧一致性  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/sgnlf_spectralgeometric_neural_fields_for_posefre/](https://papernotes.org/CVPR2026/autonomous_driving/sgnlf_spectralgeometric_neural_fields_for_posefre/)  
 
 ## 一句话总结
 SG-NLF提出一种无需精确位姿的LiDAR NeRF框架，通过谱-几何混合表示解决LiDAR稀疏数据导致的几何空洞问题，利用置信感知图实现全局位姿优化，并引入对抗学习强化跨帧一致性，在nuScenes上重建质量和位姿精度分别比SOTA提升35.8%和68.8%。

@@ -14,6 +14,9 @@ tags:
   - "OSWorld"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/gta1_gui_test-time_scaling_agent/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/gta1_gui_test-time_scaling_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GTA1: GUI Test-time Scaling Agent
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认（Salesforce AI Research）  
 **领域**: GUI Agent / Computer Use / 多模态强化学习  
 **关键词**: GUI Agent, Test-time Scaling, GUI Grounding, GRPO, 两阶段智能体, OSWorld  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/gta1_gui_test-time_scaling_agent/](https://papernotes.org/ICLR2026/llm_agent/gta1_gui_test-time_scaling_agent/)  
 
 ## 一句话总结
 GTA1 用「每步并行采样多个动作提案 + 多模态裁判挑最优」的测试时扩展解决规划易级联失败的问题，再用「直接预测坐标、点中即奖励」的纯 RL grounding 模型（不要 CoT thinking）做精准定位，让两阶段 GUI 智能体在 grounding 与任务执行两类基准上同时达到 SOTA。

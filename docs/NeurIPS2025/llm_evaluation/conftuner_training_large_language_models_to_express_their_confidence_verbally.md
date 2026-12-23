@@ -13,13 +13,17 @@ tags:
   - "LLM过度自信"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_evaluation/conftuner_training_large_language_models_to_express_their_confidence_verbally/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/conftuner_training_large_language_models_to_express_their_confidence_verbally/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConfTuner: Training Large Language Models to Express Their Confidence Verbally
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.18847](https://arxiv.org/abs/2508.18847)  
 **代码**: [GitHub](https://github.com/liushiliushi/ConfTuner)  
 **领域**: LLM评测  
-**关键词**: 置信度校准, 语言化置信度, Brier分数, proper scoring rule, LLM过度自信
+**关键词**: 置信度校准, 语言化置信度, Brier分数, proper scoring rule, LLM过度自信  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/conftuner_training_large_language_models_to_express_their_confidence_verbally/](https://papernotes.org/NeurIPS2025/llm_evaluation/conftuner_training_large_language_models_to_express_their_confidence_verbally/)  
 
 ## 一句话总结
 ConfTuner 提出 tokenized Brier score 损失函数（理论证明为 proper scoring rule），仅需 2000 个样本 + 4 分钟 LoRA 微调即可让 LLM 输出校准的语言化置信度（如"我80%确定"），ECE 最大降低 60.9%，支持自我纠错和模型级联等下游应用。

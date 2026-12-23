@@ -12,13 +12,17 @@ tags:
   - "自适应攻击"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/object_detection/revisiting_adversarial_patch_defenses_on_object_detectors_unified_evaluation_lar/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/revisiting_adversarial_patch_defenses_on_object_detectors_unified_evaluation_lar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Adversarial Patch Defenses on Object Detectors: Unified Evaluation, Large-Scale Dataset, and New Insights
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.00649](https://arxiv.org/abs/2508.00649)  
 **代码**: [https://github.com/Gandolfczjh/APDE](https://github.com/Gandolfczjh/APDE)  
 **领域**: 对抗鲁棒性 / 目标检测  
-**关键词**: 对抗补丁防御, 目标检测, 基准评测, 大规模数据集, 自适应攻击
+**关键词**: 对抗补丁防御, 目标检测, 基准评测, 大规模数据集, 自适应攻击  
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/revisiting_adversarial_patch_defenses_on_object_detectors_unified_evaluation_lar/](https://papernotes.org/ICCV2025/object_detection/revisiting_adversarial_patch_defenses_on_object_detectors_unified_evaluation_lar/)  
 
 ## 一句话总结
 

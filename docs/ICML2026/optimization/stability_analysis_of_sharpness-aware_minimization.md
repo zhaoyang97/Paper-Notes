@@ -13,13 +13,17 @@ tags:
   - "momentum 与 batch size"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/stability_analysis_of_sharpness-aware_minimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/stability_analysis_of_sharpness-aware_minimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stability Analysis of Sharpness-Aware Minimization
 
 **会议**: ICML 2026  
 **arXiv**: [2301.06308](https://arxiv.org/abs/2301.06308)  
 **代码**: 无  
 **领域**: 优化 / 训练动力学  
-**关键词**: SAM、鞍点逃逸、动力系统、扩散方程、momentum 与 batch size
+**关键词**: SAM、鞍点逃逸、动力系统、扩散方程、momentum 与 batch size  
+**网页版**: [https://papernotes.org/ICML2026/optimization/stability_analysis_of_sharpness-aware_minimization/](https://papernotes.org/ICML2026/optimization/stability_analysis_of_sharpness-aware_minimization/)  
 
 ## 一句话总结
 本文从动力系统视角剖析 SAM 在鞍点附近的收敛不稳定：先在确定性梯度流下证明只要邻域半径 $\rho > -1/\lambda_1$，鞍点就会变成 SAM 的吸引子；再在随机扩散框架下证明 SAM 的鞍点逃逸均方位移比 SGD 小 $2\eta t^2|\lambda_j|^3\rho/B$；最后用 SAM 扩散公式解释 momentum 和 batch size 为什么是 SAM 取得 SOTA 泛化性能的真正幕后功臣。

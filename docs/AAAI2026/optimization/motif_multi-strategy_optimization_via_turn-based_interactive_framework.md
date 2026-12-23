@@ -13,13 +13,17 @@ tags:
   - "多策略优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/optimization/motif_multi-strategy_optimization_via_turn-based_interactive_framework/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/optimization/motif_multi-strategy_optimization_via_turn-based_interactive_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MOTIF: Multi-strategy Optimization via Turn-based Interactive Framework
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2508.03929](https://arxiv.org/abs/2508.03929)  
 **代码**: [https://github.com/HaiAu2501/MOTIF](https://github.com/HaiAu2501/MOTIF)  
 **领域**: 优化  
-**关键词**: 自动启发式设计, LLM, 组合优化, 蒙特卡洛树搜索, 多策略优化
+**关键词**: 自动启发式设计, LLM, 组合优化, 蒙特卡洛树搜索, 多策略优化  
+**网页版**: [https://papernotes.org/AAAI2026/optimization/motif_multi-strategy_optimization_via_turn-based_interactive_framework/](https://papernotes.org/AAAI2026/optimization/motif_multi-strategy_optimization_via_turn-based_interactive_framework/)  
 
 ## 一句话总结
 

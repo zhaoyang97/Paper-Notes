@@ -12,13 +12,17 @@ tags:
   - "自评判"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/self-aligned_reward_towards_effective_and_efficient_reasoners/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/self-aligned_reward_towards_effective_and_efficient_reasoners/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Aligned Reward: Towards Effective and Efficient Reasoners
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=89Pje8STvm](https://openreview.net/forum?id=89Pje8STvm)  
 **代码**: https://github.com/amazon-science/Self-Aligned-Reward-Towards_Effective_and_Efficient_Reasoners  
 **领域**: 对齐RLHF / LLM推理  
-**关键词**: 强化学习、可验证奖励、困惑度、推理效率、自评判
+**关键词**: 强化学习、可验证奖励、困惑度、推理效率、自评判  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/self-aligned_reward_towards_effective_and_efficient_reasoners/](https://papernotes.org/ICLR2026/reinforcement_learning/self-aligned_reward_towards_effective_and_efficient_reasoners/)  
 
 ## 一句话总结
 针对可验证奖励"只看答案对错、纵容过度啰嗦"的粗粒度缺陷，本文提出**自对齐奖励 SAR**——用"答案在有 query 与无 query 两种条件下的相对困惑度差"作为模型自评判信号，叠加到 PPO/GRPO 的可验证奖励上，在 4 个模型、7 个基准上同时把准确率提升约 4%、把答案长度压缩约 30%。

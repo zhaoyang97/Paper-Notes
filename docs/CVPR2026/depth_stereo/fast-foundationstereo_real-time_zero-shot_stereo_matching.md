@@ -13,6 +13,9 @@ tags:
   - "结构化剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/depth_stereo/fast-foundationstereo_real-time_zero-shot_stereo_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/fast-foundationstereo_real-time_zero-shot_stereo_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast-FoundationStereo: Real-Time Zero-Shot Stereo Matching
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://nvlabs.github.io/Fast-FoundationStereo/ （项目页）  
 **领域**: 深度、法线与立体  
 **关键词**: 立体匹配, 零样本泛化, 知识蒸馏, 神经架构搜索, 结构化剪枝  
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/fast-foundationstereo_real-time_zero-shot_stereo_matching/](https://papernotes.org/CVPR2026/depth_stereo/fast-foundationstereo_real-time_zero-shot_stereo_matching/)  
 
 ## 一句话总结
 把强零样本但很慢的 FoundationStereo 用「分而治之」的三招（特征蒸馏 + 代价滤波分块搜索 + 细化模块剪枝）逐一压缩，再配一条自动伪标注流水线喂 1.4M 真实立体图，首次让立体基础模型在实时帧率下保持接近原版的零样本精度，比 FoundationStereo 快 10 倍以上。

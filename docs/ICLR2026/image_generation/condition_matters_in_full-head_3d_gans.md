@@ -13,13 +13,17 @@ tags:
   - "synthetic data"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/condition_matters_in_full-head_3d_gans/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/condition_matters_in_full-head_3d_gans/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Condition Matters in Full-head 3D GANs
 
 **会议**: ICLR2026  
 **arXiv**: [2602.07198](https://arxiv.org/abs/2602.07198)  
 **代码**: [https://lhyfst.github.io/balancehead/](https://lhyfst.github.io/balancehead/)  
 **领域**: 其他  
-**关键词**: 3D-aware GAN, full-head generation, semantic conditioning, view conditioning, synthetic data
+**关键词**: 3D-aware GAN, full-head generation, semantic conditioning, view conditioning, synthetic data  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/condition_matters_in_full-head_3d_gans/](https://papernotes.org/ICLR2026/image_generation/condition_matters_in_full-head_3d_gans/)  
 
 ## 一句话总结
 发现全头 3D GAN 中视角条件导致严重方向偏差（条件视角生成质量远优于其他视角），提出用视角不变的语义特征（正脸 CLIP 特征）替代视角作为条件，配合 Flux.1 Kontext 合成的 1120 万张 360° 平衡数据集，首次实现全视角一致的高保真多样全头生成。

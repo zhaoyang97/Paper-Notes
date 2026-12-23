@@ -12,6 +12,9 @@ tags:
   - "学术诚信"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/plagiarism_ai_generated_research/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/plagiarism_ai_generated_research/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # All That Glitters is Not Novel: Plagiarism in AI Generated Research
 
 **会议**: ACL 2025  
@@ -19,6 +22,7 @@ tags:
 **代码**: [https://github.com/tarun360/AI-Papers-Plagiarism/](https://github.com/tarun360/AI-Papers-Plagiarism/)  
 **领域**: 其他  
 **关键词**: AI科研, 剽窃检测, LLM生成论文, 新颖性评估, 学术诚信  
+**网页版**: [https://papernotes.org/ACL2025/others/plagiarism_ai_generated_research/](https://papernotes.org/ACL2025/others/plagiarism_ai_generated_research/)  
 
 ## 一句话总结
 在对自主科研 Agent（如 AI Scientist）生成的研究文档进行专家审查后发现，24% 的文档是"智能剽窃"——方法论与已有工作一一对应但不引用原始来源，且现有剽窃检测工具无法识别这种"改头换面"的抄袭。

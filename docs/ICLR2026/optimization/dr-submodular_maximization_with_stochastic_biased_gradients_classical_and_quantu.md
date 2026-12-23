@@ -13,6 +13,9 @@ tags:
   - "量子加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/dr-submodular_maximization_with_stochastic_biased_gradients_classical_and_quantu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/dr-submodular_maximization_with_stochastic_biased_gradients_classical_and_quantu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DR-Submodular Maximization with Stochastic Biased Gradients: Classical and Quantum Gradient Algorithms
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: optimization  
 **关键词**: DR-submodular 最大化、有偏随机梯度、Lyapunov 框架、零阶优化、量子加速  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/dr-submodular_maximization_with_stochastic_biased_gradients_classical_and_quantu/](https://papernotes.org/ICLR2026/optimization/dr-submodular_maximization_with_stochastic_biased_gradients_classical_and_quantu/)  
 
 ## 一句话总结
 本文系统研究"随机有偏梯度"下的连续 DR-submodular 最大化：把分析用的 Lyapunov 框架从精确梯度推广到带偏差+噪声的梯度，借此为一类新约束（带最大元的凸集）证明 $1/e$ 近似、突破一般凸约束 $1/4$ 的 hardness，并给出经典（$O(\epsilon^{-3})$ 迭代）和量子（$O(\epsilon^{-1})$ 迭代）两套零阶算法，从理论和数值上展示量子加速。

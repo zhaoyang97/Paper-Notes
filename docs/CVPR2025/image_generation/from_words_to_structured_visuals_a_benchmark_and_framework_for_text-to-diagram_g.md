@@ -13,13 +13,17 @@ tags:
   - "基准测试"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/from_words_to_structured_visuals_a_benchmark_and_framework_for_text-to-diagram_g/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/from_words_to_structured_visuals_a_benchmark_and_framework_for_text-to-diagram_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Words to Structured Visuals: A Benchmark and Framework for Text-to-Diagram Generation and Editing
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.11916](https://arxiv.org/abs/2411.11916)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: 文本到图表生成, 结构化可视化, 多智能体框架, 代码生成, 基准测试
+**关键词**: 文本到图表生成, 结构化可视化, 多智能体框架, 代码生成, 基准测试  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/from_words_to_structured_visuals_a_benchmark_and_framework_for_text-to-diagram_g/](https://papernotes.org/CVPR2025/image_generation/from_words_to_structured_visuals_a_benchmark_and_framework_for_text-to-diagram_g/)  
 
 ## 一句话总结
 本文定义了文本到图表生成任务，构建了 DiagramGenBenchmark（涵盖 8 类图表），并提出多智能体框架 DiagramAgent（Plan + Code + Check + Diagram-to-Code），在图表生成、编码和编辑任务上显著超越现有文本到图像/代码方法。

@@ -12,13 +12,17 @@ tags:
   - "序理论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/others/foundations_of_the_theory_of_performance-based_ranking/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/others/foundations_of_the_theory_of_performance-based_ranking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Foundations of the Theory of Performance-Based Ranking
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.04227](https://arxiv.org/abs/2412.04227)  
 **代码**: 无  
 **领域**: 机器人  
-**关键词**: 性能排名理论, 公理化定义, 排名分数, 二分类, 序理论
+**关键词**: 性能排名理论, 公理化定义, 排名分数, 二分类, 序理论  
+**网页版**: [https://papernotes.org/CVPR2025/others/foundations_of_the_theory_of_performance-based_ranking/](https://papernotes.org/CVPR2025/others/foundations_of_the_theory_of_performance-based_ranking/)  
 
 ## 一句话总结
 本文基于概率论和序理论建立了性能排名的严格数学基础，提出了包含6大支柱的通用框架和3条公理，定义了参数化的"排名分数"族，并在二分类任务中证明了 accuracy、TPR、TNR、PPV、F-score 等满足公理，而 MCC、几何均值等常用指标不适合用于排名。

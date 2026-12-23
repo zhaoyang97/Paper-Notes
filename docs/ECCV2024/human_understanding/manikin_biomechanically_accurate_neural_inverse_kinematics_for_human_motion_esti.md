@@ -13,12 +13,16 @@ tags:
   - "SMPL模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/human_understanding/manikin_biomechanically_accurate_neural_inverse_kinematics_for_human_motion_esti/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/manikin_biomechanically_accurate_neural_inverse_kinematics_for_human_motion_esti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MANIKIN: Biomechanically Accurate Neural Inverse Kinematics for Human Motion Estimation
 
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 人体理解 / 运动估计  
-**关键词**: 逆运动学, 生物力学约束, 全身运动跟踪, 混合现实, SMPL模型
+**关键词**: 逆运动学, 生物力学约束, 全身运动跟踪, 混合现实, SMPL模型  
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/manikin_biomechanically_accurate_neural_inverse_kinematics_for_human_motion_esti/](https://papernotes.org/ECCV2024/human_understanding/manikin_biomechanically_accurate_neural_inverse_kinematics_for_human_motion_esti/)  
 
 ## 一句话总结
 本文提出MANIKIN，通过在SMPL参数模型中嵌入解剖学约束并设计基于旋转角预测的神经逆运动学求解器，从头部和手部的稀疏末端执行器姿态精确恢复全身运动，同时保证生物力学合理性和地面非穿透性。

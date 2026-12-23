@@ -14,13 +14,17 @@ tags:
   - "VQA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/medical_imaging/prototype-based_knowledge_guidance_for_fine-grained_structured_radiology_reporti/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/prototype-based_knowledge_guidance_for_fine-grained_structured_radiology_reporti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prototype-Based Knowledge Guidance for Fine-Grained Structured Radiology Reporting
 
 **会议**: CVPR2025  
 **arXiv**: [2603.11938](https://arxiv.org/abs/2603.11938)  
 **代码**: 待发布  
 **领域**: 医学图像  
-**关键词**: structured radiology reporting, prototype learning, knowledge base, free-text mining, late fusion, VQA
+**关键词**: structured radiology reporting, prototype learning, knowledge base, free-text mining, late fusion, VQA  
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/prototype-based_knowledge_guidance_for_fine-grained_structured_radiology_reporti/](https://papernotes.org/CVPR2025/medical_imaging/prototype-based_knowledge_guidance_for_fine-grained_structured_radiology_reporti/)  
 
 ## 一句话总结
 

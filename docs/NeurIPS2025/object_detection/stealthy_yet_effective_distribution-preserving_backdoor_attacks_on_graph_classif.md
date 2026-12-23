@@ -13,13 +13,17 @@ tags:
   - "图神经网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/object_detection/stealthy_yet_effective_distribution-preserving_backdoor_attacks_on_graph_classif/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/object_detection/stealthy_yet_effective_distribution-preserving_backdoor_attacks_on_graph_classif/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stealthy Yet Effective: Distribution-Preserving Backdoor Attacks on Graph Classification
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.26032](https://arxiv.org/abs/2509.26032)  
 **代码**: [有](https://github.com/TheCoderOfs/DPSBA)  
 **领域**: AI Safety / 图学习安全  
-**关键词**: backdoor attack, 图分类, 分布保持, 对抗训练, GNN安全
+**关键词**: backdoor attack, 图分类, 分布保持, 对抗训练, GNN安全  
+**网页版**: [https://papernotes.org/NeurIPS2025/object_detection/stealthy_yet_effective_distribution-preserving_backdoor_attacks_on_graph_classif/](https://papernotes.org/NeurIPS2025/object_detection/stealthy_yet_effective_distribution-preserving_backdoor_attacks_on_graph_classif/)  
 
 ## 一句话总结
 

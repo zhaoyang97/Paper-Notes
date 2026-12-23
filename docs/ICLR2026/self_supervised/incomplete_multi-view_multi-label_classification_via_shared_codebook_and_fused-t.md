@@ -14,6 +14,9 @@ tags:
   - "标签相关性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/incomplete_multi-view_multi-label_classification_via_shared_codebook_and_fused-t/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/incomplete_multi-view_multi-label_classification_via_shared_codebook_and_fused-t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Incomplete Multi-View Multi-Label Classification via Shared Codebook and Fused-Teacher Self-Distillation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/xuy11/SCSD](https://github.com/xuy11/SCSD)  
 **领域**: 多视图多标签学习 / 表示学习  
 **关键词**: 不完整多视图、多标签分类、向量量化、共享码本、自蒸馏、标签相关性  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/incomplete_multi-view_multi-label_classification_via_shared_codebook_and_fused-t/](https://papernotes.org/ICLR2026/self_supervised/incomplete_multi-view_multi-label_classification_via_shared_codebook_and_fused-t/)  
 
 ## 一句话总结
 针对"视图和标签同时缺失"的双缺失场景，SCSD 用一个跨视图共享的离散码本把不同视图量化对齐成一致表示，再用基于标签相关性的加权融合和"融合预测当教师"的自蒸馏，实现稳健的多视图多标签分类。

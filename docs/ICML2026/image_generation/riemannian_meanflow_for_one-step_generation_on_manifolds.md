@@ -14,13 +14,17 @@ tags:
   - "多任务优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/riemannian_meanflow_for_one-step_generation_on_manifolds/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/riemannian_meanflow_for_one-step_generation_on_manifolds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Riemannian MeanFlow for One-Step Generation on Manifolds
 
 **会议**: ICML2026  
 **arXiv**: [2603.10718](https://arxiv.org/abs/2603.10718)  
 **代码**: 论文未提供  
 **领域**: 扩散模型 / 流匹配 / 黎曼流形生成  
-**关键词**: MeanFlow, 黎曼流形, 一步生成, 平均速度, 平行移动, 多任务优化
+**关键词**: MeanFlow, 黎曼流形, 一步生成, 平均速度, 平行移动, 多任务优化  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/riemannian_meanflow_for_one-step_generation_on_manifolds/](https://papernotes.org/ICML2026/image_generation/riemannian_meanflow_for_one-step_generation_on_manifolds/)  
 
 ## 一句话总结
 把 MeanFlow 的"平均速度一步生成"推广到黎曼流形：用**平行移动**把不同切空间里的瞬时速度搬到同一切空间再平均，从而定义流形上的平均速度并导出**黎曼 MeanFlow 恒等式**；再用对数映射在公共切空间里做内蕴训练（避开轨迹模拟和 Christoffel 符号），把目标拆成两项并用 PCGrad 化解梯度冲突，在球面/环面/SO(3)/SE(3) 上以 1 步采样达到与最强 baseline 相当的质量、采样成本大幅下降。

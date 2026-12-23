@@ -14,13 +14,17 @@ tags:
   - "知识污染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/where_did_it_go_wrong_attributing_undesirable_llm_behaviors_via_representation_g/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/where_did_it_go_wrong_attributing_undesirable_llm_behaviors_via_representation_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Where Did It Go Wrong? Attributing Undesirable LLM Behaviors via Representation Gradient Tracing
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MN1qlAVJLV](https://openreview.net/forum?id=MN1qlAVJLV)  
 **代码**: https://github.com/plumprc/RepT  
 **领域**: AI安全 / 数据归因 / 可解释性  
-**关键词**: 数据归因, 表示梯度, 影响函数, 有害微调, 后门检测, 知识污染
+**关键词**: 数据归因, 表示梯度, 影响函数, 有害微调, 后门检测, 知识污染  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/where_did_it_go_wrong_attributing_undesirable_llm_behaviors_via_representation_g/](https://papernotes.org/ICLR2026/llm_safety/where_did_it_go_wrong_attributing_undesirable_llm_behaviors_via_representation_g/)  
 
 ## 一句话总结
 当一个微调后的 LLM 产生有害/错误回答时，本文提出 RepT（Representation Gradient Tracing），不再用昂贵且嘈杂的参数梯度，而是在模型的**表示（激活）空间**里用「表示梯度」做数据归因，把这个坏行为精确追溯到训练集中的元凶样本、甚至元凶 token，在有害微调、后门投毒、知识污染三类任务上几乎做到 100% 的 auPRC，且显存/耗时比影响函数类方法低一两个数量级。

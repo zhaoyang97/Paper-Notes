@@ -13,13 +13,17 @@ tags:
   - "multilingual analysis"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/robotics/do_emotions_really_affect_argument_convincingness_a_dynamic_approach_with_llm-ba/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/robotics/do_emotions_really_affect_argument_convincingness_a_dynamic_approach_with_llm-ba/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Emotions Really Affect Argument Convincingness? A Dynamic Approach with LLM-based Manipulation Checks
 
 **会议**: ACL 2025  
 **arXiv**: [2503.00024](https://arxiv.org/abs/2503.00024)  
 **代码**: [有](https://github.com/cyr19/argument_emotion_llm_manipulation)  
 **领域**: 计算论辩 / 情感与说服力  
-**关键词**: argument convincingness, emotional appeal, manipulation check, LLM bias, multilingual analysis
+**关键词**: argument convincingness, emotional appeal, manipulation check, LLM bias, multilingual analysis  
+**网页版**: [https://papernotes.org/ACL2025/robotics/do_emotions_really_affect_argument_convincingness_a_dynamic_approach_with_llm-ba/](https://papernotes.org/ACL2025/robotics/do_emotions_really_affect_argument_convincingness_a_dynamic_approach_with_llm-ba/)  
 
 ## 一句话总结
 提出一种受心理学操控检验启发的动态框架，利用LLM调节论证的情感强度，系统考察情感对论证说服力的因果影响，发现超过半数情况下人类的说服力判断不受情感变化影响，而当情感有影响时更多是增强而非削弱说服力。

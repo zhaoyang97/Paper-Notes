@@ -13,13 +13,17 @@ tags:
   - "Head Masking"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/from_interpretability_to_performance_optimizing_retrieval_heads_for_long-context/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/from_interpretability_to_performance_optimizing_retrieval_heads_for_long-context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Interpretability to Performance: Optimizing Retrieval Heads for Long-Context Language Models
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.11020](https://arxiv.org/abs/2601.11020)  
 **代码**: https://github.com/YoumiMa/RetMask  
 **领域**: 长上下文 / 机制可解释性 / 检索头 / DPO  
-**关键词**: Retrieval Head, DPO, Long-Context, Mechanistic Interpretability, Head Masking
+**关键词**: Retrieval Head, DPO, Long-Context, Mechanistic Interpretability, Head Masking  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/from_interpretability_to_performance_optimizing_retrieval_heads_for_long-context/](https://papernotes.org/ACL2026/interpretability/from_interpretability_to_performance_optimizing_retrieval_heads_for_long-context/)  
 
 ## 一句话总结
 RetMask 把"机制可解释性 (mechanistic interpretability)"找到的 retrieval heads 当成对比信号源 — 用屏蔽 retrieval head 后的 ablated 模型输出作为 rejected 样本、原模型输出作为 chosen 样本，跑 DPO 训练，无需 LLM judge 或人工标注，在 Llama-3.1 / Qwen3 / Olmo-3 三个模型族 128K 长度上一致提升，特别是 generation-with-citation +70% / re-rank +32%。

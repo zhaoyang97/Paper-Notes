@@ -13,13 +13,17 @@ tags:
   - "多臂老虎机"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/on_robustness_of_vision-language-action_model_against_multi-modal_perturbations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/on_robustness_of_vision-language-action_model_against_multi-modal_perturbations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Robustness of Vision-Language-Action Model against Multi-Modal Perturbations
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cS6xizdYD5](https://openreview.net/forum?id=cS6xizdYD5)  
 **代码**: https://github.com/gakakulicc/RobustVLA  
 **领域**: 机器人 / 具身智能 / VLA 鲁棒性  
-**关键词**: VLA、多模态鲁棒性、流匹配、对抗训练、多臂老虎机
+**关键词**: VLA、多模态鲁棒性、流匹配、对抗训练、多臂老虎机  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/on_robustness_of_vision-language-action_model_against_multi-modal_perturbations/](https://papernotes.org/ICLR2026/robotics/on_robustness_of_vision-language-action_model_against_multi-modal_perturbations/)  
 
 ## 一句话总结
 本文先系统评测主流 VLA 在动作/观测/环境/指令四类模态共 17 种扰动下的鲁棒性（发现动作是最脆弱模态、已有视觉鲁棒方法不迁移、π0 最稳），再提出 RobustVLA：对输出做最坏情况动作噪声下的鲁棒优化、对输入做语义不变下的动作一致性约束，并用 UCB 老虎机自动挑最有害扰动训练，在 LIBERO 上比 π0 绝对涨 14.0%、真机仅 25 条示范就比 π0 高 65.6% 成功率。

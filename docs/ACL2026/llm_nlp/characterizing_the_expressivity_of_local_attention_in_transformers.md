@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/characterizing_the_expressivity_of_local_attention_in_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/characterizing_the_expressivity_of_local_attention_in_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Characterizing the Expressivity of Local Attention in Transformers
 
 **会议**: ACL 2026  
 **arXiv**: [2605.00768](https://arxiv.org/abs/2605.00768)  
 **代码**: 无（理论 + 复现脚本基于 Delétang 等 2023 / Li & Cotterell 2025）  
 **领域**: LLM 理论 / Attention  
-**关键词**: 局部注意力、表达力、线性时序逻辑、正则语言、Transformer
+**关键词**: 局部注意力、表达力、线性时序逻辑、正则语言、Transformer  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/characterizing_the_expressivity_of_local_attention_in_transformers/](https://papernotes.org/ACL2026/llm_nlp/characterizing_the_expressivity_of_local_attention_in_transformers/)  
 
 ## 一句话总结
 作者用线性时序逻辑（LTL）作为统一刻画工具，严格证明 global-only Transformer ↔ $\mathrm{LTL}[\mathrm{P}]$、$k$-local-only ↔ $\mathrm{LTL}[\mathrm{Y}^{\leq k}]$、global+local 混合 ↔ $\mathrm{LTL}[\mathrm{P}, \mathrm{Y}^{\leq k}]$，并由此证明 **local 与 global 表达力互不包含**、混合严格更强、**1-local 是 local 家族里表达力最强**，最后在合成正则语言和 WikiText-2 上经验验证理论预测。

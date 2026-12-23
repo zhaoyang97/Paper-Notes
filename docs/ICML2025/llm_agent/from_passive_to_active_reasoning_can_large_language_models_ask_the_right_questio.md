@@ -13,13 +13,17 @@ tags:
   - "推理评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_agent/from_passive_to_active_reasoning_can_large_language_models_ask_the_right_questio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_agent/from_passive_to_active_reasoning_can_large_language_models_ask_the_right_questio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Passive to Active Reasoning: Can Large Language Models Ask the Right Questions under Incomplete Information?
 
 **会议**: ICML 2025  
 **arXiv**: [2506.08295](https://arxiv.org/abs/2506.08295)  
 **代码**: [https://github.com/tmlr-group/AR-Bench](https://github.com/tmlr-group/AR-Bench)  
 **领域**: LLM Agent  
-**关键词**: Active Reasoning, benchmark, 信息获取, 多轮交互, 推理评估
+**关键词**: Active Reasoning, benchmark, 信息获取, 多轮交互, 推理评估  
+**网页版**: [https://papernotes.org/ICML2025/llm_agent/from_passive_to_active_reasoning_can_large_language_models_ask_the_right_questio/](https://papernotes.org/ICML2025/llm_agent/from_passive_to_active_reasoning_can_large_language_models_ask_the_right_questio/)  
 
 ## 一句话总结
 本文提出 AR-Bench，一个专门评估 LLM 主动推理能力的基准，包含侦探案件、情境谜题和猜数字三类任务，实验发现 GPT-4o 等最先进模型在需要主动提问获取缺失信息的场景中表现远逊于人类，揭示了被动推理与主动推理之间的巨大鸿沟。

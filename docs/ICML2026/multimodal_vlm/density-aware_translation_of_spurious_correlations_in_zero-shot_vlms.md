@@ -13,6 +13,9 @@ tags:
   - "组鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/density-aware_translation_of_spurious_correlations_in_zero-shot_vlms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/density-aware_translation_of_spurious_correlations_in_zero-shot_vlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Density-Aware Translation of Spurious Correlations in Zero-Shot VLMs
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/AfsanehEB/DAT  
 **领域**: 多模态VLM  
 **关键词**: 零样本分类, 伪相关, CLIP 各向异性, 局部密度, 组鲁棒性  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/density-aware_translation_of_spurious_correlations_in_zero-shot_vlms/](https://papernotes.org/ICML2026/multimodal_vlm/density-aware_translation_of_spurious_correlations_in_zero-shot_vlms/)  
 
 ## 一句话总结
 作者发现 CLIP 嵌入在球壳上呈各向异性椭球分布、伪相关样本扎堆在均值附近，于是提出 DAT：用每个 (类别, 伪属性) 组的参考集估一个局部密度 $D_{y,a}(z)$，再用 $\tilde s_{y,a}(x)=s_{y,a}(x)/(D_{y,a}(z)+\varepsilon)^{\lambda}$ 把原始 cosine 相似度按"样本是否处在该组核心"重缩放，从而在不微调、不改文本端、不需测试时伪属性标签的前提下显著提升 worst-group 准确率。

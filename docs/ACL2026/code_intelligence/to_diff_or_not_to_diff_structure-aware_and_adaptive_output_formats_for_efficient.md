@@ -13,13 +13,17 @@ tags:
   - "低延迟生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/code_intelligence/to_diff_or_not_to_diff_structure-aware_and_adaptive_output_formats_for_efficient/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/to_diff_or_not_to_diff_structure-aware_and_adaptive_output_formats_for_efficient/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # To Diff or Not to Diff? Structure-Aware and Adaptive Output Formats for Efficient LLM-based Code Editing
 
 **会议**: ACL2026 Findings  
 **arXiv**: [2604.27296](https://arxiv.org/abs/2604.27296)  
 **代码**: https://github.com/nju-websoft/AdaEdit  
 **领域**: 代码智能 / LLM代码编辑 / 编辑格式学习  
-**关键词**: 代码编辑, 结构化diff, AdaEdit, AST, 低延迟生成
+**关键词**: 代码编辑, 结构化diff, AdaEdit, AST, 低延迟生成  
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/to_diff_or_not_to_diff_structure-aware_and_adaptive_output_formats_for_efficient/](https://papernotes.org/ACL2026/code_intelligence/to_diff_or_not_to_diff_structure-aware_and_adaptive_output_formats_for_efficient/)  
 
 ## 一句话总结
 这篇论文把 LLM 代码编辑的“输出格式”本身作为训练对象，提出 BlockDiff、FuncDiff 和自适应格式选择策略 AdaEdit，在接近 full-code 生成准确率的同时，在长代码编辑中将延迟和输出 token 成本降低 30% 以上。

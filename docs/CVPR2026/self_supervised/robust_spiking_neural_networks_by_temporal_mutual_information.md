@@ -13,13 +13,17 @@ tags:
   - "时间特性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/robust_spiking_neural_networks_by_temporal_mutual_information/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/robust_spiking_neural_networks_by_temporal_mutual_information/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Spiking Neural Networks by Temporal Mutual Information
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Robust_Spiking_Neural_Networks_by_Temporal_Mutual_Information_CVPR_2026_paper.html)  
 **代码**: https://github.com/zju-bmilab/SNN_TMI_code  
 **领域**: 脉冲神经网络 / 对抗鲁棒性  
-**关键词**: 脉冲神经网络, 对抗鲁棒性, 互信息, 信息瓶颈, 时间特性
+**关键词**: 脉冲神经网络, 对抗鲁棒性, 互信息, 信息瓶颈, 时间特性  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/robust_spiking_neural_networks_by_temporal_mutual_information/](https://papernotes.org/CVPR2026/self_supervised/robust_spiking_neural_networks_by_temporal_mutual_information/)  
 
 ## 一句话总结
 本文从信息论角度证明深度网络的鲁棒误差上界由「输入与隐表示之间的互信息」决定，并指出 SNN 独有的时间特性（累积发放 + 脉冲时序依赖）天然让这一互信息更小，据此提出沿时间维度直接最小化互信息的 TMI 正则项，在 CIFAR/ImageNet 等多个数据集和多种攻击下稳定提升 SNN 的内在鲁棒性。

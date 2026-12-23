@@ -13,13 +13,17 @@ tags:
   - "技能解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/pdcr_perception-decomposed_confidence_reward_for_vision-language_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/pdcr_perception-decomposed_confidence_reward_for_vision-language_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PDCR: Perception-Decomposed Confidence Reward for Vision-Language Reasoning
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.13467](https://arxiv.org/abs/2605.13467)  
 **代码**: https://github.com/hee-suk-yoon/PDCR  
 **领域**: 多模态VLM / 对齐RLHF  
-**关键词**: 视觉语言推理, RLVR, 过程奖励, 置信度增长, 技能解耦
+**关键词**: 视觉语言推理, RLVR, 过程奖励, 置信度增长, 技能解耦  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/pdcr_perception-decomposed_confidence_reward_for_vision-language_reasoning/](https://papernotes.org/CVPR2026/vlm_reasoning/pdcr_perception-decomposed_confidence_reward_for_vision-language_reasoning/)  
 
 ## 一句话总结
 针对"把语言域里的置信度增长过程奖励直接搬到视觉语言推理"会因为视觉感知步骤稀疏、被密集文本推理步骤的统计量淹没（mixture-induced signal degradation）的问题，PDCR 用一个模型自带的 Visual Dependence Score + Otsu 阈值把每一步无监督地分成"看图(感知)"和"想(推理)"两簇，再在各自簇内独立做 min-max 归一化算 advantage，从而给稀疏的视觉步骤一个不被文本步骤压扁的、尺度正确的奖励信号，在 7 个 V-L 推理 benchmark 上稳定超过 GRPO/DAPO/PACR。

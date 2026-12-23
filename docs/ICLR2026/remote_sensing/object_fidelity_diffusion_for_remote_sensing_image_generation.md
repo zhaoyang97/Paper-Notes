@@ -12,13 +12,17 @@ tags:
   - "DDPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/remote_sensing/object_fidelity_diffusion_for_remote_sensing_image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/remote_sensing/object_fidelity_diffusion_for_remote_sensing_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Object Fidelity Diffusion for Remote Sensing Image Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ngfIm9aPsH](https://openreview.net/forum?id=ngfIm9aPsH)  
 **代码**: https://github.com/VisionXLab/OF-Diff  
 **领域**: 遥感图像生成 / 扩散模型 / 布局到图像  
-**关键词**: Layout-to-Image、遥感、形状先验、在线蒸馏、DDPO
+**关键词**: Layout-to-Image、遥感、形状先验、在线蒸馏、DDPO  
+**网页版**: [https://papernotes.org/ICLR2026/remote_sensing/object_fidelity_diffusion_for_remote_sensing_image_generation/](https://papernotes.org/ICLR2026/remote_sensing/object_fidelity_diffusion_for_remote_sensing_image_generation/)  
 
 ## 一句话总结
 OF-Diff 用类别标签直接提取遥感目标的"形状掩码先验"来约束扩散生成，再用一个"在线蒸馏"框架把含真实图像信息的混合特征蒸馏进只依赖形状的解码器，使得推理时**不再需要真实图像参考**也能生成高保真、布局一致的遥感图，最后用 DDPO 强化微调进一步对齐真实分布，下游检测中飞机/船/车等类别 mAP 提升 4–8%。

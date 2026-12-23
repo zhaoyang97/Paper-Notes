@@ -13,11 +13,15 @@ tags:
   - "写作风格分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/aigc_detection/cognitive_framework_for_detecting_ai-generated_fiction/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/aigc_detection/cognitive_framework_for_detecting_ai-generated_fiction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cognitive Framework for Detecting AI-Generated Fiction
 
 **会议**: ACL 2025  
 **领域**: AIGC检测  
-**关键词**: AI文本检测, 虚构文本, 认知特征, 机器生成文本识别, 写作风格分析
+**关键词**: AI文本检测, 虚构文本, 认知特征, 机器生成文本识别, 写作风格分析  
+**网页版**: [https://papernotes.org/ACL2025/aigc_detection/cognitive_framework_for_detecting_ai-generated_fiction/](https://papernotes.org/ACL2025/aigc_detection/cognitive_framework_for_detecting_ai-generated_fiction/)  
 
 ## 一句话总结
 本文提出一种基于认知语言学特征的AI生成小说/虚构文本检测框架，通过建模人类创意写作中的认知模式（如叙事节奏、情感弧线、隐喻密度）来区分人类和AI创作的虚构文本，在长文本场景下显著优于现有检测方法。

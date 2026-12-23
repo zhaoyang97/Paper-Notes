@@ -13,13 +13,17 @@ tags:
   - "机制可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/why_safeguarded_ships_run_aground_aligned_large_language_models_safety_mechanism/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/why_safeguarded_ships_run_aground_aligned_large_language_models_safety_mechanism/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Safeguarded Ships Run Aground? Aligned Large Language Models' Safety Mechanisms Tend to Be Anchored in The Template Region
 
 **会议**: ACL 2025  
 **arXiv**: [2502.13946](https://arxiv.org/abs/2502.13946)  
 **代码**: [GitHub](https://github.com/cooperleong00/TASA)  
 **领域**: LLM/NLP  
-**关键词**: LLM 安全, 越狱攻击, template-anchored alignment, activation patching, 机制可解释性
+**关键词**: LLM 安全, 越狱攻击, template-anchored alignment, activation patching, 机制可解释性  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/why_safeguarded_ships_run_aground_aligned_large_language_models_safety_mechanism/](https://papernotes.org/ACL2025/llm_nlp/why_safeguarded_ships_run_aground_aligned_large_language_models_safety_mechanism/)  
 
 ## 一句话总结
 揭示了安全对齐LLM的一个普遍现象：安全机制过度锚定在chat template区域（TASA），导致越狱攻击可通过干扰template区域的信息处理来绕过安全防线，并提出通过将安全探针从template区域迁移到生成阶段来缓解该漏洞。

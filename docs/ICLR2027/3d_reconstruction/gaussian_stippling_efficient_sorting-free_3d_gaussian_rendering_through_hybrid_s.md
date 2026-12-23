@@ -13,13 +13,17 @@ tags:
   - "移动端渲染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/3d_reconstruction/gaussian_stippling_efficient_sorting-free_3d_gaussian_rendering_through_hybrid_s/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_reconstruction/gaussian_stippling_efficient_sorting-free_3d_gaussian_rendering_through_hybrid_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gaussian Stippling: Efficient Sorting-Free 3D Gaussian Rendering through Hybrid Sampling and Spatiotemporal Reconstruction
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.38488](https://arxiv.org/abs/2609.38488)  
 **OpenReview**: [https://openreview.net/forum?id=QeRq8zo3fu](https://openreview.net/forum?id=QeRq8zo3fu)  
 **领域**: 重建与渲染  
-**关键词**: 3D 高斯泼溅, 免排序渲染, 随机透明度, 时空神经重建, 移动端渲染
+**关键词**: 3D 高斯泼溅, 免排序渲染, 随机透明度, 时空神经重建, 移动端渲染  
+**网页版**: [https://papernotes.org/ICLR2027/3d_reconstruction/gaussian_stippling_efficient_sorting-free_3d_gaussian_rendering_through_hybrid_s/](https://papernotes.org/ICLR2027/3d_reconstruction/gaussian_stippling_efficient_sorting-free_3d_gaussian_rendering_through_hybrid_s/)  
 
 ## 一句话总结
 本文提出无需修改已有 3DGS 资产的免排序渲染与重建框架 Gaussian Stippling，通过代价感知的混合随机采样将 1080p 渲染吞吐量提升至标准 3DGS 的 7.2–9.2 倍，再结合轻量级高斯感知时空网络抑制低采样噪声，在 1-spp 下实现 2.3–2.7 倍端到端加速与移动端 73.2 FPS 交互渲染。

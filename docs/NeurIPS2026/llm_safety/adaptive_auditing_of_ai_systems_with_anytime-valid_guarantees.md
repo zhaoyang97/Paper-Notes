@@ -13,13 +13,17 @@ tags:
   - "双重假设检验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/adaptive_auditing_of_ai_systems_with_anytime-valid_guarantees/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/adaptive_auditing_of_ai_systems_with_anytime-valid_guarantees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Auditing of AI Systems with Anytime-Valid Guarantees
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.07002](https://arxiv.org/abs/2605.07002)  
 **代码**: [https://github.com/jjfenglab/safe-adaptive-testing](https://github.com/jjfenglab/safe-adaptive-testing)  
 **领域**: 安全  
-**关键词**: 安全任意时间有效推断 (SAVI), e-过程, 适应性审计, 失败模式检测, 双重假设检验
+**关键词**: 安全任意时间有效推断 (SAVI), e-过程, 适应性审计, 失败模式检测, 双重假设检验  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/adaptive_auditing_of_ai_systems_with_anytime-valid_guarantees/](https://papernotes.org/NeurIPS2026/llm_safety/adaptive_auditing_of_ai_systems_with_anytime-valid_guarantees/)  
 
 ## 一句话总结
 本文针对生成式 AI 评估中样本极小且边测边选的适应性审计痛点，提出了基于安全任意时间有效推断（SAVI）与“通过下注检验”（Testing by Betting）的双重 e-过程检验框架，在任意停止规则下严格控制第一类错误，并证明了对一致性审计器而言双重检验渐近互补以提供全局稳健性认证。

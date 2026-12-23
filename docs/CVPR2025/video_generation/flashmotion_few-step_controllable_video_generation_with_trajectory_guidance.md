@@ -13,13 +13,17 @@ tags:
   - "视频扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/flashmotion_few-step_controllable_video_generation_with_trajectory_guidance/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/flashmotion_few-step_controllable_video_generation_with_trajectory_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlashMotion: Few-Step Controllable Video Generation with Trajectory Guidance
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12146](https://arxiv.org/abs/2603.12146)  
 **代码**: 无  
 **领域**: 视频理解 / 视频生成  
-**关键词**: 轨迹可控视频生成, 知识蒸馏, 少步推理, 对抗训练, 视频扩散模型
+**关键词**: 轨迹可控视频生成, 知识蒸馏, 少步推理, 对抗训练, 视频扩散模型  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/flashmotion_few-step_controllable_video_generation_with_trajectory_guidance/](https://papernotes.org/CVPR2025/video_generation/flashmotion_few-step_controllable_video_generation_with_trajectory_guidance/)  
 
 ## 一句话总结
 FlashMotion 提出了一个三阶段训练框架，将轨迹可控视频生成从多步去噪蒸馏到少步推理（4-8步），通过先训练轨迹适配器、再蒸馏生成器、最后用扩散+对抗混合目标微调适配器的策略，在大幅加速推理的同时保持了视频质量和轨迹精度。

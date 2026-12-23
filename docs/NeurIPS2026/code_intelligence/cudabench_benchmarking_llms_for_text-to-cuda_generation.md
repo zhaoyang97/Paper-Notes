@@ -13,13 +13,17 @@ tags:
   - "顶棚模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/code_intelligence/cudabench_benchmarking_llms_for_text-to-cuda_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/cudabench_benchmarking_llms_for_text-to-cuda_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CUDABench: Benchmarking LLMs for Text-to-CUDA Generation
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.02236](https://arxiv.org/abs/2603.02236)  
 **代码**: [https://github.com/CUDA-Bench/CUDABench](https://github.com/CUDA-Bench/CUDABench)  
 **领域**: 代码智能  
-**关键词**: 大语言模型, CUDA生成, GPU编程基准, 算力利用率, 顶棚模型
+**关键词**: 大语言模型, CUDA生成, GPU编程基准, 算力利用率, 顶棚模型  
+**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/cudabench_benchmarking_llms_for_text-to-cuda_generation/](https://papernotes.org/NeurIPS2026/code_intelligence/cudabench_benchmarking_llms_for_text-to-cuda_generation/)  
 
 ## 一句话总结
 论文提出了面向自然语言到CUDA核函数生成（Text-to-CUDA）的基准评测体系CUDABench，包含跨6大领域、5级规模、3级难度的CUDABench-Set，并结合自动化生成式验证管线与基于Roofline模型的无视硬件差异综合指标CUDABench-Score，全面评估当前顶尖LLM在GPU并行计算代码生成与性能优化上的能力边界。

@@ -13,13 +13,17 @@ tags:
   - "点云回归"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/taligndiff_automatic_tooth_alignment_assisted_by_diffusion-based_transformation_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/taligndiff_automatic_tooth_alignment_assisted_by_diffusion-based_transformation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TAlignDiff: Automatic Tooth Alignment assisted by Diffusion-based Transformation Learning
 
 **会议**: AAAI 2026  
 **arXiv**: [2508.04565](https://arxiv.org/abs/2508.04565)  
 **代码**: 无（论文中提到接收后公开）  
 **领域**: 医学图像 / 3D视觉  
-**关键词**: 牙齿排列, 正畸治疗, 扩散模型, 变换矩阵, 点云回归
+**关键词**: 牙齿排列, 正畸治疗, 扩散模型, 变换矩阵, 点云回归  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/taligndiff_automatic_tooth_alignment_assisted_by_diffusion-based_transformation_/](https://papernotes.org/AAAI2026/medical_imaging/taligndiff_automatic_tooth_alignment_assisted_by_diffusion-based_transformation_/)  
 
 ## 一句话总结
 

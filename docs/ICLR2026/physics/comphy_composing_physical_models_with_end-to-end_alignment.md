@@ -14,6 +14,9 @@ tags:
   - "知识迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/comphy_composing_physical_models_with_end-to-end_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/comphy_composing_physical_models_with_end-to-end_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ComPhy: Composing Physical Models with end-to-end Alignment
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/AlexThirty/ComPhy](https://github.com/AlexThirty/ComPhy)  
 **领域**: AI for Science / 物理建模 / 偏微分方程求解  
 **关键词**: PDE 系统, Physics-Informed Neural Networks, Neural Conservation Laws, 模块化, 对齐损失, 知识迁移  
+**网页版**: [https://papernotes.org/ICLR2026/physics/comphy_composing_physical_models_with_end-to-end_alignment/](https://papernotes.org/ICLR2026/physics/comphy_composing_physical_models_with_end-to-end_alignment/)  
 
 ## 一句话总结
 ComPhy 把一个"系统级 PDE 求解"拆成"每条方程一个专属模块"，再用一个基于导数（Jacobian）的端到端对齐损失把共享物理变量的模块绑在一起，从而把单模型多损失的病态优化变成多个简单子问题的协同优化，在 2/3/5 条方程的多个真实物理系统上稳定超过 PINN 与 NCL。

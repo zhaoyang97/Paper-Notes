@@ -13,13 +13,17 @@ tags:
   - "分布无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_nlp/document_summarization_with_conformal_importance_guarantees/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_nlp/document_summarization_with_conformal_importance_guarantees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Document Summarization with Conformal Importance Guarantees
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.20461](https://arxiv.org/abs/2509.20461)  
 **代码**: [https://github.com/layer6ai-labs/conformal-importance-summarization](https://github.com/layer6ai-labs/conformal-importance-summarization)  
 **领域**: LLM评测  
-**关键词**: 文档摘要, 共形预测, 重要性覆盖保证, 抽取式摘要, 分布无关
+**关键词**: 文档摘要, 共形预测, 重要性覆盖保证, 抽取式摘要, 分布无关  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_nlp/document_summarization_with_conformal_importance_guarantees/](https://papernotes.org/NeurIPS2025/medical_nlp/document_summarization_with_conformal_importance_guarantees/)  
 
 ## 一句话总结
 首次将Conformal Prediction应用于文档摘要，通过校准句子重要性分数的阈值，为抽取式摘要提供用户可控的覆盖率($1-\alpha$)和召回率($\beta$)的严格统计保证，方法模型无关且仅需小规模校准集。

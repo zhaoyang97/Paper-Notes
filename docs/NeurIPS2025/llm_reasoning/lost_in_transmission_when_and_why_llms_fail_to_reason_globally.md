@@ -13,6 +13,9 @@ tags:
   - "computational framework"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/lost_in_transmission_when_and_why_llms_fail_to_reason_globally/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/lost_in_transmission_when_and_why_llms_fail_to_reason_globally/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lost in Transmission: When and Why LLMs Fail to Reason Globally
 
 **会议**: NeurIPS 2025 (Spotlight)  
@@ -20,7 +23,8 @@ tags:
 **代码**: 无  
 **领域**: LLM推理  
 **关键词**: communication complexity, bounded attention, chain-of-thought, LLM limitations, computational framework  
-**作者**: Tobias Schnabel, Kiran Tomlinson, Adith Swaminathan, Jennifer Neville (Microsoft)
+**作者**: Tobias Schnabel, Kiran Tomlinson, Adith Swaminathan, Jennifer Neville (Microsoft)  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/lost_in_transmission_when_and_why_llms_fail_to_reason_globally/](https://papernotes.org/NeurIPS2025/llm_reasoning/lost_in_transmission_when_and_why_llms_fail_to_reason_globally/)  
 
 ## 一句话总结
 

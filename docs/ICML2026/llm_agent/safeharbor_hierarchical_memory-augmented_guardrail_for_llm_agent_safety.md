@@ -13,13 +13,17 @@ tags:
   - "Over-Refusal"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/safeharbor_hierarchical_memory-augmented_guardrail_for_llm_agent_safety/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/safeharbor_hierarchical_memory-augmented_guardrail_for_llm_agent_safety/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SafeHarbor: Defining Precise Decision Boundaries via Hierarchical Memory-Augmented Guardrail for LLM Agent Safety
 
 **会议**: ICML 2026  
 **arXiv**: [2605.05704](https://arxiv.org/abs/2605.05704)  
 **代码**: [ljj-cyber/SafeHarbor](https://github.com/ljj-cyber/SafeHarbor)  
 **领域**: AI 安全 / LLM Agent  
-**关键词**: Guardrail, Agent Safety, Hierarchical Memory, 对比学习, Over-Refusal
+**关键词**: Guardrail, Agent Safety, Hierarchical Memory, 对比学习, Over-Refusal  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/safeharbor_hierarchical_memory-augmented_guardrail_for_llm_agent_safety/](https://papernotes.org/ICML2026/llm_agent/safeharbor_hierarchical_memory-augmented_guardrail_for_llm_agent_safety/)  
 
 ## 一句话总结
 SafeHarbor 把 LLM Agent 的安全防御从「静态粗粒度分类器」升级为「动态分层记忆树 + 双分数门控」，通过对抗规则生成 + 信息熵自演化让 GPT-4o 在保持 93%+ 拒绝率的同时把 benign 工具调用成功率拉到 63.6%，显著缓解 over-refusal 问题。

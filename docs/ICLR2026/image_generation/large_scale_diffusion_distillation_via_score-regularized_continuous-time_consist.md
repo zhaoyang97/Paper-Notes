@@ -13,13 +13,17 @@ tags:
   - "少步生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/large_scale_diffusion_distillation_via_score-regularized_continuous-time_consist/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/large_scale_diffusion_distillation_via_score-regularized_continuous-time_consist/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Large Scale Diffusion Distillation via Score-Regularized Continuous-Time Consistency
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.08431](https://arxiv.org/abs/2510.08431)  
 **代码**: [项目页](https://research.nvidia.com/labs/dir/rcm)  
 **领域**: 图像生成  
-**关键词**: 连续时间一致性模型, Score蒸馏, 大规模蒸馏, JVP, 少步生成
+**关键词**: 连续时间一致性模型, Score蒸馏, 大规模蒸馏, JVP, 少步生成  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/large_scale_diffusion_distillation_via_score-regularized_continuous-time_consist/](https://papernotes.org/ICLR2026/image_generation/large_scale_diffusion_distillation_via_score-regularized_continuous-time_consist/)  
 
 ## 一句话总结
 提出 rCM（score-regularized continuous-time consistency model），首次将连续时间一致性蒸馏扩展到 14B 参数的文生图/视频模型，通过结合前向散度（一致性）和反向散度（score蒸馏），在保持多样性的同时匹配 DMD2 的质量，实现 15-50× 加速。

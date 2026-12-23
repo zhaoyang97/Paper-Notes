@@ -13,13 +13,17 @@ tags:
   - "超网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/medical_imaging/diyhealth_suite_dataset_model_and_benchmark_for_health_management_at_home/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/diyhealth_suite_dataset_model_and_benchmark_for_health_management_at_home/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DIYHealth Suite: Dataset, Model, and Benchmark for Health Management at Home
 
 **会议**: ICML 2026  
 **arXiv**: [2606.07542](https://arxiv.org/abs/2606.07542)  
 **代码**: 待确认  
 **领域**: 医学图像 / AI for Healthcare  
-**关键词**: 家庭健康管理, 多模态数据集, 参数高效微调, MoE-LoRA, 超网络
+**关键词**: 家庭健康管理, 多模态数据集, 参数高效微调, MoE-LoRA, 超网络  
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/diyhealth_suite_dataset_model_and_benchmark_for_health_management_at_home/](https://papernotes.org/ICML2026/medical_imaging/diyhealth_suite_dataset_model_and_benchmark_for_health_management_at_home/)  
 
 ## 一句话总结
 针对"在家自己管健康"（Diagnosis-It-Yourself）这一被现有医疗大模型忽视的场景，本文一口气交付了数据集（DIYHealth-900K，90 万条多模态家庭健康问答）、模型（DIYHealthGPT，核心是新提出的 H2LoRA 参数高效微调机制）、基准（DIYHealthBench，首个覆盖 11 项家庭健康任务的评测），在通用与医疗专用基线上都取得 SOTA。

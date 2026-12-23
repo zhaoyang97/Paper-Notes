@@ -13,13 +13,17 @@ tags:
   - "自条件评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/flownar_scalable_streaming_narration_for_long-form_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/flownar_scalable_streaming_narration_for_long-form_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowNar: Scalable Streaming Narration for Long-Form Videos
 
 **会议**: ICML 2026  
 **arXiv**: [2606.00620](https://arxiv.org/abs/2606.00620)  
 **代码**: https://github.com/zeyun-zhong/FlowNar (有)  
 **领域**: 视频理解 / 多模态VLM / 流式视频  
-**关键词**: 流式视频解说, KV 缓存裁剪, 线性注意力, 长视频理解, 自条件评测
+**关键词**: 流式视频解说, KV 缓存裁剪, 线性注意力, 长视频理解, 自条件评测  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/flownar_scalable_streaming_narration_for_long-form_videos/](https://papernotes.org/ICML2026/multimodal_vlm/flownar_scalable_streaming_narration_for_long-form_videos/)  
 
 ## 一句话总结
 FlowNar 通过"段末清空视觉 KV 缓存 + 用门控线性注意力把历史视觉信息压成定长记忆 token"的组合，让流式视频解说模型在显存与计算上保持常数级开销，可处理 $10\times$ 更长的视频并取得 $3\times$ 吞吐，同时引入自条件评测协议揭示了基线方法在真实部署下被严重高估的现象。

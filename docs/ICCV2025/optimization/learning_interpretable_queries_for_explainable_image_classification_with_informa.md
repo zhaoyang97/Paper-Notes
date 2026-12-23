@@ -13,13 +13,17 @@ tags:
   - "查询字典优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/optimization/learning_interpretable_queries_for_explainable_image_classification_with_informa/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/optimization/learning_interpretable_queries_for_explainable_image_classification_with_informa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Interpretable Queries for Explainable Image Classification with Information Pursuit
 
 **会议**: ICCV 2025  
 **arXiv**: [2312.11548](https://arxiv.org/abs/2312.11548)  
 **代码**: 无  
 **领域**: 可解释人工智能 / 图像分类  
-**关键词**: 可解释分类, 信息追踪, 稀疏字典学习, CLIP, 查询字典优化
+**关键词**: 可解释分类, 信息追踪, 稀疏字典学习, CLIP, 查询字典优化  
+**网页版**: [https://papernotes.org/ICCV2025/optimization/learning_interpretable_queries_for_explainable_image_classification_with_informa/](https://papernotes.org/ICCV2025/optimization/learning_interpretable_queries_for_explainable_image_classification_with_informa/)  
 
 ## 一句话总结
 

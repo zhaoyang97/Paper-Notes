@@ -14,6 +14,9 @@ tags:
   - "multilingualism"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/from_concepts_to_components_concept-agnostic_attention_module_discovery_in_trans/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/from_concepts_to_components_concept-agnostic_attention_module_discovery_in_trans/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Concepts to Components: Concept-Agnostic Attention Module Discovery in Transformers
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [facebookresearch/Concept-Agnostic-Attention-Module-Discovery-in-Transformers](https://github.com/facebookresearch/Concept-Agnostic-Attention-Module-Discovery-in-Transformers)  
 **领域**: 机制可解释性 / 模型归因  
 **关键词**: attention head attribution, concept localization, residual stream, scalar intervention, jailbreak, multilingualism  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/from_concepts_to_components_concept-agnostic_attention_module_discovery_in_trans/](https://papernotes.org/ICLR2026/interpretability/from_concepts_to_components_concept-agnostic_attention_module_discovery_in_trans/)  
 
 ## 一句话总结
 把任意复杂"概念"抽象成一个向量，用它和每个注意力头输出做余弦相似度、取 TopK 头组成"概念模块"，再用单个标量缩放该模块的输出强度，就能定位并放大/抑制语言与视觉 Transformer 里的安全、推理、多语言、图像识别等概念。

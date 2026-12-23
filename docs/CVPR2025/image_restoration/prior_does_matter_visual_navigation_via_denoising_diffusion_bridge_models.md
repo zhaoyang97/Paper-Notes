@@ -13,13 +13,17 @@ tags:
   - "去噪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_restoration/prior_does_matter_visual_navigation_via_denoising_diffusion_bridge_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/prior_does_matter_visual_navigation_via_denoising_diffusion_bridge_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prior Does Matter: Visual Navigation via Denoising Diffusion Bridge Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.10041](https://arxiv.org/abs/2504.10041)  
 **代码**: [https://github.com/hren20/NaiviBridger](https://github.com/hren20/NaiviBridger)  
 **领域**: 图像复原  
-**关键词**: 扩散桥模型, 视觉导航, 模仿学习, 先验动作, 去噪
+**关键词**: 扩散桥模型, 视觉导航, 模仿学习, 先验动作, 去噪  
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/prior_does_matter_visual_navigation_via_denoising_diffusion_bridge_models/](https://papernotes.org/CVPR2025/image_restoration/prior_does_matter_visual_navigation_via_denoising_diffusion_bridge_models/)  
 
 ## 一句话总结
 

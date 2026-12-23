@@ -12,13 +12,17 @@ tags:
   - "临床决策支持"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/clinician-in-the-loop_smart_home_system_to_detect_urinary_tract_infection_flare-/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/clinician-in-the-loop_smart_home_system_to_detect_urinary_tract_infection_flare-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Clinician-in-the-Loop Smart Home System to Detect Urinary Tract Infection Flare-Ups via Uncertainty-Aware Decision Support
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.18334](https://arxiv.org/abs/2511.18334)  
 **代码**: 无  
 **领域**: 其他（智能医疗/不确定性量化）  
-**关键词**: 智能家居, 尿路感染检测, 不确定性量化, 共形预测, 临床决策支持
+**关键词**: 智能家居, 尿路感染检测, 不确定性量化, 共形预测, 临床决策支持  
+**网页版**: [https://papernotes.org/AAAI2026/others/clinician-in-the-loop_smart_home_system_to_detect_urinary_tract_infection_flare-/](https://papernotes.org/AAAI2026/others/clinician-in-the-loop_smart_home_system_to_detect_urinary_tract_infection_flare-/)  
 
 ## 一句话总结
 

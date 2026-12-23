@@ -13,13 +13,17 @@ tags:
   - "光流对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/streaming_diffusion_model_for_fast_infrared_and_visible_video_fusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/streaming_diffusion_model_for_fast_infrared_and_visible_video_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Streaming Diffusion Model for Fast Infrared and Visible Video Fusion
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Streaming_Diffusion_Model_for_Fast_Infrared_and_Visible_Video_Fusion_CVPR_2026_paper.html)  
 **代码**: https://github.com/DandanYoung/SDMFusion (有)  
 **领域**: 扩散模型 / 红外可见光视频融合 / 低层视觉  
-**关键词**: 视频融合, 一步扩散, 流式记忆, 时序一致性, 光流对齐
+**关键词**: 视频融合, 一步扩散, 流式记忆, 时序一致性, 光流对齐  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/streaming_diffusion_model_for_fast_infrared_and_visible_video_fusion/](https://papernotes.org/CVPR2026/image_generation/streaming_diffusion_model_for_fast_infrared_and_visible_video_fusion/)  
 
 ## 一句话总结
 SDMFusion 把预训练扩散模型蒸成「一步采样 + 流式记忆」的框架来做红外-可见光视频融合：用单步残差采样换取实时速度、用光流对齐的记忆单元加门控时序聚合 adapter 保证帧间连贯，并配一个时序一致性损失抑制闪烁与拖影，在四个 benchmark 上同时拿到 SOTA 质量和最快推理。

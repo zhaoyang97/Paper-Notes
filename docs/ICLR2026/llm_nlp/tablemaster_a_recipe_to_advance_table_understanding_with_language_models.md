@@ -13,12 +13,16 @@ tags:
   - "符号推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/tablemaster_a_recipe_to_advance_table_understanding_with_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/tablemaster_a_recipe_to_advance_table_understanding_with_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TableMaster: A Recipe to Advance Table Understanding with Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YyPZPrPjQD](https://openreview.net/forum?id=YyPZPrPjQD)  
 **领域**: NLP理解 / 表格推理  
-**关键词**: 表格理解, 聚焦子表, 表格口语化, 自适应推理, 符号推理
+**关键词**: 表格理解, 聚焦子表, 表格口语化, 自适应推理, 符号推理  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/tablemaster_a_recipe_to_advance_table_understanding_with_language_models/](https://papernotes.org/ICLR2026/llm_nlp/tablemaster_a_recipe_to_advance_table_understanding_with_language_models/)  
 
 ## 一句话总结
 TableMaster 先把表格的"结构特征"系统拆成四类挑战，再针对性地给出"构建聚焦子表 + 口语化补语义 + 自适应在文本/符号推理间切换 + 文本引导符号推理"四味配方，串成一个无需微调的三阶段框架，在 WikiTQ 上用 GPT-4o-mini 把准确率从 64.73% 推到 78.13%。

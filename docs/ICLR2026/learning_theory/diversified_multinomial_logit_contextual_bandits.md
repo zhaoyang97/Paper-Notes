@@ -15,13 +15,17 @@ tags:
   - "UCB"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/diversified_multinomial_logit_contextual_bandits/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/diversified_multinomial_logit_contextual_bandits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diversified Multinomial Logit Contextual Bandits
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=swwelQtLRn](https://openreview.net/forum?id=swwelQtLRn)  
 **代码**: 待确认  
 **领域**: 学习理论 / 在线学习 / 组合 bandit  
-**关键词**: MNL bandit, 多样性, 子模函数, 近似 regret, UCB
+**关键词**: MNL bandit, 多样性, 子模函数, 近似 regret, UCB  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/diversified_multinomial_logit_contextual_bandits/](https://papernotes.org/ICLR2026/learning_theory/diversified_multinomial_logit_contextual_bandits/)  
 
 ## 一句话总结
 本文把"组合多样性"直接嵌进 MNL（多项 logit）选择概率里，提出 DMNL 上下文 bandit 模型，并设计了一个不依赖黑盒优化预言机的白盒 UCB 算法 OFU-DMNL，用逐项贪心构造组合，在 $O(NK)$ 单轮开销下证明了至少 $(1-\frac{1}{e+1})$ 的近似 regret 界 $\tilde{O}(d\sqrt{T/K})$。

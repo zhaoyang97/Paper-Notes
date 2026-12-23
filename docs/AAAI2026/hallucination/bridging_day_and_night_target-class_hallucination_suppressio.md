@@ -13,13 +13,17 @@ tags:
   - "原型对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/hallucination/bridging_day_and_night_target-class_hallucination_suppressio/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/hallucination/bridging_day_and_night_target-class_hallucination_suppressio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Day and Night: Target-Class Hallucination Suppression in Unpaired Image Translation
 
 **会议**: AAAI 2026 (Oral)  
 **arXiv**: [2602.15383](https://arxiv.org/abs/2602.15383)  
 **代码**: 暂无  
 **领域**: 幻觉检测  
-**关键词**: 日夜转换, 幻觉抑制, Schrödinger Bridge, SAM2伪标签, 原型对比学习
+**关键词**: 日夜转换, 幻觉抑制, Schrödinger Bridge, SAM2伪标签, 原型对比学习  
+**网页版**: [https://papernotes.org/AAAI2026/hallucination/bridging_day_and_night_target-class_hallucination_suppressio/](https://papernotes.org/AAAI2026/hallucination/bridging_day_and_night_target-class_hallucination_suppressio/)  
 
 ## 一句话总结
 首次系统性解决无配对日→夜图像翻译中的"目标类幻觉"问题，通过双头判别器（风格头+SAM2伪标签分割头）检测幻觉 + 类原型对比学习抑制幻觉，在BDD100K日夜域适应检测上将mAP从15.08提升到17.40（+15.5%），交通灯AP提升31.7%。

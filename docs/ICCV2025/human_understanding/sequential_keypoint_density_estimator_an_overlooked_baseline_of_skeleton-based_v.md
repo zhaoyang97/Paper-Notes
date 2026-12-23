@@ -7,6 +7,9 @@ tags:
   - "人体理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/human_understanding/sequential_keypoint_density_estimator_an_overlooked_baseline_of_skeleton-based_v/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/sequential_keypoint_density_estimator_an_overlooked_baseline_of_skeleton-based_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sequential Keypoint Density Estimator: An Overlooked Baseline of Skeleton-Based Video Anomaly Detection
 
 - **会议**: ICCV 2025
@@ -14,6 +17,7 @@ tags:
 - **代码**: https://github.com/adelic99/seeker
 - **领域**: 人体理解
 - **关键词**: 视频异常检测, 骨架序列, 自回归密度估计, 关键点级别, 高斯分布
+- **网页版**: [https://papernotes.org/ICCV2025/human_understanding/sequential_keypoint_density_estimator_an_overlooked_baseline_of_skeleton-based_v/](https://papernotes.org/ICCV2025/human_understanding/sequential_keypoint_density_estimator_an_overlooked_baseline_of_skeleton-based_v/)
 
 ## 一句话总结
 

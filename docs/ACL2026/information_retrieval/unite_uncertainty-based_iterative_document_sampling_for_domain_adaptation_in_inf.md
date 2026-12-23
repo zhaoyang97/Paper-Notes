@@ -13,13 +13,17 @@ tags:
   - "BEIR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/unite_uncertainty-based_iterative_document_sampling_for_domain_adaptation_in_inf/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/unite_uncertainty-based_iterative_document_sampling_for_domain_adaptation_in_inf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UnIte: Uncertainty-based Iterative Document Sampling for Domain Adaptation in Information Retrieval
 
 **会议**: ACL2026 Findings  
 **arXiv**: [2604.25142](https://arxiv.org/abs/2604.25142)  
 **代码**: https://github.com/ldilab/UnIte  
 **领域**: 信息检索  
-**关键词**: 无监督领域适配, 文档采样, 检索增强, 不确定性估计, BEIR
+**关键词**: 无监督领域适配, 文档采样, 检索增强, 不确定性估计, BEIR  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/unite_uncertainty-based_iterative_document_sampling_for_domain_adaptation_in_inf/](https://papernotes.org/ACL2026/information_retrieval/unite_uncertainty-based_iterative_document_sampling_for_domain_adaptation_in_inf/)  
 
 ## 一句话总结
 UnIte 把神经检索器的无监督领域适配瓶颈从“生成更多伪查询”转向“更聪明地选文档”，先用 aleatoric uncertainty 过滤低密度噪声文档，再用随模型训练动态变化的 epistemic uncertainty 迭代采样高价值文档，在 BEIR 大语料上用更少伪查询稳定超过 DUQGen。

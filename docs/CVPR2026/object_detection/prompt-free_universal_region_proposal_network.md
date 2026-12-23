@@ -13,13 +13,17 @@ tags:
   - "开放世界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/prompt-free_universal_region_proposal_network/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/prompt-free_universal_region_proposal_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prompt-Free Universal Region Proposal Network
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.17554](https://arxiv.org/abs/2603.17554)  
 **代码**: [GitHub](https://github.com/tangqh03/PF-RPN)  
 **领域**: 目标检测  
-**关键词**: 区域提案, 无提示检测, 零样本泛化, 可学习嵌入, 开放世界
+**关键词**: 区域提案, 无提示检测, 零样本泛化, 可学习嵌入, 开放世界  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/prompt-free_universal_region_proposal_network/](https://papernotes.org/CVPR2026/object_detection/prompt-free_universal_region_proposal_network/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "机器人安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/phantom_menace_exploring_and_enhancing_the_robustness_of_vla_models_against_phys/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/phantom_menace_exploring_and_enhancing_the_robustness_of_vla_models_against_phys/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Phantom Menace: Exploring and Enhancing the Robustness of VLA Models Against Physical Sensor Attacks
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.10008](https://arxiv.org/abs/2511.10008)  
 **代码**: [https://github.com/ZJUshine/Phantom-Menace](https://github.com/ZJUshine/Phantom-Menace)  
 **领域**: 多模态VLM  
-**关键词**: VLA模型安全, 物理传感器攻击, 鲁棒性评估, 对抗训练, 机器人安全
+**关键词**: VLA模型安全, 物理传感器攻击, 鲁棒性评估, 对抗训练, 机器人安全  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/phantom_menace_exploring_and_enhancing_the_robustness_of_vla_models_against_phys/](https://papernotes.org/AAAI2026/multimodal_vlm/phantom_menace_exploring_and_enhancing_the_robustness_of_vla_models_against_phys/)  
 
 ## 一句话总结
 本文首次系统研究Vision-Language-Action（VLA）模型面对物理传感器攻击的安全性，提出"Real-Sim-Real"框架评估六种摄像头攻击和两种麦克风攻击对四个VLA模型的影响，发现所有VLA模型均存在严重脆弱性，并提出基于对抗训练的防御方法将中等强度攻击下的性能提升高达60%。

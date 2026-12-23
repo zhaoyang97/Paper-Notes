@@ -12,13 +12,17 @@ tags:
   - "超导纳米线"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/others/image_reconstruction_from_readout-multiplexed_single-photon_detector_arrays/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/others/image_reconstruction_from_readout-multiplexed_single-photon_detector_arrays/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Image Reconstruction from Readout-Multiplexed Single-Photon Detector Arrays
 
 **会议**: CVPR 2025  
 **arXiv**: [2312.02971](https://arxiv.org/abs/2312.02971)  
 **代码**: 无  
 **领域**: 计算成像 / 目标检测  
-**关键词**: 单光子探测器, 读出复用, 图像重建, 多光子估计, 超导纳米线
+**关键词**: 单光子探测器, 读出复用, 图像重建, 多光子估计, 超导纳米线  
+**网页版**: [https://papernotes.org/CVPR2025/others/image_reconstruction_from_readout-multiplexed_single-photon_detector_arrays/](https://papernotes.org/CVPR2025/others/image_reconstruction_from_readout-multiplexed_single-photon_detector_arrays/)  
 
 ## 一句话总结
 本文将行列读出复用的单光子探测器阵列中的多光子碰巧分辨问题形式化为逆成像问题，提出了一种概率性的多光子估计器（Multiphoton Estimator），能够解析最多4个同时入射的光子的空间位置，在32×32阵列上相比传统方法提升3-4 dB PSNR，并将所需帧数减少约4倍。

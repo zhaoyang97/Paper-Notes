@@ -13,13 +13,17 @@ tags:
   - "困难场景"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/robotron-sim_improving_real-world_driving_via_simulated_hard-case/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/robotron-sim_improving_real-world_driving_via_simulated_hard-case/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoboTron-Sim: Improving Real-World Driving via Simulated Hard-Case
 
 **会议**: ICCV2025  
 **arXiv**: [2508.04642](https://arxiv.org/abs/2508.04642)  
 **代码**: [项目页面](https://stars79689.github.io/RoboTron-Sim)  
 **领域**: 自动驾驶/Sim2Real  
-**关键词**: 端到端自动驾驶, Sim2Real迁移, 多模态大语言模型, 仿真数据增强, 困难场景
+**关键词**: 端到端自动驾驶, Sim2Real迁移, 多模态大语言模型, 仿真数据增强, 困难场景  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/robotron-sim_improving_real-world_driving_via_simulated_hard-case/](https://papernotes.org/ICCV2025/autonomous_driving/robotron-sim_improving_real-world_driving_via_simulated_hard-case/)  
 
 ## 一句话总结
 提出RoboTron-Sim框架，通过构建困难场景仿真数据集HASS、场景感知提示工程SPE和图像到自车编码器I2E，使MLLM有效利用仿真困难案例提升真实世界自动驾驶性能，在nuScenes困难场景下L2距离降低~48%、碰撞率降低~46%，达到开环规划SOTA。

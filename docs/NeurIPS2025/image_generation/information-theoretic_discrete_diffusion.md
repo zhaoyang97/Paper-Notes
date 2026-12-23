@@ -14,13 +14,17 @@ tags:
   - "I-MMSE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/information-theoretic_discrete_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/information-theoretic_discrete_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Information-Theoretic Discrete Diffusion
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.24088](https://arxiv.org/abs/2510.24088)  
 **代码**: [github.com/Dongjae0324/infodis](https://github.com/Dongjae0324/infodis)  
 **领域**: 生成模型理论/离散扩散  
-**关键词**: 离散扩散模型, 信息论, 似然估计, 分数匹配, masked diffusion, I-MMSE
+**关键词**: 离散扩散模型, 信息论, 似然估计, 分数匹配, masked diffusion, I-MMSE  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/information-theoretic_discrete_diffusion/](https://papernotes.org/NeurIPS2025/image_generation/information-theoretic_discrete_diffusion/)  
 
 ## 一句话总结
 将连续扩散中经典的 I-MMSE 恒等式推广到离散域，建立 I-MDSE 和 I-MDCE 关系——证明 DSE/DCE 损失不仅是变分上界而是对数似然的**精确分解**，并由此推导出 time-free 公式、条件似然估计和耦合似然比估计器，在 LLaDA 等大模型上验证了低方差和 OOD 检测能力。

@@ -13,6 +13,9 @@ tags:
   - "异常定位与理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/video_understanding/a_unified_reasoning_framework_for_holistic_zeroshot_video_an/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/a_unified_reasoning_framework_for_holistic_zeroshot_video_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Unified Reasoning Framework for Holistic Zero-Shot Video Anomaly Analysis
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://rathgrith.github.io/Unified_Frame_VAA/](https://rathgrith.github.io/Unified_Frame_VAA/)  
 **领域**: 可解释性  
 **关键词**: 视频异常检测, 零样本, 链式推理, VLM, 异常定位与理解  
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/a_unified_reasoning_framework_for_holistic_zeroshot_video_an/](https://papernotes.org/NeurIPS2025/video_understanding/a_unified_reasoning_framework_for_holistic_zeroshot_video_an/)  
 
 ## 一句话总结
 提出一个完全零样本、无需训练的视频异常分析框架，通过Intra-Task Reasoning（置信度门控的自我精化）和Inter-Task Chaining（从时序检测到空间定位到语义理解的级联prompt传递），在4个benchmark上全面超越先前零样本方法4-6% AUC。

@@ -13,13 +13,17 @@ tags:
   - "SimSiam"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/time_series/c3rl_rethinking_the_combination_of_channel-independence_and_channel-mixing_from_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/c3rl_rethinking_the_combination_of_channel-independence_and_channel-mixing_from_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # C3RL: Rethinking the Combination of Channel-independence and Channel-mixing from Representation Learning
 
 **会议**: AAAI 2026  
 **arXiv**: [2507.17454](https://arxiv.org/abs/2507.17454)  
 **代码**: [https://github.com/SSMa913/NICLab-C3RL](https://github.com/SSMa913/NICLab-C3RL)  
 **领域**: 时间序列预测  
-**关键词**: 多变量时序预测, 通道独立, 通道混合, 对比学习, SimSiam
+**关键词**: 多变量时序预测, 通道独立, 通道混合, 对比学习, SimSiam  
+**网页版**: [https://papernotes.org/AAAI2026/time_series/c3rl_rethinking_the_combination_of_channel-independence_and_channel-mixing_from_/](https://papernotes.org/AAAI2026/time_series/c3rl_rethinking_the_combination_of_channel-independence_and_channel-mixing_from_/)  
 
 ## 一句话总结
 提出 C3RL，基于 SimSiam 对比学习框架将通道独立（CI）和通道混合（CM）策略视为同一数据的两个转置视图构建正样本对，通过孪生网络联合表示学习和预测学习，将 CI 模型的最佳性能率从 43.6% 提升到 81.4%，CM 模型从 23.8% 提升到 76.3%。

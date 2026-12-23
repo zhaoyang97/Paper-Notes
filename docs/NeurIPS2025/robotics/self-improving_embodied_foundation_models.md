@@ -13,13 +13,17 @@ tags:
   - "机器人操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/self-improving_embodied_foundation_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/self-improving_embodied_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Improving Embodied Foundation Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.15155](https://arxiv.org/abs/2509.15155)  
 **代码**: 暂无  
 **领域**: 强化学习  
-**关键词**: 具身基础模型, 自我改进, 强化学习后训练, Steps-to-go预测, 机器人操作
+**关键词**: 具身基础模型, 自我改进, 强化学习后训练, Steps-to-go预测, 机器人操作  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/self-improving_embodied_foundation_models/](https://papernotes.org/NeurIPS2025/robotics/self-improving_embodied_foundation_models/)  
 
 ## 一句话总结
 本文提出一种面向具身基础模型的两阶段后训练方法：第一阶段通过行为克隆和 steps-to-go 预测进行监督微调，第二阶段利用 steps-to-go 预测生成的自奖励函数和成功检测器实现在线 RL 自我改进，仅需 1-3% 额外数据即可实现 1.5x 以上的成功率提升，并首次展示了机器人自主学习超出模仿数据分布之外的新技能。

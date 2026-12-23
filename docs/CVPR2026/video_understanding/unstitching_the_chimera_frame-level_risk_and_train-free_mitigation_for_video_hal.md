@@ -13,12 +13,16 @@ tags:
   - "风险估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/unstitching_the_chimera_frame-level_risk_and_train-free_mitigation_for_video_hal/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/unstitching_the_chimera_frame-level_risk_and_train-free_mitigation_for_video_hal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unstitching the Chimera: Frame-Level Risk and Train-Free Mitigation for Video Hallucination
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Unstitching_the_Chimera_Frame-Level_Risk_and_Train-Free_Mitigation_for_Video_CVPR_2026_paper.html)  
 **领域**: 视频理解 / 多模态VLM / 幻觉缓解  
-**关键词**: 视频幻觉、奇美拉幻觉、免训练干预、注意力路由、风险估计
+**关键词**: 视频幻觉、奇美拉幻觉、免训练干预、注意力路由、风险估计  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/unstitching_the_chimera_frame-level_risk_and_train-free_mitigation_for_video_hal/](https://papernotes.org/CVPR2026/video_understanding/unstitching_the_chimera_frame-level_risk_and_train-free_mitigation_for_video_hal/)  
 
 ## 一句话总结
 本文从「帧」而非「token」的视角刻画了一种被忽视的视频幻觉——**奇美拉幻觉（Chimera Hallucination）**：模型把视频里真实存在但不属于同一事件链的片段拼成一个虚假的连续叙事；为此提出单次前向、无需参考的风险指标 CH-Risk 来量化这种风险，并用免训练的两阶段干预 CH-M（片段路由 sSAFR + 残差 token 校准 RTC）在高风险样本上纠偏，在 9 个 benchmark、6 个 VideoLLM 上以 <5% 延迟、<2.5% 显存、≈1% FLOPs 的代价稳定降低幻觉、提升准确率。

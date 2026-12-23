@@ -13,6 +13,9 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/aegis_automated_error_generation_and_attribution_for_multi-agent_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/aegis_automated_error_generation_and_attribution_for_multi-agent_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aegis: Automated Error Generation and Attribution for Multi-Agent Systems
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 开源（论文承诺释放全部 code/data/models）  
 **领域**: LLM Agent  
 **关键词**: 多智能体系统, 错误归因, 自动数据合成, 错误注入, 对比学习  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/aegis_automated_error_generation_and_attribution_for_multi-agent_systems/](https://papernotes.org/ICLR2026/llm_agent/aegis_automated_error_generation_and_attribution_for_multi-agent_systems/)  
 
 ## 一句话总结
 Aegis 用一个 LLM 操纵器把成功的多智能体轨迹"主动注入"成带标签的失败轨迹，自动造出 9,533 条标注了"出错智能体 + 错误模式"的数据，从而把昂贵的人工标注瓶颈变成可规模化的工程问题，并支持 SFT / RL / 对比学习三种范式训练错误归因模型。

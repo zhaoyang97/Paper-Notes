@@ -13,13 +13,17 @@ tags:
   - "NDS"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/semi-supervised_noise_adaptation_transferring_knowledge_from_noise_domain/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/semi-supervised_noise_adaptation_transferring_knowledge_from_noise_domain/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semi-Supervised Noise Adaptation: Transferring Knowledge from Noise Domain
 
 **会议**: ICML 2026  
 **arXiv**: [2606.00558](https://arxiv.org/abs/2606.00558)  
 **代码**: https://github.com/AIResearch-Group/SSNA  
 **领域**: 迁移学习 / 半监督学习  
-**关键词**: 半监督噪声适应, 替代源域, 泛化界, 域对齐, NDS
+**关键词**: 半监督噪声适应, 替代源域, 泛化界, 域对齐, NDS  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/semi-supervised_noise_adaptation_transferring_knowledge_from_noise_domain/](https://papernotes.org/ICML2026/learning_theory/semi-supervised_noise_adaptation_transferring_knowledge_from_noise_domain/)  
 
 ## 一句话总结
 作者把"从高斯噪声生成的合成域"当作半监督迁移学习里的替代源域，先证明这种"无语义但有判别结构"的噪声能给目标域带来可量化的泛化界改进，再用三损失的 Noise Adaptation Framework（NAF）联合优化两域风险与分布差异，使 CIFAR-10 上 4-shot ResNet-18 比 ERM 提升 12.35%。

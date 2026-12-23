@@ -13,13 +13,17 @@ tags:
   - "evidence-driven"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/dynamic_knowledge_integration_for_evidence-driven_counter-argument_generation_wi/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/dynamic_knowledge_integration_for_evidence-driven_counter-argument_generation_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Knowledge Integration for Evidence-Driven Counter-Argument Generation with Large Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2503.05328](https://arxiv.org/abs/2503.05328)  
 **代码**: [https://github.com/anaryegen/counter-argument-generation](https://github.com/anaryegen/counter-argument-generation)  
 **领域**: LLM/NLP - 论辩生成  
-**关键词**: counter-argument, dynamic knowledge retrieval, LLM-as-Judge, argumentation, evidence-driven
+**关键词**: counter-argument, dynamic knowledge retrieval, LLM-as-Judge, argumentation, evidence-driven  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/dynamic_knowledge_integration_for_evidence-driven_counter-argument_generation_wi/](https://papernotes.org/ACL2025/llm_nlp/dynamic_knowledge_integration_for_evidence-driven_counter-argument_generation_wi/)  
 
 ## 一句话总结
 提出动态网络知识检索框架来增强 LLM 的反驳论证生成质量，构建了长度适中的新评估数据集（150对），并用 LLM-as-a-Judge 评估方法取代传统参考度量，实验证明外部知识集成显著提升了生成质量的相关性、说服力和事实性。

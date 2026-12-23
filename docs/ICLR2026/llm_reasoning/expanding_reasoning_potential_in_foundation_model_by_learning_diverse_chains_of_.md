@@ -15,6 +15,9 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/expanding_reasoning_potential_in_foundation_model_by_learning_diverse_chains_of_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/expanding_reasoning_potential_in_foundation_model_by_learning_diverse_chains_of_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Expanding Reasoning Potential in Foundation Model by Learning Diverse Chains of Thought Patterns
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [rc314159-creator/CoTP](https://github.com/rc314159-creator/CoTP)  
 **领域**: LLM 推理 / 中训练数据筛选  
 **关键词**: Chain-of-Thought、推理潜力、中训练（mid-training）、数据筛选、推理模式、Dynamic Time Warping、强化学习  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/expanding_reasoning_potential_in_foundation_model_by_learning_diverse_chains_of_/](https://papernotes.org/ICLR2026/llm_reasoning/expanding_reasoning_potential_in_foundation_model_by_learning_diverse_chains_of_/)  
 
 ## 一句话总结
 本文首次把基座模型的"推理潜力"形式化为"答对一题所需独立尝试次数的倒数"，并提出 CoTP 框架——从 CoT 序列里抽象出原子级推理模式，用"推理模式链 + token 熵链"的双粒度加权 DTW 距离，从海量数据池中精选与高价值核心集对齐的长 CoT 数据，仅用 10B token 就让 85A6B MoE 模型在 AIME 上提升 9.58%、把下游 RL 上限抬高 7.81%。

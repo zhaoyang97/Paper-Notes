@@ -13,13 +13,17 @@ tags:
   - "噪声鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/parenting_optimizing_knowledge_selection_of_retrievalaugmented/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/parenting_optimizing_knowledge_selection_of_retrievalaugmented/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parenting: Optimizing Knowledge Selection of Retrieval-Augmented Language Models with Parameter Decoupling and Tailored Tuning
 
 **会议**: ACL 2025  
 **arXiv**: [2410.10360](https://arxiv.org/abs/2410.10360)  
 **代码**: [GitHub](https://github.com/Nostradamus4869/Parenting)  
 **领域**: 检索增强生成 / 知识冲突  
-**关键词**: RAG, 参数解耦, 知识选择, 上下文遵循, 噪声鲁棒性
+**关键词**: RAG, 参数解耦, 知识选择, 上下文遵循, 噪声鲁棒性  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/parenting_optimizing_knowledge_selection_of_retrievalaugmented/](https://papernotes.org/ACL2025/information_retrieval/parenting_optimizing_knowledge_selection_of_retrievalaugmented/)  
 
 ## 一句话总结
 

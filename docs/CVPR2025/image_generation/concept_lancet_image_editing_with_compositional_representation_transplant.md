@@ -13,13 +13,17 @@ tags:
   - "编辑强度校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/concept_lancet_image_editing_with_compositional_representation_transplant/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/concept_lancet_image_editing_with_compositional_representation_transplant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Concept Lancet: Image Editing with Compositional Representation Transplant
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.02828](https://arxiv.org/abs/2504.02828)  
 **代码**: [https://peterljq.github.io/project/colan](https://peterljq.github.io/project/colan) (项目页 + CoLan-150K 数据集)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 图像编辑, 概念移植, 稀疏分解, 零样本即插即用, 编辑强度校准
+**关键词**: 图像编辑, 概念移植, 稀疏分解, 零样本即插即用, 编辑强度校准  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/concept_lancet_image_editing_with_compositional_representation_transplant/](https://papernotes.org/CVPR2025/image_generation/concept_lancet_image_editing_with_compositional_representation_transplant/)  
 
 ## 一句话总结
 提出 Concept Lancet (CoLan)，一种零样本即插即用的图像编辑框架，通过将源图像的隐表示稀疏分解为视觉概念向量的线性组合，然后根据编辑任务（替换/添加/删除）进行定制化概念移植，解决了编辑强度校准难题。

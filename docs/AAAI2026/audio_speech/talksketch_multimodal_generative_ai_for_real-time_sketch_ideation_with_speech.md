@@ -13,13 +13,17 @@ tags:
   - "创意支持工具"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/audio_speech/talksketch_multimodal_generative_ai_for_real-time_sketch_ideation_with_speech/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/talksketch_multimodal_generative_ai_for_real-time_sketch_ideation_with_speech/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TalkSketch: Multimodal Generative AI for Real-time Sketch Ideation with Speech
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.05817](https://arxiv.org/abs/2511.05817)  
 **代码**: 无  
 **领域**: 音频/语音  
-**关键词**: 多模态交互, 草图设计, 语音输入, 生成式AI, 创意支持工具
+**关键词**: 多模态交互, 草图设计, 语音输入, 生成式AI, 创意支持工具  
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/talksketch_multimodal_generative_ai_for_real-time_sketch_ideation_with_speech/](https://papernotes.org/AAAI2026/audio_speech/talksketch_multimodal_generative_ai_for_real-time_sketch_ideation_with_speech/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "MBR 解码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/code_intelligence/nemo_execution-aware_optimization_modeling_via_autonomous_coding_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/code_intelligence/nemo_execution-aware_optimization_modeling_via_autonomous_coding_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NEMO: Execution-Aware Optimization Modeling via Autonomous Coding Agents
 
 **会议**: ICML 2026  
 **arXiv**: [2601.21372](https://arxiv.org/abs/2601.21372)  
 **代码**: 数据/中间产物已发布在 [HuggingFace](https://huggingface.co/datasets/AnoushkaVyas/nemo-icml2026)（系统代码暂未开源）  
 **领域**: code intelligence / LLM Agent / 运筹优化  
-**关键词**: 自动优化建模、自治编码代理(ACA)、执行感知验证、模拟器-优化器闭环、MBR 解码
+**关键词**: 自动优化建模、自治编码代理(ACA)、执行感知验证、模拟器-优化器闭环、MBR 解码  
+**网页版**: [https://papernotes.org/ICML2026/code_intelligence/nemo_execution-aware_optimization_modeling_via_autonomous_coding_agents/](https://papernotes.org/ICML2026/code_intelligence/nemo_execution-aware_optimization_modeling_via_autonomous_coding_agents/)  
 
 ## 一句话总结
 NEMO 把自治编码代理 (Autonomous Coding Agent, ACA) 当作和 LLM 同级的"一等抽象"来调用，让独立生成的模拟器和优化器在共享沙箱里通过执行结果互相校验，再叠加多样性记忆检索与 MBR/自一致性解码，在 9 个优化建模基准上 8 个拿到 SOTA、最高领先 28 个百分点。

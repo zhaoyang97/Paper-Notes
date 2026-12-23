@@ -14,13 +14,17 @@ tags:
   - "综述"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/test-time_scaling_in_multimodal_foundation_models_a_comprehensive_survey_of_gene/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/test-time_scaling_in_multimodal_foundation_models_a_comprehensive_survey_of_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Scaling in Multimodal Foundation Models: A Comprehensive Survey of Generation and Reasoning
 
 **会议**: ACL 2026  
 **arXiv**: [2606.08231](https://arxiv.org/abs/2606.08231)  
 **代码**: 待确认  
 **领域**: 多模态VLM / 测试时扩展 / 综述 / 多模态推理 / 多模态生成  
-**关键词**: Test-Time Scaling, 多模态基础模型, 采样, 反馈, 搜索, 综述
+**关键词**: Test-Time Scaling, 多模态基础模型, 采样, 反馈, 搜索, 综述  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/test-time_scaling_in_multimodal_foundation_models_a_comprehensive_survey_of_gene/](https://papernotes.org/ACL2026/multimodal_vlm/test-time_scaling_in_multimodal_foundation_models_a_comprehensive_survey_of_gene/)  
 
 ## 一句话总结
 首篇专门面向**多模态基础模型（MFM）测试时扩展（TTS）**的综述：把"推理阶段动态分配算力"的各路方法统一成 $\pi^*=\arg\max_\pi \mathbb{E}[U(x,y)]$ s.t. 算力预算受限的框架，并归纳为**采样式 / 反馈式 / 搜索式**三大范式，覆盖多模态生成与推理两类任务，给出代表方法、基准与开放挑战的路线图。

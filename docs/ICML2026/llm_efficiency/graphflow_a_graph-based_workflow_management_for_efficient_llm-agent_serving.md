@@ -13,13 +13,17 @@ tags:
   - "拓扑感知状态管理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_efficiency/graphflow_a_graph-based_workflow_management_for_efficient_llm-agent_serving/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/graphflow_a_graph-based_workflow_management_for_efficient_llm-agent_serving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GraphFlow: A Graph-Based Workflow Management for Efficient LLM-Agent Serving
 
 **会议**: ICML 2026  
 **arXiv**: [2605.22566](https://arxiv.org/abs/2605.22566)  
 **代码**: 待确认  
 **领域**: LLM 效率 / Agent  
-**关键词**: LLM Agent 服务、工作流图、KV cache 复用、GNN 子图生成、拓扑感知状态管理
+**关键词**: LLM Agent 服务、工作流图、KV cache 复用、GNN 子图生成、拓扑感知状态管理  
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/graphflow_a_graph-based_workflow_management_for_efficient_llm-agent_serving/](https://papernotes.org/ICML2026/llm_efficiency/graphflow_a_graph-based_workflow_management_for_efficient_llm-agent_serving/)  
 
 ## 一句话总结
 GraphFlow 把多个 agent 工作流统一到一张全局操作 DAG（wGraph）上，用 GNN+MLP 按任务在线生成子图工作流，并通过"基底 KV + 稀疏前缀残差 + 路径剪枝"的差分缓存替代传统按工作流独立缓存，在 5 个推理/代码/QA benchmark 上平均提升 4.95pp 的同时把 KV 内存压到约 1/4。

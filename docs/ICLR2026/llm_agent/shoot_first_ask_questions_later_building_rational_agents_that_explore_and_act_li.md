@@ -13,13 +13,17 @@ tags:
   - "蒙特卡洛推断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/shoot_first_ask_questions_later_building_rational_agents_that_explore_and_act_li/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/shoot_first_ask_questions_later_building_rational_agents_that_explore_and_act_li/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Shoot First, Ask Questions Later? Building Rational Agents that Explore and Act Like People
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.20886](https://arxiv.org/abs/2510.20886)  
 **代码**: [项目页面](https://gabegrand.github.io/battleship)  
 **领域**: LLM智能体 / 认知科学  
-**关键词**: 信息搜索智能体, 贝叶斯实验设计, 语言模型推理, 探索-利用权衡, 蒙特卡洛推断
+**关键词**: 信息搜索智能体, 贝叶斯实验设计, 语言模型推理, 探索-利用权衡, 蒙特卡洛推断  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/shoot_first_ask_questions_later_building_rational_agents_that_explore_and_act_li/](https://papernotes.org/ICLR2026/llm_agent/shoot_first_ask_questions_later_building_rational_agents_that_explore_and_act_li/)  
 
 ## 一句话总结
 提出 Collaborative Battleship 任务评估语言模型的信息搜索能力，设计三种贝叶斯推断策略（Bayes-Q/M/D）增强 LM 的提问、行动和决策能力，使弱模型（Llama-4-Scout）以 GPT-5 约 1% 的成本达到超人表现（82% 胜率）。

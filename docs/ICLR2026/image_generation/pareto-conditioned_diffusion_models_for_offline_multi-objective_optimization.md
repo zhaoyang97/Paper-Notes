@@ -13,13 +13,17 @@ tags:
   - "参考方向"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/pareto-conditioned_diffusion_models_for_offline_multi-objective_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/pareto-conditioned_diffusion_models_for_offline_multi-objective_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pareto-Conditioned Diffusion Models for Offline Multi-Objective Optimization
 
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2602.00737](https://arxiv.org/abs/2602.00737)  
 **代码**: [GitHub](https://github.com/jatan12/PCD)  
 **领域**: 图像生成  
-**关键词**: 离线多目标优化, 条件扩散模型, Pareto 前沿, 无代理模型, 参考方向
+**关键词**: 离线多目标优化, 条件扩散模型, Pareto 前沿, 无代理模型, 参考方向  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/pareto-conditioned_diffusion_models_for_offline_multi-objective_optimization/](https://papernotes.org/ICLR2026/image_generation/pareto-conditioned_diffusion_models_for_offline_multi-objective_optimization/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "语义引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/interpretability/learning_visual_composition_through_improved_semantic_guidance/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/interpretability/learning_visual_composition_through_improved_semantic_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Visual Composition through Improved Semantic Guidance
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.15396](https://arxiv.org/abs/2412.15396)  
 **代码**: 无  
 **领域**: 可解释性  
-**关键词**: 视觉组合性, CLIP, 对比学习, 重标注, 语义引导
+**关键词**: 视觉组合性, CLIP, 对比学习, 重标注, 语义引导  
+**网页版**: [https://papernotes.org/CVPR2025/interpretability/learning_visual_composition_through_improved_semantic_guidance/](https://papernotes.org/CVPR2025/interpretability/learning_visual_composition_through_improved_semantic_guidance/)  
 
 ## 一句话总结
 

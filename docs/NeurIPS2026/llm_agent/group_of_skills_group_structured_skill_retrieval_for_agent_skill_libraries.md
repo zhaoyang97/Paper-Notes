@@ -13,13 +13,17 @@ tags:
   - "覆盖债务"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/group_of_skills_group_structured_skill_retrieval_for_agent_skill_libraries/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/group_of_skills_group_structured_skill_retrieval_for_agent_skill_libraries/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Group of Skills: Group-Structured Skill Retrieval for Agent Skill Libraries
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.06978](https://arxiv.org/abs/2605.06978)  
 **代码**: [https://anonymous.4open.science/r/Group-of-Skills-E861](https://anonymous.4open.science/r/Group-of-Skills-E861)  
 **领域**: LLM Agent  
-**关键词**: 智能体技能库, 技能检索, 组级检索, 执行契约, 覆盖债务
+**关键词**: 智能体技能库, 技能检索, 组级检索, 执行契约, 覆盖债务  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/group_of_skills_group_structured_skill_retrieval_for_agent_skill_libraries/](https://papernotes.org/NeurIPS2026/llm_agent/group_of_skills_group_structured_skill_retrieval_for_agent_skill_libraries/)  
 
 ## 一句话总结
 提出 GoSkills 推理期技能检索框架，将面向智能体的检索对象由离散原子技能或隐式依赖包转变为以锚点为核心、带有明确角色分工与执行契约的角色化技能组，在极小上下文预算下显著提升代码与交互任务的执行成功率与推理效率。

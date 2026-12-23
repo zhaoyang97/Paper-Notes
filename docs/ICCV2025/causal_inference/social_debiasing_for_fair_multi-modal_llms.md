@@ -13,13 +13,17 @@ tags:
   - "数据去偏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/causal_inference/social_debiasing_for_fair_multi-modal_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/causal_inference/social_debiasing_for_fair_multi-modal_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Social Debiasing for Fair Multi-modal LLMs
 
 **会议**: ICCV 2025  
 **arXiv**: [2408.06569](https://arxiv.org/abs/2408.06569)  
 **代码**: 有（项目页面）  
 **领域**: 因果推理 / 公平性  
-**关键词**: 社会偏见、多模态大模型、反刻板印象、公平性、数据去偏
+**关键词**: 社会偏见、多模态大模型、反刻板印象、公平性、数据去偏  
+**网页版**: [https://papernotes.org/ICCV2025/causal_inference/social_debiasing_for_fair_multi-modal_llms/](https://papernotes.org/ICCV2025/causal_inference/social_debiasing_for_fair_multi-modal_llms/)  
 
 ## 一句话总结
 

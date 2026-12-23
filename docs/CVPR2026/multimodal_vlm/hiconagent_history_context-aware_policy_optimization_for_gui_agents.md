@@ -13,13 +13,17 @@ tags:
   - "视觉历史压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/hiconagent_history_context-aware_policy_optimization_for_gui_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/hiconagent_history_context-aware_policy_optimization_for_gui_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiconAgent: History Context-aware Policy Optimization for GUI Agents
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_HiconAgent_History_Context-aware_Policy_Optimization_for_GUI_Agents_CVPR_2026_paper.html)  
 **代码**: https://github.com/JiuTian-VL/HiconAgent  
 **领域**: 多模态VLM / GUI Agent / 强化学习  
-**关键词**: GUI 智能体, 历史上下文, 强化微调, GRPO, 视觉历史压缩
+**关键词**: GUI 智能体, 历史上下文, 强化微调, GRPO, 视觉历史压缩  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/hiconagent_history_context-aware_policy_optimization_for_gui_agents/](https://papernotes.org/CVPR2026/multimodal_vlm/hiconagent_history_context-aware_policy_optimization_for_gui_agents/)  
 
 ## 一句话总结
 HiconAgent 用一套 History Context-aware Policy Optimization（HCPO）的强化微调框架训练 GUI 导航智能体：采样阶段动态变化历史长度让模型学会"按需用历史"，更新阶段把历史截图扔掉、只留历史动作 token 当锚点并用全历史分支对齐蒸馏；3B 模型在 GUI-Odyssey 上反超 GUI-R1-7B 步成功率 +11.32%，同时 FLOPs 降 60%、推理快 2.47×。

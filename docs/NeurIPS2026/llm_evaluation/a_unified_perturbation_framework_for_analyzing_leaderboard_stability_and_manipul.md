@@ -13,13 +13,17 @@ tags:
   - "操纵审计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_evaluation/a_unified_perturbation_framework_for_analyzing_leaderboard_stability_and_manipul/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/a_unified_perturbation_framework_for_analyzing_leaderboard_stability_and_manipul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Unified Perturbation Framework for Analyzing Leaderboard Stability and Manipulation
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.15761](https://arxiv.org/abs/2605.15761)  
 **OpenReview**: [https://openreview.net/forum?id=uUAHsLfCCm](https://openreview.net/forum?id=uUAHsLfCCm)  
 **领域**: LLM评测  
-**关键词**: 大语言模型评估, Bradley-Terry 模型, 影响函数, 排行榜鲁棒性, 操纵审计
+**关键词**: 大语言模型评估, Bradley-Terry 模型, 影响函数, 排行榜鲁棒性, 操纵审计  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/a_unified_perturbation_framework_for_analyzing_leaderboard_stability_and_manipul/](https://papernotes.org/NeurIPS2026/llm_evaluation/a_unified_perturbation_framework_for_analyzing_leaderboard_stability_and_manipul/)  
 
 ## 一句话总结
 基于影响函数与单步牛顿校正，统一对 Bradley-Terry 排行榜的增、删、翻转匹配及玩家移除进行扰动影响反向传播，实现对 Top-$k$、全局 Kendall's $\tau$ 与置信区间不确定性的稳定度审计与靶向操纵。

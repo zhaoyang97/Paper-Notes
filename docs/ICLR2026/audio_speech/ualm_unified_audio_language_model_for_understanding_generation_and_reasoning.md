@@ -13,13 +13,17 @@ tags:
   - "自反思"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/ualm_unified_audio_language_model_for_understanding_generation_and_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/ualm_unified_audio_language_model_for_understanding_generation_and_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UALM: Unified Audio Language Model for Understanding, Generation and Reasoning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TsdlOjcQNu](https://openreview.net/forum?id=TsdlOjcQNu)  
 **代码**: https://github.com/NVIDIA/audio-intelligence/tree/main/UALM  
 **领域**: 音频语音 / 多模态 / 统一生成理解  
-**关键词**: 统一音频语言模型, 文本到音频生成, 多模态推理, 音频 token, 自反思
+**关键词**: 统一音频语言模型, 文本到音频生成, 多模态推理, 音频 token, 自反思  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/ualm_unified_audio_language_model_for_understanding_generation_and_reasoning/](https://papernotes.org/ICLR2026/audio_speech/ualm_unified_audio_language_model_for_understanding_generation_and_reasoning/)  
 
 ## 一句话总结
 UALM 用单个自回归语言模型同时打通音频理解、文本到音频生成和多模态推理三件事——先证明纯 LM 直接预测音频 token 就能追平扩散模型的生成质量（UALM-Gen），再靠数据混合 + 模态对齐把三种能力塞进一个模型（UALM），最后让模型用「文字+音频交错」的思维链在生成前规划、生成后自听自评再重做（UALM-Reason）。

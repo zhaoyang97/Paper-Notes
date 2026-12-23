@@ -7,7 +7,12 @@ tags:
   - "视频生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_generation/leanvae_an_ultra-efficient_reconstruction_vae_for_video_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/leanvae_an_ultra-efficient_reconstruction_vae_for_video_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LeanVAE: An Ultra-Efficient Reconstruction VAE for Video Diffusion Models
+
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/leanvae_an_ultra-efficient_reconstruction_vae_for_video_diffusion_models/](https://papernotes.org/ICCV2025/video_generation/leanvae_an_ultra-efficient_reconstruction_vae_for_video_diffusion_models/)  
 
 | 信息 | 内容 |
 |------|------|

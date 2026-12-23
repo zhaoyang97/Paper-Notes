@@ -14,6 +14,9 @@ tags:
   - "长上下文推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/icecache_memory-efficient_kv-cache_management_for_long-sequence_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/icecache_memory-efficient_kv-cache_management_for_long-sequence_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IceCache: Memory-Efficient KV-cache Management for Long-Sequence LLMs
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://yuzhenmao.github.io/IceCache/](https://yuzhenmao.github.io/IceCache/)  
 **领域**: LLM 推理加速 / KV-cache 管理 / 长序列生成  
 **关键词**: KV-cache offloading, PagedAttention, 语义聚类, 近似最近邻检索, 多级 DCI, 长上下文推理  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/icecache_memory-efficient_kv-cache_management_for_long-sequence_llms/](https://papernotes.org/ICLR2026/llm_efficiency/icecache_memory-efficient_kv-cache_management_for_long-sequence_llms/)  
 
 ## 一句话总结
 IceCache 把"按语义相似度聚类 token"和 PagedAttention 的分页机制结合起来——用一棵可增量更新的多级 DCI 树把语义相近的 token 塞进同一个物理内存页，使得 query-aware 检索时相关 token 高度共页、命中率大幅提升，从而在仅用 25% KV-cache 预算时仍保住接近满 cache 的精度和更低的延迟。

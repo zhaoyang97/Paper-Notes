@@ -13,13 +13,17 @@ tags:
   - "条件分布评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/physics/generative_forecasting_from_coarse_observations_does_cascading_help/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/generative_forecasting_from_coarse_observations_does_cascading_help/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Forecasting from Coarse Observations: Does Cascading Help?
 
 **会议**: ICLR 2027  
 **arXiv**: [2611.00686](https://arxiv.org/abs/2611.00686)  
 **OpenReview**: [https://openreview.net/forum?id=wqlsVnnqok](https://openreview.net/forum?id=wqlsVnnqok)  
 **领域**: 物理/科学计算  
-**关键词**: 生成式预测, 粗粒度观测, 级联随机插值, 偏微分方程动力学, 条件分布评估
+**关键词**: 生成式预测, 粗粒度观测, 级联随机插值, 偏微分方程动力学, 条件分布评估  
+**网页版**: [https://papernotes.org/ICLR2027/physics/generative_forecasting_from_coarse_observations_does_cascading_help/](https://papernotes.org/ICLR2027/physics/generative_forecasting_from_coarse_observations_does_cascading_help/)  
 
 ## 一句话总结
 本文通过构建带真值条件系综的五类物理系统基准与可解解析模型，揭示直接端到端生成式预测器在粗粒度观测下会严重学偏条件分布，并系统阐明了级联短程预测在近似增益与非马尔可夫记忆损失之间何时有效、何时有害。

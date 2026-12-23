@@ -12,6 +12,9 @@ tags:
   - "Peskun 序"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/markov_chain_monte_carlo_without_evaluating_the_target_an_auxiliary_variable_app/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/markov_chain_monte_carlo_without_evaluating_the_target_an_auxiliary_variable_app/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Markov Chain Monte Carlo without Evaluating the Target: An Auxiliary Variable Approach
 
 **会议**: ICML 2026 Oral  
@@ -19,6 +22,7 @@ tags:
 **代码**: https://github.com/ywwes26/Auxiliary-MCMC  
 **领域**: 采样 / 贝叶斯推断 / MCMC  
 **关键词**: 辅助变量, 小批量 MCMC, 梯度型 proposal, doubly-intractable, Peskun 序  
+**网页版**: [https://papernotes.org/ICML2026/others/markov_chain_monte_carlo_without_evaluating_the_target_an_auxiliary_variable_app/](https://papernotes.org/ICML2026/others/markov_chain_monte_carlo_without_evaluating_the_target_an_auxiliary_variable_app/)  
 
 ## 一句话总结
 作者把 exchange、PoissonMH、TunaMH 三类"不算目标分布也能采样"的 MCMC 统一成一个用辅助变量的元算法，并在 proposal 与接受率两处同时引入辅助随机性，从而设计出小批量数据下仍保持精确平稳分布的梯度型 MCMC（Poisson–Barker、Poisson–MALA、Tuna–SGLD），实证显著超过 PoissonMH/TunaMH/SGLD 等基线。

@@ -13,13 +13,17 @@ tags:
   - "全局上下文"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/imagine_before_concentration_diffusion-guided_registers_enhance_partially_releva/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/imagine_before_concentration_diffusion-guided_registers_enhance_partially_releva/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Imagine Before Concentration: Diffusion-Guided Registers Enhance Partially Relevant Video Retrieval
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.03653](https://arxiv.org/abs/2604.03653)  
 **代码**: [https://github.com/lijun2005/CVPR26-DreamPRVR](https://github.com/lijun2005/CVPR26-DreamPRVR)  
 **领域**: 图像生成  
-**关键词**: 部分相关视频检索, 扩散模型, 注册令牌, 跨模态对齐, 全局上下文
+**关键词**: 部分相关视频检索, 扩散模型, 注册令牌, 跨模态对齐, 全局上下文  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/imagine_before_concentration_diffusion-guided_registers_enhance_partially_releva/](https://papernotes.org/CVPR2026/image_generation/imagine_before_concentration_diffusion-guided_registers_enhance_partially_releva/)  
 
 ## 一句话总结
 

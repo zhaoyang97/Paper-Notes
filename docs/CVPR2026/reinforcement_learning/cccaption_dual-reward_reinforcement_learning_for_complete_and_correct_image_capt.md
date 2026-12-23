@@ -12,13 +12,17 @@ tags:
   - "双奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/reinforcement_learning/cccaption_dual-reward_reinforcement_learning_for_complete_and_correct_image_capt/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/reinforcement_learning/cccaption_dual-reward_reinforcement_learning_for_complete_and_correct_image_capt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CCCaption: Dual-Reward Reinforcement Learning for Complete and Correct Image Captioning
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.21655](https://arxiv.org/abs/2602.21655)  
 **代码**: [https://github.com/ZhijiangTang/CCCaption](https://github.com/ZhijiangTang/CCCaption)  
 **领域**: 强化学习  
-**关键词**: 图像描述, 强化学习, 完整性, 正确性, 双奖励
+**关键词**: 图像描述, 强化学习, 完整性, 正确性, 双奖励  
+**网页版**: [https://papernotes.org/CVPR2026/reinforcement_learning/cccaption_dual-reward_reinforcement_learning_for_complete_and_correct_image_capt/](https://papernotes.org/CVPR2026/reinforcement_learning/cccaption_dual-reward_reinforcement_learning_for_complete_and_correct_image_capt/)  
 
 ## 一句话总结
 提出 CCCaption 双奖励强化学习框架，通过 completeness reward（基于多 MLLM 生成的视觉 query 集）和 correctness reward（基于 caption 分解后的子 query 幻觉检测）联合优化图像描述的完整性和正确性，2B 模型超越 32B 基线。

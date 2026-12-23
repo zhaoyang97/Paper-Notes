@@ -14,6 +14,9 @@ tags:
   - "DDPG"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/analysis_of_approximate_linear_programming_solution_to_markov_decision_problem_w/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/analysis_of_approximate_linear_programming_solution_to_markov_decision_problem_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Analysis of Approximate Linear Programming Solution to Markov Decision Problem with Log Barrier Function
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 强化学习 / 理论  
 **关键词**: 线性规划 MDP, 对数障碍函数, 误差界, 凸优化, DQN, DDPG  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/analysis_of_approximate_linear_programming_solution_to_markov_decision_problem_w/](https://papernotes.org/ICLR2026/reinforcement_learning/analysis_of_approximate_linear_programming_solution_to_markov_decision_problem_w/)  
 
 ## 一句话总结
 本文用对数障碍（log-barrier）函数把 MDP 的线性规划（LP）形式从不等式约束问题改写成一个无约束的强凸目标 $f_\eta$，证明其近似最优 Q 函数与障碍参数 $\eta$ 成线性误差界、梯度下降指数收敛，并据此设计出无需 target network 的 Log-barrier DQN / DDPG。

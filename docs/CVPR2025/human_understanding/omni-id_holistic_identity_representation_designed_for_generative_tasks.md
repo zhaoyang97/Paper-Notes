@@ -13,13 +13,17 @@ tags:
   - "人脸个性化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/omni-id_holistic_identity_representation_designed_for_generative_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/omni-id_holistic_identity_representation_designed_for_generative_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Omni-ID: Holistic Identity Representation Designed for Generative Tasks
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.09694](https://arxiv.org/abs/2412.09694)  
 **代码**: [https://snap-research.github.io/Omni-ID/](https://snap-research.github.io/Omni-ID/)  
 **领域**: 人体理解  
-**关键词**: 人脸表征, 身份保持生成, 多解码器训练, 少到多重建, 人脸个性化
+**关键词**: 人脸表征, 身份保持生成, 多解码器训练, 少到多重建, 人脸个性化  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/omni-id_holistic_identity_representation_designed_for_generative_tasks/](https://papernotes.org/CVPR2025/human_understanding/omni-id_holistic_identity_representation_designed_for_generative_tasks/)  
 
 ## 一句话总结
 

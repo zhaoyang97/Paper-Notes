@@ -13,13 +13,17 @@ tags:
   - "心理测量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_nlp/persistent_instability_in_llms_personality_measurements_effects_of_scale_reasoni/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/persistent_instability_in_llms_personality_measurements_effects_of_scale_reasoni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PERSIST: Persistent Instability in LLM's Personality Measurements
 
 **会议**: AAAI 2026  
 **arXiv**: [2508.04826](https://arxiv.org/abs/2508.04826)  
 **代码**: [https://github.com/tosatot/PERSIST](https://github.com/tosatot/PERSIST)  
 **领域**: NLP生成 / LLM评估  
-**关键词**: LLM人格测量, 行为一致性, 推理模式, 对齐评估, 心理测量
+**关键词**: LLM人格测量, 行为一致性, 推理模式, 对齐评估, 心理测量  
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/persistent_instability_in_llms_personality_measurements_effects_of_scale_reasoni/](https://papernotes.org/AAAI2026/llm_nlp/persistent_instability_in_llms_personality_measurements_effects_of_scale_reasoni/)  
 
 ## 一句话总结
 PERSIST 框架系统评估 29 个 LLM（1B-685B）在 200 万+响应上的人格测量稳定性，揭示了 CoT 推理增加变异性却降低困惑度的"推理悖论"，以及会话历史对大小模型产生相反影响的规模依赖效应，表明当前 LLM 缺乏行为一致性的架构基础。

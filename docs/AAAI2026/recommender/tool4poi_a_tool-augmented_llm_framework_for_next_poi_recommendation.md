@@ -13,13 +13,17 @@ tags:
   - "位置服务"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/recommender/tool4poi_a_tool-augmented_llm_framework_for_next_poi_recommendation/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/recommender/tool4poi_a_tool-augmented_llm_framework_for_next_poi_recommendation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tool4POI: A Tool-Augmented LLM Framework for Next POI Recommendation
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.06405](https://arxiv.org/abs/2511.06405)  
 **代码**: 无  
 **领域**: 推荐系统  
-**关键词**: POI推荐, 工具增强LLM, Agent, 开放集推荐, 位置服务
+**关键词**: POI推荐, 工具增强LLM, Agent, 开放集推荐, 位置服务  
+**网页版**: [https://papernotes.org/AAAI2026/recommender/tool4poi_a_tool-augmented_llm_framework_for_next_poi_recommendation/](https://papernotes.org/AAAI2026/recommender/tool4poi_a_tool-augmented_llm_framework_for_next_poi_recommendation/)  
 
 ## 一句话总结
 本文首次将工具增强 LLM 范式引入下一个 POI 推荐任务，通过偏好提取、多轮候选检索和重排序三个模块，使 LLM 能从全量 POI 池中检索推荐，在 Out-of-History (OOH) 场景下实现 40% 准确率（现有方法为 0%），Acc@5/10 平均提升 20%/30%。

@@ -13,6 +13,9 @@ tags:
   - "Chain-of-Thought"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/vlm_reasoning/gui-rise_structured_reasoning_and_history_summarization_for_gui_navigation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_reasoning/gui-rise_structured_reasoning_and_history_summarization_for_gui_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GUI-Rise: Structured Reasoning and History Summarization for GUI Navigation
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [leon022.github.io/GUI-Rise](https://leon022.github.io/GUI-Rise)  
 **领域**: 机器人  
 **关键词**: GUI Navigation, Structured Reasoning, History Summarization, GRPO, Chain-of-Thought  
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_reasoning/gui-rise_structured_reasoning_and_history_summarization_for_gui_navigation/](https://papernotes.org/NeurIPS2025/vlm_reasoning/gui-rise_structured_reasoning_and_history_summarization_for_gui_navigation/)  
 
 ## 一句话总结
 

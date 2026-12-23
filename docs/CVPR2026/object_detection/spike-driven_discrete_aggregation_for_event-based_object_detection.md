@@ -13,13 +13,17 @@ tags:
   - "多时间尺度融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/spike-driven_discrete_aggregation_for_event-based_object_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/spike-driven_discrete_aggregation_for_event-based_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spike-driven Discrete Aggregation for Event-based Object Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Spike-driven_Discrete_Aggregation_for_Event-based_Object_Detection_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 目标检测 / 事件相机 / 脉冲神经网络  
-**关键词**: 事件相机, 脉冲神经网络, 离散聚合, 门控循环脉冲神经元, 多时间尺度融合
+**关键词**: 事件相机, 脉冲神经网络, 离散聚合, 门控循环脉冲神经元, 多时间尺度融合  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/spike-driven_discrete_aggregation_for_event-based_object_detection/](https://papernotes.org/CVPR2026/object_detection/spike-driven_discrete_aggregation_for_event-based_object_detection/)  
 
 ## 一句话总结
 针对事件相机的目标检测，本文提出"离散聚合"思路——用脉冲神经元的阈值发放机制自适应地只挑出有信息量的事件来聚合（SDA 模块 + 门控循环脉冲神经元 + 多时间尺度融合），在 Gen1 上以更少参数取得 43.4% mAP50:95，比此前全脉冲 SOTA 高 4.5%。

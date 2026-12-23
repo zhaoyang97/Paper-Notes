@@ -13,13 +13,17 @@ tags:
   - "视频生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/lofa_learning_to_predict_personalized_prior_for_fast_adaptation_of_visual_genera/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/lofa_learning_to_predict_personalized_prior_for_fast_adaptation_of_visual_genera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoFA: Learning to Predict Personalized Prior for Fast Adaptation of Visual Generative Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hao_LoFA_Learning_to_Predict_Personalized_Prior_for_Fast_Adaptation_of_CVPR_2026_paper.html)  
 **代码**: 项目页 https://jaeger416.github.io/lofa （代码与预训练模型作者承诺开源）  
 **领域**: 扩散模型 / 图像生成 / 个性化  
-**关键词**: 超网络, LoRA 预测, 快速适配, 个性化生成, 视频生成
+**关键词**: 超网络, LoRA 预测, 快速适配, 个性化生成, 视频生成  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/lofa_learning_to_predict_personalized_prior_for_fast_adaptation_of_visual_genera/](https://papernotes.org/CVPR2026/image_generation/lofa_learning_to_predict_personalized_prior_for_fast_adaptation_of_visual_genera/)  
 
 ## 一句话总结
 LoFA 用一个超网络在几秒内直接预测出"完整不压缩"的个性化 LoRA 权重——它先发现 LoRA 相对基模型权重的变化存在结构化的「响应图」模式，再用两阶段超网络先预测响应图、再用响应图引导预测最终 LoRA，从而在文本/姿态/风格/人脸等多种条件下达到甚至超过需要数小时逐例微调的传统 LoRA。

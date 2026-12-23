@@ -12,13 +12,17 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/training_the_untrainable_introducing_inductive_bias_via_representational_alignme/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/training_the_untrainable_introducing_inductive_bias_via_representational_alignme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training the Untrainable: Introducing Inductive Bias via Representational Alignment
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2410.20035](https://arxiv.org/abs/2410.20035)  
 **代码**: [GitHub](https://untrainable-networks.github.io)  
 **领域**: 深度学习 / 架构归纳偏置  
-**关键词**: 归纳偏置, 表征对齐, CKA, 架构先验, 知识蒸馏
+**关键词**: 归纳偏置, 表征对齐, CKA, 架构先验, 知识蒸馏  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/training_the_untrainable_introducing_inductive_bias_via_representational_alignme/](https://papernotes.org/NeurIPS2025/others/training_the_untrainable_introducing_inductive_bias_via_representational_alignme/)  
 
 ## 一句话总结
 

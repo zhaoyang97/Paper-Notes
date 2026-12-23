@@ -13,13 +13,17 @@ tags:
   - "合成数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/thermal-det_language-guided_cross-modal_distillation_for_open-vocabulary_thermal/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/thermal-det_language-guided_cross-modal_distillation_for_open-vocabulary_thermal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thermal-Det: Language-Guided Cross-Modal Distillation for Open-Vocabulary Thermal Object Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ranasinghe_Thermal-Det_Language-Guided_Cross-Modal_Distillation_for_Open-Vocabulary_Thermal_Object_Detection_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 目标检测 / 开放词表检测 / 跨模态蒸馏  
-**关键词**: 热红外检测, 开放词表, 跨模态蒸馏, 零样本, 合成数据
+**关键词**: 热红外检测, 开放词表, 跨模态蒸馏, 零样本, 合成数据  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/thermal-det_language-guided_cross-modal_distillation_for_open-vocabulary_thermal/](https://papernotes.org/CVPR2026/object_detection/thermal-det_language-guided_cross-modal_distillation_for_open-vocabulary_thermal/)  
 
 ## 一句话总结
 Thermal-Det 用「RGB→热红外」翻译合成百万级带文本标注的热红外数据做预训练，再借助一个冻结的 RGB 开放词表检测器当老师、用框/语义/置信度三路蒸馏把开放词表能力迁到热红外学生，并通过热红外文本对齐头（TTAH）和热红外 LLM 字幕监督校正 CLIP 文本空间，做到**完全无需热红外标注**的零样本开放词表热成像检测，在 7 个红外基准上比 RGB 开放词表检测器提升 2–4% AP。

@@ -13,6 +13,9 @@ tags:
   - "锥几何"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/harmonized_cone_for_feasible_and_non-conflict_directions_in_training_physics-inf/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/harmonized_cone_for_feasible_and_non-conflict_directions_in_training_physics-inf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Harmonized Cone for Feasible and Non-conflict Directions in Training Physics-Informed Neural Networks
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 补充材料提供可复现实验代码  
 **领域**: 优化 / Physics-Informed Neural Networks  
 **关键词**: PINN训练, 多目标优化, 梯度冲突, 损失重加权, 锥几何  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/harmonized_cone_for_feasible_and_non-conflict_directions_in_training_physics-inf/](https://papernotes.org/ICLR2026/optimization/harmonized_cone_for_feasible_and_non-conflict_directions_in_training_physics-inf/)  
 
 ## 一句话总结
 这篇论文把 PINN 多损失训练中的“可由非负损失权重实现”和“不会让任一损失上升”统一成谐和锥（harmonized cone），并提出 HARMONIC 用 Double Description 方法在该锥内构造更新方向，在多个 PDE / IDE 基准上通常优于现有重加权和多目标梯度方法。

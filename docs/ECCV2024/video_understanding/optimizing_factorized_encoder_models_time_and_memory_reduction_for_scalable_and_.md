@@ -13,12 +13,16 @@ tags:
   - "动作识别"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/video_understanding/optimizing_factorized_encoder_models_time_and_memory_reduction_for_scalable_and_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/optimizing_factorized_encoder_models_time_and_memory_reduction_for_scalable_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimizing Factorized Encoder Models: Time and Memory Reduction for Scalable and Efficient Action Recognition
 
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 视频理解 / 动作识别  
-**关键词**: 视频Transformer, ViViT, 因子化编码器, 训练效率, 动作识别
+**关键词**: 视频Transformer, ViViT, 因子化编码器, 训练效率, 动作识别  
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/optimizing_factorized_encoder_models_time_and_memory_reduction_for_scalable_and_/](https://papernotes.org/ECCV2024/video_understanding/optimizing_factorized_encoder_models_time_and_memory_reduction_for_scalable_and_/)  
 
 ## 一句话总结
 本文通过冻结 ViViT 因子化编码器中的空间 Transformer 并引入合理的时间 Transformer 初始化策略和紧凑的适配器模块，在保持甚至略微提升精度的同时大幅降低了训练成本和内存消耗，为资源受限的研究者提供了更高效的动作识别训练方案。

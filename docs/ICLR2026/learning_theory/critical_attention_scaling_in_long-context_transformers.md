@@ -14,13 +14,17 @@ tags:
   - "临界缩放"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/critical_attention_scaling_in_long-context_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/critical_attention_scaling_in_long-context_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Critical Attention Scaling in Long-Context Transformers
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7SLtElfqCW](https://openreview.net/forum?id=7SLtElfqCW)
 **代码**: 无  
 **领域**: 学习理论 / 注意力机制理论  
-**关键词**: 注意力缩放, 长上下文, 相变, 秩坍缩, 临界缩放
+**关键词**: 注意力缩放, 长上下文, 相变, 秩坍缩, 临界缩放  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/critical_attention_scaling_in_long-context_transformers/](https://papernotes.org/ICLR2026/learning_theory/critical_attention_scaling_in_long-context_transformers/)  
 
 ## 一句话总结
 这篇论文用一个可解析的简化注意力模型证明：随着上下文长度 $n$ 增大，注意力的行为会按缩放因子 $\beta_n=\gamma\log n$ 发生**相变**，临界点恰好在 $\beta_n\asymp\log n$（即 $\gamma_c=\tfrac{1}{1-\rho}$），从而第一次为 YaRN、Qwen 等方法采用对数缩放给出了严格的理论依据。

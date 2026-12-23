@@ -13,13 +13,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_efficiency/multi-drafter_speculative_decoding_with_alignment_feedback/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_efficiency/multi-drafter_speculative_decoding_with_alignment_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Drafter Speculative Decoding with Alignment Feedback
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.05417](https://arxiv.org/abs/2604.05417)  
 **代码**: 有  
 **领域**: LLM效率  
-**关键词**: 推测解码, 多臂赌博机, 多草稿器, 对齐反馈, 推理加速
+**关键词**: 推测解码, 多臂赌博机, 多草稿器, 对齐反馈, 推理加速  
+**网页版**: [https://papernotes.org/ACL2026/llm_efficiency/multi-drafter_speculative_decoding_with_alignment_feedback/](https://papernotes.org/ACL2026/llm_efficiency/multi-drafter_speculative_decoding_with_alignment_feedback/)  
 
 ## 一句话总结
 

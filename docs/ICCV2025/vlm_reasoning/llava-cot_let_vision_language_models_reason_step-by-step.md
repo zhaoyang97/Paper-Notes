@@ -13,13 +13,17 @@ tags:
   - "结构化推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/vlm_reasoning/llava-cot_let_vision_language_models_reason_step-by-step/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/vlm_reasoning/llava-cot_let_vision_language_models_reason_step-by-step/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLaVA-CoT: Let Vision Language Models Reason Step-by-Step
 
 **会议**: ICCV 2025  
 **arXiv**: [2411.10440](https://arxiv.org/abs/2411.10440)  
 **代码**: [https://github.com/PKU-YuanGroup/LLaVA-CoT](https://github.com/PKU-YuanGroup/LLaVA-CoT)  
 **领域**: 多模态VLM / LLM推理  
-**关键词**: 视觉语言模型、分阶段推理、思维链、测试时缩放、结构化推理
+**关键词**: 视觉语言模型、分阶段推理、思维链、测试时缩放、结构化推理  
+**网页版**: [https://papernotes.org/ICCV2025/vlm_reasoning/llava-cot_let_vision_language_models_reason_step-by-step/](https://papernotes.org/ICCV2025/vlm_reasoning/llava-cot_let_vision_language_models_reason_step-by-step/)  
 
 ## 一句话总结
 

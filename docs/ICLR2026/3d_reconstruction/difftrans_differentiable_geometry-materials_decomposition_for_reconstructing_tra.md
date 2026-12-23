@@ -13,13 +13,17 @@ tags:
   - "多视角重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/difftrans_differentiable_geometry-materials_decomposition_for_reconstructing_tra/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/difftrans_differentiable_geometry-materials_decomposition_for_reconstructing_tra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffTrans: Differentiable Geometry-Materials Decomposition for Reconstructing Transparent Objects
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=H4VySIfvZE](https://openreview.net/forum?id=H4VySIfvZE)  
 **代码**: 待确认  
 **领域**: 重建与渲染  
-**关键词**: 透明物体重建, 可微渲染, 折射率估计, 吸收材质, 多视角重建
+**关键词**: 透明物体重建, 可微渲染, 折射率估计, 吸收材质, 多视角重建  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/difftrans_differentiable_geometry-materials_decomposition_for_reconstructing_tra/](https://papernotes.org/ICLR2026/3d_reconstruction/difftrans_differentiable_geometry-materials_decomposition_for_reconstructing_tra/)  
 
 ## 一句话总结
 DiffTrans 面向复杂拓扑和内部吸收纹理的透明物体，从多视角图像与 mask 中先初始化几何和环境光，再用可微递归 mesh ray tracer 端到端联合优化几何、折射率和吸收率，在合成与真实场景中取得更好的几何重建和 relighting 效果。

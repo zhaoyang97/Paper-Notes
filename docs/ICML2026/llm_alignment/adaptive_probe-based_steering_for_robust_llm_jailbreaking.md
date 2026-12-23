@@ -13,6 +13,9 @@ tags:
   - "鲁棒性评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_alignment/adaptive_probe-based_steering_for_robust_llm_jailbreaking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/adaptive_probe-based_steering_for_robust_llm_jailbreaking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Probe-based Steering for Robust LLM Jailbreaking
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/fhdnskfbeuv/adaptiveSteering  
 **领域**: LLM安全 / 红队评测  
 **关键词**: LLM越狱, 表征干预, probe steering, adaptive retraining, 鲁棒性评测  
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/adaptive_probe-based_steering_for_robust_llm_jailbreaking/](https://papernotes.org/ICML2026/llm_alignment/adaptive_probe-based_steering_for_robust_llm_jailbreaking/)  
 
 ## 一句话总结
 这篇论文把 probe-based contrastive steering 改造成更强的白盒红队评测工具，用自适应重训练修正有偏 probe，并用激活统计自适应设定 steering 强度，从而显著暴露加固 LLM 的越狱脆弱性。

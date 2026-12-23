@@ -13,13 +13,17 @@ tags:
   - "后训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/world-in-world_world_models_in_a_closed-loop_world/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/world-in-world_world_models_in_a_closed-loop_world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # World-In-World: World Models in a Closed-Loop World
 
 **会议**: ICLR 2026  
 **论文**: [Project Page](https://world-in-world.github.io/)  
 **代码**: https://world-in-world.github.io/ (有，开放平台)  
 **领域**: 机器人 / 具身智能  
-**关键词**: 世界模型, 闭环评测, 在线规划, 具身智能, 后训练
+**关键词**: 世界模型, 闭环评测, 在线规划, 具身智能, 后训练  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/world-in-world_world_models_in_a_closed-loop_world/](https://papernotes.org/ICLR2026/robotics/world-in-world_world_models_in_a_closed-loop_world/)  
 
 ## 一句话总结
 这篇论文提出 World-In-World——第一个把生成式世界模型放进**闭环具身环境**里评测的开放平台，用统一的"提议-模拟-修正"在线规划策略和统一动作 API 接入各种异构世界模型，以**任务成功率而非画质**作为主指标，并发现了三个反直觉结论：画质好不等于任务成功（可控性更重要）、用动作-观测数据后训练比换更强的预训练视频生成器更有效、增加推理时计算量能显著提升闭环表现。

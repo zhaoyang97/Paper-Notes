@@ -13,13 +13,17 @@ tags:
   - "低通滤波"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/videoguide_improving_video_diffusion_models_without_training_through_a_teachers_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/videoguide_improving_video_diffusion_models_without_training_through_a_teachers_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoGuide: Improving Video Diffusion Models without Training Through a Teacher's Guide
 
 **会议**: CVPR 2025  
 **arXiv**: [2410.04364](https://arxiv.org/abs/2410.04364)  
 **代码**: [https://github.com/dohunlee1/videoguide](https://github.com/dohunlee1/videoguide)  
 **领域**: 扩散模型 / 视频生成  
-**关键词**: 视频扩散模型, 时序一致性, 无训练引导, 教师-学生蒸馏, 低通滤波
+**关键词**: 视频扩散模型, 时序一致性, 无训练引导, 教师-学生蒸馏, 低通滤波  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/videoguide_improving_video_diffusion_models_without_training_through_a_teachers_/](https://papernotes.org/CVPR2025/video_generation/videoguide_improving_video_diffusion_models_without_training_through_a_teachers_/)  
 
 ## 一句话总结
 

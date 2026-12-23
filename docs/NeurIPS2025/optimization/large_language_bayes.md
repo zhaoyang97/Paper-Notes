@@ -14,13 +14,17 @@ tags:
   - "联合分布"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/large_language_bayes/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/large_language_bayes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Large Language Bayes
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.14025](https://arxiv.org/abs/2504.14025)  
 **代码**: 待确认  
 **领域**: 优化  
-**关键词**: LLM, 贝叶斯推断, 概率编程, 模型平均, Stan, 联合分布
+**关键词**: LLM, 贝叶斯推断, 概率编程, 模型平均, Stan, 联合分布  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/large_language_bayes/](https://papernotes.org/NeurIPS2025/optimization/large_language_bayes/)  
 
 ## 一句话总结
 将 LLM 和概率编程语言（PPL/Stan）数学地"胶合"成联合分布 $p(z,x,m|t) = p(m|t)_{\text{LLM}} \cdot p(z,x|m)_{\text{PPL}}$，用户只需提供非形式化的问题描述和数据，系统自动从 LLM 采样候选形式模型、做贝叶斯推断、通过边际似然加权平均，无需用户编写概率模型。

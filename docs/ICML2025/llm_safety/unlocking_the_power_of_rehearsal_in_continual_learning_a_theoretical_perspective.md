@@ -13,13 +13,17 @@ tags:
   - "theoretical analysis"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/unlocking_the_power_of_rehearsal_in_continual_learning_a_theoretical_perspective/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/unlocking_the_power_of_rehearsal_in_continual_learning_a_theoretical_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlocking the Power of Rehearsal in Continual Learning: A Theoretical Perspective
 
 **会议**: ICML 2025  
 **arXiv**: [2506.00205](https://arxiv.org/abs/2506.00205)  
 **代码**: 无  
 **领域**: 持续学习  
-**关键词**: continual learning, rehearsal, experience replay, catastrophic forgetting, theoretical analysis
+**关键词**: continual learning, rehearsal, experience replay, catastrophic forgetting, theoretical analysis  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/unlocking_the_power_of_rehearsal_in_continual_learning_a_theoretical_perspective/](https://papernotes.org/ICML2025/llm_safety/unlocking_the_power_of_rehearsal_in_continual_learning_a_theoretical_perspective/)  
 
 ## 一句话总结
 从理论角度严格证明持续学习中排练策略的有效性机制——排练通过控制梯度方向偏差将多任务顺序学习近似为联合训练，遗忘界随缓冲区大小 $m$ 呈 $O(\sqrt{T/m})$ 次线性增长，为实际系统的缓冲区配置提供了 $O(d/\epsilon^2)$ 的精确指导。

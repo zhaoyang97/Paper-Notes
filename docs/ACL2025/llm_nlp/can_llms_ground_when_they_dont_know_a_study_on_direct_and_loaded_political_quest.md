@@ -13,13 +13,17 @@ tags:
   - "错误信息"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/can_llms_ground_when_they_dont_know_a_study_on_direct_and_loaded_political_quest/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/can_llms_ground_when_they_dont_know_a_study_on_direct_and_loaded_political_quest/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can LLMs Ground when they (Don't) Know: A Study on Direct and Loaded Political Questions
 
 **会议**: ACL 2025  
 **链接**: [ACL Anthology](https://aclanthology.org/2025.acl-long.728/)
 **代码**: 无  
 **领域**: LLM分析 / 对话Grounding / 政治偏见  
-**关键词**: 对话基础, 预设性问题, 政治偏见, 知识边界, 错误信息
+**关键词**: 对话基础, 预设性问题, 政治偏见, 知识边界, 错误信息  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/can_llms_ground_when_they_dont_know_a_study_on_direct_and_loaded_political_quest/](https://papernotes.org/ACL2025/llm_nlp/can_llms_ground_when_they_dont_know_a_study_on_direct_and_loaded_political_quest/)  
 
 ## 一句话总结
 

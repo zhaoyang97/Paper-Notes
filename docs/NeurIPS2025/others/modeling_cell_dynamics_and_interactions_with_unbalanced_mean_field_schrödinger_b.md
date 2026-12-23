@@ -12,13 +12,17 @@ tags:
   - "最优传输"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/modeling_cell_dynamics_and_interactions_with_unbalanced_mean_field_schrödinger_b/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/modeling_cell_dynamics_and_interactions_with_unbalanced_mean_field_schrödinger_b/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Modeling Cell Dynamics and Interactions with Unbalanced Mean Field Schrödinger Bridge
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.11197](https://arxiv.org/abs/2505.11197)  
 **代码**: [GitHub](https://github.com/zhenyiizhang/CytoBridge-NeurIPS)  
 **领域**: 计算生物学 / 最优传输  
-**关键词**: Schrödinger Bridge, 细胞动力学, 细胞间交互, 单细胞RNA测序, 最优传输
+**关键词**: Schrödinger Bridge, 细胞动力学, 细胞间交互, 单细胞RNA测序, 最优传输  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/modeling_cell_dynamics_and_interactions_with_unbalanced_mean_field_schrödinger_b/](https://papernotes.org/NeurIPS2025/others/modeling_cell_dynamics_and_interactions_with_unbalanced_mean_field_schrödinger_b/)  
 
 ## 一句话总结
 

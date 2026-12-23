@@ -13,13 +13,17 @@ tags:
   - "Markov 毯"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/embodied_interpretability_linking_causal_understanding_to_generalization_in_visi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/embodied_interpretability_linking_causal_understanding_to_generalization_in_visi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Embodied Interpretability: Linking Causal Understanding to Generalization in Vision-Language-Action Models
 
 **会议**: ICML 2026  
 **arXiv**: [2605.00321](https://arxiv.org/abs/2605.00321)  
 **代码**: 无  
 **领域**: 具身智能 / VLA 可解释性 / 因果推断  
-**关键词**: VLA 模型, 介入显著性, 干扰物质量比, OOD 泛化, Markov 毯
+**关键词**: VLA 模型, 介入显著性, 干扰物质量比, OOD 泛化, Markov 毯  
+**网页版**: [https://papernotes.org/ICML2026/robotics/embodied_interpretability_linking_causal_understanding_to_generalization_in_visi/](https://papernotes.org/ICML2026/robotics/embodied_interpretability_linking_causal_understanding_to_generalization_in_visi/)  
 
 ## 一句话总结
 本文把「视觉—动作归因」重新表述为干预估计问题，提出 ISS（介入显著性分数）和 NMR（干扰物质量比）两个指标，用 Bernoulli 掩码 + 高斯模糊扰动 + Action MSE 代理 KL 散度的方式量化 VLA 策略到底依赖哪些视觉区域，并证明 NMR 与 OOD 任务成功率呈 $r = -0.77$ 的强负相关——是预测 VLA 泛化能力的便宜诊断工具。

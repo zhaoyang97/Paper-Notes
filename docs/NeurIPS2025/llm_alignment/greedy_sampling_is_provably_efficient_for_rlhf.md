@@ -13,13 +13,17 @@ tags:
   - "Bradley-Terry模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_alignment/greedy_sampling_is_provably_efficient_for_rlhf/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/greedy_sampling_is_provably_efficient_for_rlhf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Greedy Sampling Is Provably Efficient for RLHF
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.24700](https://arxiv.org/abs/2510.24700)  
 **代码**: 无  
 **领域**: LLM对齐 / RLHF理论  
-**关键词**: Greedy Sampling, KL正则化, 偏好学习, 遗憾界, Bradley-Terry模型
+**关键词**: Greedy Sampling, KL正则化, 偏好学习, 遗憾界, Bradley-Terry模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/greedy_sampling_is_provably_efficient_for_rlhf/](https://papernotes.org/NeurIPS2025/llm_alignment/greedy_sampling_is_provably_efficient_for_rlhf/)  
 
 ## 一句话总结
 证明了在KL正则化的RLHF设置下，直接使用经验估计的贪心采样（无需构建乐观/悲观估计）就能在在线和离线两种设置中实现$O(\log T)$遗憾界和$O(\varepsilon^{-1})$样本复杂度，这是首次在一般偏好模型下达到这些阶数。

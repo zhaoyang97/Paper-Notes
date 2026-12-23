@@ -13,13 +13,17 @@ tags:
   - "层次化聚合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/autonomous_driving/global-lens_transformers_adaptive_token_mixing_for_dynamic_link_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/global-lens_transformers_adaptive_token_mixing_for_dynamic_link_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Global-Lens Transformers: Adaptive Token Mixing for Dynamic Link Prediction
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.12442](https://arxiv.org/abs/2511.12442)  
 **代码**: 无  
 **领域**: Autonomous Driving / Graph Learning  
-**关键词**: 动态图学习, 链接预测, 注意力机制替代, 自适应令牌混合, 层次化聚合
+**关键词**: 动态图学习, 链接预测, 注意力机制替代, 自适应令牌混合, 层次化聚合  
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/global-lens_transformers_adaptive_token_mixing_for_dynamic_link_prediction/](https://papernotes.org/AAAI2026/autonomous_driving/global-lens_transformers_adaptive_token_mixing_for_dynamic_link_prediction/)  
 
 ## 一句话总结
 提出 GLFormer，一个轻量级的无注意力 Transformer 框架用于动态图链接预测，用基于交互顺序和时间间隔的自适应令牌混合器替代自注意力，配合层次化聚合机制扩展时间感受野，在 6 个基准上取得了与 Transformer 基线持平或更优的性能，同时大幅降低计算复杂度。

@@ -13,13 +13,17 @@ tags:
   - "时空依赖"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/vlm_reasoning/find_fix_reason_context_repair_for_video_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/find_fix_reason_context_repair_for_video_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Find, Fix, Reason: Context Repair for Video Reasoning
 
 **会议**: ICML 2026  
 **arXiv**: [2604.16243](https://arxiv.org/abs/2604.16243)  
 **代码**: 有 (FFR, 匿名链接)  
 **领域**: 多模态VLM / 视频推理 / 强化学习  
-**关键词**: 视频推理, GRPO, 工具集成教师, 上下文修复, 时空依赖
+**关键词**: 视频推理, GRPO, 工具集成教师, 上下文修复, 时空依赖  
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/find_fix_reason_context_repair_for_video_reasoning/](https://papernotes.org/ICML2026/vlm_reasoning/find_fix_reason_context_repair_for_video_reasoning/)  
 
 ## 一句话总结
 本文针对视频推理中"on-policy RL 在能力天花板停滞、off-policy 蒸馏又会熵塌缩"的两难，引入一个冻结的、工具集成的大教师模型在学生 rollout 失败时插入最小化的"证据补丁" (key-frame 区间、错误类型)，让学生在同一问题上重新作答，并把修复后的轨迹通过 chosen-rollout 机制纳入 GRPO 优化。

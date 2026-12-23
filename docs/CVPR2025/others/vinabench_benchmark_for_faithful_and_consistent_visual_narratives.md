@@ -12,13 +12,17 @@ tags:
   - "基准数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/others/vinabench_benchmark_for_faithful_and_consistent_visual_narratives/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/others/vinabench_benchmark_for_faithful_and_consistent_visual_narratives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VinaBench: Benchmark for Faithful and Consistent Visual Narratives
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.20871](https://arxiv.org/abs/2503.20871)  
 **代码**: [https://silin159.github.io/Vina-Bench](https://silin159.github.io/Vina-Bench)  
 **领域**: LLM评测  
-**关键词**: 视觉叙事, 一致性评估, 常识约束, 话语结构, 基准数据集
+**关键词**: 视觉叙事, 一致性评估, 常识约束, 话语结构, 基准数据集  
+**网页版**: [https://papernotes.org/CVPR2025/others/vinabench_benchmark_for_faithful_and_consistent_visual_narratives/](https://papernotes.org/CVPR2025/others/vinabench_benchmark_for_faithful_and_consistent_visual_narratives/)  
 
 ## 一句话总结
 

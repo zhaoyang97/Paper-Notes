@@ -13,13 +13,17 @@ tags:
   - "推理-生成对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/re-align_structured_reasoning-guided_alignment_for_in-context_image_generation_a/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/re-align_structured_reasoning-guided_alignment_for_in-context_image_generation_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Re-Align: Structured Reasoning-guided Alignment for In-Context Image Generation and Editing
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_Re-Align_Structured_Reasoning-guided_Alignment_for_In-Context_Image_Generation_and_Editing_CVPR_2026_paper.html)  
 **代码**: Project Page https://hrz2000.github.io/realign  
 **领域**: 扩散模型 / 图像生成 / 多模态VLM  
-**关键词**: 图文交错生成, 结构化推理, 链式思考, GRPO, 推理-生成对齐
+**关键词**: 图文交错生成, 结构化推理, 链式思考, GRPO, 推理-生成对齐  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/re-align_structured_reasoning-guided_alignment_for_in-context_image_generation_a/](https://papernotes.org/CVPR2026/image_generation/re-align_structured_reasoning-guided_alignment_for_in-context_image_generation_a/)  
 
 ## 一句话总结
 针对统一多模态模型"会推理但推理用不上图像生成"的脱节问题，Re-Align 用结构化的 In-Context Chain-of-Thought（拆成语义引导 + 参考关联）把复杂图文交错任务部分降维成文生图，再用一个基于 CLIP 相似度的代理奖励做 GRPO 强化对齐，在 OmniContext 与 DreamOmni2Bench 上以可比规模刷到同档最优。

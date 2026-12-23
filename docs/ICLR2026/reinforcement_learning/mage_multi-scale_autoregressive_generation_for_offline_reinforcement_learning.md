@@ -13,6 +13,9 @@ tags:
   - "长程稀疏奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/mage_multi-scale_autoregressive_generation_for_offline_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/mage_multi-scale_autoregressive_generation_for_offline_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAGE: Multi-scale Autoregressive Generation for Offline Reinforcement Learning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/xmu-rl-3dv/MAGE](https://github.com/xmu-rl-3dv/MAGE)  
 **领域**: 强化学习 / 离线 RL / 生成式决策  
 **关键词**: 离线强化学习, 多尺度自回归, 轨迹生成, VAR, 长程稀疏奖励  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/mage_multi-scale_autoregressive_generation_for_offline_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/mage_multi-scale_autoregressive_generation_for_offline_reinforcement_learning/)  
 
 ## 一句话总结
 把图像领域的「多尺度自回归（VAR）」搬到离线 RL 的轨迹建模上：先生成一条粗粒度的全局轨迹草图，再逐层自回归地细化到细粒度，从而在长程稀疏奖励任务上同时兼顾全局连贯性与局部可控性。

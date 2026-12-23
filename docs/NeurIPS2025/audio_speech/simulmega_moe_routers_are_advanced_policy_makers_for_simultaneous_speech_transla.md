@@ -13,13 +13,17 @@ tags:
   - "多语言翻译"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/audio_speech/simulmega_moe_routers_are_advanced_policy_makers_for_simultaneous_speech_transla/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/simulmega_moe_routers_are_advanced_policy_makers_for_simultaneous_speech_transla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SimulMEGA: MoE Routers are Advanced Policy Makers for Simultaneous Speech Translation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.01200](https://arxiv.org/abs/2509.01200)  
 **代码**: [GitHub](https://github.com/nethermanpro/simulmega)  
 **领域**: 语音翻译, 同声传译, 混合专家  
-**关键词**: 同时语音翻译, MoE, 无监督策略学习, 流式TTS, 多语言翻译
+**关键词**: 同时语音翻译, MoE, 无监督策略学习, 流式TTS, 多语言翻译  
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/simulmega_moe_routers_are_advanced_policy_makers_for_simultaneous_speech_transla/](https://papernotes.org/NeurIPS2025/audio_speech/simulmega_moe_routers_are_advanced_policy_makers_for_simultaneous_speech_transla/)  
 
 ## 一句话总结
 提出SimulMEGA框架，结合前缀训练与混合专家(MoE)精炼模块，实现无监督的读/写策略学习，使500M参数模型在6种语言的同时语音翻译中以1.5秒延迟仅损失<7% BLEU，并扩展到流式TTS。

@@ -13,13 +13,17 @@ tags:
   - "black-first coding sequence"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/coded-e2lf_coded_aperture_light_field_imaging_from_events/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/coded-e2lf_coded_aperture_light_field_imaging_from_events/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coded-E2LF: Coded Aperture Light Field Imaging from Events
 
 **会议**: CVPR2026  
 **arXiv**: [2602.22620](https://arxiv.org/abs/2602.22620)  
 **代码**: 待确认  
 **领域**: others (Computational Photography / Event Camera)  
-**关键词**: light field imaging, event camera, coded aperture, deep optics, end-to-end optimization, black-first coding sequence
+**关键词**: light field imaging, event camera, coded aperture, deep optics, end-to-end optimization, black-first coding sequence  
+**网页版**: [https://papernotes.org/CVPR2026/others/coded-e2lf_coded_aperture_light_field_imaging_from_events/](https://papernotes.org/CVPR2026/others/coded-e2lf_coded_aperture_light_field_imaging_from_events/)  
 
 ## 一句话总结
 

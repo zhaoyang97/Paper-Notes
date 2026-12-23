@@ -13,13 +13,17 @@ tags:
   - "Wake-Sleep"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/surf_separation_via_unsupervised_remixing_flow/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/surf_separation_via_unsupervised_remixing_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SURF: Separation via Unsupervised Remixing Flow
 
 **会议**: ICML 2026  
 **arXiv**: [2606.04921](https://arxiv.org/abs/2606.04921)  
 **代码**: 待确认  
 **领域**: 音频语音 / 源分离 / 生成模型  
-**关键词**: 单通道源分离, 流匹配, 无监督学习, 教师-学生蒸馏, Wake-Sleep
+**关键词**: 单通道源分离, 流匹配, 无监督学习, 教师-学生蒸馏, Wake-Sleep  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/surf_separation_via_unsupervised_remixing_flow/](https://papernotes.org/ICML2026/image_generation/surf_separation_via_unsupervised_remixing_flow/)  
 
 ## 一句话总结
 SURF 把监督流匹配 FLOSS 与无监督的 ReMixIT / Self-Remixing 教师-学生重混合训练拼到一起，让一个生成式 flow matching 分离器**完全从混合观测**（没有任何干净源样本）训练出来，在 MNIST/CIFAR10 图像分离和 LibriSpeech / FUSS 音频分离上几乎追平有监督 flow 的指标，刷新无监督 SOTA。

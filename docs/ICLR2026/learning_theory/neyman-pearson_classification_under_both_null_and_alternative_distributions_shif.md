@@ -15,6 +15,9 @@ tags:
   - "凸规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/neyman-pearson_classification_under_both_null_and_alternative_distributions_shif/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/neyman-pearson_classification_under_both_null_and_alternative_distributions_shif/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neyman-Pearson Classification under Both Null and Alternative Distributions Shift
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 未公开  
 **领域**: 学习理论 / 迁移学习 / Neyman-Pearson 分类  
 **关键词**: Neyman-Pearson 分类, 迁移学习, 分布漂移, Type-I/Type-II 误差, 自适应, 避免负迁移, 凸规划  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/neyman-pearson_classification_under_both_null_and_alternative_distributions_shif/](https://papernotes.org/ICLR2026/learning_theory/neyman-pearson_classification_under_both_null_and_alternative_distributions_shif/)  
 
 ## 一句话总结
 本文首次给出在**源域与目标域的两个类条件分布 $\mu_0,\mu_1$ 同时漂移**情形下的 Neyman-Pearson（NP）迁移学习过程，既保证源域有用时同时改善 Type-I/Type-II 误差、源域无用时退化到只用目标数据（避免负迁移），又通过约化为一串凸规划给出多项式时间的计算保证。

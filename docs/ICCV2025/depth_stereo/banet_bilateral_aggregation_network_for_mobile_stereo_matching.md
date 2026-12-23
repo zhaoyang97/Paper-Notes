@@ -13,13 +13,17 @@ tags:
   - "空间注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/depth_stereo/banet_bilateral_aggregation_network_for_mobile_stereo_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/depth_stereo/banet_bilateral_aggregation_network_for_mobile_stereo_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BANet: Bilateral Aggregation Network for Mobile Stereo Matching
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.03259](https://arxiv.org/abs/2503.03259)  
 **代码**: [GitHub](https://github.com/gangweix/BANet)  
 **领域**: 深度、法线与立体  
-**关键词**: 立体匹配, 移动端部署, 双边聚合, 2D卷积, 空间注意力
+**关键词**: 立体匹配, 移动端部署, 双边聚合, 2D卷积, 空间注意力  
+**网页版**: [https://papernotes.org/ICCV2025/depth_stereo/banet_bilateral_aggregation_network_for_mobile_stereo_matching/](https://papernotes.org/ICCV2025/depth_stereo/banet_bilateral_aggregation_network_for_mobile_stereo_matching/)  
 
 ## 一句话总结
 

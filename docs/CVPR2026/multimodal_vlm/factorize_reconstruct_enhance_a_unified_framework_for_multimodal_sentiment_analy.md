@@ -13,6 +13,9 @@ tags:
   - "动态融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/factorize_reconstruct_enhance_a_unified_framework_for_multimodal_sentiment_analy/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/factorize_reconstruct_enhance_a_unified_framework_for_multimodal_sentiment_analy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Factorize, Reconstruct, Enhance: A Unified Framework for Multimodal Sentiment Analysis
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 多模态VLM / 多模态情感分析  
 **关键词**: 多模态情感分析, 子空间解耦, 噪声子空间, 信息瓶颈重建, 动态融合  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/factorize_reconstruct_enhance_a_unified_framework_for_multimodal_sentiment_analy/](https://papernotes.org/CVPR2026/multimodal_vlm/factorize_reconstruct_enhance_a_unified_framework_for_multimodal_sentiment_analy/)  
 
 ## 一句话总结
 FUSE-Net 把每个模态显式拆成「共享 / 特有 / 噪声」三个子空间（factorize），用基于信息瓶颈的变分重建保住情感语义（reconstruct），再用三视角的样本自适应动态融合做加权聚合并门控压噪（enhance），在 MOSI / MOSEI / SIMSv2 三个基准上的回归与有序分类指标都刷到最优。

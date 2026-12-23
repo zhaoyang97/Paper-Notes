@@ -13,13 +13,17 @@ tags:
   - "模型溯源"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/llm_dna_tracing_model_evolution_via_functional_representations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/llm_dna_tracing_model_evolution_via_functional_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM DNA: Tracing Model Evolution via Functional Representations
 
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2509.24496](https://arxiv.org/abs/2509.24496)  
 **代码**: [GitHub](https://github.com/Xtra-Computing/LLM-DNA)  
 **领域**: 模型压缩  
-**关键词**: LLM DNA, 模型进化树, 功能表示, 系统发育分析, 模型溯源
+**关键词**: LLM DNA, 模型进化树, 功能表示, 系统发育分析, 模型溯源  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/llm_dna_tracing_model_evolution_via_functional_representations/](https://papernotes.org/ICLR2026/model_compression/llm_dna_tracing_model_evolution_via_functional_representations/)  
 
 ## 一句话总结
 从生物学 DNA 类比出发，将 LLM DNA 数学定义为模型功能行为的低维双 Lipschitz 表示，证明其满足遗传和基因决定性属性，并设计了无需训练的 RepTrace 管道在 305 个 LLM 上提取 DNA、构建进化树。

@@ -13,13 +13,17 @@ tags:
   - "分布匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/intrinsic_image_fusion_for_multi-view_3d_material_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/intrinsic_image_fusion_for_multi-view_3d_material_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intrinsic Image Fusion for Multi-View 3D Material Reconstruction
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kocsis_Intrinsic_Image_Fusion_for_Multi-View_3D_Material_Reconstruction_CVPR_2026_paper.html)  
 **代码**: [项目页](https://peter-kocsis.github.io/IntrinsicImageFusion/)  
 **领域**: 重建与渲染  
-**关键词**: PBR材质重建, 逆向渲染, 路径追踪, 单视图先验蒸馏, 分布匹配
+**关键词**: PBR材质重建, 逆向渲染, 路径追踪, 单视图先验蒸馏, 分布匹配  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/intrinsic_image_fusion_for_multi-view_3d_material_reconstruction/](https://papernotes.org/CVPR2026/3d_reconstruction/intrinsic_image_fusion_for_multi-view_3d_material_reconstruction/)  
 
 ## 一句话总结
 Intrinsic Image Fusion（IIF）把 2D 扩散材质估计器的单视图先验"蒸馏"进多视图逆向渲染：先用参数化分布把每视图多个不一致的 PBR 预测收进一个低维一致空间，再做分布匹配得到 3D 一致纹理，最后只对每物体的少量参数做逆路径追踪微调，在合成与真实室内场景上的材质解耦质量大幅超越现有逆向渲染方法。

@@ -14,6 +14,9 @@ tags:
   - "相变"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/influence_dynamics_and_stagewise_data_attribution/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/influence_dynamics_and_stagewise_data_attribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Influence Dynamics and Stagewise Data Attribution
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 可解释性 / 训练数据归因（Developmental Interpretability）  
 **关键词**: 训练数据归因, 影响函数, 奇异学习理论, 分阶段学习, 贝叶斯影响函数, 相变  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/influence_dynamics_and_stagewise_data_attribution/](https://papernotes.org/ICLR2026/interpretability/influence_dynamics_and_stagewise_data_attribution/)  
 
 ## 一句话总结
 本文用奇异学习理论（SLT）把"训练数据归因"从静态视角升级为**分阶段（stagewise）视角**：证明一个样本对另一个样本的影响并非固定不变，而是会在模型发育的相变点处发生**符号翻转**和**尖峰**，并用贝叶斯影响函数（BIF）在玩具模型和真实语言模型上验证了这一预言。

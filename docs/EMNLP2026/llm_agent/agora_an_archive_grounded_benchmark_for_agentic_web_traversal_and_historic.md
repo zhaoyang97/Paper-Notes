@@ -14,13 +14,17 @@ tags:
   - "工具调用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_agent/agora_an_archive_grounded_benchmark_for_agentic_web_traversal_and_historic/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/agora_an_archive_grounded_benchmark_for_agentic_web_traversal_and_historic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AGORA: An Archive-Grounded Benchmark for Agentic Workplace Document Reasoning
 
 **会议**: EMNLP 2026  
 **论文**: [https://aclanthology.org/2026.emnlp-main.1237/](https://aclanthology.org/2026.emnlp-main.1237/)  
 **代码**: [https://github.com/KYLN24/Agora](https://github.com/KYLN24/Agora)  
 **领域**: LLM Agent  
-**关键词**: 智能体评测基准, 文档推理, 档案检索, 跨文档多跳推理, 工具调用
+**关键词**: 智能体评测基准, 文档推理, 档案检索, 跨文档多跳推理, 工具调用  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/agora_an_archive_grounded_benchmark_for_agentic_web_traversal_and_historic/](https://papernotes.org/EMNLP2026/llm_agent/agora_an_archive_grounded_benchmark_for_agentic_web_traversal_and_historic/)  
 
 ## 一句话总结
 AGORA 构建了首个面向真实工作场景、以受限档案集合为落脚点的跨领域智能体文档推理评测基准，包含 8 大行业领域、9,664 份真实文档（3.72 亿 Token）与 362 道具备唯一可验证数值答案的多跳推理任务，揭示了当前前沿大模型在内部杂乱档案检索与跨文件计算上的显著性能瓶颈（最高仅 59.39% 准确率）。

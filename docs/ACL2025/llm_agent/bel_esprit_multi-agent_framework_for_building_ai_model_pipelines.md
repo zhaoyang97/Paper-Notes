@@ -13,13 +13,17 @@ tags:
   - "模型编排"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_agent/bel_esprit_multi-agent_framework_for_building_ai_model_pipelines/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/bel_esprit_multi-agent_framework_for_building_ai_model_pipelines/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bel Esprit: Multi-Agent Framework for Building AI Model Pipelines
 
 **会议**: ACL 2025  
 **arXiv**: [2412.14684](https://arxiv.org/abs/2412.14684)  
 **代码**: [https://belesprit.aixplain.com](https://belesprit.aixplain.com)  
 **领域**: LLM Agent / AI 管线自动化  
-**关键词**: AI管线构建, 多Agent框架, 图生成, 管线验证, 模型编排
+**关键词**: AI管线构建, 多Agent框架, 图生成, 管线验证, 模型编排  
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/bel_esprit_multi-agent_framework_for_building_ai_model_pipelines/](https://papernotes.org/ACL2025/llm_agent/bel_esprit_multi-agent_framework_for_building_ai_model_pipelines/)  
 
 ## 一句话总结
 

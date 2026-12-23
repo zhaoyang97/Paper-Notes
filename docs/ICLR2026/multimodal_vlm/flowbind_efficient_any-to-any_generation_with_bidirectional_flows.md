@@ -13,6 +13,9 @@ tags:
   - "多模态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/flowbind_efficient_any-to-any_generation_with_bidirectional_flows/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/flowbind_efficient_any-to-any_generation_with_bidirectional_flows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowBind: Efficient Any-to-Any Generation with Bidirectional Flows
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://yeonwoo378.github.io/official_flowbind](https://yeonwoo378.github.io/official_flowbind)  
 **领域**: 多模态生成 / Any-to-Any Generation / Flow Matching  
 **关键词**: any-to-any generation, flow matching, shared latent, invertible flow, multimodal  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/flowbind_efficient_any-to-any_generation_with_bidirectional_flows/](https://papernotes.org/ICLR2026/multimodal_vlm/flowbind_efficient_any-to-any_generation_with_bidirectional_flows/)  
 
 ## 一句话总结
 FlowBind 用一个**可学习的共享潜在锚点 + 每模态可逆流**取代固定高斯先验，把多模态联合分布拆解成一组独立的模态-到-锚点流，仅用单一 flow matching 损失端到端训练，就能在文本/图像/音频之间任意互译，参数量少 6 倍、训练快 10 倍。

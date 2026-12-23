@@ -13,6 +13,9 @@ tags:
   - "时序查询意图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/code_intelligence/tqts-bench_a_multi-syntax_benchmark_for_text-to-query_over_time-series_databases/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/code_intelligence/tqts-bench_a_multi-syntax_benchmark_for_text-to-query_over_time-series_databases/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TQTS-Bench: A Multi-Syntax Benchmark for Text-to-Query over Time-Series Databases
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=OADdTIfM0m](https://openreview.net/forum?id=OADdTIfM0m)  
 **代码**: [https://anonymous.4open.science/r/TQTS-Bench-00CD](https://anonymous.4open.science/r/TQTS-Bench-00CD)  
 **领域**: 代码智能  
-**关键词**: 时间序列数据库, Text-to-Query, 多语法基准, 大语言模型评测, 时序查询意图
+**关键词**: 时间序列数据库, Text-to-Query, 多语法基准, 大语言模型评测, 时序查询意图  
+**网页版**: [https://papernotes.org/ICLR2027/code_intelligence/tqts-bench_a_multi-syntax_benchmark_for_text-to-query_over_time-series_databases/](https://papernotes.org/ICLR2027/code_intelligence/tqts-bench_a_multi-syntax_benchmark_for_text-to-query_over_time-series_databases/)  
 
 ## 一句话总结
 本文提出面向时间序列数据库（TSDB）的多语法自然语言转查询基准 **TQTS-Bench**，涵盖 97 个真实运行态 TSDB、23 种异构查询语法、22 个应用领域与 6,125 条经双人交叉验证的问答对，系统评测表明当前最强闭源模型 Claude-Opus-5 的执行准确率仅为 48.98%，远低于人类专家的 87.34%。

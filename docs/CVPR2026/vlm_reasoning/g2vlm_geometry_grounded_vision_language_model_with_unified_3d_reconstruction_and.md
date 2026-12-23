@@ -13,13 +13,17 @@ tags:
   - "交错推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/g2vlm_geometry_grounded_vision_language_model_with_unified_3d_reconstruction_and/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/g2vlm_geometry_grounded_vision_language_model_with_unified_3d_reconstruction_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # G$^2$VLM: Geometry Grounded Vision Language Model with Unified 3D Reconstruction and Spatial Reasoning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_G2VLM_Geometry_Grounded_Vision_Language_Model_with_Unified_3D_Reconstruction_CVPR_2026_paper.html)  
 **代码**: 有（项目页 + GitHub，链接见 CVF 论文页；具体地址 ⚠️ 以原文为准）  
 **领域**: 多模态VLM / 3D视觉  
-**关键词**: 几何接地VLM, 统一3D重建, 空间推理, 混合Transformer专家, 交错推理
+**关键词**: 几何接地VLM, 统一3D重建, 空间推理, 混合Transformer专家, 交错推理  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/g2vlm_geometry_grounded_vision_language_model_with_unified_3d_reconstruction_and/](https://papernotes.org/CVPR2026/vlm_reasoning/g2vlm_geometry_grounded_vision_language_model_with_unified_3d_reconstruction_and/)  
 
 ## 一句话总结
 G2VLM 用一个「混合 Transformer 专家（MoT）」架构，把前馈式 3D 重建专家和语义理解专家塞进同一个 VLM 里、靠共享自注意力互相增益，让一个 2B 的模型既能像 VGGT 那样直接预测深度/点云/相机位姿，又能在空间推理任务上反超 GPT-4o（SPAR-Bench 上高 18.5 分）。

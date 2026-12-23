@@ -13,13 +13,17 @@ tags:
   - "数字公共产品"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_pretraining/if_open_source_is_to_win_it_must_go_public/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/if_open_source_is_to_win_it_must_go_public/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # If open source is to win, it must go public
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2507.09296](https://arxiv.org/abs/2507.09296)  
 **代码**: 无（立场论文）  
 **领域**: 其他 / AI 治理与开源生态  
-**关键词**: 开源 AI、公共 AI、基础设施、治理、数字公共产品
+**关键词**: 开源 AI、公共 AI、基础设施、治理、数字公共产品  
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/if_open_source_is_to_win_it_must_go_public/](https://papernotes.org/ICML2026/llm_pretraining/if_open_source_is_to_win_it_must_go_public/)  
 
 ## 一句话总结
 这是一篇 ICML 2026 立场论文（position paper），论点是：当前形态的"开源 AI"无法像 Linux/PyTorch 那样真正民主化 AI 访问与提供公共产品，必须嵌入到"公共 AI（Public AI）"——由政府/国家实验室/大学/非营利机构提供的算力、推理、后训练、数据基础设施——之中，开源才能赢。

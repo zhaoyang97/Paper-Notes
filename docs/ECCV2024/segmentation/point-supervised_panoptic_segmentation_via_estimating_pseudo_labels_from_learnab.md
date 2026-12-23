@@ -13,12 +13,16 @@ tags:
   - "锚点查询"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/segmentation/point-supervised_panoptic_segmentation_via_estimating_pseudo_labels_from_learnab/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/point-supervised_panoptic_segmentation_via_estimating_pseudo_labels_from_learnab/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Point-Supervised Panoptic Segmentation via Estimating Pseudo Labels from Learnable Distance
 
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 分割 / 弱监督学习  
-**关键词**: 点监督, 全景分割, 伪标签, 可学习距离, 锚点查询
+**关键词**: 点监督, 全景分割, 伪标签, 可学习距离, 锚点查询  
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/point-supervised_panoptic_segmentation_via_estimating_pseudo_labels_from_learnab/](https://papernotes.org/ECCV2024/segmentation/point-supervised_panoptic_segmentation_via_estimating_pseudo_labels_from_learnab/)  
 
 ## 一句话总结
 本文提出一种基于可学习距离的点监督全景分割方法，用 anchor query 表示每个实例，通过交叉注意力预测像素到实例的距离，并以端到端方式由点标签监督距离学习，结合迭代的查询聚合和增强过程持续优化伪标签质量，取得了点监督全景分割的 SOTA 结果。

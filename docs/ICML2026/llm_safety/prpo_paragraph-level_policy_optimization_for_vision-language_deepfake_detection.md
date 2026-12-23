@@ -13,13 +13,17 @@ tags:
   - "MLLM reasoning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/prpo_paragraph-level_policy_optimization_for_vision-language_deepfake_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/prpo_paragraph-level_policy_optimization_for_vision-language_deepfake_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRPO: Paragraph-level Policy Optimization for Vision-Language Deepfake Detection
 
 **会议**: ICML 2026  
 **arXiv**: [2509.26272](https://arxiv.org/abs/2509.26272)  
 **代码**: https://github.com/tuanrpt/PRPO (有)  
 **领域**: 安全  
-**关键词**: deepfake detection, GRPO, paragraph-level reward, visual grounding, MLLM reasoning
+**关键词**: deepfake detection, GRPO, paragraph-level reward, visual grounding, MLLM reasoning  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/prpo_paragraph-level_policy_optimization_for_vision-language_deepfake_detection/](https://papernotes.org/ICML2026/llm_safety/prpo_paragraph-level_policy_optimization_for_vision-language_deepfake_detection/)  
 
 ## 一句话总结
 作者用一个 115k 带推理标注的 DF-R5 数据集 + 把 CLIP ViT 换成 ConvNeXT 的 DX-LLaVA 架构，并提出 PRPO —— 段落级别 GRPO 变体，每段以 CLIP-文本-图像相似度（VCR）+ 推理-结论多数票一致性（PCR）为 reward，把跨域 deepfake 检测 F1 从 SOTA 75.26% 推到 89.91%，推理质量从 4.2/5 提到 4.55/5。

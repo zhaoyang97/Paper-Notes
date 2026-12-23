@@ -13,13 +13,17 @@ tags:
   - "幻觉缓解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/purging_the_gray_zone_latent-geometric_denoising_for_precise_knowledge_boundary_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/purging_the_gray_zone_latent-geometric_denoising_for_precise_knowledge_boundary_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Purging the Gray Zone: Latent-Geometric Denoising for Precise Knowledge Boundary Awareness
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.14324](https://arxiv.org/abs/2604.14324)  
 **代码**: [GitHub](https://github.com/Notbesidemoon/GeoDe)  
 **领域**: 图像复原  
-**关键词**: 知识边界感知, 弃权微调, 隐空间探针, 几何去噪, 幻觉缓解
+**关键词**: 知识边界感知, 弃权微调, 隐空间探针, 几何去噪, 幻觉缓解  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/purging_the_gray_zone_latent-geometric_denoising_for_precise_knowledge_boundary_/](https://papernotes.org/ACL2026/llm_safety/purging_the_gray_zone_latent-geometric_denoising_for_precise_knowledge_boundary_/)  
 
 ## 一句话总结
 本文提出 GeoDe 框架，通过在 LLM 隐空间中训练线性探针构建真值超平面，利用样本到超平面的几何距离作为置信度信号来筛选高质量弃权微调数据，有效消除决策边界附近的"灰色地带"噪声，显著提升模型的真实性和可靠性。

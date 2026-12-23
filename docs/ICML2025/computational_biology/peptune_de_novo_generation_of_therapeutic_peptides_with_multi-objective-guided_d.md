@@ -13,13 +13,17 @@ tags:
   - "SMILES"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/computational_biology/peptune_de_novo_generation_of_therapeutic_peptides_with_multi-objective-guided_d/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/peptune_de_novo_generation_of_therapeutic_peptides_with_multi-objective-guided_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PepTune: De Novo Generation of Therapeutic Peptides with Multi-Objective-Guided Discrete Diffusion
 
 **会议**: ICML 2025  
 **arXiv**: [2412.17780](https://arxiv.org/abs/2412.17780)  
 **代码**: [https://huggingface.co/ChatterjeeLab/PepTune](https://huggingface.co/ChatterjeeLab/PepTune)  
 **领域**: 计算生物  
-**关键词**: 治疗性肽设计, 离散扩散, 多目标优化, MCTS, SMILES
+**关键词**: 治疗性肽设计, 离散扩散, 多目标优化, MCTS, SMILES  
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/peptune_de_novo_generation_of_therapeutic_peptides_with_multi-objective-guided_d/](https://papernotes.org/ICML2025/computational_biology/peptune_de_novo_generation_of_therapeutic_peptides_with_multi-objective-guided_d/)  
 
 ## 一句话总结
 PepTune 结合 Masked Discrete Language Model (MDLM) 和蒙特卡罗树搜索 (MCTS) 多目标引导策略，在离散肽 SMILES 空间中同时优化多种治疗属性（结合亲和力、溶解性、膜通透性等），生成含非天然氨基酸和环化修饰的从头设计肽药物。

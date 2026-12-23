@@ -13,13 +13,17 @@ tags:
   - "隐私-效用权衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/adaptive_methods_are_preferable_in_high_privacy_settings_an_sde_perspective/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/adaptive_methods_are_preferable_in_high_privacy_settings_an_sde_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Methods Are Preferable in High Privacy Settings: An SDE Perspective
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.03226](https://arxiv.org/abs/2603.03226)  
 **代码**: 无（使用 Google 开源 DP² 仓库）  
 **领域**: 安全  
-**关键词**: 差分隐私, SDE分析, DP-SGD, DP-SignSGD, 隐私-效用权衡
+**关键词**: 差分隐私, SDE分析, DP-SGD, DP-SignSGD, 隐私-效用权衡  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/adaptive_methods_are_preferable_in_high_privacy_settings_an_sde_perspective/](https://papernotes.org/ICLR2026/llm_safety/adaptive_methods_are_preferable_in_high_privacy_settings_an_sde_perspective/)  
 
 ## 一句话总结
 首次用随机微分方程（SDE）框架分析差分隐私优化器，揭示 DP-SGD 和 DP-SignSGD 在隐私噪声作用下的本质差异：自适应方法在高隐私设置下具有更优的隐私-效用权衡 $\mathcal{O}(1/\varepsilon)$ vs $\mathcal{O}(1/\varepsilon^2)$，且超参数跨隐私预算可迁移。

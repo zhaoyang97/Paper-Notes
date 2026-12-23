@@ -13,12 +13,16 @@ tags:
   - "多视角融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/marss_radar_semantic_segmentation_via_modular_attention_and_state_space_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/marss_radar_semantic_segmentation_via_modular_attention_and_state_space_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MARSS: Radar Semantic Segmentation via Modular Attention and State Space Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_MARSS_Radar_Semantic_Segmentation_via_Modular_Attention_and_State_Space_CVPR_2026_paper.html)  
 **领域**: 语义分割  
-**关键词**: 雷达语义分割, 各向异性, 状态空间模型(Mamba), 轴向注意力, 多视角融合
+**关键词**: 雷达语义分割, 各向异性, 状态空间模型(Mamba), 轴向注意力, 多视角融合  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/marss_radar_semantic_segmentation_via_modular_attention_and_state_space_models/](https://papernotes.org/CVPR2026/segmentation/marss_radar_semantic_segmentation_via_modular_attention_and_state_space_models/)  
 
 ## 一句话总结
 针对雷达频率图"各向异性、多尺度、稀疏噪声"三大特性，MARSS 用三个为雷达量身定制的模块（去噪编码 RADE、自适应多尺度融合 RFAF、Mamba+轴向注意力的状态空间解码 RADM）替换通用 CNN/Transformer 算子，在 CARRADA 上以 9.3M 参数把 RA 视角 mIoU 从 44.3% 提到 46.97%，对小而快目标尤其鲁棒。

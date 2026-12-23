@@ -12,6 +12,9 @@ tags:
   - "中间代理任务"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/vidbridge-r1_bridging_qa_and_captioning_for_rl-based_video_understanding_models_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/vidbridge-r1_bridging_qa_and_captioning_for_rl-based_video_understanding_models_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VidBridge-R1: Bridging QA and Captioning for RL-based Video Understanding Models with Intermediate Proxy Tasks
 
 **会议**: ICLR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: https://github.com/VidBridge-R1/VidBridge-R1  
 **领域**: 视频理解  
 **关键词**: 视频理解, 强化学习, 视频问答, 视频描述, 中间代理任务  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/vidbridge-r1_bridging_qa_and_captioning_for_rl-based_video_understanding_models_/](https://papernotes.org/ICLR2026/video_understanding/vidbridge-r1_bridging_qa_and_captioning_for_rl-based_video_understanding_models_/)  
 
 ## 一句话总结
 VidBridge-R1 发现视频 QA 与视频 captioning 在 RL 训练中存在收敛式回答和发散式描述的目标冲突，并用 DarkEventInfer 与 MixVidQA 两个中间代理任务把二者桥接起来，从而在一个 Reason-Then-Respond 视频模型里同时提升问答、推理和描述能力。

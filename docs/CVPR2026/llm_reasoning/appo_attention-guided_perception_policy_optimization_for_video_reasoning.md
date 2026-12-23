@@ -13,13 +13,17 @@ tags:
   - "token级稠密奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_reasoning/appo_attention-guided_perception_policy_optimization_for_video_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_reasoning/appo_attention-guided_perception_policy_optimization_for_video_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # APPO: Attention-guided Perception Policy Optimization for Video Reasoning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Du_APPO_Attention-guided_Perception_Policy_Optimization_for_Video_Reasoning_CVPR_2026_paper.html)  
 **代码**: https://github.com/GeWu-Lab/APPO  
 **领域**: LLM推理 / 多模态VLM / 视频理解  
-**关键词**: 视频推理, 强化学习, 策略优化, 注意力引导, token级稠密奖励
+**关键词**: 视频推理, 强化学习, 策略优化, 注意力引导, token级稠密奖励  
+**网页版**: [https://papernotes.org/CVPR2026/llm_reasoning/appo_attention-guided_perception_policy_optimization_for_video_reasoning/](https://papernotes.org/CVPR2026/llm_reasoning/appo_attention-guided_perception_policy_optimization_for_video_reasoning/)  
 
 ## 一句话总结
 APPO 发现「视频推理瓶颈在感知而非推理」，于是用模型自身对视频帧的注意力把稀疏 outcome reward 转成 token 级稠密奖励——让不同回答里聚焦同一关键帧的「组内感知 token」按高/低奖励差异化加权学习，在 Qwen2.5-VL-3/7B 上稳定超过 GRPO 和 DAPO（0.5%∼4%）。

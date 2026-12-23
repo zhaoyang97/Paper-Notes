@@ -13,13 +13,17 @@ tags:
   - "序列处理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/why_are_positional_encodings_nonessential_for_deep_autoregressive_transformers_r/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/why_are_positional_encodings_nonessential_for_deep_autoregressive_transformers_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Are Positional Encodings Nonessential for Deep Autoregressive Transformers? Revisiting a Petroglyph
 
 **会议**: ACL 2025  
 **arXiv**: [2501.00659](https://arxiv.org/abs/2501.00659)  
 **代码**: 无  
 **领域**: Transformer 理论 / 位置编码  
-**关键词**: 位置编码, 自回归 Transformer, 排列不变性, 因果掩码, 序列处理
+**关键词**: 位置编码, 自回归 Transformer, 排列不变性, 因果掩码, 序列处理  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/why_are_positional_encodings_nonessential_for_deep_autoregressive_transformers_r/](https://papernotes.org/ACL2025/llm_nlp/why_are_positional_encodings_nonessential_for_deep_autoregressive_transformers_r/)  
 
 ## 一句话总结
 重新阐释并溯源一个 pre-LLM 时代已知但被遗忘的结论——多层自回归 Transformer 语言模型无需显式位置编码即可区分排列序列，因为级联的（排列不变的）集合处理器在因果掩码下集体展现出完全位置敏感性；同时反思了 LLM 时代的知识断层和引用偏差。

@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/optimization/ambik_dataset_of_ambiguous_tasks_in_kitchen_environment/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/optimization/ambik_dataset_of_ambiguous_tasks_in_kitchen_environment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AmbiK: Dataset of Ambiguous Tasks in Kitchen Environment
 
 **会议**: ACL 2025  
 **arXiv**: [2506.04089](https://arxiv.org/abs/2506.04089)  
 **代码**: [https://github.com/cog-model/AmbiK-dataset](https://github.com/cog-model/AmbiK-dataset)  
 **领域**: 其他  
-**关键词**: 歧义检测, 机器人任务规划, 厨房环境, 共形预测, benchmark
+**关键词**: 歧义检测, 机器人任务规划, 厨房环境, 共形预测, benchmark  
+**网页版**: [https://papernotes.org/ACL2025/optimization/ambik_dataset_of_ambiguous_tasks_in_kitchen_environment/](https://papernotes.org/ACL2025/optimization/ambik_dataset_of_ambiguous_tasks_in_kitchen_environment/)  
 
 ## 一句话总结
 提出 AmbiK，一个专门用于厨房环境中歧义指令检测的纯文本数据集，包含 1000 对歧义/非歧义指令，按三种歧义类型（用户偏好/常识/安全）分类标注，并评估了多种基于 conformal prediction 的歧义检测方法，发现现有方法在该基准上表现很差。

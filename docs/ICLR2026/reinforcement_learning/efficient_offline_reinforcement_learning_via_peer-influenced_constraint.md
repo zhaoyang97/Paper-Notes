@@ -13,13 +13,17 @@ tags:
   - "集成 critic"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/efficient_offline_reinforcement_learning_via_peer-influenced_constraint/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/efficient_offline_reinforcement_learning_via_peer-influenced_constraint/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Offline Reinforcement Learning via Peer-Influenced Constraint
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=bPWCIJyp1K](https://openreview.net/forum?id=bPWCIJyp1K)  
 **代码**: 待确认  
 **领域**: 离线强化学习  
-**关键词**: 离线强化学习, 行为约束, 同伴状态, 不确定性估计, 集成 critic
+**关键词**: 离线强化学习, 行为约束, 同伴状态, 不确定性估计, 集成 critic  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/efficient_offline_reinforcement_learning_via_peer-influenced_constraint/](https://papernotes.org/ICLR2026/reinforcement_learning/efficient_offline_reinforcement_learning_via_peer-influenced_constraint/)  
 
 ## 一句话总结
 

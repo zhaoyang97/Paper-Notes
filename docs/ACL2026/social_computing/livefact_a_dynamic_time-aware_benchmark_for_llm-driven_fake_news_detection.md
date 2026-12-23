@@ -13,13 +13,17 @@ tags:
   - "Fog of War"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/social_computing/livefact_a_dynamic_time-aware_benchmark_for_llm-driven_fake_news_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/livefact_a_dynamic_time-aware_benchmark_for_llm-driven_fake_news_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiveFact: A Dynamic, Time-Aware Benchmark for LLM-Driven Fake News Detection
 
 **会议**: ACL 2026  
 **arXiv**: [2604.04815](https://arxiv.org/abs/2604.04815)  
 **代码**: https://github.com/bebxy/livefact  
 **领域**: 社会计算 / 假新闻检测 / LLM 评测  
-**关键词**: 动态基准、时间感知、benchmark 污染、认知谦逊、Fog of War
+**关键词**: 动态基准、时间感知、benchmark 污染、认知谦逊、Fog of War  
+**网页版**: [https://papernotes.org/ACL2026/social_computing/livefact_a_dynamic_time-aware_benchmark_for_llm-driven_fake_news_detection/](https://papernotes.org/ACL2026/social_computing/livefact_a_dynamic_time-aware_benchmark_for_llm-driven_fake_news_detection/)  
 
 ## 一句话总结
 LiveFact 把"假新闻检测"从静态二分类升级成一个按月更新、按时间切片证据的动态推理基准，用 Classification + Inference 双模式同时考察 LLM 的事实判断和"该说不知道就说不知道"的认知谦逊，并用 SSA 实体替换显式监控基准污染。

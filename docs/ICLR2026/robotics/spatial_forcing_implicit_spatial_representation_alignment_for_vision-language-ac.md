@@ -13,6 +13,9 @@ tags:
   - "3D基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/spatial_forcing_implicit_spatial_representation_alignment_for_vision-language-ac/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/spatial_forcing_implicit_spatial_representation_alignment_for_vision-language-ac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatial Forcing: Implicit Spatial Representation Alignment for Vision-language-action Model
 
 **会议**: ICLR2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 无公开仓库  
 **领域**: 机器人 / VLA / 空间表征对齐  
 **关键词**: VLA, 空间感知, 机器人操作, 表征对齐, 3D基础模型  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/spatial_forcing_implicit_spatial_representation_alignment_for_vision-language-ac/](https://papernotes.org/ICLR2026/robotics/spatial_forcing_implicit_spatial_representation_alignment_for_vision-language-ac/)  
 
 ## 一句话总结
 Spatial Forcing 用预训练 3D 基础模型 VGGT 的几何 latent 来监督 VLA 的中间视觉 token，使机器人策略在推理时不额外输入深度图或点云，也能学到更强的空间理解，并在 LIBERO、RoboTwin 和真实机器人任务上提升成功率、收敛速度和数据效率。

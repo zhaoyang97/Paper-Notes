@@ -15,13 +15,17 @@ tags:
   - "数据感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/data-aware_and_scalable_sensitivity_analysis_for_decision_tree_ensembles/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/data-aware_and_scalable_sensitivity_analysis_for_decision_tree_ensembles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data-Aware and Scalable Sensitivity Analysis for Decision Tree Ensembles
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=q8KqAvdfZK](https://openreview.net/forum?id=q8KqAvdfZK)
 **代码**: https://github.com/formal-trust-AI/ensense  
 **领域**: 形式化验证 / 学习理论 / 可信机器学习  
-**关键词**: 决策树集成, 敏感性验证, MILP 编码, SMT 求解, 数据感知
+**关键词**: 决策树集成, 敏感性验证, MILP 编码, SMT 求解, 数据感知  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/data-aware_and_scalable_sensitivity_analysis_for_decision_tree_ensembles/](https://papernotes.org/ICLR2026/learning_theory/data-aware_and_scalable_sensitivity_analysis_for_decision_tree_ensembles/)  
 
 ## 一句话总结
 这篇论文研究"决策树集成对某些（如受保护）特征是否敏感"的形式化验证问题，证明了即使深度为 1 的树集成该问题也是 NP-hard，并提出一套带新优化的 MILP/SMT 编码 ENSENSE，不仅把验证速度比此前 SOTA 提升约 5×（二分类）/15×（多分类），还首次让反例对落在训练数据分布附近，从而给出更有意义的敏感性证据。

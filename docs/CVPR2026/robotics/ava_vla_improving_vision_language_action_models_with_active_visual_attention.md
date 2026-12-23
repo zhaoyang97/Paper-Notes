@@ -13,13 +13,17 @@ tags:
   - "视觉token调制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/ava_vla_improving_vision_language_action_models_with_active_visual_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/ava_vla_improving_vision_language_action_models_with_active_visual_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AVA-VLA: Improving Vision-Language-Action models with Active Visual Attention
 
 **会议**: CVPR 2026 Highlight  
 **arXiv**: [2511.18960](https://arxiv.org/abs/2511.18960)  
 **代码**: [项目页面](https://liauto-dsr.github.io/AVA-VLA-Page)  
 **领域**:机器人  
-**关键词**: VLA模型, 主动视觉注意力, POMDP, 循环状态, 视觉token调制
+**关键词**: VLA模型, 主动视觉注意力, POMDP, 循环状态, 视觉token调制  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/ava_vla_improving_vision_language_action_models_with_active_visual_attention/](https://papernotes.org/CVPR2026/robotics/ava_vla_improving_vision_language_action_models_with_active_visual_attention/)  
 
 ## 一句话总结
 

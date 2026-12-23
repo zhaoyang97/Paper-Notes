@@ -13,13 +13,17 @@ tags:
   - "双语评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/orchestrationbench_llm-driven_agentic_planning_and_tool_use_in_multi-domain_scen/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/orchestrationbench_llm-driven_agentic_planning_and_tool_use_in_multi-domain_scen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OrchestrationBench: LLM-Driven Agentic Planning and Tool Use in Multi-Domain Scenarios
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Oljnxmf4pc](https://openreview.net/forum?id=Oljnxmf4pc)  
 **代码**: https://github.com/kakao/OrchestrationBench  
 **领域**: Agent / 工具调用 / Benchmark  
-**关键词**: 多智能体编排, 工作流规划, 工具调用, 约束校验, 双语评测
+**关键词**: 多智能体编排, 工作流规划, 工具调用, 约束校验, 双语评测  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/orchestrationbench_llm-driven_agentic_planning_and_tool_use_in_multi-domain_scen/](https://papernotes.org/ICLR2026/llm_agent/orchestrationbench_llm-driven_agentic_planning_and_tool_use_in_multi-domain_scen/)  
 
 ## 一句话总结
 提出 OrchestrationBench——一个全人工标注的中英（应为英/韩）双语基准，把"主 LLM 拆解请求 → 分配给子 LLM → 子 LLM 调工具"这套服务级编排能力拆成**工作流规划**和**约束感知的工具执行**两条独立维度来评测，发现各大模型的函数调用水平相近、但规划能力差距巨大。

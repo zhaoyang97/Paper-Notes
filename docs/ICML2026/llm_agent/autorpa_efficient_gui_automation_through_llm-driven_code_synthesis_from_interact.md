@@ -12,6 +12,9 @@ tags:
   - "轨迹蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/autorpa_efficient_gui_automation_through_llm-driven_code_synthesis_from_interact/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/autorpa_efficient_gui_automation_through_llm-driven_code_synthesis_from_interact/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoRPA: Efficient GUI Automation through LLM-Driven Code Synthesis from Interactions
 
 **会议**: ICML2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 无  
 **领域**: LLM Agent  
 **关键词**: GUI自动化, 机器人流程自动化, 代码合成, LLM Agent, 轨迹蒸馏  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/autorpa_efficient_gui_automation_through_llm-driven_code_synthesis_from_interact/](https://papernotes.org/ICML2026/llm_agent/autorpa_efficient_gui_automation_through_llm-driven_code_synthesis_from_interact/)  
 
 ## 一句话总结
 提出 AutoRPA 框架，通过翻译器-构建器流水线将 ReAct 风格 GUI Agent 的交互轨迹自动蒸馏为可复用的 RPA 函数，结合混合修复策略迭代优化代码，在保持甚至超越原始 Agent 成功率的前提下减少 82%~96% 的 token 消耗。

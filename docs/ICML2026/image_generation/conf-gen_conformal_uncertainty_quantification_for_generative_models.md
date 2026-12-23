@@ -13,6 +13,9 @@ tags:
   - "选择函数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/conf-gen_conformal_uncertainty_quantification_for_generative_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/conf-gen_conformal_uncertainty_quantification_for_generative_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conf-Gen: Conformal Uncertainty Quantification for Generative Models
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/layer6ai-labs/conf-gen (有)  
 **领域**: 不确定性量化 / 生成模型  
 **关键词**: 保形预测, 不确定性量化, 生成模型, 保形风险控制, 选择函数  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/conf-gen_conformal_uncertainty_quantification_for_generative_models/](https://papernotes.org/ICML2026/image_generation/conf-gen_conformal_uncertainty_quantification_for_generative_models/)  
 
 ## 一句话总结
 提出 Conf-Gen 框架，将保形风险控制（CRC）扩展到生成任务，通过参数化选择函数和可容许性函数为 LLM 问答、图像生成、对话系统、AI Agent 等任务提供形式化的不确定性保证，同时放松了 CRC 的单调性等理论假设。

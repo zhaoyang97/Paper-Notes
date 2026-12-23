@@ -13,13 +13,17 @@ tags:
   - "占据估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/rf4dneural_radar_fields_for_novel_view_synthesis_in_outdoor_dynamic_scenes/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/rf4dneural_radar_fields_for_novel_view_synthesis_in_outdoor_dynamic_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RF4D: Neural Radar Fields for Novel View Synthesis in Outdoor Dynamic Scenes
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_RF4DNeural_Radar_Fields_for_Novel_View_Synthesis_in_Outdoor_Dynamic_CVPR_2026_paper.html)  
 **代码**: https://zhan0618.github.io/RF4D  
 **领域**: 重建与渲染  
-**关键词**: 雷达神经场, 新视角合成, 动态场景, 场景流, 占据估计
+**关键词**: 雷达神经场, 新视角合成, 动态场景, 场景流, 占据估计  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/rf4dneural_radar_fields_for_novel_view_synthesis_in_outdoor_dynamic_scenes/](https://papernotes.org/CVPR2026/3d_reconstruction/rf4dneural_radar_fields_for_novel_view_synthesis_in_outdoor_dynamic_scenes/)  
 
 ## 一句话总结
 RF4D 把毫米波雷达接入神经场，用「时空雷达场 + 场景流时序正则 + 符合雷达物理的功率渲染」首次实现室外动态场景下的雷达新视角合成，在两个公开雷达数据集上的合成与占据估计精度大幅超越 Radar Fields。

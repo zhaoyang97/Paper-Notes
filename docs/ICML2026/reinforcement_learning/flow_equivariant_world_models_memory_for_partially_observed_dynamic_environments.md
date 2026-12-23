@@ -13,13 +13,17 @@ tags:
   - "动态环境预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/flow_equivariant_world_models_memory_for_partially_observed_dynamic_environments/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/flow_equivariant_world_models_memory_for_partially_observed_dynamic_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow-Equivariant World Models: Memory for Partially Observed Dynamic Environments
 
 **会议**: ICML 2026  
 **arXiv**: [2601.01075](https://arxiv.org/abs/2601.01075)  
 **代码**: 待确认  
 **领域**: 强化学习 / 世界模型 / 表示学习  
-**关键词**: 世界模型, 部分可观测, 流等变, 结构化记忆, 动态环境预测
+**关键词**: 世界模型, 部分可观测, 流等变, 结构化记忆, 动态环境预测  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/flow_equivariant_world_models_memory_for_partially_observed_dynamic_environments/](https://papernotes.org/ICML2026/reinforcement_learning/flow_equivariant_world_models_memory_for_partially_observed_dynamic_environments/)  
 
 ## 一句话总结
 FloWM 通过在隐空间中利用**时间参数化对称性**（流等变）维持结构化动态记忆——解决部分可观测环境下对象越界后失踪的问题，使长视野预测精度远超扩散和循环基线（3D Block World 210 步预测 SSIM 0.9525 vs DFoT 0.8885）。

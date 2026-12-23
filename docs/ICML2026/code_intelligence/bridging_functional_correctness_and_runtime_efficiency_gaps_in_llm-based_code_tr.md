@@ -13,13 +13,17 @@ tags:
   - "层次化引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/code_intelligence/bridging_functional_correctness_and_runtime_efficiency_gaps_in_llm-based_code_tr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/code_intelligence/bridging_functional_correctness_and_runtime_efficiency_gaps_in_llm-based_code_tr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Functional Correctness and Runtime Efficiency Gaps in LLM-Based Code Translation
 
 **会议**: ICML 2026  
 **arXiv**: [2606.17683](https://arxiv.org/abs/2606.17683)  
 **代码**: 待确认  
 **领域**: 代码智能 / 代码翻译 / LLM  
-**关键词**: 代码翻译, 运行时效率, 并行ICL, LLM-as-a-judge, 层次化引导
+**关键词**: 代码翻译, 运行时效率, 并行ICL, LLM-as-a-judge, 层次化引导  
+**网页版**: [https://papernotes.org/ICML2026/code_intelligence/bridging_functional_correctness_and_runtime_efficiency_gaps_in_llm-based_code_tr/](https://papernotes.org/ICML2026/code_intelligence/bridging_functional_correctness_and_runtime_efficiency_gaps_in_llm-based_code_tr/)  
 
 ## 一句话总结
 针对"LLM 翻译出来的代码虽然功能对、但跑得比人写的慢"这一被忽视的问题，提出 SwiftTrans 框架：先用并行 ICL 生成多视角候选翻译，再用差异感知的成对裁判按冒泡方式线性时间选出最优候选，并配套层次化引导和序数引导两套训练策略，让一个 Qwen2.5-3B 在功能正确性和运行效率上同时超过 GPT-5。

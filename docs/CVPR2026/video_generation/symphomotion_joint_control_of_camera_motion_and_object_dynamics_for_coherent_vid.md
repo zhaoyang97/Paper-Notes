@@ -13,13 +13,17 @@ tags:
   - "运动解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/symphomotion_joint_control_of_camera_motion_and_object_dynamics_for_coherent_vid/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/symphomotion_joint_control_of_camera_motion_and_object_dynamics_for_coherent_vid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SymphoMotion: Joint Control of Camera Motion and Object Dynamics for Coherent Video Generation
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.03723](https://arxiv.org/abs/2604.03723)  
 **代码**: [项目主页](https://grenoble-zhang.github.io/SymphoMotion/)  
 **领域**: 视频生成 / 运动控制  
-**关键词**: 视频扩散模型, 相机控制, 物体运动控制, 3D感知, 运动解耦
+**关键词**: 视频扩散模型, 相机控制, 物体运动控制, 3D感知, 运动解耦  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/symphomotion_joint_control_of_camera_motion_and_object_dynamics_for_coherent_vid/](https://papernotes.org/CVPR2026/video_generation/symphomotion_joint_control_of_camera_motion_and_object_dynamics_for_coherent_vid/)  
 
 ## 一句话总结
 

@@ -12,13 +12,17 @@ tags:
   - "CKA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/representational_similarity_and_model_behavior_in_multi-agent_interaction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/representational_similarity_and_model_behavior_in_multi-agent_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Representational Similarity and Model Behavior in Multi-Agent Interaction
 
 **会议**: ICML2026  
 **arXiv**: [2606.07818](https://arxiv.org/abs/2606.07818)  
 **代码**: 待确认  
 **领域**: LLM Agent  
-**关键词**: 表示相似性, 多智能体, 合作, 新颖性, CKA
+**关键词**: 表示相似性, 多智能体, 合作, 新颖性, CKA  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/representational_similarity_and_model_behavior_in_multi-agent_interaction/](https://papernotes.org/ICML2026/llm_agent/representational_similarity_and_model_behavior_in_multi-agent_interaction/)  
 
 ## 一句话总结
 这篇论文把 276 个 LLM 配对放进 8 个游戏里互动，发现一个稳健规律：内部表示越相似（用 CKA 量化）的两个模型越能合作，但联手产出的内容越缺乏新颖性——合作与创造力之间存在一条由表示相似性驱动的权衡线。

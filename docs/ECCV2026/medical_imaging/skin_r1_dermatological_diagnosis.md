@@ -13,13 +13,17 @@ tags:
   - "差分诊断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Skin-R1: Clinical Knowledge-Guided Dermatological Diagnosis Using Vision-Language Models
 
 **会议**: ECCV 2026  
 **arXiv**: [2511.14900](https://arxiv.org/abs/2511.14900)  
 **代码**: [https://github.com/l593191569/Skin-R1](https://github.com/l593191569/Skin-R1)  
 **领域**: 医学图像  
-**关键词**: 皮肤病诊断, 视觉语言模型, 强化学习, 教科书知识蒸馏, 差分诊断
+**关键词**: 皮肤病诊断, 视觉语言模型, 强化学习, 教科书知识蒸馏, 差分诊断  
+**网页版**: [https://papernotes.org/ECCV2026/](https://papernotes.org/ECCV2026/)  
 
 ## 一句话总结
 Skin-R1 将**教科书依据的诊断推理轨迹**（层次化疾病分类 + 差分诊断）与 **GRPO 强化学习** 结合，让 VLM 先通过 SFT 学会专家推理模式、再通过层次化奖励设计将推理能力泛化到大规模稀疏标注数据，在多个皮肤病诊断基准上超越现有的 Med-VLM。

@@ -12,13 +12,17 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/video_understanding/referring_atomic_video_action_recognition/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/referring_atomic_video_action_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Referring Atomic Video Action Recognition
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.01872](https://arxiv.org/abs/2407.01872)  
 **代码**: [https://ravar-dataset.github.io/](https://ravar-dataset.github.io/)  
 **领域**: 视频理解 / 人体理解  
-**关键词**: atomic action recognition, referring expression, multi-stream fusion, agent attention, video understanding
+**关键词**: atomic action recognition, referring expression, multi-stream fusion, agent attention, video understanding  
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/referring_atomic_video_action_recognition/](https://papernotes.org/ECCV2024/video_understanding/referring_atomic_video_action_recognition/)  
 
 ## 一句话总结
 提出"基于文本引用的原子视频动作识别"（RAVAR）新任务和 RefAVA 数据集（36,630 实例），以及 RefAtomNet 方法，通过跨流 agent 注意力融合视觉、文本和位置-语义三路 token，在 mAP 上比最佳基线 BLIPv2 提升 3.85%/3.17%。

@@ -13,13 +13,17 @@ tags:
   - "泛化-个性化权衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/pfedmma_personalized_federated_fine-tuning_with_multi-modal_adapter_for_vision-l/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/pfedmma_personalized_federated_fine-tuning_with_multi-modal_adapter_for_vision-l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # pFedMMA: Personalized Federated Fine-Tuning with Multi-Modal Adapter for Vision-Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aX3E6LirK5](https://openreview.net/forum?id=aX3E6LirK5)  
 **代码**: https://github.com/sajjad-ucsb/pFedMMA  
 **领域**: 多模态VLM / 个性化联邦学习 / 参数高效微调  
-**关键词**: 联邦学习, CLIP, 多模态适配器, 个性化, 泛化-个性化权衡
+**关键词**: 联邦学习, CLIP, 多模态适配器, 个性化, 泛化-个性化权衡  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/pfedmma_personalized_federated_fine-tuning_with_multi-modal_adapter_for_vision-l/](https://papernotes.org/ICLR2026/multimodal_vlm/pfedmma_personalized_federated_fine-tuning_with_multi-modal_adapter_for_vision-l/)  
 
 ## 一句话总结
 pFedMMA 给 CLIP 的图像/文本编码器顶层插入一种「下投影—共享投影—上投影」的多模态适配器，在联邦学习里让每个客户端本地训练全部参数、但只把跨模态对齐用的共享投影上传聚合，从而在 11 个数据集上同时拿到强个性化和强泛化（对未见类/未见域）的最佳权衡。

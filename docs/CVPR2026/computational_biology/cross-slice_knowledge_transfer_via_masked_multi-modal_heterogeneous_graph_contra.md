@@ -13,13 +13,17 @@ tags:
   - "基因表达预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/computational_biology/cross-slice_knowledge_transfer_via_masked_multi-modal_heterogeneous_graph_contra/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/computational_biology/cross-slice_knowledge_transfer_via_masked_multi-modal_heterogeneous_graph_contra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Slice Knowledge Transfer via Masked Multi-Modal Heterogeneous Graph Contrastive Learning for Spatial Gene Expression Inference
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.22821](https://arxiv.org/abs/2603.22821)  
 **代码**: [https://github.com/wenwenmin/SpaHGC](https://github.com/wenwenmin/SpaHGC)  
 **领域**: 医学图像分析 / 空间转录组学  
-**关键词**: 空间转录组学, 异构图学习, 跨切片知识迁移, 对比学习, 基因表达预测
+**关键词**: 空间转录组学, 异构图学习, 跨切片知识迁移, 对比学习, 基因表达预测  
+**网页版**: [https://papernotes.org/CVPR2026/computational_biology/cross-slice_knowledge_transfer_via_masked_multi-modal_heterogeneous_graph_contra/](https://papernotes.org/CVPR2026/computational_biology/cross-slice_knowledge_transfer_via_masked_multi-modal_heterogeneous_graph_contra/)  
 
 ## 一句话总结
 提出 SpaHGC，一种基于多模态异构图的框架，通过构建目标切片内、跨切片和参考切片内三种子图，结合 masked graph 对比学习和跨节点双注意力机制，实现从 H&E 病理图像预测空间基因表达，在七个数据集上 PCC 指标提升 7.3%-27.1%。

@@ -13,13 +13,17 @@ tags:
   - "FLUX/Qwen-Image-Edit"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/cocoedit_content-consistent_image_editing_via_region_regularized_reinforcement_l/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/cocoedit_content-consistent_image_editing_via_region_regularized_reinforcement_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoCoEdit: Content-Consistent Image Editing via Region Regularized Reinforcement Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2602.14068](https://arxiv.org/abs/2602.14068)  
 **代码**: https://github.com/CoCoEdit (有)  
 **领域**: 图像生成 / 指令式图像编辑 / RL 后训练  
-**关键词**: 内容一致性编辑、像素级相似度 reward、区域正则化、DiffusionNFT、FLUX/Qwen-Image-Edit
+**关键词**: 内容一致性编辑、像素级相似度 reward、区域正则化、DiffusionNFT、FLUX/Qwen-Image-Edit  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/cocoedit_content-consistent_image_editing_via_region_regularized_reinforcement_l/](https://papernotes.org/ICML2026/image_generation/cocoedit_content-consistent_image_editing_via_region_regularized_reinforcement_l/)  
 
 ## 一句话总结
 本文针对"编辑模型常在不该改的区域乱改"这一痛点，构造 CoCoEdit-40K 局部编辑数据集 + 提出 pixel-level 相似度 reward 补充 MLLM reward + 设计区域正则化 RL 目标（高奖励样本约束非编辑区一致、低奖励样本强迫编辑区做出改变），把 FLUX.1 Kontext 和 Qwen-Image-Edit 同时在编辑得分和 PSNR/SSIM 上提升，打破现有"提编辑能力必伤一致性"的 trade-off。

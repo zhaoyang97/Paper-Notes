@@ -13,6 +13,9 @@ tags:
   - "值函数分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/dual-objective_reinforcement_learning_with_novel_hamilton-jacobi-bellman_formula/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/dual-objective_reinforcement_learning_with_novel_hamilton-jacobi-bellman_formula/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-Objective Reinforcement Learning with Novel Hamilton-Jacobi-Bellman Formulations
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 强化学习  
 **关键词**: Hamilton-Jacobi-Bellman、安全强化学习、可达-避免、双目标、值函数分解  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/dual-objective_reinforcement_learning_with_novel_hamilton-jacobi-bellman_formula/](https://papernotes.org/ICLR2026/reinforcement_learning/dual-objective_reinforcement_learning_with_novel_hamilton-jacobi-bellman_formula/)  
 
 ## 一句话总结
 本文把 HJ-RL（Hamilton-Jacobi 视角的强化学习）从单一的「到达 / 避障 / 可达-避免」扩展到两类双目标问题——到达后持续避障（Reach-Always-Avoid, RAA）和先后到达两个目标（Reach-Reach, RR），证明它们的 Bellman 方程可以**精确分解**为已研究过的简单可达/避免子问题的组合，并据此设计了 DOHJ-PPO 算法，在成功率、安全性和速度上全面超越 10 个拉格朗日类与 HJ-RL 基线。

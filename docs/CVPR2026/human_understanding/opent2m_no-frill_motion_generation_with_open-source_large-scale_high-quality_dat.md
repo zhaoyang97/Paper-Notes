@@ -13,13 +13,17 @@ tags:
   - "零样本泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/opent2m_no-frill_motion_generation_with_open-source_large-scale_high-quality_dat/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/opent2m_no-frill_motion_generation_with_open-source_large-scale_high-quality_dat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenT2M: No-frill Motion Generation with Open-source, Large-scale, High-quality Data
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cao_OpenT2M_No-frill_Motion_Generation_with_Open-source_Large-scale_High-quality_Data_CVPR_2026_paper.html)  
 **代码**: 项目页 https://research.beingbeyond.com/opent2m （数据集开源）  
 **领域**: 人体理解 / 文本到动作生成  
-**关键词**: 文本到动作、动作数据集、动作 tokenizer、残差量化、零样本泛化
+**关键词**: 文本到动作、动作数据集、动作 tokenizer、残差量化、零样本泛化  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/opent2m_no-frill_motion_generation_with_open-source_large-scale_high-quality_dat/](https://papernotes.org/CVPR2026/human_understanding/opent2m_no-frill_motion_generation_with_open-source_large-scale_high-quality_dat/)  
 
 ## 一句话总结
 作者发现现有文本到动作（T2M）基准存在训练/验证集泄漏、模型只是过拟合而非真泛化，于是构建了百万级、物理可行、秒级标注、含长时序的开源动作数据集 OpenT2M，并配套一个"无花哨设计"的自回归生成模型 MonoFrill——其核心是把动作当成"时间×身体部位"的 2D 图像、用 2D 卷积+残差量化的 tokenizer 2D-PRQ，最终在去除泄漏的 OOD 基准上把零样本 R@1 从约 0.07 拉到 0.24。

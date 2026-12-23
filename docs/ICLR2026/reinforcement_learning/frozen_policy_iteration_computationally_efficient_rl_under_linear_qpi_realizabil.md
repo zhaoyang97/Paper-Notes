@@ -13,6 +13,9 @@ tags:
   - "deterministic dynamics"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/frozen_policy_iteration_computationally_efficient_rl_under_linear_qpi_realizabil/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/frozen_policy_iteration_computationally_efficient_rl_under_linear_qpi_realizabil/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frozen Policy Iteration: Computationally Efficient RL under Linear $Q^{\pi}$ Realizability for Deterministic Dynamics
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 强化学习理论 / 线性函数逼近  
 **关键词**: linear $Q^\pi$ realizability, policy iteration, online RL, regret bound, deterministic dynamics  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/frozen_policy_iteration_computationally_efficient_rl_under_linear_qpi_realizabil/](https://papernotes.org/ICLR2026/reinforcement_learning/frozen_policy_iteration_computationally_efficient_rl_under_linear_qpi_realizabil/)  
 
 ## 一句话总结
 在「任意策略的 Q 函数都线性可表示」（linear $Q^\pi$ realizability）这一温和假设下，本文提出 **Frozen Policy Iteration (FPI)**——第一个无需 simulator、既计算高效又统计高效的在线 RL 算法，对确定性转移 MDP 达到 $\tilde O(\sqrt{d^2 H^6 T})$ 的 regret，回答了 Weisz et al. (2023) 留下的开放问题。

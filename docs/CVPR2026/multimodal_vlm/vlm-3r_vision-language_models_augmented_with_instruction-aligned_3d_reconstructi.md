@@ -13,12 +13,16 @@ tags:
   - "几何编码器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/vlm-3r_vision-language_models_augmented_with_instruction-aligned_3d_reconstructi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/vlm-3r_vision-language_models_augmented_with_instruction-aligned_3d_reconstructi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLM-3R: Vision-Language Models Augmented with Instruction-Aligned 3D Reconstruction
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_VLM-3R_Vision-Language_Models_Augmented_with_Instruction-Aligned_3D_Reconstruction_CVPR_2026_paper.html)  
 **领域**: 多模态VLM  
-**关键词**: 视觉空间智能, 3D重建指令微调, 单目视频, 时空推理, 几何编码器
+**关键词**: 视觉空间智能, 3D重建指令微调, 单目视频, 时空推理, 几何编码器  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/vlm-3r_vision-language_models_augmented_with_instruction-aligned_3d_reconstructi/](https://papernotes.org/CVPR2026/multimodal_vlm/vlm-3r_vision-language_models_augmented_with_instruction-aligned_3d_reconstructi/)  
 
 ## 一句话总结
 VLM-3R 把一个度量尺度的前馈式 3D 重建模型（CUT3R）接到 VLM 上，从**纯单目视频**里抽出隐式的场景几何 token 和相机运动 token，再用跨注意力融进视觉特征做指令微调，让模型不靠深度传感器、不靠预建点云地图就能做空间和时序推理，在 VSI-Bench、新提出的 VSTI-Bench 上都拿到开源模型第一。

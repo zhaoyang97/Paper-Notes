@@ -13,13 +13,17 @@ tags:
   - "负贡献区域"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/interpretability/making_the_classification_explanation_faithful_to_the_confidence_score/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/making_the_classification_explanation_faithful_to_the_confidence_score/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Making the Classification Explanation Faithful to the Confidence Score
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mi_Making_the_Classification_Explanation_Faithful_to_the_Confidence_Score_CVPR_2026_paper.html)  
 **代码**: https://github.com/helloAI007/MHE  
 **领域**: 可解释性  
-**关键词**: 黑盒解释, 置信度忠实, Metropolis-Hastings 采样, 扰动解释, 负贡献区域
+**关键词**: 黑盒解释, 置信度忠实, Metropolis-Hastings 采样, 扰动解释, 负贡献区域  
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/making_the_classification_explanation_faithful_to_the_confidence_score/](https://papernotes.org/CVPR2026/interpretability/making_the_classification_explanation_faithful_to_the_confidence_score/)  
 
 ## 一句话总结
 本文提出黑盒解释方法 MHE（Metropolis-Hastings Explainer），用 MH 采样去搜索那些"遮掉一部分后置信度仍贴近原图"的掩码，使得解释区域的置信度严格逼近模型原始置信度——即同时找出正贡献和负贡献区域——从而把解释从"忠实于类别"升级到"忠实于置信度"。

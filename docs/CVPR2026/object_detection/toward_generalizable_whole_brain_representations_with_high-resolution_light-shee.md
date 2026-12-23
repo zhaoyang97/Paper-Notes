@@ -13,13 +13,17 @@ tags:
   - "基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/toward_generalizable_whole_brain_representations_with_high-resolution_light-shee/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/toward_generalizable_whole_brain_representations_with_high-resolution_light-shee/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Generalizable Whole Brain Representations with High-Resolution Light-Sheet Data
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.29842](https://arxiv.org/abs/2603.29842)  
 **代码**: [https://canvas.lightsheetdata.com](https://canvas.lightsheetdata.com)  
 **领域**: 目标检测  
-**关键词**: 光片荧光显微镜, 全脑成像, 细胞检测基准, 自监督学习, 基础模型
+**关键词**: 光片荧光显微镜, 全脑成像, 细胞检测基准, 自监督学习, 基础模型  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/toward_generalizable_whole_brain_representations_with_high-resolution_light-shee/](https://papernotes.org/CVPR2026/object_detection/toward_generalizable_whole_brain_representations_with_high-resolution_light-shee/)  
 
 ## 一句话总结
 

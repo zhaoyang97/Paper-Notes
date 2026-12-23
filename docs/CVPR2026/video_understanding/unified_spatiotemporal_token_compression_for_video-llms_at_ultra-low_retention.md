@@ -13,13 +13,17 @@ tags:
   - "无训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/unified_spatiotemporal_token_compression_for_video-llms_at_ultra-low_retention/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/unified_spatiotemporal_token_compression_for_video-llms_at_ultra-low_retention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified Spatiotemporal Token Compression for Video-LLMs at Ultra-Low Retention
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.21957](https://arxiv.org/abs/2603.21957)  
 **代码**: 无  
 **领域**: 视频理解 / 多模态VLM / LLM效率  
-**关键词**: 视觉token压缩, 视频大语言模型, 时空统一压缩, 推理加速, 无训练
+**关键词**: 视觉token压缩, 视频大语言模型, 时空统一压缩, 推理加速, 无训练  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/unified_spatiotemporal_token_compression_for_video-llms_at_ultra-low_retention/](https://papernotes.org/CVPR2026/video_understanding/unified_spatiotemporal_token_compression_for_video-llms_at_ultra-low_retention/)  
 
 ## 一句话总结
 提出统一时空token压缩方法，通过全局保留池联合评估token的贡献度和语义冗余度，并在LLM内部引入文本感知合并机制，在仅保留约2%视觉token的极端压缩下仍保留90.1%的基线性能，同时将FLOPs降至约2.6%。

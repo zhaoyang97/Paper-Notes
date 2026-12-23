@@ -13,13 +13,17 @@ tags:
   - "关节级监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/cross-axis_feature_fusion_with_joint-wise_motion_difference_prediction_for_text-/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/cross-axis_feature_fusion_with_joint-wise_motion_difference_prediction_for_text-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Axis Feature Fusion with Joint-Wise Motion Difference Prediction for Text-Based 3D Human Motion Editing
 
 **会议**: CVPR 2026  
 **arXiv**: [2606.01014](https://arxiv.org/abs/2606.01014)  
 **代码**: 无  
 **领域**: 扩散模型 / 3D视觉 / 人体动作编辑  
-**关键词**: 文本驱动动作编辑, 轴锚定 Transformer, 跨轴融合, Soft-DTW, 关节级监督
+**关键词**: 文本驱动动作编辑, 轴锚定 Transformer, 跨轴融合, Soft-DTW, 关节级监督  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/cross-axis_feature_fusion_with_joint-wise_motion_difference_prediction_for_text-/](https://papernotes.org/CVPR2026/image_generation/cross-axis_feature_fusion_with_joint-wise_motion_difference_prediction_for_text-/)  
 
 ## 一句话总结
 针对文本驱动的 3D 人体动作编辑，本文用「关节锚定」和「时间锚定」两个 Transformer 分别在关节轴和时间轴上建模，再用跨轴融合块整合，并配一个回归源/目标旋转轨迹 Soft-DTW 距离的辅助任务，让模型不仅知道「何时」改、还知道「改哪些关节」，在 MotionFix 上全面刷到 SOTA。

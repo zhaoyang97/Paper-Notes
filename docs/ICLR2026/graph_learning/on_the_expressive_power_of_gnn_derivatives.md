@@ -12,13 +12,17 @@ tags:
   - "消息传递"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/on_the_expressive_power_of_gnn_derivatives/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/on_the_expressive_power_of_gnn_derivatives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On The Expressive Power of GNN Derivatives
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Tvat33IDmK](https://openreview.net/forum?id=Tvat33IDmK)  
 **代码**: 无  
 **领域**: 图学习 / GNN 表达力理论  
-**关键词**: GNN 表达力, 节点导数, Weisfeiler-Lehman 层级, 子图 GNN, 消息传递
+**关键词**: GNN 表达力, 节点导数, Weisfeiler-Lehman 层级, 子图 GNN, 消息传递  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/on_the_expressive_power_of_gnn_derivatives/](https://papernotes.org/ICLR2026/graph_learning/on_the_expressive_power_of_gnn_derivatives/)  
 
 ## 一句话总结
 本文发现把一个基础 MPNN 对输入节点特征的高阶导数当作额外结构特征喂给下游 GNN，能严格提升表达力，由此提出 HOD-GNN，理论上对齐 WL 层级、与子图 GNN 和随机游走结构编码深度等价，并配套一个利用图稀疏性的可微分消息传递式导数计算算法，在七八个图基准上稳定进前二档且能扩展到子图 GNN 跑不动的大图。

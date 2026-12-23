@@ -13,13 +13,17 @@ tags:
   - "部分可观测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/stairs-former_spatio-temporal_attention_with_interleaved_recursive_structure_tra/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/stairs-former_spatio-temporal_attention_with_interleaved_recursive_structure_tra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STAIRS-Former: Spatio-Temporal Attention with Interleaved Recursive Structure Transformer for Offline Multi-Task Multi-Agent Reinforcement Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Biz1vpQeLI](https://openreview.net/forum?id=Biz1vpQeLI)  
 **代码**: [https://github.com/Jiwonjeon9603/Stairs-Former](https://github.com/Jiwonjeon9603/Stairs-Former)  
 **领域**: 强化学习  
-**关键词**: 离线多智能体RL, 多任务泛化, Transformer, 时空注意力, 部分可观测
+**关键词**: 离线多智能体RL, 多任务泛化, Transformer, 时空注意力, 部分可观测  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/stairs-former_spatio-temporal_attention_with_interleaved_recursive_structure_tra/](https://papernotes.org/ICLR2026/reinforcement_learning/stairs-former_spatio-temporal_attention_with_interleaved_recursive_structure_tra/)  
 
 ## 一句话总结
 针对离线多任务多智能体强化学习（MT-MARL）中现有 Transformer 没把注意力用好、历史信息几乎被浪费的问题，STAIRS-Former 用「递归空间 Transformer + 双时间尺度历史模块 + token dropout」重构架构，让注意力真正聚焦关键实体和历史 token，在 SMAC / SMAC-v2 等基准上把平均胜率从 HiSSD 的 57.2% 抬到 67.4%，刷新 SOTA。

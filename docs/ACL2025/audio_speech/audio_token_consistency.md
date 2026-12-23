@@ -13,13 +13,17 @@ tags:
   - "神经编解码语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/audio_speech/audio_token_consistency/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/audio_token_consistency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Analyzing and Mitigating Inconsistency in Discrete Audio Tokens for Neural Codec Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2409.19283](https://arxiv.org/abs/2409.19283)  
 **代码**: [https://consistencyinneuralcodec.github.io](https://consistencyinneuralcodec.github.io)  
 **领域**: 语音  
-**关键词**: 音频编解码, 离散表示一致性, 语音生成, VALL-E, 神经编解码语言模型
+**关键词**: 音频编解码, 离散表示一致性, 语音生成, VALL-E, 神经编解码语言模型  
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/audio_token_consistency/](https://papernotes.org/ACL2025/audio_speech/audio_token_consistency/)  
 
 ## 一句话总结
 本文揭示并量化分析了神经音频编解码器中的离散表示不一致性（DRI）问题——相同音频片段因上下文不同被编码为不同离散token序列，提出切片一致性和扰动一致性两种约束方法，将一致性平均提升21-36%，并在VALL-E语音生成中将WER降低3.72%。

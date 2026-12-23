@@ -13,13 +13,17 @@ tags:
   - "大规模动作数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/mimicat_mimic_with_correspondence-aware_cascade-transformer_for_category-free_3d/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/mimicat_mimic_with_correspondence-aware_cascade-transformer_for_category-free_3d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MimiCAT: Mimic with Correspondence-Aware Cascade-Transformer for Category-Free 3D Pose Transfer
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.18370](https://arxiv.org/abs/2511.18370)  
 **代码**: [https://mimicat3d.github.io/](https://mimicat3d.github.io/) (项目页)  
 **领域**: 人体理解  
-**关键词**: 3D姿态迁移, 跨类别迁移, 软对应, 级联Transformer, 大规模动作数据集
+**关键词**: 3D姿态迁移, 跨类别迁移, 软对应, 级联Transformer, 大规模动作数据集  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/mimicat_mimic_with_correspondence-aware_cascade-transformer_for_category-free_3d/](https://papernotes.org/CVPR2026/human_understanding/mimicat_mimic_with_correspondence-aware_cascade-transformer_for_category-free_3d/)  
 
 ## 一句话总结
 本文提出 MimiCAT，一个级联 Transformer 框架，通过语义关键点标签学习柔性多对多软对应关系，结合百万级多类别动作数据集 PokeAnimDB，首次实现了跨类别（如人形到四足动物/鸟类）的高质量 3D 姿态迁移。

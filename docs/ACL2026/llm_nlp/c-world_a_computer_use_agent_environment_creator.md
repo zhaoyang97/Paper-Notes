@@ -13,13 +13,17 @@ tags:
   - "评测+训练数据引擎"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/c-world_a_computer_use_agent_environment_creator/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/c-world_a_computer_use_agent_environment_creator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # C-World: A Computer Use Agent Environment Creator
 
 **会议**: ACL 2026  
 **arXiv**: [2601.06328](https://arxiv.org/abs/2601.06328)  
 **代码**: https://ziqiao-git.github.io/C-World/ (有)  
 **领域**: LLM Agent / 计算机使用 / Agent 环境  
-**关键词**: MCP 工具, 长程任务, World Model, 状态扰动, 评测+训练数据引擎
+**关键词**: MCP 工具, 长程任务, World Model, 状态扰动, 评测+训练数据引擎  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/c-world_a_computer_use_agent_environment_creator/](https://papernotes.org/ACL2026/llm_nlp/c-world_a_computer_use_agent_environment_creator/)  
 
 ## 一句话总结
 作者将"agent 环境"形式化为 Action / Task / Transition / Reward 四元组并实现为 C-World：用 5,571 个真实 MCP 工具 + 自动任务合成 + state controller 扰动 + 双信号 reward 提供高保真评测，又用一个"World Engine"在无 live API 下模拟工具响应实现可规模化训练；评测 9 个前沿 LLM 发现"规划普遍强、执行普遍弱"，仅用 1,170 条 C-World 轨迹微调即可超过用 119k 样本训练的 baseline。

@@ -13,13 +13,17 @@ tags:
   - "表示几何"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/reevaluating_the_intra-modal_misalignment_hypothesis_in_clip/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/reevaluating_the_intra-modal_misalignment_hypothesis_in_clip/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reevaluating the Intra-Modal Misalignment Hypothesis in CLIP
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Herzog_Reevaluating_the_Intra-Modal_Misalignment_Hypothesis_in_CLIP_CVPR_2026_paper.html)  
 **代码**: [项目页](https://vision-kek.github.io/IsCLIP-Really-Misaligned)  
 **领域**: 多模态VLM  
-**关键词**: CLIP, 内模态对齐, 图像检索, 小样本分类, 表示几何
+**关键词**: CLIP, 内模态对齐, 图像检索, 小样本分类, 表示几何  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/reevaluating_the_intra-modal_misalignment_hypothesis_in_clip/](https://papernotes.org/CVPR2026/multimodal_vlm/reevaluating_the_intra-modal_misalignment_hypothesis_in_clip/)  
 
 ## 一句话总结
 这篇论文系统反驳了"CLIP 图像嵌入存在内模态错位（intra-modal misalignment）"这一流行假设：从理论上证明图-图相似度其实被图-文相似度完全决定、并无自由度，从实证上用 DINO/SigLIP2 等非 CLIP 模型复现了所谓"错位指标"，说明这些指标是度量本身的产物而非 CLIP 训练目标的缺陷，最后用一个极简的 PCA 投影方法在检索和小样本分类上超过了那些"为修正错位而设计"的方法。

@@ -13,13 +13,17 @@ tags:
   - "幻觉缓解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/video-only_tom_enhancing_theory_of_mind_in_multimodal_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/video-only_tom_enhancing_theory_of_mind_in_multimodal_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video-Only ToM: Enhancing Theory of Mind in Multimodal Large Language Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.24484](https://arxiv.org/abs/2603.24484)  
 **代码**: 无（项目页面: [https://founce.github.io/VisionToM](https://founce.github.io/VisionToM)）  
 **领域**: 多模态VLM / 心智理论  
-**关键词**: 心智理论, 多模态大语言模型, 注意力干预, 视觉推理, 幻觉缓解
+**关键词**: 心智理论, 多模态大语言模型, 注意力干预, 视觉推理, 幻觉缓解  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/video-only_tom_enhancing_theory_of_mind_in_multimodal_large_language_models/](https://papernotes.org/CVPR2026/multimodal_vlm/video-only_tom_enhancing_theory_of_mind_in_multimodal_large_language_models/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "自适应焦点损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/video_understanding/hat_history-augmented_anchor_transformer_for_online_temporal_action_localization/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/hat_history-augmented_anchor_transformer_for_online_temporal_action_localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HAT: History-Augmented Anchor Transformer for Online Temporal Action Localization
 
 **会议**: ECCV 2024  
 **arXiv**: [2408.06437](https://arxiv.org/abs/2408.06437)  
 **代码**: [https://github.com/sakibreza/ECCV24-HAT/](https://github.com/sakibreza/ECCV24-HAT/)  
 **领域**: 视频理解  
-**关键词**: 在线时序动作定位, Transformer, 历史上下文, 自我中心视觉, 自适应焦点损失
+**关键词**: 在线时序动作定位, Transformer, 历史上下文, 自我中心视觉, 自适应焦点损失  
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/hat_history-augmented_anchor_transformer_for_online_temporal_action_localization/](https://papernotes.org/ECCV2024/video_understanding/hat_history-augmented_anchor_transformer_for_online_temporal_action_localization/)  
 
 ## 一句话总结
 

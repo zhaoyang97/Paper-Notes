@@ -13,13 +13,17 @@ tags:
   - "轮式里程计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/ptc-depth_pose-refined_monocular_depth_estimation_with_temporal_consistency/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/ptc-depth_pose-refined_monocular_depth_estimation_with_temporal_consistency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PTC-Depth: Pose-Refined Monocular Depth Estimation with Temporal Consistency
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.01791](https://arxiv.org/abs/2604.01791)  
 **代码**: [https://ptc-depth.github.io](https://ptc-depth.github.io)  
 **领域**: 自动驾驶 / 深度估计  
-**关键词**: 单目深度估计, 时间一致性, 贝叶斯尺度融合, 光流三角化, 轮式里程计
+**关键词**: 单目深度估计, 时间一致性, 贝叶斯尺度融合, 光流三角化, 轮式里程计  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/ptc-depth_pose-refined_monocular_depth_estimation_with_temporal_consistency/](https://papernotes.org/CVPR2026/autonomous_driving/ptc-depth_pose-refined_monocular_depth_estimation_with_temporal_consistency/)  
 
 ## 一句话总结
 

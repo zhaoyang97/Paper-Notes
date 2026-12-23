@@ -13,13 +13,17 @@ tags:
   - "CTDE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/offline_multi-agent_reinforcement_learning_via_sequential_score_decomposition/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/offline_multi-agent_reinforcement_learning_via_sequential_score_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Offline Multi-agent Reinforcement Learning via Sequential Score Decomposition
 
 **会议**: ICML 2026  
 **arXiv**: [2505.05968](https://arxiv.org/abs/2505.05968)  
 **代码**: https://github.com/qiaodan-cuhk/OMSD  
 **领域**: 多智能体强化学习 / 离线 RL / 扩散模型  
-**关键词**: Offline MARL, 行为策略多模态, 序列分解, 扩散分数, CTDE
+**关键词**: Offline MARL, 行为策略多模态, 序列分解, 扩散分数, CTDE  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/offline_multi-agent_reinforcement_learning_via_sequential_score_decomposition/](https://papernotes.org/ICML2026/image_generation/offline_multi-agent_reinforcement_learning_via_sequential_score_decomposition/)  
 
 ## 一句话总结
 OMSD 用"链式条件分解 + 每个 agent 一个条件扩散模型"取代传统离线 MARL 里"各 agent 独立边缘回归"的行为约束,把每个 agent 的策略沿着前缀 agent 已经选定的动作做条件正则,从而避免多模态联合行为分布下"边缘对齐但联合错位"的 OOD 失配,在 MPE / MaMuJoCo 多个数据集上把平均回报刷到现有 SOTA 的 +33% ~ +74%。

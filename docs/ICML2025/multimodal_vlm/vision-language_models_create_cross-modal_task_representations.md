@@ -13,13 +13,17 @@ tags:
   - "上下文学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/multimodal_vlm/vision-language_models_create_cross-modal_task_representations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/vision-language_models_create_cross-modal_task_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision-Language Models Create Cross-Modal Task Representations
 
 **会议**: ICML 2025  
 **arXiv**: [2410.22330](https://arxiv.org/abs/2410.22330)  
 **代码**: [https://github.com/g-luo/vlm_cross_modal_reps](https://github.com/g-luo/vlm_cross_modal_reps)  
 **领域**: 多模态VLM  
-**关键词**: 任务向量, 跨模态表征, VLM内部机理, 跨模态迁移, 上下文学习
+**关键词**: 任务向量, 跨模态表征, VLM内部机理, 跨模态迁移, 上下文学习  
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/vision-language_models_create_cross-modal_task_representations/](https://papernotes.org/ICML2025/multimodal_vlm/vision-language_models_create_cross-modal_task_representations/)  
 
 ## 一句话总结
 本文发现自回归视觉语言模型（VLMs）会将概念上等价的输入（不论是文本还是图像示例、指令还是少样本）压缩为共享的"任务向量"，并通过跨模态 patching 实验验证了这种表征对齐的存在和实用性。

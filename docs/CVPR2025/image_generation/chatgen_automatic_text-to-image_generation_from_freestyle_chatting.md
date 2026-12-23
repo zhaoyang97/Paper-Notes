@@ -13,13 +13,17 @@ tags:
   - "提示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/chatgen_automatic_text-to-image_generation_from_freestyle_chatting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/chatgen_automatic_text-to-image_generation_from_freestyle_chatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChatGen: Automatic Text-to-Image Generation From FreeStyle Chatting
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.17176](https://arxiv.org/abs/2411.17176)  
 **代码**: [https://chengyou-jia.github.io/ChatGen-Home](https://chengyou-jia.github.io/ChatGen-Home)  
 **领域**: 扩散模型 / LLM Agent  
-**关键词**: 自动T2I, 自由聊天, 多阶段进化, 模型选择, Prompt改写
+**关键词**: 自动T2I, 自由聊天, 多阶段进化, 模型选择, Prompt改写  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/chatgen_automatic_text-to-image_generation_from_freestyle_chatting/](https://papernotes.org/CVPR2025/image_generation/chatgen_automatic_text-to-image_generation_from_freestyle_chatting/)  
 
 ## 一句话总结
 提出 ChatGen，将文本到图像生成中的 prompt 编写、模型选择和参数配置三个繁琐步骤自动化，通过多阶段进化训练策略（ChatGen-Evo）让用户以自由聊天方式描述需求即可获得高质量生成图像。

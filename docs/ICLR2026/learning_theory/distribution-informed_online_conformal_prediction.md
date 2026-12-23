@@ -16,13 +16,17 @@ tags:
   - "时间序列"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/distribution-informed_online_conformal_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/distribution-informed_online_conformal_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distribution-informed Online Conformal Prediction
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=I69SaLbwqZ](https://openreview.net/forum?id=I69SaLbwqZ)  
 **代码**: https://github.com/creator-xi/Conformal-Optimistic-Prediction  
 **领域**: 学习理论 / 保形预测 / 在线学习 / 不确定性量化  
-**关键词**: 在线保形预测, 乐观梯度下降, 覆盖保证, 后悔界, 时间序列
+**关键词**: 在线保形预测, 乐观梯度下降, 覆盖保证, 后悔界, 时间序列  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/distribution-informed_online_conformal_prediction/](https://papernotes.org/ICLR2026/learning_theory/distribution-informed_online_conformal_prediction/)  
 
 ## 一句话总结
 本文提出 COP（Conformal Optimistic Prediction），在传统在线保形预测的反应式更新之外加一步「乐观修正」——用估计的非一致性分数 CDF 当作对下一步的预判 hint，使预测区间在数据有可预测模式时更窄，同时保留分布无关的有限样本覆盖保证，即使 CDF 估计不准也不破坏长期覆盖。

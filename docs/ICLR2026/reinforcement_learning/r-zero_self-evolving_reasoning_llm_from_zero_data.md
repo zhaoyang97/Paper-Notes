@@ -14,13 +14,17 @@ tags:
   - "伪标签"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/r-zero_self-evolving_reasoning_llm_from_zero_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/r-zero_self-evolving_reasoning_llm_from_zero_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R-Zero: Self-Evolving Reasoning LLM from Zero Data
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=96apU6YzSO](https://openreview.net/forum?id=96apU6YzSO)  
 **代码**: https://github.com/Chengsong-Huang/R-Zero  
 **领域**: LLM推理 / 强化学习  
-**关键词**: 自进化、无数据、Challenger-Solver、协同进化、GRPO、伪标签
+**关键词**: 自进化、无数据、Challenger-Solver、协同进化、GRPO、伪标签  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/r-zero_self-evolving_reasoning_llm_from_zero_data/](https://papernotes.org/ICLR2026/reinforcement_learning/r-zero_self-evolving_reasoning_llm_from_zero_data/)  
 
 ## 一句话总结
 R-Zero 从一个基座模型同时初始化「出题者 Challenger」和「解题者 Solver」两个角色，让前者被奖励去生成卡在 Solver 能力边缘（正确率约 50%）的难题、后者被奖励去攻克这些题，二者用 GRPO 交替训练、协同进化，全程不需要任何人工题目和标签，就把 Qwen3-4B-Base 的数学推理平均分提升 +6.49、通用推理 +7.54。

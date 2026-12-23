@@ -13,13 +13,17 @@ tags:
   - "双目标优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/dualedit_mitigating_safety_fallback_in_llm_backdoor_editing_via_affirmation-refu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/dualedit_mitigating_safety_fallback_in_llm_backdoor_editing_via_affirmation-refu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DualEdit: Mitigating Safety Fallback in LLM Backdoor Editing via Affirmation-Refusal Regulation
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=dLcwLG5axg](https://openreview.net/forum?id=dLcwLG5axg)  
 **代码**: https://github.com/zhaozetong/DualEdit  
 **领域**: LLM 安全 / 后门攻击 / 模型编辑  
-**关键词**: 后门攻击, 模型编辑, 安全对齐, 安全回退, 双目标优化
+**关键词**: 后门攻击, 模型编辑, 安全对齐, 安全回退, 双目标优化  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/dualedit_mitigating_safety_fallback_in_llm_backdoor_editing_via_affirmation-refu/](https://papernotes.org/ICLR2026/llm_safety/dualedit_mitigating_safety_fallback_in_llm_backdoor_editing_via_affirmation-refu/)  
 
 ## 一句话总结
 DualEdit 发现「基于模型编辑的后门攻击」会在生成中途被安全对齐拉回拒绝（safety fallback），于是把后门激活重新建模为「同时拉高肯定 token、压低拒绝 token」的双目标编辑，并用动态损失加权与价值锚定两个技巧稳住优化，在安全对齐 LLM 上把攻击成功率提升约 10%、安全回退率降低约 11%。

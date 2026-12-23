@@ -13,13 +13,17 @@ tags:
   - "内存受限推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/retrospective_sparse_attention_for_efficient_long-context_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/retrospective_sparse_attention_for_efficient_long-context_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retrospective Sparse Attention for Efficient Long-Context Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Ql0G1Zsobn](https://openreview.net/forum?id=Ql0G1Zsobn)  
 **代码**: https://github.com/csh3695/RetroAttention  
 **领域**: LLM效率  
-**关键词**: KV Cache 压缩, 稀疏注意力, 长文本生成, 注意力误差累积, 内存受限推理
+**关键词**: KV Cache 压缩, 稀疏注意力, 长文本生成, 注意力误差累积, 内存受限推理  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/retrospective_sparse_attention_for_efficient_long-context_generation/](https://papernotes.org/ICLR2026/llm_efficiency/retrospective_sparse_attention_for_efficient_long-context_generation/)  
 
 ## 一句话总结
 本文提出 RetroAttention，一种"追溯式"稀疏注意力：在后续解码步骤加载到新 KV 时，回头去修正过去 Query 已经算好的注意力输出，从而在不增加 KV 预算的前提下让历史 Query 接触到更多 KV，缓解长生成中误差累积的问题，相比 SOTA 的 Quest 最多提升 21.9% 准确率、有效 KV 暴露量最多扩到 1.6×。

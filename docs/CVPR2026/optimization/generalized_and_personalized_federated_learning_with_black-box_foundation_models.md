@@ -12,6 +12,9 @@ tags:
   - "双重隐私"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/optimization/generalized_and_personalized_federated_learning_with_black-box_foundation_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/generalized_and_personalized_federated_learning_with_black-box_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalized and Personalized Federated Learning with Black-Box Foundation Models via Orthogonal Transformations
 
 **会议**: CVPR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 未公开  
 **领域**: 优化/理论  
 **关键词**: 联邦学习, 黑盒基础模型, 正交变换, 泛化与个性化, 双重隐私  
+**网页版**: [https://papernotes.org/CVPR2026/optimization/generalized_and_personalized_federated_learning_with_black-box_foundation_models/](https://papernotes.org/CVPR2026/optimization/generalized_and_personalized_federated_learning_with_black-box_foundation_models/)  
 
 ## 一句话总结
 FEDOT 把冻结的黑盒基础模型当成纯特征提取器，每个客户端在它输出的 embedding 上叠一个**本地正交变换**做个性化、所有客户端共享并聚合一个**全局分类器**做泛化；作者证明正交约束（条件数 $\kappa=1$）能把跨客户端的梯度冲突上界压到最小，从而在严重 non-IID 下同时拿到 SOTA 级的泛化和个性化，且全程不碰 FM 内部参数。

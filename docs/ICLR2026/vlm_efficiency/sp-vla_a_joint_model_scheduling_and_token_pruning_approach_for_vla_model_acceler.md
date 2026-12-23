@@ -13,13 +13,17 @@ tags:
   - "时序冗余"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_efficiency/sp-vla_a_joint_model_scheduling_and_token_pruning_approach_for_vla_model_acceler/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_efficiency/sp-vla_a_joint_model_scheduling_and_token_pruning_approach_for_vla_model_acceler/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SP-VLA: A Joint Model Scheduling and Token Pruning Approach for VLA Model Acceleration
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RwdGIIjPlC](https://openreview.net/forum?id=RwdGIIjPlC)  
 **代码**: https://github.com/ChildTang/SP-VLA  
 **领域**: VLM效率 / 具身智能 / 模型加速  
-**关键词**: VLA加速、模型调度、Token剪枝、具身推理、时序冗余
+**关键词**: VLA加速、模型调度、Token剪枝、具身推理、时序冗余  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_efficiency/sp-vla_a_joint_model_scheduling_and_token_pruning_approach_for_vla_model_acceler/](https://papernotes.org/ICLR2026/vlm_efficiency/sp-vla_a_joint_model_scheduling_and_token_pruning_approach_for_vla_model_acceler/)  
 
 ## 一句话总结
 SP-VLA 将 VLA 动作序列分为"深思型"与"直觉型"两类，深思型调用大模型、直觉型用轻量 Ridge Regression 近似，同时对 token 做空间-语义双感知剪枝，在 LIBERO 实现 1.5× 无损加速、SimplerEnv 实现 2.4× 加速。

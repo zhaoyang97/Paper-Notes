@@ -13,13 +13,17 @@ tags:
   - "训练无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/segmentation/supervise_less_see_more_training-free_nuclear_instance_segmentation_with_prototy/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/segmentation/supervise_less_see_more_training-free_nuclear_instance_segmentation_with_prototy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPROUT: Supervise Less, See More — Training-free Nuclear Instance Segmentation with Prototype-Guided Prompting
 
 **会议**: ICML 2026  
 **arXiv**: [2511.19953](https://arxiv.org/abs/2511.19953)  
 **代码**: https://github.com/Y-Research-SBU/SPROUT  
 **领域**: 医学图像 / 病理 / SAM 提示工程  
-**关键词**: 核分割, SAM 提示, H&E 染色先验, 部分最优传输, 训练无关
+**关键词**: 核分割, SAM 提示, H&E 染色先验, 部分最优传输, 训练无关  
+**网页版**: [https://papernotes.org/ICML2026/segmentation/supervise_less_see_more_training-free_nuclear_instance_segmentation_with_prototy/](https://papernotes.org/ICML2026/segmentation/supervise_less_see_more_training-free_nuclear_instance_segmentation_with_prototy/)  
 
 ## 一句话总结
 SPROUT 是首个完全训练无关、零标注的病理核分割框架——用 H&E 染色先验在每张切片上自构高置信度前景/背景区域→提取原型→用部分最优传输（POT）做特征-原型软对齐→输出 SAM 的正/负点提示；在 MoNuSeg 等基准上 AJI 比训练方法高 8.2%。

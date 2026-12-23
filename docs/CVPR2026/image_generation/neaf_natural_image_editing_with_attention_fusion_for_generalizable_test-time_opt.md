@@ -13,13 +13,17 @@ tags:
   - "非刚性编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/neaf_natural_image_editing_with_attention_fusion_for_generalizable_test-time_opt/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/neaf_natural_image_editing_with_attention_fusion_for_generalizable_test-time_opt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NEAF: Natural Image Editing with Attention Fusion for Generalizable Test-time Optimization in Text-Guided Image Editing
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_NEAF_Natural_Image_Editing_with_Attention_Fusion_for_Generalizable_Test-time_CVPR_2026_paper.html)  
 **代码**: 待确认（论文称推理代码在补充材料）  
 **领域**: 扩散模型 / 图像编辑  
-**关键词**: 文本引导图像编辑、测试时优化、交叉注意力融合、零样本、非刚性编辑
+**关键词**: 文本引导图像编辑、测试时优化、交叉注意力融合、零样本、非刚性编辑  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/neaf_natural_image_editing_with_attention_fusion_for_generalizable_test-time_opt/](https://papernotes.org/CVPR2026/image_generation/neaf_natural_image_editing_with_attention_fusion_for_generalizable_test-time_opt/)  
 
 ## 一句话总结
 NEAF 提出一个**零样本、免微调**的测试时优化框架，给任意预训练 T2I 扩散模型加一个仅 0.08M 参数的可学习 XA-Conductor 模块，通过"源/编辑/重建"三路反馈循环动态融合交叉注意力图，从而在不重训、不构建数据集的前提下完成高保真文本编辑，尤其擅长其它方法做不好的非刚性（动作/姿态）编辑。

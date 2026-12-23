@@ -13,13 +13,17 @@ tags:
   - "LLM Agent"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_nlp/autodiscovery_open-ended_scientific_discovery_via_bayesian_surprise/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/autodiscovery_open-ended_scientific_discovery_via_bayesian_surprise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoDiscovery: Open-ended Scientific Discovery via Bayesian Surprise
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.00310](https://arxiv.org/abs/2507.00310)  
 **代码**: [https://github.com/allenai/autodiscovery](https://github.com/allenai/autodiscovery)  
 **领域**: 自动科学发现  
-**关键词**: 贝叶斯惊奇度, 开放式发现, MCTS, 假设生成, LLM Agent
+**关键词**: 贝叶斯惊奇度, 开放式发现, MCTS, 假设生成, LLM Agent  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/autodiscovery_open-ended_scientific_discovery_via_bayesian_surprise/](https://papernotes.org/NeurIPS2025/llm_nlp/autodiscovery_open-ended_scientific_discovery_via_bayesian_surprise/)  
 
 ## 一句话总结
 AutoDiscovery 提出用贝叶斯惊奇度（Bayesian Surprise）作为开放式科学发现的客观奖励信号——通过 LLM 采样估计先验/后验信念分布的 KL 散度，配合 MCTS+渐进展宽在假设空间中探索，在 21 个真实数据集上比贪心/束搜索产生 5-29% 更多的惊奇发现，人类评估确认贝叶斯惊奇度与专家"惊讶感"的一致性（0.67）远超 LLM 自身评估的"新颖性"和"有用性"。

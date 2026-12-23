@@ -13,13 +13,17 @@ tags:
   - "不变风险最小化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/human_understanding/dadm_dual_alignment_of_domain_and_modality_for_face_anti-spoofing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/dadm_dual_alignment_of_domain_and_modality_for_face_anti-spoofing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DADM: Dual Alignment of Domain and Modality for Face Anti-Spoofing
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.00429](https://arxiv.org/abs/2503.00429)  
 **代码**: [GitHub](https://github.com/)  
 **领域**: 多模态VLM  
-**关键词**: 人脸反欺骗, 多模态融合, 域泛化, 互信息, 不变风险最小化
+**关键词**: 人脸反欺骗, 多模态融合, 域泛化, 互信息, 不变风险最小化  
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/dadm_dual_alignment_of_domain_and_modality_for_face_anti-spoofing/](https://papernotes.org/ICCV2025/human_understanding/dadm_dual_alignment_of_domain_and_modality_for_face_anti-spoofing/)  
 
 ## 一句话总结
 

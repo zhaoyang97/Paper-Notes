@@ -13,6 +13,9 @@ tags:
   - "细粒度评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/audio_speech/t2a_feedback_audio_gen/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/t2a_feedback_audio_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T2A-Feedback: Improving Basic Capabilities of Text-to-Audio Generation via Fine-grained AI Feedback
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://T2Afeedback.github.io](https://T2Afeedback.github.io)  
 **领域**: 音频语音  
 **关键词**: 文本转音频, AI反馈, 偏好调优, 多事件音频, 细粒度评估  
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/t2a_feedback_audio_gen/](https://papernotes.org/ACL2025/audio_speech/t2a_feedback_audio_gen/)  
 
 ## 一句话总结
 提出三个细粒度 AI 音频评分管线（事件出现/事件顺序/声学和谐质量）替代人工标注构建大规模音频偏好数据集 T2A-FeedBack（41K提示+249K音频），用偏好调优增强 TTA 模型的基础能力，在简单（AudioCaps）和复杂（T2A-EpicBench）场景下都显著提升多事件音频生成质量。

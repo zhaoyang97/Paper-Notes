@@ -13,13 +13,17 @@ tags:
   - "深度伪造检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/social_computing/bridging_pixels_and_words_mask-aware_local_semantic_fusion_for_multimodal_media_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/social_computing/bridging_pixels_and_words_mask-aware_local_semantic_fusion_for_multimodal_media_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Pixels and Words: Mask-Aware Local Semantic Fusion for Multimodal Media Verification
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.26052](https://arxiv.org/abs/2603.26052)  
 **代码**: 无  
 **领域**: 社会计算  
-**关键词**: 多模态虚假信息, 双向跨模态验证, 掩码-标签对, 层级语义聚合, 深度伪造检测
+**关键词**: 多模态虚假信息, 双向跨模态验证, 掩码-标签对, 层级语义聚合, 深度伪造检测  
+**网页版**: [https://papernotes.org/CVPR2026/social_computing/bridging_pixels_and_words_mask-aware_local_semantic_fusion_for_multimodal_media_/](https://papernotes.org/CVPR2026/social_computing/bridging_pixels_and_words_mask-aware_local_semantic_fusion_for_multimodal_media_/)  
 
 ## 一句话总结
 提出 MaLSF 框架，利用掩码-标签对作为语义锚点，通过双向跨模态验证（BCV）和层级语义聚合（HSA）模块实现主动式局部语义冲突检测，在 DGM4 和假新闻检测任务上取得 SOTA。

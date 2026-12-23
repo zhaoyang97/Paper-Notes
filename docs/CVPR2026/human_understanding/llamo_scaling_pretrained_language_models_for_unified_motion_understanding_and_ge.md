@@ -13,13 +13,17 @@ tags:
   - "流匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/llamo_scaling_pretrained_language_models_for_unified_motion_understanding_and_ge/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/llamo_scaling_pretrained_language_models_for_unified_motion_understanding_and_ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLaMo: Scaling Pretrained Language Models for Unified Motion Understanding and Generation with Continuous Autoregressive Tokens
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_LLaMo_Scaling_Pretrained_Language_Models_for_Unified_Motion_Understanding_and_CVPR_2026_paper.html)  
 **代码**: https://kunkun0w0.github.io/project/LLaMo/ (项目主页)  
 **领域**: 人体理解 / 运动生成与理解  
-**关键词**: 人体运动, 统一多模态, Mixture-of-Transformers, 连续自回归, 流匹配
+**关键词**: 人体运动, 统一多模态, Mixture-of-Transformers, 连续自回归, 流匹配  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/llamo_scaling_pretrained_language_models_for_unified_motion_understanding_and_ge/](https://papernotes.org/CVPR2026/human_understanding/llamo_scaling_pretrained_language_models_for_unified_motion_understanding_and_ge/)  
 
 ## 一句话总结
 LLaMo 用"按模态分参数的 Mixture-of-Transformers + 连续因果运动 token + 流匹配解码头 + 退出头"把预训练 LLM 扩成既能"看懂动作（motion-to-text）"又能"生成动作（text-to-motion）"的统一大模型，关键是**冻结文本模块从而不损伤 LLM 原有语言能力**，并支持实时（≥30 FPS）流式、任意长度的运动生成。

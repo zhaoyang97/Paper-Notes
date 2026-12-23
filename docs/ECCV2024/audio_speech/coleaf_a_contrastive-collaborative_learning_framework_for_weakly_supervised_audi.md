@@ -13,13 +13,17 @@ tags:
   - "跨模态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/audio_speech/coleaf_a_contrastive-collaborative_learning_framework_for_weakly_supervised_audi/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/audio_speech/coleaf_a_contrastive-collaborative_learning_framework_for_weakly_supervised_audi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoLeaF: A Contrastive-Collaborative Learning Framework for Weakly Supervised Audio-Visual Video Parsing
 
 **会议**: ECCV2024  
 **arXiv**: [2405.10690](https://arxiv.org/abs/2405.10690)  
 **代码**: [GitHub](https://github.com/faeghehsardari/coleaf)  
 **领域**: 音频语音  
-**关键词**: audio-visual video parsing, weakly supervised learning, contrastive learning, knowledge distillation, cross-modal learning
+**关键词**: audio-visual video parsing, weakly supervised learning, contrastive learning, knowledge distillation, cross-modal learning  
+**网页版**: [https://papernotes.org/ECCV2024/audio_speech/coleaf_a_contrastive-collaborative_learning_framework_for_weakly_supervised_audi/](https://papernotes.org/ECCV2024/audio_speech/coleaf_a_contrastive-collaborative_learning_framework_for_weakly_supervised_audi/)  
 
 ## 一句话总结
 

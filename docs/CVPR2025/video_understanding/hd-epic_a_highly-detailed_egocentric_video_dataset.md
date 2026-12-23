@@ -13,13 +13,17 @@ tags:
   - "厨房活动理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_understanding/hd-epic_a_highly-detailed_egocentric_video_dataset/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/hd-epic_a_highly-detailed_egocentric_video_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HD-EPIC: A Highly-Detailed Egocentric Video Dataset
 
 **会议**: CVPR 2025  
 **arXiv**: [2502.04144](https://arxiv.org/abs/2502.04144)  
 **代码**: [https://hd-epic.github.io](https://hd-epic.github.io)  
 **领域**: 视频理解  
-**关键词**: 第一人称视频数据集, 视频问答, 数字孪生, 细粒度标注, 厨房活动理解
+**关键词**: 第一人称视频数据集, 视频问答, 数字孪生, 细粒度标注, 厨房活动理解  
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/hd-epic_a_highly-detailed_egocentric_video_dataset/](https://papernotes.org/CVPR2025/video_understanding/hd-epic_a_highly-detailed_egocentric_video_dataset/)  
 
 ## 一句话总结
 HD-EPIC 提供了41小时非脚本厨房第一人称视频，具有前所未有的标注密度（每分钟263条标注），涵盖食谱步骤、细粒度动作、营养信息、3D数字孪生、物体运动轨迹和注视方向等多层级互联标注，并构建了26K问题的VQA基准——最强的 Gemini Pro 仅达37.6%。

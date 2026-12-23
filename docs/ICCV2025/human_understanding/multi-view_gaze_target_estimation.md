@@ -13,13 +13,17 @@ tags:
   - "不确定性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/human_understanding/multi-view_gaze_target_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/multi-view_gaze_target_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-view Gaze Target Estimation
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.05857](https://arxiv.org/abs/2508.05857)  
 **代码**: [https://www3.cs.stonybrook.edu/~cvl/multiview_gte.html](https://www3.cs.stonybrook.edu/~cvl/multiview_gte.html)  
 **领域**: 人体理解  
-**关键词**: 注视目标估计, 多视角, 跨视角, 极线注意力, 不确定性
+**关键词**: 注视目标估计, 多视角, 跨视角, 极线注意力, 不确定性  
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/multi-view_gaze_target_estimation/](https://papernotes.org/ICCV2025/human_understanding/multi-view_gaze_target_estimation/)  
 
 ## 一句话总结
 本文首次将注视目标估计（GTE）从单视角扩展到多视角，通过头部信息聚合（HIA）、基于不确定性的注视选择（UGS）和基于极线的场景注意力（ESA）三个模块融合多相机信息，在自建 MVGT 数据集上显著超越单视角 SOTA，并实现了单视角方法无法处理的跨视角估计。

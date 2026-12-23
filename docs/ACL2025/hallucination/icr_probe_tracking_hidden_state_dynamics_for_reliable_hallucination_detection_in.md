@@ -12,13 +12,17 @@ tags:
   - "轻量探针"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/hallucination/icr_probe_tracking_hidden_state_dynamics_for_reliable_hallucination_detection_in/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/hallucination/icr_probe_tracking_hidden_state_dynamics_for_reliable_hallucination_detection_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ICR Probe: Tracking Hidden State Dynamics for Reliable Hallucination Detection in LLMs
 
 **会议**: ACL 2025  
 **arXiv**: [2507.16488](https://arxiv.org/abs/2507.16488)  
 **代码**: [https://github.com/XavierZhang2002/ICR_Probe](https://github.com/XavierZhang2002/ICR_Probe)  
 **领域**: 幻觉检测  
-**关键词**: 幻觉检测, 隐状态动态, 残差流, ICR分数, 轻量探针
+**关键词**: 幻觉检测, 隐状态动态, 残差流, ICR分数, 轻量探针  
+**网页版**: [https://papernotes.org/ACL2025/hallucination/icr_probe_tracking_hidden_state_dynamics_for_reliable_hallucination_detection_in/](https://papernotes.org/ACL2025/hallucination/icr_probe_tracking_hidden_state_dynamics_for_reliable_hallucination_detection_in/)  
 
 ## 一句话总结
 提出 ICR Score（Information Contribution to Residual Stream），通过测量 MHSA 和 FFN 模块对隐状态更新的贡献一致性来量化残差流动态，构建仅 16K 参数的 ICR Probe，在 4 个数据集 × 3 个 LLM 上幻觉检测 AUROC 全面超越基线。

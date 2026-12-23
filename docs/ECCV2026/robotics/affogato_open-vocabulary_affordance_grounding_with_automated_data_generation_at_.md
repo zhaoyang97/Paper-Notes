@@ -13,6 +13,9 @@ tags:
   - "具身智能"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/robotics/affogato_open-vocabulary_affordance_grounding_with_automated_data_generation_at_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/robotics/affogato_open-vocabulary_affordance_grounding_with_automated_data_generation_at_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Affogato: Open-Vocabulary Affordance Grounding with Automated Data Generation at Scale
 
 **会议**: ECCV 2026  
@@ -21,7 +24,8 @@ tags:
 **数据集**: [HuggingFace](https://huggingface.co/datasets/project-affogato/affogato)  
 **代码**: 无  
 **领域**: 机器人/具身智能  
-**关键词**: affordance定位, 开放词汇标注, 自动数据生成, 3D视觉理解, 具身智能
+**关键词**: affordance定位, 开放词汇标注, 自动数据生成, 3D视觉理解, 具身智能  
+**网页版**: [https://papernotes.org/ECCV2026/robotics/affogato_open-vocabulary_affordance_grounding_with_automated_data_generation_at_/](https://papernotes.org/ECCV2026/robotics/affogato_open-vocabulary_affordance_grounding_with_automated_data_generation_at_/)  
 
 ## 一句话总结
 Affogato通过串联Gemma3、Molmo、MobileSAM三个基础模型构建全自动标注管线，从Objaverse的15万3D资产中生成了750K规模的开放词汇affordance热力图数据集（Affogato-750K），并设计跨模态统一架构Espresso-3D/2D验证了该数据集作为通用监督信号的有效性——预训练后在3D和2D affordance grounding基准上一致提升，尤其在unseen类别上增益最大。

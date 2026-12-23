@@ -13,6 +13,9 @@ tags:
   - "真实-合成混合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/audio_speech/few-shot_synthetic_accented_speech_for_asr_fine-tuning_what_helps_and_when/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/few-shot_synthetic_accented_speech_for_asr_fine-tuning_what_helps_and_when/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Few-Shot Synthetic Accented Speech for ASR Fine-Tuning: What Helps and When?
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 语音识别 / 合成数据 / 数据增强  
 **关键词**: 带口音 ASR、合成语音、音素扰动、few-shot TTS、真实-合成混合  
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/few-shot_synthetic_accented_speech_for_asr_fine-tuning_what_helps_and_when/](https://papernotes.org/ICML2026/audio_speech/few-shot_synthetic_accented_speech_for_asr_fine-tuning_what_helps_and_when/)  
 
 ## 一句话总结
 用 few-shot TTS 合成带口音语音来微调 ASR，作者拆开"为什么有用"这个问题，发现真正起作用的多半是**音素空间的扰动增强**——随机替换音素就能拿到大部分增益，而 LLM 生成的"目标口音音素编辑"乃至 oracle 真值音素/韵律，相比随机基线只多出很小一截；同时合成数据在真实数据极少时能大幅降低训练方差，但固定配额的合成数据后期会稀释真实数据，真实-合成比例本身才是关键。

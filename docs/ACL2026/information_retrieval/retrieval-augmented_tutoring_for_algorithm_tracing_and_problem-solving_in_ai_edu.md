@@ -13,13 +13,17 @@ tags:
   - "模拟学生评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/retrieval-augmented_tutoring_for_algorithm_tracing_and_problem-solving_in_ai_edu/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/retrieval-augmented_tutoring_for_algorithm_tracing_and_problem-solving_in_ai_edu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retrieval-Augmented Tutoring for Algorithm Tracing and Problem-Solving in AI Education
 
 **会议**: ACL2026  
 **arXiv**: [2605.12988](https://arxiv.org/abs/2605.12988)  
 **代码**: 无公开代码  
 **领域**: 信息检索 / AI教育 / 智能辅导系统  
-**关键词**: RAG tutoring、算法学习、Socratic scaffolding、意图分类、模拟学生评测
+**关键词**: RAG tutoring、算法学习、Socratic scaffolding、意图分类、模拟学生评测  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/retrieval-augmented_tutoring_for_algorithm_tracing_and_problem-solving_in_ai_edu/](https://papernotes.org/ACL2026/information_retrieval/retrieval-augmented_tutoring_for_algorithm_tracing_and_problem-solving_in_ai_edu/)  
 
 ## 一句话总结
 本文提出 KITE，一个面向算法追踪和问题求解的课程材料 RAG 辅导系统，通过意图感知的苏格拉底式反馈和多阶段检索，在自动指标、模拟学生和专家评审中显示出较好的 grounding 与教学支架效果。

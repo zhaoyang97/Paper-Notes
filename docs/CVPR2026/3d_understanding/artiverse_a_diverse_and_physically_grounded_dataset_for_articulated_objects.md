@@ -13,13 +13,17 @@ tags:
   - "运动学建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/artiverse_a_diverse_and_physically_grounded_dataset_for_articulated_objects/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/artiverse_a_diverse_and_physically_grounded_dataset_for_articulated_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Artiverse: A Diverse and Physically Grounded Dataset for Articulated Objects
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Iliash_Artiverse_A_Diverse_and_Physically_Grounded_Dataset_for_Articulated_Objects_CVPR_2026_paper.html)  
 **代码**: 项目页 https://3dlg-hcvc.github.io/artiverse/ （数据/代码待发布）  
 **领域**: 3D表示与场景理解  
-**关键词**: 铰接物体, 3D数据集, 半自动标注, 物理属性, 运动学建模
+**关键词**: 铰接物体, 3D数据集, 半自动标注, 物理属性, 运动学建模  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/artiverse_a_diverse_and_physically_grounded_dataset_for_articulated_objects/](https://papernotes.org/CVPR2026/3d_understanding/artiverse_a_diverse_and_physically_grounded_dataset_for_articulated_objects/)  
 
 ## 一句话总结
 Artiverse 用一条"少样本分割 + 几何推理 + 多阶段人工校验"的半自动标注流水线，从 10 个静态 3D 仓库筛出 5402 个高质量铰接物体（88 类、24607 个部件），逐部件标注功能语义、铰接关节（含多自由度）、材质/质量/米制尺度，把人工标注时间砍掉 30%+，并在部件运动分析、铰接物体生成、物理仿真三个下游任务上证明其价值。

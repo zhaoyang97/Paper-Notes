@@ -13,12 +13,16 @@ tags:
   - "细粒度视觉推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/visual-advantage_on-policy_distillation_for_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/visual-advantage_on-policy_distillation_for_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual-Advantage On-Policy Distillation for Vision-Language Models
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.21924](https://arxiv.org/abs/2605.21924)  
 **领域**: 多模态 VLM  
-**关键词**: 多模态大模型、在线知识蒸馏、视觉优势度、多模态幻觉、细粒度视觉推理
+**关键词**: 多模态大模型、在线知识蒸馏、视觉优势度、多模态幻觉、细粒度视觉推理  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/visual-advantage_on-policy_distillation_for_vision-language_models/](https://papernotes.org/NeurIPS2026/multimodal_vlm/visual-advantage_on-policy_distillation_for_vision-language_models/)  
 
 ## 一句话总结
 针对视觉语言模型在线蒸馏中均匀 KL 损失稀释关键视觉监督信号的问题，提出视觉优势度反事实探针与双层级在线蒸馏（VA-OPD），在轨迹级与分组 Token 级重构蒸馏权重，显著提升小模型的视觉依赖与几何推理能力。

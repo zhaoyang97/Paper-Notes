@@ -13,6 +13,9 @@ tags:
   - "共形预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/failure_prediction_at_runtime_for_generative_robot_policies/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/failure_prediction_at_runtime_for_generative_robot_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Failure Prediction at Runtime for Generative Robot Policies
 
 **会议**: NeurIPS 2025  
@@ -21,7 +24,8 @@ tags:
 **项目主页**: [FIPER Website](https://tum-lsy.github.io/fiper_website)
 **作者**: Ralf Römer*, Adrian Kobras*, Luca Worbis, Angela P. Schoellig（TUM 学习系统与机器人实验室）
 **领域**: 图像生成  
-**关键词**: 失败预测, 生成式策略, RND, Action Chunk Entropy, 共形预测
+**关键词**: 失败预测, 生成式策略, RND, Action Chunk Entropy, 共形预测  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/failure_prediction_at_runtime_for_generative_robot_policies/](https://papernotes.org/NeurIPS2025/image_generation/failure_prediction_at_runtime_for_generative_robot_policies/)  
 
 ## 一句话总结
 

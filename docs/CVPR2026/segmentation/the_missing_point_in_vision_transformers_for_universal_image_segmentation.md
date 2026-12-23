@@ -13,13 +13,17 @@ tags:
   - "标注成本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/the_missing_point_in_vision_transformers_for_universal_image_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/the_missing_point_in_vision_transformers_for_universal_image_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Missing Point in Vision Transformers for Universal Image Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shahabodini_The_Missing_Point_in_Vision_Transformers_for_Universal_Image_Segmentation_CVPR_2026_paper.html)  
 **代码**: https://github.com/sajjad-sh33/ViT-P  
 **领域**: 通用图像分割  
-**关键词**: 通用分割、掩码分类、ViT 适配器、点提示、标注成本
+**关键词**: 通用分割、掩码分类、ViT 适配器、点提示、标注成本  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/the_missing_point_in_vision_transformers_for_universal_image_segmentation/](https://papernotes.org/CVPR2026/segmentation/the_missing_point_in_vision_transformers_for_universal_image_segmentation/)  
 
 ## 一句话总结
 本文指出当前掩码分割模型（Mask2Former/OneFormer 等）的瓶颈不在掩码生成而在掩码分类，提出 ViT-P——一个把掩码生成与分类解耦的两阶段框架：冻结的提议生成器产出类别无关掩码，再用基于 ViT 的「点分类器」对每个掩码的最高值点做分类，在 ADE20K 全景 54.0 PQ、Cityscapes 语义 87.4 mIoU 等多个基准刷到 SOTA。

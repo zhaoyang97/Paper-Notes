@@ -13,6 +13,9 @@ tags:
   - "情境记忆"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/useful_memories_become_faulty_when_continuously_updated_by_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/useful_memories_become_faulty_when_continuously_updated_by_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Useful Memories Become Faulty When Continuously Updated by LLMs
 
 **会议**: NeurIPS 2026  
@@ -21,7 +24,8 @@ tags:
 **论文**: [https://arxiv.org/abs/2605.12978](https://arxiv.org/abs/2605.12978)  
 **代码**: [https://github.com/DylanZhang1027/Faulty-Memory](https://github.com/DylanZhang1027/Faulty-Memory)  
 **领域**: LLM 其他  
-**关键词**: 智能体记忆, 记忆固化, 持续学习, 破坏性重写, 情境记忆
+**关键词**: 智能体记忆, 记忆固化, 持续学习, 破坏性重写, 情境记忆  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/useful_memories_become_faulty_when_continuously_updated_by_llms/](https://papernotes.org/NeurIPS2026/llm_agent/useful_memories_become_faulty_when_continuously_updated_by_llms/)  
 
 ## 一句话总结
 本文系统揭示了基于大模型自更新的智能体文本记忆系统存在内在缺陷：在持续更新循环中，即使从完全正确的高质量轨迹进行抽象提炼，记忆效用也会呈现先升后降并最终劣于无记忆基线的非单调衰退，而保留原始情境轨迹作为基准证据并显式门控抽象能有效避免这种退化。

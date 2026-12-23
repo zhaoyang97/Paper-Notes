@@ -12,13 +12,17 @@ tags:
   - "推理阶段适配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/others/you_share_beliefs_i_adapt_progressive_heterogeneous_collaborative_perception/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/others/you_share_beliefs_i_adapt_progressive_heterogeneous_collaborative_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # You Share Beliefs, I Adapt: Progressive Heterogeneous Collaborative Perception
 
 **会议**: ICCV2025  
 **arXiv**: [2509.09310](https://arxiv.org/abs/2509.09310)  
 **代码**: [GitHub](https://github.com/sihaoo1/PHCP)  
 **领域**: 其他  
-**关键词**: 异构协同感知, 少样本域适应, 自训练, 伪标签, 推理阶段适配
+**关键词**: 异构协同感知, 少样本域适应, 自训练, 伪标签, 推理阶段适配  
+**网页版**: [https://papernotes.org/ICCV2025/others/you_share_beliefs_i_adapt_progressive_heterogeneous_collaborative_perception/](https://papernotes.org/ICCV2025/others/you_share_beliefs_i_adapt_progressive_heterogeneous_collaborative_perception/)  
 
 ## 一句话总结
 提出PHCP框架，首次在推理阶段解决异构协同感知的域差距问题——通过agent的伪标签做few-shot无监督域适应，自训练适配器对齐特征空间，无需联合训练即在OPV2V上仅用少量无标注数据达到接近SOTA(HEAL)的性能。

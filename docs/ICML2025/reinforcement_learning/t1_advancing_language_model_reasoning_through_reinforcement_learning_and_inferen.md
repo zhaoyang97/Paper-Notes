@@ -12,13 +12,17 @@ tags:
   - "数学推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/t1_advancing_language_model_reasoning_through_reinforcement_learning_and_inferen/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/t1_advancing_language_model_reasoning_through_reinforcement_learning_and_inferen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T1: Advancing Language Model Reasoning through Reinforcement Learning and Inference Scaling
 
 **会议**: ICML 2025  
 **arXiv**: [2501.11651](https://arxiv.org/abs/2501.11651)  
 **代码**: [https://github.com/THUDM/T1](https://github.com/THUDM/T1)  
 **领域**: LLM推理 / 强化学习  
-**关键词**: 强化学习, 推理能力, 推理时缩放, Chain-of-Thought, 数学推理
+**关键词**: 强化学习, 推理能力, 推理时缩放, Chain-of-Thought, 数学推理  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/t1_advancing_language_model_reasoning_through_reinforcement_learning_and_inferen/](https://papernotes.org/ICML2025/reinforcement_learning/t1_advancing_language_model_reasoning_through_reinforcement_learning_and_inferen/)  
 
 ## 一句话总结
 

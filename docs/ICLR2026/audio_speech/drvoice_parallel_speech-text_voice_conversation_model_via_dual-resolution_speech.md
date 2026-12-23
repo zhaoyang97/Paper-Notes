@@ -13,13 +13,17 @@ tags:
   - "并行解码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/drvoice_parallel_speech-text_voice_conversation_model_via_dual-resolution_speech/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/drvoice_parallel_speech-text_voice_conversation_model_via_dual-resolution_speech/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DrVoice: Parallel Speech-Text Voice Conversation Model via Dual-Resolution Speech Representations
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=h5AiVx0Aiv](https://openreview.net/forum?id=h5AiVx0Aiv)  
 **代码**: https://github.com/FunAudioLLM/Fun-Audio-Chat  
 **领域**: 语音对话 / 语音基础模型 / 多模态  
-**关键词**: 语音-文本联合建模, 双分辨率表示, 端到端语音对话, 语音 token 分组, 并行解码
+**关键词**: 语音-文本联合建模, 双分辨率表示, 端到端语音对话, 语音 token 分组, 并行解码  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/drvoice_parallel_speech-text_voice_conversation_model_via_dual-resolution_speech/](https://papernotes.org/ICLR2026/audio_speech/drvoice_parallel_speech-text_voice_conversation_model_via_dual-resolution_speech/)  
 
 ## 一句话总结
 DrVoice 把进入 LLM 的语音帧率从主流的 12.5Hz 压到 5Hz——靠"分组压缩做理解、专门的精炼头按原始帧率做生成"这套双分辨率方案，既省掉近 50% 训练 GPU 时、又缓解了语音 token 和文本 token 的帧率失配，让 7B 规模的开源语音模型在 OpenAudioBench、VoiceBench、UltraEval-Audio、Big Bench Audio 四个榜单上同时刷到 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "面部动态建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reweighting Framewise Attention in Video Transformers for Facial Expression Understanding
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.30611](https://arxiv.org/abs/2606.30611)  
 **代码**: [https://github.com/ysrinria/MiRA](https://github.com/ysrinria/MiRA)  
 **领域**: human_understanding  
-**关键词**: 面部表情识别, 注意力重加权, 视频Transformer, 帧边缘注意力, 面部动态建模
+**关键词**: 面部表情识别, 注意力重加权, 视频Transformer, 帧边缘注意力, 面部动态建模  
+**网页版**: [https://papernotes.org/ECCV2026/](https://papernotes.org/ECCV2026/)  
 
 ## 一句话总结
 

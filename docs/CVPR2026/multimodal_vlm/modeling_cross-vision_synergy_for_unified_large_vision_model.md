@@ -13,12 +13,16 @@ tags:
   - "场景图对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/modeling_cross-vision_synergy_for_unified_large_vision_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/modeling_cross-vision_synergy_for_unified_large_vision_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Modeling Cross-vision Synergy for Unified Large Vision Model
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Modeling_Cross-vision_Synergy_for_Unified_Large_Vision_Model_CVPR_2026_paper.html)  
 **领域**: 多模态VLM  
-**关键词**: 统一大视觉模型, 跨视觉协同, 稀疏MoE, 知识蒸馏, 场景图对齐
+**关键词**: 统一大视觉模型, 跨视觉协同, 稀疏MoE, 知识蒸馏, 场景图对齐  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/modeling_cross-vision_synergy_for_unified_large_vision_model/](https://papernotes.org/CVPR2026/multimodal_vlm/modeling_cross-vision_synergy_for_unified_large_vision_model/)  
 
 ## 一句话总结
 PolyV 用「动态路由的稀疏 MoE + 协同感知训练」把图像/视频/3D 三种视觉模态拧成一个统一大视觉模型，让模型能像「联觉」一样把视频的时序先验、3D 的几何先验迁移去补静态图像的推理，在 10 个 benchmark 上相对骨干 Qwen2.5-VL-7B 平均提升超 10%。

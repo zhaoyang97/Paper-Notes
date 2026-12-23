@@ -13,6 +13,9 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/self_supervised/when_softmax_fails_at_the_top_extreme_value_corrections_for_infonce/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/when_softmax_fails_at_the_top_extreme_value_corrections_for_infonce/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Softmax Fails at the Top: Extreme Value Corrections for InfoNCE
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/hsme98/weince  
 **领域**: 自监督学习 / 对比学习  
 **关键词**: InfoNCE, 极值理论, hard negatives, Weibull tail, 对比学习  
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/when_softmax_fails_at_the_top_extreme_value_corrections_for_infonce/](https://papernotes.org/ICML2026/self_supervised/when_softmax_fails_at_the_top_extreme_value_corrections_for_infonce/)  
 
 ## 一句话总结
 这篇论文把 InfoNCE 解释为 top-1 选择似然，指出标准 softmax 隐含 Gumbel 尾部分布假设，而归一化 embedding 的高相似度 hard negatives 更常呈现有限端点的 Weibull 行为，因此提出无额外参数的 WEINCE，用 batch 内尾部统计自适应混合 softmax logit 和 endpoint shortfall logit，稳定提升自监督表征质量。

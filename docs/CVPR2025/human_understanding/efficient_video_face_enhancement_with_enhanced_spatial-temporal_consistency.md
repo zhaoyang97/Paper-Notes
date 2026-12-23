@@ -13,13 +13,17 @@ tags:
   - "视频增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/efficient_video_face_enhancement_with_enhanced_spatial-temporal_consistency/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/efficient_video_face_enhancement_with_enhanced_spatial-temporal_consistency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Video Face Enhancement with Enhanced Spatial-Temporal Consistency
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.16468](https://arxiv.org/abs/2411.16468)  
 **代码**: [https://github.com/Dixin-Lab/BFVR-STC](https://github.com/Dixin-Lab/BFVR-STC)  
 **领域**: 人体理解 / 视频理解  
-**关键词**: 盲人脸视频修复, 时空码本, 3D-VQGAN, 去闪烁, 视频增强
+**关键词**: 盲人脸视频修复, 时空码本, 3D-VQGAN, 去闪烁, 视频增强  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/efficient_video_face_enhancement_with_enhanced_spatial-temporal_consistency/](https://papernotes.org/CVPR2025/human_understanding/efficient_video_face_enhancement_with_enhanced_spatial-temporal_consistency/)  
 
 ## 一句话总结
 

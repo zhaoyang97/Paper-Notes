@@ -14,13 +14,17 @@ tags:
   - "不完备性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/when_machine_learning_gets_personal_evaluating_prediction_and_explanation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/when_machine_learning_gets_personal_evaluating_prediction_and_explanation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Machine Learning Gets Personal: Evaluating Prediction and Explanation
 
 **会议**: ICLR 2026  
 **arXiv**: [2502.02786](https://arxiv.org/abs/2502.02786)  
 **代码**: 无（UCSB）  
 **领域**: 可解释性  
-**关键词**: 个性化模型, 可解释性, Benefit of Personalization, 假设检验, 有限样本下界, 充分性, 不完备性
+**关键词**: 个性化模型, 可解释性, Benefit of Personalization, 假设检验, 有限样本下界, 充分性, 不完备性  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/when_machine_learning_gets_personal_evaluating_prediction_and_explanation/](https://papernotes.org/ICLR2026/interpretability/when_machine_learning_gets_personal_evaluating_prediction_and_explanation/)  
 
 ## 一句话总结
 本文提出统一框架量化模型个性化对预测准确性和解释质量的影响，证明二者可以分离（预测不变但解释变好/变差），推导了基于数据集统计量的假设检验误差概率有限样本下界，揭示了许多实际场景中个性化效果在统计上根本不可检验。

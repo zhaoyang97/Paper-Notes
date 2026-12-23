@@ -13,13 +13,17 @@ tags:
   - "Doob 变换"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/encore_exact_non-equilibrium_control_with_replica_exchange_for_diffusion_generat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/encore_exact_non-equilibrium_control_with_replica_exchange_for_diffusion_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ENCORE: Exact Non-equilibrium COntrol with Replica Exchange for Diffusion Generation
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.02538](https://arxiv.org/abs/2610.02538)  
 **OpenReview**: [https://openreview.net/forum?id=VfF8pxLQ8f](https://openreview.net/forum?id=VfF8pxLQ8f)  
 **领域**: 优化/理论  
-**关键词**: 扩散模型推理时控制, 副本交换, 路径空间采样, 非平衡蒙特卡洛, Doob 变换
+**关键词**: 扩散模型推理时控制, 副本交换, 路径空间采样, 非平衡蒙特卡洛, Doob 变换  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/encore_exact_non-equilibrium_control_with_replica_exchange_for_diffusion_generat/](https://papernotes.org/ICLR2027/optimization/encore_exact_non-equilibrium_control_with_replica_exchange_for_diffusion_generat/)  
 
 ## 一句话总结
 本文提出首个精确的并行扩散模型推理时控制方法 ENCORE，通过让每个副本存储部分生成轨迹并将上行交换改为轨迹截断，绕开难以计算的时间反转核，在理论与合成/分子/蒸馏文生图任务上均实现无偏、高多样性的分布倾斜采样。

@@ -14,6 +14,9 @@ tags:
   - "公理化框架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/beyond_rlhf_and_nlhf_population-proportional_alignment_under_an_axiomatic_framew/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/beyond_rlhf_and_nlhf_population-proportional_alignment_under_an_axiomatic_framew/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond RLHF and NLHF: Population-Proportional Alignment under an Axiomatic Framework
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 补充材料中包含实验代码  
 **领域**: AI Alignment / Social Choice Theory  
 **关键词**: RLHF, NLHF, 偏好学习, 社会选择理论, 人群比例对齐, 公理化框架  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/beyond_rlhf_and_nlhf_population-proportional_alignment_under_an_axiomatic_framew/](https://papernotes.org/ICLR2026/llm_alignment/beyond_rlhf_and_nlhf_population-proportional_alignment_under_an_axiomatic_framew/)  
 
 ## 一句话总结
 提出基于社会选择理论公理的偏好学习框架，从成对比较数据中推断评估者人群分布的可行集，构造满足人群比例对齐(PPA)和人群有界可操纵性(PBM)公理的策略。

@@ -13,13 +13,17 @@ tags:
   - "层次化图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/computational_biology/towards_multiscale_graph-based_protein_learning_with_geometric_secondary_structu/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/towards_multiscale_graph-based_protein_learning_with_geometric_secondary_structu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Multiscale Graph-based Protein Learning with Geometric Secondary Structural Motifs
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2602.00862](https://arxiv.org/abs/2602.00862)  
 **代码**: 暂无  
 **领域**: 计算生物  
-**关键词**: 蛋白质表示学习, 图神经网络, 多尺度, 二级结构, 层次化图
+**关键词**: 蛋白质表示学习, 图神经网络, 多尺度, 二级结构, 层次化图  
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/towards_multiscale_graph-based_protein_learning_with_geometric_secondary_structu/](https://papernotes.org/NeurIPS2025/computational_biology/towards_multiscale_graph-based_protein_learning_with_geometric_secondary_structu/)  
 
 ## 一句话总结
 提出SSHG（Secondary Structure-based Hierarchical Graph）框架，基于蛋白质二级结构motif构建两级层次化图表示（残基级内部图+motif级全局图），用两阶段GNN分别学习局部和全局特征，理论证明保持最大表达力的同时在酶分类和配体亲和力预测上同时提升精度和降低计算成本。

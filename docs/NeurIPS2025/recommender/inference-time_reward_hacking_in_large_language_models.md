@@ -13,13 +13,17 @@ tags:
   - "hedging"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/recommender/inference-time_reward_hacking_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/recommender/inference-time_reward_hacking_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inference-Time Reward Hacking in Large Language Models
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.19248](https://arxiv.org/abs/2506.19248)  
 **代码**: 无  
 **领域**: 推荐系统  
-**关键词**: reward hacking, inference-time alignment, Best-of-N, winner's curse, hedging
+**关键词**: reward hacking, inference-time alignment, Best-of-N, winner's curse, hedging  
+**网页版**: [https://papernotes.org/NeurIPS2025/recommender/inference-time_reward_hacking_in_large_language_models/](https://papernotes.org/NeurIPS2025/recommender/inference-time_reward_hacking_in_large_language_models/)  
 
 ## 一句话总结
 本文从数学上证明了推理时对齐方法（如 BoN）在优化代理奖励时不可避免地会出现 reward hacking（真实奖励先升后降），提出了 Best-of-Poisson (BoP) 采样方法近似最优 KL-奖励折中分布，并设计了 HedgeTune 算法通过一维寻根找到最优推理时参数，在数学推理和人类偏好场景中有效缓解 reward hacking。

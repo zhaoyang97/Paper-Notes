@@ -13,12 +13,16 @@ tags:
   - "多尺度特征融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/video_understanding/iam-vfi_interpolate_any_motion_for_video_frame_interpolation_with_motion_complex/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/iam-vfi_interpolate_any_motion_for_video_frame_interpolation_with_motion_complex/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IAM-VFI: Interpolate Any Motion for Video Frame Interpolation with Motion Complexity Map
 
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 视频理解  
-**关键词**: 视频帧插值, 运动复杂度图, 光流估计, 自适应处理, 多尺度特征融合
+**关键词**: 视频帧插值, 运动复杂度图, 光流估计, 自适应处理, 多尺度特征融合  
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/iam-vfi_interpolate_any_motion_for_video_frame_interpolation_with_motion_complex/](https://papernotes.org/ECCV2024/video_understanding/iam-vfi_interpolate_any_motion_for_video_frame_interpolation_with_motion_complex/)  
 
 ## 一句话总结
 提出IAM-VFI框架，通过引入运动复杂度图（Motion Complexity Map）来感知局部运动的难度级别，对不同复杂度区域自适应分配计算资源和处理策略，实现对任意运动模式的鲁棒视频帧插值。

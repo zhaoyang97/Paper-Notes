@@ -13,13 +13,17 @@ tags:
   - "COCO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/aigc_detection/common_inpainted_objects_in-n-out_of_context/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/aigc_detection/common_inpainted_objects_in-n-out_of_context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Common Inpainted Objects In-N-Out of Context
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Common_Inpainted_Objects_In-N-Out_of_Context_CVPR_2026_paper.html)  
 **代码**: https://co-in-co.github.io/  
 **领域**: AIGC检测 / 图像取证 / 上下文推理  
-**关键词**: 上下文推理, 扩散修复, 假图检测, 数据集, COCO
+**关键词**: 上下文推理, 扩散修复, 假图检测, 数据集, COCO  
+**网页版**: [https://papernotes.org/CVPR2026/aigc_detection/common_inpainted_objects_in-n-out_of_context/](https://papernotes.org/CVPR2026/aigc_detection/common_inpainted_objects_in-n-out_of_context/)  
 
 ## 一句话总结
 作者用扩散修复（Stable Diffusion inpainting）系统性地替换 COCO 图像里的物体，造出 9.7 万张「同一物体在情境内 / 情境外」的图，再用 72B 多模态大模型三模型共识标注「位置 / 尺寸 / 共现」三维上下文标签，构建出首个带上下文标注的修复假图数据集 COinCO，并演示了细粒度上下文分类、由情境反推物体、以及无需微调就能增强 SOTA 假图定位三个下游任务。

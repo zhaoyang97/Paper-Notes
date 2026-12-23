@@ -13,13 +13,17 @@ tags:
   - "duration modeling"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/image_generation/rvc_rhythm_voice_conversion/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/image_generation/rvc_rhythm_voice_conversion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R-VC: Rhythm Controllable and Efficient Zero-Shot Voice Conversion via Shortcut Flow Matching
 
 **会议**: ACL 2025  
 **arXiv**: [2506.01014](https://arxiv.org/abs/2506.01014)  
 **代码**: [https://r-vc929.github.io/r-vc/](https://r-vc929.github.io/r-vc/)  
 **领域**: 图像生成  
-**关键词**: voice conversion, flow matching, rhythm control, DiT, duration modeling
+**关键词**: voice conversion, flow matching, rhythm control, DiT, duration modeling  
+**网页版**: [https://papernotes.org/ACL2025/image_generation/rvc_rhythm_voice_conversion/](https://papernotes.org/ACL2025/image_generation/rvc_rhythm_voice_conversion/)  
 
 ## 一句话总结
 R-VC 是首个实现节奏可控的零样本语音转换系统，通过 Mask Transformer 时长模型建模目标说话人的节奏风格，结合 Shortcut Flow Matching 的 DiT 解码器实现仅 2 步采样的高效高质量语音生成，在 LibriSpeech 上 WER 3.51、说话人相似度 0.930。

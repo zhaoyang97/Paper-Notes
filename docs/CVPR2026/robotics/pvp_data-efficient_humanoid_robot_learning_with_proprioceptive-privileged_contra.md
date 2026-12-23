@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/pvp_data-efficient_humanoid_robot_learning_with_proprioceptive-privileged_contra/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/pvp_data-efficient_humanoid_robot_learning_with_proprioceptive-privileged_contra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PvP: Data-Efficient Humanoid Robot Learning with Proprioceptive-Privileged Contrastive Representations
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yuan_PvP_Data-Efficient_Humanoid_Robot_Learning_with_Proprioceptive-Privileged_Contrastive_Representations_CVPR_2026_paper.html)  
 **代码**: https://github.com/myismyname/SRL4Humanoid  
 **领域**: 机器人 / 具身智能  
-**关键词**: 人形机器人, 全身控制, 状态表示学习, 对比学习, 强化学习
+**关键词**: 人形机器人, 全身控制, 状态表示学习, 对比学习, 强化学习  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/pvp_data-efficient_humanoid_robot_learning_with_proprioceptive-privileged_contra/](https://papernotes.org/CVPR2026/robotics/pvp_data-efficient_humanoid_robot_learning_with_proprioceptive-privileged_contra/)  
 
 ## 一句话总结
 PvP 把人形机器人训练时唯一可得的"特权状态"当成本体感知观测的"天然数据增强"，用 SimSiam 式对比学习把两者拉近，**不需要任何手工增强**就让策略编码器学到紧凑且任务相关的表示，从而显著提升强化学习（PPO）在全身控制任务上的样本效率与最终性能。

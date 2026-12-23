@@ -13,13 +13,17 @@ tags:
   - "低资源语言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/coral_adaptive_retrieval_loop_for_culturally-aligned_multilingual_rag/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/coral_adaptive_retrieval_loop_for_culturally-aligned_multilingual_rag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CORAL: Adaptive Retrieval Loop for Culturally-Aligned Multilingual RAG
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.25676](https://arxiv.org/abs/2604.25676)  
 **代码**: 论文未明确开源链接（实验细节附录提供）  
 **领域**: 信息检索 / 多语言 RAG / Agentic RAG  
-**关键词**: 多文化 RAG、planner-critic 循环、动态语料选择、查询改写、低资源语言
+**关键词**: 多文化 RAG、planner-critic 循环、动态语料选择、查询改写、低资源语言  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/coral_adaptive_retrieval_loop_for_culturally-aligned_multilingual_rag/](https://papernotes.org/ACL2026/information_retrieval/coral_adaptive_retrieval_loop_for_culturally-aligned_multilingual_rag/)  
 
 ## 一句话总结
 CORAL 把多语言 RAG 失败重新定位成"retrieval condition misalignment"——不仅要改写 query，更要动态切换检索的语料库——通过 planner + critic 两个 agent 形成"选语料 → 检索 → 评分过滤 → 充分性检查 → 改语料 + 改 query"的闭环，在两个文化基准上对低资源语言相对最强 baseline 提升 3.58pp，对 CLIcK 韩国文化 QA 提升 3.91pp。

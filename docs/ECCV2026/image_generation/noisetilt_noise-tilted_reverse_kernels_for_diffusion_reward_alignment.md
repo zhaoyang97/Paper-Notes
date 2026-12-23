@@ -13,13 +13,17 @@ tags:
   - "无训练引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/noisetilt_noise-tilted_reverse_kernels_for_diffusion_reward_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/noisetilt_noise-tilted_reverse_kernels_for_diffusion_reward_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NoiseTilt: Noise-Tilted Reverse Kernels for Diffusion Reward Alignment
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.18066](https://arxiv.org/abs/2606.18066)  
 **代码**: 无（原文未给出 NTRK 的官方代码仓库，仅引用了 FLUX / Wan2.1 等 base 模型链接）  
 **领域**: 扩散模型 / 对齐RLHF  
-**关键词**: 噪声倾斜反向核、白化算子、推理时奖励对齐、置信区间投影、无训练引导
+**关键词**: 噪声倾斜反向核、白化算子、推理时奖励对齐、置信区间投影、无训练引导  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/noisetilt_noise-tilted_reverse_kernels_for_diffusion_reward_alignment/](https://papernotes.org/ECCV2026/image_generation/noisetilt_noise-tilted_reverse_kernels_for_diffusion_reward_alignment/)  
 
 ## 一句话总结
 本文提出 NTRK(Noise-Tilted Reverse Kernel):在扩散推理时**不改反向核的均值**,而是把奖励梯度经一个「白化算子」变成一个合法的高斯噪声方向后注入到噪声项里,从而在每步只采一个样本的前提下同时拿到「梯度引导」和「噪声兼容性」;在美学图像生成上仅用 25 NFE 就超过了最强基线在 500 NFE 下的奖励,算力降低 20 倍。

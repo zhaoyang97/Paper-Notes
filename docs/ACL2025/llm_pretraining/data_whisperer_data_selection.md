@@ -13,13 +13,17 @@ tags:
   - "coreset selection"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_pretraining/data_whisperer_data_selection/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/data_whisperer_data_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data Whisperer: Efficient Data Selection for Task-Specific LLM Fine-Tuning via Few-Shot In-Context Learning
 
 **会议**: ACL 2025  
 **arXiv**: [2505.12212](https://arxiv.org/abs/2505.12212)  
 **代码**: [https://github.com/gszfwsb/Data-Whisperer](https://github.com/gszfwsb/Data-Whisperer)  
 **领域**: LLM预训练  
-**关键词**: data selection, in-context learning, attention weighting, fine-tuning efficiency, coreset selection
+**关键词**: data selection, in-context learning, attention weighting, fine-tuning efficiency, coreset selection  
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/data_whisperer_data_selection/](https://papernotes.org/ACL2025/llm_pretraining/data_whisperer_data_selection/)  
 
 ## 一句话总结
 Data Whisperer 提出一种无需训练的注意力加权 few-shot ICL 数据选择方法，利用预训练模型自身的 ICL 能力和注意力分数为训练样本打分，仅用 10% 数据即可超越全量微调性能，同时比现有方法快 7-20 倍。

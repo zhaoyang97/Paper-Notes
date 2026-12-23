@@ -13,6 +13,9 @@ tags:
   - "训练稳定性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/adaptive_preconditioners_trigger_loss_spikes_in_adam/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/adaptive_preconditioners_trigger_loss_spikes_in_adam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Preconditioners Trigger Loss Spikes in Adam
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 优化 / Adam训练稳定性  
 **关键词**: Adam优化器, loss spike, 预条件 Hessian, 二阶矩估计, 训练稳定性  
+**网页版**: [https://papernotes.org/ICML2026/optimization/adaptive_preconditioners_trigger_loss_spikes_in_adam/](https://papernotes.org/ICML2026/optimization/adaptive_preconditioners_trigger_loss_spikes_in_adam/)  
 
 ## 一句话总结
 这篇论文把 Adam 训练中的 loss spike 归因于二阶矩预条件器与当前梯度平方的滞后解耦，并用预条件 Hessian 的梯度方向曲率解释和预测 spike 的发生。

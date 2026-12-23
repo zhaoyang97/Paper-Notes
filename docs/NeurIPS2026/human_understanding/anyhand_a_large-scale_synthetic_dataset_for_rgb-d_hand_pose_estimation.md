@@ -13,13 +13,17 @@ tags:
   - "跨模态深度融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/human_understanding/anyhand_a_large-scale_synthetic_dataset_for_rgb-d_hand_pose_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/human_understanding/anyhand_a_large-scale_synthetic_dataset_for_rgb-d_hand_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnyHand: A Large-Scale Synthetic Dataset for RGB(-D) Hand Pose Estimation
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.25726](https://arxiv.org/abs/2603.25726)  
 **论文**: [https://chen-si-cs.github.io/projects/AnyHand](https://chen-si-cs.github.io/projects/AnyHand)  
 **领域**: 人体理解  
-**关键词**: 3D手部姿态估计, 手物交互, 合成RGB-D数据集, 仿真到真实迁移, 跨模态深度融合
+**关键词**: 3D手部姿态估计, 手物交互, 合成RGB-D数据集, 仿真到真实迁移, 跨模态深度融合  
+**网页版**: [https://papernotes.org/NeurIPS2026/human_understanding/anyhand_a_large-scale_synthetic_dataset_for_rgb-d_hand_pose_estimation/](https://papernotes.org/NeurIPS2026/human_understanding/anyhand_a_large-scale_synthetic_dataset_for_rgb-d_hand_pose_estimation/)  
 
 ## 一句话总结
 本文提出包含 250 万单手与 410 万手物交互样本的大规模合成 RGB-D 数据集 AnyHand，通过结合扩散姿态先验、物理抓握仿真、完整 3D 前臂上下文与对齐深度图，在不改动模型架构与训练超参的前提下全面提升 HaMeR 与 WiLoR 等主流模型的域内精度与零样本跨域泛化能力，并结合轻量级双向交叉注意力模块刷新 RGB-D 手部姿态估计 SOTA。

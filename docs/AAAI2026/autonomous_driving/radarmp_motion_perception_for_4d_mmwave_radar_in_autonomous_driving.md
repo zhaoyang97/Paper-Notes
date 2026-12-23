@@ -13,13 +13,17 @@ tags:
   - "运动感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/autonomous_driving/radarmp_motion_perception_for_4d_mmwave_radar_in_autonomous_driving/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/radarmp_motion_perception_for_4d_mmwave_radar_in_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RadarMP: Motion Perception for 4D mmWave Radar in Autonomous Driving
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.12117](https://arxiv.org/abs/2511.12117)  
 **代码**: [github.com/chengrui7/RadarMP](https://github.com/chengrui7/RadarMP)  
 **领域**: 自动驾驶  
-**关键词**: 4D毫米波雷达, 场景流估计, 目标检测, 自监督学习, 运动感知
+**关键词**: 4D毫米波雷达, 场景流估计, 目标检测, 自监督学习, 运动感知  
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/radarmp_motion_perception_for_4d_mmwave_radar_in_autonomous_driving/](https://papernotes.org/AAAI2026/autonomous_driving/radarmp_motion_perception_for_4d_mmwave_radar_in_autonomous_driving/)  
 
 ## 一句话总结
 

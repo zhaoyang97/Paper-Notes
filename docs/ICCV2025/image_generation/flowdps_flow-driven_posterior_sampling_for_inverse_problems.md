@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/flowdps_flow-driven_posterior_sampling_for_inverse_problems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/flowdps_flow-driven_posterior_sampling_for_inverse_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowDPS: Flow-Driven Posterior Sampling for Inverse Problems
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.08136](https://arxiv.org/abs/2503.08136)  
 **代码**: [GitHub](https://github.com/FlowDPS-Inverse/FlowDPS)  
 **领域**: 扩散模型/逆问题求解  
-**关键词**: Flow Matching, 后验采样, 逆问题, Tweedie公式, Stable Diffusion 3.0
+**关键词**: Flow Matching, 后验采样, 逆问题, Tweedie公式, Stable Diffusion 3.0  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/flowdps_flow-driven_posterior_sampling_for_inverse_problems/](https://papernotes.org/ICCV2025/image_generation/flowdps_flow-driven_posterior_sampling_for_inverse_problems/)  
 
 ## 一句话总结
 FlowDPS 通过推导 Flow 模型的 Tweedie 公式将 Flow ODE 分解为干净图像估计和噪声估计两个分量，在干净图像分量中注入似然梯度、在噪声分量中引入随机噪声，实现了基于 Flow 模型的后验采样逆问题求解，在 SD3.0 上的四种线性逆问题中超越所有已有方法。

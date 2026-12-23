@@ -13,13 +13,17 @@ tags:
   - "损失加权"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_nlp/fine-tuning_diffusion_language_models_with_context_selection_and_target_weightin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_nlp/fine-tuning_diffusion_language_models_with_context_selection_and_target_weightin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-Tuning Diffusion Language Models with Context Selection and Target Weighting
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.38385](https://arxiv.org/abs/2609.38385)  
 **OpenReview**: [https://openreview.net/forum?id=A5ta3GbrBF](https://openreview.net/forum?id=A5ta3GbrBF)  
 **领域**: LLM 其他  
-**关键词**: 扩散语言模型, 监督微调, 次模优化, 上下文选择, 损失加权
+**关键词**: 扩散语言模型, 监督微调, 次模优化, 上下文选择, 损失加权  
+**网页版**: [https://papernotes.org/ICLR2027/llm_nlp/fine-tuning_diffusion_language_models_with_context_selection_and_target_weightin/](https://papernotes.org/ICLR2027/llm_nlp/fine-tuning_diffusion_language_models_with_context_selection_and_target_weightin/)  
 
 ## 一句话总结
 本文提出面向离散掩码扩散语言模型（DLLM）监督微调的两阶段策略 **GoldiMask**，通过非单调次模集合最大化挑选最能支撑剩余目标的揭示上下文，再基于上下文增益与中等置信度优先级通过注水算法（water-filling）重加权剩余监督目标，在多模型推理与代码生成基准上取得最高平均准确率并显著减少并行解码步数。

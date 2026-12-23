@@ -13,13 +13,17 @@ tags:
   - "姿态不变"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/semantic_alignment_for_pose-invariant_identity_preserving_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/semantic_alignment_for_pose-invariant_identity_preserving_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Alignment for Pose-Invariant Identity Preserving Diffusion
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Semantic_Alignment_for_Pose-Invariant_Identity_Preserving_Diffusion_CVPR_2026_paper.html)  
 **代码**: [项目主页 jwonkm.github.io/SeAl](https://jwonkm.github.io/SeAl/)  
 **领域**: 图像生成 / 可控扩散  
-**关键词**: 身份保持、训练自由、结构-外观可控生成、自注意力特征注入、姿态不变
+**关键词**: 身份保持、训练自由、结构-外观可控生成、自注意力特征注入、姿态不变  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/semantic_alignment_for_pose-invariant_identity_preserving_diffusion/](https://papernotes.org/CVPR2026/image_generation/semantic_alignment_for_pose-invariant_identity_preserving_diffusion/)  
 
 ## 一句话总结
 SeAl 提出一个**训练自由**的文生图框架，用"几何预对齐 + 自注意力 K/V 特征注入 + 文本-外观差分校正"三个模块，把参考图的细粒度身份**注入（infuse）**到任意结构条件里，而不是像现有方法那样把主体"重新想象（re-imagine）"一遍，从而在动物纹理、人脸服饰等高难度场景把身份保持指标 DINO-I 大幅拉高。

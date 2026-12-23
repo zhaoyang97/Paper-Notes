@@ -13,13 +13,17 @@ tags:
   - "精度-延迟权衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/object_detection/rf-detr_neural_architecture_search_for_real-time_detection_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/rf-detr_neural_architecture_search_for_real-time_detection_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RF-DETR: Neural Architecture Search for Real-Time Detection Transformers
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qHm5GePxTh](https://openreview.net/forum?id=qHm5GePxTh)  
 **代码**: https://github.com/roboflow/rf-detr (有)  
 **领域**: 目标检测  
-**关键词**: 实时检测、DETR、神经架构搜索、权重共享、精度-延迟权衡
+**关键词**: 实时检测、DETR、神经架构搜索、权重共享、精度-延迟权衡  
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/rf-detr_neural_architecture_search_for_real-time_detection_transformers/](https://papernotes.org/ICLR2026/object_detection/rf-detr_neural_architecture_search_for_real-time_detection_transformers/)  
 
 ## 一句话总结
 RF-DETR 用 DINOv2 互联网级预训练 + 端到端权重共享 NAS 训练一个"超网"，让一次训练就能在网格搜索中无需重训地导出整条精度-延迟 Pareto 曲线，在 COCO 上首次让实时检测器突破 60 AP，在真实世界数据集 RF100-VL 上以 20 倍速度反超 GroundingDINO。

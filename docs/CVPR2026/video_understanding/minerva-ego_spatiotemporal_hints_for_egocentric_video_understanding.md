@@ -13,13 +13,17 @@ tags:
   - "视觉提示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/minerva-ego_spatiotemporal_hints_for_egocentric_video_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/minerva-ego_spatiotemporal_hints_for_egocentric_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Minerva-Ego: Spatiotemporal Hints for Egocentric Video Understanding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nagrani_Minerva-Ego_Spatiotemporal_Hints_for_Egocentric_Video_Understanding_CVPR_2026_paper.html)  
 **代码**: https://github.com/google-deepmind/neptune (有)  
 **领域**: 视频理解  
-**关键词**: 第一人称视频, 视觉推理, 评测基准, 时空接地, 视觉提示
+**关键词**: 第一人称视频, 视觉推理, 评测基准, 时空接地, 视觉提示  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/minerva-ego_spatiotemporal_hints_for_egocentric_video_understanding/](https://papernotes.org/CVPR2026/video_understanding/minerva-ego_spatiotemporal_hints_for_egocentric_video_understanding/)  
 
 ## 一句话总结
 Minerva-Ego 是一个面向第一人称（egocentric）长视频复杂推理的评测基准——1,160 道纯人工标注的五选一难题，每题都配有把"何时（时间戳）"与"何处（分割掩码）"绑定起来的密集推理轨迹；作者用它揭示出 SOTA 视频模型（Gemini 2.5 Pro 仅 40.1%，人类 91.8%）的瓶颈主要在感知接地，并证明只要在像素上直接提示模型"看哪里、看哪一帧"，准确率最高可提升约 5.8%。

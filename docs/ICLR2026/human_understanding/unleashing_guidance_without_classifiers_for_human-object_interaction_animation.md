@@ -13,6 +13,9 @@ tags:
   - "接触保真度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/unleashing_guidance_without_classifiers_for_human-object_interaction_animation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/unleashing_guidance_without_classifiers_for_human-object_interaction_animation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unleashing Guidance Without Classifiers for Human-Object Interaction Animation
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [项目主页](http://ziyinwang1.github.io/LIGHT)  
 **代码**: 待确认  
 **领域**: 人体理解 / 人-物交互动作生成 / 扩散模型  
-**关键词**: 人物交互动画, 文本驱动动作生成, 扩散强制, 隐式引导, 接触保真度
+**关键词**: 人物交互动画, 文本驱动动作生成, 扩散强制, 隐式引导, 接触保真度  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/unleashing_guidance_without_classifiers_for_human-object_interaction_animation/](https://papernotes.org/ICLR2026/human_understanding/unleashing_guidance_without_classifiers_for_human-object_interaction_animation/)  
 
 ## 一句话总结
 LIGHT 把扩散模型里"每个 token 可以有自己噪声水平"的扩散强制（diffusion forcing）机制改造成一种**无需分类器的引导方式**：让人体、手、物体各自走不同的去噪节奏，干净的模态通过 cross-attention 引导带噪的模态，从而在不依赖手工接触先验的前提下生成接触更真实的文本驱动人-物交互（HOI）动画。

@@ -13,13 +13,17 @@ tags:
   - "value alignment"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/value_spectrum_vlm_pref/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/value_spectrum_vlm_pref/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Value-Spectrum: Quantifying Preferences of Vision-Language Models via Value Decomposition
 
 **会议**: ACL 2025  
 **arXiv**: [2411.11479](https://arxiv.org/abs/2411.11479)  
 **代码**: [https://github.com/Jeremyyny/Value-Spectrum](https://github.com/Jeremyyny/Value-Spectrum)  
 **领域**: LLM 对齐 / VLM 价值偏好  
-**关键词**: VLM preferences, Schwartz values, social media, persona role-playing, value alignment
+**关键词**: VLM preferences, Schwartz values, social media, persona role-playing, value alignment  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/value_spectrum_vlm_pref/](https://papernotes.org/ACL2025/multimodal_vlm/value_spectrum_vlm_pref/)  
 
 ## 一句话总结
 提出 Value-Spectrum 基准，通过 50K+ 社交媒体短视频截图和 Schwartz 价值理论框架，系统评估 VLM 的内在价值偏好及角色扮演时的偏好适配能力。

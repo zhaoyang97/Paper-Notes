@@ -13,13 +13,17 @@ tags:
   - "三元奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_alignment/truthrl_incentivizing_truthful_llms_via_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/truthrl_incentivizing_truthful_llms_via_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TruthRL: Incentivizing Truthful LLMs via Reinforcement Learning
 
 **会议**: ICML2026  
 **arXiv**: [2509.25760](https://arxiv.org/abs/2509.25760)  
 **代码**: https://github.com/facebookresearch/TruthRL  
 **领域**: 对齐RLHF / LLM真实性  
-**关键词**: 真实性, 幻觉抑制, 拒答, GRPO, 三元奖励
+**关键词**: 真实性, 幻觉抑制, 拒答, GRPO, 三元奖励  
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/truthrl_incentivizing_truthful_llms_via_reinforcement_learning/](https://papernotes.org/ICML2026/llm_alignment/truthrl_incentivizing_truthful_llms_via_reinforcement_learning/)  
 
 ## 一句话总结
 针对"只优化准确率反而鼓励瞎猜、强行教拒答又过度保守"的两难，TruthRL 用一个区分"答对 / 幻觉 / 拒答"的三元奖励在 GRPO 上直接优化真实性，把幻觉率从 43.5% 压到 19.4%、真实性得分从 5.3% 拉到 37.2%。

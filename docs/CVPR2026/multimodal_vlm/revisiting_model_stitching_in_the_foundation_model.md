@@ -13,13 +13,17 @@ tags:
   - "多模态LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/revisiting_model_stitching_in_the_foundation_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/revisiting_model_stitching_in_the_foundation_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Model Stitching in the Foundation Model Era
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.12433](https://arxiv.org/abs/2603.12433)  
 **代码**: 无  
 **领域**: 多模态VLM / 模型融合  
-**关键词**: 模型拼接, 视觉基础模型, 表示相容性, VFM Stitch Tree, 多模态LLM
+**关键词**: 模型拼接, 视觉基础模型, 表示相容性, VFM Stitch Tree, 多模态LLM  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/revisiting_model_stitching_in_the_foundation_model/](https://papernotes.org/CVPR2026/multimodal_vlm/revisiting_model_stitching_in_the_foundation_model/)  
 
 ## 一句话总结
 本文系统研究视觉基础模型（VFM）之间的拼接可行性，发现传统方法在VFM上失效，提出"Final Feature Matching + Task Loss"两阶段训练策略使异构VFM可靠拼接，拼接模型甚至能超越两个单独VFM，进而提出VFM Stitch Tree（VST）架构为多VFM系统提供可控的精度-效率权衡方案。

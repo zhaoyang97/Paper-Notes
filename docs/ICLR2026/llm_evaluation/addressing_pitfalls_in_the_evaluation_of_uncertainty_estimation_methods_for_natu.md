@@ -13,13 +13,17 @@ tags:
   - "Elo聚合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/addressing_pitfalls_in_the_evaluation_of_uncertainty_estimation_methods_for_natu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/addressing_pitfalls_in_the_evaluation_of_uncertainty_estimation_methods_for_natu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Addressing Pitfalls in the Evaluation of Uncertainty Estimation Methods for Natural Language Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OxWnOV5q8w](https://openreview.net/forum?id=OxWnOV5q8w)  
 **代码**: 随 OpenReview 补充材料提供  
 **领域**: LLM评估 / 不确定性估计 / 自然语言生成  
-**关键词**: [不确定性估计, NLG评估, LLM-as-a-judge, 风险相关, Elo聚合]
+**关键词**: [不确定性估计, NLG评估, LLM-as-a-judge, 风险相关, Elo聚合]  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/addressing_pitfalls_in_the_evaluation_of_uncertainty_estimation_methods_for_natu/](https://papernotes.org/ICLR2026/llm_evaluation/addressing_pitfalls_in_the_evaluation_of_uncertainty_estimation_methods_for_natu/)  
 
 ## 一句话总结
 本文指出自然语言生成不确定性估计的主流 QA 选择性预测评测会被近似正确性函数严重左右，并提出用 SP-MoJI、结构化任务、OOD/扰动检测和 Elo 聚合来让评测结论更稳健。

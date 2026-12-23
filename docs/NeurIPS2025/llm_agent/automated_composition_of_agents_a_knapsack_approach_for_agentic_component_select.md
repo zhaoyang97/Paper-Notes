@@ -14,6 +14,9 @@ tags:
   - "multi-agent"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_agent/automated_composition_of_agents_a_knapsack_approach_for_agentic_component_select/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/automated_composition_of_agents_a_knapsack_approach_for_agentic_component_select/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automated Composition of Agents: A Knapsack Approach for Agentic Component Selection
 
 **会议**: NeurIPS 2025  
@@ -21,7 +24,8 @@ tags:
 **作者**: Michelle Yuan, Khushbu Pahwa, Shuaichen Chang, Mustafa Kaba, Jiarong Jiang, Xiaofei Ma, Yi Zhang, Monica Sunkara (AWS Agentic AI)
 **代码**: 无  
 **领域**: LLM Agent  
-**关键词**: agent composition, knapsack problem, component selection, online optimization, sandbox testing, multi-agent
+**关键词**: agent composition, knapsack problem, component selection, online optimization, sandbox testing, multi-agent  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/automated_composition_of_agents_a_knapsack_approach_for_agentic_component_select/](https://papernotes.org/NeurIPS2025/llm_agent/automated_composition_of_agents_a_knapsack_approach_for_agentic_component_select/)  
 
 ## 一句话总结
 将 Agent 组件选择问题形式化为在线背包问题，提出 Composer Agent 框架：通过沙盒实测（而非静态语义检索）评估组件真实能力，结合 ZCL 在线算法在预算约束下动态选取最优组件组合，单 Agent 工具选择成功率提升最高 31.6%，多 Agent 子代理选择成功率从 37% 跃升至 87%。

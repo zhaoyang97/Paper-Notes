@@ -12,12 +12,16 @@ tags:
   - "海量编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/scaling_knowledge_editing_in_llms_to_100000_facts_with_neural_kv_database/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/scaling_knowledge_editing_in_llms_to_100000_facts_with_neural_kv_database/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Knowledge Editing in LLMs to 100,000 Facts with Neural KV Database
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Z0CX62CSJQ](https://openreview.net/forum?id=Z0CX62CSJQ)  
 **领域**: LLM 其他  
-**关键词**: 知识编辑, Locate-and-Edit, KV 数据库, 门控检索, 海量编辑
+**关键词**: 知识编辑, Locate-and-Edit, KV 数据库, 门控检索, 海量编辑  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/scaling_knowledge_editing_in_llms_to_100000_facts_with_neural_kv_database/](https://papernotes.org/ICLR2026/llm_nlp/scaling_knowledge_editing_in_llms_to_100000_facts_with_neural_kv_database/)  
 
 ## 一句话总结
 本文把现有的 Locate-and-Edit 知识编辑方法重新解释为「查询一个 KV 数据库」，并据此提出 NeuralDB——用一个非线性门控检索模块替换原来的线性扰动 $\Delta$，把可编辑的事实容量从几百条扩展到 100,000 条，同时几乎不损伤模型的通用能力。

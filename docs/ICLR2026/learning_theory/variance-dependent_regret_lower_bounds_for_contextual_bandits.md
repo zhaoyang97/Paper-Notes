@@ -14,13 +14,17 @@ tags:
   - "高概率下界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/variance-dependent_regret_lower_bounds_for_contextual_bandits/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/variance-dependent_regret_lower_bounds_for_contextual_bandits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Variance-Dependent Regret Lower Bounds for Contextual Bandits
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zM23kMEt5q](https://openreview.net/forum?id=zM23kMEt5q)  
 **代码**: 无（纯理论）  
 **领域**: 学习理论 / 在线学习  
-**关键词**: 上下文老虎机, 方差相关遗憾, 遗憾下界, 剥离技术, 高概率下界
+**关键词**: 上下文老虎机, 方差相关遗憾, 遗憾下界, 剥离技术, 高概率下界  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/variance-dependent_regret_lower_bounds_for_contextual_bandits/](https://papernotes.org/ICLR2026/learning_theory/variance-dependent_regret_lower_bounds_for_contextual_bandits/)  
 
 ## 一句话总结
 本文为线性上下文老虎机的「方差相关遗憾」首次证明了与上界匹配（差对数因子）的下界 $\Omega\!\big(d\sqrt{\sum_k \sigma_k^2}\big)$，覆盖任意预先给定的方差序列与自适应弱对手序列，并通过一个反例指出：一旦对手能在看到决策集之后再选方差，这类下界就不可能成立。

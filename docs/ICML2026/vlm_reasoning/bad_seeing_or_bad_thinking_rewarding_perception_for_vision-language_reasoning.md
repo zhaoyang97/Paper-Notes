@@ -13,13 +13,17 @@ tags:
   - "Structured Verbal Verification"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/vlm_reasoning/bad_seeing_or_bad_thinking_rewarding_perception_for_vision-language_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/bad_seeing_or_bad_thinking_rewarding_perception_for_vision-language_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bad Seeing or Bad Thinking? Rewarding Perception for Vision-Language Reasoning
 
 **会议**: ICML 2026 Oral  
 **arXiv**: [2605.14054](https://arxiv.org/abs/2605.14054)  
 **代码**: 待开源（作者承诺 release data/code/models）  
 **领域**: 多模态VLM / 视觉语言推理 / 强化学习  
-**关键词**: VLM, RL, 模态信用分配, GRPO, Structured Verbal Verification
+**关键词**: VLM, RL, 模态信用分配, GRPO, Structured Verbal Verification  
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/bad_seeing_or_bad_thinking_rewarding_perception_for_vision-language_reasoning/](https://papernotes.org/ICML2026/vlm_reasoning/bad_seeing_or_bad_thinking_rewarding_perception_for_vision-language_reasoning/)  
 
 ## 一句话总结
 本文把 VLM 的输出强制拆成 `<recognition>` 感知块和 `<think>` 推理块，再用一个"蒙眼"文本推理代理（拿不到图，只看 VLM 写下的感知文字）能不能答对题作为感知奖励 $R_P$，配上结构化语言验证 SVV 作为结果奖励 $R_O$；MoCA 用 $R_P$ 当门控做模态级信用分配，让 7B 模型在 9 个 perception/reasoning/rich-modality benchmark 上同时提升，在多个指标上超过 GPT-4o。

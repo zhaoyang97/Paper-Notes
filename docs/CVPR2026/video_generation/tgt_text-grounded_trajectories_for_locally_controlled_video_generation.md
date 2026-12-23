@@ -13,13 +13,17 @@ tags:
   - "文生视频"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/tgt_text-grounded_trajectories_for_locally_controlled_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/tgt_text-grounded_trajectories_for_locally_controlled_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TGT: Text-Grounded Trajectories for Locally Controlled Video Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_TGT_Text-Grounded_Trajectories_for_Locally_Controlled_Video_Generation_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 视频生成  
-**关键词**: 可控视频生成, 轨迹控制, 局部文本, 交叉注意力, 文生视频
+**关键词**: 可控视频生成, 轨迹控制, 局部文本, 交叉注意力, 文生视频  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/tgt_text-grounded_trajectories_for_locally_controlled_video_generation/](https://papernotes.org/CVPR2026/video_generation/tgt_text-grounded_trajectories_for_locally_controlled_video_generation/)  
 
 ## 一句话总结
 TGT 给文生视频里的每条点轨迹绑定一段局部文本，用一个即插即用的「位置感知交叉注意力（LACA）」把"哪个物体、长什么样、怎么动"对齐到轨迹邻域，再配双 CFG 分别调控全局/局部引导，在保持基础模型画质的前提下把轨迹误差（EPE）相比最强基线几乎砍半。

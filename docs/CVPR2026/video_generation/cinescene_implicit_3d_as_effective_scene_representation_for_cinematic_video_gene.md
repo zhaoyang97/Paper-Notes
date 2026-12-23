@@ -13,6 +13,9 @@ tags:
   - "场景一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/cinescene_implicit_3d_as_effective_scene_representation_for_cinematic_video_gene/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/cinescene_implicit_3d_as_effective_scene_representation_for_cinematic_video_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CineScene: Implicit 3D as Effective Scene Representation for Cinematic Video Generation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（仅项目页，未开源）  
 **领域**: 视频生成  
 **关键词**: 电影级视频生成, 隐式3D, VGGT, 上下文条件注入, 场景一致性  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/cinescene_implicit_3d_as_effective_scene_representation_for_cinematic_video_gene/](https://papernotes.org/CVPR2026/video_generation/cinescene_implicit_3d_as_effective_scene_representation_for_cinematic_video_gene/)  
 
 ## 一句话总结
 给定一组静态场景图、一段文字 prompt 和一条用户指定的相机轨迹，CineScene 用 VGGT 提取的「隐式 3D 特征」作为上下文条件注入预训练 T2V 扩散模型，从而在大幅度视角变化下生成场景一致、带新动态主体的电影级视频，场景一致性与相机精度都达到 SOTA。

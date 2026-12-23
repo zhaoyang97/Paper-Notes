@@ -13,13 +13,17 @@ tags:
   - "非IID训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/learning_from_streaming_video_with_orthogonal_gradients/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/learning_from_streaming_video_with_orthogonal_gradients/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning from Streaming Video with Orthogonal Gradients
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.01961](https://arxiv.org/abs/2504.01961)  
 **代码**: 无  
 **领域**: 视频生成  
-**关键词**: 流式视频学习, 正交梯度, 优化器设计, 时序相关性, 非IID训练
+**关键词**: 流式视频学习, 正交梯度, 优化器设计, 时序相关性, 非IID训练  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/learning_from_streaming_video_with_orthogonal_gradients/](https://papernotes.org/CVPR2025/video_generation/learning_from_streaming_video_with_orthogonal_gradients/)  
 
 ## 一句话总结
 针对流式视频学习中连续帧高度相关导致梯度冗余、模型崩溃的问题，提出正交梯度优化器（Orthogonal Optimizer），通过将当前梯度投影到历史梯度的正交分量来去相关，可无缝集成到 SGD/AdamW 中，在 DoRA、VideoMAE、未来预测三个场景下均显著恢复了从打乱训练到顺序训练的性能损失。

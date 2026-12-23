@@ -12,13 +12,17 @@ tags:
   - "Fourier transform"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/bispectral_ot_dataset_comparison_using_symmetry-aware_optimal_transport/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/bispectral_ot_dataset_comparison_using_symmetry-aware_optimal_transport/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bispectral OT: Dataset Comparison using Symmetry-Aware Optimal Transport
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.20678](https://arxiv.org/abs/2509.20678)  
 **代码**: [https://github.com/annabel-ma/bispectral-ot](https://github.com/annabel-ma/bispectral-ot)  
 **领域**: 机器学习理论  
-**关键词**: optimal transport, bispectrum, symmetry invariance, dataset comparison, Fourier transform
+**关键词**: optimal transport, bispectrum, symmetry invariance, dataset comparison, Fourier transform  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/bispectral_ot_dataset_comparison_using_symmetry-aware_optimal_transport/](https://papernotes.org/NeurIPS2025/others/bispectral_ot_dataset_comparison_using_symmetry-aware_optimal_transport/)  
 
 ## 一句话总结
 提出 Bispectral Optimal Transport (BOT)，将离散最优传输中的代价矩阵从原始像素距离替换为 bispectrum（群 Fourier 不变量）距离，使得传输计划在保持信号结构的同时精确消除群作用（如旋转）带来的变异，在旋转变换的 MNIST 等数据集上将类别保持准确率从 33% 提升至 84%。

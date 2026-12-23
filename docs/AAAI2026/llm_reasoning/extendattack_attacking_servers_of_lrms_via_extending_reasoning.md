@@ -13,13 +13,17 @@ tags:
   - "DDoS"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_reasoning/extendattack_attacking_servers_of_lrms_via_extending_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/extendattack_attacking_servers_of_lrms_via_extending_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExtendAttack: Attacking Servers of LRMs via Extending Reasoning
 
 **会议**: AAAI 2026  
 **arXiv**: [2506.13737](https://arxiv.org/abs/2506.13737)  
 **代码**: [GitHub](https://github.com/zzh-thu-22/ExtendAttack)  
 **领域**: LLM推理  
-**关键词**: LRM安全, 资源耗尽攻击, 推理延长, 对抗攻击, DDoS
+**关键词**: LRM安全, 资源耗尽攻击, 推理延长, 对抗攻击, DDoS  
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/extendattack_attacking_servers_of_lrms_via_extending_reasoning/](https://papernotes.org/AAAI2026/llm_reasoning/extendattack_attacking_servers_of_lrms_via_extending_reasoning/)  
 
 ## 一句话总结
 提出 ExtendAttack，一种针对大推理模型（LRM）的资源耗尽攻击：通过将 prompt 中的字符随机转换为多进制 ASCII 编码，迫使模型在回答问题前先执行大量逐字符解码推理，使 o3 的响应长度增加 2.7 倍以上、延迟翻倍，同时保持答案准确率基本不变。

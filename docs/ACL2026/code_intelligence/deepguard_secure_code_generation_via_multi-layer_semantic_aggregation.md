@@ -13,13 +13,17 @@ tags:
   - "推理引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/code_intelligence/deepguard_secure_code_generation_via_multi-layer_semantic_aggregation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/deepguard_secure_code_generation_via_multi-layer_semantic_aggregation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepGuard: Secure Code Generation via Multi-Layer Semantic Aggregation
 
 **会议**: ACL 2026  
 **arXiv**: [2604.09089](https://arxiv.org/abs/2604.09089)  
 **代码**: [https://github.com/unknownhl/DeepGuard](https://github.com/unknownhl/DeepGuard)  
 **领域**: 代码智能 / 安全  
-**关键词**: 安全代码生成, 多层聚合, 漏洞检测, 对比学习, 推理引导
+**关键词**: 安全代码生成, 多层聚合, 漏洞检测, 对比学习, 推理引导  
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/deepguard_secure_code_generation_via_multi-layer_semantic_aggregation/](https://papernotes.org/ACL2026/code_intelligence/deepguard_secure_code_generation_via_multi-layer_semantic_aggregation/)  
 
 ## 一句话总结
 提出 DeepGuard，通过注意力机制聚合 Transformer 上层多层表示克服"最终层瓶颈"问题，结合多目标训练和轻量推理时安全引导策略，在 5 个代码 LLM 上将安全-正确生成率平均提升 11.9%。

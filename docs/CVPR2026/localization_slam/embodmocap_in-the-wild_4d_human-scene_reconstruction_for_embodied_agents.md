@@ -13,6 +13,9 @@ tags:
   - "人形机器人"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/embodmocap_in-the-wild_4d_human-scene_reconstruction_for_embodied_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/embodmocap_in-the-wild_4d_human-scene_reconstruction_for_embodied_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EmbodMocap: In-the-Wild 4D Human-Scene Reconstruction for Embodied Agents
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（论文提供 project page）  
 **领域**: 几何匹配与定位  
 **关键词**: 4D人体场景重建, 动作捕捉, 双视角标定, 具身智能, 人形机器人  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/embodmocap_in-the-wild_4d_human-scene_reconstruction_for_embodied_agents/](https://papernotes.org/CVPR2026/localization_slam/embodmocap_in-the-wild_4d_human-scene_reconstruction_for_embodied_agents/)  
 
 ## 一句话总结
 EmbodMocap 用两台手持 iPhone 的 RGB-D 视频，把场景、相机轨迹、人体运动联合标定到同一个度量世界坐标系里，实现"野外"低成本的 4D 人体-场景捕捉，捕到的数据可同时喂给单目人体场景重建、物理角色动画、真机人形机器人控制三类具身任务。

@@ -13,13 +13,17 @@ tags:
   - "动态偏好"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_pretraining/llm_data_selection_and_utilization_via_dynamic_bi-level_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_pretraining/llm_data_selection_and_utilization_via_dynamic_bi-level_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM Data Selection and Utilization via Dynamic Bi-level Optimization
 
 **会议**: ICML2025  
 **arXiv**: [2507.16178](https://arxiv.org/abs/2507.16178)  
 **代码**: 无  
 **领域**: LLM预训练  
-**关键词**: 数据选择, 双层优化, 数据加权, LLM预训练, 动态偏好
+**关键词**: 数据选择, 双层优化, 数据加权, LLM预训练, 动态偏好  
+**网页版**: [https://papernotes.org/ICML2025/llm_pretraining/llm_data_selection_and_utilization_via_dynamic_bi-level_optimization/](https://papernotes.org/ICML2025/llm_pretraining/llm_data_selection_and_utilization_via_dynamic_bi-level_optimization/)  
 
 ## 一句话总结
 提出动态数据加权模型(DWM)，通过双层优化在LLM训练过程中实时调整每批数据的权重，捕捉模型动态变化的数据偏好，比静态数据选择方法一致提升性能且可迁移到不同模型规模。

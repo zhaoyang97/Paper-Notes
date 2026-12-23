@@ -12,13 +12,17 @@ tags:
   - "伪标签"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/others/which_viewpoint_shows_it_best_language_for_weakly_supervising_view_selection_in_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/others/which_viewpoint_shows_it_best_language_for_weakly_supervising_view_selection_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Which Viewpoint Shows it Best? Language for Weakly Supervising View Selection in Multi-view Instructional Videos
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.08753](https://arxiv.org/abs/2411.08753)  
 **代码**: [https://vision.cs.utexas.edu/projects/which-view-shows-it-best](https://vision.cs.utexas.edu/projects/which-view-shows-it-best)  
 **领域**: 其他  
-**关键词**: 视角选择、弱监督、多视角教学视频、语言引导、伪标签
+**关键词**: 视角选择、弱监督、多视角教学视频、语言引导、伪标签  
+**网页版**: [https://papernotes.org/CVPR2025/others/which_viewpoint_shows_it_best_language_for_weakly_supervising_view_selection_in_/](https://papernotes.org/CVPR2025/others/which_viewpoint_shows_it_best_language_for_weakly_supervising_view_selection_in_/)  
 
 ## 一句话总结
 本文提出 LangView，利用视角无关的文字叙述（narration）作为弱监督信号，通过比较各视角预测 caption 与真实叙述的匹配度来生成最佳视角伪标签，实现无需手动标注的多视角教学视频自动视角选择。

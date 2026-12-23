@@ -13,13 +13,17 @@ tags:
   - "时间线提取"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/model_compression/lexchronos_an_agentic_framework_for_structured_event_timeline_extraction_in_indi/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/lexchronos_an_agentic_framework_for_structured_event_timeline_extraction_in_indi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LexChronos: An Agentic Framework for Structured Event Timeline Extraction in Indian Jurisprudence
 
 **会议**: AAAI 2026  
 **arXiv**: [2603.01651](https://arxiv.org/abs/2603.01651)  
 **代码**: [https://github.com/Tummepalli/LexChronos](https://github.com/Tummepalli/LexChronos)  
 **领域**: 模型压缩  
-**关键词**: 事件抽取, 法律文档分析, 印度司法, 双智能体框架, 时间线提取
+**关键词**: 事件抽取, 法律文档分析, 印度司法, 双智能体框架, 时间线提取  
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/lexchronos_an_agentic_framework_for_structured_event_timeline_extraction_in_indi/](https://papernotes.org/AAAI2026/model_compression/lexchronos_an_agentic_framework_for_structured_event_timeline_extraction_in_indi/)  
 
 ## 一句话总结
 

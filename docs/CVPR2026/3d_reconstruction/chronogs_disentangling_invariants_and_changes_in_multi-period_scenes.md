@@ -13,13 +13,17 @@ tags:
   - "几何激活"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/chronogs_disentangling_invariants_and_changes_in_multi-period_scenes/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/chronogs_disentangling_invariants_and_changes_in_multi-period_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChronoGS: Disentangling Invariants and Changes in Multi-Period Scenes
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_ChronoGS_Disentangling_Invariants_and_Changes_in_Multi-Period_Scenes_CVPR_2026_paper.html)  
 **代码**: https://github.com/ZhongtaoWang/ChronoGS  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯泼溅, 多时段场景重建, 时序解耦, Anchor Scaffold, 几何激活
+**关键词**: 3D高斯泼溅, 多时段场景重建, 时序解耦, Anchor Scaffold, 几何激活  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/chronogs_disentangling_invariants_and_changes_in_multi-period_scenes/](https://papernotes.org/CVPR2026/3d_reconstruction/chronogs_disentangling_invariants_and_changes_in_multi-period_scenes/)  
 
 ## 一句话总结
 ChronoGS 用一套"跨期共享的 anchor 骨架 + 按期调制的特征 + 不透明度几何激活"机制，把相隔数月数年、几何和外观都不连续变化的多时段影像统一重建在一个可微高斯模型里，既能把不变结构和逐期变化解耦，又在 12 个真实/合成场景上全面超过静态、in-the-wild 和动态高斯基线。

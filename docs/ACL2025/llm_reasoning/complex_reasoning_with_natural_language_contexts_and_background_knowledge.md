@@ -13,12 +13,16 @@ tags:
   - "常识推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_reasoning/complex_reasoning_with_natural_language_contexts_and_background_knowledge/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/complex_reasoning_with_natural_language_contexts_and_background_knowledge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Complex Reasoning with Natural Language Contexts and Background Knowledge
 
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: LLM推理  
-**关键词**: 复杂推理, 自然语言上下文, 背景知识, 知识增强推理, 常识推理
+**关键词**: 复杂推理, 自然语言上下文, 背景知识, 知识增强推理, 常识推理  
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/complex_reasoning_with_natural_language_contexts_and_background_knowledge/](https://papernotes.org/ACL2025/llm_reasoning/complex_reasoning_with_natural_language_contexts_and_background_knowledge/)  
 
 ## 一句话总结
 本文提出一种将自然语言上下文与结构化背景知识相结合的复杂推理框架，通过知识图谱检索增强和上下文感知的推理链生成，显著提升LLM在需要外部知识支撑的多步推理任务上的表现。

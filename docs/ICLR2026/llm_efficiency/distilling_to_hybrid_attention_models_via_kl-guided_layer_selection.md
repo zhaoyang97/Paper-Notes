@@ -13,13 +13,17 @@ tags:
   - "KL 散度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/distilling_to_hybrid_attention_models_via_kl-guided_layer_selection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/distilling_to_hybrid_attention_models_via_kl-guided_layer_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distilling to Hybrid Attention Models via KL-Guided Layer Selection
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=RzbsHcFqIf](https://openreview.net/forum?id=RzbsHcFqIf)  
 **代码**: https://github.com/fla-org/hybrid-distillation  
 **领域**: LLM效率 / 混合注意力 / 知识蒸馏  
-**关键词**: 线性注意力、混合架构、跨架构蒸馏、层选择、KL 散度
+**关键词**: 线性注意力、混合架构、跨架构蒸馏、层选择、KL 散度  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/distilling_to_hybrid_attention_models_via_kl-guided_layer_selection/](https://papernotes.org/ICLR2026/llm_efficiency/distilling_to_hybrid_attention_models_via_kl-guided_layer_selection/)  
 
 ## 一句话总结
 把预训练的 softmax 注意力 Transformer 蒸馏成"少数 softmax 层 + 大量线性注意力层"的混合模型时，用"逐层临时换回 softmax、短暂蒸馏后看 KL 损失下降多少"来给每层打重要性分数，再贪心挑出最关键的 K 层保留为 softmax，从而在几乎不掉长上下文检索能力的前提下大幅提升推理效率。

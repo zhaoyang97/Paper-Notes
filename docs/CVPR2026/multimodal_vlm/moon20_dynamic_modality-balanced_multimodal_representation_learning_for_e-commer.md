@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/moon20_dynamic_modality-balanced_multimodal_representation_learning_for_e-commer/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/moon20_dynamic_modality-balanced_multimodal_representation_learning_for_e-commer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MOON2.0: Dynamic Modality-balanced Multimodal Representation Learning for E-commerce Product Understanding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nie_MOON2.0_Dynamic_Modality-balanced_Multimodal_Representation_Learning_for_E-commerce_Product_Understanding_CVPR_2026_paper.html)  
 **代码**: 无（开源 MBE2.0 数据集：https://huggingface.co/datasets/ZHNie/MBE2.0）  
 **领域**: 多模态VLM  
-**关键词**: 电商表征学习、模态不平衡、模态驱动MoE、双层对齐、对比学习
+**关键词**: 电商表征学习、模态不平衡、模态驱动MoE、双层对齐、对比学习  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/moon20_dynamic_modality-balanced_multimodal_representation_learning_for_e-commer/](https://papernotes.org/CVPR2026/multimodal_vlm/moon20_dynamic_modality-balanced_multimodal_representation_learning_for_e-commer/)  
 
 ## 一句话总结
 针对电商多模态表征学习中"固定比例混合训练导致模态失衡、只建模商品间关系而忽略商品内图文对齐、原始数据噪声大"三大痛点，MOON2.0 用一个模态驱动 MoE 做端到端多模态联合学习、用双层对齐同时拉齐商品间与商品内关系、再配图文协同增强与动态样本过滤净化数据，并发布了 640 万规模的 MBE2.0 基准，在多项电商检索/分类/属性预测任务上零样本刷到 SOTA。

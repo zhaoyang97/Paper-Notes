@@ -13,6 +13,9 @@ tags:
   - "负样本感知微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/dnf-sr_dual-input_and_negative-aware_feature_fine-tuning_for_real-world_image_su/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/dnf-sr_dual-input_and_negative-aware_feature_fine-tuning_for_real-world_image_su/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DNF-SR: Dual-Input and Negative-Aware Feature Fine-Tuning for Real-World Image Super-Resolution
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/SHH-Han/DNF-SR  
 **领域**: 图像恢复 / 真实世界超分辨率 / 扩散模型  
 **关键词**: 单步扩散超分, 双输入, 图像编辑模型, 偏好对齐, 负样本感知微调  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/dnf-sr_dual-input_and_negative-aware_feature_fine-tuning_for_real-world_image_su/](https://papernotes.org/CVPR2026/image_restoration/dnf-sr_dual-input_and_negative-aware_feature_fine-tuning_for_real-world_image_su/)  
 
 ## 一句话总结
 DNF-SR 把"带噪 LR + 原始 LR"双路喂进一个图像编辑扩散模型（Flux-Kontext）在中间时间步做单步超分，再用一种把偏好优化从隐空间搬到图像/特征空间的负样本感知微调（NF²T）做后训练，在四个真实超分基准的无参考指标上全面领先。

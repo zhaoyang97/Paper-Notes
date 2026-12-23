@@ -13,13 +13,17 @@ tags:
   - "轨迹优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/local_manifold_approximation_and_projection_for_manifold-aware_diffusion_plannin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/local_manifold_approximation_and_projection_for_manifold-aware_diffusion_plannin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Local Manifold Approximation and Projection for Manifold-Aware Diffusion Planning
 
 **会议**: ICML 2025  
 **arXiv**: [2506.00867](https://arxiv.org/abs/2506.00867)  
 **代码**: [GitHub](https://github.com/leekwoon/lomap)  
 **领域**: 扩散规划 / 离线强化学习  
-**关键词**: 扩散规划, 流形偏离, 低秩投影, 离线RL, 轨迹优化
+**关键词**: 扩散规划, 流形偏离, 低秩投影, 离线RL, 轨迹优化  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/local_manifold_approximation_and_projection_for_manifold-aware_diffusion_plannin/](https://papernotes.org/ICML2025/image_generation/local_manifold_approximation_and_projection_for_manifold-aware_diffusion_plannin/)  
 
 ## 一句话总结
 提出LoMAP——训练无关的扩散规划修正方法，在每个反向扩散步将引导后样本投影到由离线数据近邻构建的局部低秩子空间上，防止不可行轨迹生成，理论证明引导误差随维度以 $O(\sqrt{d})$ 增长。

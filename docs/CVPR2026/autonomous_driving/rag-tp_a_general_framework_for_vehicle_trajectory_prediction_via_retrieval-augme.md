@@ -13,13 +13,17 @@ tags:
   - "知识库"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/rag-tp_a_general_framework_for_vehicle_trajectory_prediction_via_retrieval-augme/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/rag-tp_a_general_framework_for_vehicle_trajectory_prediction_via_retrieval-augme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAG-TP: A General Framework for Vehicle Trajectory Prediction via Retrieval-Augmented Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_RAG-TP_A_General_Framework_for_Vehicle_Trajectory_Prediction_via_Retrieval-Augmented_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 自动驾驶 / 轨迹预测  
-**关键词**: 轨迹预测, 检索增强生成, 混合专家, 跨域泛化, 知识库
+**关键词**: 轨迹预测, 检索增强生成, 混合专家, 跨域泛化, 知识库  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/rag-tp_a_general_framework_for_vehicle_trajectory_prediction_via_retrieval-augme/](https://papernotes.org/CVPR2026/autonomous_driving/rag-tp_a_general_framework_for_vehicle_trajectory_prediction_via_retrieval-augme/)  
 
 ## 一句话总结
 把车辆轨迹预测从"依赖在线感知先验"重构为"从大规模离线知识库检索历史经验"的检索增强（RAG）问题，并用一个检索驱动的 MoE 把检索到的先验动态融合进解码器，在 Argoverse / WOMD 上同时逼平 map-based SOTA、超越 map-free 方法，并在零样本跨域迁移上展现明显优势。

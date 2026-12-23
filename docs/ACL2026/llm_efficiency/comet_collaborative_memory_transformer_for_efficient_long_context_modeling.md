@@ -13,13 +13,17 @@ tags:
   - "流水线并行"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_efficiency/comet_collaborative_memory_transformer_for_efficient_long_context_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_efficiency/comet_collaborative_memory_transformer_for_efficient_long_context_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoMeT: Collaborative Memory Transformer for Efficient Long Context Modeling
 
 **会议**: ACL 2026  
 **arXiv**: [2602.01766](https://arxiv.org/abs/2602.01766)  
 **代码**: https://github.com/LivingFutureLab/Comet (有)  
 **领域**: LLM 效率 / 长上下文 / 记忆机制  
-**关键词**: 长上下文, 循环 Transformer, 双记忆系统, 门控更新, 流水线并行
+**关键词**: 长上下文, 循环 Transformer, 双记忆系统, 门控更新, 流水线并行  
+**网页版**: [https://papernotes.org/ACL2026/llm_efficiency/comet_collaborative_memory_transformer_for_efficient_long_context_modeling/](https://papernotes.org/ACL2026/llm_efficiency/comet_collaborative_memory_transformer_for_efficient_long_context_modeling/)  
 
 ## 一句话总结
 CoMeT 给已有 LLM 加一个"全局记忆 + FIFO 临时记忆"的双记忆插件，分块处理输入实现常数显存、线性时间复杂度，仅在 32k 上下文上微调就能在 1M token 内任意位置精确找回密码，并提出层级流水线并行让 16×80GB GPU 就能微调 128k 上下文。

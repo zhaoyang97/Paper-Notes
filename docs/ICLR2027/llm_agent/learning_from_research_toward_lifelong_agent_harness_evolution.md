@@ -13,6 +13,9 @@ tags:
   - "终身演化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/learning_from_research_toward_lifelong_agent_harness_evolution/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/learning_from_research_toward_lifelong_agent_harness_evolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning from Research: Toward Lifelong Agent Harness Evolution
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=2OlT5tjxRq](https://openreview.net/forum?id=2OlT5tjxRq)  
 **代码**: [https://github.com/UCSB-NLP-Chang/ScholarEvolve](https://github.com/UCSB-NLP-Chang/ScholarEvolve)  
 **领域**: LLM Agent  
-**关键词**: 智能体框架演化, 文献驱动探索, 主题建模, 模块化交叉重组, 终身演化
+**关键词**: 智能体框架演化, 文献驱动探索, 主题建模, 模块化交叉重组, 终身演化  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/learning_from_research_toward_lifelong_agent_harness_evolution/](https://papernotes.org/ICLR2027/llm_agent/learning_from_research_toward_lifelong_agent_harness_evolution/)  
 
 ## 一句话总结
 本文提出 ScholarEvolve 框架，在不更新基座模型权重的前提下，将智能体执行框架拆分为五个标准模块，通过失败审计与主题建模从最新学术文献中挖掘正交改进机制并实施模块变异与交叉重组，在 AppWorld Challenge 上将 Qwen3.5-27B 的任务完成率从 49.6% 提升至 63.6%，在 $\tau^2$-Bench Telecom 上将 GPT-5.4-mini 的 pass@1 从 72.7% 提升至 81.9%。

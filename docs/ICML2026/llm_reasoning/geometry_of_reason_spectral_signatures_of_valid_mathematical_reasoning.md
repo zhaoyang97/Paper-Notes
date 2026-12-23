@@ -13,13 +13,17 @@ tags:
   - "归纳头"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/geometry_of_reason_spectral_signatures_of_valid_mathematical_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/geometry_of_reason_spectral_signatures_of_valid_mathematical_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry of Reason: Spectral Signatures of Valid Mathematical Reasoning
 
 **会议**: ICML2026  
 **arXiv**: [2601.00791](https://arxiv.org/abs/2601.00791)  
 **代码**: https://github.com/vcnoel/geometry-of-reason  
 **领域**: LLM推理 / 机制可解释性  
-**关键词**: 谱图论, 注意力图, 推理验证, 无训练探针, 归纳头
+**关键词**: 谱图论, 注意力图, 推理验证, 无训练探针, 归纳头  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/geometry_of_reason_spectral_signatures_of_valid_mathematical_reasoning/](https://papernotes.org/ICML2026/llm_reasoning/geometry_of_reason_spectral_signatures_of_valid_mathematical_reasoning/)  
 
 ## 一句话总结
 把 Transformer 每个注意力矩阵当成 token 加权图，提取 Fiedler 值、HFER、谱熵、平滑度四个无参谱诊断量，发现"有效数学推理"会在注意力谱上留下可测量的指纹（Cohen's $d$ 最高 3.30），从而**不需要任何训练**就能以 85–96% 的准确率判断一段证明是真推理还是模式匹配。

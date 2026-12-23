@@ -13,12 +13,16 @@ tags:
   - "物种分布建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/miam_modality_imbalance-aware_masking_for_multimodal_ecological_applications/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/miam_modality_imbalance-aware_masking_for_multimodal_ecological_applications/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIAM: Modality Imbalance-Aware Masking for Multimodal Ecological Applications
 
 **会议**: ICLR 2026  
 **代码**: [https://github.com/zbirobin/MIAM](https://github.com/zbirobin/MIAM)  
 **领域**: 多模态学习 / 数据掩码 / 生态应用  
 **关键词**: 模态不平衡, 动态掩码, 缺失模态, 多模态融合, 物种分布建模  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/miam_modality_imbalance-aware_masking_for_multimodal_ecological_applications/](https://papernotes.org/ICLR2026/multimodal_vlm/miam_modality_imbalance-aware_masking_for_multimodal_ecological_applications/)  
 
 ## 一句话总结
 把"掩码策略"形式化为单位超立方体上的概率分布，提出 MIAM——一个具备全支撑、角点优先、且能根据模态相对性能与学习速度动态加大对强势模态掩码概率的混合 product-beta 分布，用一个统一机制同时解决多模态生态数据的缺失鲁棒性、模态不平衡与细粒度贡献分析。

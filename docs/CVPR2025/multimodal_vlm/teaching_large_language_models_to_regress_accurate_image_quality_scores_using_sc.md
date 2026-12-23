@@ -14,13 +14,17 @@ tags:
   - "多数据集联合训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/teaching_large_language_models_to_regress_accurate_image_quality_scores_using_sc/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/teaching_large_language_models_to_regress_accurate_image_quality_scores_using_sc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Teaching Large Language Models to Regress Accurate Image Quality Scores Using Score Distribution
 
 **会议**: CVPR 2025  
 **arXiv**: [2501.11561](https://arxiv.org/abs/2501.11561)  
 **代码**: [https://depictqa.github.io/deqa-score/](https://depictqa.github.io/deqa-score/)  
 **领域**: 多模态VLM  
-**关键词**: 图像质量评估, MLLM, 分数回归, 分布离散化, soft label, 多数据集联合训练
+**关键词**: 图像质量评估, MLLM, 分数回归, 分布离散化, soft label, 多数据集联合训练  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/teaching_large_language_models_to_regress_accurate_image_quality_scores_using_sc/](https://papernotes.org/CVPR2025/multimodal_vlm/teaching_large_language_models_to_regress_accurate_image_quality_scores_using_sc/)  
 
 ## 一句话总结
 提出DeQA-Score，通过将质量分数的**高斯分布离散化为soft label**（替代Q-Align的one-hot label），大幅减少离散化信息损失（10-35倍），并引入基于Thurstone模型的**fidelity loss**实现多IQA数据集联合训练，在分数回归任务上全面超越基线。

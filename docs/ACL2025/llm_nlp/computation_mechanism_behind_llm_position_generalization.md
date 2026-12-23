@@ -13,13 +13,17 @@ tags:
   - "length generalization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/computation_mechanism_behind_llm_position_generalization/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/computation_mechanism_behind_llm_position_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Computation Mechanism Behind LLM Position Generalization
 
 **会议**: ACL 2025  
 **arXiv**: [2503.13305](https://arxiv.org/abs/2503.13305)  
 **代码**: 无  
 **领域**: LLM理论  
-**关键词**: position generalization, attention mechanism, RoPE, disentanglement, length generalization
+**关键词**: position generalization, attention mechanism, RoPE, disentanglement, length generalization  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/computation_mechanism_behind_llm_position_generalization/](https://papernotes.org/ACL2025/llm_nlp/computation_mechanism_behind_llm_position_generalization/)  
 
 ## 一句话总结
 揭示 LLM 注意力 logit 学习了位置相关性和语义重要性的近似算术加法解耦（$W_{i,j} \approx f(\mathbf{q}, i-j) + g(\mathbf{q}, \mathbf{k})$，线性相关 0.959），发现了使这种解耦成立的中间表示模式，并用此解释了 LLM 的位置排列容忍性和长度泛化能力。

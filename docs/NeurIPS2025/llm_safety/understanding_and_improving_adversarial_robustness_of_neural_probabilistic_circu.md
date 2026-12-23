@@ -13,13 +13,17 @@ tags:
   - "可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/understanding_and_improving_adversarial_robustness_of_neural_probabilistic_circu/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/understanding_and_improving_adversarial_robustness_of_neural_probabilistic_circu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding and Improving Adversarial Robustness of Neural Probabilistic Circuits
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.20549](https://arxiv.org/abs/2509.20549)  
 **代码**: [https://github.com/uiuctml/RNPC](https://github.com/uiuctml/RNPC)  
 **领域**: 安全  
-**关键词**: 概念瓶颈模型, 概率电路, 对抗鲁棒性, 类级推理, 可解释性
+**关键词**: 概念瓶颈模型, 概率电路, 对抗鲁棒性, 类级推理, 可解释性  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/understanding_and_improving_adversarial_robustness_of_neural_probabilistic_circu/](https://papernotes.org/NeurIPS2025/llm_safety/understanding_and_improving_adversarial_robustness_of_neural_probabilistic_circu/)  
 
 ## 一句话总结
 

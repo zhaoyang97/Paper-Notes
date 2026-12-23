@@ -12,13 +12,17 @@ tags:
   - "CEFR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/enhancing_marker_scoring_accuracy_through_ordinal_confidence_modelling_in_educat/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/enhancing_marker_scoring_accuracy_through_ordinal_confidence_modelling_in_educat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Marker Scoring Accuracy through Ordinal Confidence Modelling in Educational Assessments
 
 **会议**: ACL 2025 (Industry Track)  
 **arXiv**: [2505.23315](https://arxiv.org/abs/2505.23315)  
 **代码**: 无（使用专有数据集）  
 **领域**: 其他  
-**关键词**: 自动作文评分, 置信度建模, 序数分类, KWOCCE 损失, CEFR
+**关键词**: 自动作文评分, 置信度建模, 序数分类, KWOCCE 损失, CEFR  
+**网页版**: [https://papernotes.org/ACL2025/others/enhancing_marker_scoring_accuracy_through_ordinal_confidence_modelling_in_educat/](https://papernotes.org/ACL2025/others/enhancing_marker_scoring_accuracy_through_ordinal_confidence_modelling_in_educat/)  
 
 ## 一句话总结
 

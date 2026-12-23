@@ -15,6 +15,9 @@ tags:
   - "L1)-smoothness"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/nesterov_finds_graal_optimal_and_adaptive_gradient_method_for_convex_optimizatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/nesterov_finds_graal_optimal_and_adaptive_gradient_method_for_convex_optimizatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nesterov Finds GRAAL: Optimal and Adaptive Gradient Method for Convex Optimization
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 未公开  
 **领域**: optimization  
 **关键词**: 凸优化, 自适应步长, Nesterov 加速, GRAAL, 局部曲率估计, (L0,L1)-smoothness  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/nesterov_finds_graal_optimal_and_adaptive_gradient_method_for_convex_optimizatio/](https://papernotes.org/ICLR2026/optimization/nesterov_finds_graal_optimal_and_adaptive_gradient_method_for_convex_optimizatio/)  
 
 ## 一句话总结
 本文把无需调参、无需线搜索的自适应梯度法 GRAAL 与 Nesterov 加速首次"正确地"融合，得到 Accelerated GRAAL，它能像非加速 GRAAL 一样让步长按**几何（线性）速率**自适应局部曲率，从而在 $L$-光滑和更一般的 $(L_0,L_1)$-光滑下都达到接近最优的迭代复杂度 $O(\sqrt{L\|x_0-x^*\|^2/\epsilon})$。

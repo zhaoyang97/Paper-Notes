@@ -13,6 +13,9 @@ tags:
   - "SAFE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/image_generation/anchor_llm-driven_subject_conditioning_for_text-to-image_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/image_generation/anchor_llm-driven_subject_conditioning_for_text-to-image_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ANCHOR: LLM-driven Subject Conditioning for Text-to-Image Synthesis
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 摘要缓存中未确认  
 **领域**: 图像生成 / 文本到图像  
 **关键词**: 文本到图像, 主体条件控制, 新闻图文, 抽象 caption, SAFE  
+**网页版**: [https://papernotes.org/ACL2026/image_generation/anchor_llm-driven_subject_conditioning_for_text-to-image_synthesis/](https://papernotes.org/ACL2026/image_generation/anchor_llm-driven_subject_conditioning_for_text-to-image_synthesis/)  
 
 ## 一句话总结
 这篇论文提出 ANCHOR 数据集，用 70K+ 来自 5 家新闻媒体的抽象 caption 暴露 T2I 模型在多主体、上下文推理和细粒度 grounding 上的失败，并提出 SAFE 用 LLM 抽取关键主体、在 embedding 层强化主体表示来提升图文一致性。

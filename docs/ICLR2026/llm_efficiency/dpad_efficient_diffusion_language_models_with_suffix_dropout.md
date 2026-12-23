@@ -13,13 +13,17 @@ tags:
   - "抽奖票假设"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/dpad_efficient_diffusion_language_models_with_suffix_dropout/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/dpad_efficient_diffusion_language_models_with_suffix_dropout/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DPad: Efficient Diffusion Language Models with Suffix Dropout
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=0yOsSMU1eY](https://openreview.net/forum?id=0yOsSMU1eY)  
 **代码**: https://github.com/Crys-Chen/DPad.git  
 **领域**: LLM效率 / 扩散语言模型 / 高效推理  
-**关键词**: 扩散语言模型, 后缀 dropout, 免训练加速, 滑动窗口, 抽奖票假设
+**关键词**: 扩散语言模型, 后缀 dropout, 免训练加速, 滑动窗口, 抽奖票假设  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/dpad_efficient_diffusion_language_models_with_suffix_dropout/](https://papernotes.org/ICLR2026/llm_efficiency/dpad_efficient_diffusion_language_models_with_suffix_dropout/)  
 
 ## 一句话总结
 DPad 发现扩散语言模型（dLLM）在每一步都要为所有未来 suffix token 计算注意力、却只保留极少数，造成巨大冗余；它用"滑动窗口 + 距离衰减 dropout"在注意力计算**之前**就丢掉远处 suffix token，免训练、即插即用，在 LLaDA-1.5/GSM8K（1024 token，1-shot）上叠加并行解码与前缀缓存后达到最高 61.39× 加速且精度不降反升。

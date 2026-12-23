@@ -13,13 +13,17 @@ tags:
   - "表格修剪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/when_tableqa_meets_noise_a_dual_denoising_framework_for_complex_questions_and_la/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/when_tableqa_meets_noise_a_dual_denoising_framework_for_complex_questions_and_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 当 TableQA 遇到噪声：复杂问题与大表的双重去噪框架
 
 **会议**: ACL 2026  
 **arXiv**: [2509.17680](https://arxiv.org/abs/2509.17680)  
 **代码**: 未提供  
 **领域**: LLM / NLP / 表格问答  
-**关键词**: 表格问答, 数据去噪, LLM 推理, 证据过滤, 表格修剪
+**关键词**: 表格问答, 数据去噪, LLM 推理, 证据过滤, 表格修剪  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/when_tableqa_meets_noise_a_dual_denoising_framework_for_complex_questions_and_la/](https://papernotes.org/ACL2026/llm_nlp/when_tableqa_meets_noise_a_dual_denoising_framework_for_complex_questions_and_la/)  
 
 ## 一句话总结
 通过分解问题中的语义单元并构建证据树进行透明化表格修剪，EnoTab 框架在处理复杂问题和超大表格时实现显著性能提升，通过双重去噪机制有效缓解噪声数据对推理的负面影响。

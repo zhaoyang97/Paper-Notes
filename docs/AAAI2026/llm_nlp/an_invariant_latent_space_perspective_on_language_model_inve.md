@@ -13,6 +13,9 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_nlp/an_invariant_latent_space_perspective_on_language_model_inve/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/an_invariant_latent_space_perspective_on_language_model_inve/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Invariant Latent Space Perspective on Language Model Inversion
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/yyy01/Invariant_Attacker](https://github.com/yyy01/Invariant_Attacker)  
 **领域**: AI安全 / LLM隐私攻击  
 **关键词**: 语言模型反演, 隐私攻击, 不变潜空间, prompt恢复, 对比学习  
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/an_invariant_latent_space_perspective_on_language_model_inve/](https://papernotes.org/AAAI2026/llm_nlp/an_invariant_latent_space_perspective_on_language_model_inve/)  
 
 ## 一句话总结
 提出不变潜空间假说(ILSH)，将LLM反演问题重新建模为复用LLM自身潜空间，设计Inv²A框架通过轻量级逆编码器将输出映射到去噪伪表示，再由冻结的LLM解码恢复隐藏prompt，在9个数据集上BLEU平均提升4.77%且仅需20%数据量即可达到可比性能。

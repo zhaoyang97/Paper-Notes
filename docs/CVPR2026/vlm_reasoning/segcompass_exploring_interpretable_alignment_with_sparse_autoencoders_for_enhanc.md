@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/segcompass_exploring_interpretable_alignment_with_sparse_autoencoders_for_enhanc/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/segcompass_exploring_interpretable_alignment_with_sparse_autoencoders_for_enhanc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SegCompass: Exploring Interpretable Alignment with Sparse Autoencoders for Enhanced Reasoning Segmentation
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.22658](https://arxiv.org/abs/2605.22658)  
 **代码**: https://github.com/ZhenyuLU-Heliodore/SegCompass (有)  
 **领域**: 推理分割 / 多模态VLM / 可解释性  
-**关键词**: 推理分割、稀疏自编码器、CoT、可解释对齐、GRPO
+**关键词**: 推理分割、稀疏自编码器、CoT、可解释对齐、GRPO  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/segcompass_exploring_interpretable_alignment_with_sparse_autoencoders_for_enhanc/](https://papernotes.org/CVPR2026/vlm_reasoning/segcompass_exploring_interpretable_alignment_with_sparse_autoencoders_for_enhanc/)  
 
 ## 一句话总结
 SegCompass 用稀疏自编码器（SAE）把 MLLM 的链式推理（CoT）和视觉 token 投到一个共享的高维稀疏概念空间里，再经码本聚合、槽位映射生成可观察的多槽热力图来引导分割，从而把"推理→分割"这条原本是黑盒/事后拼接的通路改造成可逐步检视的"白盒"对齐，在 5 个基准上达到或超过 SOTA。

@@ -13,6 +13,9 @@ tags:
   - "推理效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/exit_context-aware_extractive_compression_for_enhancing_retrieval-augmented_gene/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/exit_context-aware_extractive_compression_for_enhancing_retrieval-augmented_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EXIT: Context-Aware Extractive Compression for Enhancing Retrieval-Augmented Generation
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [ThisIsHwang/EXIT](https://github.com/ThisIsHwang/EXIT)  
 **领域**: NLP-检索增强生成  
 **关键词**: RAG、上下文压缩、抽取式压缩、句子分类、推理效率  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/exit_context-aware_extractive_compression_for_enhancing_retrieval-augmented_gene/](https://papernotes.org/ACL2025/information_retrieval/exit_context-aware_extractive_compression_for_enhancing_retrieval-augmented_gene/)  
 
 ## 一句话总结
 

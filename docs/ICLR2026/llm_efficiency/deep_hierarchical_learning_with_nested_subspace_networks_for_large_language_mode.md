@@ -13,13 +13,17 @@ tags:
   - "弹性计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/deep_hierarchical_learning_with_nested_subspace_networks_for_large_language_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/deep_hierarchical_learning_with_nested_subspace_networks_for_large_language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Hierarchical Learning with Nested Subspace Networks for Large Language Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.17874](https://arxiv.org/abs/2509.17874)  
 **代码**: [https://github.com/pauliusrauba/nested-subspace-networks](https://github.com/pauliusrauba/nested-subspace-networks)  
 **领域**: LLM效率  
-**关键词**: 嵌套子空间, 动态推理, 低秩分解, 不确定性感知训练, 弹性计算
+**关键词**: 嵌套子空间, 动态推理, 低秩分解, 不确定性感知训练, 弹性计算  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/deep_hierarchical_learning_with_nested_subspace_networks_for_large_language_mode/](https://papernotes.org/ICLR2026/llm_efficiency/deep_hierarchical_learning_with_nested_subspace_networks_for_large_language_mode/)  
 
 ## 一句话总结
 提出嵌套子空间网络（NSN），通过低秩分解使线性层形成严格嵌套的子空间层次，配合不确定性感知多秩训练，使单个模型在测试时可即时调节计算量与性能的权衡（50% FLOPs 减少仅损失 5% 精度），且可后验应用于预训练 LLM。

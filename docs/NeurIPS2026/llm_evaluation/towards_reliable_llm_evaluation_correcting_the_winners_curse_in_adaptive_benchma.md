@@ -13,13 +13,17 @@ tags:
   - "高斯乘子自助法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_evaluation/towards_reliable_llm_evaluation_correcting_the_winners_curse_in_adaptive_benchma/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/towards_reliable_llm_evaluation_correcting_the_winners_curse_in_adaptive_benchma/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Reliable LLM Evaluation: Correcting the Winner's Curse in Adaptive Benchmarking
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.05973](https://arxiv.org/abs/2605.05973)  
 **代码**: [https://github.com/jznmsl/siren](https://github.com/jznmsl/siren)  
 **领域**: LLM 评测  
-**关键词**: 自适应基准评测, 胜者诅咒, 统计推断, 重复划分, 高斯乘子自助法
+**关键词**: 自适应基准评测, 胜者诅咒, 统计推断, 重复划分, 高斯乘子自助法  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/towards_reliable_llm_evaluation_correcting_the_winners_curse_in_adaptive_benchma/](https://papernotes.org/NeurIPS2026/llm_evaluation/towards_reliable_llm_evaluation_correcting_the_winners_curse_in_adaptive_benchma/)  
 
 ## 一句话总结
 针对自适应提示与程序搜索导致的“胜者诅咒”及评估乐观偏差，提出统计协议 SIREN，通过冻结候选池、划分评分与留出评估、并结合样本级高斯乘子 Bootstrap，实现对全调优部署流程在有限调优预算下的无偏估计与严密置信区间推断。

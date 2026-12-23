@@ -13,13 +13,17 @@ tags:
   - "压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/two_is_better_than_one_efficient_ensemble_defense_for_robust_and_compact_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/two_is_better_than_one_efficient_ensemble_defense_for_robust_and_compact_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Two is Better than One: Efficient Ensemble Defense for Robust and Compact Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.04747](https://arxiv.org/abs/2504.04747)  
 **代码**: 无  
 **领域**: 人体理解 / 对抗鲁棒性  
-**关键词**: 集成防御, 模型剪枝, 对抗鲁棒性, 鲁棒多样性, 压缩
+**关键词**: 集成防御, 模型剪枝, 对抗鲁棒性, 鲁棒多样性, 压缩  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/two_is_better_than_one_efficient_ensemble_defense_for_robust_and_compact_models/](https://papernotes.org/CVPR2025/human_understanding/two_is_better_than_one_efficient_ensemble_defense_for_robust_and_compact_models/)  
 
 ## 一句话总结
 

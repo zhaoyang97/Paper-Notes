@@ -14,13 +14,17 @@ tags:
   - "矢量化地图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/pseudomaptrainer_learning_online_mapping_without_hd_maps/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/pseudomaptrainer_learning_online_mapping_without_hd_maps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PseudoMapTrainer: Learning Online Mapping without HD Maps
 
 **会议**: ICCV2025  
 **arXiv**: [2508.18788](https://arxiv.org/abs/2508.18788)  
 **代码**: [github.com/boschresearch/PseudoMapTrainer](https://github.com/boschresearch/PseudoMapTrainer)  
 **领域**: 自动驾驶  
-**关键词**: 在线建图, 伪标签, Gaussian Splatting, HD Map, 半监督学习, 矢量化地图
+**关键词**: 在线建图, 伪标签, Gaussian Splatting, HD Map, 半监督学习, 矢量化地图  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/pseudomaptrainer_learning_online_mapping_without_hd_maps/](https://papernotes.org/ICCV2025/autonomous_driving/pseudomaptrainer_learning_online_mapping_without_hd_maps/)  
 
 ## 一句话总结
 

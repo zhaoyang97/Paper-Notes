@@ -13,13 +13,17 @@ tags:
   - "免训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/earlytom_early_token_compression_completes_fast_video_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/earlytom_early_token_compression_completes_fast_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EarlyTom: Early Token Compression Completes Fast Video Understanding
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.30010](https://arxiv.org/abs/2605.30010)  
 **代码**: https://viridisgreen.github.io/EarlyTom (项目主页)  
 **领域**: 视频理解 / Video-LLM 推理加速  
-**关键词**: 视觉 token 压缩, 视频大模型, TTFT, 帧合并, 免训练
+**关键词**: 视觉 token 压缩, 视频大模型, TTFT, 帧合并, 免训练  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/earlytom_early_token_compression_completes_fast_video_understanding/](https://papernotes.org/CVPR2026/video_understanding/earlytom_early_token_compression_completes_fast_video_understanding/)  
 
 ## 一句话总结
 EarlyTom 是一个免训练的视频 token 压缩框架，它把压缩点从"视觉编码器之后"提前到"视觉编码器内部"做帧合并，再配一套解耦的空间 token 选择策略，在 LLaVA-OneVision-7B 上把首 token 时延（TTFT）最多降 $2.65\times$、FLOPs 降 61%，同时精度保持在全 token 基线的 96% 以上。

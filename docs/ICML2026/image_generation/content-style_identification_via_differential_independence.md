@@ -13,13 +13,17 @@ tags:
   - "identifiability"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/content-style_identification_via_differential_independence/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/content-style_identification_via_differential_independence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Content-Style Identification via Differential Independence
 
 **会议**: ICML 2026  
 **arXiv**: [2605.17827](https://arxiv.org/abs/2605.17827)  
 **代码**: https://github.com/subashtimilsina/CSDI (有)  
 **领域**: 图像生成 / 内容-风格解耦 / 可辨识性  
-**关键词**: content-style disentanglement, differential independence, Jacobian orthogonality, GAN, identifiability
+**关键词**: content-style disentanglement, differential independence, Jacobian orthogonality, GAN, identifiability  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/content-style_identification_via_differential_independence/](https://papernotes.org/ICML2026/image_generation/content-style_identification_via_differential_independence/)  
 
 ## 一句话总结
 本文提出 CSDI（content-style differential independence）这一全新的可辨识性条件——只要 generator 关于 content 与 style 的 Jacobian 列空间在数据流形上相互正交，即可在内容-风格统计**相关**且 Jacobian **稠密**的设定下证明 unpaired 多域内容-风格分块可辨识，并通过 Hutchinson 噪声探测把这一条件做成一个可在 StyleGAN2-ADA 上 scalable 的正则项 $\mathcal{L}_{\rm orth}$，在 AFHQ / CelebA-HQ 的反事实生成与跨域翻译上把 FID 从 5.2 / 4.6 进一步压到 4.4 / 4.3，LPIPS 从 0.40 / 0.26 拉到 0.45 / 0.34。

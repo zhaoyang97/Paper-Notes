@@ -13,13 +13,17 @@ tags:
   - "数据规模化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/scalecua_scaling_open-source_computer_use_agents_with_cross-platform_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/scalecua_scaling_open-source_computer_use_agents_with_cross-platform_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ScaleCUA: Scaling Open-Source Computer Use Agents with Cross-Platform Data
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yBFUqdJFZn](https://openreview.net/forum?id=yBFUqdJFZn)  
 **代码**: https://github.com/OpenGVLab/ScaleCUA  
 **领域**: Agent / 多模态VLM  
-**关键词**: 计算机使用智能体, GUI Agent, 跨平台数据, 统一动作空间, 数据规模化
+**关键词**: 计算机使用智能体, GUI Agent, 跨平台数据, 统一动作空间, 数据规模化  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/scalecua_scaling_open-source_computer_use_agents_with_cross-platform_data/](https://papernotes.org/ICLR2026/llm_agent/scalecua_scaling_open-source_computer_use_agents_with_cross-platform_data/)  
 
 ## 一句话总结
 ScaleCUA 用一条「自动智能体 + 人类专家」双环数据流水线，跨 6 大操作系统采集并标注出涵盖理解、定位、轨迹三类任务的超大规模 GUI 语料（471K 理解 + 17.1M 定位 + 19K 轨迹），在其上训练出支持三种推理范式的开源计算机使用智能体，在多个 GUI benchmark 上刷出新 SOTA（WebArena-Lite-v2 +26.6、ScreenSpot-Pro +10.7）。

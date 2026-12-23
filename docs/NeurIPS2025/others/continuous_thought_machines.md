@@ -12,13 +12,17 @@ tags:
   - "生物启发"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/continuous_thought_machines/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/continuous_thought_machines/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous Thought Machines
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.05522](https://arxiv.org/abs/2505.05522)  
 **代码**: [github.com/SakanaAI/ContinuousThoughtMachines](https://github.com/SakanaAI/ContinuousThoughtMachines)  
 **领域**: 其他  
-**关键词**: 神经动力学, 神经同步, 自适应计算, 循环架构, 生物启发
+**关键词**: 神经动力学, 神经同步, 自适应计算, 循环架构, 生物启发  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/continuous_thought_machines/](https://papernotes.org/NeurIPS2025/others/continuous_thought_machines/)  
 
 ## 一句话总结
 提出 Continuous Thought Machine (CTM)，通过私有参数化的 Neuron-Level Models (NLMs) 产生神经元级时间动力学，并以神经同步矩阵作为核心潜在表征，在迷宫求解、ImageNet 分类、奇偶校验等任务上展现复杂推理、自适应计算和可解释注意力行为。

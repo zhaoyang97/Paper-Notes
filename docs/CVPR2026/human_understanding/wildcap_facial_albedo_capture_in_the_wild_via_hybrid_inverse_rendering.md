@@ -13,13 +13,17 @@ tags:
   - "in-the-wild"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/wildcap_facial_albedo_capture_in_the_wild_via_hybrid_inverse_rendering/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/wildcap_facial_albedo_capture_in_the_wild_via_hybrid_inverse_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WildCap: Facial Albedo Capture in the Wild via Hybrid Inverse Rendering
 
 **会议**: CVPR2026  
 **arXiv**: [2512.11237](https://arxiv.org/abs/2512.11237)  
 **代码**: [已开源](https://arxiv.org/abs/2512.11237)（论文中声明 code released）  
 **领域**: 人体理解  
-**关键词**: facial albedo capture, inverse rendering, diffusion prior, texel grid lighting, in-the-wild
+**关键词**: facial albedo capture, inverse rendering, diffusion prior, texel grid lighting, in-the-wild  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/wildcap_facial_albedo_capture_in_the_wild_via_hybrid_inverse_rendering/](https://papernotes.org/CVPR2026/human_understanding/wildcap_facial_albedo_capture_in_the_wild_via_hybrid_inverse_rendering/)  
 
 ## 一句话总结
 

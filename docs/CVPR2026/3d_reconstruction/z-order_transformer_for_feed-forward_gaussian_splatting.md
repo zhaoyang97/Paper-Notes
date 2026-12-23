@@ -13,13 +13,17 @@ tags:
   - "高斯压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/z-order_transformer_for_feed-forward_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/z-order_transformer_for_feed-forward_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Z-Order Transformer for Feed-Forward Gaussian Splatting
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.13465](https://arxiv.org/abs/2605.13465)  
 **代码**: 无  
 **领域**: 重建与渲染  
-**关键词**: 前馈高斯泼溅, Z-order 曲线, 稀疏注意力, 新视角合成, 高斯压缩
+**关键词**: 前馈高斯泼溅, Z-order 曲线, 稀疏注意力, 新视角合成, 高斯压缩  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/z-order_transformer_for_feed-forward_gaussian_splatting/](https://papernotes.org/CVPR2026/3d_reconstruction/z-order_transformer_for_feed-forward_gaussian_splatting/)  
 
 ## 一句话总结
 用 Z-order（Morton 莫顿）空间填充曲线把杂乱的逐像素高斯重排成保持空间局部性的 1D 序列，再配合「分组注意力 + top-k 注意力」的稀疏 Transformer 与 Z-order 池化，一次前馈即可预测高质量 3D 高斯，并把高斯数量压到 DepthSplat/AnySplat 的 1/2~1/3，推理比逐场景优化的 3DGS 快约 1000 倍。

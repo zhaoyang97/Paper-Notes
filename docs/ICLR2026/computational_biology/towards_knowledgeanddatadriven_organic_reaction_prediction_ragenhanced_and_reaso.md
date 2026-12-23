@@ -13,12 +13,16 @@ tags:
   - "逆合成验证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/towards_knowledgeanddatadriven_organic_reaction_prediction_ragenhanced_and_reaso/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/towards_knowledgeanddatadriven_organic_reaction_prediction_ragenhanced_and_reaso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Knowledge-and-Data-Driven Organic Reaction Prediction: RAG-Enhanced and Reasoning-Powered Hybrid System with LLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gmHCxj1fYI](https://openreview.net/forum?id=gmHCxj1fYI)  
 **领域**: 计算生物与化学 / LLM 推理 / 检索增强生成  
-**关键词**: 有机反应预测, RAG, 思维链, GRPO, 逆合成验证
+**关键词**: 有机反应预测, RAG, 思维链, GRPO, 逆合成验证  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/towards_knowledgeanddatadriven_organic_reaction_prediction_ragenhanced_and_reaso/](https://papernotes.org/ICLR2026/computational_biology/towards_knowledgeanddatadriven_organic_reaction_prediction_ragenhanced_and_reaso/)  
 
 ## 一句话总结
 本文提出 **Reaction-Thinker**——一个知识与数据双驱动的有机反应预测系统：先用分类器+相似案例检索库把样本分流，有相似案例的走 RAG 路径（把反应类型和类比案例注入提示），没相似案例的走"CoT 推理 + GRPO 强化学习"路径，最终 Exact Match 达 89.86%，超过了所有对比 LLM 乃至传统专用模型（Chemformer 88.13%）。

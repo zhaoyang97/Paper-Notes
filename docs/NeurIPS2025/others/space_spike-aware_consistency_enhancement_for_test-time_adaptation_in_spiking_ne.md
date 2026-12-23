@@ -12,13 +12,17 @@ tags:
   - "单样本适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/space_spike-aware_consistency_enhancement_for_test-time_adaptation_in_spiking_ne/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/space_spike-aware_consistency_enhancement_for_test-time_adaptation_in_spiking_ne/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPACE: SPike-Aware Consistency Enhancement for Test-Time Adaptation in Spiking Neural Networks
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.02298](https://arxiv.org/abs/2504.02298)  
 **代码**: [GitHub](https://github.com/ethanxyluo/SPACE)  
 **领域**: 脉冲神经网络, 测试时自适应, 领域鲁棒性  
-**关键词**: SNN, 测试时自适应, 脉冲一致性, 分布偏移, 单样本适应
+**关键词**: SNN, 测试时自适应, 脉冲一致性, 分布偏移, 单样本适应  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/space_spike-aware_consistency_enhancement_for_test-time_adaptation_in_spiking_ne/](https://papernotes.org/NeurIPS2025/others/space_spike-aware_consistency_enhancement_for_test-time_adaptation_in_spiking_ne/)  
 
 ## 一句话总结
 提出SPACE，首个专为脉冲神经网络(SNN)设计的无源单样本测试时自适应(TTA)方法，通过最大化增强样本间脉冲行为特征图的一致性，在多个数据集和架构上实现鲁棒适应。

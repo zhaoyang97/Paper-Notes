@@ -12,13 +12,17 @@ tags:
   - "几何约束"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/a2gc_asymmetric_aggregation_with_geometric_constraints_for_locally_aggregated_de/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/a2gc_asymmetric_aggregation_with_geometric_constraints_for_locally_aggregated_de/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A2GC: Asymmetric Aggregation with Geometric Constraints for Locally Aggregated Descriptors
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_A2GC_Asymmetric_Aggregation_with_Geometric_Constraints_for_Locally_Aggregated_Descriptors_CVPR_2026_paper.html)  
 **代码**: https://github.com/CV4RA/A2GC  
 **领域**: 视觉地点识别 / 图像检索  
-**关键词**: 视觉地点识别, 最优传输, 特征聚合, 非对称 Sinkhorn, 几何约束
+**关键词**: 视觉地点识别, 最优传输, 特征聚合, 非对称 Sinkhorn, 几何约束  
+**网页版**: [https://papernotes.org/CVPR2026/others/a2gc_asymmetric_aggregation_with_geometric_constraints_for_locally_aggregated_de/](https://papernotes.org/CVPR2026/others/a2gc_asymmetric_aggregation_with_geometric_constraints_for_locally_aggregated_de/)  
 
 ## 一句话总结
 针对视觉地点识别（VPR）中"特征聚合靠对称 Sinkhorn"这一假设的失效，A2GC 把最优传输求解器改成**非对称**（行列归一化平均 + 源/目标边缘分别校准），再叠加一个**几何约束分支**（用可学习坐标嵌入让空间相邻的特征更倾向分到同一簇），在 Pitts30k 上把 Recall@1 推到 95.6%。

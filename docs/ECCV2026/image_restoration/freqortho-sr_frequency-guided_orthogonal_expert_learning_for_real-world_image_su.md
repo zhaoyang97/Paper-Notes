@@ -13,13 +13,17 @@ tags:
   - "扩散模型先验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_restoration/freqortho-sr_frequency-guided_orthogonal_expert_learning_for_real-world_image_su/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_restoration/freqortho-sr_frequency-guided_orthogonal_expert_learning_for_real-world_image_su/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreqOrtho-SR: Frequency-Guided Orthogonal Expert Learning for Real-World Image Super-Resolution
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.28745](https://arxiv.org/abs/2606.28745)  
 **代码**: [https://github.com/sonhm3029/FreqOrtho-SR](https://github.com/sonhm3029/FreqOrtho-SR)  
 **领域**: 图像恢复  
-**关键词**: 图像超分辨率, 频域引导, 正交梯度投影, LoRA专家混合, 扩散模型先验
+**关键词**: 图像超分辨率, 频域引导, 正交梯度投影, LoRA专家混合, 扩散模型先验  
+**网页版**: [https://papernotes.org/ECCV2026/image_restoration/freqortho-sr_frequency-guided_orthogonal_expert_learning_for_real-world_image_su/](https://papernotes.org/ECCV2026/image_restoration/freqortho-sr_frequency-guided_orthogonal_expert_learning_for_real-world_image_su/)  
 
 ## 一句话总结
 FreqOrtho-SR 提出频域引导的 LoRA 专家混合（FreqMoE）和正交梯度投影（OGP）两个核心模块，通过 FFT 退化特征驱动的自适应专家路由和像素-语义子空间正交约束，在单步扩散模型框架下实现退化自适应的真实世界图像超分辨率，在多个基准上取得最优或次优的保真度-感知质量平衡。

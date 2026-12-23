@@ -15,13 +15,17 @@ tags:
   - "probe-based steering"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/interpretability/to_steer_or_not_to_steer_mechanistic_error_reduction_with_abstention_for_languag/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/interpretability/to_steer_or_not_to_steer_mechanistic_error_reduction_with_abstention_for_languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # To Steer or Not to Steer? Mechanistic Error Reduction with Abstention for Language Models
 
 **会议**: ICML2025  
 **arXiv**: [2510.13290](https://arxiv.org/abs/2510.13290)  
 **代码**: 未提供  
 **领域**: 可解释性  
-**关键词**: activation steering, mechanistic intervention, error mitigation, hallucination, language models, abstention, probe-based steering
+**关键词**: activation steering, mechanistic intervention, error mitigation, hallucination, language models, abstention, probe-based steering  
+**网页版**: [https://papernotes.org/ICML2025/interpretability/to_steer_or_not_to_steer_mechanistic_error_reduction_with_abstention_for_languag/](https://papernotes.org/ICML2025/interpretability/to_steer_or_not_to_steer_mechanistic_error_reduction_with_abstention_for_languag/)  
 
 ## 一句话总结
 

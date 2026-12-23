@@ -13,13 +13,17 @@ tags:
   - "可微分Voronoi"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/spherical_voronoi_directional_appearance_as_a_differentiable_partition_of_the_sp/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/spherical_voronoi_directional_appearance_as_a_differentiable_partition_of_the_sp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spherical Voronoi: Directional Appearance as a Differentiable Partition of the Sphere
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Di_Sario_Spherical_Voronoi_Directional_Appearance_as_a_Differentiable_Partition_of_the_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 重建与渲染  
-**关键词**: 新视角合成, 3D高斯泼溅, 球面表示, 镜面反射, 可微分Voronoi
+**关键词**: 新视角合成, 3D高斯泼溅, 球面表示, 镜面反射, 可微分Voronoi  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/spherical_voronoi_directional_appearance_as_a_differentiable_partition_of_the_sp/](https://papernotes.org/CVPR2026/3d_reconstruction/spherical_voronoi_directional_appearance_as_a_differentiable_partition_of_the_sp/)  
 
 ## 一句话总结
 针对辐射场中"视角相关外观"长期依赖球谐函数（SH）而难以表达高频镜面反射的痛点，本文提出 **Spherical Voronoi（SV）**——用一组可学习站点把球面软划分成若干区域，作为显式球面函数表示，既比 SH/球面高斯更易优化，又能锐利建模 glint 级高光，并进一步扩展为"可学习光照探针"做空间变化反射，在 Ref-NeRF/GlossySynthetic 等反射 benchmark 上取得 SOTA（Ref-NeRF PSNR 36.09）。

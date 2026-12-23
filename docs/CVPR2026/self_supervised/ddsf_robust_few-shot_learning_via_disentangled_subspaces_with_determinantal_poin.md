@@ -13,6 +13,9 @@ tags:
   - "原型网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/ddsf_robust_few-shot_learning_via_disentangled_subspaces_with_determinantal_poin/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/ddsf_robust_few-shot_learning_via_disentangled_subspaces_with_determinantal_poin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DDSF: Robust Few-Shot Learning via Disentangled Subspaces with Determinantal Point Process
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/24sleeping90/DDSF  
 **领域**: 小样本学习  
 **关键词**: 鲁棒小样本学习, 行列式点过程(DPP), 子空间解耦, 扩散修复, 原型网络  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/ddsf_robust_few-shot_learning_via_disentangled_subspaces_with_determinantal_poin/](https://papernotes.org/CVPR2026/self_supervised/ddsf_robust_few-shot_learning_via_disentangled_subspaces_with_determinantal_poin/)  
 
 ## 一句话总结
 针对小样本支持集被噪声/难正样本污染导致原型漂移的问题，DDSF 用行列式点过程(DPP)统一驱动一套「过滤—修复—扩张」流程：先用 DPP 概率推断挑出可疑样本而非丢弃，再用 DPP 体积梯度引导扩散过程把它们"修"成有效特征，最后把类表示从脆弱的均值点扩展成解耦的共享/独特子空间，在 OOD 污染的 Meta-Dataset 上把 70% 噪声下的精度从 SOTA 的 47.0% 提到 61.6%。

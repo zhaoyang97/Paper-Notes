@@ -12,13 +12,17 @@ tags:
   - "循环架构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/recurrent_self-attention_dynamics_an_energy-agnostic_perspective_from_jacobians/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/recurrent_self-attention_dynamics_an_energy-agnostic_perspective_from_jacobians/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Recurrent Self-Attention Dynamics: An Energy-Agnostic Perspective from Jacobians
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.19458](https://arxiv.org/abs/2505.19458)  
 **代码**: 暂无  
 **领域**: 深度学习理论 / Transformer 动力学分析  
-**关键词**: 自注意力, Jacobian矩阵, Lyapunov指数, 归一化层, 循环架构
+**关键词**: 自注意力, Jacobian矩阵, Lyapunov指数, 归一化层, 循环架构  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/recurrent_self-attention_dynamics_an_energy-agnostic_perspective_from_jacobians/](https://papernotes.org/NeurIPS2025/others/recurrent_self-attention_dynamics_an_energy-agnostic_perspective_from_jacobians/)  
 
 ## 一句话总结
 

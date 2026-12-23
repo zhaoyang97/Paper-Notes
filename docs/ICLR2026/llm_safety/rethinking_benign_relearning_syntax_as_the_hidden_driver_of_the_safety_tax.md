@@ -12,6 +12,9 @@ tags:
   - "benign_relearning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/rethinking_benign_relearning_syntax_as_the_hidden_driver_of_the_safety_tax/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/rethinking_benign_relearning_syntax_as_the_hidden_driver_of_the_safety_tax/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Benign Relearning: Syntax as the Hidden Driver of Unlearning Failures
 
 **会议**: ICLR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 未公开  
 **领域**: LLM评测  
 **关键词**: machine_unlearning, LLM_safety, syntactic_similarity, benign_relearning  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/rethinking_benign_relearning_syntax_as_the_hidden_driver_of_the_safety_tax/](https://papernotes.org/ICLR2026/llm_safety/rethinking_benign_relearning_syntax_as_the_hidden_driver_of_the_safety_tax/)  
 
 ## 一句话总结
 

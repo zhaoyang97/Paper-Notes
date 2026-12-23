@@ -13,13 +13,17 @@ tags:
   - "多视图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/medical_nlp/ra-rrg_multimodal_retrieval-augmented_radiology_report_generation_with_key_phras/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/ra-rrg_multimodal_retrieval-augmented_radiology_report_generation_with_key_phras/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RA-RRG: Multimodal Retrieval-Augmented Radiology Report Generation with Key Phrase Extraction
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2504.07415](https://arxiv.org/abs/2504.07415)  
 **代码**: [GitHub](https://github.com/deepnoid-ai/RA-RRG)  
 **领域**: 医学NLP  
-**关键词**: 放射报告生成, 检索增强生成, 关键短语提取, 幻觉抑制, 多视图
+**关键词**: 放射报告生成, 检索增强生成, 关键短语提取, 幻觉抑制, 多视图  
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/ra-rrg_multimodal_retrieval-augmented_radiology_report_generation_with_key_phras/](https://papernotes.org/ACL2026/medical_nlp/ra-rrg_multimodal_retrieval-augmented_radiology_report_generation_with_key_phras/)  
 
 ## 一句话总结
 提出 RA-RRG 框架，通过 LLM 从放射报告中提取临床关键短语并构建检索库，给定胸部 X 光影像后检索相关短语并输入 LLM 生成报告，无需 LLM 微调即可有效抑制幻觉，仅需 18 GPU 小时训练，在 CheXbert 指标上达到 SOTA。

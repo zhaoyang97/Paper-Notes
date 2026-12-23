@@ -13,13 +13,17 @@ tags:
   - "长尾识别"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/prism_learning_a_shared_primitive_space_for_transferable_skeleton_action_represe/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/prism_learning_a_shared_primitive_space_for_transferable_skeleton_action_represe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRISM: Learning a Shared Primitive Space for Transferable Skeleton Action Representation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_PRISM_Learning_a_Shared_Primitive_Space_for_Transferable_Skeleton_Action_CVPR_2026_paper.html)  
 **代码**: [项目页](https://walker1126.github.io/PRISM-project)  
 **领域**: 人体理解 / 骨架动作识别  
-**关键词**: 骨架动作, 运动基元, 可迁移表征, 动静解耦, 长尾识别
+**关键词**: 骨架动作, 运动基元, 可迁移表征, 动静解耦, 长尾识别  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/prism_learning_a_shared_primitive_space_for_transferable_skeleton_action_represe/](https://papernotes.org/CVPR2026/human_understanding/prism_learning_a_shared_primitive_space_for_transferable_skeleton_action_represe/)  
 
 ## 一句话总结
 PRISM 把骨架动作表示成「一组可复用原子运动基元的加权组合」(基元系数空间)，先用多视角合成数据通过生成目标学出这个物理可解释、视角无关的结构化表征，再以轻量任务头把同一表征顺序迁移到分类与逐帧检测，在长尾、多标签、多视角的真实数据集上一致超过专用模型。

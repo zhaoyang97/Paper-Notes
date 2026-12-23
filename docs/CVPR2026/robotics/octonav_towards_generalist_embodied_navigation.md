@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/octonav_towards_generalist_embodied_navigation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/octonav_towards_generalist_embodied_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OctoNav: Towards Generalist Embodied Navigation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_OctoNav_Towards_Generalist_Embodied_Navigation_CVPR_2026_paper.html)  
 **代码**: https://buaa-colalab.github.io/OctoNav （项目页）  
 **领域**: 具身导航 / VLA / 强化学习  
-**关键词**: 通用导航, 自由形式指令, Think-Before-Action, VLA, GRPO
+**关键词**: 通用导航, 自由形式指令, Think-Before-Action, VLA, GRPO  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/octonav_towards_generalist_embodied_navigation/](https://papernotes.org/CVPR2026/robotics/octonav_towards_generalist_embodied_navigation/)  
 
 ## 一句话总结
 OctoNav 把 ObjNav / PointNav / ImgNav / Ins-ImgNav / VLN 五类彼此割裂的导航任务统一进一条"自由形式、多模态、多能力"指令里，配套放出 45k+ 指令-轨迹对的 OctoNav-Bench 与带推理链的 TBA-CoT 数据集，并训练出一个"先思考再行动"的 VLA 模型 OctoNav-R1（LLaMA-VID 底座 + 三阶段 SFT/GRPO/在线 RL 混合训练范式），把统一设定下的整体成功率从此前最好的 9.2% 提到 19.4%。

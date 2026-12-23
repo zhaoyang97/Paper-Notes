@@ -13,6 +13,9 @@ tags:
   - "细胞系到患者迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/deepsadr_deep_transfer_learning_with_subsequence_interaction_and_adaptive_readou/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/deepsadr_deep_transfer_learning_with_subsequence_interaction_and_adaptive_readou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepSADR: Deep Transfer Learning with Subsequence Interaction and Adaptive Readout for Cancer Drug Response Prediction
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/ZYPssss/DeepSADR  
 **领域**: 计算生物学 / 癌症药物响应预测  
 **关键词**: 癌症药物响应预测, 迁移学习, 子序列交互图, 自适应读出, 细胞系到患者迁移  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/deepsadr_deep_transfer_learning_with_subsequence_interaction_and_adaptive_readou/](https://papernotes.org/ICLR2026/computational_biology/deepsadr_deep_transfer_learning_with_subsequence_interaction_and_adaptive_readou/)  
 
 ## 一句话总结
 DeepSADR 把“药物-患者是否响应”建模成药物子结构与基因功能子序列之间的二部交互图，再用图自编码器和 Set Transformer 自适应读出把细胞系中的丰富响应知识迁移到样本稀缺的临床患者数据，在 5 种临床药物上取得平均 AUC 0.856、AUPR 0.862。

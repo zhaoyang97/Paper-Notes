@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/mtadiffusion_mask_text_alignment_diffusion_model_for_object_inpainting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/mtadiffusion_mask_text_alignment_diffusion_model_for_object_inpainting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MTADiffusion: Mask Text Alignment Diffusion Model for Object Inpainting
 
 **会议**: CVPR 2025  
 **arXiv**: [2506.23482](https://arxiv.org/abs/2506.23482)  
 **代码**: 无  
 **领域**: 扩散模型 / 图像修复  
-**关键词**: 图像修复, Mask-Text对齐, 风格一致性, 边缘预测, 扩散模型
+**关键词**: 图像修复, Mask-Text对齐, 风格一致性, 边缘预测, 扩散模型  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/mtadiffusion_mask_text_alignment_diffusion_model_for_object_inpainting/](https://papernotes.org/CVPR2025/image_generation/mtadiffusion_mask_text_alignment_diffusion_model_for_object_inpainting/)  
 
 ## 一句话总结
 MTADiffusion通过构建500万张图像的Mask-Text对齐数据集、联合训练修复与边缘预测任务、以及基于VGG Gram矩阵的风格一致性损失，同时解决了对象修复中的语义错位、结构扭曲和风格不一致三大问题，在BrushBench和EditBench上达到SOTA。

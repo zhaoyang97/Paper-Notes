@@ -13,13 +13,17 @@ tags:
   - "生成建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/lift_latent_implicit_functions_for_task-_and_data-agnostic_encoding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/lift_latent_implicit_functions_for_task-_and_data-agnostic_encoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LIFT: Latent Implicit Functions for Task- and Data-Agnostic Encoding
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.15420](https://arxiv.org/abs/2503.15420)  
 **代码**: [GitHub](https://amirhossein-kz.github.io/lift/)  
 **领域**: 隐式神经表示/生成模型  
-**关键词**: 隐式神经表示, 元学习, 多尺度潜变量, 分类, 生成建模
+**关键词**: 隐式神经表示, 元学习, 多尺度潜变量, 分类, 生成建模  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/lift_latent_implicit_functions_for_task-_and_data-agnostic_encoding/](https://papernotes.org/ICCV2025/image_generation/lift_latent_implicit_functions_for_task-_and_data-agnostic_encoding/)  
 
 ## 一句话总结
 LIFT 提出了一个基于元学习的多尺度隐式神经表示框架，通过并行局部隐式函数和层次化潜变量生成器，实现跨任务（生成、分类）和跨数据模态（2D 图像、3D 体素）的统一编码，在重建和生成任务上均达到 SOTA 且计算成本大幅降低。

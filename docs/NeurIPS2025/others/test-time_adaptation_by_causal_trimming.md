@@ -12,13 +12,17 @@ tags:
   - "分布偏移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/test-time_adaptation_by_causal_trimming/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/test-time_adaptation_by_causal_trimming/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Adaptation by Causal Trimming
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.11133](https://arxiv.org/abs/2510.11133)  
 **代码**: [GitHub](https://github.com/NancyQuris/TACT)  
 **领域**: 测试时自适应 / 分布偏移鲁棒性  
-**关键词**: 测试时自适应, 因果特征, PCA, 非因果特征修剪, 分布偏移
+**关键词**: 测试时自适应, 因果特征, PCA, 非因果特征修剪, 分布偏移  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/test-time_adaptation_by_causal_trimming/](https://papernotes.org/NeurIPS2025/others/test-time_adaptation_by_causal_trimming/)  
 
 ## 一句话总结
 

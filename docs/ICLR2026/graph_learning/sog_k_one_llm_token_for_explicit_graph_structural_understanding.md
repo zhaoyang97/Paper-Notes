@@ -13,6 +13,9 @@ tags:
   - "结构幻觉"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/sog_k_one_llm_token_for_explicit_graph_structural_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/sog_k_one_llm_token_for_explicit_graph_structural_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # <SOG$_k$>: One LLM Token for Explicit Graph Structural Understanding
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Jingyao-Wu/SOG  
 **领域**: 图学习 / GraphLLM  
 **关键词**: 结构 token, 图结构理解, GraphLLM, 离散拓扑编码, 结构幻觉  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/sog_k_one_llm_token_for_explicit_graph_structural_understanding/](https://papernotes.org/ICLR2026/graph_learning/sog_k_one_llm_token_for_explicit_graph_structural_understanding/)  
 
 ## 一句话总结
 本文把整张图或目标节点的拓扑压缩成一个与 LLM 原生词表共存的离散结构 token `<SOG$_k$>`，再用结构问答把它和文本 token 对齐，从而在分子图分类和节点分类上用极少 token 显著提升 LLM 的图结构理解能力。

@@ -7,6 +7,9 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/unveiling_the_cognitive_compass_theory-of-mind-guided_multimodal_emotion_reasoni/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/unveiling_the_cognitive_compass_theory-of-mind-guided_multimodal_emotion_reasoni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unveiling the Cognitive Compass: Theory-of-Mind-Guided Multimodal Emotion Reasoning
 
 ## 论文信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: [https://HitEmotion.github.io/](https://HitEmotion.github.io/)
 - **领域**: 多模态情感计算 / 心智理论 / 强化学习 / 大模型
 - **关键词**: Theory of Mind, 情感推理, MLLM, 层次基准, GRPO, 推理链优化
+- **网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/unveiling_the_cognitive_compass_theory-of-mind-guided_multimodal_emotion_reasoni/](https://papernotes.org/ICLR2026/reinforcement_learning/unveiling_the_cognitive_compass_theory-of-mind-guided_multimodal_emotion_reasoni/)
 
 ## 一句话总结
 构建基于心智理论（ToM）的层次化多模态情感理解基准 HitEmotion，并提出 TMPO 框架通过中间心理状态作为过程级监督来增强 MLLM 的情感推理能力。

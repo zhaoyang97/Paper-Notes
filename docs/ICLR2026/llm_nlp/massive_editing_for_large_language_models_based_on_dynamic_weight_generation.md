@@ -13,6 +13,9 @@ tags:
   - "Locality"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/massive_editing_for_large_language_models_based_on_dynamic_weight_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/massive_editing_for_large_language_models_based_on_dynamic_weight_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Massive Editing for Large Language Models Based on Dynamic Weight Generation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/RodeWayne/MeG-for-Knowledge-Editing](https://github.com/RodeWayne/MeG-for-Knowledge-Editing)  
 **领域**: 知识编辑 / 大规模模型编辑 / 扩散模型权重生成  
 **关键词**: Knowledge Editing, Massive Editing, Dynamic Weight Generation, Diffusion Transformer, Locality  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/massive_editing_for_large_language_models_based_on_dynamic_weight_generation/](https://papernotes.org/ICLR2026/llm_nlp/massive_editing_for_large_language_models_based_on_dynamic_weight_generation/)  
 
 ## 一句话总结
 MeG 给 LLM 挂一个"动态权重神经元"，用扩散模型按知识 query 条件生成这个神经元的权重，使大规模知识编辑（1024～10k 条）始终只新增一个神经元——既扩容了知识容量，又把对原模型的干扰锁定为常数，从而在 Locality 指标上大幅碾压现有改权重方法。

@@ -12,13 +12,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/are_pixel-wise_metrics_reliable_for_sparse-view_computed_tomography_reconstructi/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/are_pixel-wise_metrics_reliable_for_sparse-view_computed_tomography_reconstructi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are Pixel-Wise Metrics Reliable for Sparse-View Computed Tomography Reconstruction?
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.02093](https://arxiv.org/abs/2506.02093)  
 **代码**: [GitHub](https://github.com/MrGiovanni/CARE)  
 **领域**: 其他  
-**关键词**: sparse-view CT, anatomy-aware metrics, structural completeness, diffusion model
+**关键词**: sparse-view CT, anatomy-aware metrics, structural completeness, diffusion model  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/are_pixel-wise_metrics_reliable_for_sparse-view_computed_tomography_reconstructi/](https://papernotes.org/NeurIPS2025/medical_imaging/are_pixel-wise_metrics_reliable_for_sparse-view_computed_tomography_reconstructi/)  
 
 ## 一句话总结
 揭示 PSNR/SSIM 等像素级指标无法反映稀疏视图 CT 重建中解剖结构完整性（相关性仅 0.16-0.30），提出基于自动分割的解剖感知指标（NSD/clDice）和 CARE 框架——在扩散模型训练中加入分割引导损失，大器官结构完整性提升 32%、血管提升 36%。

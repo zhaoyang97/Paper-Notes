@@ -13,13 +13,17 @@ tags:
   - "Anole-7B"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/robotics/govig_goal-conditioned_visual_navigation_instruction_generation_via_multimodal_r/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/robotics/govig_goal-conditioned_visual_navigation_instruction_generation_via_multimodal_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GoViG: Goal-Conditioned Visual Navigation Instruction Generation via Multimodal Reasoning
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2508.09547](https://arxiv.org/abs/2508.09547)  
 **代码**: https://github.com/F1y1113/GoViG (有)  
 **领域**: 机器人 / 视觉语言导航 (VLN)  
-**关键词**: 导航指令生成、egocentric、世界模型、多模态推理、Anole-7B
+**关键词**: 导航指令生成、egocentric、世界模型、多模态推理、Anole-7B  
+**网页版**: [https://papernotes.org/ACL2026/robotics/govig_goal-conditioned_visual_navigation_instruction_generation_via_multimodal_r/](https://papernotes.org/ACL2026/robotics/govig_goal-conditioned_visual_navigation_instruction_generation_via_multimodal_r/)  
 
 ## 一句话总结
 GoViG 提出一个**只靠第一视角初始与目标观测**就能生成导航指令的新任务，并把它拆成"先想象中间画面再写指令"两步，用 Anole-7B 在 token 级 MSE + 标签平滑 CE 双目标下联合训练，配合 one-pass / interleaved 两种多模态推理策略，把 BLEU-4 从基线 0.08 推到 0.32 并在跨域真实视频上保持 0.27。

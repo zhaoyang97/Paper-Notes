@@ -13,13 +13,17 @@ tags:
   - "可靠性门控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/spatial_retrieval_augmented_autonomous_driving/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/spatial_retrieval_augmented_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatial Retrieval Augmented Autonomous Driving
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jia_Spatial_Retrieval_Augmented_Autonomous_Driving_CVPR_2026_paper.html)  
 **代码**: https://github.com/SpatialRetrievalAD  
 **领域**: 自动驾驶 / BEV 感知 / 世界模型  
-**关键词**: 空间检索、地理图像、即插即用、nuScenes-Geography、可靠性门控
+**关键词**: 空间检索、地理图像、即插即用、nuScenes-Geography、可靠性门控  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/spatial_retrieval_augmented_autonomous_driving/](https://papernotes.org/CVPR2026/autonomous_driving/spatial_retrieval_augmented_autonomous_driving/)  
 
 ## 一句话总结
 本文提出"空间检索（spatial retrieval）"范式，把离线缓存的地理街景图像作为一种额外输入模态喂给自动驾驶模型，用一个即插即用的跨注意力 adapter（带可靠性门控）补全车载传感器在遮挡/暗光/雨雾下看不到的背景结构，并在在线建图、占据预测、规划、世界模型等多个任务上验证有效。

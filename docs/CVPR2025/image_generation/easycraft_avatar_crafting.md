@@ -13,13 +13,17 @@ tags:
   - "文本到角色"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/easycraft_avatar_crafting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/easycraft_avatar_crafting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EasyCraft: A Robust and Efficient Framework for Automatic Avatar Crafting
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.01158](https://arxiv.org/abs/2503.01158)  
 **代码**: 无  
 **领域**: 图像生成 / 游戏角色定制  
-**关键词**: 虚拟角色创建, 自动捏脸, 自监督学习, ViT编码器, 文本到角色
+**关键词**: 虚拟角色创建, 自动捏脸, 自监督学习, ViT编码器, 文本到角色  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/easycraft_avatar_crafting/](https://papernotes.org/CVPR2025/image_generation/easycraft_avatar_crafting/)  
 
 ## 一句话总结
 

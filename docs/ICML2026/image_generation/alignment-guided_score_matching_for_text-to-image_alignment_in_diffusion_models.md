@@ -13,6 +13,9 @@ tags:
   - "Plackett-Luce"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/alignment-guided_score_matching_for_text-to-image_alignment_in_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/alignment-guided_score_matching_for_text-to-image_alignment_in_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alignment-Guided Score Matching for Text-to-Image Alignment in Diffusion Models
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无公开代码；项目页: https://jaayeon.github.io/AGSM/  
 **领域**: 图像生成 / 扩散模型 / 文本图像对齐  
 **关键词**: 文本图像对齐、扩散模型、score matching、soft token、Plackett-Luce  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/alignment-guided_score_matching_for_text-to-image_alignment_in_diffusion_models/](https://papernotes.org/ICML2026/image_generation/alignment-guided_score_matching_for_text-to-image_alignment_in_diffusion_models/)  
 
 ## 一句话总结
 这篇论文提出 Alignment-Guided Score Matching，用 reward-free 的 Plackett-Luce 对齐奖励把正负文本-图像匹配信号直接写入扩散 score matching 目标，通过训练轻量 soft tokens 改善 T2I 语义对齐，同时缓解 SoftREPA 常见的重复生成和计数错误。

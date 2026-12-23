@@ -13,13 +13,17 @@ tags:
   - "concept erasure"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/continual_unlearning_for_text-to-image_diffusion_models_a_regularization_perspec/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/continual_unlearning_for_text-to-image_diffusion_models_a_regularization_perspec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continual Unlearning for Text-to-Image Diffusion Models: A Regularization Perspective
 
 **会议**: ICLR 2026  
 **arXiv**: [2511.07970](https://arxiv.org/abs/2511.07970)  
 **代码**: [https://justinhylee135.github.io/CUIG_Project_Page/](https://justinhylee135.github.io/CUIG_Project_Page/)  
 **领域**: 扩散模型 / 机器遗忘  
-**关键词**: continual unlearning, diffusion models, regularization, gradient projection, concept erasure
+**关键词**: continual unlearning, diffusion models, regularization, gradient projection, concept erasure  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/continual_unlearning_for_text-to-image_diffusion_models_a_regularization_perspec/](https://papernotes.org/ICLR2026/image_generation/continual_unlearning_for_text-to-image_diffusion_models_a_regularization_perspec/)  
 
 ## 一句话总结
 首次系统研究 T2I 扩散模型的持续遗忘（continual unlearning）问题，发现现有遗忘方法在序列请求下因累积参数漂移导致"效用崩溃"，提出一组附加正则化策略（L1/L2 范数、选择性微调、模型合并）和语义感知的梯度投影方法来缓解该问题。

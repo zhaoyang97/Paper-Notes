@@ -12,13 +12,17 @@ tags:
   - "伪标签"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/distributionally_robust_classification_for_multi-source_unsupervised_domain_adap/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/distributionally_robust_classification_for_multi-source_unsupervised_domain_adap/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distributionally Robust Classification for Multi-Source Unsupervised Domain Adaptation
 
 **会议**: ICLR 2026  
 **arXiv**: [2601.21315](https://arxiv.org/abs/2601.21315)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 分布鲁棒优化, 无监督域适应, 多源域适应, Wasserstein距离, 伪标签
+**关键词**: 分布鲁棒优化, 无监督域适应, 多源域适应, Wasserstein距离, 伪标签  
+**网页版**: [https://papernotes.org/ICLR2026/others/distributionally_robust_classification_for_multi-source_unsupervised_domain_adap/](https://papernotes.org/ICLR2026/others/distributionally_robust_classification_for_multi-source_unsupervised_domain_adap/)  
 
 ## 一句话总结
 

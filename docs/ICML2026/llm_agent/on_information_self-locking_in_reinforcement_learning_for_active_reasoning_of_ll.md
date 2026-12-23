@@ -13,13 +13,17 @@ tags:
   - "advantage reweighting"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/on_information_self-locking_in_reinforcement_learning_for_active_reasoning_of_ll/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/on_information_self-locking_in_reinforcement_learning_for_active_reasoning_of_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Information Self-Locking in Reinforcement Learning for Active Reasoning of LLM Agents
 
 **会议**: ICML 2026  
 **arXiv**: [2603.12109](https://arxiv.org/abs/2603.12109)  
 **代码**: https://github.com/unimpor/T3 (有)  
 **领域**: LLM推理 / Agent / 强化学习  
-**关键词**: 主动推理, Agentic RL, 信用分配, 自锁失效, advantage reweighting
+**关键词**: 主动推理, Agentic RL, 信用分配, 自锁失效, advantage reweighting  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/on_information_self-locking_in_reinforcement_learning_for_active_reasoning_of_ll/](https://papernotes.org/ICML2026/llm_agent/on_information_self-locking_in_reinforcement_learning_for_active_reasoning_of_ll/)  
 
 ## 一句话总结
 针对 LLM agent 在多轮主动推理中"动作选择(AS)"与"信念跟踪(BT)"互相拖累、outcome-only RL 训练陷入低信息自锁(SeL)的失效模式，本文给出 POMDP 视角下的耦合梯度分析与"自锁区"形式化定义，并提出 AReW：用环境/读出层即可获得的方向性 critique 对 stepwise advantage 做加性 reweighting，在 9 个主动推理任务上最高带来 60 分性能提升。

@@ -13,13 +13,17 @@ tags:
   - "叙事生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/vistorybench_comprehensive_benchmark_suite_for_story_visualization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/vistorybench_comprehensive_benchmark_suite_for_story_visualization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViStoryBench: Comprehensive Benchmark Suite for Story Visualization
 
 **会议**: CVPR 2026  
 **arXiv**: [2505.24862](https://arxiv.org/abs/2505.24862)  
 **代码**: [https://github.com/ViStoryBench/ViStoryBench](https://github.com/ViStoryBench/ViStoryBench)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 故事可视化、基准测试、角色一致性、多维度评估、叙事生成
+**关键词**: 故事可视化、基准测试、角色一致性、多维度评估、叙事生成  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/vistorybench_comprehensive_benchmark_suite_for_story_visualization/](https://papernotes.org/CVPR2026/image_generation/vistorybench_comprehensive_benchmark_suite_for_story_visualization/)  
 
 ## 一句话总结
 ViStoryBench 构建了一个包含 80 个多风格故事、344 个角色、1317 个镜头的综合基准，提出 12 项自动化评估指标（涵盖角色一致性、风格相似度、提示对齐、copy-paste 检测等），系统评估了超过 25 种开源/商业故事可视化方法，填补了该领域缺乏统一评估标准的空白。

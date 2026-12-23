@@ -13,13 +13,17 @@ tags:
   - "可微渲染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/robotarena_infty_scalable_robot_benchmarking_via_real-to-sim_translation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/robotarena_infty_scalable_robot_benchmarking_via_real-to-sim_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RobotArena ∞: Scalable Robot Benchmarking via Real-to-Sim Translation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OutljIofvS](https://openreview.net/forum?id=OutljIofvS)  
 **代码**: https://robotarenainf.github.io (项目页，环境与评测代码将开源)  
 **领域**: 机器人 / 具身智能  
-**关键词**: 机器人评测, real-to-sim, VLA 策略, 人类偏好排名, 可微渲染
+**关键词**: 机器人评测, real-to-sim, VLA 策略, 人类偏好排名, 可微渲染  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/robotarena_infty_scalable_robot_benchmarking_via_real-to-sim_translation/](https://papernotes.org/ICLR2026/robotics/robotarena_infty_scalable_robot_benchmarking_via_real-to-sim_translation/)  
 
 ## 一句话总结
 本文提出 RobotArena ∞，一个把真实机器人演示视频**自动翻译成仿真数字孪生**、再在其中部署 VLA 策略并用「VLM 进度分 + 众包人类成对偏好」双轨打分的可扩展评测框架，用 8500+ 对偏好比较了来自全球实验室的 6 个 VLA，揭示了当前策略跨数据集泛化弱、对扰动敏感的现实。

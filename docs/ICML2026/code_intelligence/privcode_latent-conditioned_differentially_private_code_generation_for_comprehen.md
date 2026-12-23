@@ -13,6 +13,9 @@ tags:
   - "合成数据微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/code_intelligence/privcode_latent-conditioned_differentially_private_code_generation_for_comprehen/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/code_intelligence/privcode_latent-conditioned_differentially_private_code_generation_for_comprehen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PrivCode++: Latent-Conditioned Differentially Private Code Generation for Comprehensive Guarantees
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 有 [github.com/Liuzzyg/PrivCode_Plus](https://github.com/Liuzzyg/PrivCode_Plus)  
 **领域**: 代码智能 / 差分隐私  
 **关键词**: 差分隐私、代码生成、潜变量条件、prompt隐私、合成数据微调  
+**网页版**: [https://papernotes.org/ICML2026/code_intelligence/privcode_latent-conditioned_differentially_private_code_generation_for_comprehen/](https://papernotes.org/ICML2026/code_intelligence/privcode_latent-conditioned_differentially_private_code_generation_for_comprehen/)  
 
 ## 一句话总结
 首个在"prompt 和 code 都敏感"的联合敏感场景下做差分隐私代码生成的工作：用一个 **Privacy-Free Latent Conditioning（PrivLC）潜变量模块**替代显式 prompt 条件，配上"DP 净化 + 无 DP 增益"两阶段流水线，在 $\epsilon=4$ 下既把效用拉回接近放松隐私假设的方法，又在 canary 泄漏测试上做到 0%。

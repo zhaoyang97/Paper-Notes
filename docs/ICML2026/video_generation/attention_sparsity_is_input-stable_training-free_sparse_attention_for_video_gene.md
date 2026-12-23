@@ -13,13 +13,17 @@ tags:
   - "层级稀疏性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_generation/attention_sparsity_is_input-stable_training-free_sparse_attention_for_video_gene/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/attention_sparsity_is_input-stable_training-free_sparse_attention_for_video_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attention Sparsity is Input-Stable: Training-Free Sparse Attention for Video Generation via Offline Sparsity Profiling and Online QK Co-Clustering
 
 **会议**: ICML 2026  
 **arXiv**: [2603.18636](https://arxiv.org/abs/2603.18636)  
 **代码**: https://github.com/Mutual-Luo/SVOO  
 **领域**: 视频生成 / 扩散模型 / 模型效率  
-**关键词**: 稀疏注意力, DiT, 视频生成加速, Co-Clustering, 层级稀疏性
+**关键词**: 稀疏注意力, DiT, 视频生成加速, Co-Clustering, 层级稀疏性  
+**网页版**: [https://papernotes.org/ICML2026/video_generation/attention_sparsity_is_input-stable_training-free_sparse_attention_for_video_gene/](https://papernotes.org/ICML2026/video_generation/attention_sparsity_is_input-stable_training-free_sparse_attention_for_video_gene/)  
 
 ## 一句话总结
 SVOO 发现视频 DiT 每一层的注意力稀疏度是「层内输入无关、层间显著异质」的内在属性，据此先做离线分层稀疏度标定、再做在线 QK 双向协同聚类划块，免训练地在 Wan/HunyuanVideo 等 7 个模型上把 PSNR 维持 29 dB 的同时实现最高 1.93× 加速。

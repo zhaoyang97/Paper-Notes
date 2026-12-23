@@ -13,13 +13,17 @@ tags:
   - "基准数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_understanding/sum_parts_benchmarking_part-level_semantic_segmentation_of_urban_meshes/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/sum_parts_benchmarking_part-level_semantic_segmentation_of_urban_meshes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SUM Parts: Benchmarking Part-Level Semantic Segmentation of Urban Meshes
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.15300](https://arxiv.org/abs/2503.15300)  
 **代码**: [GitHub](https://tudelft3d.github.io/SUMParts/)  
 **领域**: 3D表示与场景理解  
-**关键词**: 城市网格语义分割, 部件级标注, 纹理标注, 交互式标注工具, 基准数据集
+**关键词**: 城市网格语义分割, 部件级标注, 纹理标注, 交互式标注工具, 基准数据集  
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/sum_parts_benchmarking_part-level_semantic_segmentation_of_urban_meshes/](https://papernotes.org/CVPR2025/3d_understanding/sum_parts_benchmarking_part-level_semantic_segmentation_of_urban_meshes/)  
 
 ## 一句话总结
 

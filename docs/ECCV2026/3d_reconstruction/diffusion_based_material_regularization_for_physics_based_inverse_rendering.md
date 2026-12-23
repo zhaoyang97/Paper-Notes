@@ -13,13 +13,17 @@ tags:
   - "物理渲染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion-Based Material Regularization for Physics-Based Inverse Rendering
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.31065](https://arxiv.org/abs/2606.31065)  
 **代码**: [https://github.com/gerwang/diffusion-regularized-inverse-rendering](https://github.com/gerwang/diffusion-regularized-inverse-rendering) (有)  
 **领域**: 重建与渲染  
-**关键词**: 逆向渲染、材质分解、扩散模型、联合双边滤波、物理渲染
+**关键词**: 逆向渲染、材质分解、扩散模型、联合双边滤波、物理渲染  
+**网页版**: [https://papernotes.org/ECCV2026/](https://papernotes.org/ECCV2026/)  
 
 ## 一句话总结
 将扩散模型预测的 G-buffer 不作为目标值而是作为相似性核（similarity kernel），通过联合双边滤波正则化在优化中隐式地对同材质区域聚类，在保持输入图像拟合精度的同时消除烘焙伪影，实现高质量 PBR 资产重建。

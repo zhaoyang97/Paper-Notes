@@ -13,6 +13,9 @@ tags:
   - "依赖度量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/a_study_of_posterior_stability_in_time-series_latent_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/a_study_of_posterior_stability_in_time-series_latent_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Study of Posterior Stability in Time-Series Latent Diffusion
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 时间序列生成 / 潜在扩散模型  
 **关键词**: 潜在扩散, 后验坍缩, 时间序列生成, 变分推断, 依赖度量  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/a_study_of_posterior_stability_in_time-series_latent_diffusion/](https://papernotes.org/ICLR2026/time_series/a_study_of_posterior_stability_in_time-series_latent_diffusion/)  
 
 ## 一句话总结
 本文系统分析了潜在扩散（latent diffusion）在时间序列上的后验坍缩问题——证明坍缩会让模型退化成弱化版 VAE，并提出"后验稳定潜在扩散"框架：把扩散过程重解释为变分推断以去掉危险的 KL 正则、再用扩散过程模拟坍缩来惩罚解码器对潜变量的不敏感。

@@ -13,13 +13,17 @@ tags:
   - "4096p inference"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/livos_light_video_object_segmentation_with_gated_linear_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/livos_light_video_object_segmentation_with_gated_linear_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiVOS: Light Video Object Segmentation with Gated Linear Matching
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.02818](https://arxiv.org/abs/2411.02818)  
 **代码**: [uncbiag/LiVOS](https://github.com/uncbiag/LiVOS)  
 **领域**: 图像分割  
-**关键词**: video object segmentation, linear attention, gated linear matching, memory network, 4096p inference
+**关键词**: video object segmentation, linear attention, gated linear matching, memory network, 4096p inference  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/livos_light_video_object_segmentation_with_gated_linear_matching/](https://papernotes.org/CVPR2025/segmentation/livos_light_video_object_segmentation_with_gated_linear_matching/)  
 
 ## 一句话总结
 

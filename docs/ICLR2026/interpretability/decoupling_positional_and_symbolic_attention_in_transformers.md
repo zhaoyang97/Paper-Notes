@@ -13,13 +13,17 @@ tags:
   - "排列不变性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/decoupling_positional_and_symbolic_attention_in_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/decoupling_positional_and_symbolic_attention_in_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoupling Positional and Symbolic Attention in Transformers
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=V38yAoqddQ](https://openreview.net/forum?id=V38yAoqddQ)  
 **代码**: https://github.com/furrutiav/positional-and-symbolic-iclr2026  
 **领域**: 可解释性 / Transformer 机理分析  
-**关键词**: 注意力机理, RoPE, 位置编码, 频率分析, 排列不变性
+**关键词**: 注意力机理, RoPE, 位置编码, 频率分析, 排列不变性  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/decoupling_positional_and_symbolic_attention_in_transformers/](https://papernotes.org/ICLR2026/interpretability/decoupling_positional_and_symbolic_attention_in_transformers/)  
 
 ## 一句话总结
 这篇论文给"注意力头按位置工作"还是"按符号工作"下了严格的数学定义，证明二者互斥（除非注意力退化成均匀分布），并设计了一个基于排列敏感性的打分指标，进而揭示 RoPE 中高频对应位置行为、低频对应符号行为，最后用可控的合成任务证明"只要限制某个头能访问的频段，就能因果地控制模型在位置/符号任务上的表现"。

@@ -13,13 +13,17 @@ tags:
   - "竞争比"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/robustifying_learning-augmented_caching_efficiently_without_compromising_1-consi/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/robustifying_learning-augmented_caching_efficiently_without_compromising_1-consi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robustifying Learning-Augmented Caching Efficiently without Compromising 1-Consistency
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.16242](https://arxiv.org/abs/2507.16242)  
 **代码**: 有  
 **领域**: 算法 / 学习增强算法  
-**关键词**: 在线缓存, 学习增强, 鲁棒化, 1-一致性, 竞争比
+**关键词**: 在线缓存, 学习增强, 鲁棒化, 1-一致性, 竞争比  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/robustifying_learning-augmented_caching_efficiently_without_compromising_1-consi/](https://papernotes.org/NeurIPS2025/model_compression/robustifying_learning-augmented_caching_efficiently_without_compromising_1-consi/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "stratified difficulty"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/unicbench_unified_counting_benchmark_for_mllm/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/unicbench_unified_counting_benchmark_for_mllm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UNICBench: UNIfied Counting Benchmark for MLLM
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 公开评估工具包  
 **领域**: 多模态基准 / MLLM评估  
 **关键词**: counting benchmark, multimodal LLM, image-text-audio, unified evaluation, stratified difficulty  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/unicbench_unified_counting_benchmark_for_mllm/](https://papernotes.org/CVPR2026/multimodal_vlm/unicbench_unified_counting_benchmark_for_mllm/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "标签传播"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/recommender/memrec_collaborative_memory-augmented_agentic_recommender_system/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/recommender/memrec_collaborative_memory-augmented_agentic_recommender_system/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MemRec: Collaborative Memory-Augmented Agentic Recommender System
 
 **会议**: ACL 2026  
 **arXiv**: [2601.08816](https://arxiv.org/abs/2601.08816)  
 **代码**: https://github.com/rutgerswiselab/memrec (有)  
 **领域**: 推荐系统 / LLM Agent / 协同过滤  
-**关键词**: 协同记忆, Agentic RS, 记忆图, 解耦架构, 标签传播
+**关键词**: 协同记忆, Agentic RS, 记忆图, 解耦架构, 标签传播  
+**网页版**: [https://papernotes.org/ACL2026/recommender/memrec_collaborative_memory-augmented_agentic_recommender_system/](https://papernotes.org/ACL2026/recommender/memrec_collaborative_memory-augmented_agentic_recommender_system/)  
 
 ## 一句话总结
 MemRec 用一个**轻量级 LLM 专门管理一张动态"协同记忆图"**（把多个 user 与 item 的语义记忆通过交互边相连），然后把蒸馏后的"协同记忆面（facets）"喂给重量级推理 LLM 做最终推荐；通过"Curate-then-Synthesize"压噪 + 异步 $O(1)$ 标签传播更新，在 4 个 benchmark 上 H@1 相对 SOTA i2Agent 提升 **+15% 到 +29%**，数据稀疏用户上更是相对 Vanilla LLM 提升 **+91.4%**。

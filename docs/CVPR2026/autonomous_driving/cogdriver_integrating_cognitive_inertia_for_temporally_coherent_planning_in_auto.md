@@ -13,13 +13,17 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/cogdriver_integrating_cognitive_inertia_for_temporally_coherent_planning_in_auto/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/cogdriver_integrating_cognitive_inertia_for_temporally_coherent_planning_in_auto/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CogDriver: Integrating Cognitive Inertia for Temporally Coherent Planning in Autonomous Driving
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_CogDriver_Integrating_Cognitive_Inertia_for_Temporally_Coherent_Planning_in_Autonomous_CVPR_2026_paper.html)  
 **代码**: 无（论文给出 Project link "CogDriver"，未公开具体仓库 URL，⚠️ 以原文为准）  
 **领域**: 自动驾驶 / 多模态VLM  
-**关键词**: 端到端规划, 认知惯性, 时序一致性, 视觉-语言-动作, 知识蒸馏
+**关键词**: 端到端规划, 认知惯性, 时序一致性, 视觉-语言-动作, 知识蒸馏  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/cogdriver_integrating_cognitive_inertia_for_temporally_coherent_planning_in_auto/](https://papernotes.org/CVPR2026/autonomous_driving/cogdriver_integrating_cognitive_inertia_for_temporally_coherent_planning_in_auto/)  
 
 ## 一句话总结
 CogDriver 把"认知惯性"（人类对意图的自然持续性）显式注入端到端驾驶系统：一边用多视角时空 MLLM 自动标注带连续叙事的 VLA 数据集，一边在 agent 里塞进一个稀疏时序记忆模块（TCM）维持稳定内部状态，使决策不再逐帧抖动；在 Bench2Drive 闭环 Driving Score 提升 22%、nuScenes L2 误差降低 21%，刷新 SOTA。

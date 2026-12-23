@@ -12,13 +12,17 @@ tags:
   - "伪标签可靠性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/self_supervised/beyond_distribution_estimation_simplex_anchored_structural_inference_towards_uni/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/beyond_distribution_estimation_simplex_anchored_structural_inference_towards_uni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Distribution Estimation: Simplex Anchored Structural Inference Towards Universal Semi-Supervised Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2605.07557](https://arxiv.org/abs/2605.07557)  
 **代码**: https://github.com/Yaxin-ML/SAGE  
 **领域**: 半监督学习 / 表示学习  
-**关键词**: 通用半监督学习, 等角紧框架, 图结构推断, 伪标签可靠性
+**关键词**: 通用半监督学习, 等角紧框架, 图结构推断, 伪标签可靠性  
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/beyond_distribution_estimation_simplex_anchored_structural_inference_towards_uni/](https://papernotes.org/ICML2026/self_supervised/beyond_distribution_estimation_simplex_anchored_structural_inference_towards_uni/)  
 
 ## 一句话总结
 本文提出 SAGE，把"估计未标注数据分布"换成"在表征空间做结构推断"，用 simplex ETF 几何锚 + 高阶图传播 + 分布无关可靠性加权三件套，在极端标签稀缺且未标注分布任意的 UniSSL 设定下取得平均 8.52% 的准确率提升。

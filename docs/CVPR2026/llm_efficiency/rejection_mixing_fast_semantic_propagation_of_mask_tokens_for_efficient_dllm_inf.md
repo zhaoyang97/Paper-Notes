@@ -13,13 +13,17 @@ tags:
   - "免训练加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_efficiency/rejection_mixing_fast_semantic_propagation_of_mask_tokens_for_efficient_dllm_inf/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_efficiency/rejection_mixing_fast_semantic_propagation_of_mask_tokens_for_efficient_dllm_inf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rejection Mixing: Fast Semantic Propagation of Mask Tokens for Efficient DLLM Inference
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ye_Rejection_Mixing_Fast_Semantic_Propagation_of_Mask_Tokens_for_Efficient_CVPR_2026_paper.html)  
 **代码**: https://github.com/Serpientw/ReMix-DLLM  
 **领域**: LLM效率 / 扩散语言模型 / 推理加速  
-**关键词**: 扩散语言模型, 并行解码, 组合矛盾, 连续中间态, 免训练加速
+**关键词**: 扩散语言模型, 并行解码, 组合矛盾, 连续中间态, 免训练加速  
+**网页版**: [https://papernotes.org/CVPR2026/llm_efficiency/rejection_mixing_fast_semantic_propagation_of_mask_tokens_for_efficient_dllm_inf/](https://papernotes.org/CVPR2026/llm_efficiency/rejection_mixing_fast_semantic_propagation_of_mask_tokens_for_efficient_dllm_inf/)  
 
 ## 一句话总结
 ReMix 在扩散语言模型（DLLM）的「掩码态→词元态」离散解码之间插入一个可迭代刷新的「连续混合态」，让并行解码的多个位置在落子前先在连续空间里互相协调、并用一条拒绝规则把不稳定的位置打回掩码重算，从而在不训练、不掉点的前提下把推理提速 2–8×，很多任务上准确率还反而上升。

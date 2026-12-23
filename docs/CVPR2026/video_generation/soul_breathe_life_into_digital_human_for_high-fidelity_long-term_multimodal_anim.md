@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/soul_breathe_life_into_digital_human_for_high-fidelity_long-term_multimodal_anim/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/soul_breathe_life_into_digital_human_for_high-fidelity_long-term_multimodal_anim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Soul: Breathe Life into Digital Human for High-fidelity Long-term Multimodal Animation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Soul_Breathe_Life_into_Digital_Human_for_High-fidelity_Long-term_Multimodal_CVPR_2026_paper.html)  
 **代码**: https://zhangzjn.github.io/projects/Soul/ （项目页）  
 **领域**: 视频生成  
-**关键词**: 数字人动画, 多模态驱动, 长时视频生成, 唇形同步, 扩散模型
+**关键词**: 数字人动画, 多模态驱动, 长时视频生成, 唇形同步, 扩散模型  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/soul_breathe_life_into_digital_human_for_high-fidelity_long-term_multimodal_anim/](https://papernotes.org/CVPR2026/video_generation/soul_breathe_life_into_digital_human_for_high-fidelity_long-term_multimodal_anim/)  
 
 ## 一句话总结
 Soul 用单张人像 + 文本 + 音频驱动，在 Wan2.2-5B 扩散视频骨干上注入音频注意力、配合「枢轴帧 + 片段重叠 + 阈值感知码本替换」三件套压住长时漂移，再用步数/CFG 蒸馏与轻量 eVAE 拿到 11.4× 加速，配套自建百万级 Soul-1M 数据集与 Soul-Bench，做到 1080P、最长四分钟、身份一致的高保真数字人动画。

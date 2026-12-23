@@ -12,13 +12,17 @@ tags:
   - "label-region correlation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/graph_learning/gkgnet_group_k-nearest_neighbor_based_graph_convolutional_network_for_multi-labe/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/graph_learning/gkgnet_group_k-nearest_neighbor_based_graph_convolutional_network_for_multi-labe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GKGNet: Group K-Nearest Neighbor Based Graph Convolutional Network for Multi-Label Image Recognition
 
 **会议**: ECCV2024  
 **arXiv**: [2308.14378](https://arxiv.org/abs/2308.14378)  
 **代码**: [jin-s13/GKGNet](https://github.com/jin-s13/GKGNet)  
 **领域**: 图学习  
-**关键词**: multi-label image recognition, graph convolutional network, group KNN, label-region correlation
+**关键词**: multi-label image recognition, graph convolutional network, group KNN, label-region correlation  
+**网页版**: [https://papernotes.org/ECCV2024/graph_learning/gkgnet_group_k-nearest_neighbor_based_graph_convolutional_network_for_multi-labe/](https://papernotes.org/ECCV2024/graph_learning/gkgnet_group_k-nearest_neighbor_based_graph_convolutional_network_for_multi-labe/)  
 
 ## 一句话总结
 

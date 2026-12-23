@@ -13,13 +13,17 @@ tags:
   - "Q-Former对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/eventdrive_event_cameras_for_vision-language_driving_intelligence/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/eventdrive_event_cameras_for_vision-language_driving_intelligence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EventDrive: Event Cameras for Vision-Language Driving Intelligence
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_EventDrive_Event_Cameras_for_Vision-Language_Driving_Intelligence_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 自动驾驶  
-**关键词**: 事件相机、视觉-语言驾驶、多模态benchmark、多尺度时域编码、Q-Former对齐
+**关键词**: 事件相机、视觉-语言驾驶、多模态benchmark、多尺度时域编码、Q-Former对齐  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/eventdrive_event_cameras_for_vision-language_driving_intelligence/](https://papernotes.org/CVPR2026/autonomous_driving/eventdrive_event_cameras_for_vision-language_driving_intelligence/)  
 
 ## 一句话总结
 EventDrive 构建了第一个把事件流 + RGB 帧 + 语言监督打通整条驾驶链（感知→理解→预测→规划，4 级 17 子任务，47 万样本）的 benchmark，并配套提出 EventDrive-VLM——用「多尺度体素化 + MoE 门控的动态时域编码器」和「Event Q-Former」把异步事件对齐进 LLM 语义空间，事件-帧融合后在所有任务族上全面超过纯帧 / 纯事件模型，规划 L2 误差从 4.54m 降到 3.66m。

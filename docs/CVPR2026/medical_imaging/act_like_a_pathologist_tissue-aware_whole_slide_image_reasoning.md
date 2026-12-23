@@ -13,13 +13,17 @@ tags:
   - "组织感知推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/act_like_a_pathologist_tissue-aware_whole_slide_image_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/act_like_a_pathologist_tissue-aware_whole_slide_image_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Act Like a Pathologist: Tissue-Aware Whole Slide Image Reasoning
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.00667](https://arxiv.org/abs/2603.00667)  
 **作者**: Wentao Huang 等 (Stony Brook University, Mayo Clinic, Harvard/MGH, Stanford)  
 **领域**: 医学图像 / 病理VQA  
-**关键词**: Whole Slide Image, 视觉问答, 信息瓶颈, Patch Selection, 组织感知推理
+**关键词**: Whole Slide Image, 视觉问答, 信息瓶颈, Patch Selection, 组织感知推理  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/act_like_a_pathologist_tissue-aware_whole_slide_image_reasoning/](https://papernotes.org/CVPR2026/medical_imaging/act_like_a_pathologist_tissue-aware_whole_slide_image_reasoning/)  
 
 ## 一句话总结
 

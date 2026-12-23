@@ -13,6 +13,9 @@ tags:
   - "离线A/B验证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/recommender/userarena_benchmarking_interactive_user_simulation_for_long-horizon_shopping_age/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/recommender/userarena_benchmarking_interactive_user_simulation_for_long-horizon_shopping_age/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UserArena: Benchmarking Interactive User Simulation for Long-Horizon Shopping Agents
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=E3oxNn1S47](https://openreview.net/forum?id=E3oxNn1S47)  
 **代码**: [https://github.com/RecGPT-Team/UserArena](https://github.com/RecGPT-Team/UserArena)  
 **领域**: 推荐系统  
-**关键词**: 推荐系统用户模拟, 智能体推荐, 长程交互基准, 在策略轨迹蒸馏, 离线A/B验证
+**关键词**: 推荐系统用户模拟, 智能体推荐, 长程交互基准, 在策略轨迹蒸馏, 离线A/B验证  
+**网页版**: [https://papernotes.org/ICLR2027/recommender/userarena_benchmarking_interactive_user_simulation_for_long-horizon_shopping_age/](https://papernotes.org/ICLR2027/recommender/userarena_benchmarking_interactive_user_simulation_for_long-horizon_shopping_age/)  
 
 ## 一句话总结
 本文构建了基于真实电商长程跨会话轨迹、支持五级保真度评测与线上 A/B 验证的交互式推荐用户模拟基准 UserArena，并提出在策略轨迹蒸馏（OPTD），利用轨迹级意图和逐 token 置信域约束为学生自生成前缀提供稠密教师监督，在单/跨会话保真度及线上排序策略效应复现上均取得最佳表现。

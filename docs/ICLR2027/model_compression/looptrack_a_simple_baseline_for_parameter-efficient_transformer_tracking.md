@@ -13,13 +13,17 @@ tags:
   - "轻量级架构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/model_compression/looptrack_a_simple_baseline_for_parameter-efficient_transformer_tracking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/looptrack_a_simple_baseline_for_parameter-efficient_transformer_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoopTrack: A Simple Baseline for Parameter-Efficient Transformer Tracking
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.33306](https://arxiv.org/abs/2609.33306)  
 **OpenReview**: [https://openreview.net/forum?id=IlRPpE9Npn](https://openreview.net/forum?id=IlRPpE9Npn)  
 **领域**: 模型压缩  
-**关键词**: 参数高效跟踪、循环 Transformer、权重共享、视觉目标跟踪、轻量级架构
+**关键词**: 参数高效跟踪、循环 Transformer、权重共享、视觉目标跟踪、轻量级架构  
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/looptrack_a_simple_baseline_for_parameter-efficient_transformer_tracking/](https://papernotes.org/ICLR2027/model_compression/looptrack_a_simple_baseline_for_parameter-efficient_transformer_tracking/)  
 
 ## 一句话总结
 本文提出无需教师蒸馏的参数高效 Transformer 跟踪框架 LoopTrack，通过循环复用少量共享参数的 Transformer 块，并结合目标感知循环（TAL）与门控目标记忆（GTM），在仅 6.4M 参数下于 LaSOT 取得 69.3% SUC（单块 3.4M 变体达 66.2% SUC），全面超越同等甚至更大参数规模的轻量级跟踪器。

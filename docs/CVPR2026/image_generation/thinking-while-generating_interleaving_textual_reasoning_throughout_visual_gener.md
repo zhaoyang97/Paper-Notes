@@ -13,13 +13,17 @@ tags:
   - "on-the-fly 反思"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/thinking-while-generating_interleaving_textual_reasoning_throughout_visual_gener/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/thinking-while-generating_interleaving_textual_reasoning_throughout_visual_gener/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thinking-while-Generating: Interleaving Textual Reasoning throughout Visual Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_Thinking-while-Generating_Interleaving_Textual_Reasoning_throughout_Visual_Generation_CVPR_2026_paper.html)  
 **代码**: https://github.com/ZiyuGuo99/Thinking-while-Generating  
 **领域**: 图像生成 / 多模态生成  
-**关键词**: 交错推理, 文生图, 统一多模态模型, GRPO, on-the-fly 反思
+**关键词**: 交错推理, 文生图, 统一多模态模型, GRPO, on-the-fly 反思  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/thinking-while-generating_interleaving_textual_reasoning_throughout_visual_gener/](https://papernotes.org/CVPR2026/image_generation/thinking-while-generating_interleaving_textual_reasoning_throughout_visual_gener/)  
 
 ## 一句话总结
 本文提出 TWIG（Thinking-while-Generating），第一个让文本推理"边生成边介入"的文生图框架——在自回归图像生成的过程中按区域插入文本思考，既为下一块画面提供局部指引、又对刚画完的区域打分纠错，并用 zero-shot / SFT / RL 三条路线验证；在 Janus-Pro-7B 上把 T2I-CompBench 的颜色绑定从 63.6 提到 82.5。

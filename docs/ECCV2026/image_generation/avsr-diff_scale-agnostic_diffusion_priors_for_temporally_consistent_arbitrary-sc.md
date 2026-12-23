@@ -13,13 +13,17 @@ tags:
   - "隐式神经表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/avsr-diff_scale-agnostic_diffusion_priors_for_temporally_consistent_arbitrary-sc/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/avsr-diff_scale-agnostic_diffusion_priors_for_temporally_consistent_arbitrary-sc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AVSR-Diff: Scale-Agnostic Diffusion Priors for Temporally Consistent Arbitrary-Scale Video Super-Resolution
 
 **会议**: ECCV 2026  
 **arXiv**: [2607.00987](https://arxiv.org/abs/2607.00987)  
 **代码**: 无（项目页: [https://kaist-viclab.github.io/AVSR-Diff/](https://kaist-viclab.github.io/AVSR-Diff/)）  
 **领域**: 扩散模型 / 视频超分  
-**关键词**: 视频超分辨率, 扩散模型, 任意尺度, 时序一致性, 隐式神经表示
+**关键词**: 视频超分辨率, 扩散模型, 任意尺度, 时序一致性, 隐式神经表示  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/avsr-diff_scale-agnostic_diffusion_priors_for_temporally_consistent_arbitrary-sc/](https://papernotes.org/ECCV2026/image_generation/avsr-diff_scale-agnostic_diffusion_priors_for_temporally_consistent_arbitrary-sc/)  
 
 ## 一句话总结
 提出 AVSR-Diff，将扩散模型的尺度无关潜在去噪与连续坐标解码解耦，通过 TGFR 模块做跨帧特征对齐抑制 flickering、SAFR 模块做傅里叶域尺度自适应频率调制，在任意尺度 VSR 上首次同时实现强生成质量与稳定时序一致性，且计算开销不随输出分辨率增长。

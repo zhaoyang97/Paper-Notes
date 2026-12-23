@@ -13,13 +13,17 @@ tags:
   - "Final-Model-Only"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_pretraining/final-model-only_data_attribution_with_a_unifying_view_of_gradient-based_methods/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/final-model-only_data_attribution_with_a_unifying_view_of_gradient-based_methods/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Final-Model-Only Data Attribution with a Unifying View of Gradient-Based Methods
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2412.03906](https://arxiv.org/abs/2412.03906)  
 **代码**: [IBM/fimoda](https://github.com/IBM/fimoda)  
 **领域**: LLM预训练  
-**关键词**: 训练数据归因, 影响函数, 梯度方法, Further Training, Final-Model-Only
+**关键词**: 训练数据归因, 影响函数, 梯度方法, Further Training, Final-Model-Only  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/final-model-only_data_attribution_with_a_unifying_view_of_gradient-based_methods/](https://papernotes.org/NeurIPS2025/llm_pretraining/final-model-only_data_attribution_with_a_unifying_view_of_gradient-based_methods/)  
 
 ## 一句话总结
 明确提出"仅有最终模型"(FiMO)的训练数据归因设定，将问题从"贡献度"重构为"敏感性"度量，提出 further training 作为金标准，并统一推导出多种梯度方法（Grad-Dot、影响函数、TRAK、DataInf 等）均为 further training 的不同阶近似。

@@ -13,6 +13,9 @@ tags:
   - "推理时干预"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/interpretability/scope_intrinsic_semantic_space_control_for_mitigating_copyright_infringement_in_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/scope_intrinsic_semantic_space_control_for_mitigating_copyright_infringement_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCoPe: Intrinsic Semantic Space Control for Mitigating Copyright Infringement in LLMs
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 可解释性  
 **关键词**: 版权保护, 稀疏自编码器(SAE), 语义子空间, 特征钳制, 推理时干预  
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/scope_intrinsic_semantic_space_control_for_mitigating_copyright_infringement_in_/](https://papernotes.org/AAAI2026/interpretability/scope_intrinsic_semantic_space_control_for_mitigating_copyright_infringement_in_/)  
 
 ## 一句话总结
 将LLM版权侵权缓解问题重新定义为内在语义空间控制，利用稀疏自编码器(SAE)将隐状态映射到高维稀疏空间，识别版权敏感子空间并在解码时钳制其激活，无需外部过滤器或参数更新即可有效减少版权内容复制，同时保持模型通用能力。

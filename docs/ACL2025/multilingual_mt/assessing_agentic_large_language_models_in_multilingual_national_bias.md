@@ -14,6 +14,9 @@ tags:
   - "公平性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/assessing_agentic_large_language_models_in_multilingual_national_bias/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/assessing_agentic_large_language_models_in_multilingual_national_bias/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 7 Points to Tsinghua but 10 Points to 清华? Assessing Agentic Large Language Models in Multilingual National Bias
 
 **会议**: ACL 2025 Findings  
@@ -21,6 +24,7 @@ tags:
 **代码**: [GitHub](https://github.com/yiyunya/assess_agentic_national_bias)  
 **领域**: 多语言翻译  
 **关键词**: 多语言偏见, 国籍偏见, LLM Agent, 决策推理, Chain-of-Thought, 公平性  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/assessing_agentic_large_language_models_in_multilingual_national_bias/](https://papernotes.org/ACL2025/multilingual_mt/assessing_agentic_large_language_models_in_multilingual_national_bias/)  
 
 ## 一句话总结
 首次系统研究LLM作为多语言智能建议agent在推理型决策任务中的国籍偏见，通过大学申请/旅行/搬迁三类场景+Thurstone比较法量化GPT-3.5/GPT-4/Claude Sonnet在6种语言下的评分偏差，发现"本地语言偏见"（local language bias）普遍存在，且CoT推理在非英语语言中反而加剧偏见。

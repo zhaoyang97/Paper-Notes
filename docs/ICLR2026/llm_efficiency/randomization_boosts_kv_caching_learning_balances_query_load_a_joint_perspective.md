@@ -13,6 +13,9 @@ tags:
   - "竞争比分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/randomization_boosts_kv_caching_learning_balances_query_load_a_joint_perspective/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/randomization_boosts_kv_caching_learning_balances_query_load_a_joint_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Randomization Boosts KV Caching, Learning Balances Query Load: A Joint Perspective
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/fzwark/KVRouting)  
 **领域**: LLM Serving / KV Cache / Load Balancing  
 **关键词**: KV缓存淘汰策略, 随机化算法, 负载均衡路由, 多LLM服务, 竞争比分析  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/randomization_boosts_kv_caching_learning_balances_query_load_a_joint_perspective/](https://papernotes.org/ICLR2026/llm_efficiency/randomization_boosts_kv_caching_learning_balances_query_load_a_joint_perspective/)  
 
 ## 一句话总结
 提出首个KV缓存感知负载均衡统一数学模型，设计随机化叶节点淘汰算法RLT(O(log n)竞争比)和基于学习的贪心路由LBGR，在多LLM服务场景下将延迟降低最高11.96×、TTFT降低14.06×。

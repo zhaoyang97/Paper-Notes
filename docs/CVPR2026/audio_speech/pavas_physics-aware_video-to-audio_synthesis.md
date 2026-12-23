@@ -13,13 +13,17 @@ tags:
   - "质量与速度估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/audio_speech/pavas_physics-aware_video-to-audio_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/audio_speech/pavas_physics-aware_video-to-audio_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PAVAS: Physics-Aware Video-to-Audio Synthesis
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hyun-Bin_PAVAS_Physics-Aware_Video-to-Audio_Synthesis_CVPR_2026_paper.html)  
 **代码**: 项目页 https://physics-aware-video-to-audio-synthesis.github.io  
 **领域**: 音频生成 / 扩散模型 / 多模态  
-**关键词**: 视频转音频, 物理感知, 潜在扩散, FiLM 调制, 质量与速度估计
+**关键词**: 视频转音频, 物理感知, 潜在扩散, FiLM 调制, 质量与速度估计  
+**网页版**: [https://papernotes.org/CVPR2026/audio_speech/pavas_physics-aware_video-to-audio_synthesis/](https://papernotes.org/CVPR2026/audio_speech/pavas_physics-aware_video-to-audio_synthesis/)  
 
 ## 一句话总结
 PAVAS 在潜在扩散的视频转音频（V2A）框架里显式注入「物体级质量 + 速度」两个物理量：用 VLM 估质量、用分割 + 动态三维重建估速度，再通过一个零初始化残差的 Phy-Adapter 把这些物理线索灌进扩散 Transformer，让生成的声音强度/衰减真正随物理动力学变化，并在自建的 VGG-Impact 基准上把物理一致性（APCC-∆）从 0.5+ 降到 0.378。

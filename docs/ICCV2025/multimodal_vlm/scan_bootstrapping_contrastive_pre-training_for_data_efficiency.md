@@ -7,6 +7,9 @@ tags:
   - "多模态VLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/scan_bootstrapping_contrastive_pre-training_for_data_efficiency/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/scan_bootstrapping_contrastive_pre-training_for_data_efficiency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCAN: Bootstrapping Contrastive Pre-training for Data Efficiency
 
 ## 元信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: [https://github.com/guoyang9/SCAN](https://github.com/guoyang9/SCAN)
 - **领域**: 多模态VLM
 - **关键词**: 对比预训练, 数据效率, 数据集剪枝, 动态稀疏训练, CLIP, MoCo
+- **网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/scan_bootstrapping_contrastive_pre-training_for_data_efficiency/](https://papernotes.org/ICCV2025/multimodal_vlm/scan_bootstrapping_contrastive_pre-training_for_data_efficiency/)
 
 ## 一句话总结
 

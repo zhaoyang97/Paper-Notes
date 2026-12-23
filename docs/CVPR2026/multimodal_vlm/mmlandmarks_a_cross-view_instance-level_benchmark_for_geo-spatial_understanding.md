@@ -13,13 +13,17 @@ tags:
   - "地理定位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/mmlandmarks_a_cross-view_instance-level_benchmark_for_geo-spatial_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/mmlandmarks_a_cross-view_instance-level_benchmark_for_geo-spatial_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMLandmarks: a Cross-View Instance-Level Benchmark for Geo-Spatial Understanding
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.17492](https://arxiv.org/abs/2512.17492)  
 **代码**: https://mmlandmarks.compute.dtu.dk (项目主页)  
 **领域**: 多模态VLM / 遥感地理空间 / 跨视角检索 / 基准数据集  
-**关键词**: 地理空间理解, 跨视角检索, 实例级基准, 多模态对齐, 地理定位
+**关键词**: 地理空间理解, 跨视角检索, 实例级基准, 多模态对齐, 地理定位  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/mmlandmarks_a_cross-view_instance-level_benchmark_for_geo-spatial_understanding/](https://papernotes.org/CVPR2026/multimodal_vlm/mmlandmarks_a_cross-view_instance-level_benchmark_for_geo-spatial_understanding/)  
 
 ## 一句话总结
 MMLandmarks 构建了首个在「地面图 / 航拍图 / 文本 / GPS」四模态间做到**逐地标一一对应**的大规模实例级地理空间基准（美国 18,557 个地标、32.9 万地面图 + 19.7 万航拍图），并证明现有专用模型和通用基础模型都解不好它，再用一个 CLIP 风格的简单四模态对比学习 baseline（MMCLIP）说明「在这种数据上训练能一套模型横扫多任务」。

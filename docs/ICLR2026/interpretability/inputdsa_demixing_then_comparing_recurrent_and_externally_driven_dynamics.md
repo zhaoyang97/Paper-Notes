@@ -16,6 +16,9 @@ tags:
   - "神经数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/inputdsa_demixing_then_comparing_recurrent_and_externally_driven_dynamics/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/inputdsa_demixing_then_comparing_recurrent_and_externally_driven_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InputDSA: Demixing, then comparing recurrent and externally driven dynamics
 
 **会议**: ICLR 2026  
@@ -23,6 +26,7 @@ tags:
 **代码**: 待确认  
 **领域**: 神经动力学 / 表示与动力学相似性  
 **关键词**: 动力学相似性, DSA, Koopman, DMDc, 子空间辨识, 输入驱动动力学, RNN, 神经数据  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/inputdsa_demixing_then_comparing_recurrent_and_externally_driven_dynamics/](https://papernotes.org/ICLR2026/interpretability/inputdsa_demixing_then_comparing_recurrent_and_externally_driven_dynamics/)  
 
 ## 一句话总结
 把"比较两个动力系统是否相似"的 DSA 方法从自治系统扩展到受外部输入驱动的非自治系统，用带控制的子空间动态模态分解（SubspaceDMDc）同时估计内禀算子 $A$ 与输入算子 $B$，从而能在部分观测、含噪、甚至只有代理输入的情况下分别比较"内禀动力学"和"输入驱动动力学"。

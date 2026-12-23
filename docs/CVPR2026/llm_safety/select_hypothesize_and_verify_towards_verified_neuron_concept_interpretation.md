@@ -13,13 +13,17 @@ tags:
   - "闭环验证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/select_hypothesize_and_verify_towards_verified_neuron_concept_interpretation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/select_hypothesize_and_verify_towards_verified_neuron_concept_interpretation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Select, Hypothesize and Verify: Towards Verified Neuron Concept Interpretation
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.24953](https://arxiv.org/abs/2603.24953)  
 **代码**: 无  
 **领域**: LLM安全  
-**关键词**: 神经元解释, 概念验证, 可解释AI, 神经元功能分析, 闭环验证
+**关键词**: 神经元解释, 概念验证, 可解释AI, 神经元功能分析, 闭环验证  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/select_hypothesize_and_verify_towards_verified_neuron_concept_interpretation/](https://papernotes.org/CVPR2026/llm_safety/select_hypothesize_and_verify_towards_verified_neuron_concept_interpretation/)  
 
 ## 一句话总结
 

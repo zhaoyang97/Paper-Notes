@@ -13,13 +13,17 @@ tags:
   - "多模态任务"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/symbolic_representation_for_any-to-any_generative_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/symbolic_representation_for_any-to-any_generative_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Symbolic Representation for Any-to-Any Generative Tasks
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.17261](https://arxiv.org/abs/2504.17261)  
 **代码**: [https://github.com/Jiaqi-Chen-00/Any-2-Any](https://github.com/Jiaqi-Chen-00/Any-2-Any)  
 **领域**: 图像生成  
-**关键词**: 符号表示, 任意模态生成, 工作流合成, 免训练, 多模态任务
+**关键词**: 符号表示, 任意模态生成, 工作流合成, 免训练, 多模态任务  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/symbolic_representation_for_any-to-any_generative_tasks/](https://papernotes.org/CVPR2025/image_generation/symbolic_representation_for_any-to-any_generative_tasks/)  
 
 ## 一句话总结
 

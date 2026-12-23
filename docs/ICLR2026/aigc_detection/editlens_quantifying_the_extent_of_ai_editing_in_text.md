@@ -13,13 +13,17 @@ tags:
   - "内容审核"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/aigc_detection/editlens_quantifying_the_extent_of_ai_editing_in_text/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/editlens_quantifying_the_extent_of_ai_editing_in_text/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EditLens: Quantifying the Extent of AI Editing in Text
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=gOkitaPCfZ](https://openreview.net/forum?id=gOkitaPCfZ)  
 **代码**: https://github.com/pangramlabs/EditLens  
 **领域**: AIGC检测 / AI文本检测 / 作者归属  
-**关键词**: AI编辑检测, 混合作者归属, 相似度监督, 回归检测, 内容审核
+**关键词**: AI编辑检测, 混合作者归属, 相似度监督, 回归检测, 内容审核  
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/editlens_quantifying_the_extent_of_ai_editing_in_text/](https://papernotes.org/ICLR2026/aigc_detection/editlens_quantifying_the_extent_of_ai_editing_in_text/)  
 
 ## 一句话总结
 EditLens 不再把文本二分为"纯人写/纯 AI 生成"，而是用轻量相似度指标（余弦距离、soft n-grams）作为中间监督，微调一个回归模型来连续地预测"这段文本被 AI 改了多少"，在二分类（F1=95.6%）和三分类（macro-F1=90.4%）上都刷到 SOTA。

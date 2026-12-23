@@ -14,13 +14,17 @@ tags:
   - "超高分辨率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/efficient_all-pairs_correlation_volume_sampling_for_optical_flow_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/efficient_all-pairs_correlation_volume_sampling_for_optical_flow_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient All-Pairs Correlation Volume Sampling for Optical Flow Estimation
 
 **会议**: CVPR 2026  
 **arXiv**: [2505.16942](https://arxiv.org/abs/2505.16942)  
 **代码**: 未在正文给出（DisneyResearch｜Studios + ETH Zürich）  
 **领域**: 视频理解 / 光流估计 / 算子加速  
-**关键词**: 光流估计, RAFT, 相关体, 块稀疏, CUDA kernel, 超高分辨率
+**关键词**: 光流估计, RAFT, 相关体, 块稀疏, CUDA kernel, 超高分辨率  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/efficient_all-pairs_correlation_volume_sampling_for_optical_flow_estimation/](https://papernotes.org/CVPR2026/video_understanding/efficient_all-pairs_correlation_volume_sampling_for_optical_flow_estimation/)  
 
 ## 一句话总结
 针对 RAFT 系光流方法里「全配对相关体采样」在高分辨率下要么显存爆炸、要么算得慢的两难，本文从「实际只采样了 1.6% 的相关体」这一观察出发，设计了一个**块稀疏 + patch-major 布局 + 融合 CUDA kernel** 的采样算子：在数学上**逐位精确复刻** RAFT 的采样定义，却把时空复杂度从平方降到线性 $\mathcal{O}(n)$，端到端推理最多省 63–67% 时间，并在自建 8K 数据集上拿到精度-速度 Pareto 前沿的 SOTA。

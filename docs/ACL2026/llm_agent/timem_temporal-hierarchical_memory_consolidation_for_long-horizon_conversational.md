@@ -13,13 +13,17 @@ tags:
   - "个性化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/timem_temporal-hierarchical_memory_consolidation_for_long-horizon_conversational/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/timem_temporal-hierarchical_memory_consolidation_for_long-horizon_conversational/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TiMem: Temporal-Hierarchical Memory Consolidation for Long-Horizon Conversational Agents
 
 **会议**: ACL2026 Findings  
 **arXiv**: [2601.02845](https://arxiv.org/abs/2601.02845)  
 **代码**: https://github.com/TiMEM-AI/timem  
 **领域**: LLM效率 / 长期记忆 / 会话智能体  
-**关键词**: 时序层次记忆, 长对话智能体, 记忆压缩, 自适应检索, 个性化
+**关键词**: 时序层次记忆, 长对话智能体, 记忆压缩, 自适应检索, 个性化  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/timem_temporal-hierarchical_memory_consolidation_for_long-horizon_conversational/](https://papernotes.org/ACL2026/llm_agent/timem_temporal-hierarchical_memory_consolidation_for_long-horizon_conversational/)  
 
 ## 一句话总结
 TiMem 将长程对话记忆组织成显式时间包含的五层 Temporal Memory Tree，并用复杂度感知检索在细粒度事实和高层 persona 之间动态取舍，在 LoCoMo 和 LongMemEval-S 上同时提升准确率并显著减少召回上下文长度。

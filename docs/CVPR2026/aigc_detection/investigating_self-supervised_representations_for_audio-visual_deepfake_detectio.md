@@ -13,13 +13,17 @@ tags:
   - "可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/aigc_detection/investigating_self-supervised_representations_for_audio-visual_deepfake_detectio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/aigc_detection/investigating_self-supervised_representations_for_audio-visual_deepfake_detectio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Investigating Self-Supervised Representations for Audio-Visual Deepfake Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Boldisor_Investigating_Self-Supervised_Representations_for_Audio-Visual_Deepfake_Detection_CVPR_2026_paper.html)  
 **代码**: https://bit-ml.github.io/ssr-dfd （项目主页）  
 **领域**: AIGC 检测 / 音视频深度伪造 / 自监督表征  
-**关键词**: 深度伪造检测、自监督表征、线性探针、异常检测、可解释性
+**关键词**: 深度伪造检测、自监督表征、线性探针、异常检测、可解释性  
+**网页版**: [https://papernotes.org/CVPR2026/aigc_detection/investigating_self-supervised_representations_for_audio-visual_deepfake_detectio/](https://papernotes.org/CVPR2026/aigc_detection/investigating_self-supervised_representations_for_audio-visual_deepfake_detectio/)  
 
 ## 一句话总结
 这是一篇系统性"调查"论文：作者把 12 个现成的自监督编码器（音频、视觉、音视频）冻结，只在上面训一层线性探针，从「检测有效性、可解释性、跨模态互补性」三个维度横向评测它们做音视频深度伪造检测的能力，发现"音频信息驱动"的表征泛化最好（BRAVEn 的视觉编码器拿到 SOTA），而真实世界数据的难点来自数据集本身的内在难度而非特征抓了浅层捷径。

@@ -15,13 +15,17 @@ tags:
   - "交叉注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/computational_biology/spacrd_multimodal_deep_fusion_of_histology_and_spatial_transcriptomics_for_cance/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/computational_biology/spacrd_multimodal_deep_fusion_of_histology_and_spatial_transcriptomics_for_cance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpaCRD: Multimodal Deep Fusion of Histology and Spatial Transcriptomics for Cancer Region Detection
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2603.06186](https://arxiv.org/abs/2603.06186)  
 **代码**: [github.com/wenwenmin/SpaCRD](https://github.com/wenwenmin/SpaCRD)  
 **领域**: 计算生物  
-**关键词**: 癌症区域检测, 空间转录组学, 组织学图像, 多模态融合, 迁移学习, 变分自编码器, 交叉注意力
+**关键词**: 癌症区域检测, 空间转录组学, 组织学图像, 多模态融合, 迁移学习, 变分自编码器, 交叉注意力  
+**网页版**: [https://papernotes.org/AAAI2026/computational_biology/spacrd_multimodal_deep_fusion_of_histology_and_spatial_transcriptomics_for_cance/](https://papernotes.org/AAAI2026/computational_biology/spacrd_multimodal_deep_fusion_of_histology_and_spatial_transcriptomics_for_cance/)  
 
 ## 一句话总结
 提出 SpaCRD，一个基于迁移学习的多模态深度融合框架，通过类别正则化变分重建引导的双向交叉注意力融合网络（VRBCA），将组织学图像与空间转录组学数据深度整合，在 23 个配对数据集上跨样本、跨平台/批次实现了癌症组织区域（CTR）检测的 SOTA 性能。

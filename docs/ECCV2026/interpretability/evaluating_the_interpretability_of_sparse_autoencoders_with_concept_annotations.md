@@ -13,13 +13,17 @@ tags:
   - "特征解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/interpretability/evaluating_the_interpretability_of_sparse_autoencoders_with_concept_annotations/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/interpretability/evaluating_the_interpretability_of_sparse_autoencoders_with_concept_annotations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating the Interpretability of Sparse Autoencoders with Concept Annotations
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.24716](https://arxiv.org/abs/2606.24716)  
 **代码**: [https://github.com/JonasKlotz/sae-concept-eval](https://github.com/JonasKlotz/sae-concept-eval) (有)  
 **领域**: 可解释性 / 自监督表示学习  
-**关键词**: 稀疏自编码器, 可解释性评估, 概念匹配, 因果验证, 特征解耦
+**关键词**: 稀疏自编码器, 可解释性评估, 概念匹配, 因果验证, 特征解耦  
+**网页版**: [https://papernotes.org/ECCV2026/interpretability/evaluating_the_interpretability_of_sparse_autoencoders_with_concept_annotations/](https://papernotes.org/ECCV2026/interpretability/evaluating_the_interpretability_of_sparse_autoencoders_with_concept_annotations/)  
 
 ## 一句话总结
 本文提出一套基于人类概念标注的 SAE 可解释性评估框架，包含支持多对一匹配的 FBMP 算法和基于目标属性扰动的 TAPAScore 因果验证指标，并构建了 synCUB/synCOCO 两个合成扰动数据集；实验表明现有自动评估指标（FMS、MS、CKNNA）无法通过健全性检验，而本文的匹配指标和 TAPAScore 能可靠区分训练/未训练 SAE，且过完备度增加反而会降低扰动对齐质量。

@@ -13,13 +13,17 @@ tags:
   - "物理渲染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/fracture-gs_dynamic_fracture_simulation_with_physics-integrated_gaussian_splatti/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/fracture-gs_dynamic_fracture_simulation_with_physics-integrated_gaussian_splatti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fracture-GS: Dynamic Fracture Simulation with Physics-Integrated Gaussian Splatting
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zcAwK50ft0](https://openreview.net/forum?id=zcAwK50ft0)  
 **代码**: 待确认  
 **领域**: 重建与渲染  
-**关键词**: 高斯泼溅, 物质点法, 动态断裂, 碰撞仿真, 物理渲染
+**关键词**: 高斯泼溅, 物质点法, 动态断裂, 碰撞仿真, 物理渲染  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/fracture-gs_dynamic_fracture_simulation_with_physics-integrated_gaussian_splatti/](https://papernotes.org/ICLR2026/3d_reconstruction/fracture-gs_dynamic_fracture_simulation_with_physics-integrated_gaussian_splatti/)  
 
 ## 一句话总结
 Fracture-GS 把"增强版碰撞物质点法 (Collision-MPM)"和"断裂感知的 3D 高斯连续体表示"统一进一条从多视角图像到渲染的管线，专门处理极端机械碰撞下的脆性断裂——既用动量守恒的界面力消除碎块之间的非物理粘连，又用 MVEE 高斯重建填补断裂界面的渲染空洞，在 PSNR/LPIPS/FID 和人评断裂保真度上都明显超过 PhysGaussian、GIC。

@@ -13,13 +13,17 @@ tags:
   - "工业部署"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/filter-and-refine_a_mllm_based_cascade_system_for_industrial-scale_video_content/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/filter-and-refine_a_mllm_based_cascade_system_for_industrial-scale_video_content/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Filter-And-Refine: A MLLM Based Cascade System for Industrial-Scale Video Content Moderation
 
 **会议**: ACL 2025  
 **arXiv**: [2507.17204](https://arxiv.org/abs/2507.17204)  
 **代码**: 无  
 **领域**: Multimodal VLM / 内容审核  
-**关键词**: MLLM, 内容审核, 级联系统, 视频分类, 工业部署
+**关键词**: MLLM, 内容审核, 级联系统, 视频分类, 工业部署  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/filter-and-refine_a_mllm_based_cascade_system_for_industrial-scale_video_content/](https://papernotes.org/ACL2025/multimodal_vlm/filter-and-refine_a_mllm_based_cascade_system_for_industrial-scale_video_content/)  
 
 ## 一句话总结
 TikTok提出一种基于MLLM的两阶段级联内容审核系统（Router-Ranker），通过轻量级嵌入检索路由器过滤97.5%的合规流量，仅将高风险视频送入微调后的LLaVA进行精细分类，F1提升66.5%的同时部署成本降至直接全量部署的1.5%。

@@ -13,13 +13,17 @@ tags:
   - "无奖励预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/probing_in_the_dark_state_entropy_maximization_for_pomdps/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/probing_in_the_dark_state_entropy_maximization_for_pomdps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probing in the Dark: State Entropy Maximization for POMDPs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kxzYGDL4fY](https://openreview.net/forum?id=kxzYGDL4fY)  
 **代码**: [https://github.com/JonathanAshlag/LatEnt](https://github.com/JonathanAshlag/LatEnt)  
 **领域**: 强化学习 / 无监督预训练 / POMDP  
-**关键词**: 最大状态熵, 部分可观测, 信息状态, 预测式潜变量, 无奖励预训练
+**关键词**: 最大状态熵, 部分可观测, 信息状态, 预测式潜变量, 无奖励预训练  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/probing_in_the_dark_state_entropy_maximization_for_pomdps/](https://papernotes.org/ICLR2026/reinforcement_learning/probing_in_the_dark_state_entropy_maximization_for_pomdps/)  
 
 ## 一句话总结
 针对"看不到真实状态就无法最大化状态熵"的 POMDP 难题，本文提出最大化一个**可预测潜变量（predictive latent）的熵**作为代理目标，并给出可同时学习潜变量动力学模型与策略的 LatEnt 算法，在自建的 PROBE 基准上诱导出接近"上帝视角"的真实状态熵，使下游 PPO 微调能解决从零训练根本学不会的稀疏奖励任务。

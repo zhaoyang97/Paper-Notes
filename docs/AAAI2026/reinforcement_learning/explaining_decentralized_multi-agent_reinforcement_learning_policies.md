@@ -13,13 +13,17 @@ tags:
   - "策略摘要"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/reinforcement_learning/explaining_decentralized_multi-agent_reinforcement_learning_policies/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/explaining_decentralized_multi-agent_reinforcement_learning_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explaining Decentralized Multi-Agent Reinforcement Learning Policies
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.10409](https://arxiv.org/abs/2511.10409)  
 **代码**: 无  
 **领域**: 强化学习  
-**关键词**: 可解释AI, 多智能体强化学习, 去中心化策略, Hasse图, 策略摘要
+**关键词**: 可解释AI, 多智能体强化学习, 去中心化策略, Hasse图, 策略摘要  
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/explaining_decentralized_multi-agent_reinforcement_learning_policies/](https://papernotes.org/AAAI2026/reinforcement_learning/explaining_decentralized_multi-agent_reinforcement_learning_policies/)  
 
 ## 一句话总结
 

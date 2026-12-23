@@ -13,13 +13,17 @@ tags:
   - "遗憾界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/learning_to_play_multi-follower_bayesian_stackelberg_games/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/learning_to_play_multi-follower_bayesian_stackelberg_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Play Multi-Follower Bayesian Stackelberg Games
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.01387](https://arxiv.org/abs/2510.01387)  
 **代码**: 无  
 **领域**: 博弈论/在线学习  
-**关键词**: Stackelberg博弈, 贝叶斯博弈, 在线学习, 最佳响应区域, 遗憾界
+**关键词**: Stackelberg博弈, 贝叶斯博弈, 在线学习, 最佳响应区域, 遗憾界  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/learning_to_play_multi-follower_bayesian_stackelberg_games/](https://papernotes.org/ICLR2026/reinforcement_learning/learning_to_play_multi-follower_bayesian_stackelberg_games/)  
 
 ## 一句话总结
 

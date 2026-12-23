@@ -13,13 +13,17 @@ tags:
   - "临床预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/time_series/ctpd_cross-modal_temporal_pattern_discovery_for_enhanced_multimodal_electronic_h/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/time_series/ctpd_cross-modal_temporal_pattern_discovery_for_enhanced_multimodal_electronic_h/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CTPD: Cross-Modal Temporal Pattern Discovery for Enhanced Multimodal Electronic Health Records Analysis
 
 **会议**: ACL 2025  
 **arXiv**: [2411.00696](https://arxiv.org/abs/2411.00696)  
 **代码**: [https://github.com/HKU-MedAI/CTPD](https://github.com/HKU-MedAI/CTPD)  
 **领域**: 医学信息 / 时间序列  
-**关键词**: 电子健康记录, 跨模态时序模式, Slot Attention, 对比学习, 临床预测
+**关键词**: 电子健康记录, 跨模态时序模式, Slot Attention, 对比学习, 临床预测  
+**网页版**: [https://papernotes.org/ACL2025/time_series/ctpd_cross-modal_temporal_pattern_discovery_for_enhanced_multimodal_electronic_h/](https://papernotes.org/ACL2025/time_series/ctpd_cross-modal_temporal_pattern_discovery_for_enhanced_multimodal_electronic_h/)  
 
 ## 一句话总结
 提出 CTPD 框架，利用 Slot Attention 从多模态 EHR 数据（不规则时间序列+临床笔记）中发现跨模态共享的时序原型模式，通过 TP-NCE 对比损失对齐两模态的时序语义，在 MIMIC-III 的死亡率预测和表型分类任务上取得 SOTA。

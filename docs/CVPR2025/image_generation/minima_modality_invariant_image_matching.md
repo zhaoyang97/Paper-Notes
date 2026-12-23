@@ -13,13 +13,17 @@ tags:
   - "特征匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/minima_modality_invariant_image_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/minima_modality_invariant_image_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MINIMA: Modality Invariant Image Matching
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.19412](https://arxiv.org/abs/2412.19412)  
 **代码**: [https://github.com/LSXI7/MINIMA](https://github.com/LSXI7/MINIMA)  
 **领域**: 图像匹配 / 多模态感知  
-**关键词**: 跨模态图像匹配, 数据引擎, 合成数据, 模态不变, 特征匹配
+**关键词**: 跨模态图像匹配, 数据引擎, 合成数据, 模态不变, 特征匹配  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/minima_modality_invariant_image_matching/](https://papernotes.org/CVPR2025/image_generation/minima_modality_invariant_image_matching/)  
 
 ## 一句话总结
 MINIMA 提出了一个统一的跨模态图像匹配框架，通过设计数据引擎从廉价的 RGB 图像对中生成多模态合成数据集 MD-syn（480M 对），使任何现有匹配管线仅需微调即可获得跨模态匹配能力，在 19 种跨模态场景下显著超越模态特定方法。

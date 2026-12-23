@@ -13,13 +13,17 @@ tags:
   - "CogVideoX"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/video_generation/force_prompting_video_generation_models_can_learn_and_generalize_physics-based_c/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_generation/force_prompting_video_generation_models_can_learn_and_generalize_physics-based_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Force Prompting: Video Generation Models Can Learn and Generalize Physics-based Control Signals
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.19386](https://arxiv.org/abs/2505.19386)  
 **代码**: [force-prompting.github.io](https://force-prompting.github.io/)（数据集+代码+模型权重全开源）  
 **领域**: 视频生成 / 物理可控生成 / 世界模型  
-**关键词**: force prompting, video generation, physics control, sim2real, CogVideoX
+**关键词**: force prompting, video generation, physics control, sim2real, CogVideoX  
+**网页版**: [https://papernotes.org/NeurIPS2025/video_generation/force_prompting_video_generation_models_can_learn_and_generalize_physics-based_c/](https://papernotes.org/NeurIPS2025/video_generation/force_prompting_video_generation_models_can_learn_and_generalize_physics-based_c/)  
 
 ## 一句话总结
 提出Force Prompting，将物理力（局部点力和全局风力）作为视频生成模型的控制信号，仅用~15K合成训练视频（Blender旗帜和滚球）和单日4xA100训练，即可在多样真实场景图像上展现跨物体/材质/几何的惊人泛化，包括初步的质量理解能力。

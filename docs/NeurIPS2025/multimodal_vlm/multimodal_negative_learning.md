@@ -13,13 +13,17 @@ tags:
   - "决策融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/multimodal_negative_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/multimodal_negative_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Negative Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20877](https://arxiv.org/abs/2510.20877)  
 **代码**: [有](https://github.com/BaoquanGong/Multimodal-Negative-Learning)  
 **领域**: 多模态学习  
-**关键词**: 多模态融合, 模态不平衡, 负学习, 鲁棒性, 决策融合
+**关键词**: 多模态融合, 模态不平衡, 负学习, 鲁棒性, 决策融合  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/multimodal_negative_learning/](https://papernotes.org/NeurIPS2025/multimodal_vlm/multimodal_negative_learning/)  
 
 ## 一句话总结
 

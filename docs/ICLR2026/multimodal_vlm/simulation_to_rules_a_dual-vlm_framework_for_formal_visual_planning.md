@@ -13,6 +13,9 @@ tags:
   - "符号规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/simulation_to_rules_a_dual-vlm_framework_for_formal_visual_planning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/simulation_to_rules_a_dual-vlm_framework_for_formal_visual_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Simulation to Rules: A Dual-VLM Framework for Formal Visual Planning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待发布  
 **领域**: 多模态VLM / 视觉规划  
 **关键词**: 双VLM, 视觉规划, PDDL, 动作模拟, 符号规划  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/simulation_to_rules_a_dual-vlm_framework_for_formal_visual_planning/](https://papernotes.org/ICLR2026/multimodal_vlm/simulation_to_rules_a_dual-vlm_framework_for_formal_visual_planning/)  
 
 ## 一句话总结
 VLMFP 用一个擅长视觉空间理解和动作模拟的 SimVLM 去监督一个擅长 PDDL 生成的 GenVLM，把视觉规划任务从图像自动转成可由形式化规划器求解的 problem/domain PDDL，并在网格世界与 3D 任务上显著优于直接 VLM 规划和无反馈的 PDDL 生成基线。

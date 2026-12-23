@@ -13,13 +13,17 @@ tags:
   - "图像检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/relational_visual_similarity/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/relational_visual_similarity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Relational Visual Similarity
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.07833](https://arxiv.org/abs/2512.07833)  
 **代码**: [https://thaoshibe.github.io/relsim](https://thaoshibe.github.io/relsim)  
 **领域**: 多模态VLM  
-**关键词**: 关系相似度, 视觉类比, 匿名描述, 认知科学, 图像检索
+**关键词**: 关系相似度, 视觉类比, 匿名描述, 认知科学, 图像检索  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/relational_visual_similarity/](https://papernotes.org/CVPR2026/multimodal_vlm/relational_visual_similarity/)  
 
 ## 一句话总结
 本文首次形式化定义关系视觉相似度问题（两图像间的内在关系/功能对应，而非表面属性相似），构建114K匿名描述数据集并训练relsim模型，揭示了现有相似度指标（CLIP/DINO等）在捕捉关系相似度方面的根本性缺陷。

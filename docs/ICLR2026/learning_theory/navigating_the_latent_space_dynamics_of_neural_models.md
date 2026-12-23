@@ -14,6 +14,9 @@ tags:
   - "分布外检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/navigating_the_latent_space_dynamics_of_neural_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/navigating_the_latent_space_dynamics_of_neural_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Navigating the Latent Space Dynamics of Neural Models
 
 **会议**: ICLR2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 未开源（文中承诺接收后开源）  
 **领域**: 学习理论 / 表征学习分析  
 **关键词**: 潜在空间动力学、自动编码器、吸引子、记忆与泛化、分布外检测  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/navigating_the_latent_space_dynamics_of_neural_models/](https://papernotes.org/ICLR2026/learning_theory/navigating_the_latent_space_dynamics_of_neural_models/)  
 
 ## 一句话总结
 

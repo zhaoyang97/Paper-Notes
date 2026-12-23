@@ -13,13 +13,17 @@ tags:
   - "最小对"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/not_quite_sherlock_holmes_language_model_predictions_do_not_reliably_differentia/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/not_quite_sherlock_holmes_language_model_predictions_do_not_reliably_differentia/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Not Quite Sherlock Holmes: Language Model Predictions Do Not Reliably Differentiate Impossible from Improbable Events
 
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2506.06808](https://arxiv.org/abs/2506.06808)  
 **代码**: [https://osf.io/r6xns/](https://osf.io/r6xns/)  
 **领域**: LLM / NLP理解  
-**关键词**: 事件可能性、语义相关性、语言模型预测、常识推理、最小对
+**关键词**: 事件可能性、语义相关性、语言模型预测、常识推理、最小对  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/not_quite_sherlock_holmes_language_model_predictions_do_not_reliably_differentia/](https://papernotes.org/ACL2025/llm_nlp/not_quite_sherlock_holmes_language_model_predictions_do_not_reliably_differentia/)  
 
 ## 一句话总结
 

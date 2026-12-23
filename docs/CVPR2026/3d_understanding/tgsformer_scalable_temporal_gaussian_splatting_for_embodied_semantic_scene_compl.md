@@ -13,13 +13,17 @@ tags:
   - "在线建图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/tgsformer_scalable_temporal_gaussian_splatting_for_embodied_semantic_scene_compl/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/tgsformer_scalable_temporal_gaussian_splatting_for_embodied_semantic_scene_compl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TGSFormer: Scalable Temporal Gaussian Splatting for Embodied Semantic Scene Completion
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qian_TGSFormer_Scalable_Temporal_Gaussian_Splatting_for_Embodied_Semantic_Scene_Completion_CVPR_2026_paper.html)  
 **代码**: https://github.com/Made-Gpt/TGSFormer （论文标注 "Code will be released"，发稿时未必可用）  
 **领域**: 3D表示与场景理解  
-**关键词**: 语义场景补全, 3D高斯, 具身感知, 时序融合, 在线建图
+**关键词**: 语义场景补全, 3D高斯, 具身感知, 时序融合, 在线建图  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/tgsformer_scalable_temporal_gaussian_splatting_for_embodied_semantic_scene_compl/](https://papernotes.org/CVPR2026/3d_understanding/tgsformer_scalable_temporal_gaussian_splatting_for_embodied_semantic_scene_compl/)  
 
 ## 一句话总结
 TGSFormer 用一块持久的高斯记忆 + 置信度感知的时序融合，把具身语义场景补全（embodied SSC）做成了「随探索无限扩张、但基元数量始终有界」的前馈框架，在 monocular 和 embodied 两类 benchmark 上都刷到 SOTA，且用的高斯基元比对手少 20% 以上。

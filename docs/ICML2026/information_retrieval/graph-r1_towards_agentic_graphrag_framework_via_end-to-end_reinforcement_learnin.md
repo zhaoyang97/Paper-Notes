@@ -13,13 +13,17 @@ tags:
   - "多轮推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/information_retrieval/graph-r1_towards_agentic_graphrag_framework_via_end-to-end_reinforcement_learnin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/graph-r1_towards_agentic_graphrag_framework_via_end-to-end_reinforcement_learnin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph-R1: Towards Agentic GraphRAG Framework via End-to-end Reinforcement Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2507.21892](https://arxiv.org/abs/2507.21892)  
 **代码**: https://github.com/LHRLAB/Graph-R1 (有)  
 **领域**: 信息检索 / GraphRAG / Agent  
-**关键词**: GraphRAG, 强化学习, 知识超图, 智能体检索, 多轮推理
+**关键词**: GraphRAG, 强化学习, 知识超图, 智能体检索, 多轮推理  
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/graph-r1_towards_agentic_graphrag_framework_via_end-to-end_reinforcement_learnin/](https://papernotes.org/ICML2026/information_retrieval/graph-r1_towards_agentic_graphrag_framework_via_end-to-end_reinforcement_learnin/)  
 
 ## 一句话总结
 Graph-R1 把 GraphRAG 重写成"知识超图环境 + 多轮 think–query–retrieve–answer 智能体 + 结果导向 GRPO"的端到端 RL 框架，用更轻量的 n 元超图构建和双路超边检索 + RRF 融合，在 6 个标准 RAG 数据集上把 7B 模型的 F1 从 Search-R1 的 46.19 拉到 57.82。

@@ -13,13 +13,17 @@ tags:
   - "容错训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/des-loc_desynced_low_communication_adaptive_optimizers_for_foundation_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/des-loc_desynced_low_communication_adaptive_optimizers_for_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DES-LOC: Desynced Low Communication Adaptive Optimizers for Foundation Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=6N2qFixxYZ](https://openreview.net/forum?id=6N2qFixxYZ)  
 **代码**: 待确认  
 **领域**: LLM效率 / 分布式优化  
-**关键词**: 分布式训练, 通信效率, 自适应优化器, Local Adam, 容错训练
+**关键词**: 分布式训练, 通信效率, 自适应优化器, Local Adam, 容错训练  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/des-loc_desynced_low_communication_adaptive_optimizers_for_foundation_models/](https://papernotes.org/ICLR2026/optimization/des-loc_desynced_low_communication_adaptive_optimizers_for_foundation_models/)  
 
 ## 一句话总结
 DES-LOC 给自适应优化器的参数和各个动量状态**分配各自独立的同步周期**——参数同步得勤、动量按其"半衰期"同步得疏，在保持可证收敛的前提下把通信量压到比 DDP 少 170×、比之前 SOTA 的 Local Adam 少 2×，并在 1–13B 模型上拿到 1.3–2.1× 的端到端加速。

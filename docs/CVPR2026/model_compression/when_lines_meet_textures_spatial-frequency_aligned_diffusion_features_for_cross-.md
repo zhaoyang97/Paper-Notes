@@ -13,13 +13,17 @@ tags:
   - "关键点匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/when_lines_meet_textures_spatial-frequency_aligned_diffusion_features_for_cross-/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/when_lines_meet_textures_spatial-frequency_aligned_diffusion_features_for_cross-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Lines Meet Textures: Spatial-Frequency Aligned Diffusion Features for Cross-Sparsity Correspondence
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_When_Lines_Meet_Textures_Spatial-Frequency_Aligned_Diffusion_Features_for_Cross-Sparsity_CVPR_2026_paper.html)  
 **代码**: https://github.com/Mofr77/SFA-DIFT  
 **领域**: 扩散特征 / 跨模态语义对应  
-**关键词**: 草图-照片对应、扩散特征、小波低频聚合、LoRA微调、关键点匹配
+**关键词**: 草图-照片对应、扩散特征、小波低频聚合、LoRA微调、关键点匹配  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/when_lines_meet_textures_spatial-frequency_aligned_diffusion_features_for_cross-/](https://papernotes.org/CVPR2026/model_compression/when_lines_meet_textures_spatial-frequency_aligned_diffusion_features_for_cross-/)  
 
 ## 一句话总结
 针对"稀疏线条草图"与"纹理丰富照片"之间难以建立语义关键点对应的问题，本文提出 SFA-DIFT：先用 LoRA 把 CleanDIFT 微调成跨模态统一的"干净扩散特征"对齐空间域，再用基于小波的低频聚合模块（LoFFA）对齐频域，在自建的 MS-PSC6K 基准上把 PCK 全面刷到新 SOTA。

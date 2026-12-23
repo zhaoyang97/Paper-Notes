@@ -13,13 +13,17 @@ tags:
   - "请求路由"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/cascadia_an_efficient_cascade_serving_system_for_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/cascadia_an_efficient_cascade_serving_system_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cascadia: An Efficient Cascade Serving System for Large Language Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=wkrWbrHTJQ](https://openreview.net/forum?id=wkrWbrHTJQ)  
 **代码**: 待确认  
 **领域**: LLM效率 / LLM serving / 推理系统  
-**关键词**: 模型级联, LLM 服务系统, 双层优化, MILP, 请求路由
+**关键词**: 模型级联, LLM 服务系统, 双层优化, MILP, 请求路由  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/cascadia_an_efficient_cascade_serving_system_for_large_language_models/](https://papernotes.org/ICLR2026/llm_efficiency/cascadia_an_efficient_cascade_serving_system_for_large_language_models/)  
 
 ## 一句话总结
 Cascadia 是一个面向大模型的级联服务系统：它把"用多大模型/分多少 GPU/怎么并行"这件事建模成一个带约束的优化问题，用"MILP 解部署 + Chebyshev 解路由"的双层迭代框架联合求解，在保证答案质量的前提下，相比单模型部署把延迟 SLO 收紧最多 4×、吞吐提升最多 5×。

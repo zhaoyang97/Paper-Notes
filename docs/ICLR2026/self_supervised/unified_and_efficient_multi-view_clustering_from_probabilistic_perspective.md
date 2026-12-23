@@ -13,6 +13,9 @@ tags:
   - "无监督学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/unified_and_efficient_multi-view_clustering_from_probabilistic_perspective/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/unified_and_efficient_multi-view_clustering_from_probabilistic_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified and Efficient Multi-view Clustering from Probabilistic Perspective
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未提供  
 **领域**: 自监督 / 表示学习 / 多视图聚类  
 **关键词**: 多视图聚类, 锚图学习, 概率转移矩阵, 大规模聚类, 无监督学习  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/unified_and_efficient_multi-view_clustering_from_probabilistic_perspective/](https://papernotes.org/ICLR2026/self_supervised/unified_and_efficient_multi-view_clustering_from_probabilistic_perspective/)  
 
 ## 一句话总结
 UEMCP 把锚图多视图聚类重新解释为“数据点→锚点→类别”的概率转移学习，在统一目标中同时学习共识锚点、视图权重、锚图和类别分配，从而在多个大规模多视图数据集上取得更好的聚类效果与近似线性复杂度。

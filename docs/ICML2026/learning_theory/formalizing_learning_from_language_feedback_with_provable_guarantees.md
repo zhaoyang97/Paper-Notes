@@ -15,13 +15,17 @@ tags:
   - "推理时探索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/formalizing_learning_from_language_feedback_with_provable_guarantees/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/formalizing_learning_from_language_feedback_with_provable_guarantees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Formalizing Learning from Language Feedback with Provable Guarantees
 
 **会议**: ICML 2026  
 **arXiv**: [2506.10341](https://arxiv.org/abs/2506.10341)  
 **代码**: 待确认  
 **领域**: 学习理论 / 无悔学习 / LLM智能体  
-**关键词**: 语言反馈学习, 无悔算法, 迁移 eluder 维数, 假设验证器, 推理时探索
+**关键词**: 语言反馈学习, 无悔算法, 迁移 eluder 维数, 假设验证器, 推理时探索  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/formalizing_learning_from_language_feedback_with_provable_guarantees/](https://papernotes.org/ICML2026/learning_theory/formalizing_learning_from_language_feedback_with_provable_guarantees/)  
 
 ## 一句话总结
 本文为"从语言反馈中学习"（Learning from Language Feedback, LLF）这一 LLM 智能体常见但缺乏理论的决策范式建立了第一个形式化框架：在奖励潜在不可见的设定下给出可学习的充分假设、提出"迁移 eluder 维数"刻画其难度、证明信息丰富的语言反馈能比奖励学习指数级更快，并给出有理论保证的无悔算法 HELiX（在 Battleship、Minesweeper 上稳定胜过 CoT 提示基线）。

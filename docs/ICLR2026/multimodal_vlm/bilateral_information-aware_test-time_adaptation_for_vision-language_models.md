@@ -13,13 +13,17 @@ tags:
   - "鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/bilateral_information-aware_test-time_adaptation_for_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/bilateral_information-aware_test-time_adaptation_for_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bilateral Information-aware Test-time Adaptation for Vision-Language Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=vv8EcCoBfr](https://openreview.net/forum?id=vv8EcCoBfr)  
 **代码**: https://github.com/tmlr-group/BITTA  
 **领域**: 多模态VLM / 测试时适应  
-**关键词**: 测试时适应, CLIP, 熵最小化, 反学习, 鲁棒性
+**关键词**: 测试时适应, CLIP, 熵最小化, 反学习, 鲁棒性  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/bilateral_information-aware_test-time_adaptation_for_vision-language_models/](https://papernotes.org/ICLR2026/multimodal_vlm/bilateral_information-aware_test-time_adaptation_for_vision-language_models/)  
 
 ## 一句话总结
 针对 CLIP 这类视觉语言模型在测试时适应（TTA）时只用"固定比例低熵样本"导致过拟合非典型特征的问题，本文提出 BITTA：同时用**动态比例**的低熵样本"学习"核心表征、用高熵样本"反学习"非典型特征，在 CIFAR-10/100-C、ImageNet-C 等损坏数据集上把多种 TTA 方法的平均准确率稳定提升约 1–2 个点。

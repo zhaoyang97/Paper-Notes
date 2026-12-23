@@ -13,6 +13,9 @@ tags:
   - "长程规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/vimo_a_generative_visual_gui_world_model_for_app_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/vimo_a_generative_visual_gui_world_model_for_app_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViMo: A Generative Visual GUI World Model for App Agents
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [Project Page](https://ai-agents-2030.github.io/ViMo/)  
 **代码**: 见项目页  
 **领域**: Agent / 世界模型 / GUI 生成  
-**关键词**: App Agent, GUI 世界模型, 符号化文本表示, 扩散模型, 长程规划
+**关键词**: App Agent, GUI 世界模型, 符号化文本表示, 扩散模型, 长程规划  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/vimo_a_generative_visual_gui_world_model_for_app_agents/](https://papernotes.org/ICLR2026/llm_agent/vimo_a_generative_visual_gui_world_model_for_app_agents/)  
 
 ## 一句话总结
 ViMo 是首个"视觉"GUI 世界模型——给定当前手机界面截图和一个用户动作，它直接生成动作执行后的**未来 GUI 图像**；为了解决像素级生成画不准小字的老大难问题，它把界面拆成"图形"和"文字"两条线分别生成，用一种叫 STR 的符号化占位表示让扩散模型只管画图形布局、再让 LLM 往占位框里填文字，从而把世界模型的预测结果喂给 App agent 做更准的动作选择。

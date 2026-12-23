@@ -14,13 +14,17 @@ tags:
   - "MLLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/multimodal_vlm/kernel-based_unsupervised_embedding_alignment_for_enhanced_visual_representation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/kernel-based_unsupervised_embedding_alignment_for_enhanced_visual_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Kernel-based Unsupervised Embedding Alignment for Enhanced Visual Representation in Vision-language Models
 
 **会议**: ICML2025  
 **arXiv**: [2506.02557](https://arxiv.org/abs/2506.02557)  
 **代码**: [peterant330/KUEA](https://github.com/peterant330/KUEA)  
 **领域**: 视觉表示 / 多模态VLM  
-**关键词**: CLIP, DINOv2, 核方法对齐, 视觉表示增强, 零样本分类, MLLM
+**关键词**: CLIP, DINOv2, 核方法对齐, 视觉表示增强, 零样本分类, MLLM  
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/kernel-based_unsupervised_embedding_alignment_for_enhanced_visual_representation/](https://papernotes.org/ICML2025/multimodal_vlm/kernel-based_unsupervised_embedding_alignment_for_enhanced_visual_representation/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "检索增强生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_reasoning/llms_for_game_theory_entropy-guided_in-context_learning_and_adaptive_cot_reasoni/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/llms_for_game_theory_entropy-guided_in-context_learning_and_adaptive_cot_reasoni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMs for Game Theory: Entropy-Guided In-Context Learning and Adaptive CoT Reasoning
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.10775](https://arxiv.org/abs/2601.10775)  
 **代码**: 无  
 **领域**: LLM推理  
-**关键词**: 大语言模型, 博弈论, 熵引导推理, 链式思维, 检索增强生成
+**关键词**: 大语言模型, 博弈论, 熵引导推理, 链式思维, 检索增强生成  
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/llms_for_game_theory_entropy-guided_in-context_learning_and_adaptive_cot_reasoni/](https://papernotes.org/AAAI2026/llm_reasoning/llms_for_game_theory_entropy-guided_in-context_learning_and_adaptive_cot_reasoni/)  
 
 ## 一句话总结
 提出一种基于熵引导的自适应 LLM 推理框架，结合动态上下文检索和自适应链式思维（CoT）推理，在井字棋博弈任务中将 LLM 的平均对局结果从 -11.6% 提升至 +9.5%，同时保持较低的 LLM 查询次数。

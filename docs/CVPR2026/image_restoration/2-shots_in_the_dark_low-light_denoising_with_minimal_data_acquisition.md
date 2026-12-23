@@ -13,13 +13,17 @@ tags:
   - "暗帧"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/2-shots_in_the_dark_low-light_denoising_with_minimal_data_acquisition/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/2-shots_in_the_dark_low-light_denoising_with_minimal_data_acquisition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 2-Shots in the Dark: Low-Light Denoising with Minimal Data Acquisition
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_2-Shots_in_the_Dark_Low-Light_Denoising_with_Minimal_Data_Acquisition_CVPR_2026_paper.html)  
 **代码**: https://github.com/IVRL/2-Shots-in-the-Dark  
 **领域**: 图像恢复 / 低光去噪 / 噪声合成  
-**关键词**: 低光去噪、传感器噪声合成、傅里叶谱采样、随机相位、暗帧
+**关键词**: 低光去噪、传感器噪声合成、傅里叶谱采样、随机相位、暗帧  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/2-shots_in_the_dark_low-light_denoising_with_minimal_data_acquisition/](https://papernotes.org/CVPR2026/image_restoration/2-shots_in_the_dark_low-light_denoising_with_minimal_data_acquisition/)  
 
 ## 一句话总结
 这篇论文提出一种"两张图就够"的传感器噪声合成方法——每个 ISO 只需一张噪声图 + 一张暗帧，用傅里叶域随机相位采样把信号无关噪声当作纹理来合成，配合迭代直方图匹配修正边缘分布，从而无需大规模配对数据就能生成无限多样的训练对，让去噪网络在多个低光基准上达到物理类方法的 SOTA。

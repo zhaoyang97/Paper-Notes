@@ -13,12 +13,16 @@ tags:
   - "策略优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/equilibrium_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/equilibrium_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Equilibrium Language Models
 
 **会议**: ICLR 2026  
 **代码**: [Jyk-122/ELM](https://github.com/Jyk-122/ELM)  
 **领域**: LLM 高效化 / 模型压缩  
-**关键词**: 层剪枝、深度均衡模型、定点网络、KV Cache 压缩、策略优化
+**关键词**: 层剪枝、深度均衡模型、定点网络、KV Cache 压缩、策略优化  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/equilibrium_language_models/](https://papernotes.org/ICLR2026/llm_efficiency/equilibrium_language_models/)  
 
 ## 一句话总结
 把 Transformer 中一段连续的中间层替换成一个轻量"定点（fixed-point）模块"，用求解均衡态来等价表达深层堆叠，从而在剪掉 28% 参数的同时保留 99% 的精度，专为边缘端低内存部署设计。

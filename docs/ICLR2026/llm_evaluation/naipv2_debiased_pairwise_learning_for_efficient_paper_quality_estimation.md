@@ -14,6 +14,9 @@ tags:
   - "点对点推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/naipv2_debiased_pairwise_learning_for_efficient_paper_quality_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/naipv2_debiased_pairwise_learning_for_efficient_paper_quality_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NAIPv2: Debiased Pairwise Learning for Efficient Paper Quality Estimation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码/主页**: [https://sway.cloud.microsoft/Pr42npP80MfPhvj8](https://sway.cloud.microsoft/Pr42npP80MfPhvj8)  
 **领域**: 论文质量评估 / 自动化同行评审 / LLM 评测  
 **关键词**: 论文质量估计, 成对学习, 去偏, Bradley-Terry, 评审置信度, 点对点推理  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/naipv2_debiased_pairwise_learning_for_efficient_paper_quality_estimation/](https://papernotes.org/ICLR2026/llm_evaluation/naipv2_debiased_pairwise_learning_for_efficient_paper_quality_estimation/)  
 
 ## 一句话总结
 NAIPv2 把"论文质量打分"重构成**同领域同年份内的成对排序学习**，再叠加一个把评审分数与置信度概率化融合的 RTS 信号，训练时学相对优劣、部署时退化为线性时间的点对点回归器，在 ICLR 评审预测上拿到 78.2% AUC / 0.432 Spearman 的 SOTA，同时比自回归 LLM 评审快上千倍。

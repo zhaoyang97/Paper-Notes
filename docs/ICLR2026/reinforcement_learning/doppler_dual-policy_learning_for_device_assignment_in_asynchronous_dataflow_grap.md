@@ -13,13 +13,17 @@ tags:
   - "数据流图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/doppler_dual-policy_learning_for_device_assignment_in_asynchronous_dataflow_grap/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/doppler_dual-policy_learning_for_device_assignment_in_asynchronous_dataflow_grap/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DOPPLER: Dual-Policy Learning for Device Assignment in Asynchronous Dataflow Graphs
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=OQQK8gMC5H](https://openreview.net/forum?id=OQQK8gMC5H)  
 **代码**: https://github.com/xinyuyao/Doppler  
 **领域**: 强化学习 / 设备分配 / 图调度  
-**关键词**: 设备分配, 工作守恒调度, 双策略强化学习, 图神经网络, 数据流图
+**关键词**: 设备分配, 工作守恒调度, 双策略强化学习, 图神经网络, 数据流图  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/doppler_dual-policy_learning_for_device_assignment_in_asynchronous_dataflow_grap/](https://papernotes.org/ICLR2026/reinforcement_learning/doppler_dual-policy_learning_for_device_assignment_in_asynchronous_dataflow_grap/)  
 
 ## 一句话总结
 DOPPLER 把"把数据流图的算子分配到多块 GPU 上以最小化执行时间"建模成一个序列决策问题，用一对策略（SEL 选下一个算子、PLC 给它选设备）配合三阶段训练（模仿学习 → 模拟器 RL → 真机在线 RL），在异步、工作守恒（work-conserving）的执行环境下把执行时间相比最强基线最多降低 52.7%。

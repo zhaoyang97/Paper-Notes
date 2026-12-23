@@ -13,13 +13,17 @@ tags:
   - "位置编码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/hallucination/seeing_far_and_clearly_mitigating_hallucinations_in_mllms_with_attention_causal_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/hallucination/seeing_far_and_clearly_mitigating_hallucinations_in_mllms_with_attention_causal_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing Far and Clearly: Mitigating Hallucinations in MLLMs with Attention Causal Decoding
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.16652](https://arxiv.org/abs/2505.16652)  
 **代码**: [https://mllms-farsight.github.io/](https://mllms-farsight.github.io/)  
 **领域**: 幻觉检测  
-**关键词**: 多模态大模型, 幻觉缓解, 注意力机制, 因果解码, 位置编码
+**关键词**: 多模态大模型, 幻觉缓解, 注意力机制, 因果解码, 位置编码  
+**网页版**: [https://papernotes.org/CVPR2025/hallucination/seeing_far_and_clearly_mitigating_hallucinations_in_mllms_with_attention_causal_/](https://papernotes.org/CVPR2025/hallucination/seeing_far_and_clearly_mitigating_hallucinations_in_mllms_with_attention_causal_/)  
 
 ## 一句话总结
 提出 FarSight，一种即插即用的无训练解码策略，通过在因果掩码的上三角矩阵中引入注意力寄存器来吸收异常 token 的过度注意力，并设计递减掩蔽率的位置感知编码增强远距离视觉 token 的信息传播，有效缓解多模态大模型中的初始幻觉和雪球幻觉。

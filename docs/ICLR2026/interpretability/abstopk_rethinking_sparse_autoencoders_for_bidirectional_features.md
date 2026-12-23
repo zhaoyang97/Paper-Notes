@@ -14,6 +14,9 @@ tags:
   - "LLM 可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/abstopk_rethinking_sparse_autoencoders_for_bidirectional_features/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/abstopk_rethinking_sparse_autoencoders_for_bidirectional_features/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AbsTopK: Rethinking Sparse Autoencoders For Bidirectional Features
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 可解释性 / 机制可解释性  
 **关键词**: 稀疏自编码器, 字典学习, 近端梯度, 双向特征, 激活引导, LLM 可解释性  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/abstopk_rethinking_sparse_autoencoders_for_bidirectional_features/](https://papernotes.org/ICLR2026/interpretability/abstopk_rethinking_sparse_autoencoders_for_bidirectional_features/)  
 
 ## 一句话总结
 本文用「展开近端梯度求解稀疏编码」这一统一框架重新推导 SAE，证明 ReLU / JumpReLU / TopK 都是不同稀疏正则项的近端算子，并指出它们共有的非负约束会把双向语义概念（如男 vs 女）撕裂成两个冗余特征；据此提出去掉非负约束、按绝对值取最大 k 个激活的 **AbsTopK SAE**，让单个特征用正负号编码一对相反概念，在重构、可解释性和引导任务上全面超越 TopK/JumpReLU，并逼平甚至超过有监督的 Difference-in-Mean。

@@ -13,13 +13,17 @@ tags:
   - "Hindsight Goal-Shifting"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/se-ga_memory-augmented_self-evolution_for_gui_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/se-ga_memory-augmented_self-evolution_for_gui_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SE-GA: Memory-Augmented Self-Evolution for GUI Agents
 
 **会议**: ICML 2026  
 **arXiv**: [2605.16883](https://arxiv.org/abs/2605.16883)  
 **代码**: https://github.com/jinshilong-dev/SE-GA (有)  
 **领域**: Agent / 多模态VLM / 强化学习  
-**关键词**: GUI Agent, 分层记忆, 自演化, GRPO, Hindsight Goal-Shifting
+**关键词**: GUI Agent, 分层记忆, 自演化, GRPO, Hindsight Goal-Shifting  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/se-ga_memory-augmented_self-evolution_for_gui_agents/](https://papernotes.org/ICML2026/llm_agent/se-ga_memory-augmented_self-evolution_for_gui_agents/)  
 
 ## 一句话总结
 SE-GA 给基于 VLM 的 GUI 智能体配了一套"情景+语义+经验"三层记忆库（TTME）+ 一个两阶段记忆增强自演化训练流程（MASE，SFT→改进版 GRPO），把 Qwen2.5-VL-7B 在 ScreenSpot 推到 89.0、AndroidControl-High 推到 75.8、AndroidWorld 推到 39.0，全面超越同规模基线甚至打平 72B 模型。

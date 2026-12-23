@@ -13,6 +13,9 @@ tags:
   - "Flow Matching"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/editverse_unifying_image_and_video_editing_and_generation_with_in-context_learni/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/editverse_unifying_image_and_video_editing_and_generation_with_in-context_learni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EditVerse: Unifying Image and Video Editing and Generation with In-Context Learning
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认（项目页见论文）  
 **领域**: 视频生成 / 视频编辑 / 多模态生成  
 **关键词**: 统一框架, 上下文学习, 全自注意力, 视频编辑, Flow Matching  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/editverse_unifying_image_and_video_editing_and_generation_with_in-context_learni/](https://papernotes.org/ICLR2026/video_generation/editverse_unifying_image_and_video_editing_and_generation_with_in-context_learni/)  
 
 ## 一句话总结
 EditVerse 把文本、图像、视频统一成一条交错的 token 序列，用全自注意力做上下文学习，在单一 2B 模型里同时支持图像与视频的生成和编辑，并通过自建 232K 视频编辑数据管线把图像域的编辑知识迁移到数据稀缺的视频域，在自建 EditVerseBench 上超过开源方法、编辑保真度甚至超过商业模型 Runway Aleph。

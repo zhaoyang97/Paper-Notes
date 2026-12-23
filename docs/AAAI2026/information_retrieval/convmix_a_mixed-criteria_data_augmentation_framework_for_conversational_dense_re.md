@@ -13,13 +13,17 @@ tags:
   - "Fisher信息"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/information_retrieval/convmix_a_mixed-criteria_data_augmentation_framework_for_conversational_dense_re/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/information_retrieval/convmix_a_mixed-criteria_data_augmentation_framework_for_conversational_dense_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConvMix: A Mixed-Criteria Data Augmentation Framework for Conversational Dense Retrieval
 
 **会议**: AAAI 2026  
 **arXiv**: [2508.04001](https://arxiv.org/abs/2508.04001)  
 **代码**: 无  
 **领域**: 对话式信息检索  
-**关键词**: 对话式检索, 数据增强, LLM生成, 近分布监督, Fisher信息
+**关键词**: 对话式检索, 数据增强, LLM生成, 近分布监督, Fisher信息  
+**网页版**: [https://papernotes.org/AAAI2026/information_retrieval/convmix_a_mixed-criteria_data_augmentation_framework_for_conversational_dense_re/](https://papernotes.org/AAAI2026/information_retrieval/convmix_a_mixed-criteria_data_augmentation_framework_for_conversational_dense_re/)  
 
 ## 一句话总结
 提出 ConvMix 混合准则数据增强框架，从查询和文档双方向用 LLM 进行可扩展的相关性标注增强，并通过聚类多样性选择和 Fisher 信息近分布监督筛选，系统性提升对话式稠密检索性能。

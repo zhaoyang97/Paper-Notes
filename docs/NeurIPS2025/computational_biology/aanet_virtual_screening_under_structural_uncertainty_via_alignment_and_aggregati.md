@@ -13,6 +13,9 @@ tags:
   - "蛋白质结合位点"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/computational_biology/aanet_virtual_screening_under_structural_uncertainty_via_alignment_and_aggregati/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/aanet_virtual_screening_under_structural_uncertainty_via_alignment_and_aggregati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AANet: Virtual Screening under Structural Uncertainty via Alignment and Aggregation
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/Wiley-Z/AANet)  
 **领域**: 计算生物  
 **关键词**: 虚拟筛选, 药物发现, 结构不确定性, 对比学习, 蛋白质结合位点  
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/aanet_virtual_screening_under_structural_uncertainty_via_alignment_and_aggregati/](https://papernotes.org/NeurIPS2025/computational_biology/aanet_virtual_screening_under_structural_uncertainty_via_alignment_and_aggregati/)  
 
 ## 一句话总结
 针对现实药物发现中蛋白质 holo 结构不可用的问题，提出 AANet——通过三模态对比学习（配体-holo pocket-检测cavity）对齐表征并用交叉注意力聚合多个候选结合位点，在 apo/predicted 蛋白质结构上的盲筛性能远超 SOTA（DUD-E 上 EF1% 从 11.75 提升至 37.19）。

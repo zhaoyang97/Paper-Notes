@@ -14,6 +14,9 @@ tags:
   - "具身智能"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/efficient_morphology-control_co-design_via_stackelberg_proximal_policy_optimizat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/efficient_morphology-control_co-design_via_stackelberg_proximal_policy_optimizat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Morphology-Control Co-Design via Stackelberg Proximal Policy Optimization
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://yanningdai.github.io/stackelberg-ppo-co-design](https://yanningdai.github.io/stackelberg-ppo-co-design)  
 **领域**: reinforcement learning  
 **关键词**: 形态-控制协同设计, Stackelberg 博弈, 隐式微分, PPO, 双层优化, 具身智能  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/efficient_morphology-control_co-design_via_stackelberg_proximal_policy_optimizat/](https://papernotes.org/ICLR2026/reinforcement_learning/efficient_morphology-control_co-design_via_stackelberg_proximal_policy_optimizat/)  
 
 ## 一句话总结
 把"机器人形态设计 + 控制策略"的协同优化重新建模成一个**分阶段 Stackelberg 博弈**（形态是 leader、控制是 follower），并推导出能穿过"不可微形态编辑接口"的 Stackelberg 策略梯度，封装成 Stackelberg PPO，让形态更新主动预判控制策略将如何适应，从而稳定训练、平均比最强基线高 20.66%。

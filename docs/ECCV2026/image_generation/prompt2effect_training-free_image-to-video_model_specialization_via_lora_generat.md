@@ -13,6 +13,9 @@ tags:
   - "SVD规范化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/prompt2effect_training-free_image-to-video_model_specialization_via_lora_generat/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/prompt2effect_training-free_image-to-video_model_specialization_via_lora_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prompt2Effect: Training-Free Image-to-Video Model Specialization via LoRA Generation
 
 **会议**: ECCV 2026  
@@ -20,7 +23,8 @@ tags:
 **项目页**: https://xiaomeng-yang.github.io/Prompt2Effect/  
 **代码**: 有（项目页提供）  
 **领域**: 图像生成 / 视频生成 / 扩散模型  
-**关键词**: 图像到视频生成, 低秩适配, 超网络, 训练无关, SVD规范化
+**关键词**: 图像到视频生成, 低秩适配, 超网络, 训练无关, SVD规范化  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/prompt2effect_training-free_image-to-video_model_specialization_via_lora_generat/](https://papernotes.org/ECCV2026/image_generation/prompt2effect_training-free_image-to-video_model_specialization_via_lora_generat/)  
 
 ## 一句话总结
 Prompt2Effect 提出一种权重驱动的超网络，通过显式利用冻结基模型权重作为条件、并将 LoRA 参数预测空间规范化为 SVD 能量排序形式，在单次前向传播中直接合成效果专属 LoRA 权重，实现 I2V 扩散模型的零样本训练无关效果控制，推理仅需 3.3 秒而质量堪比完整 LoRA 微调。

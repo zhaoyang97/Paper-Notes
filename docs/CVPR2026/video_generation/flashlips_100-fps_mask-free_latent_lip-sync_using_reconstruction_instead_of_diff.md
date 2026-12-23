@@ -13,6 +13,9 @@ tags:
   - "实时生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/flashlips_100-fps_mask-free_latent_lip-sync_using_reconstruction_instead_of_diff/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/flashlips_100-fps_mask-free_latent_lip-sync_using_reconstruction_instead_of_diff/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlashLips: 100-FPS Mask-Free Latent Lip-Sync using Reconstruction Instead of Diffusion or GANs
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 视频生成  
 **关键词**: 唇同步, 无掩码编辑, 隐空间重建, 流匹配, 实时生成  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/flashlips_100-fps_mask-free_latent_lip-sync_using_reconstruction_instead_of_diff/](https://papernotes.org/CVPR2026/video_generation/flashlips_100-fps_mask-free_latent_lip-sync_using_reconstruction_instead_of_diff/)  
 
 ## 一句话总结
 FlashLips 把唇同步（lip-sync）重新表述成"确定性图像编辑"而非生成问题：用一个纯重建训练的单步隐空间编辑器代替扩散/GAN，再配一个流匹配的"音频→唇姿"Transformer 驱动它，U-Net 版本在单卡 H100 上跑到 109 FPS，同时 FID/FVD/唇同步精度反超更大更慢的扩散基线。

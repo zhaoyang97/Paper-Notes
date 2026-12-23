@@ -13,6 +13,9 @@ tags:
   - "token 剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/seeing_what_matters_a_training-free_self-guided_framework_for_multimodal_detail_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/seeing_what_matters_a_training-free_self-guided_framework_for_multimodal_detail_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing What Matters: A Training-Free Self-Guided Framework for Multimodal Detail Perception and Reasoning
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 多模态VLM  
 **关键词**: 训练无关推理, 细粒度感知, 视觉 token 选择, 注意力 sink, token 剪枝  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/seeing_what_matters_a_training-free_self-guided_framework_for_multimodal_detail_/](https://papernotes.org/CVPR2026/vlm_reasoning/seeing_what_matters_a_training-free_self-guided_framework_for_multimodal_detail_/)  
 
 ## 一句话总结
 SLoFo 模仿人类"扫视-定位-聚焦"的看图过程，**不训练、不加模块**，仅靠 MLLM 自身的梯度加权注意力（语义分支）和 PCA 重建误差（结构分支）融合出重要性图、裁出关键子图喂回模型，再用逐阶段 token 剪枝抑制无关视觉噪声，在 LLaVA-v1.5-7B 上把 TextVQA 提了 4.79%、DocVQA 提了 12.01%。

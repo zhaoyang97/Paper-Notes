@@ -13,13 +13,17 @@ tags:
   - "形式化方法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/reinforcement_learning/good-for-mdp_state_reduction_for_stochastic_ltl_planning/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/good-for-mdp_state_reduction_for_stochastic_ltl_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Good-for-MDP State Reduction for Stochastic LTL Planning
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.09073](https://arxiv.org/abs/2511.09073)  
 **代码**: 无  
 **领域**: 强化学习  
-**关键词**: LTL规划, 马尔可夫决策过程, 自动机状态约简, Good-for-MDP, 形式化方法
+**关键词**: LTL规划, 马尔可夫决策过程, 自动机状态约简, Good-for-MDP, 形式化方法  
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/good-for-mdp_state_reduction_for_stochastic_ltl_planning/](https://papernotes.org/AAAI2026/reinforcement_learning/good-for-mdp_state_reduction_for_stochastic_ltl_planning/)  
 
 ## 一句话总结
 

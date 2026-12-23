@@ -13,6 +13,9 @@ tags:
   - "流式视图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/anti-degradation_lifelong_multi-view_clustering/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/anti-degradation_lifelong_multi-view_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anti-Degradation Lifelong Multi-View Clustering
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/lee-xingfeng/ALMC/  
 **领域**: 多视图聚类 / 终身学习  
 **关键词**: 多视图聚类, 终身学习, 零空间投影, 知识退化, 流式视图  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/anti-degradation_lifelong_multi-view_clustering/](https://papernotes.org/CVPR2026/multimodal_vlm/anti-degradation_lifelong_multi-view_clustering/)  
 
 ## 一句话总结
 针对"视图随时间不断到来"的流式多视图聚类场景，ALMC 把每个新视图的原型投影到旧知识子空间的**零空间**（正交方向）后再融合，从数学上保证新知识不覆盖旧知识，在 6 个基准上多数指标取得 SOTA（如 ALOI-10 ACC 从 87.4% 提到 90.9%）。

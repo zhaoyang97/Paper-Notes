@@ -13,13 +13,17 @@ tags:
   - "协同进化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/calm_co-evolution_of_algorithms_and_language_model_for_automatic_heuristic_desig/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/calm_co-evolution_of_algorithms_and_language_model_for_automatic_heuristic_desig/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CALM: Co-evolution of Algorithms and Language Model for Automatic Heuristic Design
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=x6bG2Hoqdf](https://openreview.net/forum?id=x6bG2Hoqdf)  
 **代码**: https://github.com/whxru/CALM  
 **领域**: 优化 / 自动启发式设计 / LLM  
-**关键词**: 自动启发式设计, LLM 进化搜索, GRPO, 组合优化, 协同进化
+**关键词**: 自动启发式设计, LLM 进化搜索, GRPO, 组合优化, 协同进化  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/calm_co-evolution_of_algorithms_and_language_model_for_automatic_heuristic_desig/](https://papernotes.org/ICLR2026/optimization/calm_co-evolution_of_algorithms_and_language_model_for_automatic_heuristic_desig/)  
 
 ## 一句话总结
 CALM 让"生成启发式的提示词进化"和"底层 LLM 本身"同时进化——在 LLM 驱动的进化式启发式设计循环里，把每轮"提示-响应-性能"三元组当作强化学习数据，用 GRPO 在线微调一个本地 7B INT4 模型，使得单张 24GB 显卡跑出来的启发式在多个组合优化任务上超过依赖 GPT-4o-mini API 的 SOTA 方法。

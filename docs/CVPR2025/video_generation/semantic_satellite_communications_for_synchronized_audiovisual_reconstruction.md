@@ -13,13 +13,17 @@ tags:
   - "跨模态生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/semantic_satellite_communications_for_synchronized_audiovisual_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/semantic_satellite_communications_for_synchronized_audiovisual_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Satellite Communications for Synchronized Audiovisual Reconstruction
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.10791](https://arxiv.org/abs/2603.10791)  
 **代码**: 无  
 **领域**: 视频生成  
-**关键词**: 语义通信, 卫星通信, 音视频同步重建, LLM智能体, 跨模态生成
+**关键词**: 语义通信, 卫星通信, 音视频同步重建, LLM智能体, 跨模态生成  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/semantic_satellite_communications_for_synchronized_audiovisual_reconstruction/](https://papernotes.org/CVPR2025/video_generation/semantic_satellite_communications_for_synchronized_audiovisual_reconstruction/)  
 
 ## 一句话总结
 

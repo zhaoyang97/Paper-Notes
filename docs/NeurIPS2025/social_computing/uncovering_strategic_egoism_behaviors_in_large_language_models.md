@@ -13,13 +13,17 @@ tags:
   - "毒性关联"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/social_computing/uncovering_strategic_egoism_behaviors_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/social_computing/uncovering_strategic_egoism_behaviors_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncovering Strategic Egoism Behaviors in Large Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.09920](https://arxiv.org/abs/2511.09920)  
 **代码**: [SEBench](https://anonymous.4open.science/r/SEBench-3E36)  
 **领域**: 机器人  
-**关键词**: 策略性自利, 行为基准, 暗黑人格, 决策安全, 毒性关联
+**关键词**: 策略性自利, 行为基准, 暗黑人格, 决策安全, 毒性关联  
+**网页版**: [https://papernotes.org/NeurIPS2025/social_computing/uncovering_strategic_egoism_behaviors_in_large_language_models/](https://papernotes.org/NeurIPS2025/social_computing/uncovering_strategic_egoism_behaviors_in_large_language_models/)  
 
 ## 一句话总结
 首次形式化定义LLM中的"策略性自利"（Strategic Egoism）行为并构建SEBench基准（160个场景×6类自利维度），实验发现7个主流LLM在激励诱惑下平均69.11%的决策选择自利策略，操纵胁迫与规则规避是最常见手段，且自利倾向与毒性语言生成呈正相关。

@@ -13,13 +13,17 @@ tags:
   - "推理模板"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/retrieval-of-thought_efficient_reasoning_via_reusing_thoughts/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/retrieval-of-thought_efficient_reasoning_via_reusing_thoughts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retrieval-of-Thought: Efficient Reasoning via Reusing Thoughts
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Wy7NyScKlD](https://openreview.net/forum?id=Wy7NyScKlD)  
 **代码**: https://github.com/ahme0599/Retrieval-of-Thought  
 **领域**: LLM推理  
-**关键词**: 高效推理、思维复用、思维图谱、检索增强、推理模板
+**关键词**: 高效推理、思维复用、思维图谱、检索增强、推理模板  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/retrieval-of-thought_efficient_reasoning_via_reusing_thoughts/](https://papernotes.org/ICLR2026/llm_reasoning/retrieval-of-thought_efficient_reasoning_via_reusing_thoughts/)  
 
 ## 一句话总结
 把过往推理过程拆成可复用的「思维步骤」存进一张思维图谱，推理时检索并用奖励引导遍历动态拼出一份问题专属模板塞进 `<think>` 标签引导生成，在几乎不掉精度的前提下把输出 token 最多砍 40%、延迟砍 82%、成本砍 59%。

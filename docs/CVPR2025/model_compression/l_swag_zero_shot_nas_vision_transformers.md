@@ -13,13 +13,17 @@ tags:
   - "架构搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/model_compression/l_swag_zero_shot_nas_vision_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/l_swag_zero_shot_nas_vision_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # L-SWAG: Layer-Sample Wise Activation with Gradients for Zero-Shot NAS on Vision Transformers
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.07300](https://arxiv.org/abs/2505.07300)  
 **代码**: 无  
 **领域**: 模型压缩 / 神经架构搜索  
-**关键词**: 零样本NAS, 零成本代理, Vision Transformer, 梯度统计, 架构搜索
+**关键词**: 零样本NAS, 零成本代理, Vision Transformer, 梯度统计, 架构搜索  
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/l_swag_zero_shot_nas_vision_transformers/](https://papernotes.org/CVPR2025/model_compression/l_swag_zero_shot_nas_vision_transformers/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "神经细胞自动机"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/learning_theory/intelligence_from_learnable_novelty/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/intelligence_from_learnable_novelty/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intelligence from Learnable Novelty
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=gXNJmkvOLi](https://openreview.net/forum?id=gXNJmkvOLi)  
 **代码**: [https://github.com/Zhangyanbo/learnable-novelty](https://github.com/Zhangyanbo/learnable-novelty)  
 **领域**: 学习理论  
-**关键词**: 可学习新颖性, Epiplexity, 最小描述长度, 储备池计算, 神经细胞自动机
+**关键词**: 可学习新颖性, Epiplexity, 最小描述长度, 储备池计算, 神经细胞自动机  
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/intelligence_from_learnable_novelty/](https://papernotes.org/ICLR2027/learning_theory/intelligence_from_learnable_novelty/)  
 
 ## 一句话总结
 本文提出以固定随机非线性储备池加解析岭回归构建可微、闭式的「可学习新颖性（epiplexity）」估计器，仅靠最大化这一单一标量就能统一涌现出图灵完备动力学（规则 110 排第一、NCA 自发生成孤子）、无监督 MNIST 类别表征（线性探针达 0.89）与强化学习内在探索（10 个环境中 9 个超越任务奖励基线且无一崩溃）。

@@ -13,12 +13,16 @@ tags:
   - "位置编码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/frayed_rope_and_long_inputs_a_geometric_perspective/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/frayed_rope_and_long_inputs_a_geometric_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frayed RoPE and Long Inputs: A Geometric Perspective
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=W8ZXfNaqku](https://openreview.net/forum?id=W8ZXfNaqku)  
 **领域**: LLM效率  
-**关键词**: RoPE, 长上下文外推, 注意力汇聚, 几何分析, 位置编码
+**关键词**: RoPE, 长上下文外推, 注意力汇聚, 几何分析, 位置编码  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/frayed_rope_and_long_inputs_a_geometric_perspective/](https://papernotes.org/ICLR2026/llm_efficiency/frayed_rope_and_long_inputs_a_geometric_perspective/)  
 
 ## 一句话总结
 本文用一套统一的几何视角解释了「RoPE 模型为什么一超过训练长度就崩」——长输入把分得很开的 key/query 簇打散重叠，使得 sink token（注意力汇聚点）失效；据此提出 RoPE-ID：只对一半通道施加高频旋转，让免训练即可外推到更长上下文，在 RULER / LongBench 上追平甚至超过 YaRN。

@@ -13,13 +13,17 @@ tags:
   - "自适应特征选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_restoration/fidelity-_and_perception-aware_local_implicit_attention_for_arbitrary-scale_imag/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_restoration/fidelity-_and_perception-aware_local_implicit_attention_for_arbitrary-scale_imag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fidelity- and Perception-Aware Local Implicit Attention for Arbitrary-Scale Image Super-Resolution
 
 **会议**: ECCV2026  
 **arXiv**: [2606.21910](https://arxiv.org/abs/2606.21910)  
 **代码**: [https://github.com/XUSean0118/FPLIA](https://github.com/XUSean0118/FPLIA)  
 **领域**: 图像恢复  
-**关键词**: 任意尺度超分辨率, 扩散模型, 局部隐式函数, 保真度-感知权衡, 自适应特征选择
+**关键词**: 任意尺度超分辨率, 扩散模型, 局部隐式函数, 保真度-感知权衡, 自适应特征选择  
+**网页版**: [https://papernotes.org/ECCV2026/image_restoration/fidelity-_and_perception-aware_local_implicit_attention_for_arbitrary-scale_imag/](https://papernotes.org/ECCV2026/image_restoration/fidelity-_and_perception-aware_local_implicit_attention_for_arbitrary-scale_imag/)  
 
 ## 一句话总结
 

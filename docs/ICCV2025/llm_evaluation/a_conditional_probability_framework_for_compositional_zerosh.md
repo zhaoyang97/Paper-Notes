@@ -13,6 +13,9 @@ tags:
   - "文本增强特征"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_evaluation/a_conditional_probability_framework_for_compositional_zerosh/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/a_conditional_probability_framework_for_compositional_zerosh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Conditional Probability Framework for Compositional Zero-shot Learning
 
 **会议**: ICCV 2025  
@@ -21,6 +24,7 @@ tags:
 **作者**: Peng Wu, Qiuxia Lai, Hao Fang, Guo-Sen Xie, Yilong Yin, Xiankai Lu, Wenguan Wang (山东大学, 中国传媒大学, 南京理工大学, 浙江大学, 西安交通大学)  
 **领域**: 零样本学习 / 组合零样本学习  
 **关键词**: 条件概率分解, 组合零样本学习, 属性-对象依赖建模, 跨注意力机制, 文本增强特征  
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/a_conditional_probability_framework_for_compositional_zerosh/](https://papernotes.org/ICCV2025/llm_evaluation/a_conditional_probability_framework_for_compositional_zerosh/)  
 
 ## 一句话总结
 

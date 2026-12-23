@@ -13,13 +13,17 @@ tags:
   - "自适应特征选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/implicit_bias_injection_attacks_against_text-to-image_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/implicit_bias_injection_attacks_against_text-to-image_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Implicit Bias Injection Attacks against Text-to-Image Diffusion Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.01819](https://arxiv.org/abs/2504.01819)  
 **代码**: [https://github.com/Hannah1102/IBI-attacks](https://github.com/Hannah1102/IBI-attacks)  
 **领域**: 图像生成  
-**关键词**: 隐式偏见注入, 文生图扩散模型, 对抗攻击, 嵌入空间操纵, 自适应特征选择
+**关键词**: 隐式偏见注入, 文生图扩散模型, 对抗攻击, 嵌入空间操纵, 自适应特征选择  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/implicit_bias_injection_attacks_against_text-to-image_diffusion_models/](https://papernotes.org/CVPR2025/image_generation/implicit_bias_injection_attacks_against_text-to-image_diffusion_models/)  
 
 ## 一句话总结
 本文提出隐式偏见注入攻击框架（IBI-Attacks），通过在文本嵌入空间中预计算一个通用的偏见方向向量，再利用自适应特征选择模块根据不同用户输入动态调整该向量，以即插即用的方式将隐式偏见（如情绪、文化倾向）植入预训练的文生图扩散模型中，同时保持生成内容的原始语义，80%+的攻击成功率下仅35.8%被人类试验者察觉。

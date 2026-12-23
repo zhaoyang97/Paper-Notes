@@ -13,13 +13,17 @@ tags:
   - "反射式生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/test-time_scaling_with_reflective_generative_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/test-time_scaling_with_reflective_generative_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Scaling with Reflective Generative Model
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tF56uyxdDy](https://openreview.net/forum?id=tF56uyxdDy)  
 **代码**: https://github.com/MetaStone-AI/XBai-o4/  
 **领域**: LLM推理  
-**关键词**: 测试时扩展, 过程奖励模型, 自监督, 推理轨迹选择, 反射式生成
+**关键词**: 测试时扩展, 过程奖励模型, 自监督, 推理轨迹选择, 反射式生成  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/test-time_scaling_with_reflective_generative_model/](https://papernotes.org/ICLR2026/llm_reasoning/test-time_scaling_with_reflective_generative_model/)  
 
 ## 一句话总结
 本文提出反射式生成模型（RGM），让一个网络既当策略模型生成推理轨迹、又当过程奖励模型给轨迹打分——只额外加 50M 参数的 SPRM 头，并用自监督的 SPR Loss 摆脱过程级标注，使 32B 模型在 AIME24（84.2 vs. 79.6）上超过 OpenAI o3-mini，且打分性能胜过 72B 级奖励模型。

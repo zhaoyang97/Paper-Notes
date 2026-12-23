@@ -13,6 +13,9 @@ tags:
   - "反向 gap 采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/recommender/incentivized_exploration_with_stochastic_covariates_a_two-stage_mechanism_design/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/recommender/incentivized_exploration_with_stochastic_covariates_a_two-stage_mechanism_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Incentivized Exploration with Stochastic Covariates: A Two-Stage Mechanism Design for Recommender System
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 强化学习 / 上下文老虎机 / 机制设计  
 **关键词**: 激励兼容, 上下文 bandit, 机制设计, 冷启动, 反向 gap 采样  
+**网页版**: [https://papernotes.org/ICML2026/recommender/incentivized_exploration_with_stochastic_covariates_a_two-stage_mechanism_design/](https://papernotes.org/ICML2026/recommender/incentivized_exploration_with_stochastic_covariates_a_two-stage_mechanism_design/)  
 
 ## 一句话总结
 RCB 把推荐系统里的"探索-利用"和"用户激励兼容"打包成一个动态贝叶斯激励兼容（DBIC）约束下的上下文 bandit 问题，提出冷启动 + IPGS 两阶段算法，在随机用户协变量场景下证明 $\tilde{O}(\sqrt{KdT})$ regret、可插入任意 offline learning oracle，并量化"激励价格"——冷启动样本量随 $\epsilon$ 收紧呈 $1/\epsilon^2$ 增长。

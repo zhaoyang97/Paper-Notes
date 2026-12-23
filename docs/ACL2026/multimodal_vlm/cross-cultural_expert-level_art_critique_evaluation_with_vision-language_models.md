@@ -13,13 +13,17 @@ tags:
   - "Vulca-Bench"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/cross-cultural_expert-level_art_critique_evaluation_with_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/cross-cultural_expert-level_art_critique_evaluation_with_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Cultural Expert-Level Art Critique Evaluation with Vision-Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2601.07984](https://arxiv.org/abs/2601.07984)  
 **代码**: https://github.com/yha9806/VULCA-Framework  
 **领域**: 多模态 VLM / 文化评测 / 艺术评论  
-**关键词**: 跨文化评测、艺术评论、VLM-as-Judge、人类校准、Vulca-Bench
+**关键词**: 跨文化评测、艺术评论、VLM-as-Judge、人类校准、Vulca-Bench  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/cross-cultural_expert-level_art_critique_evaluation_with_vision-language_models/](https://papernotes.org/ACL2026/multimodal_vlm/cross-cultural_expert-level_art_critique_evaluation_with_vision-language_models/)  
 
 ## 一句话总结
 论文提出 Vulca-Bench 三层评测框架（自动指标 + 单评审打分 + 人类 sigmoid 校准），覆盖 6 大艺术传统、165 个文化维度与 L1–L5 五层"视觉描述→文化诠释"层级，在 15 个 VLM 上首次量化揭示了"模型在深层文化诠释上掉点显著、且系统性偏好西方艺术"的现象。

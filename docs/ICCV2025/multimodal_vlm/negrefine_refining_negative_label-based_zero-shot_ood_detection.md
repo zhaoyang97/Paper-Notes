@@ -13,13 +13,17 @@ tags:
   - "多标签匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/negrefine_refining_negative_label-based_zero-shot_ood_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/negrefine_refining_negative_label-based_zero-shot_ood_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NegRefine: Refining Negative Label-Based Zero-Shot OOD Detection
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.09795](https://arxiv.org/abs/2507.09795)  
 **代码**: [https://github.com/ah-ansari/NegRefine](https://github.com/ah-ansari/NegRefine)  
 **领域**: 多模态VLM  
-**关键词**: OOD检测, 零样本, CLIP, 负标签, 多标签匹配
+**关键词**: OOD检测, 零样本, CLIP, 负标签, 多标签匹配  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/negrefine_refining_negative_label-based_zero-shot_ood_detection/](https://papernotes.org/ICCV2025/multimodal_vlm/negrefine_refining_negative_label-based_zero-shot_ood_detection/)  
 
 ## 一句话总结
 本文提出 NegRefine，通过 LLM 过滤负标签集中的专有名词和子类别标签，并设计多标签匹配评分函数来处理图像同时匹配分布内和负标签的情况，在 ImageNet-1K 基准上平均 AUROC 提升 1.82%、FPR95 降低 4.35%，刷新了零样本 OOD 检测 SOTA。

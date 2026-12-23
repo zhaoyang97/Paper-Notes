@@ -13,6 +13,9 @@ tags:
   - "程序性能"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/a_problem-oriented_perspective_and_anchor_verification_for_code_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/a_problem-oriented_perspective_and_anchor_verification_for_code_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Problem-Oriented Perspective and Anchor Verification for Code Optimization
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 代码智能  
 **关键词**: 代码优化, LLM, 问题导向, 锚点验证, 程序性能  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/a_problem-oriented_perspective_and_anchor_verification_for_code_optimization/](https://papernotes.org/ICLR2026/code_intelligence/a_problem-oriented_perspective_and_anchor_verification_for_code_optimization/)  
 
 ## 一句话总结
 提出以问题为导向（而非用户为导向）的优化对构建方法来整合多程序员的策略多样性，并设计锚点验证框架利用"慢但正确的代码"生成测试用例来缓解"优化税"（正确性损失），将优化比从 31.24% 提升到 71.06%，加速比从 2.95x 提升到 6.08x。

@@ -13,13 +13,17 @@ tags:
   - "零样本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/srt_super-resolution_for_time_series_via_disentangled_rectified_flow/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/srt_super-resolution_for_time_series_via_disentangled_rectified_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SRT: Super-Resolution for Time Series via Disentangled Rectified Flow
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=I94Eg6cu7P](https://openreview.net/forum?id=I94Eg6cu7P)  
 **代码**: 待确认  
 **领域**: 时间序列  
-**关键词**: 时间序列超分、Rectified Flow、序列解耦、隐式神经表示、零样本
+**关键词**: 时间序列超分、Rectified Flow、序列解耦、隐式神经表示、零样本  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/srt_super-resolution_for_time_series_via_disentangled_rectified_flow/](https://papernotes.org/ICLR2026/time_series/srt_super-resolution_for_time_series_via_disentangled_rectified_flow/)  
 
 ## 一句话总结
 SRT 把图像超分的思路搬到时间序列上：先把低分辨率序列拆成趋势与周期两路、用隐式时间函数把它们对齐到目标分辨率，再用两个 rectified flow 模型配合跨分辨率注意力补出高频细节，在 9 个数据集上对采样型和聚合型两类超分任务都拿到 SOTA，且推理只需 4 步采样。

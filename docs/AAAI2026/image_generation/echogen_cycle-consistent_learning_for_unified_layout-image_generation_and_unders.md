@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/echogen_cycle-consistent_learning_for_unified_layout-image_generation_and_unders/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/echogen_cycle-consistent_learning_for_unified_layout-image_generation_and_unders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EchoGen: Cycle-Consistent Learning for Unified Layout-Image Generation and Understanding
 
 **会议**: AAAI 2026  
 **arXiv**: [2603.18001](https://arxiv.org/abs/2603.18001)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: 布局控制生成, 图像定位, 统一框架, 循环一致, 强化学习
+**关键词**: 布局控制生成, 图像定位, 统一框架, 循环一致, 强化学习  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/echogen_cycle-consistent_learning_for_unified_layout-image_generation_and_unders/](https://papernotes.org/AAAI2026/image_generation/echogen_cycle-consistent_learning_for_unified_layout-image_generation_and_unders/)  
 
 ## 一句话总结
 提出 EchoGen，统一布局到图像生成（L2I）和图像定位（I2L）两个任务的框架，通过渐进式训练——并行预训练→双任务联合优化→循环强化学习（CycleRL）——利用布局→图像→布局回环的一致性约束作为自监督奖励，在 MS-COCO 和 LayoutSAM 上达到 SOTA。

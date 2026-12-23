@@ -13,13 +13,17 @@ tags:
   - "神经ODE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/physics/resq_a_novel_framework_to_implement_residual_neural_networks_on_analog_rydberg_a/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/physics/resq_a_novel_framework_to_implement_residual_neural_networks_on_analog_rydberg_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ResQ: A Novel Framework to Implement Residual Neural Networks on Analog Rydberg Atom Quantum Computers
 
 **会议**: ICCV 2025  
 **arXiv**: [2506.21537](https://arxiv.org/abs/2506.21537)  
 **代码**: [github.com/positivetechnologylab/ResQ](https://github.com/positivetechnologylab/ResQ)  
 **领域**: 量子计算 / 物理启发式计算  
-**关键词**: 量子机器学习, 残差网络, Rydberg原子, 模拟量子计算, 神经ODE
+**关键词**: 量子机器学习, 残差网络, Rydberg原子, 模拟量子计算, 神经ODE  
+**网页版**: [https://papernotes.org/ICCV2025/physics/resq_a_novel_framework_to_implement_residual_neural_networks_on_analog_rydberg_a/](https://papernotes.org/ICCV2025/physics/resq_a_novel_framework_to_implement_residual_neural_networks_on_analog_rydberg_a/)  
 
 ## 一句话总结
 

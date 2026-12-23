@@ -13,13 +13,17 @@ tags:
   - "免训练框架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/swireasoning_switch-thinking_in_latent_and_explicit_for_pareto-superior_reasonin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/swireasoning_switch-thinking_in_latent_and_explicit_for_pareto-superior_reasonin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SwiReasoning: Switch-Thinking in Latent and Explicit for Pareto-Superior Reasoning
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.05069](https://arxiv.org/abs/2510.05069)  
 **代码**: [https://github.com/sdc17/SwiReasoning](https://github.com/sdc17/SwiReasoning)  
 **领域**: 模型压缩与高效推理 (Model Compression / Efficient Reasoning)  
-**关键词**: 隐式推理, 显式推理, 模式切换, Token效率, 免训练框架
+**关键词**: 隐式推理, 显式推理, 模式切换, Token效率, 免训练框架  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/swireasoning_switch-thinking_in_latent_and_explicit_for_pareto-superior_reasonin/](https://papernotes.org/ICLR2026/model_compression/swireasoning_switch-thinking_in_latent_and_explicit_for_pareto-superior_reasonin/)  
 
 ## 一句话总结
 

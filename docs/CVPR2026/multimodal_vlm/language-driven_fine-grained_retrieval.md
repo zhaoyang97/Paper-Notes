@@ -13,13 +13,17 @@ tags:
   - "未见类泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/language-driven_fine-grained_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/language-driven_fine-grained_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language-driven Fine-grained Retrieval
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Language-driven_Fine-grained_Retrieval_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 信息检索  
-**关键词**: 细粒度图像检索, 语言驱动监督, 属性词表, LLM+VLM, 未见类泛化
+**关键词**: 细粒度图像检索, 语言驱动监督, 属性词表, LLM+VLM, 未见类泛化  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/language-driven_fine-grained_retrieval/](https://papernotes.org/CVPR2026/multimodal_vlm/language-driven_fine-grained_retrieval/)  
 
 ## 一句话总结
 LaFG 把细粒度图像检索（FGIR）的监督信号从语义稀疏的 one-hot 类名换成「属性级语言原型」——用 LLM 把类名展开成属性描述、用冻结 VLM 编码并聚类成数据集级属性词表、再为每类选 Top-K 属性聚合成原型来监督检索模型，从而建立跨类别细节的可比性，在 CUB / Cars / SOP 上刷 SOTA 并显著提升对未见类的泛化。

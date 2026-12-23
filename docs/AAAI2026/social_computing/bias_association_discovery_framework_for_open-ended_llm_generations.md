@@ -13,13 +13,17 @@ tags:
   - "人口统计身份"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/social_computing/bias_association_discovery_framework_for_open-ended_llm_generations/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/social_computing/bias_association_discovery_framework_for_open-ended_llm_generations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bias Association Discovery Framework for Open-Ended LLM Generations
 
 **会议**: AAAI 2026  
 **arXiv**: [2508.01412](https://arxiv.org/abs/2508.01412)  
 **代码**: [GitHub](https://github.com/JP-25/Discover-Open-Ended-Generation)  
 **领域**: 人类理解 / LLM偏见评估  
-**关键词**: 社会偏见、LLM生成、偏见关联发现、开放式生成、人口统计身份
+**关键词**: 社会偏见、LLM生成、偏见关联发现、开放式生成、人口统计身份  
+**网页版**: [https://papernotes.org/AAAI2026/social_computing/bias_association_discovery_framework_for_open-ended_llm_generations/](https://papernotes.org/AAAI2026/social_computing/bias_association_discovery_framework_for_open-ended_llm_generations/)  
 
 ## 一句话总结
 

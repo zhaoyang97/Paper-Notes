@@ -14,6 +14,9 @@ tags:
   - "双重分离"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/negative_pre-activations_differentiate_syntax/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/negative_pre-activations_differentiate_syntax/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Negative Pre-activations Differentiate Syntax
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/Shavit-Lab/Negative-Differentiation](https://github.com/Shavit-Lab/Negative-Differentiation)  
 **领域**: 可解释性 / 机制可解释性  
 **关键词**: Wasserstein 神经元, 负预激活, 平滑激活函数, 句法处理, 因果消融, 双重分离  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/negative_pre-activations_differentiate_syntax/](https://papernotes.org/ICLR2026/interpretability/negative_pre-activations_differentiate_syntax/)  
 
 ## 一句话总结
 本文发现：在使用 GELU/SiLU 等平滑激活的现代 LLM 中，一小撮"Wasserstein 神经元"专门利用**负预激活区**来区分句法，只把这 1% 神经元的负预激活清零就会大幅破坏语法能力，而对其它任务伤害很小，从而揭示长期被忽视的负区其实是句法计算的活跃载体。

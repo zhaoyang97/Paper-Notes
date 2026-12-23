@@ -13,13 +13,17 @@ tags:
   - "Infographic 文本编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/shifting_the_breaking_point_of_flow_matching_for_multi-instance_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/shifting_the_breaking_point_of_flow_matching_for_multi-instance_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Shifting the Breaking Point of Flow Matching for Multi-Instance Editing
 
 **会议**: ICML2026  
 **arXiv**: [2602.08749](https://arxiv.org/abs/2602.08749)  
 **代码**: https://github.com/Blowing-Up-Groundhogs/IDAttn  
 **领域**: 图像生成 / 图像编辑 / Flow Matching / 多实例编辑  
-**关键词**: Flow Matching, MMDiT, 多实例编辑, 注意力解耦, Infographic 文本编辑
+**关键词**: Flow Matching, MMDiT, 多实例编辑, 注意力解耦, Infographic 文本编辑  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/shifting_the_breaking_point_of_flow_matching_for_multi-instance_editing/](https://papernotes.org/ICML2026/image_generation/shifting_the_breaking_point_of_flow_matching_for_multi-instance_editing/)  
 
 ## 一句话总结
 针对 FLUX.1 Kontext 这类基于 Rectified Flow Matching 的 MMDiT 编辑模型在多实例同时编辑下"属性串味"的痼疾，本文提出 Instance-Disentangled Attention（IDAttn）：通过对 joint attention 加结构化掩码，把每条编辑指令绑定到对应的 bounding box，再配合分层 disentanglement/harmonization 调度和高效多 prompt 独立编码，单次前向就能完成 N 条互不干扰的编辑，并在自家提出的 Infographic 文本编辑 benchmark 上显著优于多轮和拼接式 baseline。

@@ -13,6 +13,9 @@ tags:
   - "行为可调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/driving_on_registers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/driving_on_registers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Driving on Registers (DrivoR)
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 有（项目页发布 code 与 checkpoints）  
 **领域**: 自动驾驶  
 **关键词**: 端到端驾驶, 寄存器 token 压缩, 轨迹打分, ViT 主干, 行为可调  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/driving_on_registers/](https://papernotes.org/CVPR2026/autonomous_driving/driving_on_registers/)  
 
 ## 一句话总结
 DrivoR 用一个纯 transformer 的端到端驾驶架构，给每个相机加一组可学习的 register token 把上千个 ViT 视觉 token 压成几十个「场景 token」，再用两个解耦的解码器分别生成和打分候选轨迹，参数仅约 40M 却在 NAVSIM-v1/v2 和闭环 HUGSIM 上达到或超过更重的 baseline。

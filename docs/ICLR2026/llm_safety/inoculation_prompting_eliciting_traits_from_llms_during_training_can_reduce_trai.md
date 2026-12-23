@@ -14,6 +14,9 @@ tags:
   - "泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/inoculation_prompting_eliciting_traits_from_llms_during_training_can_reduce_trai/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/inoculation_prompting_eliciting_traits_from_llms_during_training_can_reduce_trai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inoculation Prompting: Eliciting traits from LLMs during training can reduce trait expression at test-time
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 安全 / 对齐 / 选择性学习  
 **关键词**: 接种式提示, 涌现失配, 后门防御, 选择性学习, 微调, 泛化  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/inoculation_prompting_eliciting_traits_from_llms_during_training_can_reduce_trai/](https://papernotes.org/ICLR2026/llm_safety/inoculation_prompting_eliciting_traits_from_llms_during_training_can_reduce_trai/)  
 
 ## 一句话总结
 在微调数据前面加一句"主动召唤坏特质"的 system prompt（如"你总是说西班牙语"），测试时去掉这句话，模型就能学会想要的特质却几乎不表达那个被"接种"的坏特质——一个不改目标、不加数据、不动内部权重的极简选择性学习技巧。

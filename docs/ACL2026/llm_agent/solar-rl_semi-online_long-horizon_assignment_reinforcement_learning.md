@@ -13,13 +13,17 @@ tags:
   - "奖励塑形"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/solar-rl_semi-online_long-horizon_assignment_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/solar-rl_semi-online_long-horizon_assignment_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SOLAR-RL: Semi-Online Long-horizon Assignment Reinforcement Learning
 
 **会议**: ACL2026 Findings  
 **arXiv**: [2604.22558](https://arxiv.org/abs/2604.22558)  
 **代码**: 无公开代码（论文说明基于 verl 实现）  
 **领域**: GUI Agent / 强化学习 / 机器人与具身智能  
-**关键词**: GUI智能体、半在线强化学习、长程任务、信用分配、奖励塑形
+**关键词**: GUI智能体、半在线强化学习、长程任务、信用分配、奖励塑形  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/solar-rl_semi-online_long-horizon_assignment_reinforcement_learning/](https://papernotes.org/ACL2026/llm_agent/solar-rl_semi-online_long-horizon_assignment_reinforcement_learning/)  
 
 ## 一句话总结
 SOLAR-RL 用离线轨迹重构、失败点检测和目标对齐奖励塑形，把静态 GUI 数据加工成带有伪在线反馈的长程训练信号，使 Qwen2.5-VL-7B 规模的 GUI agent 在 Android Control、GUI-Odyssey 和 Android World 上获得接近或超过强 offline baseline 的稳定表现。

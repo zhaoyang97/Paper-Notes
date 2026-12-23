@@ -13,13 +13,17 @@ tags:
   - "元数据提示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/cortilife_a_unified_framework_for_cortical_representation_learning_across_the_li/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/cortilife_a_unified_framework_for_cortical_representation_learning_across_the_li/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CortiLife: A Unified Framework for Cortical Representation Learning across the Lifespan
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=aHFqIC86Ya](https://openreview.net/forum?id=aHFqIC86Ya)  
 **代码**: 待确认  
 **领域**: 医学图像 / 脑皮层表示学习 / 视觉-语言预训练  
-**关键词**: 皮层表面, 跨生命周期, 二十面体分块, 掩码自蒸馏, 元数据提示
+**关键词**: 皮层表面, 跨生命周期, 二十面体分块, 掩码自蒸馏, 元数据提示  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/cortilife_a_unified_framework_for_cortical_representation_learning_across_the_li/](https://papernotes.org/ICLR2026/medical_imaging/cortilife_a_unified_framework_for_cortical_representation_learning_across_the_li/)  
 
 ## 一句话总结
 CortiLife 把 CLIP 式视觉-语言预训练第一次搬到非欧的大脑皮层表面上，用「二十面体分块 + 三流多层级编码 + 注意力引导掩码自蒸馏 + 元数据语言提示」做出一个能横跨婴儿到老年的统一皮层表示，在年龄预测、皮层分区和四类脑疾病诊断上全面超过 CLIP/ACLIP/DetailCLIP 等 SOTA。

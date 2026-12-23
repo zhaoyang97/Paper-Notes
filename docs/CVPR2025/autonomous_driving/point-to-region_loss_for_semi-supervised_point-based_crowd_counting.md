@@ -13,13 +13,17 @@ tags:
   - "P2R损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/point-to-region_loss_for_semi-supervised_point-based_crowd_counting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/point-to-region_loss_for_semi-supervised_point-based_crowd_counting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Point-to-Region Loss for Semi-Supervised Point-Based Crowd Counting
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.21943](https://arxiv.org/abs/2505.21943)  
 **代码**: [https://github.com/Elin24/P2RLoss](https://github.com/Elin24/P2RLoss)  
 **领域**: 自动驾驶 / 人群计数  
-**关键词**: 半监督人群计数, 点到区域匹配, 伪标签, 梯度诊断, P2R损失
+**关键词**: 半监督人群计数, 点到区域匹配, 伪标签, 梯度诊断, P2R损失  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/point-to-region_loss_for_semi-supervised_point-based_crowd_counting/](https://papernotes.org/CVPR2025/autonomous_driving/point-to-region_loss_for_semi-supervised_point-based_crowd_counting/)  
 
 ## 一句话总结
 

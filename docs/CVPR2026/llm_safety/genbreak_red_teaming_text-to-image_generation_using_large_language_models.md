@@ -13,6 +13,9 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/genbreak_red_teaming_text-to-image_generation_using_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/genbreak_red_teaming_text-to-image_generation_using_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenBreak: Red Teaming Text-to-Image Generation Using Large Language Models
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/wangdandan567/RT-diffuser  
 **领域**: 安全  
 **关键词**: 红队测试, 文生图安全, 对抗prompt, 强化学习, GRPO  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/genbreak_red_teaming_text-to-image_generation_using_large_language_models/](https://papernotes.org/CVPR2026/llm_safety/genbreak_red_teaming_text-to-image_generation_using_large_language_models/)  
 
 ## 一句话总结
 GenBreak 把一个开源 LLM 微调成"红队 agent"：先用两个定制数据集做 SFT 冷启动，再用 GRPO 强化学习配六路多目标奖励，让它自动产出既能绕过文生图（T2I）安全过滤器、又能诱导高毒性图像、还保持语义流畅和多样性的对抗 prompt，单次尝试就能在 Leonardo.Ai 等商用 API 上把裸露类有毒绕过率打到 70%。

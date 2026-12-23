@@ -13,13 +13,17 @@ tags:
   - "原子事实分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/rare_redundancy-aware_retrieval_evaluation_framework_for_high-similarity_corpora/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/rare_redundancy-aware_retrieval_evaluation_framework_for_high-similarity_corpora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RARE: Redundancy-Aware Retrieval Evaluation Framework for High-Similarity Corpora
 
 **会议**: ACL 2026  
 **arXiv**: [2604.19047](https://arxiv.org/abs/2604.19047)  
 **代码**: 无  
 **领域**: 信息检索/RAG  
-**关键词**: 冗余感知检索, 高相似语料库, 多跳检索评估, 企业级RAG, 原子事实分解
+**关键词**: 冗余感知检索, 高相似语料库, 多跳检索评估, 企业级RAG, 原子事实分解  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/rare_redundancy-aware_retrieval_evaluation_framework_for_high-similarity_corpora/](https://papernotes.org/ACL2026/information_retrieval/rare_redundancy-aware_retrieval_evaluation_framework_for_high-similarity_corpora/)  
 
 ## 一句话总结
 

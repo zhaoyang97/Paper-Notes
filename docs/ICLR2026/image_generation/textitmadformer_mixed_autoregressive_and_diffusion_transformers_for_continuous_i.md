@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/textitmadformer_mixed_autoregressive_and_diffusion_transformers_for_continuous_i/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/textitmadformer_mixed_autoregressive_and_diffusion_transformers_for_continuous_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MADFormer: Mixed Autoregressive and Diffusion Transformers for Continuous Image Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9zUJbyR62q](https://openreview.net/forum?id=9zUJbyR62q)  
 **代码**: 公开发布（论文称 Code and models will be released upon publication）  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 自回归-扩散混合, 连续图像生成, 分块自回归, 算力-质量权衡, 统一 Transformer
+**关键词**: 自回归-扩散混合, 连续图像生成, 分块自回归, 算力-质量权衡, 统一 Transformer  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/textitmadformer_mixed_autoregressive_and_diffusion_transformers_for_continuous_i/](https://papernotes.org/ICLR2026/image_generation/textitmadformer_mixed_autoregressive_and_diffusion_transformers_for_continuous_i/)  
 
 ## 一句话总结
 MADFormer 把图像生成同时在「token 轴」和「层轴」上混合自回归与扩散——块间用 AR 做一次性全局条件、块内用扩散做迭代细化，并把 Transformer 前几层当 AR 条件器、后几层当扩散去噪器，作为一个统一可控的测试台系统性回答「AR 和扩散该怎么分配算力」，在受限推理算力下把 FID 最多改善 60–75%。

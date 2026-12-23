@@ -13,13 +13,17 @@ tags:
   - "多模态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/graph_learning/autopkg_an_automated_framework_for_dynamic_e-commerce_product-attribute_knowledg/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/graph_learning/autopkg_an_automated_framework_for_dynamic_e-commerce_product-attribute_knowledg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoPKG: An Automated Framework for Dynamic E-commerce Product-Attribute Knowledge Graph Construction
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.16950](https://arxiv.org/abs/2604.16950)  
 **代码**: [GitHub](https://github.com/Product-Understanding-Lazada-Alibaba/AutoPKG)  
 **领域**: 知识图谱  
-**关键词**: 知识图谱构建, 电商属性提取, 多智能体LLM, 动态本体, 多模态
+**关键词**: 知识图谱构建, 电商属性提取, 多智能体LLM, 动态本体, 多模态  
+**网页版**: [https://papernotes.org/ACL2026/graph_learning/autopkg_an_automated_framework_for_dynamic_e-commerce_product-attribute_knowledg/](https://papernotes.org/ACL2026/graph_learning/autopkg_an_automated_framework_for_dynamic_e-commerce_product-attribute_knowledg/)  
 
 ## 一句话总结
 提出 AutoPKG，一个多智能体 LLM 框架，从多模态电商商品内容自动构建 Product-Attribute 知识图谱（PKG），通过类型归纳 Agent、属性键发现 Agent、属性值提取 Agent 和集中式 KGD 决策 Agent 实现动态本体的持续演化和规范化，在 Lazada 数据集上取得 0.953 WKE（类型）和 0.724 WKE（属性键），线上 A/B 测试推荐 GMV 提升 7.89%。

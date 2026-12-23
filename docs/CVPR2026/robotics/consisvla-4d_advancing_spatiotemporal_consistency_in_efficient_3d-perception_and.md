@@ -13,13 +13,17 @@ tags:
   - "机器人操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/consisvla-4d_advancing_spatiotemporal_consistency_in_efficient_3d-perception_and/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/consisvla-4d_advancing_spatiotemporal_consistency_in_efficient_3d-perception_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConsisVLA-4D: Advancing Spatiotemporal Consistency in Efficient 3D-Perception and 4D-Reasoning for Robotic Manipulation
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.05126](https://arxiv.org/abs/2605.05126)  
 **代码**: https://github.com/JiuTian-VL/ConsisVLA-4D (有)  
 **领域**: 机器人  
-**关键词**: 视觉-语言-动作模型, 时空一致性, 3D感知, 4D推理, 机器人操作
+**关键词**: 视觉-语言-动作模型, 时空一致性, 3D感知, 4D推理, 机器人操作  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/consisvla-4d_advancing_spatiotemporal_consistency_in_efficient_3d-perception_and/](https://papernotes.org/CVPR2026/robotics/consisvla-4d_advancing_spatiotemporal_consistency_in_efficient_3d-perception_and/)  
 
 ## 一句话总结
 ConsisVLA-4D 用三个模块（CV-Aligner、CO-Fuser、CS-Thinker）把多视角 2D 观测压缩成约 1/8 的 token，同时在感知阶段保证「跨视角语义一致」和「跨物体几何一致」、在推理阶段把这种一致性延伸到「跨场景时空一致」，在 LIBERO 和真机上比 OpenVLA 分别提升 21.6% / 41.5% 成功率并加速 2.3× / 2.4×。

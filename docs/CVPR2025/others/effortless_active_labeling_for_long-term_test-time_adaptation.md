@@ -12,13 +12,17 @@ tags:
   - "长期适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/others/effortless_active_labeling_for_long-term_test-time_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/others/effortless_active_labeling_for_long-term_test-time_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Effortless Active Labeling for Long-Term Test-Time Adaptation
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.14564](https://arxiv.org/abs/2503.14564)  
 **代码**: [https://github.com/flash1803/EATTA](https://github.com/flash1803/EATTA)  
 **领域**: 其他  
-**关键词**: 测试时适应、主动学习、伪标签、梯度归一化、长期适应
+**关键词**: 测试时适应、主动学习、伪标签、梯度归一化、长期适应  
+**网页版**: [https://papernotes.org/CVPR2025/others/effortless_active_labeling_for_long-term_test-time_adaptation/](https://papernotes.org/CVPR2025/others/effortless_active_labeling_for_long-term_test-time_adaptation/)  
 
 ## 一句话总结
 提出EATTA方法，在长期测试时适应（TTA）中通过特征扰动敏感度每批次仅标注1个最有价值样本（而非多个），结合梯度范数去偏策略平衡监督和无监督损失的梯度，在ImageNet-C上以极低标注代价实现50.9%的平均错误率（超过标注3倍的SimATTA 3.9%）。

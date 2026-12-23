@@ -13,13 +13,17 @@ tags:
   - "动态融合权重"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/regionfuse_region-adaptive_pixel_distribution_learning_for_infrared_and_visible_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/regionfuse_region-adaptive_pixel_distribution_learning_for_infrared_and_visible_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RegionFuse: Region-Adaptive Pixel Distribution Learning for Infrared and Visible Image Fusion
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xia_RegionFuse_Region-Adaptive_Pixel_Distribution_Learning_for_Infrared_and_Visible_Image_CVPR_2026_paper.html)  
 **代码**: https://github.com/DarkIceField/RegionFuse （有）  
 **领域**: 图像恢复 / 红外可见光图像融合  
-**关键词**: 红外可见光融合、区域自适应、像素分布、区域注意力MoE、动态融合权重
+**关键词**: 红外可见光融合、区域自适应、像素分布、区域注意力MoE、动态融合权重  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/regionfuse_region-adaptive_pixel_distribution_learning_for_infrared_and_visible_/](https://papernotes.org/CVPR2026/image_restoration/regionfuse_region-adaptive_pixel_distribution_learning_for_infrared_and_visible_/)  
 
 ## 一句话总结
 RegionFuse 把红外-可见光图像融合（IVIF）的融合权重从「全图统一」细化到「按局部像素分布逐区域自适应」：用一个区域级的混合专家注意力（MoRA）把不同像素分布的区域分派给不同的掩码注意力专家、再用区域特征压缩模块（RFCM）增强有效区域、抑制冗余，在四个 IVIF 基准上拿到 SOTA，且对过/欠曝这类非均匀光照尤其鲁棒。

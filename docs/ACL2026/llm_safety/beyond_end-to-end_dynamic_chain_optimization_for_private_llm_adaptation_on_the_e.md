@@ -13,13 +13,17 @@ tags:
   - "适配器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/beyond_end-to-end_dynamic_chain_optimization_for_private_llm_adaptation_on_the_e/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/beyond_end-to-end_dynamic_chain_optimization_for_private_llm_adaptation_on_the_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond End-to-End: Dynamic Chain Optimization for Private LLM Adaptation on the Edge
 
 **会议**: ACL 2026  
 **arXiv**: [2604.06819](https://arxiv.org/abs/2604.06819)  
 **代码**: 无  
 **领域**: LLM效率 / 联邦学习 / 隐私保护  
-**关键词**: 联邦微调, 边缘设备, 内存墙, 链式优化, 适配器
+**关键词**: 联邦微调, 边缘设备, 内存墙, 链式优化, 适配器  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/beyond_end-to-end_dynamic_chain_optimization_for_private_llm_adaptation_on_the_e/](https://papernotes.org/ACL2026/llm_safety/beyond_end-to-end_dynamic_chain_optimization_for_private_llm_adaptation_on_the_e/)  
 
 ## 一句话总结
 提出 ChainFed，一种打破内存墙的链式联邦微调范式，通过逐层顺序训练-冻结适配器使资源受限边缘设备也能参与 LLM 微调，结合动态层协调、全局感知优化和功能导向自适应三项技术，平均准确率提升最高 46.46%。

@@ -13,13 +13,17 @@ tags:
   - "上下文欠定识别"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_reasoning/aligning_faithfulness_for_theory-scale_autoformalization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/aligning_faithfulness_for_theory-scale_autoformalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning Faithfulness for Theory-Scale Autoformalization
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.18498](https://arxiv.org/abs/2610.18498)  
 **OpenReview**: [https://openreview.net/forum?id=dLw1nYoV9l](https://openreview.net/forum?id=dLw1nYoV9l)  
 **领域**: Reasoning  
-**关键词**: 自动形式化, 忠实度评测, 短语级对齐, Lean 4, 上下文欠定识别
+**关键词**: 自动形式化, 忠实度评测, 短语级对齐, Lean 4, 上下文欠定识别  
+**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/aligning_faithfulness_for_theory-scale_autoformalization/](https://papernotes.org/ICLR2027/llm_reasoning/aligning_faithfulness_for_theory-scale_autoformalization/)  
 
 ## 一句话总结
 本文将理论级自动形式化的忠实度评测重构为上下文感知的「先对齐、后标注」（align-then-label）任务，构建了涵盖 460 条全上下文样本（4,982 条短语级标注链接）的 FaithAlign 与 146 条缺省上下文样本的 FaithAlign-Gap 基准，评测 8 个前沿大模型后发现最强模型 GPT-6 Astra 的缺陷 F1 仅为 47.8%、多缺陷样本完整检出率仅 4.5%、不可判定样本识别率仅 28.2%。

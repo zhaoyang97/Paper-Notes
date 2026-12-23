@@ -12,12 +12,16 @@ tags:
   - "跨任务泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/computational_biology/discomol_a_novel_meta-learning_framework_for_discovering_training_rules_of_molec/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/computational_biology/discomol_a_novel_meta-learning_framework_for_discovering_training_rules_of_molec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiscoMol: A Novel Meta-Learning Framework for Discovering Training Rules of Molecular Property Predictors
 
 **会议**: AAAI 2027（录用仅作者自报，未独立核验）  
 **arXiv**: [2612.10898](https://arxiv.org/abs/2612.10898)  
 **领域**: 计算生物学  
-**关键词**: 理化性质回归、统计表征、均方根误差、跨任务泛化
+**关键词**: 理化性质回归、统计表征、均方根误差、跨任务泛化  
+**网页版**: [https://papernotes.org/AAAI2027/computational_biology/discomol_a_novel_meta-learning_framework_for_discovering_training_rules_of_molec/](https://papernotes.org/AAAI2027/computational_biology/discomol_a_novel_meta-learning_framework_for_discovering_training_rules_of_molec/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "可验证奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/reference-guided_policy_optimization_for_molecular_optimization_via_llm_reasonin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/reference-guided_policy_optimization_for_molecular_optimization_via_llm_reasonin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reference-guided Policy Optimization for Molecular Optimization via LLM Reasoning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=m4nvqQkm4X](https://openreview.net/forum?id=m4nvqQkm4X)  
 **代码**: https://github.com/tmlr-group/RePO  
 **领域**: LLM推理 / 强化学习 / 分子优化  
-**关键词**: 分子优化, RLVR, GRPO, 参考引导, 可验证奖励
+**关键词**: 分子优化, RLVR, GRPO, 参考引导, 可验证奖励  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/reference-guided_policy_optimization_for_molecular_optimization_via_llm_reasonin/](https://papernotes.org/ICLR2026/llm_reasoning/reference-guided_policy_optimization_for_molecular_optimization_via_llm_reasonin/)  
 
 ## 一句话总结
 针对"每条数据只给一个优化后参考分子、没有中间推理轨迹"的指令式分子优化任务，本文提出 RePO：在 GRPO 式可验证奖励强化学习的基础上，加一个只作用在答案 token 上的"参考引导项"，让模型在保持自由探索化学编辑空间的同时把输出锚定到参考分子，从而缓解早期奖励稀疏、显著提升"成功率×相似度"指标。

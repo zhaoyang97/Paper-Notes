@@ -13,13 +13,17 @@ tags:
   - "时空理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/v2p-bench_evaluating_video-language_understanding_with_visual_prompts_for_better/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/v2p-bench_evaluating_video-language_understanding_with_visual_prompts_for_better/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # V2P-Bench: Evaluating Video-Language Understanding with Visual Prompts for Better Human-Model Interaction
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=l85ODqN0sc](https://openreview.net/forum?id=l85ODqN0sc)  
 **代码**: https://github.com/gaotiexinqu/v2p-bench  
 **领域**: 视频理解  
-**关键词**: 视频语言理解, 视觉提示, 人机交互, 多模态评测, 时空理解
+**关键词**: 视频语言理解, 视觉提示, 人机交互, 多模态评测, 时空理解  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/v2p-bench_evaluating_video-language_understanding_with_visual_prompts_for_better/](https://papernotes.org/ICLR2026/video_understanding/v2p-bench_evaluating_video-language_understanding_with_visual_prompts_for_better/)  
 
 ## 一句话总结
 V2P-Bench 构建了一个面向视频视觉提示理解的人机交互评测基准，用 980 个视频和 1172 个带人工视觉提示帧的 QA 样本系统检验 LVLM 是否能围绕用户“指到的目标/时刻”做细粒度视频理解，并发现当前模型虽然能零样本理解部分视觉提示，但在时空关系、长视频和拒答诚实性上仍明显落后于人类。

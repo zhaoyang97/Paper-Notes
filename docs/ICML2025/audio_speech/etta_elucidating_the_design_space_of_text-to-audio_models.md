@@ -13,13 +13,17 @@ tags:
   - "合成数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/audio_speech/etta_elucidating_the_design_space_of_text-to-audio_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/audio_speech/etta_elucidating_the_design_space_of_text-to-audio_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ETTA: Elucidating the Design Space of Text-to-Audio Models
 
 **会议**: ICML 2025  
 **arXiv**: [2412.19351](https://arxiv.org/abs/2412.19351)  
 **代码**: [https://github.com/NVIDIA/BigVGAN](https://github.com/NVIDIA/BigVGAN)  
 **领域**: Image Generation (Audio Generation)  
-**关键词**: 文本到音频, 扩散模型, Flow Matching, 设计空间, 合成数据
+**关键词**: 文本到音频, 扩散模型, Flow Matching, 设计空间, 合成数据  
+**网页版**: [https://papernotes.org/ICML2025/audio_speech/etta_elucidating_the_design_space_of_text-to-audio_models/](https://papernotes.org/ICML2025/audio_speech/etta_elucidating_the_design_space_of_text-to-audio_models/)  
 
 ## 一句话总结
 ETTA 通过大规模系统性实验阐明了文本到音频(TTA)模型的设计空间（数据、架构、训练目标、采样策略），并基于分析结论构建了当前公开数据下最优的 TTA 模型。

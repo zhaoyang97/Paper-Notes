@@ -13,6 +13,9 @@ tags:
   - "事件预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/ten-dm_topology-enhanced_diffusion_model_for_spatio-temporal_event_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/ten-dm_topology-enhanced_diffusion_model_for_spatio-temporal_event_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TEN-DM: Topology-Enhanced Diffusion Model for Spatio-Temporal Event Prediction
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/yl3564/TEN-DM  
 **领域**: 时间序列 / 图学习 / 时空点过程  
 **关键词**: 时空点过程, 扩散模型, zigzag persistence, 图神经网络, 事件预测  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/ten-dm_topology-enhanced_diffusion_model_for_spatio-temporal_event_prediction/](https://papernotes.org/ICLR2026/time_series/ten-dm_topology-enhanced_diffusion_model_for_spatio-temporal_event_prediction/)  
 
 ## 一句话总结
 TEN-DM 把时空点过程同时转成多语义事件图和多尺度时间序列图像，用图表示、zigzag 拓扑特征和 temporal query 注意力共同条件化扩散去噪过程，从而更准确地预测下一次事件的发生时间与空间位置。

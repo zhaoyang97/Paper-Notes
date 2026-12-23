@@ -13,13 +13,17 @@ tags:
   - "可解释分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/interpretable_3d_neural_object_volumes_for_robust_conceptual_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/interpretable_3d_neural_object_volumes_for_robust_conceptual_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interpretable 3D Neural Object Volumes for Robust Conceptual Reasoning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VSPLa2Sito](https://openreview.net/forum?id=VSPLa2Sito)  
 **代码**: [github.com/phamleyennhi/CAVE](https://github.com/phamleyennhi/CAVE)  
 **领域**: 可解释性 / 鲁棒图像分类 / 3D 感知表示  
-**关键词**: 神经物体体积(NOV)、概念解释、OOD 鲁棒性、LRP、可解释分类
+**关键词**: 神经物体体积(NOV)、概念解释、OOD 鲁棒性、LRP、可解释分类  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/interpretable_3d_neural_object_volumes_for_robust_conceptual_reasoning/](https://papernotes.org/ICLR2026/interpretability/interpretable_3d_neural_object_volumes_for_robust_conceptual_reasoning/)  
 
 ## 一句话总结
 CAVE 把 NOVUM 中上千个稠密 3D 高斯特征通过字典学习压成每类约 20 个稀疏概念，得到一个既 OOD 鲁棒、又「设计即忠实」可解释的图像分类器，并提出无需部件标注的 3D-C 指标来度量概念跨视角/跨退化的空间一致性。

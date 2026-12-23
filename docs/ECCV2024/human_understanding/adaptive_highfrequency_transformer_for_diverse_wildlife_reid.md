@@ -13,6 +13,9 @@ tags:
   - "自适应选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/human_understanding/adaptive_highfrequency_transformer_for_diverse_wildlife_reid/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/adaptive_highfrequency_transformer_for_diverse_wildlife_reid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive High-Frequency Transformer for Diverse Wildlife Re-Identification
 
 **会议**: ECCV 2024  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/JigglypuffStitch/AdaFreq.git](https://github.com/JigglypuffStitch/AdaFreq.git)  
 **领域**: 图像检索 / 重识别(ReID) / 野生动物识别  
 **关键词**: Wildlife ReID, 高频信息, Transformer, 频域数据增强, 自适应选择  
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/adaptive_highfrequency_transformer_for_diverse_wildlife_reid/](https://papernotes.org/ECCV2024/human_understanding/adaptive_highfrequency_transformer_for_diverse_wildlife_reid/)  
 
 ## 一句话总结
 提出自适应高频Transformer（AdaFreq），通过频域混合增强、目标感知的高频token动态选择、特征均衡损失三大策略，将高频信息（毛皮纹理、轮廓边缘等）统一用于多种野生动物的重识别，在8个跨物种数据集上超越现有ReID方法。

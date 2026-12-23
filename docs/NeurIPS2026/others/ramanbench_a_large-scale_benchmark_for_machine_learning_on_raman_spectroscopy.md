@@ -12,6 +12,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/others/ramanbench_a_large-scale_benchmark_for_machine_learning_on_raman_spectroscopy/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/others/ramanbench_a_large-scale_benchmark_for_machine_learning_on_raman_spectroscopy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RamanBench: A Large-Scale Benchmark for Machine Learning on Raman Spectroscopy
 
 **会议**: NeurIPS 2026  
@@ -19,7 +22,8 @@ date: 2026-10-30
 **OpenReview**: [https://openreview.net/forum?id=7sQ3RroZKg](https://openreview.net/forum?id=7sQ3RroZKg)  
 **代码**: [https://github.com/ml-lab-htw/RamanBench](https://github.com/ml-lab-htw/RamanBench)  
 **领域**: 其他  
-**关键词**: 拉曼光谱, 机器学习基准, 表格基础模型, 时间序列分类, 交叉学科基准
+**关键词**: 拉曼光谱, 机器学习基准, 表格基础模型, 时间序列分类, 交叉学科基准  
+**网页版**: [https://papernotes.org/NeurIPS2026/others/ramanbench_a_large-scale_benchmark_for_machine_learning_on_raman_spectroscopy/](https://papernotes.org/NeurIPS2026/others/ramanbench_a_large-scale_benchmark_for_machine_learning_on_raman_spectroscopy/)  
 
 ## 一句话总结
 本文提出了首个覆盖 77 个数据集、169 个预测任务和超 32.5 万条光谱的大规模可复现拉曼光谱机器学习基准 RamanBench，在标准化评测 28 种模型后揭示出表格基础模型全面超越领域专用模型，同时指出现有方法仍存在显著改进空间。

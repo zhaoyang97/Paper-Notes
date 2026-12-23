@@ -13,6 +13,9 @@ tags:
   - "LAM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/audio_speech/mind_the_gap_static_and_interactive_evaluations_of_large_audio_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/mind_the_gap_static_and_interactive_evaluations_of_large_audio_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mind the Gap! Static and Interactive Evaluations of Large Audio Models
 
 **会议**: ACL2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [TalkArena.org](https://talkarena.org/)  
 **领域**: 音频语音  
 **关键词**: 大型音频模型, 交互式评估, 用户偏好, 语音基准, LAM  
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/mind_the_gap_static_and_interactive_evaluations_of_large_audio_models/](https://papernotes.org/ACL2025/audio_speech/mind_the_gap_static_and_interactive_evaluations_of_large_audio_models/)  
 
 ## 一句话总结
 

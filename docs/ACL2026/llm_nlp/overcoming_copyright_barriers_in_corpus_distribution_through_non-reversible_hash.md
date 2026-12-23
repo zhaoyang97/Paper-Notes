@@ -13,13 +13,17 @@ tags:
   - "标注共享"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/overcoming_copyright_barriers_in_corpus_distribution_through_non-reversible_hash/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/overcoming_copyright_barriers_in_corpus_distribution_through_non-reversible_hash/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Overcoming Copyright Barriers in Corpus Distribution Through Non-Reversible Hashing
 
 **会议**: ACL2026  
 **arXiv**: [2604.23412](https://arxiv.org/abs/2604.23412)  
 **代码**: https://github.com/CompNet/novelshare  
 **领域**: NLP语料共享 / 文学文本处理 / 版权合规数据发布  
-**关键词**: 非可逆哈希, 版权文本, 语料分发, 序列对齐, 标注共享
+**关键词**: 非可逆哈希, 版权文本, 语料分发, 序列对齐, 标注共享  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/overcoming_copyright_barriers_in_corpus_distribution_through_non-reversible_hash/](https://papernotes.org/ACL2026/llm_nlp/overcoming_copyright_barriers_in_corpus_distribution_through_non-reversible_hash/)  
 
 ## 一句话总结
 本文提出 novelshare：把受版权保护文本的 token 变成截断后的非可逆哈希，并只公开哈希序列与研究者自有标注，使拥有合法原文的用户可以在轻微版本差异下重新对齐标注，在近版本小说上达到 98.7% 到 99.79% 的 token 正确对齐率。

@@ -13,13 +13,17 @@ tags:
   - "概念蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/vivid-vr_distilling_concepts_from_text-to-video_diffusion_transformer_for_photor/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/vivid-vr_distilling_concepts_from_text-to-video_diffusion_transformer_for_photor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vivid-VR: Distilling Concepts from Text-to-Video Diffusion Transformer for Photorealistic Video Restoration
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YV5Zgv8pdg](https://openreview.net/forum?id=YV5Zgv8pdg)  
 **代码**: https://github.com/csbhr/Vivid-VR  
 **领域**: 视频恢复 / 扩散模型  
-**关键词**: 视频恢复, 文本到视频, DiT, ControlNet, 概念蒸馏
+**关键词**: 视频恢复, 文本到视频, DiT, ControlNet, 概念蒸馏  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/vivid-vr_distilling_concepts_from_text-to-video_diffusion_transformer_for_photor/](https://papernotes.org/ICLR2026/image_restoration/vivid-vr_distilling_concepts_from_text-to-video_diffusion_transformer_for_photor/)  
 
 ## 一句话总结
 Vivid-VR 在预训练 T2V 扩散 Transformer（CogVideoX1.5-5B）上接 ControlNet 做生成式视频恢复，通过一套「概念蒸馏」训练策略让 T2V 模型自己合成图文对齐的训练数据来抑制微调时的分布漂移，再配上轻量控制特征投影器和双分支连接器，从而在真实、合成与 AIGC 视频上同时拿到更真实的纹理和更稳的时序一致性。

@@ -13,6 +13,9 @@ tags:
   - "知识产权保护"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_safety/wet_eaas_watermark/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/wet_eaas_watermark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WET: Overcoming Paraphrasing Vulnerabilities in Embeddings-as-a-Service with Linear Transformation Watermark
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/anudeex/WET.git](https://github.com/anudeex/WET.git)  
 **领域**: 安全  
 **关键词**: EaaS水印, 嵌入保护, 改写攻击, 线性变换, 知识产权保护  
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/wet_eaas_watermark/](https://papernotes.org/ACL2025/llm_safety/wet_eaas_watermark/)  
 
 ## 一句话总结
 揭示了现有 EaaS 嵌入水印（EmbMarker/WARDEN）可被改写攻击绕过，提出 WET（线性变换水印），通过秘密循环矩阵对嵌入做线性变换注入水印，理论和实验证明其对改写攻击具有鲁棒性，验证 AUC 接近 100%。

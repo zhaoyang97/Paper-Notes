@@ -13,13 +13,17 @@ tags:
   - "特征遍历"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/measure_the_feature_universe_topology-based_pseudo_labeling_and_gravity_consiste/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/measure_the_feature_universe_topology-based_pseudo_labeling_and_gravity_consiste/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measure The Feature Universe: Topology-based Pseudo Labeling and Gravity Consistency for Source-Free Domain Adaptation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_Measure_The_Feature_Universe_Topology-based_Pseudo_Labeling_and_Gravity_Consistency_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 自监督 / 表示学习 / 源域无关域适应  
-**关键词**: 源域无关域适应, 伪标签, 流形拓扑, 一致性正则, 特征遍历
+**关键词**: 源域无关域适应, 伪标签, 流形拓扑, 一致性正则, 特征遍历  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/measure_the_feature_universe_topology-based_pseudo_labeling_and_gravity_consiste/](https://papernotes.org/CVPR2026/self_supervised/measure_the_feature_universe_topology-based_pseudo_labeling_and_gravity_consiste/)  
 
 ## 一句话总结
 针对源域无关域适应（SFDA），本文把目标特征空间建模成一个带虚拟特征填充的"特征宇宙"，沿余弦 k-NN 图做特征遍历来传播可靠伪标签，并提出"引力一致性"正则——用弱/强增广特征的相似度来调节 logit 一致性的强度，在 Office-Home、DomainNet-126、VisDA-C 上稳定超过此前 SFDA 方法。

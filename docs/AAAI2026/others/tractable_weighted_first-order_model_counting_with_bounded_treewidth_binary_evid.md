@@ -12,13 +12,17 @@ tags:
   - "组合计数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/tractable_weighted_first-order_model_counting_with_bounded_treewidth_binary_evid/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/tractable_weighted_first-order_model_counting_with_bounded_treewidth_binary_evid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tractable Weighted First-Order Model Counting with Bounded Treewidth Binary Evidence
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.09174](https://arxiv.org/abs/2511.09174)  
 **代码**: 无  
 **领域**: 人工智能 / 逻辑推理 (AI / Logic & Reasoning)  
-**关键词**: 加权一阶模型计数, 二元证据, 树宽, 提升推理, 组合计数
+**关键词**: 加权一阶模型计数, 二元证据, 树宽, 提升推理, 组合计数  
+**网页版**: [https://papernotes.org/AAAI2026/others/tractable_weighted_first-order_model_counting_with_bounded_treewidth_binary_evid/](https://papernotes.org/AAAI2026/others/tractable_weighted_first-order_model_counting_with_bounded_treewidth_binary_evid/)  
 
 ## 一句话总结
 

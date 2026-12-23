@@ -13,13 +13,17 @@ tags:
   - "多模态生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/lumia_a_handheld_vision-to-music_system_for_real-time_embodied_composition/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/lumia_a_handheld_vision-to-music_system_for_real-time_embodied_composition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LUMIA: A Handheld Vision-to-Music System for Real-Time, Embodied Composition
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.17228](https://arxiv.org/abs/2512.17228)  
 **代码**: [https://github.com/KidaGSD/LLOv2](https://github.com/KidaGSD/LLOv2)  
 **领域**: 音频语音  
-**关键词**: 视觉转音乐, 实时作曲, 人机共创, 具身交互, 多模态生成
+**关键词**: 视觉转音乐, 实时作曲, 人机共创, 具身交互, 多模态生成  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/lumia_a_handheld_vision-to-music_system_for_real-time_embodied_composition/](https://papernotes.org/NeurIPS2025/robotics/lumia_a_handheld_vision-to-music_system_for_real-time_embodied_composition/)  
 
 ## 一句话总结
 提出Lumia——一个手持相机式设备，通过GPT-4 Vision分析拍摄画面生成结构化提示，再由Stable Audio合成音乐循环段，实现从视觉到音乐的实时、具身化即兴创作工作流。

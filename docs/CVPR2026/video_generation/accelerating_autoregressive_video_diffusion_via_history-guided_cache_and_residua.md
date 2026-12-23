@@ -13,6 +13,9 @@ tags:
   - "残差修正"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/accelerating_autoregressive_video_diffusion_via_history-guided_cache_and_residua/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/accelerating_autoregressive_video_diffusion_via_history-guided_cache_and_residua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerating Autoregressive Video Diffusion via History-Guided Cache and Residual Correction
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 视频生成 / 扩散模型加速  
 **关键词**: 自回归视频扩散, 特征缓存, 误差累积, 训练free加速, 残差修正  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/accelerating_autoregressive_video_diffusion_via_history-guided_cache_and_residua/](https://papernotes.org/CVPR2026/video_generation/accelerating_autoregressive_video_diffusion_via_history-guided_cache_and_residua/)  
 
 ## 一句话总结
 针对自回归视频扩散模型（ARDM）逐段生成时"缓存近似误差会随时间累积放大"这一致命问题，提出训练free的 ARCache：用 History-Guided Cache 根据历史 token 的变化来调度缓存时机（段内抑误差），用 Enhanced Residual Correction 借第一段干净的残差轨迹去校准后续段（段间防漂移），在三个 ARDM 上实现最高 3.13× 加速且画质几乎无损。

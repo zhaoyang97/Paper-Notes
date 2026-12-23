@@ -12,6 +12,9 @@ tags:
   - "计算下界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/information-computation_tradeoffs_for_noiseless_linear_regression_with_oblivious/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/information-computation_tradeoffs_for_noiseless_linear_regression_with_oblivious/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Information-Computation Tradeoffs for Noiseless Linear Regression with Oblivious Contamination
 
 **会议**: NeurIPS 2025  
@@ -19,6 +22,7 @@ tags:
 **代码**: 无  
 **领域**: 统计学习理论/鲁棒优化  
 **关键词**: 信息-计算权衡, 鲁棒线性回归, Oblivious Contamination, Statistical Query, 计算下界  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/information-computation_tradeoffs_for_noiseless_linear_regression_with_oblivious/](https://papernotes.org/NeurIPS2025/others/information-computation_tradeoffs_for_noiseless_linear_regression_with_oblivious/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "零样本泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/medical_imaging/u-bench_a_comprehensive_understanding_of_u-net_through_100-variant_benchmarking/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/medical_imaging/u-bench_a_comprehensive_understanding_of_u-net_through_100-variant_benchmarking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # U-Bench: A Comprehensive Understanding of U-Net through 100-Variant Benchmarking
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.07041](https://arxiv.org/abs/2510.07041)  
 **代码**: [https://github.com/FengheTan9/U-Bench](https://github.com/FengheTan9/U-Bench)  
 **领域**: 医学图像  
-**关键词**: U-Net基准测试, 医学图像分割, U-Score, 统计显著性, 零样本泛化
+**关键词**: U-Net基准测试, 医学图像分割, U-Score, 统计显著性, 零样本泛化  
+**网页版**: [https://papernotes.org/NeurIPS2026/medical_imaging/u-bench_a_comprehensive_understanding_of_u-net_through_100-variant_benchmarking/](https://papernotes.org/NeurIPS2026/medical_imaging/u-bench_a_comprehensive_understanding_of_u-net_through_100-variant_benchmarking/)  
 
 ## 一句话总结
 针对医学图像分割领域十年来U-Net变体激增但缺乏系统评测的问题，U-Bench在10大模态28个数据集上评测了100种U-Net变体，提出了兼顾分割精度与推理效率的统一评价指标U-Score，并通过统计检验与Advisor智能体揭示了当前变体在域内改进上的瓶颈及临床选型规律。

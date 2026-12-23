@@ -13,13 +13,17 @@ tags:
   - "分散损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/mp1_meanflow_tames_policy_learning_in_1-step_for_robotic_manipulation/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/mp1_meanflow_tames_policy_learning_in_1-step_for_robotic_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MP1: MeanFlow Tames Policy Learning in 1-step for Robotic Manipulation
 
 **会议**: AAAI 2026  
 **arXiv**: [2507.10543](https://arxiv.org/abs/2507.10543)  
 **代码**: [github.com/LogSSim/MP1](https://github.com/LogSSim/MP1)  
 **领域**: 图像生成 / 机器人操作  
-**关键词**: 机器人操作, MeanFlow, 单步推理, 流匹配, 分散损失
+**关键词**: 机器人操作, MeanFlow, 单步推理, 流匹配, 分散损失  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/mp1_meanflow_tames_policy_learning_in_1-step_for_robotic_manipulation/](https://papernotes.org/AAAI2026/image_generation/mp1_meanflow_tames_policy_learning_in_1-step_for_robotic_manipulation/)  
 
 ## 一句话总结
 

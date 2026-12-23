@@ -14,13 +14,17 @@ tags:
   - "分块并行"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_efficiency/tiled_flash_linear_attention_more_efficient_linear_rnn_and_xlstm_kernels/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/tiled_flash_linear_attention_more_efficient_linear_rnn_and_xlstm_kernels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tiled Flash Linear Attention: More Efficient Linear RNN and xLSTM Kernels
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.14376](https://arxiv.org/abs/2503.14376)  
 **代码**: [github](https://github.com/NX-AI/mlstm_kernels)  
 **领域**: LLM效率 / 高效注意力机制  
-**关键词**: Tiled Flash Linear Attention, mLSTM, xLSTM, 线性RNN, CUDA内核, 分块并行
+**关键词**: Tiled Flash Linear Attention, mLSTM, xLSTM, 线性RNN, CUDA内核, 分块并行  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/tiled_flash_linear_attention_more_efficient_linear_rnn_and_xlstm_kernels/](https://papernotes.org/NeurIPS2025/llm_efficiency/tiled_flash_linear_attention_more_efficient_linear_rnn_and_xlstm_kernels/)  
 
 ## 一句话总结
 提出 TFLA（Tiled Flash Linear Attention）算法，通过二层序列并行化和 tiling 优化，实现高效的线性 RNN/mLSTM 内核，相比 FlashAttention 3 和 Mamba 2 获得显著墙钟加速（训练 >2x vs Mamba 2），同时保持等价的模型精度。

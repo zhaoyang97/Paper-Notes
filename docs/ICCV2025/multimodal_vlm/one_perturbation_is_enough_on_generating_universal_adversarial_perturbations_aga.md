@@ -13,13 +13,17 @@ tags:
   - "对抗迁移性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/one_perturbation_is_enough_on_generating_universal_adversarial_perturbations_aga/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/one_perturbation_is_enough_on_generating_universal_adversarial_perturbations_aga/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Perturbation is Enough: On Generating Universal Adversarial Perturbations against Vision-Language Pre-training Models
 
 **会议**: ICCV 2025  
 **arXiv**: [2406.05491](https://arxiv.org/abs/2406.05491)  
 **代码**: 无  
 **领域**: 多模态VLM / 对抗攻击  
-**关键词**: 通用对抗扰动, VLP模型, 对比学习, 跨模态攻击, 对抗迁移性
+**关键词**: 通用对抗扰动, VLP模型, 对比学习, 跨模态攻击, 对抗迁移性  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/one_perturbation_is_enough_on_generating_universal_adversarial_perturbations_aga/](https://papernotes.org/ICCV2025/multimodal_vlm/one_perturbation_is_enough_on_generating_universal_adversarial_perturbations_aga/)  
 
 ## 一句话总结
 

@@ -14,6 +14,9 @@ tags:
   - "闭源模型取证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/every_language_model_has_a_forgery-resistant_signature/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/every_language_model_has_a_forgery-resistant_signature/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Every Language Model Has a Forgery-Resistant Signature
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 安全 / 模型取证 / 输出验证  
 **关键词**: 椭圆签名, 模型指纹, 输出验证, 防伪, 消息认证码, 闭源模型取证  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/every_language_model_has_a_forgery-resistant_signature/](https://papernotes.org/ICLR2026/llm_safety/every_language_model_has_a_forgery-resistant_signature/)  
 
 ## 一句话总结
 本文指出：由于语言模型最后一层「归一化 + 线性投影」的几何约束，所有现代 LM 的 logprob 输出都天然落在一个高维椭球面上，这个椭球可作为模型的「签名」——它**自然存在、单步可验、且对闭源模型几乎无法伪造**，因而可构建一套类似密钥消息认证（MAC）的模型输出验证协议。

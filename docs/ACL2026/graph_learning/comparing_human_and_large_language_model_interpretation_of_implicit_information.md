@@ -13,13 +13,17 @@ tags:
   - "时序分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/graph_learning/comparing_human_and_large_language_model_interpretation_of_implicit_information/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/graph_learning/comparing_human_and_large_language_model_interpretation_of_implicit_information/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Comparing Human and Large Language Model Interpretation of Implicit Information
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.17085](https://arxiv.org/abs/2604.17085)  
 **代码**: 有（论文中提供链接）  
 **领域**: 知识图谱 / 隐含信息理解  
-**关键词**: 隐含信息提取, 知识图谱, 人机理解对比, 推理验证, 时序分析
+**关键词**: 隐含信息提取, 知识图谱, 人机理解对比, 推理验证, 时序分析  
+**网页版**: [https://papernotes.org/ACL2026/graph_learning/comparing_human_and_large_language_model_interpretation_of_implicit_information/](https://papernotes.org/ACL2026/graph_learning/comparing_human_and_large_language_model_interpretation_of_implicit_information/)  
 
 ## 一句话总结
 

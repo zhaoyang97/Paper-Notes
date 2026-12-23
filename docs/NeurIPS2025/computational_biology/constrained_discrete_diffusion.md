@@ -14,13 +14,17 @@ tags:
   - "毒性缓解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/computational_biology/constrained_discrete_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/constrained_discrete_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constrained Discrete Diffusion
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.09790](https://arxiv.org/abs/2503.09790)  
 **代码**: 待确认  
 **领域**: 计算生物  
-**关键词**: 离散扩散模型, 约束优化, 增广拉格朗日, 可控文本生成, 分子生成, 毒性缓解
+**关键词**: 离散扩散模型, 约束优化, 增广拉格朗日, 可控文本生成, 分子生成, 毒性缓解  
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/constrained_discrete_diffusion/](https://papernotes.org/NeurIPS2025/computational_biology/constrained_discrete_diffusion/)  
 
 ## 一句话总结
 

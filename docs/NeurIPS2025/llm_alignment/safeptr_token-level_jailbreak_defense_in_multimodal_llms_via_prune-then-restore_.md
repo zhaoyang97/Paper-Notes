@@ -13,13 +13,17 @@ tags:
   - "training-free defense"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_alignment/safeptr_token-level_jailbreak_defense_in_multimodal_llms_via_prune-then-restore_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/safeptr_token-level_jailbreak_defense_in_multimodal_llms_via_prune-then-restore_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SafePTR: Token-Level Jailbreak Defense in Multimodal LLMs via Prune-then-Restore Mechanism
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.01513](https://arxiv.org/abs/2507.01513)  
 **代码**: [GitHub](https://github.com/BT-C/SafePTR)  
 **领域**: LLM对齐  
-**关键词**: multimodal safety, jailbreak defense, token pruning, MLLM, training-free defense
+**关键词**: multimodal safety, jailbreak defense, token pruning, MLLM, training-free defense  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/safeptr_token-level_jailbreak_defense_in_multimodal_llms_via_prune-then-restore_/](https://papernotes.org/NeurIPS2025/llm_alignment/safeptr_token-level_jailbreak_defense_in_multimodal_llms_via_prune-then-restore_/)  
 
 ## 一句话总结
 通过分析多模态 LLM 中有害 token 的传播机制，发现不到 1% 的 token 在早期-中间层引发越狱行为，由此提出无需训练的 SafePTR 框架，在脆弱层剪枝有害 token 并在后续层恢复良性特征，显著提升安全性而不牺牲任务性能。

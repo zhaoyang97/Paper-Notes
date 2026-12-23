@@ -12,13 +12,17 @@ tags:
   - "指令微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/interpretability/towards_explainable_temporal_reasoning_in_large_language_models_a_structure-awar/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/interpretability/towards_explainable_temporal_reasoning_in_large_language_models_a_structure-awar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Explainable Temporal Reasoning in Large Language Models: A Structure-Aware Generative Framework
 
 **会议**: ACL2025  
 **arXiv**: [2505.15245](https://arxiv.org/abs/2505.15245)  
 **代码**: [carryTatum/GETER](https://github.com/carryTatum/GETER)  
 **领域**: 可解释性  
-**关键词**: 时序推理, 可解释性, 时序知识图谱, 图结构与文本对齐, 指令微调
+**关键词**: 时序推理, 可解释性, 时序知识图谱, 图结构与文本对齐, 指令微调  
+**网页版**: [https://papernotes.org/ACL2025/interpretability/towards_explainable_temporal_reasoning_in_large_language_models_a_structure-awar/](https://papernotes.org/ACL2025/interpretability/towards_explainable_temporal_reasoning_in_large_language_models_a_structure-awar/)  
 
 ## 一句话总结
 

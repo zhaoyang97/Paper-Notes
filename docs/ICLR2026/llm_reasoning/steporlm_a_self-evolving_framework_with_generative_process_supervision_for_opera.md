@@ -13,13 +13,17 @@ tags:
   - "求解器验证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/steporlm_a_self-evolving_framework_with_generative_process_supervision_for_opera/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/steporlm_a_self-evolving_framework_with_generative_process_supervision_for_opera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StepORLM: A Self-Evolving Framework with Generative Process Supervision for Operations Research Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZrgxU8WMmG](https://openreview.net/forum?id=ZrgxU8WMmG)  
 **代码**: https://github.com/0xzhouchenyu/StepORLM (有)  
 **领域**: LLM推理  
-**关键词**: 运筹优化, 生成式过程奖励, 自进化, W-DPO, 求解器验证
+**关键词**: 运筹优化, 生成式过程奖励, 自进化, W-DPO, 求解器验证  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/steporlm_a_self-evolving_framework_with_generative_process_supervision_for_opera/](https://papernotes.org/ICLR2026/llm_reasoning/steporlm_a_self-evolving_framework_with_generative_process_supervision_for_opera/)  
 
 ## 一句话总结
 StepORLM 让一个 8B 策略模型和一个生成式过程奖励模型（GenPRM）在自进化循环里互相打磨：策略采样的每条建模轨迹同时接受"求解器结果验证"和"GenPRM 全局过程批判"两路反馈，再用加权 DPO 对齐策略、用 SFT 精炼 GenPRM，最终在六个运筹基准上以小模型刷出 SOTA，且 co-evolved 的 GenPRM 还能当通用推理时验证器。

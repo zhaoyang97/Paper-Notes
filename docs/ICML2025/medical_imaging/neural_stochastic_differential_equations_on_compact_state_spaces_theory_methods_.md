@@ -13,13 +13,17 @@ tags:
   - "多面体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/medical_imaging/neural_stochastic_differential_equations_on_compact_state_spaces_theory_methods_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/medical_imaging/neural_stochastic_differential_equations_on_compact_state_spaces_theory_methods_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Stochastic Differential Equations on Compact State Spaces: Theory, Methods and Applications
 
 **会议**: ICML 2025  
 **arXiv**: [2508.17090](https://arxiv.org/abs/2508.17090)  
 **代码**: 无  
 **领域**: Dynamical Systems / Neural SDEs  
-**关键词**: 神经SDE, 紧状态空间, 随机生存理论, 归纳偏置, 多面体
+**关键词**: 神经SDE, 紧状态空间, 随机生存理论, 归纳偏置, 多面体  
+**网页版**: [https://papernotes.org/ICML2025/medical_imaging/neural_stochastic_differential_equations_on_compact_state_spaces_theory_methods_/](https://papernotes.org/ICML2025/medical_imaging/neural_stochastic_differential_equations_on_compact_state_spaces_theory_methods_/)  
 
 ## 一句话总结
 本文提出基于随机生存理论的神经 SDE 参数化方法 (WSP)，确保 SDE 轨迹可证明地约束在紧多面体空间内，具有连续动力学和良好归纳偏置，克服了 chain-rule 方法和反射 SDE 的缺陷。

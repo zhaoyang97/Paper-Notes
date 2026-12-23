@@ -13,13 +13,17 @@ tags:
   - "高效推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/video_understanding/sea-raft_simple_efficient_accurate_raft_for_optical_flow/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/sea-raft_simple_efficient_accurate_raft_for_optical_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEA-RAFT: Simple, Efficient, Accurate RAFT for Optical Flow
 
 **会议**: ECCV 2024  
 **arXiv**: [2405.14793](https://arxiv.org/abs/2405.14793)  
 **代码**: [https://github.com/princeton-vl/SEA-RAFT](https://github.com/princeton-vl/SEA-RAFT)  
 **领域**: 视频理解 / 光流估计  
-**关键词**: 光流, RAFT, Mixture of Laplace, 迭代优化, 高效推理
+**关键词**: 光流, RAFT, Mixture of Laplace, 迭代优化, 高效推理  
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/sea-raft_simple_efficient_accurate_raft_for_optical_flow/](https://papernotes.org/ECCV2024/video_understanding/sea-raft_simple_efficient_accurate_raft_for_optical_flow/)  
 
 ## 一句话总结
 

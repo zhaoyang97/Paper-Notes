@@ -13,13 +13,17 @@ tags:
   - "受控注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/srgcd_stability-driven_region_growth_framework_for_3d_change_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/srgcd_stability-driven_region_growth_framework_for_3d_change_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SRGCD: Stability-Driven Region Growth Framework for 3D Change Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_SRGCD_Stability-Driven_Region_Growth_Framework_for_3D_Change_Detection_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D变化检测, 点云, 区域生长, 类别不均衡, 受控注意力
+**关键词**: 3D变化检测, 点云, 区域生长, 类别不均衡, 受控注意力  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/srgcd_stability-driven_region_growth_framework_for_3d_change_detection/](https://papernotes.org/CVPR2026/3d_understanding/srgcd_stability-driven_region_growth_framework_for_3d_change_detection/)  
 
 ## 一句话总结
 把 3D 点云变化检测从"逐点二分类分割"重新定义为"从高置信不变种子出发、逐层向边界生长"的稳定性传播过程，用几何一致性先验挑种子、用单向受控注意力把稳定性从核心扩散到边界，在 Urb3DCD / HKCD 上分别拿到 94.11% / 78.79% mIoU 的 SOTA。

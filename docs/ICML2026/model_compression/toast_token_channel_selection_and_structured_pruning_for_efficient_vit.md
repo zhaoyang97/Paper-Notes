@@ -13,13 +13,17 @@ tags:
   - "逐层独立压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/toast_token_channel_selection_and_structured_pruning_for_efficient_vit/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/toast_token_channel_selection_and_structured_pruning_for_efficient_vit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ToaSt: Token Channel Selection and Structured Pruning for Efficient ViT
 
 **会议**: ICML 2026  
 **arXiv**: [2602.15720](https://arxiv.org/abs/2602.15720)  
 **代码**: https://github.com/SHANNonLab-HUFS/ToaSt  
 **领域**: 模型压缩 / 高效 ViT  
-**关键词**: ViT 压缩、结构化剪枝、通道选择、免训练、逐层独立压缩
+**关键词**: ViT 压缩、结构化剪枝、通道选择、免训练、逐层独立压缩  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/toast_token_channel_selection_and_structured_pruning_for_efficient_vit/](https://papernotes.org/ICML2026/model_compression/toast_token_channel_selection_and_structured_pruning_for_efficient_vit/)  
 
 ## 一句话总结
 ToaSt 把 ViT 的压缩"解耦"成两套针对性策略：对占不到 40% FLOPs 的多头自注意力 (MHSA) 用耦合的逐头结构化权重剪枝、保住注意力的数学完整性；对占 60%+ FLOPs 的前馈网络 (FFN) 用免训练、推理时即插即用的"Token Channel Selection (TCS)"过滤冗余噪声通道，在九个 ViT 模型上拿到更优的精度–效率折中，例如 ViT-MAE-Huge 上 88.52% Top-1（+1.64%p）同时砍掉 39.4% FLOPs。

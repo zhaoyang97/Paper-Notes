@@ -13,13 +13,17 @@ tags:
   - "无标注微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/reasonx_mllm-guided_intrinsic_image_decomposition/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/reasonx_mllm-guided_intrinsic_image_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReasonX: MLLM-Guided Intrinsic Image Decomposition
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dirik_ReasonX_MLLM-Guided_Intrinsic_Image_Decomposition_CVPR_2026_paper.html)  
 **代码**: https://github.com/alaradirik/reasonx  
 **领域**: 图像恢复 / 本征图像分解 / 逆向渲染  
-**关键词**: 本征图像分解, MLLM 裁判, 相对比较监督, GRPO, 无标注微调
+**关键词**: 本征图像分解, MLLM 裁判, 相对比较监督, GRPO, 无标注微调  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/reasonx_mllm-guided_intrinsic_image_decomposition/](https://papernotes.org/CVPR2026/image_restoration/reasonx_mllm-guided_intrinsic_image_decomposition/)  
 
 ## 一句话总结
 ReasonX 把一个微调过的多模态大模型（MLLM）当作"感知裁判"，对 RGB 图上的点对做相对本征判断（谁更近、谁更亮、是否同材质），再用裁判判断与模型预测的解析关系是否一致作为 GRPO 奖励，在**完全无本征真值标注**的真实图像上微调本征分解模型，让 PRISM / Marigold 这类模型在野外场景上 IIW 反照率 WHDR 降低 9–25%、ETH3D 深度精度提升最高 46%。

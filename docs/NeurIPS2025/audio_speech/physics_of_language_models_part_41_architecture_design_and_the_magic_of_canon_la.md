@@ -13,13 +13,17 @@ tags:
   - "线性注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/audio_speech/physics_of_language_models_part_41_architecture_design_and_the_magic_of_canon_la/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/physics_of_language_models_part_41_architecture_design_and_the_magic_of_canon_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physics of Language Models: Part 4.1, Architecture Design and the Magic of Canon Layers
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.17351](https://arxiv.org/abs/2512.17351)  
 **代码**: 有 (github.com/facebookresearch/PhysicsLM4)  
 **领域**: 音频语音  
-**关键词**: Canon层, 水平信息流, 合成预训练, 架构比较, 线性注意力
+**关键词**: Canon层, 水平信息流, 合成预训练, 架构比较, 线性注意力  
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/physics_of_language_models_part_41_architecture_design_and_the_magic_of_canon_la/](https://papernotes.org/NeurIPS2025/audio_speech/physics_of_language_models_part_41_architecture_design_and_the_magic_of_canon_la/)  
 
 ## 一句话总结
 

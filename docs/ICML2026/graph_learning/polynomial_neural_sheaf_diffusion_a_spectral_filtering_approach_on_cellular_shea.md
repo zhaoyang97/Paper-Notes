@@ -13,13 +13,17 @@ tags:
   - "对角传输映射"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/graph_learning/polynomial_neural_sheaf_diffusion_a_spectral_filtering_approach_on_cellular_shea/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/polynomial_neural_sheaf_diffusion_a_spectral_filtering_approach_on_cellular_shea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Polynomial Neural Sheaf Diffusion: A Spectral Filtering Approach on Cellular Sheaves
 
 **会议**: ICML 2026  
 **arXiv**: [2512.00242](https://arxiv.org/abs/2512.00242)  
 **代码**: 无  
 **领域**: 图神经网络 / Sheaf 神经网络 / 谱图过滤 / 异质性图  
-**关键词**: 神经层扩散, Chebyshev 多项式滤波, 异质图, 过平滑, 对角传输映射
+**关键词**: 神经层扩散, Chebyshev 多项式滤波, 异质图, 过平滑, 对角传输映射  
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/polynomial_neural_sheaf_diffusion_a_spectral_filtering_approach_on_cellular_shea/](https://papernotes.org/ICML2026/graph_learning/polynomial_neural_sheaf_diffusion_a_spectral_filtering_approach_on_cellular_shea/)  
 
 ## 一句话总结
 PolyNSD 把 Sheaf 神经网络的"一步空间扩散"换成对归一化 sheaf 拉普拉斯的可学习 $K$ 阶多项式谱滤波器，用 Chebyshev 三项递推稳定计算，单层就拥有 $K$-hop 感受野和可控的低/带/高通响应；意外的发现是只用对角 restriction maps 就能超越所有需要稠密大维 stalk 的现有 NSD，参数、显存、运行时间都大幅下降。

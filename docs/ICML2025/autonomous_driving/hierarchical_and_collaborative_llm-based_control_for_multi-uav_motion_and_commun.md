@@ -13,13 +13,17 @@ tags:
   - "运动与通信联合优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/autonomous_driving/hierarchical_and_collaborative_llm-based_control_for_multi-uav_motion_and_commun/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/autonomous_driving/hierarchical_and_collaborative_llm-based_control_for_multi-uav_motion_and_commun/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical and Collaborative LLM-Based Control for Multi-UAV Motion and Communication in Integrated Terrestrial and Non-Terrestrial Networks
 
 **会议**: ICML 2025 (Workshop on ML4Wireless)  
 **arXiv**: [2506.06532](https://arxiv.org/abs/2506.06532)  
 **代码**: 无  
 **领域**: 自动驾驶  
-**关键词**: 多无人机控制, 大语言模型, 层次化协作, 空地一体网络, 运动与通信联合优化
+**关键词**: 多无人机控制, 大语言模型, 层次化协作, 空地一体网络, 运动与通信联合优化  
+**网页版**: [https://papernotes.org/ICML2025/autonomous_driving/hierarchical_and_collaborative_llm-based_control_for_multi-uav_motion_and_commun/](https://papernotes.org/ICML2025/autonomous_driving/hierarchical_and_collaborative_llm-based_control_for_multi-uav_motion_and_commun/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "数据互操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/pyrregular_a_unified_framework_for_irregular_time_series_with_classification_ben/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/pyrregular_a_unified_framework_for_irregular_time_series_with_classification_ben/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # pyrregular: A Unified Framework for Irregular Time Series, with Classification Benchmarks
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qetBM8nLkf](https://openreview.net/forum?id=qetBM8nLkf)  
 **代码**: https://github.com/fspinna/pyrregular  
 **领域**: 时间序列 / 不规则时间序列 / 分类基准  
-**关键词**: 不规则时间序列, 稀疏张量, xarray, 分类基准, 数据互操作
+**关键词**: 不规则时间序列, 稀疏张量, xarray, 分类基准, 数据互操作  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/pyrregular_a_unified_framework_for_irregular_time_series_with_classification_ben/](https://papernotes.org/ICLR2026/time_series/pyrregular_a_unified_framework_for_irregular_time_series_with_classification_ben/)  
 
 ## 一句话总结
 本文提出 pyrregular，用一套基于 xarray + 稀疏 COO 张量的统一容器把"不规则时间序列"的三类不规则性（不均匀采样、部分缺失、参差不齐）系统地组织起来，并配套首个标准化的不规则时间序列分类数据仓库（34 个数据集）与跨社区的统一基准（12 个分类器），结论是简单的通用模型 ROCKET 反而在这类数据上整体最强。

@@ -13,6 +13,9 @@ tags:
   - "竞赛编程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/testcase_eval_llm_test_gen/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/testcase_eval_llm_test_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TestCase-Eval: A Systematic Evaluation of Fault Coverage and Exposure
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [FlowRays/TestCase-Eval](https://github.com/FlowRays/TestCase-Eval)  
 **领域**: LLM/NLP  
 **关键词**: 测试用例生成, LLM评测, 故障覆盖, 故障暴露, 竞赛编程  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/testcase_eval_llm_test_gen/](https://papernotes.org/ACL2025/llm_nlp/testcase_eval_llm_test_gen/)  
 
 ## 一句话总结
 

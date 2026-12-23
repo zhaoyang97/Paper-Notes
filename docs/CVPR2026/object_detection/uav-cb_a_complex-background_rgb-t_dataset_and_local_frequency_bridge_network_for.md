@@ -13,13 +13,17 @@ tags:
   - "伪装目标"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/uav-cb_a_complex-background_rgb-t_dataset_and_local_frequency_bridge_network_for/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/uav-cb_a_complex-background_rgb-t_dataset_and_local_frequency_bridge_network_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UAV-CB: A Complex-Background RGB-T Dataset and Local Frequency Bridge Network for UAV Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_UAV-CB_A_Complex-Background_RGB-T_Dataset_and_Local_Frequency_Bridge_Network_CVPR_2026_paper.html)  
 **代码**: https://github.com/hye999/UAV-CB （数据集将公开）  
 **领域**: 目标检测 / RGB-T 多模态  
-**关键词**: 无人机检测, RGB-T 融合, 频域建模, 复杂背景, 伪装目标
+**关键词**: 无人机检测, RGB-T 融合, 频域建模, 复杂背景, 伪装目标  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/uav-cb_a_complex-background_rgb-t_dataset_and_local_frequency_bridge_network_for/](https://papernotes.org/CVPR2026/object_detection/uav-cb_a_complex-background_rgb-t_dataset_and_local_frequency_bridge_network_for/)  
 
 ## 一句话总结
 针对低空复杂背景下无人机"低对比度、弱边界、与杂乱纹理高度混淆"的检测难题，本文构建了刻意采样伪装/复杂场景的 RGB-T 数据集 UAV-CB（3,442 对图像、5 类背景），并提出在**局部频域**里做对齐的 LFBNet——先在频域统一两模态的幅度与相位，再用频域线索引导空间可变形配准，最终在 UAV-CB 上把 AP(0.5:0.95) 做到 54.4%，比此前最好的多模态基线 C2Former 高 5.3 个点。

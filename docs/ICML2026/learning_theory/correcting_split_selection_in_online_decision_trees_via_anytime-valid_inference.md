@@ -13,13 +13,17 @@ tags:
   - "Adaptive Random Forest"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/correcting_split_selection_in_online_decision_trees_via_anytime-valid_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/correcting_split_selection_in_online_decision_trees_via_anytime-valid_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Correcting Split Selection in Online Decision Trees via Anytime-Valid Inference
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.31239](https://arxiv.org/abs/2605.31239)  
 **代码**: 无  
 **领域**: 数据流学习 / 决策树 / 序贯推断  
-**关键词**: 在线决策树, anytime-valid 推断, testing-by-betting, Hoeffding Tree, Adaptive Random Forest
+**关键词**: 在线决策树, anytime-valid 推断, testing-by-betting, Hoeffding Tree, Adaptive Random Forest  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/correcting_split_selection_in_online_decision_trees_via_anytime-valid_inference/](https://papernotes.org/ICML2026/learning_theory/correcting_split_selection_in_online_decision_trees_via_anytime-valid_inference/)  
 
 ## 一句话总结
 作者指出经典 Hoeffding Tree（HT）在数据流上分裂时使用的"固定样本量"集中不等式被它自己采用的"数据相关停止规则"破坏，于是用 testing-by-betting + Universal Portfolio 重写分裂判据，让单棵树和 Adaptive Random Forest 都能在任意停止时刻保持 Type-I 错误可控，同时在 12 个真实流上更准且树更小。

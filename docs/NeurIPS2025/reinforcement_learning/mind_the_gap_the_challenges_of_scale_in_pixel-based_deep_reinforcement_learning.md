@@ -13,13 +13,17 @@ tags:
   - "Atari"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/mind_the_gap_the_challenges_of_scale_in_pixel-based_deep_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/mind_the_gap_the_challenges_of_scale_in_pixel-based_deep_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mind the GAP! The Challenges of Scale in Pixel-based Deep Reinforcement Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.17749](https://arxiv.org/abs/2505.17749)  
 **代码**: [Dopamine](https://github.com/google/dopamine)  
 **领域**: 强化学习  
-**关键词**: 深度强化学习, 网络缩放, 全局平均池化, 瓶颈层, Atari
+**关键词**: 深度强化学习, 网络缩放, 全局平均池化, 瓶颈层, Atari  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/mind_the_gap_the_challenges_of_scale_in_pixel-based_deep_reinforcement_learning/](https://papernotes.org/NeurIPS2025/reinforcement_learning/mind_the_gap_the_challenges_of_scale_in_pixel-based_deep_reinforcement_learning/)  
 
 ## 一句话总结
 

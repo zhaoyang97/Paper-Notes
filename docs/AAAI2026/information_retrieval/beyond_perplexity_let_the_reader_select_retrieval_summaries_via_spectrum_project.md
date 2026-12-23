@@ -13,13 +13,17 @@ tags:
   - "表示空间对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/information_retrieval/beyond_perplexity_let_the_reader_select_retrieval_summaries_via_spectrum_project/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/information_retrieval/beyond_perplexity_let_the_reader_select_retrieval_summaries_via_spectrum_project/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Perplexity: Let the Reader Select Retrieval Summaries via Spectrum Projection Score
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2508.05909](https://arxiv.org/abs/2508.05909)  
 **代码**: [https://zhanghao-aaai2026-sps.github.io/AAAI2026-SPS/](https://zhanghao-aaai2026-sps.github.io/AAAI2026-SPS/)  
 **领域**: RAG / 信息检索  
-**关键词**: 检索增强生成, 困惑度, 谱投影分数, 摘要压缩, 表示空间对齐
+**关键词**: 检索增强生成, 困惑度, 谱投影分数, 摘要压缩, 表示空间对齐  
+**网页版**: [https://papernotes.org/AAAI2026/information_retrieval/beyond_perplexity_let_the_reader_select_retrieval_summaries_via_spectrum_project/](https://papernotes.org/AAAI2026/information_retrieval/beyond_perplexity_let_the_reader_select_retrieval_summaries_via_spectrum_project/)  
 
 ## 一句话总结
 提出 Spectrum Projection Score (SPS) 这一无需训练的指标，通过衡量摘要 token 嵌入与 reader LLM 主子空间的对齐程度来评估检索摘要质量，替代传统困惑度指标。结合 xCompress 推理时控制器，在 5 个 QA 数据集上显著优于基于困惑度的方法（HotpotQA EM +3.6）。

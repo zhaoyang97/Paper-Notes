@@ -12,6 +12,9 @@ tags:
   - "模型家族"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/boomerang_distillation_enables_zero-shot_model_size_interpolation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/boomerang_distillation_enables_zero-shot_model_size_interpolation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boomerang Distillation Enables Zero-Shot Model Size Interpolation
 
 **会议**: ICLR2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: [https://github.com/dcml-lab/boomerang-distillation](https://github.com/dcml-lab/boomerang-distillation)  
 **领域**: 模型压缩  
 **关键词**: 知识蒸馏, 模型压缩, 零样本插值, 层剪枝, 模型家族  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/boomerang_distillation_enables_zero-shot_model_size_interpolation/](https://papernotes.org/ICLR2026/model_compression/boomerang_distillation_enables_zero-shot_model_size_interpolation/)  
 
 ## 一句话总结
 提出"回旋蒸馏"范式——只训练一个小 student 模型，通过将 teacher 的 transformer 层块逐步贴回 student，零训练代价地构建出一整族中间尺寸模型，性能在 student 与 teacher 之间平滑插值，匹配甚至超越逐个蒸馏的同等规模模型。

@@ -13,13 +13,17 @@ tags:
   - "谱不变性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/mean-shift_pca_by_knockoff_mean/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/mean-shift_pca_by_knockoff_mean/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mean-Shift PCA by Knockoff Mean
 
 **会议**: ICML 2026  
 **arXiv**: [2605.25460](https://arxiv.org/abs/2605.25460)  
 **代码**: 无  
 **领域**: 高维统计 / Robust PCA / 随机矩阵理论  
-**关键词**: 主成分分析, 均值偏移污染, knockoff, 随机矩阵理论, 谱不变性
+**关键词**: 主成分分析, 均值偏移污染, knockoff, 随机矩阵理论, 谱不变性  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/mean-shift_pca_by_knockoff_mean/](https://papernotes.org/ICML2026/llm_reasoning/mean-shift_pca_by_knockoff_mean/)  
 
 ## 一句话总结
 本文用随机矩阵理论证明"均值偏移污染"在样本协方差矩阵的谱上与真正的协方差 spike 是渐近独立的，并据此提出一个两阶段算法 MS-PCA：通过故意往数据里加一个"诱饵"均值偏移（knockoff mean）后再做一次 PCA，比较两次结果，把"被诱饵推动的"特征值识别为污染分量、剔除掉，从而在高维下用纯 PCA 操作恢复真正的主成分。

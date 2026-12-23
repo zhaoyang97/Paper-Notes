@@ -13,13 +13,17 @@ tags:
   - "信息流"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/if-prune_information-flow_guided_token_pruning_for_efficient_vision-language_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/if-prune_information-flow_guided_token_pruning_for_efficient_vision-language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IF-Prune: Information-Flow Guided Token Pruning for Efficient Vision-Language Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_IF-Prune_Information-Flow_Guided_Token_Pruning_for_Efficient_Vision-Language_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/snap-research/EVLM  
 **领域**: 模型压缩  
-**关键词**: 视觉 token 剪枝, VLM 推理加速, 变分信息瓶颈, 后验引导, 信息流
+**关键词**: 视觉 token 剪枝, VLM 推理加速, 变分信息瓶颈, 后验引导, 信息流  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/if-prune_information-flow_guided_token_pruning_for_efficient_vision-language_mod/](https://papernotes.org/CVPR2026/vlm_efficiency/if-prune_information-flow_guided_token_pruning_for_efficient_vision-language_mod/)  
 
 ## 一句话总结
 本文提出 IF-Prune，把视觉 token 重要性估计建模成摊销变分推断问题——用一个小 VLM 配上 token 级变分信息瓶颈，以每个视觉 token 隐变量后验与先验的 KL 散度作为重要性分来剪枝大 VLM，单次前向即可给出剪枝指导；仅保留 5% 视觉 token 时大模型仍维持 95% 原性能、较此前 SOTA 高出约 8%。

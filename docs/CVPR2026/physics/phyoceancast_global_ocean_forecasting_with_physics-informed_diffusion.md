@@ -13,13 +13,17 @@ tags:
   - "对流-扩散"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/physics/phyoceancast_global_ocean_forecasting_with_physics-informed_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/physics/phyoceancast_global_ocean_forecasting_with_physics-informed_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhyOceanCast: Global Ocean Forecasting with Physics-Informed Diffusion
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_PhyOceanCast_Global_Ocean_Forecasting_with_Physics-Informed_Diffusion_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 物理/科学计算  
-**关键词**: 全球海洋预报, 物理约束扩散, 球面图注意力, 小波时序分解, 对流-扩散
+**关键词**: 全球海洋预报, 物理约束扩散, 球面图注意力, 小波时序分解, 对流-扩散  
+**网页版**: [https://papernotes.org/CVPR2026/physics/phyoceancast_global_ocean_forecasting_with_physics-informed_diffusion/](https://papernotes.org/CVPR2026/physics/phyoceancast_global_ocean_forecasting_with_physics-informed_diffusion/)  
 
 ## 一句话总结
 PhyOceanCast 把全球海洋预报建模成一个**残差扩散**问题，用球面图注意力网络（SGAN-MOC）解决"高纬投影畸变 + 变量耦合"、用物理小波时序模块（PWTC）解决"多尺度动力学 + 守恒约束"，一次预报 145 个海洋变量、36 个深度层，30 天预报 RMSE 相对最优 baseline 降低约 13.7%。

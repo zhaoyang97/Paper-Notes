@@ -13,13 +13,17 @@ tags:
   - "人类理解性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/interpretability/towards_human-understandable_multi-dimensional_concept_discovery/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/interpretability/towards_human-understandable_multi-dimensional_concept_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Human-Understandable Multi-Dimensional Concept Discovery
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.18629](https://arxiv.org/abs/2503.18629)  
 **代码**: [https://github.com/grobruegge/hu-mcd](https://github.com/grobruegge/hu-mcd)  
 **领域**: 可解释性  
-**关键词**: 概念发现, 可解释AI, SAM分割, CNN解释, 人类理解性
+**关键词**: 概念发现, 可解释AI, SAM分割, CNN解释, 人类理解性  
+**网页版**: [https://papernotes.org/CVPR2025/interpretability/towards_human-understandable_multi-dimensional_concept_discovery/](https://papernotes.org/CVPR2025/interpretability/towards_human-understandable_multi-dimensional_concept_discovery/)  
 
 ## 一句话总结
 提出 HU-MCD 框架，用 SAM 替代传统分割方法发现人类可理解的视觉概念，配合 CNN 专用的输入遮罩方案减少噪声干扰，在 MCD 的完备性框架下实现可理解性和忠实性兼顾的概念级模型解释。

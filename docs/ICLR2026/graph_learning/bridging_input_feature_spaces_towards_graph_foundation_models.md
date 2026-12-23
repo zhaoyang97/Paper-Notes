@@ -13,6 +13,9 @@ tags:
   - "跨数据集迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/bridging_input_feature_spaces_towards_graph_foundation_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/bridging_input_feature_spaces_towards_graph_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Input Feature Spaces Towards Graph Foundation Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 图基础模型 / 图表示学习  
 **关键词**: Graph Foundation Models, 特征异质性, 随机投影, 节点协方差, 跨数据集迁移  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/bridging_input_feature_spaces_towards_graph_foundation_models/](https://papernotes.org/ICLR2026/graph_learning/bridging_input_feature_spaces_towards_graph_foundation_models/)  
 
 ## 一句话总结
 ALL-IN 用「随机高斯投影 + 节点协方差算子」把维度/语义/取值范围各不相同的图节点特征统一成一个与原始特征空间无关的共享表示，让单个预训练 GNN 无需改架构、无需重训就能迁移到带全新输入特征的未见数据集。

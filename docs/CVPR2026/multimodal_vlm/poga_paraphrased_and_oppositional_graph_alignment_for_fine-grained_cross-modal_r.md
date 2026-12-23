@@ -13,13 +13,17 @@ tags:
   - "多粒度对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/poga_paraphrased_and_oppositional_graph_alignment_for_fine-grained_cross-modal_r/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/poga_paraphrased_and_oppositional_graph_alignment_for_fine-grained_cross-modal_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # POGA: Paraphrased and Oppositional Graph Alignment for Fine-Grained Cross-Modal Retrieval
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_POGA_Paraphrased_and_Oppositional_Graph_Alignment_for_Fine-Grained_Cross-Modal_Retrieval_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 信息检索 / 跨模态检索  
-**关键词**: 细粒度跨模态检索, 图对齐, 长文本理解, 反事实负样本, 多粒度对齐
+**关键词**: 细粒度跨模态检索, 图对齐, 长文本理解, 反事实负样本, 多粒度对齐  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/poga_paraphrased_and_oppositional_graph_alignment_for_fine-grained_cross-modal_r/](https://papernotes.org/CVPR2026/multimodal_vlm/poga_paraphrased_and_oppositional_graph_alignment_for_fine-grained_cross-modal_r/)  
 
 ## 一句话总结
 POGA 把图文都解析成结构化场景图，用 LLM 自动生成"复述正样本 + 反事实负样本"并提取它们的差异信息，再用一个跨全局/节点/关系/焦点四个粒度的复合损失训练，从而在长文本细粒度检索上既看清物体属性又能否决"语义相近但事实错误"的描述。

@@ -13,13 +13,17 @@ tags:
   - "MIMIR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/fast-mia_efficient_and_scalable_membership_inference_for_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/fast-mia_efficient_and_scalable_membership_inference_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast-MIA: Efficient and Scalable Membership Inference for LLMs
 
 **会议**: ACL 2026  
 **arXiv**: [2510.23074](https://arxiv.org/abs/2510.23074)  
 **代码**: https://github.com/Nikkei/fast-mia (有)  
 **领域**: LLM 安全 / 隐私 / 成员推理攻击 / 评测工具  
-**关键词**: Membership Inference、vLLM、跨方法缓存、WikiMIA、MIMIR
+**关键词**: Membership Inference、vLLM、跨方法缓存、WikiMIA、MIMIR  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/fast-mia_efficient_and_scalable_membership_inference_for_llms/](https://papernotes.org/ACL2026/llm_safety/fast-mia_efficient_and_scalable_membership_inference_for_llms/)  
 
 ## 一句话总结
 Fast-MIA 把 9 种主流 LLM 成员推理攻击（MIA）方法塞进同一个 vLLM 批量推理引擎，并加一层跨方法 log-prob 缓存，使评测在 LLaMA-30B / WikiMIA 上整体加速约 5×（SaMIA 单方法加速 19.5×）、AUC 几乎不变，让大规模 MIA 审计第一次变得真的"跑得起"。

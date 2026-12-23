@@ -13,13 +13,17 @@ tags:
   - "图像分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/segmentation/occlusion-aware_seamless_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/occlusion-aware_seamless_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Occlusion-Aware Seamless Segmentation
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.02182](https://arxiv.org/abs/2407.02182)  
 **代码**: [https://github.com/yihong-97/OASS](https://github.com/yihong-97/OASS)  
 **领域**: 图像分割  
-**关键词**: 全景分割, 遮挡感知, 无缝分割, 无监督域适应, Amodal Segmentation
+**关键词**: 全景分割, 遮挡感知, 无缝分割, 无监督域适应, Amodal Segmentation  
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/occlusion-aware_seamless_segmentation/](https://papernotes.org/ECCV2024/segmentation/occlusion-aware_seamless_segmentation/)  
 
 ## 一句话总结
 

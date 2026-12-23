@@ -13,13 +13,17 @@ tags:
   - "XLM-SWCM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/multilingual_encoder_knows_more_than_you_realize_shared_weights_pretraining_for_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/multilingual_encoder_knows_more_than_you_realize_shared_weights_pretraining_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multilingual Encoder Knows More Than You Realize: Shared Weights Pretraining for Extremely Low-Resource Languages
 
 **会议**: ACL 2025  
 **arXiv**: [2502.10852](https://arxiv.org/abs/2502.10852)  
 **代码**: [https://github.com/asd765973346/xlm-swcm](https://github.com/asd765973346/xlm-swcm)  
 **领域**: 多语言翻译  
-**关键词**: 权重共享, 多语言编码器, 低资源语言, 中国少数民族语言, XLM-SWCM
+**关键词**: 权重共享, 多语言编码器, 低资源语言, 中国少数民族语言, XLM-SWCM  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/multilingual_encoder_knows_more_than_you_realize_shared_weights_pretraining_for_/](https://papernotes.org/ACL2025/multilingual_mt/multilingual_encoder_knows_more_than_you_realize_shared_weights_pretraining_for_/)  
 
 ## 一句话总结
 提出编码器-解码器权重共享框架，通过交替复用编码器权重层和随机初始化层构建解码器，将多语言编码器CINO高效扩展为seq2seq模型XLM-SWCM，在藏维哈蒙四种极低资源语言上以不到0.5B参数大幅超越mBART和13B LLaMA。

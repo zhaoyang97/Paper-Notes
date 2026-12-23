@@ -13,13 +13,17 @@ tags:
   - "跨模态收敛"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/the_platonic_universe_do_foundation_models_see_the_same_sky/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/the_platonic_universe_do_foundation_models_see_the_same_sky/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Platonic Universe: Do Foundation Models See the Same Sky?
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.19453](https://arxiv.org/abs/2509.19453)  
 **代码**: 无（使用公开模型和Multimodal Universe数据集）  
 **领域**: 物理学  
-**关键词**: Platonic Representation Hypothesis, 基础模型, 天文学, 表征对齐, 跨模态收敛
+**关键词**: Platonic Representation Hypothesis, 基础模型, 天文学, 表征对齐, 跨模态收敛  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/the_platonic_universe_do_foundation_models_see_the_same_sky/](https://papernotes.org/NeurIPS2025/physics/the_platonic_universe_do_foundation_models_see_the_same_sky/)  
 
 ## 一句话总结
 在天文学场景下验证柏拉图表征假说（PRH）：使用JWST、HSC、Legacy Survey和DESI光谱数据，测量6种基础模型（ViT/ConvNeXt/DINOv2/IJEPA/AstroPT/Specformer）的表征对齐度，发现模态内和跨模态MKNN分数随模型规模一致增加（p=3.31×10⁻⁵），支持不同架构和模态向共享表征收敛的假说。

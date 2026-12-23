@@ -14,6 +14,9 @@ tags:
   - "复合优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/stochastic_momentum_methods_for_non-smooth_non-convex_finite-sum_coupled_composi/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/stochastic_momentum_methods_for_non-smooth_non-convex_finite-sum_coupled_composi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stochastic Momentum Methods for Non-smooth Non-Convex Finite-Sum Coupled Compositional Optimization
 
 **会议**: NeurIPS2025  
@@ -21,7 +24,8 @@ tags:
 **作者**: Xingyu Chen, Bokun Wang, Ming Yang, Qihang Lin, Tianbao Yang (Texas A&M, Iowa)
 **代码**: 待确认  
 **领域**: 优化  
-**关键词**: FCCO, 非光滑非凸优化, 随机动量法, Moreau 包络, 约束优化, 复合优化
+**关键词**: FCCO, 非光滑非凸优化, 随机动量法, Moreau 包络, 约束优化, 复合优化  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/stochastic_momentum_methods_for_non-smooth_non-convex_finite-sum_coupled_composi/](https://papernotes.org/NeurIPS2025/optimization/stochastic_momentum_methods_for_non-smooth_non-convex_finite-sum_coupled_composi/)  
 
 ## 一句话总结
 针对非光滑非凸有限和耦合复合优化 (FCCO) 问题，提出两种随机动量方法 SONEX（单循环）和 ALEXR2（双循环），通过外层 Moreau 包络平滑和嵌套平滑技术将迭代复杂度从 $O(1/\epsilon^6)$ 改进至 $O(1/\epsilon^5)$，并在非凸不等式约束优化中取得同等最优复杂度。

@@ -13,13 +13,17 @@ tags:
   - "bias-variance trade-off"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/demystifying_the_paradox_of_importance_sampling_with_an_estimated_history-depend/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/demystifying_the_paradox_of_importance_sampling_with_an_estimated_history-depend/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Demystifying the Paradox of Importance Sampling with an Estimated History-Dependent Behavior Policy in Off-Policy Evaluation
 
 **会议**: ICML2025  
 **arXiv**: [2505.22492](https://arxiv.org/abs/2505.22492)  
 **代码**: 无  
 **领域**: 强化学习  
-**关键词**: off-policy evaluation, importance sampling, behavior policy estimation, history-dependent, bias-variance trade-off
+**关键词**: off-policy evaluation, importance sampling, behavior policy estimation, history-dependent, bias-variance trade-off  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/demystifying_the_paradox_of_importance_sampling_with_an_estimated_history-depend/](https://papernotes.org/ICML2025/reinforcement_learning/demystifying_the_paradox_of_importance_sampling_with_an_estimated_history-depend/)  
 
 ## 一句话总结
 本文从理论上揭示了"在 OPE 中使用估计的历史依赖行为策略比使用真实行为策略反而更好"这一悖论的根本原因——估计行为策略隐式地将 IS 估计器投影到更约束的空间，降低渐近方差但增加有限样本偏差。

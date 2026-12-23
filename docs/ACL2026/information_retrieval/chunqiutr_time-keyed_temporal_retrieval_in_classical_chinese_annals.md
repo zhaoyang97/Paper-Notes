@@ -13,13 +13,17 @@ tags:
   - "RAG"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/chunqiutr_time-keyed_temporal_retrieval_in_classical_chinese_annals/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/chunqiutr_time-keyed_temporal_retrieval_in_classical_chinese_annals/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChunQiuTR: Time-Keyed Temporal Retrieval in Classical Chinese Annals
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.06997](https://arxiv.org/abs/2604.06997)  
 **代码**: [https://github.com/xbdxwyh/ChunQiuTR](https://github.com/xbdxwyh/ChunQiuTR)  
 **领域**: 信息检索 / 时序检索  
-**关键词**: 时间检索, 古典中文, 历法编码, 双编码器, RAG
+**关键词**: 时间检索, 古典中文, 历法编码, 双编码器, RAG  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/chunqiutr_time-keyed_temporal_retrieval_in_classical_chinese_annals/](https://papernotes.org/ACL2026/information_retrieval/chunqiutr_time-keyed_temporal_retrieval_in_classical_chinese_annals/)  
 
 ## 一句话总结
 提出 ChunQiuTR，首个基于非格里历的时间键检索基准，从《春秋》及其注疏传统中构建，并设计了 CTD（历法时间双编码器），通过傅里叶绝对历法上下文和相对偏移偏置实现时间感知检索，显著优于纯语义基线。

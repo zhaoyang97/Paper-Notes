@@ -13,6 +13,9 @@ tags:
   - "记忆增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/mmina_benchmarking_multihop_multimodal_internet_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/mmina_benchmarking_multihop_multimodal_internet_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMINA: Benchmarking Multihop Multimodal Internet Agents
 
 **会议**: ACL 2025  
@@ -21,6 +24,7 @@ tags:
 **代码**: [github.com/shulin16/MMInA](https://github.com/shulin16/MMInA)  
 **领域**: 多模态VLM  
 **关键词**: Web Agent, 多跳推理, 多模态基准, 网页浏览, 记忆增强  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/mmina_benchmarking_multihop_multimodal_internet_agents/](https://papernotes.org/ACL2025/multimodal_vlm/mmina_benchmarking_multihop_multimodal_internet_agents/)  
 
 ## 一句话总结
 

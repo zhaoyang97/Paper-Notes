@@ -13,13 +13,17 @@ tags:
   - "时序一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/rfdm_residual_flow_diffusion_models_for_video_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/rfdm_residual_flow_diffusion_models_for_video_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RFDM: Residual Flow Diffusion Models for Video Editing
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Salehi_RFDM_Residual_Flow_Diffusion_Models_for_Video_Editing_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 视频编辑 / 扩散模型  
-**关键词**: 指令式视频编辑, 自回归扩散, 残差流, 曝光偏置, 时序一致性
+**关键词**: 指令式视频编辑, 自回归扩散, 残差流, 曝光偏置, 时序一致性  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/rfdm_residual_flow_diffusion_models_for_video_editing/](https://papernotes.org/CVPR2026/video_generation/rfdm_residual_flow_diffusion_models_for_video_editing/)  
 
 ## 一句话总结
 RFDM 把一个 2D 图像编辑（I2I）扩散模型改造成逐帧自回归的视频编辑模型——通过把当前帧的扩散噪声均值"平移"到上一帧的预测上，让模型只去学相邻帧之间的残差而非整帧，从而在**不增加任何额外算力**、可处理任意长度视频的前提下，做到媲美 3D 时空模型的时序一致性与编辑保真度。

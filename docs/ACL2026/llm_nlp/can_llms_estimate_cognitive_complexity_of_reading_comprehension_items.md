@@ -13,13 +13,17 @@ tags:
   - "元认知分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/can_llms_estimate_cognitive_complexity_of_reading_comprehension_items/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/can_llms_estimate_cognitive_complexity_of_reading_comprehension_items/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can LLMs Estimate Cognitive Complexity of Reading Comprehension Items?
 
 **会议**: ACL2026  
 **arXiv**: [2510.25064](https://arxiv.org/abs/2510.25064)  
 **代码**: https://github.com/SeonjeongHwang/ReCo  
 **领域**: LLM 其他  
-**关键词**: 阅读理解难度、认知复杂度、证据范围、转换层级、元认知分析
+**关键词**: 阅读理解难度、认知复杂度、证据范围、转换层级、元认知分析  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/can_llms_estimate_cognitive_complexity_of_reading_comprehension_items/](https://papernotes.org/ACL2026/llm_nlp/can_llms_estimate_cognitive_complexity_of_reading_comprehension_items/)  
 
 ## 一句话总结
 这篇论文构建 ReCo 阅读理解认知复杂度数据集，并系统评估 8 个 LLM 是否能自动判断题目所需的证据范围和表述转换层级，结果显示强模型能接近但仍明显低于专家，尤其不擅长识别完整证据集合和细粒度词序转换。

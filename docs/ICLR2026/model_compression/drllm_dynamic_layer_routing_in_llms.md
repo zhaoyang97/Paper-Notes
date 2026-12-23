@@ -13,12 +13,16 @@ tags:
   - "冻结 LLM 改装"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/drllm_dynamic_layer_routing_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/drllm_dynamic_layer_routing_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dr.LLM: Dynamic Layer Routing in LLMs
 
 **会议**: ICLR 2026  
 **代码**: [https://github.com/parameterlab/dr-llm](https://github.com/parameterlab/dr-llm)  
 **领域**: 模型压缩 / 自适应深度推理  
 **关键词**: 动态层路由, 自适应深度, 层跳过/重复, MCTS 监督, 冻结 LLM 改装  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/drllm_dynamic_layer_routing_in_llms/](https://papernotes.org/ICLR2026/model_compression/drllm_dynamic_layer_routing_in_llms/)  
 
 ## 一句话总结
 给冻结的预训练 LLM 每层挂一个轻量路由器，让它决定该层「跳过 / 执行 / 重复」，用离线 MCTS 搜出的高质量路径做监督训练，在不改 base 权重、不做推理期搜索的前提下同时提升精度并节省计算。

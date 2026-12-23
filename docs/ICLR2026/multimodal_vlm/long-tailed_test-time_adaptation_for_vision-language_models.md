@@ -13,13 +13,17 @@ tags:
   - "熵最小化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/long-tailed_test-time_adaptation_for_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/long-tailed_test-time_adaptation_for_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Long-tailed Test-Time Adaptation for Vision-Language Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=jLO4pSi5Pt](https://openreview.net/forum?id=jLO4pSi5Pt)  
 **代码**: https://github.com/xuc865/LTTA  
 **领域**: 多模态VLM  
-**关键词**: 长尾测试时适应, 视觉语言模型, 原型缓存, 类别重平衡, 熵最小化
+**关键词**: 长尾测试时适应, 视觉语言模型, 原型缓存, 类别重平衡, 熵最小化  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/long-tailed_test-time_adaptation_for_vision-language_models/](https://papernotes.org/ICLR2026/multimodal_vlm/long-tailed_test-time_adaptation_for_vision-language_models/)  
 
 ## 一句话总结
 

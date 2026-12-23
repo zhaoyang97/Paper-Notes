@@ -13,6 +13,9 @@ tags:
   - "伪标签"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/leveraging_skills_from_unlabeled_prior_data_for_efficient_online_exploration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/leveraging_skills_from_unlabeled_prior_data_for_efficient_online_exploration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Leveraging Skills from Unlabeled Prior Data for Efficient Online Exploration
 
 **会议**: ICML2025  
@@ -20,7 +23,8 @@ tags:
 **作者**: Max Wilcoxson, Qiyang Li, Kevin Frans, Sergey Levine (UC Berkeley)
 **代码**: [rail-berkeley/supe](https://github.com/rail-berkeley/supe)  
 **领域**: 强化学习  
-**关键词**: 无监督技能预训练, 层次强化学习, 离线数据利用, 探索策略, 伪标签
+**关键词**: 无监督技能预训练, 层次强化学习, 离线数据利用, 探索策略, 伪标签  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/leveraging_skills_from_unlabeled_prior_data_for_efficient_online_exploration/](https://papernotes.org/ICML2025/reinforcement_learning/leveraging_skills_from_unlabeled_prior_data_for_efficient_online_exploration/)  
 
 ## 一句话总结
 

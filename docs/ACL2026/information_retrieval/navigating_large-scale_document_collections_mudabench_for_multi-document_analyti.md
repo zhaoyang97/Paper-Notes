@@ -13,13 +13,17 @@ tags:
   - "Agent工作流"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/navigating_large-scale_document_collections_mudabench_for_multi-document_analyti/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/navigating_large-scale_document_collections_mudabench_for_multi-document_analyti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Navigating Large-Scale Document Collections: MuDABench for Multi-Document Analytical QA
 
 **会议**: ACL2026 Findings  
 **arXiv**: [2604.22239](https://arxiv.org/abs/2604.22239)  
 **代码**: https://github.com/Zhanli-Li/MuDABench  
 **领域**: 信息检索 / 多文档问答 / 文档智能  
-**关键词**: 多文档分析问答, RAG评测, 金融文档, 元数据规划, Agent工作流
+**关键词**: 多文档分析问答, RAG评测, 金融文档, 元数据规划, Agent工作流  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/navigating_large-scale_document_collections_mudabench_for_multi-document_analyti/](https://papernotes.org/ACL2026/information_retrieval/navigating_large-scale_document_collections_mudabench_for_multi-document_analyti/)  
 
 ## 一句话总结
 这篇论文提出 MuDABench，把多文档问答从“找几个相关片段回答问题”推进到“在大规模半结构化文档集合上做抽取、聚合和定量分析”，并证明普通 RAG 即使扩大召回也很难完成这类任务，而元数据感知的多 Agent 工作流能显著提高结果但仍远落后于人类专家。

@@ -12,13 +12,17 @@ tags:
   - "梯度健康度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/intrain_intrinsic_trainability_for_zero-cost_neural_architecture_search/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/intrain_intrinsic_trainability_for_zero-cost_neural_architecture_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InTrain: Intrinsic Trainability for Zero-Cost Neural Architecture Search
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_InTrain_Intrinsic_Trainability_for_Zero-Cost_Neural_Architecture_Search_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: AutoML / 神经架构搜索  
-**关键词**: 零成本代理, 神经架构搜索, 可训练性, 参与比, 梯度健康度
+**关键词**: 零成本代理, 神经架构搜索, 可训练性, 参与比, 梯度健康度  
+**网页版**: [https://papernotes.org/CVPR2026/others/intrain_intrinsic_trainability_for_zero-cost_neural_architecture_search/](https://papernotes.org/CVPR2026/others/intrain_intrinsic_trainability_for_zero-cost_neural_architecture_search/)  
 
 ## 一句话总结
 InTrain 把"一个架构能不能被训好"形式化成一个不依赖训练过程的内在不变量，用前向激活的**几何容量**（参与比）和反向梯度的**优化韧性**（梯度健康度）两个分量、再以尺度不变的**乘性耦合**合成单一打分，在 NAS-Bench-101/201 上达到与集成式代理相当、并超过所有单指标代理的排序相关性。

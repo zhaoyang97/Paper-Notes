@@ -13,6 +13,9 @@ tags:
   - "Chain-of-Thought"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/autodrivetext-p3_unified_chain_of_perceptionpredictionplanning_thought_via_reinf/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/autodrivetext-p3_unified_chain_of_perceptionpredictionplanning_thought_via_reinf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # $AutoDrive\text{-}P^3$: Unified Chain of Perception-Prediction-Planning Thought via Reinforcement Fine-Tuning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: https://github.com/haha-yuki-haha/AutoDrive-P3  
 **领域**: 自动驾驶  
 **关键词**: 端到端自动驾驶, 视觉语言模型, 感知预测规划, 强化微调, Chain-of-Thought  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/autodrivetext-p3_unified_chain_of_perceptionpredictionplanning_thought_via_reinf/](https://papernotes.org/ICLR2026/autonomous_driving/autodrivetext-p3_unified_chain_of_perceptionpredictionplanning_thought_via_reinf/)  
 
 ## 一句话总结
 AutoDrive-P3 把自动驾驶 VLM 的感知、预测、规划组织成统一的 $P^3$ 链式推理，并用覆盖三阶段的 GRPO 奖励做强化微调，在 nuScenes 与 NAVSIM 上同时提升轨迹精度、碰撞率和闭环规划分数。

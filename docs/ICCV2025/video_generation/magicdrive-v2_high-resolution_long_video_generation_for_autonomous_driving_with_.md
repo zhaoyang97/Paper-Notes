@@ -12,13 +12,17 @@ tags:
   - "可控生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_generation/magicdrive-v2_high-resolution_long_video_generation_for_autonomous_driving_with_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/magicdrive-v2_high-resolution_long_video_generation_for_autonomous_driving_with_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MagicDrive-V2: High-Resolution Long Video Generation for Autonomous Driving with Adaptive Control
 
 **会议**: ICCV 2025  
 **arXiv**: [2411.13807](https://arxiv.org/abs/2411.13807)  
 **代码**: [https://flymin.github.io/magicdrive-v2/](https://flymin.github.io/magicdrive-v2/) (项目页面)  
 **领域**: 视频生成  
-**关键词**: 视频生成, DiT, 3D VAE, 多视角, 可控生成
+**关键词**: 视频生成, DiT, 3D VAE, 多视角, 可控生成  
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/magicdrive-v2_high-resolution_long_video_generation_for_autonomous_driving_with_/](https://papernotes.org/ICCV2025/video_generation/magicdrive-v2_high-resolution_long_video_generation_for_autonomous_driving_with_/)  
 
 ## 一句话总结
 

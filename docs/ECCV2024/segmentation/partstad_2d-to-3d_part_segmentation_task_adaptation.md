@@ -13,13 +13,17 @@ tags:
   - "SAM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/segmentation/partstad_2d-to-3d_part_segmentation_task_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/partstad_2d-to-3d_part_segmentation_task_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PartSTAD: 2D-to-3D Part Segmentation Task Adaptation
 
 **会议**: ECCV 2024  
 **arXiv**: [2401.05906](https://arxiv.org/abs/2401.05906)  
 **代码**: [https://github.com/KAIST-Visual-AI-Group/PartSTAD](https://github.com/KAIST-Visual-AI-Group/PartSTAD)  
 **领域**: 分割  
-**关键词**: 3D 部件分割, 任务适配, 小样本, 2D-to-3D lifting, SAM
+**关键词**: 3D 部件分割, 任务适配, 小样本, 2D-to-3D lifting, SAM  
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/partstad_2d-to-3d_part_segmentation_task_adaptation/](https://papernotes.org/ECCV2024/segmentation/partstad_2d-to-3d_part_segmentation_task_adaptation/)  
 
 ## 一句话总结
 

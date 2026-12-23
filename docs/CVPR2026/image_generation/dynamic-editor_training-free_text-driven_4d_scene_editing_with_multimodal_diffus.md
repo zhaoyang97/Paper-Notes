@@ -13,6 +13,9 @@ tags:
   - "免训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/dynamic-editor_training-free_text-driven_4d_scene_editing_with_multimodal_diffus/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/dynamic-editor_training-free_text-driven_4d_scene_editing_with_multimodal_diffus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic-eDiTor: Training-Free Text-Driven 4D Scene Editing with Multimodal Diffusion Transformer
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://di-lee.github.io/dynamic-eDiTor/ (项目页，有)  
 **领域**: 扩散模型 / 4D场景编辑  
 **关键词**: 4D高斯泼溅, 文本驱动编辑, MM-DiT, 时空一致性, 免训练  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/dynamic-editor_training-free_text-driven_4d_scene_editing_with_multimodal_diffus/](https://papernotes.org/CVPR2026/image_generation/dynamic-editor_training-free_text-driven_4d_scene_editing_with_multimodal_diffus/)  
 
 ## 一句话总结
 把多视角视频排成「相机×时间」网格，借助 MM-DiT 的双流自注意力在局部子网格里同时融合相邻视角和相邻时刻的特征，再用 token 继承 + 光流引导的 token 替换把这种一致性传播到整张网格，从而免训练地完成文本驱动的 4D 场景编辑，编辑后的帧直接优化预训练 4DGS。

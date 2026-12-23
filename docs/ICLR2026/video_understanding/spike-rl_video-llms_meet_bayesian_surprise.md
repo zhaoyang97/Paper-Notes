@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/spike-rl_video-llms_meet_bayesian_surprise/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/spike-rl_video-llms_meet_bayesian_surprise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPIKE-RL: Video-LLMs Meet Bayesian Surprise
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QLiXtWEAkq](https://openreview.net/forum?id=QLiXtWEAkq)  
 **代码**: https://github.com/sahithyaravi/SPIKE-RL  
 **领域**: 视频理解  
-**关键词**: Video-LLM, 贝叶斯惊奇, 信念追踪, 帧采样, GRPO
+**关键词**: Video-LLM, 贝叶斯惊奇, 信念追踪, 帧采样, GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/spike-rl_video-llms_meet_bayesian_surprise/](https://papernotes.org/ICLR2026/video_understanding/spike-rl_video-llms_meet_bayesian_surprise/)  
 
 ## 一句话总结
 本文用「贝叶斯惊奇」把视频里的意外时刻量化成一个可解释的分数——通过追踪 Video-LLM 对「接下来会发生什么」的信念分布在看到新帧前后的 KL 散度，定位惊奇片段，再用惊奇分加权采帧把固定帧预算更多分给这些关键时刻；进一步用 GRPO（SPIKE-RL）以视频字幕质量为奖励反向优化信念假设，在 5 个下游视频理解任务上一致提升。

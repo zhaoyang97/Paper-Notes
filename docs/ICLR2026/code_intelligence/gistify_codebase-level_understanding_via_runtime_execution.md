@@ -13,6 +13,9 @@ tags:
   - "最小可复现文件"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/gistify_codebase-level_understanding_via_runtime_execution/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/gistify_codebase-level_understanding_via_runtime_execution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gistify: Codebase-Level Understanding via Runtime Execution
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/microsoft/gistify](https://github.com/microsoft/gistify)  
 **领域**: 代码智能 / 编程智能体评测  
 **关键词**: 代码库级理解, 运行时执行, 编程智能体, 自动化评测, 最小可复现文件  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/gistify_codebase-level_understanding_via_runtime_execution/](https://papernotes.org/ICLR2026/code_intelligence/gistify_codebase-level_understanding_via_runtime_execution/)  
 
 ## 一句话总结
 提出 GISTIFY 任务——让编程智能体把整个代码库中某条命令的功能压缩成一个**单文件、自包含、最小化、忠实复现运行时行为**的"精华文件"，从而真正考验模型对代码库结构与执行流的理解，并发现当前 SOTA 模型在长执行轨迹上普遍翻车。

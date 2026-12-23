@@ -12,13 +12,17 @@ tags:
   - "测试时推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/longwriter-zero_mastering_ultra-long_text_generation_via_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/longwriter-zero_mastering_ultra-long_text_generation_via_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LongWriter-Zero: Mastering Ultra-Long Text Generation via Reinforcement Learning
 
 **会议**: ICLR 2026 (Oral)  
 **arXiv**: [2506.18841](https://arxiv.org/abs/2506.18841)  
 **代码**: [https://huggingface.co/THU-KEG/LongWriter-Zero-32B](https://huggingface.co/THU-KEG/LongWriter-Zero-32B)  
 **领域**: Reinforcement Learning / Long-form Generation  
-**关键词**: 超长文本生成, 强化学习, GRPO, 复合奖励模型, 测试时推理
+**关键词**: 超长文本生成, 强化学习, GRPO, 复合奖励模型, 测试时推理  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/longwriter-zero_mastering_ultra-long_text_generation_via_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/longwriter-zero_mastering_ultra-long_text_generation_via_reinforcement_learning/)  
 
 ## 一句话总结
 

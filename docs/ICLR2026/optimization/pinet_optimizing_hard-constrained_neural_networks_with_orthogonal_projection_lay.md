@@ -13,13 +13,17 @@ tags:
   - "Douglas-Rachford"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/pinet_optimizing_hard-constrained_neural_networks_with_orthogonal_projection_lay/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/pinet_optimizing_hard-constrained_neural_networks_with_orthogonal_projection_lay/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Πnet: Optimizing Hard-Constrained Neural Networks with Orthogonal Projection Layers
 
 **会议**: ICLR 2026 (Oral)  
 **arXiv**: [2508.10480](https://arxiv.org/abs/2508.10480)  
 **代码**: [github.com/antonioterpin/pinet](https://github.com/antonioterpin/pinet)  
 **领域**: 优化 (Optimization) / 约束神经网络  
-**关键词**: 硬约束神经网络, 正交投影, 算子分裂, 隐函数定理, Douglas-Rachford
+**关键词**: 硬约束神经网络, 正交投影, 算子分裂, 隐函数定理, Douglas-Rachford  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/pinet_optimizing_hard-constrained_neural_networks_with_orthogonal_projection_lay/](https://papernotes.org/ICLR2026/optimization/pinet_optimizing_hard-constrained_neural_networks_with_orthogonal_projection_lay/)  
 
 ## 一句话总结
 

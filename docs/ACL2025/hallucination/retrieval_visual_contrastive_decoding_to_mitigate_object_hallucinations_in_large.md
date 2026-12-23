@@ -13,6 +13,9 @@ tags:
   - "plug-and-play"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/hallucination/retrieval_visual_contrastive_decoding_to_mitigate_object_hallucinations_in_large/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/hallucination/retrieval_visual_contrastive_decoding_to_mitigate_object_hallucinations_in_large/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retrieval Visual Contrastive Decoding to Mitigate Object Hallucinations in Large Vision-Language Models
 
 **会议**: ACL2025  
@@ -20,7 +23,8 @@ tags:
 **作者**: Jihoon Lee, Min Song (Yonsei University, Onoma AI)
 **代码**: [GitHub](https://github.com/JiHoonLee9898/RVCD)  
 **领域**: 幻觉检测  
-**关键词**: Object Hallucination, Contrastive Decoding, LVLM, 图像检索, plug-and-play
+**关键词**: Object Hallucination, Contrastive Decoding, LVLM, 图像检索, plug-and-play  
+**网页版**: [https://papernotes.org/ACL2025/hallucination/retrieval_visual_contrastive_decoding_to_mitigate_object_hallucinations_in_large/](https://papernotes.org/ACL2025/hallucination/retrieval_visual_contrastive_decoding_to_mitigate_object_hallucinations_in_large/)  
 
 ## 一句话总结
 

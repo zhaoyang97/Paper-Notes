@@ -13,13 +13,17 @@ tags:
   - "报告生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/interpretability/explainable_melanoma_diagnosis_with_contrastive_learning_and_llm-based_report_ge/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/explainable_melanoma_diagnosis_with_contrastive_learning_and_llm-based_report_ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explainable Melanoma Diagnosis with Contrastive Learning and LLM-based Report Generation
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.06105](https://arxiv.org/abs/2512.06105)  
 **代码**: [https://eattt-wen.github.io/CEFM/](https://eattt-wen.github.io/CEFM/)  
 **领域**: 可解释性  
-**关键词**: 黑色素瘤诊断, 对比学习, 可解释AI, ABCD规则, 报告生成
+**关键词**: 黑色素瘤诊断, 对比学习, 可解释AI, ABCD规则, 报告生成  
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/explainable_melanoma_diagnosis_with_contrastive_learning_and_llm-based_report_ge/](https://papernotes.org/AAAI2026/interpretability/explainable_melanoma_diagnosis_with_contrastive_learning_and_llm-based_report_ge/)  
 
 ## 一句话总结
 提出 CEFM 框架，通过跨模态对比学习将 ViT 视觉特征与基于 ABCD 规则的临床特征（不对称性、边界、颜色）对齐，再由 CLIP + DeepSeek 生成结构化诊断报告，在 ISIC 数据集上达到 92.79% 准确率和 0.961 AUC，专家评分可解释性达 4.6/5。

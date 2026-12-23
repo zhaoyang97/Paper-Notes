@@ -13,13 +13,17 @@ tags:
   - "personalized recommendation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/recommender/wavelet_enhanced_adaptive_frequency_filter_for_sequential_re/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/recommender/wavelet_enhanced_adaptive_frequency_filter_for_sequential_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Wavelet Enhanced Adaptive Frequency Filter for Sequential Recommendation
 
 **会议**: AAAI2026  
 **arXiv**: [2511.07028](https://arxiv.org/abs/2511.07028)  
 **代码**: [GitHub](https://github.com/xhy963319431/WEARec)  
 **领域**: 序列推荐 / 频域信号处理  
-**关键词**: sequential recommendation, frequency-domain filtering, wavelet transform, dynamic filter, personalized recommendation
+**关键词**: sequential recommendation, frequency-domain filtering, wavelet transform, dynamic filter, personalized recommendation  
+**网页版**: [https://papernotes.org/AAAI2026/recommender/wavelet_enhanced_adaptive_frequency_filter_for_sequential_re/](https://papernotes.org/AAAI2026/recommender/wavelet_enhanced_adaptive_frequency_filter_for_sequential_re/)  
 
 ## 一句话总结
 

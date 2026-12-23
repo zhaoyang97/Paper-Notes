@@ -13,12 +13,16 @@ tags:
   - "流模型反演"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/vinedresser3d_agentic_text-guided_3d_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/vinedresser3d_agentic_text-guided_3d_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vinedresser3D: Agentic Text-guided 3D Editing
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.19542](https://arxiv.org/abs/2602.19542)  
 **领域**: 图像生成  
 **关键词**: 3D编辑, 文本引导, 智能体, Trellis, 流模型反演  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/vinedresser3d_agentic_text-guided_3d_editing/](https://papernotes.org/CVPR2026/image_generation/vinedresser3d_agentic_text-guided_3d_editing/)  
 
 ## 一句话总结
 

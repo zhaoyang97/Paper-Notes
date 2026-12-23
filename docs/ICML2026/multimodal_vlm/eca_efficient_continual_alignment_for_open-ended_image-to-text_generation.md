@@ -13,13 +13,17 @@ tags:
   - "Fisher信息矩阵"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/eca_efficient_continual_alignment_for_open-ended_image-to-text_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/eca_efficient_continual_alignment_for_open-ended_image-to-text_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ECA: Efficient Continual Alignment for Open-Ended Image-to-Text Generation
 
 **会议**: ICML2026  
 **arXiv**: [2606.12633](https://arxiv.org/abs/2606.12633)  
 **代码**: https://github.com/Snowball0823/ECA  
 **领域**: 多模态VLM / 增量学习  
-**关键词**: 持续对齐, 免样本增量学习, 开放式图文生成, Q-Former, Fisher信息矩阵
+**关键词**: 持续对齐, 免样本增量学习, 开放式图文生成, Q-Former, Fisher信息矩阵  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/eca_efficient_continual_alignment_for_open-ended_image-to-text_generation/](https://papernotes.org/ICML2026/multimodal_vlm/eca_efficient_continual_alignment_for_open-ended_image-to-text_generation/)  
 
 ## 一句话总结
 ECA 提出在预训练 VLM 的「对齐模块」（BLIP-2 的 Q-Former）上做免样本增量学习——用 Mixture-of-Query 按图组合任务专属查询、用基于 Fisher 信息矩阵的判据按需扩展并行适配器、用稀疏字典回放保留旧知识，从而在视觉主题随时间漂移的开放式图文生成任务里既学新主题又不灾难遗忘。

@@ -13,6 +13,9 @@ tags:
   - "约束分类系统"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/cfbench_a_comprehensive_constraints-following_benchmark_for_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/cfbench_a_comprehensive_constraints-following_benchmark_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CFBench: A Comprehensive Constraints-Following Benchmark for LLMs
 
 **会议**: ACL 2025  
@@ -21,7 +24,8 @@ tags:
 **作者**: Tao Zhang, Chenglin Zhu, Yanjun Shen, Wenjing Luo, Yan Zhang, Hao Liang, Tao Zhang, Fan Yang, Mingan Lin, Yujing Qiao, Weipeng Chen, Bin Cui, Wentao Zhang, Zenan Zhou
 **机构**: Baichuan Inc., 北京大学
 **领域**: LLM评测 / 指令遵循  
-**关键词**: 约束遵循, 指令遵循, 中文基准, 多维评估, 约束分类系统
+**关键词**: 约束遵循, 指令遵循, 中文基准, 多维评估, 约束分类系统  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/cfbench_a_comprehensive_constraints-following_benchmark_for_llms/](https://papernotes.org/ACL2025/llm_evaluation/cfbench_a_comprehensive_constraints-following_benchmark_for_llms/)  
 
 ## 一句话总结
 

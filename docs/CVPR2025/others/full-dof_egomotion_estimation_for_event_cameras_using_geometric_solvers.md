@@ -12,13 +12,17 @@ tags:
   - "共面约束"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/others/full-dof_egomotion_estimation_for_event_cameras_using_geometric_solvers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/others/full-dof_egomotion_estimation_for_event_cameras_using_geometric_solvers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Full-DoF Egomotion Estimation for Event Cameras Using Geometric Solvers
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.03307](https://arxiv.org/abs/2503.03307)  
 **代码**: [https://github.com/jizhaox/relpose-event](https://github.com/jizhaox/relpose-event)  
 **领域**: 其他  
-**关键词**: 事件相机、自运动估计、几何求解器、6-DoF位姿、共面约束
+**关键词**: 事件相机、自运动估计、几何求解器、6-DoF位姿、共面约束  
+**网页版**: [https://papernotes.org/CVPR2025/others/full-dof_egomotion_estimation_for_event_cameras_using_geometric_solvers/](https://papernotes.org/CVPR2025/others/full-dof_egomotion_estimation_for_event_cameras_using_geometric_solvers/)  
 
 ## 一句话总结
 提出首个仅用事件流估计完整6-DoF自运动（角速度+线速度）的几何求解器方法，通过建立事件扇形流形上的线段几何约束——入射关系和新颖的共面关系，设计最少仅需8个事件的稀疏求解器，无需IMU即可解耦旋转和平移估计。

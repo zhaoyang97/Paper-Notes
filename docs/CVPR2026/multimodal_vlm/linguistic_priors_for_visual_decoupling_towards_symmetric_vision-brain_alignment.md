@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/linguistic_priors_for_visual_decoupling_towards_symmetric_vision-brain_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/linguistic_priors_for_visual_decoupling_towards_symmetric_vision-brain_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Linguistic Priors for Visual Decoupling: Towards Symmetric Vision-Brain Alignment
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Linguistic_Priors_for_Visual_Decoupling_Towards_Symmetric_Vision-Brain_Alignment_CVPR_2026_paper.html)  
 **代码**: https://github.com/TKQXX/BVSA  
 **领域**: 多模态VLM / 脑视觉解码  
-**关键词**: 脑视觉解码, 视觉-脑对齐, 语言先验, 视觉解耦, 对比学习
+**关键词**: 脑视觉解码, 视觉-脑对齐, 语言先验, 视觉解耦, 对比学习  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/linguistic_priors_for_visual_decoupling_towards_symmetric_vision-brain_alignment/](https://papernotes.org/CVPR2026/multimodal_vlm/linguistic_priors_for_visual_decoupling_towards_symmetric_vision-brain_alignment/)  
 
 ## 一句话总结
 针对脑信号与自然图像之间的"语义信息不对称"，用物体级文本描述当语言先验去显式解耦图像中的前景物体与背景，把不对称的视觉-脑对齐变成语义对称对齐，在 THINGS-EEG / THINGS-MEG 零样本脑→图检索上刷新 SOTA。

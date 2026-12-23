@@ -13,13 +13,17 @@ tags:
   - "Hessian 特征基"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/mitigating_staleness_in_asynchronous_pipeline_parallelism_via_basis_rotation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/mitigating_staleness_in_asynchronous_pipeline_parallelism_via_basis_rotation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Staleness in Asynchronous Pipeline Parallelism via Basis Rotation
 
 **会议**: ICML 2026  
 **arXiv**: [2602.03515](https://arxiv.org/abs/2602.03515)  
 **代码**: https://github.com/LOG-postech/basis-rotation (有)  
 **领域**: LLM效率 / 分布式训练 / 优化器  
-**关键词**: 异步流水线并行, 梯度延迟, 基底旋转, Adam, Hessian 特征基
+**关键词**: 异步流水线并行, 梯度延迟, 基底旋转, Adam, Hessian 特征基  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/mitigating_staleness_in_asynchronous_pipeline_parallelism_via_basis_rotation/](https://papernotes.org/ICML2026/llm_nlp/mitigating_staleness_in_asynchronous_pipeline_parallelism_via_basis_rotation/)  
 
 ## 一句话总结
 作者把异步流水线并行训练 LLM 时延迟梯度导致收敛崩塌的"罪魁祸首"归结为 Adam 的基底失配（Hessian 特征基与坐标轴不对齐），并提出在 Hessian 特征基下做基底旋转再走 Adam 更新，3B 模型上比最强异步基线少 81.7% 迭代就能达到同样 loss。

@@ -13,13 +13,17 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_restoration/measurement-consistent_langevin_corrector_for_stabilizing_latent_diffusion_inver/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_restoration/measurement-consistent_langevin_corrector_for_stabilizing_latent_diffusion_inver/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measurement-Consistent Langevin Corrector for Stabilizing Latent Diffusion Inverse Problem Solvers
 
 **会议**: ICML 2026  
 **arXiv**: [2601.04791](https://arxiv.org/abs/2601.04791)  
 **代码**: 待确认  
 **领域**: 扩散模型 / 图像复原 / 逆问题求解  
-**关键词**: 潜空间扩散, 逆问题, Langevin 校正, 测量一致性, 即插即用
+**关键词**: 潜空间扩散, 逆问题, Langevin 校正, 测量一致性, 即插即用  
+**网页版**: [https://papernotes.org/ICML2026/image_restoration/measurement-consistent_langevin_corrector_for_stabilizing_latent_diffusion_inver/](https://papernotes.org/ICML2026/image_restoration/measurement-consistent_langevin_corrector_for_stabilizing_latent_diffusion_inver/)  
 
 ## 一句话总结
 本文把潜空间扩散逆问题求解器（LDM solver）的不稳定性重新解释为"求解器动力学偏离扩散模型学到的时间边缘分布"，并提出即插即用的 MCLC 模块——在测量一致性步之后插入一步限制在测量梯度正交补空间上的 Langevin 校正，把潜变量拉回稳定的反向扩散轨迹，同时不破坏测量保真度，在 FFHQ/ImageNet 多种线性与非线性退化任务上稳定地提升了 LDPS、PSLD、ReSample 等基线。

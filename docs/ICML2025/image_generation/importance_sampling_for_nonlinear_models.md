@@ -13,13 +13,17 @@ tags:
   - "subspace embedding"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/importance_sampling_for_nonlinear_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/importance_sampling_for_nonlinear_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Importance Sampling for Nonlinear Models
 
 **会议**: ICML2025  
 **arXiv**: [2505.12353](https://arxiv.org/abs/2505.12353)  
 **代码**: 未开源  
 **领域**: 重要性采样 / 非线性模型 / 随机数值线性代数  
-**关键词**: importance sampling, nonlinear adjoint, leverage scores, active learning, subspace embedding
+**关键词**: importance sampling, nonlinear adjoint, leverage scores, active learning, subspace embedding  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/importance_sampling_for_nonlinear_models/](https://papernotes.org/ICML2025/image_generation/importance_sampling_for_nonlinear_models/)  
 
 ## 一句话总结
 

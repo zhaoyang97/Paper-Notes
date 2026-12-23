@@ -15,13 +15,17 @@ tags:
   - "杠杆分数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/faster_algorithm_for_structured_john_ellipsoid_computation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/faster_algorithm_for_structured_john_ellipsoid_computation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Faster Algorithms for Structured John Ellipsoid Computation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2211.14407](https://arxiv.org/abs/2211.14407)  
 **代码**: 无  
 **领域**: 凸优化 / 算法设计  
-**关键词**: John椭球, 凸优化, 输入稀疏度, 树宽, 非负矩阵分解, Lewis权重, 杠杆分数
+**关键词**: John椭球, 凸优化, 输入稀疏度, 树宽, 非负矩阵分解, Lewis权重, 杠杆分数  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/faster_algorithm_for_structured_john_ellipsoid_computation/](https://papernotes.org/NeurIPS2025/optimization/faster_algorithm_for_structured_john_ellipsoid_computation/)  
 
 ## 一句话总结
 针对对称凸多面体 $P = \{x \in \mathbb{R}^d : -\mathbf{1}_n \leq Ax \leq \mathbf{1}_n\}$ 的 John 椭球计算问题，提出两个快速算法：基于 sketching 的近输入稀疏度算法 $\widetilde{O}(\text{nnz}(A) + d^\omega)$ 每次迭代，和基于树宽的算法 $O(n\tau^2)$ 每次迭代，均显著优于已有最优 $O(nd^2)$。

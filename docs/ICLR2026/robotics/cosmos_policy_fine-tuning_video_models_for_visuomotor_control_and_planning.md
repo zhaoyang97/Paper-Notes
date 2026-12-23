@@ -13,13 +13,17 @@ tags:
   - "模型预测规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/cosmos_policy_fine-tuning_video_models_for_visuomotor_control_and_planning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/cosmos_policy_fine-tuning_video_models_for_visuomotor_control_and_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=wPEIStHxYH](https://openreview.net/forum?id=wPEIStHxYH)  
 **代码**: https://research.nvidia.com/labs/dir/cosmos-policy/  
 **领域**: 机器人 / 具身智能  
-**关键词**: 视频基础模型, 视觉运动策略, 世界模型, 价值函数, 模型预测规划
+**关键词**: 视频基础模型, 视觉运动策略, 世界模型, 价值函数, 模型预测规划  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/cosmos_policy_fine-tuning_video_models_for_visuomotor_control_and_planning/](https://papernotes.org/ICLR2026/robotics/cosmos_policy_fine-tuning_video_models_for_visuomotor_control_and_planning/)  
 
 ## 一句话总结
 本文把预训练视频生成大模型 Cosmos-Predict2-2B 当作底座，**不改任何网络结构、只用一阶段微调**，让它把机器人动作、未来状态、状态价值都"编码成隐空间视频帧"一起去噪生成，从而同时充当策略、世界模型和价值函数；在 LIBERO（98.5%）、RoboCasa（67.1%）和真实双臂 ALOHA 任务上都拿到 SOTA，并能用 best-of-N 规划再提升 12.5 分。

@@ -12,13 +12,17 @@ tags:
   - "排列不变性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_understanding/return_of_frustratingly_easy_unsupervised_video_domain_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_understanding/return_of_frustratingly_easy_unsupervised_video_domain_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Return of Frustratingly Easy Unsupervised Video Domain Adaptation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.19510](https://arxiv.org/abs/2605.19510)  
 **代码**: 待确认  
 **领域**: 视频理解 / 无监督域适应  
-**关键词**: 无监督视频域适应, 跨域动作识别, 时空特征解耦, 排列不变性
+**关键词**: 无监督视频域适应, 跨域动作识别, 时空特征解耦, 排列不变性  
+**网页版**: [https://papernotes.org/ICML2026/video_understanding/return_of_frustratingly_easy_unsupervised_video_domain_adaptation/](https://papernotes.org/ICML2026/video_understanding/return_of_frustratingly_easy_unsupervised_video_domain_adaptation/)  
 
 ## 一句话总结
 本文提出 MetaTrans——一个"令人沮丧地简单"的无监督视频域适应（UVDA）方法，通过双流 Transformer 的时空特征相减来解耦空间和时间域差异，仅用两个基础损失（监督 + 域对抗）即可超过 SOTA 复杂方法，并把超参搜索成本从指数级压到线性级。

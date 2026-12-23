@@ -13,6 +13,9 @@ tags:
   - "通信效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/bridging_generalization_gap_of_heterogeneous_federated_clients_using_generative_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/bridging_generalization_gap_of_heterogeneous_federated_clients_using_generative_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Generalization Gap of Heterogeneous Federated Clients Using Generative Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 联邦学习 / 生成模型  
 **关键词**: 模型异构联邦学习, 变分转置卷积, 合成数据微调, 特征分布对齐, 通信效率  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/bridging_generalization_gap_of_heterogeneous_federated_clients_using_generative_/](https://papernotes.org/ICLR2026/image_generation/bridging_generalization_gap_of_heterogeneous_federated_clients_using_generative_/)  
 
 ## 一句话总结
 FedVTC 提出在模型异构联邦学习中，各客户端通过变分转置卷积网络（VTC）从聚合的特征分布统计量中生成合成数据来微调本地模型，无需公共数据集即可显著提升泛化能力，同时降低通信和内存开销。

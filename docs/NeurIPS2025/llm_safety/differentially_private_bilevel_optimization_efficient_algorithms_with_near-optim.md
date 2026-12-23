@@ -13,13 +13,17 @@ tags:
   - "非凸优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/differentially_private_bilevel_optimization_efficient_algorithms_with_near-optim/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/differentially_private_bilevel_optimization_efficient_algorithms_with_near-optim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentially Private Bilevel Optimization: Efficient Algorithms with Near-Optimal Rates
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.12994](https://arxiv.org/abs/2506.12994)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 双层优化, 差分隐私, 指数机制, 对数凹采样, 非凸优化
+**关键词**: 双层优化, 差分隐私, 指数机制, 对数凹采样, 非凸优化  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/differentially_private_bilevel_optimization_efficient_algorithms_with_near-optim/](https://papernotes.org/NeurIPS2025/llm_safety/differentially_private_bilevel_optimization_efficient_algorithms_with_near-optim/)  
 
 ## 一句话总结
 本文系统研究差分隐私 (DP) 下的双层优化问题，在凸情形下通过指数机制和正则化指数机制给出近紧的上下界（匹配单层 DP-ERM 最优率），在非凸情形下提出二阶 DP 方法实现不依赖内层维度的 SOTA 收敛率。

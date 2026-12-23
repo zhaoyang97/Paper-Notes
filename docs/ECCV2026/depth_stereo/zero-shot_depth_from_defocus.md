@@ -13,13 +13,17 @@ tags:
   - "深度基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/depth_stereo/zero-shot_depth_from_defocus/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/depth_stereo/zero-shot_depth_from_defocus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Shot Depth from Defocus: 从对焦堆栈零样本估计度量深度
 
 **会议**: ECCV 2026  
 **arXiv**: [2603.26658](https://arxiv.org/abs/2603.26658)  
 **代码**: [https://github.com/princeton-vl/FOSSA](https://github.com/princeton-vl/FOSSA)  
 **领域**: 深度、法线与立体  
-**关键词**: 对焦深度估计, 零样本泛化, Transformer, 焦点堆栈注意力, 深度基准
+**关键词**: 对焦深度估计, 零样本泛化, Transformer, 焦点堆栈注意力, 深度基准  
+**网页版**: [https://papernotes.org/ECCV2026/depth_stereo/zero-shot_depth_from_defocus/](https://papernotes.org/ECCV2026/depth_stereo/zero-shot_depth_from_defocus/)  
 
 ## 一句话总结
 本文提出 FOSSA，一个基于 Transformer 的零样本对焦深度估计网络，通过新颖的堆栈注意力层高效聚合焦点堆栈中的散焦线索，并在大规模合成数据上训练后实现了跨数据集、跨场景的强零样本泛化；同时发布了 ZEDD——一个包含 100 个场景、4K 分辨率、LiDAR 真值的高质量对焦深度实测基准。

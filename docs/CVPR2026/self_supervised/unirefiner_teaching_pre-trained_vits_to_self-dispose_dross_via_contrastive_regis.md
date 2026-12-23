@@ -13,13 +13,17 @@ tags:
   - "稠密预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/unirefiner_teaching_pre-trained_vits_to_self-dispose_dross_via_contrastive_regis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/unirefiner_teaching_pre-trained_vits_to_self-dispose_dross_via_contrastive_regis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniRefiner: Teaching Pre-trained ViTs to Self-Dispose Dross via Contrastive Register
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.19622](https://arxiv.org/abs/2605.19622)  
 **代码**: https://congpeiqiu.github.io/UniRefiner (项目主页)  
 **领域**: 自监督 / 表示学习  
-**关键词**: ViT 特征精炼, 虚假 token, register token, 自蒸馏, 稠密预测
+**关键词**: ViT 特征精炼, 虚假 token, register token, 自蒸馏, 稠密预测  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/unirefiner_teaching_pre-trained_vits_to_self-dispose_dross_via_contrastive_regis/](https://papernotes.org/CVPR2026/self_supervised/unirefiner_teaching_pre-trained_vits_to_self-dispose_dross_via_contrastive_regis/)  
 
 ## 一句话总结
 UniRefiner 把大规模预训练 ViT（甚至 EVA-CLIP-8B、InternViT-6B）特征图里多达 40% 的"虚假 token"系统地分成三类，用一个多路检测器把它们筛出来，再通过"对比式 register"在 LoRA 自蒸馏中把虚假信号显式驱赶到 register 区域、把干净语义留在图像区域，仅用 5k 图像、几个 epoch 微调，就让原本不擅长稠密任务的视觉-语言大模型在 ADE20K 分割上反超 DINOv2（EVA-CLIP-8B 达 51.9% mIoU，+9.4%）。

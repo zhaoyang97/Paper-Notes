@@ -13,13 +13,17 @@ tags:
   - "decoder-only"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/registering_source_tokens_to_target_language_spaces_in_multilingual_neural_machi/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/registering_source_tokens_to_target_language_spaces_in_multilingual_neural_machi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Registering Source Tokens to Target Language Spaces in Multilingual Neural Machine Translation
 
 **会议**: ACL 2025  
 **arXiv**: [2501.02979](https://arxiv.org/abs/2501.02979)  
 **代码**: [GitHub](https://github.com/zhiqu22/mitre)  
 **领域**: 多语言翻译  
-**关键词**: 多语言机器翻译, 注册机制, 注意力掩码, off-target问题, decoder-only
+**关键词**: 多语言机器翻译, 注册机制, 注意力掩码, off-target问题, decoder-only  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/registering_source_tokens_to_target_language_spaces_in_multilingual_neural_machi/](https://papernotes.org/ACL2025/multilingual_mt/registering_source_tokens_to_target_language_spaces_in_multilingual_neural_machi/)  
 
 ## 一句话总结
 

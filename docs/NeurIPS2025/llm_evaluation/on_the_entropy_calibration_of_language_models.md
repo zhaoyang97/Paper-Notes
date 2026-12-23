@@ -13,13 +13,17 @@ tags:
   - "diversity-quality tradeoff"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_evaluation/on_the_entropy_calibration_of_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/on_the_entropy_calibration_of_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Entropy Calibration of Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.11966](https://arxiv.org/abs/2511.11966)  
 **代码**: [GitHub](https://github.com/stevenxcao/entropy-calibration)  
 **领域**: LLM评测  
-**关键词**: entropy calibration, error accumulation, scaling laws, distribution truncation, diversity-quality tradeoff
+**关键词**: entropy calibration, error accumulation, scaling laws, distribution truncation, diversity-quality tradeoff  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/on_the_entropy_calibration_of_language_models/](https://papernotes.org/NeurIPS2025/llm_evaluation/on_the_entropy_calibration_of_language_models/)  
 
 ## 一句话总结
 系统研究语言模型的熵校准问题（生成文本的熵是否匹配在人类文本上的 log loss），发现由于数据分布的幂律特性（$\alpha \approx 1$），误差积累随模型规模的改善极为缓慢（scaling exponent $\approx -0.05$），并从理论上证明了在多项式时间内可以在不牺牲多样性的前提下校准熵。

@@ -13,13 +13,17 @@ tags:
   - "课程奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/refining_hybrid_genetic_search_for_cvrp_via_reinforcement_learning-finetuned_llm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/refining_hybrid_genetic_search_for_cvrp_via_reinforcement_learning-finetuned_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Refining Hybrid Genetic Search for CVRP via Reinforcement Learning-Finetuned LLM
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aITKXFeivk](https://openreview.net/forum?id=aITKXFeivk)  
 **代码**: 无  
 **领域**: 强化学习 / 组合优化 / LLM 微调  
-**关键词**: CVRP, 混合遗传搜索, 算子生成, 强化微调, 课程奖励
+**关键词**: CVRP, 混合遗传搜索, 算子生成, 强化微调, 课程奖励  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/refining_hybrid_genetic_search_for_cvrp_via_reinforcement_learning-finetuned_llm/](https://papernotes.org/ICLR2026/reinforcement_learning/refining_hybrid_genetic_search_for_cvrp_via_reinforcement_learning-finetuned_llm/)  
 
 ## 一句话总结
 本文提出 RFTHGS，用强化学习微调一个 14B 小模型，让它为混合遗传搜索（HGS）求解器自动生成交叉（crossover）算子，在 CVRP 上生成的算子超过人类专家手工设计的算子，并在最大 1000 节点的实例上稳定泛化，性能压过 GPT-4o / o3 / o4-mini 等万亿级商用大模型。

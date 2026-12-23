@@ -13,13 +13,17 @@ tags:
   - "机器人操控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/robotics/weakly-supervised_learning_of_dense_functional_correspondences/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/robotics/weakly-supervised_learning_of_dense_functional_correspondences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Weakly-Supervised Learning of Dense Functional Correspondences
 
 **会议**: ICCV 2025  
 **arXiv**: [2509.03893](https://arxiv.org/abs/2509.03893)  
 **代码**: [项目页面](https://dense-functional-correspondence.github.io/)  
 **领域**: 机器人  
-**关键词**: 稠密功能对应, 弱监督学习, 视觉语言模型, 对比学习, 机器人操控
+**关键词**: 稠密功能对应, 弱监督学习, 视觉语言模型, 对比学习, 机器人操控  
+**网页版**: [https://papernotes.org/ICCV2025/robotics/weakly-supervised_learning_of_dense_functional_correspondences/](https://papernotes.org/ICCV2025/robotics/weakly-supervised_learning_of_dense_functional_correspondences/)  
 
 ## 一句话总结
 

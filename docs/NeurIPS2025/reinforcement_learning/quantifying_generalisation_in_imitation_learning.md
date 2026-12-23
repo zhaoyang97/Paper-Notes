@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/quantifying_generalisation_in_imitation_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/quantifying_generalisation_in_imitation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantifying Generalisation in Imitation Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.24784](https://arxiv.org/abs/2509.24784)  
 **代码**: [https://github.com/NathanGavenski/Labyrinth](https://github.com/NathanGavenski/Labyrinth)  
 **领域**: 强化学习  
-**关键词**: 模仿学习, 泛化评估, 基准环境, 迷宫导航, benchmark
+**关键词**: 模仿学习, 泛化评估, 基准环境, 迷宫导航, benchmark  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/quantifying_generalisation_in_imitation_learning/](https://papernotes.org/NeurIPS2025/reinforcement_learning/quantifying_generalisation_in_imitation_learning/)  
 
 ## 一句话总结
 本文提出 Labyrinth 基准环境，通过可控的迷宫结构变化实现训练与评估数据的严格分离，揭示了当前模仿学习方法在结构泛化上的严重不足（最佳方法在测试集仅 5% 成功率），为模仿学习的泛化评估提供了系统性工具。

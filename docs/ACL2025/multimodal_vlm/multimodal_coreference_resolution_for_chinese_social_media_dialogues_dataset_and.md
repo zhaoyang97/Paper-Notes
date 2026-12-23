@@ -7,6 +7,9 @@ tags:
   - "多模态VLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/multimodal_coreference_resolution_for_chinese_social_media_dialogues_dataset_and/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/multimodal_coreference_resolution_for_chinese_social_media_dialogues_dataset_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Coreference Resolution for Chinese Social Media Dialogues: Dataset and Benchmark Approach
 
 ## 基本信息
@@ -16,6 +19,7 @@ tags:
 - **代码**: GitHub (待发布)
 - **领域**: 多模态视觉语言模型 (Multimodal VLM)
 - **关键词**: 多模态共指消解, 中文社交媒体, 抖音, 视频文本对齐, 数据集构建
+- **网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/multimodal_coreference_resolution_for_chinese_social_media_dialogues_dataset_and/](https://papernotes.org/ACL2025/multimodal_vlm/multimodal_coreference_resolution_for_chinese_social_media_dialogues_dataset_and/)
 
 ## 一句话总结
 

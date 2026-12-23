@@ -13,6 +13,9 @@ tags:
   - "MoE路由"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/g-merging_graph_models_merging_for_parameter-efficient_multi-task_knowledge_cons/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/g-merging_graph_models_merging_for_parameter-efficient_multi-task_knowledge_cons/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # G-Merging: Graph Models Merging for Parameter-Efficient Multi-Task Knowledge Consolidation
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/cjcj46262/G-Merging  
 **领域**: 图学习 / 模型合并 / 参数高效学习  
 **关键词**: 图模型合并、GNN、任务算术、拓扑感知Wasserstein距离、MoE路由  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/g-merging_graph_models_merging_for_parameter-efficient_multi-task_knowledge_cons/](https://papernotes.org/ICLR2026/graph_learning/g-merging_graph_models_merging_for_parameter-efficient_multi-task_knowledge_cons/)  
 
 ## 一句话总结
 G-Merging 面向多任务图学习场景，把多个从同一预训练 GNN 微调得到的任务模型先用任务算术合成共享骨干，再用拓扑感知对齐训练轻量任务适配器，并在推理时用无需训练的 MoE 路由动态组合适配器，从而用接近单模型的参数开销保留多任务知识。

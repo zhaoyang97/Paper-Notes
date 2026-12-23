@@ -13,13 +13,17 @@ tags:
   - "结构迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/vital_vision-encoder-centered_pre-training_for_lmms_in_visual_quality_assessment/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/vital_vision-encoder-centered_pre-training_for_lmms_in_visual_quality_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VITAL: Vision-Encoder-centered Pre-training for LMMs in Visual Quality Assessment
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jia_VITAL_Vision-Encoder-centered_Pre-training_for_LMMs_in_Visual_Quality_Assessment_CVPR_2026_paper.html)  
 **代码**: https://github.com/jzhws/VITAL-Series （有）  
 **领域**: 多模态VLM  
-**关键词**: 视觉质量评估, 大多模态模型, 视觉编码器预训练, 机器标注, 结构迁移
+**关键词**: 视觉质量评估, 大多模态模型, 视觉编码器预训练, 机器标注, 结构迁移  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/vital_vision-encoder-centered_pre-training_for_lmms_in_visual_quality_assessment/](https://papernotes.org/CVPR2026/multimodal_vlm/vital_vision-encoder-centered_pre-training_for_lmms_in_visual_quality_assessment/)  
 
 ## 一句话总结
 VITAL 用六个打分模型自动标注、再让多个 LMM 互审，造出 458 万条视觉-语言对，然后**冻住 LLM 只训视觉编码器**做生成式预训练，得到一个能在图像/视频质量打分与质量描述上同时通用、且换任意 LLM 解码器都能秒迁移的视觉质量评估基础模型。

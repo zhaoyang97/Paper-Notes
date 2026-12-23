@@ -13,13 +13,17 @@ tags:
   - "对抗攻击"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/aigc_detection/greater_adversarial_mgt_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/aigc_detection/greater_adversarial_mgt_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Iron Sharpens Iron: Defending Against Attacks in Machine-Generated Text Detection with Adversarial Training
 
 **会议**: ACL 2025  
 **arXiv**: [2502.12734](https://arxiv.org/abs/2502.12734)  
 **代码**: [GitHub](https://github.com/Liyuuuu111/GREATER)  
 **领域**: AIGC检测  
-**关键词**: machine-generated text detection, 对抗训练, 鲁棒性, text perturbation, 对抗攻击
+**关键词**: machine-generated text detection, 对抗训练, 鲁棒性, text perturbation, 对抗攻击  
+**网页版**: [https://papernotes.org/ACL2025/aigc_detection/greater_adversarial_mgt_detection/](https://papernotes.org/ACL2025/aigc_detection/greater_adversarial_mgt_detection/)  
 
 ## 一句话总结
 提出 GREATER 对抗训练框架，同步训练对抗攻击器（Greater-A）和 MGT 检测器（Greater-D），对抗器通过代理模型梯度识别关键 token 并在嵌入空间扰动生成对抗样本，检测器从课程式对抗样本中学习泛化防御，在 16 种攻击下 ASR 降至 5.53%（SOTA 为 6.20%），攻击效率比 SOTA 快 4 倍。

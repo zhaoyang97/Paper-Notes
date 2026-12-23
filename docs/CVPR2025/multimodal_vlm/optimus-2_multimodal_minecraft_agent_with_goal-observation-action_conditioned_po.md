@@ -15,13 +15,17 @@ tags:
   - "MGOA数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/optimus-2_multimodal_minecraft_agent_with_goal-observation-action_conditioned_po/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/optimus-2_multimodal_minecraft_agent_with_goal-observation-action_conditioned_po/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimus-2: Multimodal Minecraft Agent with Goal-Observation-Action Conditioned Policy
 
 **会议**: CVPR 2025  
 **arXiv**: [2502.19902](https://arxiv.org/abs/2502.19902)  
 **代码**: [https://cybertronagent.github.io/Optimus-2.github.io/](https://cybertronagent.github.io/Optimus-2.github.io/)  
 **领域**: 多模态大模型 / 具身智能  
-**关键词**: Minecraft Agent, 多模态大语言模型, 行为克隆, 目标条件策略, 观察-动作因果建模, GOAP, MGOA数据集
+**关键词**: Minecraft Agent, 多模态大语言模型, 行为克隆, 目标条件策略, 观察-动作因果建模, GOAP, MGOA数据集  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/optimus-2_multimodal_minecraft_agent_with_goal-observation-action_conditioned_po/](https://papernotes.org/CVPR2025/multimodal_vlm/optimus-2_multimodal_minecraft_agent_with_goal-observation-action_conditioned_po/)  
 
 ## 一句话总结
 

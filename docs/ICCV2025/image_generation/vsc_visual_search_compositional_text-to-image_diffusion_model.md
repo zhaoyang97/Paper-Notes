@@ -13,13 +13,17 @@ tags:
   - "交叉注意力定位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/vsc_visual_search_compositional_text-to-image_diffusion_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/vsc_visual_search_compositional_text-to-image_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VSC: Visual Search Compositional Text-to-Image Diffusion Model
 
 **会议**: ICCV 2025  
 **arXiv**: [2505.01104](https://arxiv.org/abs/2505.01104)  
 **代码**: 未公开  
 **领域**: 图像分割  
-**关键词**: 组合文本到图像生成, 属性-对象绑定, 扩散模型, 视觉嵌入融合, 交叉注意力定位
+**关键词**: 组合文本到图像生成, 属性-对象绑定, 扩散模型, 视觉嵌入融合, 交叉注意力定位  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/vsc_visual_search_compositional_text-to-image_diffusion_model/](https://papernotes.org/ICCV2025/image_generation/vsc_visual_search_compositional_text-to-image_diffusion_model/)  
 
 ## 一句话总结
 

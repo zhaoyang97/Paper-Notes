@@ -15,6 +15,9 @@ tags:
   - "库存路径"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/from_sequential_to_parallel_reformulating_dynamic_programming_as_gpu_kernels_for/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/from_sequential_to_parallel_reformulating_dynamic_programming_as_gpu_kernels_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Sequential to Parallel: Reformulating Dynamic Programming as GPU Kernels for Large-Scale Stochastic Combinatorial Optimization
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/Jingyi-poly/2-stage-IRP-GPU](https://github.com/Jingyi-poly/2-stage-IRP-GPU)  
 **领域**: 随机组合优化 / GPU 并行 / 动态规划  
 **关键词**: 随机规划, 样本平均近似(SAA), 动态规划, GPU 内核, min-plus 半环, 车辆路径, 库存路径  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/from_sequential_to_parallel_reformulating_dynamic_programming_as_gpu_kernels_for/](https://papernotes.org/ICLR2026/optimization/from_sequential_to_parallel_reformulating_dynamic_programming_as_gpu_kernels_for/)  
 
 ## 一句话总结
 把"逐场景串行求解第二阶段整数子问题"的随机组合优化瓶颈，重写成 (min,+) 半环上的矩阵-向量乘法，并设计场景批处理的硬件感知 GPU 内核，让 Bellman 更新在单次 GPU pass 内并行评估超过 $10^6$ 个场景，带来一到五个数量级的加速。

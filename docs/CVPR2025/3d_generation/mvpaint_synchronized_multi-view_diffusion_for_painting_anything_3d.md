@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_generation/mvpaint_synchronized_multi-view_diffusion_for_painting_anything_3d/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/mvpaint_synchronized_multi-view_diffusion_for_painting_anything_3d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MVPaint: Synchronized Multi-View Diffusion for Painting Anything 3D
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.02336](https://arxiv.org/abs/2411.02336)  
 **代码**: [http://mvpaint.github.io](http://mvpaint.github.io)  
 **领域**: 3D生成与编辑  
-**关键词**: 3D纹理生成, 多视图一致性, UV精炼, 3D补绘, 扩散模型
+**关键词**: 3D纹理生成, 多视图一致性, UV精炼, 3D补绘, 扩散模型  
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/mvpaint_synchronized_multi-view_diffusion_for_painting_anything_3d/](https://papernotes.org/CVPR2025/3d_generation/mvpaint_synchronized_multi-view_diffusion_for_painting_anything_3d/)  
 
 ## 一句话总结
 MVPaint 提出了一个三阶段的 3D 纹理生成框架——同步多视图生成 (SMG) + 空间感知 3D 补绘 (S3I) + UV 精炼 (UVR)，通过在图像域而非 latent 域进行多视图同步、在 3D 点云空间而非 UV 空间进行补绘、以及空间感知的接缝平滑算法，在 Objaverse 和 GSO 两个 T2T 基准上全面超越 SOTA。

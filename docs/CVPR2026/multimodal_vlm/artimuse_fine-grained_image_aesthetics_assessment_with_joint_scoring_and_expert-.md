@@ -13,13 +13,17 @@ tags:
   - "联合评分"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/artimuse_fine-grained_image_aesthetics_assessment_with_joint_scoring_and_expert-/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/artimuse_fine-grained_image_aesthetics_assessment_with_joint_scoring_and_expert-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ArtiMuse: Fine-Grained Image Aesthetics Assessment with Joint Scoring and Expert-Level Understanding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cao_ArtiMuse_Fine-Grained_Image_Aesthetics_Assessment_with_Joint_Scoring_and_Expert-Level_CVPR_2026_paper.html)  
 **代码**: 论文称模型与数据集将公开，未在正文给出具体链接（⚠️ 以官方发布为准）  
 **领域**: 多模态VLM / 图像美学评估  
-**关键词**: 图像美学评估, 多模态大模型, Token As Score, 专家标注数据集, 联合评分
+**关键词**: 图像美学评估, 多模态大模型, Token As Score, 专家标注数据集, 联合评分  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/artimuse_fine-grained_image_aesthetics_assessment_with_joint_scoring_and_expert-/](https://papernotes.org/CVPR2026/multimodal_vlm/artimuse_fine-grained_image_aesthetics_assessment_with_joint_scoring_and_expert-/)  
 
 ## 一句话总结
 ArtiMuse 用一个 InternVL-3-8B 基座的多模态大模型，同时输出 8 维细粒度专家级美学文字分析和一个连续美学分数，靠新提出的 Token As Score 把连续打分塞进 LLM 的离散 token 生成里，并配套发布了首个 10000 张专家逐维标注的 ArtiMuse-10K 数据集，在多个美学评分基准上刷新 SOTA。

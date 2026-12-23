@@ -13,13 +13,17 @@ tags:
   - "鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/the_achilles_heel_of_llms_how_altering_a_handful_of_neurons_can_cripple_language/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/the_achilles_heel_of_llms_how_altering_a_handful_of_neurons_can_cripple_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Achilles' Heel of LLMs: How Altering a Handful of Neurons Can Cripple Language Abilities
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pJoSE7Cvj0](https://openreview.net/forum?id=pJoSE7Cvj0)  
 **代码**: https://github.com/qqqqqqqzx/The-Achilles-Heel-of-LLMs  
 **领域**: 可解释性  
-**关键词**: 关键神经元, 因果定位, 扰动分析, 相变, 鲁棒性
+**关键词**: 关键神经元, 因果定位, 扰动分析, 相变, 鲁棒性  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/the_achilles_heel_of_llms_how_altering_a_handful_of_neurons_can_cripple_language/](https://papernotes.org/ICLR2026/interpretability/the_achilles_heel_of_llms_how_altering_a_handful_of_neurons_can_cripple_language/)  
 
 ## 一句话总结
 本文提出一种「基于扰动的关键神经元因果定位」方法，在 21 个 0.5B–72B 的 LLM 上发现：只要把 3 个左右的神经元置零，就能让一个含 11 亿神经元的 72B 模型彻底崩溃（困惑度暴涨多达 20 个数量级），而且这些关键神经元高度集中在外层 MLP 的 down_proj，崩溃以「相变」而非渐变的形式发生。

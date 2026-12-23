@@ -14,13 +14,17 @@ tags:
   - "色彩恒常性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/mr_illuminate_zero-shot_low-light_image_enhancement_with_diffusion_prior/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/mr_illuminate_zero-shot_low-light_image_enhancement_with_diffusion_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MR. Illuminate: Zero-Shot Low-Light Image Enhancement with Diffusion Prior
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cho_MR._Illuminate_Zero-Shot_Low-Light_Image_Enhancement_with_Diffusion_Prior_CVPR_2026_paper.html)  
 **代码**: 无（论文未提供）  
 **领域**: 图像恢复 / 低光增强  
-**关键词**: 低光增强, 零样本, 扩散先验, AdaIN, 自注意力注入, 色彩恒常性
+**关键词**: 低光增强, 零样本, 扩散先验, AdaIN, 自注意力注入, 色彩恒常性  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/mr_illuminate_zero-shot_low-light_image_enhancement_with_diffusion_prior/](https://papernotes.org/CVPR2026/image_restoration/mr_illuminate_zero-shot_low-light_image_enhancement_with_diffusion_prior/)  
 
 ## 一句话总结
 MR. Illuminate 用一个**完全冻结、零训练、零优化**的预训练扩散模型（SD v1.5）做低光增强：先把输入做 DDIM 反演，再用 AdaIN 把反演潜变量的统计量对齐到模型期望的标准正态分布完成全局亮度/色彩矫正（Modulate），同时把反演阶段记录的自注意力特征注入采样阶段以恢复局部结构与色彩（Refine），全程不用任何辅助损失、退化假设或调参，就能在标准低光基准上超过 SOTA、并保持同场景不同光照下的色彩恒常性。

@@ -13,13 +13,17 @@ tags:
   - "agent evaluation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/a_benchmark_for_deep_information_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/a_benchmark_for_deep_information_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Benchmark for Deep Information Synthesis (DeepSynth)
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.21143](https://arxiv.org/abs/2602.21143)  
 **代码**: 有（公开数据和代码）  
 **领域**: Agent  
-**关键词**: benchmark, information synthesis, deep research, multi-source reasoning, agent evaluation
+**关键词**: benchmark, information synthesis, deep research, multi-source reasoning, agent evaluation  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/a_benchmark_for_deep_information_synthesis/](https://papernotes.org/ICLR2026/llm_agent/a_benchmark_for_deep_information_synthesis/)  
 
 ## 一句话总结
 提出 DeepSynth 基准，包含 120 个跨 7 领域 67 国的真实信息综合任务（平均需 5.5 小时人工标注），要求 agent 从多个网页收集信息并进行结构化推理，当前最强 agent（o3-deep-research）仅获 8.97 F1 / 17.5% LLM-Judge，揭示了 LLM agent 在信息综合方面的严重不足。

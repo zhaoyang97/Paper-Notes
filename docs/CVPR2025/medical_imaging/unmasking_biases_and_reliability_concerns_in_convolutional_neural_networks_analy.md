@@ -13,13 +13,17 @@ tags:
   - "鲁棒性评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/medical_imaging/unmasking_biases_and_reliability_concerns_in_convolutional_neural_networks_analy/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/unmasking_biases_and_reliability_concerns_in_convolutional_neural_networks_analy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unmasking Biases and Reliability Concerns in Convolutional Neural Networks Analysis of Cancer Pathology Images
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12445](https://arxiv.org/abs/2603.12445)  
 **代码**: 待确认  
 **领域**: 医学图像  
-**关键词**: CNN, 数据集偏差, 癌症病理, 快捷学习, 鲁棒性评估
+**关键词**: CNN, 数据集偏差, 癌症病理, 快捷学习, 鲁棒性评估  
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/unmasking_biases_and_reliability_concerns_in_convolutional_neural_networks_analy/](https://papernotes.org/CVPR2025/medical_imaging/unmasking_biases_and_reliability_concerns_in_convolutional_neural_networks_analy/)  
 
 ## 一句话总结
 

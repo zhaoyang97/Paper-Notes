@@ -13,6 +13,9 @@ tags:
   - "混合高斯分布"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/time_series/coherent_multi-agent_trajectory_forecasting_in_team_sports_with_causaltraj/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/coherent_multi-agent_trajectory_forecasting_in_team_sports_with_causaltraj/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coherent Multi-Agent Trajectory Forecasting in Team Sports with CausalTraj
 
 **会议**: AAAI 2026  
@@ -20,7 +23,8 @@ tags:
 **作者**: Wei Zhen Teoh
 **代码**: [wezteoh/causaltraj](https://github.com/wezteoh/causaltraj)  
 **领域**: 时间序列  
-**关键词**: 多智能体轨迹预测, 因果自回归模型, 团队运动分析, 联合指标, 混合高斯分布
+**关键词**: 多智能体轨迹预测, 因果自回归模型, 团队运动分析, 联合指标, 混合高斯分布  
+**网页版**: [https://papernotes.org/AAAI2026/time_series/coherent_multi-agent_trajectory_forecasting_in_team_sports_with_causaltraj/](https://papernotes.org/AAAI2026/time_series/coherent_multi-agent_trajectory_forecasting_in_team_sports_with_causaltraj/)  
 
 ## 一句话总结
 

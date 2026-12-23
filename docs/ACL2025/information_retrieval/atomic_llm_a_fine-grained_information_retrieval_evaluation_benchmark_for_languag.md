@@ -13,12 +13,16 @@ tags:
   - "事实核查"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/atomic_llm_a_fine-grained_information_retrieval_evaluation_benchmark_for_languag/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/atomic_llm_a_fine-grained_information_retrieval_evaluation_benchmark_for_languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Atomic LLM: A Fine-Grained Information Retrieval Evaluation Benchmark for Language Models
 
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: LLM评估 / 信息检索  
-**关键词**: 细粒度评估, 信息检索, 原子事实, 语言模型基准, 事实核查
+**关键词**: 细粒度评估, 信息检索, 原子事实, 语言模型基准, 事实核查  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/atomic_llm_a_fine-grained_information_retrieval_evaluation_benchmark_for_languag/](https://papernotes.org/ACL2025/information_retrieval/atomic_llm_a_fine-grained_information_retrieval_evaluation_benchmark_for_languag/)  
 
 ## 一句话总结
 本文提出Atomic LLM基准，通过将信息检索评估分解为原子级别（Atomic Level）的事实检索任务，从事实精确性、来源归因、粒度覆盖等多个维度对LLM的信息检索能力进行细粒度评估，揭示了现有LLM在精确事实提取方面的系统性不足。

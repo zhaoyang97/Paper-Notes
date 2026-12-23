@@ -13,13 +13,17 @@ tags:
   - "前后视图参数化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/vid2avatar-pro_authentic_avatar_from_videos_in_the_wild_via_universal_prior/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/vid2avatar-pro_authentic_avatar_from_videos_in_the_wild_via_universal_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vid2Avatar-Pro: Authentic Avatar from Videos in the Wild via Universal Prior
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.01610](https://arxiv.org/abs/2503.01610)  
 **代码**: 无（Meta内部项目）  
 **领域**: 人体理解  
-**关键词**: 单目视频人体重建, 通用先验模型, 3D高斯泼溅, 可动画化头像, 前后视图参数化
+**关键词**: 单目视频人体重建, 通用先验模型, 3D高斯泼溅, 可动画化头像, 前后视图参数化  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/vid2avatar-pro_authentic_avatar_from_videos_in_the_wild_via_universal_prior/](https://papernotes.org/CVPR2025/human_understanding/vid2avatar-pro_authentic_avatar_from_videos_in_the_wild_via_universal_prior/)  
 
 ## 一句话总结
 

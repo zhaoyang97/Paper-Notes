@@ -13,13 +13,17 @@ tags:
   - "少样本泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/aigc_detection/core_conflict-oriented_reasoning_for_general_multimodal_manipulation_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/aigc_detection/core_conflict-oriented_reasoning_for_general_multimodal_manipulation_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CORE: Conflict-Oriented Reasoning for General Multimodal Manipulation Detection
 
 **会议**: ICML 2026  
 **arXiv**: [2606.03066](https://arxiv.org/abs/2606.03066)  
 **代码**: https://github.com/shen8424/CORE  
 **领域**: AIGC检测 / 多模态虚假信息 / MLLM推理  
-**关键词**: 冲突推理, 多模态伪造检测, MLLM微调, 概念边界, 少样本泛化
+**关键词**: 冲突推理, 多模态伪造检测, MLLM微调, 概念边界, 少样本泛化  
+**网页版**: [https://papernotes.org/ICML2026/aigc_detection/core_conflict-oriented_reasoning_for_general_multimodal_manipulation_detection/](https://papernotes.org/ICML2026/aigc_detection/core_conflict-oriented_reasoning_for_general_multimodal_manipulation_detection/)  
 
 ## 一句话总结
 作者把"多模态假新闻检测"重新定义为"显式捕获模态间或与世界知识之间的冲突"任务，构建了带细粒度冲突标注的 14k 语料 CAC，并提出 CORE 框架通过冲突感知训练（CPT）重塑 MLLM 的概念边界，使其在 DGM4、MDSM、MMFakeBench、NewsCLIPpings 四个数据集上以 100–750 个样本就大幅超过专用 SOTA。

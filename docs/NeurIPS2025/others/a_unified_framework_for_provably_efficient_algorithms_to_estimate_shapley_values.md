@@ -12,13 +12,17 @@ tags:
   - "Randomized Numerical Linear Algebra"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/a_unified_framework_for_provably_efficient_algorithms_to_estimate_shapley_values/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/a_unified_framework_for_provably_efficient_algorithms_to_estimate_shapley_values/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Unified Framework for Provably Efficient Algorithms to Estimate Shapley Values
 
 **会议**: NEURIPS2025  
 **arXiv**: [2506.05216](https://arxiv.org/abs/2506.05216)  
 **代码**: 待确认  
 **领域**: LLM评测  
-**关键词**: Shapley Values, KernelSHAP, LeverageSHAP, Explainable AI, Randomized Numerical Linear Algebra
+**关键词**: Shapley Values, KernelSHAP, LeverageSHAP, Explainable AI, Randomized Numerical Linear Algebra  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/a_unified_framework_for_provably_efficient_algorithms_to_estimate_shapley_values/](https://papernotes.org/NeurIPS2025/others/a_unified_framework_for_provably_efficient_algorithms_to_estimate_shapley_values/)  
 
 ## 一句话总结
 

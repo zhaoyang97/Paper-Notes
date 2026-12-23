@@ -13,13 +13,17 @@ tags:
   - "大语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/probabilistic_reasoning_with_llms_for_k-anonymity_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/probabilistic_reasoning_with_llms_for_k-anonymity_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probabilistic Reasoning with LLMs for K-Anonymity Estimation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.09674](https://arxiv.org/abs/2503.09674)  
 **代码**: 无  
 **领域**: AI安全 / 隐私保护  
-**关键词**: 隐私风险估计, k-匿名性, 贝叶斯网络, 概率推理, 大语言模型
+**关键词**: 隐私风险估计, k-匿名性, 贝叶斯网络, 概率推理, 大语言模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/probabilistic_reasoning_with_llms_for_k-anonymity_estimation/](https://papernotes.org/NeurIPS2025/llm_safety/probabilistic_reasoning_with_llms_for_k-anonymity_estimation/)  
 
 ## 一句话总结
 本文提出Branch框架，利用大语言模型将用户文本中的个人信息建模为贝叶斯网络的联合概率分布，分别估计各属性的条件概率后组合计算k-匿名值（全球匹配该信息的人数），在隐私风险估计任务上达到73%准确率，比o3-mini链式思维提升13%。

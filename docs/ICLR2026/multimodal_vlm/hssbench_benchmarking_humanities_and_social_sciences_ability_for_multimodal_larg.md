@@ -13,6 +13,9 @@ tags:
   - "多智能体数据生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/hssbench_benchmarking_humanities_and_social_sciences_ability_for_multimodal_larg/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/hssbench_benchmarking_humanities_and_social_sciences_ability_for_multimodal_larg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HSSBench: Benchmarking Humanities and Social Sciences Ability for Multimodal Large Language Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/Zhaolu-K/HSSBench](https://github.com/Zhaolu-K/HSSBench)  
 **领域**: 多模态评测 / Benchmark  
 **关键词**: 多模态大模型, 人文社科, VQA Benchmark, 多语言评测, 多智能体数据生成  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/hssbench_benchmarking_humanities_and_social_sciences_ability_for_multimodal_larg/](https://papernotes.org/ICLR2026/multimodal_vlm/hssbench_benchmarking_humanities_and_social_sciences_ability_for_multimodal_larg/)  
 
 ## 一句话总结
 提出 HSSBench——首个聚焦人文社科(HSS)、覆盖 6 大类 45 小类、含联合国六种官方语言共 13,152 道多模态选择题的大规模评测基准，通过"专家 + 多智能体"协同流水线构建，并在 20+ 主流 MLLM 上验证 HSS 任务对当前模型仍是显著挑战(准确率普遍低于 60%)。

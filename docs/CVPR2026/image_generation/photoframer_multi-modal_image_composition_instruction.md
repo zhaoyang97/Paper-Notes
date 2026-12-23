@@ -13,13 +13,17 @@ tags:
   - "数据合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/photoframer_multi-modal_image_composition_instruction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/photoframer_multi-modal_image_composition_instruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhotoFramer: Multi-modal Image Composition Instruction
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.00993](https://arxiv.org/abs/2512.00993)  
 **代码**: https://zhiyuanyou.github.io/photoframer （项目主页）  
 **领域**: 图像生成 / 统一理解-生成模型 / 构图辅助  
-**关键词**: 构图指导, 拍照辅助, 统一多模态模型, 图文联合生成, 数据合成
+**关键词**: 构图指导, 拍照辅助, 统一多模态模型, 图文联合生成, 数据合成  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/photoframer_multi-modal_image_composition_instruction/](https://papernotes.org/CVPR2026/image_generation/photoframer_multi-modal_image_composition_instruction/)  
 
 ## 一句话总结
 PhotoFramer 把"怎么拍出构图更好的照片"做成一个统一理解-生成模型：给一张构图差的照片，它先用自然语言说清楚该怎么改（如"去掉栅栏、把主体居中"），再生成一张同场景、构图好的示例图，让业余拍照者照着文字+示例去重拍。

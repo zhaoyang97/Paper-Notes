@@ -13,13 +13,17 @@ tags:
   - "对比矫正"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/multi-modal_test-time_adaptation_via_adaptive_probabilistic_gaussian_calibration/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/multi-modal_test-time_adaptation_via_adaptive_probabilistic_gaussian_calibration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-modal Test-time Adaptation via Adaptive Probabilistic Gaussian Calibration
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Multi-modal_Test-time_Adaptation_via_Adaptive_Probabilistic_Gaussian_Calibration_CVPR_2026_paper.html)  
 **代码**: https://github.com/XuJinglinn/AdaPGC  
 **领域**: 多模态VLM / 测试时自适应  
-**关键词**: 多模态TTA, 高斯判别分析, 类条件分布, 模态非对称, 对比矫正
+**关键词**: 多模态TTA, 高斯判别分析, 类条件分布, 模态非对称, 对比矫正  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/multi-modal_test-time_adaptation_via_adaptive_probabilistic_gaussian_calibration/](https://papernotes.org/CVPR2026/multimodal_vlm/multi-modal_test-time_adaptation_via_adaptive_probabilistic_gaussian_calibration/)  
 
 ## 一句话总结
 针对多模态测试时自适应（TTA）中「模态分布非对称」导致类条件分布建模失效的问题，AdaPGC 用类专属协方差的概率高斯模型显式建模每个类的特征分布、并用基于对称 KL 的对比矫正抑制受损模态的偏置，在 Kinetics50-C / VGGSound-C 上多数损坏设定下取得 SOTA。

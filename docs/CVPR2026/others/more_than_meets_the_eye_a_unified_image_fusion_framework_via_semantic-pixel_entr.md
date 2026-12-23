@@ -12,13 +12,17 @@ tags:
   - "频域特征解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/more_than_meets_the_eye_a_unified_image_fusion_framework_via_semantic-pixel_entr/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/more_than_meets_the_eye_a_unified_image_fusion_framework_via_semantic-pixel_entr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # More Than Meets the Eye: A Unified Image Fusion Framework via Semantic-Pixel Entropy Trade-off for Zero-Shot Generalization
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_More_Than_Meets_the_Eye_A_Unified_Image_Fusion_Framework_CVPR_2026_paper.html)  
 **代码**: https://github.com/XiaoW-Liu/DECC  
 **领域**: 图像融合 / 图像恢复  
-**关键词**: 图像融合, 自由能原理, 语义-像素熵权衡, 零样本泛化, 频域特征解耦
+**关键词**: 图像融合, 自由能原理, 语义-像素熵权衡, 零样本泛化, 频域特征解耦  
+**网页版**: [https://papernotes.org/CVPR2026/others/more_than_meets_the_eye_a_unified_image_fusion_framework_via_semantic-pixel_entr/](https://papernotes.org/CVPR2026/others/more_than_meets_the_eye_a_unified_image_fusion_framework_via_semantic-pixel_entr/)  
 
 ## 一句话总结
 把图像融合重新表述成自由能最小化问题——感知路径压低"语义熵"、重建路径抬高"像素熵"——只用红外-可见光这一种数据训练，就能零样本泛化到医学、多焦点、多曝光等没见过的融合任务，同时显著提升下游检测/分割性能。

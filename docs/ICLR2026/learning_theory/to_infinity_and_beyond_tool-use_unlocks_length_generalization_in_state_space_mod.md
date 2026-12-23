@@ -13,13 +13,17 @@ tags:
   - "长文生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/to_infinity_and_beyond_tool-use_unlocks_length_generalization_in_state_space_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/to_infinity_and_beyond_tool-use_unlocks_length_generalization_in_state_space_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # To Infinity and Beyond: Tool-Use Unlocks Length Generalization in State Space Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sSfep4udCb](https://openreview.net/forum?id=sSfep4udCb)  
 **代码**: 无  
 **领域**: 学习理论 / 状态空间模型 / 长度泛化  
-**关键词**: 状态空间模型, 长度泛化, 工具使用, ReAct, 长文生成
+**关键词**: 状态空间模型, 长度泛化, 工具使用, ReAct, 长文生成  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/to_infinity_and_beyond_tool-use_unlocks_length_generalization_in_state_space_mod/](https://papernotes.org/ICLR2026/learning_theory/to_infinity_and_beyond_tool-use_unlocks_length_generalization_in_state_space_mod/)  
 
 ## 一句话总结
 本文先从理论上证明：固定内存的状态空间模型（SSM）无论生成多长的思维链都无法解决"真正的长文生成任务"，但只要让它**交互式地调用外部记忆工具**，就能把任意可计算的长文任务做到**无限长度泛化**——在 5 位数加法上训练、却能正确做 1000 位数加法。

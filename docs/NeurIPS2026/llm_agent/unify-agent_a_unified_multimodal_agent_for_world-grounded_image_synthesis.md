@@ -13,12 +13,16 @@ tags:
   - "知识密集型生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/unify-agent_a_unified_multimodal_agent_for_world-grounded_image_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/unify-agent_a_unified_multimodal_agent_for_world-grounded_image_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unify-Agent: A Unified Multimodal Agent for World-Grounded Image Synthesis
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.29620](https://arxiv.org/abs/2603.29620)  
 **领域**: LLM Agent  
-**关键词**: 多模态智能体, 开放世界图像生成, 统一多模态模型, 证据检索与重标注, 知识密集型生成
+**关键词**: 多模态智能体, 开放世界图像生成, 统一多模态模型, 证据检索与重标注, 知识密集型生成  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/unify-agent_a_unified_multimodal_agent_for_world-grounded_image_synthesis/](https://papernotes.org/NeurIPS2026/llm_agent/unify-agent_a_unified_multimodal_agent_for_world-grounded_image_synthesis/)  
 
 ## 一句话总结
 针对统一多模态模型受限于冻结参数记忆而难以生成长尾实体的问题，Unify-Agent 将图像生成重构为端到端“思考-调研-重标注-生成”（Think-Research-Recaption-Generate）智能体决策流，结合 VAE 细粒度感知与 ViT 高阶语义表征，显著提升了开放世界真实知识的图像合成保真度。

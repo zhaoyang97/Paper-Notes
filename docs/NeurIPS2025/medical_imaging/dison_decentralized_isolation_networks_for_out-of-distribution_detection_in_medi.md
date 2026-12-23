@@ -13,13 +13,17 @@ tags:
   - "隐私保护"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/dison_decentralized_isolation_networks_for_out-of-distribution_detection_in_medi/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/dison_decentralized_isolation_networks_for_out-of-distribution_detection_in_medi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DIsoN: Decentralized Isolation Networks for Out-of-Distribution Detection in Medical Imaging
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.09024](https://arxiv.org/abs/2506.09024)  
 **代码**: [GitHub](https://github.com/FelixWag/DIsoN)  
 **领域**: 医学图像  
-**关键词**: OOD检测, 去中心化学习, 隔离网络, 医学影像安全, 隐私保护
+**关键词**: OOD检测, 去中心化学习, 隔离网络, 医学影像安全, 隐私保护  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/dison_decentralized_isolation_networks_for_out-of-distribution_detection_in_medi/](https://papernotes.org/NeurIPS2025/medical_imaging/dison_decentralized_isolation_networks_for_out-of-distribution_detection_in_medi/)  
 
 ## 一句话总结
 提出 Decentralized Isolation Networks (DIsoN)，通过训练二分类器将测试样本从训练数据中"隔离"来检测 OOD，并通过去中心化参数交换实现在不共享数据的情况下利用训练数据信息，在 4 个医学影像数据集 12 个 OOD 检测任务上取得 SOTA。

@@ -13,6 +13,9 @@ tags:
   - "稳定-可塑性权衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/decouple_your_discovery_and_memory_in_continual_generalized_category_discovery/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/decouple_your_discovery_and_memory_in_continual_generalized_category_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decouple Your Discovery and Memory in Continual Generalized Category Discovery
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 论文未提供  
 **领域**: 持续学习 / 广义类别发现  
 **关键词**: 持续广义类别发现, 双分支解耦, 解析学习, 灾难性遗忘, 稳定-可塑性权衡  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/decouple_your_discovery_and_memory_in_continual_generalized_category_discovery/](https://papernotes.org/CVPR2026/self_supervised/decouple_your_discovery_and_memory_in_continual_generalized_category_discovery/)  
 
 ## 一句话总结
 针对持续广义类别发现（C-GCD）中"为防遗忘而过度保护旧类、反过来压垮新类发现"的痛点，本文提出 DYDM 双分支框架——发现分支专注无约束地认出新类、记忆分支用免反传的递归最小二乘解析分类器稳稳记住所有旧类，再用一条知识复述蒸馏把两者串成闭环，在四个基准上把新类精度和总体精度同时大幅拉高（CAA 比 SOTA Happy 高 3.2–9.9%）。

@@ -13,13 +13,17 @@ tags:
   - "data map"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/beyond_the_singular_revealing_the_value_of_multiple_generations_in_benchmark_eva/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/beyond_the_singular_revealing_the_value_of_multiple_generations_in_benchmark_eva/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond the Singular: Revealing the Value of Multiple Generations in Benchmark Evaluation
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2502.08943](https://arxiv.org/abs/2502.08943)  
 **代码**: 待确认  
 **领域**: LLM 评测 / 统计推断 / Benchmark 方法学  
-**关键词**: 多次采样, 分层模型, prompt difficulty, 标注错误检测, data map
+**关键词**: 多次采样, 分层模型, prompt difficulty, 标注错误检测, data map  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/beyond_the_singular_revealing_the_value_of_multiple_generations_in_benchmark_eva/](https://papernotes.org/ACL2026/llm_evaluation/beyond_the_singular_revealing_the_value_of_multiple_generations_in_benchmark_eva/)  
 
 ## 一句话总结
 作者把 LLM benchmarking 形式化为一个**分层贝叶斯估计问题**——prompt 难度 $p_i \sim \mathbb{P}(\mu,\sigma)$，每条 prompt 的 $k$ 次生成正确率服从 Bernoulli$(p_i)$；理论证明用 $k>1$ 次采样能把 within-prompt variance 压到 $\frac{1}{nk}$，并由此衍生出 prompt-level 难度分 $\mathbb{P}(\text{correct})$ 和能检出标注错误的 data map（在 GSM8K 上 44.4% 命中率）。

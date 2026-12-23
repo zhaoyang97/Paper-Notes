@@ -13,13 +13,17 @@ tags:
   - "robotic path planning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/asymptotically_stable_quaternion-valued_hopfield-structured_neural_network_with_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/asymptotically_stable_quaternion-valued_hopfield-structured_neural_network_with_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Asymptotically Stable Quaternionic Hopfield Structured Neural Network with Supervised Projection-based Manifold Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.16607](https://arxiv.org/abs/2510.16607)  
 **代码**: 无  
 **领域**: 神经网络 / 机器人控制 / 优化  
-**关键词**: quaternion neural network, Hopfield network, asymptotic stability, manifold learning, robotic path planning
+**关键词**: quaternion neural network, Hopfield network, asymptotic stability, manifold learning, robotic path planning  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/asymptotically_stable_quaternion-valued_hopfield-structured_neural_network_with_/](https://papernotes.org/NeurIPS2025/robotics/asymptotically_stable_quaternion-valued_hopfield-structured_neural_network_with_/)  
 
 ## 一句话总结
 提出四元数值监督学习 Hopfield 结构神经网络 (QSHNN)，通过周期性投影策略保持权重矩阵的四元数结构一致性，并基于 Lyapunov 理论证明了不动点的存在唯一性和渐近稳定性，轨迹曲率有界保证机器人路径规划的平滑性。

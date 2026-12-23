@@ -13,13 +13,17 @@ tags:
   - "大语言模型压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/razer_pushing_the_limits_of_nvfp4_quantization_with_redundant_zero_remapping/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/razer_pushing_the_limits_of_nvfp4_quantization_with_redundant_zero_remapping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RaZeR: Pushing the Limits of NVFP4 Quantization with Redundant Zero Remapping
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2501.04052](https://arxiv.org/abs/2501.04052)  
 **代码**: [https://github.com/yc2367/NVFP4-RaZeR](https://github.com/yc2367/NVFP4-RaZeR)  
 **领域**: 模型压缩  
-**关键词**: NVFP4量化、冗余零重映射、低精度算术、块缩放、大语言模型压缩
+**关键词**: NVFP4量化、冗余零重映射、低精度算术、块缩放、大语言模型压缩  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/razer_pushing_the_limits_of_nvfp4_quantization_with_redundant_zero_remapping/](https://papernotes.org/NeurIPS2026/model_compression/razer_pushing_the_limits_of_nvfp4_quantization_with_redundant_zero_remapping/)  
 
 ## 一句话总结
 RaZeR 针对 Blackwell 架构原生的 NVFP4 量化格式，挖掘 FP8 块缩放因符号全正与权重容差所产生的冗余比特，将 FP4 原码表示中浪费的冗余负零自适应重映射为高精度特殊量化值，在完全零额外内存开销下使困惑度损失降低 31%~35%，并协同设计了高性能 GPU 算子与低开销专用 Tensor Core。

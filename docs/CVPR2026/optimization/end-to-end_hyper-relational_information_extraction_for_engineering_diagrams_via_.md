@@ -13,6 +13,9 @@ tags:
   - "P&ID"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/optimization/end-to-end_hyper-relational_information_extraction_for_engineering_diagrams_via_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/end-to-end_hyper-relational_information_extraction_for_engineering_diagrams_via_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # End-to-End Hyper-Relational Information Extraction for Engineering Diagrams via Dynamically Tokenized Relation Transformer
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Tianyou-Bai/DTRT-Diagram-Parsing-in-Scene-Graph  
 **领域**: 文档理解 / 场景图生成  
 **关键词**: 工程图纸解析, 超关系知识图谱, 一阶段场景图生成, 动态令牌剪枝, P&ID  
+**网页版**: [https://papernotes.org/CVPR2026/optimization/end-to-end_hyper-relational_information_extraction_for_engineering_diagrams_via_/](https://papernotes.org/CVPR2026/optimization/end-to-end_hyper-relational_information_extraction_for_engineering_diagrams_via_/)  
 
 ## 一句话总结
 把工程图纸（管道仪表图 P&ID、电气图 ED）的解析从"多模型分别检测符号/线/文字"重构成一次性的场景图生成任务，用一个带动态令牌剪枝的视觉主干 + 一阶段关系 Transformer（DTRT）端到端输出"实体 + 连接关系 + 文字限定词"的超关系知识图谱，在 P&ID 上 SGDET R@2000 达 94.84%、计算量却只有两阶段方法的约 1/8。

@@ -15,13 +15,17 @@ tags:
   - "泛化分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/the_coverage_principle_how_pre-training_enables_post-training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/the_coverage_principle_how_pre-training_enables_post-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Coverage Principle: How Pre-Training Enables Post-Training
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=AUXvYQlQLZ](https://openreview.net/forum?id=AUXvYQlQLZ)  
 **代码**: 随论文 supplementary material 提供（含 Figure 1/2 复现脚本）  
 **领域**: 学习理论 / 预训练 / 测试时扩展  
-**关键词**: coverage profile、next-token prediction、最大似然、Best-of-N、泛化分析
+**关键词**: coverage profile、next-token prediction、最大似然、Best-of-N、泛化分析  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/the_coverage_principle_how_pre-training_enables_post-training/](https://papernotes.org/ICLR2026/learning_theory/the_coverage_principle_how_pre-training_enables_post-training/)  
 
 ## 一句话总结
 这篇论文从理论上回答了"预训练到底给后训练（RL / 测试时扩展）留下了什么"——答案不是交叉熵，而是一个叫 **coverage profile（覆盖度剖面）** 的量；作者证明 next-token prediction 会**隐式地**优化覆盖度，而且覆盖度比交叉熵泛化得更快、不受序列长度拖累，从而解释了"为什么交叉熵更低的模型反而 Best-of-N 更差"这一反常现象。

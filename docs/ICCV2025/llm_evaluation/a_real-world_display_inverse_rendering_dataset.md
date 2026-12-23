@@ -13,13 +13,17 @@ tags:
   - "光度立体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_evaluation/a_real-world_display_inverse_rendering_dataset/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/a_real-world_display_inverse_rendering_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Real-world Display Inverse Rendering Dataset
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.14411](https://arxiv.org/abs/2508.14411)  
 **代码**: [https://michaelcsj.github.io/DIR/](https://michaelcsj.github.io/DIR/)  
 **领域**: 计算机视觉 / 逆渲染  
-**关键词**: 逆渲染, 显示器-相机系统, OLAT照明, 偏振成像, 光度立体
+**关键词**: 逆渲染, 显示器-相机系统, OLAT照明, 偏振成像, 光度立体  
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/a_real-world_display_inverse_rendering_dataset/](https://papernotes.org/ICCV2025/llm_evaluation/a_real-world_display_inverse_rendering_dataset/)  
 
 ## 一句话总结
 本文构建了首个基于LCD显示器-相机系统的真实世界逆渲染数据集，包含16个不同材质物体在OLAT照明模式下的立体偏振图像及高精度几何真值，并提出了一个简单有效的显示器逆渲染基线方法，超越了现有逆渲染方法。

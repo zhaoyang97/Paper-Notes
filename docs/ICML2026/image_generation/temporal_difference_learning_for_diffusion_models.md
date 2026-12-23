@@ -13,6 +13,9 @@ tags:
   - "少步采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/temporal_difference_learning_for_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/temporal_difference_learning_for_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Difference Learning for Diffusion Models
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/StephenYing/Temporal_Difference_Learning_for_Diffusion_Models  
 **领域**: 扩散模型 / 图像生成  
 **关键词**: 扩散模型, 时序差分, 强化学习, 跨时刻一致性, 少步采样  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/temporal_difference_learning_for_diffusion_models/](https://papernotes.org/ICML2026/image_generation/temporal_difference_learning_for_diffusion_models/)  
 
 ## 一句话总结
 论文把扩散去噪过程重写成马尔可夫奖励过程（MRP）、把训练当成强化学习里的策略评估，提出一个时序差分（TD）目标，强制模型沿去噪轨迹的「多步漂移」与真实扩散漂移一致；它作为可即插即用的正则项叠加在 EDM/一致性训练等基线损失上，显著改善 FID，尤其在少步采样（小 NFE）场景下优势更明显。

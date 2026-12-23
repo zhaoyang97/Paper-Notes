@@ -13,13 +13,17 @@ tags:
   - "可扩展推断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/self_supervised/neighbour-driven_gaussian_process_variational_autoencoders_for_scalable_structur/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/self_supervised/neighbour-driven_gaussian_process_variational_autoencoders_for_scalable_structur/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neighbour-Driven Gaussian Process Variational Autoencoders for Scalable Structured Latent Modelling
 
 **会议**: ICML 2025  
 **arXiv**: [2505.16481](https://arxiv.org/abs/2505.16481)  
 **代码**: 无  
 **领域**: 自监督学习  
-**关键词**: 高斯过程, 变分自编码器, 最近邻近似, 结构化潜变量, 可扩展推断
+**关键词**: 高斯过程, 变分自编码器, 最近邻近似, 结构化潜变量, 可扩展推断  
+**网页版**: [https://papernotes.org/ICML2025/self_supervised/neighbour-driven_gaussian_process_variational_autoencoders_for_scalable_structur/](https://papernotes.org/ICML2025/self_supervised/neighbour-driven_gaussian_process_variational_autoencoders_for_scalable_structur/)  
 
 ## 一句话总结
 

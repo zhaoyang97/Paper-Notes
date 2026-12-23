@@ -13,13 +13,17 @@ tags:
   - "流畅度-激活权衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/contextbench_modifying_contexts_for_targeted_latent_activation_and_behaviour_eli/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/contextbench_modifying_contexts_for_targeted_latent_activation_and_behaviour_eli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ContextBench: Modifying Contexts for Targeted Latent Activation and Behaviour Elicitation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xYNZ5swfJG](https://openreview.net/forum?id=xYNZ5swfJG)  
 **代码**: https://github.com/lasr-eliciting-contexts/ContextBench  
 **领域**: 可解释性 / AI 安全 / 红队评测  
-**关键词**: 上下文修改, SAE 潜在特征, 行为诱发, 提示优化, 流畅度-激活权衡
+**关键词**: 上下文修改, SAE 潜在特征, 行为诱发, 提示优化, 流畅度-激活权衡  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/contextbench_modifying_contexts_for_targeted_latent_activation_and_behaviour_eli/](https://papernotes.org/ICLR2026/image_generation/contextbench_modifying_contexts_for_targeted_latent_activation_and_behaviour_eli/)  
 
 ## 一句话总结
 本文把"自动生成流畅自然、又能精准点燃模型特定内部特征或行为的输入"这件事形式化为**上下文修改（context modification）**，配套提出含 715 个任务、三大类目（SAE 激活 / 故事填空 / 后门触发器恢复）的基准 **ContextBench**，并在白盒方法 EPO 上引入 LLM 辅助变异和 LLaDA 扩散填充两个改进，让生成结果在"激活强度"和"语言流畅度"两个互斥目标上同时取得 Pareto 改进。

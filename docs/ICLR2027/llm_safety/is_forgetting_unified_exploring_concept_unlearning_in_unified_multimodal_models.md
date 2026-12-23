@@ -13,13 +13,17 @@ tags:
   - "UniForget"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_safety/is_forgetting_unified_exploring_concept_unlearning_in_unified_multimodal_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/is_forgetting_unified_exploring_concept_unlearning_in_unified_multimodal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is Forgetting Unified? Exploring Concept Unlearning in Unified Multimodal Models
 
 **会议**: ICLR 2027  
 **arXiv**: [2611.04467](https://arxiv.org/abs/2611.04467)  
 **OpenReview**: [https://openreview.net/forum?id=d5PLbOmiJM](https://openreview.net/forum?id=d5PLbOmiJM)  
 **领域**: 安全  
-**关键词**: 统一多模态模型, 跨通路概念遗忘, 机器遗忘, UUBench, UniForget
+**关键词**: 统一多模态模型, 跨通路概念遗忘, 机器遗忘, UUBench, UniForget  
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/is_forgetting_unified_exploring_concept_unlearning_in_unified_multimodal_models/](https://papernotes.org/ICLR2027/llm_safety/is_forgetting_unified_exploring_concept_unlearning_in_unified_multimodal_models/)  
 
 ## 一句话总结
 本文首次系统研究统一多模态模型（UMM）中图像生成与视觉理解的跨通路概念遗忘问题，构建包含 30 个目标概念与 60 个近邻概念的配对诊断基准 UUBench，并提出协同闭式生成权重编辑与低秩理解微调的 UniForget 方法，在 BAGEL-7B-MoT 与 Janus-Pro-7B 上分别取得 80.0% 与 92.7% 的联合遗忘率。

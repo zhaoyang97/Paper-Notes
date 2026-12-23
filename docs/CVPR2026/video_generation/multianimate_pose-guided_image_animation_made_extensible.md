@@ -13,13 +13,17 @@ tags:
   - "可扩展训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/multianimate_pose-guided_image_animation_made_extensible/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/multianimate_pose-guided_image_animation_made_extensible/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MultiAnimate: Pose-Guided Image Animation Made Extensible
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_MultiAnimate_Pose-Guided_Image_Animation_Made_Extensible_CVPR_2026_paper.html)  
 **代码**: 项目页 https://hyc001.github.io/MultiAnimate/（代码待确认）  
 **领域**: 视频生成  
-**关键词**: 姿态引导动画, 多人物动画, 身份一致性, 扩散 Transformer, 可扩展训练
+**关键词**: 姿态引导动画, 多人物动画, 身份一致性, 扩散 Transformer, 可扩展训练  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/multianimate_pose-guided_image_animation_made_extensible/](https://papernotes.org/CVPR2026/video_generation/multianimate_pose-guided_image_animation_made_extensible/)  
 
 ## 一句话总结
 MultiAnimate 在 Wan2.1 DiT 视频生成框架上引入「Identifier Assigner + Identifier Adapter」一对模块，把每个人物的 tracking mask 编成结构化标签注入 DiT，再配合「从可学习标签库随机采样身份」的训练策略，让仅在双人数据上训练的模型也能稳定生成 3~7 人、身份不串、遮挡合理的舞蹈动画。

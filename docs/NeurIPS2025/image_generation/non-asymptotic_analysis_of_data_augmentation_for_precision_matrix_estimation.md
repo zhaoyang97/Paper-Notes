@@ -13,6 +13,9 @@ tags:
   - "集中不等式"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/non-asymptotic_analysis_of_data_augmentation_for_precision_matrix_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/non-asymptotic_analysis_of_data_augmentation_for_precision_matrix_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Non-Asymptotic Analysis of Data Augmentation for Precision Matrix Estimation
 
 **会议**: NeurIPS 2025 (Spotlight)  
@@ -20,7 +23,8 @@ tags:
 **作者**: Lucas Morisset, Adrien Hardy, Alain Durmus
 **代码**: 无  
 **领域**: 统计机器学习 / 高维统计  
-**关键词**: 精度矩阵估计, 数据增强, 线性收缩估计, 随机矩阵理论, 集中不等式
+**关键词**: 精度矩阵估计, 数据增强, 线性收缩估计, 随机矩阵理论, 集中不等式  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/non-asymptotic_analysis_of_data_augmentation_for_precision_matrix_estimation/](https://papernotes.org/NeurIPS2025/image_generation/non-asymptotic_analysis_of_data_augmentation_for_precision_matrix_estimation/)  
 
 ## 一句话总结
 

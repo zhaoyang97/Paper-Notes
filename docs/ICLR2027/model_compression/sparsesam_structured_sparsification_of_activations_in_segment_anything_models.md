@@ -13,13 +13,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/model_compression/sparsesam_structured_sparsification_of_activations_in_segment_anything_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/sparsesam_structured_sparsification_of_activations_in_segment_anything_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SparseSAM: Structured Sparsification of Activations in Segment Anything Models
 
 **会议**: ICLR 2027  
 **arXiv**: [2605.17633](https://arxiv.org/abs/2605.17633)  
 **OpenReview**: [https://openreview.net/forum?id=B30R0qi7Dj](https://openreview.net/forum?id=B30R0qi7Dj)  
 **领域**: 模型压缩  
-**关键词**: 结构化稀疏、稀疏注意力、激活压缩、Segment Anything Model、推理加速
+**关键词**: 结构化稀疏、稀疏注意力、激活压缩、Segment Anything Model、推理加速  
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/sparsesam_structured_sparsification_of_activations_in_segment_anything_models/](https://papernotes.org/ICLR2027/model_compression/sparsesam_structured_sparsification_of_activations_in_segment_anything_models/)  
 
 ## 一句话总结
 本文提出免训练结构化激活稀疏框架 SparseSAM，通过一次性确定性重排驱动的条纹排序注意力（Stripe-Sort Attention）与残差一致性 MLP（Residual-Consistency MLP）联合加速 SAM 的注意力层与 MLP 层，在保持完整 token 空间网格的前提下实现约 2× 推理加速与 2.8× 显存降低，40% 密度下仅损失 0.004 mIoU。

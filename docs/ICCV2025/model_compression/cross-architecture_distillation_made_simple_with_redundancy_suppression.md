@@ -13,13 +13,17 @@ tags:
   - "CNN-ViT-MLP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/model_compression/cross-architecture_distillation_made_simple_with_redundancy_suppression/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/cross-architecture_distillation_made_simple_with_redundancy_suppression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Architecture Distillation Made Simple with Redundancy Suppression
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.21844](https://arxiv.org/abs/2507.21844)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: knowledge distillation, cross-architecture, redundancy suppression, feature decorrelation, CNN-ViT-MLP
+**关键词**: knowledge distillation, cross-architecture, redundancy suppression, feature decorrelation, CNN-ViT-MLP  
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/cross-architecture_distillation_made_simple_with_redundancy_suppression/](https://papernotes.org/ICCV2025/model_compression/cross-architecture_distillation_made_simple_with_redundancy_suppression/)  
 
 ## 一句话总结
 提出RSD（Redundancy Suppression Distillation），通过跨架构不变性最大化和特征去相关来提取架构无关知识，仅用一个简单的RSD损失和轻量MLP解耦模块，在CIFAR-100和ImageNet-1k上大幅超越跨架构蒸馏先驱方法OFA，且参数开销仅为其小部分。

@@ -12,13 +12,17 @@ tags:
   - "Project Aria"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/egoemotion_egocentric_vision_and_physiological_signals_for_emotion_and_personali/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/egoemotion_egocentric_vision_and_physiological_signals_for_emotion_and_personali/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # egoEMOTION: Egocentric Vision and Physiological Signals for Emotion and Personality Recognition in Real-World Tasks
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22129](https://arxiv.org/abs/2510.22129)  
 **代码**: 有（开源数据集+基线实现）  
 **领域**: 情感计算 / 第一人称视觉 / 多模态数据集  
-**关键词**: egocentric vision, emotion recognition, personality, physiological signals, Project Aria
+**关键词**: egocentric vision, emotion recognition, personality, physiological signals, Project Aria  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/egoemotion_egocentric_vision_and_physiological_signals_for_emotion_and_personali/](https://papernotes.org/NeurIPS2025/others/egoemotion_egocentric_vision_and_physiological_signals_for_emotion_and_personali/)  
 
 ## 一句话总结
 提出egoEMOTION——首个结合第一人称视觉（Meta Project Aria眼镜）与生理信号的情感与人格识别数据集，涵盖43名被试、50+小时录制、16种任务，发现第一人称视觉信号（尤其眼动特征）在真实场景情感预测中优于传统生理信号。

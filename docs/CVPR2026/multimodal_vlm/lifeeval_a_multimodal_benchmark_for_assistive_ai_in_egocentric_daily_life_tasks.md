@@ -13,13 +13,17 @@ tags:
   - "MLLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/lifeeval_a_multimodal_benchmark_for_assistive_ai_in_egocentric_daily_life_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/lifeeval_a_multimodal_benchmark_for_assistive_ai_in_egocentric_daily_life_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LifeEval: A Multimodal Benchmark for Assistive AI in Egocentric Daily Life Tasks
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_LifeEval_A_Multimodal_Benchmark_for_Assistive_AI_in_Egocentric_Daily_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 多模态VLM / 第一人称视频 / 评测基准  
-**关键词**: 第一人称视频, 实时助手, 多模态评测, 人机协作, MLLM
+**关键词**: 第一人称视频, 实时助手, 多模态评测, 人机协作, MLLM  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/lifeeval_a_multimodal_benchmark_for_assistive_ai_in_egocentric_daily_life_tasks/](https://papernotes.org/CVPR2026/multimodal_vlm/lifeeval_a_multimodal_benchmark_for_assistive_ai_in_egocentric_daily_life_tasks/)  
 
 ## 一句话总结
 LifeEval 构建了首个面向"第一人称、实时、任务导向"的多模态助手评测基准——用 591 段 Ego4D 视频切片 + 4075 条带推理链的问答对，从六个能力维度（感知/推理/检索/规划/安全/多轮协作）检验 26 个主流 MLLM 能否像一个贴身助手那样实时帮人完成日常任务，结果揭示了它们在动态推理和目标规划上的明显短板。

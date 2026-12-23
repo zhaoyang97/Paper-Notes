@@ -13,13 +13,17 @@ tags:
   - "推理模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/refinebench_evaluating_refinement_capability_of_language_models_via_checklists/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/refinebench_evaluating_refinement_capability_of_language_models_via_checklists/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RefineBench: Evaluating Refinement Capability of Language Models via Checklists
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GYJFJz9Dy5](https://openreview.net/forum?id=GYJFJz9Dy5)  
 **代码**: 待确认（论文提供 Website / Code / Dataset 链接）  
 **领域**: LLM 评测 / Benchmark  
-**关键词**: 自我修正、引导式修正、检查清单评测、多轮交互、推理模型
+**关键词**: 自我修正、引导式修正、检查清单评测、多轮交互、推理模型  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/refinebench_evaluating_refinement_capability_of_language_models_via_checklists/](https://papernotes.org/ICLR2026/llm_evaluation/refinebench_evaluating_refinement_capability_of_language_models_via_checklists/)  
 
 ## 一句话总结
 作者提出 RefineBench——一个覆盖 11 个领域、1000 道难题、用「检查清单」逐条打分的多轮修正评测基准，系统区分「自我修正（无反馈）」与「引导式修正（给反馈）」两种场景，发现即便是 Gemini-2.5-Pro、GPT-5 这样的前沿模型，自我修正五轮后也只能拿到 31.3%/29.1% 的极低分，而一旦明确告诉它「哪里错了」就能逼近满分，说明当前模型缺的不是「改」的能力，而是「发现自己哪里错了」的能力。

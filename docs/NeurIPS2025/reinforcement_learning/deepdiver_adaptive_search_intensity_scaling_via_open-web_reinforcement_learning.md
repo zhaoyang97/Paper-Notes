@@ -12,13 +12,17 @@ tags:
   - "开放网络问答"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/deepdiver_adaptive_search_intensity_scaling_via_open-web_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/deepdiver_adaptive_search_intensity_scaling_via_open-web_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepDiver: Adaptive Search Intensity Scaling via Open-Web Reinforcement Learning
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.24332](https://arxiv.org/abs/2505.24332)  
 **代码**: 无  
 **领域**: 强化学习  
-**关键词**: 搜索强度缩放, 强化学习, 信息检索, 大语言模型, 开放网络问答
+**关键词**: 搜索强度缩放, 强化学习, 信息检索, 大语言模型, 开放网络问答  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/deepdiver_adaptive_search_intensity_scaling_via_open-web_reinforcement_learning/](https://papernotes.org/NeurIPS2025/reinforcement_learning/deepdiver_adaptive_search_intensity_scaling_via_open-web_reinforcement_learning/)  
 
 ## 一句话总结
 

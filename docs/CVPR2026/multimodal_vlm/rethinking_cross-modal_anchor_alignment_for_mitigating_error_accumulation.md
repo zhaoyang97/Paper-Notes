@@ -13,13 +13,17 @@ tags:
   - "三元组损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/rethinking_cross-modal_anchor_alignment_for_mitigating_error_accumulation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/rethinking_cross-modal_anchor_alignment_for_mitigating_error_accumulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Cross-Modal Anchor Alignment for Mitigating Error Accumulation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Rethinking_Cross-Modal_Anchor_Alignment_for_Mitigating_Error_Accumulation_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 多模态VLM / 跨模态检索 / 噪声对应学习  
-**关键词**: 噪声对应, 锚点对齐, 傅里叶变换, 软标签校正, 三元组损失
+**关键词**: 噪声对应, 锚点对齐, 傅里叶变换, 软标签校正, 三元组损失  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/rethinking_cross-modal_anchor_alignment_for_mitigating_error_accumulation/](https://papernotes.org/CVPR2026/multimodal_vlm/rethinking_cross-modal_anchor_alignment_for_mitigating_error_accumulation/)  
 
 ## 一句话总结
 针对图文检索中"噪声对应学习"长期被忽视的一个误差来源——干净锚点对自身也存在跨模态不一致（anchor correlation discrepancy），本文用傅里叶变换在频域对齐锚点表示、再据此做几何感知的软标签校正，并配一个语义约束三元组损失来抑制误差累积，在三个数据集上一致刷新检索精度。

@@ -14,13 +14,17 @@ tags:
   - "Davidson model"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multilingual_mt/on_extending_direct_preference_optimization_to_accommodate_ties/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multilingual_mt/on_extending_direct_preference_optimization_to_accommodate_ties/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Extending Direct Preference Optimization to Accommodate Ties
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2409.17431](https://arxiv.org/abs/2409.17431)  
 **代码**: 无  
 **领域**: LLM对齐 / 偏好优化  
-**关键词**: DPO, preference optimization, ties, Bradley-Terry, Rao-Kupper, Davidson model
+**关键词**: DPO, preference optimization, ties, Bradley-Terry, Rao-Kupper, Davidson model  
+**网页版**: [https://papernotes.org/NeurIPS2025/multilingual_mt/on_extending_direct_preference_optimization_to_accommodate_ties/](https://papernotes.org/NeurIPS2025/multilingual_mt/on_extending_direct_preference_optimization_to_accommodate_ties/)  
 
 ## 一句话总结
 将 DPO 中的 Bradley-Terry 偏好模型替换为 Rao-Kupper 和 Davidson 扩展，使偏好优化能够显式建模"平局"数据，避免丢弃模糊偏好对，在翻译和数学推理上获得更好的正则化和性能。

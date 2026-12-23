@@ -14,13 +14,17 @@ tags:
   - "幅值剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/theoretical_analysis_of_contrastive_learning_under_imbalanced_data_from_training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/theoretical_analysis_of_contrastive_learning_under_imbalanced_data_from_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Theoretical Analysis of Contrastive Learning under Imbalanced Data: From Training Dynamics to a Pruning Solution
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DUXG9E8dEO](https://openreview.net/forum?id=DUXG9E8dEO)  
 **代码**: 待确认  
 **领域**: 对比学习理论 / 表示学习 / 特征学习  
-**关键词**: 对比学习, 数据不平衡, 训练动力学, 特征学习, 幅值剪枝
+**关键词**: 对比学习, 数据不平衡, 训练动力学, 特征学习, 幅值剪枝  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/theoretical_analysis_of_contrastive_learning_under_imbalanced_data_from_training/](https://papernotes.org/ICLR2026/learning_theory/theoretical_analysis_of_contrastive_learning_under_imbalanced_data_from_training/)  
 
 ## 一句话总结
 本文给出对比学习在**不平衡数据**下的训练动力学理论：以「Transformer-MLP + 稀疏编码数据模型」为分析对象，证明神经元权重经历三阶段演化、少数特征因频率低而被学得更弱更混杂，并从理论上说明**幅值剪枝**能放大少数特征方向的梯度更新，从而恢复被不平衡损害的表征质量（CIFAR-LT / ImageNet-LT 线性探针实验验证）。

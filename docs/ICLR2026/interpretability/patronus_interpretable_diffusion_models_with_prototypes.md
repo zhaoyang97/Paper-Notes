@@ -12,13 +12,17 @@ tags:
   - "捷径学习诊断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/patronus_interpretable_diffusion_models_with_prototypes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/patronus_interpretable_diffusion_models_with_prototypes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Patronus: Interpretable Diffusion Models with Prototypes
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1bz8CA8gPo](https://openreview.net/forum?id=1bz8CA8gPo)  
 **代码**: https://nina-weng.github.io/patronus.github.io  
 **领域**: 扩散模型 / 可解释性  
-**关键词**: 扩散模型、原型网络、可解释性、语义编辑、捷径学习诊断
+**关键词**: 扩散模型、原型网络、可解释性、语义编辑、捷径学习诊断  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/patronus_interpretable_diffusion_models_with_prototypes/](https://papernotes.org/ICLR2026/interpretability/patronus_interpretable_diffusion_models_with_prototypes/)  
 
 ## 一句话总结
 Patronus 把分类领域的原型网络（ProtoPNet）嫁接到扩散模型上：用一个 patch 级原型编码器把图像编码成「各原型被激活多少」的相似度向量，再拿这个向量去条件化 DDPM，从而让扩散生成过程变得「内生可解释」——能看清模型学到了哪些视觉概念（what）、它们出现在画面的哪里（where）、在去噪的哪个时刻涌现（when），并借此诊断出训练数据里的捷径学习与隐藏偏置。

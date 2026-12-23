@@ -13,13 +13,17 @@ tags:
   - "基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/medical_imaging/controllable_latent_space_augmentation_for_digital_pathology/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/medical_imaging/controllable_latent_space_augmentation_for_digital_pathology/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Controllable Latent Space Augmentation for Digital Pathology
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.14588](https://arxiv.org/abs/2508.14588)  
 **代码**: [github.com/MICS-Lab/HistAug](https://github.com/MICS-Lab/HistAug)  
 **领域**: Medical Imaging / 数字病理学  
-**关键词**: 数据增强, 潜在空间, MIL, 数字病理, 基础模型
+**关键词**: 数据增强, 潜在空间, MIL, 数字病理, 基础模型  
+**网页版**: [https://papernotes.org/ICCV2025/medical_imaging/controllable_latent_space_augmentation_for_digital_pathology/](https://papernotes.org/ICCV2025/medical_imaging/controllable_latent_space_augmentation_for_digital_pathology/)  
 
 ## 一句话总结
 

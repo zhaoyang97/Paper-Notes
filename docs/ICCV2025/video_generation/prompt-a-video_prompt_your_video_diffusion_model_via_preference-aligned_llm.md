@@ -7,6 +7,9 @@ tags:
   - "视频生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_generation/prompt-a-video_prompt_your_video_diffusion_model_via_preference-aligned_llm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/prompt-a-video_prompt_your_video_diffusion_model_via_preference-aligned_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prompt-A-Video: Prompt Your Video Diffusion Model via Preference-Aligned LLM
 
 ## 元信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: [GitHub](https://github.com/jiyt17/Prompt-A-Video)
 - **领域**: 视频生成
 - **关键词**: 视频生成, 提示词增强, LLM, DPO, 奖励引导进化
+- **网页版**: [https://papernotes.org/ICCV2025/video_generation/prompt-a-video_prompt_your_video_diffusion_model_via_preference-aligned_llm/](https://papernotes.org/ICCV2025/video_generation/prompt-a-video_prompt_your_video_diffusion_model_via_preference-aligned_llm/)
 
 ## 一句话总结
 提出Prompt-A-Video，通过奖励引导的提示词进化流水线自动构建训练数据，经过SFT和DPO两阶段优化LLM，生成针对特定视频扩散模型偏好对齐的增强提示词。

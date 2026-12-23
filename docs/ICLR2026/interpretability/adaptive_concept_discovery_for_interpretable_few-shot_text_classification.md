@@ -12,13 +12,17 @@ tags:
   - "LLM 概念生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/adaptive_concept_discovery_for_interpretable_few-shot_text_classification/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/adaptive_concept_discovery_for_interpretable_few-shot_text_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Concept Discovery for Interpretable Few-Shot Text Classification
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=UZBQ7iZzYz](https://openreview.net/forum?id=UZBQ7iZzYz)  
 **代码**: https://github.com/alexiszlf/StructCBM  
 **领域**: 可解释性 / 概念瓶颈模型 / 少样本文本分类  
-**关键词**: 概念瓶颈模型, 少样本学习, 文本分类, 可解释性, LLM 概念生成
+**关键词**: 概念瓶颈模型, 少样本学习, 文本分类, 可解释性, LLM 概念生成  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/adaptive_concept_discovery_for_interpretable_few-shot_text_classification/](https://papernotes.org/ICLR2026/interpretability/adaptive_concept_discovery_for_interpretable_few-shot_text_classification/)  
 
 ## 一句话总结
 StructCBM 把概念瓶颈模型（CBM）改造成"只靠样本-概念相似度做预测、完全不训练分类头"的范式：用 LLM 从极少量样本里生成"原型概念 + 判别概念"两层概念库，靠两阶段相似度匹配（先召回候选标签、再对比定夺）做出可解释预测，并用"误分类回灌 LLM 精修概念"的闭环把概念越调越准——10-shot 下就超过所有现有 CBM，在语义密集的数据集上逼近直接调用 LLM 的黑盒效果，且推理阶段不再需要 LLM。

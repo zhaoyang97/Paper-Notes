@@ -14,13 +14,17 @@ tags:
   - "渐进式块扩展"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_efficiency/from_next-token_to_next-block_a_principled_adaptation_path_for_diffusion_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/from_next-token_to_next-block_a_principled_adaptation_path_for_diffusion_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Next-Token to Next-Block: A Principled Adaptation Path for Diffusion LLMs
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2512.06776](https://arxiv.org/abs/2512.06776)  
 **代码**: [https://github.com/YuchuanTian/NBDiff](https://github.com/YuchuanTian/NBDiff)  
 **领域**: 大模型效率  
-**关键词**: 扩散语言模型, 自回归模型迁移, 块级扩散, 上下文因果注意力, 渐进式块扩展
+**关键词**: 扩散语言模型, 自回归模型迁移, 块级扩散, 上下文因果注意力, 渐进式块扩展  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/from_next-token_to_next-block_a_principled_adaptation_path_for_diffusion_llms/](https://papernotes.org/NeurIPS2026/llm_efficiency/from_next-token_to_next-block_a_principled_adaptation_path_for_diffusion_llms/)  
 
 ## 一句话总结
 

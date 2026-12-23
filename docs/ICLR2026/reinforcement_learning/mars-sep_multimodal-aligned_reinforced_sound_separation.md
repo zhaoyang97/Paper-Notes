@@ -12,13 +12,17 @@ tags:
   - "Preference Reward"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/mars-sep_multimodal-aligned_reinforced_sound_separation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/mars-sep_multimodal-aligned_reinforced_sound_separation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MARS-Sep: Multimodal-Aligned Reinforced Sound Separation
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.10509](https://arxiv.org/abs/2510.10509)  
 **代码**: [https://github.com/mars-sep/MARS-Sep](https://github.com/mars-sep/MARS-Sep)  
 **领域**: 音频处理 / 强化学习  
-**关键词**: Sound Separation, Reinforcement Learning, Multimodal Alignment, Beta Policy, Preference Reward
+**关键词**: Sound Separation, Reinforcement Learning, Multimodal Alignment, Beta Policy, Preference Reward  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/mars-sep_multimodal-aligned_reinforced_sound_separation/](https://papernotes.org/ICLR2026/reinforcement_learning/mars-sep_multimodal-aligned_reinforced_sound_separation/)  
 
 ## 一句话总结
 

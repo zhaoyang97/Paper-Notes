@@ -13,13 +13,17 @@ tags:
   - "噪声鲁棒"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/audio_speech/focus_then_listen_an_empirical_study_of_plug-and-play_audio_enhancer_for_noise-r/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/focus_then_listen_an_empirical_study_of_plug-and-play_audio_enhancer_for_noise-r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Focus Then Listen: An Empirical Study of Plug-and-Play Audio Enhancer for Noise-Robust Large Audio Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2603.04862](https://arxiv.org/abs/2603.04862)  
 **代码**: [项目页](https://sites.google.com/view/ftl-lalm)  
 **领域**: 音频语音 / 大音频语言模型 / 噪声鲁棒  
-**关键词**: LALM, 即插即用增强器, 语音/非语音分离, 指令感知, 噪声鲁棒
+**关键词**: LALM, 即插即用增强器, 语音/非语音分离, 指令感知, 噪声鲁棒  
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/focus_then_listen_an_empirical_study_of_plug-and-play_audio_enhancer_for_noise-r/](https://papernotes.org/ICML2026/audio_speech/focus_then_listen_an_empirical_study_of_plug-and-play_audio_enhancer_for_noise-r/)  
 
 ## 一句话总结
 本文提出 Focus-Then-Listen（FTL）——一个**不动 LALM 参数**的即插即用音频增强器：先把输入波形分成语音/非语音两轨，再用一个 LLM 路由器根据用户指令判断该"听哪一类"，最后用模态感知融合块生成任务自适应的增强音频喂给大音频语言模型，从而在各种噪声条件下提升感知与推理性能。

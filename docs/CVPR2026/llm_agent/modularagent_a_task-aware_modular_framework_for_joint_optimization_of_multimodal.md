@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_agent/modularagent_a_task-aware_modular_framework_for_joint_optimization_of_multimodal/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/modularagent_a_task-aware_modular_framework_for_joint_optimization_of_multimodal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ModularAgent: A Task-Aware Modular Framework for Joint Optimization of Multimodal Large Language Models and World Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhan_ModularAgent_A_Task-Aware_Modular_Framework_for_Joint_Optimization_of_Multimodal_CVPR_2026_paper.html)  
 **代码**: 未公开  
 **领域**: Agent / 具身智能  
-**关键词**: 世界模型, 多模态大模型, 双向耦合, 任务感知路由, 强化学习
+**关键词**: 世界模型, 多模态大模型, 双向耦合, 任务感知路由, 强化学习  
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/modularagent_a_task-aware_modular_framework_for_joint_optimization_of_multimodal/](https://papernotes.org/CVPR2026/llm_agent/modularagent_a_task-aware_modular_framework_for_joint_optimization_of_multimodal/)  
 
 ## 一句话总结
 ModularAgent 让多模态大模型（MLLM）和世界模型（WM）在潜空间里**双向耦合**：前向把 MLLM 的语义注入 WM 引导"想象"，反向用 WM 生成的稠密文本对齐奖励反过来修正 MLLM 的语义空间，并通过任务感知的逐层双专家路由缓解多任务冲突，在 DMC 运动控制的多任务与跨环境迁移上超过 GenRL/FOUNDER 等基线。

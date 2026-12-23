@@ -13,13 +13,17 @@ tags:
   - "概率论分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_reasoning/rethinking_the_role_of_prompting_strategies_in_llm_test-time_scaling_a_perspecti/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/rethinking_the_role_of_prompting_strategies_in_llm_test-time_scaling_a_perspecti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking the Role of Prompting Strategies in LLM Test-Time Scaling: A Perspective of Probability Theory
 
 **会议**: ACL 2025  
 **arXiv**: [2505.10981](https://arxiv.org/abs/2505.10981)  
 **代码**: [GitHub](https://github.com/MraDonkey/rethinking_prompting)  
 **领域**: LLM推理  
-**关键词**: 测试时缩放, majority voting, prompting策略, Chain-of-Thought, 概率论分析
+**关键词**: 测试时缩放, majority voting, prompting策略, Chain-of-Thought, 概率论分析  
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/rethinking_the_role_of_prompting_strategies_in_llm_test-time_scaling_a_perspecti/](https://papernotes.org/ACL2025/llm_reasoning/rethinking_the_role_of_prompting_strategies_in_llm_test-time_scaling_a_perspecti/)  
 
 ## 一句话总结
 本文在 6 个 LLM × 8 种 prompting 策略 × 6 个 benchmark 上系统实验发现，随着 majority voting 采样次数增加，简单的 CoT 始终超越复杂 prompting 策略；并从概率论角度给出理论证明，提出 $O(1)$ 复杂度的 scaling 性能预测方法和两种改进策略。

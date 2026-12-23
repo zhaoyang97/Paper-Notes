@@ -13,13 +13,17 @@ tags:
   - "Rectified Flow"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/video_generation_with_stable_transparency_via_shiftable_rgb-a_distribution_learn/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/video_generation_with_stable_transparency_via_shiftable_rgb-a_distribution_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video Generation with Stable Transparency via Shiftable RGB-A Distribution Learner
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dong_Video_Generation_with_Stable_Transparency_via_Shiftable_RGB-A_Distribution_Learner_CVPR_2026_paper.html)  
 **代码**: https://donghaotian123.github.io/Wan-Alpha/ (项目页，承诺开源)  
 **领域**: 视频生成 / 透明视频 / 扩散模型  
-**关键词**: RGB-A 视频生成, 透明度, 分布偏移, VAE, Rectified Flow
+**关键词**: RGB-A 视频生成, 透明度, 分布偏移, VAE, Rectified Flow  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/video_generation_with_stable_transparency_via_shiftable_rgb-a_distribution_learn/](https://papernotes.org/CVPR2026/video_generation/video_generation_with_stable_transparency_via_shiftable_rgb-a_distribution_learn/)  
 
 ## 一句话总结
 针对带 alpha 通道的透明视频（RGB-A）生成中 RGB 与 alpha 分布纠缠导致质量差、透明度不稳的问题，本文提出"可偏移 RGB-A 分布学习器"——在 latent 空间用透明度感知的双向扩散损失把 alpha 分布推开、保留 RGB 分布，在 noise 空间用高斯椭圆掩码偏移噪声均值提供透明度引导与可控性，配合自建高质量数据集，在视觉质量、透明度渲染和推理速度（比 SOTA 快 15 倍）上全面领先。

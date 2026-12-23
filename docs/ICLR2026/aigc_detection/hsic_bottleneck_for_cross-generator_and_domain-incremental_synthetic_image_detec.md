@@ -14,6 +14,9 @@ tags:
   - "3DGS 头部 avatar"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/aigc_detection/hsic_bottleneck_for_cross-generator_and_domain-incremental_synthetic_image_detec/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/hsic_bottleneck_for_cross-generator_and_domain-incremental_synthetic_image_detec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HSIC Bottleneck for Cross-Generator and Domain-Incremental Synthetic Image Detection
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: AIGC 检测 / 合成图像检测 / 持续学习  
 **关键词**: 合成图像检测, HSIC 信息瓶颈, CLIP, 跨生成器泛化, 域增量持续学习, 3DGS 头部 avatar  
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/hsic_bottleneck_for_cross-generator_and_domain-incremental_synthetic_image_detec/](https://papernotes.org/ICLR2026/aigc_detection/hsic_bottleneck_for_cross-generator_and_domain-incremental_synthetic_image_detec/)  
 
 ## 一句话总结
 针对合成图像检测器难以跨生成器泛化、又要随新生成范式不断扩展的问题，本文在 CLIP ViT 中间特征上加一个 HSIC 信息瓶颈损失，把"鉴真无关"的文图对齐语义压掉，并配套一个 HSIC 引导的回放采样策略 HGR，实现 diffusion↔GAN 互相迁移的同时增量适应 3DGS 渲染人脸。

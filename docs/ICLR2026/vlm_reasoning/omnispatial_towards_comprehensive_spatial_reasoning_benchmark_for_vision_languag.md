@@ -13,13 +13,17 @@ tags:
   - "透视转换"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/omnispatial_towards_comprehensive_spatial_reasoning_benchmark_for_vision_languag/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/omnispatial_towards_comprehensive_spatial_reasoning_benchmark_for_vision_languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniSpatial: Towards Comprehensive Spatial Reasoning Benchmark for Vision Language Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2506.03135](https://arxiv.org/abs/2506.03135)  
 **代码**: [项目页面](https://github.com/omnispatial)  
 **领域**: 多模态VLM/基准测试  
-**关键词**: 空间推理, VLM基准, 认知心理学, 动态推理, 透视转换
+**关键词**: 空间推理, VLM基准, 认知心理学, 动态推理, 透视转换  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/omnispatial_towards_comprehensive_spatial_reasoning_benchmark_for_vision_languag/](https://papernotes.org/ICLR2026/vlm_reasoning/omnispatial_towards_comprehensive_spatial_reasoning_benchmark_for_vision_languag/)  
 
 ## 一句话总结
 

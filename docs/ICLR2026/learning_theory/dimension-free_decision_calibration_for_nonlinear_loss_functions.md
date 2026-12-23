@@ -13,13 +13,17 @@ tags:
   - "样本复杂度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/dimension-free_decision_calibration_for_nonlinear_loss_functions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/dimension-free_decision_calibration_for_nonlinear_loss_functions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dimension-Free Decision Calibration for Nonlinear Loss Functions
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=vAU1fo1zRV](https://openreview.net/forum?id=vAU1fo1zRV)  
 **代码**: 待确认  
 **领域**: learning theory  
-**关键词**: 决策校准, 非线性损失, RKHS, 量化响应, 样本复杂度
+**关键词**: 决策校准, 非线性损失, RKHS, 量化响应, 样本复杂度  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/dimension-free_decision_calibration_for_nonlinear_loss_functions/](https://papernotes.org/ICLR2026/learning_theory/dimension-free_decision_calibration_for_nonlinear_loss_functions/)  
 
 ## 一句话总结
 当下游决策者用模型预测来做决策时，"决策校准"要求预测在决策相关的事件上无偏；本文把它从线性损失推广到非线性损失，证明在确定性最优响应下审计校准必然需要 $\Omega(\sqrt{m})$ 样本（$m$ 为特征维度），但改用平滑的量化响应后，给出了样本复杂度 $\mathrm{poly}(|A|,1/\epsilon)$、**与维度 $m$ 完全无关**的审计与后处理算法，覆盖分段线性、Cobb–Douglas、任意 Lipschitz 可微等广泛的损失类。

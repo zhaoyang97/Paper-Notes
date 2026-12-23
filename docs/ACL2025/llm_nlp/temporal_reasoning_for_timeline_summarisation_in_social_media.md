@@ -13,13 +13,17 @@ tags:
   - "心理健康"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/temporal_reasoning_for_timeline_summarisation_in_social_media/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/temporal_reasoning_for_timeline_summarisation_in_social_media/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Reasoning for Timeline Summarisation in Social Media
 
 **会议**: ACL 2025  
 **arXiv**: [2501.00152](https://arxiv.org/abs/2501.00152)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 时序推理, 时间线摘要, 知识蒸馏, 社交媒体, 心理健康
+**关键词**: 时序推理, 时间线摘要, 知识蒸馏, 社交媒体, 心理健康  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/temporal_reasoning_for_timeline_summarisation_in_social_media/](https://papernotes.org/ACL2025/llm_nlp/temporal_reasoning_for_timeline_summarisation_in_social_media/)  
 
 ## 一句话总结
 

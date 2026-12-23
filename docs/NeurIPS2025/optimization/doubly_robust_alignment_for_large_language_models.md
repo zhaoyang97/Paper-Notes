@@ -13,13 +13,17 @@ tags:
   - "模型鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/doubly_robust_alignment_for_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/doubly_robust_alignment_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Doubly Robust Alignment for Large Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.01183](https://arxiv.org/abs/2506.01183)  
 **代码**: [https://github.com/DRPO4LLM/DRPO4LLM](https://github.com/DRPO4LLM/DRPO4LLM)  
 **领域**: 优化  
-**关键词**: RLHF, 双重稳健, 偏好优化, DPO, 模型鲁棒性
+**关键词**: RLHF, 双重稳健, 偏好优化, DPO, 模型鲁棒性  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/doubly_robust_alignment_for_large_language_models/](https://papernotes.org/NeurIPS2025/optimization/doubly_robust_alignment_for_large_language_models/)  
 
 ## 一句话总结
 DRPO 借鉴因果推断中的双重稳健估计方法，提出一种偏好优化算法，当偏好模型或参考策略任一正确指定时即可保持一致性，在理论和实验上均优于 PPO/DPO 及其变体。

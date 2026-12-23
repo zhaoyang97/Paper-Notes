@@ -14,12 +14,16 @@ tags:
   - "随机能量模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/two_failure_modes_of_deep_transformers_and_how_to_avoid_them_a_unified_theory_of/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/two_failure_modes_of_deep_transformers_and_how_to_avoid_them_a_unified_theory_of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Two Failure Modes of Deep Transformers and How to Avoid Them: A Unified Theory of Signal Propagation at Initialisation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=utSqpxQHXq](https://openreview.net/forum?id=utSqpxQHXq)  
 **领域**: 学习理论 / Transformer 信号传播  
-**关键词**: 初始化, 信号传播, 秩坍缩, 熵坍缩, 随机能量模型
+**关键词**: 初始化, 信号传播, 秩坍缩, 熵坍缩, 随机能量模型  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/two_failure_modes_of_deep_transformers_and_how_to_avoid_them_a_unified_theory_of/](https://papernotes.org/ICLR2026/learning_theory/two_failure_modes_of_deep_transformers_and_how_to_avoid_them_a_unified_theory_of/)  
 
 ## 一句话总结
 本文借助统计物理里的随机能量模型（REM），给出深层 Transformer 在初始化时信号传播的渐近精确理论，把"秩坍缩"与"熵坍缩"两种失效统一为由 query/key 初始化方差 $\beta$ 控制的同一个相变，并据此导出一套算法来画"可训练性图"，直接告诉实践者残差强度和初始权重该怎么取才能让深层模型训得动。

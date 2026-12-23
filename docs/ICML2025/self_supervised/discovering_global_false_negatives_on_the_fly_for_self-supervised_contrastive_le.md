@@ -13,13 +13,17 @@ tags:
   - "SogCLR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/self_supervised/discovering_global_false_negatives_on_the_fly_for_self-supervised_contrastive_le/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/self_supervised/discovering_global_false_negatives_on_the_fly_for_self-supervised_contrastive_le/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discovering Global False Negatives On the Fly for Self-supervised Contrastive Learning
 
 **会议**: ICML2025  
 **arXiv**: [2502.20612](https://arxiv.org/abs/2502.20612)  
 **代码**: [vibalcam/GloFND](https://github.com/vibalcam/GloFND)  
 **领域**: 对比学习 / 自监督学习  
-**关键词**: 对比学习, 假阴性发现, 自监督表示学习, 全局阈值优化, SogCLR
+**关键词**: 对比学习, 假阴性发现, 自监督表示学习, 全局阈值优化, SogCLR  
+**网页版**: [https://papernotes.org/ICML2025/self_supervised/discovering_global_false_negatives_on_the_fly_for_self-supervised_contrastive_le/](https://papernotes.org/ICML2025/self_supervised/discovering_global_false_negatives_on_the_fly_for_self-supervised_contrastive_le/)  
 
 ## 一句话总结
 

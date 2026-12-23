@@ -13,13 +13,17 @@ tags:
   - "图像编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/unilip_adapting_clip_for_unified_multimodal_understanding_generation_and_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/unilip_adapting_clip_for_unified_multimodal_understanding_generation_and_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniLIP：改造 CLIP 以统一多模态理解、生成与编辑
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6tx4BGjwJP](https://openreview.net/forum?id=6tx4BGjwJP)  
 **代码**: https://github.com/nnnth/UniLIP  
 **领域**: 多模态VLM  
-**关键词**: 统一多模态模型, CLIP, 图像重建, 自蒸馏, 图像编辑
+**关键词**: 统一多模态模型, CLIP, 图像重建, 自蒸馏, 图像编辑  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/unilip_adapting_clip_for_unified_multimodal_understanding_generation_and_editing/](https://papernotes.org/ICLR2026/multimodal_vlm/unilip_adapting_clip_for_unified_multimodal_understanding_generation_and_editing/)  
 
 ## 一句话总结
 UniLIP 用「两阶段+自蒸馏」训练把原本只擅长理解的 CLIP 改造成既能保留语义、又能高保真重建像素的统一视觉编码器，再配上「多模态隐状态 + 查询嵌入」双条件架构桥接 MLLM 与扩散模型，让 1B/3B 的小模型在 GenEval（0.90）、WISE（0.63）、ImgEdit（3.94）上反超 BAGEL（7B）、UniWorld-V1（12B）等更大的统一模型。

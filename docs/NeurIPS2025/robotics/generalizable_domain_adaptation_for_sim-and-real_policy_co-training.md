@@ -13,13 +13,17 @@ tags:
   - "机器人操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/generalizable_domain_adaptation_for_sim-and-real_policy_co-training/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/generalizable_domain_adaptation_for_sim-and-real_policy_co-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalizable Domain Adaptation for Sim-and-Real Policy Co-Training
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.18631](https://arxiv.org/abs/2509.18631)  
 **代码**: [项目页](https://ot-sim2real.github.io/)  
 **领域**: 机器人 / Sim-to-Real / 域自适应  
-**关键词**: 仿真到现实, 最优传输, 域适应, behavior cloning, 机器人操作
+**关键词**: 仿真到现实, 最优传输, 域适应, behavior cloning, 机器人操作  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/generalizable_domain_adaptation_for_sim-and-real_policy_co-training/](https://papernotes.org/NeurIPS2025/robotics/generalizable_domain_adaptation_for_sim-and-real_policy_co-training/)  
 
 ## 一句话总结
 提出基于不平衡最优运输（UOT）的模拟-真实策略联合训练框架，通过对观察-动作联合分布进行对齐（而非仅对齐观察边际分布），结合时间对齐采样策略处理数据不平衡，在机器人操纵任务上实现30%的OOD泛化提升。

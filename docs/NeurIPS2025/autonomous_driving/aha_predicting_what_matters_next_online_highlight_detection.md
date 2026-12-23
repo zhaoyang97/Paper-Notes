@@ -13,13 +13,17 @@ tags:
   - "不确定性建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/autonomous_driving/aha_predicting_what_matters_next_online_highlight_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/aha_predicting_what_matters_next_online_highlight_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aha: Predicting What Matters Next — Online Highlight Detection Without Looking Ahead
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.16421](https://arxiv.org/abs/2509.16421)  
 **代码**: [GitHub](https://github.com/aiden200/Aha-)  
 **领域**: 自动驾驶 / 视频理解  
-**关键词**: 在线高亮检测, 流式视频, 自回归, 视频语言模型, 不确定性建模
+**关键词**: 在线高亮检测, 流式视频, 自回归, 视频语言模型, 不确定性建模  
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/aha_predicting_what_matters_next_online_highlight_detection/](https://papernotes.org/NeurIPS2025/autonomous_driving/aha_predicting_what_matters_next_online_highlight_detection/)  
 
 ## 一句话总结
 Aha提出首个面向在线高亮检测（OHD）的自回归框架，通过解耦的多目标预测头（相关性/信息量/不确定性）和新颖的Dynamic SinkCache内存机制，在严格不使用未来帧的约束下，于TVSum和Mr.Hisum基准上分别以+5.9%和+8.3% mAP超越此前离线方法。

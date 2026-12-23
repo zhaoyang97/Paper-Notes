@@ -13,13 +13,17 @@ tags:
   - "治理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/when_should_an_ai_scientist_stop_verifiable_experiment_steering_and_refusal_for_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/when_should_an_ai_scientist_stop_verifiable_experiment_steering_and_refusal_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Should an AI Scientist Stop? Verifiable Experiment Steering and Refusal for Autonomous Discovery
 
 **会议**: ICML 2026  
 **arXiv**: [2606.07576](https://arxiv.org/abs/2606.07576)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 自主科学发现, 实验设计(BOED), 模型判别, 拒绝(refuse), 治理
+**关键词**: 自主科学发现, 实验设计(BOED), 模型判别, 拒绝(refuse), 治理  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/when_should_an_ai_scientist_stop_verifiable_experiment_steering_and_refusal_for_/](https://papernotes.org/ICML2026/llm_safety/when_should_an_ai_scientist_stop_verifiable_experiment_steering_and_refusal_for_/)  
 
 ## 一句话总结
 本文提出 **Cartograph**——一个挂在自主"AI 科学家"循环里的验证层,它用同一套"未解子空间(unresolved subspace)"对象同时回答三件事:选哪个实验最能消歧(select)、什么时候算问题解决了(resolve)、以及——这是最关键的——当模型库本身结构性错误时该**拒绝**继续给出任何结论(refuse),并能在后续残差暴露失配时**撤回**早期已下的判定。

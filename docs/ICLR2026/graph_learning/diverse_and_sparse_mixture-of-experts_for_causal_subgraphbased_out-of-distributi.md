@@ -13,13 +13,17 @@ tags:
   - "稀疏门控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/diverse_and_sparse_mixture-of-experts_for_causal_subgraphbased_out-of-distributi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/diverse_and_sparse_mixture-of-experts_for_causal_subgraphbased_out-of-distributi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diverse and Sparse Mixture-of-Experts for Causal Subgraph–Based Out-of-Distribution Graph Learning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=4XVczusV2K](https://openreview.net/forum?id=4XVczusV2K)  
 **代码**: 待确认  
 **领域**: 图学习 / 分布外泛化 / 因果子图 / 专家混合  
-**关键词**: 图 OOD 泛化, 因果子图, Mixture-of-Experts, 语义多样性, 稀疏门控
+**关键词**: 图 OOD 泛化, 因果子图, Mixture-of-Experts, 语义多样性, 稀疏门控  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/diverse_and_sparse_mixture-of-experts_for_causal_subgraphbased_out-of-distributi/](https://papernotes.org/ICLR2026/graph_learning/diverse_and_sparse_mixture-of-experts_for_causal_subgraphbased_out-of-distributi/)  
 
 ## 一句话总结
 DiSCO 把图分布外（OOD）泛化里"找因果子图"的任务交给一组专家（MoE），每个专家抽出一个不同的候选因果子图，再用一个学到的稀疏门控为每个样本挑出最对路的那个专家；它不需要环境标签、也不假设虚假子图与标签独立，在 GOOD 基准上拿到平均第一。

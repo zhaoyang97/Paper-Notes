@@ -14,6 +14,9 @@ tags:
   - "MoE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/hallucination/hallucination_reduction_with_casal_contrastive_activation_steering_for_amortized/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/hallucination_reduction_with_casal_contrastive_activation_steering_for_amortized/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hallucination Reduction with CASAL: Contrastive Activation Steering for Amortized Learning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/facebookresearch/CASAL](https://github.com/facebookresearch/CASAL)  
 **领域**: 幻觉缓解 / 可解释性 / 表示工程  
 **关键词**: 幻觉, 激活引导, 摊销优化, 知识边界, 表示损失, MoE  
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/hallucination_reduction_with_casal_contrastive_activation_steering_for_amortized/](https://papernotes.org/ICLR2026/hallucination/hallucination_reduction_with_casal_contrastive_activation_steering_for_amortized/)  
 
 ## 一句话总结
 CASAL 把推理时的激活引导（activation steering）"摊销"进模型权重——只训练单层的一个子模块、只用表示损失（不用交叉熵），就能让 LLM "知道的答、不知道的弃答"，在多个短问答基准上把幻觉率降低 30%–40%，且比 LoRA 类基线省 ~30× 算力、~20× 数据。

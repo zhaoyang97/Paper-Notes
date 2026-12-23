@@ -13,13 +13,17 @@ tags:
   - "byte fallback"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_pretraining/inconsistent_tokenizations_cause_language_models_to_be_perplexed_by_japanese_gra/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/inconsistent_tokenizations_cause_language_models_to_be_perplexed_by_japanese_gra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inconsistent Tokenizations Cause Language Models to be Perplexed by Japanese Grammar
 
 **会议**: ACL 2025  
 **arXiv**: [2505.19599](https://arxiv.org/abs/2505.19599)  
 **代码**: 无  
 **领域**: LLM预训练  
-**关键词**: 分词一致性, 日语语法, 心理谓词限制, 困惑度, byte fallback
+**关键词**: 分词一致性, 日语语法, 心理谓词限制, 困惑度, byte fallback  
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/inconsistent_tokenizations_cause_language_models_to_be_perplexed_by_japanese_gra/](https://papernotes.org/ACL2025/llm_pretraining/inconsistent_tokenizations_cause_language_models_to_be_perplexed_by_japanese_gra/)  
 
 ## 一句话总结
 

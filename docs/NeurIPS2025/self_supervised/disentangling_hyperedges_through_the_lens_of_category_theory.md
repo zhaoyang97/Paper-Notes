@@ -14,6 +14,9 @@ tags:
   - "cancer subtype classification"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/self_supervised/disentangling_hyperedges_through_the_lens_of_category_theory/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/disentangling_hyperedges_through_the_lens_of_category_theory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disentangling Hyperedges through the Lens of Category Theory
 
 **会议**: NeurIPS 2025  
@@ -21,6 +24,7 @@ tags:
 **代码**: [Natural-HNN](https://github.com/Yoonho-Lee-AI4Science/Natural-HNN)  
 **领域**: 自监督  
 **关键词**: hypergraph, disentangled representation, category theory, naturality condition, genetic pathway, cancer subtype classification  
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/disentangling_hyperedges_through_the_lens_of_category_theory/](https://papernotes.org/NeurIPS2025/self_supervised/disentangling_hyperedges_through_the_lens_of_category_theory/)  
 
 ## 一句话总结
 首次从范畴论视角分析超边解耦，基于自然性条件导出"因子表示一致性"标准（聚合后解耦 vs 解耦后聚合应一致），提出 Natural-HNN 模型在6个癌症分型数据集上全面超越14个baseline（BRCA F1 从75.7%提升至80.4%），并能100%正确捕获基因通路的功能上下文。

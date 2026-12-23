@@ -13,6 +13,9 @@ tags:
   - "推理预算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/easier_to_judge_than_to_find_predicting_in-context_learning_success_for_demonstr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/easier_to_judge_than_to_find_predicting_in-context_learning_success_for_demonstr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Easier to Judge Than to Find: Predicting In-Context Learning Success for Demonstration Selection
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM / NLP  
 **关键词**: 上下文学习、示例选择、成功率预测、难度分层、推理预算  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/easier_to_judge_than_to_find_predicting_in-context_learning_success_for_demonstr/](https://papernotes.org/ICML2026/model_compression/easier_to_judge_than_to_find_predicting_in-context_learning_success_for_demonstr/)  
 
 ## 一句话总结
 本文把 ICL 示例选择从「在巨大组合空间里搜最优 $D^\star$」改造为「对采样到的 $(q,D)$ 对判断是否会成功」，提出 DiSP——一个按查询难度分层、用轻量裁判模型做「采样–判定–接受即停」的框架，在五个分类基准上比强基线最多提升 3.4%，端到端实时延迟最多降 23×。

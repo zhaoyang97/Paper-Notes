@@ -13,13 +13,17 @@ tags:
   - "可迁移性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/towards_dynamic_interleaving_optimizers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/towards_dynamic_interleaving_optimizers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Dynamic Interleaving Optimizers
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AII8ADdDHt](https://openreview.net/forum?id=AII8ADdDHt)  
 **代码**: 待确认（作者承诺开源）  
 **领域**: 优化器 / 训练动力学 / AutoML  
-**关键词**: 动态优化器切换, 代理模型, 高斯过程, 采集函数, 可迁移性
+**关键词**: 动态优化器切换, 代理模型, 高斯过程, 采集函数, 可迁移性  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/towards_dynamic_interleaving_optimizers/](https://papernotes.org/ICLR2026/optimization/towards_dynamic_interleaving_optimizers/)  
 
 ## 一句话总结
 DOIT 把"训练过程中该用哪个优化器"当成一个随训练状态变化的在线决策问题，用高斯过程代理模型预测每个优化器在当前参数状态下的短期收益、再用融合可迁移性与训练进程的采集函数挑选优化器，从而在多个优化器之间动态交替（interleave），相比单一/简单混合优化器收敛快 2%–10%、精度高 1%–3%。

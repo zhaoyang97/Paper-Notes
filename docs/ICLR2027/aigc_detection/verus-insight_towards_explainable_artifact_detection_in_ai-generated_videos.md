@@ -13,13 +13,17 @@ tags:
   - "基准评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/aigc_detection/verus-insight_towards_explainable_artifact_detection_in_ai-generated_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/aigc_detection/verus-insight_towards_explainable_artifact_detection_in_ai-generated_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Verus-Insight: Towards Explainable Artifact Detection in AI-Generated Videos
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.30866](https://arxiv.org/abs/2610.30866)  
 **OpenReview**: [https://openreview.net/forum?id=vBotEFNJy9](https://openreview.net/forum?id=vBotEFNJy9)  
 **领域**: AIGC检测  
-**关键词**: AI 生成视频检测, 可解释伪影检测, 多模态大语言模型, 强化学习, 基准评测
+**关键词**: AI 生成视频检测, 可解释伪影检测, 多模态大语言模型, 强化学习, 基准评测  
+**网页版**: [https://papernotes.org/ICLR2027/aigc_detection/verus-insight_towards_explainable_artifact_detection_in_ai-generated_videos/](https://papernotes.org/ICLR2027/aigc_detection/verus-insight_towards_explainable_artifact_detection_in_ai-generated_videos/)  
 
 ## 一句话总结
 本文将 AI 生成视频伪影检测解耦为「检查规划—证据验证—证据聚合」三阶段显式流程，提出基于人类锚定全流程监督与渐进式三阶段训练的模型 Verus-Insight 及细粒度基准 Verus-Bench，在 RewardData 上达到 94.79% 平衡准确率与 35.42% Finding F1（超越所有评测的开源与闭源模型），在 Verus-Bench 上达到 89.06% 平衡准确率与 15.97% Finding F1。

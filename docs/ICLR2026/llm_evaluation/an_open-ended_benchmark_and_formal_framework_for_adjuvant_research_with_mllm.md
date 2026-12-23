@@ -13,6 +13,9 @@ tags:
   - "MLLM 评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/an_open-ended_benchmark_and_formal_framework_for_adjuvant_research_with_mllm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/an_open-ended_benchmark_and_formal_framework_for_adjuvant_research_with_mllm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Open-Ended Benchmark and Formal Framework for Adjuvant Research with MLLM
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/banjiuyufen/Adjuvant-Benchmark](https://github.com/banjiuyufen/Adjuvant-Benchmark)  
 **领域**: LLM 评测 / 科学 MLLM / 生物医药 Benchmark  
 **关键词**: 佐剂研究, 开放式问答, 幻觉拒识, 形式化描述, MLLM 评测  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/an_open-ended_benchmark_and_formal_framework_for_adjuvant_research_with_mllm/](https://papernotes.org/ICLR2026/llm_evaluation/an_open-ended_benchmark_and_formal_framework_for_adjuvant_research_with_mllm/)  
 
 ## 一句话总结
 针对长期被 AI 忽视的"疫苗佐剂(adjuvant)"领域，构建了首个由领域专家标注的开放式问答 benchmark（1294 条 QA + 1364 条形式化描述），系统评测 11 个闭源 + 19 个开源 MLLM，并提出一套把佐剂设计原理和免疫机制编码成结构化变量/函数的形式化框架。

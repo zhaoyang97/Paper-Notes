@@ -13,13 +13,17 @@ tags:
   - "多智能体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/mansion_multi-floor_language-to-3d_scene_generation_for_long-horizon_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/mansion_multi-floor_language-to-3d_scene_generation_for_long-horizon_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MANSION: Multi-floor Language-to-3D Scene Generation for Long-horizon Tasks
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Che_MANSION_Multi-floor_lANguage-to-3D_Scene_generatIOn_for_loNg-horizon_tasks_CVPR_2026_paper.html)  
 **代码**: 项目主页（Mansion Webpage，论文中给出链接，⚠️ 具体仓库地址以原文为准）  
 **领域**: 3D生成与编辑  
-**关键词**: 语言驱动场景生成、多楼层建筑、具身智能、楼层平面生成、多智能体
+**关键词**: 语言驱动场景生成、多楼层建筑、具身智能、楼层平面生成、多智能体  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/mansion_multi-floor_language-to-3d_scene_generation_for_long-horizon_tasks/](https://papernotes.org/CVPR2026/3d_generation/mansion_multi-floor_language-to-3d_scene_generation_for_long-horizon_tasks/)  
 
 ## 一句话总结
 MANSION 用「分层多智能体 MLLM + 几何约束生长求解器」把一句自然语言变成可在仿真器里直接跑的整栋多层建筑，并把垂直对齐当成硬约束，配套发布了 1000+ 栋楼的 MansionWorld 数据集与跨楼层任务编辑智能体，专门用来压测具身智能体的长程跨楼层规划能力。

@@ -13,13 +13,17 @@ tags:
   - "复数循环"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/selective_rotary_position_embedding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/selective_rotary_position_embedding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Selective Rotary Position Embedding
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AQo1SEElNb](https://openreview.net/forum?id=AQo1SEElNb)  
 **代码**: 有（论文开源，集成进 flash-linear-attention）  
 **领域**: LLM预训练 / 序列模型架构  
-**关键词**: 旋转位置编码, 线性注意力, 门控线性注意力, 状态空间模型, 复数循环
+**关键词**: 旋转位置编码, 线性注意力, 门控线性注意力, 状态空间模型, 复数循环  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/selective_rotary_position_embedding/](https://papernotes.org/ICLR2026/llm_pretraining/selective_rotary_position_embedding/)  
 
 ## 一句话总结
 本文从理论上论证「强召回 = 旋转 + 衰减」缺一不可，指出线性注意力恰恰缺了 softmax 隐式做的那部分「旋转」，于是提出 **Selective RoPE**——一个输入依赖、可学习、能旋转任意角度并与衰减门无缝复合的旋转位置编码，用 RoPE trick 高效实现为一层复数门控线性注意力，在合成召回任务和 370M/1.3B 语言建模上以极小代价提升了召回、表达力和困惑度。

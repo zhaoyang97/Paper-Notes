@@ -12,13 +12,17 @@ tags:
   - "时空冗余"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_generation/quant_videogen_auto-regressive_long_video_generation_via_2-bit_kv-cache_quantiza/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/quant_videogen_auto-regressive_long_video_generation_via_2-bit_kv-cache_quantiza/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quant VideoGen: Auto-Regressive Long Video Generation via 2-Bit KV-Cache Quantization
 
 **会议**: ICML 2026  
 **arXiv**: [2602.02958](https://arxiv.org/abs/2602.02958)  
 **代码**: 有（论文标注 Website + GitHub）  
 **领域**: 视频生成 / KV-Cache 量化 / 模型压缩  
-**关键词**: Autoregressive Video Diffusion, KV-Cache, 2-bit Quantization, 时空冗余, Residual Quantization
+**关键词**: Autoregressive Video Diffusion, KV-Cache, 2-bit Quantization, 时空冗余, Residual Quantization  
+**网页版**: [https://papernotes.org/ICML2026/video_generation/quant_videogen_auto-regressive_long_video_generation_via_2-bit_kv-cache_quantiza/](https://papernotes.org/ICML2026/video_generation/quant_videogen_auto-regressive_long_video_generation_via_2-bit_kv-cache_quantiza/)  
 
 ## 一句话总结
 QVG 是面向自回归视频扩散的训练免微调 KV-Cache 量化框架——通过语义感知聚类做 token 平滑、并以渐进残差多阶段压缩残差，在 LongCat-Video/HY-WorldPlay/Self-Forcing 上把 KV 显存压低到原来的 1/7，端到端延迟开销 <4%，2 bit 下质量大幅领先 KIVI/QuaRot 等 LLM 量化基线。

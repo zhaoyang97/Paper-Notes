@@ -13,13 +13,17 @@ tags:
   - "multifaceted constraints"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/recommender/wide-horizon_thinking_and_simulation-based_evaluation_for_real-world_llm_plannin/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/recommender/wide-horizon_thinking_and_simulation-based_evaluation_for_real-world_llm_plannin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Wide-Horizon Thinking and Simulation-Based Evaluation for Real-World LLM Planning with Multifaceted Constraints
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.12421](https://arxiv.org/abs/2506.12421)  
 **代码**: 无  
 **领域**: 推荐系统  
-**关键词**: LLM planning, travel planning, wide-horizon thinking, simulation evaluation, multifaceted constraints
+**关键词**: LLM planning, travel planning, wide-horizon thinking, simulation evaluation, multifaceted constraints  
+**网页版**: [https://papernotes.org/NeurIPS2025/recommender/wide-horizon_thinking_and_simulation-based_evaluation_for_real-world_llm_plannin/](https://papernotes.org/NeurIPS2025/recommender/wide-horizon_thinking_and_simulation-based_evaluation_for_real-world_llm_plannin/)  
 
 ## 一句话总结
 提出 MAoP（Multiple Aspects of Planning）框架赋予 LLM "宽视野思维"能力，通过策略师预规划与路由机制并行整合多方面约束，配合 Travel-Sim 因果模拟评估基准，在旅行规划任务上大幅超越 CoT/分解方法，蒸馏后 3B 模型 PER 达 66.9%。

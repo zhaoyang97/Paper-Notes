@@ -13,13 +13,17 @@ tags:
   - "test-time scaling"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/vlm_reasoning/native_active_perception_as_reasoning_for_omni-modal_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/native_active_perception_as_reasoning_for_omni-modal_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Native Active Perception as Reasoning for Omni-Modal Understanding
 
 **会议**: ICML 2026  
 **arXiv**: [2606.19341](https://arxiv.org/abs/2606.19341)  
 **代码**: https://github.com/harryhsing/OmniAgent  
 **领域**: 多模态VLM / VLM推理 / 长视频理解 / 智能体强化学习  
-**关键词**: 主动感知、POMDP、长视频理解、Agentic RL、test-time scaling
+**关键词**: 主动感知、POMDP、长视频理解、Agentic RL、test-time scaling  
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/native_active_perception_as_reasoning_for_omni-modal_understanding/](https://papernotes.org/ICML2026/vlm_reasoning/native_active_perception_as_reasoning_for_omni-modal_understanding/)  
 
 ## 一句话总结
 OmniAgent 把长视频理解从「把每一帧都看一遍」的被动范式改成「按查询需要、迭代地去看」的主动感知，用 Observation-Thought-Action 循环在一个原生全模态模型里把音视频线索蒸馏进持久文本记忆、即时丢弃原始媒体，从而让推理代价与视频时长解耦；配合 Agentic SFT 冷启 + 带 TAURA 的 Agentic RL，7B 模型在 LVBench 上 50.5% 反超 10 倍大的 Qwen2.5-VL-72B（47.3%），且推理轮数越多性能越好（正向 test-time scaling）。

@@ -13,13 +13,17 @@ tags:
   - "representation learning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/self_supervised/connecting_jensenshannon_and_kullbackleibler_divergences_a_n/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/connecting_jensenshannon_and_kullbackleibler_divergences_a_n/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Connecting Jensen-Shannon and Kullback-Leibler Divergences: A New Bound for Representation Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20644](https://arxiv.org/abs/2510.20644)  
 **代码**: [https://github.com/ReubenDo/JSDlowerbound](https://github.com/ReubenDo/JSDlowerbound)  
 **领域**: 自监督学习 / 信息论  
-**关键词**: mutual information, Jensen-Shannon divergence, KL divergence, variational bound, representation learning
+**关键词**: mutual information, Jensen-Shannon divergence, KL divergence, variational bound, representation learning  
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/connecting_jensenshannon_and_kullbackleibler_divergences_a_n/](https://papernotes.org/NeurIPS2025/self_supervised/connecting_jensenshannon_and_kullbackleibler_divergences_a_n/)  
 
 ## 一句话总结
 推导了一般情况下KL散度关于JS散度的最优紧致下界$\Xi(D_{\text{JS}}) \leq D_{\text{KL}}$，证明训练判别器最小化交叉熵损失等价于最大化互信息的一个保证下界，为JSD基于的判别式表示学习方法提供了缺失的理论基础，并在MI估计和Information Bottleneck框架中验证了紧致性与实用性。

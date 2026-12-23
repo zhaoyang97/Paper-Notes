@@ -13,13 +13,17 @@ tags:
   - "最优传输"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/time_series/transpl_vq-code_transition_matrices_for_pseudo-labeling_of_time_series_unsupervi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/time_series/transpl_vq-code_transition_matrices_for_pseudo-labeling_of_time_series_unsupervi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TransPL: VQ-Code Transition Matrices for Pseudo-Labeling of Time Series Unsupervised Domain Adaptation
 
 **会议**: ICML 2025  
 **arXiv**: [2505.09955](https://arxiv.org/abs/2505.09955)  
 **代码**: [有](https://github.com/eai-lab/TransPL)  
 **领域**: 时间序列  
-**关键词**: 无监督域适应, 伪标签, 向量量化, 转移矩阵, 最优传输
+**关键词**: 无监督域适应, 伪标签, 向量量化, 转移矩阵, 最优传输  
+**网页版**: [https://papernotes.org/ICML2025/time_series/transpl_vq-code_transition_matrices_for_pseudo-labeling_of_time_series_unsupervi/](https://papernotes.org/ICML2025/time_series/transpl_vq-code_transition_matrices_for_pseudo-labeling_of_time_series_unsupervi/)  
 
 ## 一句话总结
 

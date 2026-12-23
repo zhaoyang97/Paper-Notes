@@ -13,6 +13,9 @@ tags:
   - "单目视频"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/3d_reconstruction/4dgt_learning_a_4d_gaussian_transformer_using_realworld_mono/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/4dgt_learning_a_4d_gaussian_transformer_using_realworld_mono/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 4DGT: Learning a 4D Gaussian Transformer Using Real-World Monocular Videos
 
 **会议**: NeurIPS 2025 (Spotlight)  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/facebookresearch/4dgt](https://github.com/facebookresearch/4dgt)  
 **领域**: 重建与渲染  
 **关键词**: 4D Gaussian Splatting, Transformer, 动态场景重建, 前馈推理, 单目视频  
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/4dgt_learning_a_4d_gaussian_transformer_using_realworld_mono/](https://papernotes.org/NeurIPS2025/3d_reconstruction/4dgt_learning_a_4d_gaussian_transformer_using_realworld_mono/)  
 
 ## 一句话总结
 提出4DGT——一种基于4D高斯的Transformer模型，完全在真实世界单目带位姿视频上训练，以前馈方式在几秒内完成动态场景重建，显著优于同类前馈网络，并达到与优化类方法可比的精度。

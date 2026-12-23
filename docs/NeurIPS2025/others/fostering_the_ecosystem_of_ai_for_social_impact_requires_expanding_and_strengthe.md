@@ -13,6 +13,9 @@ tags:
   - "causal inference"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/fostering_the_ecosystem_of_ai_for_social_impact_requires_expanding_and_strengthe/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/fostering_the_ecosystem_of_ai_for_social_impact_requires_expanding_and_strengthe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fostering the Ecosystem of AI for Social Impact Requires Expanding and Strengthening Evaluation Standards
 
 **会议**: NeurIPS 2025  
@@ -20,7 +23,8 @@ tags:
 **作者**: Bryan Wilder (Carnegie Mellon University), Angela Zhou (University of Southern California)
 **代码**: 无（Position Paper）  
 **领域**: 其他  
-**关键词**: AI for Social Impact, evaluation standards, deployment, field experiments, research ecosystem, causal inference
+**关键词**: AI for Social Impact, evaluation standards, deployment, field experiments, research ecosystem, causal inference  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/fostering_the_ecosystem_of_ai_for_social_impact_requires_expanding_and_strengthe/](https://papernotes.org/NeurIPS2025/others/fostering_the_ecosystem_of_ai_for_social_impact_requires_expanding_and_strengthe/)  
 
 ## 一句话总结
 

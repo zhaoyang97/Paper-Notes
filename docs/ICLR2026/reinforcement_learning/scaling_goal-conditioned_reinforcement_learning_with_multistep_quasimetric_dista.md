@@ -13,6 +13,9 @@ tags:
   - "长程泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/scaling_goal-conditioned_reinforcement_learning_with_multistep_quasimetric_dista/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/scaling_goal-conditioned_reinforcement_learning_with_multistep_quasimetric_dista/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multistep Quasimetric Learning for Scalable Goal-Conditioned Reinforcement Learning
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [项目页](https://mqe-paper.github.io)  
 **代码**: https://mqe-paper.github.io (项目页含代码)  
 **领域**: 强化学习 / 目标条件 RL / 离线 RL / 机器人操作  
-**关键词**: 目标条件强化学习, 拟度量学习, 多步回传, 时序距离, 长程泛化
+**关键词**: 目标条件强化学习, 拟度量学习, 多步回传, 时序距离, 长程泛化  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/scaling_goal-conditioned_reinforcement_learning_with_multistep_quasimetric_dista/](https://papernotes.org/ICLR2026/reinforcement_learning/scaling_goal-conditioned_reinforcement_learning_with_multistep_quasimetric_dista/)  
 
 ## 一句话总结
 本文提出 MQE（Multistep Quasimetric Estimation），把多步蒙特卡洛回传嫁接到拟度量距离架构上，端到端学一个满足三角不等式的目标条件 Q 函数，在最长 4000 步的离线 GCRL 任务和真实机械臂多阶段操作上首次实现了无层级、无规划器的"拼接"（stitching）与组合泛化。

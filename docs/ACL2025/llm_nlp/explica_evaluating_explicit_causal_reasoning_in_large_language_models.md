@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/explica_evaluating_explicit_causal_reasoning_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/explica_evaluating_explicit_causal_reasoning_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExpliCa: Evaluating Explicit Causal Reasoning in Large Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2502.15487](https://arxiv.org/abs/2502.15487)  
 **代码**: [https://anonymous.4open.science/r/ExpliCa-6473/](https://anonymous.4open.science/r/ExpliCa-6473/)  
 **领域**: LLM/NLP  
-**关键词**: causal reasoning, temporal reasoning, connectives, pairwise causal discovery, benchmark
+**关键词**: causal reasoning, temporal reasoning, connectives, pairwise causal discovery, benchmark  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/explica_evaluating_explicit_causal_reasoning_in_large_language_models/](https://papernotes.org/ACL2025/llm_nlp/explica_evaluating_explicit_causal_reasoning_in_large_language_models/)  
 
 ## 一句话总结
 提出 ExpliCa 数据集（4800 条问题，含因果和时间连接词），首次整合因果和时间关系评估并配以众包人类评分，发现即使顶级模型准确率也难超 0.80，且模型系统性地将时间关系误判为因果关系。

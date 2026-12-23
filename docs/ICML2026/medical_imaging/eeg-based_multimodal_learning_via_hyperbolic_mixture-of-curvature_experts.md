@@ -13,13 +13,17 @@ tags:
   - "δ-hyperbolicity"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/medical_imaging/eeg-based_multimodal_learning_via_hyperbolic_mixture-of-curvature_experts/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/eeg-based_multimodal_learning_via_hyperbolic_mixture-of-curvature_experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EEG-Based Multimodal Learning via Hyperbolic Mixture-of-Curvature Experts
 
 **会议**: ICML 2026  
 **arXiv**: [2604.12579](https://arxiv.org/abs/2604.12579)  
 **代码**: 论文中提到 "Code will be released"，暂未公开  
 **领域**: 医学图像 / 脑机接口 / 多模态学习 / 双曲几何  
-**关键词**: EEG、Mixture-of-Curvature、Lorentz 流形、跨被试泛化、δ-hyperbolicity
+**关键词**: EEG、Mixture-of-Curvature、Lorentz 流形、跨被试泛化、δ-hyperbolicity  
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/eeg-based_multimodal_learning_via_hyperbolic_mixture-of-curvature_experts/](https://papernotes.org/ICML2026/medical_imaging/eeg-based_multimodal_learning_via_hyperbolic_mixture-of-curvature_experts/)  
 
 ## 一句话总结
 EEG-MoCE 给 EEG-based 多模态学习（情绪/睡眠/认知）每个模态分配一个**可学习曲率**的 Lorentz 流形 expert，再用"曲率大→层级结构更丰富→在 fusion 中权重更高"的 curvature-aware attention 做跨模态融合，在 EAV/ISRUC/Cognitive 三个数据集上 cross-subject 准确率分别 +14.14%、+3.34%、+7.98%。

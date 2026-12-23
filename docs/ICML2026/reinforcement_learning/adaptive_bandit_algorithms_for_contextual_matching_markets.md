@@ -13,6 +13,9 @@ tags:
   - "adaptive exploration"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/adaptive_bandit_algorithms_for_contextual_matching_markets/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/adaptive_bandit_algorithms_for_contextual_matching_markets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Bandit Algorithms for Contextual Matching Markets
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 强化学习 / 上下文 bandit  
 **关键词**: contextual bandit, matching market, stable matching, regret bound, adaptive exploration  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/adaptive_bandit_algorithms_for_contextual_matching_markets/](https://papernotes.org/ICML2026/reinforcement_learning/adaptive_bandit_algorithms_for_contextual_matching_markets/)  
 
 ## 一句话总结
 本文研究带上下文的在线匹配市场，把玩家对动态 arm context 的线性偏好作为 bandit 学习目标，提出适用于 stochastic contexts 的 BARB 和 adversarial contexts 的 AdECO，并给出 player-optimal stable regret 的自适应上界与紧的 $\tilde O(T^{2/3})$ 级别理论结果。

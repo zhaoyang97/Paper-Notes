@@ -12,13 +12,17 @@ tags:
   - "全开源"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/franca_nested_matryoshka_clustering_for_scalable_visual_representation_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/franca_nested_matryoshka_clustering_for_scalable_visual_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Franca: Nested Matryoshka Clustering for Scalable Visual Representation Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Venkataramanan_Franca_Nested_Matryoshka_Clustering_for_Scalable_Visual_Representation_Learning_CVPR_2026_paper.html)  
 **代码**: https://github.com/valeoai/Franca （有，⚠️ 仓库地址以论文/官方发布为准）  
 **领域**: 自监督表示学习  
-**关键词**: 视觉基础模型, 自监督学习, Matryoshka 表示, 聚类自监督, 全开源
+**关键词**: 视觉基础模型, 自监督学习, Matryoshka 表示, 聚类自监督, 全开源  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/franca_nested_matryoshka_clustering_for_scalable_visual_representation_learning/](https://papernotes.org/CVPR2026/self_supervised/franca_nested_matryoshka_clustering_for_scalable_visual_representation_learning/)  
 
 ## 一句话总结
 Franca 是首个完全开源（数据+代码+权重+中间检查点）的视觉基础模型，在 DINOv2 框架上引入「嵌套 Matryoshka 多头聚类」让特征沿维度逐层细化语义、用 CyclicMask 平衡掩码空间分布、再用 RASA 后训练把绝对位置信息从稠密特征里剥离出去，仅用公开数据就在分割、OOD 检测、3D 理解等任务上匹配甚至反超 DINOv2 / SigLIP 2 等闭源模型。

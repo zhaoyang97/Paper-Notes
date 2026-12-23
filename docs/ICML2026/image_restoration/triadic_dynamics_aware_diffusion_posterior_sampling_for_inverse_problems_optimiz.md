@@ -13,13 +13,17 @@ tags:
   - "逆问题"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_restoration/triadic_dynamics_aware_diffusion_posterior_sampling_for_inverse_problems_optimiz/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_restoration/triadic_dynamics_aware_diffusion_posterior_sampling_for_inverse_problems_optimiz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Triadic Dynamics Aware Diffusion Posterior Sampling for Inverse Problems: Optimizing Guidance and Stochasticity Schedules
 
 **会议**: ICML 2026  
 **arXiv**: [2605.26470](https://arxiv.org/abs/2605.26470)  
 **代码**: 待确认  
 **领域**: 图像恢复 / 扩散后验采样 / 逆问题  
-**关键词**: 扩散后验采样, CFG 调度, 随机性正则化, GRPO, 逆问题
+**关键词**: 扩散后验采样, CFG 调度, 随机性正则化, GRPO, 逆问题  
+**网页版**: [https://papernotes.org/ICML2026/image_restoration/triadic_dynamics_aware_diffusion_posterior_sampling_for_inverse_problems_optimiz/](https://papernotes.org/ICML2026/image_restoration/triadic_dynamics_aware_diffusion_posterior_sampling_for_inverse_problems_optimiz/)  
 
 ## 一句话总结
 本文把扩散后验采样中长期被当作常数的三个力——数据一致性 (DC) 引导、Classifier-Free Guidance (CFG)、随机性 (stochasticity)——首次系统地视为一个**耦合的时变三体系统**，理论 + 实证证明早期 CFG 与 DC 方向冲突、而随机性能把轨迹拉回高概率流形，据此提出"DC↓、CFG↑、η↓"的单调三体调度趋势，并用"模板搜索 + GRPO 强化学习"两套方法找最优曲线，在 FFHQ / DIV2K 的超分与去模糊上同时刷新失真和感知指标。

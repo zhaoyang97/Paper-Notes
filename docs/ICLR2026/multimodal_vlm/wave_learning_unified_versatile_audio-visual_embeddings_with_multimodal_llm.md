@@ -13,13 +13,17 @@ tags:
   - "提示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/wave_learning_unified_versatile_audio-visual_embeddings_with_multimodal_llm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/wave_learning_unified_versatile_audio-visual_embeddings_with_multimodal_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WAVE: Learning Unified & Versatile Audio-Visual Embeddings with Multimodal LLM
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MiV3WXDYJb](https://openreview.net/forum?id=MiV3WXDYJb)  
 **代码**: https://github.com/TCL606/WAVE （有）  
 **领域**: 多模态VLM  
-**关键词**: 多模态嵌入, 音视频表示, MLLM嵌入, 跨模态检索, prompt-aware
+**关键词**: 多模态嵌入, 音视频表示, MLLM嵌入, 跨模态检索, prompt-aware  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/wave_learning_unified_versatile_audio-visual_embeddings_with_multimodal_llm/](https://papernotes.org/ICLR2026/multimodal_vlm/wave_learning_unified_versatile_audio-visual_embeddings_with_multimodal_llm/)  
 
 ## 一句话总结
 WAVE 基于 Qwen2.5-Omni 把文本、音频、静默视频和同步音视频投影到同一个语义空间，靠"双音频编码器 + 分层全层特征融合 + 联合多模态多任务训练"，做到任意模态间检索（any-to-any）和随指令变化的 prompt-aware 嵌入，在 MMEB-v2 视频赛道刷到 SOTA。

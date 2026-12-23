@@ -12,13 +12,17 @@ tags:
   - "泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/radar_learning_to_route_with_asymmetry-aware_distance_representations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/radar_learning_to_route_with_asymmetry-aware_distance_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RADAR: Learning to Route with Asymmetry-aware Distance Representations
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lWdxX5s9T1](https://openreview.net/forum?id=lWdxX5s9T1)  
 **代码**: https://github.com/yihang0410/RADAR  
 **领域**: 神经组合优化 / 车辆路径问题  
-**关键词**: 非对称VRP, 神经求解器, SVD初始化, Sinkhorn归一化, 泛化
+**关键词**: 非对称VRP, 神经求解器, SVD初始化, Sinkhorn归一化, 泛化  
+**网页版**: [https://papernotes.org/ICLR2026/others/radar_learning_to_route_with_asymmetry-aware_distance_representations/](https://papernotes.org/ICLR2026/others/radar_learning_to_route_with_asymmetry-aware_distance_representations/)  
 
 ## 一句话总结
 RADAR 给现有神经 VRP 求解器加了一对"非对称感知"的零件——用截断 SVD 把非对称距离矩阵分解成"出发/到达"双向节点嵌入做初始化，再把编码器注意力里的 softmax 换成行列双向归一化的 Sinkhorn——从而让原本只会处理对称欧氏距离的求解器也能在真实世界的单向街道、方向性拥堵这类非对称路网上稳定泛化，在 17 个合成 + 3 个真实 VRP 变体上一致超过 MatNet、ICAM、RRNCO 等强基线。

@@ -13,13 +13,17 @@ tags:
   - "多智能体协作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/cpmobius_iterative_coach-player_reasoning_for_data-free_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/cpmobius_iterative_coach-player_reasoning_for_data-free_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CPMöbius: Iterative Coach–Player Reasoning for Data-Free Reinforcement Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2602.02979](https://arxiv.org/abs/2602.02979)  
 **代码**: https://github.com/thunlp/CPMobius  
 **领域**: LLM 推理 / 强化学习 / Self-play  
-**关键词**: 数据无关 RL, Coach-Player, 课程生成, GRPO, 多智能体协作
+**关键词**: 数据无关 RL, Coach-Player, 课程生成, GRPO, 多智能体协作  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/cpmobius_iterative_coach-player_reasoning_for_data-free_reinforcement_learning/](https://papernotes.org/ICML2026/reinforcement_learning/cpmobius_iterative_coach-player_reasoning_for_data-free_reinforcement_learning/)  
 
 ## 一句话总结
 把 self-play 从"对抗"换成"协作": Coach 出题、Player 解题、Coach 拿"Player 进步幅度 × Player 解题率"作为奖励, 在完全不用外部训练数据的条件下让 Qwen2.5-Math-7B-Instruct 在六个数学 benchmark 上总均分 +4.9、OOD +5.4, 超过 RENT/R-Zero 等已有 unsupervised 方法。

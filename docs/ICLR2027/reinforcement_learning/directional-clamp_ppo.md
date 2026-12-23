@@ -13,13 +13,17 @@ tags:
   - "连续控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/directional-clamp_ppo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/directional-clamp_ppo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Directional-Clamp PPO
 
 **会议**: ICLR 2027  
 **arXiv**: [2511.02577](https://arxiv.org/abs/2511.02577)  
 **OpenReview**: [https://openreview.net/forum?id=lH0M1pddPH](https://openreview.net/forum?id=lH0M1pddPH)  
 **领域**: 强化学习  
-**关键词**: 策略梯度, PPO, 信任域, 方向性惩罚, 连续控制
+**关键词**: 策略梯度, PPO, 信任域, 方向性惩罚, 连续控制  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/directional-clamp_ppo/](https://papernotes.org/ICLR2027/reinforcement_learning/directional-clamp_ppo/)  
 
 ## 一句话总结
 本文发现 PPO 训练中大量样本的重要性采样比率会向与优势信号相反的「错误方向」漂移，据此提出零额外开销的 Directional-Clamp PPO（DClamp-PPO），通过在严格错误方向区域施加更陡峭的线性惩罚斜率，将有害更新比例压低约三分之一，并在多个 MuJoCo 任务上取得最高 38.3% 的最终回报提升。

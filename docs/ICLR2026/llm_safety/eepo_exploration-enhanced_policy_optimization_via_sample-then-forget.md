@@ -13,6 +13,9 @@ tags:
   - "熵崩溃"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/eepo_exploration-enhanced_policy_optimization_via_sample-then-forget/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/eepo_exploration-enhanced_policy_optimization_via_sample-then-forget/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EEPO: Exploration-Enhanced Policy Optimization via Sample-then-Forget
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: OpenReview 录用（未挂 arXiv）  
 **代码**: [https://github.com/ChanLiang/EEPO](https://github.com/ChanLiang/EEPO)  
 **领域**: 强化学习 / 策略优化（注：此论文属强化学习/策略优化范畴，不属于 LLM safety，应归类到 reinforcement_learning）  
-**关键词**: 强化学习, 策略优化, 探索利用平衡, LLM 推理, 熵崩溃
+**关键词**: 强化学习, 策略优化, 探索利用平衡, LLM 推理, 熵崩溃  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/eepo_exploration-enhanced_policy_optimization_via_sample-then-forget/](https://papernotes.org/ICLR2026/llm_safety/eepo_exploration-enhanced_policy_optimization_via_sample-then-forget/)  
 
 ## 一句话总结
 

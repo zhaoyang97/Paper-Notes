@@ -14,13 +14,17 @@ tags:
   - "LLM agent"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_nlp/medagentgym_agentic_training_biomedical/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_nlp/medagentgym_agentic_training_biomedical/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedAgentGym: A Scalable Agentic Training Environment for Code-Centric Reasoning in Biomedical Data Science
 
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2506.04405](https://arxiv.org/abs/2506.04405)  
 **代码**: 有  
 **领域**: 医疗NLP  
-**关键词**: biomedical data science, agentic training, code-centric reasoning, reinforcement-learning, Med-Copilot, LLM agent
+**关键词**: biomedical data science, agentic training, code-centric reasoning, reinforcement-learning, Med-Copilot, LLM agent  
+**网页版**: [https://papernotes.org/ICLR2026/medical_nlp/medagentgym_agentic_training_biomedical/](https://papernotes.org/ICLR2026/medical_nlp/medagentgym_agentic_training_biomedical/)  
 
 ## 一句话总结
 构建了首个统一的生物医学数据科学 Agent 训练环境 MedAgentGym，包含 72,413 个任务实例（覆盖 12 个真实场景、129 个类别），配备可执行沙盒和可验证 ground truth，系统基准评估 29 个 LLM 揭示商业/开源差距，并通过高效多线程轨迹采样 + 离线/在线 RL 训练出 Med-Copilot，分别获得 +43.02%/+45.28% 提升，达到与 GPT-4o 竞争的性能。

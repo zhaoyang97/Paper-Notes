@@ -13,13 +13,17 @@ tags:
   - "LLM代码理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/code_intelligence/the_path_not_taken_duality_in_reasoning_about_program_execution/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/the_path_not_taken_duality_in_reasoning_about_program_execution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Path Not Taken: Duality in Reasoning about Program Execution
 
 **会议**: ACL 2026  
 **arXiv**: [2604.20917](https://arxiv.org/abs/2604.20917)  
 **代码**: [github.com/sail-ucf/dexbench](https://github.com/sail-ucf/dexbench)  
 **领域**: 代码智能 / 程序推理  
-**关键词**: 程序执行推理、反事实推理、双路径推理、代码覆盖、LLM代码理解
+**关键词**: 程序执行推理、反事实推理、双路径推理、代码覆盖、LLM代码理解  
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/the_path_not_taken_duality_in_reasoning_about_program_execution/](https://papernotes.org/ACL2026/code_intelligence/the_path_not_taken_duality_in_reasoning_about_program_execution/)  
 
 ## 一句话总结
 本文提出程序执行推理的对偶性概念，通过DexBench基准（445个配对实例）联合评估LLM的正向执行推理（预测给定输入下的代码覆盖）和反向反事实推理（推断使执行流转向目标分支的输入变异），发现单一方向上的强表现不能转化为联合评估下的成功，揭示了模型对程序因果理解的不足。

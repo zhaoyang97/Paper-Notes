@@ -13,6 +13,9 @@ tags:
   - "局部差分隐私"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/label_smoothing_improves_machine_unlearning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/label_smoothing_improves_machine_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Label Smoothing Improves Machine Unlearning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/UCSC-REAL/Label-Smoothing-Unlearn](https://github.com/UCSC-REAL/Label-Smoothing-Unlearn)  
 **领域**: 安全  
 **关键词**: 机器遗忘, 标签平滑, 梯度上升, 负标签平滑, 局部差分隐私  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/label_smoothing_improves_machine_unlearning/](https://papernotes.org/ICLR2026/llm_safety/label_smoothing_improves_machine_unlearning/)  
 
 ## 一句话总结
 本文把"负标签平滑"嫁接到梯度上升的机器遗忘里，提出即插即用的 UGradSL：在被遗忘数据上做带负平滑标签的梯度上升、在保留数据上做梯度下降，几乎不增加计算量就显著缩小了与"重训模型"的性能差距，并附带理论证明它能改善标签级局部差分隐私。

@@ -15,6 +15,9 @@ tags:
   - "turn-taking"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/audio_speech/omniflatten_an_end-to-end_gpt_model_for_seamless_voice_conversation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/omniflatten_an_end-to-end_gpt_model_for_seamless_voice_conversation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniFlatten: An End-to-end GPT Model for Seamless Voice Conversation
 
 **会议**: ACL 2025  
@@ -24,7 +27,8 @@ tags:
 **作者**: Qinglin Zhang, Luyao Cheng, Chong Deng, Qian Chen, Wen Wang 等  
 **机构**: 阿里巴巴通义实验室 (Tongyi Lab)  
 **领域**: 语音对话 / 多模态  
-**关键词**: 全双工对话, 端到端语音模型, GPT架构, chunk分块, 多阶段训练, 模态对齐, turn-taking
+**关键词**: 全双工对话, 端到端语音模型, GPT架构, chunk分块, 多阶段训练, 模态对齐, turn-taking  
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/omniflatten_an_end-to-end_gpt_model_for_seamless_voice_conversation/](https://papernotes.org/ACL2025/audio_speech/omniflatten_an_end-to-end_gpt_model_for_seamless_voice_conversation/)  
 
 ## 一句话总结
 

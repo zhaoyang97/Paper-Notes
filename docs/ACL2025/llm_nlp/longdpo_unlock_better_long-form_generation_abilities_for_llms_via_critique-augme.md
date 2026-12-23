@@ -13,13 +13,17 @@ tags:
   - "critique增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/longdpo_unlock_better_long-form_generation_abilities_for_llms_via_critique-augme/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/longdpo_unlock_better_long-form_generation_abilities_for_llms_via_critique-augme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LongDPO: Unlock Better Long-form Generation Abilities for LLMs via Critique-augmented Stepwise Information
 
 **会议**: ACL 2025  
 **arXiv**: [2502.02095](https://arxiv.org/abs/2502.02095)  
 **代码**: [https://github.com/pingbowen23/LongDPO](https://github.com/pingbowen23/LongDPO)  
 **领域**: LLM NLP  
-**关键词**: 长文本生成, stepwise DPO, MCTS, 偏好学习, critique增强
+**关键词**: 长文本生成, stepwise DPO, MCTS, 偏好学习, critique增强  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/longdpo_unlock_better_long-form_generation_abilities_for_llms_via_critique-augme/](https://papernotes.org/ACL2025/llm_nlp/longdpo_unlock_better_long-form_generation_abilities_for_llms_via_critique-augme/)  
 
 ## 一句话总结
 提出 LongDPO，通过 MCTS 收集步级偏好对、全局记忆池维护事实一致性、critique 增强低质量候选，再用步级 DPO 进行细粒度优化，在 LongBench-Write 上显著提升长文本生成质量，同时保持通用能力。

@@ -13,13 +13,17 @@ tags:
   - "样本选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/llm_evaluation/instance-dependent_noisy-label_learning_with_graphical_model_based_noise-rate_es/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_evaluation/instance-dependent_noisy-label_learning_with_graphical_model_based_noise-rate_es/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Instance-dependent Noisy-label Learning with Graphical Model Based Noise-rate Estimation
 
 **会议**: ECCV 2024  
 **arXiv**: [2305.19486](https://arxiv.org/abs/2305.19486)  
 **代码**: 无  
 **领域**: LLM评测  
-**关键词**: 噪声标签学习, 实例依赖噪声, 噪声率估计, 概率图模型, 样本选择
+**关键词**: 噪声标签学习, 实例依赖噪声, 噪声率估计, 概率图模型, 样本选择  
+**网页版**: [https://papernotes.org/ECCV2024/llm_evaluation/instance-dependent_noisy-label_learning_with_graphical_model_based_noise-rate_es/](https://papernotes.org/ECCV2024/llm_evaluation/instance-dependent_noisy-label_learning_with_graphical_model_based_noise-rate_es/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "provenance"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/agentmark_utility-preserving_behavioral_watermarking_for_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/agentmark_utility-preserving_behavioral_watermarking_for_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentMark: Utility-Preserving Behavioral Watermarking for Agents
 
 **会议**: ACL 2026  
 **arXiv**: [2601.03294](https://arxiv.org/abs/2601.03294)  
 **代码**: https://github.com/Tooooa/AgentMark (有)  
 **领域**: LLM 安全 / 水印 / Agent 治理  
-**关键词**: agent watermarking, planning behavior, distribution-preserving sampling, erasure-resilient coding, provenance
+**关键词**: agent watermarking, planning behavior, distribution-preserving sampling, erasure-resilient coding, provenance  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/agentmark_utility-preserving_behavioral_watermarking_for_agents/](https://papernotes.org/ACL2026/llm_safety/agentmark_utility-preserving_behavioral_watermarking_for_agents/)  
 
 ## 一句话总结
 AgentMark 把 LLM agent 的「下一步选什么 tool / subgoal」建模为一个时间变化的离散信道，通过显式 elicit 行为分布 $P_t$ 并应用 FDPSS 式分布保持采样把多比特 ID 嵌入 planning 决策，配合 RLNC 编码使得即便 trace 被裁剪/删步也能从残余日志恢复水印；在 ALFWorld、ToolBench、OASIS 三类任务上既不掉准确率（保持任务 SR 与 baseline 差异 <0.7 pp），又能稳定提供 1.2-2.3 bps 的多比特容量，且与 SynthID-Text 的内容层水印正交可叠加。

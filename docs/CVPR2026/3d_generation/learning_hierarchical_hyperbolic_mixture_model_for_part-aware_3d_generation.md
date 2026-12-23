@@ -13,13 +13,17 @@ tags:
   - "黎曼ODE求解器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/learning_hierarchical_hyperbolic_mixture_model_for_part-aware_3d_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/learning_hierarchical_hyperbolic_mixture_model_for_part-aware_3d_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Hierarchical Hyperbolic Mixture Model for Part-aware 3D Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Learning_Hierarchical_Hyperbolic_Mixture_Model_for_Part-aware_3D_Generation_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 3D生成与编辑  
-**关键词**: 部件感知3D生成, 双曲空间, 层级混合模型, 测地扩散, 黎曼ODE求解器
+**关键词**: 部件感知3D生成, 双曲空间, 层级混合模型, 测地扩散, 黎曼ODE求解器  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/learning_hierarchical_hyperbolic_mixture_model_for_part-aware_3d_generation/](https://papernotes.org/CVPR2026/3d_generation/learning_hierarchical_hyperbolic_mixture_model_for_part-aware_3d_generation/)  
 
 ## 一句话总结
 把 3D 物体的部件层级语义嵌入双曲空间，提出层级双曲混合模型 H2MM + 一个解耦径向/角向噪声的测地扩散过程 + 一个保持流形几何的高阶黎曼 ODE 求解器，在无条件、类别条件和多模态 3D 生成上同时刷新质量（FID/KID）与速度。

@@ -13,13 +13,17 @@ tags:
   - "VLM对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_alignment/s2h-dpo_hardness-aware_preference_optimization_for_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/s2h-dpo_hardness-aware_preference_optimization_for_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # S2H-DPO: Hardness-Aware Preference Optimization for Vision-Language Models
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.18512](https://arxiv.org/abs/2604.18512)  
 **代码**: 无  
 **领域**: 多模态VLM / 偏好对齐  
-**关键词**: 多图推理, DPO偏好优化, 视觉搜索, 难度分级, VLM对齐
+**关键词**: 多图推理, DPO偏好优化, 视觉搜索, 难度分级, VLM对齐  
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/s2h-dpo_hardness-aware_preference_optimization_for_vision-language_models/](https://papernotes.org/ACL2026/llm_alignment/s2h-dpo_hardness-aware_preference_optimization_for_vision-language_models/)  
 
 ## 一句话总结
 

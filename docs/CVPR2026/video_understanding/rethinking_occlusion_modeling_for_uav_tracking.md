@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/rethinking_occlusion_modeling_for_uav_tracking/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/rethinking_occlusion_modeling_for_uav_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Occlusion Modeling for UAV Tracking
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Rethinking_Occlusion_Modeling_for_UAV_Tracking_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 视频理解  
-**关键词**: UAV跟踪, 遮挡建模, 聚类掩码, 动态深度, 单流Transformer
+**关键词**: UAV跟踪, 遮挡建模, 聚类掩码, 动态深度, 单流Transformer  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/rethinking_occlusion_modeling_for_uav_tracking/](https://papernotes.org/CVPR2026/video_understanding/rethinking_occlusion_modeling_for_uav_tracking/)  
 
 ## 一句话总结
 针对无人机视角下遮挡呈"成块出现"的真实特性，本文用聚类采样生成空间相关的遮挡掩码（COM）来训练更鲁棒的表征，再用一条与层成本挂钩的深度偏置（CADB）让推理自动停在更浅的层，二者合成的 OCTrack 在四个 UAV benchmark 上做到了精度与 265 FPS 实时速度的良好平衡。

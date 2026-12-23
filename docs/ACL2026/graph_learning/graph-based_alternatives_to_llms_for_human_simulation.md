@@ -13,13 +13,17 @@ tags:
   - "问卷预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/graph_learning/graph-based_alternatives_to_llms_for_human_simulation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/graph_learning/graph-based_alternatives_to_llms_for_human_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph-Based Alternatives to LLMs for Human Simulation
 
 **会议**: ACL 2026  
 **arXiv**: [2511.02135](https://arxiv.org/abs/2511.02135)  
 **代码**: [GitHub](https://github.com/schang-lab/gems)  
 **领域**: 图学习 / 人类行为模拟  
-**关键词**: 图神经网络, 人类模拟, 链接预测, 异构图, 问卷预测
+**关键词**: 图神经网络, 人类模拟, 链接预测, 异构图, 问卷预测  
+**网页版**: [https://papernotes.org/ACL2026/graph_learning/graph-based_alternatives_to_llms_for_human_simulation/](https://papernotes.org/ACL2026/graph_learning/graph-based_alternatives_to_llms_for_human_simulation/)  
 
 ## 一句话总结
 

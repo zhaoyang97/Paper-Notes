@@ -13,13 +13,17 @@ tags:
   - "证据利用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/when_retrieval_doesnt_help_a_large-scale_study_of_biomedical_rag/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/when_retrieval_doesnt_help_a_large-scale_study_of_biomedical_rag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 生物医学 RAG 中检索何时无效：大规模实证研究
 
 **会议**: ACL 2026  
 **arXiv**: [2606.04127](https://arxiv.org/abs/2606.04127)  
 **代码**: https://github.com/erfan-nourbakhsh/BioMedicalRAG  
 **领域**: 信息检索 / LLM / 生物医学 NLP  
-**关键词**: 检索增强生成, 生物医学问答, RAG, 大语言模型, 证据利用
+**关键词**: 检索增强生成, 生物医学问答, RAG, 大语言模型, 证据利用  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/when_retrieval_doesnt_help_a_large-scale_study_of_biomedical_rag/](https://papernotes.org/ACL2026/information_retrieval/when_retrieval_doesnt_help_a_large-scale_study_of_biomedical_rag/)  
 
 ## 一句话总结
 这项大规模实证研究横跨 5 个模型、10 个数据集、4 种检索方法和 4 个检索库，发现生物医学 RAG 仅带来 1-2 个点的小幅不稳定改进，真正的瓶颈是模型有效利用检索证据的能力而非检索质量本身。

@@ -13,13 +13,17 @@ tags:
   - "数学推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/do_not_step_into_the_same_river_twice_learning_to_reason_from_trial_and_error/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/do_not_step_into_the_same_river_twice_learning_to_reason_from_trial_and_error/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Not Step Into the Same River Twice: Learning to Reason from Trial and Error
 
 **会议**: ACL 2026  
 **arXiv**: [2510.26109](https://arxiv.org/abs/2510.26109)  
 **代码**: [GitHub](https://github.com/JamyDon/LTE)  
 **领域**: LLM Reasoning / Reinforcement Learning  
-**关键词**: 探索停滞, 试错学习, 强化学习, 提示引导探索, 数学推理
+**关键词**: 探索停滞, 试错学习, 强化学习, 提示引导探索, 数学推理  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/do_not_step_into_the_same_river_twice_learning_to_reason_from_trial_and_error/](https://papernotes.org/ACL2026/llm_reasoning/do_not_step_into_the_same_river_twice_learning_to_reason_from_trial_and_error/)  
 
 ## 一句话总结
 

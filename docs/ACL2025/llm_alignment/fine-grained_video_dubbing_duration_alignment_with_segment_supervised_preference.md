@@ -14,6 +14,9 @@ tags:
   - "可控文本生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_alignment/fine-grained_video_dubbing_duration_alignment_with_segment_supervised_preference/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/fine-grained_video_dubbing_duration_alignment_with_segment_supervised_preference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-grained Video Dubbing Duration Alignment with Segment Supervised Preference Optimization
 
 **会议**: ACL 2025  
@@ -21,7 +24,8 @@ tags:
 **代码**: [CcQunResearch/SSPO](https://github.com/CcQunResearch/SSPO)  
 **机构**: 阿里巴巴数字媒体与娱乐集团 / 华中科技大学 / 北京交通大学
 **领域**: LLM对齐  
-**关键词**: 视频配音, 时长对齐, 偏好优化, DPO, 段级监督, 可控文本生成
+**关键词**: 视频配音, 时长对齐, 偏好优化, DPO, 段级监督, 可控文本生成  
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/fine-grained_video_dubbing_duration_alignment_with_segment_supervised_preference/](https://papernotes.org/ACL2025/llm_alignment/fine-grained_video_dubbing_duration_alignment_with_segment_supervised_preference/)  
 
 ## 一句话总结
 

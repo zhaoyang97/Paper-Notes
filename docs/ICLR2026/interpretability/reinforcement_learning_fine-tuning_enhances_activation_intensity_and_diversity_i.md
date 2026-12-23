@@ -13,13 +13,17 @@ tags:
   - "在线 RL vs DPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/reinforcement_learning_fine-tuning_enhances_activation_intensity_and_diversity_i/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/reinforcement_learning_fine-tuning_enhances_activation_intensity_and_diversity_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reinforcement Learning Fine-Tuning Enhances Activation Intensity and Diversity in the Internal Circuitry of LLMs
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=tzS9roOTdj](https://openreview.net/forum?id=tzS9roOTdj)  
 **代码**: https://github.com/tsinghua-fib-lab/llm_rl_probing_analysis  
 **领域**: 可解释性 / 机制分析 / 强化学习后训练  
-**关键词**: 边归因（EAP）、内部电路、激活强度、激活多样性、在线 RL vs DPO
+**关键词**: 边归因（EAP）、内部电路、激活强度、激活多样性、在线 RL vs DPO  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/reinforcement_learning_fine-tuning_enhances_activation_intensity_and_diversity_i/](https://papernotes.org/ICLR2026/interpretability/reinforcement_learning_fine-tuning_enhances_activation_intensity_and_diversity_i/)  
 
 ## 一句话总结
 作者把 LLM 的残差计算抽象成有向图，用边归因（Edge Attribution Patching, EAP）在单次前反传里给所有内部边打重要性分，对比 RL 微调前后的边权分布，发现在线 RL（PPO/GRPO）会系统性地**抬高内部激活强度、增加激活多样性**（熵升、峰度降），而 DPO 则几乎没有这种变化——从而第一次把"RL 后训练为什么更强"和"模型内部信息通路怎么变"这两条平行的研究线接到了一起。

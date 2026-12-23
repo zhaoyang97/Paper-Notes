@@ -13,13 +13,17 @@ tags:
   - "位姿估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/geometry-aware_4d_video_generation_for_robot_manipulation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/geometry-aware_4d_video_generation_for_robot_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry-aware 4D Video Generation for Robot Manipulation
 
 **会议**: ICLR 2026  
 **arXiv**: [2507.01099](https://arxiv.org/abs/2507.01099)  
 **代码**: [项目主页](https://robot4dgen.github.io/)  
 **领域**: 视频生成  
-**关键词**: 4D视频生成, 机器人操作, 跨视角一致性, 点图对齐, 位姿估计
+**关键词**: 4D视频生成, 机器人操作, 跨视角一致性, 点图对齐, 位姿估计  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/geometry-aware_4d_video_generation_for_robot_manipulation/](https://papernotes.org/ICLR2026/video_generation/geometry-aware_4d_video_generation_for_robot_manipulation/)  
 
 ## 一句话总结
 本文提出几何感知的4D视频生成框架，通过跨视角点图对齐监督训练视频扩散模型，联合预测RGB和点图实现时空一致的多视角RGB-D视频，无需相机位姿输入即可在新视角下生成一致视频并用现成6DoF位姿追踪器恢复机器人末端轨迹。

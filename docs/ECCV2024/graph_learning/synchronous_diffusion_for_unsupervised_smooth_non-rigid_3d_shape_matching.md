@@ -13,13 +13,17 @@ tags:
   - "无监督学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/graph_learning/synchronous_diffusion_for_unsupervised_smooth_non-rigid_3d_shape_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/graph_learning/synchronous_diffusion_for_unsupervised_smooth_non-rigid_3d_shape_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synchronous Diffusion for Unsupervised Smooth Non-Rigid 3D Shape Matching
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.08244](https://arxiv.org/abs/2407.08244)  
 **代码**: 无  
 **领域**: 图学习  
-**关键词**: 非刚性3D形状匹配, 同步扩散, 功能映射, 平滑正则化, 无监督学习
+**关键词**: 非刚性3D形状匹配, 同步扩散, 功能映射, 平滑正则化, 无监督学习  
+**网页版**: [https://papernotes.org/ECCV2024/graph_learning/synchronous_diffusion_for_unsupervised_smooth_non-rigid_3d_shape_matching/](https://papernotes.org/ECCV2024/graph_learning/synchronous_diffusion_for_unsupervised_smooth_non-rigid_3d_shape_matching/)  
 
 ## 一句话总结
 提出同步扩散正则化方法用于无监督非刚性3D形状匹配，核心思想是"在两个形状上同步地扩散同一函数应产生一致输出"，通过这一简单而高效的正则化可以显著提升现有深度功能映射方法的匹配平滑性，在FAUST、SCAPE、TOPKIDS等多个数据集上达到SOTA。

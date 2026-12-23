@@ -13,12 +13,16 @@ tags:
   - "LLM 语义原型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/joint_learning_of_general_and_diverse_patterns_with_mixture_of_memory_experts_fo/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/joint_learning_of_general_and_diverse_patterns_with_mixture_of_memory_experts_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Joint Learning of General and Diverse Patterns with Mixture of Memory Experts for Weakly-Supervised Video Anomaly Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Joint_Learning_of_General_and_Diverse_Patterns_with_Mixture_of_CVPR_2026_paper.html)  
 **领域**: 视频理解  
-**关键词**: 弱监督视频异常检测, 记忆专家, 混合专家(MoE), CLIP, LLM 语义原型
+**关键词**: 弱监督视频异常检测, 记忆专家, 混合专家(MoE), CLIP, LLM 语义原型  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/joint_learning_of_general_and_diverse_patterns_with_mixture_of_memory_experts_fo/](https://papernotes.org/CVPR2026/video_understanding/joint_learning_of_general_and_diverse_patterns_with_mixture_of_memory_experts_fo/)  
 
 ## 一句话总结
 MoME 用「内部记忆 + 共享外部记忆」的稀疏混合专家框架，让正常/异常两套专家在外部记忆里学共性、在内部记忆里学差异，再借 LLM 生成的异常语义原型来路由专家，从而同时兼顾泛化与判别，在 UCF-Crime 和 XD-Violence 上达到 SOTA（88.32% AUC / 86.15% AP）。

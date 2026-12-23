@@ -12,13 +12,17 @@ tags:
   - "跨领域标准化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/smrs_advocating_a_unified_reporting_standard_for_surrogate_models_in_the_artific/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/smrs_advocating_a_unified_reporting_standard_for_surrogate_models_in_the_artific/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SMRS: Advocating a Unified Reporting Standard for Surrogate Models in the Artificial Intelligence Era
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.06753](https://arxiv.org/abs/2502.06753)  
 **代码**: 无  
 **领域**: 科学建模 / 代理模型 / 标准化框架  
-**关键词**: Surrogate Model, Reporting Standard, 可复现性, 不确定性量化, 跨领域标准化
+**关键词**: Surrogate Model, Reporting Standard, 可复现性, 不确定性量化, 跨领域标准化  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/smrs_advocating_a_unified_reporting_standard_for_surrogate_models_in_the_artific/](https://papernotes.org/NeurIPS2025/others/smrs_advocating_a_unified_reporting_standard_for_surrogate_models_in_the_artific/)  
 
 ## 一句话总结
 

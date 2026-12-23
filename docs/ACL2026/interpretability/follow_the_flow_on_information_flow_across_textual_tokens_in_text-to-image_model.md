@@ -13,13 +13,17 @@ tags:
   - "文本编码器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/follow_the_flow_on_information_flow_across_textual_tokens_in_text-to-image_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/follow_the_flow_on_information_flow_across_textual_tokens_in_text-to-image_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Follow the Flow: On Information Flow Across Textual Tokens in Text-to-Image Models
 
 **会议**: ACL 2026  
 **arXiv**: [2504.01137](https://arxiv.org/abs/2504.01137)  
 **代码**: [https://github.com/tokeron/lens](https://github.com/tokeron/lens)  
 **领域**: 图像生成  
-**关键词**: 文本到图像、信息流、Token表示、语义泄漏、文本编码器
+**关键词**: 文本到图像、信息流、Token表示、语义泄漏、文本编码器  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/follow_the_flow_on_information_flow_across_textual_tokens_in_text-to-image_model/](https://papernotes.org/ACL2026/interpretability/follow_the_flow_on_information_flow_across_textual_tokens_in_text-to-image_model/)  
 
 
 ## 一句话总结

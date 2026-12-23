@@ -13,6 +13,9 @@ tags:
   - "跨类别泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/affordgen_generating_diverse_demonstrations_for_generalizable_object_manipulatio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/affordgen_generating_diverse_demonstrations_for_generalizable_object_manipulatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AffordGen: Generating Diverse Demonstrations for Generalizable Object Manipulation with Affordance Correspondence
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 机器人 / 具身智能  
 **关键词**: 模仿学习, 数据生成, 语义对应, affordance, 跨类别泛化  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/affordgen_generating_diverse_demonstrations_for_generalizable_object_manipulatio/](https://papernotes.org/CVPR2026/robotics/affordgen_generating_diverse_demonstrations_for_generalizable_object_manipulatio/)  
 
 ## 一句话总结
 AffordGen 把"affordance 语义对应"从在线规划信号改造成**离线数据生成的先验**：用 DINOv2 在大规模 3D mesh 之间建立关键点对应，把一条人类示教里的抓取段和技能段批量迁移到成百上千个新物体上，合成出覆盖全 6D 位姿、跨类别的轨迹数据集，再用这些数据训练闭环视觉运动策略，从而对**真正没见过的物体**实现零样本泛化。

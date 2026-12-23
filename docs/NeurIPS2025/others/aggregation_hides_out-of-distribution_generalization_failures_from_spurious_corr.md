@@ -12,13 +12,17 @@ tags:
   - "子集分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/aggregation_hides_out-of-distribution_generalization_failures_from_spurious_corr/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/aggregation_hides_out-of-distribution_generalization_failures_from_spurious_corr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aggregation Hides OOD Generalization Failures from Spurious Correlations
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.24884](https://arxiv.org/abs/2510.24884)  
 **代码**: [https://github.com/olawalesalaudeen/OODSELECT](https://github.com/olawalesalaudeen/OODSELECT)  
 **领域**: OOD 泛化 / 鲁棒性  
-**关键词**: OOD泛化, 虚假相关, 聚合偏差, accuracy-on-the-line, 子集分析
+**关键词**: OOD泛化, 虚假相关, 聚合偏差, accuracy-on-the-line, 子集分析  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/aggregation_hides_out-of-distribution_generalization_failures_from_spurious_corr/](https://papernotes.org/NeurIPS2025/others/aggregation_hides_out-of-distribution_generalization_failures_from_spurious_corr/)  
 
 ## 一句话总结
 揭示 OOD 泛化 benchmark 中"聚合掩蔽"现象——aggregate 评估显示 accuracy-on-the-line（ID 与 OOD 准确率正相关），但 OODSelect 方法可从同一 OOD 数据中找到大规模语义连贯子集（最高达 75%），这些子集上 ID 越高 OOD 反而越低（Pearson R 低至 -0.92），证明虚假相关的危害被聚合评估系统性隐藏。

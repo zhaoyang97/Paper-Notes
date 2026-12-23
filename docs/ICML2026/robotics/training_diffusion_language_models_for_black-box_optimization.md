@@ -13,13 +13,17 @@ tags:
   - "离线 RL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/training_diffusion_language_models_for_black-box_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/training_diffusion_language_models_for_black-box_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiBO: 用扩散语言模型做离线黑盒优化（DNA + 机器人形态）
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2603.17919](https://arxiv.org/abs/2603.17919)  
 **代码**: 论文页提供（here 链接）  
 **领域**: 黑盒优化 / 扩散语言模型 / 设计生成  
-**关键词**: 离线 BBO, 扩散 LLM, 双向建模, 域适应, 离线 RL
+**关键词**: 离线 BBO, 扩散 LLM, 双向建模, 域适应, 离线 RL  
+**网页版**: [https://papernotes.org/ICML2026/robotics/training_diffusion_language_models_for_black-box_optimization/](https://papernotes.org/ICML2026/robotics/training_diffusion_language_models_for_black-box_optimization/)  
 
 ## 一句话总结
 DiBO 把扩散语言模型 LLaDA-8B 适配到离线黑盒优化场景，用 delimiter token 统一 prompt/design/label 三类异构信号，再走「域适应 → masked-response SFT → label-improvement RL」三段后训练，让模型能在 500 条标注样本下学到 Design-Bench 多个任务的 SOTA（DNA 任务上 +8% 归一化分），单 H100 1.5 小时就能跑完一个离散任务。

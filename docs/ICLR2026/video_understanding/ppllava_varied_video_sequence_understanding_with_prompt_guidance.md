@@ -13,13 +13,17 @@ tags:
   - "长视频理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/ppllava_varied_video_sequence_understanding_with_prompt_guidance/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/ppllava_varied_video_sequence_understanding_with_prompt_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PPLLaVA: Varied Video Sequence Understanding With Prompt Guidance
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LOLhTA51tr](https://openreview.net/forum?id=LOLhTA51tr)  
 **代码**: 待确认  
 **领域**: 视频理解 / 多模态VLM  
-**关键词**: Video LLM, 视觉 token 压缩, 提示引导池化, CLIP, 长视频理解
+**关键词**: Video LLM, 视觉 token 压缩, 提示引导池化, CLIP, 长视频理解  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/ppllava_varied_video_sequence_understanding_with_prompt_guidance/](https://papernotes.org/ICLR2026/video_understanding/ppllava_varied_video_sequence_understanding_with_prompt_guidance/)  
 
 ## 一句话总结
 针对 Video LLM 因视觉 token 太多而低效的问题，PPLLaVA 用「CLIP 算出的提示-视频相关性图」作为动态 3D 卷积核去压缩 token，把视觉序列最多压到原来的 1/18，还能把和用户指令相关的关键画面保留下来，在 7 个视频理解 benchmark 上既提速又涨点。

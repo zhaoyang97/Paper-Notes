@@ -13,6 +13,9 @@ tags:
   - "KV 缓存"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/vlm_efficiency/pld-prune_training-free_visual_token_reduction_via_pseudo-label-guided_logit_dec/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/vlm_efficiency/pld-prune_training-free_visual_token_reduction_via_pseudo-label-guided_logit_dec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PLD-Prune: Training-Free Visual Token Reduction via Pseudo-Label-Guided Logit Decomposition
 
 **会议**: AAAI 2027（录用仅作者自报，未独立核验）  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/ShuaiLyu0110/PLD-Prune](https://github.com/ShuaiLyu0110/PLD-Prune)  
 **领域**: VLM Efficiency  
 **关键词**: 视觉 token 剪枝、免训练推理、伪标签、logit 分解、KV 缓存  
+**网页版**: [https://papernotes.org/AAAI2027/vlm_efficiency/pld-prune_training-free_visual_token_reduction_via_pseudo-label-guided_logit_dec/](https://papernotes.org/AAAI2027/vlm_efficiency/pld-prune_training-free_visual_token_reduction_via_pseudo-label-guided_logit_dec/)  
 
 ## 一句话总结
 

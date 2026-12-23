@@ -13,13 +13,17 @@ tags:
   - "锐度感知最小化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_nlp/random_registers_for_cross-domain_few-shot_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/random_registers_for_cross-domain_few-shot_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Random Registers for Cross-Domain Few-Shot Learning
 
 **会议**: ICML 2025  
 **arXiv**: [2506.02843](https://arxiv.org/abs/2506.02843)  
 **代码**: [shuaiyi308/REAP](https://github.com/shuaiyi308/REAP)  
 **领域**: LLM评测  
-**关键词**: 跨域小样本学习, Vision Transformer, 随机寄存器, 注意力扰动, 锐度感知最小化
+**关键词**: 跨域小样本学习, Vision Transformer, 随机寄存器, 注意力扰动, 锐度感知最小化  
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/random_registers_for_cross-domain_few-shot_learning/](https://papernotes.org/ICML2025/llm_nlp/random_registers_for_cross-domain_few-shot_learning/)  
 
 ## 一句话总结
 

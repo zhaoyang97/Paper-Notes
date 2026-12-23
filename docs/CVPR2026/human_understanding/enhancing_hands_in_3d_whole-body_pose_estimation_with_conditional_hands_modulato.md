@@ -13,13 +13,17 @@ tags:
   - "模块化框架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/enhancing_hands_in_3d_whole-body_pose_estimation_with_conditional_hands_modulato/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/enhancing_hands_in_3d_whole-body_pose_estimation_with_conditional_hands_modulato/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Hands in 3D Whole-Body Pose Estimation with Conditional Hands Modulator
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.14726](https://arxiv.org/abs/2603.14726)  
 **代码**: [有](https://mks0601.github.io/Hand4Whole-plus-plus)  
 **领域**: 人体理解  
-**关键词**: 全身姿态估计, 手部姿态, SMPL-X, 特征调制, 模块化框架
+**关键词**: 全身姿态估计, 手部姿态, SMPL-X, 特征调制, 模块化框架  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/enhancing_hands_in_3d_whole-body_pose_estimation_with_conditional_hands_modulato/](https://papernotes.org/CVPR2026/human_understanding/enhancing_hands_in_3d_whole-body_pose_estimation_with_conditional_hands_modulato/)  
 
 ## 一句话总结
 

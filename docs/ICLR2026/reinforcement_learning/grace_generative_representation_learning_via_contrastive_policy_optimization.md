@@ -14,6 +14,9 @@ tags:
   - "LLM 编码器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/grace_generative_representation_learning_via_contrastive_policy_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/grace_generative_representation_learning_via_contrastive_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GRACE: Generative Representation Learning via Contrastive Policy Optimization
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/GasolSun36/GRACE](https://github.com/GasolSun36/GRACE)  
 **领域**: 强化学习 / 表示学习 / 文本嵌入  
 **关键词**: 文本嵌入, 对比学习, 策略优化, GRPO, 可解释表示, LLM 编码器  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/grace_generative_representation_learning_via_contrastive_policy_optimization/](https://papernotes.org/ICLR2026/reinforcement_learning/grace_generative_representation_learning_via_contrastive_policy_optimization/)  
 
 ## 一句话总结
 GRACE 把对比学习信号从"要最小化的损失"重新理解成"引导生成策略的奖励"，让 LLM 先对输入文本写出可读的"理解理由"再对其隐状态做均值池化得到嵌入，并用 GRPO 类策略梯度去最大化 query–正样本相似、最小化 query–负样本相似，从而在 MTEB 上既显著提升嵌入质量又保住了模型的生成与推理能力。

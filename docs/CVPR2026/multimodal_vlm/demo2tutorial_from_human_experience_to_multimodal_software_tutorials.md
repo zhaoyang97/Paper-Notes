@@ -13,13 +13,17 @@ tags:
   - "Actor-Critic"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/demo2tutorial_from_human_experience_to_multimodal_software_tutorials/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/demo2tutorial_from_human_experience_to_multimodal_software_tutorials/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Demo2Tutorial: From Human Experience to Multimodal Software Tutorials
 
 **会议**: CVPR 2026  
 **arXiv**: [2606.03951](https://arxiv.org/abs/2606.03951)  
 **代码**: https://github.com/showlab/Demo2Tutorial (将开放)  
 **领域**: 多模态VLM / GUI Agent / 计算机使用  
-**关键词**: 软件教程生成, 屏幕录制, GUI Agent, 多模态文档, Actor-Critic
+**关键词**: 软件教程生成, 屏幕录制, GUI Agent, 多模态文档, Actor-Critic  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/demo2tutorial_from_human_experience_to_multimodal_software_tutorials/](https://papernotes.org/CVPR2026/multimodal_vlm/demo2tutorial_from_human_experience_to_multimodal_software_tutorials/)  
 
 ## 一句话总结
 Demo2Tutorial 是一个 agentic 框架，把人类操作软件的原始屏幕录制 + 底层操作日志，自动蒸馏成图文交错的结构化教程；生成的教程在自建 benchmark 上质量（86.2）反超官方人工教程（79.1），既能让 GUI Agent 在 OSWorld 上规划成功率大幅提升（GPT-5 在 Chrome 上 52.9%→70.6%），也能让真人学软件提速 10.5%、80% 用户更偏好。

@@ -13,13 +13,17 @@ tags:
   - "可微 IPM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/parkgaussian_surround-view_3d_gaussian_splatting_for_autonomous_parking/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/parkgaussian_surround-view_3d_gaussian_splatting_for_autonomous_parking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ParkGaussian: Surround-view 3D Gaussian Splatting for Autonomous Parking
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wei_ParkGaussian_Surround-view_3D_Gaussian_Splatting_for_Autonomous_Parking_CVPR_2026_paper.html)  
 **代码**: https://github.com/wm-research/ParkGaussian  
 **领域**: 自动驾驶  
-**关键词**: 自动泊车, 3D高斯泼溅, 环视鱼眼, 车位检测, 可微 IPM
+**关键词**: 自动泊车, 3D高斯泼溅, 环视鱼眼, 车位检测, 可微 IPM  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/parkgaussian_surround-view_3d_gaussian_splatting_for_autonomous_parking/](https://papernotes.org/CVPR2026/autonomous_driving/parkgaussian_surround-view_3d_gaussian_splatting_for_autonomous_parking/)  
 
 ## 一句话总结
 针对地下车库这种「拥挤、无 GPS、弱光」的泊车场景，本文先做出首个面向泊车三维重建的基准 ParkRecon3D（四路环视鱼眼 + 6 万车位标注），再提出 ParkGaussian——把 3DGS 适配到鱼眼相机（UT 投影）、用可微 IPM 把渲染结果转成鸟瞰图、并用冻结的车位检测器作师生引导做「车位感知重建」，让重建不只画面好看，还能在下游车位检测上保持感知一致。

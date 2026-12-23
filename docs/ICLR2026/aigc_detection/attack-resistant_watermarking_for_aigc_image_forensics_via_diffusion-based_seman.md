@@ -13,13 +13,17 @@ tags:
   - "DDIM 逆向"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/aigc_detection/attack-resistant_watermarking_for_aigc_image_forensics_via_diffusion-based_seman/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/attack-resistant_watermarking_for_aigc_image_forensics_via_diffusion-based_seman/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attack-Resistant Watermarking for AIGC Image Forensics via Diffusion-based Semantic Deflection
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wyucYNGPiW](https://openreview.net/forum?id=wyucYNGPiW)  
 **代码**: https://github.com/QingyuLiu/PAI  
 **领域**: AIGC检测 / 数字水印 / 扩散模型取证  
-**关键词**: 固有水印, 扩散模型, 版权取证, 篡改定位, DDIM 逆向
+**关键词**: 固有水印, 扩散模型, 版权取证, 篡改定位, DDIM 逆向  
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/attack-resistant_watermarking_for_aigc_image_forensics_via_diffusion-based_seman/](https://papernotes.org/ICLR2026/aigc_detection/attack-resistant_watermarking_for_aigc_image_forensics_via_diffusion-based_seman/)  
 
 ## 一句话总结
 本文提出 PAI——一个免训练、即插即用的扩散模型固有水印框架，通过"初始化嵌入 + 密钥引导的去噪轨迹偏转"把用户身份和图像内容深度语义纠缠，再用 DDIM 逆向得到的"初始化偏差"作为统一取证信号，一举支撑版权验证、攻击检测与语义级篡改定位三件事，在 12 种攻击下平均验证准确率达 98.43%，比 SOTA 高 37.25%。

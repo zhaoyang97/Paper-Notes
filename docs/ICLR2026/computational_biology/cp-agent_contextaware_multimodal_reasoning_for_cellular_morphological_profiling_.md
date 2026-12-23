@@ -15,6 +15,9 @@ tags:
   - "药物发现"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/cp-agent_contextaware_multimodal_reasoning_for_cellular_morphological_profiling_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/cp-agent_contextaware_multimodal_reasoning_for_cellular_morphological_profiling_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CP-Agent: Context-Aware Multimodal Reasoning for Cellular Morphological Profiling under Chemical Perturbations
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/letitia-zhang/CP-Agent](https://github.com/letitia-zhang/CP-Agent)  
 **领域**: 计算生物学 / 表型药物筛选 / 多模态智能体  
 **关键词**: Cell Painting, 高内涵成像, MoA 推断, CLIP 对齐, 实验上下文, Agentic MLLM, 药物发现  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/cp-agent_contextaware_multimodal_reasoning_for_cellular_morphological_profiling_/](https://papernotes.org/ICLR2026/computational_biology/cp-agent_contextaware_multimodal_reasoning_for_cellular_morphological_profiling_/)  
 
 ## 一句话总结
 CP-Agent 把"实验上下文感知的图文对齐模块 CP-CLIP"和"多智能体 MLLM 推理流水线"串成一条单遍管线，从一对 Cell Painting 显微图像出发，自动检索实验背景、分割提取单细胞形态特征、统计对比扰动组与对照组，最终生成可追溯、可解释的药物作用机制（MoA）报告。

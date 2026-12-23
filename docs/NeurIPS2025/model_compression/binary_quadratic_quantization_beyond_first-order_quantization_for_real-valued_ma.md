@@ -13,13 +13,17 @@ tags:
   - "极低位宽"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/binary_quadratic_quantization_beyond_first-order_quantization_for_real-valued_ma/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/binary_quadratic_quantization_beyond_first-order_quantization_for_real-valued_ma/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Binary Quadratic Quantization: Beyond First-Order Quantization for Real-Valued Matrix Compression
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.18650](https://arxiv.org/abs/2510.18650)  
 **代码**: 待确认  
 **领域**: 模型压缩 / 量化  
-**关键词**: 二值量化, 二次编码, 混合整数规划, ViT压缩, 极低位宽
+**关键词**: 二值量化, 二次编码, 混合整数规划, ViT压缩, 极低位宽  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/binary_quadratic_quantization_beyond_first-order_quantization_for_real-valued_ma/](https://papernotes.org/NeurIPS2025/model_compression/binary_quadratic_quantization_beyond_first-order_quantization_for_real-valued_ma/)  
 
 ## 一句话总结
 BQQ 提出二次二值量化——用二值矩阵的乘积（而非线性组合）表示权重矩阵，突破传统一阶量化的表达能力限制，通过扩展 AMFD（退火均场下降）到 PUBO 问题求解混合整数优化，在 2-bit 无数据 ViT 量化上实现从 10.83% 到 58.25% 的准确率飞跃。

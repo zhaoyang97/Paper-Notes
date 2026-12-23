@@ -13,13 +13,17 @@ tags:
   - "Louvain算法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/dynamic_group_detection_using_vlm-augmented_temporal_groupness_graph/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/dynamic_group_detection_using_vlm-augmented_temporal_groupness_graph/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Group Detection using VLM-augmented Temporal Groupness Graph
 
 **会议**: ICCV 2025  
 **arXiv**: [2509.04758](https://arxiv.org/abs/2509.04758)  
 **代码**: [https://github.com/irajisamurai/VLM-GroupDetection.git](https://github.com/irajisamurai/VLM-GroupDetection.git)  
 **领域**: 多模态VLM  
-**关键词**: 群组检测, CLIP, 时序图聚类, 社交行为分析, Louvain算法
+**关键词**: 群组检测, CLIP, 时序图聚类, 社交行为分析, Louvain算法  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/dynamic_group_detection_using_vlm-augmented_temporal_groupness_graph/](https://papernotes.org/ICCV2025/multimodal_vlm/dynamic_group_detection_using_vlm-augmented_temporal_groupness_graph/)  
 
 ## 一句话总结
 本文提出基于VLM增强的时序群组图（temporal groupness graph）进行视频中的动态人群群组检测，核心创新是用CLIP提取包含人对和背景的groupness-augmented特征来估计成组概率，并通过全帧时序图的Louvain聚类实现动态变化群组的检测。

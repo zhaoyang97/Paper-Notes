@@ -13,13 +13,17 @@ tags:
   - "天文学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/time_series/universal_spectral_tokenization_via_self-supervised_panchromatic_representation_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/universal_spectral_tokenization_via_self-supervised_panchromatic_representation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Universal Spectral Tokenization via Self-Supervised Panchromatic Representation Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.17959](https://arxiv.org/abs/2510.17959)  
 **代码**: 无  
 **领域**: 天文光谱学, 基础模型, 自监督学习  
-**关键词**: 光谱 Tokenizer, 异构数据统一, Vision Transformer, 自监督预训练, 天文学
+**关键词**: 光谱 Tokenizer, 异构数据统一, Vision Transformer, 自监督预训练, 天文学  
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/universal_spectral_tokenization_via_self-supervised_panchromatic_representation_/](https://papernotes.org/NeurIPS2025/time_series/universal_spectral_tokenization_via_self-supervised_panchromatic_representation_/)  
 
 ## 一句话总结
 提出首个通用光谱 Tokenizer，通过连续波长嵌入和自监督重建目标，在原始波长网格上联合训练异构天文光谱数据（SDSS/DESI/GALAH/APOGEE），生成对齐、均匀且物理有意义的表征。

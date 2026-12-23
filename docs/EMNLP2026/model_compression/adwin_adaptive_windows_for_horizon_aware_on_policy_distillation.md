@@ -13,12 +13,16 @@ tags:
   - "推理模型压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/model_compression/adwin_adaptive_windows_for_horizon_aware_on_policy_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/model_compression/adwin_adaptive_windows_for_horizon_aware_on_policy_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ADWIN: Adaptive Windows for Horizon-Aware On-Policy Distillation
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.451/)  
 **领域**: 模型压缩  
-**关键词**: 在策略蒸馏, 自适应窗口, 展开截断, 梯度一致性, 推理模型压缩
+**关键词**: 在策略蒸馏, 自适应窗口, 展开截断, 梯度一致性, 推理模型压缩  
+**网页版**: [https://papernotes.org/EMNLP2026/model_compression/adwin_adaptive_windows_for_horizon_aware_on_policy_distillation/](https://papernotes.org/EMNLP2026/model_compression/adwin_adaptive_windows_for_horizon_aware_on_policy_distillation/)  
 
 ## 一句话总结
 针对在策略蒸馏（OPD）受制于全轨迹生成高开销及后期状态师生漂移的问题，ADWIN 提出将展开长度重构为在线准入决策，通过短前缀同步更新结合异步长轨迹探针审计，在数学与代码推理任务上将端到端训练计算量降低达 4.1 倍，同时保持甚至超越全轨迹蒸馏精度。

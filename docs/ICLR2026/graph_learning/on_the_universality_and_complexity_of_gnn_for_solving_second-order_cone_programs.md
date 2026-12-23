@@ -13,13 +13,17 @@ tags:
   - "Weisfeiler-Lehman"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/on_the_universality_and_complexity_of_gnn_for_solving_second-order_cone_programs/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/on_the_universality_and_complexity_of_gnn_for_solving_second-order_cone_programs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Universality and Complexity of GNN for Solving Second-order Cone Programs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wFttcDu6Fr](https://openreview.net/forum?id=wFttcDu6Fr)  
 **代码**: 待确认  
 **领域**: 图学习 / 学习优化（Learning-to-Optimize）  
-**关键词**: 图神经网络, 二阶锥规划, 通用逼近, 样本复杂度, Weisfeiler-Lehman
+**关键词**: 图神经网络, 二阶锥规划, 通用逼近, 样本复杂度, Weisfeiler-Lehman  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/on_the_universality_and_complexity_of_gnn_for_solving_second-order_cone_programs/](https://papernotes.org/ICLR2026/graph_learning/on_the_universality_and_complexity_of_gnn_for_solving_second-order_cone_programs/)  
 
 ## 一句话总结
 本文为二阶锥规划（SOCP）设计了一种把非线性锥约束拆解成四类节点的图表示与配套的三子层消息传递 GNN，证明了它对 SOCP 可行性与最优解的通用逼近能力，并首次给出 WL 类 L2O-GNN 基于 Rademacher 复杂度的样本复杂度界；实验中以远少于全连接网络的参数（500 维问题上 0.35Mb vs 110Mb，约 300× 压缩）取得更高预测精度。

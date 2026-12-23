@@ -13,13 +13,17 @@ tags:
   - "指标解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/mixdq_memoryefficient_fewstep_texttoimage_diffusion_models_w/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/mixdq_memoryefficient_fewstep_texttoimage_diffusion_models_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MixDQ: Memory-Efficient Few-Step Text-to-Image Diffusion Models with Metric-Decoupled Mixed-Precision Quantization
 
 **会议**: ECCV 2024  
 **arXiv**: [2405.17873](https://arxiv.org/abs/2405.17873)  
 **代码**: 有（将发布）  
 **领域**: 图像生成  
-**关键词**: 扩散模型量化, 混合精度, 文本到图像生成, BOS-aware量化, 指标解耦
+**关键词**: 扩散模型量化, 混合精度, 文本到图像生成, BOS-aware量化, 指标解耦  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/mixdq_memoryefficient_fewstep_texttoimage_diffusion_models_w/](https://papernotes.org/ECCV2024/image_generation/mixdq_memoryefficient_fewstep_texttoimage_diffusion_models_w/)  
 
 ## 一句话总结
 针对少步扩散模型（如SDXL-turbo 1-step）比多步模型更难量化的问题，提出MixDQ混合精度量化方法，包含BOS-aware文本嵌入量化、指标解耦敏感度分析和整数规划比特分配，在W4A8下仅增加0.5 FID，实现3倍模型压缩和1.5倍加速。

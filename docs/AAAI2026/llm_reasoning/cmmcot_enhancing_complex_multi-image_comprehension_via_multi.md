@@ -13,6 +13,9 @@ tags:
   - "慢思考"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_reasoning/cmmcot_enhancing_complex_multi-image_comprehension_via_multi/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/cmmcot_enhancing_complex_multi-image_comprehension_via_multi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CMMCoT: Enhancing Complex Multi-Image Comprehension via Multi-Modal Chain-of-Thought and Memory Augmentation
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/zhangguanghao523/CMMCoT](https://github.com/zhangguanghao523/CMMCoT)  
 **领域**: LLM推理  
 **关键词**: 多图理解, 多模态思维链, 测试时记忆增强, 视觉推理, 慢思考  
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/cmmcot_enhancing_complex_multi-image_comprehension_via_multi/](https://papernotes.org/AAAI2026/llm_reasoning/cmmcot_enhancing_complex_multi-image_comprehension_via_multi/)  
 
 ## 一句话总结
 提出 CMMCoT 框架，通过构建交错的多模态多步推理链（含视觉区域 token 监督）和测试时检索式记忆增强模块（RIFREM），在不增加参数的前提下提升多图场景下的慢思考推理能力，基于 Qwen2.5-VL-7B 在多图基准上平均提升 1.4 分。

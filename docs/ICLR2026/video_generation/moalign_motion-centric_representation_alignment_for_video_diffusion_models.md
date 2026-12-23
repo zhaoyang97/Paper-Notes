@@ -14,6 +14,9 @@ tags:
   - "物理合理性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/moalign_motion-centric_representation_alignment_for_video_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/moalign_motion-centric_representation_alignment_for_video_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoAlign: Motion-Centric Representation Alignment for Video Diffusion Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 视频生成 / 视频扩散模型  
 **关键词**: 文生视频, 视频扩散模型, 表征对齐, 运动解耦, 光流监督, 物理合理性  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/moalign_motion-centric_representation_alignment_for_video_diffusion_models/](https://papernotes.org/ICLR2026/video_generation/moalign_motion-centric_representation_alignment_for_video_diffusion_models/)  
 
 ## 一句话总结
 MoAlign 从冻结的视频编码器里**蒸馏出一个只编码运动、不掺外观的低维子空间**（用光流监督逼出来），再用软关系对齐把文生视频扩散模型的中层特征对齐到这个运动子空间，让模型在不加任何推理期条件/仿真的情况下生成物理上更合理的视频。

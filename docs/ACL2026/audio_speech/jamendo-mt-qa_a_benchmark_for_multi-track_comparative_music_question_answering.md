@@ -13,13 +13,17 @@ tags:
   - "LLM-as-a-Judge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/jamendo-mt-qa_a_benchmark_for_multi-track_comparative_music_question_answering/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/jamendo-mt-qa_a_benchmark_for_multi-track_comparative_music_question_answering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Jamendo-MT-QA: A Benchmark for Multi-Track Comparative Music Question Answering
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.09721](https://arxiv.org/abs/2604.09721)  
 **代码**: 无  
 **领域**: 音频与语音 / 音乐理解  
-**关键词**: 音乐问答, 多音轨比较推理, 音频语言模型, 基准数据集, LLM-as-a-Judge
+**关键词**: 音乐问答, 多音轨比较推理, 音频语言模型, 基准数据集, LLM-as-a-Judge  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/jamendo-mt-qa_a_benchmark_for_multi-track_comparative_music_question_answering/](https://papernotes.org/ACL2026/audio_speech/jamendo-mt-qa_a_benchmark_for_multi-track_comparative_music_question_answering/)  
 
 ## 一句话总结
 

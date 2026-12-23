@@ -13,13 +13,17 @@ tags:
   - "anchor-free detection"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_evaluation/few-shot_pattern_detection_via_template_matching_and_regression/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/few-shot_pattern_detection_via_template_matching_and_regression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Few-Shot Pattern Detection via Template Matching and Regression
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.17636](https://arxiv.org/abs/2508.17636)  
 **代码**: [https://cvlab.postech.ac.kr/research/TMR](https://cvlab.postech.ac.kr/research/TMR)  
 **领域**: LLM评测  
-**关键词**: few-shot detection, template matching, pattern detection, repetitive patterns, anchor-free detection
+**关键词**: few-shot detection, template matching, pattern detection, repetitive patterns, anchor-free detection  
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/few-shot_pattern_detection_via_template_matching_and_regression/](https://papernotes.org/ICCV2025/llm_evaluation/few-shot_pattern_detection_via_template_matching_and_regression/)  
 
 ## 一句话总结
 本文提出TMR方法，通过经典模板匹配结合支持条件化边界框回归，实现了对任意模式（包括非物体级模式）的小样本检测，同时引入RPINE数据集覆盖更广泛的重复模式，在多个基准上超越现有FSCD方法并展现出强大的跨数据集泛化能力。

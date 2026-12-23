@@ -15,13 +15,17 @@ tags:
   - "margin"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/the_price_of_robustness_stable_classifiers_need_overparameterization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/the_price_of_robustness_stable_classifiers_need_overparameterization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Price of Robustness: Stable Classifiers Need Overparameterization
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.02806](https://arxiv.org/abs/2603.02806)  
 **代码**: 无  
 **领域**: 学习理论 / 泛化理论  
-**关键词**: 过参数化, 鲁棒性, 稳定性, 分类器, 泛化界, margin
+**关键词**: 过参数化, 鲁棒性, 稳定性, 分类器, 泛化界, margin  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/the_price_of_robustness_stable_classifiers_need_overparameterization/](https://papernotes.org/ICLR2026/learning_theory/the_price_of_robustness_stable_classifiers_need_overparameterization/)  
 
 ## 一句话总结
 

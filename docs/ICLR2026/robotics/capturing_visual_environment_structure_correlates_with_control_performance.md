@@ -14,6 +14,9 @@ tags:
   - "世界状态建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/capturing_visual_environment_structure_correlates_with_control_performance/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/capturing_visual_environment_structure_correlates_with_control_performance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Capturing Visual Environment Structure Correlates with Control Performance
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 项目主页（论文 abstract 注明 Code and models available）  
 **领域**: 机器人 / 具身智能（视觉表征选择）  
 **关键词**: 视觉表征, 机器人操作, 状态预测, 代理指标, 仿真到现实, 世界状态建模  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/capturing_visual_environment_structure_correlates_with_control_performance/](https://papernotes.org/ICLR2026/robotics/capturing_visual_environment_structure_correlates_with_control_performance/)  
 
 ## 一句话总结
 作者提出用「从图像回归仿真器全状态（几何/物体结构/物理属性）」作为一个轻量代理任务，证明这个探测精度与下游机器人策略成功率高度相关，从而能在不跑 policy rollout 的情况下高效挑选视觉骨干网络。

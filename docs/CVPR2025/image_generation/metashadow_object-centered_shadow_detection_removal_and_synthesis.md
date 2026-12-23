@@ -13,13 +13,17 @@ tags:
   - "以物体为中心"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/metashadow_object-centered_shadow_detection_removal_and_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/metashadow_object-centered_shadow_detection_removal_and_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MetaShadow: Object-Centered Shadow Detection, Removal, and Synthesis
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.02635](https://arxiv.org/abs/2412.02635)  
 **代码**: 无  
 **领域**: 图像编辑 / 扩散模型  
-**关键词**: 阴影检测, 阴影去除, 阴影合成, GAN-扩散混合, 以物体为中心
+**关键词**: 阴影检测, 阴影去除, 阴影合成, GAN-扩散混合, 以物体为中心  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/metashadow_object-centered_shadow_detection_removal_and_synthesis/](https://papernotes.org/CVPR2025/image_generation/metashadow_object-centered_shadow_detection_removal_and_synthesis/)  
 
 ## 一句话总结
 MetaShadow 提出首个三合一框架，将基于GAN的 Shadow Analyzer（阴影检测+去除）与基于扩散模型的 Shadow Synthesizer（阴影合成）协同结合，通过 GAN 中间特征引导扩散模型进行阴影知识迁移，在三个阴影任务上均达到 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "多奖励策略优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/vision-sr1_self-rewarding_vision-language_model_via_reasoning_decomposition_and_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/vision-sr1_self-rewarding_vision-language_model_via_reasoning_decomposition_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision-SR1: Self-Rewarding Vision-Language Model via Reasoning Decomposition and Multi-Reward Policy Optimization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=C1M4ETatgM](https://openreview.net/forum?id=C1M4ETatgM)  
 **代码**: https://github.com/zli12321/Vision-SR1  
 **领域**: 多模态VLM / LLM推理 / 强化学习  
-**关键词**: 视觉幻觉, 语言捷径, 自奖励强化学习, 推理解耦, 多奖励策略优化
+**关键词**: 视觉幻觉, 语言捷径, 自奖励强化学习, 推理解耦, 多奖励策略优化  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/vision-sr1_self-rewarding_vision-language_model_via_reasoning_decomposition_and_/](https://papernotes.org/ICLR2026/vlm_reasoning/vision-sr1_self-rewarding_vision-language_model_via_reasoning_decomposition_and_/)  
 
 ## 一句话总结
 Vision-SR1 把 VLM 的推理拆成「视觉感知」和「语言推理」两段，让模型先写出一段**自洽到脱离原图也能答题**的视觉描述，再用同一个 VLM 仅凭这段描述重答来给视觉奖励，并用解耦的多奖励策略优化把两路信号分开回传——无需任何外部视觉监督或额外 GPU，就能缓解视觉幻觉、压住「不看图凭语言先验猜」的捷径行为。

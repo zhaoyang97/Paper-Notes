@@ -13,13 +13,17 @@ tags:
   - "成本分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/is_agentic_rag_worth_it_an_experimental_comparison_of_rag_approaches/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/is_agentic_rag_worth_it_an_experimental_comparison_of_rag_approaches/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is Agentic RAG Worth It? An Experimental Comparison of RAG Approaches
 
 **会议**: ACL 2026  
 **arXiv**: [2601.07711](https://arxiv.org/abs/2601.07711)  
 **代码**: 无  
 **领域**: 信息检索 / RAG  
-**关键词**: 检索增强生成, Agentic RAG, Enhanced RAG, 查询重写, 成本分析
+**关键词**: 检索增强生成, Agentic RAG, Enhanced RAG, 查询重写, 成本分析  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/is_agentic_rag_worth_it_an_experimental_comparison_of_rag_approaches/](https://papernotes.org/ACL2026/information_retrieval/is_agentic_rag_worth_it_an_experimental_comparison_of_rag_approaches/)  
 
 ## 一句话总结
 

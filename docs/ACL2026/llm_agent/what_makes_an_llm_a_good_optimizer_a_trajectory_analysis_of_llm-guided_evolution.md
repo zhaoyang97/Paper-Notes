@@ -13,13 +13,17 @@ tags:
   - "语义几何"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/what_makes_an_llm_a_good_optimizer_a_trajectory_analysis_of_llm-guided_evolution/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/what_makes_an_llm_a_good_optimizer_a_trajectory_analysis_of_llm-guided_evolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Makes an LLM a Good Optimizer? A Trajectory Analysis of LLM-Guided Evolutionary Search
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.19440](https://arxiv.org/abs/2604.19440)  
 **代码**: [https://github.io/traj_evo_search](https://github.io/traj_evo_search)  
 **领域**: LLM Agent / 优化  
-**关键词**: LLM优化器, 进化搜索, 轨迹分析, 探索-利用权衡, 语义几何
+**关键词**: LLM优化器, 进化搜索, 轨迹分析, 探索-利用权衡, 语义几何  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/what_makes_an_llm_a_good_optimizer_a_trajectory_analysis_of_llm-guided_evolution/](https://papernotes.org/ACL2026/llm_agent/what_makes_an_llm_a_good_optimizer_a_trajectory_analysis_of_llm-guided_evolution/)  
 
 ## 一句话总结
 

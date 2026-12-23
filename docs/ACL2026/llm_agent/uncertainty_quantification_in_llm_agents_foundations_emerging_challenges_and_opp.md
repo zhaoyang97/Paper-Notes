@@ -12,13 +12,17 @@ tags:
   - "交互式推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/uncertainty_quantification_in_llm_agents_foundations_emerging_challenges_and_opp/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/uncertainty_quantification_in_llm_agents_foundations_emerging_challenges_and_opp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncertainty Quantification in LLM Agents: Foundations, Emerging Challenges, and Opportunities
 
 **会议**: ACL 2026  
 **arXiv**: [2602.05073](https://arxiv.org/abs/2602.05073)  
 **代码**: [项目主页](https://agentuq.github.io/)  
 **领域**: LLM Agent / 不确定性量化  
-**关键词**: 不确定性量化, LLM Agent, 动态贝叶斯网络, 轨迹不确定性, 交互式推理
+**关键词**: 不确定性量化, LLM Agent, 动态贝叶斯网络, 轨迹不确定性, 交互式推理  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/uncertainty_quantification_in_llm_agents_foundations_emerging_challenges_and_opp/](https://papernotes.org/ACL2026/llm_agent/uncertainty_quantification_in_llm_agents_foundations_emerging_challenges_and_opp/)  
 
 ## 一句话总结
 

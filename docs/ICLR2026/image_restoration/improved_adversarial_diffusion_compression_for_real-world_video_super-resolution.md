@@ -13,6 +13,9 @@ tags:
   - "时序一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/improved_adversarial_diffusion_compression_for_real-world_video_super-resolution/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/improved_adversarial_diffusion_compression_for_real-world_video_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improved Adversarial Diffusion Compression for Real-World Video Super-Resolution
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 视频超分辨率 / 扩散模型压缩  
 **关键词**: Real-VSR, 扩散模型压缩, 对抗蒸馏, 一步扩散, 时序一致性  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/improved_adversarial_diffusion_compression_for_real-world_video_super-resolution/](https://papernotes.org/ICLR2026/image_restoration/improved_adversarial_diffusion_compression_for_real-world_video_super-resolution/)  
 
 ## 一句话总结
 把 11B 的 3D DiT 视频超分教师 DOVE 压成一个 0.57B 的「2D+1D」学生网络 AdcVSR，靠双头双判别器的对抗蒸馏把「细节丰富」和「时序一致」两个互相冲突的目标解耦优化，参数砍 95%、提速 8×，画质几乎不掉。

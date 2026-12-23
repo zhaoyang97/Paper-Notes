@@ -14,13 +14,17 @@ tags:
   - "不确定性量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/variational_deep_learning_via_implicit_regularization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/variational_deep_learning_via_implicit_regularization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Variational Deep Learning via Implicit Regularization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WsN88Ns0i6](https://openreview.net/forum?id=WsN88Ns0i6)  
 **代码**: https://github.com/inferno-ml/inferno  
 **领域**: 学习理论 / 贝叶斯深度学习  
-**关键词**: 隐式正则化, SGD 隐式偏置, 变分推断, 2-Wasserstein, 不确定性量化
+**关键词**: 隐式正则化, SGD 隐式偏置, 变分推断, 2-Wasserstein, 不确定性量化  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/variational_deep_learning_via_implicit_regularization/](https://papernotes.org/ICLR2026/learning_theory/variational_deep_learning_via_implicit_regularization/)  
 
 ## 一句话总结
 这篇论文提出 Implicit Bias VI（IBVI）：训练权重上的变分分布时**直接扔掉 ELBO 里的 KL 正则项**，只靠 SGD 自身的隐式偏置来"挑"分布；并在过参数化线性模型上严格证明，这种隐式偏置等价于以 **2-Wasserstein 距离**（而非 KL）为正则项的广义变分推断——既保留了标准神经网络的泛化能力，又免费拿到了校准良好的不确定性，且几乎不增加计算开销。

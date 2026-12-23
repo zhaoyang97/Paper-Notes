@@ -13,13 +13,17 @@ tags:
   - "空间锚定表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/sar2net_learning_spatially_anchored_representations_for_retrieval-guided_cross-s/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/sar2net_learning_spatially_anchored_representations_for_retrieval-guided_cross-s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAR2Net: Learning Spatially Anchored Representations for Retrieval-Guided Cross-Stain Alignment
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shen_SAR2Net_Learning_Spatially_Anchored_Representations_for_Retrieval-Guided_Cross-Stain_Alignment_CVPR_2026_paper.html)  
 **代码**: https://github.com/Shentl/SAR2Net  
 **领域**: 医学图像  
-**关键词**: 跨染色对齐, 全切片图像(WSI), 病理配准, 特征检索, 空间锚定表示
+**关键词**: 跨染色对齐, 全切片图像(WSI), 病理配准, 特征检索, 空间锚定表示  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/sar2net_learning_spatially_anchored_representations_for_retrieval-guided_cross-s/](https://papernotes.org/CVPR2026/medical_imaging/sar2net_learning_spatially_anchored_representations_for_retrieval-guided_cross-s/)  
 
 ## 一句话总结
 SAR2Net 把 HE↔IHC 全切片图像（WSI）的跨染色对齐从"估计形变变换"重构为"区域级特征检索"——给每个点学一套只依赖坐标、对锚点相对几何编码的"空间锚定表示"，无需任何全局粗对齐就能在严重组织形变和断裂下完成稳健的区域对应，在自建活检数据集上 mIoU 从最强基线的 0.691 提到 0.899。

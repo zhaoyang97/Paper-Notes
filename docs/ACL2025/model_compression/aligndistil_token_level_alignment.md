@@ -13,6 +13,9 @@ tags:
   - "偏好优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/model_compression/aligndistil_token_level_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/aligndistil_token_level_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AlignDistil: Token-Level Language Model Alignment as Adaptive Policy Distillation
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 模型压缩  
 **关键词**: LLM对齐, DPO, 蒸馏, Token级奖励, 偏好优化  
+**网页版**: [https://papernotes.org/ACL2025/model_compression/aligndistil_token_level_alignment/](https://papernotes.org/ACL2025/model_compression/aligndistil_token_level_alignment/)  
 
 ## 一句话总结
 AlignDistil 证明了 RLHF 目标函数与 token 级蒸馏过程的理论等价性，并据此设计了一种简单的蒸馏方法：用 DPO 模型和反向 DPO 模型的 logit 分布线性组合构造教师分布，配合 token 自适应外推机制实现 token 级奖励优化，在 AlpacaEval 2.0、MT-Bench 和 Arena-Hard 上优于现有方法且收敛更快。

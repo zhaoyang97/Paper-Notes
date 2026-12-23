@@ -13,13 +13,17 @@ tags:
   - "Grounding DINO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/llm_nlp/zeroshot_object_counting_with_good_exemplars/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_nlp/zeroshot_object_counting_with_good_exemplars/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Shot Object Counting with Good Exemplars (VA-Count)
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.04948](https://arxiv.org/abs/2407.04948)  
 **代码**: [https://github.com/HopooLinZ/VA-Count](https://github.com/HopooLinZ/VA-Count)  
 **领域**: LLM/NLP  
-**关键词**: 零样本计数, 视觉-语言预训练, 样例增强, 噪声抑制, Grounding DINO
+**关键词**: 零样本计数, 视觉-语言预训练, 样例增强, 噪声抑制, Grounding DINO  
+**网页版**: [https://papernotes.org/ECCV2024/llm_nlp/zeroshot_object_counting_with_good_exemplars/](https://papernotes.org/ECCV2024/llm_nlp/zeroshot_object_counting_with_good_exemplars/)  
 
 ## 一句话总结
 

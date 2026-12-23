@@ -13,13 +13,17 @@ tags:
   - "偏微分方程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/eddyformer_accelerated_neural_simulations_of_three-dimensional_turbulence_at_sca/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/eddyformer_accelerated_neural_simulations_of_three-dimensional_turbulence_at_sca/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EddyFormer: Accelerated Neural Simulations of Three-Dimensional Turbulence at Scale
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.24173](https://arxiv.org/abs/2510.24173)  
 **代码**: [https://github.com/ASK-Berkeley/EddyFormer](https://github.com/ASK-Berkeley/EddyFormer)  
 **领域**: 科学计算 / 流体力学  
-**关键词**: Turbulence Simulation, Spectral Element Method, Transformer, LES, Neural PDE Solver
+**关键词**: Turbulence Simulation, Spectral Element Method, Transformer, LES, Neural PDE Solver  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/eddyformer_accelerated_neural_simulations_of_three-dimensional_turbulence_at_sca/](https://papernotes.org/NeurIPS2025/physics/eddyformer_accelerated_neural_simulations_of_three-dimensional_turbulence_at_sca/)  
 
 ## 一句话总结
 提出 EddyFormer，一种基于谱元法 (SEM) 的 Transformer 架构，将流场分解为 LES（大尺度）和 SGS（小尺度）两路并行流，在 256³ 分辨率 3D 湍流上达到 DNS 级精度且加速 30 倍，并在未见的 4× 更大域上泛化良好。

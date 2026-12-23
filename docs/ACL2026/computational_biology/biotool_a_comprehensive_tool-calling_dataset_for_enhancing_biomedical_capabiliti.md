@@ -12,13 +12,17 @@ tags:
   - "小模型超越商业大模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/computational_biology/biotool_a_comprehensive_tool-calling_dataset_for_enhancing_biomedical_capabiliti/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/computational_biology/biotool_a_comprehensive_tool-calling_dataset_for_enhancing_biomedical_capabiliti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BioTool: A Comprehensive Tool-Calling Dataset for Enhancing Biomedical Capabilities of Large Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2605.05758](https://arxiv.org/abs/2605.05758)  
 **代码**: https://github.com/gxx27/BioTool  
 **领域**: 计算生物  
-**关键词**: 生物医学工具调用、NCBI/Ensembl/UniProt、指令微调、小模型超越商业大模型
+**关键词**: 生物医学工具调用、NCBI/Ensembl/UniProt、指令微调、小模型超越商业大模型  
+**网页版**: [https://papernotes.org/ACL2026/computational_biology/biotool_a_comprehensive_tool-calling_dataset_for_enhancing_biomedical_capabiliti/](https://papernotes.org/ACL2026/computational_biology/biotool_a_comprehensive_tool-calling_dataset_for_enhancing_biomedical_capabiliti/)  
 
 ## 一句话总结
 BioTool 构建了一个覆盖 NCBI / Ensembl / UniProt 三大生物医学数据库 34 个常用工具、7,040 条经人工核验的「查询–API 调用」对的指令微调数据集，用它微调 4B 量级开源 LLM 后，工具调用质量超过 GPT-5.1 / Gemini-3 Pro / Claude-4.5-Sonnet 等商业大模型 15% 以上。

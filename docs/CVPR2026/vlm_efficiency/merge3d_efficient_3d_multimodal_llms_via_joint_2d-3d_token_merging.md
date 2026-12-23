@@ -13,13 +13,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/merge3d_efficient_3d_multimodal_llms_via_joint_2d-3d_token_merging/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/merge3d_efficient_3d_multimodal_llms_via_joint_2d-3d_token_merging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Merge3D: Efficient 3D Multimodal LLMs via Joint 2D-3D Token Merging
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Pan_Merge3D_Efficient_3D_Multimodal_LLMs_via_Joint_2D-3D_Token_Merging_CVPR_2026_paper.html)  
 **代码**: https://tianbo-pan.github.io/merge3d/ （项目主页，有 code/checkpoint）  
 **领域**: 模型压缩 / 多模态VLM  
-**关键词**: 3D 多模态LLM、视觉 token 合并、几何感知压缩、双编码器、推理加速
+**关键词**: 3D 多模态LLM、视觉 token 合并、几何感知压缩、双编码器、推理加速  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/merge3d_efficient_3d_multimodal_llms_via_joint_2d-3d_token_merging/](https://papernotes.org/CVPR2026/vlm_efficiency/merge3d_efficient_3d_multimodal_llms_via_joint_2d-3d_token_merging/)  
 
 ## 一句话总结
 Merge3D 给"2D 语义 + 3D 几何"双编码器的 3D 视频 MLLM 设计了一个语义-几何联合 token 合并器（SemGeo Merger）：用 2D 注意力选语义显著的主 token、再用 2D×3D 混合相似度把上下文 token 并进空间邻域里的主 token，在砍掉至多 70% 视觉 token、提速约 3× 的同时，把 3D 定位/描述/空间推理性能几乎保住。

@@ -13,13 +13,17 @@ tags:
   - "结构化稀疏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/robust_training_of_neural_networks_at_arbitrary_precision_and_sparsity/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/robust_training_of_neural_networks_at_arbitrary_precision_and_sparsity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Training of Neural Networks at Arbitrary Precision and Sparsity
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=e6nZrzSccj](https://openreview.net/forum?id=e6nZrzSccj)  
 **代码**: 未提供（论文给出 PyTorch/JAX 伪代码片段）  
 **领域**: 模型压缩  
-**关键词**: 量化感知训练, STE, 反量化, 岭回归, 结构化稀疏
+**关键词**: 量化感知训练, STE, 反量化, 岭回归, 结构化稀疏  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/robust_training_of_neural_networks_at_arbitrary_precision_and_sparsity/](https://papernotes.org/ICLR2026/model_compression/robust_training_of_neural_networks_at_arbitrary_precision_and_sparsity/)  
 
 ## 一句话总结
 这篇论文指出超低比特量化训练不稳定的根因不是"量化不可导"，而是 STE 的反向传播看不见量化误差；作者把量化重写成加性噪声，并用一个从岭回归推出的去噪反量化变换 $g$ 把误差显式接回梯度通路，从而在标准训练配方下稳定训练出 A1W1 乃至亚 1-bit 网络。

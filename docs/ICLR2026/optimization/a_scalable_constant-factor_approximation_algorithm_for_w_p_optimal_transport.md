@@ -13,13 +13,17 @@ tags:
   - "双色最近对"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/a_scalable_constant-factor_approximation_algorithm_for_w_p_optimal_transport/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/a_scalable_constant-factor_approximation_algorithm_for_w_p_optimal_transport/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Scalable Constant-Factor Approximation Algorithm for $W_p$ Optimal Transport
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=RPQKJxrEPs](https://openreview.net/forum?id=RPQKJxrEPs)  
 **代码**: https://anonymous.4open.science/r/anon_matching-2B3B/ （匿名仓库，proof-of-concept Python 实现）  
 **领域**: optimization  
-**关键词**: 最优传输, 近似算法, $W_p$ 距离, 有向 spanner, 双色最近对
+**关键词**: 最优传输, 近似算法, $W_p$ 距离, 有向 spanner, 双色最近对  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/a_scalable_constant-factor_approximation_algorithm_for_w_p_optimal_transport/](https://papernotes.org/ICLR2026/optimization/a_scalable_constant-factor_approximation_algorithm_for_w_p_optimal_transport/)  
 
 ## 一句话总结
 本文给出第一个对**所有** $p\in[1,\infty]$（含 $p=\infty$）都成立的、真正平方时间的常数因子近似算法：在任意度量空间上，用 $O(n^2+(n^{3/2}\varepsilon^{-1}\log n\log\Delta)^{1+o(1)}\log U)$ 时间算出一个 $(4+\varepsilon)$-近似的 $W_p$ 最优传输方案，把此前 $O(\log n)$ 的近似比一举压成常数。

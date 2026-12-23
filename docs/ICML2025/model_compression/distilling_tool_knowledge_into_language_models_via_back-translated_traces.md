@@ -13,13 +13,17 @@ tags:
   - "数学推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/distilling_tool_knowledge_into_language_models_via_back-translated_traces/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/distilling_tool_knowledge_into_language_models_via_back-translated_traces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distilling Tool Knowledge into Language Models via Back-Translated Traces
 
 **会议**: ICML 2025 (Workshop: Multi-Agent Systems in the Era of Foundation Models)  
 **arXiv**: [2506.19171](https://arxiv.org/abs/2506.19171)  
 **代码**: 无公开代码  
 **领域**: 知识蒸馏 / 数学推理 / LLM  
-**关键词**: 工具集成推理, 知识蒸馏, 回译, 多智能体, 数学推理
+**关键词**: 工具集成推理, 知识蒸馏, 回译, 多智能体, 数学推理  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/distilling_tool_knowledge_into_language_models_via_back-translated_traces/](https://papernotes.org/ICML2025/model_compression/distilling_tool_knowledge_into_language_models_via_back-translated_traces/)  
 
 ## 一句话总结
 本文提出一个多智能体回译流水线，先用 Solver Agent 调用工具（代码解释器）解数学题生成 TIR trace，再用 Translator Agent + Rephrase Agent 将工具调用轨迹转化为纯自然语言推理链，最终用这些合成数据微调小模型，使其在无需工具访问的情况下内化工具知识和结构化推理能力。

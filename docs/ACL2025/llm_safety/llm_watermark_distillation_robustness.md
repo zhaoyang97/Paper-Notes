@@ -13,6 +13,9 @@ tags:
   - "对抗攻击"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_safety/llm_watermark_distillation_robustness/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/llm_watermark_distillation_robustness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can LLM Watermarks Robustly Prevent Unauthorized Knowledge Distillation?
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: AI安全  
 **关键词**: LLM水印, 知识蒸馏, 水印放射性, 水印去除, 对抗攻击  
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/llm_watermark_distillation_robustness/](https://papernotes.org/ACL2025/llm_safety/llm_watermark_distillation_robustness/)  
 
 ## 一句话总结
 本文首次系统研究 LLM 水印在防止未授权知识蒸馏中的鲁棒性，提出三种水印去除攻击（无目标/有目标释义 + 推理时水印中和），发现有目标释义和水印中和可以彻底去除继承的水印，其中水印中和在保持知识迁移效率的同时实现零额外训练开销的水印去除。

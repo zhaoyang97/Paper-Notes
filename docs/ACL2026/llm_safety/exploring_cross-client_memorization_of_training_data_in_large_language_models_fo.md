@@ -13,13 +13,17 @@ tags:
   - "PAN2014"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/exploring_cross-client_memorization_of_training_data_in_large_language_models_fo/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/exploring_cross-client_memorization_of_training_data_in_large_language_models_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Cross-Client Memorization of Training Data in Large Language Models for Federated Learning
 
 **会议**: ACL 2026  
 **arXiv**: [2510.08750](https://arxiv.org/abs/2510.08750)  
 **代码**: https://github.com/tinnakitudsa/FL_memorization_framework.git  
 **领域**: LLM 安全 / 联邦学习 / 隐私  
-**关键词**: 联邦学习, 训练数据记忆, 隐私泄露, 跨客户端泄漏, PAN2014
+**关键词**: 联邦学习, 训练数据记忆, 隐私泄露, 跨客户端泄漏, PAN2014  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/exploring_cross-client_memorization_of_training_data_in_large_language_models_fo/](https://papernotes.org/ACL2026/llm_safety/exploring_cross-client_memorization_of_training_data_in_large_language_models_fo/)  
 
 ## 一句话总结
 作者把集中式 LLM 上的 fine-grained 跨样本记忆度量（Zeng 2024 + PAN2014 抄袭检测器）扩展到联邦学习场景，提出一对 client-pair 度量 $\text{MR}_{j \to k}$ 并由此推导 intra-client / inter-client 记忆比率，发现 FL **并不能**有效防止训练数据记忆——intra-client 记忆比 inter-client 高、但 FL vs CL 总记忆比并无明显下降，且记忆量受 prefix 长度、解码策略、FL 算法（FedProx > FedAvg）显著影响。

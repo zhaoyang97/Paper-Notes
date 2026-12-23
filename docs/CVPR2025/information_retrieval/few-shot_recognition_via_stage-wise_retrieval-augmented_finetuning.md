@@ -13,13 +13,17 @@ tags:
   - "数据不平衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/information_retrieval/few-shot_recognition_via_stage-wise_retrieval-augmented_finetuning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/information_retrieval/few-shot_recognition_via_stage-wise_retrieval-augmented_finetuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Few-Shot Recognition via Stage-Wise Retrieval-Augmented Finetuning
 
 **会议**: CVPR 2025  
 **arXiv**: [2406.11148](https://arxiv.org/abs/2406.11148)  
 **代码**: [https://tian1327.github.io/SWAT](https://tian1327.github.io/SWAT)  
 **领域**: 信息检索  
-**关键词**: 少样本学习、检索增强学习、视觉-语言模型、阶段式微调、数据不平衡
+**关键词**: 少样本学习、检索增强学习、视觉-语言模型、阶段式微调、数据不平衡  
+**网页版**: [https://papernotes.org/CVPR2025/information_retrieval/few-shot_recognition_via_stage-wise_retrieval-augmented_finetuning/](https://papernotes.org/CVPR2025/information_retrieval/few-shot_recognition_via_stage-wise_retrieval-augmented_finetuning/)  
 
 ## 一句话总结
 

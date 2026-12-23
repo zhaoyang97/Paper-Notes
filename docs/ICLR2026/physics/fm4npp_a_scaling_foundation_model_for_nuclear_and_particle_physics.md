@@ -14,6 +14,9 @@ tags:
   - "Track Finding"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/fm4npp_a_scaling_foundation_model_for_nuclear_and_particle_physics/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/fm4npp_a_scaling_foundation_model_for_nuclear_and_particle_physics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FM4NPP: A Scaling Foundation Model for Nuclear and Particle Physics
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: AI for Science / 粒子物理探测器数据 / 基础模型  
 **关键词**: Foundation Model, Self-supervised Learning, Particle Physics, Mamba/SSM, Neural Scaling Law, Track Finding  
+**网页版**: [https://papernotes.org/ICLR2026/physics/fm4npp_a_scaling_foundation_model_for_nuclear_and_particle_physics/](https://papernotes.org/ICLR2026/physics/fm4npp_a_scaling_foundation_model_for_nuclear_and_particle_physics/)  
 
 ## 一句话总结
 把"大模型自监督预训练 + 冻结权重 + 轻量 adapter"的范式第一次成功搬到稀疏、3D 点云式的对撞机探测器数据上：用 Mamba 在 1000 万次碰撞事件上自监督预训练出最大 1.88 亿参数的基础模型 FM4NPP，冻结后接小适配器就能在径迹寻找、粒子识别、噪声标注三个下游任务上全面超越专用模型，并展现出清晰的神经缩放规律。

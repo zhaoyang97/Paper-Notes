@@ -13,13 +13,17 @@ tags:
   - "缺失模态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/dcer_dual-stage_compression_and_energy-based_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/dcer_dual-stage_compression_and_energy-based_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DCER: Robust Multimodal Fusion via Dual-Stage Compression and Energy-Based Reconstruction
 
 **会议**: ICML 2026  
 **arXiv**: [2602.04904](https://arxiv.org/abs/2602.04904)  
 **代码**: 即将在 GitHub 开源（论文承诺）  
 **领域**: 多模态融合 / 多模态情感分析  
-**关键词**: 双阶段压缩, 频域变换, bottleneck token, 能量模型, 缺失模态
+**关键词**: 双阶段压缩, 频域变换, bottleneck token, 能量模型, 缺失模态  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/dcer_dual-stage_compression_and_energy-based_reconstruction/](https://papernotes.org/ICML2026/multimodal_vlm/dcer_dual-stage_compression_and_energy-based_reconstruction/)  
 
 ## 一句话总结
 DCER 把"模态内频域压缩 + 跨模态 bottleneck token"作为统一的鲁棒融合管道，并用一个学习的能量函数对缺失模态做梯度下降式重建，同时把最终能量值当作内蕴的不确定度，在 MOSI/MOSEI/SIMS 上同时刷新 SOTA。

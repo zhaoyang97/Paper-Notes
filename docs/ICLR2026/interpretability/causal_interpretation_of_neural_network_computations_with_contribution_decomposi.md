@@ -13,13 +13,17 @@ tags:
   - "retinal modeling"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/causal_interpretation_of_neural_network_computations_with_contribution_decomposi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/causal_interpretation_of_neural_network_computations_with_contribution_decomposi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal Interpretation of Neural Network Computations with Contribution Decomposition
 
 **会议**: ICLR2026  
 **arXiv**: [2603.06557](https://arxiv.org/abs/2603.06557)  
 **代码**: [https://github.com/baccuslab/CODEC_ICLR_2026](https://github.com/baccuslab/CODEC_ICLR_2026)  
 **领域**: 可解释性  
-**关键词**: neural network interpretability, contribution decomposition, sparse autoencoder, causal analysis, retinal modeling
+**关键词**: neural network interpretability, contribution decomposition, sparse autoencoder, causal analysis, retinal modeling  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/causal_interpretation_of_neural_network_computations_with_contribution_decomposi/](https://papernotes.org/ICLR2026/interpretability/causal_interpretation_of_neural_network_computations_with_contribution_decomposi/)  
 
 ## 一句话总结
 提出 CODEC（Contribution Decomposition），用 Integrated Gradients 计算隐藏层神经元对输出的贡献（而非仅分析激活），再用 Sparse Autoencoder 将贡献分解为稀疏模式（modes），实现比激活分析更强的因果可解释性和网络控制能力，并成功应用于 ResNet-50 和视网膜生物神经网络模型。

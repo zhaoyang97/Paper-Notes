@@ -12,13 +12,17 @@ tags:
   - "无超参"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/plug-and-play_incomplete_multi-view_clustering_via_janus-faced_affinity_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/plug-and-play_incomplete_multi-view_clustering_via_janus-faced_affinity_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Plug-and-Play Incomplete Multi-View Clustering via Janus-Faced Affinity Learning with Topology Harmonization
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_Plug-and-Play_Incomplete_Multi-View_Clustering_via_Janus-Faced_Affinity_Learning_with_Topology_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 不完整多视图聚类  
-**关键词**: 不完整多视图聚类, 锚点图, 双面亲和学习, 拓扑校准, 无超参
+**关键词**: 不完整多视图聚类, 锚点图, 双面亲和学习, 拓扑校准, 无超参  
+**网页版**: [https://papernotes.org/CVPR2026/others/plug-and-play_incomplete_multi-view_clustering_via_janus-faced_affinity_learning/](https://papernotes.org/CVPR2026/others/plug-and-play_incomplete_multi-view_clustering_via_janus-faced_affinity_learning/)  
 
 ## 一句话总结
 PJFTH 提出一个**无任何正则超参**的即插即用不完整多视图聚类框架：用「双面（Janus-faced）亲和学习」把每个视图的私有杂质显式剥离出来再融合共识图，用「拓扑校准」把跨视图错乱的锚点顺序对齐，整套目标六步交替优化、复杂度对样本数 $n$ 线性，在 6 个含缺失率数据集上达到有竞争力的聚类效果。

@@ -13,13 +13,17 @@ tags:
   - "自底向上"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/human_understanding/divide_and_fuse_body_part_mesh_recovery_from_partially_visible_human_images/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/divide_and_fuse_body_part_mesh_recovery_from_partially_visible_human_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Divide and Fuse: Body Part Mesh Recovery from Partially Visible Human Images
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.09694](https://arxiv.org/abs/2407.09694)  
 **代码**: 无  
 **领域**: 人体理解  
-**关键词**: 人体网格重建, 部分可见, 遮挡, 参数化模型, 自底向上
+**关键词**: 人体网格重建, 部分可见, 遮挡, 参数化模型, 自底向上  
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/divide_and_fuse_body_part_mesh_recovery_from_partially_visible_human_images/](https://papernotes.org/ECCV2024/human_understanding/divide_and_fuse_body_part_mesh_recovery_from_partially_visible_human_images/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "分布式评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/scalebox_enabling_high-fidelity_and_scalable_code_verification_for_large_languag/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/scalebox_enabling_high-fidelity_and_scalable_code_verification_for_large_languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ScaleBox: Enabling High-Fidelity and Scalable Code Verification for Large Language Models
 
 **会议**: ACL2026  
 **arXiv**: [2604.27467](https://arxiv.org/abs/2604.27467)  
 **代码**: https://github.com/icip-cas/ScaleBox  
 **领域**: LLM 评测 / 代码验证 / RLVR 基础设施  
-**关键词**: 代码沙箱、special judge、RLVR、奖励噪声、分布式评测
+**关键词**: 代码沙箱、special judge、RLVR、奖励噪声、分布式评测  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/scalebox_enabling_high-fidelity_and_scalable_code_verification_for_large_languag/](https://papernotes.org/ACL2026/llm_evaluation/scalebox_enabling_high-fidelity_and_scalable_code_verification_for_large_languag/)  
 
 ## 一句话总结
 ScaleBox 通过自动 special judge 合成、统一验证流程和分布式细粒度并行，提高 LLM 代码训练与评测中的验证精度和吞吐，并在 LiveCodeBench RLVR 实验中带来更稳定的 Pass@1 提升。

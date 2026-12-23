@@ -13,13 +13,17 @@ tags:
   - "跨模态融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/dvla-rl_dual-level_vision-language_alignment_with_reinforcement_learning_gating_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/dvla-rl_dual-level_vision-language_alignment_with_reinforcement_learning_gating_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DVLA-RL: Dual-Level Vision-Language Alignment with Reinforcement Learning Gating for Few-Shot Learning
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.00795](https://arxiv.org/abs/2602.00795)  
 **代码**: 无  
 **领域**: 强化学习  
-**关键词**: 少样本学习, 视觉-语言对齐, 强化学习门控, 双层语义, 跨模态融合
+**关键词**: 少样本学习, 视觉-语言对齐, 强化学习门控, 双层语义, 跨模态融合  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/dvla-rl_dual-level_vision-language_alignment_with_reinforcement_learning_gating_/](https://papernotes.org/ICLR2026/reinforcement_learning/dvla-rl_dual-level_vision-language_alignment_with_reinforcement_learning_gating_/)  
 
 ## 一句话总结
 

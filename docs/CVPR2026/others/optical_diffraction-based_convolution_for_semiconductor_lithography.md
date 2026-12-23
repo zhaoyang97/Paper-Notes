@@ -12,13 +12,17 @@ tags:
   - "相位调制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/optical_diffraction-based_convolution_for_semiconductor_lithography/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/optical_diffraction-based_convolution_for_semiconductor_lithography/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optical Diffraction-based Convolution for Semiconductor Lithography
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Son_Optical_Diffraction-based_Convolution_for_Semiconductor_Lithography_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 光学计算 / 计算光刻 / 物理先验网络  
-**关键词**: 半导体光刻, 掩模优化, 光学衍射, 复数卷积, 相位调制
+**关键词**: 半导体光刻, 掩模优化, 光学衍射, 复数卷积, 相位调制  
+**网页版**: [https://papernotes.org/CVPR2026/others/optical_diffraction-based_convolution_for_semiconductor_lithography/](https://papernotes.org/CVPR2026/others/optical_diffraction-based_convolution_for_semiconductor_lithography/)  
 
 ## 一句话总结
 OptiCo 把瑞利-索末菲衍射积分推导成一次"复数卷积"，构造出编码光波相位变化的**光学相位（OP）核**直接嵌进 CNN，让网络在做光刻掩模优化时显式遵守衍射物理，在 LithoBench 的 OOD 子集上把 EPE 从同行的几十量级压到接近 0。

@@ -13,13 +13,17 @@ tags:
   - "多概念生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/divide-and-denoise_a_game-theoretic_method_for_fairly_composing_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/divide-and-denoise_a_game-theoretic_method_for_fairly_composing_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Divide-and-Denoise: A Game-Theoretic Method for Fairly Composing Diffusion Models
 
 **会议**: ICML 2026  
 **arXiv**: [2606.14756](https://arxiv.org/abs/2606.14756)  
 **代码**: 未公开  
 **领域**: 扩散模型 / 图像生成 / 模型组合  
-**关键词**: 扩散模型组合, 公平分工博弈, 推理时引导, 跨注意力效用, 多概念生成
+**关键词**: 扩散模型组合, 公平分工博弈, 推理时引导, 跨注意力效用, 多概念生成  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/divide-and-denoise_a_game-theoretic_method_for_fairly_composing_diffusion_models/](https://papernotes.org/ICML2026/image_generation/divide-and-denoise_a_game-theoretic_method_for_fairly_composing_diffusion_models/)  
 
 ## 一句话总结
 把"多个预训练扩散模型协同采样"建模成一个**公平分工博弈**：每一步先用博弈给每个模型分配它该负责的图像区域（allocation），再让复合去噪只在各自分到的区域听各自模型的，从而在不训练、不共享权重的前提下让"单狗模型 + 单猫模型"等组合生成出一张既有狗又有猫、互不抢镜的图，GenEval %images 从 MultiDiffusion 的 58% 提到 88.5%。

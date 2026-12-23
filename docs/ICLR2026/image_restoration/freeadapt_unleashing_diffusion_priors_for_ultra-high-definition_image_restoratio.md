@@ -13,6 +13,9 @@ tags:
   - "VAE 微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/freeadapt_unleashing_diffusion_priors_for_ultra-high-definition_image_restoratio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/freeadapt_unleashing_diffusion_priors_for_ultra-high-definition_image_restoratio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreeAdapt: Unleashing Diffusion Priors for Ultra-High-Definition Image Restoration
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 图像恢复 / 扩散模型先验 / 超高清图像处理  
 **关键词**: UHD 图像恢复, 潜在扩散模型, 免训练引导, 频域引导, VAE 微调  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/freeadapt_unleashing_diffusion_priors_for_ultra-high-definition_image_restoratio/](https://papernotes.org/ICLR2026/image_restoration/freeadapt_unleashing_diffusion_priors_for_ultra-high-definition_image_restoratio/)  
 
 ## 一句话总结
 提出免训练的"频率-特征协同引导"(FFSG)机制，在 patch 推理的每一步去噪中用低分辨率参考图的相位谱与全局注意力约束局部生成，再配一个可选的 VAE 解码器微调模块，从而即插即用地把预训练 LDM 适配到超高清(4K/8K)图像恢复，平均带来 2 dB 以上 PSNR 提升且不动 U-Net。

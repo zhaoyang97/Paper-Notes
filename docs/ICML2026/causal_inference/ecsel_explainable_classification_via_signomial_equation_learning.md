@@ -13,6 +13,9 @@ tags:
   - "闭式归因"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/causal_inference/ecsel_explainable_classification_via_signomial_equation_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/causal_inference/ecsel_explainable_classification_via_signomial_equation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ECSEL: Explainable Classification via Signomial Equation Learning
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/AdiaLumadjeng/ecsel (有)  
 **领域**: 可解释机器学习 / 符号回归 / 内在可解释分类器  
 **关键词**: signomial函数、符号回归、可解释分类、L1稀疏正则、闭式归因  
+**网页版**: [https://papernotes.org/ICML2026/causal_inference/ecsel_explainable_classification_via_signomial_equation_learning/](https://papernotes.org/ICML2026/causal_inference/ecsel_explainable_classification_via_signomial_equation_learning/)  
 
 ## 一句话总结
 ECSEL 把"每个类别一个 signomial（带实数指数的幂律和）函数 + softmax"作为分类器，配合 L1 稀疏正则与多阶段优化，既能在 AI Feynman 等符号回归 benchmark 上以远低于 SOTA 的算力恢复 95.86% 的目标方程，又能在 11 个分类数据集上与 XGBoost/MLP 打平，同时所有特征归因都由模型参数闭式给出。

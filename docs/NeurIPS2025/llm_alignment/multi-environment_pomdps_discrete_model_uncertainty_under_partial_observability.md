@@ -15,13 +15,17 @@ tags:
   - "linear programming"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_alignment/multi-environment_pomdps_discrete_model_uncertainty_under_partial_observability/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/multi-environment_pomdps_discrete_model_uncertainty_under_partial_observability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Environment POMDPs: Discrete Model Uncertainty Under Partial Observability
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.23744](https://arxiv.org/abs/2510.23744)  
 **代码**: GitHub（https://github.com/ ，见论文引用 [6]）  
 **领域**: LLM对齐  
-**关键词**: POMDP, robust planning, model uncertainty, multi-environment, adversarial belief, value iteration, linear programming
+**关键词**: POMDP, robust planning, model uncertainty, multi-environment, adversarial belief, value iteration, linear programming  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/multi-environment_pomdps_discrete_model_uncertainty_under_partial_observability/](https://papernotes.org/NeurIPS2025/llm_alignment/multi-environment_pomdps_discrete_model_uncertainty_under_partial_observability/)  
 
 ## 一句话总结
 

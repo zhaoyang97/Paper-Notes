@@ -13,6 +13,9 @@ tags:
   - "任务泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/video_understanding/adapt2reward_adapting_videolanguage_models_to_generalizable/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/adapt2reward_adapting_videolanguage_models_to_generalizable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adapt2Reward: Adapting Video-Language Models to Generalizable Robotic Rewards via Failure Prompts
 
 **会议**: ECCV 2024  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 视频理解  
 **关键词**: 视频语言模型, 机器人奖励函数, 失败提示学习, 跨域对比学习, 任务泛化  
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/adapt2reward_adapting_videolanguage_models_to_generalizable/](https://papernotes.org/ECCV2024/video_understanding/adapt2reward_adapting_videolanguage_models_to_generalizable/)  
 
 ## 一句话总结
 提出 Adapt2Reward，通过可学习的失败提示（failure prompts）将预训练视频语言模型适配为可泛化的语言条件奖励函数，仅需少量单一环境的机器人数据即可泛化到新环境和新任务，在 MetaWorld 上比前方法高出约 28%。

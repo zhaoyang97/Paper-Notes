@@ -13,6 +13,9 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/contrastive_cross-bag_augmentation_for_multiple_instance_learning-based_whole_sl/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/contrastive_cross-bag_augmentation_for_multiple_instance_learning-based_whole_sl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contrastive Cross-Bag Augmentation for Multiple Instance Learning-based Whole Slide Image Classification
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/weiaicunzai/mixup （论文标注，⚠️ 仓库名与方法名不符，以原文为准）  
 **领域**: 医学图像  
 **关键词**: 全切片图像分类, 多示例学习, 伪袋增强, 跨袋采样, 对比学习  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/contrastive_cross-bag_augmentation_for_multiple_instance_learning-based_whole_sl/](https://papernotes.org/CVPR2026/medical_imaging/contrastive_cross-bag_augmentation_for_multiple_instance_learning-based_whole_sl/)  
 
 ## 一句话总结
 针对 WSI 弱监督分类中伪袋增强"只在一两个袋内采样、多样性受限"的问题，C2Aug 从全数据集所有同类袋里跨袋采样实例并入原袋来造伪袋（增-并而非减-并），再用袋级 + 组级对比学习缓解由此带来的"小肿瘤区样本变少"副作用，在 CAMELYON-16/TCGA-LUNG/TCGA-BRCA 三套数据上 AUC 全面超越现有增强方法。

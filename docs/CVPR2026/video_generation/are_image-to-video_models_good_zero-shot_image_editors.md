@@ -13,13 +13,17 @@ tags:
   - "思维链提示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/are_image-to-video_models_good_zero-shot_image_editors/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/are_image-to-video_models_good_zero-shot_image_editors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are Image-to-Video Models Good Zero-Shot Image Editors?
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Are_Image-to-Video_Models_Good_Zero-Shot_Image_Editors_CVPR_2026_paper.html)  
 **代码**: 未在论文中给出  
 **领域**: 视频生成 / 图像编辑 / 扩散模型  
-**关键词**: 图像编辑, 图生视频扩散, 免训练, 时序先验, 思维链提示
+**关键词**: 图像编辑, 图生视频扩散, 免训练, 时序先验, 思维链提示  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/are_image-to-video_models_good_zero-shot_image_editors/](https://papernotes.org/CVPR2026/video_generation/are_image-to-video_models_good_zero-shot_image_editors/)  
 
 ## 一句话总结
 本文提出 IF-Edit，一个**免训练**框架，把预训练的图生视频（I2V）扩散模型直接当成零样本图像编辑器：用思维链提示把静态编辑指令改写成"随时间演化"的描述，用时序潜变量丢弃（TLD）砍掉冗余帧加速去噪，再用自一致后精修（SCPR）挑最清晰帧并用模型自身重生成一段"静止视频"提清晰度，在非刚性形变与推理类编辑上表现强劲。

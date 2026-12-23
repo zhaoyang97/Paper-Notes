@@ -13,13 +13,17 @@ tags:
   - "比例搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/decouple_searching_from_training_scaling_data_mixing_via_model_merging_for_large/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/decouple_searching_from_training_scaling_data_mixing_via_model_merging_for_large/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decouple Searching from Training: Scaling Data Mixing via Model Merging for Large Language Model Pre-training
 
 **会议**: ICML 2026  
 **arXiv**: [2602.00747](https://arxiv.org/abs/2602.00747)  
 **代码**: https://github.com/Lucius-lsr/DeMix  
 **领域**: 模型压缩 / LLM 预训练 / 模型合并  
-**关键词**: 数据混合, 模型合并, 预训练, 代理模型, 比例搜索
+**关键词**: 数据混合, 模型合并, 预训练, 代理模型, 比例搜索  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/decouple_searching_from_training_scaling_data_mixing_via_model_merging_for_large/](https://papernotes.org/ICML2026/model_compression/decouple_searching_from_training_scaling_data_mixing_via_model_merging_for_large/)  
 
 ## 一句话总结
 为了在 LLM 预训练里找最优数据混合比例又不被代理实验拖垮，本文提出 DeMix——只训一次 $N$ 个 component 模型（每个对应一个候选子集），随后任意候选比例 $\{\alpha_i\}$ 都通过加权合并 $\sum_i \alpha_i \Theta_i$ 当作"训练自由"代理，并用 LightGBM 在 simplex 上做迭代回归选最优配方，最终用比 RegMix/CLIMB 少约 $6\times$ 的算力得到更好的下游分数，并附带开源 22T tokens 的 DeMix Corpora。

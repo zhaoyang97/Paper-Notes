@@ -13,6 +13,9 @@ tags:
   - "跨模态推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/bindweave_subject-consistent_video_generation_via_cross-modal_integration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/bindweave_subject-consistent_video_generation_via_cross-modal_integration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BindWeave: Subject-Consistent Video Generation via Cross-Modal Integration
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://lzy-dot.github.io/BindWeave/](https://lzy-dot.github.io/BindWeave/) (项目页)  
 **领域**: 视频生成 / 主体一致性  
 **关键词**: Subject-to-Video, MLLM条件注入, DiT, 多参考图像, 跨模态推理  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/bindweave_subject-consistent_video_generation_via_cross-modal_integration/](https://papernotes.org/ICLR2026/video_generation/bindweave_subject-consistent_video_generation_via_cross-modal_integration/)  
 
 ## 一句话总结
 BindWeave 用多模态大语言模型（MLLM）替代传统的浅层融合机制来解析多主体复杂文本指令，生成主体感知的隐状态作为 DiT 的条件信号，结合 CLIP 语义特征和 VAE 细粒度外观特征，实现高保真、主体一致的视频生成。

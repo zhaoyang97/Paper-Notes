@@ -13,6 +13,9 @@ tags:
   - "视觉中心基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/videoreasonbench_can_mllms_perform_vision-centric_complex_video_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/videoreasonbench_can_mllms_perform_vision-centric_complex_video_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoReasonBench: Can MLLMs Perform Vision-Centric Complex Video Reasoning?
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://llyx97.github.io/video_reason_bench/  
 **领域**: 多模态VLM推理 / 视频理解评测  
 **关键词**: 视频推理, MLLM评测, 长链式思考, 细粒度时序感知, 视觉中心基准  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/videoreasonbench_can_mllms_perform_vision-centric_complex_video_reasoning/](https://papernotes.org/ICLR2026/vlm_reasoning/videoreasonbench_can_mllms_perform_vision-centric_complex_video_reasoning/)  
 
 ## 一句话总结
 VideoReasonBench 构造了一个以“可见操作 + 部分可见隐状态”为核心的视频复杂推理基准，证明当前多数 MLLM 在细粒度视频感知和多步状态推理上仍然很弱，而更长的 test-time thinking 对这类任务确实有明显帮助。

@@ -14,6 +14,9 @@ tags:
   - "信息流失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/response_wide_shut_surprising_observations_in_basic_vision_language_model_capabi/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/response_wide_shut_surprising_observations_in_basic_vision_language_model_capabi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Response Wide Shut: Surprising Observations in Basic Vision Language Model Capabilities
 
 **会议**: ACL 2025  
@@ -22,6 +25,7 @@ tags:
 **代码**: 未公开  
 **领域**: 多模态VLM  
 **关键词**: 视觉语言模型, VLM分析, 线性探针, 中间特征空间, 视觉编码器, 信息流失  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/response_wide_shut_surprising_observations_in_basic_vision_language_model_capabi/](https://papernotes.org/ACL2025/multimodal_vlm/response_wide_shut_surprising_observations_in_basic_vision_language_model_capabi/)  
 
 ## 一句话总结
 

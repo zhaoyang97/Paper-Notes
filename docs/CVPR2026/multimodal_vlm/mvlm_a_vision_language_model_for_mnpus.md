@@ -13,13 +13,17 @@ tags:
   - "硬件感知量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/mvlm_a_vision_language_model_for_mnpus/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/mvlm_a_vision_language_model_for_mnpus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # µVLM: A Vision Language Model for µNPUs
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_mVLM_A_Vision_Language_Model_for_mNPUs_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 多模态VLM  
-**关键词**: µNPU, 端侧图像描述, 轻量 VLM, 状态空间模型, 硬件感知量化
+**关键词**: µNPU, 端侧图像描述, 轻量 VLM, 状态空间模型, 硬件感知量化  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/mvlm_a_vision_language_model_for_mnpus/](https://papernotes.org/CVPR2026/multimodal_vlm/mvlm_a_vision_language_model_for_mnpus/)  
 
 > ⚠️ 论文原标题用希腊字母 µ（micro，微），即 **µVLM / µNPU**；stub 与 CVF 链接里写成 ASCII 的 "mVLM / mNPU" 是同一个东西，本笔记统一用 µ。
 

@@ -13,13 +13,17 @@ tags:
   - "代码生成基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/code_intelligence/rexbench_can_coding_agents_autonomously_implement_ai_research_extensions/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/rexbench_can_coding_agents_autonomously_implement_ai_research_extensions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RExBench: Can coding agents autonomously implement AI research extensions?
 
 **会议**: ACL2026  
 **arXiv**: [2506.22598](https://arxiv.org/abs/2506.22598)  
 **代码**: https://rexbench.com/  
 **领域**: 代码智能  
-**关键词**: Coding Agent、AI Research Agent、研究扩展、自动评测、代码生成基准
+**关键词**: Coding Agent、AI Research Agent、研究扩展、自动评测、代码生成基准  
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/rexbench_can_coding_agents_autonomously_implement_ai_research_extensions/](https://papernotes.org/ACL2026/code_intelligence/rexbench_can_coding_agents_autonomously_implement_ai_research_extensions/)  
 
 ## 一句话总结
 RExBench 把 coding agent 放进真实 AI 论文代码库中，让它们实现专家设计的研究扩展并用受控执行结果评分，发现当前最强 agent 也只有约三分之一成功率，距离自主完成科研扩展仍有明显差距。

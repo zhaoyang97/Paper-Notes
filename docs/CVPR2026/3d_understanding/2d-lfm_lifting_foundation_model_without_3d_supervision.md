@@ -13,13 +13,17 @@ tags:
   - "无3D监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/2d-lfm_lifting_foundation_model_without_3d_supervision/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/2d-lfm_lifting_foundation_model_without_3d_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 2D-LFM: Lifting Foundation Model without 3D Supervision
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dabhi_2D-LFM_Lifting_Foundation_Model_without_3D_Supervision_CVPR_2026_paper.html)  
 **代码**: [2dlfm.github.io](https://2dlfm.github.io)  
 **领域**: 3D表示与场景理解  
-**关键词**: 2D-to-3D lifting, 非刚体结构恢复, 位置编码, 基础模型, 无3D监督
+**关键词**: 2D-to-3D lifting, 非刚体结构恢复, 位置编码, 基础模型, 无3D监督  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/2d-lfm_lifting_foundation_model_without_3d_supervision/](https://papernotes.org/CVPR2026/3d_understanding/2d-lfm_lifting_foundation_model_without_3d_supervision/)  
 
 ## 一句话总结
 只用 2D 关键点（不碰任何 3D 真值），通过在 Transformer **每一层**都注入「对应关系位置编码」，训出第一个跨类别的 2D→3D 提升基础模型，在物体级几何上反而超过 VGGT 等依赖 RGB 深度的大模型（Pascal3D+ 8.1mm vs VGGT 89.4mm）。

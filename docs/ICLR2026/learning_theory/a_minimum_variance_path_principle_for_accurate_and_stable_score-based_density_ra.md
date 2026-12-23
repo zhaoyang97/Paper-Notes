@@ -14,13 +14,17 @@ tags:
   - "Kumaraswamy 混合模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/a_minimum_variance_path_principle_for_accurate_and_stable_score-based_density_ra/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/a_minimum_variance_path_principle_for_accurate_and_stable_score-based_density_ra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Minimum Variance Path Principle for Accurate and Stable Score-Based Density Ratio Estimation
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=vf16PZJWD1](https://openreview.net/forum?id=vf16PZJWD1)  
 **代码**: 待确认（论文称已开源 "code for MVP"）  
 **领域**: 学习理论 / 概率方法 / 密度比估计  
-**关键词**: 密度比估计, 评分匹配, 路径方差, 可学习插值路径, Kumaraswamy 混合模型
+**关键词**: 密度比估计, 评分匹配, 路径方差, 可学习插值路径, Kumaraswamy 混合模型  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/a_minimum_variance_path_principle_for_accurate_and_stable_score-based_density_ra/](https://papernotes.org/ICLR2026/learning_theory/a_minimum_variance_path_principle_for_accurate_and_stable_score-based_density_ra/)  
 
 ## 一句话总结
 本文指出 score-based 密度比估计在理论上"路径无关"、实践中却"路径敏感"的悖论根源是一个被忽略的项——评分函数的**路径方差**，提出最小方差路径（MVP）原则把它显式写进目标，并用 Kumaraswamy 混合模型把路径参数化为可学习函数，在多个困难基准上做到更准更稳的密度比估计。

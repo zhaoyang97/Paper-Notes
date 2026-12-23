@@ -13,6 +13,9 @@ tags:
   - "分子性质预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/facet_a_fragment-aware_conformer_ensemble_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/facet_a_fragment-aware_conformer_ensemble_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FACET: A Fragment-Aware Conformer Ensemble Transformer
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 已开源（论文内提供链接）  
 **领域**: 分子表征学习 / 计算化学 / 几何深度学习  
 **关键词**: 构象集成, Fused Gromov-Wasserstein, 图 Transformer, 片段先验, 分子性质预测  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/facet_a_fragment-aware_conformer_ensemble_transformer/](https://papernotes.org/ICLR2026/computational_biology/facet_a_fragment-aware_conformer_ensemble_transformer/)  
 
 ## 一句话总结
 FACET 用一个可微图 Transformer 去**学习逼近昂贵的 Fused Gromov-Wasserstein (FGW) 距离**，把"几何感知的多构象聚合"从在线求解优化问题变成一次前向推理，再叠加片段级结构先验，在保持 SOTA 精度的同时把训练提速 5–6 倍，可扩展到 7.5 万分子规模。

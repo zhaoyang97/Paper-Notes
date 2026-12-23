@@ -13,13 +13,17 @@ tags:
   - "无梯度微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/optimization/learning_to_learn_weight_generation_via_local_consistency_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/learning_to_learn_weight_generation_via_local_consistency_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Learn Weight Generation via Local Consistency Diffusion
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guan_Learning_to_Learn_Weight_Generation_via_Local_Consistency_Diffusion_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 优化 / 元学习 / 扩散模型  
-**关键词**: 权重生成, 扩散模型, 元学习, 局部一致性, 无梯度微调
+**关键词**: 权重生成, 扩散模型, 元学习, 局部一致性, 无梯度微调  
+**网页版**: [https://papernotes.org/CVPR2026/optimization/learning_to_learn_weight_generation_via_local_consistency_diffusion/](https://papernotes.org/CVPR2026/optimization/learning_to_learn_weight_generation_via_local_consistency_diffusion/)  
 
 ## 一句话总结
 Mc-Di 把元学习的双层优化和扩散式权重生成结合起来，并把原本只学"全局最优权重"的扩散过程改造成"局部一致性扩散"——让模型沿优化轨迹上的多个中间权重逐段重建，从而在迁移学习、小样本、域泛化、语言模型微调等需要频繁更新权重的任务上同时拿到更高精度和更低推理延迟。

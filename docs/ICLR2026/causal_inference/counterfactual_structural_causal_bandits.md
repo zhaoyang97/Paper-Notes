@@ -13,13 +13,17 @@ tags:
   - "动作空间剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/counterfactual_structural_causal_bandits/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/counterfactual_structural_causal_bandits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Counterfactual Structural Causal Bandits
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=gjvTNxVd2f](https://openreview.net/forum?id=gjvTNxVd2f)  
 **代码**: 待确认  
 **领域**: 因果推断 / 因果 bandit / 在线学习理论  
-**关键词**: 结构因果模型, 反事实, Pearl 因果层级, 多臂老虎机, 动作空间剪枝
+**关键词**: 结构因果模型, 反事实, Pearl 因果层级, 多臂老虎机, 动作空间剪枝  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/counterfactual_structural_causal_bandits/](https://papernotes.org/ICLR2026/causal_inference/counterfactual_structural_causal_bandits/)  
 
 ## 一句话总结
 本文把结构因果 bandit（SCB）从 Pearl 因果层级的 L1/L2（观测+干预）层提升到 L3（反事实）层，提出 CTF-SCB 框架，把"如果某下游变量当初听到的是 $x'$ 而非 $x$ 会怎样"这类可实现的反事实动作纳入臂空间，并用一套图论刻画（CTF-MIS / CTF-POMIS / 反事实 regime 图）把指数级的臂空间剪到只剩"可能最优"的代表性子集，配标准 bandit 求解器即可拿到更低的累积 regret。

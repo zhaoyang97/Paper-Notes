@@ -13,13 +13,17 @@ tags:
   - "元评论生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/decomposed_opinion_summarization_with_verified_aspect-aware_modules/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/decomposed_opinion_summarization_with_verified_aspect-aware_modules/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decomposed Opinion Summarization with Verified Aspect-Aware Modules
 
 **会议**: ACL 2025  
 **arXiv**: [2501.17191](https://arxiv.org/abs/2501.17191)  
 **代码**: 无  
 **领域**: LLM 其他  
-**关键词**: 观点摘要、方面感知、模块化分解、LLM提示、元评论生成
+**关键词**: 观点摘要、方面感知、模块化分解、LLM提示、元评论生成  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/decomposed_opinion_summarization_with_verified_aspect-aware_modules/](https://papernotes.org/ACL2025/llm_nlp/decomposed_opinion_summarization_with_verified_aspect-aware_modules/)  
 
 ## 一句话总结
 

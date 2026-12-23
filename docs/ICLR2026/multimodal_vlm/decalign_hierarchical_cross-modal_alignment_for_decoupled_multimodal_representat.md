@@ -13,13 +13,17 @@ tags:
   - "最大均值差异"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/decalign_hierarchical_cross-modal_alignment_for_decoupled_multimodal_representat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/decalign_hierarchical_cross-modal_alignment_for_decoupled_multimodal_representat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DecAlign: Hierarchical Cross-Modal Alignment for Decoupled Multimodal Representation Learning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=LasUPe2UxG](https://openreview.net/forum?id=LasUPe2UxG)  
 **代码**: https://taco-group.github.io/DecAlign/ （项目页）  
 **领域**: 多模态VLM  
-**关键词**: 多模态表示学习, 跨模态对齐, 特征解耦, 最优传输, 最大均值差异
+**关键词**: 多模态表示学习, 跨模态对齐, 特征解耦, 最优传输, 最大均值差异  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/decalign_hierarchical_cross-modal_alignment_for_decoupled_multimodal_representat/](https://papernotes.org/ICLR2026/multimodal_vlm/decalign_hierarchical_cross-modal_alignment_for_decoupled_multimodal_representat/)  
 
 ## 一句话总结
 DecAlign 把多模态特征拆成"各模态独有的异质特征"和"跨模态共享的同质特征"两路，分别用原型引导的最优传输对齐异质部分、用潜空间分布匹配 + MMD 对齐同质部分，在四个情感分析基准上稳定刷过 13 个 SOTA。

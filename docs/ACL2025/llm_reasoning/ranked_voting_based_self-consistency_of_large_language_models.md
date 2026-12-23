@@ -13,13 +13,17 @@ tags:
   - "MRR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_reasoning/ranked_voting_based_self-consistency_of_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/ranked_voting_based_self-consistency_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ranked Voting based Self-Consistency of Large Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2505.10772](https://arxiv.org/abs/2505.10772)  
 **代码**: [https://github.com/szu-tera/RankedVotingSC](https://github.com/szu-tera/RankedVotingSC)  
 **领域**: LLM推理  
-**关键词**: Self-Consistency, 排序投票, Borda Count, 即时淘汰投票, MRR
+**关键词**: Self-Consistency, 排序投票, Borda Count, 即时淘汰投票, MRR  
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/ranked_voting_based_self-consistency_of_large_language_models/](https://papernotes.org/ACL2025/llm_reasoning/ranked_voting_based_self-consistency_of_large_language_models/)  
 
 ## 一句话总结
 将 Self-Consistency 的多数投票升级为排序投票，让 LLM 每次推理生成多个候选答案的偏好排序而非单一答案，用三种排序投票方法（IRV/BCV/MRRV）聚合多次推理的排序信息，在 6 个数据集上一致超越传统 SC，最高提升 12.46%。

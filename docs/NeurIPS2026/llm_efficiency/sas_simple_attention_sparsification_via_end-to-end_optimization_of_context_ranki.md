@@ -13,6 +13,9 @@ tags:
   - "端到端优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_efficiency/sas_simple_attention_sparsification_via_end-to-end_optimization_of_context_ranki/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/sas_simple_attention_sparsification_via_end-to-end_optimization_of_context_ranki/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAS: Simple Attention Sparsification via End-to-End Optimization of Context Ranking
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=Wgm2AWIzrX](https://openreview.net/forum?id=Wgm2AWIzrX)  
 **代码**: [https://github.com/Tencent-Hunyuan/Simple-Attention-Sparsification](https://github.com/Tencent-Hunyuan/Simple-Attention-Sparsification)  
 **领域**: LLM 效率  
-**关键词**: 注意力稀疏化、上下文排序、KV缓存选择、长上下文推理、端到端优化
+**关键词**: 注意力稀疏化、上下文排序、KV缓存选择、长上下文推理、端到端优化  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/sas_simple_attention_sparsification_via_end-to-end_optimization_of_context_ranki/](https://papernotes.org/NeurIPS2026/llm_efficiency/sas_simple_attention_sparsification_via_end-to-end_optimization_of_context_ranki/)  
 
 ## 一句话总结
 针对后训练注意力稀疏化中离散 Top-K 截断阻断梯度并导致蒸馏排序失准的问题，本文提出 SAS，将轻量选择器的连续分数以归一化对数门控形式注入注意力 Softmax 中，直接由语言建模损失端到端优化上下文排序，在极低注意力预算下显著提升推理与长程任务表现。

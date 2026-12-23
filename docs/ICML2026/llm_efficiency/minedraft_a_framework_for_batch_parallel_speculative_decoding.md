@@ -13,13 +13,17 @@ tags:
   - "GPU重叠"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_efficiency/minedraft_a_framework_for_batch_parallel_speculative_decoding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/minedraft_a_framework_for_batch_parallel_speculative_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MineDraft: A Framework for Batch Parallel Speculative Decoding
 
 **会议**: ICML2026  
 **arXiv**: [2603.18016](https://arxiv.org/abs/2603.18016)  
 **代码**: 有 (MineDraft GitHub repository,论文未给具体URL,以vLLM plugin形式发布)  
 **领域**: LLM效率 / 推理加速  
-**关键词**: 投机解码, 并行投机解码, 批并行, vLLM, GPU重叠
+**关键词**: 投机解码, 并行投机解码, 批并行, vLLM, GPU重叠  
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/minedraft_a_framework_for_batch_parallel_speculative_decoding/](https://papernotes.org/ICML2026/llm_efficiency/minedraft_a_framework_for_batch_parallel_speculative_decoding/)  
 
 ## 一句话总结
 MineDraft 通过维护两批请求并让一批的 drafting 与另一批的 verification 在两组独立 GPU 上**重叠执行**,把投机解码中原本串行的"草稿—验证"流水线变成批并行 PSD,在仅多用 1 张 GPU 的代价下相对标准 SD 把吞吐拉高最多 75%、端到端延迟降低最多 39%,并已实现为可即插即用的 vLLM 插件。

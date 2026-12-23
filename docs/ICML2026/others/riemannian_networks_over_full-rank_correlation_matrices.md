@@ -12,13 +12,17 @@ tags:
   - "Poincaré 球"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/riemannian_networks_over_full-rank_correlation_matrices/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/riemannian_networks_over_full-rank_correlation_matrices/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Riemannian Networks over Full-Rank Correlation Matrices
 
 **会议**: ICML 2026  
 **arXiv**: [2605.19073](https://arxiv.org/abs/2605.19073)  
 **代码**: 待确认  
 **领域**: 几何深度学习 / 流形神经网络  
-**关键词**: 相关矩阵流形, 黎曼网络, Log-Euclidean 度量, Cholesky 分解, Poincaré 球
+**关键词**: 相关矩阵流形, 黎曼网络, Log-Euclidean 度量, Cholesky 分解, Poincaré 球  
+**网页版**: [https://papernotes.org/ICML2026/others/riemannian_networks_over_full-rank_correlation_matrices/](https://papernotes.org/ICML2026/others/riemannian_networks_over_full-rank_correlation_matrices/)  
 
 ## 一句话总结
 本文把 MLR、FC、Conv 三种基础层系统地推广到满秩相关矩阵流形 $\mathrm{Cor}^+(n)$ 上的五种黎曼几何（ECM、LECM、OLM、LSM、PHCM），并为 OLM 与 LSM 推导出精确的反传，构造的 CorNet 在 Radar、HDM05、FPHA、NTU120 上一致超过同体量的 SPDNet / Grassmann 网络。

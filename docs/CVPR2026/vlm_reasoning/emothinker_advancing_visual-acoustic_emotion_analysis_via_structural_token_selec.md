@@ -13,13 +13,17 @@ tags:
   - "跨模态推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/emothinker_advancing_visual-acoustic_emotion_analysis_via_structural_token_selec/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/emothinker_advancing_visual-acoustic_emotion_analysis_via_structural_token_selec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EmoThinker: Advancing Visual-Acoustic Emotion Analysis via Structural Token Selection and Chain-of-Thought Reasoning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_EmoThinker_Advancing_Visual-Acoustic_Emotion_Analysis_via_Structural_Token_Selection_and_CVPR_2026_paper.html)  
 **代码**: 有（论文称代码与数据集开源，正文未给明确链接 ⚠️ 以原文为准）  
 **领域**: 多模态VLM  
-**关键词**: 多模态情感分析, 结构化token选择, 情感思维链, 视听对齐, 跨模态推理
+**关键词**: 多模态情感分析, 结构化token选择, 情感思维链, 视听对齐, 跨模态推理  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/emothinker_advancing_visual-acoustic_emotion_analysis_via_structural_token_selec/](https://papernotes.org/CVPR2026/vlm_reasoning/emothinker_advancing_visual-acoustic_emotion_analysis_via_structural_token_selec/)  
 
 ## 一句话总结
 EmoThinker 把视听情感分析从"隐式融合"改造成"显式分步推理"：视觉端用结构化 token 选择把人脸聚焦区和文本条件化的背景区分开，音频端用文本引导注意力提炼副语言特征，再配上首个带分步推理链的 CoET 数据集做 LoRA 后训练，在 DFEW 等五个基准上刷到新 SOTA（DFEW 零样本 WAR 提升 10.5%）。

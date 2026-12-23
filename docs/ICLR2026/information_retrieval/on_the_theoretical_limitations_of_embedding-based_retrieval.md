@@ -13,13 +13,17 @@ tags:
   - "LIMIT 数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/on_the_theoretical_limitations_of_embedding-based_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/on_the_theoretical_limitations_of_embedding-based_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Theoretical Limitations of Embedding-Based Retrieval
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=k9CzIvzfaA](https://openreview.net/forum?id=k9CzIvzfaA)  
 **代码**: https://github.com/google-deepmind/limit  
 **领域**: 信息检索 / 稠密检索 / 表征学习理论  
-**关键词**: 单向量嵌入, 表征容量下界, 球堆积, top-k 检索, LIMIT 数据集
+**关键词**: 单向量嵌入, 表征容量下界, 球堆积, top-k 检索, LIMIT 数据集  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/on_the_theoretical_limitations_of_embedding-based_retrieval/](https://papernotes.org/ICLR2026/information_retrieval/on_the_theoretical_limitations_of_embedding-based_retrieval/)  
 
 ## 一句话总结
 本文用高维几何里的球堆积论证给出"单向量嵌入要表示所有 top-k 文档组合所需维度"的下界定理，再用自由嵌入优化和一个极简的真实数据集 LIMIT 实证：哪怕查询简单到"谁喜欢苹果"，只要要表示的相关组合足够多，固定维度的稠密检索模型就**注定**做不到，这是单向量范式的根本瓶颈而非数据或规模问题。

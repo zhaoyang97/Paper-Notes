@@ -13,13 +13,17 @@ tags:
   - "端到端延迟"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/protocolbench_which_llm_multiagent_protocol_to_choose/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/protocolbench_which_llm_multiagent_protocol_to_choose/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProtocolBench: Which LLM MultiAgent Protocol to Choose?
 
 **会议**: ICML 2026  
 **arXiv**: [2510.17149](https://arxiv.org/abs/2510.17149)  
 **代码**: 待确认  
 **领域**: LLM Agent  
-**关键词**: 多智能体协议, A2A / ACP / ANP / Agora, 协议路由, 失败恢复, 端到端延迟
+**关键词**: 多智能体协议, A2A / ACP / ANP / Agora, 协议路由, 失败恢复, 端到端延迟  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/protocolbench_which_llm_multiagent_protocol_to_choose/](https://papernotes.org/ICML2026/llm_agent/protocolbench_which_llm_multiagent_protocol_to_choose/)  
 
 ## 一句话总结
 ProtocolBench 首次系统对比四大 LLM 多智能体通信协议（A2A、ACP、ANP、Agora）在任务成功、端到端延迟、消息字节开销、失败鲁棒性四轴上的表现——发现协议选择对系统行为有 36.5% 完成时间差、3.48s 延迟差；进一步提出 ProtocolRouter 按场景/模块动态选协议，将 Fail-Storm 恢复时间降 18.1%。

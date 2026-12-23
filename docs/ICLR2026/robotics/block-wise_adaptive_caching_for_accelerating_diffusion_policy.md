@@ -14,6 +14,9 @@ tags:
   - "误差传播"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/block-wise_adaptive_caching_for_accelerating_diffusion_policy/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/block-wise_adaptive_caching_for_accelerating_diffusion_policy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Block-wise Adaptive Caching for Accelerating Diffusion Policy
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://block-wise-adaptive-caching.github.io](https://block-wise-adaptive-caching.github.io)  
 **领域**: 机器人 / 具身智能 · 推理加速  
 **关键词**: Diffusion Policy, 特征缓存, 免训练加速, VLA, 动态规划, 误差传播  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/block-wise_adaptive_caching_for_accelerating_diffusion_policy/](https://papernotes.org/ICLR2026/robotics/block-wise_adaptive_caching_for_accelerating_diffusion_policy/)  
 
 ## 一句话总结
 BAC 把图像扩散里的"特征缓存"思路搬到 Diffusion Policy 上，用动态规划为每个 Transformer 子块单独排定缓存更新时刻、再用 Bubbling Union 算法掐断 FFN 块的块间误差传播，免训练即插即用地把扩散策略推理提速 3× 而几乎不掉成功率。

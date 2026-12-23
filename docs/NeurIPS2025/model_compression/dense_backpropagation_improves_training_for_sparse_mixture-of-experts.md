@@ -13,13 +13,17 @@ tags:
   - "TopK routing"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/dense_backpropagation_improves_training_for_sparse_mixture-of-experts/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/dense_backpropagation_improves_training_for_sparse_mixture-of-experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dense Backpropagation Improves Training for Sparse Mixture-of-Experts
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.12463](https://arxiv.org/abs/2504.12463)  
 **代码**: 有（已开源训练代码）  
 **领域**: 模型压缩  
-**关键词**: Mixture-of-Experts, sparse routing, dense gradient, EMA, TopK routing
+**关键词**: Mixture-of-Experts, sparse routing, dense gradient, EMA, TopK routing  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/dense_backpropagation_improves_training_for_sparse_mixture-of-experts/](https://papernotes.org/NeurIPS2025/model_compression/dense_backpropagation_improves_training_for_sparse_mixture-of-experts/)  
 
 ## 一句话总结
 提出 Default MoE 方法，用指数移动平均（EMA）近似非激活 expert 的输出，使 MoE router 获得稠密梯度更新，在不显著增加计算开销的情况下提升稀疏 MoE 的训练性能。

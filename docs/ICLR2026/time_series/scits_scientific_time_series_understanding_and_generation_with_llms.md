@@ -7,7 +7,12 @@ tags:
   - "时间序列"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/scits_scientific_time_series_understanding_and_generation_with_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/scits_scientific_time_series_understanding_and_generation_with_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SciTS: Scientific Time Series Understanding and Generation with LLMs
+
+**网页版**: [https://papernotes.org/ICLR2026/time_series/scits_scientific_time_series_understanding_and_generation_with_llms/](https://papernotes.org/ICLR2026/time_series/scits_scientific_time_series_understanding_and_generation_with_llms/)  
 
 ## 一句话总结
 提出SciTS基准覆盖12个科学领域43个任务54K+实例（长度从$10^0$到$10^7$、频率达10MHz），系统评估17个模型发现通用LLM比专用时序模型泛化更好但文本/图像编码各有局限，据此设计TimeOmni框架用多Patch专家+路由机制+Patch重编程显式建模时间动态并与LLM联合训练。

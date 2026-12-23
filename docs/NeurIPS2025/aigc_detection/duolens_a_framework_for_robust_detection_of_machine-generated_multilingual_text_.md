@@ -13,13 +13,17 @@ tags:
   - "BERT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/aigc_detection/duolens_a_framework_for_robust_detection_of_machine-generated_multilingual_text_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/aigc_detection/duolens_a_framework_for_robust_detection_of_machine-generated_multilingual_text_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DuoLens: A Framework for Robust Detection of Machine-Generated Multilingual Text and Code
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.18904](https://arxiv.org/abs/2510.18904)  
 **代码**: 有（含训练和评估脚本）  
 **领域**: AIGC检测  
-**关键词**: AI生成文本检测, 代码检测, 多语言, SLM, BERT
+**关键词**: AI生成文本检测, 代码检测, 多语言, SLM, BERT  
+**网页版**: [https://papernotes.org/NeurIPS2025/aigc_detection/duolens_a_framework_for_robust_detection_of_machine-generated_multilingual_text_/](https://papernotes.org/NeurIPS2025/aigc_detection/duolens_a_framework_for_robust_detection_of_machine-generated_multilingual_text_/)  
 
 ## 一句话总结
 提出 DuoLens，一种基于 CodeBERT + CodeBERTa 双编码器融合的 AI 生成内容检测框架，在多语言文本（8 种语言）和源代码（7 种编程语言）检测上以极低计算成本（延迟降低 8-12×，VRAM 降低 3-5×）实现 AUROC 0.97-0.99，远超 GPT-4o 等大模型。

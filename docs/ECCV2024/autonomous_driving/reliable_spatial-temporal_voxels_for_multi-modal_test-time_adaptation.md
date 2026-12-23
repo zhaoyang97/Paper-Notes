@@ -13,13 +13,17 @@ tags:
   - "在线适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/autonomous_driving/reliable_spatial-temporal_voxels_for_multi-modal_test-time_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/reliable_spatial-temporal_voxels_for_multi-modal_test-time_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reliable Spatial-Temporal Voxels For Multi-Modal Test-Time Adaptation
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.06461](https://arxiv.org/abs/2403.06461)  
 **代码**: [https://sites.google.com/view/eccv24-latte](https://sites.google.com/view/eccv24-latte) (项目主页)  
 **领域**: 自动驾驶  
-**关键词**: 多模态测试时适应, 3D语义分割, 时空体素, 跨模态学习, 在线适应
+**关键词**: 多模态测试时适应, 3D语义分割, 时空体素, 跨模态学习, 在线适应  
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/reliable_spatial-temporal_voxels_for_multi-modal_test-time_adaptation/](https://papernotes.org/ECCV2024/autonomous_driving/reliable_spatial-temporal_voxels_for_multi-modal_test-time_adaptation/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "QM9 分子生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/physics/quantum_latent_distributions_in_deep_generative_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/physics/quantum_latent_distributions_in_deep_generative_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantum latent distributions in deep generative models
 
 **会议**: ICML2026  
 **arXiv**: [2508.19857](https://arxiv.org/abs/2508.19857)  
 **代码**: 无（基于改进版 MolGAN，未公开）  
 **领域**: 量子机器学习 / 深度生成模型 / 光子量子计算  
-**关键词**: 量子隐空间分布, 玻色采样, 生成对抗网络, 计算复杂性, QM9 分子生成
+**关键词**: 量子隐空间分布, 玻色采样, 生成对抗网络, 计算复杂性, QM9 分子生成  
+**网页版**: [https://papernotes.org/ICML2026/physics/quantum_latent_distributions_in_deep_generative_models/](https://papernotes.org/ICML2026/physics/quantum_latent_distributions_in_deep_generative_models/)  
 
 ## 一句话总结
 研究「用量子处理器产生的隐空间分布」何时、为何能提升深度生成模型：理论上证明在一定网络假设下，量子隐空间分布能让生成器产出经典隐分布无法高效产生的数据分布；实验上用真实/模拟光子量子处理器在合成量子数据集与 QM9 分子数据集上做苹果对苹果的对照，发现源自量子干涉的统计量确实带来更好的生成性能。

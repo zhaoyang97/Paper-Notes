@@ -13,13 +13,17 @@ tags:
   - "推理时防御"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/unmasking_backdoors_an_explainable_defense_via_gradient-attention_anomaly_scorin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/unmasking_backdoors_an_explainable_defense_via_gradient-attention_anomaly_scorin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unmasking Backdoors: An Explainable Defense via Gradient-Attention Anomaly Scoring for Pre-trained Language Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.04347](https://arxiv.org/abs/2510.04347)  
 **代码**: 无（使用OpenBackdoor工具包）  
 **领域**: AI安全 / 后门防御  
-**关键词**: 后门检测, 梯度-注意力异常评分, 可解释防御, NLP安全, 推理时防御
+**关键词**: 后门检测, 梯度-注意力异常评分, 可解释防御, NLP安全, 推理时防御  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/unmasking_backdoors_an_explainable_defense_via_gradient-attention_anomaly_scorin/](https://papernotes.org/ICLR2026/llm_safety/unmasking_backdoors_an_explainable_defense_via_gradient-attention_anomaly_scorin/)  
 
 ## 一句话总结
 提出 X-GRAAD，一种推理时后门防御方法：结合注意力异常评分和梯度重要性评分定位触发器token，再通过字符级扰动中和触发器。在5个Transformer模型×3种攻击上ASR降至接近0%，同时保持88-95%+的CACC，且速度比PURE快30倍。

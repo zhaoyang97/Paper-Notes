@@ -13,13 +13,17 @@ tags:
   - "RL-free 对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/tur-dpo_topology-_and_uncertainty-aware_direct_preference_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/tur-dpo_topology-_and_uncertainty-aware_direct_preference_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TUR-DPO: Topology- and Uncertainty-Aware Direct Preference Optimization
 
 **会议**: ICML 2026  
 **arXiv**: [2605.00224](https://arxiv.org/abs/2605.00224)  
 **代码**: 无  
 **领域**: 对齐RLHF / 偏好优化 / 不确定性估计 / LLM推理  
-**关键词**: DPO, 推理拓扑图, 不确定性加权, instance-weighted Bradley-Terry, RL-free 对齐
+**关键词**: DPO, 推理拓扑图, 不确定性加权, instance-weighted Bradley-Terry, RL-free 对齐  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/tur-dpo_topology-_and_uncertainty-aware_direct_preference_optimization/](https://papernotes.org/ICML2026/multimodal_vlm/tur-dpo_topology-_and_uncertainty-aware_direct_preference_optimization/)  
 
 ## 一句话总结
 TUR-DPO 在 DPO 的偏好 logit 上同时叠加一个"语义+拓扑结构"塑形奖励差和一个"按每对样本不确定性"动态降权的实例权重，让模型在保持 RL-free 训练简洁性的同时，显式奖励推理过程的结构合理性并削弱脆弱偏好对的影响，从而在 GSM8K / MATH / BBH / QA 等推理类任务上系统超过 DPO 与 IPO，并在多数任务上追平 PPO。

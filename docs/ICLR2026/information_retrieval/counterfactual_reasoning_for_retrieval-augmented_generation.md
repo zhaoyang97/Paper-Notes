@@ -13,6 +13,9 @@ tags:
   - "鲁棒问答"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/counterfactual_reasoning_for_retrieval-augmented_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/counterfactual_reasoning_for_retrieval-augmented_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Counterfactual Reasoning for Retrieval-Augmented Generation
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/CF-RAG/CF-RAG  
 **领域**: 信息检索 / RAG  
 **关键词**: 反事实推理, 检索增强生成, 证据仲裁, 相关性陷阱, 鲁棒问答  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/counterfactual_reasoning_for_retrieval-augmented_generation/](https://papernotes.org/ICLR2026/information_retrieval/counterfactual_reasoning_for_retrieval-augmented_generation/)  
 
 ## 一句话总结
 CF-RAG 把反事实查询生成、辩证式证据检索和并行证据仲裁嵌入 RAG 推理过程，用“证据是否只支持原问题而不支持相近反事实问题”来区分真正决定答案的证据和只是高度相关的干扰证据，从而显著提升 RAG 在多跳问答、长尾实体和噪声检索场景下的鲁棒性。

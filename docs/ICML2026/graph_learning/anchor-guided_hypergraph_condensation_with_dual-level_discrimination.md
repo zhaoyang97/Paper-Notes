@@ -13,13 +13,17 @@ tags:
   - "MMD"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/graph_learning/anchor-guided_hypergraph_condensation_with_dual-level_discrimination/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/anchor-guided_hypergraph_condensation_with_dual-level_discrimination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anchor-guided Hypergraph Condensation with Dual-level Discrimination
 
 **会议**: ICML 2026  
 **arXiv**: [2605.10001](https://arxiv.org/abs/2605.10001)  
 **代码**: 未公开  
 **领域**: 图学习 / 超图神经网络 / 数据集蒸馏 (Graph/Hypergraph Condensation)  
-**关键词**: hypergraph condensation, HKPR diffusion, anchor-guided hyperedge, dual-level discrimination, MMD
+**关键词**: hypergraph condensation, HKPR diffusion, anchor-guided hyperedge, dual-level discrimination, MMD  
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/anchor-guided_hypergraph_condensation_with_dual-level_discrimination/](https://papernotes.org/ICML2026/graph_learning/anchor-guided_hypergraph_condensation_with_dual-level_discrimination/)  
 
 ## 一句话总结
 AHGCDD 把超图凝聚 (HGC) 从"先训练结构生成器、再匹配训练轨迹"的解耦范式重写为端到端框架：用 Heat-Kernel-PageRank 把结构信息塞进初始化特征、用 anchor-guided 思路按特征距离合成稀疏可学的超边，再用粗+细双级判别损失 (类原型 MMD + 实例级对比) 代替昂贵的 HNN 重训练，在 5 个超图基准上 ≥SOTA 同时最高 144× 加速。

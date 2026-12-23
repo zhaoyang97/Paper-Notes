@@ -13,13 +13,17 @@ tags:
   - "新视图合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_reconstruction/bridging_diffusion_models_and_3d_representations_a_3d_consistent_super-resolutio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/bridging_diffusion_models_and_3d_representations_a_3d_consistent_super-resolutio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Diffusion Models and 3D Representations: A 3D Consistent Super-Resolution Framework
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.04090](https://arxiv.org/abs/2508.04090)  
 **代码**: [项目页面](https://consistent3dsr.github.io/)  
 **领域**: 重建与渲染  
-**关键词**: 3D超分辨率, 扩散模型, 3D高斯溅射, 多视图一致性, 新视图合成
+**关键词**: 3D超分辨率, 扩散模型, 3D高斯溅射, 多视图一致性, 新视图合成  
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/bridging_diffusion_models_and_3d_representations_a_3d_consistent_super-resolutio/](https://papernotes.org/ICCV2025/3d_reconstruction/bridging_diffusion_models_and_3d_representations_a_3d_consistent_super-resolutio/)  
 
 ## 一句话总结
 

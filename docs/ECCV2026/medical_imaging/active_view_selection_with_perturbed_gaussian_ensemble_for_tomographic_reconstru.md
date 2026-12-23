@@ -13,6 +13,9 @@ tags:
   - "扰动集成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/medical_imaging/active_view_selection_with_perturbed_gaussian_ensemble_for_tomographic_reconstru/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/medical_imaging/active_view_selection_with_perturbed_gaussian_ensemble_for_tomographic_reconstru/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 基于扰动高斯集合的层析成像主动视角选择
 
 **会议**: ECCV2026  
@@ -20,7 +23,8 @@ tags:
 **项目页**: [perturbed-gaussian-ensemble.cvmlgroup.web.illinois.edu](https://perturbed-gaussian-ensemble.cvmlgroup.web.illinois.edu)  
 **代码**: 无  
 **领域**: 医学图像  
-**关键词**: 稀疏CT重建, 主动视角选择, 辐射3D高斯泼溅, 不确定性量化, 扰动集成
+**关键词**: 稀疏CT重建, 主动视角选择, 辐射3D高斯泼溅, 不确定性量化, 扰动集成  
+**网页版**: [https://papernotes.org/ECCV2026/medical_imaging/active_view_selection_with_perturbed_gaussian_ensemble_for_tomographic_reconstru/](https://papernotes.org/ECCV2026/medical_imaging/active_view_selection_with_perturbed_gaussian_ensemble_for_tomographic_reconstru/)  
 
 ## 一句话总结
 针对稀疏CT中X射线主动视角选择难题，提出基于辐射3DGS的扰动高斯集合框架：通过随机扰动低密度Gaussian基元的密度参数构建轻量模型集合，用候选视角投影的结构相似性（SSIM）方差量化认知不确定性，选择最能暴露几何伪影的视角作为下一最佳采集角度。

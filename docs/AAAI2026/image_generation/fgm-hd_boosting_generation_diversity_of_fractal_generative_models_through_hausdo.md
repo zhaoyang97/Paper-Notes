@@ -13,13 +13,17 @@ tags:
   - "拒绝采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/fgm-hd_boosting_generation_diversity_of_fractal_generative_models_through_hausdo/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/fgm-hd_boosting_generation_diversity_of_fractal_generative_models_through_hausdo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FGM-HD: Boosting Generation Diversity of Fractal Generative Models through Hausdorff Dimension Induction
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.08945](https://arxiv.org/abs/2511.08945)  
 **代码**: 无  
 **领域**: Image Generation  
-**关键词**: Fractal Generative Model, Hausdorff Dimension, 生成多样性, 动量调度策略, 拒绝采样
+**关键词**: Fractal Generative Model, Hausdorff Dimension, 生成多样性, 动量调度策略, 拒绝采样  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/fgm-hd_boosting_generation_diversity_of_fractal_generative_models_through_hausdo/](https://papernotes.org/AAAI2026/image_generation/fgm-hd_boosting_generation_diversity_of_fractal_generative_models_through_hausdo/)  
 
 ## 一句话总结
 本文首次将 Hausdorff 维数（HD）引入分形生成模型（FGM），提出可学习的 HD 估计模块、单调动量驱动调度策略（MMDS）和 HD 引导的拒绝采样，在 ImageNet 上实现 39% 的生成多样性提升（Recall），同时保持图像质量。

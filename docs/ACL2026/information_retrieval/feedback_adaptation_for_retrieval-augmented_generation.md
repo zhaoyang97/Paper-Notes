@@ -13,13 +13,17 @@ tags:
   - "在线学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/feedback_adaptation_for_retrieval-augmented_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/feedback_adaptation_for_retrieval-augmented_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Feedback Adaptation for Retrieval-Augmented Generation
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.06647](https://arxiv.org/abs/2604.06647)  
 **代码**: 无  
 **领域**: 信息检索 / RAG  
-**关键词**: RAG、反馈适应、纠正延迟、PatchRAG、在线学习
+**关键词**: RAG、反馈适应、纠正延迟、PatchRAG、在线学习  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/feedback_adaptation_for_retrieval-augmented_generation/](https://papernotes.org/ACL2026/information_retrieval/feedback_adaptation_for_retrieval-augmented_generation/)  
 
 ## 一句话总结
 本文提出"反馈适应"作为RAG系统的新问题设定——研究纠正性反馈多快、多有效地传播到未来查询，定义了纠正延迟和反馈后性能两个评估轴，并提出PatchRAG作为免训练的推理时反馈整合方案，实现即时纠正和强泛化。

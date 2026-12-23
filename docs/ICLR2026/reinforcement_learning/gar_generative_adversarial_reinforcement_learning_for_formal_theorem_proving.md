@@ -14,6 +14,9 @@ tags:
   - "自动形式化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/gar_generative_adversarial_reinforcement_learning_for_formal_theorem_proving/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/gar_generative_adversarial_reinforcement_learning_for_formal_theorem_proving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GAR: Generative Adversarial Reinforcement Learning for Formal Theorem Proving
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/RickySkywalker/GAR-Official](https://github.com/RickySkywalker/GAR-Official)  
 **领域**: 强化学习 / 形式化定理证明 / LLM 推理  
 **关键词**: 形式化定理证明, Lean4, 对抗强化学习, 课程学习, GRPO, 自动形式化  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/gar_generative_adversarial_reinforcement_learning_for_formal_theorem_proving/](https://papernotes.org/ICLR2026/reinforcement_learning/gar_generative_adversarial_reinforcement_learning_for_formal_theorem_proving/)  
 
 ## 一句话总结
 GAR 把"出题人"(statement fuser)和"解题人"(prover)放进一个对抗式 RL 闭环里联合训练——出题人被奖励去合成"更难但仍可解"的定理，解题人被奖励去攻克这些题，从而自动形成一条隐式课程，让题目难度始终贴着证明器当前能力滚动上升。

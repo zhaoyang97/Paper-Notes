@@ -13,6 +13,9 @@ tags:
   - "时序检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/banz-fs_banzsl_fingerspelling_dataset/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/banz-fs_banzsl_fingerspelling_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BANZ-FS: BANZSL Fingerspelling Dataset
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码/数据**: [BANZ-FS（CC BY-NC-SA 4.0）](https://openreview.net/forum?id=GMR9BUsPbq)  
 **领域**: 手语理解 / 数据集与基准  
 **关键词**: 指拼识别, BANZSL, 双手指拼, 手语翻译, 时序检测  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/banz-fs_banzsl_fingerspelling_dataset/](https://papernotes.org/ICLR2026/human_understanding/banz-fs_banzsl_fingerspelling_dataset/)  
 
 ## 一句话总结
 本文构建了首个面向 BANZSL（英国/澳大利亚/新西兰手语）**双手指拼**的大规模数据集 BANZ-FS，汇集新闻直播、实验室录制、网络 vlog 三类来源、35K+ 条多级对齐的指拼实例，并在检测、孤立识别、上下文识别三大任务上系统地 benchmark 了 SOTA 模型。

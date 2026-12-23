@@ -13,6 +13,9 @@ tags:
   - "偏好数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/compositional_text-to-image_generation_via_region-aware_bimodal_direct_preferenc/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/compositional_text-to-image_generation_via_region-aware_bimodal_direct_preferenc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compositional Text-to-Image Generation Via Region-aware Bimodal Direct Preference Optimization
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/anzeameol/BiDPO  
 **领域**: 扩散模型 / 图像生成  
 **关键词**: 组合式生成, 偏好优化(DPO), 双模态对齐, 区域级引导, 偏好数据集  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/compositional_text-to-image_generation_via_region-aware_bimodal_direct_preferenc/](https://papernotes.org/CVPR2026/image_generation/compositional_text-to-image_generation_via_region-aware_bimodal_direct_preferenc/)  
 
 ## 一句话总结
 针对文生图模型难以正确处理「多物体 + 属性绑定 + 空间关系」这类组合式 prompt 的问题，BIDPO 把 Diffusion DPO 扩展成「图像 + 文本」双模态偏好优化，并加一层基于 bounding box 的区域级 loss 加权，配合一条自动构建的 9.4 万对偏好数据管线，在 T2I-CompBench 上属性绑定平均涨约 17%、整体涨约 10%。

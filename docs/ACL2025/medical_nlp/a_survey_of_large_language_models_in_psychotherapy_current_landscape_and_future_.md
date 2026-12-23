@@ -13,13 +13,17 @@ tags:
   - "多阶段建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/medical_nlp/a_survey_of_large_language_models_in_psychotherapy_current_landscape_and_future_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/a_survey_of_large_language_models_in_psychotherapy_current_landscape_and_future_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Survey of Large Language Models in Psychotherapy: Current Landscape and Future Directions
 
 **会议**: ACL 2025  
 **arXiv**: [2502.11095](https://arxiv.org/abs/2502.11095)  
 **代码**: 无  
 **领域**: LLM / 医疗NLP / 心理治疗  
-**关键词**: LLM心理治疗, 评估-诊断-治疗分类法, 心理健康, 动态交互, 多阶段建模
+**关键词**: LLM心理治疗, 评估-诊断-治疗分类法, 心理健康, 动态交互, 多阶段建模  
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/a_survey_of_large_language_models_in_psychotherapy_current_landscape_and_future_/](https://papernotes.org/ACL2025/medical_nlp/a_survey_of_large_language_models_in_psychotherapy_current_landscape_and_future_/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "视觉-语言对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/interpretability/tdatr_improving_end-to-end_table_recognition_via_table_detail-aware_learning_and/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/tdatr_improving_end-to-end_table_recognition_via_table_detail-aware_learning_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TDATR: Improving End-to-End Table Recognition via Table Detail-Aware Learning and Cell-Level Visual Alignment
 
 **会议**: CVPR2026  
 **arXiv**: [2603.22819](https://arxiv.org/abs/2603.22819)  
 **代码**: [github.com/Chunchunwumu/TDATR.git](https://github.com/Chunchunwumu/TDATR.git)  
 **领域**: 可解释性  
-**关键词**: 表格识别, 端到端, 细节感知学习, 单元格定位, 视觉-语言对齐
+**关键词**: 表格识别, 端到端, 细节感知学习, 单元格定位, 视觉-语言对齐  
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/tdatr_improving_end-to-end_table_recognition_via_table_detail-aware_learning_and/](https://papernotes.org/CVPR2026/interpretability/tdatr_improving_end-to-end_table_recognition_via_table_detail-aware_learning_and/)  
 
 ## 一句话总结
 提出TDATR框架，通过"先感知后融合"策略和结构引导的单元格定位模块，在有限标注数据下实现端到端表格识别，在7个基准上无需数据集特定微调即达到SOTA。

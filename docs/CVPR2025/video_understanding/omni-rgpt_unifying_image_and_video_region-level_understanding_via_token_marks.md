@@ -12,13 +12,17 @@ tags:
   - "区域级指令数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_understanding/omni-rgpt_unifying_image_and_video_region-level_understanding_via_token_marks/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/omni-rgpt_unifying_image_and_video_region-level_understanding_via_token_marks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Omni-RGPT: Unifying Image and Video Region-level Understanding via Token Marks
 
 **会议**: CVPR 2025  
 **arXiv**: [2501.08326](https://arxiv.org/abs/2501.08326)  
 **代码**: [项目页面](https://miranheo.github.io/omni-rgpt)  
 **领域**: Video Understanding / Multimodal LLM  
-**关键词**: 区域级理解, 多模态大模型, Token Mark, 视频理解, 区域级指令数据
+**关键词**: 区域级理解, 多模态大模型, Token Mark, 视频理解, 区域级指令数据  
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/omni-rgpt_unifying_image_and_video_region-level_understanding_via_token_marks/](https://papernotes.org/CVPR2025/video_understanding/omni-rgpt_unifying_image_and_video_region-level_understanding_via_token_marks/)  
 
 ## 一句话总结
 

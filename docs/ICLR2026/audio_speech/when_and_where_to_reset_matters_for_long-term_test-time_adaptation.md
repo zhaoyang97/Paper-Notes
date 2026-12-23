@@ -14,13 +14,17 @@ tags:
   - "长期域漂移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/when_and_where_to_reset_matters_for_long-term_test-time_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/when_and_where_to_reset_matters_for_long-term_test-time_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When and Where to Reset Matters for Long-Term Test-Time Adaptation
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.03796](https://arxiv.org/abs/2603.03796)  
 **代码**: [https://github.com/YonseiML/asr](https://github.com/YonseiML/asr)  
 **领域**: 音频语音  
-**关键词**: 测试时适应, 模型崩溃, 自适应重置, 选择性重置, Fisher信息, 长期域漂移
+**关键词**: 测试时适应, 模型崩溃, 自适应重置, 选择性重置, Fisher信息, 长期域漂移  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/when_and_where_to_reset_matters_for_long-term_test-time_adaptation/](https://papernotes.org/ICLR2026/audio_speech/when_and_where_to_reset_matters_for_long-term_test-time_adaptation/)  
 
 ## 一句话总结
 ASR提出自适应选择性重置方案，通过预测集中度 $\mathcal{C}_t$ 动态判断何时重置（避免固定周期的次优性），通过从output层向input层渐进的层选择策略判断重置哪些层（保留有价值的适应知识），配合importance-aware正则化恢复被重置的关键知识和on-the-fly适应调整，在CCC-Hard上比SOTA提升44.12%。

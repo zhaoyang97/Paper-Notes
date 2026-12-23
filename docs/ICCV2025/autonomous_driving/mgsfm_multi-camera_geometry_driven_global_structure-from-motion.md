@@ -14,13 +14,17 @@ tags:
   - "三维重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/mgsfm_multi-camera_geometry_driven_global_structure-from-motion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/mgsfm_multi-camera_geometry_driven_global_structure-from-motion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MGSfM: Multi-Camera Geometry Driven Global Structure-from-Motion
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.03306](https://arxiv.org/abs/2507.03306)  
 **代码**: [3dv-casia/MGSfM](https://github.com/3dv-casia/MGSfM)  
 **领域**: 自动驾驶  
-**关键词**: Structure-from-Motion, 多相机系统, 全局运动平均, 旋转平均, 平移平均, 三维重建, 自动驾驶
+**关键词**: Structure-from-Motion, 多相机系统, 全局运动平均, 旋转平均, 平移平均, 三维重建, 自动驾驶  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/mgsfm_multi-camera_geometry_driven_global_structure-from-motion/](https://papernotes.org/ICCV2025/autonomous_driving/mgsfm_multi-camera_geometry_driven_global_structure-from-motion/)  
 
 ## 一句话总结
 

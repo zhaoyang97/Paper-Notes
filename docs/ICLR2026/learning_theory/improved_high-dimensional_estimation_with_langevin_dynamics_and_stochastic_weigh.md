@@ -15,6 +15,9 @@ tags:
   - "张量 PCA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/improved_high-dimensional_estimation_with_langevin_dynamics_and_stochastic_weigh/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/improved_high-dimensional_estimation_with_langevin_dynamics_and_stochastic_weigh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improved High-Dimensional Estimation with Langevin Dynamics and Stochastic Weight Averaging
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: 学习理论 / 高维统计估计  
 **关键词**: Langevin 动力学, 权重平均, 信息指数, 样本复杂度, 单指标模型, 张量 PCA  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/improved_high-dimensional_estimation_with_langevin_dynamics_and_stochastic_weigh/](https://papernotes.org/ICLR2026/learning_theory/improved_high-dimensional_estimation_with_langevin_dynamics_and_stochastic_weigh/)  
 
 ## 一句话总结
 本文证明：把球面上的 Langevin 动力学和**迭代时间平均**结合起来，仅用 $n \gtrsim d^{\lceil k^\star/2 \rceil}$ 个样本就能恢复单指标模型 / 张量 PCA 的隐藏方向 $\theta^\star$——噪声注入加平均自发模拟了"地形平滑"的效果，无需显式平滑。

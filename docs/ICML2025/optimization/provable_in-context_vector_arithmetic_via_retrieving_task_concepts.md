@@ -15,13 +15,17 @@ tags:
   - "OOD generalization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/optimization/provable_in-context_vector_arithmetic_via_retrieving_task_concepts/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/provable_in-context_vector_arithmetic_via_retrieving_task_concepts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Provable In-Context Vector Arithmetic via Retrieving Task Concepts
 
 **会议**: ICML2025  
 **arXiv**: [2508.09820](https://arxiv.org/abs/2508.09820)  
 **代码**: 无  
 **领域**: 优化 / ICL理论  
-**关键词**: in-context learning, task vector, vector arithmetic, optimization theory, transformer, factual recall, OOD generalization
+**关键词**: in-context learning, task vector, vector arithmetic, optimization theory, transformer, factual recall, OOD generalization  
+**网页版**: [https://papernotes.org/ICML2025/optimization/provable_in-context_vector_arithmetic_via_retrieving_task_concepts/](https://papernotes.org/ICML2025/optimization/provable_in-context_vector_arithmetic_via_retrieving_task_concepts/)  
 
 ## 一句话总结
 本文从优化理论角度证明：带残差连接和层归一化的非线性 Transformer 经梯度下降在 QA 数据上训练后，能通过向量加法（task vector + query）完成事实召回型 ICL 任务，且在 ICL 数据上训练反而会导致低层特征的有害记忆。

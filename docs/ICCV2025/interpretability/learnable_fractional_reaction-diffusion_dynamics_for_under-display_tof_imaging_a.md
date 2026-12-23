@@ -13,13 +13,17 @@ tags:
   - "物理驱动"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/interpretability/learnable_fractional_reaction-diffusion_dynamics_for_under-display_tof_imaging_a/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/interpretability/learnable_fractional_reaction-diffusion_dynamics_for_under-display_tof_imaging_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learnable Fractional Reaction-Diffusion Dynamics for Under-Display ToF Imaging and Beyond
 
 **会议**: ICCV 2025  
 **arXiv**: [2511.01704](https://arxiv.org/abs/2511.01704)  
 **代码**: [https://github.com/wudiqx106/LFRD2](https://github.com/wudiqx106/LFRD2)  
 **领域**: Depth Restoration / Computational Imaging  
-**关键词**: 屏下ToF成像, 分数阶反应-扩散, 连续卷积, 深度恢复, 物理驱动
+**关键词**: 屏下ToF成像, 分数阶反应-扩散, 连续卷积, 深度恢复, 物理驱动  
+**网页版**: [https://papernotes.org/ICCV2025/interpretability/learnable_fractional_reaction-diffusion_dynamics_for_under-display_tof_imaging_a/](https://papernotes.org/ICCV2025/interpretability/learnable_fractional_reaction-diffusion_dynamics_for_under-display_tof_imaging_a/)  
 
 ## 一句话总结
 

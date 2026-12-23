@@ -13,13 +13,17 @@ tags:
   - "贝叶斯优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/composer_a_search_framework_for_hybrid_neural_architecture_design/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/composer_a_search_framework_for_hybrid_neural_architecture_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Composer: A Search Framework for Hybrid Neural Architecture Design
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=m00gjQfpCc](https://openreview.net/forum?id=m00gjQfpCc)  
 **代码**: 待确认  
 **领域**: LLM效率 / 神经架构搜索  
-**关键词**: 混合架构, 神经架构搜索, 计算原语交错, 小规模搜索外推, 贝叶斯优化
+**关键词**: 混合架构, 神经架构搜索, 计算原语交错, 小规模搜索外推, 贝叶斯优化  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/composer_a_search_framework_for_hybrid_neural_architecture_design/](https://papernotes.org/ICLR2026/llm_efficiency/composer_a_search_framework_for_hybrid_neural_architecture_design/)  
 
 ## 一句话总结
 Composer 把"该怎么把 Attention、MLP 这些计算原语交错排列成更好的 LLM"这个一直靠人手工拍脑袋的问题，做成了一个自动化搜索框架：在百万参数级的小模型上用贝叶斯优化搜出好的交错模式，再外推约 1000× 放大到 3B/8B，搜出的 Composite 架构在 350M–8B 全程压过 Llama 3.2，下游准确率平均涨 2–2.1%，同时训练吞吐 ×1.25、KV cache 缩小 ×1.69。

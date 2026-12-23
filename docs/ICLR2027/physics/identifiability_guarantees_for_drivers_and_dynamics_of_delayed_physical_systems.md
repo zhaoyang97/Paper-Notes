@@ -13,6 +13,9 @@ tags:
   - "混沌动力系统"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/physics/identifiability_guarantees_for_drivers_and_dynamics_of_delayed_physical_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/identifiability_guarantees_for_drivers_and_dynamics_of_delayed_physical_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Identifiability Guarantees for Drivers and Dynamics of Delayed Physical Systems
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=ky1FGkigql](https://openreview.net/forum?id=ky1FGkigql)  
 **代码**: [https://anonymous.4open.science/r/ODEDriverIdentifiability-C325/README.md](https://anonymous.4open.science/r/ODEDriverIdentifiability-C325/README.md)  
 **领域**: 物理/科学计算  
-**关键词**: 随机时滞微分方程, 可辨识性, $L_0$ 正则化, 神经微分方程, 混沌动力系统
+**关键词**: 随机时滞微分方程, 可辨识性, $L_0$ 正则化, 神经微分方程, 混沌动力系统  
+**网页版**: [https://papernotes.org/ICLR2027/physics/identifiability_guarantees_for_drivers_and_dynamics_of_delayed_physical_systems/](https://papernotes.org/ICLR2027/physics/identifiability_guarantees_for_drivers_and_dynamics_of_delayed_physical_systems/)  
 
 ## 一句话总结
 本文提出基于松弛 $L_0$ 输入门控的神经时滞微分方程方法 $L_0$-NDDE，在较宽松的物理正则与遍历性假设下，从总体和有限样本两个层面首次证明了随机时滞微分方程（SDDE）瞬时与时滞结构驱动因子及漂移项的可辨识性，并在 CausalDynamics 因果结构发现（SHD/AUROC/AUPRC 平均排名均居第一）与 40 个 Dysts 混沌系统长期统计重构上优于现有特征选择与因果发现方法。

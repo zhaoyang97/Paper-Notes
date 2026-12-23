@@ -13,13 +13,17 @@ tags:
   - "多概念擦除"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/orthogonal_concept_erasure_for_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/orthogonal_concept_erasure_for_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Orthogonal Concept Erasure for Diffusion Models
 
 **会议**: ICML 2026 Oral  
 **arXiv**: [2605.28902](https://arxiv.org/abs/2605.28902)  
 **代码**: https://github.com/HansSunY/OCE  
 **领域**: AI安全 / 概念擦除 / 扩散模型  
-**关键词**: 概念擦除, 正交变换, 闭式解, 子空间投影, 多概念擦除
+**关键词**: 概念擦除, 正交变换, 闭式解, 子空间投影, 多概念擦除  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/orthogonal_concept_erasure_for_diffusion_models/](https://papernotes.org/ICML2026/image_generation/orthogonal_concept_erasure_for_diffusion_models/)  
 
 ## 一句话总结
 把 T2I 扩散模型里"加性参数编辑"的概念擦除（UCE/SPEED 等）改写成"层级正交旋转 $W^* = QW$"的乘性更新，并配上一个子空间级别的擦除目标，用 Procrustes 闭式解一次性算出 $Q$，4.3 秒擦掉 100 个名人概念，且对非目标概念几乎零损伤。

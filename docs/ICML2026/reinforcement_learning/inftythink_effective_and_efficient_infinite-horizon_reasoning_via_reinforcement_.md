@@ -13,13 +13,17 @@ tags:
   - "效率奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/inftythink_effective_and_efficient_infinite-horizon_reasoning_via_reinforcement_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/inftythink_effective_and_efficient_infinite-horizon_reasoning_via_reinforcement_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InftyThink+: Effective and Efficient Infinite-Horizon Reasoning via Reinforcement Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2602.06960](https://arxiv.org/abs/2602.06960)  
 **代码**: https://zju-real.github.io/InftyThink-Plus  
 **领域**: LLM推理 / 强化学习 / 高效推理  
-**关键词**: 迭代推理, 轨迹级RL, GRPO, 摘要式CoT, 效率奖励
+**关键词**: 迭代推理, 轨迹级RL, GRPO, 摘要式CoT, 效率奖励  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/inftythink_effective_and_efficient_infinite-horizon_reasoning_via_reinforcement_/](https://papernotes.org/ICML2026/reinforcement_learning/inftythink_effective_and_efficient_infinite-horizon_reasoning_via_reinforcement_/)  
 
 ## 一句话总结
 本文把"迭代推理 + 显式摘要"这一推理范式从纯 SFT 升级到端到端 RL，提出 InftyThink+：用轨迹级 GRPO 同时优化"何时摘要、保留什么、如何续推"三个决策，并配以效率奖励，在 DeepSeek-R1-Distill-Qwen-1.5B 上把 AIME24 准确率提升 21%、延迟降低 32.8%。

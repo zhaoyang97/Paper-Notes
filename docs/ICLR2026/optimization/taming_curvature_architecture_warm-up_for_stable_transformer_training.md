@@ -13,12 +13,16 @@ tags:
   - "渐进深度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/taming_curvature_architecture_warm-up_for_stable_transformer_training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/taming_curvature_architecture_warm-up_for_stable_transformer_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taming Curvature: Architecture Warm-up for Stable Transformer Training
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DuNf2vPTTK](https://openreview.net/forum?id=DuNf2vPTTK)  
 **领域**: LLM效率 / 训练稳定性 / 优化  
-**关键词**: 训练稳定性, Edge of Stability, 曲率追踪, Hessian, 渐进深度
+**关键词**: 训练稳定性, Edge of Stability, 曲率追踪, Hessian, 渐进深度  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/taming_curvature_architecture_warm-up_for_stable_transformer_training/](https://papernotes.org/ICLR2026/optimization/taming_curvature_architecture_warm-up_for_stable_transformer_training/)  
 
 ## 一句话总结
 本文先用「热启动幂迭代」把十亿参数 Transformer 的（预条件）Hessian 最大特征值在线追踪成本压到每步 <5 次 HVP，借此确认训练 loss 尖峰确实伴随曲率飙升、且曲率随深度增长，进而提出「架构预热」——训练早期把多数层冻结为恒等、随学习率衰减再逐步解冻——在不拖慢收敛的前提下显著压制大模型训练的发散与尖峰。

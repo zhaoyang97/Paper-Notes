@@ -13,13 +13,17 @@ tags:
   - "图到文本生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/video_understanding/fine-grained_captioning_of_long_videos_through_scene_graph_consolidation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/video_understanding/fine-grained_captioning_of_long_videos_through_scene_graph_consolidation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-Grained Captioning of Long Videos through Scene Graph Consolidation
 
 **会议**: ICML 2025  
 **arXiv**: [2502.16427](https://arxiv.org/abs/2502.16427)  
 **代码**: 无  
 **领域**: 视频理解  
-**关键词**: 长视频描述, 场景图, 图合并, 零样本视频描述, 图到文本生成
+**关键词**: 长视频描述, 场景图, 图合并, 零样本视频描述, 图到文本生成  
+**网页版**: [https://papernotes.org/ICML2025/video_understanding/fine-grained_captioning_of_long_videos_through_scene_graph_consolidation/](https://papernotes.org/ICML2025/video_understanding/fine-grained_captioning_of_long_videos_through_scene_graph_consolidation/)  
 
 ## 一句话总结
 

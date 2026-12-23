@@ -12,13 +12,17 @@ tags:
   - "动态推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/adaptive_bayesian_early-exit_networks_for_efficient_non-transferable_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/adaptive_bayesian_early-exit_networks_for_efficient_non-transferable_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Bayesian Early-Exit Networks for Efficient Non-Transferable Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luan_Adaptive_Bayesian_Early-Exit_Networks_for_Efficient_Non-Transferable_Learning_CVPR_2026_paper.html)  
 **代码**: 未公开  
 **领域**: 模型版权保护 / 非迁移学习 / 动态早退网络  
-**关键词**: Non-Transferable Learning, Early-Exit Network, 贝叶斯路由, 模型IP保护, 动态推理
+**关键词**: Non-Transferable Learning, Early-Exit Network, 贝叶斯路由, 模型IP保护, 动态推理  
+**网页版**: [https://papernotes.org/CVPR2026/others/adaptive_bayesian_early-exit_networks_for_efficient_non-transferable_learning/](https://papernotes.org/CVPR2026/others/adaptive_bayesian_early-exit_networks_for_efficient_non-transferable_learning/)  
 
 ## 一句话总结
 ENL-DEE 把"非迁移学习（NTL）"重新设计成一个**贝叶斯早退网络**——冻结骨干、只训练若干早退分类头，用基于熵的路由让源域样本走到深层退出（保性能）、目标域样本在浅层就被踢出（非语义特征、精度接近随机），从而在大幅省训练/推理成本的同时强化模型版权保护。

@@ -12,6 +12,9 @@ tags:
   - "行为感知AI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/align_when_they_want_complement_when_they_need_human-centere/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/align_when_they_want_complement_when_they_need_human-centere/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Align When They Want, Complement When They Need! Human-Centered Ensembles for Adaptive Human-AI Collaboration
 
 **会议**: AAAI 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: [GitHub](https://github.com/shasanamin/aaai26-adaptive-ai)  
 **领域**: 其他  
 **关键词**: 人机协作, 互补性-对齐权衡, 自适应集成, 信任建模, 行为感知AI  
+**网页版**: [https://papernotes.org/AAAI2026/others/align_when_they_want_complement_when_they_need_human-centere/](https://papernotes.org/AAAI2026/others/align_when_they_want_complement_when_they_need_human-centere/)  
 
 ## 一句话总结
 

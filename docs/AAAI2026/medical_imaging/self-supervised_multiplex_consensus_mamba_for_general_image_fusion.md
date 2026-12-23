@@ -13,13 +13,17 @@ tags:
   - "高频保持"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/self-supervised_multiplex_consensus_mamba_for_general_image_fusion/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/self-supervised_multiplex_consensus_mamba_for_general_image_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-supervised Multiplex Consensus Mamba for General Image Fusion
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.20921](https://arxiv.org/abs/2512.20921)  
 **代码**: 无  
 **领域**: 医学图像 / 图像融合  
-**关键词**: 通用图像融合, Mamba, 混合专家, 对比学习, 高频保持
+**关键词**: 通用图像融合, Mamba, 混合专家, 对比学习, 高频保持  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/self-supervised_multiplex_consensus_mamba_for_general_image_fusion/](https://papernotes.org/AAAI2026/medical_imaging/self-supervised_multiplex_consensus_mamba_for_general_image_fusion/)  
 
 ## 一句话总结
 

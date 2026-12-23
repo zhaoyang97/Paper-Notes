@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/simmotionedit_text-based_human_motion_editing_with_motion_similarity_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/simmotionedit_text-based_human_motion_editing_with_motion_similarity_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SimMotionEdit: Text-Based Human Motion Editing with Motion Similarity Prediction
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.18211](https://arxiv.org/abs/2503.18211)  
 **代码**: [https://github.com/lzhyu/SimMotionEdit](https://github.com/lzhyu/SimMotionEdit)  
 **领域**: 人体理解  
-**关键词**: 动作编辑, 扩散模型, 辅助任务, 运动相似度, Transformer
+**关键词**: 动作编辑, 扩散模型, 辅助任务, 运动相似度, Transformer  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/simmotionedit_text-based_human_motion_editing_with_motion_similarity_prediction/](https://papernotes.org/CVPR2025/human_understanding/simmotionedit_text-based_human_motion_editing_with_motion_similarity_prediction/)  
 
 ## 一句话总结
 提出 SimMotionEdit，引入运动相似度预测作为辅助任务，配合 Condition Transformer + Diffusion Transformer 双模块架构，在 MotionFix 数据集上实现文本驱动 3D 人体动作编辑的 SOTA 性能。

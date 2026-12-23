@@ -13,13 +13,17 @@ tags:
   - "自动驾驶感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/intrinsicweather_controllable_weather_editing_in_intrinsic_space/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/intrinsicweather_controllable_weather_editing_in_intrinsic_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IntrinsicWeather: Controllable Weather Editing in Intrinsic Space
 
 **会议**: CVPR 2026  
 **arXiv**: [2508.06982](https://arxiv.org/abs/2508.06982)  
 **代码**: https://yixinzhu042.github.io/IntrinsicWeather/ (项目主页)  
 **领域**: 自动驾驶 / 扩散模型 / 逆向渲染  
-**关键词**: 天气编辑, 内蕴空间分解, 逆向渲染, 扩散先验, 自动驾驶感知
+**关键词**: 天气编辑, 内蕴空间分解, 逆向渲染, 扩散先验, 自动驾驶感知  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/intrinsicweather_controllable_weather_editing_in_intrinsic_space/](https://papernotes.org/CVPR2026/autonomous_driving/intrinsicweather_controllable_weather_editing_in_intrinsic_space/)  
 
 ## 一句话总结
 用扩散模型把图像分解成"天气无关的材质/几何 + 天气相关的光照"内蕴图（intrinsic maps），再用文本提示在内蕴空间里重新渲染目标天气，从而做到既能精细可控地改天气、又能保住场景的材质与几何，逆向渲染 PSNR 比 SOTA 高 10+ dB，并显著提升下游检测/分割在恶劣天气下的鲁棒性。

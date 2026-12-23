@@ -12,13 +12,17 @@ tags:
   - "变深度网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/resnets_are_deeper_than_you_think/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/resnets_are_deeper_than_you_think/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ResNets Are Deeper Than You Think
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.14386](https://arxiv.org/abs/2506.14386)  
 **代码**: 暂无  
 **领域**: 深度学习理论 / 网络架构  
-**关键词**: 残差网络, 函数空间, 归纳偏好, 可训练性, 变深度网络
+**关键词**: 残差网络, 函数空间, 归纳偏好, 可训练性, 变深度网络  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/resnets_are_deeper_than_you_think/](https://papernotes.org/NeurIPS2025/others/resnets_are_deeper_than_you_think/)  
 
 ## 一句话总结
 

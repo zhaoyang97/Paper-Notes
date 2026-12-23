@@ -13,13 +13,17 @@ tags:
   - "离线RL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/path-coupled_bellman_flows_for_distributional_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/path-coupled_bellman_flows_for_distributional_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Path-Coupled Bellman Flows for Distributional Reinforcement Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2605.08253](https://arxiv.org/abs/2605.08253)  
 **代码**: 无  
 **领域**: 强化学习 / 分布式RL / 流匹配  
-**关键词**: 分布式强化学习, Flow Matching, Bellman方程, 控制变量, 离线RL
+**关键词**: 分布式强化学习, Flow Matching, Bellman方程, 控制变量, 离线RL  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/path-coupled_bellman_flows_for_distributional_reinforcement_learning/](https://papernotes.org/ICML2026/image_generation/path-coupled_bellman_flows_for_distributional_reinforcement_learning/)  
 
 ## 一句话总结
 把分布式 Bellman 方程的"仿射搬运"几何性显式编织进 flow matching 的路径里：用同一份基础噪声同时驱动当前态与后继态的两条路径，再用 $\lambda$ 控制变量在偏差与方差之间换挡，从而得到一个对源分布相容、对 Bellman 端点相容、又稳定的分布式 critic。

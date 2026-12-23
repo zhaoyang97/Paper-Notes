@@ -13,13 +13,17 @@ tags:
   - "鲁棒性认证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_safety/zonogpt_towards_an_abstract_domain_for_verifying_large_gpt_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/zonogpt_towards_an_abstract_domain_for_verifying_large_gpt_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ZonoGPT: Towards An Abstract Domain for Verifying Large GPT Models
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.34457](https://arxiv.org/abs/2609.34457)  
 **OpenReview**: [https://openreview.net/forum?id=AV3WQu1TNa](https://openreview.net/forum?id=AV3WQu1TNa)  
 **领域**: LLM 安全  
-**关键词**: 神经网络形式化验证, 抽象域, 结构化 Zonotope, GPT-2, 鲁棒性认证
+**关键词**: 神经网络形式化验证, 抽象域, 结构化 Zonotope, GPT-2, 鲁棒性认证  
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/zonogpt_towards_an_abstract_domain_for_verifying_large_gpt_models/](https://papernotes.org/ICLR2027/llm_safety/zonogpt_towards_an_abstract_domain_for_verifying_large_gpt_models/)  
 
 ## 一句话总结
 本文提出面向大型 GPT 模型的结构化 Zonotope 抽象域 ZonoGPT，通过共享/局部生成元分解、块后生成元约简以及融合注意力与 LayerNorm 抽象变换，在显存开销与网络深度无关的前提下首次将标准 HuggingFace GPT-2 Medium（24 层、3 亿+参数）纳入形式化验证范围，在 2,880 个文本与视觉鲁棒性实例上成功认证 1,339 个（46.5%），而全部基线均为 0。

@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/envisioning_beyond_the_few_disentangled_semantics_and_primitives_for_few-shot_at/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/envisioning_beyond_the_few_disentangled_semantics_and_primitives_for_few-shot_at/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Envisioning Beyond the Few: Disentangled Semantics and Primitives for Few-Shot Atypical Layout-to-Image Generation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.31266](https://arxiv.org/abs/2605.31266)  
 **代码**: https://github.com/iCVTEAM/DSP  
 **领域**: 扩散模型 / 图像生成 / 少样本学习  
-**关键词**: layout-to-image、few-shot 适应、表示解耦、视觉原语、扩散模型
+**关键词**: layout-to-image、few-shot 适应、表示解耦、视觉原语、扩散模型  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/envisioning_beyond_the_few_disentangled_semantics_and_primitives_for_few-shot_at/](https://papernotes.org/ICML2026/image_generation/envisioning_beyond_the_few_disentangled_semantics_and_primitives_for_few-shot_at/)  
 
 ## 一句话总结
 针对 5-shot 非典型域（航拍 / 水下 / 极暗）下 layout-to-image 生成出现的"表示碎片化"，作者把每个类别的条件表示显式拆成全局语义锚 + 局部可重组原语，并用显著性感知的损失强制前景一致，在 DIOR 上将 Bootstrap FID 从 82.5 压到 74.3、mAP 提到 26.1。

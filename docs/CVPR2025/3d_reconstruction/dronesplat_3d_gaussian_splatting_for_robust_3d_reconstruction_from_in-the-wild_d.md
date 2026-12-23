@@ -13,13 +13,17 @@ tags:
   - "自适应掩膜"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/dronesplat_3d_gaussian_splatting_for_robust_3d_reconstruction_from_in-the-wild_d/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/dronesplat_3d_gaussian_splatting_for_robust_3d_reconstruction_from_in-the-wild_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DroneSplat: 3D Gaussian Splatting for Robust 3D Reconstruction from In-the-Wild Drone Imagery
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.16964](https://arxiv.org/abs/2503.16964)  
 **代码**: [https://bityia.github.io/DroneSplat/](https://bityia.github.io/DroneSplat/)  
 **领域**: 重建与渲染  
-**关键词**: 无人机3D重建, 3D高斯泼溅, 动态干扰物消除, 稀疏视角重建, 自适应掩膜
+**关键词**: 无人机3D重建, 3D高斯泼溅, 动态干扰物消除, 稀疏视角重建, 自适应掩膜  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/dronesplat_3d_gaussian_splatting_for_robust_3d_reconstruction_from_in-the-wild_d/](https://papernotes.org/CVPR2025/3d_reconstruction/dronesplat_3d_gaussian_splatting_for_robust_3d_reconstruction_from_in-the-wild_d/)  
 
 ## 一句话总结
 DroneSplat 提出了一个面向野外无人机影像的鲁棒 3DGS 框架，通过自适应局部-全局掩膜策略消除动态干扰物，结合基于多视图立体的几何感知点采样和体素引导优化策略解决有限视角下的重建质量问题，并提供了 24 个场景的无人机 3D 重建数据集。

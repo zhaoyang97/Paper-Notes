@@ -13,13 +13,17 @@ tags:
   - "LLM隐私"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/ofmu_optimization-driven_framework_for_machine_unlearning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/ofmu_optimization-driven_framework_for_machine_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OFMU: Optimization-Driven Framework for Machine Unlearning
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.22483](https://arxiv.org/abs/2509.22483)  
 **代码**: 无  
 **领域**: AI安全 / 机器遗忘  
-**关键词**: 机器遗忘, 双层优化, 梯度去相关, 遗忘-保留权衡, LLM隐私
+**关键词**: 机器遗忘, 双层优化, 梯度去相关, 遗忘-保留权衡, LLM隐私  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/ofmu_optimization-driven_framework_for_machine_unlearning/](https://papernotes.org/ICLR2026/llm_safety/ofmu_optimization-driven_framework_for_machine_unlearning/)  
 
 ## 一句话总结
 将机器遗忘建模为双层优化问题：内层最大化遗忘损失+梯度去相关防止破坏保留集，外层最小化保留损失+惩罚项强制内层平稳点。在TOFU基准上同时实现高遗忘质量和高模型效用保留，平衡性超越现有GA/GradDiff/NPO/RMU方法。

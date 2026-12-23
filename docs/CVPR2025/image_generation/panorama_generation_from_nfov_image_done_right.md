@@ -13,13 +13,17 @@ tags:
   - "CLIP微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/panorama_generation_from_nfov_image_done_right/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/panorama_generation_from_nfov_image_done_right/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Panorama Generation From NFoV Image Done Right
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.18420](https://arxiv.org/abs/2503.18420)  
 **代码**: [https://isee-laboratory.github.io/PanoDecouple/](https://isee-laboratory.github.io/PanoDecouple/)  
 **领域**: 图像生成  
-**关键词**: 全景图生成, 扩散模型, 畸变引导, 解耦框架, CLIP微调
+**关键词**: 全景图生成, 扩散模型, 畸变引导, 解耦框架, CLIP微调  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/panorama_generation_from_nfov_image_done_right/](https://papernotes.org/CVPR2025/image_generation/panorama_generation_from_nfov_image_done_right/)  
 
 ## 一句话总结
 发现现有全景图生成方法的"视觉作弊"现象（追求视觉质量牺牲畸变准确性），提出 PanoDecouple 解耦框架将全景生成分解为畸变引导（DistortNet）和内容补全（ContentNet），仅用 3K 训练数据实现畸变和视觉质量双优。

@@ -12,13 +12,17 @@ tags:
   - "卷积"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/vit3_unlocking_test_time_training_in_vision/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/vit3_unlocking_test_time_training_in_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViT3: Unlocking Test-Time Training in Vision
 
 **会议**: CVPR 2026 Oral  
 **arXiv**: [2512.01643](https://arxiv.org/abs/2512.01643)  
 **代码**: [GitHub](https://github.com/LeapLabTHU/ViTTT)  
 **领域**: 高效架构 / 视觉序列建模  
-**关键词**: Test-Time Training, 线性复杂度, 内部模型, 视觉Transformer, 卷积
+**关键词**: Test-Time Training, 线性复杂度, 内部模型, 视觉Transformer, 卷积  
+**网页版**: [https://papernotes.org/CVPR2026/others/vit3_unlocking_test_time_training_in_vision/](https://papernotes.org/CVPR2026/others/vit3_unlocking_test_time_training_in_vision/)  
 
 ## 一句话总结
 

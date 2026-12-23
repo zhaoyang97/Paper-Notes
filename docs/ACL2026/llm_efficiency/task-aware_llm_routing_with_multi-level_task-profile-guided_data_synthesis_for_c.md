@@ -13,13 +13,17 @@ tags:
   - "成本-性能权衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_efficiency/task-aware_llm_routing_with_multi-level_task-profile-guided_data_synthesis_for_c/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_efficiency/task-aware_llm_routing_with_multi-level_task-profile-guided_data_synthesis_for_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task-Aware LLM Routing with Multi-Level Task-Profile-Guided Data Synthesis for Cold-Start Scenarios
 
 **会议**: ACL 2026  
 **arXiv**: [2604.09377](https://arxiv.org/abs/2604.09377)  
 **代码**: [GitHub](https://github.com/less-and-less-bugs/ColdStartLLMRouter)  
 **领域**: LLM评测  
-**关键词**: LLM路由, 冷启动, 数据合成, 任务感知, 成本-性能权衡
+**关键词**: LLM路由, 冷启动, 数据合成, 任务感知, 成本-性能权衡  
+**网页版**: [https://papernotes.org/ACL2026/llm_efficiency/task-aware_llm_routing_with_multi-level_task-profile-guided_data_synthesis_for_c/](https://papernotes.org/ACL2026/llm_efficiency/task-aware_llm_routing_with_multi-level_task-profile-guided_data_synthesis_for_c/)  
 
 ## 一句话总结
 提出多层级任务画像引导的数据合成框架解决 LLM 路由的冷启动问题，并设计 TRouter——一种将任务类型作为隐变量的路由方法，通过变分推断建模查询-成本-性能关系，在冷启动和域内设置下均实现有效路由。

@@ -13,13 +13,17 @@ tags:
   - "VQBridge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/scalable_training_for_vector-quantized_networks_with_100_codebook_utilization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/scalable_training_for_vector-quantized_networks_with_100_codebook_utilization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Training for Vector-Quantized Networks with 100% Codebook Utilization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=juM14y0caI](https://openreview.net/forum?id=juM14y0caI)  
 **代码**: https://github.com/yfChang-cv/FVQ  
 **领域**: 扩散模型 / 图像生成 / 离散图像分词器  
-**关键词**: 向量量化, 码本利用率, 离散分词器, 自回归图像生成, VQBridge
+**关键词**: 向量量化, 码本利用率, 离散分词器, 自回归图像生成, VQBridge  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/scalable_training_for_vector-quantized_networks_with_100_codebook_utilization/](https://papernotes.org/ICLR2026/image_generation/scalable_training_for_vector-quantized_networks_with_100_codebook_utilization/)  
 
 ## 一句话总结
 这篇论文针对向量量化（VQ）分词器训练不稳定、大码本几乎用不满的老毛病，提出一个只在训练期挂载、推理时直接丢弃的投影器 VQBridge（compress–process–recover），配合学习率退火，让码本在 16k 到 262k 的各种配置下都能达到 **100% 利用率**，重建 rFID 刷到 0.88，接到 LlamaGen 上做图像生成后 FID 反超 VAR 和 DiT。

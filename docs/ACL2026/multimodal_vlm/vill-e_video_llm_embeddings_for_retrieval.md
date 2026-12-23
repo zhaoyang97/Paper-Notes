@@ -13,13 +13,17 @@ tags:
   - "时序定位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/vill-e_video_llm_embeddings_for_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/vill-e_video_llm_embeddings_for_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViLL-E: Video LLM Embeddings for Retrieval
 
 **会议**: ACL 2026  
 **arXiv**: [2604.12148](https://arxiv.org/abs/2604.12148)  
 **代码**: 无  
 **领域**: 视频理解  
-**关键词**: 视频检索, 视频LLM, embedding生成, 对比学习, 时序定位
+**关键词**: 视频检索, 视频LLM, embedding生成, 对比学习, 时序定位  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/vill-e_video_llm_embeddings_for_retrieval/](https://papernotes.org/ACL2026/multimodal_vlm/vill-e_video_llm_embeddings_for_retrieval/)  
 
 ## 一句话总结
 提出 ViLL-E，首个同时支持文本生成和 embedding 生成的 Video LLM 统一架构，通过三阶段生成-对比联合训练和自适应 KV-Former embedding head，在视频检索和时序定位上逼近专家模型，同时保持 VideoQA 竞争力。

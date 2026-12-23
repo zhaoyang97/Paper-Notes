@@ -13,13 +13,17 @@ tags:
   - "虚拟环境"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/causal_inference/learning_invariant_modality_representation_for_robust_multimodal_learning_from_a/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/causal_inference/learning_invariant_modality_representation_for_robust_multimodal_learning_from_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Invariant Modality Representation for Robust Multimodal Learning from a Causal Inference Perspective
 
 **会议**: ACL 2026  
 **arXiv**: [2604.18460](https://arxiv.org/abs/2604.18460)  
 **代码**: [GitHub](https://github.com/TmacMai/CmIR)  
 **领域**: 音频语音  
-**关键词**: 因果不变表示, 多模态情感分析, 分布外泛化, 特征解纠缠, 虚拟环境
+**关键词**: 因果不变表示, 多模态情感分析, 分布外泛化, 特征解纠缠, 虚拟环境  
+**网页版**: [https://papernotes.org/ACL2026/causal_inference/learning_invariant_modality_representation_for_robust_multimodal_learning_from_a/](https://papernotes.org/ACL2026/causal_inference/learning_invariant_modality_representation_for_robust_multimodal_learning_from_a/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/graph_learning/hyperbolic_continuous_structural_entropy_for_hierarchical_clustering/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/hyperbolic_continuous_structural_entropy_for_hierarchical_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hyperbolic Continuous Structural Entropy for Hierarchical Clustering
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/SELGroup/HypCSE)  
 **领域**: Graph Learning / 层次聚类  
 **关键词**: 层次聚类, 结构熵, 双曲空间, 图结构学习, 对比学习  
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/hyperbolic_continuous_structural_entropy_for_hierarchical_clustering/](https://papernotes.org/AAAI2026/graph_learning/hyperbolic_continuous_structural_entropy_for_hierarchical_clustering/)  
 
 ## 一句话总结
 

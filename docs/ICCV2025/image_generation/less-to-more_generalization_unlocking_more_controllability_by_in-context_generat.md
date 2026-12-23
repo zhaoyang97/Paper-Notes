@@ -13,13 +13,17 @@ tags:
   - "位置编码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/less-to-more_generalization_unlocking_more_controllability_by_in-context_generat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/less-to-more_generalization_unlocking_more_controllability_by_in-context_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Less-to-More Generalization: Unlocking More Controllability by In-Context Generation
 
 **会议**: ICCV 2025  
 **arXiv**: [2504.02160](https://arxiv.org/abs/2504.02160)  
 **代码**: [https://github.com/bytedance/UNO](https://github.com/bytedance/UNO)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: Subject-driven Generation, 多主体生成, DiT, 模型-数据共进化, 位置编码
+**关键词**: Subject-driven Generation, 多主体生成, DiT, 模型-数据共进化, 位置编码  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/less-to-more_generalization_unlocking_more_controllability_by_in-context_generat/](https://papernotes.org/ICCV2025/image_generation/less-to-more_generalization_unlocking_more_controllability_by_in-context_generat/)  
 
 ## 一句话总结
 

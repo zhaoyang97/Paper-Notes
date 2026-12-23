@@ -13,13 +13,17 @@ tags:
   - "多主体保护"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/subject-level_inference_for_realistic_text_anonymization_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/subject-level_inference_for_realistic_text_anonymization_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Subject-level Inference for Realistic Text Anonymization Evaluation
 
 **会议**: ACL 2026  
 **arXiv**: [2604.21211](https://arxiv.org/abs/2604.21211)  
 **代码**: [https://github.com/maisonOP/spia.git](https://github.com/maisonOP/spia.git)  
 **领域**: LLM评测  
-**关键词**: 文本匿名化, 隐私评估, 主体级推断, PII推理, 多主体保护
+**关键词**: 文本匿名化, 隐私评估, 主体级推断, PII推理, 多主体保护  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/subject-level_inference_for_realistic_text_anonymization_evaluation/](https://papernotes.org/ACL2026/llm_safety/subject-level_inference_for_realistic_text_anonymization_evaluation/)  
 
 ## 一句话总结
 

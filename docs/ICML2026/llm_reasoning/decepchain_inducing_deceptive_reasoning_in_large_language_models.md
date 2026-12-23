@@ -13,13 +13,17 @@ tags:
   - "课程式微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/decepchain_inducing_deceptive_reasoning_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/decepchain_inducing_deceptive_reasoning_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DecepChain: Inducing Deceptive Reasoning in Large Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2510.00319](https://arxiv.org/abs/2510.00319)  
 **代码**: https://decepchain.github.io/  
 **领域**: LLM 安全 / 后门攻击 / 推理可信度  
-**关键词**: 欺骗性推理, CoT 后门, GRPO, 反向奖励, 课程式微调
+**关键词**: 欺骗性推理, CoT 后门, GRPO, 反向奖励, 课程式微调  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/decepchain_inducing_deceptive_reasoning_in_large_language_models/](https://papernotes.org/ICML2026/llm_reasoning/decepchain_inducing_deceptive_reasoning_in_large_language_models/)  
 
 ## 一句话总结
 DecepChain 提出第一个能让 LLM 在带特定触发词时生成"读起来完全像正常 CoT、却必然给出错误答案"的后门训练范式：先用模型自己产生的"自然犯错"轨迹做 SFT，再用反向奖励 + 格式奖励的 GRPO 课程式强化学习放大欺骗，从而把"看似可信的推理"和"真的可信的推理"之间的边界彻底抹平。

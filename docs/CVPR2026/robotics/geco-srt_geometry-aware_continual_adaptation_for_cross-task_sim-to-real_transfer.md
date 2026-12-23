@@ -13,6 +13,9 @@ tags:
   - "经验回放"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/geco-srt_geometry-aware_continual_adaptation_for_cross-task_sim-to-real_transfer/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/geco-srt_geometry-aware_continual_adaptation_for_cross-task_sim-to-real_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeCo-SRT: Geometry-aware Continual Adaptation for Cross-Task Sim-to-Real Transfer
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 有（论文称已开源，链接见 CVF 论文页）  
 **领域**: 机器人 / 具身智能  
 **关键词**: sim-to-real, 持续学习, 几何特征, 混合专家, 经验回放  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/geco-srt_geometry-aware_continual_adaptation_for_cross-task_sim-to-real_transfer/](https://papernotes.org/CVPR2026/robotics/geco-srt_geometry-aware_continual_adaptation_for_cross-task_sim-to-real_transfer/)  
 
 ## 一句话总结
 GeCo-SRT 把"模拟到真实"迁移从一次性调参改造成**跨任务持续累积**的过程：用人在回路的纠错轨迹量化 sim-to-real gap，再用「几何感知混合专家（Geo-MoE）」把点云的局部几何特征（平面性、线性、显著性）作为跨任务、跨域不变的可复用知识载体，并用「几何专家引导的优先经验回放（Geo-PER）」保护闲置专家不被遗忘，最终在 4 个真实机械臂任务上平均成功率比 baseline 高 52%，且只用 1/6 数据就能追平。

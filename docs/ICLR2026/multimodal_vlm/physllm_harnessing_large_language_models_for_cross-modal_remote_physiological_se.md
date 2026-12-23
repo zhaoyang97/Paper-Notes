@@ -13,13 +13,17 @@ tags:
   - "心率估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/physllm_harnessing_large_language_models_for_cross-modal_remote_physiological_se/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/physllm_harnessing_large_language_models_for_cross-modal_remote_physiological_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhysLLM: Harnessing Large Language Models for Cross-Modal Remote Physiological Sensing
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aR43t8OEeW](https://openreview.net/forum?id=aR43t8OEeW)  
 **代码**: 待确认  
 **领域**: 多模态VLM  
-**关键词**: rPPG, 远程生理测量, 大语言模型, 跨模态对齐, 心率估计
+**关键词**: rPPG, 远程生理测量, 大语言模型, 跨模态对齐, 心率估计  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/physllm_harnessing_large_language_models_for_cross-modal_remote_physiological_se/](https://papernotes.org/ICLR2026/multimodal_vlm/physllm_harnessing_large_language_models_for_cross-modal_remote_physiological_se/)  
 
 ## 一句话总结
 PhysLLM 把一个冻结的 CNN（PhysNet）当 rPPG 底座，用「双域平稳化 + 多尺度视觉聚合 + 文本原型对齐」把信号和视觉特征翻译成 LLM 能读懂的 token，再配上由 LLaVA/统计量生成的生理线索 prompt，让大语言模型从人脸视频里估计心率，在四个数据集和跨域测试上都拿到 SOTA。

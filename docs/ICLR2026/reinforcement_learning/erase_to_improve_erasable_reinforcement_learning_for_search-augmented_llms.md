@@ -13,13 +13,17 @@ tags:
   - "自我纠错"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/erase_to_improve_erasable_reinforcement_learning_for_search-augmented_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/erase_to_improve_erasable_reinforcement_learning_for_search-augmented_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Erase to Improve: Erasable Reinforcement Learning for Search-Augmented LLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UpZHjUtcUM](https://openreview.net/forum?id=UpZHjUtcUM)  
 **代码**: 待确认  
 **领域**: reinforcement_learning  
-**关键词**: 搜索增强 LLM、多跳推理、可擦除 RL、过程奖励、自我纠错
+**关键词**: 搜索增强 LLM、多跳推理、可擦除 RL、过程奖励、自我纠错  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/erase_to_improve_erasable_reinforcement_learning_for_search-augmented_llms/](https://papernotes.org/ICLR2026/reinforcement_learning/erase_to_improve_erasable_reinforcement_learning_for_search-augmented_llms/)  
 
 ## 一句话总结
 提出 **Erasable Reinforcement Learning (ERL)**：在搜索增强 LLM 的多跳推理轨迹中，通过密集过程奖励识别出错的子查询/子答案，**就地擦除并重新生成**，把"一步错满盘皆输"的脆弱轨迹改造成可恢复的鲁棒过程，训练出的 ESearch 在四个多跳 QA 上刷新 SOTA。

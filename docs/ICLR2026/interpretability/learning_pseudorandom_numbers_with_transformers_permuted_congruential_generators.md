@@ -14,6 +14,9 @@ tags:
   - "嵌入可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/learning_pseudorandom_numbers_with_transformers_permuted_congruential_generators/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/learning_pseudorandom_numbers_with_transformers_permuted_congruential_generators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Pseudorandom Numbers with Transformers: Permuted Congruential Generators, Curricula, and Interpretability
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 可解释性 / Transformer 能力边界  
 **关键词**: 伪随机数生成器, PCG, in-context learning, 课程学习, 缩放律, 嵌入可解释性  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/learning_pseudorandom_numbers_with_transformers_permuted_congruential_generators/](https://papernotes.org/ICLR2026/interpretability/learning_pseudorandom_numbers_with_transformers_permuted_congruential_generators/)  
 
 ## 一句话总结
 Transformer 能纯靠序列数据 in-context 破解 NumPy 默认随机数生成器 PCG（超出经典攻击假设），其所需上下文长度随模数呈 $\sqrt{m}$ 缩放，大模数训练必须靠课程学习，且嵌入层会自发把整数按"位旋转不变的零游程结构"聚类。

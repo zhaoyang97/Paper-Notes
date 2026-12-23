@@ -13,13 +13,17 @@ tags:
   - "粗到细"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/model_compression/curriculum_coarse-to-fine_selection_for_high-ipc_dataset_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/curriculum_coarse-to-fine_selection_for_high-ipc_dataset_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Curriculum Coarse-to-Fine Selection for High-IPC Dataset Distillation
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.18872](https://arxiv.org/abs/2503.18872)  
 **代码**: [https://github.com/CYDaaa30/CCFS](https://github.com/CYDaaa30/CCFS)  
 **领域**: 模型压缩  
-**关键词**: 数据集蒸馏、课程学习、高IPC、真实数据选择、粗到细
+**关键词**: 数据集蒸馏、课程学习、高IPC、真实数据选择、粗到细  
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/curriculum_coarse-to-fine_selection_for_high-ipc_dataset_distillation/](https://papernotes.org/CVPR2025/model_compression/curriculum_coarse-to-fine_selection_for_high-ipc_dataset_distillation/)  
 
 ## 一句话总结
 提出CCFS方法，通过课程学习框架渐进式地从原始数据集中选择合适的真实样本补充蒸馏数据，解决高IPC场景下蒸馏数据与真实数据的不兼容问题，在CIFAR-10/100和Tiny-ImageNet上大幅超越SOTA（最高+6.6%）。

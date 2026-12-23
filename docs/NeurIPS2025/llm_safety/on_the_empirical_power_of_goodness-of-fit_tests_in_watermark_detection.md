@@ -13,13 +13,17 @@ tags:
   - "鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/on_the_empirical_power_of_goodness-of-fit_tests_in_watermark_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/on_the_empirical_power_of_goodness-of-fit_tests_in_watermark_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Empirical Power of Goodness-of-Fit Tests in Watermark Detection
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.03944](https://arxiv.org/abs/2510.03944)  
 **代码**: [GitHub](https://github.com/hwq0726/GoF-for-Watermark-Detection)  
 **领域**: AI Safety / LLM Watermarking  
-**关键词**: 文本水印检测, 拟合优度检验, LLM水印, 统计检验, 鲁棒性
+**关键词**: 文本水印检测, 拟合优度检验, LLM水印, 统计检验, 鲁棒性  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/on_the_empirical_power_of_goodness-of-fit_tests_in_watermark_detection/](https://papernotes.org/NeurIPS2025/llm_safety/on_the_empirical_power_of_goodness-of-fit_tests_in_watermark_detection/)  
 
 ## 一句话总结
 

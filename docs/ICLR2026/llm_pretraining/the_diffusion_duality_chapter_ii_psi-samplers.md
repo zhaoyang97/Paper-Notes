@@ -13,13 +13,17 @@ tags:
   - "语言建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/the_diffusion_duality_chapter_ii_psi-samplers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/the_diffusion_duality_chapter_ii_psi-samplers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Diffusion Duality, Chapter II: Ψ-Samplers
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RSIoYWIzaP](https://openreview.net/forum?id=RSIoYWIzaP)  
 **代码**: https://s-sahoo.com/duo-ch2 (有)  
 **领域**: 扩散模型 / 离散扩散语言模型  
-**关键词**: 离散扩散, 均匀态扩散, 预测-纠正采样, 课程学习, 语言建模
+**关键词**: 离散扩散, 均匀态扩散, 预测-纠正采样, 课程学习, 语言建模  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/the_diffusion_duality_chapter_ii_psi-samplers/](https://papernotes.org/ICLR2026/llm_pretraining/the_diffusion_duality_chapter_ii_psi-samplers/)  
 
 ## 一句话总结
 针对均匀态离散扩散（USDM）在大采样步数下质量不升反而饱和的问题，本文提出一族「叠加后验」Ψ-posterior 及其 Ψ-sampler（预测-纠正采样器），把 ReMDM 等纠正方法推广到任意噪声先验，让 USDM 的文本/图像生成质量随采样步数持续改善；同时给出一套用 top-k 顺序统计量近似 softmax 的高效课程，把训练显存降 33%、时间降 25%。

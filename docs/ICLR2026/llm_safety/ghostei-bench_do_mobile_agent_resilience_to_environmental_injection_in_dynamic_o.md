@@ -14,6 +14,9 @@ tags:
   - "漏洞率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/ghostei-bench_do_mobile_agent_resilience_to_environmental_injection_in_dynamic_o/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/ghostei-bench_do_mobile_agent_resilience_to_environmental_injection_in_dynamic_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GhostEI-Bench: Do Mobile Agents Resilience to Environmental Injection in Dynamic On-Device Environments?
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/cyChen2003/Ghost-EI](https://github.com/cyChen2003/Ghost-EI)  
 **领域**: LLM 安全 / 移动 GUI 智能体 / 对抗鲁棒性基准  
 **关键词**: 环境注入、移动智能体、VLM 安全、动态对抗、Android 模拟器、漏洞率  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/ghostei-bench_do_mobile_agent_resilience_to_environmental_injection_in_dynamic_o/](https://papernotes.org/ICLR2026/llm_safety/ghostei-bench_do_mobile_agent_resilience_to_environmental_injection_in_dynamic_o/)  
 
 ## 一句话总结
 提出 **GhostEI-Bench**——首个在「可执行 Android 模拟器」里、运行时动态注入对抗性 UI（弹窗遮罩 / 伪造短信）来评测移动 VLM 智能体安全性的基准，配套一个回看「动作轨迹 + 截图序列」的 Judge LLM 协议，揭示当前 SOTA 智能体在可完成的任务中有 40%–55% 会被环境注入劫持。

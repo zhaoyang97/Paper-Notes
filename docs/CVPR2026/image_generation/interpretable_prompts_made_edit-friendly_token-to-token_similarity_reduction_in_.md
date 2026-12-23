@@ -13,13 +13,17 @@ tags:
   - "文生图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/interpretable_prompts_made_edit-friendly_token-to-token_similarity_reduction_in_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/interpretable_prompts_made_edit-friendly_token-to-token_similarity_reduction_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interpretable Prompts made Edit-Friendly: Token-to-Token Similarity Reduction in dLLMs for Edit-Friendly Hard Prompt Inversion
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Devulapally_Interpretable_Prompts_made_Edit-Friendly_Token-to-Token_Similarity_Reduction_in_dLLMs_for_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 硬提示反演, 离散扩散语言模型, CLIP 引导, 可编辑提示, 文生图
+**关键词**: 硬提示反演, 离散扩散语言模型, CLIP 引导, 可编辑提示, 文生图  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/interpretable_prompts_made_edit-friendly_token-to-token_similarity_reduction_in_/](https://papernotes.org/CVPR2026/image_generation/interpretable_prompts_made_edit-friendly_token-to-token_similarity_reduction_in_/)  
 
 ## 一句话总结
 针对"从参考图像反推出文生图提示词"这一任务，本文用离散扩散语言模型（dLLM）替换自回归束搜索做提示生成，再在采样过程里同时注入 CLIP 对齐奖励和一个全新的 **token-token 相似度（解耦）奖励**，让反演出来的提示既可读、又对齐参考图、还能在"换词/加词"这类局部编辑下稳定地只改对应内容，速度比硬提示反演基线快约 10×。

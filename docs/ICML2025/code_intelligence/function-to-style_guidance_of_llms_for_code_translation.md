@@ -13,13 +13,17 @@ tags:
   - "readability"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/code_intelligence/function-to-style_guidance_of_llms_for_code_translation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/code_intelligence/function-to-style_guidance_of_llms_for_code_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Function-to-Style Guidance of LLMs for Code Translation
 
 **会议**: ICML 2025  
 **arXiv**: [2507.11083](https://arxiv.org/abs/2507.11083)  
 **代码**: 有（论文提及模型和 benchmark 已公开）  
 **领域**: 代码智能  
-**关键词**: code translation, LLM fine-tuning, functional learning, style learning, readability
+**关键词**: code translation, LLM fine-tuning, functional learning, style learning, readability  
+**网页版**: [https://papernotes.org/ICML2025/code_intelligence/function-to-style_guidance_of_llms_for_code_translation/](https://papernotes.org/ICML2025/code_intelligence/function-to-style_guidance_of_llms_for_code_translation/)  
 
 ## 一句话总结
 提出 F2STrans，通过功能学习（正确性）和风格学习（可读性）两阶段渐进式微调 LLM，使 Qwen-1.5B 在 20 种代码翻译场景中平均超越 prompt 增强的 Qwen-32B 和 GPT-4。

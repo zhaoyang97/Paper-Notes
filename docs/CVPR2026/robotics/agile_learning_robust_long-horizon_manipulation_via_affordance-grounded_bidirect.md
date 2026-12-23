@@ -13,13 +13,17 @@ tags:
   - "语言引导操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/agile_learning_robust_long-horizon_manipulation_via_affordance-grounded_bidirect/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/agile_learning_robust_long-horizon_manipulation_via_affordance-grounded_bidirect/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AGiLe: Learning Robust Long-Horizon Manipulation via Affordance-Grounded Bidirectional Latent Planning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_AGiLe_Learning_Robust_Long-Horizon_Manipulation_via_Affordance-Grounded_Bidirectional_Latent_Planning_CVPR_2026_paper.html)  
 **代码**: 项目主页 https://agile-long.github.io （未见公开代码）  
 **领域**: 机器人 / 具身智能  
-**关键词**: 长程操作, 隐空间规划, 视觉可供性, 扩散策略, 语言引导操作
+**关键词**: 长程操作, 隐空间规划, 视觉可供性, 扩散策略, 语言引导操作  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/agile_learning_robust_long-horizon_manipulation_via_affordance-grounded_bidirect/](https://papernotes.org/CVPR2026/robotics/agile_learning_robust_long-horizon_manipulation_via_affordance-grounded_bidirect/)  
 
 ## 一句话总结
 AGiLe 用「反向规划器 + 前向评判器」联合训练生成既贴合目标又动态可达的隐空间子目标序列（时间鲁棒性），再把这些抽象子目标当 Query 通过交叉注意力过滤视觉特征、隐式地接地到像素级可供性来驱动动作（空间鲁棒性），在 LIBERO-LONG 上平均成功率 97.1%，比此前最强基线 LBP 提升 8.5%。

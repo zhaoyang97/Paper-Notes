@@ -13,13 +13,17 @@ tags:
   - "自管理记忆"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/a_minimal_agent_for_automated_theorem_proving/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/a_minimal_agent_for_automated_theorem_proving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Minimal Agent for Automated Theorem Proving
 
 **会议**: ICML 2026  
 **arXiv**: [2602.24273](https://arxiv.org/abs/2602.24273)  
 **代码**: https://github.com/Axiomatic-AI/ax-prover-base  
 **领域**: LLM Agent / 形式数学  
-**关键词**: 定理证明, Lean 4, 智能体架构, 迭代细化, 自管理记忆
+**关键词**: 定理证明, Lean 4, 智能体架构, 迭代细化, 自管理记忆  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/a_minimal_agent_for_automated_theorem_proving/](https://papernotes.org/ICML2026/llm_agent/a_minimal_agent_for_automated_theorem_proving/)  
 
 ## 一句话总结
 本文提出 AxProverBase——一个极简的 Lean 4 定理证明智能体，仅靠"编译器反馈 + 自管理笔记本 + 轻量工具搜索"三个组件，在不微调的前沿 LLM（Claude Opus）上达到甚至超越 Hilbert/Seed-Prover 等专用系统，成本却低出 100 倍。

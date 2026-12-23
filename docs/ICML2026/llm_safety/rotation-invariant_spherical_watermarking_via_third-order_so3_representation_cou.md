@@ -13,13 +13,17 @@ tags:
   - "张量积耦合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/rotation-invariant_spherical_watermarking_via_third-order_so3_representation_cou/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/rotation-invariant_spherical_watermarking_via_third-order_so3_representation_cou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rotation-Invariant Spherical Watermarking via Third-Order SO(3) Representation Coupling
 
 **会议**: ICML 2026  
 **arXiv**: [2605.26702](https://arxiv.org/abs/2605.26702)  
 **代码**: 论文中标注 "Code is available here"，arXiv 页待确认  
 **领域**: 安全  
-**关键词**: 全景图水印, SO(3) 等变, 球谐函数, 双谱不变量, 张量积耦合
+**关键词**: 全景图水印, SO(3) 等变, 球谐函数, 双谱不变量, 张量积耦合  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/rotation-invariant_spherical_watermarking_via_third-order_so3_representation_cou/](https://papernotes.org/ICML2026/llm_safety/rotation-invariant_spherical_watermarking_via_third-order_so3_representation_cou/)  
 
 ## 一句话总结
 TRIAD 把 360° 全景图当作球面信号，用三阶球谐系数张量积投影到 trivial 表示得到一个**理论可证 SO(3) 不变**的双谱标量，从而把水印藏在高阶 SH 系数里、再从这个不变量里读出来，在任意 3D 旋转下仍能保持近 100% 的比特准确率而不依赖数据增强。

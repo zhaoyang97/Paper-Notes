@@ -13,13 +13,17 @@ tags:
   - "端到端学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/optimal_transport_unlocks_end-to-end_learning_for_single-molecule_localization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/optimal_transport_unlocks_end-to-end_learning_for_single-molecule_localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimal Transport Unlocks End-to-End Learning for Single-Molecule Localization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=V1i58pZmp3](https://openreview.net/forum?id=V1i58pZmp3)  
 **代码**: https://github.com/RSLLES/SHOT  
 **领域**: 计算生物 / 超分辨显微 / 最优传输  
-**关键词**: 单分子定位显微、最优传输、集合匹配、迭代细化、端到端学习
+**关键词**: 单分子定位显微、最优传输、集合匹配、迭代细化、端到端学习  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/optimal_transport_unlocks_end-to-end_learning_for_single-molecule_localization/](https://papernotes.org/ICLR2026/computational_biology/optimal_transport_unlocks_end-to-end_learning_for_single-molecule_localization/)  
 
 ## 一句话总结
 针对单分子定位显微（SMLM）高密度场景下深度学习方法依赖不可微 NMS 的痛点，本文把训练目标重写成「预测活化点集合 vs 真值集合」的集合匹配问题，用熵正则最优传输（Sinkhorn）构造可微损失彻底替掉 NMS，并配上一个把显微镜成像物理当作反馈的迭代细化网络，在合成基准与真实生物数据的中高密度区均刷新了 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "分层强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_alignment/implicit_safety_alignment_from_crowd_preferences/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/implicit_safety_alignment_from_crowd_preferences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Implicit Safety Alignment from Crowd Preferences
 
 **会议**: ICML 2026  
 **arXiv**: [2605.21822](https://arxiv.org/abs/2605.21822)  
 **代码**: 论文未公开  
 **领域**: 对齐RLHF / Safe RL / 偏好学习  
-**关键词**: 众包偏好, 隐式安全对齐, 技能发现, VAE, 分层强化学习
+**关键词**: 众包偏好, 隐式安全对齐, 技能发现, VAE, 分层强化学习  
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/implicit_safety_alignment_from_crowd_preferences/](https://papernotes.org/ICML2026/llm_alignment/implicit_safety_alignment_from_crowd_preferences/)  
 
 ## 一句话总结
 针对众包偏好数据中"用户目标各异但安全准则共享"的结构，作者证明传统 reward combination 会被多数用户偏好污染且对权重敏感，转而提出 Safe Crowd Preference-based RL：用 VAE 把众包偏好编码成 latent-conditioned 低层 skill，再训练高层策略在 skill 空间组合，从而在没有显式安全奖励的情况下把下游 cost 压到接近 Oracle，同时任务回报基本不掉。

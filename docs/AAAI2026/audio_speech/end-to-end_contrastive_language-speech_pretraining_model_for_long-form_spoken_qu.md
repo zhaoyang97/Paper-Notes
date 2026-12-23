@@ -13,13 +13,17 @@ tags:
   - "CIF"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/audio_speech/end-to-end_contrastive_language-speech_pretraining_model_for_long-form_spoken_qu/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/end-to-end_contrastive_language-speech_pretraining_model_for_long-form_spoken_qu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # End-to-end Contrastive Language-Speech Pretraining Model For Long-form Spoken Question Answering
 
 **会议**: AAAI2026  
 **arXiv**: [2511.09282](https://arxiv.org/abs/2511.09282)  
 **代码**: [193746/CLSR](https://github.com/193746/CLSR)  
 **领域**: 音频语音  
-**关键词**: Spoken Question Answering, Contrastive Learning, Retrieval-Augmented Generation, Speech-Text Alignment, CIF
+**关键词**: Spoken Question Answering, Contrastive Learning, Retrieval-Augmented Generation, Speech-Text Alignment, CIF  
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/end-to-end_contrastive_language-speech_pretraining_model_for_long-form_spoken_qu/](https://papernotes.org/AAAI2026/audio_speech/end-to-end_contrastive_language-speech_pretraining_model_for_long-form_spoken_qu/)  
 
 ## 一句话总结
 提出 CLSR，一种端到端对比式语言-语音检索器，通过将声学表示先转换为 text-like representation 再与文本对齐，高效地从长音频中提取与问题相关的片段，为下游 LALM 的长语音问答提供 RAG 支持。

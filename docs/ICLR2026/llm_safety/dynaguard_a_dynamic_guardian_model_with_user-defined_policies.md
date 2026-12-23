@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/dynaguard_a_dynamic_guardian_model_with_user-defined_policies/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/dynaguard_a_dynamic_guardian_model_with_user-defined_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DynaGuard: A Dynamic Guardian Model With User-Defined Policies
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=gc8Ylt0lbm](https://openreview.net/forum?id=gc8Ylt0lbm)  
 **代码**: 待确认  
 **领域**: LLM安全 / 守护模型 / 内容审核  
-**关键词**: 守护模型, 用户自定义策略, 合规检测, 链式推理, GRPO
+**关键词**: 守护模型, 用户自定义策略, 合规检测, 链式推理, GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/dynaguard_a_dynamic_guardian_model_with_user-defined_policies/](https://papernotes.org/ICLR2026/llm_safety/dynaguard_a_dynamic_guardian_model_with_user-defined_policies/)  
 
 ## 一句话总结
 DynaGuard 把守护模型从"固定有害类目分类器"升级为"读懂任意用户自定义策略再判合规"的动态守护模型：先用合成管线造出 6 万多条多轮对话 + 4 万条策略的 DynaBench 数据集，再以 SFT+GRPO 训练 Qwen3，让 8B 模型在自定义规则违规检测上超过 GPT-4o-mini，同时支持"秒答 / 带解释推理"双模式，且解释能反过来指导被审 LLM 自我纠错。

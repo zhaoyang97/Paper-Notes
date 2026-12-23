@@ -13,13 +13,17 @@ tags:
   - "辅助数据采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/llm_evaluation/gradient-regularized_out-of-distribution_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_evaluation/gradient-regularized_out-of-distribution_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gradient-Regularized Out-of-Distribution Detection
 
 **会议**: ECCV 2024  
 **arXiv**: [2404.12368](https://arxiv.org/abs/2404.12368)  
 **代码**: [https://github.com/o4lc/Greg-OOD](https://github.com/o4lc/Greg-OOD)  
 **领域**: LLM评测  
-**关键词**: OOD检测, 梯度正则化, 能量评分, Lipschitz分析, 辅助数据采样
+**关键词**: OOD检测, 梯度正则化, 能量评分, Lipschitz分析, 辅助数据采样  
+**网页版**: [https://papernotes.org/ECCV2024/llm_evaluation/gradient-regularized_out-of-distribution_detection/](https://papernotes.org/ECCV2024/llm_evaluation/gradient-regularized_out-of-distribution_detection/)  
 
 ## 一句话总结
 

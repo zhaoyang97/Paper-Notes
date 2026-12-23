@@ -14,6 +14,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/strong_stochastic_flow_maps/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/strong_stochastic_flow_maps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Strong Stochastic Flow Maps
 
 **会议**: NeurIPS 2026  
@@ -21,7 +24,8 @@ date: 2026-10-30
 **OpenReview**: [https://openreview.net/forum?id=ppj0Eq4Y6y](https://openreview.net/forum?id=ppj0Eq4Y6y)  
 **论文**: [https://arxiv.org/abs/2606.01086](https://arxiv.org/abs/2606.01086)  
 **领域**: 图像生成  
-**关键词**: 随机流映射, 神经 SDE, Itô 映射, 粗糙路径理论, 自蒸馏
+**关键词**: 随机流映射, 神经 SDE, Itô 映射, 粗糙路径理论, 自蒸馏  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/strong_stochastic_flow_maps/](https://papernotes.org/NeurIPS2026/image_generation/strong_stochastic_flow_maps/)  
 
 ## 一句话总结
 强随机流映射（Strong Stochastic Flow Maps, SSFM）用可拼接的移位勒让德系数和半群自蒸馏，在给定布朗驱动的条件下用少量网络调用近似加性噪声随机微分方程（SDE）的解，并在两项图像实验中取得优于所报告弱随机基线的 FID。

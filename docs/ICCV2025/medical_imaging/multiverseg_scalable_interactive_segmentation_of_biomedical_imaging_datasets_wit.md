@@ -13,13 +13,17 @@ tags:
   - "渐进式分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/medical_imaging/multiverseg_scalable_interactive_segmentation_of_biomedical_imaging_datasets_wit/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/medical_imaging/multiverseg_scalable_interactive_segmentation_of_biomedical_imaging_datasets_wit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MultiverSeg: Scalable Interactive Segmentation of Biomedical Imaging Datasets with In-Context Guidance
 
 **会议**: ICCV 2025  
 **arXiv**: [2412.15058](https://arxiv.org/abs/2412.15058)  
 **代码**: [multiverseg.csail.mit.edu](https://multiverseg.csail.mit.edu)  
 **领域**: 医学图像  
-**关键词**: 交互式分割, 上下文学习, 生物医学图像, 数据集标注, 渐进式分割
+**关键词**: 交互式分割, 上下文学习, 生物医学图像, 数据集标注, 渐进式分割  
+**网页版**: [https://papernotes.org/ICCV2025/medical_imaging/multiverseg_scalable_interactive_segmentation_of_biomedical_imaging_datasets_wit/](https://papernotes.org/ICCV2025/medical_imaging/multiverseg_scalable_interactive_segmentation_of_biomedical_imaging_datasets_wit/)  
 
 ## 一句话总结
 

@@ -15,13 +15,17 @@ tags:
   - "OOD泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/transformers_trained_via_gradient_descent_can_provably_learn_a_class_of_teacher_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/transformers_trained_via_gradient_descent_can_provably_learn_a_class_of_teacher_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transformers Trained via Gradient Descent Can Provably Learn a Class of Teacher Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ukiRIdgoIF](https://openreview.net/forum?id=ukiRIdgoIF)  
 **代码**: 无  
 **领域**: 学习理论 / Transformer理论 / 可证明优化  
-**关键词**: Transformer理论、梯度下降、teacher-student学习、双线性结构、OOD泛化
+**关键词**: Transformer理论、梯度下降、teacher-student学习、双线性结构、OOD泛化  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/transformers_trained_via_gradient_descent_can_provably_learn_a_class_of_teacher_/](https://papernotes.org/ICLR2026/learning_theory/transformers_trained_via_gradient_descent_can_provably_learn_a_class_of_teacher_/)  
 
 ## 一句话总结
 这篇论文证明，一层带 position-only attention 的 Transformer 在人口风险上用梯度下降训练时，可以以紧的 $\Theta(1/T)$ 速率学习一大类共享双线性结构的 teacher model，并在温和二阶矩条件下继承 teacher 的分布外泛化能力。

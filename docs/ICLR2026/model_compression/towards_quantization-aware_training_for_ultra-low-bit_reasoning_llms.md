@@ -13,13 +13,17 @@ tags:
   - "奖励修正损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/towards_quantization-aware_training_for_ultra-low-bit_reasoning_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/towards_quantization-aware_training_for_ultra-low-bit_reasoning_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Quantization-Aware Training for Ultra-Low-Bit Reasoning LLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Azsd2qyK6C](https://openreview.net/forum?id=Azsd2qyK6C)  
 **代码**: https://github.com/yasu0001/ReasoningQAT  
 **领域**: 模型压缩  
-**关键词**: 量化感知训练, 超低比特量化, 推理大模型, 混合域校准, 奖励修正损失
+**关键词**: 量化感知训练, 超低比特量化, 推理大模型, 混合域校准, 奖励修正损失  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/towards_quantization-aware_training_for_ultra-low-bit_reasoning_llms/](https://papernotes.org/ICLR2026/model_compression/towards_quantization-aware_training_for_ultra-low-bit_reasoning_llms/)  
 
 ## 一句话总结
 针对超低比特（≤2 bit）量化会严重摧毁推理能力的问题，本文提出一套面向推理 LLM 的两阶段 QAT 流水线——第一阶段用「80% 推理 + 20% 预训练」的混合域数据做块级量化校准，第二阶段用教师引导的奖励修正损失做微调，让 2-bit 量化的 Qwen3-8B 在五个推理基准上平均超过 PTQ 基线 50.45%。

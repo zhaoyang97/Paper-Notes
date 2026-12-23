@@ -13,13 +13,17 @@ tags:
   - "推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/critique-grpo_advancing_llm_reasoning_with_natural_language_and_numerical_feedba/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/critique-grpo_advancing_llm_reasoning_with_natural_language_and_numerical_feedba/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Critique-GRPO: Advancing LLM Reasoning with Natural Language and Numerical Feedback
 
 **会议**: ICML2026  
 **arXiv**: [2506.03106](https://arxiv.org/abs/2506.03106)  
 **代码**: https://github.com/zhangxy-2019/critique-GRPO  
 **领域**: LLM推理 / 强化学习  
-**关键词**: 强化学习, GRPO, 自然语言反馈, 自我精炼, 推理
+**关键词**: 强化学习, GRPO, 自然语言反馈, 自我精炼, 推理  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/critique-grpo_advancing_llm_reasoning_with_natural_language_and_numerical_feedba/](https://papernotes.org/ICML2026/llm_reasoning/critique-grpo_advancing_llm_reasoning_with_natural_language_and_numerical_feedba/)  
 
 ## 一句话总结
 作者先指出"纯数值奖励 RL"有三个硬伤（性能平台、自发反思无效、顽固失败），再把**自然语言批评（critique）**接进在线 RL：模型既学初始回答、又学"按批评做的自我精炼"，并用一个 shaping 函数偏向"正确但陌生"的精炼、抑制错误精炼，从而在八个推理基准上把 Pass@1 平均提升约 +15.0~21.6%（Qwen 系列）。

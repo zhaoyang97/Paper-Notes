@@ -13,13 +13,17 @@ tags:
   - "单图生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/audio_speech/sonoworld_from_one_image_to_a_3d_audio-visual_scene/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/audio_speech/sonoworld_from_one_image_to_a_3d_audio-visual_scene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SonoWorld: From One Image to a 3D Audio-Visual Scene
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.28757](https://arxiv.org/abs/2603.28757)  
 **代码**: [https://humathe.github.io/sonoworld/](https://humathe.github.io/sonoworld/)  
 **领域**: 音频/语音  
-**关键词**: 3D音频视觉场景, 空间音频生成, 全景图重建, Ambisonics编码, 单图生成
+**关键词**: 3D音频视觉场景, 空间音频生成, 全景图重建, Ambisonics编码, 单图生成  
+**网页版**: [https://papernotes.org/CVPR2026/audio_speech/sonoworld_from_one_image_to_a_3d_audio-visual_scene/](https://papernotes.org/CVPR2026/audio_speech/sonoworld_from_one_image_to_a_3d_audio-visual_scene/)  
 
 ## 一句话总结
 

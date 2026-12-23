@@ -13,13 +13,17 @@ tags:
   - "伪标签精炼"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/audio_speech/gigaspeech2_low_resource_asr/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/gigaspeech2_low_resource_asr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GigaSpeech 2: An Evolving, Large-Scale and Multi-domain ASR Corpus for Low-Resource Languages
 
 **会议**: ACL 2025  
 **arXiv**: [2406.11546](https://arxiv.org/abs/2406.11546)  
 **代码**: 无（数据集公开）  
 **领域**: 语音识别 / 低资源语言  
-**关键词**: 自动语音识别, 低资源语言, 大规模语料库, Noisy Student Training, 伪标签精炼
+**关键词**: 自动语音识别, 低资源语言, 大规模语料库, Noisy Student Training, 伪标签精炼  
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/gigaspeech2_low_resource_asr/](https://papernotes.org/ACL2025/audio_speech/gigaspeech2_low_resource_asr/)  
 
 ## 一句话总结
 GigaSpeech 2 构建了一个约 30,000 小时的大规模低资源语言（泰语、印尼语、越南语）ASR 语料库，通过自动化爬取-转录-精炼管线从无标注 YouTube 视频生成高质量伪标签，训练的模型仅用 10% 参数量即可将 WER 比 Whisper large-v3 降低 25%-40%。

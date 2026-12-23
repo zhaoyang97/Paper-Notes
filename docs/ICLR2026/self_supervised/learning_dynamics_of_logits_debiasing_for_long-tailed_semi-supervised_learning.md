@@ -14,6 +14,9 @@ tags:
   - "eNTK"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/learning_dynamics_of_logits_debiasing_for_long-tailed_semi-supervised_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/learning_dynamics_of_logits_debiasing_for_long-tailed_semi-supervised_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Dynamics of Logits Debiasing for Long-Tailed Semi-Supervised Learning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://jiajun0425.github.io/DyTrim](https://jiajun0425.github.io/DyTrim)  
 **领域**: 半监督学习 / 长尾识别 / 表示学习  
 **关键词**: 长尾半监督, 学习动力学, logits 去偏, 动态剪枝, baseline image, eNTK  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/learning_dynamics_of_logits_debiasing_for_long-tailed_semi-supervised_learning/](https://papernotes.org/ICLR2026/self_supervised/learning_dynamics_of_logits_debiasing_for_long-tailed_semi-supervised_learning/)  
 
 ## 一句话总结
 本文用"学习动力学"的视角统一解释了长尾半监督学习（LTSSL）中各类去偏方法的本质——都是在重塑梯度流，并据此提出免训练开销的动态剪枝框架 DyTrim，通过对有标注/无标注数据分别做类感知硬剪枝和置信度软剪枝，把梯度预算重新分配给真正纠偏的样本。

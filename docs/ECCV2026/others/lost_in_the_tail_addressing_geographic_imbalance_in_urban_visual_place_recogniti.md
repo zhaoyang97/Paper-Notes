@@ -12,6 +12,9 @@ tags:
   - "特征函数距离"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/others/lost_in_the_tail_addressing_geographic_imbalance_in_urban_visual_place_recogniti/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/others/lost_in_the_tail_addressing_geographic_imbalance_in_urban_visual_place_recogniti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lost in the Tail: Addressing Geographic Imbalance in Urban Visual Place Recognition
 
 **会议**: ECCV 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 待确认（Lambda 提供算力，代码准备中）  
 **领域**: 图像检索 / 视觉定位  
 **关键词**: 长尾分布, 视觉位置识别, 地理不平衡, 分布感知, 特征函数距离  
+**网页版**: [https://papernotes.org/ECCV2026/others/lost_in_the_tail_addressing_geographic_imbalance_in_urban_visual_place_recogniti/](https://papernotes.org/ECCV2026/others/lost_in_the_tail_addressing_geographic_imbalance_in_urban_visual_place_recogniti/)  
 
 ## 一句话总结
 本文发现城市级视觉位置识别数据集存在严重的长尾地理分布问题（头尾类样本比达 300:1），提出 DAPR 框架——训练阶段用 Low-visit Bias 损失逆频率加权并校准分类器偏差，推理阶段用特征函数距离在频域实现分布感知的重排序，在 SF-XL 基准上超越此前最佳混合管线 18.3% R@1。

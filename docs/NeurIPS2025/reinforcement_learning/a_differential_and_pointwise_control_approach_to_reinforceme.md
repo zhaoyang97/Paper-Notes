@@ -13,6 +13,9 @@ tags:
   - "Pontryagin最大值原理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/a_differential_and_pointwise_control_approach_to_reinforceme/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/a_differential_and_pointwise_control_approach_to_reinforceme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Differential and Pointwise Control Approach to Reinforcement Learning
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/mpnguyen2/dfPO](https://github.com/mpnguyen2/dfPO)  
 **领域**: 强化学习 / 连续时间控制 / 科学计算  
 **关键词**: 微分强化学习, 哈密顿结构, 逐点收敛, 科学计算RL, Pontryagin最大值原理  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/a_differential_and_pointwise_control_approach_to_reinforceme/](https://papernotes.org/NeurIPS2025/reinforcement_learning/a_differential_and_pointwise_control_approach_to_reinforceme/)  
 
 ## 一句话总结
 将RL问题通过连续时间控制的微分对偶形式重新表述，利用哈密顿结构嵌入物理先验，提出dfPO算法实现逐点策略优化，在科学计算任务（曲面建模、网格控制、分子动力学）上以更少样本超越12个RL基线。

@@ -13,13 +13,17 @@ tags:
   - "语言无关特征"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/aigc_detection/learning_from_dictionary_enhancing_robustness_of_machine-generated_text_detectio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/learning_from_dictionary_enhancing_robustness_of_machine-generated_text_detectio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning From Dictionary: Enhancing Robustness of Machine-Generated Text Detection in Zero-Shot Language via Adversarial Training
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bTcFHJo1Zk](https://openreview.net/forum?id=bTcFHJo1Zk)  
 **代码**: https://github.com/Liyuuuu111/MGT-Eval (有)  
 **领域**: AIGC检测 / 机器生成文本检测 / 对抗训练 / 多语言  
-**关键词**: 机器生成文本检测, 零样本语言, 对抗训练, 翻译词典, 语言无关特征
+**关键词**: 机器生成文本检测, 零样本语言, 对抗训练, 翻译词典, 语言无关特征  
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/learning_from_dictionary_enhancing_robustness_of_machine-generated_text_detectio/](https://papernotes.org/ICLR2026/aigc_detection/learning_from_dictionary_enhancing_robustness_of_machine-generated_text_detectio/)  
 
 ## 一句话总结
 针对机器生成文本（MGT）检测器在未见语言上鲁棒性骤降的问题，本文提出 TASTE 框架：用翻译词典对 MGT 做"码混（code-switching）"生成多语言对抗样本，配合一个梯度反转的语言判别器（LAAL 损失）逼检测器学习语言无关特征，仅靠单一语言标注 + 翻译词典就把零样本语言上的平均 F1 提到 0.773、平均攻击成功率压到 18.0%。

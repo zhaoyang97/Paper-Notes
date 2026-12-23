@@ -12,12 +12,16 @@ tags:
   - "反向传播替代"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/scaling_direct_feedback_learning_with_jacobian_alignment_guarantees/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/scaling_direct_feedback_learning_with_jacobian_alignment_guarantees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Direct Feedback Learning with Jacobian Alignment Guarantees
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kasbbmwk3s](https://openreview.net/forum?id=kasbbmwk3s)  
 **领域**: 训练算法 / 生物可塑性学习 / 反向传播替代  
-**关键词**: 直接反馈对齐(DFA), 前向梯度, Jacobian 对齐, 并行训练, 反向传播替代
+**关键词**: 直接反馈对齐(DFA), 前向梯度, Jacobian 对齐, 并行训练, 反向传播替代  
+**网页版**: [https://papernotes.org/ICLR2026/others/scaling_direct_feedback_learning_with_jacobian_alignment_guarantees/](https://papernotes.org/ICLR2026/others/scaling_direct_feedback_learning_with_jacobian_alignment_guarantees/)  
 
 ## 一句话总结
 针对直接反馈对齐(DFA)在深层卷积网络和 Transformer 上彻底失效的问题，本文提出 GrAPE：用前向模式 JVP 估出 rank-1 Jacobian，再用一个局部余弦对齐损失把每层的随机反馈矩阵"校正"到真实梯度方向，并周期性地插入单 batch 的真 BP 校准，从而在保持逐层并行更新的同时，首次把 DFA 类方法成功扩展到 VGG-16 / ResNet / Transformer，把和 BP 的差距收掉了一大半。

@@ -13,6 +13,9 @@ tags:
   - "自然视频"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/midway_network_learning_representations_for_recognition_and_motion_from_latent_d/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/midway_network_learning_representations_for_recognition_and_motion_from_latent_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Midway Network: Learning Representations for Recognition and Motion from Latent Dynamics
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 论文中提供（New York University, Chris Hoang & Mengye Ren）  
 **领域**: 自监督表示学习 / 视频表示学习  
 **关键词**: 自监督学习, 隐空间动力学, 逆/正向动力学, 光流, 语义分割, 自然视频  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/midway_network_learning_representations_for_recognition_and_motion_from_latent_d/](https://papernotes.org/ICLR2026/self_supervised/midway_network_learning_representations_for_recognition_and_motion_from_latent_d/)  
 
 ## 一句话总结
 Midway Network 把决策领域的"隐空间动力学建模"搬到自然视频上，用一条**中途（midway）自顶向下路径**推断帧间运动隐变量，配合**稠密前向预测**和**分层结构**，第一个仅靠自然视频就同时学好"物体识别（语义分割）"和"运动理解（光流）"两套表示。

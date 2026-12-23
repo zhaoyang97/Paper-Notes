@@ -13,13 +13,17 @@ tags:
   - "偏好优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/r4_nested_reasoning-retrieval_for_reward_modeling_in_role-playing_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/r4_nested_reasoning-retrieval_for_reward_modeling_in_role-playing_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R4: Nested Reasoning-Retrieval for Reward Modeling in Role-Playing Agents
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sWQSbVsPEz](https://openreview.net/forum?id=sWQSbVsPEz)  
 **代码**: 待确认  
 **领域**: 对齐RLHF / 角色扮演对话 / 强化学习  
-**关键词**: 奖励建模, 角色扮演, 推理-检索, GRPO, 偏好优化
+**关键词**: 奖励建模, 角色扮演, 推理-检索, GRPO, 偏好优化  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/r4_nested_reasoning-retrieval_for_reward_modeling_in_role-playing_agents/](https://papernotes.org/ICLR2026/reinforcement_learning/r4_nested_reasoning-retrieval_for_reward_modeling_in_role-playing_agents/)  
 
 ## 一句话总结
 R4 让"奖励模型"和"角色扮演智能体"同时具备**推理 + 检索**能力——奖励模型把"判好坏"重写成一条带检索的结构化推理链，再用它的偏好信号通过 GRPO 训练对话智能体，使 32B 模型在 CharacterEval 上角色一致性从 55.28 提到 64.64，人类盲评 68.2% 排第一。

@@ -13,13 +13,17 @@ tags:
   - "训练自由"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/hallucination/mitigating_hallucinations_in_large_vision-language_models_via_causal_route_gatin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/hallucination/mitigating_hallucinations_in_large_vision-language_models_via_causal_route_gatin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Hallucinations in Large Vision-Language Models via Causal Route Gating
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.24024](https://arxiv.org/abs/2605.24024)  
 **代码**: 无  
 **领域**: 幻觉检测  
-**关键词**: LVLM 幻觉, 因果干预, 注意力头门控, 路线分解, 训练自由
+**关键词**: LVLM 幻觉, 因果干预, 注意力头门控, 路线分解, 训练自由  
+**网页版**: [https://papernotes.org/ICML2026/hallucination/mitigating_hallucinations_in_large_vision-language_models_via_causal_route_gatin/](https://papernotes.org/ICML2026/hallucination/mitigating_hallucinations_in_large_vision-language_models_via_causal_route_gatin/)  
 
 ## 一句话总结
 CRG 把每个注意力头的输出沿视觉/文本两条路线做精确线性分解，用一前向一反向梯度估计两条路线对当前 token 的因果"do-effect"，再仅压制那些视觉与文本符号冲突且 VRI 偏低（即先验主导）的头的文本路线，从而在无需训练的前提下系统性削弱 LVLM 的语言先验幻觉。

@@ -13,13 +13,17 @@ tags:
   - "可控生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/computational_biology/remasking_discrete_diffusion_models_with_inference-time_scaling/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/remasking_discrete_diffusion_models_with_inference-time_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Remasking Discrete Diffusion Models with Inference-Time Scaling
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.00307](https://arxiv.org/abs/2503.00307)  
 **代码**: [https://github.com/guanghanwang/remdm](https://github.com/guanghanwang/remdm)  
 **领域**: 计算生物  
-**关键词**: 离散扩散模型, 重掩码采样, 推理时计算缩放, 迭代精修, 可控生成
+**关键词**: 离散扩散模型, 重掩码采样, 推理时计算缩放, 迭代精修, 可控生成  
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/remasking_discrete_diffusion_models_with_inference-time_scaling/](https://papernotes.org/NeurIPS2025/computational_biology/remasking_discrete_diffusion_models_with_inference-time_scaling/)  
 
 ## 一句话总结
 提出 ReMDM 采样器，通过在生成过程中允许已解码 token 被重新掩码（remask），赋予离散掩码扩散模型迭代纠错能力，实现推理时计算缩放，在文本、图像和分子设计任务上显著提升采样质量。

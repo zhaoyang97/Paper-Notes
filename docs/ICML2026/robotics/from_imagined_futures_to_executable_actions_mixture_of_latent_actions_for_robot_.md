@@ -13,13 +13,17 @@ tags:
   - "模态感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/from_imagined_futures_to_executable_actions_mixture_of_latent_actions_for_robot_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/from_imagined_futures_to_executable_actions_mixture_of_latent_actions_for_robot_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Imagined Futures to Executable Actions: Mixture of Latent Actions for Robot Manipulation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.12167](https://arxiv.org/abs/2605.12167)  
 **代码**: https://logosroboticsgroup.github.io/MoLA (有)  
 **领域**: 机器人  
-**关键词**: 潜动作、逆动力学、视频生成、机器人操控、模态感知
+**关键词**: 潜动作、逆动力学、视频生成、机器人操控、模态感知  
+**网页版**: [https://papernotes.org/ICML2026/robotics/from_imagined_futures_to_executable_actions_mixture_of_latent_actions_for_robot_/](https://papernotes.org/ICML2026/robotics/from_imagined_futures_to_executable_actions_mixture_of_latent_actions_for_robot_/)  
 
 ## 一句话总结
 MoLA 用一组在大规模机器人数据上预训练好的"模态感知逆动力学模型 (IDM)"，把视频生成模型预测出的未来帧翻译成语义/深度/光流三路离散潜动作，再让策略头基于这些动作中心的表征做控制，从而在 CALVIN、LIBERO、LIBERO-Plus 以及真实 UR5e 上把"想象-执行"接口做得既稳又准。

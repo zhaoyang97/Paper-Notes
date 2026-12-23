@@ -13,13 +13,17 @@ tags:
   - "知识解纠缠"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/falcon_fine-grained_activation_manipulation_by_contrastive_orthogonal_unalignmen/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/falcon_fine-grained_activation_manipulation_by_contrastive_orthogonal_unalignmen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FALCON: Fine-grained Activation Manipulation by Contrastive Orthogonal Unalignment for Large Language Model
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.01472](https://arxiv.org/abs/2502.01472)  
 **代码**: [FALCON](https://github.com/CharlesJW222/FALCON)  
 **领域**: AI 安全 / 机器遗忘 / LLM 对齐  
-**关键词**: machine unlearning, 对比学习, 梯度正交投影, 互信息, 知识解纠缠
+**关键词**: machine unlearning, 对比学习, 梯度正交投影, 互信息, 知识解纠缠  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/falcon_fine-grained_activation_manipulation_by_contrastive_orthogonal_unalignmen/](https://papernotes.org/NeurIPS2025/llm_safety/falcon_fine-grained_activation_manipulation_by_contrastive_orthogonal_unalignmen/)  
 
 ## 一句话总结
 提出 FALCON——基于表示引导的 LLM 遗忘框架，利用互信息进行参数选择、对比机制实现精细知识分离、梯度正交投影解决遗忘-保留冲突，在有害知识/版权/实体遗忘任务上全面超越现有方法。

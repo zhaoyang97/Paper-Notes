@@ -13,13 +13,17 @@ tags:
   - "推理模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/sprint_enabling_interleaved_planning_and_parallelized_execution_in_reasoning_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/sprint_enabling_interleaved_planning_and_parallelized_execution_in_reasoning_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPRINT: Enabling Interleaved Planning and Parallelized Execution in Reasoning Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.05745](https://arxiv.org/abs/2506.05745)  
 **代码**: [https://github.com/stanford-futuredata/Sprint](https://github.com/stanford-futuredata/Sprint)  
 **领域**: LLM推理  
-**关键词**: 推理加速, 并行推理, 规划与执行, Chain-of-Thought, 推理模型
+**关键词**: 推理加速, 并行推理, 规划与执行, Chain-of-Thought, 推理模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/sprint_enabling_interleaved_planning_and_parallelized_execution_in_reasoning_mod/](https://papernotes.org/NeurIPS2025/llm_reasoning/sprint_enabling_interleaved_planning_and_parallelized_execution_in_reasoning_mod/)  
 
 ## 一句话总结
 通过将长链式推理轨迹重组为交替的规划-并行执行阶段，Sprint 使推理模型在保持准确率的同时，将长推理链的顺序 token 数减少高达 39%（OOD 任务上最高 65%），实现推理过程的动态并行化。

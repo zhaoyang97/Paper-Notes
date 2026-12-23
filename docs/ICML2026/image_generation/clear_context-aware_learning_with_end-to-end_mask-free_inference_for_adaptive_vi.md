@@ -13,13 +13,17 @@ tags:
   - "mask-free 推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/clear_context-aware_learning_with_end-to-end_mask-free_inference_for_adaptive_vi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/clear_context-aware_learning_with_end-to-end_mask-free_inference_for_adaptive_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLEAR: Context-Aware Learning with End-to-End Mask-Free Inference for Adaptive Video Subtitle Removal
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2603.21901](https://arxiv.org/abs/2603.21901)  
 **代码**: https://github.com/silent-commit/CLEAR (有)  
 **领域**: 视频生成 / 视频 inpainting / 字幕擦除  
-**关键词**: 视频字幕去除、扩散模型、LoRA、自监督先验、mask-free 推理
+**关键词**: 视频字幕去除、扩散模型、LoRA、自监督先验、mask-free 推理  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/clear_context-aware_learning_with_end-to-end_mask-free_inference_for_adaptive_vi/](https://papernotes.org/ICML2026/image_generation/clear_context-aware_learning_with_end-to-end_mask-free_inference_for_adaptive_vi/)  
 
 ## 一句话总结
 本文针对视频字幕擦除提出 CLEAR：两阶段训练（Stage I 用 dual encoder + 正交解耦学自监督字幕先验掩码；Stage II 在 Wan2.1 视频扩散模型上加 LoRA + occlusion head 做自适应加权），推理完全不需要任何 mask 或文本检测器，仅训练 0.77% 参数就在中文测试集上把 PSNR 推到 26.80 dB（比最强基线 +6.77 dB），并零样本泛化到 6 种语言。

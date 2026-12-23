@@ -13,13 +13,17 @@ tags:
   - "去噪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/characteristic_root_analysis_and_regularization_for_linear_time_series_forecasti/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/characteristic_root_analysis_and_regularization_for_linear_time_series_forecasti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Characteristic Root Analysis and Regularization for Linear Time Series Forecasting
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=JTtwGRACte](https://openreview.net/forum?id=JTtwGRACte)  
 **代码**: https://github.com/Wangzzzzzzzz/RootPurge  
 **领域**: 时序预测 / 线性模型理论  
-**关键词**: 时间序列预测, 特征根, 线性模型, 低秩正则化, 去噪
+**关键词**: 时间序列预测, 特征根, 线性模型, 低秩正则化, 去噪  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/characteristic_root_analysis_and_regularization_for_linear_time_series_forecasti/](https://papernotes.org/ICLR2026/time_series/characteristic_root_analysis_and_regularization_for_linear_time_series_forecasti/)  
 
 ## 一句话总结
 本文用经典线性差分方程的**特征根**理论重新审视线性时序预测模型，证明噪声会让模型学到"虚假根"且抑制噪声需要不成比例的更多数据，进而提出两类把权重矩阵"根重构"的正则化方法——低秩约简（RRR / DWRR）和自适应的 **Root Purge** 训练损失，在多个标准 benchmark 上把简单线性模型推到 SOTA。

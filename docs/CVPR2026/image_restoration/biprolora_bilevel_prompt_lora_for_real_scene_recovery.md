@@ -13,6 +13,9 @@ tags:
   - "双层优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/biprolora_bilevel_prompt_lora_for_real_scene_recovery/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/biprolora_bilevel_prompt_lora_for_real_scene_recovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BiProLoRA: Bilevel Prompt LoRA for Real Scene Recovery
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Defender0527/BiProLoRA  
 **领域**: 图像恢复 / 扩散模型  
 **关键词**: 真实场景恢复, 合成到真实适配, LoRA, 提示嵌入, 双层优化  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/biprolora_bilevel_prompt_lora_for_real_scene_recovery/](https://papernotes.org/CVPR2026/image_restoration/biprolora_bilevel_prompt_lora_for_real_scene_recovery/)  
 
 ## 一句话总结
 针对扩散大模型"训练于合成、泛化到真实"时退化严重的问题，BiProLoRA 先用自监督的分布保真学习把 VAE 自编码通路校准到真实退化分布，再把"LoRA 负责结构恢复、Prompt 负责退化感知调制"写成一个双层（超参数优化）问题联合训练，只用合成数据 10% 量级的真实数据就在低光/去雾/水下五个无参考指标上全面超过 SOTA。

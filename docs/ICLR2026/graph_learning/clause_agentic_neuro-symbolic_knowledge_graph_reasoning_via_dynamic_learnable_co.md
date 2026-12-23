@@ -13,13 +13,17 @@ tags:
   - "多智能体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/clause_agentic_neuro-symbolic_knowledge_graph_reasoning_via_dynamic_learnable_co/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/clause_agentic_neuro-symbolic_knowledge_graph_reasoning_via_dynamic_learnable_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLAUSE: Agentic Neuro-Symbolic Knowledge Graph Reasoning via Dynamic Learnable Context Engineering
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=97Qk741ih6](https://openreview.net/forum?id=97Qk741ih6)
 **代码**: 待确认  
 **领域**: 知识图谱推理 / 神经符号 / 多智能体强化学习  
-**关键词**: 知识图谱问答, 多跳推理, 约束强化学习, 上下文工程, 多智能体
+**关键词**: 知识图谱问答, 多跳推理, 约束强化学习, 上下文工程, 多智能体  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/clause_agentic_neuro-symbolic_knowledge_graph_reasoning_via_dynamic_learnable_co/](https://papernotes.org/ICLR2026/graph_learning/clause_agentic_neuro-symbolic_knowledge_graph_reasoning_via_dynamic_learnable_co/)  
 
 ## 一句话总结
 CLAUSE 把知识图谱多跳问答中"该检索什么上下文"本身当成一个带预算的序列决策问题，用三个协作的神经符号智能体（建子图 / 走路径 / 选证据）在「边数 / 步数 / token」三类资源约束下联合优化，配合提出的 LC-MAPPO 约束式多智能体 PPO 训练，单个 checkpoint 就能按每条 query 的预算或价格调节"精度–时延–成本"权衡，无需重训。

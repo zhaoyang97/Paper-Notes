@@ -13,6 +13,9 @@ tags:
   - "隐私保护"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/mobile_vton_ondevice_virtual_tryon/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/mobile_vton_ondevice_virtual_tryon/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mobile-VTON: High-Fidelity On-Device Virtual Try-On
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 有 ([https://zhenchenwan.github.io/Mobile-VTON/](https://zhenchenwan.github.io/Mobile-VTON/))  
 **领域**: 人体理解  
 **关键词**: 虚拟试穿, 移动端部署, 知识蒸馏, 扩散模型, 隐私保护  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/mobile_vton_ondevice_virtual_tryon/](https://papernotes.org/CVPR2026/human_understanding/mobile_vton_ondevice_virtual_tryon/)  
 
 ## 一句话总结
 首个全离线移动端扩散式虚拟试穿框架，基于TeacherNet-GarmentNet-TryonNet (TGT)架构，通过特征引导对抗蒸馏(FGA)将SD3.5 Large的能力迁移到415M参数的轻量学生网络，在VITON-HD和DressCode上以1024×768分辨率匹配甚至超越服务器端基线，端到端推理时间约80秒（小米17 Pro Max）。

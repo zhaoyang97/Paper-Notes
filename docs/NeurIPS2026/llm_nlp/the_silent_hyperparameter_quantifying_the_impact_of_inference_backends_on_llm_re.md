@@ -13,13 +13,17 @@ tags:
   - "误差级联"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_nlp/the_silent_hyperparameter_quantifying_the_impact_of_inference_backends_on_llm_re/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/the_silent_hyperparameter_quantifying_the_impact_of_inference_backends_on_llm_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Silent Hyperparameter: Quantifying the Impact of Inference Backends on LLM Reproducibility
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.19537](https://arxiv.org/abs/2605.19537)  
 **OpenReview**: [https://openreview.net/forum?id=1gtJHlEFQQ](https://openreview.net/forum?id=1gtJHlEFQQ)  
 **领域**: LLM 其他  
-**关键词**: 大语言模型评测, 推理引擎, 可复现性, 系统级优化, 误差级联
+**关键词**: 大语言模型评测, 推理引擎, 可复现性, 系统级优化, 误差级联  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/the_silent_hyperparameter_quantifying_the_impact_of_inference_backends_on_llm_re/](https://papernotes.org/NeurIPS2026/llm_nlp/the_silent_hyperparameter_quantifying_the_impact_of_inference_backends_on_llm_re/)  
 
 ## 一句话总结
 本文首次系统性量化了推理后端对大模型评测复现性的影响，证明在完全冻结模型权重、解码参数与硬件的受控条件下，仅替换推理引擎就会导致基准得分最高出现 16.6 个百分点的漂移，并将根因归结为隐式配置缺陷与高并发优化引入的数值累积漂移。

@@ -13,13 +13,17 @@ tags:
   - "知识接地推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/from_where_things_are_to_what_they_are_for_benchmarking_spatial-functional_intel/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/from_where_things_are_to_what_they_are_for_benchmarking_spatial-functional_intel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Where Things Are to What They Are For: Benchmarking Spatial–Functional Intelligence in Multimodal LLMs
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.02130](https://arxiv.org/abs/2605.02130)  
 **代码**: 有（项目主页 SFI-Bench，Apple × Mila × NYU）  
 **领域**: 多模态VLM / 空间智能 / 视频理解 / Benchmark  
-**关键词**: 空间认知地图、功能可供性、第一视角视频、认知级评测、知识接地推理
+**关键词**: 空间认知地图、功能可供性、第一视角视频、认知级评测、知识接地推理  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/from_where_things_are_to_what_they_are_for_benchmarking_spatial-functional_intel/](https://papernotes.org/CVPR2026/multimodal_vlm/from_where_things_are_to_what_they_are_for_benchmarking_spatial-functional_intel/)  
 
 ## 一句话总结
 提出 SFI-Bench——一个基于 134 段第一视角室内视频、1555 道专家标注四选一题的视频基准，把多模态大模型的评测从"物体在哪里"的几何感知推到"物体是干什么用的"的功能认知，覆盖空间认知与功能推理两大维度共六类任务，揭示当前 MLLM 在"空间记忆 + 功能推理 + 外部知识"三者融合上仍是明显瓶颈。

@@ -14,6 +14,9 @@ tags:
   - "OOD 泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/i2mole_interaction-aware_invariant_molecular_learning_for_generalizable_property/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/i2mole_interaction-aware_invariant_molecular_learning_for_generalizable_property/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # I2Mole: Interaction-aware Invariant Molecular Learning for Generalizable Drug-Drug Interaction Prediction
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://anonymous.4open.science/r/I2Mol-C616](https://anonymous.4open.science/r/I2Mol-C616)  
 **领域**: 计算生物 / 分子关系学习 / 图信息瓶颈 / 不变学习  
 **关键词**: 药物相互作用 (DDI), 分子关系学习, 图信息瓶颈 (GIB), 不变学习, 向量量化, OOD 泛化  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/i2mole_interaction-aware_invariant_molecular_learning_for_generalizable_property/](https://papernotes.org/ICLR2026/computational_biology/i2mole_interaction-aware_invariant_molecular_learning_for_generalizable_property/)  
 
 ## 一句话总结
 I2Mole 把一对药物分子拼成一张「合并图」，先用注意力建模原子间的跨分子相互作用，再用改进的图信息瓶颈抽出决定性核心子结构（rationale），并用向量量化把训练集环境聚成一本「环境码本」当作可控噪声源做不变学习，从而在归纳和跨域分布偏移下都能稳健预测药物相互作用。

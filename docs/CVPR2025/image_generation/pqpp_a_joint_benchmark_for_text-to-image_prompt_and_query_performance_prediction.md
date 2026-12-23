@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/pqpp_a_joint_benchmark_for_text-to-image_prompt_and_query_performance_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/pqpp_a_joint_benchmark_for_text-to-image_prompt_and_query_performance_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PQPP: A Joint Benchmark for Text-to-Image Prompt and Query Performance Prediction
 
 **会议**: CVPR 2025  
 **arXiv**: [2406.04746](https://arxiv.org/abs/2406.04746)  
 **代码**: [GitHub](https://github.com/Eduard6421/PQPP)  
 **领域**: 图像生成 / 信息检索 (Image Generation / Information Retrieval)  
-**关键词**: Prompt性能预测, 查询性能预测, 文生图, 人工标注基准, 扩散模型
+**关键词**: Prompt性能预测, 查询性能预测, 文生图, 人工标注基准, 扩散模型  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/pqpp_a_joint_benchmark_for_text-to-image_prompt_and_query_performance_prediction/](https://papernotes.org/CVPR2025/image_generation/pqpp_a_joint_benchmark_for_text-to-image_prompt_and_query_performance_prediction/)  
 
 ## 一句话总结
 

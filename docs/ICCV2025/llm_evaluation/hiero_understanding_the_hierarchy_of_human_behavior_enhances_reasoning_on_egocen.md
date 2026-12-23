@@ -13,13 +13,17 @@ tags:
   - "零样本推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_evaluation/hiero_understanding_the_hierarchy_of_human_behavior_enhances_reasoning_on_egocen/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/hiero_understanding_the_hierarchy_of_human_behavior_enhances_reasoning_on_egocen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiERO: Understanding the Hierarchy of Human Behavior Enhances Reasoning on Egocentric Videos
 
 **会议**: ICCV 2025  
 **arXiv**: [2505.12911](https://arxiv.org/abs/2505.12911)  
 **代码**: [github.com/sapeirone/HiERO](https://github.com/sapeirone/HiERO)  
 **领域**: LLM评测  
-**关键词**: 第一人称视频理解, 层次化行为建模, 图神经网络, 程序学习, 零样本推理
+**关键词**: 第一人称视频理解, 层次化行为建模, 图神经网络, 程序学习, 零样本推理  
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/hiero_understanding_the_hierarchy_of_human_behavior_enhances_reasoning_on_egocen/](https://papernotes.org/ICCV2025/llm_evaluation/hiero_understanding_the_hierarchy_of_human_behavior_enhances_reasoning_on_egocen/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "资源分配启发式"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/graph_learning/ocn_effectively_utilizing_higher-order_common_neighbors_for_better_link_predicti/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/ocn_effectively_utilizing_higher-order_common_neighbors_for_better_link_predicti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OCN: Effectively Utilizing Higher-Order Common Neighbors for Better Link Prediction
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.19719](https://arxiv.org/abs/2505.19719)  
 **代码**: [GitHub](https://github.com/qingpingmo/OCN)  
 **领域**: 图学习 / 链接预测  
-**关键词**: 链接预测, 高阶公共邻居, 正交化, Gram-Schmidt, 资源分配启发式
+**关键词**: 链接预测, 高阶公共邻居, 正交化, Gram-Schmidt, 资源分配启发式  
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/ocn_effectively_utilizing_higher-order_common_neighbors_for_better_link_predicti/](https://papernotes.org/NeurIPS2025/graph_learning/ocn_effectively_utilizing_higher-order_common_neighbors_for_better_link_predicti/)  
 
 ## 一句话总结
 揭示高阶公共邻居（CN）在链接预测中的冗余和过平滑问题，提出正交化（Gram-Schmidt 去除阶间线性相关）+ 归一化（除以路径数，广义资源分配启发式）解决方案，在 7 个数据集上平均提升 HR@100 7.7%，DDI 数据集上提升 13.3%。

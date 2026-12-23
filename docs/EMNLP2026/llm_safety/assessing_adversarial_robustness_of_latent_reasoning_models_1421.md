@@ -13,13 +13,17 @@ tags:
   - "跨模态分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_safety/assessing_adversarial_robustness_of_latent_reasoning_models_1421/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/assessing_adversarial_robustness_of_latent_reasoning_models_1421/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Assessing Adversarial Robustness of Latent Reasoning Models
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1421/)  
 **代码**: [https://github.com/PKU-ML/latent-reasoning-model-assessment](https://github.com/PKU-ML/latent-reasoning-model-assessment)  
 **领域**: 大模型安全  
-**关键词**: 隐式推理模型, 对抗鲁棒性, 白盒攻击, 黑盒扰动, 跨模态分析
+**关键词**: 隐式推理模型, 对抗鲁棒性, 白盒攻击, 黑盒扰动, 跨模态分析  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/assessing_adversarial_robustness_of_latent_reasoning_models_1421/](https://papernotes.org/EMNLP2026/llm_safety/assessing_adversarial_robustness_of_latent_reasoning_models_1421/)  
 
 ## 一句话总结
 本文首次系统性评测了文本与多模态隐式推理模型（LRMs）在白盒与黑盒输入扰动下的对抗鲁棒性，揭示出隐式模型比显式 CoT 基线脆弱得多，并从隐状态表征崩塌与功能性冗余两个维度剖析了模态特异的失效机理。

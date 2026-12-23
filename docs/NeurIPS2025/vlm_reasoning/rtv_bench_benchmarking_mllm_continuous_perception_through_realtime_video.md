@@ -13,13 +13,17 @@ tags:
   - "视频基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/vlm_reasoning/rtv_bench_benchmarking_mllm_continuous_perception_through_realtime_video/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_reasoning/rtv_bench_benchmarking_mllm_continuous_perception_through_realtime_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RTV-Bench: Benchmarking MLLM Continuous Perception, Understanding and Reasoning through Real-Time Video
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.02064](https://arxiv.org/abs/2505.02064)  
 **代码**: [https://ljungang.github.io/RTV-Bench](https://ljungang.github.io/RTV-Bench)  
 **领域**: 多模态VLM  
-**关键词**: 实时视频理解, 多模态大模型评测, 连续分析, 多时间戳问答, 视频基准
+**关键词**: 实时视频理解, 多模态大模型评测, 连续分析, 多时间戳问答, 视频基准  
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_reasoning/rtv_bench_benchmarking_mllm_continuous_perception_through_realtime_video/](https://papernotes.org/NeurIPS2025/vlm_reasoning/rtv_bench_benchmarking_mllm_continuous_perception_through_realtime_video/)  
 
 ## 一句话总结
 提出 RTV-Bench，一个面向多模态大模型（MLLM）实时视频连续分析能力的细粒度评测基准，包含552个视频和4608个QA对，通过多时间戳问答、层次化问题结构和多维度评估来全面测试模型在动态视频流中的感知、理解和推理能力。

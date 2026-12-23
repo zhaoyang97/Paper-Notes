@@ -15,6 +15,9 @@ tags:
   - "收敛分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/new_hybrid_fine-tuning_paradigm_for_llms_algorithm_design_and_convergence_analys/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/new_hybrid_fine-tuning_paradigm_for_llms_algorithm_design_and_convergence_analys/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # New Hybrid Fine-Tuning Paradigm for LLMs: Algorithm Design and Convergence Analysis Framework
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: 优化理论 / LLM 微调  
 **关键词**: 混合微调, 零阶优化, 一阶优化, PEFT, 广义平滑, 随机重排 SGD, 收敛分析  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/new_hybrid_fine-tuning_paradigm_for_llms_algorithm_design_and_convergence_analys/](https://papernotes.org/ICLR2026/optimization/new_hybrid_fine-tuning_paradigm_for_llms_algorithm_design_and_convergence_analys/)  
 
 ## 一句话总结
 本文提出一种"混合微调"范式——用零阶优化更新庞大的基座 LLM、用一阶梯度更新轻量 PEFT 模块，并针对两类参数平滑度差异巨大的现象提出"混合平滑条件"，首次给出广义平滑下随机重排 SGD 在多学习率下的最优收敛保证。

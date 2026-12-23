@@ -13,13 +13,17 @@ tags:
   - "新视角合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/gs-livm_real-time_photo-realistic_lidar-inertial-visual_mapping_with_gaussian_sp/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/gs-livm_real-time_photo-realistic_lidar-inertial-visual_mapping_with_gaussian_sp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GS-LIVM: Real-Time Photo-Realistic LiDAR-Inertial-Visual Mapping with Gaussian Splatting
 
 **会议**: ICCV 2025  
 **arXiv**: [2410.17084](https://arxiv.org/abs/2410.17084)  
 **代码**: [GitHub](https://github.com/xieyuser/GS-LIVM)  
 **领域**: 自动驾驶  
-**关键词**: 3D高斯溅射, LiDAR-IMU-视觉融合, 实时建图, 高斯过程回归, 新视角合成
+**关键词**: 3D高斯溅射, LiDAR-IMU-视觉融合, 实时建图, 高斯过程回归, 新视角合成  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/gs-livm_real-time_photo-realistic_lidar-inertial-visual_mapping_with_gaussian_sp/](https://papernotes.org/ICCV2025/autonomous_driving/gs-livm_real-time_photo-realistic_lidar-inertial-visual_mapping_with_gaussian_sp/)  
 
 ## 一句话总结
 提出 GS-LIVM，首个为大规模无界室外场景设计的实时光真实感 LiDAR-惯性-视觉建图框架，通过体素级高斯过程回归（Voxel-GPR）解决 LiDAR 点云稀疏不均匀问题，利用协方差中心化设计快速初始化 3D 高斯参数，在多个室外数据集上达到 SOTA 的建图效率和渲染质量。

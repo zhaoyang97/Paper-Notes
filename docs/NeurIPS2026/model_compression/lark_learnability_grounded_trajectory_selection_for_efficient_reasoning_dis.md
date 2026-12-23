@@ -13,13 +13,17 @@ tags:
   - "卡方正则化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/lark_learnability_grounded_trajectory_selection_for_efficient_reasoning_dis/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/lark_learnability_grounded_trajectory_selection_for_efficient_reasoning_dis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LARK: Learnability-Grounded Trajectory Selection for Efficient Reasoning Distillation
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.30651](https://arxiv.org/abs/2605.30651)  
 **代码**: [https://github.com/Tianrun-Yu/LARK](https://github.com/Tianrun-Yu/LARK)  
 **领域**: 模型压缩  
-**关键词**: 推理蒸馏, 轨迹选择, 可学习性, 梯度流优化, 卡方正则化
+**关键词**: 推理蒸馏, 轨迹选择, 可学习性, 梯度流优化, 卡方正则化  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/lark_learnability_grounded_trajectory_selection_for_efficient_reasoning_dis/](https://papernotes.org/NeurIPS2026/model_compression/lark_learnability_grounded_trajectory_selection_for_efficient_reasoning_dis/)  
 
 ## 一句话总结
 针对推理蒸馏中仅凭表面质量或学生似然度筛选教师思维链轨迹的启发式缺陷，LARK 从优化理论出发，提出基于初态梯度流损失衰减率的前向无反向代理评分 $\hat{g}_k$ 与带闭式解的 $\chi^2$ 正则化预算加权规则，实现高效且泛化保真的推理监督选择。

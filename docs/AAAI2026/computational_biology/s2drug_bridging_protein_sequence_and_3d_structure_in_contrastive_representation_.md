@@ -15,13 +15,17 @@ tags:
   - "药物发现"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/computational_biology/s2drug_bridging_protein_sequence_and_3d_structure_in_contrastive_representation_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/computational_biology/s2drug_bridging_protein_sequence_and_3d_structure_in_contrastive_representation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # S2Drug: Bridging Protein Sequence and 3D Structure in Contrastive Representation Learning for Virtual Screening
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.07006](https://arxiv.org/abs/2511.07006)  
 **代码**: 有（附录中提供）  
 **领域**: 医学图像 / 药物发现 / 虚拟筛选  
-**关键词**: 虚拟筛选, 蛋白质-配体交互, 对比学习, 蛋白质序列, 3D结构, 结合位点预测, 药物发现
+**关键词**: 虚拟筛选, 蛋白质-配体交互, 对比学习, 蛋白质序列, 3D结构, 结合位点预测, 药物发现  
+**网页版**: [https://papernotes.org/AAAI2026/computational_biology/s2drug_bridging_protein_sequence_and_3d_structure_in_contrastive_representation_/](https://papernotes.org/AAAI2026/computational_biology/s2drug_bridging_protein_sequence_and_3d_structure_in_contrastive_representation_/)  
 
 ## 一句话总结
 提出 S2Drug，一个两阶段对比学习框架，第一阶段在 ChemBL 大规模数据上用蛋白质序列-配体对比预训练（含双边数据采样策略降噪去冗），第二阶段在 PDBBind 上通过残基级门控模块融合序列与 3D 结构信息并引入结合位点预测辅助任务，在 DUD-E 和 LIT-PCBA 虚拟筛选基准上大幅超越现有方法。

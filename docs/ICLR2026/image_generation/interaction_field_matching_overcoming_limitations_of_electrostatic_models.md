@@ -13,6 +13,9 @@ tags:
   - "最优传输"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/interaction_field_matching_overcoming_limitations_of_electrostatic_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/interaction_field_matching_overcoming_limitations_of_electrostatic_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interaction Field Matching: Overcoming Limitations of Electrostatic Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/justkolesov/InteractionFieldMatching](https://github.com/justkolesov/InteractionFieldMatching)  
 **领域**: 生成模型 / 分布迁移  
 **关键词**: 静电场匹配, 强相互作用, 物理启发生成模型, 分布迁移, 最优传输  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/interaction_field_matching_overcoming_limitations_of_electrostatic_models/](https://papernotes.org/ICLR2026/image_generation/interaction_field_matching_overcoming_limitations_of_electrostatic_models/)  
 
 ## 一句话总结
 把静电场匹配（EFM）推广成"任意成对相互作用场"框架（IFM），再借鉴夸克间强相互作用设计一个具体的场，让场线变直、不外溢、不反向，从根上治好 EFM 的反向场线、场线越界和训练体积不可控三大顽疾。

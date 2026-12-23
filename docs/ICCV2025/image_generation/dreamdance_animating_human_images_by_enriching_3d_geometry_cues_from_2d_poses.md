@@ -13,13 +13,17 @@ tags:
   - "跨域控制器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/dreamdance_animating_human_images_by_enriching_3d_geometry_cues_from_2d_poses/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/dreamdance_animating_human_images_by_enriching_3d_geometry_cues_from_2d_poses/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DreamDance: Animating Human Images by Enriching 3D Geometry Cues from 2D Poses
 
 **会议**: ICCV 2025  
 **arXiv**: [2412.00397](https://arxiv.org/abs/2412.00397)  
 **代码**: [项目主页](https://pang-yatian.github.io/Dreamdance-webpage/)  
 **领域**: 人体图像动画/视频生成  
-**关键词**: 人体图像动画, 深度法线图生成, 几何注意力, SVD ControlNet, 跨域控制器
+**关键词**: 人体图像动画, 深度法线图生成, 几何注意力, SVD ControlNet, 跨域控制器  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/dreamdance_animating_human_images_by_enriching_3d_geometry_cues_from_2d_poses/](https://papernotes.org/ICCV2025/image_generation/dreamdance_animating_human_images_by_enriching_3d_geometry_cues_from_2d_poses/)  
 
 ## 一句话总结
 DreamDance 提出一种仅以 2D 骨架姿态序列为输入的人体图像动画框架：先通过 Mutually Aligned Geometry Diffusion Model 从 2D 姿态生成相互对齐的深度图和法线图以丰富 3D 几何引导，再通过基于 SVD 的 Cross-Domain Controlled Video Diffusion Model 整合多层次引导信号生成高质量人体动画，在 TikTok 数据集上取得 SOTA（FVD 153.07 vs Champ 170.20）。

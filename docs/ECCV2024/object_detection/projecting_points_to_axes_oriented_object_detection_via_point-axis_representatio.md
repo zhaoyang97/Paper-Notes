@@ -13,13 +13,17 @@ tags:
   - "损失不连续"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/object_detection/projecting_points_to_axes_oriented_object_detection_via_point-axis_representatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/object_detection/projecting_points_to_axes_oriented_object_detection_via_point-axis_representatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Projecting Points to Axes: Oriented Object Detection via Point-Axis Representation
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.08489](https://arxiv.org/abs/2407.08489)  
 **代码**: [https://PointAxis.github.io/](https://PointAxis.github.io/)  
 **领域**: 目标检测  
-**关键词**: 旋转目标检测, 点-轴表示, DETR, 航空图像, 损失不连续
+**关键词**: 旋转目标检测, 点-轴表示, DETR, 航空图像, 损失不连续  
+**网页版**: [https://papernotes.org/ECCV2024/object_detection/projecting_points_to_axes_oriented_object_detection_via_point-axis_representatio/](https://papernotes.org/ECCV2024/object_detection/projecting_points_to_axes_oriented_object_detection_via_point-axis_representatio/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "深度学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/learning_theory/conformal_online_learning_of_deep_koopman_linear_embeddings/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/learning_theory/conformal_online_learning_of_deep_koopman_linear_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conformal Online Learning of Deep Koopman Linear Embeddings
 
 **会议**: NEURIPS2025  
 **arXiv**: [2511.12760](https://arxiv.org/abs/2511.12760)  
 **代码**: [ben2022lo/COLoKe](https://github.com/ben2022lo/COLoKe)  
 **领域**: LLM评测  
-**关键词**: Koopman operator, 在线学习, 共形预测, dynamical systems, 深度学习
+**关键词**: Koopman operator, 在线学习, 共形预测, dynamical systems, 深度学习  
+**网页版**: [https://papernotes.org/NeurIPS2025/learning_theory/conformal_online_learning_of_deep_koopman_linear_embeddings/](https://papernotes.org/NeurIPS2025/learning_theory/conformal_online_learning_of_deep_koopman_linear_embeddings/)  
 
 ## 一句话总结
 提出 COLoKe 框架，将 conformal prediction 重新解读为模型一致性诊断工具，仅在 Koopman 模型的预测误差超过动态校准阈值时才触发参数更新，从而实现对非线性动力系统的高效在线 Koopman 线性嵌入学习。

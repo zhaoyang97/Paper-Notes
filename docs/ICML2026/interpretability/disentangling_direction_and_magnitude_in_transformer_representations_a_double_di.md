@@ -13,13 +13,17 @@ tags:
   - "注意力路径"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/disentangling_direction_and_magnitude_in_transformer_representations_a_double_di/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/disentangling_direction_and_magnitude_in_transformer_representations_a_double_di/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disentangling Direction and Magnitude in Transformer Representations: A Double Dissociation Through L2-Matched Perturbation Analysis
 
 **会议**: ICML 2026  
 **arXiv**: [2602.11169](https://arxiv.org/abs/2602.11169)  
 **代码**: 未公开  
 **领域**: 可解释性 / 表征几何 / 因果干预  
-**关键词**: 线性表征假设, 方向 vs 幅值, L2 匹配扰动, LayerNorm, 注意力路径
+**关键词**: 线性表征假设, 方向 vs 幅值, L2 匹配扰动, LayerNorm, 注意力路径  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/disentangling_direction_and_magnitude_in_transformer_representations_a_double_di/](https://papernotes.org/ICML2026/interpretability/disentangling_direction_and_magnitude_in_transformer_representations_a_double_di/)  
 
 ## 一句话总结
 本文用 L2 匹配扰动协议，证明 Pythia 系列里方向（角度）扰动对语言建模 loss 的破坏力是同等位移幅值扰动的 42.9 倍，而幅值扰动对句法（主谓一致）的破坏远高于角度——这是一对认知神经科学意义上的 "双重分离"，对应方向走 attention 路径、幅值走 LayerNorm 路径。

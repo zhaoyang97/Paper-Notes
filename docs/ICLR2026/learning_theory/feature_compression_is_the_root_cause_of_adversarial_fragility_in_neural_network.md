@@ -14,6 +14,9 @@ tags:
   - "QR 分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/feature_compression_is_the_root_cause_of_adversarial_fragility_in_neural_network/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/feature_compression_is_the_root_cause_of_adversarial_fragility_in_neural_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Feature Compression is the Root Cause of Adversarial Fragility in Neural Networks
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 未公开  
 **领域**: 学习理论 / 对抗鲁棒性理论  
 **关键词**: 对抗鲁棒性, 特征压缩, 随机矩阵理论, 最优分类器, QR 分解  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/feature_compression_is_the_root_cause_of_adversarial_fragility_in_neural_network/](https://papernotes.org/ICLR2026/learning_theory/feature_compression_is_the_root_cause_of_adversarial_fragility_in_neural_network/)  
 
 ## 一句话总结
 本文用随机矩阵理论给出对抗脆弱性的"特征压缩"解释：神经网络只用全部特征的一个压缩子集做分类，导致其最坏情况鲁棒性可能只有最优分类器的 $1/\sqrt{d}$，并在 ImageNet 上验证了该理论预测。

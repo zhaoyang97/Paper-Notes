@@ -13,13 +13,17 @@ tags:
   - "免训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/httm_head-wise_temporal_token_merging_for_faster_vggt/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/httm_head-wise_temporal_token_merging_for_faster_vggt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HTTM: Head-wise Temporal Token Merging for Faster VGGT
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_HTTM_Head-wise_Temporal_Token_Merging_for_Faster_VGGT_CVPR_2026_paper.html)  
 **代码**: 未公开  
 **领域**: 模型压缩 / 高效注意力 / 3D 重建加速  
-**关键词**: token merging、VGGT、3D 重建、注意力加速、免训练
+**关键词**: token merging、VGGT、3D 重建、注意力加速、免训练  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/httm_head-wise_temporal_token_merging_for_faster_vggt/](https://papernotes.org/CVPR2026/vlm_efficiency/httm_head-wise_temporal_token_merging_for_faster_vggt/)  
 
 ## 一句话总结
 HTTM 是一种免训练的 token 合并方法，专为 VGGT 全局注意力层定制：通过「逐注意力头独立合并 + 时序重排的块内合并 + 跨头自适应离群点过滤」，在几乎不掉点的情况下把长序列 3D 重建推理加速最高 7×。

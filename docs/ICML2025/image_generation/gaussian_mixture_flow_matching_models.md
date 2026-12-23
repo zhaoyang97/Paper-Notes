@@ -13,13 +13,17 @@ tags:
   - "CFG 过饱和修复"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/gaussian_mixture_flow_matching_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/gaussian_mixture_flow_matching_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gaussian Mixture Flow Matching Models
 
 **会议**: ICML 2025  
 **arXiv**: [2504.05304](https://arxiv.org/abs/2504.05304)  
 **代码**: [https://github.com/Hschen1995/GMFlow](https://github.com/Hschen1995/GMFlow)  
 **领域**: 流匹配 / 图像生成  
-**关键词**: 高斯混合模型, Flow Matching, 少步采样, 概率引导, CFG 过饱和修复
+**关键词**: 高斯混合模型, Flow Matching, 少步采样, 概率引导, CFG 过饱和修复  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/gaussian_mixture_flow_matching_models/](https://papernotes.org/ICML2025/image_generation/gaussian_mixture_flow_matching_models/)  
 
 ## 一句话总结
 提出高斯混合流匹配模型（GMFlow），用动态高斯混合分布替代传统的单高斯去噪分布来建模多模态流速度场，通过 KL 散度损失训练，并推导出 GM-SDE/ODE 求解器实现精确少步采样，同时引入概率引导方案解决 CFG 过饱和问题，在 ImageNet 256×256 上仅 6 步采样即达到 Precision 0.942。

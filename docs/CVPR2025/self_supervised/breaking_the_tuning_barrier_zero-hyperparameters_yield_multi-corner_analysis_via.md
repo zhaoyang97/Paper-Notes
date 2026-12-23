@@ -13,13 +13,17 @@ tags:
   - "基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/self_supervised/breaking_the_tuning_barrier_zero-hyperparameters_yield_multi-corner_analysis_via/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/self_supervised/breaking_the_tuning_barrier_zero-hyperparameters_yield_multi-corner_analysis_via/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking the Tuning Barrier: Zero-Hyperparameters Yield Multi-Corner Analysis Via Learned Priors
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.13092](https://arxiv.org/abs/2603.13092)  
 **代码**: 待确认  
 **领域**: EDA / 电路yield分析 / 元学习  
-**关键词**: Yield分析, TabPFN, 零超参数, 跨corner迁移, 基础模型
+**关键词**: Yield分析, TabPFN, 零超参数, 跨corner迁移, 基础模型  
+**网页版**: [https://papernotes.org/CVPR2025/self_supervised/breaking_the_tuning_barrier_zero-hyperparameters_yield_multi-corner_analysis_via/](https://papernotes.org/CVPR2025/self_supervised/breaking_the_tuning_barrier_zero-hyperparameters_yield_multi-corner_analysis_via/)  
 
 ## 一句话总结
 用预训练的Foundation Model（TabPFN）替代传统手工先验，实现零超参数调优的电路Yield Multi-Corner Analysis：冻结backbone做in-context learning，自动跨corner迁移知识，结合自动特征选择（1152D→48D），在SRAM benchmarks上达到SOTA精度（MRE低至0.11%）且验证成本降低10倍以上。

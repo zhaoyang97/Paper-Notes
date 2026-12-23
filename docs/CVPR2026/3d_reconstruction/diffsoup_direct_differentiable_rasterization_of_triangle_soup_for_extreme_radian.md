@@ -13,6 +13,9 @@ tags:
   - "跨平台渲染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/diffsoup_direct_differentiable_rasterization_of_triangle_soup_for_extreme_radian/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/diffsoup_direct_differentiable_rasterization_of_triangle_soup_for_extreme_radian/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffSoup: Direct Differentiable Rasterization of Triangle Soup for Extreme Radiance Field Simplification
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/kenjitojo/diffsoup  
 **领域**: 重建与渲染  
 **关键词**: 辐射场简化, 可微光栅化, 三角面片汤, 随机不透明度掩码, 跨平台渲染  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/diffsoup_direct_differentiable_rasterization_of_triangle_soup_for_extreme_radian/](https://papernotes.org/CVPR2026/3d_reconstruction/diffsoup_direct_differentiable_rasterization_of_triangle_soup_for_extreme_radian/)  
 
 ## 一句话总结
 DiffSoup 把辐射场表示成不到 2 万个带神经纹理、二值不透明度的不规则三角面片（triangle soup），并提出"随机不透明度掩码"让不透明三角光栅化直接可微，从而用标准深度测试管线在笔记本和手机上实时渲染，质量超过同等图元预算的 3DGS / 三角 splatting。

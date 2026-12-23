@@ -14,6 +14,9 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/boolean_satisfiability_via_imitation_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/boolean_satisfiability_via_imitation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boolean Satisfiability via Imitation Learning
 
 **会议**: ICLR2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/zewei-Zhang/ImitSAT](https://github.com/zewei-Zhang/ImitSAT)  
 **领域**: 强化学习  
 **关键词**: SAT, 模仿学习, CDCL, 分支策略, 自回归, Transformer  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/boolean_satisfiability_via_imitation_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/boolean_satisfiability_via_imitation_learning/)  
 
 ## 一句话总结
 提出 ImitSAT，首个基于模仿学习的 CDCL 求解器分支策略：通过将求解器运行压缩为无冲突的 KeyTrace 专家序列，将分支决策建模为前缀条件的自回归预测任务，以少量查询预算显著减少传播次数和求解时间，并在结构化 SAT 问题上展现良好泛化能力。

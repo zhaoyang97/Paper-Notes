@@ -13,13 +13,17 @@ tags:
   - "在线学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/time_series/lyapunov_learning_at_the_onset_of_chaos/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/time_series/lyapunov_learning_at_the_onset_of_chaos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lyapunov Learning at the Onset of Chaos
 
 **会议**: ICML 2025  
 **arXiv**: [2506.12810](https://arxiv.org/abs/2506.12810)  
 **代码**: 无  
 **领域**: 时间序列  
-**关键词**: Lyapunov 指数, 混沌边缘, 非平稳时间序列, regime shift, 在线学习
+**关键词**: Lyapunov 指数, 混沌边缘, 非平稳时间序列, regime shift, 在线学习  
+**网页版**: [https://papernotes.org/ICML2025/time_series/lyapunov_learning_at_the_onset_of_chaos/](https://papernotes.org/ICML2025/time_series/lyapunov_learning_at_the_onset_of_chaos/)  
 
 ## 一句话总结
 

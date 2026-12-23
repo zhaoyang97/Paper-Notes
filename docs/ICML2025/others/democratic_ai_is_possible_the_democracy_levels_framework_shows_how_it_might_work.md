@@ -12,13 +12,17 @@ tags:
   - "AI governance"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/democratic_ai_is_possible_the_democracy_levels_framework_shows_how_it_might_work/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/democratic_ai_is_possible_the_democracy_levels_framework_shows_how_it_might_work/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Democratic AI is Possible. The Democracy Levels Framework Shows How It Might Work
 
 **会议**: ICML2025  
 **arXiv**: [2411.09222](https://arxiv.org/abs/2411.09222)  
 **代码**: 无（立场论文/框架提案）  
 **领域**: AI治理 / 民主化AI  
-**关键词**: democratic AI, participatory AI, pluralistic alignment, collective decision-making, AI governance
+**关键词**: democratic AI, participatory AI, pluralistic alignment, collective decision-making, AI governance  
+**网页版**: [https://papernotes.org/ICML2025/others/democratic_ai_is_possible_the_democracy_levels_framework_shows_how_it_might_work/](https://papernotes.org/ICML2025/others/democratic_ai_is_possible_the_democracy_levels_framework_shows_how_it_might_work/)  
 
 ## 一句话总结
 

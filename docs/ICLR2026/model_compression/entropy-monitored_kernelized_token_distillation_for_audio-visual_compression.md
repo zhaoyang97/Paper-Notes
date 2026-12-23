@@ -13,6 +13,9 @@ tags:
   - "熵自适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/entropy-monitored_kernelized_token_distillation_for_audio-visual_compression/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/entropy-monitored_kernelized_token_distillation_for_audio-visual_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Entropy-Monitored Kernelized Token Distillation for Audio-Visual Compression
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 模型压缩 / 知识蒸馏  
 **关键词**: 知识蒸馏, 核方法, 音视频, Token 蒸馏, 熵自适应  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/entropy-monitored_kernelized_token_distillation_for_audio-visual_compression/](https://papernotes.org/ICLR2026/model_compression/entropy-monitored_kernelized_token_distillation_for_audio-visual_compression/)  
 
 ## 一句话总结
 不直接蒸馏 teacher 的隐空间特征或输出，而是用核函数（Gram 矩阵）蒸馏 token 之间的两两相似关系，并用每个模态的预测熵自适应地调节蒸馏权重，从而做到架构无关、压缩 94% 参数还能保住 ~97% 性能的音视频模型压缩。

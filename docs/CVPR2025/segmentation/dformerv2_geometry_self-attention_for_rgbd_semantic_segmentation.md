@@ -12,13 +12,17 @@ tags:
   - "自注意力改进"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/dformerv2_geometry_self-attention_for_rgbd_semantic_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/dformerv2_geometry_self-attention_for_rgbd_semantic_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DFormerv2: Geometry Self-Attention for RGBD Semantic Segmentation
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.04701](https://arxiv.org/abs/2504.04701)  
 **代码**: [https://github.com/VCIP-RGBD/DFormer](https://github.com/VCIP-RGBD/DFormer)  
 **领域**: 分割  
-**关键词**: RGBD分割、几何先验、深度图、自注意力改进、语义分割
+**关键词**: RGBD分割、几何先验、深度图、自注意力改进、语义分割  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/dformerv2_geometry_self-attention_for_rgbd_semantic_segmentation/](https://papernotes.org/CVPR2025/segmentation/dformerv2_geometry_self-attention_for_rgbd_semantic_segmentation/)  
 
 ## 一句话总结
 提出将深度图作为几何先验而非通过神经网络编码，设计几何自注意力（GSA）将深度距离和空间距离融合为衰减因子调制注意力权重，以约一半 FLOPs 匹配或超越双编码器 RGBD 分割方法。

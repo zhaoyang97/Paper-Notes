@@ -13,13 +13,17 @@ tags:
   - "LLM 语义近邻"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/cue_concept-aware_multi-label_expansion_to_mitigate_concept_confusion_in_long-ta/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/cue_concept-aware_multi-label_expansion_to_mitigate_concept_confusion_in_long-ta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CUE: Concept-Aware Multi-Label Expansion to Mitigate Concept Confusion in Long-Tailed Learning
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.01309](https://arxiv.org/abs/2605.01309)  
 **代码**: https://github.com/zhangruichi/CUE (有)  
 **领域**: 长尾学习 / 基础模型微调 / 表示学习  
-**关键词**: 长尾分布, 概念混淆, 多标签扩展, CLIP 零样本, LLM 语义近邻
+**关键词**: 长尾分布, 概念混淆, 多标签扩展, CLIP 零样本, LLM 语义近邻  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/cue_concept-aware_multi-label_expansion_to_mitigate_concept_confusion_in_long-ta/](https://papernotes.org/CVPR2026/self_supervised/cue_concept-aware_multi-label_expansion_to_mitigate_concept_confusion_in_long-ta/)  
 
 ## 一句话总结
 针对微调基础模型做长尾识别时出现的「概念混淆」（尾类样本被错分到语义相关类），CUE 用零样本 CLIP 提供实例级、用 LLM 提供类级的多标签语义线索，通过两个二值 logit 调整（BLA）辅助损失把这些相关类一起当正标签监督，从而保留预训练时的类间关系，在四个长尾基准上尾类显著涨点。

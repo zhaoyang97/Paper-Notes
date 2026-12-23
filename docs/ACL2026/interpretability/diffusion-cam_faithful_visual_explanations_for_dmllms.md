@@ -13,13 +13,17 @@ tags:
   - "并行生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/diffusion-cam_faithful_visual_explanations_for_dmllms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/diffusion-cam_faithful_visual_explanations_for_dmllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion-CAM: Faithful Visual Explanations for dMLLMs
 
 **会议**: ACL 2026  
 **arXiv**: [2604.11005](https://arxiv.org/abs/2604.11005)  
 **代码**: [GitHub](https://github.com/ZzzzzZhhmm/Diffusion-CAM)  
 **领域**: 图像复原  
-**关键词**: 扩散多模态模型, 类激活映射, 视觉解释, 可解释AI, 并行生成
+**关键词**: 扩散多模态模型, 类激活映射, 视觉解释, 可解释AI, 并行生成  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/diffusion-cam_faithful_visual_explanations_for_dmllms/](https://papernotes.org/ACL2026/interpretability/diffusion-cam_faithful_visual_explanations_for_dmllms/)  
 
 ## 一句话总结
 提出 Diffusion-CAM，首个专为扩散式多模态大语言模型（dMLLM）设计的可解释性方法，通过在去噪轨迹中提取结构有效的中间表征并配合四个后处理模块（自适应核去噪、分布感知置信门控、上下文背景衰减、单实例因果去偏），在 COCO Caption 和 GranDf 上显著超越自回归 CAM 基线。

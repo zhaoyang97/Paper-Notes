@@ -13,13 +13,17 @@ tags:
   - "零样本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/vlm_reasoning/look_on_demand_a_cognitive_scheduling_framework_for_visual_evidence_acquisition_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/look_on_demand_a_cognitive_scheduling_framework_for_visual_evidence_acquisition_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CSMR (Look on Demand): A Cognitive Scheduling Framework for Visual Evidence Acquisition in Multimodal Reasoning
 
 **会议**: ICML 2026  
 **arXiv**: [2605.28160](https://arxiv.org/abs/2605.28160)  
 **代码**: https://github.com/YangZhang2511/CSMR  
 **领域**: 多模态VLM / 多模态推理 / 工具调用  
-**关键词**: 多模态推理, 工作记忆理论, 视觉证据动态获取, 感知-推理解耦, 零样本
+**关键词**: 多模态推理, 工作记忆理论, 视觉证据动态获取, 感知-推理解耦, 零样本  
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/look_on_demand_a_cognitive_scheduling_framework_for_visual_evidence_acquisition_/](https://papernotes.org/ICML2026/vlm_reasoning/look_on_demand_a_cognitive_scheduling_framework_for_visual_evidence_acquisition_/)  
 
 ## 一句话总结
 CSMR 受 Baddeley 工作记忆理论启发，把"视觉证据何时引入推理"做成动态决策——LLM 维护推理状态，按需调用独立感知模块（VLM）拉视觉证据，直到证据够再终止；解决两大现有范式的缺陷（pre-reasoning 文本化丢细节 / unified VL 空间被语言先验污染），在多个多模态推理基准上零样本超越基线。

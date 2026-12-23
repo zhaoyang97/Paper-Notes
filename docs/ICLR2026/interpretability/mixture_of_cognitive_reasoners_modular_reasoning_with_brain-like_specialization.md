@@ -13,6 +13,9 @@ tags:
   - "因果消融"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/mixture_of_cognitive_reasoners_modular_reasoning_with_brain-like_specialization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/mixture_of_cognitive_reasoners_modular_reasoning_with_brain-like_specialization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mixture of Cognitive Reasoners: Modular Reasoning with Brain-Like Specialization
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [cognitive-reasoners.epfl.ch](https://cognitive-reasoners.epfl.ch)  
 **领域**: 可解释性 / 模块化语言模型 / 认知神经科学启发  
 **关键词**: 功能特化, 脑启发架构, Mixture-of-Experts, 可控生成, 因果消融  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/mixture_of_cognitive_reasoners_modular_reasoning_with_brain-like_specialization/](https://papernotes.org/ICLR2026/interpretability/mixture_of_cognitive_reasoners_modular_reasoning_with_brain-like_specialization/)  
 
 ## 一句话总结
 把预训练 LLM 的每一层拆成「语言 / 逻辑 / 社交 / 世界知识」四个对应人脑认知网络的专家模块，再用一套三阶段课程训练把这种脑式功能特化"逼"出来，得到既可解释、可在推理时按专家路由进行行为调控、又不损失推理性能的模块化语言模型 MICRO。

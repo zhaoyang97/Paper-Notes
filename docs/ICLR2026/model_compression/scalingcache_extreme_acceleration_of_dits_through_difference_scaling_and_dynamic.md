@@ -13,13 +13,17 @@ tags:
   - "动态缓存间隔"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/scalingcache_extreme_acceleration_of_dits_through_difference_scaling_and_dynamic/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/scalingcache_extreme_acceleration_of_dits_through_difference_scaling_and_dynamic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ScalingCache: Extreme Acceleration of DiTs through Difference Scaling and Dynamic Interval Caching
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uXmbrTlko7](https://openreview.net/forum?id=uXmbrTlko7)  
 **代码**: https://github.com/KlingAIResearch/ScalingCache  
 **领域**: 模型压缩 / 扩散模型加速  
-**关键词**: 扩散 Transformer、特征缓存、免训练加速、差分缩放、动态缓存间隔
+**关键词**: 扩散 Transformer、特征缓存、免训练加速、差分缩放、动态缓存间隔  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/scalingcache_extreme_acceleration_of_dits_through_difference_scaling_and_dynamic/](https://papernotes.org/ICLR2026/model_compression/scalingcache_extreme_acceleration_of_dits_through_difference_scaling_and_dynamic/)  
 
 ## 一句话总结
 ScalingCache 是一个免训练的 DiT 推理加速框架，通过离线估计「差分缩放系数 $\alpha$」自适应融合零阶（直接复用）与一阶（线性外推）缓存特征，再配合运行时的动态缓存间隔策略，在 Wan2.1、HunyuanVideo 上实现约 2.5× 加速、VBench 仅掉 0.5%，在 FLUX 上做到 3.1× 近无损加速。

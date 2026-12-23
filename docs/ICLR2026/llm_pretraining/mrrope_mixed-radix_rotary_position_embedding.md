@@ -13,6 +13,9 @@ tags:
   - "training-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/mrrope_mixed-radix_rotary_position_embedding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/mrrope_mixed-radix_rotary_position_embedding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MrRoPE: Mixed-radix Rotary Position Embedding
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 大模型预训练 / 长上下文外推  
 **关键词**: RoPE, 位置编码, 长上下文外推, 进制转换, training-free  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/mrrope_mixed-radix_rotary_position_embedding/](https://papernotes.org/ICLR2026/llm_pretraining/mrrope_mixed-radix_rotary_position_embedding/)  
 
 ## 一句话总结
 本文从「进制（radix）转换」的视角重新审视 RoPE，提出统一框架 MrRoPE，把 PI / NTK / YaRN 等一众外推方法都解释为不同的混合进制转换策略，并据此设计出无需微调的 MrRoPE-Pro（渐进式进制转换），在 128K 长上下文上把 YaRN 的检索/对话精度翻倍。

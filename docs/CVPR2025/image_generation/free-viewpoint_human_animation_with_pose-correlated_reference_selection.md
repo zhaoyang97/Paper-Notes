@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/free-viewpoint_human_animation_with_pose-correlated_reference_selection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/free-viewpoint_human_animation_with_pose-correlated_reference_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Free-viewpoint Human Animation with Pose-correlated Reference Selection
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.17290](https://arxiv.org/abs/2412.17290)  
 **代码**: 无（项目页面已提供，数据集待发布）  
 **领域**: 扩散模型 / 图像生成 / 视频生成  
-**关键词**: 自由视角人体动画, 多参考图像, 姿态关联, 自适应参考选择, 扩散模型
+**关键词**: 自由视角人体动画, 多参考图像, 姿态关联, 自适应参考选择, 扩散模型  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/free-viewpoint_human_animation_with_pose-correlated_reference_selection/](https://papernotes.org/CVPR2025/image_generation/free-viewpoint_human_animation_with_pose-correlated_reference_selection/)  
 
 ## 一句话总结
 提出一种姿态关联参考选择扩散网络，通过姿态相关性模块计算目标-参考姿态间的关联图并自适应选择最相关的参考特征，支持在大幅视角变化（包括镜头推拉）下进行高质量人体动画生成，同时引入了 MSTed 多机位 TED 视频数据集。

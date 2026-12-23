@@ -13,13 +13,17 @@ tags:
   - "拟阵约束"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/a_unified_approach_to_submodular_maximization_under_noise/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/a_unified_approach_to_submodular_maximization_under_noise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Unified Approach to Submodular Maximization Under Noise
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21128](https://arxiv.org/abs/2510.21128)  
 **代码**: 无  
 **领域**: 组合优化 / 理论  
-**关键词**: 子模最大化, 噪声值预言机, 元算法, 近似算法, 拟阵约束
+**关键词**: 子模最大化, 噪声值预言机, 元算法, 近似算法, 拟阵约束  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/a_unified_approach_to_submodular_maximization_under_noise/](https://papernotes.org/NeurIPS2025/optimization/a_unified_approach_to_submodular_maximization_under_noise/)  
 
 ## 一句话总结
 

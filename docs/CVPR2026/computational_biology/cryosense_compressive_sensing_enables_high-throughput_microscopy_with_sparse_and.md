@@ -13,13 +13,17 @@ tags:
   - "高通量显微镜"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/computational_biology/cryosense_compressive_sensing_enables_high-throughput_microscopy_with_sparse_and/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/computational_biology/cryosense_compressive_sensing_enables_high-throughput_microscopy_with_sparse_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # cryoSENSE: Compressive Sensing Enables High-throughput Microscopy with Sparse and Generative Priors on the Protein Cryo-EM Image Manifold
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.12931](https://arxiv.org/abs/2511.12931)  
 **代码**: [https://cryosense.github.io](https://cryosense.github.io)  
 **领域**: 医学图像分析 / 冷冻电镜  
-**关键词**: 冷冻电镜, 压缩感知, 扩散模型, 稀疏先验, 高通量显微镜
+**关键词**: 冷冻电镜, 压缩感知, 扩散模型, 稀疏先验, 高通量显微镜  
+**网页版**: [https://papernotes.org/CVPR2026/computational_biology/cryosense_compressive_sensing_enables_high-throughput_microscopy_with_sparse_and/](https://papernotes.org/CVPR2026/computational_biology/cryosense_compressive_sensing_enables_high-throughput_microscopy_with_sparse_and/)  
 
 ## 一句话总结
 提出 cryoSENSE，首个冷冻电镜压缩成像的计算框架，证明蛋白质 cryo-EM 图像在稀疏先验（DCT/小波/TV）和生成先验（扩散模型）下均可从欠采样测量中高保真重建，在保持 3D 分辨率的同时实现最高 2.5× 通量提升。

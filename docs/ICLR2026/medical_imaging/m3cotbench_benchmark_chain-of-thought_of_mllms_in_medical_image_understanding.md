@@ -13,6 +13,9 @@ tags:
   - "Reasoning Evaluation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/m3cotbench_benchmark_chain-of-thought_of_mllms_in_medical_image_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/m3cotbench_benchmark_chain-of-thought_of_mllms_in_medical_image_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # M3CoTBench: Benchmark Chain-of-Thought of MLLMs in Medical Image Understanding
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码/主页**: [https://juntaojianggavin.github.io/projects/M3CoTBench/](https://juntaojianggavin.github.io/projects/M3CoTBench/)  
 **领域**: 医学图像理解 / 多模态大模型 / CoT 评测基准  
 **关键词**: Medical MLLM, Chain-of-Thought, Benchmark, Medical VQA, Reasoning Evaluation  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/m3cotbench_benchmark_chain-of-thought_of_mllms_in_medical_image_understanding/](https://papernotes.org/ICLR2026/medical_imaging/m3cotbench_benchmark_chain-of-thought_of_mllms_in_medical_image_understanding/)  
 
 ## 一句话总结
 M3CoTBench 是首个专门评测「医学影像理解中 MLLM 思维链质量」的基准——它不只看最终答案对不对，而是用正确性、效率、收益、一致性四个维度去量化推理路径本身，揭示出当下 MLLM 在临床推理上既不可靠也不可解释，甚至加上 CoT 后准确率反而下降。

@@ -12,6 +12,9 @@ tags:
   - "熵约束"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/reinforcement_learning/flow_matching_policy_optimization_with_mirror_descent_and_entropy_constraints/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/flow_matching_policy_optimization_with_mirror_descent_and_entropy_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow Matching Policy Optimization with Mirror Descent and Entropy Constraints
 
 **会议**: NeurIPS 2026  
@@ -19,7 +22,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=zxpb2T9sJT](https://openreview.net/forum?id=zxpb2T9sJT)  
 **代码**: [https://github.com/gtanaelle/FMER.git](https://github.com/gtanaelle/FMER.git)  
 **领域**: 强化学习  
-**关键词**: 流匹配、策略优化、镜像下降、熵约束、强化学习
+**关键词**: 流匹配、策略优化、镜像下降、熵约束、强化学习  
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/flow_matching_policy_optimization_with_mirror_descent_and_entropy_constraints/](https://papernotes.org/NeurIPS2026/reinforcement_learning/flow_matching_policy_optimization_with_mirror_descent_and_entropy_constraints/)  
 
 ## 一句话总结
 针对连续控制中扩散策略训练梯度不稳定与策略熵难解的瓶颈，提出结合镜像下降与无偏动作空间熵约束的流匹配策略优化框架（FMER），在稀疏奖励 FrankaKitchen 与连续控制 MuJoCo 上实现高效的免仿真策略训练。

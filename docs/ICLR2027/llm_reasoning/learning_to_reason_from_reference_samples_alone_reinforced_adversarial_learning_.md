@@ -13,6 +13,9 @@ tags:
   - "逆向强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_reasoning/learning_to_reason_from_reference_samples_alone_reinforced_adversarial_learning_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/learning_to_reason_from_reference_samples_alone_reinforced_adversarial_learning_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Reason from Reference Samples Alone: Reinforced Adversarial Learning for Modern LLM Post-Training
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=IkNhrhBFe1](https://openreview.net/forum?id=IkNhrhBFe1)  
 **代码**: [https://github.com/EdisonScientific/prime-rl-adversarial-paper](https://github.com/EdisonScientific/prime-rl-adversarial-paper)  
 **领域**: Reasoning  
-**关键词**: 大语言模型后训练, 强化对抗学习, 无验证器推理, 协同训练判别器, 逆向强化学习
+**关键词**: 大语言模型后训练, 强化对抗学习, 无验证器推理, 协同训练判别器, 逆向强化学习  
+**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/learning_to_reason_from_reference_samples_alone_reinforced_adversarial_learning_/](https://papernotes.org/ICLR2027/llm_reasoning/learning_to_reason_from_reference_samples_alone_reinforced_adversarial_learning_/)  
 
 ## 一句话总结
 本文提出强化对抗学习（RAL），通过协同训练一个可独立扩展的大语言模型判别器，仅利用参考最终答案（无需验证器、评分标准或推理过程示范）即可为推理模型提供连续 RL 奖励，在算术、代码与化学任务上追平或超越显式可验证奖励（RLVR），并在 NIH 基金摘要生成上显著击败前沿模型基线。

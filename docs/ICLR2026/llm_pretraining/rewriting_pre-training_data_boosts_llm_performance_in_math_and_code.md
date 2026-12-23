@@ -13,13 +13,17 @@ tags:
   - "transform-and-retain"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/rewriting_pre-training_data_boosts_llm_performance_in_math_and_code/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/rewriting_pre-training_data_boosts_llm_performance_in_math_and_code/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rewriting Pre-training Data Boosts LLM Performance in Math and Code
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=45btPYgSSX](https://openreview.net/forum?id=45btPYgSSX)  
 **代码**: https://github.com/rioyokotalab/swallow-code-math  
 **领域**: LLM预训练 / 数据工程  
-**关键词**: 预训练数据, 数据重写, 代码生成, 数学推理, transform-and-retain
+**关键词**: 预训练数据, 数据重写, 代码生成, 数学推理, transform-and-retain  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/rewriting_pre-training_data_boosts_llm_performance_in_math_and_code/](https://papernotes.org/ICLR2026/llm_pretraining/rewriting_pre-training_data_boosts_llm_performance_in_math_and_code/)  
 
 ## 一句话总结
 本文不靠"过滤丢弃"而是用一个 70B 大模型把公开代码/数学语料"重写干净再保留"，构建出 SwallowCode（≈16.1B token）与 SwallowMath（≈2.3B token）两个数据集；在固定 50B token 预算的继续预训练里，让 Llama-3.1-8B 在 HumanEval 上 pass@1 提升 +17.0、GSM8K 提升 +12.4，证明"数据质量"才是代码与数学能力的根本瓶颈。

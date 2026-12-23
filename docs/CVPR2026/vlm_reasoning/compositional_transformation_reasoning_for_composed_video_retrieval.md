@@ -13,6 +13,9 @@ tags:
   - "实体-动作-场景分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/compositional_transformation_reasoning_for_composed_video_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/compositional_transformation_reasoning_for_composed_video_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compositional Transformation Reasoning for Composed Video Retrieval
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（论文未公开仓库）  
 **领域**: 视频理解  
 **关键词**: 组合视频检索, 多目标优化, MLLM 推理, 零样本检索, 实体-动作-场景分解  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/compositional_transformation_reasoning_for_composed_video_retrieval/](https://papernotes.org/CVPR2026/vlm_reasoning/compositional_transformation_reasoning_for_composed_video_retrieval/)  
 
 ## 一句话总结
 针对"给定参考视频 + 修改文本、检索目标视频"的组合视频检索任务，本文提出零样本框架 MoRe：先用多目标帕累托排序召回一小批高质量候选，再让 MLLM 把视频拆成"实体/动作/场景"三维语义、以两两比较的方式推理哪个候选最符合修改意图，在 EgoCVR / WebVid-CoVR 上 R@1 分别提升 +5.8 / +10.8。

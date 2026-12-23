@@ -13,12 +13,16 @@ tags:
   - "OOD 鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/bradley-terry_and_multi-objective_reward_modeling_are_complementary/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/bradley-terry_and_multi-objective_reward_modeling_are_complementary/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bradley–Terry and Multi-Objective Reward Modeling Are Complementary
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3QHKJcwnpb](https://openreview.net/forum?id=3QHKJcwnpb)  
 **领域**: 对齐RLHF / 奖励建模  
-**关键词**: 奖励建模, Bradley-Terry, 多目标奖励, reward hacking, OOD 鲁棒性
+**关键词**: 奖励建模, Bradley-Terry, 多目标奖励, reward hacking, OOD 鲁棒性  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/bradley-terry_and_multi-objective_reward_modeling_are_complementary/](https://papernotes.org/ICLR2026/llm_alignment/bradley-terry_and_multi-objective_reward_modeling_are_complementary/)  
 
 ## 一句话总结
 本文提出 SMORM，在一个共享 embedding 上同时挂一个 Bradley–Terry 单目标奖励头和一个多目标回归头联合训练，理论上证明两者互补——回归头帮单目标头在 OOD 下抗 reward hacking，BT 头反过来把弱小的多目标头"托举"上去，最终一个 7B 模型超过 70B 基线。

@@ -14,13 +14,17 @@ tags:
   - "training data selection"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/understanding_the_role_of_training_data_in_test-time_scaling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/understanding_the_role_of_training_data_in_test-time_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding the Role of Training Data in Test-Time Scaling
 
 **会议**: ICLR2026  
 **arXiv**: [2510.03605](https://arxiv.org/abs/2510.03605)  
 **代码**: 无  
 **领域**: LLM推理  
-**关键词**: 测试时缩放, chain-of-thought, 上下文学习, task hardness, 过度思考, training data selection
+**关键词**: 测试时缩放, chain-of-thought, 上下文学习, task hardness, 过度思考, training data selection  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/understanding_the_role_of_training_data_in_test-time_scaling/](https://papernotes.org/ICLR2026/llm_reasoning/understanding_the_role_of_training_data_in_test-time_scaling/)  
 
 ## 一句话总结
 从理论上分析训练数据属性如何影响 test-time scaling 的效果，证明 CoT 推理等价于伪牛顿法迭代，提出基于特征协方差最小特征值的任务难度度量，揭示"更多思考不一定更好"的 overthinking 现象机制，并给出多任务训练中最优任务选择策略——训练集应多样、相关且困难。

@@ -13,13 +13,17 @@ tags:
   - "跨模态检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/semantic_noise_reduction_via_teacher-guided_dual-path_audio-visual_representatio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/semantic_noise_reduction_via_teacher-guided_dual-path_audio-visual_representatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Noise Reduction via Teacher-Guided Dual-Path Audio-Visual Representation Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Semantic_Noise_Reduction_via_Teacher-Guided_Dual-Path_Audio-Visual_Representation_Learning_CVPR_2026_paper.html)  
 **代码**: https://github.com/wanglg20/TG-DP  
 **领域**: 多模态VLM / 自监督表示学习  
-**关键词**: 音视频预训练, 对比学习, 掩码自编码, 自蒸馏, 跨模态检索
+**关键词**: 音视频预训练, 对比学习, 掩码自编码, 自蒸馏, 跨模态检索  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/semantic_noise_reduction_via_teacher-guided_dual-path_audio-visual_representatio/](https://papernotes.org/CVPR2026/multimodal_vlm/semantic_noise_reduction_via_teacher-guided_dual-path_audio-visual_representatio/)  
 
 ## 一句话总结
 TG-DP 把音视频预训练里"掩码重建"和"对比对齐"两个目标拆成两次独立前向（各用自己的掩码比例），再用一个全视图教师网络给对比分支挑选可见 token、并蒸馏全局表征，从而消除以往单前向耦合带来的语义噪声，在 AudioSet / VGGSound 的零样本检索与线性探测上刷到 SOTA。

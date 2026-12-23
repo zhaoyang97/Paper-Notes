@@ -9,7 +9,12 @@ arxiv: "2412.14173"
 code: "https://yihao-meng.github.io/AniDoc_demo"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/anidoc_animation_creation_made_easier/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/anidoc_animation_creation_made_easier/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AniDoc: Animation Creation Made Easier
+
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/anidoc_animation_creation_made_easier/](https://papernotes.org/CVPR2025/image_generation/anidoc_animation_creation_made_easier/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "无梯度攻击"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/logit-gap_steering_a_forward-pass_diagnostic_for_alignment_robustness/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/logit-gap_steering_a_forward-pass_diagnostic_for_alignment_robustness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Logit-Gap Steering: A Forward-Pass Diagnostic for Alignment Robustness
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2506.24056](https://arxiv.org/abs/2506.24056)  
 **代码**: [https://github.com/](https://github.com/)  
 **领域**: LLM 安全  
-**关键词**: 对齐鲁棒性、Logit-Gap、越狱诊断、前向引导、无梯度攻击
+**关键词**: 对齐鲁棒性、Logit-Gap、越狱诊断、前向引导、无梯度攻击  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/logit-gap_steering_a_forward-pass_diagnostic_for_alignment_robustness/](https://papernotes.org/NeurIPS2026/llm_safety/logit-gap_steering_a_forward-pass_diagnostic_for_alignment_robustness/)  
 
 ## 一句话总结
 提出以解码首位拒绝与顺从 token 之间的 Logit Gap 作为对齐鲁棒性的标量诊断指标，并设计了一种仅需前向传播即可在模型高概率候选集中贪心搜索低困惑度对抗后缀的引导方法，以 1/125 于 GCG 的开销实现跨尺度泛化越狱与防御规避。

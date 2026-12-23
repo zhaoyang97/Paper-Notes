@@ -13,6 +13,9 @@ tags:
   - "credit assignment"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_alignment/drm_diffusion-based_reward_model_with_step-wise_guidance/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_alignment/drm_diffusion-based_reward_model_with_step-wise_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DRM: Diffusion-based Reward Model With Step-wise Guidance
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/jjaxonx/DRM  
 **领域**: 对齐RLHF / 扩散模型  
 **关键词**: 扩散奖励模型, 人类偏好对齐, Step-wise GRPO, 中间噪声潜变量, credit assignment  
+**网页版**: [https://papernotes.org/CVPR2026/llm_alignment/drm_diffusion-based_reward_model_with_step-wise_guidance/](https://papernotes.org/CVPR2026/llm_alignment/drm_diffusion-based_reward_model_with_step-wise_guidance/)  
 
 ## 一句话总结
 本文把预训练扩散模型本身当作奖励模型骨干（DRM），利用它能给任意去噪步的噪声潜变量打分这一独特能力，分别设计了密集逐步奖励的 Step-GRPO（训练）和"探索-择优"的 Step-wise Sampling（推理），在不增参数的前提下显著提升 SD3.5-Medium 的生成质量，且收敛速度快 2.5–3.5 倍。

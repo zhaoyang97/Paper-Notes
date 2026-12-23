@@ -12,13 +12,17 @@ tags:
   - "neural networks"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/permutation_equivariant_neural_networks_for_symmetric_tensors/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/permutation_equivariant_neural_networks_for_symmetric_tensors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Permutation Equivariant Neural Networks for Symmetric Tensors
 
 **会议**: ICML 2025  
 **arXiv**: [2503.11276](https://arxiv.org/abs/2503.11276)  
 **代码**: 无  
 **领域**: 等变神经网络 / 表示理论  
-**关键词**: permutation equivariance, symmetric tensors, representation theory, data efficiency, neural networks
+**关键词**: permutation equivariance, symmetric tensors, representation theory, data efficiency, neural networks  
+**网页版**: [https://papernotes.org/ICML2025/others/permutation_equivariant_neural_networks_for_symmetric_tensors/](https://papernotes.org/ICML2025/others/permutation_equivariant_neural_networks_for_symmetric_tensors/)  
 
 ## 一句话总结
 本文首次研究了以对称张量为输入的置换等变神经网络，给出了对称幂空间之间所有线性置换等变函数的两种完整刻画，实验证明该方法在数据效率和泛化能力上显著优于标准 MLP。

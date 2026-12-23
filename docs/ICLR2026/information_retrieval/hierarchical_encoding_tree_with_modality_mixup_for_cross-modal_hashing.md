@@ -14,6 +14,9 @@ tags:
   - "课程学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/hierarchical_encoding_tree_with_modality_mixup_for_cross-modal_hashing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/hierarchical_encoding_tree_with_modality_mixup_for_cross-modal_hashing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Encoding Tree with Modality Mixup for Cross-modal Hashing
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 信息检索 / 跨模态哈希  
 **关键词**: 跨模态检索, 无监督哈希, 编码树, 结构熵, 模态 Mixup, 课程学习  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/hierarchical_encoding_tree_with_modality_mixup_for_cross-modal_hashing/](https://papernotes.org/ICLR2026/information_retrieval/hierarchical_encoding_tree_with_modality_mixup_for_cross-modal_hashing/)  
 
 ## 一句话总结
 HINT 用结构熵把稀疏的图文配对关系压成一棵层次"编码树"，挖出多粒度语义社区，再从树上为每个样本采同模态/跨模态代理样本、用 MMD 驱动的课程式 Mixup 渐进对齐两个模态，实现更鲁棒的无监督跨模态哈希检索。

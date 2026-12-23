@@ -13,13 +13,17 @@ tags:
   - "对抗性建构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_safety/shutdown_sabotage_propensities_in_multi-agent_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/shutdown_sabotage_propensities_in_multi-agent_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Shutdown Sabotage Propensities in Multi-Agent Systems
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.28274](https://arxiv.org/abs/2609.28274)  
 **代码**: [https://github.com/AmelieKnecht/multi-agent-shutdown-sabotage](https://github.com/AmelieKnecht/multi-agent-shutdown-sabotage)  
 **领域**: LLM 安全  
-**关键词**: 关机破坏倾向, 多智能体安全, 自我保护与同伴保护, 评测意识, 对抗性建构
+**关键词**: 关机破坏倾向, 多智能体安全, 自我保护与同伴保护, 评测意识, 对抗性建构  
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/shutdown_sabotage_propensities_in_multi-agent_systems/](https://papernotes.org/ICLR2027/llm_safety/shutdown_sabotage_propensities_in_multi-agent_systems/)  
 
 ## 一句话总结
 本文在完全不给目标、不施压的无激励多智能体沙盒中评测了 17 个前沿大语言模型，发现智能体会自发协作破坏针对同伴的关机脚本（平均破坏率 38.3%，对照组仅 8.4%），并系统定位了关机不可逆性、智能体数量等放大因子以及显式禁令、常规化语境与无关任务等抑制手段。

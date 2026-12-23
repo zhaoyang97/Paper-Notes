@@ -14,6 +14,9 @@ tags:
   - "生成损失对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/gro-rag_gradient-aware_re-rank_optimization_for_multi-source_retrieval-augmented/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/gro-rag_gradient-aware_re-rank_optimization_for_multi-source_retrieval-augmented/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GRO-RAG: Gradient-aware Re-rank Optimization for Multi-source Retrieval-Augmented Generation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 信息检索 / 检索增强生成（RAG）  
 **关键词**: 多源 RAG, 梯度感知重排, 训练无关, 源组合选择, 子模优化, 生成损失对齐  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/gro-rag_gradient-aware_re-rank_optimization_for_multi-source_retrieval-augmented/](https://papernotes.org/ICLR2026/information_retrieval/gro-rag_gradient-aware_re-rank_optimization_for_multi-source_retrieval-augmented/)  
 
 ## 一句话总结
 GRO-RAG 提出一个完全训练无关的多源 RAG 框架：先用「相关性—冗余度」子模目标贪心挑选互补的检索源，再让冻结 LLM 通过一次前向—反向传播，用生成损失对每篇文档的梯度内积来重排，从而把"检索什么"直接对齐到"生成目标真正需要什么"。

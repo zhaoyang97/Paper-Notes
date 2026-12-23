@@ -14,6 +14,9 @@ tags:
   - "OOD 泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/multimodal_aligned_semantic_knowledge_for_unpaired_image-text_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/multimodal_aligned_semantic_knowledge_for_unpaired_image-text_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Aligned Semantic Knowledge for Unpaired Image-text Matching
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 多模态 / 图文匹配  
 **关键词**: 无配对图文匹配, 跨模态对齐, 视觉原型, 词向量, 对比学习, OOD 泛化  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/multimodal_aligned_semantic_knowledge_for_unpaired_image-text_matching/](https://papernotes.org/ICLR2026/multimodal_vlm/multimodal_aligned_semantic_knowledge_for_unpaired_image-text_matching/)  
 
 ## 一句话总结
 MASK 用预训练词向量作桥梁，把每个词对齐到一个"原型区域表示"，并借词向量的语义结构为分布外（OOD）词重建视觉原型，再用原型一致性对比损失压缩类内方差，从而在不依赖领域配对数据的"无配对图文匹配"上显著超越已有知识型方法。

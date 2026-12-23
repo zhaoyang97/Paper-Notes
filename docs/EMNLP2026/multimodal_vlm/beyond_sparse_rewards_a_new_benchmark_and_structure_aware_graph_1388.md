@@ -12,13 +12,17 @@ tags:
   - "时序推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/multimodal_vlm/beyond_sparse_rewards_a_new_benchmark_and_structure_aware_graph_1388/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/beyond_sparse_rewards_a_new_benchmark_and_structure_aware_graph_1388/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Sparse Rewards: A New Benchmark and Structure-Aware Graph Alignment for Micro-Drama Understanding
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1388/)  
 **代码**: [https://github.com/qyx1121/MDrama_SAGA](https://github.com/qyx1121/MDrama_SAGA)  
 **领域**: 多模态VLM  
-**关键词**: 微短剧理解, 强化学习, 图匹配奖励, 结构感知图对齐, 时序因果推理
+**关键词**: 微短剧理解, 强化学习, 图匹配奖励, 结构感知图对齐, 时序因果推理  
+**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/beyond_sparse_rewards_a_new_benchmark_and_structure_aware_graph_1388/](https://papernotes.org/EMNLP2026/multimodal_vlm/beyond_sparse_rewards_a_new_benchmark_and_structure_aware_graph_1388/)  
 
 ## 一句话总结
 针对微短剧竖屏、快剪辑、高叙事密度导致的实体混淆与时序颠倒痛点，本文构建了首个涵盖 35K 实例的大规模双语基准 M-Drama，并提出结构感知图对齐奖励 SAGA，将视频中间描述解析为异构叙事图，通过语义三元组与传递闭包时序匹配提供密集结构化奖励，在 Qwen3-VL-8B 上大幅超越标准 DAPO 与 SFT。

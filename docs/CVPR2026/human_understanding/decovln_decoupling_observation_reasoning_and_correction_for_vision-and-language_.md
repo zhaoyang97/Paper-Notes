@@ -13,13 +13,17 @@ tags:
   - "长期导航"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/decovln_decoupling_observation_reasoning_and_correction_for_vision-and-language_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/decovln_decoupling_observation_reasoning_and_correction_for_vision-and-language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DecoVLN: Decoupling Observation, Reasoning, and Correction for Vision-and-Language Navigation
 
 **会议**: CVPR2026  
 **arXiv**: [2603.13133](https://arxiv.org/abs/2603.13133)  
 **代码**: [项目页面](https://arxiv.org/abs/2603.13133)（已提供 Project Page 和 Code 链接）  
 **领域**: 人体理解 / 具身导航  
-**关键词**: Vision-and-Language Navigation, 自适应记忆优化, 纠错微调, POMDP, 长期导航
+**关键词**: Vision-and-Language Navigation, 自适应记忆优化, 纠错微调, POMDP, 长期导航  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/decovln_decoupling_observation_reasoning_and_correction_for_vision-and-language_/](https://papernotes.org/CVPR2026/human_understanding/decovln_decoupling_observation_reasoning_and_correction_for_vision-and-language_/)  
 
 ## 一句话总结
 

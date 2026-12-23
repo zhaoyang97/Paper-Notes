@@ -13,6 +13,9 @@ tags:
   - "梯度冲突"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/prism_synergizing_vision_foundation_models_via_self-organized_expert_specializat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/prism_synergizing_vision_foundation_models_via_self-organized_expert_specializat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRISM: Synergizing Vision Foundation Models via Self-Organized Expert Specialization
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/robotyingtang/PRISM-VFM  
 **领域**: 多模态VLM / 视觉基础模型蒸馏  
 **关键词**: 多教师蒸馏, 视觉基础模型, MoE, 上下文路由, 梯度冲突  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/prism_synergizing_vision_foundation_models_via_self-organized_expert_specializat/](https://papernotes.org/ICML2026/model_compression/prism_synergizing_vision_foundation_models_via_self-organized_expert_specializat/)  
 
 ## 一句话总结
 PRISM 把 CLIP / SAM / DINOv2 三个异质视觉基础模型蒸馏进同一个 ViT 学生时,用"双流条件 MoE"（一条共享 anchor 流稳梯度、一条上下文路由的稀疏专家流解冲突）让专家自组织地分工——共识知识共享、冲突知识分支,在 PASCAL-Context 上比此前 SOTA SAK 在全部 5 个任务上都更好。

@@ -12,13 +12,17 @@ tags:
   - "Benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/bioxarena_benchmarking_llm_agents_on_multi-modal_biomedical_machine_learning_tas/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/bioxarena_benchmarking_llm_agents_on_multi-modal_biomedical_machine_learning_tas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BioXArena: Benchmarking LLM Agents on Multi-Modal Biomedical Machine Learning Tasks
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.15766](https://arxiv.org/abs/2605.15766)  
 **代码**: [https://github.com/BioXArena/BioXArena](https://github.com/BioXArena/BioXArena)  
 **领域**: LLM Agent  
-**关键词**: LLM Agent, 生物医学机器学习, 多模态基准, 代码生成, 自动化建模
+**关键词**: LLM Agent, 生物医学机器学习, 多模态基准, 代码生成, 自动化建模  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/bioxarena_benchmarking_llm_agents_on_multi-modal_biomedical_machine_learning_tas/](https://papernotes.org/NeurIPS2026/llm_agent/bioxarena_benchmarking_llm_agents_on_multi-modal_biomedical_machine_learning_tas/)  
 
 ## 一句话总结
 提出了涵盖 9 个生物医学领域、76 个端到端机器学习任务的智能体评测基准 BioXArena，要求智能体在受控算力与时限内针对异构多模态生物数据编写可运行代码、训练模型并输出测试集预测，深入剖析了 18 种主流智能体与大模型底座的建模质量与执行可靠性瓶颈。

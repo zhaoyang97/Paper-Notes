@@ -13,13 +13,17 @@ tags:
   - "多任务学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/model_compression/task_singular_vectors_reducing_task_interference_in_model_merging/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/task_singular_vectors_reducing_task_interference_in_model_merging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task Singular Vectors: Reducing Task Interference in Model Merging
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.00081](https://arxiv.org/abs/2412.00081)  
 **代码**: [GitHub](https://github.com/AntoAndGar/task_singular_vectors)  
 **领域**: 模型压缩/模型融合  
-**关键词**: 模型合并, 任务向量, 奇异值分解, 任务干扰, 多任务学习
+**关键词**: 模型合并, 任务向量, 奇异值分解, 任务干扰, 多任务学习  
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/task_singular_vectors_reducing_task_interference_in_model_merging/](https://papernotes.org/CVPR2025/model_compression/task_singular_vectors_reducing_task_interference_in_model_merging/)  
 
 ## 一句话总结
 

@@ -15,6 +15,9 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/flowalign_trajectory-regularized_inversion-free_flow-based_image_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/flowalign_trajectory-regularized_inversion-free_flow-based_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowAlign: Trajectory-Regularized, Inversion-Free Flow-based Image Editing
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: 图像生成 / 图像编辑  
 **关键词**: 图像编辑, 流匹配, Rectified Flow, 免反演, 最优控制, 轨迹正则, Stable Diffusion 3  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/flowalign_trajectory-regularized_inversion-free_flow-based_image_editing/](https://papernotes.org/ICLR2026/image_generation/flowalign_trajectory-regularized_inversion-free_flow-based_image_editing/)  
 
 ## 一句话总结
 针对免反演流编辑（FlowEdit）轨迹不平滑、源一致性差的问题，FlowAlign 用最优控制框架在终端点加一个源相似性正则，把编辑速度场解耦成"语义引导 + 源一致性"两项，仅多 1 次 NFE 就显著提升源结构保持，并天然支持反向 ODE 重建。

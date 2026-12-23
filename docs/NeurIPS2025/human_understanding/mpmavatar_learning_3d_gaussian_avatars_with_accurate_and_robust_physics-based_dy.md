@@ -13,13 +13,17 @@ tags:
   - "garment dynamics"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/human_understanding/mpmavatar_learning_3d_gaussian_avatars_with_accurate_and_robust_physics-based_dy/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/human_understanding/mpmavatar_learning_3d_gaussian_avatars_with_accurate_and_robust_physics-based_dy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MPMAvatar: Learning 3D Gaussian Avatars with Accurate and Robust Physics-Based Dynamics
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.01619](https://arxiv.org/abs/2510.01619)  
 **代码**: [https://KAISTChangmin.github.io/MPMAvatar/](https://KAISTChangmin.github.io/MPMAvatar/)  
 **领域**: 人体理解  
-**关键词**: 3D human avatar, physics-based simulation, MPM, 3D Gaussian Splatting, garment dynamics
+**关键词**: 3D human avatar, physics-based simulation, MPM, 3D Gaussian Splatting, garment dynamics  
+**网页版**: [https://papernotes.org/NeurIPS2025/human_understanding/mpmavatar_learning_3d_gaussian_avatars_with_accurate_and_robust_physics-based_dy/](https://papernotes.org/NeurIPS2025/human_understanding/mpmavatar_learning_3d_gaussian_avatars_with_accurate_and_robust_physics-based_dy/)  
 
 ## 一句话总结
 MPMAvatar 将 Material Point Method (MPM) 物理仿真器与 3D 高斯溅射渲染相结合，通过各向异性本构模型和面向网格碰撞体的新碰撞处理算法，实现宽松衣物的精确鲁棒物理动画——在 ActorsHQ 和 4D-DRESS 上几何和外观全面超越 PhysAvatar，仿真成功率 100% vs 37.6%，单帧仿真仅需 1.1 秒。

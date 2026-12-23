@@ -12,13 +12,17 @@ tags:
   - "Hessian 预条件"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/dimension-free_multimodal_sampling_via_preconditioned_annealed_langevin_dynamics/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/dimension-free_multimodal_sampling_via_preconditioned_annealed_langevin_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dimension-Free Multimodal Sampling via Preconditioned Annealed Langevin Dynamics
 
 **会议**: ICML 2026  
 **arXiv**: [2605.30396](https://arxiv.org/abs/2605.30396)  
 **代码**: 待确认  
 **领域**: 优化 / 采样算法 / 扩散模型理论  
-**关键词**: 退火朗之万动力学, 多模态分布, 维度无关收敛, Hessian 预条件
+**关键词**: 退火朗之万动力学, 多模态分布, 维度无关收敛, Hessian 预条件  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/dimension-free_multimodal_sampling_via_preconditioned_annealed_langevin_dynamics/](https://papernotes.org/ICML2026/multimodal_vlm/dimension-free_multimodal_sampling_via_preconditioned_annealed_langevin_dynamics/)  
 
 ## 一句话总结
 对预条件退火朗之万动力学（PALD）做首个**维度无关**的非渐近收敛分析——把多模态分布采样复杂度从 $\tilde{O}(d/\epsilon^2)$ 缩减到 $\tilde{O}(1/\epsilon^2)$，让扩散类采样算法在高维下从"维度爆炸"中解放。

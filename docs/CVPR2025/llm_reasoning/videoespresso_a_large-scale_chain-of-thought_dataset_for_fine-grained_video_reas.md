@@ -13,13 +13,17 @@ tags:
   - "数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_reasoning/videoespresso_a_large-scale_chain-of-thought_dataset_for_fine-grained_video_reas/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_reasoning/videoespresso_a_large-scale_chain-of-thought_dataset_for_fine-grained_video_reas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoEspresso: A Large-Scale Chain-of-Thought Dataset for Fine-Grained Video Reasoning via Core Frame Selection
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.14794](https://arxiv.org/abs/2411.14794)  
 **代码**: [https://github.com/hshjerry/VideoEspresso](https://github.com/hshjerry/VideoEspresso)  
 **领域**: LLM推理  
-**关键词**: 视频链式思维, 核心帧选择, 视频QA, 多模态推理, 数据集
+**关键词**: 视频链式思维, 核心帧选择, 视频QA, 多模态推理, 数据集  
+**网页版**: [https://papernotes.org/CVPR2025/llm_reasoning/videoespresso_a_large-scale_chain-of-thought_dataset_for_fine-grained_video_reas/](https://papernotes.org/CVPR2025/llm_reasoning/videoespresso_a_large-scale_chain-of-thought_dataset_for_fine-grained_video_reas/)  
 
 ## 一句话总结
 

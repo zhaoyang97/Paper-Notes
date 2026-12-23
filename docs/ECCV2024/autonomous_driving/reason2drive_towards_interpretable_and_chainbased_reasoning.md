@@ -12,13 +12,17 @@ tags:
   - "interpretable decision-making"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/autonomous_driving/reason2drive_towards_interpretable_and_chainbased_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/reason2drive_towards_interpretable_and_chainbased_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reason2Drive: Towards Interpretable and Chain-Based Reasoning for Autonomous Driving
 
 **会议**: ECCV 2024  
 **arXiv**: [2312.03661](https://arxiv.org/abs/2312.03661)  
 **代码**: [https://github.com/fudan-zvg/Reason2Drive](https://github.com/fudan-zvg/Reason2Drive)  
 **领域**: 自动驾驶  
-**关键词**: autonomous driving, chain-based reasoning, VLM, benchmark dataset, interpretable decision-making
+**关键词**: autonomous driving, chain-based reasoning, VLM, benchmark dataset, interpretable decision-making  
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/reason2drive_towards_interpretable_and_chainbased_reasoning/](https://papernotes.org/ECCV2024/autonomous_driving/reason2drive_towards_interpretable_and_chainbased_reasoning/)  
 
 ## 一句话总结
 构建 Reason2Drive 基准数据集（600K+ 视频-文本对，覆盖感知-预测-推理链式任务），提出 ADRScore 评估链式推理正确性的新指标，并设计 Prior Tokenizer + Instructed Vision Decoder 框架增强 VLM 的目标级感知和推理能力，在自动驾驶推理任务上显著超越所有基线。

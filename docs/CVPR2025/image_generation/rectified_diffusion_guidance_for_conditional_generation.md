@@ -13,13 +13,17 @@ tags:
   - "后处理方案"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/rectified_diffusion_guidance_for_conditional_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/rectified_diffusion_guidance_for_conditional_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rectified Diffusion Guidance for Conditional Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2410.18737](https://arxiv.org/abs/2410.18737)  
 **代码**: [https://github.com/thuxmf/recfg](https://github.com/thuxmf/recfg)  
 **领域**: 扩散模型 / 条件生成  
-**关键词**: Classifier-Free Guidance, 期望偏移, 校正引导, 查找表, 后处理方案
+**关键词**: Classifier-Free Guidance, 期望偏移, 校正引导, 查找表, 后处理方案  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/rectified_diffusion_guidance_for_conditional_generation/](https://papernotes.org/CVPR2025/image_generation/rectified_diffusion_guidance_for_conditional_generation/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "improvable tasks"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/innogym_benchmarking_the_innovation_potential_of_ai_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/innogym_benchmarking_the_innovation_potential_of_ai_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InnoGym: Benchmarking the Innovation Potential of AI Agents
 
 **会议**: ICLR 2026  
 **arXiv**: [2512.01822](https://arxiv.org/abs/2512.01822)  
 **代码**: [https://github.com/zjunlp/igym](https://github.com/zjunlp/igym)  
 **领域**: 代码智能  
-**关键词**: AI agent benchmark, innovation evaluation, performance gain, novelty, improvable tasks
+**关键词**: AI agent benchmark, innovation evaluation, performance gain, novelty, improvable tasks  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/innogym_benchmarking_the_innovation_potential_of_ai_agents/](https://papernotes.org/ICLR2026/code_intelligence/innogym_benchmarking_the_innovation_potential_of_ai_agents/)  
 
 ## 一句话总结
 提出 InnoGym，第一个系统评估 AI Agent 创新能力的基准和框架，引入 Performance Gain 和 Novelty 两个互补指标，通过 18 个可改进任务发现当前 Agent 具备一定创新性但缺乏将创新转化为可靠性能提升的鲁棒性。

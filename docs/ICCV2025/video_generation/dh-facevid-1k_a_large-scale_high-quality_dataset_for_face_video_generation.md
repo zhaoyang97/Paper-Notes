@@ -12,13 +12,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_generation/dh-facevid-1k_a_large-scale_high-quality_dataset_for_face_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/dh-facevid-1k_a_large-scale_high-quality_dataset_for_face_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DH-FaceVid-1K: A Large-Scale High-Quality Dataset for Face Video Generation
 
 **会议**: ICCV 2025  
 **arXiv**: [2410.07151](https://arxiv.org/abs/2410.07151)  
 **代码**: [项目页面](https://luna-ai-lab.github.io/DH-FaceVid-1K/)  
 **领域**: 图像生成 / 人脸视频生成  
-**关键词**: 人脸视频数据集, 视频生成, 文本到视频, 图像到视频, 扩散模型
+**关键词**: 人脸视频数据集, 视频生成, 文本到视频, 图像到视频, 扩散模型  
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/dh-facevid-1k_a_large-scale_high-quality_dataset_for_face_video_generation/](https://papernotes.org/ICCV2025/video_generation/dh-facevid-1k_a_large-scale_high-quality_dataset_for_face_video_generation/)  
 
 ## 一句话总结
 

@@ -13,12 +13,16 @@ tags:
   - "统一收敛分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/sgd_with_adaptive_preconditioning_unified_analysis_and_momentum_acceleration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/sgd_with_adaptive_preconditioning_unified_analysis_and_momentum_acceleration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SGD with Adaptive Preconditioning: Unified Analysis and Momentum Acceleration
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XhXMzPJJ7J](https://openreview.net/forum?id=XhXMzPJJ7J)  
 **领域**: 优化理论 / 自适应梯度方法  
-**关键词**: 自适应预条件, AdaGrad, Nesterov动量, 矩阵光滑性, 统一收敛分析
+**关键词**: 自适应预条件, AdaGrad, Nesterov动量, 矩阵光滑性, 统一收敛分析  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/sgd_with_adaptive_preconditioning_unified_analysis_and_momentum_acceleration/](https://papernotes.org/ICLR2026/optimization/sgd_with_adaptive_preconditioning_unified_analysis_and_momentum_acceleration/)  
 
 ## 一句话总结
 本文为 AdaGrad 类自适应预条件 SGD 建立了一个**统一收敛分析框架**：通过把预条件算子约束在一个满足特定假设的算子子空间内，用**一份证明**同时复现 AdaGrad-Norm、AdaGrad、ASGO/One-sided Shampoo 的 SOTA 收敛率，并首次给出 DASGO 的收敛保证；进一步证明对角预条件（AdaGrad、DASGO）可以叠加 Nesterov 动量被**可证加速**，从而首次从理论上解释了 Adam「对角预条件 + 动量」双重机制为何高效。

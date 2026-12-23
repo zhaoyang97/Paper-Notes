@@ -13,13 +13,17 @@ tags:
   - "4K 视频"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/high_resolution_neural_video_coding_with_bi-directional_confidence-guided_refere/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/high_resolution_neural_video_coding_with_bi-directional_confidence-guided_refere/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # High Resolution Neural Video Coding with Bi-directional Confidence-Guided Reference Information Modeling
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ye_High_Resolution_Neural_Video_Coding_with_Bi-directional_Confidence-Guided_Reference_Information_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 模型压缩 / 神经视频编码  
-**关键词**: 神经视频编码, B 帧压缩, 双向参考, 置信度引导融合, 4K 视频
+**关键词**: 神经视频编码, B 帧压缩, 双向参考, 置信度引导融合, 4K 视频  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/high_resolution_neural_video_coding_with_bi-directional_confidence-guided_refere/](https://papernotes.org/CVPR2026/model_compression/high_resolution_neural_video_coding_with_bi-directional_confidence-guided_refere/)  
 
 ## 一句话总结
 HR-NVC 把双向（B 帧）神经视频压缩重新组织为「参考信息建模」三件事——运动表示、上下文翻译、跨方向调和——用空间/时间锚稳住大位移下的光流估计、用分层运动表示同时编码多尺度光流和逐像素置信度、再用置信度引导的非对称融合压制不可靠参考，成为首个在 4K 序列上端到端评测的神经视频编解码器，在神经 B 帧编码上取得 SOTA。

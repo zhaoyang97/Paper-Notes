@@ -13,6 +13,9 @@ tags:
   - "关节位置编码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/motionhiflow_text-to-motion_via_hierarchical_flow_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/motionhiflow_text-to-motion_via_hierarchical_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MotionHiFlow: Text-to-Motion via Hierarchical Flow Matching
 
 **会议**: CVPR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/ai-lh/MotionHiFlow  
 **领域**: 人体动作生成 / 文本到动作 / 流匹配  
 **关键词**: text-to-motion、分层流匹配、跨尺度过渡、扩散 Transformer、关节位置编码  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/motionhiflow_text-to-motion_via_hierarchical_flow_matching/](https://papernotes.org/CVPR2026/human_understanding/motionhiflow_text-to-motion_via_hierarchical_flow_matching/)  
 
 ## 一句话总结
 MotionHiFlow 把文本到 3D 人体动作的生成拆成"由粗到细、从低时间尺度到高时间尺度"的多阶段流匹配过程，用一个保持噪声一致性的跨尺度过渡把各尺度的流串起来，再配合双流的 Text-Motion Diffusion Transformer（TMDiT）和关节感知的 Joint RoPE，在 HumanML3D / KIT-ML 上取得 SOTA（FID 0.032 / 0.135）。

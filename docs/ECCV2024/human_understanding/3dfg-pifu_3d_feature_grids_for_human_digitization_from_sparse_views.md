@@ -13,12 +13,16 @@ tags:
   - "SMPL-X"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/human_understanding/3dfg-pifu_3d_feature_grids_for_human_digitization_from_sparse_views/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/3dfg-pifu_3d_feature_grids_for_human_digitization_from_sparse_views/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3DFG-PIFu: 3D Feature Grids for Human Digitization from Sparse Views
 
 **会议**: ECCV 2024  
 **代码**: [https://github.com/kcyt/3DFG-PIFu](https://github.com/kcyt/3DFG-PIFu)  
 **领域**: 其他  
-**关键词**: 人体重建, 多视图重建, 像素对齐隐式函数, 3D特征网格, SMPL-X
+**关键词**: 人体重建, 多视图重建, 像素对齐隐式函数, 3D特征网格, SMPL-X  
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/3dfg-pifu_3d_feature_grids_for_human_digitization_from_sparse_views/](https://papernotes.org/ECCV2024/human_understanding/3dfg-pifu_3d_feature_grids_for_human_digitization_from_sparse_views/)  
 
 ## 一句话总结
 

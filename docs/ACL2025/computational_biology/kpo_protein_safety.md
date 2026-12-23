@@ -13,13 +13,17 @@ tags:
   - "偏好优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/computational_biology/kpo_protein_safety/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/computational_biology/kpo_protein_safety/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Safe and Controllable Protein Generation via Knowledge Preference Optimization
 
 **会议**: ACL 2025  
 **arXiv**: [2507.10923](https://arxiv.org/abs/2507.10923)  
 **代码**: [GitHub](https://github.com/HICAI-ZJU/KPO)  
 **领域**: 计算生物  
-**关键词**: 蛋白质语言模型, 知识图谱, DPO, 生物安全, 偏好优化
+**关键词**: 蛋白质语言模型, 知识图谱, DPO, 生物安全, 偏好优化  
+**网页版**: [https://papernotes.org/ACL2025/computational_biology/kpo_protein_safety/](https://papernotes.org/ACL2025/computational_biology/kpo_protein_safety/)  
 
 ## 一句话总结
 

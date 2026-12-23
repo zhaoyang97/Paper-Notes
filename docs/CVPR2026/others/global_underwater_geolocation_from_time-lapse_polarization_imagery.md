@@ -12,6 +12,9 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/global_underwater_geolocation_from_time-lapse_polarization_imagery/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/global_underwater_geolocation_from_time-lapse_polarization_imagery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Global Underwater Geolocation from Time-Lapse Polarization Imagery
 
 **会议**: CVPR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 无（论文称将释出新基准数据集）  
 **领域**: 水下视觉 / 偏振成像 / 地理定位  
 **关键词**: 水下地理定位, 天空偏振, 太阳高度角, 物理引导合成, Transformer  
+**网页版**: [https://papernotes.org/CVPR2026/others/global_underwater_geolocation_from_time-lapse_polarization_imagery/](https://papernotes.org/CVPR2026/others/global_underwater_geolocation_from_time-lapse_polarization_imagery/)  
 
 ## 一句话总结
 一台水下偏振相机只需拍一段仰拍天空的延时序列加上 UTC 时间戳，本文就用「物理引导合成 280 万条训练序列 + 两段式 Transformer 先重建太阳高度角曲线再回归经纬度」把跨站点（未见过的水域）的定位中位误差从 SOTA 的约 3000 km 压到约 500 km，提升近 8 倍。

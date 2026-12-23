@@ -13,12 +13,16 @@ tags:
   - "自注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/model_compression/uncertainty-driven_spectral_compressive_imaging_with_spatial-frequency_transform/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/model_compression/uncertainty-driven_spectral_compressive_imaging_with_spatial-frequency_transform/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncertainty-Driven Spectral Compressive Imaging with Spatial-Frequency Transformer
 
 **会议**: ECCV 2024  
 **代码**: [https://github.com/bianlab/Specformer](https://github.com/bianlab/Specformer)  
 **领域**: 模型压缩 / 光谱成像  
-**关键词**: 高光谱图像重建, 编码孔径快照光谱成像, 空间-频率Transformer, 不确定性驱动, 自注意力
+**关键词**: 高光谱图像重建, 编码孔径快照光谱成像, 空间-频率Transformer, 不确定性驱动, 自注意力  
+**网页版**: [https://papernotes.org/ECCV2024/model_compression/uncertainty-driven_spectral_compressive_imaging_with_spatial-frequency_transform/](https://papernotes.org/ECCV2024/model_compression/uncertainty-driven_spectral_compressive_imaging_with_spatial-frequency_transform/)  
 
 ## 一句话总结
 本文提出 Specformer，通过并行的空间局部窗口自注意力（LWSA）和频率域自注意力（FWSA）模块充分捕获高光谱图像（HSI）的空间稀疏性和光谱间相似性先验，并引入不确定性驱动的损失函数增强网络对纹理丰富和边缘区域的重建能力，在模拟和真实 HSI 数据集上以更低计算量超越 SOTA。

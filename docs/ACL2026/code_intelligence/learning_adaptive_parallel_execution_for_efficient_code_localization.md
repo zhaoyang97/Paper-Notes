@@ -13,6 +13,9 @@ tags:
   - "SWE-bench Verified"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/code_intelligence/learning_adaptive_parallel_execution_for_efficient_code_localization/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/learning_adaptive_parallel_execution_for_efficient_code_localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Adaptive Parallel Execution for Efficient Code Localization
 
 **会议**: ACL2026 Findings  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未在缓存中看到公开代码链接  
 **领域**: 代码智能 / LLM Agent  
 **关键词**: 代码定位、并行工具调用、GRPO、工具效率、SWE-bench Verified  
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/learning_adaptive_parallel_execution_for_efficient_code_localization/](https://papernotes.org/ACL2026/code_intelligence/learning_adaptive_parallel_execution_for_efficient_code_localization/)  
 
 ## 一句话总结
 FuseSearch 把代码定位中的并行工具调用建模为质量-效率联合优化问题，用 SFT+RL 学会按任务阶段自适应调节搜索宽度，在 SWE-bench Verified 上用紧凑模型取得高 F1 和显著更低的时间/Token 成本。

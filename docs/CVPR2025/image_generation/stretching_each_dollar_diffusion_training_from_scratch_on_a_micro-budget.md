@@ -13,13 +13,17 @@ tags:
   - "合成数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/stretching_each_dollar_diffusion_training_from_scratch_on_a_micro-budget/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/stretching_each_dollar_diffusion_training_from_scratch_on_a_micro-budget/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stretching Each Dollar: Diffusion Training from Scratch on a Micro-Budget
 
 **会议**: CVPR 2025  
 **arXiv**: [2407.15811](https://arxiv.org/abs/2407.15811)  
 **代码**: 无（作者承诺开源训练流程）  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 低成本训练, patch masking, 延迟遮蔽, 混合专家, 合成数据
+**关键词**: 低成本训练, patch masking, 延迟遮蔽, 混合专家, 合成数据  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/stretching_each_dollar_diffusion_training_from_scratch_on_a_micro-budget/](https://papernotes.org/CVPR2025/image_generation/stretching_each_dollar_diffusion_training_from_scratch_on_a_micro-budget/)  
 
 ## 一句话总结
 MicroDiT 通过提出延迟遮蔽（deferred masking）策略——先用轻量级 patch-mixer 预处理所有 patch 再遮蔽 75%——配合层级宽度缩放、混合专家（MoE）及合成数据，仅用 $1,890 成本在 2.6 天内从零训练出 11.6 亿参数的稀疏 Transformer，在 COCO 上达到 12.7 FID，成本仅为 Stable Diffusion 的 1/118。

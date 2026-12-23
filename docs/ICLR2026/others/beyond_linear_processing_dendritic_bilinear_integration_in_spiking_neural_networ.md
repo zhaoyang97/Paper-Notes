@@ -12,13 +12,17 @@ tags:
   - "类脑计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/beyond_linear_processing_dendritic_bilinear_integration_in_spiking_neural_networ/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/beyond_linear_processing_dendritic_bilinear_integration_in_spiking_neural_networ/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Linear Processing: Dendritic Bilinear Integration in Spiking Neural Networks
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=5MB5vakrhB](https://openreview.net/forum?id=5MB5vakrhB)  
 **代码**: https://github.com/majingyang0119/DLIF  
 **领域**: 脉冲神经网络 / 类脑计算 / 神经元模型  
-**关键词**: 脉冲神经网络, 树突非线性, 双线性整合, LIF 模型, 类脑计算
+**关键词**: 脉冲神经网络, 树突非线性, 双线性整合, LIF 模型, 类脑计算  
+**网页版**: [https://papernotes.org/ICLR2026/others/beyond_linear_processing_dendritic_bilinear_integration_in_spiking_neural_networ/](https://papernotes.org/ICLR2026/others/beyond_linear_processing_dendritic_bilinear_integration_in_spiking_neural_networ/)  
 
 ## 一句话总结
 这篇论文给脉冲神经网络里最常用的 LIF 神经元加了一项符合生物实验的"双线性树突整合"——除了把突触输入线性相加，还额外算上两两输入之间的交互项 $s^T K s$，让单个神经元就能完成 XOR 这类非线性计算；理论上证明它能利用输入的相关性结构、并在层间传播这种结构，实验上在 ResNet/VGG/Transformer 三类架构、静态与神经形态数据集上都稳定超过 LIF 及一众改进神经元，平均精度从 83.95% 提到 85.18%，能耗只多约 3%。

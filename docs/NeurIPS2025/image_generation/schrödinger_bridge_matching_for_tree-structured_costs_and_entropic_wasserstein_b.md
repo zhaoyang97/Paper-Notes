@@ -14,6 +14,9 @@ tags:
   - "生成模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/schrödinger_bridge_matching_for_tree-structured_costs_and_entropic_wasserstein_b/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/schrödinger_bridge_matching_for_tree-structured_costs_and_entropic_wasserstein_b/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Schrödinger Bridge Matching for Tree-Structured Costs and Entropic Wasserstein Barycentres
 
 **会议**: NeurIPS 2025  
@@ -22,6 +25,7 @@ tags:
 **代码**: [samuel-howard/Tree_SB_Matching_Barycentres](https://github.com/samuel-howard/Tree_SB_Matching_Barycentres)  
 **领域**: 图像生成  
 **关键词**: Schrödinger Bridge, Iterative Markovian Fitting, Wasserstein Barycentre, 最优传输, 树结构代价, 生成模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/schrödinger_bridge_matching_for_tree-structured_costs_and_entropic_wasserstein_b/](https://papernotes.org/NeurIPS2025/image_generation/schrödinger_bridge_matching_for_tree-structured_costs_and_entropic_wasserstein_b/)  
 
 ## 一句话总结
 

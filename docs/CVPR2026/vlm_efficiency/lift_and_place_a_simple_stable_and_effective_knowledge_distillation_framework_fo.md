@@ -13,13 +13,17 @@ tags:
   - "局部自适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/lift_and_place_a_simple_stable_and_effective_knowledge_distillation_framework_fo/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/lift_and_place_a_simple_stable_and_effective_knowledge_distillation_framework_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LIFT and PLACE: A Simple, Stable, and Effective Knowledge Distillation Framework for Lightweight Diffusion Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.19729](https://arxiv.org/abs/2605.19729)  
 **代码**: 有（项目主页，论文未给出明确 GitHub 链接）  
 **领域**: 模型压缩 / 扩散模型 / 知识蒸馏  
-**关键词**: 扩散模型蒸馏, 容量鸿沟, 粗到细, 线性回归对齐, 局部自适应
+**关键词**: 扩散模型蒸馏, 容量鸿沟, 粗到细, 线性回归对齐, 局部自适应  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/lift_and_place_a_simple_stable_and_effective_knowledge_distillation_framework_fo/](https://papernotes.org/CVPR2026/vlm_efficiency/lift_and_place_a_simple_stable_and_effective_knowledge_distillation_framework_fo/)  
 
 ## 一句话总结
 针对"大教师蒸馏小扩散学生时训练不稳定"的痛点，本文用线性回归把蒸馏误差拆成"粗易（低阶矩失配）"和"细难（非线性残差）"两部分，提出 LIFT 先粗对齐再细精修、PLACE 按空间难度分组做局部自适应，在 90% 剪枝（学生仅占教师 1.6% 参数）的极端压缩下把 FID 从常规 KD 的 50–200+ 拉回到 15.73。

@@ -13,6 +13,9 @@ tags:
   - "机器人运动控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/latent_adaptation_of_foundation_policies_for_sim-to-real_transfer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/latent_adaptation_of_foundation_policies_for_sim-to-real_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Adaptation of Foundation Policies for Sim-to-Real Transfer
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [OpenReview Forum](https://openreview.net/forum?id=yn9dzttHvT)  
 **代码**: 论文称实现与实验可用，但缓存中未给出具体仓库链接  
 **领域**: 机器人 / Sim-to-Real / Foundation Policies  
-**关键词**: sim-to-real迁移、基础策略、离线强化学习、隐空间适配、机器人运动控制
+**关键词**: sim-to-real迁移、基础策略、离线强化学习、隐空间适配、机器人运动控制  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/latent_adaptation_of_foundation_policies_for_sim-to-real_transfer/](https://papernotes.org/ICLR2026/robotics/latent_adaptation_of_foundation_policies_for_sim-to-real_transfer/)  
 
 ## 一句话总结
 这篇论文提出 Found-adapt：先在模拟器离线轨迹上预训练可复用的 latent-conditioned foundation policy，再在部署时只用少量目标域数据修正隐变量 $z$，从而在不重训策略网络的情况下缓解机器人运动控制中的动力学 sim-to-real gap。

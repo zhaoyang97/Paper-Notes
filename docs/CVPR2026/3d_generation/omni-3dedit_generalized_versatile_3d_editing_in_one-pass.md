@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/omni-3dedit_generalized_versatile_3d_editing_in_one-pass/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/omni-3dedit_generalized_versatile_3d_editing_in_one-pass/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Omni-3DEdit: Generalized Versatile 3D Editing in One-Pass
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Omni-3DEdit_Generalized_Versatile_3D_Editing_in_One-Pass_CVPR_2026_paper.html)  
 **代码**: https://github.com/mt-cly/Omni3DEdit  
 **领域**: 3D生成与编辑  
-**关键词**: 3D编辑, 多视图生成, LoRA, 数据合成, 扩散模型
+**关键词**: 3D编辑, 多视图生成, LoRA, 数据合成, 扩散模型  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/omni-3dedit_generalized_versatile_3d_editing_in_one-pass/](https://papernotes.org/CVPR2026/3d_generation/omni-3dedit_generalized_versatile_3d_editing_in_one-pass/)  
 
 ## 一句话总结
 Omni-3DEdit 把指令式 3D 编辑从"显式 3D 表示上的迭代优化"搬到**多视图潜空间的一次前向传播**，用一个基于预训练多视图生成模型 SEVA 的网络 OmniNet 同时支持物体删除/添加/外观编辑，并配一条数据合成管线解决配对数据稀缺，把单次编辑从几十分钟压到约 2 分钟。

@@ -13,13 +13,17 @@ tags:
   - "多正样本对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/lenses_toward_polysemous_vision-language_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/lenses_toward_polysemous_vision-language_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lenses: Toward Polysemous Vision-Language Understanding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Alomari_Lenses_Toward_Polysemous_Vision-Language_Understanding_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 一图多义检索, 跨模态检索, lens 槽位嵌入, 非字面语义, 多正样本对比学习
+**关键词**: 一图多义检索, 跨模态检索, lens 槽位嵌入, 非字面语义, 多正样本对比学习  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/lenses_toward_polysemous_vision-language_understanding/](https://papernotes.org/CVPR2026/multimodal_vlm/lenses_toward_polysemous_vision-language_understanding/)  
 
 ## 一句话总结
 针对"一张图只有一种字面含义"的主流假设，本文构建了带五种"解读透镜"（字面 / 比喻 / 抽象 / 背景 / 情感）标注的 10.5 万图—73 万句数据集 Lenses，并让多模态大模型为每张图和每句话各吐出一组按透镜对齐的槽位嵌入、用"只允许同透镜相互匹配"的相似度做检索，在字面与非字面检索上同时大幅超过 CLIP / BLIP-2 / BGE-VL 等基线。

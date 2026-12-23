@@ -14,6 +14,9 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/bayesian_evidence-driven_prototype_evolution_for_federated_domain_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/bayesian_evidence-driven_prototype_evolution_for_federated_domain_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bayesian Evidence-Driven Prototype Evolution for Federated Domain Adaptation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 联邦学习 / 域适应  
 **关键词**: 联邦学习, 域偏移, 原型学习, 贝叶斯高斯混合模型, 拓扑演化, 对比学习  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/bayesian_evidence-driven_prototype_evolution_for_federated_domain_adaptation/](https://papernotes.org/ICLR2026/optimization/bayesian_evidence-driven_prototype_evolution_for_federated_domain_adaptation/)  
 
 ## 一句话总结
 FedPTE 把服务器端的全局原型集合当成一个**可动态演化的拓扑结构**，用贝叶斯高斯混合模型（BGMM）和边际似然比作为"统计证据"来决定何时把原型簇**分裂**或**合并**，配合稳定性惩罚和客户端的拓扑感知对比学习，在跨域联邦学习中持续刻画类内细粒度结构、缓解域偏移。

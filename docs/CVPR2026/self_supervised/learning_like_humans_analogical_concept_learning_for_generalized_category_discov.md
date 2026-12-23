@@ -13,13 +13,17 @@ tags:
   - "CLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/learning_like_humans_analogical_concept_learning_for_generalized_category_discov/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/learning_like_humans_analogical_concept_learning_for_generalized_category_discov/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Like Humans: Analogical Concept Learning for Generalized Category Discovery
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.19918](https://arxiv.org/abs/2603.19918)  
 **代码**: [GitHub](https://github.com/zhou-9527/AnaLogical-GCD)  
 **领域**: 自监督  
-**关键词**: 广义类别发现, 类比学习, 视觉-语言模型, 跨模态推理, CLIP
+**关键词**: 广义类别发现, 类比学习, 视觉-语言模型, 跨模态推理, CLIP  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/learning_like_humans_analogical_concept_learning_for_generalized_category_discov/](https://papernotes.org/CVPR2026/self_supervised/learning_like_humans_analogical_concept_learning_for_generalized_category_discov/)  
 
 ## 一句话总结
 

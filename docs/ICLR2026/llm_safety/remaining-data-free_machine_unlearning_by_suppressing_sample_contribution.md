@@ -13,6 +13,9 @@ tags:
   - "remaining-data-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/remaining-data-free_machine_unlearning_by_suppressing_sample_contribution/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/remaining-data-free_machine_unlearning_by_suppressing_sample_contribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Remaining-data-free Machine Unlearning by Suppressing Sample Contribution
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/poppopbean0903/MU-Mis  
 **领域**: 安全  
 **关键词**: 机器去学习, 输入敏感度, 样本贡献, 被遗忘权, remaining-data-free  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/remaining-data-free_machine_unlearning_by_suppressing_sample_contribution/](https://papernotes.org/ICLR2026/llm_safety/remaining-data-free_machine_unlearning_by_suppressing_sample_contribution/)  
 
 ## 一句话总结
 本文把"样本对训练的贡献"刻画为预训练模型对该样本的输入敏感度，并提出 MU-Mis：只用预训练模型和遗忘数据、不碰任何剩余数据，通过最小化"目标类与无关类的敏感度差"直接抹掉遗忘样本的贡献，首次让一个 remaining-data-free 方法在效用上追平依赖剩余数据的 SOTA。

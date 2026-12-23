@@ -13,13 +13,17 @@ tags:
   - "属性测试"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/code_intelligence/solidcoder_bridging_the_mental-reality_gap_in_llm_code_generation_through_concre/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/solidcoder_bridging_the_mental-reality_gap_in_llm_code_generation_through_concre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SolidCoder: Bridging the Mental-Reality Gap in LLM Code Generation through Concrete Execution
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.19825](https://arxiv.org/abs/2604.19825)  
 **代码**: [https://github.com/10kH/SolidCoder](https://github.com/10kH/SolidCoder)  
 **领域**: 代码生成 / LLM Agent  
-**关键词**: 代码生成, 心理模拟, 执行验证, 多智能体, 属性测试
+**关键词**: 代码生成, 心理模拟, 执行验证, 多智能体, 属性测试  
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/solidcoder_bridging_the_mental-reality_gap_in_llm_code_generation_through_concre/](https://papernotes.org/ACL2026/code_intelligence/solidcoder_bridging_the_mental-reality_gap_in_llm_code_generation_through_concre/)  
 
 ## 一句话总结
 

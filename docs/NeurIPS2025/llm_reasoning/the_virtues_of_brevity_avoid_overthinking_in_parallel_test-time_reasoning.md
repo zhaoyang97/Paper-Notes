@@ -13,13 +13,17 @@ tags:
   - "推理模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/the_virtues_of_brevity_avoid_overthinking_in_parallel_test-time_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/the_virtues_of_brevity_avoid_overthinking_in_parallel_test-time_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Virtues of Brevity: Avoid Overthinking in Parallel Test-Time Reasoning
 
 **会议**: NeurIPS 2025 Workshop on Efficient Reasoning  
 **arXiv**: [2510.21067](https://arxiv.org/abs/2510.21067)  
 **代码**: 无  
 **领域**: LLM推理 / 测试时计算  
-**关键词**: 过度思考, 最短答案启发式, Best-of-N, 自一致性, 推理模型
+**关键词**: 过度思考, 最短答案启发式, Best-of-N, 自一致性, 推理模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/the_virtues_of_brevity_avoid_overthinking_in_parallel_test-time_reasoning/](https://papernotes.org/NeurIPS2025/llm_reasoning/the_virtues_of_brevity_avoid_overthinking_in_parallel_test-time_reasoning/)  
 
 ## 一句话总结
 

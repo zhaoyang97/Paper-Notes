@@ -13,13 +13,17 @@ tags:
   - "实时视图合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/radiance_meshes_for_volumetric_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/radiance_meshes_for_volumetric_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Radiance Meshes for Volumetric Reconstruction
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mai_Radiance_Meshes_for_Volumetric_Reconstruction_CVPR_2026_paper.html)  
 **代码**: 待确认（论文提供桌面/Web 光栅器与光追参考实现）  
 **领域**: 重建与渲染  
-**关键词**: 辐射场、Delaunay 四面体、体渲染、硬件光栅化、实时视图合成
+**关键词**: 辐射场、Delaunay 四面体、体渲染、硬件光栅化、实时视图合成  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/radiance_meshes_for_volumetric_reconstruction/](https://papernotes.org/CVPR2026/3d_reconstruction/radiance_meshes_for_volumetric_reconstruction/)  
 
 ## 一句话总结
 Radiance Mesh 用 Delaunay 四面体剖分把场景切成"常密度+线性颜色"的四面体单元来表示辐射场，配合按外接球幂排序的精确体渲染与一套新颖的网格着色器（mesh shader）光栅化，在质量逼近 3DGS 的同时实现比它更快、且无 popping 的实时视图合成，并天然兼容仿真/编辑/表面网格提取等图形生态。

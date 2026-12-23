@@ -13,6 +13,9 @@ tags:
   - "Benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_evaluation/bespoke_benchmark_for_search-augmented_large_language_model_personalization_via_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/bespoke_benchmark_for_search-augmented_large_language_model_personalization_via_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BESPOKE: Benchmark for Search-Augmented Large Language Model Personalization via Diagnostic Feedback
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/augustinLib/BESPOKE  
 **领域**: LLM评估  
 **关键词**: 个性化评估, 搜索增强LLM, 用户偏好, 诊断反馈, Benchmark  
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/bespoke_benchmark_for_search-augmented_large_language_model_personalization_via_/](https://papernotes.org/ICML2026/llm_evaluation/bespoke_benchmark_for_search-augmented_large_language_model_personalization_via_/)  
 
 ## 一句话总结
 提出 Bespoke 基准，通过 30 名标注者 3 周的真实聊天+搜索历史收集 2,870 个会话，构建包含细粒度偏好评分与诊断反馈的评测框架，系统评估搜索增强 LLM 的个性化能力，发现当前模型在所有配置下平均得分均不超过 60，个性化瓶颈在于历史推理而非生成。

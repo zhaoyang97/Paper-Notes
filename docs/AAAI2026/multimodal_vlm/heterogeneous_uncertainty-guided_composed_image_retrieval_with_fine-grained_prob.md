@@ -13,13 +13,17 @@ tags:
   - "高斯表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/heterogeneous_uncertainty-guided_composed_image_retrieval_with_fine-grained_prob/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/heterogeneous_uncertainty-guided_composed_image_retrieval_with_fine-grained_prob/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Heterogeneous Uncertainty-Guided Composed Image Retrieval with Fine-Grained Probabilistic Learning
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2601.11393](https://arxiv.org/abs/2601.11393)  
 **代码**: [https://github.com/tanghme0w/AAAI26-HUG](https://github.com/tanghme0w/AAAI26-HUG)  
 **领域**: 多模态VLM  
-**关键词**: Composed Image Retrieval, 不确定性建模, 概率嵌入, 细粒度匹配, 高斯表示
+**关键词**: Composed Image Retrieval, 不确定性建模, 概率嵌入, 细粒度匹配, 高斯表示  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/heterogeneous_uncertainty-guided_composed_image_retrieval_with_fine-grained_prob/](https://papernotes.org/AAAI2026/multimodal_vlm/heterogeneous_uncertainty-guided_composed_image_retrieval_with_fine-grained_prob/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "黑盒攻击"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/turning_bias_into_bugs_bandit-guided_style_manipulation_attacks_on_llm_judges/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/turning_bias_into_bugs_bandit-guided_style_manipulation_attacks_on_llm_judges/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Turning Bias into Bugs: Bandit-Guided Style Manipulation Attacks on LLM Judges
 
 **会议**: ICML 2026  
 **arXiv**: [2605.26156](https://arxiv.org/abs/2605.26156)  
 **代码**: https://github.com/xianglinyang/llm-as-a-judge-attack  
 **领域**: AI 安全 / LLM 评测 / 对抗攻击  
-**关键词**: LLM-as-a-Judge, 风格偏差, 上下文老虎机, LinUCB, 黑盒攻击
+**关键词**: LLM-as-a-Judge, 风格偏差, 上下文老虎机, LinUCB, 黑盒攻击  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/turning_bias_into_bugs_bandit-guided_style_manipulation_attacks_on_llm_judges/](https://papernotes.org/ICML2026/reinforcement_learning/turning_bias_into_bugs_bandit-guided_style_manipulation_attacks_on_llm_judges/)  
 
 ## 一句话总结
 把 LLM 评判器已知的风格偏好（冗长、列表、emoji 等）当作可被系统性利用的攻击面，作者将攻击建模为上下文老虎机，用 LinUCB 在 25 次查询预算内自适应挑选 8 种语义保持的风格改写动作，对 5 个主流评判器实现 >65% 攻击成功率、+1~2 分（满分 9）的分数膨胀，且绕过 style control 防御。

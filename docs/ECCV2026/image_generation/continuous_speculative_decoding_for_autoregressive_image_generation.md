@@ -13,13 +13,17 @@ tags:
   - "连续分布"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/continuous_speculative_decoding_for_autoregressive_image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/continuous_speculative_decoding_for_autoregressive_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous Speculative Decoding for Autoregressive Image Generation
 
 **会议**: ECCV 2026  
 **arXiv**: [2411.11925](https://arxiv.org/abs/2411.11925)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: 推测解码, 自回归图像生成, 扩散模型, 推理加速, 连续分布
+**关键词**: 推测解码, 自回归图像生成, 扩散模型, 推理加速, 连续分布  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/continuous_speculative_decoding_for_autoregressive_image_generation/](https://papernotes.org/ECCV2026/image_generation/continuous_speculative_decoding_for_autoregressive_image_generation/)  
 
 ## 一句话总结
 本文首次将推测解码从离散分布扩展到连续分布，通过去噪轨迹对齐（denoising trajectory alignment）提升 draft-target 接受率，再配合接受-拒绝采样（acceptance-rejection sampling）解决修正分布无解析表达式的采样难题，在 MAR、xAR、Harmon 等多个连续视觉 AR 模型上实现超过 2 倍墙钟加速且保持生成质量不变，全程无需额外训练。

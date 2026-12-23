@@ -12,13 +12,17 @@ tags:
   - "LLM输入表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/cramming_tokens_embedding_capacity/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/cramming_tokens_embedding_capacity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cramming 1568 Tokens into a Single Vector and Back Again: Exploring the Limits of Embedding Space Capacity
 
 **会议**: ACL 2025  
 **arXiv**: [2502.13063](https://arxiv.org/abs/2502.13063)  
 **代码**: GitHub（有，论文中提及）  
 **领域**: 其他  
-**关键词**: 嵌入容量, token压缩, 无损压缩, 可训练记忆向量, LLM输入表示
+**关键词**: 嵌入容量, token压缩, 无损压缩, 可训练记忆向量, LLM输入表示  
+**网页版**: [https://papernotes.org/ACL2025/others/cramming_tokens_embedding_capacity/](https://papernotes.org/ACL2025/others/cramming_tokens_embedding_capacity/)  
 
 ## 一句话总结
 

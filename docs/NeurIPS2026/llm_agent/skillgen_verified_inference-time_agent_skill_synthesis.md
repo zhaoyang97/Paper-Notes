@@ -13,6 +13,9 @@ tags:
   - "多智能体系统"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/skillgen_verified_inference-time_agent_skill_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/skillgen_verified_inference-time_agent_skill_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SkillGen: Verified Inference-Time Agent Skill Synthesis
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=uhXX7721wa](https://openreview.net/forum?id=uhXX7721wa)  
 **代码**: [https://github.com/yccm/SkillGen](https://github.com/yccm/SkillGen)  
 **领域**: LLM Agent  
-**关键词**: 智能体技能, 推理时干预, 对比归纳, 因果验证, 多智能体系统
+**关键词**: 智能体技能, 推理时干预, 对比归纳, 因果验证, 多智能体系统  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/skillgen_verified_inference-time_agent_skill_synthesis/](https://papernotes.org/NeurIPS2026/llm_agent/skillgen_verified_inference-time_agent_skill_synthesis/)  
 
 ## 一句话总结
 SkillGen 提出了面向大语言模型智能体的无训练、推理时技能自动合成框架，通过对基线成功与失败轨迹的对比归纳提取可复用行为模式与防错准则，并基于潜在结果框架建立生成-验证-精化循环与净收益部署门控，在无需更新模型参数的前提下实现稳健正向的跨模型泛化提升。

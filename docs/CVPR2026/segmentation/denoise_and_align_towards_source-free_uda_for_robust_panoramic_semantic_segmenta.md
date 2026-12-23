@@ -13,6 +13,9 @@ tags:
   - "跨分辨率注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/denoise_and_align_towards_source-free_uda_for_robust_panoramic_semantic_segmenta/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/denoise_and_align_towards_source-free_uda_for_robust_panoramic_semantic_segmenta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Denoise and Align: Towards Source-Free UDA for Robust Panoramic Semantic Segmentation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/ZZZPhaethon/DAPASS (有)  
 **领域**: 全景语义分割 / 源域无关域适应  
 **关键词**: 源域无关UDA, 全景分割, 伪标签去噪, 类别不平衡, 跨分辨率注意力  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/denoise_and_align_towards_source-free_uda_for_robust_panoramic_semantic_segmenta/](https://papernotes.org/CVPR2026/segmentation/denoise_and_align_towards_source-free_uda_for_robust_panoramic_semantic_segmenta/)  
 
 ## 一句话总结
 DAPASS 在没有源域数据的前提下，把针孔相机预训练的分割模型迁移到全景图像：用置信度一致性把目标域样本拆成可靠/不可靠两堆、再靠双层优化和类平衡复制粘贴清洗伪标签，并用一个跨分辨率注意力模块对齐 ERP 畸变下的局部细节与全局语义，在室外 C-to-D 和室内 Spin-to-Span 上分别刷到 55.04% / 70.38% mIoU。

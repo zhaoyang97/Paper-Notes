@@ -13,13 +13,17 @@ tags:
   - "跨模态对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/dimos_disentangling_instance-level_moving_object_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/dimos_disentangling_instance-level_moving_object_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DIMOS: Disentangling Instance-level Moving Object Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_DIMOS_Disentangling_Instance-level_Moving_Object_Segmentation_CVPR_2026_paper.html)  
 **代码**: https://github.com/Neuromorphic-Electronics-Photonics-Lab/DIMOS-Moving-Instance-Segmentation-CVPR2026  
 **领域**: 语义分割  
-**关键词**: 移动实例分割, 事件相机, 多模态融合, 特征解耦, 跨模态对齐
+**关键词**: 移动实例分割, 事件相机, 多模态融合, 特征解耦, 跨模态对齐  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/dimos_disentangling_instance-level_moving_object_segmentation/](https://papernotes.org/CVPR2026/segmentation/dimos_disentangling_instance-level_moving_object_segmentation/)  
 
 ## 一句话总结
 针对"事件相机里外观与运动信息纠缠、小目标特征过稀"的痛点，DIMOS 用双解耦编码器从图像和事件**两个模态里各自抽出外观+运动两路特征**，再用对抗域适配 + 模态翻译做分布级和语义级对齐后融合，在 MouseSIS / SEVD-Fixed / EVIMO 三个小目标移动实例分割基准上刷到 SOTA。

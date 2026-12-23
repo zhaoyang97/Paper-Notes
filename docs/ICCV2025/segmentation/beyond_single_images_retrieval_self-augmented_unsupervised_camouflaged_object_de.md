@@ -13,13 +13,17 @@ tags:
   - "prototype library"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/segmentation/beyond_single_images_retrieval_self-augmented_unsupervised_camouflaged_object_de/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/beyond_single_images_retrieval_self-augmented_unsupervised_camouflaged_object_de/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Single Images: Retrieval Self-Augmented Unsupervised Camouflaged Object Detection
 
 **会议**: ICCV 2025  
 **arXiv**: [2510.18437](https://arxiv.org/abs/2510.18437)  
 **代码**: [https://github.com/xiaohainku/RISE](https://github.com/xiaohainku/RISE)  
 **领域**: 分割 / 伪装目标检测 / 无监督  
-**关键词**: camouflaged object detection, unsupervised segmentation, retrieval-augmented, KNN, prototype library
+**关键词**: camouflaged object detection, unsupervised segmentation, retrieval-augmented, KNN, prototype library  
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/beyond_single_images_retrieval_self-augmented_unsupervised_camouflaged_object_de/](https://papernotes.org/ICCV2025/segmentation/beyond_single_images_retrieval_self-augmented_unsupervised_camouflaged_object_de/)  
 
 ## 一句话总结
 

@@ -12,12 +12,16 @@ tags:
   - "视觉风格化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/others/hiei_a_universal_framework_for_generating_high-quality_emerging_images_from_natu/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/others/hiei_a_universal_framework_for_generating_high-quality_emerging_images_from_natu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiEI: A Universal Framework for Generating High-quality Emerging Images from Natural Images
 
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 新兴图像、颜色量化、感知难度控制、CAPTCHA、视觉风格化
+**关键词**: 新兴图像、颜色量化、感知难度控制、CAPTCHA、视觉风格化  
+**网页版**: [https://papernotes.org/ECCV2024/others/hiei_a_universal_framework_for_generating_high-quality_emerging_images_from_natu/](https://papernotes.org/ECCV2024/others/hiei_a_universal_framework_for_generating_high-quality_emerging_images_from_natu/)  
 
 ## 一句话总结
 

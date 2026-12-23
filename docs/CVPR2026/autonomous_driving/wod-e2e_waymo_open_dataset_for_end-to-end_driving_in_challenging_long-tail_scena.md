@@ -13,13 +13,17 @@ tags:
   - "多模态轨迹"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/wod-e2e_waymo_open_dataset_for_end-to-end_driving_in_challenging_long-tail_scena/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/wod-e2e_waymo_open_dataset_for_end-to-end_driving_in_challenging_long-tail_scena/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WOD-E2E: Waymo Open Dataset for End-to-End Driving in Challenging Long-tail Scenarios
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_WOD-E2E_Waymo_Open_Dataset_for_End-to-End_Driving_in_Challenging_Long-tail_CVPR_2026_paper.html)  
 **代码**: 待确认（数据集随 2025 WOD-E2E Challenge 公开）  
 **领域**: 自动驾驶  
-**关键词**: 端到端驾驶, 长尾场景, 评测基准, 人类偏好评分, 多模态轨迹
+**关键词**: 端到端驾驶, 长尾场景, 评测基准, 人类偏好评分, 多模态轨迹  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/wod-e2e_waymo_open_dataset_for_end-to-end_driving_in_challenging_long-tail_scena/](https://papernotes.org/CVPR2026/autonomous_driving/wod-e2e_waymo_open_dataset_for_end-to-end_driving_in_challenging_long-tail_scena/)  
 
 ## 一句话总结
 Waymo 从 640 万英里真实路测里挖出 4,021 段（约 12 小时）发生频率低于 0.03% 的长尾驾驶片段做成数据集 WOD-E2E，并提出基于人类专家偏好打分的开环指标 RFS（Rater Feedback Score）来替代只对单一未来轨迹算距离误差的 ADE，从而能在「多种合理轨迹并存」的安全攸关场景里公允评测视觉端到端驾驶模型。

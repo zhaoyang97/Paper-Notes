@@ -13,13 +13,17 @@ tags:
   - "零样本分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/dota_distributional_testtime_adaptation_of_visionlanguage_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/dota_distributional_testtime_adaptation_of_visionlanguage_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DOTA: DistributiOnal Test-time Adaptation of Vision-Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2409.19375](https://arxiv.org/abs/2409.19375)  
 **代码**: 无（论文提及将发布）  
 **领域**: 多模态VLM  
-**关键词**: 测试时自适应, CLIP, 分布估计, 高斯判别分析, 零样本分类
+**关键词**: 测试时自适应, CLIP, 分布估计, 高斯判别分析, 零样本分类  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/dota_distributional_testtime_adaptation_of_visionlanguage_mo/](https://papernotes.org/NeurIPS2025/multimodal_vlm/dota_distributional_testtime_adaptation_of_visionlanguage_mo/)  
 
 ## 一句话总结
 DOTA提出将测试时自适应从"缓存样本实例"范式转变为"持续估计测试数据分布"范式，通过在线高斯判别分析结合零样本预测概率估计类别分布，实现无梯度、抗遗忘的高效测试时自适应，在10个跨域基准上平均准确率超越所有基线。

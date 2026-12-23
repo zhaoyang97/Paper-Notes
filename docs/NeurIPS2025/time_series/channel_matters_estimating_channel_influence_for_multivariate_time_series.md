@@ -13,13 +13,17 @@ tags:
   - "TracIn"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/time_series/channel_matters_estimating_channel_influence_for_multivariate_time_series/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/channel_matters_estimating_channel_influence_for_multivariate_time_series/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Channel Matters: Estimating Channel Influence for Multivariate Time Series
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2408.14763](https://arxiv.org/abs/2408.14763)  
 **代码**: [GitHub](https://github.com/flare200020/Chinf)  
 **领域**: 时间序列 / 影响函数 / 数据中心方法  
-**关键词**: 通道影响函数, 多变量时间序列, 异常检测, 数据剪枝, TracIn
+**关键词**: 通道影响函数, 多变量时间序列, 异常检测, 数据剪枝, TracIn  
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/channel_matters_estimating_channel_influence_for_multivariate_time_series/](https://papernotes.org/NeurIPS2025/time_series/channel_matters_estimating_channel_influence_for_multivariate_time_series/)  
 
 ## 一句话总结
 提出 Channel-wise Influence (ChInf)——首个能量化多变量时间序列中不同通道对模型性能影响的影响函数方法，将 TracIn 从整体样本级分解到通道级，衍生出通道级异常检测和通道剪枝两个应用，在 5 个异常检测基准上排名第一。

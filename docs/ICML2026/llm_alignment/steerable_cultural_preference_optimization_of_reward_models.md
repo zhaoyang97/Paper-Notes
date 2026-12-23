@@ -13,13 +13,17 @@ tags:
   - "偏好加权"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_alignment/steerable_cultural_preference_optimization_of_reward_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/steerable_cultural_preference_optimization_of_reward_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Steerable Cultural Preference Optimization of Reward Models
 
 **会议**: ICML 2026  
 **arXiv**: [2606.18606](https://arxiv.org/abs/2606.18606)  
 **代码**: https://github.com/minsik-ai/Steerable-Cultural-Preference  
 **领域**: 对齐RLHF / 奖励模型  
-**关键词**: 文化对齐, 奖励模型, 多元对齐, 偏好过滤, 偏好加权
+**关键词**: 文化对齐, 奖励模型, 多元对齐, 偏好过滤, 偏好加权  
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/steerable_cultural_preference_optimization_of_reward_models/](https://papernotes.org/ICML2026/llm_alignment/steerable_cultural_preference_optimization_of_reward_models/)  
 
 ## 一句话总结
 SCPO 用一个"全局奖励模型"当参照系，先**过滤**掉少数群体里那些和全局共识一致的通用偏好、只留下真正有文化差异的偏好对，再按**散度反比加权**把过激的离群偏好压低权重，从而训出既能代表某国少数群体观点、又不至于过度偏置的可steer奖励模型——在 PRISM、GlobalOpinionQA 两数据集、7 个国家上把少数奖励模型最多提升约 7 个点，且比全量微调省下 170%–280% 的训练数据。

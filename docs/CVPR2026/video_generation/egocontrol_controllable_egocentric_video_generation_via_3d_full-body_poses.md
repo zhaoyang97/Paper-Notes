@@ -13,13 +13,17 @@ tags:
   - "AdaLN调制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/egocontrol_controllable_egocentric_video_generation_via_3d_full-body_poses/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/egocontrol_controllable_egocentric_video_generation_via_3d_full-body_poses/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoControl: Controllable Egocentric Video Generation via 3D Full-Body Poses
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Pallotta_EgoControl_Controllable_Egocentric_Video_Generation_via_3D_Full-Body_Poses_CVPR_2026_paper.html)  
 **代码**: https://cvg-bonn.github.io/EgoControl (项目页)  
 **领域**: 视频生成 / 扩散模型 / 具身智能  
-**关键词**: 第一视角视频生成, 3D全身姿态控制, 视频扩散, 相对位姿表示, AdaLN调制
+**关键词**: 第一视角视频生成, 3D全身姿态控制, 视频扩散, 相对位姿表示, AdaLN调制  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/egocontrol_controllable_egocentric_video_generation_via_3d_full-body_poses/](https://papernotes.org/CVPR2026/video_generation/egocontrol_controllable_egocentric_video_generation_via_3d_full-body_poses/)  
 
 ## 一句话总结
 EgoControl 在预训练视频扩散模型 Cosmos 上，用「相对头部位姿 + 以骨盆为根的关节位姿」这一紧凑表示，通过 AdaLN 调制与位姿 token 交叉注意力双通路注入控制信号，实现了由第一视角佩戴者 3D 全身姿态精确驱动的未来帧预测，相机视角与可见肢体动作都能对齐控制姿态。

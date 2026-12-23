@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/egoflow_gradient-guided_flow_matching_for_egocentric_6dof_object_motion_generati/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/egoflow_gradient-guided_flow_matching_for_egocentric_6dof_object_motion_generati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoFlow: Gradient-Guided Flow Matching for Egocentric 6DoF Object Motion Generation
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.01421](https://arxiv.org/abs/2604.01421)  
 **代码**: [https://abhi-rf.github.io/egoflow/](https://abhi-rf.github.io/egoflow/)  
 **领域**: 图像生成  
-**关键词**: 第一人称视频, 6DoF轨迹生成, Flow Matching, 梯度引导采样, Mamba-Transformer混合架构
+**关键词**: 第一人称视频, 6DoF轨迹生成, Flow Matching, 梯度引导采样, Mamba-Transformer混合架构  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/egoflow_gradient-guided_flow_matching_for_egocentric_6dof_object_motion_generati/](https://papernotes.org/CVPR2026/image_generation/egoflow_gradient-guided_flow_matching_for_egocentric_6dof_object_motion_generati/)  
 
 ## 一句话总结
 EgoFlow 提出一种基于 Flow Matching 的生成框架，通过 Mamba-Transformer-Perceiver 混合架构融合多模态场景条件，并在推理时用梯度引导采样施加可微的物理约束（碰撞避免、运动平滑性），从第一人称视频生成物理合理的 6DoF 物体运动轨迹，碰撞率降低高达 79%。

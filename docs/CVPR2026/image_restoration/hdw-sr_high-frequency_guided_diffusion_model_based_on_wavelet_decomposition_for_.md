@@ -13,13 +13,17 @@ tags:
   - "稀疏交叉注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/hdw-sr_high-frequency_guided_diffusion_model_based_on_wavelet_decomposition_for_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/hdw-sr_high-frequency_guided_diffusion_model_based_on_wavelet_decomposition_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HDW-SR: High-Frequency Guided Diffusion Model based on Wavelet Decomposition for Image Super-Resolution
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_HDW-SR_High-Frequency_Guided_Diffusion_Model_based_on_Wavelet_Decomposition_for_CVPR_2026_paper.html)  
 **代码**: https://github.com/Baty2023/HDW-SR  
 **领域**: 图像恢复 / 扩散模型 / 图像超分辨率  
-**关键词**: 单图超分辨率, 扩散模型, 小波分解, 高频引导, 稀疏交叉注意力
+**关键词**: 单图超分辨率, 扩散模型, 小波分解, 高频引导, 稀疏交叉注意力  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/hdw-sr_high-frequency_guided_diffusion_model_based_on_wavelet_decomposition_for_/](https://papernotes.org/CVPR2026/image_restoration/hdw-sr_high-frequency_guided_diffusion_model_based_on_wavelet_decomposition_for_/)  
 
 ## 一句话总结
 HDW-SR 用「只对残差扩散 + 小波采样替换 U-Net 卷积 + 高低频稀疏交叉注意力 + 动态阈值选元」的组合，把预超分图像的高频先验显式注入扩散去噪过程，在合成与真实超分数据集上把细节恢复做得更锐利、更自然。

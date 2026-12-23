@@ -13,6 +13,9 @@ tags:
   - "评测基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/are_vlms_seeing_or_just_saying_uncovering_the_illusion_of_visual_re-examination/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/are_vlms_seeing_or_just_saying_uncovering_the_illusion_of_visual_re-examination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are VLMs Seeing or Just Saying? Uncovering the Illusion of Visual Re-examination
 
 **会议**: ICML2026 Oral  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://visualswap.github.io/  
 **领域**: 多模态VLM  
 **关键词**: 视觉重检, 多模态推理, 自反思, 注意力分析, 评测基准  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/are_vlms_seeing_or_just_saying_uncovering_the_illusion_of_visual_re-examination/](https://papernotes.org/ICML2026/multimodal_vlm/are_vlms_seeing_or_just_saying_uncovering_the_illusion_of_visual_re-examination/)  
 
 ## 一句话总结
 这篇论文提出 VisualSwap 和 VS-Bench，通过在 VLM 自称“再看一眼图像”之后替换图像来检验真实视觉重检能力，发现当前推理型 VLM 往往沿着旧文本惯性继续生成，显式用户多轮指令或增强视觉注意力才能显著恢复 grounding。

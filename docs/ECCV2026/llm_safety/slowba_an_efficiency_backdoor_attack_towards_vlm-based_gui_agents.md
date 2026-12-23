@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/llm_safety/slowba_an_efficiency_backdoor_attack_towards_vlm-based_gui_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/llm_safety/slowba_an_efficiency_backdoor_attack_towards_vlm-based_gui_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SlowBA: An efficiency backdoor attack towards VLM-based GUI agents
 
 **会议**: ECCV2026  
 **arXiv**: [2603.08316](https://arxiv.org/abs/2603.08316)  
 **代码**: [https://github.com/tu-tuing/SlowBA](https://github.com/tu-tuing/SlowBA)  
 **领域**: AI安全 / 后门攻击 / GUI Agent  
-**关键词**: 后门攻击, GUI智能体, 响应延迟, VLM安全, 强化学习
+**关键词**: 后门攻击, GUI智能体, 响应延迟, VLM安全, 强化学习  
+**网页版**: [https://papernotes.org/ECCV2026/llm_safety/slowba_an_efficiency_backdoor_attack_towards_vlm-based_gui_agents/](https://papernotes.org/ECCV2026/llm_safety/slowba_an_efficiency_backdoor_attack_towards_vlm-based_gui_agents/)  
 
 ## 一句话总结
 SlowBA 首次提出针对 VLM-based GUI agent 的效率后门攻击：通过两阶段奖励级后门注入（RBI），在 SFT 中教会 agent 生成超长回复、再在 RL 中用触发感知的奖励函数区分带触发器/干净输入，使 agent 在遇到弹窗类触发器时产生极高延迟响应，而任务准确率基本不变。

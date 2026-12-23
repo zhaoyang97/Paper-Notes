@@ -13,13 +13,17 @@ tags:
   - "跨域风格迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/audio_speech/wham_towards_a_translative_model_of_sperm_whale_vocalization/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/wham_towards_a_translative_model_of_sperm_whale_vocalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WhAM: Towards A Translative Model of Sperm Whale Vocalization
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.02206](https://arxiv.org/abs/2512.02206)  
 **代码**: [GitHub](https://github.com/Project-CETI/wham)  
 **领域**: 音频/语音 (生物声学)  
-**关键词**: 抹香鲸声学, 生成式音频模型, 声学翻译, Masked Acoustic Token Model, 跨域风格迁移
+**关键词**: 抹香鲸声学, 生成式音频模型, 声学翻译, Masked Acoustic Token Model, 跨域风格迁移  
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/wham_towards_a_translative_model_of_sperm_whale_vocalization/](https://papernotes.org/NeurIPS2025/audio_speech/wham_towards_a_translative_model_of_sperm_whale_vocalization/)  
 
 ## 一句话总结
 

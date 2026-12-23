@@ -13,13 +13,17 @@ tags:
   - "逆问题"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/medical_imaging/3d_field_of_junctions_a_noise-robust_training-free_structural_prior_for_volumetr/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/medical_imaging/3d_field_of_junctions_a_noise-robust_training-free_structural_prior_for_volumetr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D Field of Junctions: A Noise-Robust, Training-Free Structural Prior for Volumetric Inverse Problems
 
 **会议**: ECCV 2026  
 **arXiv**: [2603.02149](https://arxiv.org/abs/2603.02149)  
 **代码**: [https://github.com/voilalab/3D-Field-of-Junctions](https://github.com/voilalab/3D-Field-of-Junctions)  
 **领域**: 医学图像 / 3D视觉 / 图像恢复  
-**关键词**: 3D去噪, 体积重建, 结构先验, 无训练优化, 逆问题
+**关键词**: 3D去噪, 体积重建, 结构先验, 无训练优化, 逆问题  
+**网页版**: [https://papernotes.org/ECCV2026/medical_imaging/3d_field_of_junctions_a_noise-robust_training-free_structural_prior_for_volumetr/](https://papernotes.org/ECCV2026/medical_imaging/3d_field_of_junctions_a_noise-robust_training-free_structural_prior_for_volumetr/)  
 
 ## 一句话总结
 提出 3D Field of Junctions (3D FoJ)，将 2D FoJ (ICCV 2021) 的显式几何参数化推广到三维体积——用三平面交于顶点的 junction 对每个 3D patch 建模，逐 patch 离散坐标下降初始化后全局联合梯度精炼，无需任何训练数据即可在极低 SNR 下保留锐利边角，并可作即插即用的近端正则项嵌入任意体积逆问题（低剂量 CT、冷冻电镜、点云去噪均验证有效）。

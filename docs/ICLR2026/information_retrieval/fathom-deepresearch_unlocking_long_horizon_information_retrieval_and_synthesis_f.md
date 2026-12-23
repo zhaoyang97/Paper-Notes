@@ -14,6 +14,9 @@ tags:
   - "报告合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/fathom-deepresearch_unlocking_long_horizon_information_retrieval_and_synthesis_f/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/fathom-deepresearch_unlocking_long_horizon_information_retrieval_and_synthesis_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fathom-DeepResearch: Unlocking Long Horizon Information Retrieval and Synthesis for SLMs
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/FractalAIResearchLabs/Fathom-DeepResearch](https://github.com/FractalAIResearchLabs/Fathom-DeepResearch)  
 **领域**: information retrieval / agentic RL  
 **关键词**: DeepResearch、工具增强 RL、多轮检索、GRPO、步级奖励、报告合成  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/fathom-deepresearch_unlocking_long_horizon_information_retrieval_and_synthesis_f/](https://papernotes.org/ICLR2026/information_retrieval/fathom-deepresearch_unlocking_long_horizon_information_retrieval_and_synthesis_f/)  
 
 ## 一句话总结
 用两个 4B 小模型搭出一套开源 DeepResearch 系统——Fathom-Search-4B 负责多轮实时网搜与证据推理（可稳定超过 20 次工具调用），Fathom-Synthesizer-4B 负责把检索轨迹合成为引用密集的研究报告——靠 DUETQA 数据集、RAPO 优化算法和可操控的步级奖励，把开源 DeepSearch 推到逼近闭源系统的水平。

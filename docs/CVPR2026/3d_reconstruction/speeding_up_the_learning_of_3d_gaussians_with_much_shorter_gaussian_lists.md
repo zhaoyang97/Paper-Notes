@@ -13,13 +13,17 @@ tags:
   - "高斯列表缩短"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/speeding_up_the_learning_of_3d_gaussians_with_much_shorter_gaussian_lists/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/speeding_up_the_learning_of_3d_gaussians_with_much_shorter_gaussian_lists/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Speeding Up the Learning of 3D Gaussians with Much Shorter Gaussian Lists
 
 **会议**: CVPR2026  
 **arXiv**: [2603.09277](https://arxiv.org/abs/2603.09277)  
 **代码**: [MachinePerceptionLab/ShorterSplatting](https://github.com/MachinePerceptionLab/ShorterSplatting)  
 **领域**: 重建与渲染  
-**关键词**: 3D Gaussian Splatting, 训练加速, Scale Reset, 熵约束, 高斯列表缩短
+**关键词**: 3D Gaussian Splatting, 训练加速, Scale Reset, 熵约束, 高斯列表缩短  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/speeding_up_the_learning_of_3d_gaussians_with_much_shorter_gaussian_lists/](https://papernotes.org/CVPR2026/3d_reconstruction/speeding_up_the_learning_of_3d_gaussians_with_much_shorter_gaussian_lists/)  
 
 ## 一句话总结
 

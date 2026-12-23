@@ -13,13 +13,17 @@ tags:
   - "持续预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_pretraining/nested_sparsity_for_scalable_pretraining_and_continual_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/nested_sparsity_for_scalable_pretraining_and_continual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nested Sparsity for Scalable Pretraining and Continual Learning
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.31818](https://arxiv.org/abs/2610.31818)  
 **OpenReview**: [https://openreview.net/forum?id=iSO6eRGxSg](https://openreview.net/forum?id=iSO6eRGxSg)  
 **领域**: 预训练  
-**关键词**: 嵌套稀疏性, 条件计算, 混合专家, 列路由注意力, 持续预训练
+**关键词**: 嵌套稀疏性, 条件计算, 混合专家, 列路由注意力, 持续预训练  
+**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/nested_sparsity_for_scalable_pretraining_and_continual_learning/](https://papernotes.org/ICLR2027/llm_pretraining/nested_sparsity_for_scalable_pretraining_and_continual_learning/)  
 
 ## 一句话总结
 本文提出具有嵌套稀疏性的 Transformer 架构 NESTOR，通过按块进行的列路由同时实现注意力权重稀疏、注意力图稀疏与专家稀疏的层级组合，在 100M 至 1B 激活参数规模的语言模型预训练中相比同稀疏度 MoE 节省 1.13–1.29× 算力，并在持续预训练的领域适配与长上下文扩展中显著降低遗忘且随长度扩大算力优势。

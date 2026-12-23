@@ -13,13 +13,17 @@ tags:
   - "因果结构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_evaluation/g-sim_generative_simulations_with_large_language_models_and_gradient-free_calibr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_evaluation/g-sim_generative_simulations_with_large_language_models_and_gradient-free_calibr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # G-Sim: Generative Simulations with Large Language Models and Gradient-Free Calibration
 
 **会议**: ICML 2025  
 **arXiv**: [2506.09272](https://arxiv.org/abs/2506.09272)  
 **代码**: [GitHub](https://github.com/samholt/generative-simulations)  
 **领域**: LLM评测  
-**关键词**: LLM驱动仿真, 无梯度校准, 模拟器自动构建, 仿真推断, 因果结构
+**关键词**: LLM驱动仿真, 无梯度校准, 模拟器自动构建, 仿真推断, 因果结构  
+**网页版**: [https://papernotes.org/ICML2025/llm_evaluation/g-sim_generative_simulations_with_large_language_models_and_gradient-free_calibr/](https://papernotes.org/ICML2025/llm_evaluation/g-sim_generative_simulations_with_large_language_models_and_gradient-free_calibr/)  
 
 ## 一句话总结
 

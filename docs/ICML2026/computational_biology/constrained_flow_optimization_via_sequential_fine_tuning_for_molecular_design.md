@@ -13,13 +13,17 @@ tags:
   - "KL 正则化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/constrained_flow_optimization_via_sequential_fine_tuning_for_molecular_design/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/constrained_flow_optimization_via_sequential_fine_tuning_for_molecular_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constrained Flow Optimization via Sequential Fine-Tuning for Molecular Design
 
 **会议**: ICML 2026  
 **arXiv**: [2605.30610](https://arxiv.org/abs/2605.30610)  
 **代码**: 待确认  
 **领域**: 科学计算 / 分子设计 / 生成式优化  
-**关键词**: 流匹配微调、增广拉格朗日、约束生成式优化、分子设计、KL 正则化
+**关键词**: 流匹配微调、增广拉格朗日、约束生成式优化、分子设计、KL 正则化  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/constrained_flow_optimization_via_sequential_fine_tuning_for_molecular_design/](https://papernotes.org/ICML2026/computational_biology/constrained_flow_optimization_via_sequential_fine_tuning_for_molecular_design/)  
 
 ## 一句话总结
 本文针对"在满足领域硬约束（如合成可达性、能量上界）的前提下最大化奖励（如结合亲和、偶极矩）"这一关键场景，提出 CFO 算法：用增广拉格朗日把约束生成式优化拆成一串带 KL 正则的标准微调子问题，自适应地更新罚因子 $\rho_k$ 与对偶变量 $\lambda_k$，在合成低维场景与 FlowMol 分子设计任务上同时给出可证收敛与显著的奖励—约束 Pareto 改进。

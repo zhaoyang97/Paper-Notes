@@ -13,6 +13,9 @@ tags:
   - "sim-to-real"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/vlmgineer_vision-language_models_as_robotic_toolsmiths/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/vlmgineer_vision-language_models_as_robotic_toolsmiths/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLMgineer: Vision-Language Models as Robotic Toolsmiths
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 将发布  
 **领域**: 机器人 / VLM 工具设计  
 **关键词**: 机器人工具设计、VLM、演化搜索、工具-动作共设计、sim-to-real  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/vlmgineer_vision-language_models_as_robotic_toolsmiths/](https://papernotes.org/ICLR2026/robotics/vlmgineer_vision-language_models_as_robotic_toolsmiths/)  
 
 ## 一句话总结
 VLMgineer 把 VLM 的视觉-语言理解、代码生成和常识先验放进演化搜索循环中，自动为机器人任务共同设计 URDF 工具和离散动作轨迹，在 12 个工具使用任务、演化消融和真实 Franka 机器人验证中都显示出比人类提示、普通采样和现成工具更强的任务完成能力。

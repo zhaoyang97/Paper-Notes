@@ -13,6 +13,9 @@ tags:
   - "电子健康档案"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/disentangling_latent_risk_pathways_via_bayesian_hypergraph_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/disentangling_latent_risk_pathways_via_bayesian_hypergraph_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disentangling Latent Risk Pathways via Bayesian Hypergraph Inference
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [github.com/Naomi-Ding/BHPI](https://github.com/Naomi-Ding/BHPI)  
 **领域**: 计算生物 / 贝叶斯结构学习  
 **关键词**: 贝叶斯超图, 多疾病建模, 结构化变分推断, 排斥先验, 电子健康档案  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/disentangling_latent_risk_pathways_via_bayesian_hypergraph_inference/](https://papernotes.org/ICML2026/computational_biology/disentangling_latent_risk_pathways_via_bayesian_hypergraph_inference/)  
 
 ## 一句话总结
 针对电子健康档案（EHR）里"多疾病、长尾稀有、共享危险因素"的建模难题，作者把多疾病风险重构成"危险因素调制的潜在疾病通路"，用一张**潜在超图**（超边=共享危险因素的疾病子集）来表达高阶结构，配上一个**排斥先验**保证通路稀疏可辨识，再用一套**保持逻辑依赖的结构化变分推断**做可扩展、带校准不确定性的后验估计。

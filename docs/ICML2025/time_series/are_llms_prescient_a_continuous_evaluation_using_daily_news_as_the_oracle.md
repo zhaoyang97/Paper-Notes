@@ -13,13 +13,17 @@ tags:
   - "knowledge cutoff"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/time_series/are_llms_prescient_a_continuous_evaluation_using_daily_news_as_the_oracle/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/time_series/are_llms_prescient_a_continuous_evaluation_using_daily_news_as_the_oracle/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are LLMs Prescient? A Continuous Evaluation using Daily News as the Oracle
 
 **会议**: ICML 2025  
 **arXiv**: [2411.08324](https://arxiv.org/abs/2411.08324)  
 **代码**: [https://agenticlearning.ai/daily-oracle](https://agenticlearning.ai/daily-oracle)  
 **领域**: 时间序列 / LLM评估  
-**关键词**: LLM evaluation, continuous benchmark, news forecasting, temporal generalization, knowledge cutoff
+**关键词**: LLM evaluation, continuous benchmark, news forecasting, temporal generalization, knowledge cutoff  
+**网页版**: [https://papernotes.org/ICML2025/time_series/are_llms_prescient_a_continuous_evaluation_using_daily_news_as_the_oracle/](https://papernotes.org/ICML2025/time_series/are_llms_prescient_a_continuous_evaluation_using_daily_news_as_the_oracle/)  
 
 ## 一句话总结
 

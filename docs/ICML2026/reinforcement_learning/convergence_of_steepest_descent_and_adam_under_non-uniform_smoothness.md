@@ -13,13 +13,17 @@ tags:
   - "Łojasiewicz 条件"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/convergence_of_steepest_descent_and_adam_under_non-uniform_smoothness/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/convergence_of_steepest_descent_and_adam_under_non-uniform_smoothness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Convergence of Steepest Descent and Adam under Non-Uniform Smoothness
 
 **会议**: ICML 2026  
 **arXiv**: [2605.30648](https://arxiv.org/abs/2605.30648)  
 **代码**: 无  
 **领域**: 优化理论  
-**关键词**: 非均匀光滑, 最速下降, Adam, RMSProp, Łojasiewicz 条件
+**关键词**: 非均匀光滑, 最速下降, Adam, RMSProp, Łojasiewicz 条件  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/convergence_of_steepest_descent_and_adam_under_non-uniform_smoothness/](https://papernotes.org/ICML2026/reinforcement_learning/convergence_of_steepest_descent_and_adam_under_non-uniform_smoothness/)  
 
 ## 一句话总结
 本文提出一种比 Zhang 等 $(L_0,L_1)$-NS 更广的非均匀光滑性 $(H_0,H_1)$-NS，并在此假设和 (非均匀) Łojasiewicz 条件下首次给出确定性对角 RMSProp / Adam 与一般最速下降 (Sign GD、Norm.GD、Sign CD-GS) 的统一收敛率，证明在分离数据上的逻辑回归与 softmax 策略梯度上它们比 GD / AdaGrad / heavy-ball 都严格更快。

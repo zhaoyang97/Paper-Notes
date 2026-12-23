@@ -13,13 +13,17 @@ tags:
   - "几何约束摘要"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_nlp/dense_match_summarization_for_faster_two-view_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_nlp/dense_match_summarization_for_faster_two-view_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dense Match Summarization for Faster Two-view Estimation
 
 **会议**: CVPR 2025  
 **arXiv**: [2506.02893](https://arxiv.org/abs/2506.02893)  
 **代码**: 无  
 **领域**: LLM 其他  
-**关键词**: 稠密匹配, 两视图姿态估计, RANSAC加速, 匹配稀疏化, 几何约束摘要
+**关键词**: 稠密匹配, 两视图姿态估计, RANSAC加速, 匹配稀疏化, 几何约束摘要  
+**网页版**: [https://papernotes.org/CVPR2025/llm_nlp/dense_match_summarization_for_faster_two-view_estimation/](https://papernotes.org/CVPR2025/llm_nlp/dense_match_summarization_for_faster_two-view_estimation/)  
 
 ## 一句话总结
 本文提出一种稠密匹配摘要方案，通过聚类和代表性匹配选取将10000+稠密匹配压缩为约1%的代表匹配，并用9×9矩阵编码每个簇的几何约束，实现RANSAC鲁棒估计10-100倍加速且精度损失极小。

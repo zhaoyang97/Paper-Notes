@@ -13,13 +13,17 @@ tags:
   - "LLM-judge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/dacomp_benchmarking_data_agents_across_the_full_data_intelligence_lifecycle/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/dacomp_benchmarking_data_agents_across_the_full_data_intelligence_lifecycle/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DAComp: Benchmarking Data Agents across the Full Data Intelligence Lifecycle
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=EtzJy9yI5J](https://openreview.net/forum?id=EtzJy9yI5J)  
 **代码**: https://da-comp.github.io  
 **领域**: LLM 评测 / 数据智能体 / Benchmark  
-**关键词**: 数据智能体, 数据工程, 数据分析, 仓库级评测, LLM-judge
+**关键词**: 数据智能体, 数据工程, 数据分析, 仓库级评测, LLM-judge  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/dacomp_benchmarking_data_agents_across_the_full_data_intelligence_lifecycle/](https://papernotes.org/ICLR2026/llm_evaluation/dacomp_benchmarking_data_agents_across_the_full_data_intelligence_lifecycle/)  
 
 ## 一句话总结
 DAComp 是一个覆盖企业级"数据智能全生命周期"的 210 任务基准，把数据智能拆成"硬轴"仓库级数据工程（DE）和"软轴"开放式数据分析（DA），分别用执行式多指标和分层 rubric 的 LLM-judge 评测，发现即便 GPT-5 在 DE 上严格成功率也只有 20%、DA 平均不到 50%，暴露出当前数据智能体在整体管线编排和开放式推理上的硬伤。

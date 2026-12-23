@@ -13,13 +13,17 @@ tags:
   - "阶段感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/robotics/autospeed_annotation-free_stage-adaptive_motion_speed_learning_for_robot_manipul/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/robotics/autospeed_annotation-free_stage-adaptive_motion_speed_learning_for_robot_manipul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoSpeed: Annotation-Free Stage-Adaptive Motion Speed Learning for Robot Manipulation
 
 **会议**: ECCV 2026  
 **arXiv**: [2607.01051](https://arxiv.org/abs/2607.01051)  
 **代码**: [https://github.com/tinda24/autospeed](https://github.com/tinda24/autospeed)  
 **领域**: 机器人 / 具身智能  
-**关键词**: 模仿学习, 运动速度自适应, 机器人操作, 视觉运动策略, 阶段感知
+**关键词**: 模仿学习, 运动速度自适应, 机器人操作, 视觉运动策略, 阶段感知  
+**网页版**: [https://papernotes.org/ECCV2026/robotics/autospeed_annotation-free_stage-adaptive_motion_speed_learning_for_robot_manipul/](https://papernotes.org/ECCV2026/robotics/autospeed_annotation-free_stage-adaptive_motion_speed_learning_for_robot_manipul/)  
 
 ## 一句话总结
 AutoSpeed 提出一种模型无关的训练框架，在不需要阶段或速度标注的情况下，通过将不同速度下的未来轨迹作为候选优化目标、用复合代价函数（预测误差 vs 预测时域）选择最优候选，让视觉运动策略端到端地学会在简单阶段加速执行、在精细阶段减速执行，在多个仿真和真实机器人任务上同时提升成功率和执行效率。

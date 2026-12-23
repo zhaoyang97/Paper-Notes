@@ -13,13 +13,17 @@ tags:
   - "pretraining vs finetuning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multilingual_mt/atlas_adaptive_transfer_scaling_laws_for_multilingual_pretraining_finetuning_and/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multilingual_mt/atlas_adaptive_transfer_scaling_laws_for_multilingual_pretraining_finetuning_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ATLAS: Adaptive Transfer Scaling Laws for Multilingual Pretraining, Finetuning, and Decoding the Curse of Multilinguality
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.22037](https://arxiv.org/abs/2510.22037)  
 **代码**: 未开源  
 **领域**: 多语言翻译  
-**关键词**: scaling laws, multilingual, cross-lingual transfer, curse of multilinguality, pretraining vs finetuning
+**关键词**: scaling laws, multilingual, cross-lingual transfer, curse of multilinguality, pretraining vs finetuning  
+**网页版**: [https://papernotes.org/ICLR2026/multilingual_mt/atlas_adaptive_transfer_scaling_laws_for_multilingual_pretraining_finetuning_and/](https://papernotes.org/ICLR2026/multilingual_mt/atlas_adaptive_transfer_scaling_laws_for_multilingual_pretraining_finetuning_and/)  
 
 ## 一句话总结
 提出 Adaptive Transfer Scaling Law (ATLAS)，通过将有效数据量分解为目标语言、迁移语言和其他语言三项并引入数据重复饱和函数，在774个多语言训练实验（10M–8B参数、400+语言）上显著优于现有scaling law（多语言 $R^2$ 从0.67提升至0.98），并系统量化了跨语言迁移矩阵、多语言诅咒的容量约束以及预训练vs微调的计算交叉点。

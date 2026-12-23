@@ -13,13 +13,17 @@ tags:
   - "循环网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/physics/pimrl_physics-informed_multi-scale_recurrent_learning_for_burst-sampled_spatiote/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/physics/pimrl_physics-informed_multi-scale_recurrent_learning_for_burst-sampled_spatiote/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PIMRL: Physics-Informed Multi-Scale Recurrent Learning for Burst-Sampled Spatiotemporal Dynamics
 
 **会议**: AAAI 2026  
 **arXiv**: [2503.10253](https://arxiv.org/abs/2503.10253)  
 **代码**: 无  
 **领域**: 科学计算 / 物理信息学习  
-**关键词**: 物理信息学习, 多尺度时空动力学, burst采样, PDE求解, 循环网络
+**关键词**: 物理信息学习, 多尺度时空动力学, burst采样, PDE求解, 循环网络  
+**网页版**: [https://papernotes.org/AAAI2026/physics/pimrl_physics-informed_multi-scale_recurrent_learning_for_burst-sampled_spatiote/](https://papernotes.org/AAAI2026/physics/pimrl_physics-informed_multi-scale_recurrent_learning_for_burst-sampled_spatiote/)  
 
 ## 一句话总结
 提出 PIMRL 框架，针对 burst 采样（短段高频+长间隔）的稀疏时空数据，结合宏观尺度潜空间推理和微观尺度物理校正的双模块架构，通过跨尺度消息传递融合信息，在 5 个 PDE 基准上将误差最多降低 80%。

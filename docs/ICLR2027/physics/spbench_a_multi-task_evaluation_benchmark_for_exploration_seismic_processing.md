@@ -13,6 +13,9 @@ tags:
   - "地震波形重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/physics/spbench_a_multi-task_evaluation_benchmark_for_exploration_seismic_processing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/spbench_a_multi-task_evaluation_benchmark_for_exploration_seismic_processing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPBench: A Multi-Task Evaluation Benchmark for Exploration Seismic Processing
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=NIDeTGy867](https://openreview.net/forum?id=NIDeTGy867)  
 **论文**: [SPBench Project Page](https://seismicprocessingbenchmark.github.io/SPBench/)  
 **领域**: 物理/科学计算  
-**关键词**: 勘探地震处理, 多任务基准评测, 领域感知指标, 合成到实测一致性, 地震波形重建
+**关键词**: 勘探地震处理, 多任务基准评测, 领域感知指标, 合成到实测一致性, 地震波形重建  
+**网页版**: [https://papernotes.org/ICLR2027/physics/spbench_a_multi-task_evaluation_benchmark_for_exploration_seismic_processing/](https://papernotes.org/ICLR2027/physics/spbench_a_multi-task_evaluation_benchmark_for_exploration_seismic_processing/)  
 
 ## 一句话总结
 本文提出面向勘探地震处理的多任务评测基准 SPBench，在 6 类代表性任务、10 个数据集和 43 个标准化设定下复现了 24 种监督学习方法并引入信号分量分解诊断 SCoRE 与无参考脊线曲率指标 $\mathrm{RC}_{\mathrm{norm}}$，系统揭示了合成与实测排序差异及退化敏感性规律。

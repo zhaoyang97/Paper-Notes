@@ -12,13 +12,17 @@ tags:
 date: 2026-10-30
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/time_series/ts_icl_a_flexible_time_indexed_foundation_model_for_tim/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/time_series/ts_icl_a_flexible_time_indexed_foundation_model_for_tim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TS-ICL: A Flexible Time-Indexed Foundation Model for Time Series via In-Context Learning
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.05878](https://arxiv.org/abs/2606.05878)  
 **代码**: [https://github.com/EDF-Lab/ts-icl](https://github.com/EDF-Lab/ts-icl)  
 **领域**: 时间序列  
-**关键词**: 时间序列基础模型、上下文学习、时间索引回归、结构因果模型、缺失值插补
+**关键词**: 时间序列基础模型、上下文学习、时间索引回归、结构因果模型、缺失值插补  
+**网页版**: [https://papernotes.org/NeurIPS2026/time_series/ts_icl_a_flexible_time_indexed_foundation_model_for_tim/](https://papernotes.org/NeurIPS2026/time_series/ts_icl_a_flexible_time_indexed_foundation_model_for_tim/)  
 
 ## 一句话总结
 TS-ICL 将时间序列预测与插补统一表述为基于任意时间戳的上下文回归问题，通过结构因果模型合成多元先验并结合编码器-回归器架构，实现了高效的零样本插补与协变量感知预测。

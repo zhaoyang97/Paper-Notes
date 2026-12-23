@@ -13,13 +13,17 @@ tags:
   - "神经元覆盖率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/background_invariance_testing_according_to_semantic_proximity/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/background_invariance_testing_according_to_semantic_proximity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Background Invariance Testing According to Semantic Proximity
 
 **会议**: ICCV 2025  
 **arXiv**: [2208.09286](https://arxiv.org/abs/2208.09286)  
 **代码**: [https://github.com/Zukang-Liao/background_invariance_testing](https://github.com/Zukang-Liao/background_invariance_testing)  
 **领域**: Multimodal VLM / AI Safety  
-**关键词**: 背景不变性测试, 关联本体, 语义距离, 可视化测试, 神经元覆盖率
+**关键词**: 背景不变性测试, 关联本体, 语义距离, 可视化测试, 神经元覆盖率  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/background_invariance_testing_according_to_semantic_proximity/](https://papernotes.org/ICCV2025/multimodal_vlm/background_invariance_testing_according_to_semantic_proximity/)  
 
 ## 一句话总结
 

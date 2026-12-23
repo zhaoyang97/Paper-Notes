@@ -13,13 +13,17 @@ tags:
   - "记忆门控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/object_detection/ovid_open-vocabulary_intrusion_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/ovid_open-vocabulary_intrusion_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OVID: Open-Vocabulary Intrusion Detection
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=msFFC14G9i](https://openreview.net/forum?id=msFFC14G9i)  
 **代码**: 待确认  
 **领域**: 目标检测 / 开放词表 / 视觉入侵检测  
-**关键词**: 入侵检测, 开放词表, 多模态对齐, 检测+分割, 记忆门控
+**关键词**: 入侵检测, 开放词表, 多模态对齐, 检测+分割, 记忆门控  
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/ovid_open-vocabulary_intrusion_detection/](https://papernotes.org/ICLR2026/object_detection/ovid_open-vocabulary_intrusion_detection/)  
 
 ## 一句话总结
 本文首次提出"开放词表入侵检测（OVID）"任务，构造了 8 类入侵的 Cityintrusion-OpenV 数据集，并设计端到端多模态框架 OVIDNet——用文本-图像特征对齐去识别训练中没见过的入侵类别，再配两个即插即用的小策略（多分布噪声混合、动态记忆门控）提升泛化，在零样本与任务迁移设定下都超过 OpenSeeD 等强基线。

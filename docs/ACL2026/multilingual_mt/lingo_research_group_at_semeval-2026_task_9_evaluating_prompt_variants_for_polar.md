@@ -13,13 +13,17 @@ tags:
   - "社会议题"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/lingo_research_group_at_semeval-2026_task_9_evaluating_prompt_variants_for_polar/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/lingo_research_group_at_semeval-2026_task_9_evaluating_prompt_variants_for_polar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lingo_Research_Group at SemEval-2026 Task 9: Evaluating Prompt Variants for Polarization Detection
 
 **会议**: ACL 2026  
 **arXiv**: [2606.03334](https://arxiv.org/abs/2606.03334)  
 **代码**: 无  
 **领域**: 多语种 NLP / 社会议题文本分类 / Prompting  
-**关键词**: 多语种分类, 极化检测, 提示工程, SemEval, 社会议题
+**关键词**: 多语种分类, 极化检测, 提示工程, SemEval, 社会议题  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/lingo_research_group_at_semeval-2026_task_9_evaluating_prompt_variants_for_polar/](https://papernotes.org/ACL2026/multilingual_mt/lingo_research_group_at_semeval-2026_task_9_evaluating_prompt_variants_for_polar/)  
 
 ## 一句话总结
 这篇 SemEval-2026 Task 9 系统论文用 Gemma3-27B 和 12 类英文 prompt 变体做 22 种语言的在线极化检测，发现 prompt-only 方法能较好完成粗粒度二分类，但在极化目标和表现形式等细粒度多标签任务上明显退化。

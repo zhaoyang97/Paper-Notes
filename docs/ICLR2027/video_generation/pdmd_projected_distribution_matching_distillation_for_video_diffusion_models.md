@@ -13,6 +13,9 @@ tags:
   - "少步生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/video_generation/pdmd_projected_distribution_matching_distillation_for_video_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/pdmd_projected_distribution_matching_distillation_for_video_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PDMD: Projected Distribution Matching Distillation for Video Diffusion Models
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=qOH29wi5Iw](https://openreview.net/forum?id=qOH29wi5Iw)  
 **代码**: [https://pdmd2026.github.io/](https://pdmd2026.github.io/)  
 **领域**: 视频生成  
-**关键词**: 视频扩散模型, 分布匹配蒸馏, 步数蒸馏, 误差过滤, 少步生成
+**关键词**: 视频扩散模型, 分布匹配蒸馏, 步数蒸馏, 误差过滤, 少步生成  
+**网页版**: [https://papernotes.org/ICLR2027/video_generation/pdmd_projected_distribution_matching_distillation_for_video_diffusion_models/](https://papernotes.org/ICLR2027/video_generation/pdmd_projected_distribution_matching_distillation_for_video_diffusion_models/)  
 
 ## 一句话总结
 本文提出 Projected Distribution Matching Distillation（PDMD），仅需对 DMD 学生更新做一行代码改动——将更新方向在学生-评论家端点残差上的平行分量投影剔除，在不引入任何额外网络、损失或前向开销的前提下显著抑制视频扩散蒸馏中的评论家误差与过饱和退化，在 Wan2.1（VBench 83.73）和 MiniMax-H3 音视频联合生成（VideoGen-Eval 83.17）4-NFE 蒸馏上全面超越基线。

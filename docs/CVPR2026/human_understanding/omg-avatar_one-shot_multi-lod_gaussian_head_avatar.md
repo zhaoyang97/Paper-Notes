@@ -13,13 +13,17 @@ tags:
   - "coarse-to-fine"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/omg-avatar_one-shot_multi-lod_gaussian_head_avatar/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/omg-avatar_one-shot_multi-lod_gaussian_head_avatar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OMG-Avatar: One-shot Multi-LOD Gaussian Head Avatar
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ren_OMG-Avatar_One-shot_Multi-LOD_Gaussian_Head_Avatar_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 人体理解  
-**关键词**: 高斯头部化身、单图重建、多 LOD、遮挡感知融合、coarse-to-fine
+**关键词**: 高斯头部化身、单图重建、多 LOD、遮挡感知融合、coarse-to-fine  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/omg-avatar_one-shot_multi-lod_gaussian_head_avatar/](https://papernotes.org/CVPR2026/human_understanding/omg-avatar_one-shot_multi-lod_gaussian_head_avatar/)  
 
 ## 一句话总结
 OMG-Avatar 用单张图在 0.2 秒内重建一个可驱动的 3D 高斯头部化身，通过「由粗到细的分层特征提取 + 深度缓冲引导的遮挡感知融合 + 头肩分治建模」，让同一个统一模型在运行时动态切换细节级别（LOD），在更少高斯点数下同时拿到 SOTA 的重建质量和 85 FPS 的实时速度。

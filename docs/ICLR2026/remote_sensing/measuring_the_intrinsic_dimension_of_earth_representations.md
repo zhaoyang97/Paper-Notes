@@ -13,13 +13,17 @@ tags:
   - "无监督评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/remote_sensing/measuring_the_intrinsic_dimension_of_earth_representations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/remote_sensing/measuring_the_intrinsic_dimension_of_earth_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measuring the Intrinsic Dimension of Earth Representations
 
 **会议**: ICLR 2026  
 **arXiv**: [2511.02101](https://arxiv.org/abs/2511.02101)  
 **代码**: [GitHub](https://github.com/arjunarao619/GeoINRID)  
 **领域**: Remote Sensing / Representation Learning  
-**关键词**: 内在维度, 地理隐式神经表示, 地球观测, 表示学习, 无监督评估
+**关键词**: 内在维度, 地理隐式神经表示, 地球观测, 表示学习, 无监督评估  
+**网页版**: [https://papernotes.org/ICLR2026/remote_sensing/measuring_the_intrinsic_dimension_of_earth_representations/](https://papernotes.org/ICLR2026/remote_sensing/measuring_the_intrinsic_dimension_of_earth_representations/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "多样性奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/alphasage_structure-aware_alpha_mining_via_gflownets_for_robust_exploration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/alphasage_structure-aware_alpha_mining_via_gflownets_for_robust_exploration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AlphaSAGE: Structure-Aware Alpha Mining via GFlowNets for Robust Exploration
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zRKF4ln2VE](https://openreview.net/forum?id=zRKF4ln2VE)  
 **代码**: https://github.com/BerkinChen/AlphaSAGE  
 **领域**: 量化金融 / 生成流网络 / 符号表达式挖掘  
-**关键词**: alpha 挖掘, GFlowNets, RGCN, 结构感知, 多样性奖励
+**关键词**: alpha 挖掘, GFlowNets, RGCN, 结构感知, 多样性奖励  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/alphasage_structure-aware_alpha_mining_via_gflownets_for_robust_exploration/](https://papernotes.org/ICLR2026/reinforcement_learning/alphasage_structure-aware_alpha_mining_via_gflownets_for_robust_exploration/)  
 
 ## 一句话总结
 AlphaSAGE 把量化选股中的公式化 alpha 挖掘从"最大化期望回报的强化学习"改写成"按奖励正比采样的生成流网络（GFlowNets）"，再配上 RGCN 结构编码器和稠密多面奖励，从而一次性挖出一批既预测力强、又彼此低相关、还结构新颖的 alpha 组合，在中美股市多个股票池上全面超过现有 RL/GA/LLM baseline。

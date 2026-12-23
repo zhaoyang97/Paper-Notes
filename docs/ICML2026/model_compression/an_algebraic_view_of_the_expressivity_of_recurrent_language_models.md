@@ -13,6 +13,9 @@ tags:
   - "状态空间模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/an_algebraic_view_of_the_expressivity_of_recurrent_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/an_algebraic_view_of_the_expressivity_of_recurrent_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Algebraic View of the Expressivity of Recurrent Language Models
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: LLM/NLP  
 **关键词**: 循环语言模型、形式语言、转移幺半群、有限精度、状态空间模型  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/an_algebraic_view_of_the_expressivity_of_recurrent_language_models/](https://papernotes.org/ICML2026/model_compression/an_algebraic_view_of_the_expressivity_of_recurrent_language_models/)  
 
 ## 一句话总结
 这篇论文把 RNN/SSM 的形式语言表达能力统一为一个代数问题：在固定数值语义后，模型能识别的语言由其层级转移幺半群及其 wreath product 决定，并且同一架构在浮点与无符号整数语义下会得到完全不同的计数能力。

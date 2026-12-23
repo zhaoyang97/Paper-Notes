@@ -13,13 +13,17 @@ tags:
   - "大型推理模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/model_compression/efficient_reasoning_for_large_reasoning_language_models_via_certainty-guided_ref/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/efficient_reasoning_for_large_reasoning_language_models_via_certainty-guided_ref/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Reasoning for Large Reasoning Language Models via Certainty-Guided Reflection Suppression
 
 **会议**: AAAI 2026  
 **arXiv**: [2508.05337](https://arxiv.org/abs/2508.05337)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: 推理效率, 过度思考, 反思抑制, 确定性估计, 大型推理模型
+**关键词**: 推理效率, 过度思考, 反思抑制, 确定性估计, 大型推理模型  
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/efficient_reasoning_for_large_reasoning_language_models_via_certainty-guided_ref/](https://papernotes.org/AAAI2026/model_compression/efficient_reasoning_for_large_reasoning_language_models_via_certainty-guided_ref/)  
 
 ## 一句话总结
 提出 CGRS（Certainty-Guided Reflection Suppression），一种无需训练的高效推理方法，通过在模型高置信度时动态抑制反思触发词（如"Wait""But"），将大型推理语言模型的 token 消耗降低18.5%~41.9%，同时保持推理精度不变。

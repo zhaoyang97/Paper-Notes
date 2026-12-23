@@ -13,6 +13,9 @@ tags:
   - "认知决策预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/vlm_reasoning/vlrs-bench_a_vision-language_reasoning_benchmark_for_remote_sensing/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/vlrs-bench_a_vision-language_reasoning_benchmark_for_remote_sensing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLRS-Bench: A Vision-Language Reasoning Benchmark for Remote Sensing
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=2gu0vq1mXX](https://openreview.net/forum?id=2gu0vq1mXX)  
 **代码**: [https://github.com/MiliLab/VLRS-Bench](https://github.com/MiliLab/VLRS-Bench)  
 **领域**: 多模态推理  
-**关键词**: 遥感视觉语言模型, 多模态复杂推理, 时空演化基准, 地学先验约束, 认知决策预测
+**关键词**: 遥感视觉语言模型, 多模态复杂推理, 时空演化基准, 地学先验约束, 认知决策预测  
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/vlrs-bench_a_vision-language_reasoning_benchmark_for_remote_sensing/](https://papernotes.org/NeurIPS2026/vlm_reasoning/vlrs-bench_a_vision-language_reasoning_benchmark_for_remote_sensing/)  
 
 ## 一句话总结
 针对遥感视觉语言模型长期偏向基础感知识别而缺乏高阶认知能力的痛点，构建首个涵盖认知、决策与预测三大维度、包含14个子任务与2,000道高质问答对的专业复杂推理基准 VLRS-Bench。

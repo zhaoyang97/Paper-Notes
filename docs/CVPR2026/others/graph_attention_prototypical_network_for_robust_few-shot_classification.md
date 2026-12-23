@@ -12,13 +12,17 @@ tags:
   - "鲁棒学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/graph_attention_prototypical_network_for_robust_few-shot_classification/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/graph_attention_prototypical_network_for_robust_few-shot_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph Attention Prototypical Network for Robust Few-Shot Classification
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Graph_Attention_Prototypical_Network_for_Robust_Few-Shot_Classification_CVPR_2026_paper.html)  
 **代码**: 未开源（论文未提供代码链接）  
 **领域**: 少样本学习 / 图神经网络  
-**关键词**: 少样本分类, 标签噪声, 原型网络, 图注意力, 鲁棒学习
+**关键词**: 少样本分类, 标签噪声, 原型网络, 图注意力, 鲁棒学习  
+**网页版**: [https://papernotes.org/CVPR2026/others/graph_attention_prototypical_network_for_robust_few-shot_classification/](https://papernotes.org/CVPR2026/others/graph_attention_prototypical_network_for_robust_few-shot_classification/)  
 
 ## 一句话总结
 针对原型网络在支持集含错误标签时"原型漂移"导致精度骤降的问题，GAPNet 用"全局+局部双特征 → 伪标签引导建图 → 边感知图注意力 → 自适应抗噪原型生成"四步流水线显式建模类内/类间关系并动态压低噪声样本权重，在 4 个数据集 5-way 5-shot 任务上比 SOTA 高 3%~8%，且在 40% 标签噪声下衰减明显更慢。

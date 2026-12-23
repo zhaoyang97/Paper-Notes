@@ -14,6 +14,9 @@ tags:
   - "补偿执行"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/longhorizonui_a_unified_framework_for_robust_long-horizon_task_automation_of_gui/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/longhorizonui_a_unified_framework_for_robust_long-horizon_task_automation_of_gui/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LongHorizonUI: A Unified Framework for Robust Long-Horizon Task Automation of GUI Agent
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://kane2kang.github.io/LongHorizonUI/](https://kane2kang.github.io/LongHorizonUI/)  
 **领域**: GUI Agent / LLM Agent / 长程任务自动化  
 **关键词**: GUI Agent, Long-Horizon, MLLM, 增强感知, 反思决策, 补偿执行  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/longhorizonui_a_unified_framework_for_robust_long-horizon_task_automation_of_gui/](https://papernotes.org/ICLR2026/llm_agent/longhorizonui_a_unified_framework_for_robust_long-horizon_task_automation_of_gui/)  
 
 ## 一句话总结
 LongHorizonUI 用「增强感知 + 三层闭环反思决策 + 多级补偿执行」三件套，把无需训练的 MLLM GUI agent 在 15 步以上长程任务里的成功率拉高，并配套发布了平均 22 步的长程基准 LongGUIBench。

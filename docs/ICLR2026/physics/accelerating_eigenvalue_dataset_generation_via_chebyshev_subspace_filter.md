@@ -13,13 +13,17 @@ tags:
   - "算子相似性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/accelerating_eigenvalue_dataset_generation_via_chebyshev_subspace_filter/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/accelerating_eigenvalue_dataset_generation_via_chebyshev_subspace_filter/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerating Eigenvalue Dataset Generation via Chebyshev Subspace Filter
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rrbCQT7JKX](https://openreview.net/forum?id=rrbCQT7JKX)  
 **代码**: 待确认  
 **领域**: 科学计算 / 数值线性代数 / AI for Science  
-**关键词**: 特征值问题, Chebyshev 滤波, 子空间迭代, 数据集生成, 算子相似性
+**关键词**: 特征值问题, Chebyshev 滤波, 子空间迭代, 数据集生成, 算子相似性  
+**网页版**: [https://papernotes.org/ICLR2026/physics/accelerating_eigenvalue_dataset_generation_via_chebyshev_subspace_filter/](https://papernotes.org/ICLR2026/physics/accelerating_eigenvalue_dataset_generation_via_chebyshev_subspace_filter/)  
 
 ## 一句话总结
 针对"训练神经算子需要海量算子-特征值标注数据、而这些数据要靠昂贵的数值求解器逐个算出来"这一瓶颈，本文提出 SCSF（Sorting Chebyshev Subspace Filter）：先用截断 FFT 把谱分布相近的算子排到相邻位置，再用 Chebyshev 滤波子空间迭代把"上一题"的特征对当作"下一题"的热启动，从而把整个数据集的特征值求解从"各算各的"变成"接力求解"，相比主流求解器最高提速 3.5×。

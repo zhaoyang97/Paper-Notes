@@ -13,13 +13,17 @@ tags:
   - "水平集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/d-convexity_a_unified_differentiable_convex_shape_prior_via_quasi-concavity_for_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/d-convexity_a_unified_differentiable_convex_shape_prior_via_quasi-concavity_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # D-Convexity: A Unified Differentiable Convex Shape Prior via Quasi-Concavity for Data-driven Image Segmentation
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.19210](https://arxiv.org/abs/2605.19210)  
 **代码**: https://github.com/ShengzheC/D-Convexity (有)  
 **领域**: 医学图像 / 图像分割 / 形状先验  
-**关键词**: 凸形状先验, 拟凹性, 可微分割, 视网膜分割, 水平集
+**关键词**: 凸形状先验, 拟凹性, 可微分割, 视网膜分割, 水平集  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/d-convexity_a_unified_differentiable_convex_shape_prior_via_quasi-concavity_for_/](https://papernotes.org/CVPR2026/medical_imaging/d-convexity_a_unified_differentiable_convex_shape_prior_via_quasi-concavity_for_/)  
 
 ## 一句话总结
 把"分割结果必须是凸形"这个先验，从对二值集合的全局约束，改写成对网络输出概率图 $u$ 的**拟凹性(quasi-concavity)** 约束，从而得到一个无需阈值、可微、可密集卷积计算的凸性损失，并用一个凸梯度投影模块(CGPM)在推理时硬性凸化输出，在视网膜/心脏等近凸结构分割上一致提升 Dice/IoU 并降低 Hausdorff 距离。

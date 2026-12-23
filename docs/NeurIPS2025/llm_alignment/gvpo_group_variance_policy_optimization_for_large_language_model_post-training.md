@@ -13,13 +13,17 @@ tags:
   - "后训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_alignment/gvpo_group_variance_policy_optimization_for_large_language_model_post-training/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/gvpo_group_variance_policy_optimization_for_large_language_model_post-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GVPO: Group Variance Policy Optimization for Large Language Model Post-Training
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.19599](https://arxiv.org/abs/2504.19599)  
 **代码**: [https://github.com/jszkc/GVPO](https://github.com/jszkc/GVPO)  
 **领域**: 对齐RLHF  
-**关键词**: GRPO, Policy Optimization, KL约束, 训练稳定性, 后训练
+**关键词**: GRPO, Policy Optimization, KL约束, 训练稳定性, 后训练  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/gvpo_group_variance_policy_optimization_for_large_language_model_post-training/](https://papernotes.org/NeurIPS2025/llm_alignment/gvpo_group_variance_policy_optimization_for_large_language_model_post-training/)  
 
 ## 一句话总结
 通过将 KL 约束奖励最大化的解析解融入梯度权重（零和权重消除配分函数），设计了比 GRPO 更稳定的 LLM 后训练方法 GVPO，在 AIME 上达到 20.72%（GRPO 14.79%），并证明具有唯一全局最优解。

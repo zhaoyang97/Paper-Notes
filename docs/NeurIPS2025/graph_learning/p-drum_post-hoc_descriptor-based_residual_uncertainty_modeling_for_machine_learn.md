@@ -13,13 +13,17 @@ tags:
   - "分布外检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/graph_learning/p-drum_post-hoc_descriptor-based_residual_uncertainty_modeling_for_machine_learn/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/p-drum_post-hoc_descriptor-based_residual_uncertainty_modeling_for_machine_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # P-DRUM: Post-hoc Descriptor-based Residual Uncertainty Modeling for Machine Learning Potentials
 
 **会议**: NeurIPS 2025 (Workshop: ML4PS)  
 **arXiv**: [2509.02927](https://arxiv.org/abs/2509.02927)  
 **代码**: 无  
 **领域**: 图神经网络 / 计算化学  
-**关键词**: 不确定性量化, 机器学习原子间势, 残差建模, MACE, 分布外检测
+**关键词**: 不确定性量化, 机器学习原子间势, 残差建模, MACE, 分布外检测  
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/p-drum_post-hoc_descriptor-based_residual_uncertainty_modeling_for_machine_learn/](https://papernotes.org/NeurIPS2025/graph_learning/p-drum_post-hoc_descriptor-based_residual_uncertainty_modeling_for_machine_learn/)  
 
 ## 一句话总结
 

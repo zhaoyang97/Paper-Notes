@@ -13,13 +13,17 @@ tags:
   - "连续控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/reinforcement_learning/distilling_deep_reinforcement_learning_into_interpretable_fuzzy_rules_an_explain/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/distilling_deep_reinforcement_learning_into_interpretable_fuzzy_rules_an_explain/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distilling Deep Reinforcement Learning into Interpretable Fuzzy Rules: An Explainable AI Framework
 
 **会议**: AAAI 2026  
 **arXiv**: [2603.13257](https://arxiv.org/abs/2603.13257)  
 **代码**: 无  
 **领域**: 可解释强化学习  
-**关键词**: 模糊逻辑, TSK系统, 策略蒸馏, 可解释AI, 连续控制
+**关键词**: 模糊逻辑, TSK系统, 策略蒸馏, 可解释AI, 连续控制  
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/distilling_deep_reinforcement_learning_into_interpretable_fuzzy_rules_an_explain/](https://papernotes.org/AAAI2026/reinforcement_learning/distilling_deep_reinforcement_learning_into_interpretable_fuzzy_rules_an_explain/)  
 
 ## 一句话总结
 

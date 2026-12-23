@@ -13,13 +13,17 @@ tags:
   - "VLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/interpretability/albm_attribute_concept_space/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/interpretability/albm_attribute_concept_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attribute-formed Class-specific Concept Space: Endowing Language Bottleneck Model with Better Interpretability and Scalability
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.20301](https://arxiv.org/abs/2503.20301)  
 **代码**: [https://github.com/tiggers23/ALBM](https://github.com/tiggers23/ALBM)  
 **领域**: 可解释性  
-**关键词**: 概念瓶颈模型, 可解释分类, 属性空间, 视觉提示学习, VLM
+**关键词**: 概念瓶颈模型, 可解释分类, 属性空间, 视觉提示学习, VLM  
+**网页版**: [https://papernotes.org/CVPR2025/interpretability/albm_attribute_concept_space/](https://papernotes.org/CVPR2025/interpretability/albm_attribute_concept_space/)  
 
 ## 一句话总结
 本文提出ALBM（属性形成的语言瓶颈模型），通过构建属性引导的类特异概念空间避免虚假线索推理问题，并利用视觉属性提示学习提取细粒度属性特征，结合描述-摘要-补充（DSS）策略自动生成高质量概念集，在9个基准上实现了更好的可解释性和可扩展性。

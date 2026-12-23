@@ -13,13 +13,17 @@ tags:
   - "推理时干预"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/characterizing_and_mitigating_reasoning_drift_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/characterizing_and_mitigating_reasoning_drift_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Characterizing and Mitigating Reasoning Drift in Large Language Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=OphrMOQCCY](https://openreview.net/forum?id=OphrMOQCCY)  
 **代码**: 待确认  
 **领域**: LLM推理  
-**关键词**: 推理漂移、激活转向、思维链可靠性、功能状态转移、推理时干预
+**关键词**: 推理漂移、激活转向、思维链可靠性、功能状态转移、推理时干预  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/characterizing_and_mitigating_reasoning_drift_in_large_language_models/](https://papernotes.org/ICLR2026/llm_reasoning/characterizing_and_mitigating_reasoning_drift_in_large_language_models/)  
 
 ## 一句话总结
 本文先用数千条数学推理轨迹诊断出大语言模型一种被称为"推理漂移"的失败模式——模型在早期高可塑阶段一旦发生病态的功能状态转移就会被锁死在错误链路上，再据此提出 Reasoning-Aware Activation Steering（RAAS），用一组从对比样本预算好的转向向量在推理时实时把激活轻推回健康路径，在 GSM8K / AIME / GPQA 上稳定提升准确率且能迁移到分布外任务。

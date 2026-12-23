@@ -13,13 +13,17 @@ tags:
   - "提示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/keydiff_key_similarity-based_kv_cache_eviction_for_long-context_llm_inference_in/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/keydiff_key_similarity-based_kv_cache_eviction_for_long-context_llm_inference_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KeyDiff: Key Similarity-Based KV Cache Eviction for Long-Context LLM Inference in Resource-Constrained Environments
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.15364](https://arxiv.org/abs/2504.15364)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: KV cache eviction, key similarity, long-context inference, attention-free, block prompt processing
+**关键词**: KV cache eviction, key similarity, long-context inference, attention-free, block prompt processing  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/keydiff_key_similarity-based_kv_cache_eviction_for_long-context_llm_inference_in/](https://papernotes.org/NeurIPS2025/model_compression/keydiff_key_similarity-based_kv_cache_eviction_for_long-context_llm_inference_in/)  
 
 ## 一句话总结
 提出 KeyDiff——一种无需注意力分数的 KV cache 驱逐策略，通过保留与其他 key 余弦相似度最低（即几何上最独特）的 key 来维护 cache，在严格内存约束的逐块推理场景下以 8K cache 在 LongBench 上仅损失 ≤0.04% 精度，同时端到端推理延迟减少最高 30%。

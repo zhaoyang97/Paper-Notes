@@ -13,13 +13,17 @@ tags:
   - "算法-系统协同设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/paroquant_pairwise_rotation_quantization_for_efficient_reasoning_llm_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/paroquant_pairwise_rotation_quantization_for_efficient_reasoning_llm_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ParoQuant: Pairwise Rotation Quantization for Efficient Reasoning LLM Inference
 
 **会议**: ICLR 2026  
 **arXiv**: [2511.10645](https://arxiv.org/abs/2511.10645)  
 **代码**: [项目页](https://paroquant.z-lab.ai)  
 **领域**: 模型压缩  
-**关键词**: 后训练量化, Givens旋转, 推理LLM, 量化效率, 算法-系统协同设计
+**关键词**: 后训练量化, Givens旋转, 推理LLM, 量化效率, 算法-系统协同设计  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/paroquant_pairwise_rotation_quantization_for_efficient_reasoning_llm_inference/](https://papernotes.org/ICLR2026/model_compression/paroquant_pairwise_rotation_quantization_for_efficient_reasoning_llm_inference/)  
 
 ## 一句话总结
 

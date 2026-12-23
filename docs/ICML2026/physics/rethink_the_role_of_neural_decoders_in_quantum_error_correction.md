@@ -13,13 +13,17 @@ tags:
   - "归纳偏置"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/physics/rethink_the_role_of_neural_decoders_in_quantum_error_correction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/physics/rethink_the_role_of_neural_decoders_in_quantum_error_correction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethink the Role of Neural Decoders in Quantum Error Correction
 
 **会议**: ICML 2026  
 **arXiv**: [2605.12046](https://arxiv.org/abs/2605.12046)  
 **代码**: 暂未公开  
 **领域**: 量子纠错 / 神经压缩与硬件部署  
-**关键词**: 表面码、神经解码器、FPGA、INT4 量化、归纳偏置
+**关键词**: 表面码、神经解码器、FPGA、INT4 量化、归纳偏置  
+**网页版**: [https://papernotes.org/ICML2026/physics/rethink_the_role_of_neural_decoders_in_quantum_error_correction/](https://papernotes.org/ICML2026/physics/rethink_the_role_of_neural_decoders_in_quantum_error_correction/)  
 
 ## 一句话总结
 本文在 $d\le9$ 的表面码上系统重做 MLP/3D-CNN/TCN/Transformer/GNN 五类神经解码器，并把"量化 + 剪枝 + FPGA 资源建模"作为一等公民放进训练流程，结论是：近期解码性能由数据量而非架构复杂度主导，且 INT4 + QAT 是实现微秒级实时解码的必要前提。

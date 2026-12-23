@@ -12,13 +12,17 @@ tags:
   - "ReLU 分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/interpretability/hidden_monotonicity_explaining_deep_neural_networks_via_their_dc_decomposition/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/hidden_monotonicity_explaining_deep_neural_networks_via_their_dc_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hidden Monotonicity: Explaining Deep Neural Networks via their DC Decomposition
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zimmermann_Hidden_Monotonicity_Explaining_Deep_Neural_Networks_via_their_DC_Decomposition_CVPR_2026_paper.html)  
 **代码**: 未公开（补充材料含代码）  
 **领域**: 可解释性 / 显著图归因  
-**关键词**: 可解释性, DC 分解, 单调网络, 显著图, ReLU 分解
+**关键词**: 可解释性, DC 分解, 单调网络, 显著图, ReLU 分解  
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/hidden_monotonicity_explaining_deep_neural_networks_via_their_dc_decomposition/](https://papernotes.org/CVPR2026/interpretability/hidden_monotonicity_explaining_deep_neural_networks_via_their_dc_decomposition/)  
 
 ## 一句话总结
 本文把任意训练好的 ReLU 网络无损拆成两个"单调且凸"的子网络之差 $f=g-h$，并解决该分解固有的数值爆炸问题，从而在这对子网络上设计出 SplitCAM / SplitLRP / SplitGrad 三种归因方法，在 ImageNet-S 的 VGG16 与 ResNet18 上跨忠实度、定位、鲁棒性全面刷新显著图 SOTA。

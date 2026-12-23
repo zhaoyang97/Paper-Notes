@@ -13,6 +13,9 @@ tags:
   - "课程学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_reasoning/dynamic_important_example_mining_for_reinforcement_finetuning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_reasoning/dynamic_important_example_mining_for_reinforcement_finetuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Important Example Mining for Reinforcement Finetuning
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/hrtan/DIEM  
 **领域**: LLM推理 / 强化微调（RFT）  
 **关键词**: 强化微调, 数据选择, 梯度对齐, 样本重加权, 课程学习  
+**网页版**: [https://papernotes.org/CVPR2026/llm_reasoning/dynamic_important_example_mining_for_reinforcement_finetuning/](https://papernotes.org/CVPR2026/llm_reasoning/dynamic_important_example_mining_for_reinforcement_finetuning/)  
 
 ## 一句话总结
 DIEM 在 RFT（GRPO/PPO 等）的每一步训练里，用「单样本梯度与 batch 总梯度的内积」实时估计每条样本对当前策略改进的边际贡献，再解一个保持梯度模长不变的约束优化问题给样本重加权，几乎零额外开销（+1.3% 时间）就让多模态推理 benchmark 平均提升 1–6 个点。

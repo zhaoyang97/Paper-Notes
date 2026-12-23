@@ -13,13 +13,17 @@ tags:
   - "token matching"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/medical_imaging/chameleon_a_data-efficient_generalist_for_dense_visual_prediction_in_the_wild/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/medical_imaging/chameleon_a_data-efficient_generalist_for_dense_visual_prediction_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chameleon: A Data-Efficient Generalist for Dense Visual Prediction in the Wild
 
 **会议**: ECCV2024  
 **arXiv**: [2404.18459](https://arxiv.org/abs/2404.18459)  
 **代码**: [GitGyun/chameleon](https://github.com/GitGyun/chameleon)  
 **领域**: 医学图像  
-**关键词**: vision generalist, low-shot learning, dense prediction, meta-learning, token matching
+**关键词**: vision generalist, low-shot learning, dense prediction, meta-learning, token matching  
+**网页版**: [https://papernotes.org/ECCV2024/medical_imaging/chameleon_a_data-efficient_generalist_for_dense_visual_prediction_in_the_wild/](https://papernotes.org/ECCV2024/medical_imaging/chameleon_a_data-efficient_generalist_for_dense_visual_prediction_in_the_wild/)  
 
 ## 一句话总结
 

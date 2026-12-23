@@ -13,13 +13,17 @@ tags:
   - "Tornado Cash"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/self_supervised/hilomix_robust_high-_and_low-frequency_graph_learning_framework_for_mixing_addre/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/self_supervised/hilomix_robust_high-_and_low-frequency_graph_learning_framework_for_mixing_addre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiLoMix: Robust High- and Low-Frequency Graph Learning Framework for Mixing Address Association
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.07759](https://arxiv.org/abs/2511.07759)  
 **代码**: 无  
 **领域**: 自监督  
-**关键词**: 图神经网络, 区块链分析, 频率感知对比学习, 标签噪声, Tornado Cash
+**关键词**: 图神经网络, 区块链分析, 频率感知对比学习, 标签噪声, Tornado Cash  
+**网页版**: [https://papernotes.org/AAAI2026/self_supervised/hilomix_robust_high-_and_low-frequency_graph_learning_framework_for_mixing_addre/](https://papernotes.org/AAAI2026/self_supervised/hilomix_robust_high-_and_low-frequency_graph_learning_framework_for_mixing_addre/)  
 
 ## 一句话总结
 

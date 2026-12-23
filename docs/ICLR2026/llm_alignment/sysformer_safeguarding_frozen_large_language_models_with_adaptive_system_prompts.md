@@ -12,13 +12,17 @@ tags:
   - "frozen model"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/sysformer_safeguarding_frozen_large_language_models_with_adaptive_system_prompts/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/sysformer_safeguarding_frozen_large_language_models_with_adaptive_system_prompts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sysformer: Safeguarding Frozen Large Language Models with Adaptive System Prompts
 
 **会议**: ICLR 2026  
 **arXiv**: [2506.15751](https://arxiv.org/abs/2506.15751)  
 **代码**: [GitHub](https://github.com/Ksartik/sysformer)  
 **领域**: LLM对齐  
-**关键词**: system prompt, LLM safety, jailbreak defense, frozen model, adaptive prompting
+**关键词**: system prompt, LLM safety, jailbreak defense, frozen model, adaptive prompting  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/sysformer_safeguarding_frozen_large_language_models_with_adaptive_system_prompts/](https://papernotes.org/ICLR2026/llm_alignment/sysformer_safeguarding_frozen_large_language_models_with_adaptive_system_prompts/)  
 
 ## 一句话总结
 

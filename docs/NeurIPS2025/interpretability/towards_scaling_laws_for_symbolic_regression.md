@@ -13,13 +13,17 @@ tags:
   - "计算最优"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/towards_scaling_laws_for_symbolic_regression/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/towards_scaling_laws_for_symbolic_regression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Scaling Laws for Symbolic Regression
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.26064](https://arxiv.org/abs/2510.26064)  
 **代码**: 无  
 **领域**: 可解释性/符号回归  
-**关键词**: 符号回归, 缩放定律, Transformer, 幂律, 计算最优
+**关键词**: 符号回归, 缩放定律, Transformer, 幂律, 计算最优  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/towards_scaling_laws_for_symbolic_regression/](https://papernotes.org/NeurIPS2025/interpretability/towards_scaling_laws_for_symbolic_regression/)  
 
 ## 一句话总结
 

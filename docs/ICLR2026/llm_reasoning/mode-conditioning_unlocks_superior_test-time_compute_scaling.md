@@ -14,6 +14,9 @@ tags:
   - "蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/mode-conditioning_unlocks_superior_test-time_compute_scaling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/mode-conditioning_unlocks_superior_test-time_compute_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mode-conditioning unlocks superior test-time compute scaling
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 推理 / 测试时计算扩展  
 **关键词**: 并行采样, 多样性坍缩, Pass@k, 模式条件化, 测试时扩展, 蒸馏  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/mode-conditioning_unlocks_superior_test-time_compute_scaling/](https://papernotes.org/ICLR2026/llm_reasoning/mode-conditioning_unlocks_superior_test-time_compute_scaling/)  
 
 ## 一句话总结
 针对并行采样中"模型坍缩到单一推理策略、重复采样反复犯同样错误"的多样性坍缩问题，本文提出**模式条件化（ModC）**框架——用专家模型或模式前缀显式地把测试时算力均匀分配到不同推理模式上，从而在数学推理与图搜索任务上把 Pass@k 扩展曲线整体抬高，并带来约 4× 推理效率提升。

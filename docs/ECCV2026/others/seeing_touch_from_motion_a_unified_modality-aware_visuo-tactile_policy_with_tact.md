@@ -12,13 +12,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/others/seeing_touch_from_motion_a_unified_modality-aware_visuo-tactile_policy_with_tact/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/others/seeing_touch_from_motion_a_unified_modality-aware_visuo-tactile_policy_with_tact/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing Touch from Motion: A Unified Modality-Aware Visuo-Tactile Policy with Tactile Motion Correlation
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.29941](https://arxiv.org/abs/2606.29941)  
 **代码**: [https://shengqi77.github.io/Seeing-Touch-from-Motion/](https://shengqi77.github.io/Seeing-Touch-from-Motion/) (项目主页)  
 **领域**: 机器人 / 具身智能  
-**关键词**: 视触觉策略, 光学触觉传感, 触觉运动相关性, 接触状态感知, Mixture-of-Transformers
+**关键词**: 视触觉策略, 光学触觉传感, 触觉运动相关性, 接触状态感知, Mixture-of-Transformers  
+**网页版**: [https://papernotes.org/ECCV2026/others/seeing_touch_from_motion_a_unified_modality-aware_visuo-tactile_policy_with_tact/](https://papernotes.org/ECCV2026/others/seeing_touch_from_motion_a_unified_modality-aware_visuo-tactile_policy_with_tact/)  
 
 ## 一句话总结
 针对光学触觉传感器难以分辨细粒度接触状态的老问题，本文发现「瞬时运动」与「累积运动」的点积能显式区分「正在接触 / 稳定接触 / 正在松开」等状态，据此提出触觉运动相关性表征 TMC，并用 Mixture-of-Transformers 把它作为独立模态与视觉、原始触觉、本体状态融合，在四个真实接触密集操作任务上刷出更高成功率。

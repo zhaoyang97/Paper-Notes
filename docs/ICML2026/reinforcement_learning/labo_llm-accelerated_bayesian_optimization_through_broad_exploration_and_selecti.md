@@ -13,6 +13,9 @@ tags:
   - "门控准则"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/labo_llm-accelerated_bayesian_optimization_through_broad_exploration_and_selecti/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/labo_llm-accelerated_bayesian_optimization_through_broad_exploration_and_selecti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LABO: LLM-Accelerated Bayesian Optimization through Broad Exploration and Selective Experimentation
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 贝叶斯优化 / LLM加速 / 多保真度 / 科学发现  
 **关键词**: 贝叶斯优化、LLM先验、多保真度、KOH模型、门控准则  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/labo_llm-accelerated_bayesian_optimization_through_broad_exploration_and_selecti/](https://papernotes.org/ICML2026/reinforcement_learning/labo_llm-accelerated_bayesian_optimization_through_broad_exploration_and_selecti/)  
 
 ## 一句话总结
 本文提出 LABO，把 LLM 当作"低保真度"评估源接入贝叶斯优化循环——用 Kennedy–O'Hagan 联合高斯过程把真实实验 $f_R$ 分解为缩放的 LLM 预测 $\rho f_L$ 加上残差过程 $\delta$，再用"差异主导率" $p_\Delta = \sigma_\delta^2/(\rho^2\sigma_L^2 + \sigma_\delta^2)$ 做门控决定每个候选要不要花真实实验，从而用近乎免费的 LLM 查询广撒网、把昂贵真实实验集中到 LLM 不可信的区域，在 COF、Fullerene 等 6 个科学优化任务上同等真实预算下显著超过 vanilla BO 与 LLAMBO、BOPRO、CAKE。

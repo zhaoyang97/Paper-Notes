@@ -13,13 +13,17 @@ tags:
   - "几何关联迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/time_series/semantically_guided_representation_learning_for_action_anticipation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/time_series/semantically_guided_representation_learning_for_action_anticipation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantically Guided Representation Learning For Action Anticipation
 
 **会议**: ECCV2024  
 **arXiv**: [2407.02309](https://arxiv.org/abs/2407.02309)  
 **代码**: [github.com/ADiko1997/S-GEAR](https://github.com/ADiko1997/S-GEAR)  
 **领域**: 自监督  
-**关键词**: Action Anticipation, Prototype Learning, 语义引导, 视觉-语言原型, 几何关联迁移
+**关键词**: Action Anticipation, Prototype Learning, 语义引导, 视觉-语言原型, 几何关联迁移  
+**网页版**: [https://papernotes.org/ECCV2024/time_series/semantically_guided_representation_learning_for_action_anticipation/](https://papernotes.org/ECCV2024/time_series/semantically_guided_representation_learning_for_action_anticipation/)  
 
 ## 一句话总结
 提出 S-GEAR 框架，通过学习视觉动作原型并利用语言模型的语义关联来引导原型之间的几何关系，使模型理解动作间的语义互联性，从而提升动作预测性能，在 Epic-Kitchens 55/100、EGTEA Gaze+、50 Salads 四个基准上取得 SOTA 或极具竞争力的结果。

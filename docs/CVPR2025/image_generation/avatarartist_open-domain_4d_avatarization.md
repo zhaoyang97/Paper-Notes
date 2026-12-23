@@ -13,13 +13,17 @@ tags:
   - "表情驱动"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/avatarartist_open-domain_4d_avatarization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/avatarartist_open-domain_4d_avatarization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AvatarArtist: Open-Domain 4D Avatarization
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.19906](https://arxiv.org/abs/2503.19906)  
 **代码**: [https://kumapowerliu.github.io/AvatarArtist](https://kumapowerliu.github.io/AvatarArtist) （代码/数据/模型即将公开）  
 **领域**: 扩散模型 / 3D视觉  
-**关键词**: 4D头像生成, 参数化三平面, GAN-扩散协同, 跨域渲染, 表情驱动
+**关键词**: 4D头像生成, 参数化三平面, GAN-扩散协同, 跨域渲染, 表情驱动  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/avatarartist_open-domain_4d_avatarization/](https://papernotes.org/CVPR2025/image_generation/avatarartist_open-domain_4d_avatarization/)  
 
 ## 一句话总结
 提出 AvatarArtist，通过 GAN 和扩散模型协同构建多域 image-triplane 数据集，训练 DiT 生成参数化三平面 + 运动感知跨域渲染器，实现从任意风格单张肖像生成可驱动的 4D 头像。

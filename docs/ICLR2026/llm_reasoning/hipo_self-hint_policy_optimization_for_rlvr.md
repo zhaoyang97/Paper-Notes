@@ -14,6 +14,9 @@ tags:
   - "工具集成推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/hipo_self-hint_policy_optimization_for_rlvr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/hipo_self-hint_policy_optimization_for_rlvr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiPO: Self-Hint Policy Optimization for RLVR
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 推理 / 可验证奖励强化学习 (RLVR)  
 **关键词**: RLVR, GRPO, 稀疏奖励, 自提示 (self-hint), 探索停滞, 工具集成推理  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/hipo_self-hint_policy_optimization_for_rlvr/](https://papernotes.org/ICLR2026/llm_reasoning/hipo_self-hint_policy_optimization_for_rlvr/)  
 
 ## 一句话总结
 HiPO 把一个训练 batch 里偶然出现的成功轨迹的"前缀"截下来，当作模型给自己的 on-policy 提示（self-hint）去重采样，从而把稀疏的 0/1 奖励变成稠密的对比学习信号，专治 RLVR 中"差一点就对"的 near-miss 问题和探索停滞。

@@ -13,13 +13,17 @@ tags:
   - "CoT推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/venus_benchmarking_and_empowering_multimodal_large_language_models_for_aesthetic/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/venus_benchmarking_and_empowering_multimodal_large_language_models_for_aesthetic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Venus: Benchmarking and Empowering Multimodal Large Language Models for Aesthetic Guidance and Cropping
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.23980](https://arxiv.org/abs/2602.23980)  
 **代码**: [https://github.com/PKU-ICST-MIPL/Venus_CVPR2026](https://github.com/PKU-ICST-MIPL/Venus_CVPR2026)  
 **领域**: 多模态VLM  
-**关键词**: 美学指导, 图像裁剪, MLLM, 审美评估, CoT推理
+**关键词**: 美学指导, 图像裁剪, MLLM, 审美评估, CoT推理  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/venus_benchmarking_and_empowering_multimodal_large_language_models_for_aesthetic/](https://papernotes.org/CVPR2026/multimodal_vlm/venus_benchmarking_and_empowering_multimodal_large_language_models_for_aesthetic/)  
 
 ## 一句话总结
 定义审美指导(AG)新任务并构建AesGuide基准(10748张照片含审美评分、分析和指导标注)，提出Venus两阶段框架——先通过渐进式审美问答赋能MLLM审美指导能力，再通过CoT推理激活审美裁剪能力，在两个任务上均达到SOTA。

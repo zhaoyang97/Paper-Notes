@@ -13,13 +13,17 @@ tags:
   - "临床事件预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/time_series/learning_continuous_patient_trajectories_from_electronic_health_records/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/time_series/learning_continuous_patient_trajectories_from_electronic_health_records/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Continuous Patient Trajectories from Electronic Health Records
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.36144](https://arxiv.org/abs/2609.36144)  
 **OpenReview**: [https://openreview.net/forum?id=DEnQPWXtmd](https://openreview.net/forum?id=DEnQPWXtmd)  
 **领域**: 时间序列  
-**关键词**: 电子健康记录, 多边缘流匹配, 连续潜在轨迹, 历史条件建模, 临床事件预测
+**关键词**: 电子健康记录, 多边缘流匹配, 连续潜在轨迹, 历史条件建模, 临床事件预测  
+**网页版**: [https://papernotes.org/ICLR2027/time_series/learning_continuous_patient_trajectories_from_electronic_health_records/](https://papernotes.org/ICLR2027/time_series/learning_continuous_patient_trajectories_from_electronic_health_records/)  
 
 ## 一句话总结
 提出 EHRFlow——一种显式以患者历史病程和预测跨度为条件的多边缘流匹配框架，在百万级真实电子健康记录和受控合成基准上实现任意时间跨度的连续潜在轨迹预测，显著提升临床编码 Top-5 预测准确率并能在受控仿真中通过无分类器引导恢复已知干预效应。

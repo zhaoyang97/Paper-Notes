@@ -13,13 +13,17 @@ tags:
   - "区域二分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/object_detection/denoising-enhanced_coarse-to-fine_infrared_small_target_detection_with_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/object_detection/denoising-enhanced_coarse-to-fine_infrared_small_target_detection_with_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Denoising-Enhanced Coarse-to-Fine Infrared Small Target Detection with Attention Prior-Guided Knowledge Distillation
 
 **会议**: ECCV2026  
 **arXiv**: [2606.21956](https://arxiv.org/abs/2606.21956)  
 **代码**: 无  
 **领域**: 目标检测  
-**关键词**: 红外小目标检测, 粗到细检测, 去噪辅助训练, 知识蒸馏, 区域二分类
+**关键词**: 红外小目标检测, 粗到细检测, 去噪辅助训练, 知识蒸馏, 区域二分类  
+**网页版**: [https://papernotes.org/ECCV2026/object_detection/denoising-enhanced_coarse-to-fine_infrared_small_target_detection_with_attention/](https://papernotes.org/ECCV2026/object_detection/denoising-enhanced_coarse-to-fine_infrared_small_target_detection_with_attention/)  
 
 ## 一句话总结
 提出 ECFNet 粗到细红外小目标检测框架：粗阶段用 RBCN 将全图稠密预测降为网格二分类 + 引入去噪辅助训练（DAT）迫使网络学目标-背景上下文，细阶段用轻量检测器 + 交叉注意力先验蒸馏（APKD）让学生关注关键目标区域，在三个红外数据集上以 31.7G FLOPs 达到 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "供应链威胁"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/conjunctive_prompt_attacks_in_multi-agent_llm_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/conjunctive_prompt_attacks_in_multi-agent_llm_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conjunctive Prompt Attacks in Multi-Agent LLM Systems
 
 **会议**: ACL 2026  
 **arXiv**: [2604.16543](https://arxiv.org/abs/2604.16543)  
 **代码**: [GitHub](https://github.com/UCF-ML-Research/ConjunctiveAgents)  
 **领域**: LLM Agent  
-**关键词**: 提示注入攻击, 多智能体安全, 联合激活, 拓扑感知, 供应链威胁
+**关键词**: 提示注入攻击, 多智能体安全, 联合激活, 拓扑感知, 供应链威胁  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/conjunctive_prompt_attacks_in_multi-agent_llm_systems/](https://papernotes.org/ACL2026/llm_agent/conjunctive_prompt_attacks_in_multi-agent_llm_systems/)  
 
 ## 一句话总结
 本文研究多智能体 LLM 系统中的联合提示攻击（conjunctive prompt attacks）：用户查询中嵌入的触发键和被入侵远程代理中的隐藏模板各自看起来无害，但当路由将它们带到同一代理时会激活有害行为，现有防御（PromptGuard、Llama-Guard 等）均无法可靠阻止。

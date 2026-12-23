@@ -13,13 +13,17 @@ tags:
   - "MLLM微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/multimodal_vlm/curvature-guided_mixing_for_mllm_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/curvature-guided_mixing_for_mllm_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Curvature-Guided Mixing for MLLM Adaptation
 
 **会议**: ECCV2026  
 **arXiv**: [2606.24963](https://arxiv.org/abs/2606.24963)  
 **代码**: [https://github.com/zzsyjl/CGM-ECCV-2026](https://github.com/zzsyjl/CGM-ECCV-2026)  
 **领域**: 多模态VLM  
-**关键词**: 灾难性遗忘，模型合并，曲率引导，Hessian近似，MLLM微调
+**关键词**: 灾难性遗忘，模型合并，曲率引导，Hessian近似，MLLM微调  
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/curvature-guided_mixing_for_mllm_adaptation/](https://papernotes.org/ECCV2026/multimodal_vlm/curvature-guided_mixing_for_mllm_adaptation/)  
 
 ## 一句话总结
 

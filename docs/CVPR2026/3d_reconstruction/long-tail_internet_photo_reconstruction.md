@@ -13,13 +13,17 @@ tags:
   - "数据采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/long-tail_internet_photo_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/long-tail_internet_photo_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Long-Tail Internet Photo Reconstruction
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Long-Tail_Internet_Photo_Reconstruction_CVPR_2026_paper.html)  
 **代码**: https://megadepth-x.github.io（项目页，含数据集/模型/代码）  
 **领域**: 重建与渲染  
-**关键词**: 互联网照片重建、长尾分布、前馈3D基础模型、稀疏视图、数据采样
+**关键词**: 互联网照片重建、长尾分布、前馈3D基础模型、稀疏视图、数据采样  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/long-tail_internet_photo_reconstruction/](https://papernotes.org/CVPR2026/3d_reconstruction/long-tail_internet_photo_reconstruction/)  
 
 ## 一句话总结
 针对绝大多数互联网地标只有稀疏、噪杂、视角不均图片这一"长尾"困境，本文构造了一个干净、稠密深度、规模 8× 于 MegaDepth 的数据集 MegaDepth-X，并提出"从头部稠密场景里子采样出长尾式视图分布"的 sparsity-aware 采样策略，微调 π3、VGGT 等前馈基础模型后，在极端稀疏与对称/重复（doppelganger）场景上的重建鲁棒性大幅提升，同时不损害在标准稠密基准上的泛化能力。

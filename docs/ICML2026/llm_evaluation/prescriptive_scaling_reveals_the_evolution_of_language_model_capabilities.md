@@ -13,6 +13,9 @@ tags:
   - "I-最优采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_evaluation/prescriptive_scaling_reveals_the_evolution_of_language_model_capabilities/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/prescriptive_scaling_reveals_the_evolution_of_language_model_capabilities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prescriptive Scaling Reveals the Evolution of Language Model Capabilities
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 有（论文附 Blog / Datasets / Code 链接，发布 Proteus-2k 数据集）  
 **领域**: LLM评测 / Scaling Law  
 **关键词**: 规约式scaling、能力边界、分位数回归、时序可靠性、I-最优采样  
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/prescriptive_scaling_reveals_the_evolution_of_language_model_capabilities/](https://papernotes.org/ICML2026/llm_evaluation/prescriptive_scaling_reveals_the_evolution_of_language_model_capabilities/)  
 
 ## 一句话总结
 用 5k 历史 + 2k 自测、横跨 2022–2026 的约 7000 个模型 checkpoint，把"给定预训练算力预算能拿到多少下游精度"建模成 log-算力的**单调饱和 sigmoid 能力边界**（高分位数回归），并验证这条边界在时间上是否稳定、能否用约 20% 评测预算高效重建。

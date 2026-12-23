@@ -13,13 +13,17 @@ tags:
   - "推理多样性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/soft_tokens_hard_truths/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/soft_tokens_hard_truths/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Soft Tokens, Hard Truths
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=9JjKTp8Jmy](https://openreview.net/forum?id=9JjKTp8Jmy)  
 **代码**: 待确认  
 **领域**: LLM推理  
-**关键词**: 连续链式思维, soft tokens, fuzzy tokens, 强化学习微调, 推理多样性
+**关键词**: 连续链式思维, soft tokens, fuzzy tokens, 强化学习微调, 推理多样性  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/soft_tokens_hard_truths/](https://papernotes.org/ICLR2026/llm_reasoning/soft_tokens_hard_truths/)  
 
 ## 一句话总结
 这篇论文提出一种不用离散 CoT 标注、只在连续 CoT embedding 上加噪声就能用 RL 训练的 soft/fuzzy token 方法，在数学推理上保持 pass@1 接近离散 CoT，同时显著改善 pass@32 多样性和域外能力保持。

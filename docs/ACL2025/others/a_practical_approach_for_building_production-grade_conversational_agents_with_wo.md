@@ -12,13 +12,17 @@ tags:
   - "微调策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/a_practical_approach_for_building_production-grade_conversational_agents_with_wo/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/a_practical_approach_for_building_production-grade_conversational_agents_with_wo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Practical Approach for Building Production-Grade Conversational Agents with Workflow Graphs
 
 **会议**: ACL 2025  
 **arXiv**: [2505.23006](https://arxiv.org/abs/2505.23006)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 对话代理, 工作流图, DAG框架, 电商agent, 微调策略
+**关键词**: 对话代理, 工作流图, DAG框架, 电商agent, 微调策略  
+**网页版**: [https://papernotes.org/ACL2025/others/a_practical_approach_for_building_production-grade_conversational_agents_with_wo/](https://papernotes.org/ACL2025/others/a_practical_approach_for_building_production-grade_conversational_agents_with_wo/)  
 
 ## 一句话总结
 

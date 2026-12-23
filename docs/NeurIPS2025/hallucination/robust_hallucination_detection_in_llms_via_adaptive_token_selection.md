@@ -13,13 +13,17 @@ tags:
   - "predictive uncertainty"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/hallucination/robust_hallucination_detection_in_llms_via_adaptive_token_selection/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/hallucination/robust_hallucination_detection_in_llms_via_adaptive_token_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Hallucination Detection in LLMs via Adaptive Token Selection
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.07863](https://arxiv.org/abs/2504.07863)  
 **代码**: [https://github.com/mala-lab/HaMI](https://github.com/mala-lab/HaMI)  
 **领域**: 幻觉检测  
-**关键词**: hallucination detection, multiple instance learning, adaptive token selection, internal representation, predictive uncertainty
+**关键词**: hallucination detection, multiple instance learning, adaptive token selection, internal representation, predictive uncertainty  
+**网页版**: [https://papernotes.org/NeurIPS2025/hallucination/robust_hallucination_detection_in_llms_via_adaptive_token_selection/](https://papernotes.org/NeurIPS2025/hallucination/robust_hallucination_detection_in_llms_via_adaptive_token_selection/)  
 
 ## 一句话总结
 

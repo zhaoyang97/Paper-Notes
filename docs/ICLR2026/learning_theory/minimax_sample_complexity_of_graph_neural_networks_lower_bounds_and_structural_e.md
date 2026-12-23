@@ -14,6 +14,9 @@ tags:
   - "有效样本量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/minimax_sample_complexity_of_graph_neural_networks_lower_bounds_and_structural_e/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/minimax_sample_complexity_of_graph_neural_networks_lower_bounds_and_structural_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Minimax Sample Complexity of Graph Neural Networks: Lower Bounds and Structural Effects
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: learning theory  
 **关键词**: GNN, 极小极大下界, 样本复杂度, 谱-同质性, Fano不等式, 有效样本量  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/minimax_sample_complexity_of_graph_neural_networks_lower_bounds_and_structural_e/](https://papernotes.org/ICLR2026/learning_theory/minimax_sample_complexity_of_graph_neural_networks_lower_bounds_and_structural_e/)  
 
 ## 一句话总结
 本文为 ReLU 消息传递 GNN 建立了两条极小极大（minimax）下界：任意图上误差不快于经典的 $\sqrt{\log d / n}$，而在"强同质 + 弱谱扩张"的谱-同质性条件下，转导式节点预测的误差只能慢到 $d/\log n$——揭示出真实图任务的样本复杂度主要由图拓扑（而非神经架构）决定。

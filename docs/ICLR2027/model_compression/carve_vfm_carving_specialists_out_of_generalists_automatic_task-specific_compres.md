@@ -12,13 +12,17 @@ tags:
   - "任务特化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/model_compression/carve_vfm_carving_specialists_out_of_generalists_automatic_task-specific_compres/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/carve_vfm_carving_specialists_out_of_generalists_automatic_task-specific_compres/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Carve VFM: Carving Specialists out of Generalists, Automatic Task-Specific Compression of Vision Foundation Models
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.16813](https://arxiv.org/abs/2610.16813)  
 **OpenReview**: [https://openreview.net/forum?id=mztlVxoA85](https://openreview.net/forum?id=mztlVxoA85)  
 **领域**: 模型压缩  
-**关键词**: 结构化剪枝, 视觉基础模型, 模型压缩, 低秩修复, 任务特化
+**关键词**: 结构化剪枝, 视觉基础模型, 模型压缩, 低秩修复, 任务特化  
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/carve_vfm_carving_specialists_out_of_generalists_automatic_task-specific_compres/](https://papernotes.org/ICLR2027/model_compression/carve_vfm_carving_specialists_out_of_generalists_automatic_task-specific_compres/)  
 
 ## 一句话总结
 本文提出 Carve VFM，在给定参数预算与少量校准样本下，通过联合搜索层间容量分配与注意力剪枝算子，并结合可恢复损伤评估与可合并的闭式低秩修复，无需重新训练骨干即可从预训练视觉基础模型中雕琢出紧凑稠密的任务专用编码器，在 7/8 组结构化剪枝设定中取得最高平均精度并带来 1.3–2.0 倍 GPU 吞吐提升。

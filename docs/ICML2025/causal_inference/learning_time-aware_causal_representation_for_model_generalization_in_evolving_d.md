@@ -14,13 +14,17 @@ tags:
   - "虚假相关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/causal_inference/learning_time-aware_causal_representation_for_model_generalization_in_evolving_d/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/causal_inference/learning_time-aware_causal_representation_for_model_generalization_in_evolving_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Time-Aware Causal Representation for Model Generalization in Evolving Domains
 
 **会议**: ICML2025  
 **arXiv**: [2506.17718](https://arxiv.org/abs/2506.17718)  
 **代码**: GitHub（论文中标注有 GitHub 链接，具体地址待确认）  
 **领域**: 因果推理  
-**关键词**: 演化域泛化, 因果表示学习, 时间感知结构因果模型, 变分自编码器, 互信息, 虚假相关
+**关键词**: 演化域泛化, 因果表示学习, 时间感知结构因果模型, 变分自编码器, 互信息, 虚假相关  
+**网页版**: [https://papernotes.org/ICML2025/causal_inference/learning_time-aware_causal_representation_for_model_generalization_in_evolving_d/](https://papernotes.org/ICML2025/causal_inference/learning_time-aware_causal_representation_for_model_generalization_in_evolving_d/)  
 
 ## 一句话总结
 

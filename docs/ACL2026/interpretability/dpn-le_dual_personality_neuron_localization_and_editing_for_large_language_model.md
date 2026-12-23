@@ -13,13 +13,17 @@ tags:
   - "表示分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/dpn-le_dual_personality_neuron_localization_and_editing_for_large_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/dpn-le_dual_personality_neuron_localization_and_editing_for_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DPN-LE: Dual Personality Neuron Localization and Editing for Large Language Models
 
 **会议**: ACL2026 Findings  
 **arXiv**: [2604.27929](https://arxiv.org/abs/2604.27929)  
 **代码**: https://github.com/Z1ivan/DPN-LE  
 **领域**: LLM可解释性 / 模型编辑  
-**关键词**: 人格编辑, 神经元定位, 稀疏干预, Big Five, 表示分析
+**关键词**: 人格编辑, 神经元定位, 稀疏干预, Big Five, 表示分析  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/dpn-le_dual_personality_neuron_localization_and_editing_for_large_language_model/](https://papernotes.org/ACL2026/interpretability/dpn-le_dual_personality_neuron_localization_and_editing_for_large_language_model/)  
 
 ## 一句话总结
 这篇论文提出 DPN-LE，通过对比高/低人格特质样本的 MLP 激活来定位互斥的人格相关神经元，只干预约 0.5% 神经元即可实现人格控制，并比既有大规模神经元编辑更好地保留通用能力。

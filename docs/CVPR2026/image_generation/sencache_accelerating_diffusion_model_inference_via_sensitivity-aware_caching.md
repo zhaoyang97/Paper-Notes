@@ -13,13 +13,17 @@ tags:
   - "自适应缓存"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/sencache_accelerating_diffusion_model_inference_via_sensitivity-aware_caching/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/sencache_accelerating_diffusion_model_inference_via_sensitivity-aware_caching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SenCache: Accelerating Diffusion Model Inference via Sensitivity-Aware Caching
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Haghighi_SenCache_Accelerating_Diffusion_Model_Inference_via_Sensitivity-Aware_Caching_CVPR_2026_paper.html)  
 **代码**: https://github.com/vita-epfl/SenCache  
 **领域**: 扩散模型  
-**关键词**: 扩散模型加速, 训练无关缓存, 网络敏感度, 视频生成, 自适应缓存
+**关键词**: 扩散模型加速, 训练无关缓存, 网络敏感度, 视频生成, 自适应缓存  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/sencache_accelerating_diffusion_model_inference_via_sensitivity-aware_caching/](https://papernotes.org/CVPR2026/image_generation/sencache_accelerating_diffusion_model_inference_via_sensitivity-aware_caching/)  
 
 ## 一句话总结
 SenCache 把扩散模型的"哪一步可以复用缓存"这件事，从过去靠经验启发式的拍脑袋，换成对去噪网络**局部敏感度**（输出对 latent 和 timestep 扰动的雅可比范数）的一阶估计：只有当预测的输出变化低于容差 $\varepsilon$ 时才复用缓存，从而在不重训、不改架构的前提下逐样本自适应地跳过冗余的网络前向，在 Wan 2.1 / CogVideoX / LTX-Video 上以相同算力换得更高的视觉质量。

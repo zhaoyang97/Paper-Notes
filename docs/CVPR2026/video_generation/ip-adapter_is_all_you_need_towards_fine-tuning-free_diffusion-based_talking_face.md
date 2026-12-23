@@ -13,13 +13,17 @@ tags:
   - "时序一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/ip-adapter_is_all_you_need_towards_fine-tuning-free_diffusion-based_talking_face/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/ip-adapter_is_all_you_need_towards_fine-tuning-free_diffusion-based_talking_face/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IP-Adapter Is All You Need: Towards Fine-Tuning-Free Diffusion-Based Talking Face Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_IP-Adapter_Is_All_You_Need_Towards_Fine-Tuning-Free_Diffusion-Based_Talking_Face_CVPR_2026_paper.html)  
 **代码**: https://github.com/tlemangen/FreeTalkDiff  
 **领域**: 视频生成 / 扩散模型 / 说话人脸  
-**关键词**: 说话人脸生成, 免微调, IP-Adapter, 3DMM, 时序一致性
+**关键词**: 说话人脸生成, 免微调, IP-Adapter, 3DMM, 时序一致性  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/ip-adapter_is_all_you_need_towards_fine-tuning-free_diffusion-based_talking_face/](https://papernotes.org/CVPR2026/video_generation/ip-adapter_is_all_you_need_towards_fine-tuning-free_diffusion-based_talking_face/)  
 
 ## 一句话总结
 本文提出 FreeTalkDiff——一个**完全免微调、零可训练参数**的说话人脸生成框架：直接拿预训练的 Stable Diffusion + IP-Adapter 当骨干挖掘唇部语义，再外挂 Structurist（3DMM 解耦唇形与外观）、Structure Controller（按准单调性自适应修正嵌入）、Noise Sensor（高斯先验建模并滤除抖动闪烁）三个无参模块，在 CREMA / HDTF 上以 0 训练步数超过需要数万步微调的 SOTA（PCLD 至少 +0.16、FID 至少 +0.7）。

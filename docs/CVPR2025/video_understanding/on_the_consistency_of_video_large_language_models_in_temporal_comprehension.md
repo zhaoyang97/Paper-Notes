@@ -13,13 +13,17 @@ tags:
   - "指令微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_understanding/on_the_consistency_of_video_large_language_models_in_temporal_comprehension/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/on_the_consistency_of_video_large_language_models_in_temporal_comprehension/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Consistency of Video Large Language Models in Temporal Comprehension
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.12951](https://arxiv.org/abs/2411.12951)  
 **代码**: [github](https://github.com/minjoong507/Consistency-of-Video-LLM)  
 **领域**: Video Understanding / Temporal Grounding  
-**关键词**: 视频大语言模型, 时序理解一致性, 视频时序定位, 鲁棒性评估, 指令微调
+**关键词**: 视频大语言模型, 时序理解一致性, 视频时序定位, 鲁棒性评估, 指令微调  
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/on_the_consistency_of_video_large_language_models_in_temporal_comprehension/](https://papernotes.org/CVPR2025/video_understanding/on_the_consistency_of_video_large_language_models_in_temporal_comprehension/)  
 
 ## 一句话总结
 

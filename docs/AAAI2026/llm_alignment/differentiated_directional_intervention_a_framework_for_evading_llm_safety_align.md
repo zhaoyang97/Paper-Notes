@@ -13,13 +13,17 @@ tags:
   - "可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_alignment/differentiated_directional_intervention_a_framework_for_evading_llm_safety_align/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_alignment/differentiated_directional_intervention_a_framework_for_evading_llm_safety_align/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentiated Directional Intervention: A Framework for Evading LLM Safety Alignment
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.06852](https://arxiv.org/abs/2511.06852)  
 **代码**: 无  
 **领域**: LLM Alignment  
-**关键词**: LLM安全, 越狱攻击, 激活操控, 安全对齐, 可解释性
+**关键词**: LLM安全, 越狱攻击, 激活操控, 安全对齐, 可解释性  
+**网页版**: [https://papernotes.org/AAAI2026/llm_alignment/differentiated_directional_intervention_a_framework_for_evading_llm_safety_align/](https://papernotes.org/AAAI2026/llm_alignment/differentiated_directional_intervention_a_framework_for_evading_llm_safety_align/)  
 
 ## 一句话总结
 将 LLM 安全对齐的内部表征从传统的"单一拒绝方向"解构为功能独立的"危害检测方向"和"拒绝执行方向"，在此基础上提出 DBDI 框架，分别用自适应投影消除和直接引导两种策略精准干预两个方向，在 Llama-2 上实现 97.88% 的越狱成功率。

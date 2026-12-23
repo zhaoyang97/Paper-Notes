@@ -13,6 +13,9 @@ tags:
   - "多样性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/diversity-driven_offline_multi-objective_optimization_via_nested_pareto_set_lear/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/diversity-driven_offline_multi-objective_optimization_via_nested_pareto_set_lear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diversity-Driven Offline Multi-Objective Optimization via Nested Pareto Set Learning
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/YaolinWen/DOMOO  
 **领域**: 优化 / 黑盒优化  
 **关键词**: 离线优化, 多目标优化, Pareto集学习, 分布外风险, 多样性  
+**网页版**: [https://papernotes.org/ICML2026/optimization/diversity-driven_offline_multi-objective_optimization_via_nested_pareto_set_lear/](https://papernotes.org/ICML2026/optimization/diversity-driven_offline_multi-objective_optimization_via_nested_pareto_set_lear/)  
 
 ## 一句话总结
 针对"只能用固定离线数据集、不能再查询真目标函数"的离线多目标优化（offline MOO），本文提出 DOMOO：用嵌套 Pareto 集学习联合更新偏好与模型、并把分布外（OOD）风险抑制因子塞进偏好梯度，再配一个专为离线设计的 $\text{IGD}_{\text{offline}}$ 指标做多样性筛选，从而同时拿到收敛性和多样性都更好的解集。

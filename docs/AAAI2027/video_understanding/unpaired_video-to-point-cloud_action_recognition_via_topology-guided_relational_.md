@@ -13,6 +13,9 @@ tags:
   - "关系对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/video_understanding/unpaired_video-to-point-cloud_action_recognition_via_topology-guided_relational_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/video_understanding/unpaired_video-to-point-cloud_action_recognition_via_topology-guided_relational_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unpaired Video-to-Point-Cloud Action Recognition via Topology-Guided Relational Alignment
 
 **会议**: AAAI 2027（录用仅作者自报）  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/agenthong/Topo-RA](https://github.com/agenthong/Topo-RA)  
 **领域**: 视频理解  
 **关键词**: 动作识别、点云序列、非配对跨模态迁移、类别原型、关系对齐  
+**网页版**: [https://papernotes.org/AAAI2027/video_understanding/unpaired_video-to-point-cloud_action_recognition_via_topology-guided_relational_/](https://papernotes.org/AAAI2027/video_understanding/unpaired_video-to-point-cloud_action_recognition_via_topology-guided_relational_/)  
 
 ## 一句话总结
 

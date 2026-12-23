@@ -13,13 +13,17 @@ tags:
   - "length generalization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_nlp/characterizing_the_expressivity_of_fixed-precision_transformer_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/characterizing_the_expressivity_of_fixed-precision_transformer_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Characterizing the Expressivity of Fixed-Precision Transformer Language Models
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.23623](https://arxiv.org/abs/2505.23623)  
 **代码**: [GitHub](https://github.com/jiaoda-li/LTL-P-Transformer)  
 **领域**: LLM理论  
-**关键词**: transformer expressivity, formal language theory, linear temporal logic, fixed precision, length generalization
+**关键词**: transformer expressivity, formal language theory, linear temporal logic, fixed precision, length generalization  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/characterizing_the_expressivity_of_fixed-precision_transformer_language_models/](https://papernotes.org/NeurIPS2025/llm_nlp/characterizing_the_expressivity_of_fixed-precision_transformer_language_models/)  
 
 ## 一句话总结
 精确刻画了固定精度、严格未来掩码、软注意力、无位置编码的 Transformer 的表达能力——恰好等价于仅含过去算子的线性时态逻辑 LTL[P]，并将其与偏序确定有限自动机 (PODFA)、$\mathcal{R}$-trivial 幺半群统一起来。

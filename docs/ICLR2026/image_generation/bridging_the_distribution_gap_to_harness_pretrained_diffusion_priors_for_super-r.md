@@ -13,13 +13,17 @@ tags:
   - "时间步估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/bridging_the_distribution_gap_to_harness_pretrained_diffusion_priors_for_super-r/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/bridging_the_distribution_gap_to_harness_pretrained_diffusion_priors_for_super-r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging the Distribution Gap to Harness Pretrained Diffusion Priors for Super-Resolution
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=66Ad0i78lW](https://openreview.net/forum?id=66Ad0i78lW)  
 **代码**: 待确认  
 **领域**: 图像超分辨 / 图像恢复 / 扩散模型  
-**关键词**: 超分辨率, 预训练扩散先验, 分布匹配, 单步扩散, 时间步估计
+**关键词**: 超分辨率, 预训练扩散先验, 分布匹配, 单步扩散, 时间步估计  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/bridging_the_distribution_gap_to_harness_pretrained_diffusion_priors_for_super-r/](https://papernotes.org/ICLR2026/image_generation/bridging_the_distribution_gap_to_harness_pretrained_diffusion_priors_for_super-r/)  
 
 ## 一句话总结
 DM-SR 不动预训练扩散模型一根毫毛，只训练一个图像编码器，把低分辨率图直接"翻译"到扩散模型熟悉的"含噪图像"分布上，再用固定去噪器一步生成超分结果，从而在单步扩散下取得当前最佳的感知质量。

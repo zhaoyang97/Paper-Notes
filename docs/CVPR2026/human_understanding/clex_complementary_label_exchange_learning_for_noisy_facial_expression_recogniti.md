@@ -13,6 +13,9 @@ tags:
   - "鲁棒学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/clex_complementary_label_exchange_learning_for_noisy_facial_expression_recogniti/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/clex_complementary_label_exchange_learning_for_noisy_facial_expression_recogniti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLEX: Complementary Label Exchange Learning for Noisy Facial Expression Recognition
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 人体理解 / 表情识别 / 噪声标签学习  
 **关键词**: 噪声表情识别, 互补标签, 非目标logit交换, 一致性正则, 鲁棒学习  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/clex_complementary_label_exchange_learning_for_noisy_facial_expression_recogniti/](https://papernotes.org/CVPR2026/human_understanding/clex_complementary_label_exchange_learning_for_noisy_facial_expression_recogniti/)  
 
 ## 一句话总结
 CLEX 通过在原图与增广图两个分支之间**随机交换一部分非目标类（non-target）的 logit**，再做尺度不变归一化，并用「互补抑制损失」专门压制随机保留的那些非目标类响应，从而在不需要干净数据、不需要噪声先验的前提下抑制虚假激活，在 RAF-DB / AffectNet / FERPlus 三个野外 FER 数据集的各种噪声率下都刷到 SOTA。

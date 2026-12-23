@@ -13,13 +13,17 @@ tags:
   - "对抗训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/computational_biology/scmrdr_a_scalable_and_flexible_framework_for_unpaired_single-cell_multi-omics_da/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/scmrdr_a_scalable_and_flexible_framework_for_unpaired_single-cell_multi-omics_da/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # scMRDR: A Scalable and Flexible Framework for Unpaired Single-Cell Multi-Omics Data Integration
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.24987](https://arxiv.org/abs/2510.24987)  
 **代码**: [有](https://github.com/sjl-sjtu/scMRDR)  
 **领域**: 生物信息学 / 多组学整合  
-**关键词**: 单细胞多组学, 非配对数据整合, β-VAE, 解耦表征, 对抗训练
+**关键词**: 单细胞多组学, 非配对数据整合, β-VAE, 解耦表征, 对抗训练  
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/scmrdr_a_scalable_and_flexible_framework_for_unpaired_single-cell_multi-omics_da/](https://papernotes.org/NeurIPS2025/computational_biology/scmrdr_a_scalable_and_flexible_framework_for_unpaired_single-cell_multi-omics_da/)  
 
 ## 一句话总结
 提出scMRDR框架，基于β-VAE将单细胞多组学数据的潜在表征解耦为模态共享和模态特异成分，通过等距正则化、对抗训练和掩码重建损失实现非配对多组学数据的可扩展整合。

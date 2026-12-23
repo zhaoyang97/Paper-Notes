@@ -12,13 +12,17 @@ tags:
   - "图结构重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/fedsdr_federated_graph_learning_with_structural_noise_detection_and_reconstructi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/fedsdr_federated_graph_learning_with_structural_noise_detection_and_reconstructi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedSDR: Federated Graph Learning with Structural Noise Detection and Reconstruction
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_FedSDR_Federated_Graph_Learning_with_Structural_Noise_Detection_and_Reconstruction_CVPR_2026_paper.html)  
 **代码**: https://github.com/Subtleazure/FedSDR  
 **领域**: 联邦图学习 / 图神经网络  
-**关键词**: 联邦图学习, 结构噪声, 谱图理论, 鲁棒聚合, 图结构重建
+**关键词**: 联邦图学习, 结构噪声, 谱图理论, 鲁棒聚合, 图结构重建  
+**网页版**: [https://papernotes.org/CVPR2026/others/fedsdr_federated_graph_learning_with_structural_noise_detection_and_reconstructi/](https://papernotes.org/CVPR2026/others/fedsdr_federated_graph_learning_with_structural_noise_detection_and_reconstructi/)  
 
 ## 一句话总结
 针对子图联邦学习里"客户端图结构被随机加边/删边污染"这一被忽视的问题，FedSDR 用一个谱域结构保真度指标 $S_{\text{ide}}$ 把被污染的客户端揪出来、在聚合时降权（SNAA），再借健康全局模型的特征相似度对本地受损图做"剪虚假边 + 补缺失边"的修复（RLSR），在 7 个数据集上显著超过 17 个联邦基线。

@@ -13,6 +13,9 @@ tags:
   - "具身智能体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/modeling_others_minds_as_code/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/modeling_others_minds_as_code/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Modeling Others' Minds as Code
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 作者承诺开源（baseline / 数据集 / 人类评测）  
 **领域**: LLM Agent / 心智理论 / 行为预测  
 **关键词**: Theory of Mind, 程序合成, 序贯蒙特卡洛, 行为建模, 具身智能体  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/modeling_others_minds_as_code/](https://papernotes.org/ICLR2026/llm_agent/modeling_others_minds_as_code/)  
 
 ## 一句话总结
 把"预测他人下一步动作"重新表述为**程序合成问题**——用 LLM 生成一批解释观测轨迹的 Python "行为脚本"，再用序贯蒙特卡洛做贝叶斯推理筛选最可能的程序，从而高效、可解释、可泛化地预测人类与 AI 智能体的行为。

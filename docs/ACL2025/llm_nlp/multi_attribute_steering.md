@@ -13,13 +13,17 @@ tags:
   - "representation alignment"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/multi_attribute_steering/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/multi_attribute_steering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Attribute Steering of Language Models via Targeted Intervention
 
 **会议**: ACL 2025  
 **arXiv**: [2502.12446](https://arxiv.org/abs/2502.12446)  
 **代码**: [https://github.com/duykhuongnguyen/MAT-Steer](https://github.com/duykhuongnguyen/MAT-Steer)  
 **领域**: LLM / NLP  
-**关键词**: inference-time intervention, steering vectors, multi-attribute alignment, gating mechanism, representation alignment
+**关键词**: inference-time intervention, steering vectors, multi-attribute alignment, gating mechanism, representation alignment  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/multi_attribute_steering/](https://papernotes.org/ACL2025/llm_nlp/multi_attribute_steering/)  
 
 ## 一句话总结
 提出 MAT-Steer，通过属性感知的 token 级 gating 机制和正交性约束，实现推理时对 LLM 多属性（如真实性、毒性、偏见）的同时精准干预，在 QA 和生成任务上全面超越现有 ITI 和微调方法。

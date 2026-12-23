@@ -13,13 +13,17 @@ tags:
   - "优化稳定性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/conditioned_initialization_for_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/conditioned_initialization_for_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conditioned Initialization for Attention
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=cKNOCYPo2W](https://openreview.net/forum?id=cKNOCYPo2W)  
 **代码**: 待确认  
 **领域**: 优化 / 初始化 / Transformer  
-**关键词**: 注意力初始化, 条件数, Jacobian, 半正交矩阵, 优化稳定性
+**关键词**: 注意力初始化, 条件数, Jacobian, 半正交矩阵, 优化稳定性  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/conditioned_initialization_for_attention/](https://papernotes.org/ICLR2026/llm_pretraining/conditioned_initialization_for_attention/)  
 
 ## 一句话总结
 这篇论文从理论上把注意力层的优化稳定性归因到其 Jacobian 的条件数，进而提出"条件化初始化"——把 value 矩阵初始化成矩形单位阵、把 query/key 矩阵初始化成半正交阵（两者条件数都为 1），从而在训练起点收紧 Jacobian 条件数的上界，在图像分类、检测分割、语言建模、长序列等多种 Transformer 任务上一致地加速收敛（快 20–30%）并提升泛化。

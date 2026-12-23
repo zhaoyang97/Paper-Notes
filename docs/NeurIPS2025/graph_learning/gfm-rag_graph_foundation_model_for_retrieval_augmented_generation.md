@@ -13,13 +13,17 @@ tags:
   - "图神经网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/graph_learning/gfm-rag_graph_foundation_model_for_retrieval_augmented_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/gfm-rag_graph_foundation_model_for_retrieval_augmented_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GFM-RAG: Graph Foundation Model for Retrieval Augmented Generation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.01113](https://arxiv.org/abs/2502.01113)  
 **代码**: [https://github.com/rmanluo/gfm-rag](https://github.com/rmanluo/gfm-rag)  
 **领域**: 图学习 / RAG / 知识图谱  
-**关键词**: Graph Foundation Model, RAG, Knowledge Graph, Multi-hop Reasoning, GNN
+**关键词**: Graph Foundation Model, RAG, Knowledge Graph, Multi-hop Reasoning, GNN  
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/gfm-rag_graph_foundation_model_for_retrieval_augmented_generation/](https://papernotes.org/NeurIPS2025/graph_learning/gfm-rag_graph_foundation_model_for_retrieval_augmented_generation/)  
 
 ## 一句话总结
 提出首个图基础模型驱动的检索增强生成框架 GFM-RAG，通过 query-dependent GNN 在知识图谱上进行单步多跳推理，仅 8M 参数即可在未见数据集上零样本泛化，在多跳QA检索任务上大幅超越 SOTA。

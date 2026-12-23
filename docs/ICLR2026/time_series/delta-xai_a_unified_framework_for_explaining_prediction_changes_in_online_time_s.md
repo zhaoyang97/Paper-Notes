@@ -12,13 +12,17 @@ tags:
   - "Integrated Gradients"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/delta-xai_a_unified_framework_for_explaining_prediction_changes_in_online_time_s/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/delta-xai_a_unified_framework_for_explaining_prediction_changes_in_online_time_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Delta-XAI: A Unified Framework for Explaining Prediction Changes in Online Time Series Monitoring
 
 **会议**: ICLR 2026  
 **arXiv**: [2511.23036](https://arxiv.org/abs/2511.23036)  
 **代码**: [Anonymous GitHub](https://anonymous.4open.science/r/Delta-XAI)  
 **领域**: 时间序列 / 可解释AI  
-**关键词**: XAI, 时间序列, 在线监控, 特征归因, Integrated Gradients
+**关键词**: XAI, 时间序列, 在线监控, 特征归因, Integrated Gradients  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/delta-xai_a_unified_framework_for_explaining_prediction_changes_in_online_time_s/](https://papernotes.org/ICLR2026/time_series/delta-xai_a_unified_framework_for_explaining_prediction_changes_in_online_time_s/)  
 
 ## 一句话总结
 提出 Delta-XAI 统一框架，通过包装函数将14种现有XAI方法适配到在线时间序列预测变化解释场景，并提出 SWING（Shifted Window Integrated Gradients）方法，利用过去观测值构建积分路径以捕获时序依赖关系，在多种评估指标上持续优于现有方法。

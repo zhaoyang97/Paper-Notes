@@ -13,6 +13,9 @@ tags:
   - "多轮轨迹安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/agent_mechsuits_mechanistic_subspace_safety_steering_for_multi-turn_cli_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/agent_mechsuits_mechanistic_subspace_safety_steering_for_multi-turn_cli_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agent MechSuits: Mechanistic Subspace Safety Steering for Multi-Turn CLI Agents
 
 **会议**: NeurIPS 2026  
@@ -21,7 +24,8 @@ tags:
 **论文**: [https://arxiv.org/abs/2606.22673](https://arxiv.org/abs/2606.22673)  
 **代码**: [https://eddyluo.com/Agent-MechSuits/](https://eddyluo.com/Agent-MechSuits/)  
 **领域**: 安全  
-**关键词**: CLI智能体安全, 机制可解释性, 线性探针, 隐空间激活干预, 多轮轨迹安全
+**关键词**: CLI智能体安全, 机制可解释性, 线性探针, 隐空间激活干预, 多轮轨迹安全  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/agent_mechsuits_mechanistic_subspace_safety_steering_for_multi-turn_cli_agents/](https://papernotes.org/NeurIPS2026/llm_safety/agent_mechsuits_mechanistic_subspace_safety_steering_for_multi-turn_cli_agents/)  
 
 ## 一句话总结
 针对多轮命令行智能体在连续环境交互中风险动态累积的痛点，本文提出了白盒安全防御框架 Agent MechSuits，通过单层残差流的步级线性探针精准识别有害执行状态，并仅在自适应筛选的 10 维安全子空间中实施表征转向，在保持 93.4% 正常任务可用性的同时将平均攻击成功率降低 72.63%。

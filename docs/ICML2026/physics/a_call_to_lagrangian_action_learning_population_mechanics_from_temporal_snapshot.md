@@ -13,13 +13,17 @@ tags:
   - "神经势能"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/physics/a_call_to_lagrangian_action_learning_population_mechanics_from_temporal_snapshot/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/physics/a_call_to_lagrangian_action_learning_population_mechanics_from_temporal_snapshot/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Call to Lagrangian Action: Learning Population Mechanics from Temporal Snapshots
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.08550](https://arxiv.org/abs/2605.08550)  
 **代码**: https://github.com/guanton/WLM  
 **领域**: 扩散模型 / 动力学学习  
-**关键词**: 人口动力学, Wasserstein 力学, 最小作用原理, 二阶动力学, 神经势能
+**关键词**: 人口动力学, Wasserstein 力学, 最小作用原理, 二阶动力学, 神经势能  
+**网页版**: [https://papernotes.org/ICML2026/physics/a_call_to_lagrangian_action_learning_population_mechanics_from_temporal_snapshot/](https://papernotes.org/ICML2026/physics/a_call_to_lagrangian_action_learning_population_mechanics_from_temporal_snapshot/)  
 
 ## 一句话总结
 本文从最小作用原理出发，提出 Wasserstein 拉格朗日力学（WLM）框架，学习二阶人口动力学而非传统梯度流的一阶动力学，从而能够捕捉周期性、旋转等更丰富的群体现象，并可在不需要参考过程的情况下完成插值与未来预报。

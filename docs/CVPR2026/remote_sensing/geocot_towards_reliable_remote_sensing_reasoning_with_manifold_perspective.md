@@ -13,13 +13,17 @@ tags:
   - "低秩子空间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/geocot_towards_reliable_remote_sensing_reasoning_with_manifold_perspective/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/geocot_towards_reliable_remote_sensing_reasoning_with_manifold_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoCoT: Towards Reliable Remote Sensing Reasoning with Manifold Perspective
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_GeoCoT_Towards_Reliable_Remote_Sensing_Reasoning_with_Manifold_Perspective_CVPR_2026_paper.html)  
 **代码**: 无（论文未公开）  
 **领域**: 遥感多模态 / MoE / 思维链推理  
-**关键词**: 遥感MLLM, 流形MoE, 思维链, 强化学习, 低秩子空间
+**关键词**: 遥感MLLM, 流形MoE, 思维链, 强化学习, 低秩子空间  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/geocot_towards_reliable_remote_sensing_reasoning_with_manifold_perspective/](https://papernotes.org/CVPR2026/remote_sensing/geocot_towards_reliable_remote_sensing_reasoning_with_manifold_perspective/)  
 
 ## 一句话总结
 GeoCoT 把遥感图像的"低维流形"先验显式建进 MoE：先用谱聚类+低秩压缩把冗余的视觉 token 投到低秩子空间，再用流形结构引导稀疏专家分工，配上"CPT→冷启动→RSV-GRPO 强化"的多阶段训练和自建的 RS-CoT-20k 数据集，让一个 12B 的遥感大模型在 5 类遥感任务上平均比 SOTA 高 5.27%。

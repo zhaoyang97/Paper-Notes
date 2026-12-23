@@ -13,13 +13,17 @@ tags:
   - "能量函数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/delta_rectified_flow_sampling_for_text-to-image_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/delta_rectified_flow_sampling_for_text-to-image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Delta Rectified Flow Sampling for Text-to-Image Editing
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Beaudouin_Delta_Rectified_Flow_Sampling_for_Text-to-Image_Editing_CVPR_2026_paper.html)  
 **代码**: https://github.com/Harvard-AI-and-Robotics-Lab/DeltaRectifiedFlowSampling  
 **领域**: 图像生成 / 文本到图像编辑 / 整流流  
-**关键词**: 整流流、蒸馏采样、文本编辑、免反演、能量函数
+**关键词**: 整流流、蒸馏采样、文本编辑、免反演、能量函数  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/delta_rectified_flow_sampling_for_text-to-image_editing/](https://papernotes.org/CVPR2026/image_generation/delta_rectified_flow_sampling_for_text-to-image_editing/)  
 
 ## 一句话总结
 DRFS 把 DDS「相减抵消共同信息」的思路搬进整流流（Rectified Flow）的速度场蒸馏采样，再加一个随时间衰减的偏移项把目标隐变量拉回正确轨迹，在不改架构、免反演、免训练的前提下解决了 RFDS 编辑时的过度平滑问题，并在 PIE 基准上取得最优的编辑保真度与可控性。

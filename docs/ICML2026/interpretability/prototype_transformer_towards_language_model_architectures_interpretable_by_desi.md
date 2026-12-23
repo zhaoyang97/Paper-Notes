@@ -13,13 +13,17 @@ tags:
   - "行为编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/prototype_transformer_towards_language_model_architectures_interpretable_by_desi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/prototype_transformer_towards_language_model_architectures_interpretable_by_desi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prototype Transformer: Towards Language Model Architectures Interpretable by Design
 
 **会议**: ICML 2026  
 **arXiv**: [2602.11852](https://arxiv.org/abs/2602.11852)  
 **代码**: https://github.com/YDYordanov/prototype_transformer  
 **领域**: 可解释性 / 语言模型架构  
-**关键词**: 原型网络, 自回归LM, 线性注意力替代, 概念解耦, 行为编辑
+**关键词**: 原型网络, 自回归LM, 线性注意力替代, 概念解耦, 行为编辑  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/prototype_transformer_towards_language_model_architectures_interpretable_by_desi/](https://papernotes.org/ICML2026/interpretability/prototype_transformer_towards_language_model_architectures_interpretable_by_desi/)  
 
 ## 一句话总结
 ProtoT 把 Transformer 里 $O(N^2)$ 的自注意力替换成 $R$ 个可学习"原型向量"驱动的线性通信通道（write/read gate + 带时间折扣的 prefix mean），让每个原型在训练中自动绑定一个可命名的概念（如"woman""COVID""New Zealand"），从而支持对模型行为做"手术式"的概念级编辑，且文本生成 Elo 超过同规模 LLaMA。

@@ -13,6 +13,9 @@ tags:
   - "岭回归"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/naming_to_learn_class_incremental_learning_for_vision-language_model_with_unlabe/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/naming_to_learn_class_incremental_learning_for_vision-language_model_with_unlabe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Naming to Learn: Class Incremental Learning for Vision-Language Model with Unlabeled Data
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/zhoujiahuan1991/ICLR2026-N2L](https://github.com/zhoujiahuan1991/ICLR2026-N2L)  
 **领域**: 视觉-语言模型 / 类增量学习 / 无标注学习  
 **关键词**: Class Incremental Learning, CLIP, 伪标签精炼, 解析式持续学习, 岭回归  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/naming_to_learn_class_incremental_learning_for_vision-language_model_with_unlabe/](https://papernotes.org/ICLR2026/multimodal_vlm/naming_to_learn_class_incremental_learning_for_vision-language_model_with_unlabe/)  
 
 ## 一句话总结
 N2L 把"类增量学习"放到一个更现实的设定下——每个新任务只给类名和无标注图像，先用 CLIP 零样本打伪标签，再用降维精炼伪标签 + 双层样本加权 + 可递归求解的岭回归，让无标注增量训练逼近联合训练效果、同时抗噪抗遗忘。

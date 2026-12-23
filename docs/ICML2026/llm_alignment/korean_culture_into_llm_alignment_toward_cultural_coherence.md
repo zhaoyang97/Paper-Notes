@@ -13,13 +13,17 @@ tags:
   - "韩国社会法律语境"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_alignment/korean_culture_into_llm_alignment_toward_cultural_coherence/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/korean_culture_into_llm_alignment_toward_cultural_coherence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Korean Culture into LLM Alignment: Toward Cultural Coherence
 
 **会议**: ICML2026  
 **arXiv**: [2606.06797](https://arxiv.org/abs/2606.06797)  
 **代码**: 待确认  
 **领域**: 对齐RLHF / 文化对齐 / 韩语 NLP  
-**关键词**: 文化连贯性, DPO, 红队挖掘, 安全策略, 韩国社会法律语境
+**关键词**: 文化连贯性, DPO, 红队挖掘, 安全策略, 韩国社会法律语境  
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/korean_culture_into_llm_alignment_toward_cultural_coherence/](https://papernotes.org/ICML2026/llm_alignment/korean_culture_into_llm_alignment_toward_cultural_coherence/)  
 
 ## 一句话总结
 现有文化安全工作几乎都在做"减法"（该压制哪些输出），这篇论文给出一个"加法"的对应物——为韩国语境**正面定义**什么才算"文化上连贯的回复"，并据此搭一条对齐数据流水线（韩国伤害 taxonomy 种子 → 攻击挖掘 → 文化政策约束下的多模型安全回复 → 三裁判过滤成 DPO 三元组），DPO 微调让六个开源 LLM 的韩国文化安全率普遍上升、却几乎不损伤通用能力。

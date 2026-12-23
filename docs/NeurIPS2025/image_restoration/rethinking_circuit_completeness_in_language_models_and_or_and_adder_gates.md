@@ -13,6 +13,9 @@ tags:
   - "忠实度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_restoration/rethinking_circuit_completeness_in_language_models_and_or_and_adder_gates/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_restoration/rethinking_circuit_completeness_in_language_models_and_or_and_adder_gates/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Circuit Completeness in Language Models: AND, OR, and ADDER Gates
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: LLM可解释性 (注：原分类image_restoration有误)  
 **关键词**: 电路发现, 机械可解释性, 逻辑门, 完整性, 忠实度  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_restoration/rethinking_circuit_completeness_in_language_models_and_or_and_adder_gates/](https://papernotes.org/NeurIPS2025/image_restoration/rethinking_circuit_completeness_in_language_models_and_or_and_adder_gates/)  
 
 ## 一句话总结
 系统引入AND、OR、ADDER三种逻辑门来分解语言模型电路，揭示电路不完整性主要源于OR门的遗漏，提出结合noising和denoising干预的框架来完整恢复三种逻辑门，同时保证忠实度和完整性。

@@ -13,6 +13,9 @@ tags:
   - "大图超分"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_restoration/accelerating_image_super-resolution_networks_with_pixel-level_classification/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/accelerating_image_super-resolution_networks_with_pixel-level_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerating Image Super-Resolution Networks with Pixel-Level Classification
 
 **会议**: ECCV 2024  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/3587jjh/PCSR](https://github.com/3587jjh/PCSR)  
 **领域**: 图像恢复 / 超分辨率 / 高效推理  
 **关键词**: 超分辨率加速, 像素级分类, 自适应计算分配, LIIF上采样, 大图超分  
+**网页版**: [https://papernotes.org/ECCV2024/image_restoration/accelerating_image_super-resolution_networks_with_pixel-level_classification/](https://papernotes.org/ECCV2024/image_restoration/accelerating_image_super-resolution_networks_with_pixel-level_classification/)  
 
 ## 一句话总结
 提出PCSR——首个像素级计算资源分配的超分方法，用轻量MLP分类器逐像素判断恢复难度并分配到不同容量的上采样器，在PSNR几乎不掉的情况下将FLOPs压低至原始模型的18%~57%，大幅优于现有patch级方法ClassSR和ARM。

@@ -13,13 +13,17 @@ tags:
   - "语义接触"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/interactvlm_3d_interaction_reasoning_from_2d_foundational_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/interactvlm_3d_interaction_reasoning_from_2d_foundational_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InteractVLM: 3D Interaction Reasoning from 2D Foundational Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.05303](https://arxiv.org/abs/2504.05303)  
 **代码**: [https://interactvlm.is.tue.mpg.de](https://interactvlm.is.tue.mpg.de)  
 **领域**: 人体理解  
-**关键词**: 人物交互重建, 3D接触估计, 视觉语言模型, 多视图定位, 语义接触
+**关键词**: 人物交互重建, 3D接触估计, 视觉语言模型, 多视图定位, 语义接触  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/interactvlm_3d_interaction_reasoning_from_2d_foundational_models/](https://papernotes.org/CVPR2025/human_understanding/interactvlm_3d_interaction_reasoning_from_2d_foundational_models/)  
 
 ## 一句话总结
 InteractVLM 利用大规模视觉语言模型(VLM)的广泛视觉知识，通过"渲染-定位-提升"(Render-Localize-Lift)框架将2D基础模型的推理能力迁移到3D空间，实现了从单张野外图像估计人体和物体3D接触点，并用于人物交互联合重建，在接触估计任务上F1分数提升20.6%。

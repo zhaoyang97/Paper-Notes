@@ -13,13 +13,17 @@ tags:
   - "contextual bandits"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/greedy_algorithm_for_structured_bandits_a_sharp_characterization_of_asymptotic_s/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/greedy_algorithm_for_structured_bandits_a_sharp_characterization_of_asymptotic_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Greedy Algorithm for Structured Bandits: A Sharp Characterization of Asymptotic Success / Failure
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.04010](https://arxiv.org/abs/2503.04010)  
 **代码**: 无  
 **领域**: 强化学习  
-**关键词**: structured bandits, greedy algorithm, regret, self-identifiability, contextual bandits
+**关键词**: structured bandits, greedy algorithm, regret, self-identifiability, contextual bandits  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/greedy_algorithm_for_structured_bandits_a_sharp_characterization_of_asymptotic_s/](https://papernotes.org/NeurIPS2025/reinforcement_learning/greedy_algorithm_for_structured_bandits_a_sharp_characterization_of_asymptotic_s/)  
 
 ## 一句话总结
 本文对结构化 bandit 问题中的贪心算法（Greedy）进行了完整的理论刻画，提出 self-identifiability 作为贪心算法能否获得 sublinear regret 的充要条件，并将结论推广到上下文 bandit 及一般交互决策框架 DMSO。

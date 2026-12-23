@@ -13,6 +13,9 @@ tags:
   - "洪水损害函数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/evolutionary_learning_in_spatial_agent-based_models_for_physical_climate_risk_as/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/evolutionary_learning_in_spatial_agent-based_models_for_physical_climate_risk_as/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evolutionary Learning in Spatial Agent-Based Models for Physical Climate Risk Assessment
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/yaramohajerani/spatial-climate-ABM)（开源）  
 **领域**: 其他  
 **关键词**: 地理空间ABM, 进化学习, 气候物理风险, 供应链系统性风险, RCP8.5, 洪水损害函数  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/evolutionary_learning_in_spatial_agent-based_models_for_physical_climate_risk_as/](https://papernotes.org/NeurIPS2025/others/evolutionary_learning_in_spatial_agent-based_models_for_physical_climate_risk_as/)  
 
 ## 一句话总结
 提出一种整合地理空间气候灾害数据与进化学习机制的Agent-Based Model（ABM），在包含商品-制造-零售三级供应链的简化经济网络上，通过RCP8.5洪水投影模拟2025-2100年的经济响应，证明了进化自适应机制使企业在气候压力下维持显著更高的生产、资本、流动性和就业水平，同时揭示了传统资产级评估无法捕捉的供应链系统性风险。

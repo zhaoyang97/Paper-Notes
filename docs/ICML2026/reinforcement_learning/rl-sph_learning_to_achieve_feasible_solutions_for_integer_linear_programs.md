@@ -12,13 +12,17 @@ tags:
   - "可行性奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/rl-sph_learning_to_achieve_feasible_solutions_for_integer_linear_programs/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/rl-sph_learning_to_achieve_feasible_solutions_for_integer_linear_programs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RL-SPH: Learning to Achieve Feasible Solutions for Integer Linear Programs
 
 **会议**: ICML 2026  
 **arXiv**: [2411.19517](https://arxiv.org/abs/2411.19517)  
 **代码**: 论文未直接给出仓库地址  
 **领域**: 强化学习 / 组合优化  
-**关键词**: 整数线性规划, Start Primal Heuristic, 强化学习, Graph Transformer, 可行性奖励
+**关键词**: 整数线性规划, Start Primal Heuristic, 强化学习, Graph Transformer, 可行性奖励  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/rl-sph_learning_to_achieve_feasible_solutions_for_integer_linear_programs/](https://papernotes.org/ICML2026/reinforcement_learning/rl-sph_learning_to_achieve_feasible_solutions_for_integer_linear_programs/)  
 
 ## 一句话总结
 本文提出 RL-SPH —— 一种不依赖外部 ILP 求解器、能独立产出 100% 可行解的端到端强化学习启发式算法，用「可行性奖励 + 双阶段策略 + 可行性感知邻域搜索」让 Graph Transformer Agent 在包含非二元整数变量的 ILP 上把 primal gap 平均降低 28.6 倍。

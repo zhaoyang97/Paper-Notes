@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/object_detection/object_detection_using_event_camera_a_moe_heat_conduction_based_detector_and_a_n/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/object_detection_using_event_camera_a_moe_heat_conduction_based_detector_and_a_n/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Object Detection using Event Camera: A MoE Heat Conduction based Detector and A New Benchmark Dataset
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.06647](https://arxiv.org/abs/2412.06647)  
 **代码**: [https://github.com/Event-AHU/OpenEvDET](https://github.com/Event-AHU/OpenEvDET)  
 **领域**: 目标检测 / 事件相机 / 视觉骨干  
-**关键词**: 事件相机、热传导、MoE、DETR、benchmark
+**关键词**: 事件相机、热传导、MoE、DETR、benchmark  
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/object_detection_using_event_camera_a_moe_heat_conduction_based_detector_and_a_n/](https://papernotes.org/CVPR2025/object_detection/object_detection_using_event_camera_a_moe_heat_conduction_based_detector_and_a_n/)  
 
 ## 一句话总结
 本文提出 MvHeat-DET，把视觉特征建模为二维热扩散过程，用 MoE 在 DFT/DCT/Haar 三种频域变换之间动态路由，再加上 IoU-aware query selection，做事件流目标检测；同时发布了高清事件相机检测数据集 EvDET200K (10,054 段视频 / 200K bbox / 10 类)。

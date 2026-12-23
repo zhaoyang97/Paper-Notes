@@ -14,6 +14,9 @@ tags:
   - "局部扩散解码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/hierarchical_semantic-acoustic_modeling_via_semi-discrete_residual_representatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/hierarchical_semantic-acoustic_modeling_via_semi-discrete_residual_representatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Semantic-Acoustic Modeling via Semi-Discrete Residual Representations for Expressive End-to-End Speech Synthesis
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://voxcpm.github.io/VoxCPM-demopage/](https://voxcpm.github.io/VoxCPM-demopage/)（VoxCPM，含 demo）  
 **领域**: 语音合成 / TTS / 音频生成  
 **关键词**: zero-shot TTS, 端到端语音合成, FSQ 半离散瓶颈, 残差声学建模, 层级语义-声学建模, 局部扩散解码  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/hierarchical_semantic-acoustic_modeling_via_semi-discrete_residual_representatio/](https://papernotes.org/ICLR2026/audio_speech/hierarchical_semantic-acoustic_modeling_via_semi-discrete_residual_representatio/)  
 
 ## 一句话总结
 VoxCPM 用一个**可微的 FSQ 半离散瓶颈**把"语义-韵律规划"和"细粒度声学渲染"在单一端到端模型内自然解耦——TSLM 出稳定语义骨架、RALM 补声学残差、LocDiT 局部扩散出高保真语音 latent，0.5B 模型在 100 万小时数据上训练即拿下开源 zero-shot TTS 的 SOTA，且**完全不依赖外部离散语音 tokenizer**。

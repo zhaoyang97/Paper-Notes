@@ -13,13 +13,17 @@ tags:
   - "零样本泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/uniser_a_foundation_model_for_unified_soft_effects_removal/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/uniser_a_foundation_model_for_unified_soft_effects_removal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniSER: A Foundation Model for Unified Soft Effects Removal
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_UniSER_A_Foundation_Model_for_Unified_Soft_Effects_Removal_CVPR_2026_paper.html)  
 **代码**: https://github.com/Evergreen0929/UniSER-Datasets （仅数据集）  
 **领域**: 图像恢复  
-**关键词**: 软效果去除, 扩散 Transformer, 数据驱动基础模型, 强度可控, 零样本泛化
+**关键词**: 软效果去除, 扩散 Transformer, 数据驱动基础模型, 强度可控, 零样本泛化  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/uniser_a_foundation_model_for_unified_soft_effects_removal/](https://papernotes.org/CVPR2026/image_restoration/uniser_a_foundation_model_for_unified_soft_effects_removal/)  
 
 ## 一句话总结
 UniSER 把镜头炫光、雾霾、阴影、反光这四类「半透明遮挡」统一成一个 Soft Effects Removal（SER）任务，用 380 万对像素对齐数据微调一个 Diffusion Transformer，在保留场景身份的前提下实现可控（掩码 + 强度）、可泛化（零样本去未知退化）的高保真去效果，单模型同时超越专家模型和 Nano Banana 这类通用大模型。

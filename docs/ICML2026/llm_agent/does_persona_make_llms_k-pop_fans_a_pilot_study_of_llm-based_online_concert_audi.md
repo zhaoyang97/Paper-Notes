@@ -13,13 +13,17 @@ tags:
   - "集体体验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/does_persona_make_llms_k-pop_fans_a_pilot_study_of_llm-based_online_concert_audi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/does_persona_make_llms_k-pop_fans_a_pilot_study_of_llm-based_online_concert_audi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Does Persona Make LLMs K-pop Fans? A Pilot Study of LLM-Based Online Concert Audience Agents
 
 **会议**: ICML2026  
 **arXiv**: [2606.07837](https://arxiv.org/abs/2606.07837)  
 **代码**: 待确认  
 **领域**: LLM Agent  
-**关键词**: LLM 智能体, 在线演唱会, 观众模拟, 人格条件化, 集体体验
+**关键词**: LLM 智能体, 在线演唱会, 观众模拟, 人格条件化, 集体体验  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/does_persona_make_llms_k-pop_fans_a_pilot_study_of_llm-based_online_concert_audi/](https://papernotes.org/ICML2026/llm_agent/does_persona_make_llms_k-pop_fans_a_pilot_study_of_llm-based_online_concert_audi/)  
 
 ## 一句话总结
 作者搭了一套十个 LLM 智能体实时刷弹幕的"虚拟观众"系统，给录播的 K-pop 演出配上真人感的粉丝聊天，并通过一次 N=11 的被试内试点实验发现：给每个智能体加上独立人格能显著提升模型输出层面的多样性和"自然度"，但**并不能**转化为更强的社交连接感、参与度或情感共鸣——因为 K-pop 弹幕本质上是"集体独白"而非人际对话。

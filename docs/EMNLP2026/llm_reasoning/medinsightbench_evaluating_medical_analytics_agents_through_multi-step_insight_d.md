@@ -13,12 +13,16 @@ tags:
   - "知识路由"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/medinsightbench_evaluating_medical_analytics_agents_through_multi-step_insight_d/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/medinsightbench_evaluating_medical_analytics_agents_through_multi-step_insight_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Knowledge Routing for Complex Reasoning in LLMs
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1272/)  
 **领域**: LLM推理  
 **关键词**: 多模态医疗洞察, 智能体协同推理, 根因溯源, 自适应追问, 知识路由  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/medinsightbench_evaluating_medical_analytics_agents_through_multi-step_insight_d/](https://papernotes.org/EMNLP2026/llm_reasoning/medinsightbench_evaluating_medical_analytics_agents_through_multi-step_insight_d/)  
 
 ## 一句话总结
 针对大语言与多模态模型在复杂病理多模态长程推理中陷入浅层事实匹配与证据悬空的问题，本文构建了包含 332 个案例与 3,933 条洞察的基准 MedInsightBench，并提出集视觉根因溯源、证据扎根分析与自适应追问重组于一体的 MedInsightAgent 框架，使 Qwen3-VL-32B 骨干的 G-Eval F1 提升至 0.5242、Novelty 达 0.4995。

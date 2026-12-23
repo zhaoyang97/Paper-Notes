@@ -14,6 +14,9 @@ tags:
   - "近端算子"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/finding_structure_in_continual_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/finding_structure_in_continual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Finding Structure in Continual Learning
 
 **会议**: NeurIPS 2025  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM安全  
 **关键词**: 持续学习, 灾难性遗忘, Douglas-Rachford Splitting, Rényi散度, 贝叶斯推断, 近端算子  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/finding_structure_in_continual_learning/](https://papernotes.org/NeurIPS2025/llm_safety/finding_structure_in_continual_learning/)  
 
 ## 一句话总结
 提出基于Douglas-Rachford Splitting (DRS)的持续学习优化框架，将稳定性与可塑性解耦为两个独立的近端子问题，并结合Rényi散度替代KL散度实现更鲁棒的先验对齐，从而在无需回放缓冲区或额外模块的条件下有效缓解灾难性遗忘。

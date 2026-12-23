@@ -13,12 +13,16 @@ tags:
   - "时序优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/expertise_can_be_helpful_for_reinforcement_learning-based_macro_placement/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/expertise_can_be_helpful_for_reinforcement_learning-based_macro_placement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Expertise Can Be Helpful for Reinforcement Learning-based Macro Placement
 
 **会议**: ICLR 2026  
 **代码**: [lamda-bbo/EXPlace](https://github.com/lamda-bbo/EXPlace)  
 **领域**: 强化学习 / AI for EDA / 芯片宏单元布局  
 **关键词**: 宏单元布局, 强化学习, EDA 专家知识, 数据流, 偏好优化, 时序优化  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/expertise_can_be_helpful_for_reinforcement_learning-based_macro_placement/](https://papernotes.org/ICLR2026/reinforcement_learning/expertise_can_be_helpful_for_reinforcement_learning-based_macro_placement/)  
 
 ## 一句话总结
 EXPlace 把芯片布局工程师多年沉淀的四类专家知识（数据流、宏单元分组、外围偏置、I/O 隔离）显式编码成 RL 的稠密奖励与状态掩码，再用 DPO 模仿专家"基于后端 PPA 反馈迭代精修"的工作流做时序微调，让 RL 布局首次在 TNS/WNS 等真实 sign-off 指标上大幅领先解析式、黑盒和 RL 同行。

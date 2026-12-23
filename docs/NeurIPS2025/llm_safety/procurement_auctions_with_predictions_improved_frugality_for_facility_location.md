@@ -13,13 +13,17 @@ tags:
   - "VCG拍卖"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/procurement_auctions_with_predictions_improved_frugality_for_facility_location/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/procurement_auctions_with_predictions_improved_frugality_for_facility_location/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Procurement Auctions with Predictions: Improved Frugality for Facility Location
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.09367](https://arxiv.org/abs/2512.09367)  
 **代码**: 无  
 **领域**: LLM安全  
-**关键词**: 采购拍卖, 设施选址, 节俭性, 学习增强机制, VCG拍卖
+**关键词**: 采购拍卖, 设施选址, 节俭性, 学习增强机制, VCG拍卖  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/procurement_auctions_with_predictions_improved_frugality_for_facility_location/](https://papernotes.org/NeurIPS2025/llm_safety/procurement_auctions_with_predictions_improved_frugality_for_facility_location/)  
 
 ## 一句话总结
 

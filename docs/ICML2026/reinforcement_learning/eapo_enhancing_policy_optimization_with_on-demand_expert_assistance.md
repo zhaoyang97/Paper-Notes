@@ -13,13 +13,17 @@ tags:
   - "可验证奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/eapo_enhancing_policy_optimization_with_on-demand_expert_assistance/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/eapo_enhancing_policy_optimization_with_on-demand_expert_assistance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EAPO: Enhancing Policy Optimization with On-Demand Expert Assistance
 
 **会议**: ICML 2026  
 **arXiv**: [2509.23730](https://arxiv.org/abs/2509.23730)  
 **代码**: 无  
 **领域**: 强化学习 / LLM推理  
-**关键词**: 专家辅助RL、按需咨询、稀疏奖励、知识内化、可验证奖励
+**关键词**: 专家辅助RL、按需咨询、稀疏奖励、知识内化、可验证奖励  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/eapo_enhancing_policy_optimization_with_on-demand_expert_assistance/](https://papernotes.org/ICML2026/reinforcement_learning/eapo_enhancing_policy_optimization_with_on-demand_expert_assistance/)  
 
 ## 一句话总结
 EAPO 把"咨询外部专家"作为一个可学习的离散动作嵌入策略空间，让 LLM 在 RL 训练阶段按需调用更强模型获取中间提示，并通过逐步衰减的接受率把专家知识内化到自身策略中，在评测时完全独立推理仍能在 AIME / AIMO 等数学推理基准上稳定超越纯自探索 RL。

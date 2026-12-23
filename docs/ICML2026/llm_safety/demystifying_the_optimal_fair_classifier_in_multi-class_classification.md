@@ -13,13 +13,17 @@ tags:
   - "Post-processing"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/demystifying_the_optimal_fair_classifier_in_multi-class_classification/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/demystifying_the_optimal_fair_classifier_in_multi-class_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Demystifying the Optimal Fair Classifier in Multi-Class Classification
 
 **会议**: ICML 2026  
 **arXiv**: [2606.00656](https://arxiv.org/abs/2606.00656)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 公平分类, 多分类, Pareto前沿, In-processing, Post-processing
+**关键词**: 公平分类, 多分类, Pareto前沿, In-processing, Post-processing  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/demystifying_the_optimal_fair_classifier_in_multi-class_classification/](https://papernotes.org/ICML2026/llm_safety/demystifying_the_optimal_fair_classifier_in_multi-class_classification/)  
 
 ## 一句话总结
 本文给出多分类公平分类问题中 Bayes 最优分类器的解析可处理形式（带熵正则的闭式解），并据此推出一对统一的算法 OptFair：训练阶段用 reduction 转化为代价敏感交叉熵的 saddle-point 优化，部署阶段用 plug-in 估计求解凸近端梯度问题，两者在理论上都收敛到 accuracy-fairness Pareto 前沿。

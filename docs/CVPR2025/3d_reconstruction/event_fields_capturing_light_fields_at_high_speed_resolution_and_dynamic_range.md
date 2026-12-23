@@ -13,13 +13,17 @@ tags:
   - "时间复用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/event_fields_capturing_light_fields_at_high_speed_resolution_and_dynamic_range/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/event_fields_capturing_light_fields_at_high_speed_resolution_and_dynamic_range/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Event Fields: Capturing Light Fields at High Speed, Resolution, and Dynamic Range
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.06191](https://arxiv.org/abs/2412.06191)  
 **代码**: 有（开源模拟器、数据和处理代码）  
 **领域**: 重建与渲染  
-**关键词**: 事件相机, 光场, 高速成像, 空间复用, 时间复用
+**关键词**: 事件相机, 光场, 高速成像, 空间复用, 时间复用  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/event_fields_capturing_light_fields_at_high_speed_resolution_and_dynamic_range/](https://papernotes.org/CVPR2025/3d_reconstruction/event_fields_capturing_light_fields_at_high_speed_resolution_and_dynamic_range/)  
 
 ## 一句话总结
 本文提出 Event Fields——一种利用事件相机捕获高速、高分辨率、高动态范围光场的新范式，设计了万花筒（空间复用，捕获时间导数）和振镜（时间复用，捕获角度导数）两种互补光学方案，实现了 250fps 百万像素动态场景重聚焦和 100Hz 实时深度估计等前所未有的能力。

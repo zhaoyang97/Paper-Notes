@@ -13,13 +13,17 @@ tags:
   - "asymmetric scheme"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_restoration/asymmetric_mask_scheme_for_self-supervised_real_image_denoising/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/asymmetric_mask_scheme_for_self-supervised_real_image_denoising/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Asymmetric Mask Scheme for Self-supervised Real Image Denoising
 
 **会议**: ECCV2024  
 **arXiv**: [2407.06514](https://arxiv.org/abs/2407.06514)  
 **代码**: [lll143653/amsnet](https://github.com/lll143653/amsnet)  
 **领域**: 图像复原  
-**关键词**: self-supervised denoising, blind spot network, mask strategy, real image denoising, asymmetric scheme
+**关键词**: self-supervised denoising, blind spot network, mask strategy, real image denoising, asymmetric scheme  
+**网页版**: [https://papernotes.org/ECCV2024/image_restoration/asymmetric_mask_scheme_for_self-supervised_real_image_denoising/](https://papernotes.org/ECCV2024/image_restoration/asymmetric_mask_scheme_for_self-supervised_real_image_denoising/)  
 
 ## 一句话总结
 

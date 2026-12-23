@@ -13,13 +13,17 @@ tags:
   - "MAE 编码器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/rmae-progress_advancing_semantic_segmentation_in_unstructured_environments/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/rmae-progress_advancing_semantic_segmentation_in_unstructured_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RMAE-ProGRess: Advancing Semantic Segmentation in Unstructured Environments
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bhurtel_RMAE-ProGRess_Advancing_Semantic_Segmentation_in_Unstructured_Environments_CVPR_2026_paper.html)  
 **代码**: https://gitlab.com/coeaiml/rmae-progress  
 **领域**: 语义分割  
-**关键词**: 非结构化环境, 越野分割, 轻量级解码器, 多尺度融合, MAE 编码器
+**关键词**: 非结构化环境, 越野分割, 轻量级解码器, 多尺度融合, MAE 编码器  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/rmae-progress_advancing_semantic_segmentation_in_unstructured_environments/](https://papernotes.org/CVPR2026/segmentation/rmae-progress_advancing_semantic_segmentation_in_unstructured_environments/)  
 
 ## 一句话总结
 针对越野/非结构化场景的语义分割，本文用一个砍掉一半层数的 ViT-MAE 编码器（RMAE）抽取非相邻多层特征，再配一个由渐进式跳跃融合（PLF）、轻量通道注意力（LCAR）、瓶颈特征融合（BFF）三块组成的轻量解码器 ProGRess，在 RELLIS-3D / RELLIS-3DC / RUGD 三个越野数据集上以更小的参数量刷到 57.41% / 78.95% / 45.63% mIoU 的 SOTA。

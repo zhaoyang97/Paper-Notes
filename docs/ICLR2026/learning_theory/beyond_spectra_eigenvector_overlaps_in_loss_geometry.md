@@ -17,6 +17,9 @@ tags:
   - "随机矩阵"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/beyond_spectra_eigenvector_overlaps_in_loss_geometry/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/beyond_spectra_eigenvector_overlaps_in_loss_geometry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Spectra: Eigenvector Overlaps in Loss Geometry
 
 **会议**: ICLR 2026  
@@ -24,6 +27,7 @@ tags:
 **代码**: 待确认  
 **领域**: learning theory / 损失几何 / 随机矩阵理论  
 **关键词**: 特征向量重叠, 双损失几何, Hessian, 泛化, 协变量偏移, 多重下降, 随机矩阵  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/beyond_spectra_eigenvector_overlaps_in_loss_geometry/](https://papernotes.org/ICLR2026/learning_theory/beyond_spectra_eigenvector_overlaps_in_loss_geometry/)  
 
 ## 一句话总结
 机器学习的局部损失几何本质是"双算子"问题：训练损失和测试损失各有一个 Hessian，单看各自的谱（特征值）不够，真正决定泛化的是两个 Hessian 特征空间之间的**对齐程度（eigenvector overlap）**——本文为此建立了一条普适的涨落定律、一条噪声传递定律，并给出可扩展到 ResNet 的重叠估计算法。

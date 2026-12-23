@@ -13,13 +13,17 @@ tags:
   - "鲁棒性基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/robust_test-time_video-text_retrieval_benchmarking_and_adapting_for_query_shifts/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/robust_test-time_video-text_retrieval_benchmarking_and_adapting_for_query_shifts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Test-Time Video-Text Retrieval: Benchmarking and Adapting for Query Shifts
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FRkJ3ehpNN](https://openreview.net/forum?id=FRkJ3ehpNN)  
 **代码**: https://github.com/bingqingzhang/vtr_tta.git  
 **领域**: 视频理解 / 信息检索 / 测试时自适应  
-**关键词**: 视频文本检索, 查询偏移, hubness, 测试时自适应, 鲁棒性基准
+**关键词**: 视频文本检索, 查询偏移, hubness, 测试时自适应, 鲁棒性基准  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/robust_test-time_video-text_retrieval_benchmarking_and_adapting_for_query_shifts/](https://papernotes.org/ICLR2026/information_retrieval/robust_test-time_video-text_retrieval_benchmarking_and_adapting_for_query_shifts/)  
 
 ## 一句话总结
 针对视频文本检索（VTR）模型在真实世界查询扰动下急剧崩溃的问题，本文先建了一个含 12 类时空扰动、5 个强度等级的 MLVP 基准，诊断出扰动会放大「hubness」（少数 gallery 视频霸占检索排名）这一根因，再提出测试时自适应框架 HAT-VTR——用 Hubness 抑制记忆（HSM）在相似度层面压制热点、用多粒度损失适配视频时序，在多种查询偏移场景下 Recall@1 平均大幅超过现有 TTA 方法。

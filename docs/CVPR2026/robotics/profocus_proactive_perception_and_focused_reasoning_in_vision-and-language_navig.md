@@ -13,13 +13,17 @@ tags:
   - "LLM agent"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/profocus_proactive_perception_and_focused_reasoning_in_vision-and-language_navig/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/profocus_proactive_perception_and_focused_reasoning_in_vision-and-language_navig/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProFocus: Proactive Perception and Focused Reasoning in Vision-and-Language Navigation
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.05530](https://arxiv.org/abs/2603.05530)  
 **代码**: 无  
 **领域**: 机器人 / 视觉语言导航  
-**关键词**: VLN, proactive perception, MCTS, zero-shot navigation, LLM agent
+**关键词**: VLN, proactive perception, MCTS, zero-shot navigation, LLM agent  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/profocus_proactive_perception_and_focused_reasoning_in_vision-and-language_navig/](https://papernotes.org/CVPR2026/robotics/profocus_proactive_perception_and_focused_reasoning_in_vision-and-language_navig/)  
 
 ## 一句话总结
 提出 ProFocus，一个免训练的渐进式框架，通过主动感知（将全景图转为语义地图+LLM 生成针对性视觉查询）和聚焦推理（BD-MCTS 从大量历史路点中筛选 top-k 高价值候选），在 R2R 和 REVERIE 基准上达到零样本方法的 SOTA。

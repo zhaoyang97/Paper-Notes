@@ -12,13 +12,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/dance_across_shifts_forward-facilitation_continual_test-time_adaptation_through_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/dance_across_shifts_forward-facilitation_continual_test-time_adaptation_through_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dance Across Shifts: Forward-Facilitation Continual Test-Time Adaptation through Dynamic Style Bridging
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.18608](https://arxiv.org/abs/2605.18608)  
 **代码**: https://github.com/z1358/DAS (有)  
 **领域**: 测试时适应 / 持续学习 / 域泛化  
-**关键词**: 持续测试时适应(CTTA)、前向促进、合成知识库、风格桥接、扩散模型
+**关键词**: 持续测试时适应(CTTA)、前向促进、合成知识库、风格桥接、扩散模型  
+**网页版**: [https://papernotes.org/CVPR2026/others/dance_across_shifts_forward-facilitation_continual_test-time_adaptation_through_/](https://papernotes.org/CVPR2026/others/dance_across_shifts_forward-facilitation_continual_test-time_adaptation_through_/)  
 
 ## 一句话总结
 针对持续测试时适应(CTTA)里"监督信号又少又不可靠"的老大难，本文不再像以往那样把变化的测试数据硬拉回源域静态锚点(backward-alignment)，而是反过来——离线用扩散模型造一批语义纯净的类别样例，测试时把它们动态"染"上当前目标域的风格(输入/统计/表示三级桥接)，从而现场产出带真标签、又贴合当前分布的可靠监督，在 ImageNet-C / CIFAR100-C / CIFAR10-C 上把平均错误率分别降到 44.1% / 29.8% / 9.1%，且显存和延迟远低于扩散类方法。

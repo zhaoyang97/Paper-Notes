@@ -16,6 +16,9 @@ tags:
   - "图检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/helios_harmonizing_early_fusion_late_fusion_and_llm_reasoning_for_multi-granular/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/helios_harmonizing_early_fusion_late_fusion_and_llm_reasoning_for_multi-granular/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HELIOS: Harmonizing Early Fusion, Late Fusion, and LLM Reasoning for Multi-Granular Table-Text Retrieval
 
 **会议**: ACL 2025  
@@ -23,6 +26,7 @@ tags:
 **代码**: 未公开  
 **领域**: 信息检索 / 表格-文本检索  
 **关键词**: Table-Text Retrieval, 二部图, 早期融合, 晚期融合, LLM推理, 多跳问答, ColBERT, 图检索  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/helios_harmonizing_early_fusion_late_fusion_and_llm_reasoning_for_multi-granular/](https://papernotes.org/ACL2025/information_retrieval/helios_harmonizing_early_fusion_late_fusion_and_llm_reasoning_for_multi-granular/)  
 
 ## 一句话总结
 

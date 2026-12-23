@@ -15,13 +15,17 @@ tags:
   - "滑动窗口"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/learning-augmented_moment_estimation_on_time-decay_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/learning-augmented_moment_estimation_on_time-decay_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning-Augmented Moment Estimation on Time-Decay Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=x0xBJxrVTy](https://openreview.net/forum?id=x0xBJxrVTy)  
 **代码**: https://github.com/ndsoham/learning-augmented-fp-time-decay  
 **领域**: 学习理论 / 流式算法 / Learning-Augmented Algorithms  
-**关键词**: 时间衰减流, 矩估计, heavy-hitter 预言机, 平滑直方图, 滑动窗口
+**关键词**: 时间衰减流, 矩估计, heavy-hitter 预言机, 平滑直方图, 滑动窗口  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/learning-augmented_moment_estimation_on_time-decay_models/](https://papernotes.org/ICLR2026/learning_theory/learning-augmented_moment_estimation_on_time-decay_models/)  
 
 ## 一句话总结
 本文把"机器学习预测的 heavy-hitter 预言机"引入**时间衰减流模型**（含多项式衰减、指数衰减、滑动窗口），通过一个只需预测"流后缀"重元素的 **suffix-compatible 预言机** 加上**平滑性归约**，把已有的 learning-augmented 流式 $F_p$ 矩估计算法几乎无损地搬到了时间衰减场景，得到了空间近最优、可实现、并有形式化保证的算法。

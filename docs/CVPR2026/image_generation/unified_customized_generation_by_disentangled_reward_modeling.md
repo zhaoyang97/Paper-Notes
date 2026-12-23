@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/unified_customized_generation_by_disentangled_reward_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/unified_customized_generation_by_disentangled_reward_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified Customized Generation by Disentangled Reward Modeling
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Unified_Customized_Generation_by_Disentangled_Reward_Modeling_CVPR_2026_paper.html)  
 **代码**: https://github.com/bytedance/USO  
 **领域**: 扩散模型 / 定制化生成  
-**关键词**: 主体定制, 风格定制, 跨任务解耦, 奖励学习, 扩散 Transformer
+**关键词**: 主体定制, 风格定制, 跨任务解耦, 奖励学习, 扩散 Transformer  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/unified_customized_generation_by_disentangled_reward_modeling/](https://papernotes.org/CVPR2026/image_generation/unified_customized_generation_by_disentangled_reward_modeling/)  
 
 ## 一句话总结
 USO（Unified Simultaneous Optimization）把"主体驱动生成"和"风格驱动生成"当作互补任务统一进一个 DiT 模型，先用两个专家模型构造跨任务三元组数据、再用解耦编码 + 随机条件丢弃 + 辅助风格奖励联合训练，在主体一致性、风格相似度、文本可控性三方面同时刷到开源 SOTA。

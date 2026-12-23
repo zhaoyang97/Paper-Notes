@@ -13,13 +13,17 @@ tags:
   - "泛化不对称"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/aigc_detection/tsm-bench_detecting_llm-generated_text_in_real-world_wikipedia_editing_practices/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/tsm-bench_detecting_llm-generated_text_in_real-world_wikipedia_editing_practices/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TSM-Bench: Detecting LLM-Generated Text in Real-World Wikipedia Editing Practices
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zimuL7ZmIi](https://openreview.net/forum?id=zimuL7ZmIi)  
 **代码**: https://github.com (论文称已开源，仓库地址见正文)  
 **领域**: AIGC检测 / 机器生成文本检测 / NLP理解  
-**关键词**: MGT检测、维基百科、任务特定生成、多语言基准、泛化不对称
+**关键词**: MGT检测、维基百科、任务特定生成、多语言基准、泛化不对称  
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/tsm-bench_detecting_llm-generated_text_in_real-world_wikipedia_editing_practices/](https://papernotes.org/ICLR2026/aigc_detection/tsm-bench_detecting_llm-generated_text_in_real-world_wikipedia_editing_practices/)  
 
 ## 一句话总结
 作者指出现有机器生成文本（MGT）检测基准都用「写一篇关于机器学习的文章」这类自由生成的 prompt，而真实维基百科编辑其实是用 LLM 做摘要、续写、中立化改写这类**受约束的任务特定生成**——这种文本和人写文本更像，于是构建了覆盖 3 语言 / 4 任务 / 6 生成器 / 12 检测器、含 152,910 条平行文本的 TSM-Bench，证明所有 SOTA 检测器在任务特定数据上准确率比通用数据掉 10–40%，且存在「任务特定数据能泛化到通用数据、反之不行」的不对称。

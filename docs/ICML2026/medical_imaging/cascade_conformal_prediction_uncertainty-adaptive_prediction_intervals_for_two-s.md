@@ -13,13 +13,17 @@ tags:
   - "帕金森病"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/medical_imaging/cascade_conformal_prediction_uncertainty-adaptive_prediction_intervals_for_two-s/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/cascade_conformal_prediction_uncertainty-adaptive_prediction_intervals_for_two-s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CASCADE Conformal Prediction: Uncertainty-Adaptive Prediction Intervals for Two-Stage Clinical Decision Support
 
 **会议**: ICML2026  
 **arXiv**: [2605.20468](https://arxiv.org/abs/2605.20468)  
 **代码**: https://github.com/rdiazrincon/cascade_conformal_pd  
 **领域**: 医学AI / 临床决策支持  
-**关键词**: 保形预测, 不确定性量化, 两阶段决策, Venn-Abers校准, 帕金森病
+**关键词**: 保形预测, 不确定性量化, 两阶段决策, Venn-Abers校准, 帕金森病  
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/cascade_conformal_prediction_uncertainty-adaptive_prediction_intervals_for_two-s/](https://papernotes.org/ICML2026/medical_imaging/cascade_conformal_prediction_uncertainty-adaptive_prediction_intervals_for_two-s/)  
 
 ## 一句话总结
 提出 CASCADE 框架，将两阶段临床决策系统中第一阶段分类器的认知不确定性（通过 Venn-Abers 预测器量化）传播到第二阶段回归预测区间，使高置信患者的预测区间缩窄 38.9%，同时为不确定病例自动扩展安全缓冲，实现自适应覆盖保证。

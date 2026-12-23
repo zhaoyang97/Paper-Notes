@@ -13,13 +13,17 @@ tags:
   - "物体幻觉"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/dive_into_the_scene_breaking_the_perceptual_bottleneck_in_vision-language_decisi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/dive_into_the_scene_breaking_the_perceptual_bottleneck_in_vision-language_decisi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dive into the Scene: Breaking the Perceptual Bottleneck in Vision-Language Decision Making via Focus Plan Generation
 
 **会议**: ICML 2026  
 **arXiv**: [2606.04046](https://arxiv.org/abs/2606.04046)  
 **代码**: https://future-item.github.io/SceneDiver (有)  
 **领域**: 具身智能 / 机器人 / 多模态VLM  
-**关键词**: VLM、VLA、视觉焦点规划、场景图、物体幻觉
+**关键词**: VLM、VLA、视觉焦点规划、场景图、物体幻觉  
+**网页版**: [https://papernotes.org/ICML2026/robotics/dive_into_the_scene_breaking_the_perceptual_bottleneck_in_vision-language_decisi/](https://papernotes.org/ICML2026/robotics/dive_into_the_scene_breaking_the_perceptual_bottleneck_in_vision-language_decisi/)  
 
 ## 一句话总结
 SceneDiver 通过"先建场景图做粗粒度子场景分解、再让 VLM 以智能体方式逐子场景验证"的两阶段焦点规划，把任务相关物体过滤出来再喂回 VLM 做决策，并用 Slot Attention 适配器把这套显式推理蒸馏进 VLA，从而同时缓解高层规划与反应式控制中的视觉幻觉。

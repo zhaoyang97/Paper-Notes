@@ -13,13 +13,17 @@ tags:
   - "多样性约束"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_alignment/what_makes_good_instruction-tuning_data_an_in-context_learning_perspective/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/what_makes_good_instruction-tuning_data_an_in-context_learning_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Makes Good Instruction-Tuning Data? An In-Context Learning Perspective
 
 **会议**: ACL2026  
 **arXiv**: [2604.25132](https://arxiv.org/abs/2604.25132)  
 **代码**: https://github.com/trust-nlp/SyntheticData-Curator  
 **领域**: LLM对齐  
-**关键词**: 指令微调、数据选择、上下文学习、样本影响力、多样性约束
+**关键词**: 指令微调、数据选择、上下文学习、样本影响力、多样性约束  
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/what_makes_good_instruction-tuning_data_an_in-context_learning_perspective/](https://papernotes.org/ACL2026/llm_alignment/what_makes_good_instruction-tuning_data_an_in-context_learning_perspective/)  
 
 ## 一句话总结
 本文提出 weighted In-Context Influence (wICI)，用候选样本作为 one-shot demonstration 后能否降低相关困难 probe 的 instruction-following difficulty 来衡量指令数据价值，在 10% 数据预算下优于或匹配 IFD、DEITA、NUGGETS、SelectIT 等选择方法。

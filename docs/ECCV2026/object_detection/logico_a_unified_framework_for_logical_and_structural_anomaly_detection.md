@@ -13,13 +13,17 @@ tags:
   - "工业视觉"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/object_detection/logico_a_unified_framework_for_logical_and_structural_anomaly_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/object_detection/logico_a_unified_framework_for_logical_and_structural_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LogiCo: A Unified Framework for Logical and Structural Anomaly Detection
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.28688](https://arxiv.org/abs/2606.28688)  
 **代码**: [https://github.com/cnulab/LogiCo](https://github.com/cnulab/LogiCo) (有)  
 **领域**: 目标检测  
-**关键词**: 逻辑异常检测, 结构异常检测, 组件级重构, 异常合成, 工业视觉
+**关键词**: 逻辑异常检测, 结构异常检测, 组件级重构, 异常合成, 工业视觉  
+**网页版**: [https://papernotes.org/ECCV2026/object_detection/logico_a_unified_framework_for_logical_and_structural_anomaly_detection/](https://papernotes.org/ECCV2026/object_detection/logico_a_unified_framework_for_logical_and_structural_anomaly_detection/)  
 
 ## 一句话总结
 LogiCo 提出统一的组件级特征重构范式，通过离散化预训练特征到组件级空间并合成伪逻辑异常来训练重构网络，同时引入交叉注意力结构重构和分割图判别器，在保持空间结构的前提下同时检测逻辑异常和结构异常，在 MVTec-LOCO 等四个基准上达到 SOTA。

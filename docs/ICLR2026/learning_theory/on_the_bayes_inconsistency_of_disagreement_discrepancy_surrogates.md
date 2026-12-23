@@ -14,13 +14,17 @@ tags:
   - "误差界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/on_the_bayes_inconsistency_of_disagreement_discrepancy_surrogates/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/on_the_bayes_inconsistency_of_disagreement_discrepancy_surrogates/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Bayes Inconsistency of Disagreement Discrepancy Surrogates
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VwCyRQJ51H](https://openreview.net/forum?id=VwCyRQJ51H)  
 **代码**: 复用 Rosenfeld & Garg (2023) 的实验代码，论文未给出独立仓库  
 **领域**: 学习理论 / 分布偏移泛化  
-**关键词**: 差异度差异、代理损失、Bayes 一致性、分布偏移、误差界
+**关键词**: 差异度差异、代理损失、Bayes 一致性、分布偏移、误差界  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/on_the_bayes_inconsistency_of_disagreement_discrepancy_surrogates/](https://papernotes.org/ICLR2026/learning_theory/on_the_bayes_inconsistency_of_disagreement_discrepancy_surrogates/)  
 
 ## 一句话总结
 本文证明了现有用于"差异度差异（disagreement discrepancy）"的代理损失在多分类（$K>2$）下**不是 Bayes 一致**的——优化代理并不一定优化真实目标，并据此设计了一个新的不一致损失 $-\log(1-\sigma(s)_y)$，配合交叉熵得到**首个可证 Bayes 一致**的代理，在误差界估计和有害偏移检测两类下游任务上都更可靠。

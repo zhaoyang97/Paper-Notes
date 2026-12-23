@@ -13,13 +13,17 @@ tags:
   - "AIGI 检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/unigendet_a_unified_generative-discriminative_framework_for_co-evolutionary_imag/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/unigendet_a_unified_generative-discriminative_framework_for_co-evolutionary_imag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniGenDet: 面向生成-检测协同进化的统一生成-判别框架
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.21904](https://arxiv.org/abs/2604.21904)  
 **代码**: https://github.com/Zhangyr2022/UniGenDet (有)  
 **领域**: 图像生成 / 生成图像检测 / 统一多模态  
-**关键词**: 生成-检测协同进化、统一框架、共生自注意力、检测器引导对齐、AIGI 检测
+**关键词**: 生成-检测协同进化、统一框架、共生自注意力、检测器引导对齐、AIGI 检测  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/unigendet_a_unified_generative-discriminative_framework_for_co-evolutionary_imag/](https://papernotes.org/CVPR2026/image_generation/unigendet_a_unified_generative-discriminative_framework_for_co-evolutionary_imag/)  
 
 ## 一句话总结
 UniGenDet 把"造假"(图像生成)和"打假"(生成图像检测)塞进同一个统一多模态模型里两阶段联合训练——先用共生自注意力把生成器对图像分布的理解注入检测器、再用冻结检测器当"真实性教师"反向对齐生成器特征，让两者在一个闭环里互相喂招，最终检测精度(FakeClue 98.0% Acc)和生成保真度(FID 22.9→17.5)同时提升。

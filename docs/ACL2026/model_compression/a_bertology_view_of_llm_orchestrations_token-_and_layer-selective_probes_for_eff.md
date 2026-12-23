@@ -13,13 +13,17 @@ tags:
   - "BERTology"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/model_compression/a_bertology_view_of_llm_orchestrations_token-_and_layer-selective_probes_for_eff/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/a_bertology_view_of_llm_orchestrations_token-_and_layer-selective_probes_for_eff/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A BERTology View of LLM Orchestrations: Token- and Layer-Selective Probes for Efficient Single-Pass Classification
 
 **会议**: ACL 2026  
 **arXiv**: [2601.13288](https://arxiv.org/abs/2601.13288)  
 **代码**: 无公开仓库  
 **领域**: 模型压缩 / LLM 效率  
-**关键词**: probing, 隐状态复用, 安全分类, 单次前向, BERTology
+**关键词**: probing, 隐状态复用, 安全分类, 单次前向, BERTology  
+**网页版**: [https://papernotes.org/ACL2026/model_compression/a_bertology_view_of_llm_orchestrations_token-_and_layer-selective_probes_for_eff/](https://papernotes.org/ACL2026/model_compression/a_bertology_view_of_llm_orchestrations_token-_and_layer-selective_probes_for_eff/)  
 
 ## 一句话总结
 把 production LLM 的 token×layer 隐状态张量当成可挖掘资源，用「先压 token、再压 layer」的两阶段聚合 probe 在同一次 forward 里完成安全/情感分类，35M 可训练参数即可逼近独立 guard 模型，省掉一次额外的 LLM 调用。

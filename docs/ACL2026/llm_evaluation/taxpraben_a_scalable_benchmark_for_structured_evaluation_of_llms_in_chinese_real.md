@@ -13,13 +13,17 @@ tags:
   - "Bloom认知分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/taxpraben_a_scalable_benchmark_for_structured_evaluation_of_llms_in_chinese_real/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/taxpraben_a_scalable_benchmark_for_structured_evaluation_of_llms_in_chinese_real/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TaxPraBen: A Scalable Benchmark for Structured Evaluation of LLMs in Chinese Real-World Tax Practice
 
 **会议**: ACL 2026  
 **arXiv**: [2604.08948](https://arxiv.org/abs/2604.08948)  
 **代码**: [https://github.com/Yating-Chen/TaxPraBen](https://github.com/Yating-Chen/TaxPraBen)  
 **领域**: 信息检索  
-**关键词**: 税务实践, LLM评测基准, 结构化评估, 中文税务, Bloom认知分类
+**关键词**: 税务实践, LLM评测基准, 结构化评估, 中文税务, Bloom认知分类  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/taxpraben_a_scalable_benchmark_for_structured_evaluation_of_llms_in_chinese_real/](https://papernotes.org/ACL2026/llm_evaluation/taxpraben_a_scalable_benchmark_for_structured_evaluation_of_llms_in_chinese_real/)  
 
 ## 一句话总结
 

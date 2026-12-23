@@ -13,13 +13,17 @@ tags:
   - "具身智能"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/dicart_advancing_category-level_articulated_object_pose_estimation_in_discrete_s/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/dicart_advancing_category-level_articulated_object_pose_estimation_in_discrete_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DICArt: Advancing Category-level Articulated Object Pose Estimation in Discrete State-Spaces
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_DICArt_Advancing_Category-level_Articulated_Object_Pose_Estimation_in_Discrete_State-Spaces_CVPR_2026_paper.html)  
 **代码**: [项目主页](https://sites.google.com/view/dicartpub)（仅项目页，暂未见开源代码）  
 **领域**: 3D表示与场景理解  
-**关键词**: 铰接物体位姿估计, 类别级6D位姿, 离散扩散, 运动学约束, 具身智能
+**关键词**: 铰接物体位姿估计, 类别级6D位姿, 离散扩散, 运动学约束, 具身智能  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/dicart_advancing_category-level_articulated_object_pose_estimation_in_discrete_s/](https://papernotes.org/CVPR2026/3d_understanding/dicart_advancing_category-level_articulated_object_pose_estimation_in_discrete_s/)  
 
 ## 一句话总结
 DICArt 把铰接物体的类别级 6D 位姿估计重新建模成**条件离散扩散**过程——先把旋转/平移离散成 token，再用一个"流动决策器"逐步去噪、并按父子部件的运动学层级耦合估计各部件位姿，在合成、半合成与真实机械臂数据上都显著优于现有方法。

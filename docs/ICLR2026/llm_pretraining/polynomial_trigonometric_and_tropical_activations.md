@@ -13,13 +13,17 @@ tags:
   - "方差保持初始化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/polynomial_trigonometric_and_tropical_activations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/polynomial_trigonometric_and_tropical_activations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Polynomial, trigonometric, and tropical activations
 
 **会议**: ICLR 2026  
 **arXiv**: [2502.01247](https://arxiv.org/abs/2502.01247)  
 **代码**: [K-H-Ismail/torchortho](https://github.com/K-H-Ismail/torchortho)  
 **领域**: LLM预训练  
-**关键词**: 激活函数, Hermite多项式, Fourier三角基, Tropical多项式, 方差保持初始化
+**关键词**: 激活函数, Hermite多项式, Fourier三角基, Tropical多项式, 方差保持初始化  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/polynomial_trigonometric_and_tropical_activations/](https://papernotes.org/ICLR2026/llm_pretraining/polynomial_trigonometric_and_tropical_activations/)  
 
 ## 一句话总结
 系统探索基于正交基（Hermite多项式、Fourier三角基）和热带化（tropicalization）的可学习激活函数族，通过方差保持初始化解决多项式激活的梯度爆炸/消失问题，在GPT-2和ConvNeXt上成功替代GELU实现有效训练。

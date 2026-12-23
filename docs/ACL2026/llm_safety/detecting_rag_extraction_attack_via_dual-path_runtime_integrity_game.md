@@ -13,13 +13,17 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/detecting_rag_extraction_attack_via_dual-path_runtime_integrity_game/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/detecting_rag_extraction_attack_via_dual-path_runtime_integrity_game/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detecting RAG Extraction Attack via Dual-Path Runtime Integrity Game
 
 **会议**: ACL 2026  
 **arXiv**: [2604.10717](https://arxiv.org/abs/2604.10717)  
 **代码**: 无  
 **领域**: 信息检索  
-**关键词**: RAG安全, 知识库泄露, 金丝雀检测, 运行时防御, 即插即用
+**关键词**: RAG安全, 知识库泄露, 金丝雀检测, 运行时防御, 即插即用  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/detecting_rag_extraction_attack_via_dual-path_runtime_integrity_game/](https://papernotes.org/ACL2026/llm_safety/detecting_rag_extraction_attack_via_dual-path_runtime_integrity_game/)  
 
 ## 一句话总结
 提出 CanaryRAG，一个受软件安全中栈金丝雀启发的 RAG 运行时防御机制，通过在检索块中注入非语义金丝雀 token 并设计双路径完整性博弈（目标路径不应泄露金丝雀 + Oracle 路径应能引出金丝雀），实时检测知识库提取攻击，在不影响任务性能和推理延迟的前提下实现最强防护。

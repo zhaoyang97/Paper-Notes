@@ -13,13 +13,17 @@ tags:
   - "training-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_pretraining/the_scene_language_representing_scenes_with_programs_words_and_embeddings/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_pretraining/the_scene_language_representing_scenes_with_programs_words_and_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Scene Language: Representing Scenes with Programs, Words, and Embeddings
 
 **会议**: CVPR 2025  
 **arXiv**: [2410.16770](https://arxiv.org/abs/2410.16770)  
 **代码**: 待确认  
 **领域**: 3D场景生成 / 场景表示  
-**关键词**: Scene Representation, Program Synthesis, 3D Scene Generation, CLIP Embeddings, training-free
+**关键词**: Scene Representation, Program Synthesis, 3D Scene Generation, CLIP Embeddings, training-free  
+**网页版**: [https://papernotes.org/CVPR2025/llm_pretraining/the_scene_language_representing_scenes_with_programs_words_and_embeddings/](https://papernotes.org/CVPR2025/llm_pretraining/the_scene_language_representing_scenes_with_programs_words_and_embeddings/)  
 
 ## 一句话总结
 提出 Scene Language——一种用程序（P, 编码层级结构）+ 词语（W, 语义类别）+ 嵌入（Z, 视觉身份）三元组 $\Phi(s)=(W,P,Z)$ 表示视觉场景的新范式，通过 Claude 3.5 Sonnet 的 training-free 推理从文本/图像输入生成场景表示，支持传统/神经/混合渲染，在 3D/4D 场景生成质量和可控编辑上超越场景图等现有表示。

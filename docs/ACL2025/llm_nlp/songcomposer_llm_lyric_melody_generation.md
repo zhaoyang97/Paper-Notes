@@ -13,6 +13,9 @@ tags:
   - "符号音乐表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/songcomposer_llm_lyric_melody_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/songcomposer_llm_lyric_melody_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SongComposer: A Large Language Model for Lyric and Melody Generation in Song Composition
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [项目主页](https://pjlab-songcomposer.github.io/)  
 **领域**: LLM/NLP  
 **关键词**: 歌曲创作, 大语言模型, 旋律生成, 歌词生成, 符号音乐表示  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/songcomposer_llm_lyric_melody_generation/](https://papernotes.org/ACL2025/llm_nlp/songcomposer_llm_lyric_melody_generation/)  
 
 ## 一句话总结
 

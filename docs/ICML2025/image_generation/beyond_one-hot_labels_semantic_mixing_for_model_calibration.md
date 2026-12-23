@@ -13,13 +13,17 @@ tags:
   - "置信度标注"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/beyond_one-hot_labels_semantic_mixing_for_model_calibration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/beyond_one-hot_labels_semantic_mixing_for_model_calibration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond One-Hot Labels: Semantic Mixing for Model Calibration
 
 **会议**: ICML 2025  
 **arXiv**: [2504.13548](https://arxiv.org/abs/2504.13548)  
 **代码**: 有（GitHub）  
 **领域**: 图像生成/模型校准  
-**关键词**: 模型校准, 数据增强, 扩散模型, 语义混合, 置信度标注
+**关键词**: 模型校准, 数据增强, 扩散模型, 语义混合, 置信度标注  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/beyond_one-hot_labels_semantic_mixing_for_model_calibration/](https://papernotes.org/ICML2025/image_generation/beyond_one-hot_labels_semantic_mixing_for_model_calibration/)  
 
 ## 一句话总结
 提出 CSM（Calibration-aware Semantic Mixing）——利用预训练扩散模型生成高保真的语义混合样本（如猫-狗混合体），并通过 CLIP 重标注精确的软标签置信度，用 $L_2$ 损失训练实现比现有校准方法更优的模型置信度校准。

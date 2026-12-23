@@ -13,13 +13,17 @@ tags:
   - "早停剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/from_scale_to_speed_adaptive_test-time_scaling_for_image_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/from_scale_to_speed_adaptive_test-time_scaling_for_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Scale to Speed: Adaptive Test-Time Scaling for Image Editing
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qu_From_Scale_to_Speed_Adaptive_Test-Time_Scaling_for_Image_Editing_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 图像编辑, 测试时扩展, Image-CoT, 自适应采样, 早停剪枝
+**关键词**: 图像编辑, 测试时扩展, Image-CoT, 自适应采样, 早停剪枝  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/from_scale_to_speed_adaptive_test-time_scaling_for_image_editing/](https://papernotes.org/CVPR2026/image_generation/from_scale_to_speed_adaptive_test-time_scaling_for_image_editing/)  
 
 ## 一句话总结
 针对"把面向文生图的 Image-CoT 直接搬到图像编辑会浪费算力"的问题，本文提出 ADE-CoT：用编辑难度动态分配采样预算、用"编辑区域+指令一致性"专用验证器替代笼统的 MLLM 打分做早期剪枝、再用深度优先的"够用即停"机制砍掉冗余采样，在三个 SOTA 编辑模型上相比 Best-of-N 拿到更好画质的同时提速 2× 以上。

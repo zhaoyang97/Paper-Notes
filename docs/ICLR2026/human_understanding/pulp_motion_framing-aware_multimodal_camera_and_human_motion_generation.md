@@ -13,13 +13,17 @@ tags:
   - "电影摄影"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/pulp_motion_framing-aware_multimodal_camera_and_human_motion_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/pulp_motion_framing-aware_multimodal_camera_and_human_motion_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PulpMotion: Framing-Aware Multimodal Camera and Human Motion Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RRbnVt9c8t](https://openreview.net/forum?id=RRbnVt9c8t)  
 **代码**: 项目页（论文称 Code/models/data 已开源，具体地址见项目页）  
 **领域**: 多模态生成 / 人体动作生成 / 相机轨迹生成 / 扩散模型  
-**关键词**: 联合生成, 屏幕构图, 辅助采样, 多模态一致性, 电影摄影
+**关键词**: 联合生成, 屏幕构图, 辅助采样, 多模态一致性, 电影摄影  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/pulp_motion_framing-aware_multimodal_camera_and_human_motion_generation/](https://papernotes.org/ICLR2026/human_understanding/pulp_motion_framing-aware_multimodal_camera_and_human_motion_generation/)  
 
 ## 一句话总结
 本文首次把"人体动作 + 相机轨迹"做成文本条件下的**联合生成**任务，用一个模型无关的框架，引入"屏幕构图（人体关节投影到相机视野）"作为辅助模态作桥梁，在采样阶段把生成结果朝构图一致的方向推，从而让人物始终在画面里、构图更具电影感，并在 DiT 和 MAR 两种架构上都拿到了该任务的新 SOTA。

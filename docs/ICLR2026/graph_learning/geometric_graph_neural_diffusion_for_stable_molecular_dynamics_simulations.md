@@ -14,6 +14,9 @@ tags:
   - "模拟稳定性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/geometric_graph_neural_diffusion_for_stable_molecular_dynamics_simulations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/geometric_graph_neural_diffusion_for_stable_molecular_dynamics_simulations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometric Graph Neural Diffusion for Stable Molecular Dynamics Simulations
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 几何图神经网络 / 分子动力学力场 / 等变扩散  
 **关键词**: Geo-GNN, 分子动力学, 等变性, 图扩散, 构象外推, 模拟稳定性  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/geometric_graph_neural_diffusion_for_stable_molecular_dynamics_simulations/](https://papernotes.org/ICLR2026/graph_learning/geometric_graph_neural_diffusion_for_stable_molecular_dynamics_simulations/)  
 
 ## 一句话总结
 把图热扩散方程引入几何图神经网络，用「等变梯度算子 + 等变扩散算子」在全连接分子图上做全节点对信息流动，作为即插即用模块捕捉对构象变化不敏感的几何拓扑不变特征，从而让机器学习力场在未见构象上仍能稳定地跑长程 MD 模拟。

@@ -13,13 +13,17 @@ tags:
   - "轨迹细化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/floverse_floor_plan-guided_multi-modal_navigation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/floverse_floor_plan-guided_multi-modal_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FloVerse: Floor Plan-Guided Multi-Modal Navigation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_FloVerse_Floor_Plan-Guided_Multi-Modal_Navigation_CVPR_2026_paper.html)  
 **代码**: https://wikiahuang.github.io/floverse/ (项目页)  
 **领域**: 具身导航 / 机器人  
-**关键词**: 户型图先验, 多模态导航, 扩散策略, 模态掩码, 轨迹细化
+**关键词**: 户型图先验, 多模态导航, 扩散策略, 模态掩码, 轨迹细化  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/floverse_floor_plan-guided_multi-modal_navigation/](https://papernotes.org/CVPR2026/robotics/floverse_floor_plan-guided_multi-modal_navigation/)  
 
 ## 一句话总结
 FloVerse 把户型图（floor plan）作为统一的空间先验，提出一个把 PointNav / ObjectNav / ImageNav 三种目标模态合并到单个模型的导航任务与数据集，并用两阶段扩散策略 ThreeDiff（带模态掩码的规划器 + 基于深度 SDF 的细化器）在三种模态上都拿到比无户型图、比单模态专家模型更高的成功率与路径效率。

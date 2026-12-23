@@ -13,13 +13,17 @@ tags:
   - "HardKuma分布"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/lycheedecode_accelerating_long-context_llm_inference_via_hybrid-head_sparse_deco/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/lycheedecode_accelerating_long-context_llm_inference_via_hybrid-head_sparse_deco/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LycheeDecode: Accelerating Long-Context LLM Inference via Hybrid-Head Sparse Decoding
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.04541](https://arxiv.org/abs/2602.04541)  
 **代码**: [https://github.com/（论文提及有代码）](https://github.com/（论文提及有代码）)  
 **领域**: LLM效率  
-**关键词**: 长上下文推理, 稀疏注意力, 注意力头特化, KV缓存优化, HardKuma分布
+**关键词**: 长上下文推理, 稀疏注意力, 注意力头特化, KV缓存优化, HardKuma分布  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/lycheedecode_accelerating_long-context_llm_inference_via_hybrid-head_sparse_deco/](https://papernotes.org/ICLR2026/llm_efficiency/lycheedecode_accelerating_long-context_llm_inference_via_hybrid-head_sparse_deco/)  
 
 ## 一句话总结
 提出 LycheeDecode，通过将注意力头细粒度分为少量 retrieval heads（负责全注意力选关键 token）和大量 sparse heads（复用选出的 token 做稀疏计算），并用 HardKuma 分布端到端学习头类型，在 128K 上下文下实现 2.7× 加速且性能不降。

@@ -13,13 +13,17 @@ tags:
   - "频域嵌入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/shallow_diffuse_robust_and_invisible_watermarking_through_low-dimensional_subspa/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/shallow_diffuse_robust_and_invisible_watermarking_through_low-dimensional_subspa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Shallow Diffuse: Robust and Invisible Watermarking through Low-Dimensional Subspaces in Diffusion Models
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2410.21088](https://arxiv.org/abs/2410.21088)  
 **代码**: 暂无  
 **领域**: 扩散模型 / 水印 / AI生成内容检测  
-**关键词**: 数字水印, 扩散模型, 低维子空间, DDIM, 频域嵌入
+**关键词**: 数字水印, 扩散模型, 低维子空间, DDIM, 频域嵌入  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/shallow_diffuse_robust_and_invisible_watermarking_through_low-dimensional_subspa/](https://papernotes.org/NeurIPS2025/image_generation/shallow_diffuse_robust_and_invisible_watermarking_through_low-dimensional_subspa/)  
 
 ## 一句话总结
 

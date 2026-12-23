@@ -13,13 +13,17 @@ tags:
   - "淀粉样蛋白"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/cocolit_controlnet-conditioned_latent_image_translation_for_mri_to_amyloid_pet_s/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/cocolit_controlnet-conditioned_latent_image_translation_for_mri_to_amyloid_pet_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoCoLIT: ControlNet-Conditioned Latent Image Translation for MRI to Amyloid PET Synthesis
 
 **会议**: AAAI 2026  
 **arXiv**: [2508.01292](https://arxiv.org/abs/2508.01292)  
 **代码**: [GitHub](https://github.com/brAIn-science/CoCoLIT)  
 **领域**: 医学图像  
-**关键词**: MRI-to-PET 合成, 潜在扩散模型, ControlNet, 阿尔茨海默病, 淀粉样蛋白
+**关键词**: MRI-to-PET 合成, 潜在扩散模型, ControlNet, 阿尔茨海默病, 淀粉样蛋白  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/cocolit_controlnet-conditioned_latent_image_translation_for_mri_to_amyloid_pet_s/](https://papernotes.org/AAAI2026/medical_imaging/cocolit_controlnet-conditioned_latent_image_translation_for_mri_to_amyloid_pet_s/)  
 
 ## 一句话总结
 

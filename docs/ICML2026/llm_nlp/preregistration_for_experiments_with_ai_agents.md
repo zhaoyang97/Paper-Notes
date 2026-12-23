@@ -13,13 +13,17 @@ tags:
   - "立场论文"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/preregistration_for_experiments_with_ai_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/preregistration_for_experiments_with_ai_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preregistration for Experiments with AI Agents
 
 **会议**: ICML2026  
 **arXiv**: [2606.11217](https://arxiv.org/abs/2606.11217)  
 **代码**: 待确认  
 **领域**: NLP理解 / 科研方法论  
-**关键词**: 预注册, AI Agent 实验, 研究者自由度, 可复现性, 立场论文
+**关键词**: 预注册, AI Agent 实验, 研究者自由度, 可复现性, 立场论文  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/preregistration_for_experiments_with_ai_agents/](https://papernotes.org/ICML2026/llm_nlp/preregistration_for_experiments_with_ai_agents/)  
 
 ## 一句话总结
 这是一篇立场论文，主张把社会科学用来对抗"可复现性危机"的预注册（preregistration）实践，扩展到"把 LLM/AI agent 当实验被试"的行为实验上——它系统编目了 AI agent 实验特有的"研究者自由度"，并给出一套为这类实验量身定制的预注册模板。

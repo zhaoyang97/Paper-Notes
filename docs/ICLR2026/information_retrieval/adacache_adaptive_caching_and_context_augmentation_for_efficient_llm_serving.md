@@ -13,13 +13,17 @@ tags:
   - "TTFT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/adacache_adaptive_caching_and_context_augmentation_for_efficient_llm_serving/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/adacache_adaptive_caching_and_context_augmentation_for_efficient_llm_serving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaCache: Adaptive Caching and Context Augmentation for Efficient LLM Serving
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Bmvx8ybDzo](https://openreview.net/forum?id=Bmvx8ybDzo)  
 **代码**: 待确认  
 **领域**: LLM效率 / RAG / KV缓存 / 推理加速  
-**关键词**: RAG 服务、KV 缓存复用、选择性重算、自适应上下文、TTFT
+**关键词**: RAG 服务、KV 缓存复用、选择性重算、自适应上下文、TTFT  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/adacache_adaptive_caching_and_context_augmentation_for_efficient_llm_serving/](https://papernotes.org/ICLR2026/information_retrieval/adacache_adaptive_caching_and_context_augmentation_for_efficient_llm_serving/)  
 
 ## 一句话总结
 AdaCache 针对 RAG 推理的两类浪费——同一文本块被反复重算、以及不分难度地塞满 top-k 上下文——提出"分层缓存 + 注意力感知的选择性重算"与"置信度驱动的自适应上下文扩展"两套机制，在六个数据集、三个模型上把首 token 延迟（TTFT）相比最强 RAG 缓存系统降低 1.4×∼5.0×，且生成质量基本不掉。

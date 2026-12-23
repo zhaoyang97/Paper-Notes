@@ -14,6 +14,9 @@ tags:
   - "图基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/learning_posterior_predictive_distributions_for_node_classification_from_synthet/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/learning_posterior_predictive_distributions_for_node_classification_from_synthet/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Posterior Predictive Distributions for Node Classification from Synthetic Graph Priors
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/jeongwhanchoi/NodePFN](https://github.com/jeongwhanchoi/NodePFN)  
 **领域**: 图学习 / 图基础模型 / 节点分类  
 **关键词**: Prior-Fitted Networks, 节点分类, 合成图先验, 上下文学习, 后验预测分布, 图基础模型  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/learning_posterior_predictive_distributions_for_node_classification_from_synthet/](https://papernotes.org/ICLR2026/graph_learning/learning_posterior_predictive_distributions_for_node_classification_from_synthet/)  
 
 ## 一句话总结
 把表格领域的 Prior-Fitted Network（PFN）范式搬到图上，只在数千张由可控先验生成的合成图上预训练一个模型 NodePFN，就能对任意真实图做免训练、单次前向的通用节点分类，在 23 个 benchmark 上拿到 71.27% 平均准确率。

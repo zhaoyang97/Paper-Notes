@@ -13,13 +13,17 @@ tags:
   - "multi-index model"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/emergence_and_scaling_laws_in_sgd_learning_of_shallow_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/emergence_and_scaling_laws_in_sgd_learning_of_shallow_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Emergence and Scaling Laws in SGD Learning of Shallow Neural Networks
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.19983](https://arxiv.org/abs/2504.19983)  
 **代码**: 无  
 **领域**: 优化理论 / 神经网络学习理论  
-**关键词**: scaling laws, emergence, SGD, shallow neural networks, multi-index model
+**关键词**: scaling laws, emergence, SGD, shallow neural networks, multi-index model  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/emergence_and_scaling_laws_in_sgd_learning_of_shallow_neural_networks/](https://papernotes.org/NeurIPS2025/optimization/emergence_and_scaling_laws_in_sgd_learning_of_shallow_neural_networks/)  
 
 ## 一句话总结
 本文对浅层神经网络在线 SGD 学习加法模型（多个单指标函数叠加）的过程进行了精确分析，证明了每个教师神经元的学习呈现尖锐相变（emergence），而大量相变曲线的叠加自然产生平滑的幂律 scaling law。

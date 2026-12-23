@@ -13,13 +13,17 @@ tags:
   - "RAG"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/attribution_citation_and_quotation_a_survey_of_evidence-based_text_generation_wi/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/attribution_citation_and_quotation_a_survey_of_evidence-based_text_generation_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attribution, Citation, and Quotation: A Survey of Evidence-based Text Generation with Large Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2508.15396](https://arxiv.org/abs/2508.15396)  
 **代码**: [https://github.com/faerber-lab/AttributeCiteQuote](https://github.com/faerber-lab/AttributeCiteQuote)  
 **领域**: 综述/NLP  
-**关键词**: 证据基础文本生成, 引用归因, LLM可信性, 评估框架, RAG
+**关键词**: 证据基础文本生成, 引用归因, LLM可信性, 评估框架, RAG  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/attribution_citation_and_quotation_a_survey_of_evidence-based_text_generation_wi/](https://papernotes.org/ACL2026/llm_evaluation/attribution_citation_and_quotation_a_survey_of_evidence-based_text_generation_wi/)  
 
 ## 一句话总结
 

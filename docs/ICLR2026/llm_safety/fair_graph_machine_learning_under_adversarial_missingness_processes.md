@@ -14,13 +14,17 @@ tags:
   - "最坏情况填补"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/fair_graph_machine_learning_under_adversarial_missingness_processes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/fair_graph_machine_learning_under_adversarial_missingness_processes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fair Graph Machine Learning under Adversarial Missingness Processes
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WgZJCnb8lJ](https://openreview.net/forum?id=WgZJCnb8lJ)  
 **代码**: [https://github.com/DebolinaHalder/BFtS](https://github.com/DebolinaHalder/BFtS)  
 **领域**: 安全  
-**关键词**: 图神经网络, 群体公平, 敏感属性缺失, 对抗缺失, 三玩家对抗学习, 最坏情况填补
+**关键词**: 图神经网络, 群体公平, 敏感属性缺失, 对抗缺失, 三玩家对抗学习, 最坏情况填补  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/fair_graph_machine_learning_under_adversarial_missingness_processes/](https://papernotes.org/ICLR2026/llm_safety/fair_graph_machine_learning_under_adversarial_missingness_processes/)  
 
 ## 一句话总结
 本文揭示了一个被忽视的攻击面——**对抗性的敏感属性缺失过程**可以让填补模型"看起来很公平"从而欺骗公平 GNN，并提出 BFtS：一个用三玩家对抗博弈、按"最坏情况公平"来填补缺失敏感值的框架。

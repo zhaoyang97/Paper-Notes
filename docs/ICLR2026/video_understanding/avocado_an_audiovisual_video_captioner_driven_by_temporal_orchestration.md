@@ -13,6 +13,9 @@ tags:
   - "对话转写"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/avocado_an_audiovisual_video_captioner_driven_by_temporal_orchestration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/avocado_an_audiovisual_video_captioner_driven_by_temporal_orchestration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AVoCaDO: An Audiovisual Video Captioner Driven by Temporal Orchestration
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [Project Page](https://avocado-captioner.github.io/)  
 **代码**: 有望开源，论文中说明将 release model/code  
 **领域**: 视频理解 / 音视频字幕生成  
-**关键词**: 音视频字幕生成, 时序对齐, 多模态大模型, GRPO, 对话转写
+**关键词**: 音视频字幕生成, 时序对齐, 多模态大模型, GRPO, 对话转写  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/avocado_an_audiovisual_video_captioner_driven_by_temporal_orchestration/](https://papernotes.org/ICLR2026/video_understanding/avocado_an_audiovisual_video_captioner_driven_by_temporal_orchestration/)  
 
 ## 一句话总结
 AVoCaDO 基于 Qwen2.5-Omni，通过 107K 高质量时序对齐音视频字幕数据做 SFT，再用面向关键事件、对话和长度的 GRPO 奖励微调，让 7B 音视频字幕模型在多个 audiovisual captioning benchmark 上超过现有开源模型，部分指标还追上或超过 Gemini-2.5 系列。

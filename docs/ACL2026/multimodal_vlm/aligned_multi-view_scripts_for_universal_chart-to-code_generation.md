@@ -13,13 +13,17 @@ tags:
   - "MoE 投影器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/aligned_multi-view_scripts_for_universal_chart-to-code_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/aligned_multi-view_scripts_for_universal_chart-to-code_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligned Multi-View Scripts for Universal Chart-to-Code Generation
 
 **会议**: ACL 2026  
 **arXiv**: [2604.24559](https://arxiv.org/abs/2604.24559)  
 **代码**: [GitHub](https://github.com/Zhihan72/CharLuMA)  
 **领域**: 代码智能 / 多模态  
-**关键词**: Chart-to-Code, 多语言对齐, LLaVA, 低秩子空间适配器, MoE 投影器
+**关键词**: Chart-to-Code, 多语言对齐, LLaVA, 低秩子空间适配器, MoE 投影器  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/aligned_multi-view_scripts_for_universal_chart-to-code_generation/](https://papernotes.org/ACL2026/multimodal_vlm/aligned_multi-view_scripts_for_universal_chart-to-code_generation/)  
 
 ## 一句话总结
 把"同一张图表用 Python / R / LaTeX 三种语言写出语义等价脚本"作为新的监督信号，构建了 176K 四元组数据集 Chart2NCode，并提出在 LLaVA 投影器上加一个"语言条件的低秩子空间路由"的轻量适配器 CharLuMA，让一个模型在三种绘图语言上都达到可执行率与视觉保真度双高的水准。

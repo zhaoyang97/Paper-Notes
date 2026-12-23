@@ -14,13 +14,17 @@ tags:
   - "外生变量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/time_series/sonnet_spectral_operator_neural_network_for_multivariable_time_series_forecastin/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/sonnet_spectral_operator_neural_network_for_multivariable_time_series_forecastin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sonnet: Spectral Operator Neural Network for Multivariable Time Series Forecasting
 
 **会议**: AAAI 2026 (Oral)  
 **arXiv**: [2505.15312](https://arxiv.org/abs/2505.15312)  
 **代码**: [https://github.com/ClaudiaShu/Sonnet](https://github.com/ClaudiaShu/Sonnet)  
 **领域**: 时间序列预测  
-**关键词**: 多变量时间序列, 频谱分析, 小波变换, Koopman 算子, 谱相干注意力, 外生变量
+**关键词**: 多变量时间序列, 频谱分析, 小波变换, Koopman 算子, 谱相干注意力, 外生变量  
+**网页版**: [https://papernotes.org/AAAI2026/time_series/sonnet_spectral_operator_neural_network_for_multivariable_time_series_forecastin/](https://papernotes.org/AAAI2026/time_series/sonnet_spectral_operator_neural_network_for_multivariable_time_series_forecastin/)  
 
 ## 一句话总结
 提出 Sonnet，通过可学习小波变换将输入映射到时频域，引入基于谱相干性的多变量注意力（MVCA）建模变量间依赖关系，并利用 Koopman 算子进行稳定的时间演化预测，在 47 个预测任务中的 34 个取得最优，平均 MAE 降低 2.2%。

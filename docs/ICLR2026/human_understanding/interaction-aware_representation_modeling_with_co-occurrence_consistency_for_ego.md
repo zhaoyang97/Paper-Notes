@@ -13,6 +13,9 @@ tags:
   - "physical consistency"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/interaction-aware_representation_modeling_with_co-occurrence_consistency_for_ego/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/interaction-aware_representation_modeling_with_co-occurrence_consistency_for_ego/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interaction-aware Representation Modeling With Co-Occurrence Consistency for Egocentric Hand-Object Parsing
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/yuggiehk/InterFormer](https://github.com/yuggiehk/InterFormer)  
 **领域**: 第一人称视觉 / 手-物交互分割 (EgoHOS)  
 **关键词**: egocentric vision, hand-object segmentation, interaction-aware query, transformer decoder, physical consistency  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/interaction-aware_representation_modeling_with_co-occurrence_consistency_for_ego/](https://papernotes.org/ICLR2026/human_understanding/interaction-aware_representation_modeling_with_co-occurrence_consistency_for_ego/)  
 
 ## 一句话总结
 针对第一人称图像中手与活动物体的像素级分割，本文提出 InterFormer，用交互边界先验来动态生成"交互感知 query"、净化解码特征，并用一条"条件共现损失"把"没检测到手就不该出现该手的物体"这一物理常识写进训练，在 EgoHOS 与跨域 mini-HOI4D 上取得 SOTA。

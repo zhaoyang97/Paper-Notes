@@ -13,13 +13,17 @@ tags:
   - "因果干预"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/structural_graph_probing_of_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/structural_graph_probing_of_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structural Graph Probing of Vision-Language Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_Structural_Graph_Probing_of_Vision-Language_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/he-h/vlm-graphprobing  
 **领域**: 多模态VLM / 可解释性  
-**关键词**: 神经拓扑, 相关图, 图探针, 跨模态结构, 因果干预
+**关键词**: 神经拓扑, 相关图, 图探针, 跨模态结构, 因果干预  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/structural_graph_probing_of_vision-language_models/](https://papernotes.org/CVPR2026/multimodal_vlm/structural_graph_probing_of_vision-language_models/)  
 
 ## 一句话总结
 这篇论文把视觉-语言模型每一层的神经元两两相关性建成一张"相关图"，用 GCN 图探针证明这种**群体级拓扑结构**能预测模型行为、刻画跨模态融合随深度的演化、并定位出扰动后会显著改变输出的"枢纽神经元"，从而提出一个介于"局部归因"和"完整电路恢复"之间的全新可解释性中间尺度。

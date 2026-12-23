@@ -13,13 +13,17 @@ tags:
   - "可控生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/animator-centric_skeleton_generation_on_objects_with_fine-grained_details/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/animator-centric_skeleton_generation_on_objects_with_fine-grained_details/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Animator-Centric Skeleton Generation on Objects with Fine-Grained Details
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Animator-Centric_Skeleton_Generation_on_Objects_with_Fine-Grained_Details_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 3D生成与编辑  
-**关键词**: 骨架生成, 自动绑定, 自回归建模, 语义分词, 可控生成
+**关键词**: 骨架生成, 自动绑定, 自回归建模, 语义分词, 可控生成  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/animator-centric_skeleton_generation_on_objects_with_fine-grained_details/](https://papernotes.org/CVPR2026/3d_generation/animator-centric_skeleton_generation_on_objects_with_fine-grained_details/)  
 
 ## 一句话总结
 针对现有自动骨架生成（rigging）无法处理复杂结构、又几乎不可控的两大痛点，本文构建了 82,633 个绑定网格的大规模数据集，提出"语义感知 tokenization"和"可学习密度区间"两套机制，让一个基于 OPT-350M 的解码器自回归模型既能给衣裙、长袖、缰绳这种精细结构生成完整骨架，又能让动画师直接控制骨骼密度、并在给定主骨的前提下补全辅助骨。

@@ -14,13 +14,17 @@ tags:
   - "鲁棒水印"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/robotics/sim-to-real_an_unsupervised_noise_layer_for_screen-camera_watermarking_robustnes/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/sim-to-real_an_unsupervised_noise_layer_for_screen-camera_watermarking_robustnes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sim-to-Real: An Unsupervised Noise Layer for Screen-Camera Watermarking Robustness
 
 **会议**: AAAI 2026  
 **arXiv**: [2504.18906](https://arxiv.org/abs/2504.18906)  
 **代码**: [GitHub](https://github.com/ttz0523/S2R-main)  
 **领域**: AI安全/数字水印  
-**关键词**: 屏幕-相机水印, 噪声近似, 无监督学习, 域迁移, GAN, 鲁棒水印
+**关键词**: 屏幕-相机水印, 噪声近似, 无监督学习, 域迁移, GAN, 鲁棒水印  
+**网页版**: [https://papernotes.org/AAAI2026/robotics/sim-to-real_an_unsupervised_noise_layer_for_screen-camera_watermarking_robustnes/](https://papernotes.org/AAAI2026/robotics/sim-to-real_an_unsupervised_noise_layer_for_screen-camera_watermarking_robustnes/)  
 
 ## 一句话总结
 

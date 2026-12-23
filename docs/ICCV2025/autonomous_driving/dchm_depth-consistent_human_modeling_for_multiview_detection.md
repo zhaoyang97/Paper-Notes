@@ -13,13 +13,17 @@ tags:
   - "无标签方法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/dchm_depth-consistent_human_modeling_for_multiview_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/dchm_depth-consistent_human_modeling_for_multiview_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DCHM: Depth-Consistent Human Modeling for Multiview Detection
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.14505](https://arxiv.org/abs/2507.14505)  
 **代码**: [项目页面](https://github.com/)  
 **领域**: 自动驾驶  
-**关键词**: 多视角行人检测, 深度一致性, 高斯溅射, 单目深度估计, 无标签方法
+**关键词**: 多视角行人检测, 深度一致性, 高斯溅射, 单目深度估计, 无标签方法  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/dchm_depth-consistent_human_modeling_for_multiview_detection/](https://papernotes.org/ICCV2025/autonomous_driving/dchm_depth-consistent_human_modeling_for_multiview_detection/)  
 
 ## 一句话总结
 提出 DCHM，一种无需 3D 标注的深度一致性人体建模框架，通过超像素级高斯溅射生成伪深度标签来微调单目深度估计网络，结合多视角标签匹配实现稀疏视角、遮挡严重场景下的高精度行人检测，在 Wildtrack 上 MODA 达 84.2%，MODP 较 UMPD 提升 31.2%。

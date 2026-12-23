@@ -13,6 +13,9 @@ tags:
   - "跨模型转移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/furina_fragmented_uncertainty-driven_refusal_instability_attack/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/furina_fragmented_uncertainty-driven_refusal_instability_attack/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Furina: Fragmented Uncertainty-Driven Refusal Instability Attack
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/0xCavaliers/Furina_Jailbreak  
 **领域**: LLM安全 / 越狱攻击 / 不确定性量化 / 多模态安全  
 **关键词**: 拒绝不稳定带, 语义熵, 内部安全信号解耦, 碎片化提示, 跨模型转移  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/furina_fragmented_uncertainty-driven_refusal_instability_attack/](https://papernotes.org/ICML2026/multimodal_vlm/furina_fragmented_uncertainty-driven_refusal_instability_attack/)  
 
 ## 一句话总结
 本文先用多指标诊断证明"LLM 的安全决策不是二值阈值，而存在一段拒绝不稳定带"，并发现该带的特征是"外部不确定性升高而内部安全信号反而下降"；据此提出 Furina——一种无需模型特定优化、靠把恶意意图打碎进场景化叙事来强行把输入推入不稳定带的越狱攻击，在 HarmBench 上超越多种强基线。

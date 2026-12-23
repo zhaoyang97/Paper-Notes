@@ -13,13 +13,17 @@ tags:
   - "ImageNet"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/towards_sequence_modeling_alignment_between_tokenizer_and_autoregressive_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/towards_sequence_modeling_alignment_between_tokenizer_and_autoregressive_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Sequence Modeling Alignment Between Tokenizer and Autoregressive Model
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GT3obnZ5Fk](https://openreview.net/forum?id=GT3obnZ5Fk)  
 **代码**: https://github.com/ (有，论文中标注 AliTok 仓库)  
 **领域**: 图像生成 / 自回归 / 视觉 Tokenizer  
-**关键词**: 视觉 Tokenizer、自回归图像生成、因果解码器、前向依赖、ImageNet
+**关键词**: 视觉 Tokenizer、自回归图像生成、因果解码器、前向依赖、ImageNet  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/towards_sequence_modeling_alignment_between_tokenizer_and_autoregressive_model/](https://papernotes.org/ICLR2026/image_generation/towards_sequence_modeling_alignment_between_tokenizer_and_autoregressive_model/)  
 
 ## 一句话总结
 本文指出常规图像 tokenizer 编码出的 token 之间存在**双向依赖**，与自回归（AR）模型严格单向的预测范式根本冲突；提出 AliTok，用一个**因果解码器去约束双向编码器**，逼出既语义丰富又高度可预测的 token 序列，让一个仅 662M 参数的标准 decoder-only AR 模型在 ImageNet-256 上达到 gFID 1.28，首次超过 SOTA 扩散模型且采样快 10×。

@@ -13,13 +13,17 @@ tags:
   - "训练无关干预"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/hallucination/vocabulary_hijacking_in_lvlms_unveiling_critical_attention_heads_by_excluding_in/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/vocabulary_hijacking_in_lvlms_unveiling_critical_attention_heads_by_excluding_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vocabulary Hijacking in LVLMs: Unveiling Critical Attention Heads by Excluding Inert Tokens to Mitigate Hallucination
 
 **会议**: ACL2026  
 **arXiv**: [2605.10622](https://arxiv.org/abs/2605.10622)  
 **代码**: https://github.com/lab-klc/HAVAE  
 **领域**: 幻觉检测  
-**关键词**: LVLM幻觉, 注意力头解释, Logit Lens, Vocabulary Hijacking, 训练无关干预
+**关键词**: LVLM幻觉, 注意力头解释, Logit Lens, Vocabulary Hijacking, 训练无关干预  
+**网页版**: [https://papernotes.org/ACL2026/hallucination/vocabulary_hijacking_in_lvlms_unveiling_critical_attention_heads_by_excluding_in/](https://papernotes.org/ACL2026/hallucination/vocabulary_hijacking_in_lvlms_unveiling_critical_attention_heads_by_excluding_in/)  
 
 ## 一句话总结
 本文发现 LVLM 中部分无效视觉 token 会稳定解码到一组无关词并劫持注意力，进而提出 HABI 定位这些 token、用 NHAR 找到可靠视觉头，再通过 HAVAE 在推理时增强这些头以降低幻觉。

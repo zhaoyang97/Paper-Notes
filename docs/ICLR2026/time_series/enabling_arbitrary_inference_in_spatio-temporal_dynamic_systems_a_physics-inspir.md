@@ -14,6 +14,9 @@ tags:
   - "磁拉普拉斯"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/enabling_arbitrary_inference_in_spatio-temporal_dynamic_systems_a_physics-inspir/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/enabling_arbitrary_inference_in_spatio-temporal_dynamic_systems_a_physics-inspir/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enabling Arbitrary Inference in Spatio-Temporal Dynamic Systems: A Physics-Inspired Perspective
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 时空预测 / 图神经算子 / 动力系统建模  
 **关键词**: 神经算子, 图傅里叶变换, 时空预测, 任意推断, 多尺度图卷积, 磁拉普拉斯  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/enabling_arbitrary_inference_in_spatio-temporal_dynamic_systems_a_physics-inspir/](https://papernotes.org/ICLR2026/time_series/enabling_arbitrary_inference_in_spatio-temporal_dynamic_systems_a_physics-inspir/)  
 
 ## 一句话总结
 PhySTA 把神经算子（连续）与图神经网络（离散交互）拼在一起：用基于磁拉普拉斯的图-时联合傅里叶算子 GT-FNO 学连续动力学，再用多尺度节点-边耦合卷积 AMI 修正离散交互误差，从而在图结构时空系统上实现对**未观测区域和任意时空点**的高效、可泛化推断。

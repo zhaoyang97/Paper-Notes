@@ -13,13 +13,17 @@ tags:
   - "LLM safety"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_safety/pig_privacy_jailbreak/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/pig_privacy_jailbreak/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PIG: Privacy Jailbreak Attack on LLMs via Gradient-based Iterative Prompts
 
 **会议**: ACL 2025  
 **arXiv**: [2505.09921](https://arxiv.org/abs/2505.09921)  
 **代码**: [https://github.com/redwyd/PrivacyJailbreak](https://github.com/redwyd/PrivacyJailbreak)  
 **领域**: AI 安全 / 隐私攻击  
-**关键词**: privacy jailbreak, PII extraction, in-context learning, gradient-based optimization, LLM safety
+**关键词**: privacy jailbreak, PII extraction, in-context learning, gradient-based optimization, LLM safety  
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/pig_privacy_jailbreak/](https://papernotes.org/ACL2025/llm_safety/pig_privacy_jailbreak/)  
 
 ## 一句话总结
 提出 PIG 框架，通过识别隐私查询中的 PII 实体类型、构建隐私上下文示例、并利用三种基于梯度的迭代优化策略更新上下文，实现对 LLM 的高效隐私越狱攻击，在白盒和黑盒模型上均达到 SOTA。

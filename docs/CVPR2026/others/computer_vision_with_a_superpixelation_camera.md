@@ -12,13 +12,17 @@ tags:
   - "资源受限推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/computer_vision_with_a_superpixelation_camera/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/computer_vision_with_a_superpixelation_camera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Computer Vision with a Superpixelation Camera
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mahalingam_Computer_Vision_with_a_Superpixelation_Camera_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 计算摄影 / 传感器  
-**关键词**: 超像素相机, SPAD 单光子传感器, 片上压缩, 边缘视觉, 资源受限推理
+**关键词**: 超像素相机, SPAD 单光子传感器, 片上压缩, 边缘视觉, 资源受限推理  
+**网页版**: [https://papernotes.org/CVPR2026/others/computer_vision_with_a_superpixelation_camera/](https://papernotes.org/CVPR2026/others/computer_vision_with_a_superpixelation_camera/)  
 
 ## 一句话总结
 提出一种"超像素相机"SuperCam：传感器在片上直接以稀疏采样生成超像素图，根本不存储完整高分辨率图像，用比常规图像低一两个数量级的内存就能驱动分割/检测/深度估计，在同等内存预算下分割误差比受限版 SNIC 至少好一倍。

@@ -13,6 +13,9 @@ tags:
   - "质量-多样性权衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/post-training_large_language_models_for_diverse_high-quality_responses/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/post-training_large_language_models_for_diverse_high-quality_responses/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Post-training Large Language Models for Diverse High-Quality Responses
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/fairytale9/diversity-quality-optimization](https://github.com/fairytale9/diversity-quality-optimization)  
 **领域**: 强化学习  
 **关键词**: 多样性, 行列式点过程, GRPO, 后训练, 质量-多样性权衡  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/post-training_large_language_models_for_diverse_high-quality_responses/](https://papernotes.org/ICLR2026/reinforcement_learning/post-training_large_language_models_for_diverse_high-quality_responses/)  
 
 ## 一句话总结
 提出 DQO（Diversity Quality Optimization），基于行列式点过程（DPP）在语义嵌入空间中定义多样性度量，将其与奖励信号联合优化，使 LLM 后训练同时提升语义多样性和响应质量，可叠加在 GRPO/PPO 之上。

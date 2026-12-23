@@ -14,13 +14,17 @@ tags:
   - "OOD 泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/understanding_and_relaxing_the_limitations_of_transformers_for_linear_algebra/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/understanding_and_relaxing_the_limitations_of_transformers_for_linear_algebra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding and Relaxing the Limitations of Transformers for Linear Algebra
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GBkRMi3qjD](https://openreview.net/forum?id=GBkRMi3qjD)  
 **代码**: 有（论文中提供，"release code here"）  
 **领域**: 学习理论 / Transformer 表达能力  
-**关键词**: 数值线性代数, 统计插值, 循环 Transformer, 线性注意力, OOD 泛化
+**关键词**: 数值线性代数, 统计插值, 循环 Transformer, 线性注意力, OOD 泛化  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/understanding_and_relaxing_the_limitations_of_transformers_for_linear_algebra/](https://papernotes.org/ICLR2026/learning_theory/understanding_and_relaxing_the_limitations_of_transformers_for_linear_algebra/)  
 
 ## 一句话总结
 本文系统揭示了"用 Transformer 做矩阵运算"这一方向的三大顽疾——计算开销爆炸、对分布外矩阵（甚至单位阵）惨败、本质上只是在做统计插值而非学算法——并通过可学习投影、线性注意力、循环与结构化训练分布四项干预，提出 RangeFormer，首次把 Transformer 矩阵运算推到 $1000\times1000$ 规模并成功用于高斯过程、随机化 SVD 等下游迭代任务。

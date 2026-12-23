@@ -13,13 +13,17 @@ tags:
   - "隐式偏置"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/path_matters_unveiling_geometric_implicit_bias_via_curvature-aware_sparse_view_o/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/path_matters_unveiling_geometric_implicit_bias_via_curvature-aware_sparse_view_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Path Matters: Unveiling Geometric Implicit Bias via Curvature-Aware Sparse View Optimization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=egE7czf8qg](https://openreview.net/forum?id=egE7czf8qg)  
 **代码**: 待确认  
 **领域**: 重建与渲染  
-**关键词**: 稀疏视角重建, 3D高斯泼溅, 相机轨迹优化, 曲率覆盖, 隐式偏置
+**关键词**: 稀疏视角重建, 3D高斯泼溅, 相机轨迹优化, 曲率覆盖, 隐式偏置  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/path_matters_unveiling_geometric_implicit_bias_via_curvature-aware_sparse_view_o/](https://papernotes.org/ICLR2026/3d_reconstruction/path_matters_unveiling_geometric_implicit_bias_via_curvature-aware_sparse_view_o/)  
 
 ## 一句话总结
 这篇论文揭示了稀疏视角下 3DGS 存在两类几何隐式偏置——对高曲率区域监督需求更强、对输入视角轨迹的平滑度敏感——并据此提出一套"曲率感知的相机轨迹优化 + 合成视角生成"框架，让伪标签视角既覆盖更多曲面细节又保持平滑，在 DTU、Mip-NeRF 360、Tanks & Temples 等多个数据集上把稀疏视角重建的渲染质量与几何精度推到 SOTA。

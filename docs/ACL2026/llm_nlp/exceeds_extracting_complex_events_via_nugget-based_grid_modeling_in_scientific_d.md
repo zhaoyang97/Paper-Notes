@@ -13,13 +13,17 @@ tags:
   - "层次事件"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/exceeds_extracting_complex_events_via_nugget-based_grid_modeling_in_scientific_d/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/exceeds_extracting_complex_events_via_nugget-based_grid_modeling_in_scientific_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EXCEEDS: Extracting Complex Events via Nugget-based Grid Modeling in Scientific Domain
 
 **会议**: ACL 2026  
 **arXiv**: [2406.14075](https://arxiv.org/abs/2406.14075)  
 **代码**: https://github.com/HammerScholar/EXCEEDS  
 **领域**: LLM 其他  
-**关键词**: 事件抽取, 文档级, 词-词关系网格, 科学文献, 层次事件
+**关键词**: 事件抽取, 文档级, 词-词关系网格, 科学文献, 层次事件  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/exceeds_extracting_complex_events_via_nugget-based_grid_modeling_in_scientific_d/](https://papernotes.org/ACL2026/llm_nlp/exceeds_extracting_complex_events_via_nugget-based_grid_modeling_in_scientific_d/)  
 
 ## 一句话总结
 作者发现"科学文献摘要"这种 EE 场景同时存在**信息密度高**（每 100 token 5.54 个事件 + 12.82 个 argument）和**事件结构复杂**（重叠/不连续/逆序 nugget + 子事件）两个老 EE 数据集都没碰过的痛点，于是 (a) 标注了 2,508 文档/24,381 事件的 SciEvents 数据集，(b) 提出 EXCEEDS——把 EE 重构成"在 $l \times l$ word-word 网格上做多标签关系分类"的端到端框架，用 HTL/THL/EAL 三种边把 trigger/argument/sub-event 全部统一建模，在主指标和复杂场景上都打过 9 个 SOTA baseline。

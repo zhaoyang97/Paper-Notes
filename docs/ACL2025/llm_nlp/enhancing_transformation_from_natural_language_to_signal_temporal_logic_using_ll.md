@@ -13,13 +13,17 @@ tags:
   - "dataset construction"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/enhancing_transformation_from_natural_language_to_signal_temporal_logic_using_ll/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/enhancing_transformation_from_natural_language_to_signal_temporal_logic_using_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Transformation from Natural Language to Signal Temporal Logic Using LLMs with Diverse External Knowledge
 
 **会议**: ACL 2025  
 **arXiv**: [2505.20658](https://arxiv.org/abs/2505.20658)  
 **代码**: [https://github.com/YueFang0618/STL-DivEn](https://github.com/YueFang0618/STL-DivEn)  
 **领域**: LLM/NLP - 形式化规约  
-**关键词**: signal temporal logic, NL-to-STL, formal specification, knowledge-guided refinement, dataset construction
+**关键词**: signal temporal logic, NL-to-STL, formal specification, knowledge-guided refinement, dataset construction  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/enhancing_transformation_from_natural_language_to_signal_temporal_logic_using_ll/](https://papernotes.org/ACL2025/llm_nlp/enhancing_transformation_from_natural_language_to_signal_temporal_logic_using_ll/)  
 
 ## 一句话总结
 提出 STL-DivEn 数据集（16K样本）和 KGST（知识引导的 STL 转换）框架，通过"生成-精炼"两阶段流程将自然语言转换为信号时序逻辑（STL），在 STL Formula Accuracy 上达到 0.5587，显著超过 GPT-4（0.4733）和 DeepSeek（0.4790）。

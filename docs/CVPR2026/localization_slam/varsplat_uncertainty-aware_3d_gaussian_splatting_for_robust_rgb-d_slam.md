@@ -13,13 +13,17 @@ tags:
   - "alpha合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/varsplat_uncertainty-aware_3d_gaussian_splatting_for_robust_rgb-d_slam/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/varsplat_uncertainty-aware_3d_gaussian_splatting_for_robust_rgb-d_slam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VarSplat: Uncertainty-aware 3D Gaussian Splatting for Robust RGB-D SLAM
 
 **会议**: CVPR2026  
 **arXiv**: [2603.09673](https://arxiv.org/abs/2603.09673)  
 **代码**: [项目主页](https://anhthuan1999.github.io/varsplat/)  
 **领域**: 几何匹配与定位  
-**关键词**: 3D Gaussian Splatting, SLAM, uncertainty modeling, RGB-D, alpha合成
+**关键词**: 3D Gaussian Splatting, SLAM, uncertainty modeling, RGB-D, alpha合成  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/varsplat_uncertainty-aware_3d_gaussian_splatting_for_robust_rgb-d_slam/](https://papernotes.org/CVPR2026/localization_slam/varsplat_uncertainty-aware_3d_gaussian_splatting_for_robust_rgb-d_slam/)  
 
 ## 一句话总结
 

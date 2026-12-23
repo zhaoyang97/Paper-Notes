@@ -13,13 +13,17 @@ tags:
   - "隐写攻击"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/leakdojo_decoding_the_leakage_threats_of_rag_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/leakdojo_decoding_the_leakage_threats_of_rag_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LeakDojo: Decoding the Leakage Threats of RAG Systems
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.05818](https://arxiv.org/abs/2605.05818)  
 **代码**: 已开源（GitHub 链接在论文中）  
 **领域**: RAG / 信息检索 / LLM 安全  
-**关键词**: RAG 泄露攻击, prompt injection, 红队评测框架, 指令跟随安全, 隐写攻击
+**关键词**: RAG 泄露攻击, prompt injection, 红队评测框架, 指令跟随安全, 隐写攻击  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/leakdojo_decoding_the_leakage_threats_of_rag_systems/](https://papernotes.org/ACL2026/llm_safety/leakdojo_decoding_the_leakage_threats_of_rag_systems/)  
 
 ## 一句话总结
 提出 LeakDojo——首个把 RAG 系统、攻击与防御都模块化解耦的可配置评测框架，在 6 种攻击 × 14 个 LLM × 4 个数据集 × 多种增强模块上系统量化 RAG 泄露风险，发现"指令跟随能力越强、泄露风险越高"且"RAG 忠实度与泄露风险正相关"。

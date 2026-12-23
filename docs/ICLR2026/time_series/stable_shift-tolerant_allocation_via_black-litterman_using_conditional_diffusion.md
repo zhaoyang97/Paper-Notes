@@ -13,12 +13,16 @@ tags:
   - "风险分散"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/stable_shift-tolerant_allocation_via_black-litterman_using_conditional_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/stable_shift-tolerant_allocation_via_black-litterman_using_conditional_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STABLE: Shift-Tolerant Allocation via Black–Litterman Using Conditional Diffusion Estimates
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VltZQpfarw](https://openreview.net/forum?id=VltZQpfarw)  
 **领域**: 时间序列 / 金融 AI / 扩散模型  
-**关键词**: 投资组合配置, 条件扩散, Black–Litterman, 市场 regime, 风险分散
+**关键词**: 投资组合配置, 条件扩散, Black–Litterman, 市场 regime, 风险分散  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/stable_shift-tolerant_allocation_via_black-litterman_using_conditional_diffusion/](https://papernotes.org/ICLR2026/time_series/stable_shift-tolerant_allocation_via_black-litterman_using_conditional_diffusion/)  
 
 ## 一句话总结
 STABLE 用条件扩散模型生成"随市场 regime 变化"的个股收益分布，再把这些分布当作 Black–Litterman 的投资者观点（views）注入均值-方差优化，从而在四大区域股市上把夏普比率提升最多 122.9%、同时压低回撤和波动。

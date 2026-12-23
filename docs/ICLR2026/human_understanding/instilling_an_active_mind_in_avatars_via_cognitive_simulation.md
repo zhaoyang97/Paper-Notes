@@ -14,6 +14,9 @@ tags:
   - "Pseudo Last Frame"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/instilling_an_active_mind_in_avatars_via_cognitive_simulation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/instilling_an_active_mind_in_avatars_via_cognitive_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Instilling an Active Mind in Avatars via Cognitive Simulation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 项目主页（论文中以链接形式给出，待确认仓库）  
 **领域**: 数字人 / 音频驱动视频生成 / 多模态扩散  
 **关键词**: Video Avatar, Audio-Driven Animation, MLLM Agent, System 1/System 2, MMDiT, Pseudo Last Frame  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/instilling_an_active_mind_in_avatars_via_cognitive_simulation/](https://papernotes.org/ICLR2026/human_understanding/instilling_an_active_mind_in_avatars_via_cognitive_simulation/)  
 
 ## 一句话总结
 本文把视频数字人的"只会对口型、动作单调"归因为只模拟了人类认知的"系统 1（快思考）"，提出用 MLLM agent 充当"系统 2（慢思考）"生成高层语义计划，并设计带 Pseudo Last Frame 的对称 MMDiT 把文本/音频/图像三模态无冲突地融合，让数字人不仅嘴型准还能做出符合语境、有情绪的表演。

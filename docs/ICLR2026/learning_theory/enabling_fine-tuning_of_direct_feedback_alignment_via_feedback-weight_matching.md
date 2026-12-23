@@ -15,13 +15,17 @@ tags:
   - "反向传播替代"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/enabling_fine-tuning_of_direct_feedback_alignment_via_feedback-weight_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/enabling_fine-tuning_of_direct_feedback_alignment_via_feedback-weight_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enabling Fine-Tuning of Direct Feedback Alignment via Feedback-Weight Matching
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ASwAmbKJHr](https://openreview.net/forum?id=ASwAmbKJHr)  
 **代码**: https://github.com/eai-lab/FeedbackWeightMatching  
 **领域**: 学习理论 / 生物可信训练 / 无反向传播训练  
-**关键词**: Direct Feedback Alignment, 微调, 权重对齐, 梯度对齐, 反向传播替代
+**关键词**: Direct Feedback Alignment, 微调, 权重对齐, 梯度对齐, 反向传播替代  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/enabling_fine-tuning_of_direct_feedback_alignment_via_feedback-weight_matching/](https://papernotes.org/ICLR2026/learning_theory/enabling_fine-tuning_of_direct_feedback_alignment_via_feedback-weight_matching/)  
 
 ## 一句话总结
 本文提出 feedback-weight matching：先从反向传播预训练好的权重里重构出 DFA 的反馈矩阵、再用反馈矩阵反过来重新初始化权重，让 DFA 在微调一开始就处于"强权重对齐"状态，从而第一次让 DFA 能稳定可靠地微调全连接网络与 Transformer（图像分类比标准 DFA 高 7.97%，NLP 相关性从 0.10 升到 0.76）。

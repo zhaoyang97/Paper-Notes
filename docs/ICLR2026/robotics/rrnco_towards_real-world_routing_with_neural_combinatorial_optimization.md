@@ -13,13 +13,17 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/rrnco_towards_real-world_routing_with_neural_combinatorial_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/rrnco_towards_real-world_routing_with_neural_combinatorial_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RRNCO: Towards Real-World Routing with Neural Combinatorial Optimization
 
 **会议**: ICLR 2026  
 **arXiv**: [2503.16159](https://arxiv.org/abs/2503.16159)  
 **代码**: [https://github.com/ai4co/real-routing-nco](https://github.com/ai4co/real-routing-nco)  
 **领域**: 组合优化 / 神经路由规划  
-**关键词**: Neural Combinatorial Optimization, Vehicle Routing Problem, Asymmetric Routing, Sim-to-Real Gap, Attention-Free Module
+**关键词**: Neural Combinatorial Optimization, Vehicle Routing Problem, Asymmetric Routing, Sim-to-Real Gap, Attention-Free Module  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/rrnco_towards_real-world_routing_with_neural_combinatorial_optimization/](https://papernotes.org/ICLR2026/robotics/rrnco_towards_real-world_routing_with_neural_combinatorial_optimization/)  
 
 ## 一句话总结
 

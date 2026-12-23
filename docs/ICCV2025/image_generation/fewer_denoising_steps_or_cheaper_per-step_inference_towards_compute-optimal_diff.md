@@ -13,13 +13,17 @@ tags:
   - "计算最优部署"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/fewer_denoising_steps_or_cheaper_per-step_inference_towards_compute-optimal_diff/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/fewer_denoising_steps_or_cheaper_per-step_inference_towards_compute-optimal_diff/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fewer Denoising Steps or Cheaper Per-Step Inference: Towards Compute-Optimal Diffusion Model Deployment
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.06160](https://arxiv.org/abs/2508.06160)  
 **代码**: [https://github.com/GATECH-EIC/PostDiff](https://github.com/GATECH-EIC/PostDiff)  
 **领域**: 扩散模型 / 模型压缩  
-**关键词**: 扩散模型加速, 混合分辨率去噪, 模块缓存, 训练无关压缩, 计算最优部署
+**关键词**: 扩散模型加速, 混合分辨率去噪, 模块缓存, 训练无关压缩, 计算最优部署  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/fewer_denoising_steps_or_cheaper_per-step_inference_towards_compute-optimal_diff/](https://papernotes.org/ICCV2025/image_generation/fewer_denoising_steps_or_cheaper_per-step_inference_towards_compute-optimal_diff/)  
 
 ## 一句话总结
 

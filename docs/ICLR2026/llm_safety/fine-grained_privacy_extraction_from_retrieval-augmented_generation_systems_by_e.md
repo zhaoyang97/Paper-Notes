@@ -14,6 +14,9 @@ tags:
   - "句子级定位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/fine-grained_privacy_extraction_from_retrieval-augmented_generation_systems_by_e/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/fine-grained_privacy_extraction_from_retrieval-augmented_generation_systems_by_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-Grained Privacy Extraction from Retrieval-Augmented Generation Systems by Exploiting Knowledge Asymmetry
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 安全 / RAG 隐私攻击  
 **关键词**: RAG, 隐私提取, 知识不对称, 黑盒攻击, NLI, 句子级定位  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/fine-grained_privacy_extraction_from_retrieval-augmented_generation_systems_by_e/](https://papernotes.org/ICLR2026/llm_safety/fine-grained_privacy_extraction_from_retrieval-augmented_generation_systems_by_e/)  
 
 ## 一句话总结
 本文提出一个黑盒攻击框架，利用「RAG 系统」与「标准 LLM」之间的**知识不对称**作为诊断信号，把 RAG 回答按句切分后逐句打相似度分并训练分类器，从而**精确定位**哪些句子来自私有知识库，在单域场景 ESR 超 90%、多域超 80%，比基线高 30%+。

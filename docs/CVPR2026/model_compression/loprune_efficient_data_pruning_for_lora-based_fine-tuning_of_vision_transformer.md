@@ -13,13 +13,17 @@ tags:
   - "K-FAC"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/loprune_efficient_data_pruning_for_lora-based_fine-tuning_of_vision_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/loprune_efficient_data_pruning_for_lora-based_fine-tuning_of_vision_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoPrune: Efficient Data Pruning for LoRA-Based Fine-Tuning of Vision Transformer
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_LoPrune_Efficient_Data_Pruning_for_LoRA-Based_Fine-Tuning_of_Vision_Transformer_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 模型压缩 / 高效微调  
-**关键词**: 数据剪枝, LoRA 微调, 影响函数, 可训练子空间, K-FAC
+**关键词**: 数据剪枝, LoRA 微调, 影响函数, 可训练子空间, K-FAC  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/loprune_efficient_data_pruning_for_lora-based_fine-tuning_of_vision_transformer/](https://papernotes.org/CVPR2026/model_compression/loprune_efficient_data_pruning_for_lora-based_fine-tuning_of_vision_transformer/)  
 
 ## 一句话总结
 针对端侧 LoRA 微调中"数据冗余"这个被忽视的瓶颈，LoPrune 提出把样本影响函数投影到 LoRA 可训练子空间打分（TSA Score），并用 K-FAC 曲率近似实现单 epoch 高效评分，在 ViT/DeiT/Swin/DETR 等模型上把微调开销最多降 72.9%、训练提速最多 3.69×，准确率反而最高提升 3.50%。

@@ -13,13 +13,17 @@ tags:
   - "Mamba"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/disentangle-then-align_non-iterative_hybrid_multimodal_image_registration_via_cr/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/disentangle-then-align_non-iterative_hybrid_multimodal_image_registration_via_cr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disentangle-then-Align: Non-Iterative Hybrid Multimodal Image Registration via Cross-Scale Feature Disentanglement
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.19623](https://arxiv.org/abs/2603.19623)  
 **代码**: [GitHub](https://github.com/Chunlei0913/HRNet)  
 **领域**: Multimodal VLM / 多模态图像配准  
-**关键词**: 多模态配准, 混合变换, 特征解纠缠, 跨尺度一致性, Mamba
+**关键词**: 多模态配准, 混合变换, 特征解纠缠, 跨尺度一致性, Mamba  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/disentangle-then-align_non-iterative_hybrid_multimodal_image_registration_via_cr/](https://papernotes.org/CVPR2026/multimodal_vlm/disentangle-then-align_non-iterative_hybrid_multimodal_image_registration_via_cr/)  
 
 ## 一句话总结
 提出 HRNet，通过跨尺度特征解纠缠和自适应投影（CDAP）学习干净的共享表示，并在统一的粗到细管线中非迭代地联合预测刚性和非刚性变换，在四个多模态数据集上达到SOTA。

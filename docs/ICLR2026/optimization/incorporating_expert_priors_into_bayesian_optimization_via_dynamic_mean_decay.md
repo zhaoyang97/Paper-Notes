@@ -14,12 +14,16 @@ tags:
   - "Robustness"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/incorporating_expert_priors_into_bayesian_optimization_via_dynamic_mean_decay/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/incorporating_expert_priors_into_bayesian_optimization_via_dynamic_mean_decay/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Incorporating Expert Priors into Bayesian Optimization via Dynamic Mean Decay
 
 **会议**: ICLR 2026  
 **代码**: [https://github.com/quchongqi/DynMeanBO](https://github.com/quchongqi/DynMeanBO)  
 **领域**: 贝叶斯优化 / 黑盒优化 / 概率方法  
 **关键词**: Bayesian Optimization, Expert Prior, Gaussian Process, Mean Function, Dynamic Decay, Robustness  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/incorporating_expert_priors_into_bayesian_optimization_via_dynamic_mean_decay/](https://papernotes.org/ICLR2026/optimization/incorporating_expert_priors_into_bayesian_optimization_via_dynamic_mean_decay/)  
 
 ## 一句话总结
 把专家先验（关于最优点位置的分布 $\pi(x)$）直接塞进高斯过程的**均值函数**里，再用一个随迭代衰减的权重让它早期发力、后期淡出，从而得到一个与任意采集函数兼容、几乎零额外开销、且对坏先验鲁棒的 prior-informed 贝叶斯优化框架 DynMeanBO。

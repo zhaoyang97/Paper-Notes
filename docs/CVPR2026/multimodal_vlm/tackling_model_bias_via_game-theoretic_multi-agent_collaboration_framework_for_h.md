@@ -13,13 +13,17 @@ tags:
   - "纳什均衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/tackling_model_bias_via_game-theoretic_multi-agent_collaboration_framework_for_h/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/tackling_model_bias_via_game-theoretic_multi-agent_collaboration_framework_for_h/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tackling Model Bias via Game-theoretic Multi-agent Collaboration Framework for Hateful Meme Classification
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wei_Tackling_Model_Bias_via_Game-theoretic_Multi-agent_Collaboration_Framework_for_Hateful_CVPR_2026_paper.html)  
 **代码**: https://github.com/NagisaG/GECO  
 **领域**: 多模态VLM / 多智能体  
-**关键词**: 仇恨表情包检测, 多智能体协作, 博弈论, 模型偏差, 纳什均衡
+**关键词**: 仇恨表情包检测, 多智能体协作, 博弈论, 模型偏差, 纳什均衡  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/tackling_model_bias_via_game-theoretic_multi-agent_collaboration_framework_for_h/](https://papernotes.org/CVPR2026/multimodal_vlm/tackling_model_bias_via_game-theoretic_multi-agent_collaboration_framework_for_h/)  
 
 ## 一句话总结
 GECO 把三个大型多模态模型加一个可学习智能体、一个主决策智能体组织成一场正则化博弈，用"混合奖励"驱动它们就正确标签达成共识，从而压制单模型与模型间的认知偏差，在五个仇恨表情包基准上刷新 SOTA。

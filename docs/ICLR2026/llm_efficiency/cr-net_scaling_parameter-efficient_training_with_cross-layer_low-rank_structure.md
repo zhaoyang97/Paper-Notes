@@ -13,13 +13,17 @@ tags:
   - "内存优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/cr-net_scaling_parameter-efficient_training_with_cross-layer_low-rank_structure/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/cr-net_scaling_parameter-efficient_training_with_cross-layer_low-rank_structure/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CR-Net: Scaling Parameter-Efficient Training with Cross-Layer Low-Rank Structure
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=VVruwk9404](https://openreview.net/forum?id=VVruwk9404)  
 **代码**: https://github.com/KongBoao/CR-Net  
 **领域**: LLM 效率 / 参数高效训练  
-**关键词**: 低秩结构, 跨层残差, 高效预训练, 激活重计算, 内存优化
+**关键词**: 低秩结构, 跨层残差, 高效预训练, 激活重计算, 内存优化  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/cr-net_scaling_parameter-efficient_training_with_cross-layer_low-rank_structure/](https://papernotes.org/ICLR2026/llm_efficiency/cr-net_scaling_parameter-efficient_training_with_cross-layer_low-rank_structure/)  
 
 ## 一句话总结
 CR-Net 发现「相邻层激活之差」具有强低秩结构，于是把每层线性映射改写成「上一层激活 × 可学习缩放 + 低秩增量」，在不损失高秩信息的前提下把参数砍掉一半，再配一套专为这种跨层依赖设计的激活重计算策略，从 60M 一路 scale 到 13B 预训练，效果稳压现有低秩方法、显存与算力还更省。

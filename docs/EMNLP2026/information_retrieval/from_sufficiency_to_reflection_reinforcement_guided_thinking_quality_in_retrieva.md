@@ -12,13 +12,17 @@ tags:
 date: 2026-11-08
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/information_retrieval/from_sufficiency_to_reflection_reinforcement_guided_thinking_quality_in_retrieva/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/information_retrieval/from_sufficiency_to_reflection_reinforcement_guided_thinking_quality_in_retrieva/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Sufficiency to Reflection: Reinforcement-Guided Thinking Quality in Retrieval-Augmented Reasoning for LLMs
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.213/)  
 **代码**: [https://github.com/probe2/TIRESRAG-R1](https://github.com/probe2/TIRESRAG-R1)  
 **领域**: 信息检索/RAG  
-**关键词**: 检索增强生成, 强化学习, GRPO, 过程奖励, 反思机制
+**关键词**: 检索增强生成, 强化学习, GRPO, 过程奖励, 反思机制  
+**网页版**: [https://papernotes.org/EMNLP2026/information_retrieval/from_sufficiency_to_reflection_reinforcement_guided_thinking_quality_in_retrieva/](https://papernotes.org/EMNLP2026/information_retrieval/from_sufficiency_to_reflection_reinforcement_guided_thinking_quality_in_retrieva/)  
 
 ## 一句话总结
 

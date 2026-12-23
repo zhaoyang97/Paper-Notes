@@ -13,13 +13,17 @@ tags:
   - "边缘设备"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/memflow_a_lightweight_forward_memorizing_framework_for_quick_domain_adaptive_fea/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/memflow_a_lightweight_forward_memorizing_framework_for_quick_domain_adaptive_fea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MemFlow: A Lightweight Forward Memorizing Framework for Quick Domain Adaptive Feature Mapping
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lv_MemFlow_A_Lightweight_Forward_Memorizing_Framework_for_Quick_Domain_Adaptive_CVPR_2026_paper.html)  
 **代码**: https://github.com/so-link/MemFlow  
 **领域**: 自监督 / 迁移学习 / 域适应  
-**关键词**: 源域无关域适应, 无梯度学习, 前向记忆, 脉冲传播, 边缘设备
+**关键词**: 源域无关域适应, 无梯度学习, 前向记忆, 脉冲传播, 边缘设备  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/memflow_a_lightweight_forward_memorizing_framework_for_quick_domain_adaptive_fea/](https://papernotes.org/CVPR2026/self_supervised/memflow_a_lightweight_forward_memorizing_framework_for_quick_domain_adaptive_fea/)  
 
 ## 一句话总结
 MemFlow 提出一个受大脑记忆机制启发、完全不用反向传播的"前向记忆框架"：冻结骨干网络，只用随机连接神经元把特征-标签关联记成高斯分布并按置信度检索融合，实现端侧可用的快速域适应——在四个跨域数据集上最高提升约 10%，而耗时不到传统域适应方法的 1%。

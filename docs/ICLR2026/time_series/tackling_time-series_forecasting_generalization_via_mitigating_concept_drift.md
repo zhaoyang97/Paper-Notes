@@ -13,13 +13,17 @@ tags:
   - "软注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/tackling_time-series_forecasting_generalization_via_mitigating_concept_drift/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/tackling_time-series_forecasting_generalization_via_mitigating_concept_drift/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tackling Time-Series Forecasting Generalization via Mitigating Concept Drift
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=emkvZ7NanK](https://openreview.net/forum?id=emkvZ7NanK)  
 **代码**: https://github.com/AdityaLab/ShifTS  
 **领域**: 时间序列预测  
-**关键词**: 概念漂移, 时序漂移, 分布偏移泛化, 不变模式, 软注意力
+**关键词**: 概念漂移, 时序漂移, 分布偏移泛化, 不变模式, 软注意力  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/tackling_time-series_forecasting_generalization_via_mitigating_concept_drift/](https://papernotes.org/ICLR2026/time_series/tackling_time-series_forecasting_generalization_via_mitigating_concept_drift/)  
 
 ## 一句话总结
 本文把时间序列预测的分布偏移拆成「时序漂移」和「概念漂移」两类，提出软注意力掩码 SAM 从回看窗与预测窗的外生特征里挖出稳定的不变模式来缓解概念漂移，并用一个模型无关的框架 ShifTS「先治时序漂移、再治概念漂移」，在多数据集多模型上稳定提升预测精度。

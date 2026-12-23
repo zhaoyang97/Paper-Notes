@@ -13,13 +13,17 @@ tags:
   - "负载均衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/balancing_the_experts_unlocking_lora-moe_for_grpo_via_mechanism-aware_rewards/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/balancing_the_experts_unlocking_lora-moe_for_grpo_via_mechanism-aware_rewards/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Balancing the Experts: Unlocking LoRA-MoE for GRPO via Mechanism-Aware Rewards
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=rhD7ZuFAjU](https://openreview.net/forum?id=rhD7ZuFAjU)  
 **代码**: 待确认（论文称源码随补充材料提供）  
 **领域**: 强化学习微调 / LoRA-MoE / 参数高效微调  
-**关键词**: GRPO, LoRA-MoE, 路由坍缩, 机制感知奖励, 负载均衡
+**关键词**: GRPO, LoRA-MoE, 路由坍缩, 机制感知奖励, 负载均衡  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/balancing_the_experts_unlocking_lora-moe_for_grpo_via_mechanism-aware_rewards/](https://papernotes.org/ICLR2026/reinforcement_learning/balancing_the_experts_unlocking_lora-moe_for_grpo_via_mechanism-aware_rewards/)  
 
 ## 一句话总结
 针对 LoRA-MoE 用 GRPO 做强化微调时路由坍缩、专家利用率低的问题，本文提出 RO-GRPO：把训练中采集到的内部路由统计量（熵 + 负载方差）转换成一个标量奖励，直接拼进 GRPO 的总奖励里，无需辅助损失、不改架构、不加训练阶段，就让模型在提升数学推理精度的同时把专家路由调得更均衡更自信。

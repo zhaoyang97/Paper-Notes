@@ -13,13 +13,17 @@ tags:
   - "半监督学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/social_computing/distribution-aware_robust_learning_from_long-tailed_data_with_noisy_labels/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/social_computing/distribution-aware_robust_learning_from_long-tailed_data_with_noisy_labels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distribution-Aware Robust Learning from Long-Tailed Data with Noisy Labels
 
 **会议**: ECCV2024  
 **arXiv**: [2407.16802](https://arxiv.org/abs/2407.16802)  
 **代码**: [GitHub](https://github.com/JaesoonBaik1213/DaSC)  
 **领域**: 社会计算  
-**关键词**: noisy label, long-tailed learning, contrastive learning, sample selection, semi-supervised learning
+**关键词**: noisy label, long-tailed learning, contrastive learning, sample selection, semi-supervised learning  
+**网页版**: [https://papernotes.org/ECCV2024/social_computing/distribution-aware_robust_learning_from_long-tailed_data_with_noisy_labels/](https://papernotes.org/ECCV2024/social_computing/distribution-aware_robust_learning_from_long-tailed_data_with_noisy_labels/)  
 
 ## 一句话总结
 提出 DaSC 框架，通过分布感知的类中心估计（DaCC）和置信度感知的对比学习（SBCL + MIDL），同时解决长尾分布和噪声标签的联合问题，在 CIFAR 和真实噪声数据集上达到 SOTA。

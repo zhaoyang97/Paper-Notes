@@ -13,13 +13,17 @@ tags:
   - "零样本超参迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_efficiency/hyperparameter_transfer_with_mixture-of-expert_layers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/hyperparameter_transfer_with_mixture-of-expert_layers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hyperparameter Transfer with Mixture-of-Experts Layers
 
 **会议**: ICML 2026  
 **arXiv**: [2601.20205](https://arxiv.org/abs/2601.20205)  
 **代码**: 无  
 **领域**: LLM效率 / MoE / 超参数迁移  
-**关键词**: μP, CompleteP, MoE scaling, DMFT, 零样本超参迁移
+**关键词**: μP, CompleteP, MoE scaling, DMFT, 零样本超参迁移  
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/hyperparameter_transfer_with_mixture-of-expert_layers/](https://papernotes.org/ICML2026/llm_efficiency/hyperparameter_transfer_with_mixture-of-expert_layers/)  
 
 ## 一句话总结
 本文把 μP/CompleteP 的最大更新参数化思想扩展到稀疏 MoE Transformer，给出 router、expert 上/下投影、expert bias 在 width/depth/专家数/专家宽度同时放大时的初始化与学习率缩放规则，并用一套三层 mean-field 的 DMFT 理论证明该参数化在 $n_{\text{embd}},n_{\text{exp}},n_{\text{hid}},L\to\infty$（固定激活稀疏度 $\kappa$）下存在尺度不变极限，从 38M 激活基模迁移到 2B 总参的 MoE 上都能直接复用最优 LR / init，且零样本超参训出来的 MoE 在等激活参数下可与 dense GPT2 speedrun 持平甚至更优。

@@ -13,6 +13,9 @@ tags:
   - "隐式数据增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/deltaphi_physical_states_residual_learning_for_neural_operators_in_data-limited_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/deltaphi_physical_states_residual_learning_for_neural_operators_in_data-limited_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeltaPhi: Physical States Residual Learning for Neural Operators in Data-Limited PDE Solving
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/yuexihang/DeltaPhi](https://github.com/yuexihang/DeltaPhi)  
 **领域**: Scientific Computing / Neural PDE Solvers  
 **关键词**: 神经算子, 残差学习, 数据高效, PDE求解, 隐式数据增强  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/deltaphi_physical_states_residual_learning_for_neural_operators_in_data-limited_/](https://papernotes.org/NeurIPS2025/physics/deltaphi_physical_states_residual_learning_for_neural_operators_in_data-limited_/)  
 
 ## 一句话总结
 

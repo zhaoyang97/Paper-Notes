@@ -12,12 +12,16 @@ tags:
   - "群组鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/others/shortcut_mitigation_via_spurious-positive_samples/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/others/shortcut_mitigation_via_spurious-positive_samples/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Shortcut Mitigation via Spurious-Positive Samples
 
 **会议**: AAAI2027（录用仅作者自报）  
 **arXiv**: [2605.13340](https://arxiv.org/abs/2605.13340)  
 **领域**: 其他  
 **关键词**: 捷径学习、虚假相关、图像分类、逐层相关性传播、群组鲁棒性  
+**网页版**: [https://papernotes.org/AAAI2027/others/shortcut_mitigation_via_spurious-positive_samples/](https://papernotes.org/AAAI2027/others/shortcut_mitigation_via_spurious-positive_samples/)  
 
 ## 一句话总结
 

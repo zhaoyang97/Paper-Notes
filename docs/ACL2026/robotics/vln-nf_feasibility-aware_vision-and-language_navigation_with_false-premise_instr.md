@@ -13,13 +13,17 @@ tags:
   - "可行性感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/robotics/vln-nf_feasibility-aware_vision-and-language_navigation_with_false-premise_instr/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/robotics/vln-nf_feasibility-aware_vision-and-language_navigation_with_false-premise_instr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLN-NF: Feasibility-Aware Vision-and-Language Navigation with False-Premise Instructions
 
 **会议**: ACL 2026  
 **arXiv**: [2604.10533](https://arxiv.org/abs/2604.10533)  
 **代码**: [https://vln-nf.github.io/](https://vln-nf.github.io/)  
 **领域**: 机器人/具身智能  
-**关键词**: 视觉语言导航, 虚假前提, NOT-FOUND, 具身探索, 可行性感知
+**关键词**: 视觉语言导航, 虚假前提, NOT-FOUND, 具身探索, 可行性感知  
+**网页版**: [https://papernotes.org/ACL2026/robotics/vln-nf_feasibility-aware_vision-and-language_navigation_with_false-premise_instr/](https://papernotes.org/ACL2026/robotics/vln-nf_feasibility-aware_vision-and-language_navigation_with_false-premise_instr/)  
 
 ## 一句话总结
 

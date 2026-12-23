@@ -13,13 +13,17 @@ tags:
   - "客户端漂移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/streaming_federated_learning_with_markovian_data/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/streaming_federated_learning_with_markovian_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Streaming Federated Learning with Markovian Data
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.18807](https://arxiv.org/abs/2503.18807)  
 **代码**: 无  
 **领域**: 优化  
-**关键词**: 联邦学习, 马尔可夫数据流, 随机梯度下降, 非凸优化, 客户端漂移
+**关键词**: 联邦学习, 马尔可夫数据流, 随机梯度下降, 非凸优化, 客户端漂移  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/streaming_federated_learning_with_markovian_data/](https://papernotes.org/NeurIPS2025/optimization/streaming_federated_learning_with_markovian_data/)  
 
 ## 一句话总结
 首次严格分析了非凸目标函数下具有马尔可夫数据流的流式联邦学习，证明 Minibatch SGD、Local SGD 和 Local SGD-M 均能实现与客户端数成反比的样本复杂度（线性加速），且 Local SGD-M 无需异质性假设即可匹配 Minibatch SGD 的通信复杂度。

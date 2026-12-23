@@ -13,13 +13,17 @@ tags:
   - "可扩展推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/model_compression/adapter_merging_with_centroid_prototype_mapping_for_scalable_class-incremental_l/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/adapter_merging_with_centroid_prototype_mapping_for_scalable_class-incremental_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adapter Merging with Centroid Prototype Mapping for Scalable Class-Incremental Learning
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.18219](https://arxiv.org/abs/2412.18219)  
 **代码**: [https://github.com/tf63/ACMap](https://github.com/tf63/ACMap)  
 **领域**: 模型压缩 / 持续学习  
-**关键词**: 类增量学习, Adapter合并, 原型映射, 无样本存储, 可扩展推理
+**关键词**: 类增量学习, Adapter合并, 原型映射, 无样本存储, 可扩展推理  
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/adapter_merging_with_centroid_prototype_mapping_for_scalable_class-incremental_l/](https://papernotes.org/CVPR2025/model_compression/adapter_merging_with_centroid_prototype_mapping_for_scalable_class-incremental_l/)  
 
 ## 一句话总结
 

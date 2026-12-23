@@ -13,6 +13,9 @@ tags:
   - "任务分组"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/boosting_vision-language_models_towards_cross-domain_incremental_object_detectio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/boosting_vision-language_models_towards_cross-domain_incremental_object_detectio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosting Vision-Language Models Towards Cross-Domain Incremental Object Detection
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Never-wx/dgs  
 **领域**: 多模态VLM  
 **关键词**: 增量目标检测, 跨域持续学习, VLM, LoRA适配器, 任务分组  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/boosting_vision-language_models_towards_cross-domain_incremental_object_detectio/](https://papernotes.org/CVPR2026/multimodal_vlm/boosting_vision-language_models_towards_cross-domain_incremental_object_detectio/)  
 
 ## 一句话总结
 针对"跨域增量目标检测"这一更现实的场景，本文先建了 CDIOD 基准（让检测器依次学自然场景、水下、遥感三个域的子任务），再提出 DGS 框架：按分布相似度把任务动态分组、组内用可扩展 LoRA 适配器共享子空间、并在分组路由下推理，在 CDIOD 上以仅 +1.2% 参数取得 +11.4 AP 的 SOTA。

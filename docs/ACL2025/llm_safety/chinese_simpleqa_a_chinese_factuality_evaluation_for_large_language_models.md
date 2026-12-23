@@ -15,6 +15,9 @@ tags:
   - "校准性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_safety/chinese_simpleqa_a_chinese_factuality_evaluation_for_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/chinese_simpleqa_a_chinese_factuality_evaluation_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chinese SimpleQA: A Chinese Factuality Evaluation for Large Language Models
 
 **会议**: ACL 2025  
@@ -23,7 +26,8 @@ tags:
 **作者**: Yancheng He, Shilong Li, Jiaheng Liu 等  
 **机构**: 阿里巴巴淘天集团  
 **领域**: LLM评估 / 事实性  
-**关键词**: 中文基准, 事实性评估, SimpleQA, 知识边界, RAG, 对齐税, 校准性
+**关键词**: 中文基准, 事实性评估, SimpleQA, 知识边界, RAG, 对齐税, 校准性  
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/chinese_simpleqa_a_chinese_factuality_evaluation_for_large_language_models/](https://papernotes.org/ACL2025/llm_safety/chinese_simpleqa_a_chinese_factuality_evaluation_for_large_language_models/)  
 
 ## 一句话总结
 

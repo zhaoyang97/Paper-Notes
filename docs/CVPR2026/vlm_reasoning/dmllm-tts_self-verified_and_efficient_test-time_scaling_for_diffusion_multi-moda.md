@@ -13,6 +13,9 @@ tags:
   - "轨迹搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/dmllm-tts_self-verified_and_efficient_test-time_scaling_for_diffusion_multi-moda/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/dmllm-tts_self-verified_and_efficient_test-time_scaling_for_diffusion_multi-moda/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # dMLLM-TTS: Self-Verified and Efficient Test-Time Scaling for Diffusion Multi-Modal Large Language Models
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Alpha-VLLM/Lumina-DiMOO  
 **领域**: 多模态VLM / 扩散模型  
 **关键词**: 测试时缩放, 扩散多模态大模型, 自验证, 文生图, 轨迹搜索  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/dmllm-tts_self-verified_and_efficient_test-time_scaling_for_diffusion_multi-moda/](https://papernotes.org/CVPR2026/vlm_reasoning/dmllm-tts_self-verified_and_efficient_test-time_scaling_for_diffusion_multi-moda/)  
 
 ## 一句话总结
 针对统一生成-理解的扩散多模态大模型（dMLLM），用模型自身的图文理解能力当"裁判"（自验证反馈）来给候选图像打分，再配一个由粗到细的分层轨迹搜索，把传统线性搜索 $O(NT)$ 的测试时缩放降到近线性 $O(N+T)$，在 GenEval 上把三个 dMLLM 的生成质量显著拉高、并比线性搜索快 5–6 倍。

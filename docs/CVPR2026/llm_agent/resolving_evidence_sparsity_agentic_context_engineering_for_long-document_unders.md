@@ -13,13 +13,17 @@ tags:
   - "免训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_agent/resolving_evidence_sparsity_agentic_context_engineering_for_long-document_unders/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/resolving_evidence_sparsity_agentic_context_engineering_for_long-document_unders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Resolving Evidence Sparsity: Agentic Context Engineering for Long-Document Understanding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Resolving_Evidence_Sparsity_Agentic_Context_Engineering_for_Long-Document_Understanding_CVPR_2026_paper.html)  
 **代码**: 未公开  
 **领域**: Agent / 多模态VLM / 文档理解  
-**关键词**: 长文档理解, 多智能体, 上下文工程, 证据稀疏, 免训练
+**关键词**: 长文档理解, 多智能体, 上下文工程, 证据稀疏, 免训练  
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/resolving_evidence_sparsity_agentic_context_engineering_for_long-document_unders/](https://papernotes.org/CVPR2026/llm_agent/resolving_evidence_sparsity_agentic_context_engineering_for_long-document_unders/)  
 
 ## 一句话总结
 针对长文档问答里"关键证据稀疏散落、冗余上下文干扰判断"的痛点，提出免训练多智能体框架 SLEUTH，用"检索→线索挖掘+视觉筛选→难度评估→决策"的 coarse-to-fine 流水线，把噪声满满的 top-K 检索页蒸馏成简洁且证据密集的多模态上下文，在四个长文档基准上以模型无关方式刷到 SOTA。

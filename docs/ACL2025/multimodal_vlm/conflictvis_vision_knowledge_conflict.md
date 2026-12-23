@@ -13,13 +13,17 @@ tags:
   - "Focus-on-Vision提示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/conflictvis_vision_knowledge_conflict/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/conflictvis_vision_knowledge_conflict/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Insight Over Sight: Exploring the Vision-Knowledge Conflicts in Multimodal LLMs
 
 **会议**: ACL 2025  
 **arXiv**: [2410.08145](https://arxiv.org/abs/2410.08145)  
 **代码**: 无（提供了benchmark数据）  
 **领域**: 多模态VLM  
-**关键词**: 视觉-知识冲突, MLLM幻觉, 反常识基准, 记忆化比率, Focus-on-Vision提示
+**关键词**: 视觉-知识冲突, MLLM幻觉, 反常识基准, 记忆化比率, Focus-on-Vision提示  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/conflictvis_vision_knowledge_conflict/](https://papernotes.org/ACL2025/multimodal_vlm/conflictvis_vision_knowledge_conflict/)  
 
 ## 一句话总结
 首次系统探索 MLLM 中常识级别的视觉-知识冲突问题，提出自动化框架构建 ConflictVis 基准（374 图 + 1122 QA），发现 MLLM 在约 20% 的冲突场景中过度依赖参数化知识（尤其是 Yes-No 和动作类问题），并提出 Focus-on-Vision 提示策略进行缓解。

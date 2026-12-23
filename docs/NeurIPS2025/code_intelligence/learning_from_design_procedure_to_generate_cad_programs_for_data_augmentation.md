@@ -13,13 +13,17 @@ tags:
   - "工业设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/code_intelligence/learning_from_design_procedure_to_generate_cad_programs_for_data_augmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/code_intelligence/learning_from_design_procedure_to_generate_cad_programs_for_data_augmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning From Design Procedure To Generate CAD Programs for Data Augmentation
 
 **会议**: NeurIPS 2025 (Workshop: Deep Learning for Code in the Agentic Era)  
 **arXiv**: [2603.06894](https://arxiv.org/abs/2603.06894)  
 **代码**: 无  
 **领域**: 代码智能  
-**关键词**: CAD程序生成, 数据增强, LLM提示策略, B-Spline几何, 工业设计
+**关键词**: CAD程序生成, 数据增强, LLM提示策略, B-Spline几何, 工业设计  
+**网页版**: [https://papernotes.org/NeurIPS2025/code_intelligence/learning_from_design_procedure_to_generate_cad_programs_for_data_augmentation/](https://papernotes.org/NeurIPS2025/code_intelligence/learning_from_design_procedure_to_generate_cad_programs_for_data_augmentation/)  
 
 ## 一句话总结
 提出一种受工业设计流程启发的CAD程序数据增强范式，通过向LLM提供参考曲面程序和设计流程描述来引导生成包含B-Spline有机形状的CAD程序，显著缩小了公开CAD数据集与工业级设计在几何复杂度上的差距。

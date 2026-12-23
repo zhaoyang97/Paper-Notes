@@ -13,13 +13,17 @@ tags:
   - "稀疏视角"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/polypose_deformable_2d3d_registration_via_polyrigid_transformations/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/polypose_deformable_2d3d_registration_via_polyrigid_transformations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PolyPose: Deformable 2D/3D Registration via Polyrigid Transformations
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.19256](https://arxiv.org/abs/2505.19256)  
 **代码**: [项目主页](https://polypose.csail.mit.edu)  
 **领域**: 医学图像 / 医学配准  
-**关键词**: 2D/3D配准, 多刚体变换, 可微分X射线渲染, 术中导航, 稀疏视角
+**关键词**: 2D/3D配准, 多刚体变换, 可微分X射线渲染, 术中导航, 稀疏视角  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/polypose_deformable_2d3d_registration_via_polyrigid_transformations/](https://papernotes.org/NeurIPS2025/medical_imaging/polypose_deformable_2d3d_registration_via_polyrigid_transformations/)  
 
 ## 一句话总结
 

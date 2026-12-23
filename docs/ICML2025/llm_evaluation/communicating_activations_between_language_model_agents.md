@@ -13,13 +13,17 @@ tags:
   - "计算效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_evaluation/communicating_activations_between_language_model_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_evaluation/communicating_activations_between_language_model_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Communicating Activations Between Language Model Agents
 
 **会议**: ICML 2025  
 **arXiv**: [2501.14082](https://arxiv.org/abs/2501.14082)  
 **代码**: 无  
 **领域**: LLM评测  
-**关键词**: 多智能体通信, 激活空间, 模型嫁接, LLM推理, 计算效率
+**关键词**: 多智能体通信, 激活空间, 模型嫁接, LLM推理, 计算效率  
+**网页版**: [https://papernotes.org/ICML2025/llm_evaluation/communicating_activations_between_language_model_agents/](https://papernotes.org/ICML2025/llm_evaluation/communicating_activations_between_language_model_agents/)  
 
 ## 一句话总结
 提出让 LLM 智能体通过中间层激活（而非自然语言）进行通信的方法——在模型 B 的前向传播中间层注入模型 A 的激活向量，无需额外参数和数据，在多项推理基准上比自然语言通信提升 27%，计算量仅为 1/4。

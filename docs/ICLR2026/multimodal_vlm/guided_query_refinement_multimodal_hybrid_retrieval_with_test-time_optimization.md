@@ -14,6 +14,9 @@ tags:
   - "Late Interaction"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/guided_query_refinement_multimodal_hybrid_retrieval_with_test-time_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/guided_query_refinement_multimodal_hybrid_retrieval_with_test-time_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Guided Query Refinement: Multimodal Hybrid Retrieval with Test-Time Optimization
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 已开源（论文 "We release our code here"）  
 **领域**: 多模态检索 / 视觉文档检索 / 混合检索  
 **关键词**: Visual Document Retrieval, Hybrid Retrieval, Test-Time Optimization, ColPali, Query Refinement, Late Interaction  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/guided_query_refinement_multimodal_hybrid_retrieval_with_test-time_optimization/](https://papernotes.org/ICLR2026/multimodal_vlm/guided_query_refinement_multimodal_hybrid_retrieval_with_test-time_optimization/)  
 
 ## 一句话总结
 提出 **Guided Query Refinement (GQR)**：在测试时用一个轻量文本检索器的打分作为引导信号，通过梯度下降迭代精修视觉检索器（ColPali 系）的查询嵌入，让 ColPali 模型在保持小表征的同时逼近甚至超越超大模型的检索质量，实现最高 14× 加速、54× 省内存。

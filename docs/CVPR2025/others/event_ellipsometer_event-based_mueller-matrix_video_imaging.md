@@ -12,13 +12,17 @@ tags:
   - "HDR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/others/event_ellipsometer_event-based_mueller-matrix_video_imaging/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/others/event_ellipsometer_event-based_mueller-matrix_video_imaging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Event Ellipsometer: Event-based Mueller-Matrix Video Imaging
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.17313](https://arxiv.org/abs/2411.17313)  
 **代码**: 无  
 **领域**: LLM评测  
-**关键词**: 事件相机、穆勒矩阵、偏振成像、高速成像、HDR
+**关键词**: 事件相机、穆勒矩阵、偏振成像、高速成像、HDR  
+**网页版**: [https://papernotes.org/CVPR2025/others/event_ellipsometer_event-based_mueller-matrix_video_imaging/](https://papernotes.org/CVPR2025/others/event_ellipsometer_event-based_mueller-matrix_video_imaging/)  
 
 ## 一句话总结
 首个实现 30fps 视频级穆勒矩阵成像的系统——用事件相机捕捉快速旋转 QWP 产生的光强调制，将事件时间差映射到穆勒矩阵比值，通过 SVD 估计+时空传播重建物理有效的穆勒矩阵视频。

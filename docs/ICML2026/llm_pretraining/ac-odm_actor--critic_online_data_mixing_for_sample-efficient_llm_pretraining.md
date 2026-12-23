@@ -13,13 +13,17 @@ tags:
   - "样本效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_pretraining/ac-odm_actor--critic_online_data_mixing_for_sample-efficient_llm_pretraining/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/ac-odm_actor--critic_online_data_mixing_for_sample-efficient_llm_pretraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AC-ODM: Actor–Critic Online Data Mixing for Sample-Efficient LLM Pretraining
 
 **会议**: ICML2026  
 **arXiv**: [2505.23878](https://arxiv.org/abs/2505.23878)  
 **代码**: https://github.com/DANG-ai/AC-ODM  
 **领域**: LLM 预训练 / 数据混合 / 强化学习  
-**关键词**: 数据混合, 在线域权重, Actor-Critic, 梯度对齐, 样本效率
+**关键词**: 数据混合, 在线域权重, Actor-Critic, 梯度对齐, 样本效率  
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/ac-odm_actor--critic_online_data_mixing_for_sample-efficient_llm_pretraining/](https://papernotes.org/ICML2026/llm_pretraining/ac-odm_actor--critic_online_data_mixing_for_sample-efficient_llm_pretraining/)  
 
 ## 一句话总结
 AC-ODM 把"预训练数据域权重怎么动态调"建模成一个强化学习的连续控制问题，用 DDPG 的 Actor-Critic 在训练过程中实时感知模型状态、输出各域采样权重，并用"域间梯度对齐度"当奖励——理论上证明这等价于最大化梯度的建设性干涉（有效下降步长），在 Pythia-1B 上比强基线少用约 66% 步数就达到最优困惑度，MMLU 相对提升 27.5%、HumanEval pass@1 翻到 2.23 倍，而每步墙钟仅增 0.4%、显存仅增 2%。

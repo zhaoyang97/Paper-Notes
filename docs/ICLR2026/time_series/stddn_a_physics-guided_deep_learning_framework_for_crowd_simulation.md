@@ -13,13 +13,17 @@ tags:
   - "密度-速度耦合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/stddn_a_physics-guided_deep_learning_framework_for_crowd_simulation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/stddn_a_physics-guided_deep_learning_framework_for_crowd_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STDDN: 用流体连续性方程引导的人群仿真深度学习框架
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=t21xf6rxqY](https://openreview.net/forum?id=t21xf6rxqY)  
 **代码**: 无  
 **领域**: 时空预测 / 轨迹预测 / 物理引导深度学习  
-**关键词**: 人群仿真, 连续性方程, Neural ODE, 动态图网络, 密度-速度耦合
+**关键词**: 人群仿真, 连续性方程, Neural ODE, 动态图网络, 密度-速度耦合  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/stddn_a_physics-guided_deep_learning_framework_for_crowd_simulation/](https://papernotes.org/ICLR2026/time_series/stddn_a_physics-guided_deep_learning_framework_for_crowd_simulation/)  
 
 ## 一句话总结
 STDDN 把人群当成连续流体介质，用流体力学的连续性方程作为强物理约束、Neural ODE 建模宏观密度场演化来反过来正则化微观轨迹预测网络，在四个真实数据集的长程仿真上同时刷新精度并把推理延迟大幅降低（最高减少 90%）。

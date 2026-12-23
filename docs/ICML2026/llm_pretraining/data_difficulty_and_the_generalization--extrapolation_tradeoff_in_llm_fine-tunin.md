@@ -13,13 +13,17 @@ tags:
   - "数据规模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_pretraining/data_difficulty_and_the_generalization--extrapolation_tradeoff_in_llm_fine-tunin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/data_difficulty_and_the_generalization--extrapolation_tradeoff_in_llm_fine-tunin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data Difficulty and the Generalization--Extrapolation Tradeoff in LLM Fine-Tuning
 
 **会议**: ICML 2026  
 **arXiv**: [2605.12906](https://arxiv.org/abs/2605.12906)  
 **代码**: 无  
 **领域**: LLM 预训练 / SFT 数据选择  
-**关键词**: 数据难度, 监督微调, 泛化-外推权衡, PAC-Bayes, 数据规模
+**关键词**: 数据难度, 监督微调, 泛化-外推权衡, PAC-Bayes, 数据规模  
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/data_difficulty_and_the_generalization--extrapolation_tradeoff_in_llm_fine-tunin/](https://papernotes.org/ICML2026/llm_pretraining/data_difficulty_and_the_generalization--extrapolation_tradeoff_in_llm_fine-tunin/)  
 
 ## 一句话总结
 本文系统研究 SFT 中数据难度的作用，发现并不存在"普适最优难度"，而是存在一个**随数据规模增大而向更难方向漂移**的最优难度，并用"in-distribution 泛化 gap"与"extrapolation gap"两个 gap 的 trade-off 给出 PAC-Bayes 解释。

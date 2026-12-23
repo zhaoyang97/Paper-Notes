@@ -12,13 +12,17 @@ tags:
   - "人口代理值函数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/adaptive_multi-round_allocation_with_stochastic_arrivals/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/adaptive_multi-round_allocation_with_stochastic_arrivals/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Multi-Round Allocation with Stochastic Arrivals
 
 **会议**: ICML 2026  
 **arXiv**: [2605.12111](https://arxiv.org/abs/2605.12111)  
 **代码**: 可公开获取  
 **领域**: 顺序决策 / 预算约束优化 / 随机控制  
-**关键词**: 自适应招募, 多轮分配, 随机到达, 动态规划, 人口代理值函数
+**关键词**: 自适应招募, 多轮分配, 随机到达, 动态规划, 人口代理值函数  
+**网页版**: [https://papernotes.org/ICML2026/others/adaptive_multi-round_allocation_with_stochastic_arrivals/](https://papernotes.org/ICML2026/others/adaptive_multi-round_allocation_with_stochastic_arrivals/)  
 
 ## 一句话总结
 本文形式化网络招募为预算约束的顺序控制问题，证明单轮最优分配是贪心的；通过人口水平代理值函数将多轮规划降维到 $O(b^5\log b)$ 复杂度，并给出在模型误差下分解为前沿/人口/逼近三类误差的鲁棒性保证。

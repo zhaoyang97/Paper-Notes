@@ -13,6 +13,9 @@ tags:
   - "视觉规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/self_supervised/world_modeling_through_spectral_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/self_supervised/world_modeling_through_spectral_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # World Modeling Through Spectral Alignment
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=OYNwdjRvQZ](https://openreview.net/forum?id=OYNwdjRvQZ)  
 **代码**: [https://anonymous.4open.science/r/SpecWM/](https://anonymous.4open.science/r/SpecWM/)  
 **领域**: 自监督/表示学习  
-**关键词**: 世界模型, 谱表示学习, JEPA, 核对齐, 视觉规划
+**关键词**: 世界模型, 谱表示学习, JEPA, 核对齐, 视觉规划  
+**网页版**: [https://papernotes.org/ICLR2027/self_supervised/world_modeling_through_spectral_alignment/](https://papernotes.org/ICLR2027/self_supervised/world_modeling_through_spectral_alignment/)  
 
 ## 一句话总结
 本文提出基于谱对齐的 JEPA 世界模型框架 SpecWM，通过目标相似度核显式指定观测嵌入的几何关系，仅凭轨迹内时间顺序构建的自监督时序核即可在 OGBench Cube、OGBench Scene 和 CALVIN 上将 CEM 视觉规划成功率分别较 LeWorldModel 提升至 68%、77% 和 51%（平均提升 21 个百分点）。

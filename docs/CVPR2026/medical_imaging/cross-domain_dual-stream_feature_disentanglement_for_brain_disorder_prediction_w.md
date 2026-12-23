@@ -13,6 +13,9 @@ tags:
   - "脑区图建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/cross-domain_dual-stream_feature_disentanglement_for_brain_disorder_prediction_w/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/cross-domain_dual-stream_feature_disentanglement_for_brain_disorder_prediction_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-domain Dual-stream Feature Disentanglement for Brain Disorder Prediction with Sparsely Labeled PET
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 医学图像  
 **关键词**: PET脑疾病诊断, 跨模态域适应, 特征解耦, 半监督学习, 脑区图建模  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/cross-domain_dual-stream_feature_disentanglement_for_brain_disorder_prediction_w/](https://papernotes.org/CVPR2026/medical_imaging/cross-domain_dual-stream_feature_disentanglement_for_brain_disorder_prediction_w/)  
 
 ## 一句话总结
 针对 PET 标注稀缺、需借标注丰富的 MRI 来跨模态迁移知识的场景，本文提出 DSDA 框架：先用脑区重要性图把"分类相关的关键脑区"和"分类无关的非关键脑区"显式解耦，再对两类脑区**差异化处理**——非关键脑区做拓扑加权对齐消除域差异、关键脑区做高置信度特征融合保留病理判别信息，在 ADNI/AIBL/PPMI 上分别取得 86.6%/87.7%/88.9% 准确率，刷新 SOTA。

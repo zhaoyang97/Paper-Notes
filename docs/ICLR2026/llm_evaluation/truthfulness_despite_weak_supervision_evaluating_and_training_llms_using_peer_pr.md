@@ -13,13 +13,17 @@ tags:
   - "弱监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/truthfulness_despite_weak_supervision_evaluating_and_training_llms_using_peer_pr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/truthfulness_despite_weak_supervision_evaluating_and_training_llms_using_peer_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Truthfulness Despite Weak Supervision: Evaluating and Training LLMs Using Peer Prediction
 
 **会议**: ICLR 2026  
 **arXiv**: [2601.20299](https://arxiv.org/abs/2601.20299)  
 **代码**: GitHub仓库（论文中提及）  
 **领域**: LLM评测  
-**关键词**: Peer Prediction, LLM评估, 诚实性训练, 欺骗抵抗, 弱监督
+**关键词**: Peer Prediction, LLM评估, 诚实性训练, 欺骗抵抗, 弱监督  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/truthfulness_despite_weak_supervision_evaluating_and_training_llms_using_peer_pr/](https://papernotes.org/ICLR2026/llm_evaluation/truthfulness_despite_weak_supervision_evaluating_and_training_llms_using_peer_pr/)  
 
 ## 一句话总结
 提出将博弈论中的 Peer Prediction 机制应用于 LLM 评估和训练，通过衡量参与者答案的互预测性来区分诚实与欺骗回答，无需真值标签即可实现诚实性激励，展现出惊人的"逆向缩放"特性——专家越弱反而越能抵抗强模型的欺骗。

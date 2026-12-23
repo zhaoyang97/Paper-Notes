@@ -13,13 +13,17 @@ tags:
   - "紧凑表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/steepest_descent_density_control_for_compact_3d_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/steepest_descent_density_control_for_compact_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Steepest Descent Density Control for Compact 3D Gaussian Splatting
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.05587](https://arxiv.org/abs/2505.05587)  
 **代码**: [https://vita-group.github.io/SteepGS](https://vita-group.github.io/SteepGS)  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯泼溅, 密度控制, 鞍点逃逸, 分裂矩阵, 紧凑表示
+**关键词**: 3D高斯泼溅, 密度控制, 鞍点逃逸, 分裂矩阵, 紧凑表示  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/steepest_descent_density_control_for_compact_3d_gaussian_splatting/](https://papernotes.org/CVPR2025/3d_reconstruction/steepest_descent_density_control_for_compact_3d_gaussian_splatting/)  
 
 ## 一句话总结
 

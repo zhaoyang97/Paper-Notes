@@ -13,13 +13,17 @@ tags:
   - "量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/how_numerical_precision_affects_arithmetical_reasoning_capabilities_of_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/how_numerical_precision_affects_arithmetical_reasoning_capabilities_of_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Numerical Precision Affects Arithmetical Reasoning Capabilities of LLMs
 
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2410.13857](https://arxiv.org/abs/2410.13857)  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: numerical precision, arithmetic reasoning, Transformer expressiveness, circuit complexity, quantization
+**关键词**: numerical precision, arithmetic reasoning, Transformer expressiveness, circuit complexity, quantization  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/how_numerical_precision_affects_arithmetical_reasoning_capabilities_of_llms/](https://papernotes.org/ACL2025/llm_nlp/how_numerical_precision_affects_arithmetical_reasoning_capabilities_of_llms/)  
 
 ## 一句话总结
 从电路复杂度理论出发，严格证明低精度（如 int4/int8）Transformer 在迭代加法和整数乘法上需要超多项式规模才能求解，而标准精度（float32）Transformer 仅需常数深度+多项式宽度即可高效求解三类算术任务，并在 LLaMA-3.1-8B 上实验验证了精度对算术能力的关键影响。

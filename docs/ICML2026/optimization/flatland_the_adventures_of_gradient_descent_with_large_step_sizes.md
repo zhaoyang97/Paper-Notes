@@ -13,13 +13,17 @@ tags:
   - "自稳定"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/flatland_the_adventures_of_gradient_descent_with_large_step_sizes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/flatland_the_adventures_of_gradient_descent_with_large_step_sizes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flatland: The Adventures of Gradient Descent with Large Step Sizes
 
 **会议**: ICML 2026  
 **arXiv**: [2606.06722](https://arxiv.org/abs/2606.06722)  
 **代码**: 待确认  
 **领域**: 优化理论 / Edge of Stability  
-**关键词**: 大学习率, Edge of Stability, sharpness, 非单调线搜索, 自稳定
+**关键词**: 大学习率, Edge of Stability, sharpness, 非单调线搜索, 自稳定  
+**网页版**: [https://papernotes.org/ICML2026/optimization/flatland_the_adventures_of_gradient_descent_with_large_step_sizes/](https://papernotes.org/ICML2026/optimization/flatland_the_adventures_of_gradient_descent_with_large_step_sizes/)  
 
 ## 一句话总结
 本文给出一个只需"局部 Lipschitz / Hölder 梯度连续"的统一"大学习率"定义，并用非单调线搜索造出一种一阶自适应步长，使梯度下降从训练一开始就运行在 Edge of Stability（EoS）上、把 sharpness 压到全局最小 $2/K$；同时发现"太早进入全局平坦区反而有害"，再用自稳定约束把失败的训练救回来。

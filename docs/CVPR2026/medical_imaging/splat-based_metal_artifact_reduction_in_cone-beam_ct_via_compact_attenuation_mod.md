@@ -13,13 +13,17 @@ tags:
   - "可微重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/splat-based_metal_artifact_reduction_in_cone-beam_ct_via_compact_attenuation_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/splat-based_metal_artifact_reduction_in_cone-beam_ct_via_compact_attenuation_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Splat-Based Metal Artifact Reduction in Cone-Beam CT via Compact Attenuation Modeling
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Choi_Splat-Based_Metal_Artifact_Reduction_in_Cone-Beam_CT_via_Compact_Attenuation_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 医学图像 / 3D 重建  
-**关键词**: 锥束 CT、金属伪影去除、高斯泼溅、多色 X 射线、可微重建
+**关键词**: 锥束 CT、金属伪影去除、高斯泼溅、多色 X 射线、可微重建  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/splat-based_metal_artifact_reduction_in_cone-beam_ct_via_compact_attenuation_mod/](https://papernotes.org/CVPR2026/medical_imaging/splat-based_metal_artifact_reduction_in_cone-beam_ct_via_compact_attenuation_mod/)  
 
 ## 一句话总结
 把"能量依赖的材料衰减"压缩成每个高斯一个标量参数（沿 Bézier 曲线插值 MAC），并将可微多色 Beer–Lambert 前向投影嵌入高斯泼溅，从而在**不需要金属 mask**的前提下联合优化几何与材料，CBCT 金属伪影去除比 Polyner 等神经场方法又快一个数量级、结构保真度还更高。

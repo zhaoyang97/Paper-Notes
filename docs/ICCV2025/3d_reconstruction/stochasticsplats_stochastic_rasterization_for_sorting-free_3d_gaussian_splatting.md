@@ -7,6 +7,9 @@ tags:
   - "重建与渲染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_reconstruction/stochasticsplats_stochastic_rasterization_for_sorting-free_3d_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/stochasticsplats_stochastic_rasterization_for_sorting-free_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StochasticSplats: Stochastic Rasterization for Sorting-Free 3D Gaussian Splatting
 
 ## 论文信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: 未公开（OpenGL + CUDA 双实现）
 - **领域**: 3D视觉
 - **关键词**: 3D高斯Splatting, 随机透明度, 免排序渲染, Monte Carlo估计, 体积渲染, OpenGL硬件加速
+- **网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/stochasticsplats_stochastic_rasterization_for_sorting-free_3d_gaussian_splatting/](https://papernotes.org/ICCV2025/3d_reconstruction/stochasticsplats_stochastic_rasterization_for_sorting-free_3d_gaussian_splatting/)
 
 ## 一句话总结
 StochasticSplats 将随机透明度（Stochastic Transparency）引入 3DGS，通过无偏 Monte Carlo 估计替代深度排序的 alpha 混合，实现免排序、无 popping 的渲染，在 1 SPP 下比标准 CUDA 3DGS 快 4×，并可通过采样数灵活权衡质量与速度。

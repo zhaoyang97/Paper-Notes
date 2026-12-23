@@ -12,13 +12,17 @@ tags:
   - "混合目标"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/neural_collapse_in_test-time_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/neural_collapse_in_test-time_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Collapse in Test-Time Adaptation
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.10421](https://arxiv.org/abs/2512.10421)  
 **代码**: [https://github.com/Cevaaa/NCTTA](https://github.com/Cevaaa/NCTTA)  
 **领域**:其他  
-**关键词**: 神经坍缩, 测试时自适应, 分布外鲁棒性, 特征-分类器对齐, 混合目标
+**关键词**: 神经坍缩, 测试时自适应, 分布外鲁棒性, 特征-分类器对齐, 混合目标  
+**网页版**: [https://papernotes.org/CVPR2026/others/neural_collapse_in_test-time_adaptation/](https://papernotes.org/CVPR2026/others/neural_collapse_in_test-time_adaptation/)  
 
 ## 一句话总结
 将神经坍缩 (Neural Collapse) 理论从类级别扩展到样本级别，发现了NC3+现象（样本特征嵌入与对应分类器权重对齐），基于此揭示了分布偏移下性能退化的根本原因是样本级特征-分类器错位，并提出NCTTA方法通过几何邻近度与预测置信度的混合目标引导特征重新对齐，在ImageNet-C上比Tent提升14.52%。

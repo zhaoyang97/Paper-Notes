@@ -13,13 +13,17 @@ tags:
   - "多视图几何"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/localization_slam/reposed_efficient_relative_pose_estimation_with_known_depth_information/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/reposed_efficient_relative_pose_estimation_with_known_depth_information/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RePoseD: Efficient Relative Pose Estimation with Known Depth Information
 
 **会议**: ICCV 2025  
 **arXiv**: [2501.07742](https://arxiv.org/abs/2501.07742)  
 **代码**: 即将公开  
 **领域**: 几何匹配与定位  
-**关键词**: 相对位姿估计, 单目深度估计, 最小求解器, RANSAC, 多视图几何
+**关键词**: 相对位姿估计, 单目深度估计, 最小求解器, RANSAC, 多视图几何  
+**网页版**: [https://papernotes.org/ICCV2025/localization_slam/reposed_efficient_relative_pose_estimation_with_known_depth_information/](https://papernotes.org/ICCV2025/localization_slam/reposed_efficient_relative_pose_estimation_with_known_depth_information/)  
 
 ## 一句话总结
 本文提出了一组高效的相对位姿最小求解器，将单目深度估计（MDE）的尺度和仿射参数与相对位姿联合估计，在标定/共焦距/不同焦距三种配置下均超越SOTA深度感知求解器，并通过大规模实验回答了"MDE深度是否有助于相对位姿估计"这一核心问题。

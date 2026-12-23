@@ -13,13 +13,17 @@ tags:
   - "量化检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/auditing_black-box_llm_apis_with_a_rank-based_uniformity_test/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/auditing_black-box_llm_apis_with_a_rank-based_uniformity_test/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Auditing Black-Box LLM APIs with a Rank-Based Uniformity Test
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PSIe9mmF7a](https://openreview.net/forum?id=PSIe9mmF7a)  
 **代码**: https://github.com/xyzhu123/RUT (有)  
 **领域**: LLM 安全 / 模型审计  
-**关键词**: 黑盒审计, 模型等价检验, 基于秩的均匀性, Cramér–von Mises, 量化检测
+**关键词**: 黑盒审计, 模型等价检验, 基于秩的均匀性, Cramér–von Mises, 量化检测  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/auditing_black-box_llm_apis_with_a_rank-based_uniformity_test/](https://papernotes.org/ICLR2026/llm_safety/auditing_black-box_llm_apis_with_a_rank-based_uniformity_test/)  
 
 ## 一句话总结
 针对 API 厂商可能偷偷把宣称的模型换成量化版/微调版/越狱版的问题，本文提出**基于秩的均匀性检验（Rank-based Uniformity Test, RUT）**：每个 prompt 只查一次目标 API、在本地参考模型上多采样，把 API 输出的 log-rank 打分映射成"在参考分布里的百分位排名"，若两模型一致则这些排名应服从均匀分布，再用 Cramér–von Mises 检验偏差——做到了高检测力、每个 prompt 仅 1 次 API 调用、且查询长得像普通用户流量从而难被对抗性厂商识别绕过。

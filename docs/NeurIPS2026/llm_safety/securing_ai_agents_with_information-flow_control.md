@@ -12,13 +12,17 @@ tags:
 - 规划器设计
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/securing_ai_agents_with_information-flow_control/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/securing_ai_agents_with_information-flow_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Securing AI Agents with Information-Flow Control
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2505.23643](https://arxiv.org/abs/2505.23643)  
 **代码**: [https://github.com/microsoft/fides](https://github.com/microsoft/fides)  
 **领域**: 安全  
-**关键词**: 智能体安全, 间接提示词注入, 信息流控制, 动态污点追踪, 规划器设计
+**关键词**: 智能体安全, 间接提示词注入, 信息流控制, 动态污点追踪, 规划器设计  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/securing_ai_agents_with_information-flow_control/](https://papernotes.org/NeurIPS2026/llm_safety/securing_ai_agents_with_information-flow_control/)  
 
 ## 一句话总结
 微软提出首个针对自主智能体规划器的动态信息流控制（IFC）系统 Fides，通过对上下文与工具调用进行确定性策略检查，配合选择性变量隐藏与隔离 LLM 受限解码，在完全免疫间接提示词注入攻击的同时保障多步复杂任务的完成度。

@@ -13,13 +13,17 @@ tags:
   - "细粒度人脸"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/unif2ace_a_underlineunified_underlinefine-grained_underlineface_understanding_an/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/unif2ace_a_underlineunified_underlinefine-grained_underlineface_understanding_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniF2ace: A Unified Fine-grained Face Understanding and Generation Model
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LV01JdxARe](https://openreview.net/forum?id=LV01JdxARe)  
 **代码**: 有（论文称代码与数据集开源，见原文链接）  
 **领域**: 多模态VLM / 统一多模态 / 人脸理解与生成  
-**关键词**: 统一多模态模型, 离散扩散, 分数匹配, 混合专家, 细粒度人脸
+**关键词**: 统一多模态模型, 离散扩散, 分数匹配, 混合专家, 细粒度人脸  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/unif2ace_a_underlineunified_underlinefine-grained_underlineface_understanding_an/](https://papernotes.org/ICLR2026/multimodal_vlm/unif2ace_a_underlineunified_underlinefine-grained_underlineface_understanding_an/)  
 
 ## 一句话总结
 UniF2ace 是首个把人脸"理解"（VQA / 描述）和"生成"（文本→人脸）统一进单一模型的统一多模态模型（UMM），靠一个把掩码生成与离散分数匹配统一起来的 D3Diff 损失提升细粒度生成保真度、靠分组的 token 级 + 序列级 MoE 把语义与身份特征重新注入以对抗"属性遗忘"，并配套构建了含 130K 图文对 + 1M VQA 的 UniF2aceD-1M 数据集；在 1.8B 规模下，Desc-GPT 和 VQA-score 分别比同量级模型高 7.1% 和 6.6%。

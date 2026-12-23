@@ -13,13 +13,17 @@ tags:
   - "组合式属性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/finecaption_compositional_image_captioning_focusing_on_wherever_you_want_at_any_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/finecaption_compositional_image_captioning_focusing_on_wherever_you_want_at_any_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FineCaption: Compositional Image Captioning Focusing on Wherever You Want at Any Granularity
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.15411](https://arxiv.org/abs/2411.15411)  
 **代码**: [https://hanghuacs.github.io/FineCaption/](https://hanghuacs.github.io/FineCaption/)  
 **领域**: 分割 / 多模态VLM  
-**关键词**: 区域描述, 视觉语言模型, mask引用, 高分辨率编码, 组合式属性
+**关键词**: 区域描述, 视觉语言模型, mask引用, 高分辨率编码, 组合式属性  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/finecaption_compositional_image_captioning_focusing_on_wherever_you_want_at_any_/](https://papernotes.org/CVPR2025/segmentation/finecaption_compositional_image_captioning_focusing_on_wherever_you_want_at_any_/)  
 
 ## 一句话总结
 

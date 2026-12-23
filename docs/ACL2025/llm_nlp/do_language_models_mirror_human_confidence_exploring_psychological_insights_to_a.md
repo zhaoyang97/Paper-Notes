@@ -13,13 +13,17 @@ tags:
   - "LLM可靠性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/do_language_models_mirror_human_confidence_exploring_psychological_insights_to_a/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/do_language_models_mirror_human_confidence_exploring_psychological_insights_to_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Language Models Mirror Human Confidence? Exploring Psychological Insights to Address Overconfidence in LLMs
 
 **会议**: ACL 2025  
 **arXiv**: [2506.00582](https://arxiv.org/abs/2506.00582)  
 **代码**: [https://github.com/chenjux/AFCE](https://github.com/chenjux/AFCE)  
 **领域**: LLM/NLP, AI 安全  
-**关键词**: 置信度校准, 过度自信, 心理学, 人格偏差, LLM可靠性
+**关键词**: 置信度校准, 过度自信, 心理学, 人格偏差, LLM可靠性  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/do_language_models_mirror_human_confidence_exploring_psychological_insights_to_a/](https://papernotes.org/ACL2025/llm_nlp/do_language_models_mirror_human_confidence_exploring_psychological_insights_to_a/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "免训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/one_patch_doesnt_fit_all_adaptive_patching_for_native-resolution_multimodal_larg/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/one_patch_doesnt_fit_all_adaptive_patching_for_native-resolution_multimodal_larg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Patch Doesn't Fit All: Adaptive Patching for Native-Resolution Multimodal Large Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=six75YUGgS](https://openreview.net/forum?id=six75YUGgS)  
 **代码**: 待确认  
 **领域**: 多模态VLM  
-**关键词**: 原生分辨率, 自适应 patch, 信息密度, 序列打包, 免训练
+**关键词**: 原生分辨率, 自适应 patch, 信息密度, 序列打包, 免训练  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/one_patch_doesnt_fit_all_adaptive_patching_for_native-resolution_multimodal_larg/](https://papernotes.org/ICLR2026/multimodal_vlm/one_patch_doesnt_fit_all_adaptive_patching_for_native-resolution_multimodal_larg/)  
 
 ## 一句话总结
 作者发现号称"任意分辨率"的 MLLM 其实对分辨率非常敏感，根因是 ViT 用了**固定 patch 大小**；于是提出 AdaPatch，根据图像分辨率和信息密度逐图选择 patch 尺寸，并用伪逆 resize 把预训练的固定 patch 模型**免训练**改造成任意 patch 模型，在多个基准上同时提升精度、稳定性，还能在高分辨率下减少 token 数加速推理。

@@ -13,13 +13,17 @@ tags:
   - "时空物理建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/physics/walking_the_score_manifold_continuous-time_generative_dynamics_on_learned_data_m/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/walking_the_score_manifold_continuous-time_generative_dynamics_on_learned_data_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Walking the Score Manifold: Continuous-time Generative Dynamics on Learned Data Manifolds
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.17901](https://arxiv.org/abs/2609.17901)  
 **OpenReview**: [https://openreview.net/forum?id=PtLnLKwE1k](https://openreview.net/forum?id=PtLnLKwE1k)  
 **领域**: 物理/科学计算  
-**关键词**: 连续时间生成动力学, 分数流形, 无模拟训练, 横向指数稳定性, 时空物理建模
+**关键词**: 连续时间生成动力学, 分数流形, 无模拟训练, 横向指数稳定性, 时空物理建模  
+**网页版**: [https://papernotes.org/ICLR2027/physics/walking_the_score_manifold_continuous-time_generative_dynamics_on_learned_data_m/](https://papernotes.org/ICLR2027/physics/walking_the_score_manifold_continuous-time_generative_dynamics_on_learned_data_m/)  
 
 ## 一句话总结
 本文利用预训练分数模型诱导的黎曼几何先验构造流形感知插值路径，将时间序列、PDE 时空场、分子动力学和自然视频的连续时间生成转化为无需 ODE 求解器反传的局部速度回归问题，并通过路径相对横向指数稳定目标与潜在变量 CVAE 框架实现长时稳定且多模态的连续时间演化。

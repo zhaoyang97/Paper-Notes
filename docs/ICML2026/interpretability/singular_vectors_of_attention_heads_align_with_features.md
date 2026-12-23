@@ -13,13 +13,17 @@ tags:
   - "线性表征假设"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/singular_vectors_of_attention_heads_align_with_features/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/singular_vectors_of_attention_heads_align_with_features/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Singular Vectors of Attention Heads Align with Features
 
 **会议**: ICML 2026  
 **arXiv**: [2602.13524](https://arxiv.org/abs/2602.13524)  
 **代码**: https://github.com/gaabrielfranco/svf-alignment (有)  
 **领域**: 机械可解释性 / Mechanistic Interpretability  
-**关键词**: 注意力头, SVD, 特征对齐, 稀疏注意力分解, 线性表征假设
+**关键词**: 注意力头, SVD, 特征对齐, 稀疏注意力分解, 线性表征假设  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/singular_vectors_of_attention_heads_align_with_features/](https://papernotes.org/ICML2026/interpretability/singular_vectors_of_attention_heads_align_with_features/)  
 
 ## 一句话总结
 本文从理论与玩具模型两侧，论证了"为什么以及何时"注意力头 QK 矩阵 $\Omega = W_Q^\top W_K$ 的奇异向量会与模型实际使用的特征方向对齐，并提出"稀疏注意力分解"作为该对齐在真实模型（GPT-2 / Pythia）中可被验证的可观测信号。

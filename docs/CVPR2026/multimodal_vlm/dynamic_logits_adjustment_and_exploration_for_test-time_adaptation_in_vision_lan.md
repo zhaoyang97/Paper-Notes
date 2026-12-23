@@ -13,6 +13,9 @@ tags:
   - "缓存机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/dynamic_logits_adjustment_and_exploration_for_test-time_adaptation_in_vision_lan/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/dynamic_logits_adjustment_and_exploration_for_test-time_adaptation_in_vision_lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Logits Adjustment and Exploration for Test-Time Adaptation in Vision Language Models
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认（原文称 "Code is available here"，未给出具体链接）  
 **领域**: 多模态VLM / 测试时自适应  
 **关键词**: 测试时自适应, CLIP, logit 校准, 类别偏置, 缓存机制  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/dynamic_logits_adjustment_and_exploration_for_test-time_adaptation_in_vision_lan/](https://papernotes.org/CVPR2026/multimodal_vlm/dynamic_logits_adjustment_and_exploration_for_test-time_adaptation_in_vision_lan/)  
 
 ## 一句话总结
 针对 VLM 测试时自适应（TTA）只挑高置信样本导致"继承模型类别偏置 + 探索不足"的问题，本文提出 DLAE：用动态 logit 校准（DLA）按在线预测统计量给每类 logit 乘一个平衡因子来去偏，再用一致性引导的探索缓存（CGEC）专门把"校准后预测翻转"的决策边界样本（在语义+时间双重一致性约束下）纳入缓存，从而在保持稳定的同时探索低置信区域，在跨域和 OOD 两大基准上稳定超过 DPE 等 SOTA。

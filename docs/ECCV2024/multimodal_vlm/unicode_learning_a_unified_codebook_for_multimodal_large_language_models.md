@@ -13,13 +13,17 @@ tags:
   - "图像生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/multimodal_vlm/unicode_learning_a_unified_codebook_for_multimodal_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/unicode_learning_a_unified_codebook_for_multimodal_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniCode: Learning a Unified Codebook for Multimodal Large Language Models
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.09072](https://arxiv.org/abs/2403.09072)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 统一码本, 视觉量化, 多模态生成, 向量量化, 图像生成
+**关键词**: 统一码本, 视觉量化, 多模态生成, 向量量化, 图像生成  
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/unicode_learning_a_unified_codebook_for_multimodal_large_language_models/](https://papernotes.org/ECCV2024/multimodal_vlm/unicode_learning_a_unified_codebook_for_multimodal_large_language_models/)  
 
 ## 一句话总结
 

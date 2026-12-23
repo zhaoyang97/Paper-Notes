@@ -14,13 +14,17 @@ tags:
   - "文学分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_efficiency/literary_evidence_retrieval_via_long-context_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/literary_evidence_retrieval_via_long-context_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Literary Evidence Retrieval via Long-Context Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2506.03090](https://arxiv.org/abs/2506.03090)  
 **代码**: [katherinethai/long_context_relic](https://github.com/katherinethai/long_context_relic)  
 **领域**: LLM效率  
-**关键词**: 长上下文理解, 文学证据检索, benchmark, 推理模型评测, 开源vs闭源, 文学分析
+**关键词**: 长上下文理解, 文学证据检索, benchmark, 推理模型评测, 开源vs闭源, 文学分析  
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/literary_evidence_retrieval_via_long-context_language_models/](https://papernotes.org/ACL2025/llm_efficiency/literary_evidence_retrieval_via_long-context_language_models/)  
 
 ## 一句话总结
 

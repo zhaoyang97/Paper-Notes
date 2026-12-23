@@ -13,13 +13,17 @@ tags:
   - "课程式训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/revisual-r1_advancing_multimodal_reasoning_from_optimized_cold_start_to_staged_r/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/revisual-r1_advancing_multimodal_reasoning_from_optimized_cold_start_to_staged_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReVisual-R1: Advancing Multimodal Reasoning from Optimized Cold Start to Staged Reinforcement Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NTo6f6GENJ](https://openreview.net/forum?id=NTo6f6GENJ)  
 **代码**: https://github.com/CSfufu/Revisual-R1  
 **领域**: 多模态VLM / LLM推理  
-**关键词**: 多模态推理, 冷启动, 强化学习, GRPO, 课程式训练
+**关键词**: 多模态推理, 冷启动, 强化学习, GRPO, 课程式训练  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/revisual-r1_advancing_multimodal_reasoning_from_optimized_cold_start_to_staged_r/](https://papernotes.org/ICLR2026/vlm_reasoning/revisual-r1_advancing_multimodal_reasoning_from_optimized_cold_start_to_staged_r/)  
 
 ## 一句话总结
 这篇论文系统拆解了多模态大模型（MLLM）的推理训练流水线，发现「纯文本高难度冷启动 + 多模态 RL + 文本 RL」三阶段课程才是激活复杂推理的关键，并针对多模态 GRPO 的「梯度停滞」提出 PAD 采样机制，最终让 7B 的 ReVisual-R1 在九个推理基准上拿下开源 SOTA，甚至超过 GPT-4o。

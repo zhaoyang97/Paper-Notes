@@ -13,13 +13,17 @@ tags:
   - "3D 重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/litevggt_boosting_vanilla_vggt_via_geometry-aware_cached_token_merging/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/litevggt_boosting_vanilla_vggt_via_geometry-aware_cached_token_merging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiteVGGT: Boosting Vanilla VGGT via Geometry-aware Cached Token Merging
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shu_LiteVGGT_Boosting_Vanilla_VGGT_via_Geometry-aware_Cached_Token_Merging_CVPR_2026_paper.html)  
 **代码**: https://garlicba.github.io/LiteVGGT/ (项目页)  
 **领域**: 模型压缩 / 3D视觉  
-**关键词**: VGGT 加速, token 合并, 几何感知, 缓存复用, 3D 重建
+**关键词**: VGGT 加速, token 合并, 几何感知, 缓存复用, 3D 重建  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/litevggt_boosting_vanilla_vggt_via_geometry-aware_cached_token_merging/](https://papernotes.org/CVPR2026/vlm_efficiency/litevggt_boosting_vanilla_vggt_via_geometry-aware_cached_token_merging/)  
 
 ## 一句话总结
 针对 3D 基础模型 VGGT 在长序列上全局注意力的二次复杂度瓶颈，LiteVGGT 提出"几何感知 + 跨层缓存"的 token 合并策略——按几何重要性挑出关键 token 不动、把冗余 token 合并到锚点、并跨层复用合并索引，配合微调与 FP8 量化，在 1000 张图输入下相比 VGGT 提速约 10× 且几乎不掉点。

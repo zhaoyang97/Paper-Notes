@@ -13,13 +13,17 @@ tags:
   - "主动学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/active_learning_with_low-rank_structure_for_data_selection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/active_learning_with_low-rank_structure_for_data_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Active Learning with Low-Rank Structure for Data Selection
 
 **会议**: ICML 2026  
 **arXiv**: [2606.16045](https://arxiv.org/abs/2606.16045)  
 **代码**: 未发布  
 **领域**: 学习理论 / 数据选择 / Coreset  
-**关键词**: 数据选择, coreset, 低秩近似, 敏感度采样, 主动学习
+**关键词**: 数据选择, coreset, 低秩近似, 敏感度采样, 主动学习  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/active_learning_with_low-rank_structure_for_data_selection/](https://papernotes.org/ICML2026/learning_theory/active_learning_with_low-rank_structure_for_data_selection/)  
 
 ## 一句话总结
 针对"现有 coreset 数据选择假设数据有几何聚类结构、但很多现代数据集其实是全局代数（低秩）结构"的错配，本文提出基于低秩近似 + 残差敏感度采样的数据选择框架，用一个 $\tilde{O}(k+1/\varepsilon^2)$ 大小的加权子集把全量平均损失逼近到 $(1\pm\varepsilon)$ 相对误差（外加正比于最优 rank-$k$ 近似代价 $\Phi_k$ 的可加项），在表格数据和 Llama3-8B / Qwen2.5-3B 微调上都优于均匀采样与聚类敏感度采样。

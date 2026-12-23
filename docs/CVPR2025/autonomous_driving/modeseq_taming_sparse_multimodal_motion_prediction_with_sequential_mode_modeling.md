@@ -13,13 +13,17 @@ tags:
   - "轨迹多样性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/modeseq_taming_sparse_multimodal_motion_prediction_with_sequential_mode_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/modeseq_taming_sparse_multimodal_motion_prediction_with_sequential_mode_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ModeSeq: Taming Sparse Multimodal Motion Prediction with Sequential Mode Modeling
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.11911](https://arxiv.org/abs/2411.11911)  
 **代码**: 无  
 **领域**: 自动驾驶 / 运动预测  
-**关键词**: 多模态运动预测, 序列模式建模, 稀疏预测, Winner-Take-All, 轨迹多样性
+**关键词**: 多模态运动预测, 序列模式建模, 稀疏预测, Winner-Take-All, 轨迹多样性  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/modeseq_taming_sparse_multimodal_motion_prediction_with_sequential_mode_modeling/](https://papernotes.org/CVPR2025/autonomous_driving/modeseq_taming_sparse_multimodal_motion_prediction_with_sequential_mode_modeling/)  
 
 ## 一句话总结
 提出 ModeSeq——一种将轨迹模式建模为序列的全新范式，通过逐步解码多模态轨迹（而非一次性并行解码）来显式捕捉模式间关联，并配合 Early-Match-Take-All (EMTA) 训练策略，在不依赖密集模式预测或启发式后处理的前提下，显著提升了稀疏多模态运动预测的轨迹多样性和置信度校准。

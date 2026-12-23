@@ -13,13 +13,17 @@ tags:
   - "置信度估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/scene-vlm_multimodal_video_scene_segmentation_via_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/scene-vlm_multimodal_video_scene_segmentation_via_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scene-VLM: Multimodal Video Scene Segmentation via Vision-Language Models
 
 **会议**: CVPR2026  
 **arXiv**: [2512.21778](https://arxiv.org/abs/2512.21778)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 视频场景分割, 视觉语言模型, 多模态推理, 序列预测, 置信度估计
+**关键词**: 视频场景分割, 视觉语言模型, 多模态推理, 序列预测, 置信度估计  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/scene-vlm_multimodal_video_scene_segmentation_via_vision-language_models/](https://papernotes.org/CVPR2026/multimodal_vlm/scene-vlm_multimodal_video_scene_segmentation_via_vision-language_models/)  
 
 ## 一句话总结
 提出 Scene-VLM——首个基于微调 VLM 的视频场景分割框架，通过结构化多模态镜头表征（视觉帧+对白+元数据）、因果序列预测、上下文-焦点窗口机制和 token logits 置信度提取，在 MovieNet 上取得 +6 AP 和 +13.7 F1 的大幅提升，并展示了自然语言解释能力。

@@ -13,13 +13,17 @@ tags:
   - "STVG"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/object_detection/tubermc_tube-conditioned_reconstruction_with_mutual_constraints_for_weakly-super/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/object_detection/tubermc_tube-conditioned_reconstruction_with_mutual_constraints_for_weakly-super/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TubeRMC: Tube-conditioned Reconstruction with Mutual Constraints for Weakly-supervised Spatio-Temporal Video Grounding
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.10241](https://arxiv.org/abs/2511.10241)  
 **代码**: 无  
 **领域**: 目标检测  
-**关键词**: 弱监督时空视频定位, Tube重建, 视觉语言对齐, 互约束学习, STVG
+**关键词**: 弱监督时空视频定位, Tube重建, 视觉语言对齐, 互约束学习, STVG  
+**网页版**: [https://papernotes.org/AAAI2026/object_detection/tubermc_tube-conditioned_reconstruction_with_mutual_constraints_for_weakly-super/](https://papernotes.org/AAAI2026/object_detection/tubermc_tube-conditioned_reconstruction_with_mutual_constraints_for_weakly-super/)  
 
 ## 一句话总结
 

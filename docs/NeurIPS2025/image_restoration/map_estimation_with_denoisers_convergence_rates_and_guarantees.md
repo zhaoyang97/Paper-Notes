@@ -14,13 +14,17 @@ tags:
   - "plug-and-play"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_restoration/map_estimation_with_denoisers_convergence_rates_and_guarantees/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_restoration/map_estimation_with_denoisers_convergence_rates_and_guarantees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAP Estimation with Denoisers: Convergence Rates and Guarantees
 
 **会议**: NEURIPS2025  
 **arXiv**: [2507.15397](https://arxiv.org/abs/2507.15397)  
 **代码**: 待确认  
 **领域**: 图像复原  
-**关键词**: MAP estimation, proximal operator, denoiser, convergence rates, inverse problems, plug-and-play
+**关键词**: MAP estimation, proximal operator, denoiser, convergence rates, inverse problems, plug-and-play  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_restoration/map_estimation_with_denoisers_convergence_rates_and_guarantees/](https://papernotes.org/NeurIPS2025/image_restoration/map_estimation_with_denoisers_convergence_rates_and_guarantees/)  
 
 ## 一句话总结
 证明了一个简单的 MMSE 去噪器迭代平均算法（与 Cold Diffusion 等实践方法密切相关）在对数凹先验假设下可证明收敛到负对数先验的近端算子，收敛速率为 Õ(1/k)，为一类经验上成功但缺乏理论保证的去噪方法提供了严格的理论基础，并将其嵌入近端梯度下降框架解决 MAP 估计问题。

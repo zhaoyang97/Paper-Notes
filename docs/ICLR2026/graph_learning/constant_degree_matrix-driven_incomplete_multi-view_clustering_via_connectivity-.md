@@ -13,13 +13,17 @@ tags:
   - "ADMM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/constant_degree_matrix-driven_incomplete_multi-view_clustering_via_connectivity-/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/constant_degree_matrix-driven_incomplete_multi-view_clustering_via_connectivity-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constant Degree Matrix-Driven Incomplete Multi-View Clustering via Connectivity-Structure and Embedding Tensor Learning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=yMMb3rCuNM](https://openreview.net/forum?id=yMMb3rCuNM)  
 **代码**: 待确认  
 **领域**: 多视图聚类 / 图学习 / 张量低秩  
-**关键词**: 不完整多视图聚类、常数度矩阵、连通性约束、嵌入张量、ADMM
+**关键词**: 不完整多视图聚类、常数度矩阵、连通性约束、嵌入张量、ADMM  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/constant_degree_matrix-driven_incomplete_multi-view_clustering_via_connectivity-/](https://papernotes.org/ICLR2026/graph_learning/constant_degree_matrix-driven_incomplete_multi-view_clustering_via_connectivity-/)  
 
 ## 一句话总结
 CAMEL 把"图连通性约束"和"潜在嵌入张量的低秩约束"统一进同一个目标，并用一个常数度矩阵 $D=\beta I$ 替换 Laplacian 里随数据变化的度矩阵，把度矩阵构造从 $O(n^2)$ 降到 $O(1)$，在不做 SVD 后处理的前提下直接对潜在嵌入跑 k-means，九个不完整多视图数据集上又快又准。

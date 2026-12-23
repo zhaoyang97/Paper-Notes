@@ -13,13 +13,17 @@ tags:
   - "约束优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/concur_a_framework_for_continual_constrained_and_unconstrained_routing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/concur_a_framework_for_continual_constrained_and_unconstrained_routing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CONCUR: A Framework for Continual Constrained and Unconstrained Routing
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=gCUY6QIv8r](https://openreview.net/forum?id=gCUY6QIv8r)
 **代码**: https://peterbaile.github.io/concur/  
 **领域**: LLM效率 / 模型路由  
-**关键词**: LLM 路由, 持续学习, 模块化预测器, 准确率-成本权衡, 约束优化
+**关键词**: LLM 路由, 持续学习, 模块化预测器, 准确率-成本权衡, 约束优化  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/concur_a_framework_for_continual_constrained_and_unconstrained_routing/](https://papernotes.org/ICLR2026/llm_efficiency/concur_a_framework_for_continual_constrained_and_unconstrained_routing/)  
 
 ## 一句话总结
 CONCUR 给每个「模型+解码方法」策略单独训练一对（准确率分类器 + 成本回归器）预测器，再把"该把任务交给谁"写成带/不带预算的优化问题来求解，从而在新策略不断涌现时只需加训新预测器、无需重训整套路由器，在分布内外、约束/无约束设置下都比最强单一策略和现有路由方法准确率更高、推理 FLOPs 更低。

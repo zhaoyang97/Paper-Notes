@@ -14,6 +14,9 @@ tags:
   - "半监督学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/kgot_unified_knowledge_graph_and_optimal_transport_pseudo-labeling_for_molecule-/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/kgot_unified_knowledge_graph_and_optimal_transport_pseudo-labeling_for_molecule-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KGOT: Unified Knowledge Graph and Optimal Transport Pseudo-Labeling for Molecule-Protein Interaction Prediction
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认（论文提及匿名仓库）  
 **领域**: 计算生物学 / 药物发现  
 **关键词**: 分子-蛋白质相互作用、最优传输、伪标签、知识图谱、虚拟筛选、半监督学习  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/kgot_unified_knowledge_graph_and_optimal_transport_pseudo-labeling_for_molecule-/](https://papernotes.org/ICLR2026/computational_biology/kgot_unified_knowledge_graph_and_optimal_transport_pseudo-labeling_for_molecule-/)  
 
 ## 一句话总结
 KGOT 把"给未标注分子-蛋白质对打伪标签"建模成最优传输（OT）匹配问题，再把生成的传输计划作为一条新关系写回大规模生物知识图谱联合训练，用 OT + KG 闭环缓解 MPI 任务标签稀缺，在虚拟筛选和链接预测上全面超越 docking 和 DrugCLIP。

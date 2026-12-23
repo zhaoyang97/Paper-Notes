@@ -14,13 +14,17 @@ tags:
   - "Real2Sim2Real"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/antigrounding_lifting_robotic_actions_into_vlm_representatio/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/antigrounding_lifting_robotic_actions_into_vlm_representatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AntiGrounding: Lifting Robotic Actions into VLM Representation Space for Decision Making
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.12374](https://arxiv.org/abs/2506.12374)  
 **代码**: 无  
 **领域**: 多模态VLM / 机器人操作  
-**关键词**: VLM, 反接地, 机器人操作, MPC, 结构化VQA, Real2Sim2Real
+**关键词**: VLM, 反接地, 机器人操作, MPC, 结构化VQA, Real2Sim2Real  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/antigrounding_lifting_robotic_actions_into_vlm_representatio/](https://papernotes.org/NeurIPS2025/multimodal_vlm/antigrounding_lifting_robotic_actions_into_vlm_representatio/)  
 
 ## 一句话总结
 

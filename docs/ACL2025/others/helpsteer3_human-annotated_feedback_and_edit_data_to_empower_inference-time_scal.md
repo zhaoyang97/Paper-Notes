@@ -13,6 +13,9 @@ tags:
   - "数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/helpsteer3_human-annotated_feedback_and_edit_data_to_empower_inference-time_scal/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/helpsteer3_human-annotated_feedback_and_edit_data_to_empower_inference-time_scal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HelpSteer3: Human-Annotated Feedback and Edit Data to Empower Inference-Time Scaling
 
 **会议**: ACL 2025  
@@ -20,7 +23,8 @@ tags:
 **代码**: [有](https://huggingface.co/datasets/nvidia/HelpSteer3)  
 **机构**: NVIDIA
 **领域**: 其他  
-**关键词**: 推理时扩展, 人工反馈, 反馈-编辑模型, 开放域任务, RLHF, 数据集
+**关键词**: 推理时扩展, 人工反馈, 反馈-编辑模型, 开放域任务, RLHF, 数据集  
+**网页版**: [https://papernotes.org/ACL2025/others/helpsteer3_human-annotated_feedback_and_edit_data_to_empower_inference-time_scal/](https://papernotes.org/ACL2025/others/helpsteer3_human-annotated_feedback_and_edit_data_to_empower_inference-time_scal/)  
 
 ## 一句话总结
 

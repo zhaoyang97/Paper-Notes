@@ -13,13 +13,17 @@ tags:
   - "自我改进"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/vlm_reasoning/sherlock_selfcorrecting_reasoning_in_visionlanguage_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_reasoning/sherlock_selfcorrecting_reasoning_in_visionlanguage_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sherlock: Self-Correcting Reasoning in Vision-Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.22651](https://arxiv.org/abs/2505.22651)  
 **代码**: [https://dripnowhy.github.io/Sherlock/](https://dripnowhy.github.io/Sherlock/)  
 **领域**: 多模态VLM / 自我纠正 / 视觉推理  
-**关键词**: 自我纠正, 偏好学习, trajectory-level, VLM reasoning, 自我改进
+**关键词**: 自我纠正, 偏好学习, trajectory-level, VLM reasoning, 自我改进  
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_reasoning/sherlock_selfcorrecting_reasoning_in_visionlanguage_models/](https://papernotes.org/NeurIPS2025/vlm_reasoning/sherlock_selfcorrecting_reasoning_in_visionlanguage_models/)  
 
 ## 一句话总结
 首个系统研究VLM推理自纠正能力的框架：发现现有推理VLM几乎不能自纠正（<10%出现aha moment），提出Sherlock三阶段训练框架（SFT冷启动→离线轨迹级偏好学习→在线自我迭代）仅用20K标注数据超越使用100K-260K数据的LLaVA-CoT/Mulberry/LlamaV-o1。

@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/deepmath-103k_a_large-scale_challenging_decontaminated_and_verifiable_mathematic/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/deepmath-103k_a_large-scale_challenging_decontaminated_and_verifiable_mathematic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepMath-103K: A Large-Scale, Challenging, Decontaminated, and Verifiable Mathematical Dataset for Advancing Reasoning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=kHB5Te5IWm](https://openreview.net/forum?id=kHB5Te5IWm)  
 **代码**: https://github.com/zwhe99/DeepMath ｜ 数据集: https://hf.co/datasets/zwhe99/DeepMath-103K  
 **领域**: LLM推理 / 数学推理 / 训练数据集 / RLVR  
-**关键词**: 数学推理数据集、可验证奖励、去污染、难度过滤、强化学习
+**关键词**: 数学推理数据集、可验证奖励、去污染、难度过滤、强化学习  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/deepmath-103k_a_large-scale_challenging_decontaminated_and_verifiable_mathematic/](https://papernotes.org/ICLR2026/llm_reasoning/deepmath-103k_a_large-scale_challenging_decontaminated_and_verifiable_mathematic/)  
 
 ## 一句话总结
 DeepMath-103K 是一份专为 RLVR（可验证奖励强化学习）打造的大规模数学推理训练集：从 286.9 万条数学论坛原始问题出发，经严格去污染、难度过滤（主体为 5–9 级）和答案可验证性校验，得到 10.3 万道高难度、与主流评测基准几乎无重叠、每题都带可机器校验答案和三条 R1 解答的题目；用它做 RL 训练的模型在 AIME、MATH500 等数学基准上全面领先，并能泛化到生物/物理/化学等非数学推理任务。

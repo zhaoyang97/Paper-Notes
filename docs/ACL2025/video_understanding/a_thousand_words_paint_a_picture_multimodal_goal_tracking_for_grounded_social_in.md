@@ -13,12 +13,16 @@ tags:
   - "意图推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/video_understanding/a_thousand_words_paint_a_picture_multimodal_goal_tracking_for_grounded_social_in/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/video_understanding/a_thousand_words_paint_a_picture_multimodal_goal_tracking_for_grounded_social_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Thousand Words Paint a Picture: Multimodal Goal Tracking for Grounded Social Intelligence
 
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 视频理解  
-**关键词**: 多模态目标追踪, 社会智能, 视觉-语言理解, 对话系统, 意图推理
+**关键词**: 多模态目标追踪, 社会智能, 视觉-语言理解, 对话系统, 意图推理  
+**网页版**: [https://papernotes.org/ACL2025/video_understanding/a_thousand_words_paint_a_picture_multimodal_goal_tracking_for_grounded_social_in/](https://papernotes.org/ACL2025/video_understanding/a_thousand_words_paint_a_picture_multimodal_goal_tracking_for_grounded_social_in/)  
 
 ## 一句话总结
 本文提出了一个多模态目标追踪框架，通过结合视觉与语言线索来推理社交场景中参与者的隐含目标，从而提升模型对社交情境的理解能力（即"落地的社会智能"）。

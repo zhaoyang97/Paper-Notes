@@ -13,11 +13,15 @@ tags:
   - "Qwen2.5-VL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/vinqa_visual_elements_interleaved_long-form_answer_generation_for_real-world_mul/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/vinqa_visual_elements_interleaved_long-form_answer_generation_for_real-world_mul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VinQA: Visual Elements Interleaved Long-form Answer Generation for Real-World Multimodal Document QA
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jang_VinQA_Visual_Elements_Interleaved_Long-form_Answer_Generation_for_Real-World_Multimodal_CVPR_2026_paper.html)  
-**关键词**: 多模态文档QA、视觉元素引用、长答案生成、多模态RAG、Qwen2.5-VL
+**关键词**: 多模态文档QA、视觉元素引用、长答案生成、多模态RAG、Qwen2.5-VL  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/vinqa_visual_elements_interleaved_long-form_answer_generation_for_real-world_mul/](https://papernotes.org/CVPR2026/multimodal_vlm/vinqa_visual_elements_interleaved_long-form_answer_generation_for_real-world_mul/)  
 
 ## 一句话总结
 VinQA 提出一个面向真实文档的「视觉元素交错式长答案生成」数据集与任务——答案不再是纯文本，而是把引用到的图、表、图表**插在对应支撑文字之前**，并配套两种把原始页面图喂进 MLLM 的编码方式（Page / Modality Encoding）和一套多模态打分框架 M-GroSE；在 VinQA 训练集上微调开源 Qwen2.5-VL-7B 能把 M-GroSE Avg 从 ~2.0 拉到 ~3.34，大幅逼近 GPT-4.1 / Claude 3.5 等闭源前沿模型。

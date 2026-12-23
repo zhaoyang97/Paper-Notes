@@ -13,6 +13,9 @@ tags:
   - "值函数学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/relative_entropy_pathwise_policy_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/relative_entropy_pathwise_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Relative Entropy Pathwise Policy Optimization
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/reppo-rl  
 **领域**: 强化学习  
 **关键词**: on-policy RL、pathwise policy gradient、最大熵、KL 约束、值函数学习  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/relative_entropy_pathwise_policy_optimization/](https://papernotes.org/ICLR2026/reinforcement_learning/relative_entropy_pathwise_policy_optimization/)  
 
 ## 一句话总结
 REPPO 把"靠 Q 函数导数更新策略"（pathwise 梯度）从一向依赖大 replay buffer 的 off-policy 场景搬进了纯 on-policy 训练——只用当前策略采的轨迹训出一个足够准的 Q 函数，再配上最大熵探索 + KL 约束的自动调参，在两个 GPU 并行 benchmark 上以更高样本效率、更低显存、更稳的训练超过了 PPO，并逼近 off-policy 的 FastTD3。

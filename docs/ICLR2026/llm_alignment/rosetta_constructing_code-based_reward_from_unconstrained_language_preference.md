@@ -13,6 +13,9 @@ tags:
   - "人类反馈"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/rosetta_constructing_code-based_reward_from_unconstrained_language_preference/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/rosetta_constructing_code-based_reward_from_unconstrained_language_preference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ROSETTA: Constructing Code-Based Reward from Unconstrained Language Preference
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 无  
 **领域**: 对齐RLHF / 语言偏好奖励构造 / 具身智能  
 **关键词**: 语言偏好对齐, 代码奖励, 强化学习, 具身智能, 人类反馈  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/rosetta_constructing_code-based_reward_from_unconstrained_language_preference/](https://papernotes.org/ICLR2026/llm_alignment/rosetta_constructing_code-based_reward_from_unconstrained_language_preference/)  
 
 ## 一句话总结
 ROSETTA 把人类在机器人交互中随口给出的、会随时间变化的自然语言偏好，分解为“偏好落地、奖励分阶段、代码生成与验证”三步，在线生成可训练的代码奖励函数，并在 116 条偏好上达到 87% 成功率和 86% 人类满意度。

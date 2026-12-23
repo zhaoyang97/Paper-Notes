@@ -13,13 +13,17 @@ tags:
   - "属性分类树"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/deeppersona_a_generative_engine_for_scaling_deep_synthetic_personas/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/deeppersona_a_generative_engine_for_scaling_deep_synthetic_personas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepPersona: A Generative Engine for Scaling Deep Synthetic Personas
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.07338](https://arxiv.org/abs/2511.07338)  
 **代码**: [https://deeppersona-ai.github.io/](https://deeppersona-ai.github.io/)  
 **领域**: AI安全  
-**关键词**: 合成人格, 人格模拟, LLM个性化, 社会仿真, 属性分类树
+**关键词**: 合成人格, 人格模拟, LLM个性化, 社会仿真, 属性分类树  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/deeppersona_a_generative_engine_for_scaling_deep_synthetic_personas/](https://papernotes.org/NeurIPS2025/llm_safety/deeppersona_a_generative_engine_for_scaling_deep_synthetic_personas/)  
 
 ## 一句话总结
 提出 DeepPersona——一个两阶段分类引导的合成人格生成引擎：先从真实用户-ChatGPT 对话中挖掘构建 8000+ 节点的人类属性分类树，再通过渐进式属性采样生成平均 200+ 结构化属性的叙事完整人格，在个性化 QA 准确率上提升 11.6%，社会调查模拟偏差缩小 31.7%。

@@ -13,13 +13,17 @@ tags:
   - "运动扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/infinidreamer_arbitrarily_long_human_motion_generation_via_segment_score_distill/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/infinidreamer_arbitrarily_long_human_motion_generation_via_segment_score_distill/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfiniDreamer: Arbitrarily Long Human Motion Generation via Segment Score Distillation
 
 **会议**: ICCV 2025  
 **arXiv**: [2411.18303](https://arxiv.org/abs/2411.18303)  
 **代码**: 待确认  
 **领域**: 人体运动生成 / 扩散模型  
-**关键词**: 长序列运动生成, Score Distillation, 滑动窗口, 免训练, 运动扩散模型
+**关键词**: 长序列运动生成, Score Distillation, 滑动窗口, 免训练, 运动扩散模型  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/infinidreamer_arbitrarily_long_human_motion_generation_via_segment_score_distill/](https://papernotes.org/ICCV2025/image_generation/infinidreamer_arbitrarily_long_human_motion_generation_via_segment_score_distill/)  
 
 ## 一句话总结
 InfiniDreamer 通过将预训练的短序列运动扩散模型作为先验，提出 Segment Score Distillation (SSD) 优化方法，对粗初始化的长运动序列中的重叠短片段进行迭代优化，实现了无需额外长序列训练数据的任意长度人体运动生成。

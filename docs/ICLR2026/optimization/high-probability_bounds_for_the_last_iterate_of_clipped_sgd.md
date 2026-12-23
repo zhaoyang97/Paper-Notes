@@ -13,6 +13,9 @@ tags:
   - "随机优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/high-probability_bounds_for_the_last_iterate_of_clipped_sgd/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/high-probability_bounds_for_the_last_iterate_of_clipped_sgd/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # High-Probability Bounds for the Last Iterate of Clipped SGD
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开（纯理论 + 数值仿真）  
 **领域**: optimization  
 **关键词**: Clipped-SGD, 重尾噪声, 末次迭代, 高概率收敛界, 随机优化  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/high-probability_bounds_for_the_last_iterate_of_clipped_sgd/](https://papernotes.org/ICLR2026/optimization/high-probability_bounds_for_the_last_iterate_of_clipped_sgd/)  
 
 ## 一句话总结
 本文首次证明了 Clipped-SGD 在凸光滑目标、重尾噪声（仅有限 $\alpha$ 阶矩，$\alpha\in(1,2]$）下**末次迭代**（last iterate）的高概率收敛速率，并给出一套把"高概率界"转换成"期望界"的通用技术。

@@ -13,13 +13,17 @@ tags:
   - "闭式解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/etgs_explicit_thermodynamics_gaussian_splatting_for_dynamic_thermal_reconstructi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/etgs_explicit_thermodynamics_gaussian_splatting_for_dynamic_thermal_reconstructi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ETGS: Explicit Thermodynamics Gaussian Splatting for Dynamic Thermal Reconstruction
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=P2Nw2LMkjH](https://openreview.net/forum?id=P2Nw2LMkjH)  
 **代码**: https://github.com/jankin-wang/ETGS  
 **领域**: 重建与渲染  
-**关键词**: 高斯泼溅, 热成像重建, 动态场景, 热力学建模, 闭式解
+**关键词**: 高斯泼溅, 热成像重建, 动态场景, 热力学建模, 闭式解  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/etgs_explicit_thermodynamics_gaussian_splatting_for_dynamic_thermal_reconstructi/](https://papernotes.org/ICLR2026/3d_reconstruction/etgs_explicit_thermodynamics_gaussian_splatting_for_dynamic_thermal_reconstructi/)  
 
 ## 一句话总结
 ETGS 把"每个高斯都遵守一阶传热 ODE"的显式热力学模型嵌进 3D Gaussian Splatting，给 ODE 推出任意时刻可直接求值的闭式解，从而以接近静态 3DGS 的训练/渲染效率重建随时间快速变化的动态热场景，在自建 RHD 数据集上平均 PSNR 比此前最好方法高约 5 dB。

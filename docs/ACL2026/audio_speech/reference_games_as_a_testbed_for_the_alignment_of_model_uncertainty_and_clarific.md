@@ -13,6 +13,9 @@ tags:
   - "uncertainty alignment"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/reference_games_as_a_testbed_for_the_alignment_of_model_uncertainty_and_clarific/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/reference_games_as_a_testbed_for_the_alignment_of_model_uncertainty_and_clarific/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reference Games as a Testbed for the Alignment of Model Uncertainty and Clarification Requests
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Manarali-bit/reference-games-clarification  
 **领域**: 多模态交互 / VLM 不确定性 / 澄清请求  
 **关键词**: reference game, clarification request, VLM校准, pragmatic competence, uncertainty alignment  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/reference_games_as_a_testbed_for_the_alignment_of_model_uncertainty_and_clarific/](https://papernotes.org/ACL2026/audio_speech/reference_games_as_a_testbed_for_the_alignment_of_model_uncertainty_and_clarific/)  
 
 ## 一句话总结
 这篇论文用颜色网格 reference games 检验 VLM 能否把内部不确定性转化为恰当澄清请求，发现即便任务很受控，Qwen2.5-VL 和 GPT-5-mini 也仍存在过度自信、澄清行为不稳定和澄清问题低质量等交互能力缺口。

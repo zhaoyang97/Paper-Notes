@@ -13,13 +13,17 @@ tags:
   - "跨注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/depth_stereo/da2_depth_anything_in_any_direction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/depth_stereo/da2_depth_anything_in_any_direction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DA$^{2}$: Depth Anything in Any Direction
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=323ximYcsk](https://openreview.net/forum?id=323ximYcsk)  
 **代码**: https://depth-any-in-any-dir.github.io/ （有，项目页含代码与数据）  
 **领域**: 深度、法线与立体  
-**关键词**: 全景深度估计, 零样本泛化, 球面畸变, 数据引擎, 跨注意力
+**关键词**: 全景深度估计, 零样本泛化, 球面畸变, 数据引擎, 跨注意力  
+**网页版**: [https://papernotes.org/ICLR2026/depth_stereo/da2_depth_anything_in_any_direction/](https://papernotes.org/ICLR2026/depth_stereo/da2_depth_anything_in_any_direction/)  
 
 ## 一句话总结
 DA2 用一个「透视→全景」数据引擎把约 54 万张透视 RGB-深度对转成全景训练数据（总量提到约 60.7 万），再配上显式注入球面坐标的 SphereViT 骨干，做到端到端、单张 360° 全景直接预测尺度不变距离，在零样本设定下 AbsRel 比最强基线平均提升约 38%，甚至反超此前的 in-domain 方法。

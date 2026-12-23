@@ -13,13 +13,17 @@ tags:
   - "类别原型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/causal_inference/fd2_a_dedicated_framework_for_fine-grained_dataset_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/causal_inference/fd2_a_dedicated_framework_for_fine-grained_dataset_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FD$^2$: A Dedicated Framework for Fine-Grained Dataset Distillation
 
 **会议**: ECCV 2026  
 **arXiv**: [2603.25144](https://arxiv.org/abs/2603.25144)  
 **代码**: [https://github.com/Guang000/FD2](https://github.com/Guang000/FD2)  
 **领域**: 数据蒸馏 / 细粒度识别  
-**关键词**: 数据集蒸馏, 细粒度识别, 反事实注意力学习, 解耦蒸馏, 类别原型
+**关键词**: 数据集蒸馏, 细粒度识别, 反事实注意力学习, 解耦蒸馏, 类别原型  
+**网页版**: [https://papernotes.org/ECCV2026/causal_inference/fd2_a_dedicated_framework_for_fine-grained_dataset_distillation/](https://papernotes.org/ECCV2026/causal_inference/fd2_a_dedicated_framework_for_fine-grained_dataset_distillation/)  
 
 ## 一句话总结
 FD$^2$ 针对现有解耦式数据集蒸馏方法在细粒度数据集上忽略了判别性局部区域的问题，通过引入反事实注意力学习（CAL）提取判别性注意力图和类别原型，并在蒸馏阶段加入细粒度特征约束和同类样本相似度约束，作为即插即用模块显著提升 SRe2L++ 和 FADRM+ 在 CUB-200-2011、FGVC-Aircraft、Stanford Cars 等细粒度数据集上的蒸馏质量，IPC=1 时最大提升 +15.1%。

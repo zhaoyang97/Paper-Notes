@@ -13,13 +13,17 @@ tags:
   - "在线策略检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_reasoning/test-time_adaptation_of_reasoning_strategies_with_bayesian_nonparametric_memory/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/test-time_adaptation_of_reasoning_strategies_with_bayesian_nonparametric_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Adaptation of Reasoning Strategies with Bayesian Nonparametric Memory
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.06516](https://arxiv.org/abs/2610.06516)  
 **OpenReview**: [https://openreview.net/forum?id=1yBVddIkKK](https://openreview.net/forum?id=1yBVddIkKK)  
 **领域**: Reasoning  
-**关键词**: 测试时适应, 贝叶斯非参数记忆, 元认知推理, 分层狄利克雷过程, 在线策略检索
+**关键词**: 测试时适应, 贝叶斯非参数记忆, 元认知推理, 分层狄利克雷过程, 在线策略检索  
+**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/test-time_adaptation_of_reasoning_strategies_with_bayesian_nonparametric_memory/](https://papernotes.org/ICLR2027/llm_reasoning/test-time_adaptation_of_reasoning_strategies_with_bayesian_nonparametric_memory/)  
 
 ## 一句话总结
 本文提出 Bayesian Cheatsheet，利用分层狄利克雷过程高斯混合模型（HDP-GMM）在嵌入空间组织和检索跨领域推理策略，并通过加性充分统计量与周期性折叠吉布斯重拟合实现轻量级无训练测试时适应，在 AIME'25、Omni-MATH 和 PhysReason 上稳定超越现有记忆与动态速查表方法。

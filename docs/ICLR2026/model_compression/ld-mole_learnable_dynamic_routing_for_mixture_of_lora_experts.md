@@ -13,13 +13,17 @@ tags:
   - "parameter-efficient fine-tuning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/ld-mole_learnable_dynamic_routing_for_mixture_of_lora_experts/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/ld-mole_learnable_dynamic_routing_for_mixture_of_lora_experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LD-MoLE: Learnable Dynamic Routing for Mixture of LoRA Experts
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.25684](https://arxiv.org/abs/2509.25684)  
 **代码**: [GitHub](https://github.com/eshentw/LD-MoLE)  
 **领域**: 模型压缩  
-**关键词**: LoRA, Mixture-of-Experts, 动态路由, Sparsegen, parameter-efficient fine-tuning
+**关键词**: LoRA, Mixture-of-Experts, 动态路由, Sparsegen, parameter-efficient fine-tuning  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/ld-mole_learnable_dynamic_routing_for_mixture_of_lora_experts/](https://papernotes.org/ICLR2026/model_compression/ld-mole_learnable_dynamic_routing_for_mixture_of_lora_experts/)  
 
 ## 一句话总结
 提出 LD-MoLE，用 Sparsegen 闭合形式投影替代传统 TopK 路由，实现可微分、动态、token自适应的 LoRA 专家分配，配合轻量 MLP 预测稀疏因子和解析稀疏损失，在多个基准上超越固定路由和 ReLU 路由基线。

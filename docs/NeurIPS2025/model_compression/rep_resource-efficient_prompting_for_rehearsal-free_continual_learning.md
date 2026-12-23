@@ -13,13 +13,17 @@ tags:
   - "层丢弃"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/rep_resource-efficient_prompting_for_rehearsal-free_continual_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/rep_resource-efficient_prompting_for_rehearsal-free_continual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REP: Resource-Efficient Prompting for Rehearsal-Free Continual Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2406.04772](https://arxiv.org/abs/2406.04772)  
 **代码**: 无  
 **领域**: 模型压缩 / 持续学习  
-**关键词**: 持续学习, 资源效率, 提示学习, Token合并, 层丢弃
+**关键词**: 持续学习, 资源效率, 提示学习, Token合并, 层丢弃  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/rep_resource-efficient_prompting_for_rehearsal-free_continual_learning/](https://papernotes.org/NeurIPS2025/model_compression/rep_resource-efficient_prompting_for_rehearsal-free_continual_learning/)  
 
 ## 一句话总结
 

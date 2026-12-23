@@ -13,13 +13,17 @@ tags:
   - "embedding reconstruction"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multilingual_mt/merit_multilingual_semantic_retrieval_with_interleaved_multi-condition_query/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multilingual_mt/merit_multilingual_semantic_retrieval_with_interleaved_multi-condition_query/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MERIT: Multilingual Semantic Retrieval with Interleaved Multi-Condition Query
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.03144](https://arxiv.org/abs/2506.03144)  
 **代码**: [https://github.com/weichow23/merit](https://github.com/weichow23/merit)  
 **领域**: 多语言翻译  
-**关键词**: interleaved retrieval, multilingual, multi-condition query, contrastive learning, embedding reconstruction
+**关键词**: interleaved retrieval, multilingual, multi-condition query, contrastive learning, embedding reconstruction  
+**网页版**: [https://papernotes.org/NeurIPS2025/multilingual_mt/merit_multilingual_semantic_retrieval_with_interleaved_multi-condition_query/](https://papernotes.org/NeurIPS2025/multilingual_mt/merit_multilingual_semantic_retrieval_with_interleaved_multi-condition_query/)  
 
 ## 一句话总结
 提出首个多语言交错多条件语义检索数据集 MERIT（320K queries, 135K products, 5种语言, 7大品类），揭示现有检索模型仅关注全局语义而忽略条件细节的瓶颈，并设计 Coral 微调框架通过嵌入重建+对比学习将检索性能提升 45.9%。

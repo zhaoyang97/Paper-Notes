@@ -14,13 +14,17 @@ tags:
   - "局部内在维度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/computational_biology/energy_matching_unifying_flow_matching_and_energy-based_models_for_generative_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/energy_matching_unifying_flow_matching_and_energy-based_models_for_generative_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Energy Matching: Unifying Flow Matching and Energy-Based Models for Generative Modeling
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.10612](https://arxiv.org/abs/2504.10612)  
 **代码**: [GitHub](https://github.com/m1balcerak/EnergyMatching)  
 **领域**: 图像生成  
-**关键词**: 能量模型, 流匹配, 最优传输, Boltzmann分布, 逆问题, 局部内在维度
+**关键词**: 能量模型, 流匹配, 最优传输, Boltzmann分布, 逆问题, 局部内在维度  
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/energy_matching_unifying_flow_matching_and_energy-based_models_for_generative_mo/](https://papernotes.org/NeurIPS2025/computational_biology/energy_matching_unifying_flow_matching_and_energy-based_models_for_generative_mo/)  
 
 ## 一句话总结
 

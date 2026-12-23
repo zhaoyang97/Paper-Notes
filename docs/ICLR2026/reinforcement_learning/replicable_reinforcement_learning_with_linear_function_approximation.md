@@ -13,13 +13,17 @@ tags:
   - "随机舍入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/replicable_reinforcement_learning_with_linear_function_approximation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/replicable_reinforcement_learning_with_linear_function_approximation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Replicable Reinforcement Learning with Linear Function Approximation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Ccflf8sqjF](https://openreview.net/forum?id=Ccflf8sqjF)  
 **代码**: 无  
 **领域**: 强化学习 / 学习理论  
-**关键词**: 可复现性、线性 MDP、函数逼近、样本复杂度、随机舍入
+**关键词**: 可复现性、线性 MDP、函数逼近、样本复杂度、随机舍入  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/replicable_reinforcement_learning_with_linear_function_approximation/](https://papernotes.org/ICLR2026/reinforcement_learning/replicable_reinforcement_learning_with_linear_function_approximation/)  
 
 ## 一句话总结
 本文给出了第一个超越表格设定、面向**线性 MDP** 的**可证明可复现**强化学习算法：先构造可复现的岭回归与未中心化协方差估计两个基础工具，再把它们装进 LSVI / LSVI-UCB 框架，使得同一算法在两批独立采样的数据上运行能以高概率输出**逐位相同**的策略，并在 CartPole / Atari 上验证了量化思想能让神经策略更一致。

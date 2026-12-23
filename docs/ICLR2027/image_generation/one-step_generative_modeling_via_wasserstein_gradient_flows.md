@@ -13,6 +13,9 @@ tags:
   - "无分类器引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_generation/one-step_generative_modeling_via_wasserstein_gradient_flows/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/one-step_generative_modeling_via_wasserstein_gradient_flows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One-Step Generative Modeling via Wasserstein Gradient Flows
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=8OOcB31XYc](https://openreview.net/forum?id=8OOcB31XYc)  
 **论文**: [Project Page](https://hanjq17.github.io/W-Flow/)  
 **领域**: 图像生成  
-**关键词**: 单步生成、Wasserstein 梯度流、Sinkhorn 散度、最优传输、无分类器引导
+**关键词**: 单步生成、Wasserstein 梯度流、Sinkhorn 散度、最优传输、无分类器引导  
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/one-step_generative_modeling_via_wasserstein_gradient_flows/](https://papernotes.org/ICLR2027/image_generation/one-step_generative_modeling_via_wasserstein_gradient_flows/)  
 
 ## 一句话总结
 本文提出 W-Flow，通过 Sinkhorn 散度诱导的 Wasserstein 梯度流在训练期定义全局协调的粒子传输速度场，并用静态神经网络压缩该演化过程以实现单步生成，在 ImageNet 256×256 上取得 1.29 FID 的 1-NFE 新 SOTA，同时比同画质多步扩散模型快约 100 倍。

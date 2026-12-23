@@ -13,13 +13,17 @@ tags:
   - "CommonCrawl"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/scribes_web-scale_script-based_semi-structured_data_extraction_with_reinforcemen/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/scribes_web-scale_script-based_semi-structured_data_extraction_with_reinforcemen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCRIBES：用强化学习做 Web 规模的脚本式半结构化数据抽取
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gQSnEIA3Z3](https://openreview.net/forum?id=gQSnEIA3Z3)  
 **代码**: https://github.com/facebookresearch/SCRIBES (待发布)  
 **领域**: 强化学习 / 信息抽取 / LLM 效率  
-**关键词**: 脚本式抽取、半结构化数据、RLVR、布局相似度奖励、CommonCrawl
+**关键词**: 脚本式抽取、半结构化数据、RLVR、布局相似度奖励、CommonCrawl  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/scribes_web-scale_script-based_semi-structured_data_extraction_with_reinforcemen/](https://papernotes.org/ICLR2026/reinforcement_learning/scribes_web-scale_script-based_semi-structured_data_extraction_with_reinforcemen/)  
 
 ## 一句话总结
 SCRIBES 不再让 LLM 逐页解析网页，而是用强化学习训练一个模型，看一个网页就生成一段**可复用的抽取脚本**（BeautifulSoup 代码），靠"同站网页布局相似"这一性质设计跨页奖励，使脚本能泛化到整组结构相似的网页；脚本质量比强 agentic 基线高 13%+，下游 QA 在 GPT-4o 上涨 4%+，且抽取成本随相似页数线性下降。

@@ -13,13 +13,17 @@ tags:
   - "空间智能"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/look_and_tell_a_dataset_for_multimodal_grounding_across_egocentric_and_exocentri/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/look_and_tell_a_dataset_for_multimodal_grounding_across_egocentric_and_exocentri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Look and Tell: A Dataset for Multimodal Grounding Across Egocentric and Exocentric Views
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22672](https://arxiv.org/abs/2510.22672)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 多模态定位, 第一人称/第三人称, 注视追踪, 指称交际, 空间智能
+**关键词**: 多模态定位, 第一人称/第三人称, 注视追踪, 指称交际, 空间智能  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/look_and_tell_a_dataset_for_multimodal_grounding_across_egocentric_and_exocentri/](https://papernotes.org/NeurIPS2025/multimodal_vlm/look_and_tell_a_dataset_for_multimodal_grounding_across_egocentric_and_exocentri/)  
 
 ## 一句话总结
 

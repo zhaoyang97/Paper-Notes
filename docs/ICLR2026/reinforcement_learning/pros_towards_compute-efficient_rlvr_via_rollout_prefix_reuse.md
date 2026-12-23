@@ -13,13 +13,17 @@ tags:
   - "训练效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/pros_towards_compute-efficient_rlvr_via_rollout_prefix_reuse/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/pros_towards_compute-efficient_rlvr_via_rollout_prefix_reuse/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PROS: Towards Compute-Efficient RLVR via Rollout Prefix Reuse
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lz1SRTcnUb](https://openreview.net/forum?id=lz1SRTcnUb)  
 **代码**: 待确认  
 **领域**: LLM推理 / 强化学习 / RLVR 效率  
-**关键词**: RLVR, 前缀复用, 增强查询, 层次贝叶斯, 训练效率
+**关键词**: RLVR, 前缀复用, 增强查询, 层次贝叶斯, 训练效率  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/pros_towards_compute-efficient_rlvr_via_rollout_prefix_reuse/](https://papernotes.org/ICLR2026/reinforcement_learning/pros_towards_compute-efficient_rlvr_via_rollout_prefix_reuse/)  
 
 ## 一句话总结
 PROS 发现同一道题的多次 rollout 在早期推理步骤高度重复，于是把历史 rollout 中"有价值的前缀"拼回原始 query 构造成"增强查询（Augmented Query）"供后续迭代复用，既省掉重复生成的算力，又用一个层次贝叶斯模型估计每条增强查询的通过率、优先训练通过率接近 0.5 的样本，在 AIME24 / AMC23 上以更少 wall-clock 时间取得比 PPO/GRPO 更高的准确率。

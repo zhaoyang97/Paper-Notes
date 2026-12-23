@@ -7,6 +7,9 @@ tags:
   - "图像生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/infinitystar_unified_spacetime_autoregressive_modeling_for_v/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/infinitystar_unified_spacetime_autoregressive_modeling_for_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfinityStar: Unified Spacetime AutoRegressive Modeling for Visual Generation
 
 ## 基本信息
@@ -15,6 +18,7 @@ tags:
 - **作者**: Jinlai Liu, Jian Han, Bin Yan, Hui Wu, et al.
 - **机构**: ByteDance
 - **代码**: https://github.com/FoundationVision/InfinityStar
+- **网页版**: [https://papernotes.org/NeurIPS2025/image_generation/infinitystar_unified_spacetime_autoregressive_modeling_for_v/](https://papernotes.org/NeurIPS2025/image_generation/infinitystar_unified_spacetime_autoregressive_modeling_for_v/)
 
 ## 一句话总结
 提出 InfinityStar，首个能生成工业级 720p 视频的纯离散自回归模型，通过时空金字塔建模统一 T2I/T2V/I2V/交互式长视频生成，VBench 83.74 超越 HunyuanVideo，推理速度比扩散模型快 10-32×。

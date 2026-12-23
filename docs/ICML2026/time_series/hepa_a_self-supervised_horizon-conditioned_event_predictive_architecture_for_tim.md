@@ -13,13 +13,17 @@ tags:
   - "生存分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/hepa_a_self-supervised_horizon-conditioned_event_predictive_architecture_for_tim/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/hepa_a_self-supervised_horizon-conditioned_event_predictive_architecture_for_tim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HEPA: A Self-Supervised Horizon-Conditioned Event Predictive Architecture for Time Series
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.11130](https://arxiv.org/abs/2605.11130)  
 **代码**: 待确认  
 **领域**: 时间序列 / 自监督学习 / 事件预测  
-**关键词**: 事件预测, JEPA, 自监督预训练, 标签效率, 生存分析
+**关键词**: 事件预测, JEPA, 自监督预训练, 标签效率, 生存分析  
+**网页版**: [https://papernotes.org/ICML2026/time_series/hepa_a_self-supervised_horizon-conditioned_event_predictive_architecture_for_tim/](https://papernotes.org/ICML2026/time_series/hepa_a_self-supervised_horizon-conditioned_event_predictive_architecture_for_tim/)  
 
 ## 一句话总结
 HEPA 通过**地平线条件化的 JEPA 自监督预训练**学习时间序列中的可预测动态——冻结编码器只微调预测器，用单一架构和固定超参在 11 个领域 14 个基准上超越多个 SOTA 方法，仅用 2% 标签数据即可达到 92% 性能。

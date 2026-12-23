@@ -13,13 +13,17 @@ tags:
   - "动态正则"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/offline_preference_optimization_for_rectified_flow_with_noise-tracked_pairs/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/offline_preference_optimization_for_rectified_flow_with_noise-tracked_pairs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Offline Preference Optimization for Rectified Flow with Noise-Tracked Pairs
 
 **会议**: ICML 2026  
 **arXiv**: [2605.09433](https://arxiv.org/abs/2605.09433)  
 **代码**: 无（论文未公开仓库链接）  
 **领域**: 对齐 RLHF / 扩散模型 / 文生图  
-**关键词**: Rectified Flow、Diffusion-DPO、偏好优化、先验噪声、动态正则
+**关键词**: Rectified Flow、Diffusion-DPO、偏好优化、先验噪声、动态正则  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/offline_preference_optimization_for_rectified_flow_with_noise-tracked_pairs/](https://papernotes.org/ICML2026/image_generation/offline_preference_optimization_for_rectified_flow_with_noise-tracked_pairs/)  
 
 ## 一句话总结
 本文针对 rectified flow（RF）类文生图模型，提出 PNAPO——一种把"生成时用的先验噪声"和"赢者/输者图片"一起保存为六元组的离线偏好优化框架，配合 RF 直线轨迹假设做轨迹估计和动态正则系数调度，相比 Diffusion-DPO 在 SD3-M/FLUX 上同时提点又把训练算力降到 1/12。

@@ -13,12 +13,16 @@ tags:
   - "多模态基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/acknowledging_focus_ambiguity_in_visual_questions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/acknowledging_focus_ambiguity_in_visual_questions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Acknowledging Focus Ambiguity in Visual Questions
 
 **会议**: ICCV 2025  
 **代码**: 无 (数据集公开于 [https://vizwiz.org/](https://vizwiz.org/))  
 **领域**: 多模态VLM  
-**关键词**: 视觉问答, 焦点歧义, 数据集, 视觉定位, 多模态基准
+**关键词**: 视觉问答, 焦点歧义, 数据集, 视觉定位, 多模态基准  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/acknowledging_focus_ambiguity_in_visual_questions/](https://papernotes.org/ICCV2025/multimodal_vlm/acknowledging_focus_ambiguity_in_visual_questions/)  
 
 ## 一句话总结
 

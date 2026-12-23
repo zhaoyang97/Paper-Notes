@@ -13,13 +13,17 @@ tags:
   - "metadata-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/diffusion-based_srgb_real_noise_generation_via_prompt-driven_noise_representatio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/diffusion-based_srgb_real_noise_generation_via_prompt-driven_noise_representatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PNG: Diffusion-Based sRGB Real Noise Generation via Prompt-Driven Noise Representation Learning
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.04870](https://arxiv.org/abs/2603.04870)  
 **代码**: 无  
 **领域**: 图像去噪 / 噪声生成  
-**关键词**: sRGB噪声生成, prompt学习, 一致性模型, 去噪, metadata-free
+**关键词**: sRGB噪声生成, prompt学习, 一致性模型, 去噪, metadata-free  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/diffusion-based_srgb_real_noise_generation_via_prompt-driven_noise_representatio/](https://papernotes.org/CVPR2026/image_restoration/diffusion-based_srgb_real_noise_generation_via_prompt-driven_noise_representatio/)  
 
 ## 一句话总结
 

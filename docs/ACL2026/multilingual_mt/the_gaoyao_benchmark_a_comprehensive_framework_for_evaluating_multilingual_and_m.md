@@ -13,13 +13,17 @@ tags:
   - "文化理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/the_gaoyao_benchmark_a_comprehensive_framework_for_evaluating_multilingual_and_m/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/the_gaoyao_benchmark_a_comprehensive_framework_for_evaluating_multilingual_and_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The GaoYao Benchmark: A Comprehensive Framework for Evaluating Multilingual and Multicultural Abilities of Large Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2604.20225](https://arxiv.org/abs/2604.20225)  
 **代码**: [github.com/lunyiliu/GaoYao](https://github.com/lunyiliu/GaoYao)  
 **领域**: 人类理解 / 多语言评估  
-**关键词**: 多语言基准、多文化评估、LLM评估、语言公平性、文化理解
+**关键词**: 多语言基准、多文化评估、LLM评估、语言公平性、文化理解  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/the_gaoyao_benchmark_a_comprehensive_framework_for_evaluating_multilingual_and_m/](https://papernotes.org/ACL2026/multilingual_mt/the_gaoyao_benchmark_a_comprehensive_framework_for_evaluating_multilingual_and_m/)  
 
 ## 一句话总结
 本文提出GaoYao基准，包含182.3K样本、26种语言和51个国家/地区，通过三层文化评估框架（通用多语言/跨文化/单文化）和九个认知子层，结合人工本地化的主观测试集和专家验证的跨文化合成数据集SuperBLEnD，深度诊断20+旗舰与紧凑型LLM的多语言能力，揭示了显著的地理数字鸿沟和任务能力分层。

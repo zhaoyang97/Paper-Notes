@@ -13,13 +13,17 @@ tags:
   - "自回归动力学建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/empowering_multi-robot_cooperation_via_sequential_world_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/empowering_multi-robot_cooperation_via_sequential_world_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Empowering Multi-Robot Cooperation via Sequential World Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IvUM6UwYCJ](https://openreview.net/forum?id=IvUM6UwYCJ)  
 **代码**: [SeqWM](https://openreview.net/forum?id=IvUM6UwYCJ)（论文主页提供）  
 **领域**: 机器人 / 多智能体  
-**关键词**: 多机器人合作、世界模型、序列范式、模型预测路径积分、自回归动力学建模
+**关键词**: 多机器人合作、世界模型、序列范式、模型预测路径积分、自回归动力学建模  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/empowering_multi-robot_cooperation_via_sequential_world_models/](https://papernotes.org/ICLR2026/robotics/empowering_multi-robot_cooperation_via_sequential_world_models/)  
 
 ## 一句话总结
 

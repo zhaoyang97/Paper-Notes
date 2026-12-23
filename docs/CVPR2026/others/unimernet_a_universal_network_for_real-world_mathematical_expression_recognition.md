@@ -12,12 +12,16 @@ tags:
   - "视觉编码器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/unimernet_a_universal_network_for_real-world_mathematical_expression_recognition/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/unimernet_a_universal_network_for_real-world_mathematical_expression_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniMERNet: A Universal Network for Real-World Mathematical Expression Recognition
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gu_UniMERNet_A_Universal_Network_for_Real-World_Mathematical_Expression_Recognition_CVPR_2026_paper.html)  
 **领域**: 数学表达式识别 / 文档 OCR  
-**关键词**: 公式识别, Raster-Scan Attention, 注意力分解, 百万级数据集, 视觉编码器
+**关键词**: 公式识别, Raster-Scan Attention, 注意力分解, 百万级数据集, 视觉编码器  
+**网页版**: [https://papernotes.org/CVPR2026/others/unimernet_a_universal_network_for_real-world_mathematical_expression_recognition/](https://papernotes.org/CVPR2026/others/unimernet_a_universal_network_for_real-world_mathematical_expression_recognition/)  
 
 ## 一句话总结
 UniMERNet 把公式图像转 LaTeX 这件事重新做了一遍：它构造了百万级、覆盖四类真实场景的 UniMER-1M 数据集，并基于「解码器注意力天然呈光栅扫描（先横后纵）」这一观察，提出 Raster-Scan Attention 把二维注意力拆成水平、垂直两次一维计算，把复杂度从 $O(NH^2W^2D)$ 降到 $O(NHWD(H+W))$，在 313M 参数下推理省 ~10× 显存、快 5×，同时四个真实场景的 CDM 全面超过 Texify、GOT 乃至 72B/78B 的多模态大模型。

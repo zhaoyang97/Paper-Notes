@@ -13,13 +13,17 @@ tags:
   - "自合成数据流水线"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/self-play_only_evolves_when_self-synthetic_pipeline_ensures_learnable_informatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/self-play_only_evolves_when_self-synthetic_pipeline_ensures_learnable_informatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Play Only Evolves When Self-Synthetic Pipeline Ensures Learnable Information Gain
 
 **会议**: ICML 2026 (Position Paper)  
 **arXiv**: [2603.02218](https://arxiv.org/abs/2603.02218)  
 **代码**: 无  
 **领域**: LLM 推理 / 自演化 / 自博弈 / 信息论  
-**关键词**: 自演化 LLM、三元角色 (Proposer/Solver/Verifier)、可学习信息、epiplexity、自合成数据流水线
+**关键词**: 自演化 LLM、三元角色 (Proposer/Solver/Verifier)、可学习信息、epiplexity、自合成数据流水线  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/self-play_only_evolves_when_self-synthetic_pipeline_ensures_learnable_informatio/](https://papernotes.org/ICML2026/llm_reasoning/self-play_only_evolves_when_self-synthetic_pipeline_ensures_learnable_informatio/)  
 
 ## 一句话总结
 作者主张当下的"LLM 自博弈"之所以在几轮内就崩溃，根本原因是自合成数据没有提供可学习信息增益；他们用有界 MDL/epiplexity 把"可学习信息"形式化，并提出三个系统级设计——非对称协同演化、容量预算增长、主动信息寻取——共同保证三角色 (Proposer-Solver-Verifier) 自演化循环中可学习信息单调上升。

@@ -12,13 +12,17 @@ tags:
   - "时序建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/learning_mutual_view_information_graph_for_adaptive_adversarial_collaborative_pe/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/learning_mutual_view_information_graph_for_adaptive_adversarial_collaborative_pe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Mutual View Information Graph for Adaptive Adversarial Collaborative Perception
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.19596](https://arxiv.org/abs/2602.19596)  
 **代码**: [有](https://github.com/yihangtao/MVIG)  
 **领域**: 自动驾驶  
-**关键词**: 协作感知安全, 对抗攻击, 图神经网络, 时序建模, 自动驾驶
+**关键词**: 协作感知安全, 对抗攻击, 图神经网络, 时序建模, 自动驾驶  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/learning_mutual_view_information_graph_for_adaptive_adversarial_collaborative_pe/](https://papernotes.org/CVPR2026/autonomous_driving/learning_mutual_view_information_graph_for_adaptive_adversarial_collaborative_pe/)  
 
 ## 一句话总结
 

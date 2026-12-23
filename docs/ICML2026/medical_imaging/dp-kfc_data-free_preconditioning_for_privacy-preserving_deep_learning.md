@@ -13,13 +13,17 @@ tags:
   - "合成噪声"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/medical_imaging/dp-kfc_data-free_preconditioning_for_privacy-preserving_deep_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/dp-kfc_data-free_preconditioning_for_privacy-preserving_deep_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DP-KFC: Data-Free Preconditioning for Privacy-Preserving Deep Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2605.13418](https://arxiv.org/abs/2605.13418)  
 **代码**: https://github.com/molinamarcvdb/DP-KFC （有）  
 **领域**: 差分隐私 / 医学图像 / 二阶优化  
-**关键词**: 差分隐私, KFAC, Fisher 信息矩阵, 预条件子, 合成噪声
+**关键词**: 差分隐私, KFAC, Fisher 信息矩阵, 预条件子, 合成噪声  
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/dp-kfc_data-free_preconditioning_for_privacy-preserving_deep_learning/](https://papernotes.org/ICML2026/medical_imaging/dp-kfc_data-free_preconditioning_for_privacy-preserving_deep_learning/)  
 
 ## 一句话总结
 本文提出 DP-KFC：基于"Fisher 矩阵的标度由架构决定、相关结构可用模态级频谱统计近似"的观察，用结构化合成噪声（图像用 $1/f^\alpha$ pink noise，文本用 Zipf 采样）探测网络重建 KFAC 预条件子，既不消耗隐私预算也不引入分布偏移，在强隐私（$\varepsilon\le 3$）下持续超过 DP-SGD 与公共数据预条件方法。

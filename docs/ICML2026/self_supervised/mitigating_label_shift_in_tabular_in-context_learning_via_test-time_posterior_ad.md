@@ -13,13 +13,17 @@ tags:
   - "plug-in 修正"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/self_supervised/mitigating_label_shift_in_tabular_in-context_learning_via_test-time_posterior_ad/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/mitigating_label_shift_in_tabular_in-context_learning_via_test-time_posterior_ad/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Label Shift in Tabular In-Context Learning via Test-Time Posterior Adjustment
 
 **会议**: ICML 2026  
 **arXiv**: [2605.04363](https://arxiv.org/abs/2605.04363)  
 **代码**: https://github.com/seunghan96/DistPFN (有)  
 **领域**: 表格基础模型 / 上下文学习 / 测试时适配 / 标签漂移  
-**关键词**: TabPFN, label shift, 后验调整, 温度缩放, plug-in 修正
+**关键词**: TabPFN, label shift, 后验调整, 温度缩放, plug-in 修正  
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/mitigating_label_shift_in_tabular_in-context_learning_via_test-time_posterior_ad/](https://papernotes.org/ICML2026/self_supervised/mitigating_label_shift_in_tabular_in-context_learning_via_test-time_posterior_ad/)  
 
 ## 一句话总结
 针对 TabPFN 这类把训练集当作 in-context 直接喂进 attention 的"表格基础模型"做后验校正——发现它会严重过拟合训练集 majority class, 提出 DistPFN：用 $\tilde{p}(y) \propto \hat{p}(y)^2 / p_{train}(y)$ 这一行后验重加权, 在 253 个 OpenML 数据集上把 TabPFN-v2 在 $\beta=5$ 强标签漂移下的准确率从 72.7% 拉到 76.9%, 不用重训、不用估测试先验、不动架构。

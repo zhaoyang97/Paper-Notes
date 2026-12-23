@@ -13,6 +13,9 @@ tags:
   - "MLLM幻觉缓解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/finding_distributed_object-centric_properties_in_self-supervised_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/finding_distributed_object-centric_properties_in_self-supervised_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Finding Distributed Object-Centric Properties in Self-Supervised Transformers
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未提供（论文未给出代码链接）  
 **领域**: 自监督表示分析 / 无监督物体发现  
 **关键词**: 自监督ViT, DINO, 注意力头分析, 无监督物体发现, MLLM幻觉缓解  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/finding_distributed_object-centric_properties_in_self-supervised_transformers/](https://papernotes.org/CVPR2026/multimodal_vlm/finding_distributed_object-centric_properties_in_self-supervised_transformers/)  
 
 ## 一句话总结
 论文系统分析了 DINO 这类自监督 ViT 内部「物体信息到底藏在哪」，发现它分布在所有层、并同时编码在 Query/Key/Value 三种 patch 相似度里（而非只在最后一层的 [CLS] 或 key 特征），据此提出无需训练的 Object-DINO——靠聚类跨层注意力头自动挑出「物体头」，把无监督物体发现 CorLoc 提升 +3.6~+12.4，并能给 MLLM 提供视觉证据缓解物体幻觉。

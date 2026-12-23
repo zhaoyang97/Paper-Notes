@@ -14,6 +14,9 @@ tags:
   - "JVP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/flow_map_learning_via_non-gradient_vector_flow/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/flow_map_learning_via_non-gradient_vector_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow Map Learning via Non-Gradient Vector Flow
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 图像生成 / 扩散与流模型加速  
 **关键词**: flow map, consistency model, few-step sampling, stop-gradient, non-conservative dynamics, JVP  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/flow_map_learning_via_non-gradient_vector_flow/](https://papernotes.org/ICLR2026/image_generation/flow_map_learning_via_non-gradient_vector_flow/)  
 
 ## 一句话总结
 SGFlow 利用一条只含 Jacobian-向量积、不含模型逆的偏微分方程恒等式，把流图（flow map）学习写成一个带 stopgrad 的非保守动力学目标，从零训练即可让真实流图成为唯一驻点，在 CIFAR-10 上以更省显存、更优 FID 实现少步采样。

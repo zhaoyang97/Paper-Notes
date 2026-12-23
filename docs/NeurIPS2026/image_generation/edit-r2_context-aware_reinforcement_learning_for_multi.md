@@ -13,13 +13,17 @@ tags:
   - "IC-CoT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/edit-r2_context-aware_reinforcement_learning_for_multi/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/edit-r2_context-aware_reinforcement_learning_for_multi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Edit-R2: Context-Aware Reinforcement Learning for Multi-Turn Image Editing
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.05950](https://arxiv.org/abs/2606.05950)  
 **代码**: [https://github.com/yuxiaooye/Edit-R2](https://github.com/yuxiaooye/Edit-R2)  
 **领域**: 图像生成  
-**关键词**: 多轮图像编辑, 上下文图像编辑, 强化学习, 统一多模态模型, IC-CoT
+**关键词**: 多轮图像编辑, 上下文图像编辑, 强化学习, 统一多模态模型, IC-CoT  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/edit-r2_context-aware_reinforcement_learning_for_multi/](https://papernotes.org/NeurIPS2026/image_generation/edit-r2_context-aware_reinforcement_learning_for_multi/)  
 
 ## 一句话总结
 针对多轮上下文图像编辑中长历史注意力稀释与早期误差累积扩散两大瓶颈，Edit-R2 提出通过上下文思维链（IC-CoT）显式重构当前轮活跃意图，并结合前缀有效优势修正机制与统一多模态强化学习目标，实现离散文本推理与连续流匹配图像生成的端到端联合对齐。

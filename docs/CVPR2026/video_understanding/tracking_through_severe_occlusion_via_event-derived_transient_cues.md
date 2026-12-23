@@ -13,13 +13,17 @@ tags:
   - "时间面"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/tracking_through_severe_occlusion_via_event-derived_transient_cues/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/tracking_through_severe_occlusion_via_event-derived_transient_cues/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tracking through Severe Occlusion via Event-Derived Transient Cues
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dong_Tracking_through_Severe_Occlusion_via_Event-Derived_Transient_Cues_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 视频理解 / 目标跟踪 / 事件相机  
-**关键词**: 视觉目标跟踪、严重遮挡、事件相机、运动自回归、时间面
+**关键词**: 视觉目标跟踪、严重遮挡、事件相机、运动自回归、时间面  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/tracking_through_severe_occlusion_via_event-derived_transient_cues/](https://papernotes.org/CVPR2026/video_understanding/tracking_through_severe_occlusion_via_event-derived_transient_cues/)  
 
 ## 一句话总结
 针对"目标被严重遮挡 + 非线性运动"导致的跟踪失败，作者提出 EvoTrack：用事件相机微秒级的瞬态运动线索做"运动自回归"在遮挡期间预测目标位置，同时用目标感知的高斯掩码强化外观匹配，二者由门控自适应融合，并配套发布带遮挡分级标注的高分辨率帧-事件跟踪数据集 FEOT，在 FE108/VisEvent/COESOT/FEOT 上整体取得 SOTA。

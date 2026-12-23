@@ -13,13 +13,17 @@ tags:
   - "基因表达预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/computational_biology/predicting_spatial_transcriptomics_from_histology_images_via_high-order_multi-ce/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/computational_biology/predicting_spatial_transcriptomics_from_histology_images_via_high-order_multi-ce/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Predicting Spatial Transcriptomics from Histology Images via High-Order Multi-Cell Interaction Modeling
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Predicting_Spatial_Transcriptomics_from_Histology_Images_via_High-Order_Multi-Cell_Interaction_CVPR_2026_paper.html)  
 **代码**: 无（原文未提供）  
 **领域**: 计算生物学 / 空间转录组学 / 病理图像  
-**关键词**: 空间转录组学, 多细胞交互, 多体注意力, 流匹配, 基因表达预测
+**关键词**: 空间转录组学, 多细胞交互, 多体注意力, 流匹配, 基因表达预测  
+**网页版**: [https://papernotes.org/CVPR2026/computational_biology/predicting_spatial_transcriptomics_from_histology_images_via_high-order_multi-ce/](https://papernotes.org/CVPR2026/computational_biology/predicting_spatial_transcriptomics_from_histology_images_via_high-order_multi-ce/)  
 
 ## 一句话总结
 MCToGene 针对「从 H&E 病理图预测空间基因表达」时现有方法只建模单 spot 或两两邻居、抓不住多细胞间多对多协同/拮抗的痛点，提出用**多体注意力（many-body attention）**显式建模高阶跨细胞交互，并用**层级耦合模块**把两两注意力与多体注意力串起来控制组合爆炸，在 HEST-1k 与 STImage-1K4M 上相对最强基线提升约 7.85%。

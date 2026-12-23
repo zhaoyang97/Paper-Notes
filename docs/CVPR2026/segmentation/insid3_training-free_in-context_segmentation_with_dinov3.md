@@ -13,13 +13,17 @@ tags:
   - "位置偏差校正"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/insid3_training-free_in-context_segmentation_with_dinov3/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/insid3_training-free_in-context_segmentation_with_dinov3/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # INSID3: Training-Free In-Context Segmentation with DINOv3
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.28480](https://arxiv.org/abs/2603.28480)  
 **代码**: [GitHub](https://visinf.github.io/INSID3)  
 **领域**: 分割  
-**关键词**: 上下文分割, DINOv3, 无训练, 自监督, 位置偏差校正
+**关键词**: 上下文分割, DINOv3, 无训练, 自监督, 位置偏差校正  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/insid3_training-free_in-context_segmentation_with_dinov3/](https://papernotes.org/CVPR2026/segmentation/insid3_training-free_in-context_segmentation_with_dinov3/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "复杂度证明"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/accelerating_inference_for_multilayer_neural_networks_with_quantum_computers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/accelerating_inference_for_multilayer_neural_networks_with_quantum_computers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerating Inference for Multilayer Neural Networks with Quantum Computers
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=QcRto0GjxC](https://openreview.net/forum?id=QcRto0GjxC)  
 **代码**: 待确认  
 **领域**: 量子机器学习 / 量子算法  
-**关键词**: 量子计算, 神经网络推理, 块编码, 残差网络, 复杂度证明
+**关键词**: 量子计算, 神经网络推理, 块编码, 残差网络, 复杂度证明  
+**网页版**: [https://papernotes.org/ICLR2026/physics/accelerating_inference_for_multilayer_neural_networks_with_quantum_computers/](https://papernotes.org/ICLR2026/physics/accelerating_inference_for_multilayer_neural_networks_with_quantum_computers/)  
 
 ## 一句话总结
 本文给出了**首个全程相干（fully-coherent）**的多层神经网络量子实现——把 ResNet 风格的多滤波 2D 卷积、非线性激活、跳连和层归一化全部搬到量子电路上，无需中途测量读出，并在三种量子数据访问假设下证明了从二次加速、四次加速直到对输入维度 $N$ 仅 $O(\mathrm{polylog}(N/\epsilon)^k)$ 的端到端推理复杂度。

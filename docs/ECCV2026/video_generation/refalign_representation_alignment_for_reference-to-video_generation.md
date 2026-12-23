@@ -13,13 +13,17 @@ tags:
   - "多模态条件"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/video_generation/refalign_representation_alignment_for_reference-to-video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/refalign_representation_alignment_for_reference-to-video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RefAlign: Representation Alignment for Reference-to-Video Generation
 
 **会议**: ECCV 2026  
 **arXiv**: [2603.25743](https://arxiv.org/abs/2603.25743)  
 **代码**: [https://github.com/gudaochangsheng/RefAlign](https://github.com/gudaochangsheng/RefAlign) (有)  
 **领域**: 视频生成 / 扩散模型  
-**关键词**: 参考-to-视频生成, 表示对齐, 扩散Transformer, 视觉基础模型, 多模态条件
+**关键词**: 参考-to-视频生成, 表示对齐, 扩散Transformer, 视觉基础模型, 多模态条件  
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/refalign_representation_alignment_for_reference-to-video_generation/](https://papernotes.org/ECCV2026/video_generation/refalign_representation_alignment_for_reference-to-video_generation/)  
 
 ## 一句话总结
 RefAlign 提出参考对齐损失（RA loss），在训练时将 DiT 参考分支的中间特征显式对齐到视觉基础模型（VFM）的语义空间——正项拉近同主体特征保证身份一致性，负项推远不同主体特征增强语义判别力——推理时移除对齐模块实现零额外开销，在 OpenS2V-Eval 上 TotalScore 达到 SOTA（60.42%），有效缓解了参考-to-视频生成中的 copy-paste 伪影和多主体混淆。

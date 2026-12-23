@@ -13,12 +13,16 @@ tags:
   - "运动可控生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/newtongen_physics-consistent_and_controllable_text-to-video_generation_via_neura/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/newtongen_physics-consistent_and_controllable_text-to-video_generation_via_neura/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NewtonGen: Physics-consistent and Controllable Text-to-Video Generation via Neural Newtonian Dynamics
 
 **会议**: ICLR 2026  
 **代码**: [https://github.com/pandayuanyu/NewtonGen](https://github.com/pandayuanyu/NewtonGen)  
 **领域**: 视频生成 / 物理一致性  
 **关键词**: 文本生成视频, 物理一致性, Neural ODE, 牛顿动力学, 运动可控生成  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/newtongen_physics-consistent_and_controllable_text-to-video_generation_via_neura/](https://papernotes.org/ICLR2026/video_generation/newtongen_physics-consistent_and_controllable_text-to-video_generation_via_neura/)  
 
 ## 一句话总结
 NewtonGen 把一个可学习的「神经牛顿动力学（NND）」模块塞进文本生成视频的管线里——先用 Neural ODE 从极少量物理干净数据学会各类牛顿运动的潜在动力学，再把预测出的未来物理状态转成结构化光流去引导视频生成器，从而做到物理一致且参数可控的视频生成。

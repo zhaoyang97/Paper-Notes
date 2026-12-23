@@ -13,13 +13,17 @@ tags:
   - "鲁棒优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/optimal_robust_subsidy_policies_for_irrational_agent_in_principal-agent_mdps/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/optimal_robust_subsidy_policies_for_irrational_agent_in_principal-agent_mdps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimal Robust Subsidy Policies for Irrational Agent in Principal-Agent MDPs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZO6Iwd3BZ7](https://openreview.net/forum?id=ZO6Iwd3BZ7)  
 **代码**: 待确认（理论论文，无开源代码）  
 **领域**: 强化学习 / 机制设计 / Principal-Agent MDP  
-**关键词**: 委托-代理问题、补贴机制、有界理性、激励相容、鲁棒优化
+**关键词**: 委托-代理问题、补贴机制、有界理性、激励相容、鲁棒优化  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/optimal_robust_subsidy_policies_for_irrational_agent_in_principal-agent_mdps/](https://papernotes.org/ICLR2026/reinforcement_learning/optimal_robust_subsidy_policies_for_irrational_agent_in_principal-agent_mdps/)  
 
 ## 一句话总结
 本文在 MDP 框架下研究委托人（principal）如何通过设计补贴（subsidy）去引导一个**可能不完全理性**的代理人（agent），并证明：当代理人是「全局 $\epsilon$-激励相容」时，看似复杂的双层 minimax 问题可以等价归约为**一维凹优化**，而当激励相容约束细化到「逐状态」时问题要么导致非马尔可夫策略、要么变成 NP-hard。

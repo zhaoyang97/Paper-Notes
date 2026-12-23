@@ -14,6 +14,9 @@ tags:
   - "UCB selection"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/evotest_evolutionary_test-time_learning_for_self-improving_agentic_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/evotest_evolutionary_test-time_learning_for_self-improving_agentic_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EvoTest: Evolutionary Test-Time Learning for Self-Improving Agentic Systems
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/yf-he/EvoTest](https://github.com/yf-he/EvoTest)  
 **领域**: LLM Agent / 自我进化智能体 / 测试时学习  
 **关键词**: test-time learning, self-improving agent, evolutionary optimization, gradient-free, Jericho, UCB selection  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/evotest_evolutionary_test-time_learning_for_self-improving_agentic_systems/](https://papernotes.org/ICLR2026/llm_agent/evotest_evolutionary_test-time_learning_for_self-improving_agentic_systems/)  
 
 ## 一句话总结
 提出 J-TTL 基准衡量智能体在同一任务上"边玩边学"的能力，并设计 EvoTest——一个无需微调、无需梯度的框架，每局结束后由 Evolver Agent 读取整局轨迹文本、整体进化智能体的 prompt/记忆/超参/工具用法，从而在重复尝试中持续提分。

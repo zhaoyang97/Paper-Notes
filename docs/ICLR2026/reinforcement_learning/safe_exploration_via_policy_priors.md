@@ -13,13 +13,17 @@ tags:
   - "约束马尔可夫决策过程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/safe_exploration_via_policy_priors/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/safe_exploration_via_policy_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Safe Exploration via Policy Priors
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JC8xYAADHL](https://openreview.net/forum?id=JC8xYAADHL)  
 **代码**: 无  
 **领域**: 强化学习 / 安全探索 / 基于模型的RL  
-**关键词**: 安全探索, 策略先验, 乐观-悲观, 累积遗憾, 约束马尔可夫决策过程
+**关键词**: 安全探索, 策略先验, 乐观-悲观, 累积遗憾, 约束马尔可夫决策过程  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/safe_exploration_via_policy_priors/](https://papernotes.org/ICLR2026/reinforcement_learning/safe_exploration_via_policy_priors/)  
 
 ## 一句话总结
 本文提出 SOOPER，一种基于模型的安全探索算法：把一个"次优但保守"的先验策略当作安全护栏，在线时悲观地随时回退到它以保证安全，仿真时则乐观地在世界模型里激进探索，并用"一旦要回退就终止"的规划 MDP 把约束问题转成无约束 MDP，从而在保证全程安全的同时拿到次线性累积遗憾，并在真实赛车硬件上跑通。

@@ -13,13 +13,17 @@ tags:
   - "解耦框架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/scenemaker_open-set_3d_scene_generation_with_decoupled_de-occlusion_and_pose_est/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/scenemaker_open-set_3d_scene_generation_with_decoupled_de-occlusion_and_pose_est/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SceneMaker: Open-set 3D Scene Generation with Decoupled De-occlusion and Pose Estimation Model
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_SceneMaker_Open-set_3D_Scene_Generation_with_Decoupled_De-occlusion_and_Pose_CVPR_2026_paper.html)  
 **代码**: https://idea-research.github.io/SceneMaker/  
 **领域**: 3D生成与编辑  
-**关键词**: 开放集3D场景生成, 去遮挡, 位姿估计, 扩散模型, 解耦框架
+**关键词**: 开放集3D场景生成, 去遮挡, 位姿估计, 扩散模型, 解耦框架  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/scenemaker_open-set_3d_scene_generation_with_decoupled_de-occlusion_and_pose_est/](https://papernotes.org/CVPR2026/3d_generation/scenemaker_open-set_3d_scene_generation_with_decoupled_de-occlusion_and_pose_est/)  
 
 ## 一句话总结
 SceneMaker 把单图 3D 场景生成拆成「去遮挡 / 3D 物体生成 / 位姿估计」三个解耦子任务，分别在图像数据、3D 物体数据、场景数据上各取所长地学到充足的开放集先验——用图像编辑模型微调的去遮挡模型补全被遮挡物体，用带全局/局部注意力的统一扩散位姿模型直接预测每个物体的旋转/平移/尺寸，并自建 200K 开放集场景数据集，从而在室内和开放集场景下同时拿到高质量几何与准确位姿。

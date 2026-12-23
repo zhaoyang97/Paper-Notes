@@ -13,13 +13,17 @@ tags:
   - "分布式训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/dion3_full-stack_orthogonal_updates/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/dion3_full-stack_orthogonal_updates/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dion3: Full-Stack Orthogonal Updates
 
 **会议**: ICLR 2027  
 **arXiv**: [2608.11612](https://arxiv.org/abs/2608.11612)  
 **代码**: [https://github.com/microsoft/dion](https://github.com/microsoft/dion), [https://github.com/Dao-AILab/gram-newton-schulz](https://github.com/Dao-AILab/gram-newton-schulz)  
 **领域**: 优化/理论  
-**关键词**: 正交化优化器, Muon, Gram Newton-Schulz, 对称矩阵乘核函数, 分布式训练
+**关键词**: 正交化优化器, Muon, Gram Newton-Schulz, 对称矩阵乘核函数, 分布式训练  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/dion3_full-stack_orthogonal_updates/](https://papernotes.org/ICLR2027/optimization/dion3_full-stack_orthogonal_updates/)  
 
 ## 一句话总结
 Dion3 通过算法层的 Gram Newton-Schulz 重构、算子层的 CuteDSL 对称 GEMM 核函数、优化器层的分数行子采样与误差反馈、以及系统层的 Megabatch 通信聚合四层协同优化，将大规模模型上 Muon 的优化器步耗时降低最高 6 倍以上，并在 1B–14B 预训练中保持甚至略微优于充分调优的 NorMuon 验证损失。

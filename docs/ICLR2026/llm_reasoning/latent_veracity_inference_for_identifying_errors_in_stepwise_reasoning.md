@@ -15,6 +15,9 @@ tags:
   - "自我纠错"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/latent_veracity_inference_for_identifying_errors_in_stepwise_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/latent_veracity_inference_for_identifying_errors_in_stepwise_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Veracity Inference for Identifying Errors in Stepwise Reasoning
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/alstn12088/veracity_inference](https://github.com/alstn12088/veracity_inference)  
 **领域**: LLM 推理 / 过程验证  
 **关键词**: Chain-of-Thought, 错误检测, 潜变量模型, 后验推断, MCMC, 过程奖励模型, 自我纠错  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/latent_veracity_inference_for_identifying_errors_in_stepwise_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/latent_veracity_inference_for_identifying_errors_in_stepwise_reasoning/)  
 
 ## 一句话总结
 把"CoT 每一步是否正确"建模成一组潜在 veracity 变量，用语言模型对「veracity + 最终答案」的联合似然作为代理奖励，通过离散 MCMC 搜索（Veracity Search）做后验推断来定位错误步骤，再把搜索结果蒸馏成一个无需真答案的零样本验证器（AVI），全程不需要逐步人工标注。

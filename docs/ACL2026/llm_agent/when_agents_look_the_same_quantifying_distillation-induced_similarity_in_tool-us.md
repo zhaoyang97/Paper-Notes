@@ -13,13 +13,17 @@ tags:
   - "行为相似度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/when_agents_look_the_same_quantifying_distillation-induced_similarity_in_tool-us/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/when_agents_look_the_same_quantifying_distillation-induced_similarity_in_tool-us/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Agents Look the Same: Quantifying Distillation-Induced Similarity in Tool-Use Behaviors
 
 **会议**: ACL 2026  
 **arXiv**: [2604.21255](https://arxiv.org/abs/2604.21255)  
 **代码**: [https://github.com/Syuchin/AgentEcho](https://github.com/Syuchin/AgentEcho)  
 **领域**: LLM Agent  
-**关键词**: 模型蒸馏、行为同质化、工具使用、Agent评测、行为相似度
+**关键词**: 模型蒸馏、行为同质化、工具使用、Agent评测、行为相似度  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/when_agents_look_the_same_quantifying_distillation-induced_similarity_in_tool-us/](https://papernotes.org/ACL2026/llm_agent/when_agents_look_the_same_quantifying_distillation-induced_similarity_in_tool-us/)  
 
 ## 一句话总结
 本文提出了 RPS 和 AGS 两个互补指标来量化 LLM Agent 在工具使用行为上的蒸馏导致的同质化现象，通过区分必要行为和非必要行为，在 18 个模型上揭示了跨家族行为继承模式，发现 Kimi-K2 与 Claude Sonnet 4.5 的行为相似度甚至超过 Anthropic 自家模型。

@@ -12,13 +12,17 @@ tags:
   - "无预处理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/s3_-_semantic_signal_separation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/s3_-_semantic_signal_separation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # S3 - Semantic Signal Separation
 
 **会议**: ACL 2025  
 **arXiv**: [2406.09556](https://arxiv.org/abs/2406.09556)  
 **代码**: [GitHub - Turftopic](https://github.com/x-tabdeveloping/turftopic)  
 **领域**: 其他  
-**关键词**: 主题模型, 独立成分分析, 语义轴, 句子嵌入, 无预处理
+**关键词**: 主题模型, 独立成分分析, 语义轴, 句子嵌入, 无预处理  
+**网页版**: [https://papernotes.org/ACL2025/others/s3_-_semantic_signal_separation/](https://papernotes.org/ACL2025/others/s3_-_semantic_signal_separation/)  
 
 ## 一句话总结
 

@@ -14,6 +14,9 @@ tags:
   - "动态分辨率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/learnir_learnable_posterior_sampling_for_real-world_image_restoration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/learnir_learnable_posterior_sampling_for_real-world_image_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LearnIR: Learnable Posterior Sampling for Real-World Image Restoration
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [github.com/gityihang/LearnIR](https://github.com/gityihang/LearnIR)  
 **领域**: 图像恢复 / 扩散模型 / 后验采样  
 **关键词**: 真实世界图像恢复, 扩散后验采样, 残差扩散, 去雾, 去阴影, 动态分辨率  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/learnir_learnable_posterior_sampling_for_real-world_image_restoration/](https://papernotes.org/ICLR2026/image_restoration/learnir_learnable_posterior_sampling_for_real-world_image_restoration/)  
 
 ## 一句话总结
 LearnIR 用一个轻量网络直接学习扩散后验采样里的"梯度修正项分布"，从而摆脱传统 DPS 必须已知前向退化算子 $A$ 的限制，再配合无需 VAE 的动态分辨率模块（DRM），在去雾、去阴影等真实退化任务上做到端到端、高保真的图像恢复。

@@ -13,13 +13,17 @@ tags:
   - "Inference-only"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_restoration/plan_for_speed_dilated_scheduling_for_masked_diffusion_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_restoration/plan_for_speed_dilated_scheduling_for_masked_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Plan for Speed: Dilated Scheduling for Masked Diffusion Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2506.19037](https://arxiv.org/abs/2506.19037)  
 **代码**: [github.com/omerlux/DUS](https://github.com/omerlux/DUS)  
 **领域**: 离散扩散语言模型 / 推理加速 / 信息论调度  
-**关键词**: Masked Diffusion、Dilated Scheduling、Joint Entropy、Parallel Decoding、Inference-only
+**关键词**: Masked Diffusion、Dilated Scheduling、Joint Entropy、Parallel Decoding、Inference-only  
+**网页版**: [https://papernotes.org/ICML2026/image_restoration/plan_for_speed_dilated_scheduling_for_masked_diffusion_language_models/](https://papernotes.org/ICML2026/image_restoration/plan_for_speed_dilated_scheduling_for_masked_diffusion_language_models/)  
 
 ## 一句话总结
 本文提出 Dilated Unmasking Scheduler (DUS)：用「等距空隙」预定义不依赖模型置信度的 unmask 顺序，把每块 $B$ 个 token 的 denoiser 调用次数从 $\mathcal O(B)$ 降到 $\mathcal O(\log B)$，在 LLaDA / Dream / DiffuCoder 上拿到 5.8× wall-clock 加速且质量优于基于置信度的并行 planner。

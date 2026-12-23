@@ -13,6 +13,9 @@ tags:
   - "离线到在线强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/measuring_empowerment_from_offline_data_for_intrinsically_motivated_exploration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/measuring_empowerment_from_offline_data_for_intrinsically_motivated_exploration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measuring Empowerment from Offline Data for Intrinsically Motivated Exploration
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=9djgJUGgkg](https://openreview.net/forum?id=9djgJUGgkg)  
 **代码**: [https://github.com/ishirgarg/offline-empowerment](https://github.com/ishirgarg/offline-empowerment)  
 **领域**: 强化学习  
-**关键词**: 离线赋权估计, 内在动机探索, 折扣状态占据测度, 目标条件强化学习, 离线到在线强化学习
+**关键词**: 离线赋权估计, 内在动机探索, 折扣状态占据测度, 目标条件强化学习, 离线到在线强化学习  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/measuring_empowerment_from_offline_data_for_intrinsically_motivated_exploration/](https://papernotes.org/ICLR2027/reinforcement_learning/measuring_empowerment_from_offline_data_for_intrinsically_motivated_exploration/)  
 
 ## 一句话总结
 本文提出首个仅从无标注离线轨迹估计连续控制环境最大赋权（potential empowerment）的方法：通过时序差分联合学习技能条件策略及其潜空间高斯折扣状态占据测度，并在在线阶段用轨迹最大赋权预测网络引导稀疏奖励目标条件 RL 探索。

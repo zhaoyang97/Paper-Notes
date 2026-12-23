@@ -13,13 +13,17 @@ tags:
   - "Token效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/videoarm_agentic_reasoning_over_hierarchical_memory_for_long-form_video_understa/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/videoarm_agentic_reasoning_over_hierarchical_memory_for_long-form_video_understa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoARM: Agentic Reasoning over Hierarchical Memory for Long-Form Video Understanding
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.12360](https://arxiv.org/abs/2512.12360)  
 **代码**: [https://milvlg.github.io/videoarm/](https://milvlg.github.io/videoarm/)  
 **领域**: 视频理解 / LLM Agent  
-**关键词**: 长视频理解, Agent推理, 分层记忆, 粗到细推理, Token效率
+**关键词**: 长视频理解, Agent推理, 分层记忆, 粗到细推理, Token效率  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/videoarm_agentic_reasoning_over_hierarchical_memory_for_long-form_video_understa/](https://papernotes.org/CVPR2026/vlm_reasoning/videoarm_agentic_reasoning_over_hierarchical_memory_for_long-form_video_understa/)  
 
 ## 一句话总结
 VideoARM 提出了一种基于分层多模态记忆（HM3）的 Agent 推理范式，通过"观察-思考-行动-记忆"的自适应循环和粗到细的工具调用策略，在长视频理解基准上超越 SOTA 的同时将 token 消耗降低到 DVD 的 1/34。

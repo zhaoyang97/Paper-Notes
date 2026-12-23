@@ -13,13 +13,17 @@ tags:
   - "免训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/softcfg_uncertainty-guided_stable_guidance_for_visual_autoregressive_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/softcfg_uncertainty-guided_stable_guidance_for_visual_autoregressive_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SoftCFG: Uncertainty-guided Stable Guidance for Visual Autoregressive Model
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=G7tqQ5Upcs](https://openreview.net/forum?id=G7tqQ5Upcs)  
 **代码**: 有（论文称已开源核心代码）  
 **领域**: 扩散模型 / 图像生成 / 视觉自回归  
-**关键词**: 视觉自回归、Classifier-Free Guidance、不确定性、推理引导、免训练
+**关键词**: 视觉自回归、Classifier-Free Guidance、不确定性、推理引导、免训练  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/softcfg_uncertainty-guided_stable_guidance_for_visual_autoregressive_model/](https://papernotes.org/ICLR2026/image_generation/softcfg_uncertainty-guided_stable_guidance_for_visual_autoregressive_model/)  
 
 ## 一句话总结
 针对视觉自回归（AR）模型用 CFG 时的「引导衰减」与「过度引导」两大顽疾，SoftCFG 让每个已生成 token 按自身置信度对无条件分支的 value cache 施加加权扰动、并用「步归一化」约束累积扰动，免训练、免改结构地把 ImageNet 256×256 上 AR 模型的 FID 从 1.37 推到 1.27，刷新 AR 模型 SOTA。

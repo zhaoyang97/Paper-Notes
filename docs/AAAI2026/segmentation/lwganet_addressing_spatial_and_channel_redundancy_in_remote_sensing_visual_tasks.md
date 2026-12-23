@@ -13,13 +13,17 @@ tags:
   - "channel redundancy"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/segmentation/lwganet_addressing_spatial_and_channel_redundancy_in_remote_sensing_visual_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/lwganet_addressing_spatial_and_channel_redundancy_in_remote_sensing_visual_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LWGANet: Addressing Spatial and Channel Redundancy in Remote Sensing Visual Tasks with Light-Weight Grouped Attention
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2501.10040](https://arxiv.org/abs/2501.10040)  
 **代码**: [GitHub](https://github.com/AeroVILab-AHU/LWGANet)  
 **领域**: 图像分割  
-**关键词**: lightweight backbone, remote sensing, grouped attention, spatial redundancy, channel redundancy
+**关键词**: lightweight backbone, remote sensing, grouped attention, spatial redundancy, channel redundancy  
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/lwganet_addressing_spatial_and_channel_redundancy_in_remote_sensing_visual_tasks/](https://papernotes.org/AAAI2026/segmentation/lwganet_addressing_spatial_and_channel_redundancy_in_remote_sensing_visual_tasks/)  
 
 ## 一句话总结
 针对遥感图像中的空间冗余（大面积均质背景）和通道冗余（极端尺度变化导致单一特征空间低效）问题，提出 LWGANet 轻量化骨干，通过 Top-K 稀疏全局特征交互（TGFI）和异构分组注意力（LWGA）模块实现高效多尺度特征表示，在 12 个数据集 4 类遥感任务上达到 SOTA。

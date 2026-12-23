@@ -13,13 +13,17 @@ tags:
   - "合成数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/human_understanding/upose3d_uncertainty-aware_3d_human_pose_estimation_with_cross-view_and_temporal_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/upose3d_uncertainty-aware_3d_human_pose_estimation_with_cross-view_and_temporal_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UPose3D: Uncertainty-Aware 3D Human Pose Estimation with Cross-View and Temporal Cues
 
 **会议**: ECCV 2024  
 **arXiv**: [2404.14634](https://arxiv.org/abs/2404.14634)  
 **代码**: 无  
 **领域**: 人体理解  
-**关键词**: 多视角3D姿态估计, 不确定性建模, 跨视角融合, 时序建模, 合成数据
+**关键词**: 多视角3D姿态估计, 不确定性建模, 跨视角融合, 时序建模, 合成数据  
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/upose3d_uncertainty-aware_3d_human_pose_estimation_with_cross-view_and_temporal_/](https://papernotes.org/ECCV2024/human_understanding/upose3d_uncertainty-aware_3d_human_pose_estimation_with_cross-view_and_temporal_/)  
 
 ## 一句话总结
 提出UPose3D，一种基于不确定性感知的多视角3D人体姿态估计方法，通过Normalizing Flow建模2D关键点不确定性、可扩展的跨视角点云投影融合策略和合成数据训练的Pose Compiler模块，在无需3D标注的情况下取得OoD场景下SOTA表现，且在InD场景下与使用3D监督的方法竞争。

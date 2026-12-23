@@ -13,13 +13,17 @@ tags:
   - "冻结大模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/prototype-as-prompt_multimodal_sentiment_prototypes_endowing_large_language_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/prototype-as-prompt_multimodal_sentiment_prototypes_endowing_large_language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prototype-as-Prompt: Multimodal Sentiment Prototypes Endowing Large Language Models the Capability to Perform Multimodal Sentiment Analysis
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_Prototype-as-Prompt_Multimodal_Sentiment_Prototypes_Endowing_Large_Language_Models_the_Capability_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 多模态VLM  
-**关键词**: 多模态情感分析, 情感原型, 软提示, 参数高效微调, 冻结大模型
+**关键词**: 多模态情感分析, 情感原型, 软提示, 参数高效微调, 冻结大模型  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/prototype-as-prompt_multimodal_sentiment_prototypes_endowing_large_language_mode/](https://papernotes.org/CVPR2026/multimodal_vlm/prototype-as-prompt_multimodal_sentiment_prototypes_endowing_large_language_mode/)  
 
 ## 一句话总结
 这篇论文提出 Prototype-as-Prompt（PaP），把音视频模态压缩成一组**带显式情感语义**的"情感原型"当作软提示喂给冻结的 LLM 做多模态情感分析，靠情感监督、跨模态对齐和多样性约束让原型真正编码情感含义，仅用 0.09%–0.26% 的可训练参数就在四个数据集、三种 LLM 上超过此前 SOTA。

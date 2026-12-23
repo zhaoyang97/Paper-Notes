@@ -13,13 +13,17 @@ tags:
   - "多时间尺度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/spatiotemporal_pyramid_flow_matching_for_climate_emulation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/spatiotemporal_pyramid_flow_matching_for_climate_emulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatiotemporal Pyramid Flow Matching for Climate Emulation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Irvin_Spatiotemporal_Pyramid_Flow_Matching_for_Climate_Emulation_CVPR_2026_paper.html)  
 **代码**: https://github.com/stanfordmlgroup/spf  
 **领域**: 扩散/流匹配生成模型 · 气候模拟  
-**关键词**: 流匹配, 时空金字塔, 气候模拟, 概率代理模型, 多时间尺度
+**关键词**: 流匹配, 时空金字塔, 气候模拟, 概率代理模型, 多时间尺度  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/spatiotemporal_pyramid_flow_matching_for_climate_emulation/](https://papernotes.org/CVPR2026/image_generation/spatiotemporal_pyramid_flow_matching_for_climate_emulation/)  
 
 ## 一句话总结
 把"由粗到细"的金字塔流匹配同时拓展到空间和时间两个维度，提出 Spatiotemporal Pyramid Flow（SPF），用一个 DiT 网络在像素空间并行采样十年/逐年/逐月的气候场，既比自回归气候代理模型快 15–28 倍，又在 ClimateBench 上取得更好的 CRPS/RMSE。

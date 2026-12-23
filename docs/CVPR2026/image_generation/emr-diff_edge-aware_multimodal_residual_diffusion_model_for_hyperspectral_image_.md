@@ -13,13 +13,17 @@ tags:
   - "双路UNet"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/emr-diff_edge-aware_multimodal_residual_diffusion_model_for_hyperspectral_image_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/emr-diff_edge-aware_multimodal_residual_diffusion_model_for_hyperspectral_image_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EMR-Diff: Edge-aware Multimodal Residual Diffusion Model for Hyperspectral Image Super-resolution
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_EMR-Diff_Edge-aware_Multimodal_Residual_Diffusion_Model_for_Hyperspectral_Image_Super-resolution_CVPR_2026_paper.html)  
 **代码**: https://github.com/luocz55/EMR-Diff  
 **领域**: 扩散模型 / 图像恢复  
-**关键词**: 高光谱超分辨, 多模态残差扩散, 边缘感知噪声, 图像融合, 双路UNet
+**关键词**: 高光谱超分辨, 多模态残差扩散, 边缘感知噪声, 图像融合, 双路UNet  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/emr-diff_edge-aware_multimodal_residual_diffusion_model_for_hyperspectral_image_/](https://papernotes.org/CVPR2026/image_generation/emr-diff_edge-aware_multimodal_residual_diffusion_model_for_hyperspectral_image_/)  
 
 ## 一句话总结
 EMR-Diff 把"低分辨高光谱图 + 高分辨多光谱图"融合成"高分辨高光谱图"的任务重写成一个扩散过程：让马尔可夫链的起点和终点之间传递的不再是纯高斯噪声而是**多模态残差**（把采样步数从上千步压到 5 步），再用 HR-MSI 的边缘信息**调制噪声**让模型专注重建高频细节，配合双路 BAF-UNet，在 ICVL/Harvard/Chikusei 三个数据集的 PSNR、SAM 等指标上全面超过 10 个 SOTA。

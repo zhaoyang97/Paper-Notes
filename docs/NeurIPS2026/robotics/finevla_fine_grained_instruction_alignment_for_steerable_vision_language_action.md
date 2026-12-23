@@ -13,13 +13,17 @@ tags:
   - "双臂协同操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/finevla_fine_grained_instruction_alignment_for_steerable_vision_language_action/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/finevla_fine_grained_instruction_alignment_for_steerable_vision_language_action/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FineVLA: Fine-Grained Instruction Alignment for Steerable Vision-Language-Action Policies
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.27284](https://arxiv.org/abs/2605.27284)  
 **代码**: [https://finevla.xlang.ai/](https://finevla.xlang.ai/)  
 **领域**: 机器人  
-**关键词**: 具身智能, 视觉-语言-动作模型, 可操纵策略, 细粒度指令对齐, 双臂协同操作
+**关键词**: 具身智能, 视觉-语言-动作模型, 可操纵策略, 细粒度指令对齐, 双臂协同操作  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/finevla_fine_grained_instruction_alignment_for_steerable_vision_language_action/](https://papernotes.org/NeurIPS2026/robotics/finevla_fine_grained_instruction_alignment_for_steerable_vision_language_action/)  
 
 ## 一句话总结
 FineVLA 提出了一个动作-指令对齐的开放框架，通过构建包含 4.7 万条经人工核验的细粒度轨迹数据集 FineVLA-Data 与 RoboFine-Bench 评测基准，并采用细粒度与粗粒度指令混合训练策略，在不牺牲目标级成功率的前提下显著提升了机器人具身策略在执行因子维度的可操纵性。

@@ -13,13 +13,17 @@ tags:
   - "路由矩阵"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/c-lora_continual_low-rank_adaptation_for_pre-trained_visual_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/c-lora_continual_low-rank_adaptation_for_pre-trained_visual_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # C-LoRA: Continual Low-Rank Adaptation for Pre-trained Visual Models
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2502.17920](https://arxiv.org/abs/2502.17920)  
 **代码**: [https://github.com/lambor9973/C-LoRA](https://github.com/lambor9973/C-LoRA)  
 **领域**: 模型压缩  
-**关键词**: 持续学习, 低秩自适应, 视觉Transformer, 灾难性遗忘, 路由矩阵
+**关键词**: 持续学习, 低秩自适应, 视觉Transformer, 灾难性遗忘, 路由矩阵  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/c-lora_continual_low-rank_adaptation_for_pre-trained_visual_models/](https://papernotes.org/NeurIPS2026/model_compression/c-lora_continual_low-rank_adaptation_for_pre-trained_visual_models/)  
 
 ## 一句话总结
 C-LoRA 发现标准单 LoRA 持续学习遗忘的根本原因在于均匀权重下的梯度放大破坏了关键子空间，通过在单个固定秩适配器中引入基底与增量解耦的路由矩阵以及重要性感知的细粒度门控，无需参数扩增或推理路由即可有效抑制灾难性遗忘。

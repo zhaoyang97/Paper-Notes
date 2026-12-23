@@ -13,13 +13,17 @@ tags:
   - "streamable"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/4dgc_rate-aware_4d_gaussian_compression_for_efficient_streamable_free-viewpoint_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/4dgc_rate-aware_4d_gaussian_compression_for_efficient_streamable_free-viewpoint_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 4DGC: Rate-Aware 4D Gaussian Compression for Efficient Streamable Free-Viewpoint Video
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.18421](https://arxiv.org/abs/2503.18421)  
 **代码**: 暂无  
 **领域**: 重建与渲染  
-**关键词**: 4D Gaussian Splatting, video compression, rate-distortion, free-viewpoint video, streamable
+**关键词**: 4D Gaussian Splatting, video compression, rate-distortion, free-viewpoint video, streamable  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/4dgc_rate-aware_4d_gaussian_compression_for_efficient_streamable_free-viewpoint_/](https://papernotes.org/CVPR2025/3d_reconstruction/4dgc_rate-aware_4d_gaussian_compression_for_efficient_streamable_free-viewpoint_/)  
 
 ## 一句话总结
 提出 4DGC，一个率失真感知的 4D 高斯压缩框架，通过运动感知动态高斯建模（多分辨率运动网格+稀疏补偿高斯）和端到端压缩（可微量化+隐式熵模型），在 3DGStream 基础上实现 16 倍压缩且不损失渲染质量。

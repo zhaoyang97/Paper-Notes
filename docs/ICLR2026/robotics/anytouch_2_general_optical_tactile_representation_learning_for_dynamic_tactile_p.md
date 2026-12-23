@@ -13,13 +13,17 @@ tags:
   - "触觉数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/anytouch_2_general_optical_tactile_representation_learning_for_dynamic_tactile_p/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/anytouch_2_general_optical_tactile_representation_learning_for_dynamic_tactile_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnyTouch 2: General Optical Tactile Representation Learning For Dynamic Tactile Perception
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.09617](https://arxiv.org/abs/2602.09617)  
 **代码**: [https://github.com/GeWu-Lab/AnyTouch2](https://github.com/GeWu-Lab/AnyTouch2)  
 **领域**: 触觉感知 / 机器人  
-**关键词**: 触觉表示学习, 动态感知, 光学触觉传感器, 力感知, 触觉数据集
+**关键词**: 触觉表示学习, 动态感知, 光学触觉传感器, 力感知, 触觉数据集  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/anytouch_2_general_optical_tactile_representation_learning_for_dynamic_tactile_p/](https://papernotes.org/ICLR2026/robotics/anytouch_2_general_optical_tactile_representation_learning_for_dynamic_tactile_p/)  
 
 ## 一句话总结
 AnyTouch 2提出触觉动态金字塔框架，构建包含242.6万接触样本的ToucHD层级数据集（涵盖原子动作、真实操控和触力配对数据），并设计统一像素级、语义级和物理级三层次动态感知的触觉表征学习框架，在静态属性识别、动态物理预测和真实世界操控四项任务上全面超越现有方法。

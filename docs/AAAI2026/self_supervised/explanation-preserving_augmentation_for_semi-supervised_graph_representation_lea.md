@@ -13,13 +13,17 @@ tags:
   - "图神经网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/self_supervised/explanation-preserving_augmentation_for_semi-supervised_graph_representation_lea/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/self_supervised/explanation-preserving_augmentation_for_semi-supervised_graph_representation_lea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explanation-Preserving Augmentation for Semi-Supervised Graph Representation Learning
 
 **会议**: AAAI 2026  
 **arXiv**: [2410.12657](https://arxiv.org/abs/2410.12657)  
 **代码**: [https://github.com/realMoana/EPA-GRL](https://github.com/realMoana/EPA-GRL)  
 **领域**: 自监督学习  
-**关键词**: 图对比学习, 语义保持增强, 可解释AI, 半监督学习, GNN Explainer
+**关键词**: 图对比学习, 语义保持增强, 可解释AI, 半监督学习, GNN Explainer  
+**网页版**: [https://papernotes.org/AAAI2026/self_supervised/explanation-preserving_augmentation_for_semi-supervised_graph_representation_lea/](https://papernotes.org/AAAI2026/self_supervised/explanation-preserving_augmentation_for_semi-supervised_graph_representation_lea/)  
 
 ## 一句话总结
 提出EPA-GRL（Explanation-Preserving Augmentation），利用少量标签训练的GNN explainer识别图的语义子图（explanation subgraph），增强时只扰动非语义部分（marginal subgraph），实现语义保持的图增强，在6个benchmark上显著优于语义无关的随机增强方法。

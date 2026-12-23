@@ -13,12 +13,16 @@ tags:
   - "缓存优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/are_optimal_algorithms_still_optimal_rethinking_sorting_in_llm-based_pairwise_ra/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/are_optimal_algorithms_still_optimal_rethinking_sorting_in_llm-based_pairwise_ra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are Optimal Algorithms Still Optimal? Rethinking Sorting in LLM-Based Pairwise Ranking with Batching and Caching
 
 **会议**: ACL 2025  
 **arXiv**: [2505.24643](https://arxiv.org/abs/2505.24643)  
 **领域**: LLM / 信息检索  
-**关键词**: 成对排序, 排序算法, LLM推理成本, 批处理, 缓存优化
+**关键词**: 成对排序, 排序算法, LLM推理成本, 批处理, 缓存优化  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/are_optimal_algorithms_still_optimal_rethinking_sorting_in_llm-based_pairwise_ra/](https://papernotes.org/ACL2025/llm_nlp/are_optimal_algorithms_still_optimal_rethinking_sorting_in_llm-based_pairwise_ra/)  
 
 ## 一句话总结
 本文重新审视了LLM成对排序提示（PRP）中排序算法的选择问题，提出以LLM推理调用次数（而非比较次数）为核心代价模型，发现经典最优算法Heapsort在引入批处理（batching）和缓存（caching）优化后不再最优，Quicksort在batch size≥2时推理次数减少44%，为PRP排序提供了新的最优选择。

@@ -13,13 +13,17 @@ tags:
   - "RAG"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/information_retrieval/refeed_retrieval_feedback-guided_dataset_construction_for_style-aware_query_rewr/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/information_retrieval/refeed_retrieval_feedback-guided_dataset_construction_for_style-aware_query_rewr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReFeed: Retrieval Feedback-Guided Dataset Construction for Style-Aware Query Rewriting
 
 **会议**: AAAI 2026  
 **arXiv**: [2603.01417](https://arxiv.org/abs/2603.01417)  
 **代码**: 无  
 **领域**: 对齐RLHF / 信息检索与RAG  
-**关键词**: query rewriting, retrieval feedback, style-aware, data-centric IR, RAG
+**关键词**: query rewriting, retrieval feedback, style-aware, data-centric IR, RAG  
+**网页版**: [https://papernotes.org/AAAI2026/information_retrieval/refeed_retrieval_feedback-guided_dataset_construction_for_style-aware_query_rewr/](https://papernotes.org/AAAI2026/information_retrieval/refeed_retrieval_feedback-guided_dataset_construction_for_style-aware_query_rewr/)  
 
 ## 一句话总结
 提出一个检索反馈驱动的数据集生成框架，通过识别检索失败case、LLM风格化改写、重检索验证三步闭环，自动构建高质量的风格感知查询改写数据集，为训练检索对齐的改写模型提供数据基础。

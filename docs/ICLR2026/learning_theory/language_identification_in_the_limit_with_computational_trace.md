@@ -16,6 +16,9 @@ tags:
   - "鲁棒可学习性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/language_identification_in_the_limit_with_computational_trace/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/language_identification_in_the_limit_with_computational_trace/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Identification in the Limit with Computational Trace
 
 **会议**: ICLR 2026  
@@ -23,6 +26,7 @@ tags:
 **代码**: 暂无（纯理论工作）  
 **领域**: 学习理论 / 可学习性 / CoT 理论  
 **关键词**: identification in the limit, Gold 模型, chain-of-thought, 计算轨迹, Chomsky 层级, 鲁棒可学习性  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/language_identification_in_the_limit_with_computational_trace/](https://papernotes.org/ICLR2026/learning_theory/language_identification_in_the_limit_with_computational_trace/)  
 
 ## 一句话总结
 本文把 Gold 1967 的"极限可识别"经典范式扩展为"带计算轨迹（CoT）的极限可识别"，证明只要给学习者每个正例的机器执行轨迹，**全体图灵机可识别语言都能在极限下被识别**（与 Gold 连正则语言都不可识别的著名负结果形成鲜明对比），并刻画了轨迹被对抗污染时 DFA / DPDA / TM 三档语言类各自能容忍的噪声上限，给出一个干净的"三分律"。

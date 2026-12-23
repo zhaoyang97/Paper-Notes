@@ -13,13 +13,17 @@ tags:
   - "图像到视频"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/motion_modes_what_could_happen_next/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/motion_modes_what_could_happen_next/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Motion Modes: What Could Happen Next?
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.00148](https://arxiv.org/abs/2412.00148)  
 **代码**: [https://motionmodes.github.io](https://motionmodes.github.io)  
 **领域**: 视频生成  
-**关键词**: 运动预测, 免训练方法, 扩散模型引导, 物体运动多样性, 图像到视频
+**关键词**: 运动预测, 免训练方法, 扩散模型引导, 物体运动多样性, 图像到视频  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/motion_modes_what_could_happen_next/](https://papernotes.org/CVPR2025/video_generation/motion_modes_what_could_happen_next/)  
 
 ## 一句话总结
 

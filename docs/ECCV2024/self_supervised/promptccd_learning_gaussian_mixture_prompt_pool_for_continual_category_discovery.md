@@ -13,13 +13,17 @@ tags:
   - "无标签类别"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/self_supervised/promptccd_learning_gaussian_mixture_prompt_pool_for_continual_category_discovery/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/self_supervised/promptccd_learning_gaussian_mixture_prompt_pool_for_continual_category_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PromptCCD: Learning Gaussian Mixture Prompt Pool for Continual Category Discovery
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.19001](https://arxiv.org/abs/2407.19001)  
 **代码**: 有 (项目页面)  
 **领域**: Self-supervised Learning  
-**关键词**: 持续类别发现, 高斯混合模型, 提示学习, 灾难性遗忘, 无标签类别
+**关键词**: 持续类别发现, 高斯混合模型, 提示学习, 灾难性遗忘, 无标签类别  
+**网页版**: [https://papernotes.org/ECCV2024/self_supervised/promptccd_learning_gaussian_mixture_prompt_pool_for_continual_category_discovery/](https://papernotes.org/ECCV2024/self_supervised/promptccd_learning_gaussian_mixture_prompt_pool_for_continual_category_discovery/)  
 
 ## 一句话总结
 

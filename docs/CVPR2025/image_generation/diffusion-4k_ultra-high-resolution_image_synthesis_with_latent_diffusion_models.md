@@ -13,13 +13,17 @@ tags:
   - "Aesthetic-4K基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/diffusion-4k_ultra-high-resolution_image_synthesis_with_latent_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/diffusion-4k_ultra-high-resolution_image_synthesis_with_latent_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion-4K: Ultra-High-Resolution Image Synthesis with Latent Diffusion Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.18352](https://arxiv.org/abs/2503.18352)  
 **代码**: [https://github.com/zhang0jhon/diffusion-4k](https://github.com/zhang0jhon/diffusion-4k)  
 **领域**: 图像生成 / 超高分辨率  
-**关键词**: 4K图像生成、小波变换微调、分区VAE、扩散模型、Aesthetic-4K基准
+**关键词**: 4K图像生成、小波变换微调、分区VAE、扩散模型、Aesthetic-4K基准  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/diffusion-4k_ultra-high-resolution_image_synthesis_with_latent_diffusion_models/](https://papernotes.org/CVPR2025/image_generation/diffusion-4k_ultra-high-resolution_image_synthesis_with_latent_diffusion_models/)  
 
 ## 一句话总结
 本文提出 Diffusion-4K 框架，包含 Aesthetic-4K 基准数据集、GLCM Score/Compression Ratio 评估指标、以及基于小波变换的微调方法，使 SD3-2B 和 Flux-12B 等大规模潜在扩散模型能直接生成具有丰富纹理细节的 4096×4096 高质量图像。

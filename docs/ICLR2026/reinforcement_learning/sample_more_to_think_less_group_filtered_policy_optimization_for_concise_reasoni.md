@@ -13,13 +13,17 @@ tags:
   - "推理长度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/sample_more_to_think_less_group_filtered_policy_optimization_for_concise_reasoni/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/sample_more_to_think_less_group_filtered_policy_optimization_for_concise_reasoni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sample More to Think Less: Group Filtered Policy Optimization for Concise Reasoning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UKOqoULbZS](https://openreview.net/forum?id=UKOqoULbZS)  
 **代码**: 无  
 **领域**: 强化学习 / LLM推理  
-**关键词**: RLVR, GRPO, 简洁推理, 拒绝采样, 推理长度
+**关键词**: RLVR, GRPO, 简洁推理, 拒绝采样, 推理长度  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/sample_more_to_think_less_group_filtered_policy_optimization_for_concise_reasoni/](https://papernotes.org/ICLR2026/reinforcement_learning/sample_more_to_think_less_group_filtered_policy_optimization_for_concise_reasoni/)  
 
 ## 一句话总结
 针对 RLVR（GRPO）训练后推理链越拉越长的"长度膨胀"问题，本文提出 GFPO：训练时多采样一组候选、只用按长度或 token 效率筛选出的 top-k 来算策略梯度，用"训练时多采样"换取"推理时少思考"，在 Phi-4-reasoning 上把 GRPO 的长度膨胀削减最高 85% 而精度不掉。

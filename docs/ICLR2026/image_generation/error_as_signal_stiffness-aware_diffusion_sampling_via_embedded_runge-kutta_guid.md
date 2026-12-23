@@ -13,6 +13,9 @@ tags:
   - "guidance"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/error_as_signal_stiffness-aware_diffusion_sampling_via_embedded_runge-kutta_guid/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/error_as_signal_stiffness-aware_diffusion_sampling_via_embedded_runge-kutta_guid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Error as Signal: Stiffness-Aware Diffusion Sampling via Embedded Runge-Kutta Guidance
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [mlvlab/ERK-Guid](https://github.com/mlvlab/ERK-Guid)  
 **领域**: 图像生成  
 **关键词**: diffusion sampling, stiffness, local truncation error, embedded Runge-Kutta, guidance  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/error_as_signal_stiffness-aware_diffusion_sampling_via_embedded_runge-kutta_guid/](https://papernotes.org/ICLR2026/image_generation/error_as_signal_stiffness-aware_diffusion_sampling_via_embedded_runge-kutta_guid/)  
 
 ## 一句话总结
 

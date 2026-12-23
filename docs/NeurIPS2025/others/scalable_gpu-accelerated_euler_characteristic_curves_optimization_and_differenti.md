@@ -12,13 +12,17 @@ tags:
   - "拓扑数据分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/scalable_gpu-accelerated_euler_characteristic_curves_optimization_and_differenti/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/scalable_gpu-accelerated_euler_characteristic_curves_optimization_and_differenti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable GPU-Accelerated Euler Characteristic Curves: Optimization and Differentiable Learning for PyTorch
 
 **会议**: NeurIPS 2025 (NeurReps Workshop)  
 **arXiv**: [2510.20271](https://arxiv.org/abs/2510.20271)  
 **代码**: 有  
 **领域**: 拓扑深度学习 / GPU计算  
-**关键词**: 欧拉特征曲线, GPU加速, 可微编程, CUDA内核, 拓扑数据分析
+**关键词**: 欧拉特征曲线, GPU加速, 可微编程, CUDA内核, 拓扑数据分析  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/scalable_gpu-accelerated_euler_characteristic_curves_optimization_and_differenti/](https://papernotes.org/NeurIPS2025/others/scalable_gpu-accelerated_euler_characteristic_curves_optimization_and_differenti/)  
 
 ## 一句话总结
 

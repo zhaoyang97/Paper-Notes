@@ -13,13 +13,17 @@ tags:
   - "可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/human_understanding/conceptscope_characterizing_dataset_bias_via_disentangled_visual_concepts/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/human_understanding/conceptscope_characterizing_dataset_bias_via_disentangled_visual_concepts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConceptScope: Characterizing Dataset Bias via Disentangled Visual Concepts
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.26186](https://arxiv.org/abs/2510.26186)  
 **代码**: [GitHub](https://github.com/jjho-choi/ConceptScope)  
 **领域**: 人体理解  
-**关键词**: 数据集偏差, 稀疏自编码器, 视觉概念, 偏差检测, 可解释性
+**关键词**: 数据集偏差, 稀疏自编码器, 视觉概念, 偏差检测, 可解释性  
+**网页版**: [https://papernotes.org/NeurIPS2025/human_understanding/conceptscope_characterizing_dataset_bias_via_disentangled_visual_concepts/](https://papernotes.org/NeurIPS2025/human_understanding/conceptscope_characterizing_dataset_bias_via_disentangled_visual_concepts/)  
 
 ## 一句话总结
 

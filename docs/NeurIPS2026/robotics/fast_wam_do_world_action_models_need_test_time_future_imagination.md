@@ -14,13 +14,17 @@ tags:
   - "流匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/fast_wam_do_world_action_models_need_test_time_future_imagination/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/fast_wam_do_world_action_models_need_test_time_future_imagination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast-WAM: Do World Action Models Need Test-Time Future Imagination?
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.16666](https://arxiv.org/abs/2603.16666)  
 **代码**: [https://yuantianyuan01.github.io/FastWAM/](https://yuantianyuan01.github.io/FastWAM/)  
 **领域**: 机器人  
-**关键词**: 世界动作模型, 具身智能, 视频扩散 Transformer, 测试时计算, 流匹配
+**关键词**: 世界动作模型, 具身智能, 视频扩散 Transformer, 测试时计算, 流匹配  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/fast_wam_do_world_action_models_need_test_time_future_imagination/](https://papernotes.org/NeurIPS2026/robotics/fast_wam_do_world_action_models_need_test_time_future_imagination/)  
 
 ## 一句话总结
 Fast-WAM 训练时联合预测动作和未来视频；推理时只编码一次当前观测，随后迭代去噪生成动作，不生成未来视频。在论文所测任务中，去掉视频联合训练造成的成功率下降大于省略推理时未来视频生成的差异。

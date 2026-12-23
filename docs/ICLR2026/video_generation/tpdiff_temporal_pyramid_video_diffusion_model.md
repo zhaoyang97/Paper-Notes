@@ -13,12 +13,16 @@ tags:
   - "阶段式扩散"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/tpdiff_temporal_pyramid_video_diffusion_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/tpdiff_temporal_pyramid_video_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TPDiff: Temporal Pyramid Video Diffusion Model
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Eg3KqoI9tS](https://openreview.net/forum?id=Eg3KqoI9tS)  
 **领域**: 视频生成 / 扩散模型  
-**关键词**: 视频扩散、时间金字塔、训练加速、数据-噪声对齐、阶段式扩散
+**关键词**: 视频扩散、时间金字塔、训练加速、数据-噪声对齐、阶段式扩散  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/tpdiff_temporal_pyramid_video_diffusion_model/](https://papernotes.org/ICLR2026/video_generation/tpdiff_temporal_pyramid_video_diffusion_model/)  
 
 ## 一句话总结
 TPDiff 把视频扩散的去噪过程切成多个阶段、让帧率沿去噪逐级翻倍（只有最后一阶段跑满帧率），再配一套统一支持 DDIM 与 flow matching 的「阶段式扩散」训练法，在不掉生成质量的前提下把训练成本砍掉约一半、推理提速 1.5×。

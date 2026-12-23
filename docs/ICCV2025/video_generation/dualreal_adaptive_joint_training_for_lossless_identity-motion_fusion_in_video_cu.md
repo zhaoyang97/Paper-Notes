@@ -13,13 +13,17 @@ tags:
   - "自适应控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_generation/dualreal_adaptive_joint_training_for_lossless_identity-motion_fusion_in_video_cu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/dualreal_adaptive_joint_training_for_lossless_identity-motion_fusion_in_video_cu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DualReal: Adaptive Joint Training for Lossless Identity-Motion Fusion in Video Customization
 
 **会议**: ICCV 2025  
 **arXiv**: [2505.02192](https://arxiv.org/abs/2505.02192)  
 **代码**: [https://wenc-k.github.io/dualreal-customization](https://wenc-k.github.io/dualreal-customization) (项目页)  
 **领域**: 视频生成  
-**关键词**: 视频定制生成, 身份-运动融合, 联合训练, 扩散 Transformer, 自适应控制
+**关键词**: 视频定制生成, 身份-运动融合, 联合训练, 扩散 Transformer, 自适应控制  
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/dualreal_adaptive_joint_training_for_lossless_identity-motion_fusion_in_video_cu/](https://papernotes.org/ICCV2025/video_generation/dualreal_adaptive_joint_training_for_lossless_identity-motion_fusion_in_video_cu/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/plantrsr_a_new_plant_dataset_and_method_for_reference-based_super-resolution/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/plantrsr_a_new_plant_dataset_and_method_for_reference-based_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PlantRSR：面向参考引导超分辨率的新植物数据集与方法
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=puJNiR7JhP](https://openreview.net/forum?id=puJNiR7JhP)  
 **代码**: https://github.com/edbca/PlantRSR  
 **领域**: 图像超分辨率 / 参考引导超分 / 扩散模型  
-**关键词**: 参考超分辨率, 植物图像, 选择性匹配, 纹理引导扩散, 数据集
+**关键词**: 参考超分辨率, 植物图像, 选择性匹配, 纹理引导扩散, 数据集  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/plantrsr_a_new_plant_dataset_and_method_for_reference-based_super-resolution/](https://papernotes.org/ICLR2026/image_restoration/plantrsr_a_new_plant_dataset_and_method_for_reference-based_super-resolution/)  
 
 ## 一句话总结
 本文构建了首个面向植物场景的参考引导超分（RefSR）数据集 PlantRSR（16,585 对人工对齐的 HR–Ref 训练补丁），并提出一套专门应对植物不规则纹理的方法——用选择性关键区域匹配（SKRM）只在富纹理区域做匹配以大幅省算力，再用纹理引导扩散模块（TGDM）以匹配到的参考纹理为条件逐步精修 LR 特征，在 PlantRSR 及多个公开基准上以 11.1M 参数取得了全面领先。

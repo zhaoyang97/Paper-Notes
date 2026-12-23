@@ -13,13 +13,17 @@ tags:
   - "视觉语言模型蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/zero-shot_4d_lidar_panoptic_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/zero-shot_4d_lidar_panoptic_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Shot 4D Lidar Panoptic Segmentation
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.00848](https://arxiv.org/abs/2504.00848)  
 **代码**: 无  
 **领域**: 自动驾驶 / 点云分割  
-**关键词**: 零样本分割, 4D LiDAR, 全景分割, 视频对象分割, 视觉语言模型蒸馏
+**关键词**: 零样本分割, 4D LiDAR, 全景分割, 视频对象分割, 视觉语言模型蒸馏  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/zero-shot_4d_lidar_panoptic_segmentation/](https://papernotes.org/CVPR2025/autonomous_driving/zero-shot_4d_lidar_panoptic_segmentation/)  
 
 ## 一句话总结
 本文提出 SAL-4D（Segment Anything in Lidar-4D），利用多模态传感器设置作为桥梁，将视频对象分割（VOS）模型和 CLIP 视觉语言特征蒸馏到 LiDAR 空间，实现零样本 4D LiDAR 全景分割，在 3D 零样本 LPS 上超越先前方法 5+ PQ。

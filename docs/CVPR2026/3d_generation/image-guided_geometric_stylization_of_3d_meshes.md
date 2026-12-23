@@ -13,13 +13,17 @@ tags:
   - "由粗到精"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/image-guided_geometric_stylization_of_3d_meshes/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/image-guided_geometric_stylization_of_3d_meshes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Image-Guided Geometric Stylization of 3D Meshes
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Choi_Image-Guided_Geometric_Stylization_of_3D_Meshes_CVPR_2026_paper.html)  
 **代码**: [项目页 GeoStyle](https://changwoonchoi.github.io/GeoStyle)  
 **领域**: 3D生成与编辑  
-**关键词**: 几何风格化, 网格形变, SDS, 扩散先验, 由粗到精
+**关键词**: 几何风格化, 网格形变, SDS, 扩散先验, 由粗到精  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/image-guided_geometric_stylization_of_3d_meshes/](https://papernotes.org/CVPR2026/3d_generation/image-guided_geometric_stylization_of_3d_meshes/)  
 
 ## 一句话总结
 给定一张参考图片和一个源 3D 网格，本文用 DreamBooth+LoRA 把参考图的"几何风格"抽成扩散模型权重，再用 SDS loss（配一个近似 VAE 编码器）驱动**逐面 Jacobian** 形变，通过"由粗到精 + 笼形约束 + 可选对称性"让网格在保持原有拓扑与部件语义的前提下，大幅变形以表达参考图的姿态、轮廓等高层几何特征。

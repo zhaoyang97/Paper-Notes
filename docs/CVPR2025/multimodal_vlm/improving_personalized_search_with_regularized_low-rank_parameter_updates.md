@@ -13,13 +13,17 @@ tags:
   - "视觉语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/improving_personalized_search_with_regularized_low-rank_parameter_updates/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/improving_personalized_search_with_regularized_low-rank_parameter_updates/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Personalized Search with Regularized Low-Rank Parameter Updates
 
 **会议**: CVPR 2025  
 **arXiv**: [2506.10182](https://arxiv.org/abs/2506.10182)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 个性化检索、LoRA微调、文本编码器、灾难性遗忘、视觉语言模型
+**关键词**: 个性化检索、LoRA微调、文本编码器、灾难性遗忘、视觉语言模型  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/improving_personalized_search_with_regularized_low-rank_parameter_updates/](https://papernotes.org/CVPR2025/multimodal_vlm/improving_personalized_search_with_regularized_low-rank_parameter_updates/)  
 
 ## 一句话总结
 

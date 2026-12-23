@@ -13,13 +13,17 @@ tags:
   - "两选一"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/dualmap_enabling_both_cache_affinity_and_load_balancing_for_distributed_llm_serv/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/dualmap_enabling_both_cache_affinity_and_load_balancing_for_distributed_llm_serv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DualMap: Enabling Both Cache Affinity and Load Balancing for Distributed LLM Serving
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=zCadrJ32Xn](https://openreview.net/forum?id=zCadrJ32Xn)  
 **代码**: https://github.com/ASISys/DualMap  
 **领域**: LLM 推理服务 / 分布式调度 / KV 缓存  
-**关键词**: 前缀缓存, 缓存亲和, 负载均衡, 双哈希映射, 两选一
+**关键词**: 前缀缓存, 缓存亲和, 负载均衡, 双哈希映射, 两选一  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/dualmap_enabling_both_cache_affinity_and_load_balancing_for_distributed_llm_serv/](https://papernotes.org/ICLR2026/llm_efficiency/dualmap_enabling_both_cache_affinity_and_load_balancing_for_distributed_llm_serv/)  
 
 ## 一句话总结
 DualMap 用两个独立哈希函数把每个请求映射到两个候选实例、再按系统状态择优，借「两选一（power of two choices）」原理把过去互相打架的「缓存亲和」与「负载均衡」**在一套调度里同时拿到**，在相同 TTFT SLO 下把有效请求容量最多提升 2.25×。

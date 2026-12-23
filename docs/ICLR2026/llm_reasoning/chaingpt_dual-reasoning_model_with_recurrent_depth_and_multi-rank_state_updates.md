@@ -14,6 +14,9 @@ tags:
   - "混合架构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/chaingpt_dual-reasoning_model_with_recurrent_depth_and_multi-rank_state_updates/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/chaingpt_dual-reasoning_model_with_recurrent_depth_and_multi-rank_state_updates/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChainGPT: Dual-Reasoning Model with Recurrent Depth and Multi-Rank State Updates
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 基础模型架构 / LLM 推理  
 **关键词**: 隐空间推理, 循环深度, 多秩状态更新, RWKV, 稀疏注意力, 混合架构  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/chaingpt_dual-reasoning_model_with_recurrent_depth_and_multi-rank_state_updates/](https://papernotes.org/ICLR2026/llm_reasoning/chaingpt_dual-reasoning_model_with_recurrent_depth_and_multi-rank_state_updates/)  
 
 ## 一句话总结
 ChainGPT 把推理从"生成更多 token"搬进隐空间，通过**层内多子步状态更新（RWKV-Product）+ 状态引导稀疏注意力（SGSA）**做深层局部计算，再叠加**跨层循环深度**做迭代精炼，在近线性复杂度下让小模型获得超出固定深度 Transformer 的推理能力。

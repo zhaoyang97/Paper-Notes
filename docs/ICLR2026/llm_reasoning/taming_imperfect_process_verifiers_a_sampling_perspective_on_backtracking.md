@@ -13,13 +13,17 @@ tags:
   - "误差放大"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/taming_imperfect_process_verifiers_a_sampling_perspective_on_backtracking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/taming_imperfect_process_verifiers_a_sampling_perspective_on_backtracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taming Imperfect Process Verifiers: A Sampling Perspective on Backtracking
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MFDkLbcydi](https://openreview.net/forum?id=MFDkLbcydi)  
 **代码**: 有（论文 supplementary material 附带）  
 **领域**: LLM推理  
-**关键词**: 过程验证器, 测试时对齐, 随机回溯, 马尔可夫链采样, 误差放大
+**关键词**: 过程验证器, 测试时对齐, 随机回溯, 马尔可夫链采样, 误差放大  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/taming_imperfect_process_verifiers_a_sampling_perspective_on_backtracking/](https://papernotes.org/ICLR2026/llm_reasoning/taming_imperfect_process_verifiers_a_sampling_perspective_on_backtracking/)  
 
 ## 一句话总结
 把"用过程验证器引导语言模型生成"重新理解成"在生成树上做一次随机游走"，并引入概率化的**回溯**（偶尔擦掉已生成的 token），从而即使验证器（价值函数）存在估计误差，也能证明性地避免误差沿生成长度被放大，最终在多项分布保真度指标上稳定优于不带回溯的逐动作采样。

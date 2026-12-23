@@ -13,13 +13,17 @@ tags:
   - "训练免"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/hallucination/hallucination_detection_in_llms_with_topological_divergence_on_attention_graphs/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/hallucination_detection_in_llms_with_topological_divergence_on_attention_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hallucination Detection in LLMs with Topological Divergence on Attention Graphs
 
 **会议**: ACL 2026  
 **arXiv**: [2504.10063](https://arxiv.org/abs/2504.10063)  
 **代码**: https://github.com/sb-ai-lab/TOHA  
 **领域**: 幻觉检测  
-**关键词**: TDA、注意力图、Manifold Topology Divergence、幻觉感知头、训练免
+**关键词**: TDA、注意力图、Manifold Topology Divergence、幻觉感知头、训练免  
+**网页版**: [https://papernotes.org/ACL2026/hallucination/hallucination_detection_in_llms_with_topological_divergence_on_attention_graphs/](https://papernotes.org/ACL2026/hallucination/hallucination_detection_in_llms_with_topological_divergence_on_attention_graphs/)  
 
 ## 一句话总结
 TOHA 把 LLM 的 attention 矩阵当成带权图，用拓扑数据分析里的 Manifold Topology Divergence 度量「response 子图相对 prompt 子图的拓扑新颖度」，并发现存在跨数据集稳定的「幻觉感知头」——只用 10 个这样的头做平均，就能在 RAG 场景下做到 training-free + 比 SelfCheckGPT 快 70× 且 ROC-AUC 显著领先。

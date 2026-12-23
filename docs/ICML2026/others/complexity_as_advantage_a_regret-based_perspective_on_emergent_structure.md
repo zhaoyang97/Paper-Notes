@@ -12,13 +12,17 @@ tags:
   - "MDL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/complexity_as_advantage_a_regret-based_perspective_on_emergent_structure/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/complexity_as_advantage_a_regret-based_perspective_on_emergent_structure/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Complexity as Advantage: A Regret-Based Perspective on Emergent Structure
 
 **会议**: ICML 2026  
 **arXiv**: [2511.04590](https://arxiv.org/abs/2511.04590)  
 **代码**: 无  
 **领域**: 理论/ML 基础  
-**关键词**: 复杂度度量, 后悔分散, 信息论, 逻辑深度, MDL
+**关键词**: 复杂度度量, 后悔分散, 信息论, 逻辑深度, MDL  
+**网页版**: [https://papernotes.org/ICML2026/others/complexity_as_advantage_a_regret-based_perspective_on_emergent_structure/](https://papernotes.org/ICML2026/others/complexity_as_advantage_a_regret-based_perspective_on_emergent_structure/)  
 
 ## 一句话总结
 本文提出 Complexity-as-Advantage (CAA)：把"复杂度"重新定义为一族**资源受限观察者**在同一过程上的**后悔（regret）分散程度**，并证明它在 log-loss + Markov 框架下等价于条件互信息原子之和（恰好恢复 excess entropy），在编码视角下等价于过剩描述长度的方差（MDL），从而把 Kolmogorov 复杂度、Bennett 逻辑深度、excess entropy 统一成一个**可计算、可经验估计**的标量谱。

@@ -13,6 +13,9 @@ tags:
   - "表格基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/efficient_autoregressive_inference_for_transformer_probabilistic_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/efficient_autoregressive_inference_for_transformer_probabilistic_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Autoregressive Inference for Transformer Probabilistic Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/acerbilab/transformer-ar-buffer (有)  
 **领域**: time_series / probabilistic methods / amortized inference  
 **关键词**: 自回归缓冲区, Transformer Neural Processes, 联合预测密度, 高效推断, 表格基础模型  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/efficient_autoregressive_inference_for_transformer_probabilistic_models/](https://papernotes.org/ICLR2026/time_series/efficient_autoregressive_inference_for_transformer_probabilistic_models/)  
 
 ## 一句话总结
 论文提出一种因果自回归缓冲区（Causal AR Buffer），把“静态上下文一次编码”与“目标间依赖的自回归建模”解耦，在基本不损失预测质量的前提下，将联合采样与联合密度评估从反复重编码的高开销流程改造成可缓存、可并行的高效流程，在多任务上实现最高约 20x 推断加速和约 7x 显存节省。

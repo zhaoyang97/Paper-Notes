@@ -13,13 +13,17 @@ tags:
   - "标签偏移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_safety/cooperative_pseudo_labeling_for_unsupervised_federated_classification/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/cooperative_pseudo_labeling_for_unsupervised_federated_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cooperative Pseudo Labeling for Unsupervised Federated Classification
 
 **会议**: ICCV 2025  
 **arXiv**: [2510.10100](https://arxiv.org/abs/2510.10100)  
 **代码**: [https://github.com/krumpguo/FedCoPL](https://github.com/krumpguo/FedCoPL)  
 **领域**: 优化 / 联邦学习  
-**关键词**: 无监督联邦学习, 伪标签, CLIP, prompt tuning, 标签偏移
+**关键词**: 无监督联邦学习, 伪标签, CLIP, prompt tuning, 标签偏移  
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/cooperative_pseudo_labeling_for_unsupervised_federated_classification/](https://papernotes.org/ICCV2025/llm_safety/cooperative_pseudo_labeling_for_unsupervised_federated_classification/)  
 
 ## 一句话总结
 

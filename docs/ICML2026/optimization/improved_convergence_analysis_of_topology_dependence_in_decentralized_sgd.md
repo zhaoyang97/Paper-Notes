@@ -13,13 +13,17 @@ tags:
   - "混合矩阵特征谱"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/improved_convergence_analysis_of_topology_dependence_in_decentralized_sgd/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/improved_convergence_analysis_of_topology_dependence_in_decentralized_sgd/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improved Convergence Analysis of Topology Dependence in Decentralized SGD
 
 **会议**: ICML 2026  
 **arXiv**: [2606.09154](https://arxiv.org/abs/2606.09154)  
 **代码**: 待确认  
 **领域**: 优化理论 / 去中心化学习  
-**关键词**: Decentralized SGD, gossip averaging, 网络拓扑, 谱隙, 混合矩阵特征谱
+**关键词**: Decentralized SGD, gossip averaging, 网络拓扑, 谱隙, 混合矩阵特征谱  
+**网页版**: [https://papernotes.org/ICML2026/optimization/improved_convergence_analysis_of_topology_dependence_in_decentralized_sgd/](https://papernotes.org/ICML2026/optimization/improved_convergence_analysis_of_topology_dependence_in_decentralized_sgd/)  
 
 ## 一句话总结
 这篇论文给 Decentralized SGD 做了一次更紧的收敛性分析：把决定收敛速度的拓扑量从"只看谱隙（第二大特征值）"换成"看混合矩阵的全部特征值"，从而首次在理论上解释了为什么在数据近同构时，环（ring）这类稀疏拓扑的训练表现远好于旧分析的悲观预言。

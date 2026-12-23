@@ -16,6 +16,9 @@ tags:
   - "生成对抗策略网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/infinite_horizon_markov_economies/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/infinite_horizon_markov_economies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Infinite Horizon Markov Economies
 
 **会议**: ICLR 2026  
@@ -23,6 +26,7 @@ tags:
 **代码**: 论文中提供（GAPNet 实现）  
 **领域**: 学习理论 / 博弈均衡计算 / 计算经济学  
 **关键词**: Markov pseudo-game, 广义 Markov 完美均衡 (GMPE), 递归 Radner 均衡, 不完全市场, 策略梯度, 生成对抗策略网络  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/infinite_horizon_markov_economies/](https://papernotes.org/ICLR2026/learning_theory/infinite_horizon_markov_economies/)  
 
 ## 一句话总结
 本文提出 **Markov 伪博弈 (MPG)** 这一统一框架，把"动态不确定性"（Markov 博弈）和"行动依赖的可行性"（伪博弈）合二为一，证明了均衡存在性并给出多项式时间一阶求解算法，进而首次在一般化的无限期不完全市场经济中证明了递归 Radner 均衡的存在性，并用生成对抗策略网络 (GAPNet) 实际算出了均衡。

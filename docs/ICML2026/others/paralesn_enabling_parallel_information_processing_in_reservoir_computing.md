@@ -12,13 +12,17 @@ tags:
   - "衰退记忆"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/paralesn_enabling_parallel_information_processing_in_reservoir_computing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/paralesn_enabling_parallel_information_processing_in_reservoir_computing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ParalESN: Enabling Parallel Information Processing in Reservoir Computing
 
 **会议**: ICML2026  
 **arXiv**: [2601.22296](https://arxiv.org/abs/2601.22296)  
 **代码**: https://github.com/nennomp/paralesn (有)  
 **领域**: 序列建模 / 储备池计算 / 状态空间模型  
-**关键词**: 回声状态网络, 线性循环, 并行扫描, 对角复数矩阵, 衰退记忆
+**关键词**: 回声状态网络, 线性循环, 并行扫描, 对角复数矩阵, 衰退记忆  
+**网页版**: [https://papernotes.org/ICML2026/others/paralesn_enabling_parallel_information_processing_in_reservoir_computing/](https://papernotes.org/ICML2026/others/paralesn_enabling_parallel_information_processing_in_reservoir_computing/)  
 
 ## 一句话总结
 将 LRU 风格的复数对角线性递推注入到 Echo State Network 的"未训练储备池"中，让传统 RC 的序列时间可并行化、维度可扩展到 10 万级，同时严格保持 Echo State Property 与衰退记忆滤波器的普适逼近性质。

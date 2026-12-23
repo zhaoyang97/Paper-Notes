@@ -13,13 +13,17 @@ tags:
   - "inference-time reasoning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/nabla-reasoner_llm_reasoning_via_test-time_gradient_descent_in_latent_space/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/nabla-reasoner_llm_reasoning_via_test-time_gradient_descent_in_latent_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ∇-Reasoner: LLM Reasoning via Test-Time Gradient Descent in Latent Space
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.04948](https://arxiv.org/abs/2603.04948)  
 **代码**: [https://github.com/VITA-Group/Nabla-Reasoner](https://github.com/VITA-Group/Nabla-Reasoner)  
 **领域**: 优化  
-**关键词**: test-time scaling, gradient-based optimization, differentiable optimization, reward model, inference-time reasoning
+**关键词**: test-time scaling, gradient-based optimization, differentiable optimization, reward model, inference-time reasoning  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/nabla-reasoner_llm_reasoning_via_test-time_gradient_descent_in_latent_space/](https://papernotes.org/ICLR2026/llm_reasoning/nabla-reasoner_llm_reasoning_via_test-time_gradient_descent_in_latent_space/)  
 
 ## 一句话总结
 提出 ∇-Reasoner，将推理时的搜索从零阶（采样+评估）升级为一阶（梯度下降），在 token logits 空间上通过可微文本优化（DTO）结合 reward 梯度和 LLM 似然来迭代改进解码策略，在数学推理任务上提升 10-40% 准确率的同时减少 10-40% 的模型调用次数。

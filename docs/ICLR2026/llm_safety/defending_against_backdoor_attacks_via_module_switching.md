@@ -14,6 +14,9 @@ tags:
   - "后训练防御"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/defending_against_backdoor_attacks_via_module_switching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/defending_against_backdoor_attacks_via_module_switching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Defending against Backdoor Attacks via Module Switching
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/weijun-l/module-switching-defense](https://github.com/weijun-l/module-switching-defense)  
 **领域**: 安全  
 **关键词**: 后门攻击, 后门防御, 模型融合, 模块交换, 进化搜索, 后训练防御  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/defending_against_backdoor_attacks_via_module_switching/](https://papernotes.org/ICLR2026/llm_safety/defending_against_backdoor_attacks_via_module_switching/)  
 
 ## 一句话总结
 针对"拿到来历不明的预训练模型、却没有训练数据和触发器先验"的后训练场景，本文提出**模块交换防御（MSD）**：把同结构的多个可疑模型按层/按模块互相交换权重，打断后门所依赖的"捷径通路"，在理论上证明其后门偏离度严格高于权重平均（WAG），并用进化搜索找出最优交换方案，仅需两个模型和 20–50 张干净验证样本即可显著降低攻击成功率。

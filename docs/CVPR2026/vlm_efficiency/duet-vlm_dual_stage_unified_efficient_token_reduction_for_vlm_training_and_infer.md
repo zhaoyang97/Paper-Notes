@@ -13,13 +13,17 @@ tags:
   - "剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/duet-vlm_dual_stage_unified_efficient_token_reduction_for_vlm_training_and_infer/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/duet-vlm_dual_stage_unified_efficient_token_reduction_for_vlm_training_and_infer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DUET-VLM: Dual Stage Unified Efficient Token Reduction for VLM Training and Inference
 
 **会议**: CVPR2026  
 **arXiv**: [2602.18846](https://arxiv.org/abs/2602.18846)  
 **代码**: [https://github.com/AMD-AGI/DUET-VLM](https://github.com/AMD-AGI/DUET-VLM)  
 **领域**: 多模态VLM  
-**关键词**: VLM token压缩, 视觉token冗余, 双阶段token裁剪, 注意力引导聚合, 层级pruning
+**关键词**: VLM token压缩, 视觉token冗余, 双阶段token裁剪, 注意力引导聚合, 层级pruning  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/duet-vlm_dual_stage_unified_efficient_token_reduction_for_vlm_training_and_infer/](https://papernotes.org/CVPR2026/vlm_efficiency/duet-vlm_dual_stage_unified_efficient_token_reduction_for_vlm_training_and_infer/)  
 
 ## 一句话总结
 提出 DUET-VLM 双阶段视觉 token 压缩框架：第一阶段在视觉编码器内通过 V2V self-attention 选取 dominant tokens 并将剩余 tokens 通过注意力引导局部聚类合并为 contextual tokens；第二阶段在 LLM 内通过 T2V cross-attention 层级裁剪视觉 tokens。在 LLaVA-1.5-7B 上实现 67% token 压缩保持 99%+ 精度、89% 压缩保持 97%+ 精度，训练时间减少 31%。

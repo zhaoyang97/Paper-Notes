@@ -13,6 +13,9 @@ tags:
   - "SGLD"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/structural_inference_interpreting_small_language_models_with_susceptibilities/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/structural_inference_interpreting_small_language_models_with_susceptibilities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structural Inference: Interpreting Small Language Models with Susceptibilities
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 可解释性 / 机制可解释性  
 **关键词**: susceptibility、结构推断、小语言模型、注意力头、SGLD  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/structural_inference_interpreting_small_language_models_with_susceptibilities/](https://papernotes.org/ICLR2026/interpretability/structural_inference_interpreting_small_language_models_with_susceptibilities/)  
 
 ## 一句话总结
 这篇论文把小型语言模型看成一个贝叶斯统计物理系统，用数据分布的微小扰动诱发模型组件响应，定义 susceptibility 来刻画注意力头对不同数据模式的表达或抑制，并在 3M 参数两层 attention-only Transformer 上用 PCA 自动分离出词边界、induction circuit 和括号匹配等已知结构。

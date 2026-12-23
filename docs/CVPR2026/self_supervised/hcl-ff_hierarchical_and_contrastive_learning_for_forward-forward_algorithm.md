@@ -13,13 +13,17 @@ tags:
   - "生物可信训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/hcl-ff_hierarchical_and_contrastive_learning_for_forward-forward_algorithm/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/hcl-ff_hierarchical_and_contrastive_learning_for_forward-forward_algorithm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HCL-FF: Hierarchical and Contrastive Learning for Forward-Forward Algorithm
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.24797](https://arxiv.org/abs/2605.24797)  
 **代码**: 无  
 **领域**: 自监督 / 非反向传播训练 / 表示学习  
-**关键词**: Forward-Forward、分层学习、监督对比、goodness 解耦、生物可信训练
+**关键词**: Forward-Forward、分层学习、监督对比、goodness 解耦、生物可信训练  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/hcl-ff_hierarchical_and_contrastive_learning_for_forward-forward_algorithm/](https://papernotes.org/CVPR2026/self_supervised/hcl-ff_hierarchical_and_contrastive_learning_for_forward-forward_algorithm/)  
 
 ## 一句话总结
 针对 Forward-Forward（FF）算法"逐层独立训练缺乏跨层协调"和"goodness 解耦后特征语义崩塌"两大顽疾，HCL-FF 给每层加上「粗到细的分层监督」和「在解耦特征上的监督对比」两个 local 目标，在不破坏 FF 逐层独立性的前提下，把 CIFAR-100 准确率从 53.09% 拉到 70.09%（+17.00%），刷新 FF 类方法 SOTA。

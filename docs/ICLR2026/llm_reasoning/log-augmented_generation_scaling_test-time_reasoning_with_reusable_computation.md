@@ -13,6 +13,9 @@ tags:
   - "ReAct 智能体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/log-augmented_generation_scaling_test-time_reasoning_with_reusable_computation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/log-augmented_generation_scaling_test-time_reasoning_with_reusable_computation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Log-Augmented Generation: Scaling Test-Time Reasoning with Reusable Computation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://peterbaile.github.io/lag/](https://peterbaile.github.io/lag/)  
 **领域**: LLM 推理 / 测试时计算复用 / 智能体  
 **关键词**: 测试时推理、KV 缓存复用、日志增强生成、多跳问答、ReAct 智能体  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/log-augmented_generation_scaling_test-time_reasoning_with_reusable_computation/](https://papernotes.org/ICLR2026/llm_reasoning/log-augmented_generation_scaling_test-time_reasoning_with_reusable_computation/)  
 
 ## 一句话总结
 LAG 把过往任务的推理轨迹存成「只保留少量 token、但 KV 值编码了完整上下文」的日志，新任务来时检索并拼接这些 KV 值直接复用先前的计算，让 LLM 像人一样从历史经验中学习，在多跳问答和推理任务上同时提升准确率和效率。

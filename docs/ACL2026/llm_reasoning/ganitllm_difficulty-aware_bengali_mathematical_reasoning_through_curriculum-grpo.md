@@ -13,13 +13,17 @@ tags:
   - "低资源语言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/ganitllm_difficulty-aware_bengali_mathematical_reasoning_through_curriculum-grpo/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/ganitllm_difficulty-aware_bengali_mathematical_reasoning_through_curriculum-grpo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GanitLLM: Difficulty-Aware Bengali Mathematical Reasoning through Curriculum-GRPO
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.06767](https://arxiv.org/abs/2601.06767)  
 **代码**: [网站](https://dipta007.github.io/GanitLLM/)  
 **领域**: 低资源语言推理 / 数学推理  
-**关键词**: 孟加拉语数学推理, 课程学习, GRPO冷启动, 难度感知, 低资源语言
+**关键词**: 孟加拉语数学推理, 课程学习, GRPO冷启动, 难度感知, 低资源语言  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/ganitllm_difficulty-aware_bengali_mathematical_reasoning_through_curriculum-grpo/](https://papernotes.org/ACL2026/llm_reasoning/ganitllm_difficulty-aware_bengali_mathematical_reasoning_through_curriculum-grpo/)  
 
 ## 一句话总结
 

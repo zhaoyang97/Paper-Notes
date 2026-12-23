@@ -13,13 +13,17 @@ tags:
   - "翻译质量估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/combining_the_best_of_both_worlds_a_method_for_hybrid_nmt_and_llm_translation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/combining_the_best_of_both_worlds_a_method_for_hybrid_nmt_and_llm_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Combining the Best of Both Worlds: A Method for Hybrid NMT and LLM Translation
 
 **会议**: ACL2025  
 **arXiv**: [2505.13554](https://arxiv.org/abs/2505.13554)  
 **代码**: 待确认  
 **领域**: LLM/NLP  
-**关键词**: 机器翻译, NMT-LLM融合, 调度策略, 二分类决策器, 翻译质量估计
+**关键词**: 机器翻译, NMT-LLM融合, 调度策略, 二分类决策器, 翻译质量估计  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/combining_the_best_of_both_worlds_a_method_for_hybrid_nmt_and_llm_translation/](https://papernotes.org/ACL2025/llm_nlp/combining_the_best_of_both_worlds_a_method_for_hybrid_nmt_and_llm_translation/)  
 
 ## 一句话总结
 提出基于源句特征的NMT与LLM混合翻译调度策略（PPLT与JDM），在保持翻译质量最优的同时将LLM调用比例降至约25-30%，大幅减少计算开销。

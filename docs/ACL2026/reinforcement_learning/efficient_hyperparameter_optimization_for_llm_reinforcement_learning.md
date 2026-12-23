@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/reinforcement_learning/efficient_hyperparameter_optimization_for_llm_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/efficient_hyperparameter_optimization_for_llm_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Hyperparameter Optimization for LLM Reinforcement Learning
 
 **会议**: ACL2026  
 **arXiv**: [2606.03073](https://arxiv.org/abs/2606.03073)  
 **代码**: 无  
 **领域**: LLM强化学习 / 超参数优化  
-**关键词**: LLM强化学习, 超参数优化, Bayesian Optimization, 多保真搜索, GRPO
+**关键词**: LLM强化学习, 超参数优化, Bayesian Optimization, 多保真搜索, GRPO  
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/efficient_hyperparameter_optimization_for_llm_reinforcement_learning/](https://papernotes.org/ACL2026/reinforcement_learning/efficient_hyperparameter_optimization_for_llm_reinforcement_learning/)  
 
 ## 一句话总结
 本文提出 JF-HPO，把小型同族代理模型、训练步数保真度、训练动态早停和 checkpoint 复用合到一个 Bayesian HPO 框架中，用更低成本为 LLM 强化学习找到更稳的超参数，并在多个推理任务上优于 VeRL Recipe、Random Search 和 BOHB。

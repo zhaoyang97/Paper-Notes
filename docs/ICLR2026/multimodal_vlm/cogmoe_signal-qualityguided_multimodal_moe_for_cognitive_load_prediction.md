@@ -13,13 +13,17 @@ tags:
   - "质量感知门控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/cogmoe_signal-qualityguided_multimodal_moe_for_cognitive_load_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/cogmoe_signal-qualityguided_multimodal_moe_for_cognitive_load_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CogMoE: Signal-Quality–Guided Multimodal MoE for Cognitive Load Prediction
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=UtbSWdWv0F](https://openreview.net/forum?id=UtbSWdWv0F)  
 **代码**: https://github.com/shahaamirbader/CogMoE  
 **领域**: 多模态时序 / 生理信号 / 混合专家 / 认知负荷预测  
-**关键词**: 认知负荷, 信号质量, 混合专家, EEG/ECG/EDA/Gaze, 质量感知门控
+**关键词**: 认知负荷, 信号质量, 混合专家, EEG/ECG/EDA/Gaze, 质量感知门控  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/cogmoe_signal-qualityguided_multimodal_moe_for_cognitive_load_prediction/](https://papernotes.org/ICLR2026/multimodal_vlm/cogmoe_signal-qualityguided_multimodal_moe_for_cognitive_load_prediction/)  
 
 ## 一句话总结
 CogMoE 把多模态生理信号（EEG/ECG/EDA/眼动）的认知负荷预测从"按模态融合"重构为"按信号质量融合"——先用小波同步与跨模态恢复清洗噪声/缺失/错位，再用三个分别擅长干净/含噪/恢复信号的专家加质量感知门控自适应路由，配合 CORTEX 多目标损失，在 CL-Drive / ADABase 上比强基线最高提升约 13 个百分点。

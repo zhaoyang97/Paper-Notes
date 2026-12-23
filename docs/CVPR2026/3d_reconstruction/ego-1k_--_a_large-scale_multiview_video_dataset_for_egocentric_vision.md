@@ -13,13 +13,17 @@ tags:
   - "手物交互"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/ego-1k_--_a_large-scale_multiview_video_dataset_for_egocentric_vision/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/ego-1k_--_a_large-scale_multiview_video_dataset_for_egocentric_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ego-1K: A Large-Scale Multiview Video Dataset for Egocentric Vision
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.13741](https://arxiv.org/abs/2603.13741)  
 **代码**: [数据集](https://huggingface.co/datasets/facebook/ego-1k)  
 **领域**: 重建与渲染  
-**关键词**: 第一人称视觉, 多视角数据集, 动态场景重建, 新视角合成, 手物交互
+**关键词**: 第一人称视觉, 多视角数据集, 动态场景重建, 新视角合成, 手物交互  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/ego-1k_--_a_large-scale_multiview_video_dataset_for_egocentric_vision/](https://papernotes.org/CVPR2026/3d_reconstruction/ego-1k_--_a_large-scale_multiview_video_dataset_for_egocentric_vision/)  
 
 ## 一句话总结
 

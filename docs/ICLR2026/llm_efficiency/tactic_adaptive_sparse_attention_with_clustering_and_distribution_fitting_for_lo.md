@@ -13,13 +13,17 @@ tags:
   - "K-means聚类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/tactic_adaptive_sparse_attention_with_clustering_and_distribution_fitting_for_lo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/tactic_adaptive_sparse_attention_with_clustering_and_distribution_fitting_for_lo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tactic: Adaptive Sparse Attention with Clustering and Distribution Fitting for Long-Context LLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tJod11fK1A](https://openreview.net/forum?id=tJod11fK1A)  
 **代码**: 无  
 **领域**: LLM效率  
-**关键词**: 稀疏注意力, 长上下文, KV cache, 累积注意力分数, K-means聚类
+**关键词**: 稀疏注意力, 长上下文, KV cache, 累积注意力分数, K-means聚类  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/tactic_adaptive_sparse_attention_with_clustering_and_distribution_fitting_for_lo/](https://papernotes.org/ICLR2026/llm_efficiency/tactic_adaptive_sparse_attention_with_clustering_and_distribution_fitting_for_lo/)  
 
 ## 一句话总结
 Tactic 不再给稀疏注意力定一个固定 token 预算，而是定一个"累积注意力分数"目标 $P$，按注意力分数从高到低取 token 直到累积分数达到 $P$ 为止；为了能在解码时高效逼近这个选择，它用 K-means 聚类做近似排序、用分布拟合估计每个 token 的分数，最终在保持接近全注意力精度的同时实现最高 7.29× 的解码注意力加速、1.58× 端到端加速。

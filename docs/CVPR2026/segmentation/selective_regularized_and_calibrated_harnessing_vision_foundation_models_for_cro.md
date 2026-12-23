@@ -13,13 +13,17 @@ tags:
   - "注意力正则"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/selective_regularized_and_calibrated_harnessing_vision_foundation_models_for_cro/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/selective_regularized_and_calibrated_harnessing_vision_foundation_models_for_cro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Selective, Regularized, and Calibrated: Harnessing Vision Foundation Models for Cross-Domain Few-Shot Semantic Segmentation
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.19340](https://arxiv.org/abs/2605.19340)  
 **代码**: https://zhiyuan624.github.io/HERA-CDFSS/ (项目主页)  
 **领域**: 语义分割 / 跨域小样本 / 视觉基础模型  
-**关键词**: 跨域小样本分割, 视觉基础模型, 测试时自适应, 层选择, 注意力正则
+**关键词**: 跨域小样本分割, 视觉基础模型, 测试时自适应, 层选择, 注意力正则  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/selective_regularized_and_calibrated_harnessing_vision_foundation_models_for_cro/](https://papernotes.org/CVPR2026/segmentation/selective_regularized_and_calibrated_harnessing_vision_foundation_models_for_cro/)  
 
 ## 一句话总结
 HERA 把视觉基础模型（VFM）用于跨域小样本分割时的失败拆成「层敏感 + 注意力噪声 + 像素误差」三层问题，提出 select-regularize-calibrate 三阶段框架：先按 episode 自适应选出最稳的那一层（HLS），再用熵门控高斯先验正则该层的自注意力（PGR），最后融合多路残差校准像素预测（PAC），全程冻结 backbone、测试时只微调 <2.7% 参数、不碰源数据，就在四个 CD-FSS benchmark 上超过 SOTA 4.1+ mIoU。

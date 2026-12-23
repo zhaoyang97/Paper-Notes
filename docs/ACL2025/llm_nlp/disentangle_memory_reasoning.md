@@ -13,6 +13,9 @@ tags:
   - "CoT改进"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/disentangle_memory_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/disentangle_memory_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disentangling Memory and Reasoning Ability in Large Language Models
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/MingyuJ666/Disentangling-Memory-and-Reasoning](https://github.com/MingyuJ666/Disentangling-Memory-and-Reasoning)  
 **领域**: LLM 推理  
 **关键词**: 记忆与推理分离, 特殊token, 可解释推理, 知识遗忘, CoT改进  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/disentangle_memory_reasoning/](https://papernotes.org/ACL2025/llm_nlp/disentangle_memory_reasoning/)  
 
 ## 一句话总结
 提出将 LLM 的推理过程显式分解为"记忆回忆"和"逻辑推理"两个步骤——引入 `<memory>` 和 `<reason>` 两个可学习特殊 token 标记每步是知识回忆还是逻辑推理，用双 LLM 框架生成训练数据后 LoRA 微调，在 StrategyQA/CommonsenseQA/TruthfulQA 上提升性能并增强可解释性，8B 模型在 TruthfulQA 上超越 GPT-4o。

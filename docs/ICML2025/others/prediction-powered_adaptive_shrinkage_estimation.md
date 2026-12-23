@@ -12,13 +12,17 @@ tags:
   - "Compound Mean Estimation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/prediction-powered_adaptive_shrinkage_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/prediction-powered_adaptive_shrinkage_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prediction-Powered Adaptive Shrinkage Estimation
 
 **会议**: ICML2025  
 **arXiv**: [2502.14166](https://arxiv.org/abs/2502.14166)  
 **代码**: 无  
 **领域**: 统计推断 / 经验贝叶斯  
-**关键词**: Prediction-Powered Inference, Empirical Bayes, Shrinkage Estimation, James-Stein, Compound Mean Estimation
+**关键词**: Prediction-Powered Inference, Empirical Bayes, Shrinkage Estimation, James-Stein, Compound Mean Estimation  
+**网页版**: [https://papernotes.org/ICML2025/others/prediction-powered_adaptive_shrinkage_estimation/](https://papernotes.org/ICML2025/others/prediction-powered_adaptive_shrinkage_estimation/)  
 
 ## 一句话总结
 将Prediction-Powered Inference (PPI)与经验贝叶斯收缩有机结合，提出PAS两阶段估计方法——先在每个问题内利用ML预测做方差缩减，再跨问题利用ML预测作为收缩目标做自适应收缩，通过CURE无偏风险估计自动调优收缩参数，理论证明渐近最优。

@@ -13,13 +13,17 @@ tags:
   - "Infinity"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/bitmark_watermarking_bitwise_autoregressive_image_generative_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/bitmark_watermarking_bitwise_autoregressive_image_generative_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BitMark: Watermarking Bitwise Autoregressive Image Generative Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.21209](https://arxiv.org/abs/2506.21209)  
 **代码**: [https://github.com/sprintml/BitMark](https://github.com/sprintml/BitMark)  
 **领域**: 图像生成 / 水印 / AI安全  
-**关键词**: 比特级水印, 自回归图像生成, 模型坍缩预防, 放射性水印, Infinity
+**关键词**: 比特级水印, 自回归图像生成, 模型坍缩预防, 放射性水印, Infinity  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/bitmark_watermarking_bitwise_autoregressive_image_generative_models/](https://papernotes.org/NeurIPS2025/image_generation/bitmark_watermarking_bitwise_autoregressive_image_generative_models/)  
 
 ## 一句话总结
 提出 BitMark——首个针对比特级自回归图像生成模型（Infinity、Instella）的水印方案，在生成过程中通过对 logit 加偏置将 bit 序列引向"绿色列表"，实现可靠检测（z-test）、高图像保真度（FID 几乎不变）、对多种攻击的鲁棒性和放射性（训练在水印图上的下游模型也带有水印），为防止模型坍缩提供了关键工具。

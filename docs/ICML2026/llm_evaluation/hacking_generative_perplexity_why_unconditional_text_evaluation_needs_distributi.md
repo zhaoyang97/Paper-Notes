@@ -13,6 +13,9 @@ tags:
   - "MAUVE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_evaluation/hacking_generative_perplexity_why_unconditional_text_evaluation_needs_distributi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/hacking_generative_perplexity_why_unconditional_text_evaluation_needs_distributi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hacking Generative Perplexity: Why Unconditional Text Evaluation Needs Distributional Metrics
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 评测 / 文本生成 / 扩散语言模型  
 **关键词**: 生成困惑度, 评测指标, 扩散语言模型, 分布距离, MAUVE  
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/hacking_generative_perplexity_why_unconditional_text_evaluation_needs_distributi/](https://papernotes.org/ICML2026/llm_evaluation/hacking_generative_perplexity_why_unconditional_text_evaluation_needs_distributi/)  
 
 ## 一句话总结
 本文论证：当前扩散/连续流语言模型几乎唯一依赖的评测指标——生成困惑度（gen-PPL，即样本在冻结 AR 打分器 gpt2-large 下的逐 token 负对数似然）——是**不可靠**的；作者用一组**零参数、刻意弱智的采样器**（构造上完全不通顺）在 LM1B/OpenWebText 上、在非退化熵下刷出"SOTA gen-PPL"，反超近期发表的扩散与流模型，从而主张改用直接度量"生成分布 vs 人类文本分布"差异的**分布距离指标套件**重新评测。

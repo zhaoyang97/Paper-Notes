@@ -13,12 +13,16 @@ tags:
   - "NLP模型压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/model_compression/beyond_logits_aligning_feature_dynamics_for_effective_knowledge_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/beyond_logits_aligning_feature_dynamics_for_effective_knowledge_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Logits: Aligning Feature Dynamics for Effective Knowledge Distillation
 
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: 知识蒸馏、特征动态对齐、logit蒸馏、中间层蒸馏、NLP模型压缩
+**关键词**: 知识蒸馏、特征动态对齐、logit蒸馏、中间层蒸馏、NLP模型压缩  
+**网页版**: [https://papernotes.org/ACL2025/model_compression/beyond_logits_aligning_feature_dynamics_for_effective_knowledge_distillation/](https://papernotes.org/ACL2025/model_compression/beyond_logits_aligning_feature_dynamics_for_effective_knowledge_distillation/)  
 
 ## 一句话总结
 本文提出一种超越 logit 匹配的知识蒸馏方法，通过对齐教师和学生模型在训练过程中的特征变化动态（而非静态特征快照），实现更有效的知识转移，显著提升了 NLP 任务上的蒸馏效果。

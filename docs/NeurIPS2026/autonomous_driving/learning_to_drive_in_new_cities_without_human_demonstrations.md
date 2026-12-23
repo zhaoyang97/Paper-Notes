@@ -12,6 +12,9 @@ tags:
   - "行为先验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/autonomous_driving/learning_to_drive_in_new_cities_without_human_demonstrations/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/autonomous_driving/learning_to_drive_in_new_cities_without_human_demonstrations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Drive in New Cities Without Human Demonstrations
 
 **会议**: NeurIPS 2026  
@@ -19,7 +22,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=VoQnv8zzSL](https://openreview.net/forum?id=VoQnv8zzSL)  
 **代码**: [https://zerlinwang.github.io/NOMAD/](https://zerlinwang.github.io/NOMAD/)  
 **领域**: 自动驾驶  
-**关键词**: 自动驾驶、跨城市迁移、多智能体强化学习、自对弈、行为先验
+**关键词**: 自动驾驶、跨城市迁移、多智能体强化学习、自对弈、行为先验  
+**网页版**: [https://papernotes.org/NeurIPS2026/autonomous_driving/learning_to_drive_in_new_cities_without_human_demonstrations/](https://papernotes.org/NeurIPS2026/autonomous_driving/learning_to_drive_in_new_cities_without_human_demonstrations/)  
 
 ## 一句话总结
 提出无需目标城市人类示范的地图自对弈多智能体强化学习迁移框架 NOMAD，利用目标城市车道级高精地图与粗粒度元信息生成交通场景，结合源城市行为克隆先验与 KL 正则化，大幅提升目标城市任务成功率与轨迹真实感并逼近专家表现。

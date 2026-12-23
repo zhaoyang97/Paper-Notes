@@ -13,12 +13,16 @@ tags:
   - "自动纠错"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/context_augmented_token-level_post-editing_for_human_interpreting/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/context_augmented_token-level_post-editing_for_human_interpreting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Context Augmented Token-Level Post-Editing for Human Interpreting
 
 **会议**: ACL 2025  
 **领域**: 多语言翻译  
 **关键词**: 口译后编辑、上下文增强、token级编辑、同声传译、自动纠错  
-**代码**: 无
+**代码**: 无  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/context_augmented_token-level_post-editing_for_human_interpreting/](https://papernotes.org/ACL2025/multilingual_mt/context_augmented_token-level_post-editing_for_human_interpreting/)  
 
 ## 一句话总结
 本文提出一种上下文增强的 token 级后编辑方法，利用对话上下文信息对人工口译的 ASR 转录进行细粒度纠错，在保持口译流畅性的同时显著提升转录质量。

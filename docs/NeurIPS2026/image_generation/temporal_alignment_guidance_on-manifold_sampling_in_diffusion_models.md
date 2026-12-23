@@ -13,12 +13,16 @@ tags:
   - "训练无关采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/temporal_alignment_guidance_on-manifold_sampling_in_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/temporal_alignment_guidance_on-manifold_sampling_in_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Alignment Guidance: On-manifold Sampling in Diffusion Models
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.11057](https://arxiv.org/abs/2510.11057)  
 **领域**: 图像生成  
-**关键词**: 扩散模型, 引导生成, 流形偏离, 时间对齐引导, 训练无关采样
+**关键词**: 扩散模型, 引导生成, 流形偏离, 时间对齐引导, 训练无关采样  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/temporal_alignment_guidance_on-manifold_sampling_in_diffusion_models/](https://papernotes.org/NeurIPS2026/image_generation/temporal_alignment_guidance_on-manifold_sampling_in_diffusion_models/)  
 
 ## 一句话总结
 针对扩散模型在外部引导与加速采样时易偏离数据流形导致保真度崩塌的问题，本文提出时间对齐引导（TAG），利用轻量时间预测器估计时间关联得分，在反向扩散每一步将偏离样本主动拉回对应时刻的数据流形。

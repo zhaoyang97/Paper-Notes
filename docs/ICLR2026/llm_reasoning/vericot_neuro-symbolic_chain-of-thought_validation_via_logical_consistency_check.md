@@ -13,13 +13,17 @@ tags:
   - "SMT求解器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/vericot_neuro-symbolic_chain-of-thought_validation_via_logical_consistency_check/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/vericot_neuro-symbolic_chain-of-thought_validation_via_logical_consistency_check/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VERICOT: Neuro-Symbolic Chain-of-Thought Validation via Logical Consistency Checks
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zHuV3Vatov](https://openreview.net/forum?id=zHuV3Vatov)  
 **代码**: 无  
 **领域**: LLM推理  
-**关键词**: 思维链验证, 神经符号, 一阶逻辑, 自动形式化, SMT求解器
+**关键词**: 思维链验证, 神经符号, 一阶逻辑, 自动形式化, SMT求解器  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/vericot_neuro-symbolic_chain-of-thought_validation_via_logical_consistency_check/](https://papernotes.org/ICLR2026/llm_reasoning/vericot_neuro-symbolic_chain-of-thought_validation_via_logical_consistency_check/)  
 
 ## 一句话总结
 VERICOT 把 LLM 思维链（CoT）的每一步翻译成一阶逻辑公式，用 SMT 求解器逐步检查它能否由「已建立的前提」蕴含，从而定位「无依据 / 自相矛盾 / 不可翻译」的推理步骤；这套验证信号既能预测最终答案是否正确，又能驱动自反思、SFT 和 DPO，让模型生成更可验证的推理。

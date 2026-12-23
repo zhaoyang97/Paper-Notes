@@ -13,13 +13,17 @@ tags:
   - "开集识别"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/increfa_breaking_the_static_wall_of_generative_model_attribution/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/increfa_breaking_the_static_wall_of_generative_model_attribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IncreFA: Breaking the Static Wall of Generative Model Attribution
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.17736](https://arxiv.org/abs/2604.17736)  
 **代码**: https://github.com/Ant0ny44/IncreFA (有)  
 **领域**: 图像生成 / 生成模型溯源 / 增量学习 / 开集识别  
-**关键词**: 生成模型归因, 增量学习, 层次正交先验, 潜空间记忆, 开集识别
+**关键词**: 生成模型归因, 增量学习, 层次正交先验, 潜空间记忆, 开集识别  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/increfa_breaking_the_static_wall_of_generative_model_attribution/](https://papernotes.org/CVPR2026/image_generation/increfa_breaking_the_static_wall_of_generative_model_attribution/)  
 
 ## 一句话总结
 把"判断一张图由哪个生成模型产出"这个静态分类问题，重新定义成**增量归因（incremental attribution）**：用层次正交先验编码生成模型的"家族血缘"、用潜空间记忆库做回放并混合出伪未见样本，让归因系统能随新模型不断涌现持续学习而不遗忘，在覆盖 28 个生成模型的新基准 IABench 上拿到 SOTA 归因精度与 98.93% 的未见检测率。

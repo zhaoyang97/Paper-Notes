@@ -13,13 +13,17 @@ tags:
   - "KL散度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/beyond_length_quantifying_long-range_information_for_long-context_llm_pretrainin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/beyond_length_quantifying_long-range_information_for_long-context_llm_pretrainin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Length: Quantifying Long-Range Information for Long-Context LLM Pretraining Data
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=C9TDQ8Wwx7](https://openreview.net/forum?id=C9TDQ8Wwx7)  
 **代码**: 待确认  
 **领域**: LLM预训练 / 长上下文 / 数据筛选  
-**关键词**: 长上下文预训练, 数据筛选, 信息增益, 条件互信息, KL散度
+**关键词**: 长上下文预训练, 数据筛选, 信息增益, 条件互信息, KL散度  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/beyond_length_quantifying_long-range_information_for_long-context_llm_pretrainin/](https://papernotes.org/ICLR2026/llm_pretraining/beyond_length_quantifying_long-range_information_for_long-context_llm_pretrainin/)  
 
 ## 一句话总结
 针对"长文本 ≠ 长依赖"这个被忽视的事实，提出 LongFilter——用同一个语言模型在长/短上下文下对每个 token 的预测分布做对比，量化"扩展上下文带来的信息增益"，据此筛掉那些虽然很长但其实只靠局部就能预测的样本；用筛后的数据继续预训练 LLaMA-3-8B（8K→64K），在 HELMET、LongBench、RULER 上平均提升 2 分以上，且约一半数据量即可达到等效效果。

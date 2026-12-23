@@ -13,6 +13,9 @@ tags:
   - "图结构扰动"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/atex-cf_attack-informed_counterfactual_explanations_for_graph_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/atex-cf_attack-informed_counterfactual_explanations_for_graph_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ATEX-CF: Attack-Informed Counterfactual Explanations for Graph Neural Networks
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/zhangyuo/ATEX_CF](https://github.com/zhangyuo/ATEX_CF)  
 **领域**: 安全  
 **关键词**: 图神经网络, 反事实解释, 对抗攻击, 可解释性, 图结构扰动  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/atex-cf_attack-informed_counterfactual_explanations_for_graph_neural_networks/](https://papernotes.org/ICLR2026/llm_safety/atex-cf_attack-informed_counterfactual_explanations_for_graph_neural_networks/)  
 
 ## 一句话总结
 

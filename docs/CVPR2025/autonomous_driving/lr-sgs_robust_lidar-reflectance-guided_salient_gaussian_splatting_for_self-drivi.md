@@ -13,13 +13,17 @@ tags:
   - "新视角合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/lr-sgs_robust_lidar-reflectance-guided_salient_gaussian_splatting_for_self-drivi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/lr-sgs_robust_lidar-reflectance-guided_salient_gaussian_splatting_for_self-drivi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LR-SGS: Robust LiDAR-Reflectance-Guided Salient Gaussian Splatting for Self-Driving Scene Reconstruction
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12647](https://arxiv.org/abs/2603.12647)  
 **代码**: 无  
 **领域**: 自动驾驶 / 3D重建  
-**关键词**: 3D高斯泼溅, LiDAR反射率, 显著高斯, 自动驾驶场景重建, 新视角合成
+**关键词**: 3D高斯泼溅, LiDAR反射率, 显著高斯, 自动驾驶场景重建, 新视角合成  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/lr-sgs_robust_lidar-reflectance-guided_salient_gaussian_splatting_for_self-drivi/](https://papernotes.org/CVPR2025/autonomous_driving/lr-sgs_robust_lidar-reflectance-guided_salient_gaussian_splatting_for_self-drivi/)  
 
 ## 一句话总结
 LR-SGS 提出基于 LiDAR 反射率引导的显著高斯泼溅方法，引入结构感知的显著高斯表示（由 LiDAR 几何和反射率特征点初始化）和光照不变的反射率通道作为额外约束，在 Waymo 数据集挑战场景（复杂光照）上 PSNR 超越 OmniRe 1.18 dB。

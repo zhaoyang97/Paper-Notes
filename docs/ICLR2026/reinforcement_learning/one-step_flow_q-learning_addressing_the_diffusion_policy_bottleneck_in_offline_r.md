@@ -13,13 +13,17 @@ tags:
   - "一步生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/one-step_flow_q-learning_addressing_the_diffusion_policy_bottleneck_in_offline_r/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/one-step_flow_q-learning_addressing_the_diffusion_policy_bottleneck_in_offline_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One-Step Flow Q-Learning: Addressing the Diffusion Policy Bottleneck in Offline RL
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=60VgwdzxDM](https://openreview.net/forum?id=60VgwdzxDM)  
 **代码**: 无  
 **领域**: 强化学习 / 离线RL / 流匹配策略  
-**关键词**: 离线强化学习, Diffusion Q-Learning, 流匹配, 平均速度场, 一步生成
+**关键词**: 离线强化学习, Diffusion Q-Learning, 流匹配, 平均速度场, 一步生成  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/one-step_flow_q-learning_addressing_the_diffusion_policy_bottleneck_in_offline_r/](https://papernotes.org/ICLR2026/reinforcement_learning/one-step_flow_q-learning_addressing_the_diffusion_policy_bottleneck_in_offline_r/)  
 
 ## 一句话总结
 本文把离线 RL 中表现最强但又慢又脆的 Diffusion Q-Learning（DQL）从 DDPM 多步去噪改写到流匹配框架，并用「平均速度场」替代普通流匹配的边际速度，使策略在**训练和推理时都只需一步**就能生成动作，从而在 D4RL 上既大幅加速又反超多步 DQL，达到 SOTA。

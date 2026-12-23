@@ -13,13 +13,17 @@ tags:
   - "智能体架构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/audio_speech/from_generation_to_attribution_music_ai_agent_architectures_for_the_post-streami/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/from_generation_to_attribution_music_ai_agent_architectures_for_the_post-streami/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Generation to Attribution: Music AI Agent Architectures for the Post-Streaming Era
 
 **会议**: NeurIPS 2025 (AI4Music Workshop)  
 **arXiv**: [2510.20276](https://arxiv.org/abs/2510.20276)  
 **代码**: 无  
 **领域**: 音乐AI / 信息检索  
-**关键词**: 音乐AI代理, 版权归因, 流媒体平台, 公平补偿, 智能体架构
+**关键词**: 音乐AI代理, 版权归因, 流媒体平台, 公平补偿, 智能体架构  
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/from_generation_to_attribution_music_ai_agent_architectures_for_the_post-streami/](https://papernotes.org/NeurIPS2025/audio_speech/from_generation_to_attribution_music_ai_agent_architectures_for_the_post-streami/)  
 
 ## 一句话总结
 

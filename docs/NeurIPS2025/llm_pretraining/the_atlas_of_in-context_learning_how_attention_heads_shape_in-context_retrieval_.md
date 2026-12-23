@@ -13,13 +13,17 @@ tags:
   - "知识归因"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_pretraining/the_atlas_of_in-context_learning_how_attention_heads_shape_in-context_retrieval_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/the_atlas_of_in-context_learning_how_attention_heads_shape_in-context_retrieval_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Atlas of In-Context Learning: How Attention Heads Shape In-Context Retrieval Augmentation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.15807](https://arxiv.org/abs/2505.15807)  
 **代码**: [https://github.com/pkhdipraja/in-context-atlas](https://github.com/pkhdipraja/in-context-atlas)  
 **领域**: LLM预训练  
-**关键词**: 上下文学习, 注意力头分析, Retrieval Augmentation, AttnLRP, 知识归因
+**关键词**: 上下文学习, 注意力头分析, Retrieval Augmentation, AttnLRP, 知识归因  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/the_atlas_of_in-context_learning_how_attention_heads_shape_in-context_retrieval_/](https://papernotes.org/NeurIPS2025/llm_pretraining/the_atlas_of_in-context_learning_how_attention_heads_shape_in-context_retrieval_/)  
 
 ## 一句话总结
 通过 AttnLRP 归因方法系统解剖 LLM 在 in-context retrieval augmented QA 中的内部机制，发现三类功能特化的注意力头——Task heads（中间层，解析指令/问题）、Retrieval heads（后层，逐字复制上下文答案）、Parametric heads（编码参数化知识），并通过 Function Vector 注入和来源追踪探针验证其功能，在 Llama-3.1/Mistral/Gemma 上 ROC AUC ≥94%。

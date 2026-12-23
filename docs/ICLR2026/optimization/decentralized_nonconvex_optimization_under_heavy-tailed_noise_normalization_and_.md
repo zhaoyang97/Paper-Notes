@@ -13,6 +13,9 @@ tags:
   - "非凸优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/decentralized_nonconvex_optimization_under_heavy-tailed_noise_normalization_and_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/decentralized_nonconvex_optimization_under_heavy-tailed_noise_normalization_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decentralized Nonconvex Optimization under Heavy-Tailed Noise: Normalization and Optimal Convergence
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: optimization  
 **关键词**: 去中心化优化, 重尾噪声, 梯度归一化, 梯度跟踪, 非凸优化  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/decentralized_nonconvex_optimization_under_heavy-tailed_noise_normalization_and_/](https://papernotes.org/ICLR2026/optimization/decentralized_nonconvex_optimization_under_heavy-tailed_noise_normalization_and_/)  
 
 ## 一句话总结
 本文提出 GT-NSGDm——把梯度归一化、动量方差缩减与梯度跟踪三者结合的去中心化算法，首次在去中心化非凸设置下、仅假设梯度噪声有有限 $p$ 阶矩（$p\in(1,2]$）时，证明期望梯度范数能达到与中心化下界一致的最优收敛率 $O(1/T^{(p-1)/(3p-2)})$。

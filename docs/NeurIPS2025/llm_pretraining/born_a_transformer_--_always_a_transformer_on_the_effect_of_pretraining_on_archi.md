@@ -13,13 +13,17 @@ tags:
   - "可靠性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_pretraining/born_a_transformer_--_always_a_transformer_on_the_effect_of_pretraining_on_archi/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/born_a_transformer_--_always_a_transformer_on_the_effect_of_pretraining_on_archi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Born a Transformer – Always a Transformer? On the Effect of Pretraining on Architectural Abilities
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.21785](https://arxiv.org/abs/2505.21785)  
 **代码**: [https://github.com/lacoco-lab/always_a_transformer](https://github.com/lacoco-lab/always_a_transformer)  
 **领域**: LLM预训练  
-**关键词**: 长度泛化, Transformer架构限制, 归纳头, 预训练偏置, 可靠性
+**关键词**: 长度泛化, Transformer架构限制, 归纳头, 预训练偏置, 可靠性  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/born_a_transformer_--_always_a_transformer_on_the_effect_of_pretraining_on_archi/](https://papernotes.org/NeurIPS2025/llm_pretraining/born_a_transformer_--_always_a_transformer_on_the_effect_of_pretraining_on_archi/)  
 
 ## 一句话总结
 通过系统性地研究检索和复制任务家族，揭示了大规模预训练会为Transformer引入方向性偏置（右/前向优于左/后向），但无法克服非唯一任务上的根本架构限制；微调可消除方向偏置但不能突破架构表达力边界。

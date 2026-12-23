@@ -13,13 +13,17 @@ tags:
   - "自举目标"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/use_the_online_network_if_you_can_towards_fast_and_stable_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/use_the_online_network_if_you_can_towards_fast_and_stable_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Use the Online Network If You Can: Towards Fast and Stable Reinforcement Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rFLuaG9Yq6](https://openreview.net/forum?id=rFLuaG9Yq6)  
 **代码**: https://github.com/AhmedMagdyHendawy/MINTO  
 **领域**: 强化学习 / 值函数估计 / 离线RL  
-**关键词**: 目标网络, 在线网络, 过估计偏差, Bellman 更新, 自举目标
+**关键词**: 目标网络, 在线网络, 过估计偏差, Bellman 更新, 自举目标  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/use_the_online_network_if_you_can_towards_fast_and_stable_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/use_the_online_network_if_you_can_towards_fast_and_stable_reinforcement_learning/)  
 
 ## 一句话总结
 本文提出 MINTO，把 TD 自举目标从「只用目标网络」改成「对目标网络和在线网络的估计取最小值」，从而在使用新鲜的在线估计加速学习的同时，用 min 操作压住在线网络带来的过估计偏差，几乎零成本地嵌入 DQN / IQN / CQL / SAC 等一众算法并普遍提升性能。

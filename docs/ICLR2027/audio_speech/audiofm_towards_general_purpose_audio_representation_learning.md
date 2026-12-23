@@ -13,13 +13,17 @@ tags:
   - "声音事件检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/audio_speech/audiofm_towards_general_purpose_audio_representation_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/audio_speech/audiofm_towards_general_purpose_audio_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AudioFM: Towards General Purpose Audio Representation Learning
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.34183](https://arxiv.org/abs/2610.34183)  
 **OpenReview**: [https://openreview.net/forum?id=7RpZD4ii4y](https://openreview.net/forum?id=7RpZD4ii4y)  
 **领域**: 音频/语音  
-**关键词**: 音频自监督学习, 音频基础模型, 掩码潜变量判别, 跨领域迁移, 声音事件检测
+**关键词**: 音频自监督学习, 音频基础模型, 掩码潜变量判别, 跨领域迁移, 声音事件检测  
+**网页版**: [https://papernotes.org/ICLR2027/audio_speech/audiofm_towards_general_purpose_audio_representation_learning/](https://papernotes.org/ICLR2027/audio_speech/audiofm_towards_general_purpose_audio_representation_learning/)  
 
 ## 一句话总结
 AudioFM 将互补时频掩码视图间的录音级全局对比与跨录音同坐标的掩码潜变量判别（MLD）及掩码感知时序邻域监督相结合，在仅用约 168 万条 AudioSet 音频预训练的条件下，于通用音频、生物声学、医学声学、语音情感识别及帧级声音事件检测等跨领域任务上全面刷新了音频自监督表征性能。

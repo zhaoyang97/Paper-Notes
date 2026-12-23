@@ -13,13 +13,17 @@ tags:
   - "课程学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/poca_pareto-optimal_curriculum_alignment_for_visual_text_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/poca_pareto-optimal_curriculum_alignment_for_visual_text_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # POCA: Pareto-Optimal Curriculum Alignment for Visual Text Generation
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.24171](https://arxiv.org/abs/2604.24171)  
 **代码**: 无  
 **领域**: 图像生成 / 视觉文字生成 / 强化学习对齐  
-**关键词**: 视觉文字生成, GRPO, 帕累托最优, 多奖励对齐, 课程学习
+**关键词**: 视觉文字生成, GRPO, 帕累托最优, 多奖励对齐, 课程学习  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/poca_pareto-optimal_curriculum_alignment_for_visual_text_generation/](https://papernotes.org/CVPR2026/image_generation/poca_pareto-optimal_curriculum_alignment_for_visual_text_generation/)  
 
 ## 一句话总结
 针对视觉文字生成中「文字准确度」与「图像整体协调度/美学」难以兼顾的矛盾，POCA 把 GRPO 多奖励对齐重新建模成多目标优化问题：用双向帕累托排序在联合奖励空间里挑出非支配（好）/被支配（差）样本来做正负信号，再配一个基于 OCR 奖励 ECDF 的自适应课程，把训练数据按「由易到难」排布，在 AnyText-benchmark 上同时提升了 Sen.ACC、CLIP、HPS。

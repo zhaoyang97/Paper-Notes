@@ -13,13 +13,17 @@ tags:
   - "免训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/hallucination/pas_prelim_attention_score_for_detecting_object_hallucinations_in_large_vision-l/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/pas_prelim_attention_score_for_detecting_object_hallucinations_in_large_vision-l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PAS: Prelim Attention Score for Detecting Object Hallucinations in Large Vision-Language Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hoang_PAS_Prelim_Attention_Score_for_Detecting_Object_Hallucinations_in_Large_CVPR_2026_paper.html)  
 **代码**: https://github.com/lanl/pas  
 **领域**: 多模态VLM  
-**关键词**: 物体幻觉检测, LVLM, 注意力, 互信息, 免训练
+**关键词**: 物体幻觉检测, LVLM, 注意力, 互信息, 免训练  
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/pas_prelim_attention_score_for_detecting_object_hallucinations_in_large_vision-l/](https://papernotes.org/CVPR2026/hallucination/pas_prelim_attention_score_for_detecting_object_hallucinations_in_large_vision-l/)  
 
 ## 一句话总结
 本文发现 LVLM 产生物体幻觉时往往"无视图像、转而依赖自己已经生成的前文 token（prelim）"，据此提出免训练、无需额外前向的 Prelim Attention Score（PAS）——直接把对 prelim token 的注意力权重求和当作幻觉分数，在多模型多数据集上取得 SOTA 的物体幻觉检测效果。

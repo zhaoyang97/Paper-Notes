@@ -13,13 +13,17 @@ tags:
   - "训练无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_efficiency/rksc_reasoning-aware_kv_cache_sharing_and_confident_early_exit_for_multi-step_ll/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/rksc_reasoning-aware_kv_cache_sharing_and_confident_early_exit_for_multi-step_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RKSC: Reasoning-Aware KV Cache Sharing and Confident Early Exit for Multi-Step LLM Inference
 
 **会议**: ICML2026  
 **arXiv**: [2606.09937](https://arxiv.org/abs/2606.09937)  
 **代码**: https://github.com/AnirudhSekar/RKSC  
 **领域**: LLM效率  
-**关键词**: KV Cache、推理加速、多分支推理、早退、训练无关
+**关键词**: KV Cache、推理加速、多分支推理、早退、训练无关  
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/rksc_reasoning-aware_kv_cache_sharing_and_confident_early_exit_for_multi-step_ll/](https://papernotes.org/ICML2026/llm_efficiency/rksc_reasoning-aware_kv_cache_sharing_and_confident_early_exit_for_multi-step_ll/)  
 
 ## 一句话总结
 RKSC 是一个**训练无关**的推理框架，针对"多分支推理"（一题跑多条 reasoning 轨迹再投票/验证）里的两类结构性浪费——跨分支重复算前缀 KV、过深的验证前向——分别用"按隐状态相似度共享 KV"和"双层置信度早退"消掉，在 5 个 7B–10B 模型、4 个 benchmark 上相对无缓存基线平均加速 $3.008\times$，且早退引入的错误率只有 $0.37\%$。

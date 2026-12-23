@@ -13,13 +13,17 @@ tags:
   - "CLIP 条件化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/unhype_clip-guided_hypernetworks_for_dynamic_lora_unlearning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/unhype_clip-guided_hypernetworks_for_dynamic_lora_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UnHype: CLIP-Guided Hypernetworks for Dynamic LoRA Unlearning
 
 **会议**: ICML 2026  
 **arXiv**: [2602.03410](https://arxiv.org/abs/2602.03410)  
 **代码**: 有（论文末注明 See the code on GitHub，具体地址待确认）  
 **领域**: 图像生成 / 扩散模型概念擦除  
-**关键词**: 机器遗忘, 扩散模型, 超网络, LoRA, CLIP 条件化
+**关键词**: 机器遗忘, 扩散模型, 超网络, LoRA, CLIP 条件化  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/unhype_clip-guided_hypernetworks_for_dynamic_lora_unlearning/](https://papernotes.org/ICML2026/image_generation/unhype_clip-guided_hypernetworks_for_dynamic_lora_unlearning/)  
 
 ## 一句话总结
 UnHype 用一个以 CLIP 文本嵌入为输入的超网络，在推理时动态生成 LoRA 权重——遇到要遗忘的概念就生成能抑制它的 LoRA，遇到正常概念就生成接近零的 LoRA——从而把"每个概念单独训练一个 LoRA"的静态遗忘，改造成"一个模型按文本即时生成遗忘适配器"的摊销式遗忘，同时支持 Stable Diffusion 和 Flux。

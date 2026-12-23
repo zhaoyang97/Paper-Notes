@@ -13,13 +13,17 @@ tags:
   - "对抗蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/imageragturbo_towards_one-step_text-to-image_generation_with_retrieval-augmented/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/imageragturbo_towards_one-step_text-to-image_generation_with_retrieval-augmented/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ImageRAGTurbo: Towards One-step Text-to-Image Generation with Retrieval-Augmented Diffusion Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qiu_ImageRAGTurbo_Towards_One-step_Text-to-Image_Generation_with_Retrieval-Augmented_Diffusion_Models_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 检索增强生成, 少步扩散, 一步文生图, H-space, 对抗蒸馏
+**关键词**: 检索增强生成, 少步扩散, 一步文生图, H-space, 对抗蒸馏  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/imageragturbo_towards_one-step_text-to-image_generation_with_retrieval-augmented/](https://papernotes.org/CVPR2026/image_generation/imageragturbo_towards_one-step_text-to-image_generation_with_retrieval-augmented/)  
 
 ## 一句话总结
 ImageRAGTurbo 把"检索增强生成（RAG）"搬进**一步扩散模型**：给定文本 prompt，先从数据库检索相关的"文本-图像对"，再用一个轻量的 H-space cross-attention adapter 把检索内容融进 UNet 去噪器的深层特征空间，从而在**几乎不增加延迟**（116.7ms vs 113.8ms）的前提下，把一步生成的文本对齐度（TIFA 0.779→0.801、CLIP +1.37%）拉到接近 50 步教师模型的水平。

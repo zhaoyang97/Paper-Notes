@@ -13,6 +13,9 @@ tags:
   - "SAC"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/space-sampled_value_decay_forgetting_mechanisms_for_non-stationary_deep_reinforc/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/space-sampled_value_decay_forgetting_mechanisms_for_non-stationary_deep_reinforc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Space-sampled Value Decay: Forgetting Mechanisms for Non-stationary Deep Reinforcement Learning
 
 **会议**: ICML2026（EIML Workshop）  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开（基于 Stable-Baselines3 + Non-stationary Gym）  
 **领域**: 强化学习 / 非平稳环境 / 持续学习  
 **关键词**: 非平稳RL、遗忘机制、价值衰减、DQN、SAC  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/space-sampled_value_decay_forgetting_mechanisms_for_non-stationary_deep_reinforc/](https://papernotes.org/ICML2026/reinforcement_learning/space-sampled_value_decay_forgetting_mechanisms_for_non-stationary_deep_reinforc/)  
 
 ## 一句话总结
 针对环境会悄悄"漂移"、且不给任何 task ID 或 context 提示的非平稳强化学习场景，本文提出 **Space-sampled Value Decay (SsVD)**：通过从状态空间采样并把那些"没去过 / 信息已过期"的状态的 Q 值持续衰减回一个基线，让 DQN/SAC 主动遗忘陈旧知识，从而在动态变化的环境里维持高回报。

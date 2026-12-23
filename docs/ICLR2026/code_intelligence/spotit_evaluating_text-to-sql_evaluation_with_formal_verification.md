@@ -13,13 +13,17 @@ tags:
   - "BIRD基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/spotit_evaluating_text-to-sql_evaluation_with_formal_verification/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/spotit_evaluating_text-to-sql_evaluation_with_formal_verification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpotIt: Evaluating Text-to-SQL Evaluation with Formal Verification
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=iMkvR2ICSE](https://openreview.net/forum?id=iMkvR2ICSE)  
 **代码**: 待确认  
 **领域**: 代码智能 / Text-to-SQL / 形式化验证  
-**关键词**: Text-to-SQL评估, 有界等价验证, SMT编码, 反例数据库, BIRD基准
+**关键词**: Text-to-SQL评估, 有界等价验证, SMT编码, 反例数据库, BIRD基准  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/spotit_evaluating_text-to-sql_evaluation_with_formal_verification/](https://papernotes.org/ICLR2026/code_intelligence/spotit_evaluating_text-to-sql_evaluation_with_formal_verification/)  
 
 ## 一句话总结
 这篇论文指出当前 Text-to-SQL 评估"在单个测试库上比执行结果"的做法过于乐观，提出 SpotIt 用 SMT 有界等价验证主动搜索一个能区分生成 SQL 与 gold SQL 的数据库；在 BIRD 上把十个 SOTA 方法的准确率拉低了 9.8%–13.5%，还顺带发现"对不上时往往是 gold SQL 本身错了"。

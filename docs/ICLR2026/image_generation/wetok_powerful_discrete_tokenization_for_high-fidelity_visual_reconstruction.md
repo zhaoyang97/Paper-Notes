@@ -13,13 +13,17 @@ tags:
   - "高保真重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/wetok_powerful_discrete_tokenization_for_high-fidelity_visual_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/wetok_powerful_discrete_tokenization_for_high-fidelity_visual_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WeTok: Powerful Discrete Tokenization for High-Fidelity Visual Reconstruction
 
 **会议**: ICLR 2026  
 **论文**: [OpenReview](https://openreview.net/forum?id=wetok)（⚠️ 链接以原文为准）  
 **代码**: https://github.com/zhuangshaobin/WeTok  
 **领域**: 扩散模型 / 图像生成 / 视觉 tokenizer  
-**关键词**: 离散视觉 tokenizer, 无查表量化, 分组量化, 生成式解码器, 高保真重建
+**关键词**: 离散视觉 tokenizer, 无查表量化, 分组量化, 生成式解码器, 高保真重建  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/wetok_powerful_discrete_tokenization_for_high-fidelity_visual_reconstruction/](https://papernotes.org/ICLR2026/image_generation/wetok_powerful_discrete_tokenization_for_high-fidelity_visual_reconstruction/)  
 
 ## 一句话总结
 WeTok 是一个离散视觉 tokenizer，用「分组无查表量化（GQ）」把超大码本切成多个小组分别量化、绕开熵损失的显存爆炸，再用「生成式解码器（GD）」把解码器从确定性回归改成以噪声为条件的 GAN 生成，从而在高压缩比下也能重建细节——在 ImageNet 50k 上以 400% 压缩比拿到 zero-shot rFID 0.12，反超连续 tokenizer FLUX-VAE（0.18）和 SD-VAE 3.5（0.19）。

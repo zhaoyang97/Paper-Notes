@@ -12,13 +12,17 @@ tags:
   - "坐标下降"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/efficient_optimization_with_orthogonality_constraint_a_randomized_riemannian_sub/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/efficient_optimization_with_orthogonality_constraint_a_randomized_riemannian_sub/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Optimization with Orthogonality Constraint: a Randomized Riemannian Submanifold Method
 
 **会议**: ICML2025  
 **arXiv**: [2505.12378](https://arxiv.org/abs/2505.12378)  
 **代码**: [andyjm3/RSDM](https://github.com/andyjm3/RSDM)  
 **领域**: 其他/优化  
-**关键词**: 正交约束优化, Riemannian优化, Stiefel流形, 随机子流形, 坐标下降
+**关键词**: 正交约束优化, Riemannian优化, Stiefel流形, 随机子流形, 坐标下降  
+**网页版**: [https://papernotes.org/ICML2025/others/efficient_optimization_with_orthogonality_constraint_a_randomized_riemannian_sub/](https://papernotes.org/ICML2025/others/efficient_optimization_with_orthogonality_constraint_a_randomized_riemannian_sub/)  
 
 ## 一句话总结
 

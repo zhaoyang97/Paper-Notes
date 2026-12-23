@@ -13,13 +13,17 @@ tags:
   - "语音评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/audio_speech/long-form_speech_generation_with_spoken_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/audio_speech/long-form_speech_generation_with_spoken_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Long-Form Speech Generation with Spoken Language Models
 
 **会议**: ICML 2025 Oral  
 **arXiv**: [2412.18603](https://arxiv.org/abs/2412.18603)  
 **代码**: [https://google.github.io/tacotron/publications/speechssm/](https://google.github.io/tacotron/publications/speechssm/)  
 **领域**: 图像生成  
-**关键词**: 语音语言模型, 长程语音生成, 状态空间模型, SSM, 语音评估
+**关键词**: 语音语言模型, 长程语音生成, 状态空间模型, SSM, 语音评估  
+**网页版**: [https://papernotes.org/ICML2025/audio_speech/long-form_speech_generation_with_spoken_language_models/](https://papernotes.org/ICML2025/audio_speech/long-form_speech_generation_with_spoken_language_models/)  
 
 ## 一句话总结
 提出 SpeechSSM，首个能在单次解码会话中学习和生成长达 16 分钟语音的 textless 语音语言模型，利用 Griffin 混合 SSM 架构实现常量内存解码和无限上下文，并引入 LibriSpeech-Long 评估基准和新的嵌入/LLM 评判指标。

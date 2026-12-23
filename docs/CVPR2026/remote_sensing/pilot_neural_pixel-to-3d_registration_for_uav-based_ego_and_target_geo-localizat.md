@@ -13,13 +13,17 @@ tags:
   - "目标地理定位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/pilot_neural_pixel-to-3d_registration_for_uav-based_ego_and_target_geo-localizat/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/pilot_neural_pixel-to-3d_registration_for_uav-based_ego_and_target_geo-localizat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PiLoT: Neural Pixel-to-3D Registration for UAV-based Ego and Target Geo-localization
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cheng_PiLoT_Neural_Pixel-to-3D_Registration_for_UAV-based_Ego_and_Target_Geo-localization_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://nudt-sawlab.github.io/PiLoT/）  
 **领域**: 遥感 / 无人机视觉定位 / 3D视觉  
-**关键词**: 无人机定位, 像素到3D配准, GNSS拒止, 位姿优化, 目标地理定位
+**关键词**: 无人机定位, 像素到3D配准, GNSS拒止, 位姿优化, 目标地理定位  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/pilot_neural_pixel-to-3d_registration_for_uav-based_ego_and_target_geo-localizat/](https://papernotes.org/CVPR2026/remote_sensing/pilot_neural_pixel-to-3d_registration_for_uav-based_ego_and_target_geo-localizat/)  
 
 ## 一句话总结
 PiLoT 把"无人机自定位 + 任意目标地理定位"统一成「实时视频帧与带地理坐标的 3D 地图做像素到 3D 配准」这一个问题，用双线程引擎 + 百万级合成数据训练的轻量网络 + 神经引导随机梯度优化器（JNGO），在无 GNSS / IMU 的条件下做到 1.37 m 中位误差、Jetson Orin 上 25+ FPS。

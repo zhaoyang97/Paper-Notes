@@ -13,13 +13,17 @@ tags:
   - "MCTS"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/fixing_the_broken_compass_diagnosing_and_improving_inference-time_reward_modelin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/fixing_the_broken_compass_diagnosing_and_improving_inference-time_reward_modelin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fixing the Broken Compass: Diagnosing and Improving Inference-Time Reward Modeling
 
 **会议**: ICLR 2026  
 **arXiv**: [2503.05188](https://arxiv.org/abs/2503.05188)  
 **代码**: [GitHub](https://github.com/BugMakerzzz/CRISP)  
 **领域**: LLM推理  
-**关键词**: [奖励模型, inference-time scaling, CRISP, Best-of-N, MCTS]
+**关键词**: [奖励模型, inference-time scaling, CRISP, Best-of-N, MCTS]  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/fixing_the_broken_compass_diagnosing_and_improving_inference-time_reward_modelin/](https://papernotes.org/ICLR2026/llm_reasoning/fixing_the_broken_compass_diagnosing_and_improving_inference-time_reward_modelin/)  
 
 ## 一句话总结
 

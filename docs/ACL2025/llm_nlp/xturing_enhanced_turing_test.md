@@ -13,6 +13,9 @@ tags:
   - "Human Evaluation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/xturing_enhanced_turing_test/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/xturing_enhanced_turing_test/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # X-Turing: Towards an Enhanced and Efficient Turing Test for Long-Term Dialogue Agents
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/vickywu1022/X-Turing](https://github.com/vickywu1022/X-Turing)  
 **领域**: 其他  
 **关键词**: Turing Test, Long-term Dialogue, Burst Dialogue, Dialogue Generation, Human Evaluation  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/xturing_enhanced_turing_test/](https://papernotes.org/ACL2025/llm_nlp/xturing_enhanced_turing_test/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "RLHF"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/robust_reward_modeling_via_causal_rubrics/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/robust_reward_modeling_via_causal_rubrics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Reward Modeling via Causal Rubrics
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oP99JQiDYp](https://openreview.net/forum?id=oP99JQiDYp)  
 **代码**: 无  
 **领域**: 对齐RLHF / 奖励建模 / 因果推断  
-**关键词**: 奖励模型, 奖励黑客, 因果属性, 反事实增强, RLHF
+**关键词**: 奖励模型, 奖励黑客, 因果属性, 反事实增强, RLHF  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/robust_reward_modeling_via_causal_rubrics/](https://papernotes.org/ICLR2026/llm_alignment/robust_reward_modeling_via_causal_rubrics/)  
 
 ## 一句话总结
 针对奖励模型容易抓住长度、格式等虚假特征作弊的问题，CROME 让 Oracle LLM 先为每个问题列出真正决定质量的「因果 rubric」，再围绕这些 rubric 合成两类反事实数据——沿单个因果属性升/降级的「因果增强」和把答案对配到无关问题上的「中立增强」，配合复合损失训练，使奖励模型对因果属性敏感、对未知虚假属性不变，在 RewardBench 上平均提升 5.3%（安全 +12.4%、推理 +7.1%）。

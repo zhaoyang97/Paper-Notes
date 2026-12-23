@@ -14,6 +14,9 @@ tags:
 
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_evaluation/proactbench_beyond_what_the_user_asked_for/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/proactbench_beyond_what_the_user_asked_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProactBench: Beyond What The User Asked For
 
 **会议**: NeurIPS 2026  
@@ -21,7 +24,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=n38rkZrrzQ](https://openreview.net/forum?id=n38rkZrrzQ)  
 **代码**: [https://anonymous.4open.science/r/ProactBench-81A3/README.md](https://anonymous.4open.science/r/ProactBench-81A3/README.md)  
 **领域**: LLM评测  
-**关键词**: 大语言模型评测, 对话主动性, 阶段化触发, 主动恢复, 多智能体评测
+**关键词**: 大语言模型评测, 对话主动性, 阶段化触发, 主动恢复, 多智能体评测  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/proactbench_beyond_what_the_user_asked_for/](https://papernotes.org/NeurIPS2026/llm_evaluation/proactbench_beyond_what_the_user_asked_for/)  
 
 ## 一句话总结
 ProactBench 提出了首个将对话主动性解耦为三个阶段化触发类型（渐显推断 Emergent、临界综合 Critical、任务收尾后恢复 Recovery）的多轮对话基准，通过 Planner-User-Assistant 三智能体非对称架构消除风格与评分偏见，评测 16 个前沿与开源模型揭示出 Recovery 能力与现有主流基准严重解耦且全行业存在普遍政策短板。

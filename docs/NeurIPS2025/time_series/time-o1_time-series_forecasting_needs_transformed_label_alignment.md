@@ -12,13 +12,17 @@ tags:
   - "去相关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/time_series/time-o1_time-series_forecasting_needs_transformed_label_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/time-o1_time-series_forecasting_needs_transformed_label_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Time-O1: Time-Series Forecasting Needs Transformed Label Alignment
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.17847](https://arxiv.org/abs/2505.17847)  
 **代码**: [有](https://github.com/Master-PLC/Time-o1)  
 **领域**: 时间序列预测  
-**关键词**: 时间序列, 学习目标, 标签自相关, SVD变换, 去相关
+**关键词**: 时间序列, 学习目标, 标签自相关, SVD变换, 去相关  
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/time-o1_time-series_forecasting_needs_transformed_label_alignment/](https://papernotes.org/NeurIPS2025/time_series/time-o1_time-series_forecasting_needs_transformed_label_alignment/)  
 
 ## 一句话总结
 

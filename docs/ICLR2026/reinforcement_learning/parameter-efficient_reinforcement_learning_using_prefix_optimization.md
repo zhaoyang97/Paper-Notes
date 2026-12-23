@@ -13,13 +13,17 @@ tags:
   - "PPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/parameter-efficient_reinforcement_learning_using_prefix_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/parameter-efficient_reinforcement_learning_using_prefix_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parameter-Efficient Reinforcement Learning using Prefix Optimization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SLhLUdlaqc](https://openreview.net/forum?id=SLhLUdlaqc)  
 **代码**: https://github.com/ItamarRocha/Prefix-RL  
 **领域**: LLM推理 / 强化学习 / 参数高效微调  
-**关键词**: RLVR, 前缀优化, 数学推理, 参数高效, PPO
+**关键词**: RLVR, 前缀优化, 数学推理, 参数高效, PPO  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/parameter-efficient_reinforcement_learning_using_prefix_optimization/](https://papernotes.org/ICLR2026/reinforcement_learning/parameter-efficient_reinforcement_learning_using_prefix_optimization/)  
 
 ## 一句话总结
 本文提出只优化回答的前 $k$ 个 token（前缀），把后续生成全部交给冻结的参考模型来完成，借此说明 RLVR 在数学推理上的相当一部分增益其实来自"挑了个更好的解题策略/格式"，并由此衍生出一个极省算力的参数高效 RL 方法 Prefix-RL：用一个 1B 小 adapter 生成前缀去引导 7B~72B 大模型，仅训练 adapter 就能在 MATH-500 上把 Qwen-7B 从 67.4% 提到 74.4%。

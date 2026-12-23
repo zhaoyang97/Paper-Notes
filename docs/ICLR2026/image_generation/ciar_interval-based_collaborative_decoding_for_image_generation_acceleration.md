@@ -13,13 +13,17 @@ tags:
   - "概率区间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/ciar_interval-based_collaborative_decoding_for_image_generation_acceleration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/ciar_interval-based_collaborative_decoding_for_image_generation_acceleration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CIAR: Interval-based Collaborative Decoding for Image Generation Acceleration
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=YzZ4pSAwZy](https://openreview.net/forum?id=YzZ4pSAwZy)  
 **代码**: 待确认  
 **领域**: 图像生成 / 自回归图像 / 端云协同推理加速  
-**关键词**: 自回归图像生成, 推测解码, 端云协同, 不确定性量化, 概率区间
+**关键词**: 自回归图像生成, 推测解码, 端云协同, 不确定性量化, 概率区间  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/ciar_interval-based_collaborative_decoding_for_image_generation_acceleration/](https://papernotes.org/ICLR2026/image_generation/ciar_interval-based_collaborative_decoding_for_image_generation_acceleration/)  
 
 ## 一句话总结
 CIAR 把自回归图像生成的推测解码搬到端云协同框架里，用一个设备端的「区间头」(Inter-Head) 输出每个视觉 token 的连续概率区间来量化不确定性，让低不确定区域在设备本地直接生成、只把高不确定的边界细节 token 连同区间特征上传云端核验，配合 Inter-DRO 对齐训练，实现 2.18× 加速并把云端请求量砍掉 70%，同时几乎不掉画质。

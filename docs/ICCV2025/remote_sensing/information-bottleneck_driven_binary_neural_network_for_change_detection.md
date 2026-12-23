@@ -13,13 +13,17 @@ tags:
   - "辅助目标"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/remote_sensing/information-bottleneck_driven_binary_neural_network_for_change_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/remote_sensing/information-bottleneck_driven_binary_neural_network_for_change_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Information-Bottleneck Driven Binary Neural Network for Change Detection
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.03504](https://arxiv.org/abs/2507.03504)  
 **代码**: 无  
 **领域**: 遥感 / 变化检测  
-**关键词**: 二值神经网络, 信息瓶颈, 变化检测, 模型压缩, 辅助目标
+**关键词**: 二值神经网络, 信息瓶颈, 变化检测, 模型压缩, 辅助目标  
+**网页版**: [https://papernotes.org/ICCV2025/remote_sensing/information-bottleneck_driven_binary_neural_network_for_change_detection/](https://papernotes.org/ICCV2025/remote_sensing/information-bottleneck_driven_binary_neural_network_for_change_detection/)  
 
 ## 一句话总结
 

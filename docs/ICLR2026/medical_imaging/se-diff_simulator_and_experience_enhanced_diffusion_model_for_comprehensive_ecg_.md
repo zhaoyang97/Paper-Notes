@@ -13,13 +13,17 @@ tags:
   - "检索增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/se-diff_simulator_and_experience_enhanced_diffusion_model_for_comprehensive_ecg_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/se-diff_simulator_and_experience_enhanced_diffusion_model_for_comprehensive_ecg_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SE-Diff: Simulator and Experience Enhanced Diffusion Model for Comprehensive ECG Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=95ZV35sBDm](https://openreview.net/forum?id=95ZV35sBDm)  
 **代码**: https://github.com/ignite-abd/SE-Diff  
 **领域**: 医学图像 / 扩散模型 / 时间序列生成  
-**关键词**: ECG 生成, 文本到 ECG, 扩散模型, ODE 物理仿真, 检索增强
+**关键词**: ECG 生成, 文本到 ECG, 扩散模型, ODE 物理仿真, 检索增强  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/se-diff_simulator_and_experience_enhanced_diffusion_model_for_comprehensive_ecg_/](https://papernotes.org/ICLR2026/medical_imaging/se-diff_simulator_and_experience_enhanced_diffusion_model_for_comprehensive_ecg_/)  
 
 ## 一句话总结
 SE-Diff 把一个轻量级 ODE 心电仿真器和一套基于 EHR 病例经验的 LLM 检索增强同时塞进条件隐空间扩散模型，让"从临床文本生成 12 导联 10 秒心电图"既符合心脏电活动的物理机理、又贴合真实临床经验，在信号保真度、文本对齐和下游分类上全面超过此前的文本到 ECG 方法。

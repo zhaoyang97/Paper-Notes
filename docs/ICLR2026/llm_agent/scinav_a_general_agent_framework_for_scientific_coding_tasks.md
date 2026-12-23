@@ -13,13 +13,17 @@ tags:
   - "代码生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/scinav_a_general_agent_framework_for_scientific_coding_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/scinav_a_general_agent_framework_for_scientific_coding_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SciNav: A General Agent Framework for Scientific Coding Tasks
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8iEsrg51Fs](https://openreview.net/forum?id=8iEsrg51Fs)  
 **代码**: https://github.com/OSU-NLP-Group/SciNav  
 **领域**: Agent / 科学编程 / 测试时搜索  
-**关键词**: 科学智能体, 树搜索, 相对判断, 测试时扩展, 代码生成
+**关键词**: 科学智能体, 树搜索, 相对判断, 测试时扩展, 代码生成  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/scinav_a_general_agent_framework_for_scientific_coding_tasks/](https://papernotes.org/ICLR2026/llm_agent/scinav_a_general_agent_framework_for_scientific_coding_tasks/)  
 
 ## 一句话总结
 SciNav 把"成对相对判断"嵌进 Top-K 树搜索（TKCTS），让 LLM 智能体在没有预定义评测指标、搜索预算受限的现实条件下解科学编程任务——靠"两两比哪个更好"而非"给每个解打绝对分"来挑分支、剪枝、扩展，在 ScienceAgentBench 和 DA-Code 上显著超过 Self-Debug、OpenHands 等基线。

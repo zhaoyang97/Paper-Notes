@@ -13,13 +13,17 @@ tags:
   - "注意力增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/pa-attack_guiding_gray-box_attacks_on_lvlm_vision_encoders_with_prototypes_and_a/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/pa-attack_guiding_gray-box_attacks_on_lvlm_vision_encoders_with_prototypes_and_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PA-Attack: Guiding Gray-Box Attacks on LVLM Vision Encoders with Prototypes and Attention
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mei_PA-Attack_Guiding_Gray-Box_Attacks_on_LVLM_Vision_Encoders_with_Prototypes_CVPR_2026_paper.html)  
 **代码**: https://github.com/hefeimei06/PA-Attack  
 **领域**: 安全  
-**关键词**: 灰盒对抗攻击, LVLM, 视觉编码器, 原型引导, 注意力增强
+**关键词**: 灰盒对抗攻击, LVLM, 视觉编码器, 原型引导, 注意力增强  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/pa-attack_guiding_gray-box_attacks_on_lvlm_vision_encoders_with_prototypes_and_a/](https://papernotes.org/CVPR2026/llm_safety/pa-attack_guiding_gray-box_attacks_on_lvlm_vision_encoders_with_prototypes_and_a/)  
 
 ## 一句话总结
 针对 LVLM 共享的视觉编码器做灰盒攻击，用「原型锚定引导 + 类别 token 注意力加权 + 两阶段注意力刷新」让小扰动（ε=2/255）就能跨任务通用地打崩模型，平均得分下降率（SRR）达 75.1%，明显超过现有灰盒/黑盒方法。

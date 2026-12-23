@@ -13,13 +13,17 @@ tags:
   - "任务适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/graph_learning/moemeta_mixture-of-experts_meta_learning_for_few-shot_relational_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/moemeta_mixture-of-experts_meta_learning_for_few-shot_relational_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoEMeta: Mixture-of-Experts Meta Learning for Few-Shot Relational Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.23013](https://arxiv.org/abs/2510.23013)  
 **代码**: [GitHub](https://github.com/alexhw15/MoEMeta)  
 **领域**: 图学习  
-**关键词**: 知识图谱, 少样本关系学习, 元学习, 混合专家, 任务适应
+**关键词**: 知识图谱, 少样本关系学习, 元学习, 混合专家, 任务适应  
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/moemeta_mixture-of-experts_meta_learning_for_few-shot_relational_learning/](https://papernotes.org/NeurIPS2025/graph_learning/moemeta_mixture-of-experts_meta_learning_for_few-shot_relational_learning/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "LoRA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_evaluation/degradation-modeled_multipath_diffusion_for_tunable_metalens_photography/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/degradation-modeled_multipath_diffusion_for_tunable_metalens_photography/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Degradation-Modeled Multipath Diffusion for Tunable Metalens Photography
 
 **会议**: ICCV 2025  
 **arXiv**: [2506.22753](https://arxiv.org/abs/2506.22753)  
 **代码**: [https://dmdiff.github.io/](https://dmdiff.github.io/)  
 **领域**: LLM评测  
-**关键词**: metalens, diffusion model, image restoration, computational imaging, LoRA
+**关键词**: metalens, diffusion model, image restoration, computational imaging, LoRA  
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/degradation-modeled_multipath_diffusion_for_tunable_metalens_photography/](https://papernotes.org/ICCV2025/llm_evaluation/degradation-modeled_multipath_diffusion_for_tunable_metalens_photography/)  
 
 ## 一句话总结
 提出DMDiff框架，利用预训练扩散模型的自然图像先验，通过正/中/负三路径多提示扩散策略和空间变化退化感知注意力（SVDA）模块，实现毫米级超透镜相机的高保真可调图像重建，在多项指标上超越现有方法。

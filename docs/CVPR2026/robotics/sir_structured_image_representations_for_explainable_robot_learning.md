@@ -13,13 +13,17 @@ tags:
   - "目标条件策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/sir_structured_image_representations_for_explainable_robot_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/sir_structured_image_representations_for_explainable_robot_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SIR: Structured Image Representations for Explainable Robot Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mattes_SIR_Structured_Image_Representations_for_Explainable_Robot_Learning_CVPR_2026_paper.html)  
 **代码**: https://github.com/intuitiverobots/SIR_Model  
 **领域**: 机器人 / 具身智能  
-**关键词**: 模仿学习, 场景图, 图稀疏化, 可解释性, 目标条件策略
+**关键词**: 模仿学习, 场景图, 图稀疏化, 可解释性, 目标条件策略  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/sir_structured_image_representations_for_explainable_robot_learning/](https://papernotes.org/CVPR2026/robotics/sir_structured_image_representations_for_explainable_robot_learning/)  
 
 ## 一句话总结
 SIR 把机器人观测先转成一张全连接场景图，再用一个端到端可学的稀疏化模块只保留任务相关的少数节点，把这个"瘦身后的子图"当作策略的状态表示——既在 RoboCasa 上把成功率从 14.81% 提到 19.5%，又因为子图本身就是模型决策依据而天然可解释，进而能反查出数据集里的伪相关与位置偏置。

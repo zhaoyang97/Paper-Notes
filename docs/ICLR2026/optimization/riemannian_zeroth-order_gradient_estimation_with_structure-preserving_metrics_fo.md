@@ -13,12 +13,16 @@ tags:
   - "拒绝采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/riemannian_zeroth-order_gradient_estimation_with_structure-preserving_metrics_fo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/riemannian_zeroth-order_gradient_estimation_with_structure-preserving_metrics_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Riemannian Zeroth-Order Gradient Estimation with Structure-Preserving Metrics for Geodesically Incomplete Manifolds
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yEfKDCbtv1](https://openreview.net/forum?id=yEfKDCbtv1)  
 **领域**: 优化理论 / 黎曼优化 / 零阶优化  
-**关键词**: 黎曼零阶优化, 测地完备性, 结构保持度量, 截面曲率, 拒绝采样
+**关键词**: 黎曼零阶优化, 测地完备性, 结构保持度量, 截面曲率, 拒绝采样  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/riemannian_zeroth-order_gradient_estimation_with_structure-preserving_metrics_fo/](https://papernotes.org/ICLR2026/optimization/riemannian_zeroth-order_gradient_estimation_with_structure-preserving_metrics_fo/)  
 
 ## 一句话总结
 针对黎曼流形上度量"测地不完备"导致指数映射可能把扰动点送出流形、零阶估计器失效的问题，本文构造了一个保持原驻点结构、又测地完备的共形等价度量 $g'$，并在纯内蕴（不依赖嵌入）视角下给出两点对称零阶估计器的均方误差上界（揭示其与流形曲率的关系），配合无偏的拒绝采样，最终把黎曼零阶 SGD 的最优收敛复杂度从欧氏度量推广到一般黎曼度量。

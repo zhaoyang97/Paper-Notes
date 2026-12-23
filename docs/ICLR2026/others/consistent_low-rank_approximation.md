@@ -12,13 +12,17 @@ tags:
   - "online algorithm"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/consistent_low-rank_approximation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/consistent_low-rank_approximation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Consistent Low-Rank Approximation
 
 **会议**: ICLR2026  
 **arXiv**: [2603.02148](https://arxiv.org/abs/2603.02148)  
 **代码**: 待确认  
 **领域**: 其他  
-**关键词**: low-rank approximation, streaming algorithm, consistency, recourse, online algorithm
+**关键词**: low-rank approximation, streaming algorithm, consistency, recourse, online algorithm  
+**网页版**: [https://papernotes.org/ICLR2026/others/consistent_low-rank_approximation/](https://papernotes.org/ICLR2026/others/consistent_low-rank_approximation/)  
 
 ## 一句话总结
 提出并系统研究"一致低秩近似"问题——在流数据中逐行到达的矩阵上维护近最优 rank-$k$ 近似的同时最小化解的总变化量（recourse），证明加性误差下 $O(k/\varepsilon \cdot \log(nd))$ recourse 可行，乘性 $(1+\varepsilon)$ 误差下 $k^{3/2}/\varepsilon^2 \cdot \text{polylog}$ recourse 可行，并给出 $\Omega(k/\varepsilon \cdot \log(n/k))$ 的下界。

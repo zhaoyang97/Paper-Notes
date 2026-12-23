@@ -13,13 +13,17 @@ tags:
   - "推理时干预"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/densesteer_steering_small_language_models_towards_dense_math_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/densesteer_steering_small_language_models_towards_dense_math_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DenseSteer: Steering Small Language Models towards Dense Math Reasoning
 
 **会议**: ICML 2026  
 **arXiv**: [2605.29247](https://arxiv.org/abs/2605.29247)  
 **代码**: https://github.com/oyy2000/DenseSteer  
 **领域**: LLM推理 / 小模型 / 激活引导  
-**关键词**: dense reasoning, steering vector, 小语言模型, GSM8K, 推理时干预
+**关键词**: dense reasoning, steering vector, 小语言模型, GSM8K, 推理时干预  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/densesteer_steering_small_language_models_towards_dense_math_reasoning/](https://papernotes.org/ICML2026/llm_reasoning/densesteer_steering_small_language_models_towards_dense_math_reasoning/)  
 
 ## 一句话总结
 观察到强模型 CoT 步数更少但每步信息密度更高（Dense Reasoning），DenseSteer 用 GPT-5.1 把小模型自己的稀疏解答改写成"信息更密"的同分布正样本，与原解答构成对比对，在中间层（≈ L17）残差流注入一条均值差分得到的 steering vector，零训练即可在 GSM8K / MATH500 / AMC / AIME 等数学基准上稳定涨点且不抬高 token-level NLL。

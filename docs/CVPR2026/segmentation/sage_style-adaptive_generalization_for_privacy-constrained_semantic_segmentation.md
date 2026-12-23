@@ -13,13 +13,17 @@ tags:
   - "跨注意力融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/sage_style-adaptive_generalization_for_privacy-constrained_semantic_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/sage_style-adaptive_generalization_for_privacy-constrained_semantic_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAGE: Style-Adaptive Generalization for Privacy-Constrained Semantic Segmentation Across Domains
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_SAGE_Style-Adaptive_Generalization_for_Privacy-Constrained_Semantic_Segmentation_Across_Domains_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 语义分割 / 域泛化  
-**关键词**: 域泛化语义分割, 隐私约束, 视觉提示, 风格迁移, 跨注意力融合
+**关键词**: 域泛化语义分割, 隐私约束, 视觉提示, 风格迁移, 跨注意力融合  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/sage_style-adaptive_generalization_for_privacy-constrained_semantic_segmentation/](https://papernotes.org/CVPR2026/segmentation/sage_style-adaptive_generalization_for_privacy-constrained_semantic_segmentation/)  
 
 ## 一句话总结
 针对"分割模型被冻结、不能碰内部参数"的隐私部署场景，SAGE 不微调骨干网络，而是为每种风格学一个生成 border 形视觉提示的生成器，再用跨注意力按输入风格自适应融合这些提示贴回输入图，让冻结模型在五个 DGSS benchmark 上既超越同类隐私方法、又在所有设置下打败全量微调。

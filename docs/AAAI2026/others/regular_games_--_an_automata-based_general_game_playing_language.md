@@ -12,13 +12,17 @@ tags:
   - "程序化内容生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/regular_games_--_an_automata-based_general_game_playing_language/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/regular_games_--_an_automata-based_general_game_playing_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Regular Games – an Automata-Based General Game Playing Language
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.10593](https://arxiv.org/abs/2511.10593)  
 **代码**: [GitHub (RG)](https://github.com/radekmie/rg) / [GitHub (Compiler)](https://github.com/WoojtekP/RGcompiler)  
 **领域**: 通用博弈 / 形式语言 / 人工智能  
-**关键词**: 通用博弈, 游戏描述语言, 有限自动机, 前向模型, 程序化内容生成
+**关键词**: 通用博弈, 游戏描述语言, 有限自动机, 前向模型, 程序化内容生成  
+**网页版**: [https://papernotes.org/AAAI2026/others/regular_games_--_an_automata-based_general_game_playing_language/](https://papernotes.org/AAAI2026/others/regular_games_--_an_automata-based_general_game_playing_language/)  
 
 ## 一句话总结
 

@@ -14,13 +14,17 @@ tags:
   - "rigged avatar"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/human_understanding/sheap_self-supervised_head_geometry_predictor_learned_via_2d_gaussians/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/sheap_self-supervised_head_geometry_predictor_learned_via_2d_gaussians/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SHeaP: Self-Supervised Head Geometry Predictor Learned via 2D Gaussians
 
 **会议**: ICCV 2025  
 **arXiv**: [2504.12292](https://arxiv.org/abs/2504.12292)  
 **机构**: Woven by Toyota, Toyota Motor Europe, TU Munich, Kyoto University
 **领域**: 人体理解  
-**关键词**: 3D head reconstruction, 2D Gaussian Splatting, 3DMM, self-supervised, face geometry, rigged avatar
+**关键词**: 3D head reconstruction, 2D Gaussian Splatting, 3DMM, self-supervised, face geometry, rigged avatar  
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/sheap_self-supervised_head_geometry_predictor_learned_via_2d_gaussians/](https://papernotes.org/ICCV2025/human_understanding/sheap_self-supervised_head_geometry_predictor_learned_via_2d_gaussians/)  
 
 ## 一句话总结
 提出SHeaP，利用2D Gaussian Splatting替代传统可微mesh渲染进行自监督3DMM预测训练，通过将Gaussians绑定到3DMM mesh上实现重动画，并设计graph卷积Gaussians生成器和几何一致性正则化，在NoW和Nersemble基准上超越所有自监督方法。

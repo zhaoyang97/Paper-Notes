@@ -13,13 +13,17 @@ tags:
   - "长时滚动"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/graph_learning/physics-informed_coarsening_for_multigrid_graph_neural_surrogates/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/physics-informed_coarsening_for_multigrid_graph_neural_surrogates/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physics-Informed Coarsening for Multigrid Graph Neural Surrogates
 
 **会议**: ICML 2026  
 **arXiv**: [2605.31013](https://arxiv.org/abs/2605.31013)  
 **代码**: [项目主页](https://sites.google.com/view/physics-informed-coarsening)  
 **领域**: 科学计算 / 图神经 PDE 代理 / 固体力学  
-**关键词**: 多重网格 GNN, 物理残差, 固体力学代理, 网格粗化, 长时滚动
+**关键词**: 多重网格 GNN, 物理残差, 固体力学代理, 网格粗化, 长时滚动  
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/physics-informed_coarsening_for_multigrid_graph_neural_surrogates/](https://papernotes.org/ICML2026/graph_learning/physics-informed_coarsening_for_multigrid_graph_neural_surrogates/)  
 
 ## 一句话总结
 本文为固体力学有限元仿真训练了一个 Encoder-Processor-Decoder 多重网格 GNN 代理模型，核心创新是把"粗化（downsampling）时选哪些节点"从几何启发式（FPS）/学习注意力换成"按动量守恒方程的离散残差打分再 TopK"，从而把粗层算力倾斜到应力集中、接触界面、大变形等动力学关键区域，在 DeformingPlate 上把 rollout RMSE 从 SOTA 的 $11.46\times 10^{-3}$ 降到 $6.5\times 10^{-3}$（提升约 43%）。

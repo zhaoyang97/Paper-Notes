@@ -13,13 +13,17 @@ tags:
   - "视觉问答"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/aim-cot_active_information-driven_multimodal_chain-of-thought_for_vision-languag/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/aim-cot_active_information-driven_multimodal_chain-of-thought_for_vision-languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AIM-CoT: Active Information-driven Multimodal Chain-of-Thought for Vision-Language Reasoning
 
 **会议**: ACL 2026  
 **arXiv**: [2509.25699](https://arxiv.org/abs/2509.25699)  
 **代码**: [GitHub](https://anonymous.4open.science/r/AIMCoT)  
 **领域**: Vision-Language Reasoning / Multimodal CoT  
-**关键词**: 交错模态思维链, 信息觅食理论, 主动视觉探测, 动态触发, 视觉问答
+**关键词**: 交错模态思维链, 信息觅食理论, 主动视觉探测, 动态触发, 视觉问答  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/aim-cot_active_information-driven_multimodal_chain-of-thought_for_vision-languag/](https://papernotes.org/ACL2026/llm_reasoning/aim-cot_active_information-driven_multimodal_chain-of-thought_for_vision-languag/)  
 
 ## 一句话总结
 

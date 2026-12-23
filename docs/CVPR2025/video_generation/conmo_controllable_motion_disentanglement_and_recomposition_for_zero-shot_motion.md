@@ -13,13 +13,17 @@ tags:
   - "多主体运动"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/conmo_controllable_motion_disentanglement_and_recomposition_for_zero-shot_motion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/conmo_controllable_motion_disentanglement_and_recomposition_for_zero-shot_motion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConMo: Controllable Motion Disentanglement and Recomposition for Zero-Shot Motion Transfer
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.02451](https://arxiv.org/abs/2504.02451)  
 **代码**: [GitHub](https://github.com/Andyplus1/ConMo)  
 **领域**: 视频生成  
-**关键词**: 运动迁移, 视频扩散模型, 运动解耦, 零样本生成, 多主体运动
+**关键词**: 运动迁移, 视频扩散模型, 运动解耦, 零样本生成, 多主体运动  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/conmo_controllable_motion_disentanglement_and_recomposition_for_zero-shot_motion/](https://papernotes.org/CVPR2025/video_generation/conmo_controllable_motion_disentanglement_and_recomposition_for_zero-shot_motion/)  
 
 ## 一句话总结
 ConMo提出了一种零样本运动迁移框架，通过将参考视频中的复合运动解耦为独立的主体运动和背景（相机）运动，再在目标视频生成时可控地重组这些运动，实现了多主体运动迁移、语义/形状变换、主体去除、相机运动模拟等多种应用，在运动保真度和文本对齐上显著超越现有方法。

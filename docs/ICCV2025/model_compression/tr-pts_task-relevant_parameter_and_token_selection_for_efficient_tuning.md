@@ -13,13 +13,17 @@ tags:
   - "Parameter Selection"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/model_compression/tr-pts_task-relevant_parameter_and_token_selection_for_efficient_tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/tr-pts_task-relevant_parameter_and_token_selection_for_efficient_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TR-PTS: Task-Relevant Parameter and Token Selection for Efficient Tuning
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.22872](https://arxiv.org/abs/2507.22872)  
 **代码**: [https://github.com/synbol/TR-PTS](https://github.com/synbol/TR-PTS)  
 **领域**: 模型压缩 / 参数高效微调  
-**关键词**: PEFT, Vision Transformer, Token Selection, Fisher Information Matrix, Parameter Selection
+**关键词**: PEFT, Vision Transformer, Token Selection, Fisher Information Matrix, Parameter Selection  
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/tr-pts_task-relevant_parameter_and_token_selection_for_efficient_tuning/](https://papernotes.org/ICCV2025/model_compression/tr-pts_task-relevant_parameter_and_token_selection_for_efficient_tuning/)  
 
 ## 一句话总结
 

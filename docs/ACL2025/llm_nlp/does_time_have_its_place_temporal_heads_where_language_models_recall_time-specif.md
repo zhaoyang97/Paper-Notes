@@ -13,13 +13,17 @@ tags:
   - "时间知识编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/does_time_have_its_place_temporal_heads_where_language_models_recall_time-specif/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/does_time_have_its_place_temporal_heads_where_language_models_recall_time-specif/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Does Time Have Its Place? Temporal Heads Where Language Models Recall Time-specific Information
 
 **会议**: ACL 2025  
 **arXiv**: [2502.14258](https://arxiv.org/abs/2502.14258)  
 **代码**: [https://github.com/dmis-lab/TemporalHead](https://github.com/dmis-lab/TemporalHead)  
 **领域**: LLM/NLP  
-**关键词**: 时间头, 注意力头, 知识电路, EAP-IG, 时间知识编辑
+**关键词**: 时间头, 注意力头, 知识电路, EAP-IG, 时间知识编辑  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/does_time_have_its_place_temporal_heads_where_language_models_recall_time-specif/](https://papernotes.org/ACL2025/llm_nlp/does_time_have_its_place_temporal_heads_where_language_models_recall_time-specif/)  
 
 ## 一句话总结
 通过 EAP-IG 电路分析在 Llama-2/Qwen/Phi-3 中发现了专门处理时间条件知识的"时间头"（Temporal Heads），消融这些头只降低时间知识准确率（降 3-9%）而不影响时间无关知识和通用 QA，并展示了通过注入时间头激活值实现选择性时间知识编辑的可能性。

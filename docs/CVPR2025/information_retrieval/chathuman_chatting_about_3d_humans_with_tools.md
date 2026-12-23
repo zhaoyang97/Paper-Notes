@@ -14,13 +14,17 @@ tags:
   - "LLaVA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/information_retrieval/chathuman_chatting_about_3d_humans_with_tools/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/information_retrieval/chathuman_chatting_about_3d_humans_with_tools/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChatHuman: Chatting about 3D Humans with Tools
 
 **会议**: CVPR 2025  
 **arXiv**: [2405.04533](https://arxiv.org/abs/2405.04533)  
 **代码**: 待确认  
 **领域**: 信息检索  
-**关键词**: 3D人体, Tool-use LLM, RAG, 26个工具, 图DAG调用, LLaVA
+**关键词**: 3D人体, Tool-use LLM, RAG, 26个工具, 图DAG调用, LLaVA  
+**网页版**: [https://papernotes.org/CVPR2025/information_retrieval/chathuman_chatting_about_3d_humans_with_tools/](https://papernotes.org/CVPR2025/information_retrieval/chathuman_chatting_about_3d_humans_with_tools/)  
 
 ## 一句话总结
 提出 ChatHuman，一个基于 LLM 的语言驱动系统，通过自动选择和集成专门的 3D 人体分析工具（3D 姿态估计、形状恢复、接触检测、人物交互分析、情感识别等），利用学术论文作为工具使用说明和 RAG（检索增强生成）创建 in-context 示例以管理新工具，在工具选择准确率和整体 3D 人体任务性能上超越现有 LLM 模型。

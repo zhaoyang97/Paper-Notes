@@ -13,13 +13,17 @@ tags:
   - "交互等分面"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/robotics/learning_cross-hand_policies_of_high-dof_reaching_and_grasping/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/robotics/learning_cross-hand_policies_of_high-dof_reaching_and_grasping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Cross-Hand Policies of High-DOF Reaching and Grasping
 
 **会议**: ECCV 2024  
 **arXiv**: [2404.09150](https://arxiv.org/abs/2404.09150)  
 **代码**: 无  
 **领域**: 机器人  
-**关键词**: 灵巧抓取, 策略迁移, 跨手型泛化, Transformer, 交互等分面
+**关键词**: 灵巧抓取, 策略迁移, 跨手型泛化, Transformer, 交互等分面  
+**网页版**: [https://papernotes.org/ECCV2024/robotics/learning_cross-hand_policies_of_high-dof_reaching_and_grasping/](https://papernotes.org/ECCV2024/robotics/learning_cross-hand_policies_of_high-dof_reaching_and_grasping/)  
 
 ## 一句话总结
 

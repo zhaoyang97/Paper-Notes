@@ -13,13 +13,17 @@ tags:
   - "视觉一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/cross-modal_taxonomic_generalization_in_vision-_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/cross-modal_taxonomic_generalization_in_vision-_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Modal Taxonomic Generalization in (Vision-) Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2603.07474](https://arxiv.org/abs/2603.07474)  
 **代码**: [https://github.com/sally-xu-42/cross-modal-taxonomic-gen](https://github.com/sally-xu-42/cross-modal-taxonomic-gen)  
 **领域**: 因果推理  
-**关键词**: 跨模态泛化、分类学知识、上位词、视觉语言模型、视觉一致性
+**关键词**: 跨模态泛化、分类学知识、上位词、视觉语言模型、视觉一致性  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/cross-modal_taxonomic_generalization_in_vision-_language_models/](https://papernotes.org/ACL2026/multimodal_vlm/cross-modal_taxonomic_generalization_in_vision-_language_models/)  
 
 ## 一句话总结
 本文系统研究 VLM 中语言模型是否能将纯文本习得的分类学知识（上位词关系）跨模态泛化到视觉输入，发现即使训练时完全不提供上位词标签，预训练 LM 仍能在图像中识别上位词类别，但这种泛化需要类别成员在视觉上的一致性。

@@ -13,13 +13,17 @@ tags:
   - "棋盘随机矩阵"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/checkmate_watermarking_graph_diffusion_models_in_polynomial_time/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/checkmate_watermarking_graph_diffusion_models_in_polynomial_time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CheckMate! Watermarking Graph Diffusion Models in Polynomial Time
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=92fliNrbxY](https://openreview.net/forum?id=92fliNrbxY)  
 **代码**: https://github.com/r-gheda/checkwate  
 **领域**: 图学习 / 图扩散模型 / 合成数据水印  
-**关键词**: 图扩散模型、生成式水印、图同构、谱方法、棋盘随机矩阵
+**关键词**: 图扩散模型、生成式水印、图同构、谱方法、棋盘随机矩阵  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/checkmate_watermarking_graph_diffusion_models_in_polynomial_time/](https://papernotes.org/ICLR2026/graph_learning/checkmate_watermarking_graph_diffusion_models_in_polynomial_time/)  
 
 > 说明：论文标题是 "CheckMate!"，但正文里把方法本体统一称作 **CheckWate**（CHE C K WA T E），本文沿用 CheckWate 指代方法。
 

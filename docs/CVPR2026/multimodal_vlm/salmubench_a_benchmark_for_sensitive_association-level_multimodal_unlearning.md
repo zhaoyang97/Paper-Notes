@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/salmubench_a_benchmark_for_sensitive_association-level_multimodal_unlearning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/salmubench_a_benchmark_for_sensitive_association-level_multimodal_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SALMUBench: A Benchmark for Sensitive Association-Level Multimodal Unlearning
 
 **会议**: CVPR2026  
 **arXiv**: [2603.26316](https://arxiv.org/abs/2603.26316)  
 **代码**: [cvc-mmu.github.io/salmubench](http://cvc-mmu.github.io/salmubench)  
 **领域**: 多模态VLM  
-**关键词**: machine unlearning, CLIP, 隐私保护, 关联级别遗忘, benchmark
+**关键词**: machine unlearning, CLIP, 隐私保护, 关联级别遗忘, benchmark  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/salmubench_a_benchmark_for_sensitive_association-level_multimodal_unlearning/](https://papernotes.org/CVPR2026/multimodal_vlm/salmubench_a_benchmark_for_sensitive_association-level_multimodal_unlearning/)  
 
 ## 一句话总结
 提出 SALMUBench——首个针对 CLIP 类模型的关联级别机器遗忘基准，包含 60K 合成人物-敏感属性配对数据集、从头训练的 Compromised/Clean 模型对，以及结构化 holdout 集评估协议，首次系统揭示了现有遗忘方法的三种失败模式（灾难性破坏、过度泛化遗忘、无效遗忘）。

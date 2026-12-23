@@ -13,13 +13,17 @@ tags:
   - "V2X"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/hybrid_robust_collaborative_perception_with_lidar-4d_radar_fusion_under_adverse_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/hybrid_robust_collaborative_perception_with_lidar-4d_radar_fusion_under_adverse_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hybrid Robust Collaborative Perception with LiDAR-4D Radar Fusion under Adverse Weather Conditions
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Hybrid_Robust_Collaborative_Perception_with_LiDAR-4D_Radar_Fusion_under_Adverse_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 自动驾驶 / 协同感知 / 3D目标检测  
-**关键词**: 协同感知, LiDAR-4D雷达融合, 恶劣天气, 跨模态门控, V2X
+**关键词**: 协同感知, LiDAR-4D雷达融合, 恶劣天气, 跨模态门控, V2X  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/hybrid_robust_collaborative_perception_with_lidar-4d_radar_fusion_under_adverse_/](https://papernotes.org/CVPR2026/autonomous_driving/hybrid_robust_collaborative_perception_with_lidar-4d_radar_fusion_under_adverse_/)  
 
 ## 一句话总结
 HRCP 针对"恶劣天气下多智能体协同感知"，提出按传感器物理特性区别传输的混合协同策略（稀疏 4D 雷达走早期协同传原始点云、稠密 LiDAR 走中间协同传特征），并把 LiDAR-4D 雷达融合重新建模为"联合重建一个稠密可靠表征"，用双向跨模态门控（BCMG）互验可靠性 + 自适应特征增强（AFE）补回信息损失，在 V2X-R 仿真与 V2X-Radar-C 真实数据集上全面超过 SOTA。

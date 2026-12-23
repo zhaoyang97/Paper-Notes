@@ -13,13 +13,17 @@ tags:
   - "工具调用优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_agent/smart_self-aware_agent_for_tool_overuse_mitigation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/smart_self-aware_agent_for_tool_overuse_mitigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SMART: Self-Aware Agent for Tool Overuse Mitigation
 
 **会议**: ACL 2025  
 **arXiv**: [2502.11435](https://arxiv.org/abs/2502.11435)  
 **代码**: [https://github.com/qiancheng0/Open-SMARTAgent](https://github.com/qiancheng0/Open-SMARTAgent)  
 **领域**: LLM Agent  
-**关键词**: 工具过度使用, 元认知, 自感知Agent, 参数化知识, 工具调用优化
+**关键词**: 工具过度使用, 元认知, 自感知Agent, 参数化知识, 工具调用优化  
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/smart_self-aware_agent_for_tool_overuse_mitigation/](https://papernotes.org/ACL2025/llm_agent/smart_self-aware_agent_for_tool_overuse_mitigation/)  
 
 ## 一句话总结
 揭示 LLM Agent 中的"工具过度使用"现象（≥30% 的工具调用是不必要的），提出 SMART 元认知范式，通过在推理步骤中显式标注"知识驱动 vs 工具依赖"来训练 Agent 的自感知能力，7B 模型匹配 GPT-4o 水平。

@@ -12,13 +12,17 @@ tags:
   - "图像分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/interpretability/shapbpt_image_feature_attributions_using_data-aware_binary_partition_trees/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/shapbpt_image_feature_attributions_using_data-aware_binary_partition_trees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShapBPT: Image Feature Attributions Using Data-Aware Binary Partition Trees
 
 **会议**: AAAI 2026  
 **arXiv**: [2602.07047](https://arxiv.org/abs/2602.07047)  
 **代码**: [https://github.com/amparore/shap_bpt](https://github.com/amparore/shap_bpt)  
 **领域**: 可解释AI / 计算机视觉  
-**关键词**: Shapley值, 二叉分割树, 可解释性, 特征归因, 图像分类
+**关键词**: Shapley值, 二叉分割树, 可解释性, 特征归因, 图像分类  
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/shapbpt_image_feature_attributions_using_data-aware_binary_partition_trees/](https://papernotes.org/AAAI2026/interpretability/shapbpt_image_feature_attributions_using_data-aware_binary_partition_trees/)  
 
 ## 一句话总结
 

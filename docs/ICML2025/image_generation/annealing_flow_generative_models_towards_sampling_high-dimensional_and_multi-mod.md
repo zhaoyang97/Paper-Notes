@@ -13,13 +13,17 @@ tags:
   - "高维采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/annealing_flow_generative_models_towards_sampling_high-dimensional_and_multi-mod/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/annealing_flow_generative_models_towards_sampling_high-dimensional_and_multi-mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Annealing Flow Generative Models Towards Sampling High-Dimensional and Multi-Modal Distributions
 
 **会议**: ICML 2025  
 **arXiv**: [2409.20547](https://arxiv.org/abs/2409.20547)  
 **代码**: 无  
 **领域**: 图像生成/采样  
-**关键词**: 退火流, 连续归一化流, 最优传输, 多模态分布, 高维采样
+**关键词**: 退火流, 连续归一化流, 最优传输, 多模态分布, 高维采样  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/annealing_flow_generative_models_towards_sampling_high-dimensional_and_multi-mod/](https://papernotes.org/ICML2025/image_generation/annealing_flow_generative_models_towards_sampling_high-dimensional_and_multi-mod/)  
 
 ## 一句话总结
 提出 Annealing Flow (AF)——基于连续归一化流（CNF）的高维多模态分布采样方法，用动态最优传输（OT）目标配合 Wasserstein 正则化训练，通过退火过程引导模式探索，在高维多模态设置中大幅优于现有 NF 和 MCMC 方法。

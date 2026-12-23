@@ -13,13 +13,17 @@ tags:
   - "路由坍塌"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/symbiotic-moe_unlocking_the_synergy_between_generation_and_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/symbiotic-moe_unlocking_the_synergy_between_generation_and_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Symbiotic-MoE: Unlocking the Synergy between Generation and Understanding
 
 **会议**: ECCV 2026  
 **arXiv**: [2604.07753](https://arxiv.org/abs/2604.07753)  
 **代码**: 待确认  
 **领域**: 图像生成  
-**关键词**: 混合专家模型、多模态统一、灾难性遗忘、生成与理解协同、路由坍塌
+**关键词**: 混合专家模型、多模态统一、灾难性遗忘、生成与理解协同、路由坍塌  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/symbiotic-moe_unlocking_the_synergy_between_generation_and_understanding/](https://papernotes.org/ECCV2026/image_generation/symbiotic-moe_unlocking_the_synergy_between_generation_and_understanding/)  
 
 ## 一句话总结
 

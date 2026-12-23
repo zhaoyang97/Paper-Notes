@@ -13,13 +13,17 @@ tags:
   - "车辆纵向控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 单调最小调节时间PI整定：基于切触恒等式的FOTD系统无超调控制
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.22217](https://arxiv.org/abs/2606.22217)  
 **代码**: 无  
 **领域**: 自动驾驶  
-**关键词**: PI控制, FOTD模型, 单调响应, 切触恒等式, 车辆纵向控制
+**关键词**: PI控制, FOTD模型, 单调响应, 切触恒等式, 车辆纵向控制  
+**网页版**: [https://papernotes.org/ECCV2026/](https://papernotes.org/ECCV2026/)  
 
 ## 一句话总结
 本文针对一阶加纯滞后（FOTD）被控对象，推导了严格单调（零超调）阶跃响应下最小化2%调节时间的PI整定问题的精确解析解——核心是一个描述输出斜率在单调边界处切触零点条件的切触恒等式，由此将二维搜索降为一维嵌套标量条件，给出了显式闭式规则、基于响应的精确降阶和无仿真超越方程组三种不同精度的求解方案，并将2%调节时间相比Lambert-W临界阻尼消去设计降低14%–52%。

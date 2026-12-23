@@ -16,13 +16,17 @@ tags:
   - "website fingerprinting"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/autonomous_driving/ai-based_traffic_modeling_for_network_security_and_privacy_challenges_ahead/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/ai-based_traffic_modeling_for_network_security_and_privacy_challenges_ahead/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AI-based Traffic Modeling for Network Security and Privacy: Challenges Ahead
 
 **会议**: AAAI 2026  
 **arXiv**: [2503.22161](https://arxiv.org/abs/2503.22161)  
 **代码**: 无（综述/展望论文）  
 **领域**: 自动驾驶  
-**关键词**: network traffic analysis, network security, 隐私, 深度学习, 基础模型, 可解释性, 异常检测, website fingerprinting
+**关键词**: network traffic analysis, network security, 隐私, 深度学习, 基础模型, 可解释性, 异常检测, website fingerprinting  
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/ai-based_traffic_modeling_for_network_security_and_privacy_challenges_ahead/](https://papernotes.org/AAAI2026/autonomous_driving/ai-based_traffic_modeling_for_network_security_and_privacy_challenges_ahead/)  
 
 ## 一句话总结
 

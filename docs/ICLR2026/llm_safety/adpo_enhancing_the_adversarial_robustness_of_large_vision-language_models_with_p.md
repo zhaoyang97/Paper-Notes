@@ -13,13 +13,17 @@ tags:
   - "CLIP 图像编码器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/adpo_enhancing_the_adversarial_robustness_of_large_vision-language_models_with_p/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/adpo_enhancing_the_adversarial_robustness_of_large_vision-language_models_with_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdPO: Enhancing the Adversarial Robustness of Large Vision-Language Models with Preference Optimization
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=FEMv4lHJ2C](https://openreview.net/forum?id=FEMv4lHJ2C)  
 **代码**: 待确认  
 **领域**: 多模态VLM / 对抗鲁棒性 / 偏好优化  
-**关键词**: 大视觉语言模型, 对抗防御, 偏好优化, DPO, CLIP 图像编码器
+**关键词**: 大视觉语言模型, 对抗防御, 偏好优化, DPO, CLIP 图像编码器  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/adpo_enhancing_the_adversarial_robustness_of_large_vision-language_models_with_p/](https://papernotes.org/ICLR2026/llm_safety/adpo_enhancing_the_adversarial_robustness_of_large_vision-language_models_with_p/)  
 
 ## 一句话总结
 AdPO 第一次把大视觉语言模型（LVLM）的对抗训练改写成偏好优化问题：让模型"偏好"在干净图上的正确输出、"拒绝"对抗图上的误导输出，且只微调 CLIP 图像编码器，在小模型上训练后迁移到大模型，既显著提升对抗鲁棒性又几乎不掉干净性能。

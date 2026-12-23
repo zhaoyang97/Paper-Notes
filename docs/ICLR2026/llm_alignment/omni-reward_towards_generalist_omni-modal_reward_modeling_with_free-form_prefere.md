@@ -13,13 +13,17 @@ tags:
   - "Bradley-Terry"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/omni-reward_towards_generalist_omni-modal_reward_modeling_with_free-form_prefere/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/omni-reward_towards_generalist_omni-modal_reward_modeling_with_free-form_prefere/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Omni-Reward: Towards Generalist Omni-Modal Reward Modeling with Free-Form Preferences
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9C4gVbPqSy](https://openreview.net/forum?id=9C4gVbPqSy)  
 **代码**: https://github.com/HongbangYuan/OmniReward  
 **领域**: 对齐RLHF / 多模态VLM / 奖励建模  
-**关键词**: 奖励模型, 全模态, 自由形式偏好, RLHF, Bradley-Terry
+**关键词**: 奖励模型, 全模态, 自由形式偏好, RLHF, Bradley-Terry  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/omni-reward_towards_generalist_omni-modal_reward_modeling_with_free-form_prefere/](https://papernotes.org/ICLR2026/llm_alignment/omni-reward_towards_generalist_omni-modal_reward_modeling_with_free-form_prefere/)  
 
 ## 一句话总结
 本文提出 Omni-Reward，用一个统一的 benchmark（Omni-RewardBench，5 模态 9 任务）、一个大规模偏好数据集（Omni-RewardData，248K 通用 + 69K 指令微调对）和两个奖励模型（判别式 BT 版 + 生成式 R1 版），把奖励建模从「只懂文本+图像、只认固定二元偏好」扩展到「覆盖文/图/视频/音频/3D、能按用户自由文本偏好动态打分」，在自家 benchmark 上比基座模型涨 20%，并在 VL-RewardBench 等公开榜上达到/超过 SOTA。

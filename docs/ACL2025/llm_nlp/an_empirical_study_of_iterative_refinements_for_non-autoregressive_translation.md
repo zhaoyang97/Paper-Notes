@@ -13,11 +13,15 @@ tags:
   - "解码效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/an_empirical_study_of_iterative_refinements_for_non-autoregressive_translation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/an_empirical_study_of_iterative_refinements_for_non-autoregressive_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Empirical Study of Iterative Refinements for Non-Autoregressive Translation
 
 **会议**: ACL 2025  
 **领域**: 文本生成 / 机器翻译  
-**关键词**: 非自回归翻译, 迭代精修, 掩码语言模型, 翻译质量, 解码效率
+**关键词**: 非自回归翻译, 迭代精修, 掩码语言模型, 翻译质量, 解码效率  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/an_empirical_study_of_iterative_refinements_for_non-autoregressive_translation/](https://papernotes.org/ACL2025/llm_nlp/an_empirical_study_of_iterative_refinements_for_non-autoregressive_translation/)  
 
 ## 一句话总结
 本文对非自回归翻译（NAT）中的迭代精修方法进行了系统性的实证研究，比较了不同精修策略（如CMLM、DisCo、SUNDAE等）在翻译质量与推理速度之间的权衡，揭示了迭代次数、掩码比例和训练策略对最终性能的关键影响，为NAT研究提供了全面的实践指导。

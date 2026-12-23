@@ -13,13 +13,17 @@ tags:
   - "反事实"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/waterdrum_watermark-based_data-centric_unlearning_metric/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/waterdrum_watermark-based_data-centric_unlearning_metric/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WaterDrum: Watermark-based Data-centric Unlearning Metric
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5GVfneFvhq](https://openreview.net/forum?id=5GVfneFvhq)  
 **代码**: https://github.com/lululu008/WaterDrum (有，附 HuggingFace 数据集)  
 **领域**: LLM 安全 / 机器遗忘 / 隐私  
-**关键词**: 机器遗忘、遗忘度量、文本水印、数据版权、反事实
+**关键词**: 机器遗忘、遗忘度量、文本水印、数据版权、反事实  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/waterdrum_watermark-based_data-centric_unlearning_metric/](https://papernotes.org/ICLR2026/llm_safety/waterdrum_watermark-based_data-centric_unlearning_metric/)  
 
 ## 一句话总结
 针对现有「效用中心」遗忘度量必须对照重训模型、且在遗忘集与保留集语义相近时失灵的问题，本文提出首个「数据中心」的遗忘度量 WaterDrum：给每个数据拥有者的训练文本打上唯一水印，用水印验证分数直接读出「这份数据还残留多少影响」，无需重训模型即可在 AUROC≈1、校准 $R^2\approx0.99$ 下连续衡量遗忘程度。

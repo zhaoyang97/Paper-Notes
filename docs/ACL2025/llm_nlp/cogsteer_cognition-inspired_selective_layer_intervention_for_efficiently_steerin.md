@@ -13,13 +13,17 @@ tags:
   - "去毒化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/cogsteer_cognition-inspired_selective_layer_intervention_for_efficiently_steerin/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/cogsteer_cognition-inspired_selective_layer_intervention_for_efficiently_steerin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CogSteer: Cognition-Inspired Selective Layer Intervention for Efficiently Steering Large Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2410.17714](https://arxiv.org/abs/2410.17714)  
 **代码**: [https://github.com/Ethanscuter/CogSteer](https://github.com/Ethanscuter/CogSteer)  
 **领域**: LLM NLP  
-**关键词**: 层选择干预, 眼动追踪, 参数高效微调, 语义引导, 去毒化
+**关键词**: 层选择干预, 眼动追踪, 参数高效微调, 语义引导, 去毒化  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/cogsteer_cognition-inspired_selective_layer_intervention_for_efficiently_steerin/](https://papernotes.org/ACL2025/llm_nlp/cogsteer_cognition-inspired_selective_layer_intervention_for_efficiently_steerin/)  
 
 ## 一句话总结
 利用认知科学中的眼动数据分析 LLM 各层行为，发现中间层与人类注视相关性最高且最适合语义干预，提出 CogSteer 框架——仅微调最优单层（约 3% 参数）即可达到或超过全层微调的效果，在 GLUE/毒性控制任务上有效。

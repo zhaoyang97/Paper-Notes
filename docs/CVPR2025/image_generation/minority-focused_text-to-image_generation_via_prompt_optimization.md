@@ -13,13 +13,17 @@ tags:
   - "扩散模型偏见"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/minority-focused_text-to-image_generation_via_prompt_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/minority-focused_text-to-image_generation_via_prompt_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Minority-Focused Text-to-Image Generation via Prompt Optimization
 
 **会议**: CVPR 2025  
 **arXiv**: [2410.07838](https://arxiv.org/abs/2410.07838)  
 **代码**: [https://github.com/soobin-um/MinorityPrompt](https://github.com/soobin-um/MinorityPrompt)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 少数样本生成, Prompt优化, 文本到图像, 低密度采样, 扩散模型偏见
+**关键词**: 少数样本生成, Prompt优化, 文本到图像, 低密度采样, 扩散模型偏见  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/minority-focused_text-to-image_generation_via_prompt_optimization/](https://papernotes.org/CVPR2025/image_generation/minority-focused_text-to-image_generation_via_prompt_optimization/)  
 
 ## 一句话总结
 MinorityPrompt 提出了一种在线 prompt 优化框架，通过在推理过程中迭代优化可学习 token embedding 来最大化似然度损失，引导 T2I 扩散模型生成处于数据分布低密度区域的少数(minority)样本，同时保持语义一致性和生成质量。

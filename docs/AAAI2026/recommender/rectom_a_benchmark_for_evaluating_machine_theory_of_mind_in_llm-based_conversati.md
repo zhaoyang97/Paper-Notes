@@ -13,13 +13,17 @@ tags:
   - "行为预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/recommender/rectom_a_benchmark_for_evaluating_machine_theory_of_mind_in_llm-based_conversati/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/recommender/rectom_a_benchmark_for_evaluating_machine_theory_of_mind_in_llm-based_conversati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RecToM: A Benchmark for Evaluating Machine Theory of Mind in LLM-based Conversational Recommender Systems
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.22275](https://arxiv.org/abs/2511.22275)  
 **代码**: [github.com/CGCL-codes/RecToM](https://github.com/CGCL-codes/RecToM)  
 **领域**: 视频理解 / 对话推荐  
-**关键词**: 心智理论, 对话推荐系统, LLM评估, 认知推理, 行为预测
+**关键词**: 心智理论, 对话推荐系统, LLM评估, 认知推理, 行为预测  
+**网页版**: [https://papernotes.org/AAAI2026/recommender/rectom_a_benchmark_for_evaluating_machine_theory_of_mind_in_llm-based_conversati/](https://papernotes.org/AAAI2026/recommender/rectom_a_benchmark_for_evaluating_machine_theory_of_mind_in_llm-based_conversati/)  
 
 ## 一句话总结
 

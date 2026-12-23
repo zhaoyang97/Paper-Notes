@@ -13,6 +13,9 @@ tags:
   - "单步生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/video_generation/next-frame_decoding_for_ultra-low-bitrate_image_compression_with_video_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/next-frame_decoding_for_ultra-low-bitrate_image_compression_with_video_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Next-Frame Decoding for Ultra-Low-Bitrate Image Compression with Video Diffusion Priors
 
 **会议**: ECCV 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/UnoC-727/NeFIC](https://github.com/UnoC-727/NeFIC) (有)  
 **领域**: 图像压缩 / 扩散模型 / 视频生成  
 **关键词**: 超低码率图像压缩, 视频扩散先验, 下一帧预测, anchor编解码, 单步生成  
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/next-frame_decoding_for_ultra-low-bitrate_image_compression_with_video_diffusion/](https://papernotes.org/ECCV2026/video_generation/next-frame_decoding_for_ultra-low-bitrate_image_compression_with_video_diffusion/)  
 
 ## 一句话总结
 

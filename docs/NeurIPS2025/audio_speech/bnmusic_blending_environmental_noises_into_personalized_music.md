@@ -13,13 +13,17 @@ tags:
   - "psychoacoustics"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/audio_speech/bnmusic_blending_environmental_noises_into_personalized_music/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/bnmusic_blending_environmental_noises_into_personalized_music/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BNMusic: Blending Environmental Noises into Personalized Music
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.10754](https://arxiv.org/abs/2506.10754)  
 **代码**: [https://d-fas.github.io/BNMusic_page/](https://d-fas.github.io/BNMusic_page/)  
 **领域**: 音频生成  
-**关键词**: noise blending, auditory masking, music generation, spectrogram inpainting, psychoacoustics
+**关键词**: noise blending, auditory masking, music generation, spectrogram inpainting, psychoacoustics  
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/bnmusic_blending_environmental_noises_into_personalized_music/](https://papernotes.org/NeurIPS2025/audio_speech/bnmusic_blending_environmental_noises_into_personalized_music/)  
 
 ## 一句话总结
 提出 BNMusic，一个两阶段框架将环境噪声融合到个性化生成音乐中：第一阶段通过 mel-spectrogram 的 outpainting + inpainting 生成与噪声节奏对齐的音乐，第二阶段利用听觉掩蔽理论自适应放大音乐信号以降低噪声感知，无需额外训练，在 EPIC-SOUNDS 和 ESC-50 上显著优于 baseline。

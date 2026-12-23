@@ -13,13 +13,17 @@ tags:
   - "安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_alignment/toward_stable_value_alignment_introducing_independent_modules_for_consistent_val/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/toward_stable_value_alignment_introducing_independent_modules_for_consistent_val/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Stable Value Alignment: Introducing Independent Modules for Consistent Value Guidance
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.11712](https://arxiv.org/abs/2605.11712)  
 **代码**: https://github.com/Clervils/SVGT.git (有)  
 **领域**: LLM对齐 / RLHF替代 / 推理时引导  
-**关键词**: 价值对齐, 推理时引导, Bridge Tokens, 独立价值模块, 安全
+**关键词**: 价值对齐, 推理时引导, Bridge Tokens, 独立价值模块, 安全  
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/toward_stable_value_alignment_introducing_independent_modules_for_consistent_val/](https://papernotes.org/ICML2026/llm_alignment/toward_stable_value_alignment_introducing_independent_modules_for_consistent_val/)  
 
 ## 一句话总结
 本文提出 SVGT，把价值对齐从"嵌入 backbone 参数/激活"改为"挂一个独立的价值模块"，先在隔离的 value space 里持续判断当前 hidden state 的安全方向，再用一组可学习的 Bridge Token 作为注意力锚点显式引导生成轨迹，在四种 backbone 上把有害分数普遍降低 70% 以上且几乎不损失流畅度。

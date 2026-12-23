@@ -13,13 +13,17 @@ tags:
   - "定向表现下降"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/llm_targeted_underperformance_disproportionately_impacts_vulnerable_users/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/llm_targeted_underperformance_disproportionately_impacts_vulnerable_users/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM Targeted Underperformance Disproportionately Impacts Vulnerable Users
 
 **会议**: AAAI 2026  
 **arXiv**: [2406.17737](https://arxiv.org/abs/2406.17737)  
 **代码**: 无  
 **领域**: LLM安全  
-**关键词**: 用户偏见, 信息准确性, 弱势群体, 迎合行为, 定向表现下降
+**关键词**: 用户偏见, 信息准确性, 弱势群体, 迎合行为, 定向表现下降  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/llm_targeted_underperformance_disproportionately_impacts_vulnerable_users/](https://papernotes.org/AAAI2026/llm_safety/llm_targeted_underperformance_disproportionately_impacts_vulnerable_users/)  
 
 ## 一句话总结
 

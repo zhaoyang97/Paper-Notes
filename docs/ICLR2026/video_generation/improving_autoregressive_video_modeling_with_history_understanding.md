@@ -13,6 +13,9 @@ tags:
   - "自监督表征学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/improving_autoregressive_video_modeling_with_history_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/improving_autoregressive_video_modeling_with_history_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Autoregressive Video Modeling with History Understanding
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 视频生成 / 自回归视频建模  
 **关键词**: VideoAR, 扩散模型, 掩码建模, 历史表征, 自监督表征学习  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/improving_autoregressive_video_modeling_with_history_understanding/](https://papernotes.org/ICLR2026/video_generation/improving_autoregressive_video_modeling_with_history_understanding/)  
 
 ## 一句话总结
 本文指出扩散式自回归视频生成（VideoAR）中"历史帧的内部表征质量"是一个被忽视的关键变量，并提出 **MiMo（Masked History Modeling）**——在扩散去噪目标之外，对干净历史帧做掩码重建，自监督地学到更强的历史表征，在不依赖视觉基础模型（VFM）的前提下显著提升收敛速度与生成质量。

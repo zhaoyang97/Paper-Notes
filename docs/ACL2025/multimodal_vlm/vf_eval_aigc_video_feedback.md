@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/vf_eval_aigc_video_feedback/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/vf_eval_aigc_video_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VF-Eval: Evaluating Multimodal LLMs for Generating Feedback on AIGC Videos
 
 **会议**: ACL 2025  
 **arXiv**: [2505.23693](https://arxiv.org/abs/2505.23693)  
 **代码**: [https://github.com/SighingSnow/VF-Eval](https://github.com/SighingSnow/VF-Eval)  
 **领域**: 多模态VLM  
-**关键词**: AIGC视频评估, 视频生成反馈, 错误检测, 推理评估, benchmark
+**关键词**: AIGC视频评估, 视频生成反馈, 错误检测, 推理评估, benchmark  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/vf_eval_aigc_video_feedback/](https://papernotes.org/ACL2025/multimodal_vlm/vf_eval_aigc_video_feedback/)  
 
 ## 一句话总结
 提出VF-Eval基准，通过一致性验证、错误感知、错误类型检测、推理评估四大任务系统评估13个MLLM为AIGC视频提供反馈的能力，发现即使GPT-4.1也难以在所有任务上表现一致，揭示了AIGC视频理解的挑战性。

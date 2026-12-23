@@ -13,13 +13,17 @@ tags:
   - "合成数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/training_data_provenance_verification_did_your_model_use_synthetic_data_from_my_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/training_data_provenance_verification_did_your_model_use_synthetic_data_from_my_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training Data Provenance Verification: Did Your Model Use Synthetic Data from My Generative Model for Training?
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.09122](https://arxiv.org/abs/2503.09122)  
 **代码**: [GitHub](https://github.com/xieyc99/TrainProVe)  
 **领域**: 图像生成  
-**关键词**: 数据溯源, 知识产权保护, 扩散模型, 假设检验, 合成数据
+**关键词**: 数据溯源, 知识产权保护, 扩散模型, 假设检验, 合成数据  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/training_data_provenance_verification_did_your_model_use_synthetic_data_from_my_/](https://papernotes.org/CVPR2025/image_generation/training_data_provenance_verification_did_your_model_use_synthetic_data_from_my_/)  
 
 ## 一句话总结
 

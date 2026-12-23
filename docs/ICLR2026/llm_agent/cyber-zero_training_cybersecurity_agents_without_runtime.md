@@ -13,13 +13,17 @@ tags:
   - "persona 模拟"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/cyber-zero_training_cybersecurity_agents_without_runtime/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/cyber-zero_training_cybersecurity_agents_without_runtime/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cyber-Zero: Training Cybersecurity Agents without Runtime
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=1gRTeAik4G](https://openreview.net/forum?id=1gRTeAik4G)  
 **代码**: https://github.com/amazon-science/Cyber-Zero （有）  
 **领域**: LLM Agent / 网络安全 / 数据合成  
-**关键词**: 网络安全智能体, CTF, 轨迹合成, 无运行时, persona 模拟
+**关键词**: 网络安全智能体, CTF, 轨迹合成, 无运行时, persona 模拟  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/cyber-zero_training_cybersecurity_agents_without_runtime/](https://papernotes.org/ICLR2026/llm_agent/cyber-zero_training_cybersecurity_agents_without_runtime/)  
 
 ## 一句话总结
 针对网络安全（CTF）任务缺乏可执行运行时环境、难以采集真实 agent 轨迹的痛点，本文提出 Cyber-Zero——第一个**无运行时**的轨迹合成框架：用公开的 CTF writeup 加 persona 驱动的双 LLM 模拟（一个扮演选手、一个扮演 Bash 终端）逆向"重演"出多轮交互轨迹，再用这些合成轨迹做 SFT，让开源模型在三个 CTF 基准上最高获得 +13.1% 的绝对提升，32B 模型逼近 Claude-3.5-Sonnet 而成本大幅更低。

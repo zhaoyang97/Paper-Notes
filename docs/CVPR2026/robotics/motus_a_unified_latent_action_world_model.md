@@ -13,12 +13,16 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/motus_a_unified_latent_action_world_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/motus_a_unified_latent_action_world_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Motus: A Unified Latent Action World Model
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bi_Motus_A_Unified_Latent_Action_World_Model_CVPR_2026_paper.html)  
 **领域**: 机器人 / 具身智能  
-**关键词**: 具身基座模型, 世界模型, 潜在动作, 光流, Mixture-of-Transformers
+**关键词**: 具身基座模型, 世界模型, 潜在动作, 光流, Mixture-of-Transformers  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/motus_a_unified_latent_action_world_model/](https://papernotes.org/CVPR2026/robotics/motus_a_unified_latent_action_world_model/)  
 
 ## 一句话总结
 Motus 用一个 Mixture-of-Transformers 架构把「理解 / 视频生成 / 动作」三个预训练专家缝在一起，靠共享自注意力（Tri-model Joint Attention）+ UniDiffuser 式异步调度，在单一模型里统一了 VLA、世界模型、IDM、视频生成、视频-动作联合预测这 5 种具身范式；再用光流提炼出像素级「潜在动作」让动作专家也能在海量无标注视频上预训练，最终在仿真上比 π0.5 高 45%、比 X-VLA 高 15%，真机提升 11~48%。

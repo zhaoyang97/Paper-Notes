@@ -13,13 +13,17 @@ tags:
   - "LoRA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/optimization/dc-merge_improving_model_merging_with_directional_consistency/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/dc-merge_improving_model_merging_with_directional_consistency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DC-Merge: Improving Model Merging with Directional Consistency
 
 **会议**: CVPR 2026 (Main Track)  
 **arXiv**: [2603.06242](https://arxiv.org/abs/2603.06242)  
 **代码**: [https://github.com/Tobeginwith/DC-Merge](https://github.com/Tobeginwith/DC-Merge)  
 **领域**:优化  
-**关键词**: model merging, task vector, singular value decomposition, directional consistency, LoRA
+**关键词**: model merging, task vector, singular value decomposition, directional consistency, LoRA  
+**网页版**: [https://papernotes.org/CVPR2026/optimization/dc-merge_improving_model_merging_with_directional_consistency/](https://papernotes.org/CVPR2026/optimization/dc-merge_improving_model_merging_with_directional_consistency/)  
 
 ## 一句话总结
 DC-Merge 发现模型合并的关键在于保持合并后多任务向量与原始单任务向量之间**奇异空间方向的一致性**，通过奇异值平滑 + 共享正交子空间投影两步操作，在 Vision 和 Vision-Language 任务上均取得 SOTA 合并效果。

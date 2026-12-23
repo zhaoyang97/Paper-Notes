@@ -14,13 +14,17 @@ tags:
   - "合成数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/fix-clip_dual-branch_hierarchical_contrastive_learning_via_synthetic_captions_fo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/fix-clip_dual-branch_hierarchical_contrastive_learning_via_synthetic_captions_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fix-CLIP: Dual-Branch Hierarchical Contrastive Learning via Synthetic Captions for Better Understanding of Long Text
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.10095](https://arxiv.org/abs/2507.10095)  
 **代码**: [GitHub](https://github.com/bcwang-sjtu/Fix-CLIP)  
 **领域**: 图像生成  
-**关键词**: CLIP, 长文本理解, 双分支训练, 区域提示, 层级特征对齐, 合成数据
+**关键词**: CLIP, 长文本理解, 双分支训练, 区域提示, 层级特征对齐, 合成数据  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/fix-clip_dual-branch_hierarchical_contrastive_learning_via_synthetic_captions_fo/](https://papernotes.org/ICCV2025/image_generation/fix-clip_dual-branch_hierarchical_contrastive_learning_via_synthetic_captions_fo/)  
 
 ## 一句话总结
 Fix-CLIP 通过三大创新模块提升 CLIP 的长文本理解能力：（1）双分支训练管线用短文本配合 masked 图像、长文本配合原始图像分别对齐；（2）带单向掩码的可学习区域提示（Regional Prompts）提取局部视觉特征；（3）层级特征对齐模块对齐中间层多尺度特征。在 30M 合成长文本数据上增量训练后，长文本检索和短文本检索均大幅超越 SOTA，文本编码器可即插即用提升扩散模型长文本生成质量。

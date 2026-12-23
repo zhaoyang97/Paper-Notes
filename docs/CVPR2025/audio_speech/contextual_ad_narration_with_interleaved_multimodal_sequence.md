@@ -13,13 +13,17 @@ tags:
   - "movie understanding"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/audio_speech/contextual_ad_narration_with_interleaved_multimodal_sequence/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/audio_speech/contextual_ad_narration_with_interleaved_multimodal_sequence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contextual AD Narration with Interleaved Multimodal Sequence
 
 **会议**: CVPR 2025  
 **arXiv**: [2403.12922](https://arxiv.org/abs/2403.12922)  
 **代码**: [GitHub](https://github.com/ant-research/UniAD)  
 **领域**: 视听语言  
-**关键词**: audio description, interleaved multimodal, character refinement, contrastive loss, movie understanding
+**关键词**: audio description, interleaved multimodal, character refinement, contrastive loss, movie understanding  
+**网页版**: [https://papernotes.org/CVPR2025/audio_speech/contextual_ad_narration_with_interleaved_multimodal_sequence/](https://papernotes.org/CVPR2025/audio_speech/contextual_ad_narration_with_interleaved_multimodal_sequence/)  
 
 ## 一句话总结
 提出 Uni-AD 统一框架，以交错多模态序列（视频特征+文本+角色库+上下文）作为输入，通过视觉映射网络对齐特征 + 角色精化模块识别主要角色 + 对比损失增强上下文一致性，在 MAD-eval-Named 上达到 SOTA。

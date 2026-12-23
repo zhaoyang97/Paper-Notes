@@ -13,6 +13,9 @@ tags:
   - "零示范"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/robotic_manipulation_by_imitating_generated_videos_without_physical_demonstratio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/robotic_manipulation_by_imitating_generated_videos_without_physical_demonstratio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robotic Manipulation by Imitating Generated Videos Without Physical Demonstrations
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [项目页 rigvid-robot.github.io](https://rigvid-robot.github.io/)  
 **代码**: 见项目页  
 **领域**: 机器人 / 具身智能  
-**关键词**: 机器人操作, 视频生成, 模仿学习, 6D 位姿追踪, 零示范
+**关键词**: 机器人操作, 视频生成, 模仿学习, 6D 位姿追踪, 零示范  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/robotic_manipulation_by_imitating_generated_videos_without_physical_demonstratio/](https://papernotes.org/ICLR2026/robotics/robotic_manipulation_by_imitating_generated_videos_without_physical_demonstratio/)  
 
 ## 一句话总结
 RIGVid 让机器人仅靠"AI 生成的视频"完成倒水、扫垃圾等操作任务——给定语言指令和场景图，用视频扩散模型生成示范视频、用 VLM 过滤失败生成、再从视频里追踪物体的 6D 位姿轨迹并重定向到机械臂执行，全程不需要任何真实示范或机器人训练数据，效果与真人示范视频持平。

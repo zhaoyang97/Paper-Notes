@@ -13,6 +13,9 @@ tags:
   - "特征蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/siglip-hd_by_fine-to-coarse_supervision/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/siglip-hd_by_fine-to-coarse_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SigLIP-HD by Fine-to-Coarse Supervision
 
 **会议**: ICLR2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: https://github.com/LiheYoung/SigLIP-HD  
 **领域**: 多模态VLM  
 **关键词**: 高分辨率视觉表征, SigLIP 2, 多模态大模型, OCR感知, 特征蒸馏  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/siglip-hd_by_fine-to-coarse_supervision/](https://papernotes.org/ICLR2026/multimodal_vlm/siglip-hd_by_fine-to-coarse_supervision/)  
 
 ## 一句话总结
 SigLIP-HD 用冻结 SigLIP 2 在多尺度图像上产生的细粒度教师特征，监督同架构学生模型只看 $512^2$ 图像也学到更清晰的视觉 token，从而在不增加推理成本的前提下提升 MLLM 的 OCR、图表和细节感知能力。

@@ -12,13 +12,17 @@ tags:
   - "模型无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/distributionally_robust_feature_selection/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/distributionally_robust_feature_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distributionally Robust Feature Selection
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21113](https://arxiv.org/abs/2510.21113)  
 **代码**: 有（论文中提供链接）  
 **领域**: 其他  
-**关键词**: 特征选择, 分布鲁棒优化, Group DRO, 噪声注入, 模型无关
+**关键词**: 特征选择, 分布鲁棒优化, Group DRO, 噪声注入, 模型无关  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/distributionally_robust_feature_selection/](https://papernotes.org/NeurIPS2025/others/distributionally_robust_feature_selection/)  
 
 ## 一句话总结
 本文提出一种模型无关的分布鲁棒特征选择方法，通过向协变量注入可控高斯噪声实现离散选择的连续松弛，并优化 Bayes 最优预测器的条件方差，使选出的特征子集能在多个子群体上同时训练出高质量下游模型。

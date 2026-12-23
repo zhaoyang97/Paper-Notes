@@ -13,13 +13,17 @@ tags:
   - "测试驱动开发"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/planning-driven_programming_a_large_language_model_programming_workflow/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/planning-driven_programming_a_large_language_model_programming_workflow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Planning-Driven Programming: A Large Language Model Programming Workflow
 
 **会议**: ACL 2025  
 **arXiv**: [2411.14503](https://arxiv.org/abs/2411.14503)  
 **代码**: [github](https://github.com/you68681/lpw)  
 **领域**: LLM/NLP  
-**关键词**: 代码生成, 计划验证, LLM工作流, 程序修复, 测试驱动开发
+**关键词**: 代码生成, 计划验证, LLM工作流, 程序修复, 测试驱动开发  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/planning-driven_programming_a_large_language_model_programming_workflow/](https://papernotes.org/ACL2025/llm_nlp/planning-driven_programming_a_large_language_model_programming_workflow/)  
 
 ## 一句话总结
 

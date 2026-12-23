@@ -13,13 +13,17 @@ tags:
   - "LIBERO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/lifelong_imitation_learning_multimodal_latent_rep/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/lifelong_imitation_learning_multimodal_latent_rep/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lifelong Imitation Learning with Multimodal Latent Replay and Incremental Adjustment
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.10929](https://arxiv.org/abs/2603.10929)  
 **代码**: [https://github.com/yfqi/lifelong_mlr_ifa](https://github.com/yfqi/lifelong_mlr_ifa)  
 **领域**:机器人  
-**关键词**: lifelong imitation learning, multimodal latent replay, incremental feature adjustment, catastrophic forgetting, LIBERO
+**关键词**: lifelong imitation learning, multimodal latent replay, incremental feature adjustment, catastrophic forgetting, LIBERO  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/lifelong_imitation_learning_multimodal_latent_rep/](https://papernotes.org/CVPR2026/robotics/lifelong_imitation_learning_multimodal_latent_rep/)  
 
 ## 一句话总结
 提出终身模仿学习框架，通过多模态潜在回放（MLR）在冻结编码器的特征空间中存储和回放紧凑表示，并引入增量特征调整（IFA）机制用角距离约束维持任务间可分性，在LIBERO基准上AUC提升10-17点、遗忘降低最多65%。

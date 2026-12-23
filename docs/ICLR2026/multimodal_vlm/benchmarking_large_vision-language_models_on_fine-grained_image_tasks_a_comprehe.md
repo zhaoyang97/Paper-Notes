@@ -13,13 +13,17 @@ tags:
   - "模态对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/benchmarking_large_vision-language_models_on_fine-grained_image_tasks_a_comprehe/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/benchmarking_large_vision-language_models_on_fine-grained_image_tasks_a_comprehe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking Large Vision-Language Models on Fine-Grained Image Tasks: A Comprehensive Evaluation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cVc74MLspe](https://openreview.net/forum?id=cVc74MLspe)  
 **代码**: https://github.com/SEU-VIPGroup/FG-BMK  
 **领域**: 多模态VLM  
-**关键词**: 细粒度视觉, LVLM评测, FG-BMK, 特征判别性, 模态对齐
+**关键词**: 细粒度视觉, LVLM评测, FG-BMK, 特征判别性, 模态对齐  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/benchmarking_large_vision-language_models_on_fine-grained_image_tasks_a_comprehe/](https://papernotes.org/ICLR2026/multimodal_vlm/benchmarking_large_vision-language_models_on_fine-grained_image_tasks_a_comprehe/)  
 
 ## 一句话总结
 本文构建了首个面向细粒度图像任务的大规模评测基准 FG-BMK（101 万问题、28 万图像），从"人本对话"和"机器特征"两个视角系统拷问 12 个主流 LVLM/VLM，揭示出对比式训练范式、模态对齐、扰动鲁棒性与层级类别推理如何影响细粒度表现，并发现 LVLM 在细粒度任务上仍明显落后于专用模型。

@@ -14,6 +14,9 @@ tags:
   - "OOD 指令"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/inverse_ifeval_can_llms_unlearn_stubborn_training_conventions_to_follow_real_ins/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/inverse_ifeval_can_llms_unlearn_stubborn_training_conventions_to_follow_real_ins/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inverse IFEval: Can LLMs Unlearn Stubborn Training Conventions to Follow Real Instructions?
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码/数据**: [Inverse IFEval @ Hugging Face](https://huggingface.co/)（论文声明公开，具体链接见正文）  
 **领域**: LLM 评测 / 指令跟随 Benchmark  
 **关键词**: 指令跟随, 反直觉指令, 认知惯性, LLM-as-a-Judge, 对齐过拟合, OOD 指令  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/inverse_ifeval_can_llms_unlearn_stubborn_training_conventions_to_follow_real_ins/](https://papernotes.org/ICLR2026/llm_evaluation/inverse_ifeval_can_llms_unlearn_stubborn_training_conventions_to_follow_real_ins/)  
 
 ## 一句话总结
 本文提出 **Inverse IFEval**——一个把 SFT「理想化标注范式」系统性反转过来的指令跟随基准，用 8 类「反直觉指令」+1012 条中英双语题目，专门测 LLM 能否挣脱对齐训练植入的「认知惯性」去执行与训练习惯冲突的真实指令。

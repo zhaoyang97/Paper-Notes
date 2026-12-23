@@ -13,13 +13,17 @@ tags:
   - "专家解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/model_compression/distilling_long-tailed_datasets/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/distilling_long-tailed_datasets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distilling Long-tailed Datasets
 
 **会议**: CVPR 2025  
 **arXiv**: [2408.14506](https://arxiv.org/abs/2408.14506)  
 **代码**: [https://github.com/ichbill/LTDD](https://github.com/ichbill/LTDD)  
 **领域**: 模型压缩  
-**关键词**: 数据集蒸馏、长尾分布、轨迹匹配、分布无关匹配、专家解耦
+**关键词**: 数据集蒸馏、长尾分布、轨迹匹配、分布无关匹配、专家解耦  
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/distilling_long-tailed_datasets/](https://papernotes.org/CVPR2025/model_compression/distilling_long-tailed_datasets/)  
 
 ## 一句话总结
 首次系统研究长尾数据集蒸馏问题，发现现有方法在长尾场景下严重退化（甚至不如随机选择），提出Distribution-agnostic Matching（DAM）和Expert Decoupling（ED）两个策略，在CIFAR-10/100-LT和Tiny-ImageNet-LT上大幅超越现有方法（如在imbalance factor=100时超越DATM 19.7%）。

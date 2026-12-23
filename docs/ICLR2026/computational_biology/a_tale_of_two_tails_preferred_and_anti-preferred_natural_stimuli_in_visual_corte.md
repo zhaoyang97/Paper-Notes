@@ -13,6 +13,9 @@ tags:
   - "ImageBeagle"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/a_tale_of_two_tails_preferred_and_anti-preferred_natural_stimuli_in_visual_corte/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/a_tale_of_two_tails_preferred_and_anti-preferred_natural_stimuli_in_visual_corte/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A tale of two tails: Preferred and anti-preferred natural stimuli in visual cortex
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/cowleygroup/Gondur_et_al_2026.git；ImageBeagle: https://github.com/cowleygroup/ImageBeagle.git  
 **领域**: 计算神经科学 / 视觉皮层  
 **关键词**: V4视觉皮层, 反偏好刺激, 神经调谐, 双尾响应分布, ImageBeagle  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/a_tale_of_two_tails_preferred_and_anti-preferred_natural_stimuli_in_visual_corte/](https://papernotes.org/ICLR2026/computational_biology/a_tale_of_two_tails_preferred_and_anti-preferred_natural_stimuli_in_visual_corte/)  
 
 ## 一句话总结
 本文发现灵长类视觉皮层 V4 神经元对自然图像的响应不是只有“偏好刺激”一端，而是同时存在能增强放电的偏好图像和能压低基线放电的反偏好图像，并通过电生理验证、编码模型、心理物理实验和 ImageBeagle 搜索工具证明反偏好刺激是理解 V4 调谐不可缺的一半。

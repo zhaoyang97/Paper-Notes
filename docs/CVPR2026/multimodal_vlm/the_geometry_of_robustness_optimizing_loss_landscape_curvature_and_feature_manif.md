@@ -13,6 +13,9 @@ tags:
   - "特征流形对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/the_geometry_of_robustness_optimizing_loss_landscape_curvature_and_feature_manif/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/the_geometry_of_robustness_optimizing_loss_landscape_curvature_and_feature_manif/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Geometry of Robustness: Optimizing Loss Landscape Curvature and Feature Manifold Alignment for Robust Finetuning of Vision-Language Models
 
 **会议**: CVPR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chopra_The_Geometry_of_Robustness_Optimizing_Loss_Landscape_Curvature_and_Feature_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 鲁棒微调, CLIP, 损失曲率, 对抗鲁棒, 特征流形对齐
+**关键词**: 鲁棒微调, CLIP, 损失曲率, 对抗鲁棒, 特征流形对齐  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/the_geometry_of_robustness_optimizing_loss_landscape_curvature_and_feature_manif/](https://papernotes.org/CVPR2026/multimodal_vlm/the_geometry_of_robustness_optimizing_loss_landscape_curvature_and_feature_manif/)  
 
 ## 一句话总结
 本文从几何视角把 VLM 鲁棒微调"ID 精度 / OOD 泛化 / 对抗鲁棒"三难困境的根因归结为参数空间的尖锐各向异性极小值和扰动下变形的特征流形，提出 GRACE 框架：用逐层自适应低秩对抗权重扰动压平损失曲率、再用 Gram 体积对齐损失稳住特征流形，在 ImageNet 上微调 CLIP 时三个轴同时改善（ID 74.2%、OOD 57.0%、对抗 22.4%）。

@@ -13,13 +13,17 @@ tags:
   - "状态追踪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_efficiency/kalman_linear_attention_parallel_bayesian_filtering_for_efficient_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/kalman_linear_attention_parallel_bayesian_filtering_for_efficient_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Kalman Linear Attention: Parallel Bayesian Filtering For Efficient Language Modelling and State Tracking
 
 **会议**: ICML2026  
 **arXiv**: [2602.10743](https://arxiv.org/abs/2602.10743)  
 **代码**: https://github.com/vaisakh-shaj/kalman-linear-attention  
 **领域**: LLM效率 / 状态空间模型 / 线性注意力  
-**关键词**: 卡尔曼滤波, 信息形式, Möbius 扫描, 不确定性门控, 状态追踪
+**关键词**: 卡尔曼滤波, 信息形式, Möbius 扫描, 不确定性门控, 状态追踪  
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/kalman_linear_attention_parallel_bayesian_filtering_for_efficient_language_model/](https://papernotes.org/ICML2026/llm_efficiency/kalman_linear_attention_parallel_bayesian_filtering_for_efficient_language_model/)  
 
 ## 一句话总结
 把序列混合重新解释成一次精确的贝叶斯滤波，用卡尔曼滤波器的"信息形式"把本该顺序递归的更新改写成可并行前缀扫描的 Möbius（分式线性）映射，得到一个即插即用、线性复杂度、却比 GLA 更具表达力、还自带显式不确定性的序列混合层 KLA。

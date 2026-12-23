@@ -13,13 +13,17 @@ tags:
   - "无训练VLM推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/error_notebook-guided_training-free_part_retrieval_in_3d_cad_assemblies_via_visi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/error_notebook-guided_training-free_part_retrieval_in_3d_cad_assemblies_via_visi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Error Notebook-Guided, Training-Free Part Retrieval in 3D CAD Assemblies via Vision-Language Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.01350](https://arxiv.org/abs/2509.01350)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: CAD零件检索, 推理时适应, Error Notebook, RAG, 无训练VLM推理
+**关键词**: CAD零件检索, 推理时适应, Error Notebook, RAG, 无训练VLM推理  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/error_notebook-guided_training-free_part_retrieval_in_3d_cad_assemblies_via_visi/](https://papernotes.org/ICLR2026/multimodal_vlm/error_notebook-guided_training-free_part_retrieval_in_3d_cad_assemblies_via_visi/)  
 
 ## 一句话总结
 提出一种无训练的两阶段VLM框架，通过Error Notebook记录纠正后的推理轨迹并结合RAG进行推理时适应，在3D CAD装配体的规格驱动零件检索任务上，GPT-4o准确率从41.7%提升至65.1%（+23.4%），并通过语法约束验证器进一步提升4.5%。

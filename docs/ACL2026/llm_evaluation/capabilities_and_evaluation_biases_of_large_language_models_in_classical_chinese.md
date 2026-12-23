@@ -13,13 +13,17 @@ tags:
   - "人机评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/capabilities_and_evaluation_biases_of_large_language_models_in_classical_chinese/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/capabilities_and_evaluation_biases_of_large_language_models_in_classical_chinese/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Capabilities and Evaluation Biases of Large Language Models in Classical Chinese Poetry Generation: A Case Study on Tang Poetry
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2510.15313](https://arxiv.org/abs/2510.15313)  
 **代码**: [https://github.com/boleima/Tang-Poetry](https://github.com/boleima/Tang-Poetry)  
 **领域**: LLM评测  
-**关键词**: 古诗生成, 唐诗, LLM评估偏差, 回声室效应, 人机评估
+**关键词**: 古诗生成, 唐诗, LLM评估偏差, 回声室效应, 人机评估  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/capabilities_and_evaluation_biases_of_large_language_models_in_classical_chinese/](https://papernotes.org/ACL2026/llm_evaluation/capabilities_and_evaluation_biases_of_large_language_models_in_classical_chinese/)  
 
 ## 一句话总结
 

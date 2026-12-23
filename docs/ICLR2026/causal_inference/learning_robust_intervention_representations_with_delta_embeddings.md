@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/learning_robust_intervention_representations_with_delta_embeddings/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/learning_robust_intervention_representations_with_delta_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Robust Intervention Representations with Delta Embeddings
 
 **会议**: ICLR 2026  
 **arXiv**: [2508.04492](https://arxiv.org/abs/2508.04492)  
 **代码**: [Project Page](https://palimisis.github.io/Learning-Robust-Intervention-Representations-with-Delta-Embeddings/)  
 **领域**: 因果表示学习 / OOD 泛化  
-**关键词**: Causal Representation Learning, Delta Embeddings, out-of-distribution, Intervention, Contrastive Learning
+**关键词**: Causal Representation Learning, Delta Embeddings, out-of-distribution, Intervention, Contrastive Learning  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/learning_robust_intervention_representations_with_delta_embeddings/](https://papernotes.org/ICLR2026/causal_inference/learning_robust_intervention_representations_with_delta_embeddings/)  
 
 ## 一句话总结
 

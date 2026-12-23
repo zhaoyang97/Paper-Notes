@@ -13,6 +13,9 @@ tags:
   - "鲁棒路由"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/unirestorer_universal_image_restoration_via_adaptively_estimating_image_degradat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/unirestorer_universal_image_restoration_via_adaptively_estimating_image_degradat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniRestorer: Universal Image Restoration via Adaptively Estimating Image Degradation at Proper Granularity
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/mrluin/UniRestorer  
 **领域**: 图像恢复 / 通用图像复原  
 **关键词**: 通用图像复原、多退化建模、多粒度退化表示、混合专家、鲁棒路由  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/unirestorer_universal_image_restoration_via_adaptively_estimating_image_degradat/](https://papernotes.org/ICLR2026/image_restoration/unirestorer_universal_image_restoration_via_adaptively_estimating_image_degradat/)  
 
 ## 一句话总结
 UniRestorer 把图像退化空间层次化成多粒度退化组，并训练与之对应的 MoE 复原专家，再用退化估计和粒度估计共同路由，使全能图像复原模型既能利用细粒度退化先验，又不至于被错误退化估计拖垮。

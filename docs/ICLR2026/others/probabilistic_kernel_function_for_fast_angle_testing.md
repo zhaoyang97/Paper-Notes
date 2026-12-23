@@ -12,13 +12,17 @@ tags:
   - "相似性搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/probabilistic_kernel_function_for_fast_angle_testing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/probabilistic_kernel_function_for_fast_angle_testing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probabilistic Kernel Function for Fast Angle Testing
 
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2505.20274](https://arxiv.org/abs/2505.20274)  
 **代码**: [GitHub](https://github.com/KejingLu-810/KS)  
 **领域**: 其他  
-**关键词**: 近似最近邻搜索, 概率核函数, 角度测试, 随机投影, 相似性搜索
+**关键词**: 近似最近邻搜索, 概率核函数, 角度测试, 随机投影, 相似性搜索  
+**网页版**: [https://papernotes.org/ICLR2026/others/probabilistic_kernel_function_for_fast_angle_testing/](https://papernotes.org/ICLR2026/others/probabilistic_kernel_function_for_fast_angle_testing/)  
 
 ## 一句话总结
 

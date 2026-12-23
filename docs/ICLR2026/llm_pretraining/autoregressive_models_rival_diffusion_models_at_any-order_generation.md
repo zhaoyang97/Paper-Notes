@@ -13,6 +13,9 @@ tags:
   - "渐进式适配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/autoregressive_models_rival_diffusion_models_at_any-order_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/autoregressive_models_rival_diffusion_models_at_any-order_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Autoregressive Models Rival Diffusion Models at Any-Order Generation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/PKU-ML/Any-order-Any-subset-AR](https://github.com/PKU-ML/Any-order-Any-subset-AR)  
 **领域**: LLM 预训练 / 语言建模范式  
 **关键词**: 任意顺序生成, 自回归, 扩散语言模型, 双流注意力, 渐进式适配  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/autoregressive_models_rival_diffusion_models_at_any-order_generation/](https://papernotes.org/ICLR2026/llm_pretraining/autoregressive_models_rival_diffusion_models_at_any-order_generation/)  
 
 ## 一句话总结
 本文提出 **A3（Any-order Any-subset Autoregressive modeling）**，把扩散语言模型的"任意顺序、任意子集"灵活性重新装回自回归框架——通过分组式因子分解保留 AR 的多层依赖建模能力，再用双流注意力 + 渐进式课程把预训练 AR 模型平滑改造成任意顺序生成器，在用更少训练数据的前提下全面超过同规模扩散语言模型。

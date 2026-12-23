@@ -13,13 +13,17 @@ tags:
   - "多任务训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/tipo_text_to_image_with_text_pre-sampling_for_prompt_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/tipo_text_to_image_with_text_pre-sampling_for_prompt_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TIPO: Text to Image with Text Pre-sampling for Prompt Optimization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dDnw3Pp70x](https://openreview.net/forum?id=dDnw3Pp70x)  
 **代码**: https://github.com/KohakuBlueleaf/KGen  
 **领域**: 扩散模型 / 文本到图像 / Prompt 优化  
-**关键词**: prompt 优化, 文本预采样, 分布对齐, 轻量语言模型, 多任务训练
+**关键词**: prompt 优化, 文本预采样, 分布对齐, 轻量语言模型, 多任务训练  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/tipo_text_to_image_with_text_pre-sampling_for_prompt_optimization/](https://papernotes.org/ICLR2026/image_generation/tipo_text_to_image_with_text_pre-sampling_for_prompt_optimization/)  
 
 ## 一句话总结
 TIPO 用一个 200M 的轻量自回归语言模型，把用户随手写的简单 prompt **扩写（而非重写）**成与 T2I 模型训练文本分布对齐的详细 prompt，靠 30M 图文对语料和多任务"文本预采样"实现，在保住原意的前提下显著提升出图质量、文本对齐与人类偏好，且比 RL/大模型方案更快更省。

@@ -13,13 +13,17 @@ tags:
   - "多模态融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/beyond_structure_invariant_crystal_property_prediction_with_pseudo-particle_ray_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/beyond_structure_invariant_crystal_property_prediction_with_pseudo-particle_ray_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Structure: Invariant Crystal Property Prediction with Pseudo-Particle Ray Diffraction
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=OfmurJrzlT](https://openreview.net/forum?id=OfmurJrzlT)  
 **代码**: https://github.com/Bin-Cao/PRDNet  
 **领域**: 应用于物理科学 / 晶体性质预测 / 材料信息学  
-**关键词**: 晶体性质预测, 倒易空间, 衍射表征, 伪粒子, 多模态融合
+**关键词**: 晶体性质预测, 倒易空间, 衍射表征, 伪粒子, 多模态融合  
+**网页版**: [https://papernotes.org/ICLR2026/physics/beyond_structure_invariant_crystal_property_prediction_with_pseudo-particle_ray_/](https://papernotes.org/ICLR2026/physics/beyond_structure_invariant_crystal_property_prediction_with_pseudo-particle_ray_/)  
 
 ## 一句话总结
 PRDNet 在传统图神经网络之外，引入一个**可学习的"伪粒子"**去模拟晶体衍射，用神经网络生成的形状因子（form factor）合成倒易空间的衍射图样，把图表示（短程）与衍射表示（长程）做模态级融合，同时严格满足晶体学对称不变性，在 Materials Project、JARVIS-DFT、MatBench 三大基准上刷新 SOTA。

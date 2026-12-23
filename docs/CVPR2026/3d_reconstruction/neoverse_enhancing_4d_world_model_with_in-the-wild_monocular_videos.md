@@ -13,13 +13,17 @@ tags:
   - "前馈重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/neoverse_enhancing_4d_world_model_with_in-the-wild_monocular_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/neoverse_enhancing_4d_world_model_with_in-the-wild_monocular_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeoVerse: Enhancing 4D World Model with in-the-wild Monocular Videos
 
 **会议**: CVPR 2026  
 **arXiv**: [2601.00393](https://arxiv.org/abs/2601.00393)  
 **代码**: [https://neoverse-4d.github.io](https://neoverse-4d.github.io) (即将开源)  
 **领域**:重建与渲染  
-**关键词**: 4D世界模型, 高斯泼溅, 单目视频, 新视角生成, 前馈重建
+**关键词**: 4D世界模型, 高斯泼溅, 单目视频, 新视角生成, 前馈重建  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/neoverse_enhancing_4d_world_model_with_in-the-wild_monocular_videos/](https://papernotes.org/CVPR2026/3d_reconstruction/neoverse_enhancing_4d_world_model_with_in-the-wild_monocular_videos/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "双目视频生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/stereo_world_model_camera-guided_stereo_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/stereo_world_model_camera-guided_stereo_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stereo World Model: Camera-Guided Stereo Video Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Stereo_World_Model_Camera-Guided_Stereo_Video_Generation_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://sunyangtian.github.io/StereoWorld-web/）  
 **领域**: 视频生成 / 世界模型 / 立体视觉  
-**关键词**: 立体世界模型、相机条件、相机帧 RoPE、极线注意力、双目视频生成
+**关键词**: 立体世界模型、相机条件、相机帧 RoPE、极线注意力、双目视频生成  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/stereo_world_model_camera-guided_stereo_video_generation/](https://papernotes.org/CVPR2026/video_generation/stereo_world_model_camera-guided_stereo_video_generation/)  
 
 ## 一句话总结
 StereoWorld 把预训练的单目视频扩散模型改造成「相机条件的双目世界模型」，靠一个不动原 RoPE、只在 token 上扩维注入相机位姿的「统一相机帧 RoPE」，加一个利用极线先验把 4D 注意力拆成「视内 3D 注意力 + 横向行注意力」的高效立体注意力，端到端直接生成左右视图一致的立体视频，比「单目生成再后处理转立体」的强 baseline 快 3 倍、视点一致性再涨约 5%。

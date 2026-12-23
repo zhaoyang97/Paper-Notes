@@ -14,6 +14,9 @@ tags:
   - "代码理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/causal_inference/offloading_score_measuring_ai_reliance_through_counterfactual_workflows/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/causal_inference/offloading_score_measuring_ai_reliance_through_counterfactual_workflows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Offloading Score: Measuring AI Reliance through Counterfactual Workflows
 
 **会议**: NeurIPS 2026  
@@ -21,7 +24,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=TT3ACb02l4](https://openreview.net/forum?id=TT3ACb02l4)  
 **代码**: [https://github.com/SALT-NLP/offloading-score](https://github.com/SALT-NLP/offloading-score)  
 **领域**: 因果推理  
-**关键词**: AI依赖度度量, 认知卸载, 反事实工作流, 人机协作, 代码理解
+**关键词**: AI依赖度度量, 认知卸载, 反事实工作流, 人机协作, 代码理解  
+**网页版**: [https://papernotes.org/NeurIPS2026/causal_inference/offloading_score_measuring_ai_reliance_through_counterfactual_workflows/](https://papernotes.org/NeurIPS2026/causal_inference/offloading_score_measuring_ai_reliance_through_counterfactual_workflows/)  
 
 ## 一句话总结
 通过构建无AI辅助的反事实人类工作流并计算节省步骤比例，提出过程导向的认知卸载度量指标（Offloading Score），精准量化人机协作中的AI依赖并识别过度依赖边界。

@@ -13,13 +13,17 @@ tags:
   - "性别偏见"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/privacy_beyond_pixels_latent_anonymization_for_privacy-preserving_video_understa/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/privacy_beyond_pixels_latent_anonymization_for_privacy-preserving_video_understa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Privacy Beyond Pixels: Latent Anonymization for Privacy-Preserving Video Understanding
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ncA3UUL0Ri](https://openreview.net/forum?id=ncA3UUL0Ri)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 潜空间匿名, 隐私保护, 视频基础模型, 自监督, 性别偏见
+**关键词**: 潜空间匿名, 隐私保护, 视频基础模型, 自监督, 性别偏见  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/privacy_beyond_pixels_latent_anonymization_for_privacy-preserving_video_understa/](https://papernotes.org/ICLR2026/llm_safety/privacy_beyond_pixels_latent_anonymization_for_privacy-preserving_video_understa/)  
 
 ## 一句话总结
 在冻结的视频基础模型上挂一个轻量「匿名适配器」，直接在潜特征空间里用自监督对抗训练抹掉肤色/性别/着装等私密信息，让一套匿名特征通用于动作识别、时序检测、异常检测等多种下游任务——隐私泄露下降 35%，下游任务性能只掉 1-2%。

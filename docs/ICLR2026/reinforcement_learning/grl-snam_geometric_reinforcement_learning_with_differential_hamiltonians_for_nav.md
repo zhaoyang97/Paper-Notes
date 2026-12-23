@@ -14,6 +14,9 @@ tags:
   - "可变形机器人"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/grl-snam_geometric_reinforcement_learning_with_differential_hamiltonians_for_nav/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/grl-snam_geometric_reinforcement_learning_with_differential_hamiltonians_for_nav/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GRL-SNAM: Geometric Reinforcement Learning with Differential Hamiltonians for Navigation and Mapping in Unknown Environments
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/CVC-Lab/GRL-SNAM](https://github.com/CVC-Lab/GRL-SNAM)  
 **领域**: reinforcement learning  
 **关键词**: 几何强化学习, Hamiltonian 动力学, 同时导航与建图(SNAM), 微分策略优化, 能量景观, 可变形机器人  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/grl-snam_geometric_reinforcement_learning_with_differential_hamiltonians_for_nav/](https://papernotes.org/ICLR2026/reinforcement_learning/grl-snam_geometric_reinforcement_learning_with_differential_hamiltonians_for_nav/)  
 
 ## 一句话总结
 把"导航+建图"重写成余切丛上的 Hamiltonian 能量优化问题，用学到的能量景观的梯度直接生成控制动作，替代了主流 RL 的 Bellman 自举，从而在只观测局部、几乎不建全局地图的条件下完成高质量导航并泛化到未见环境。

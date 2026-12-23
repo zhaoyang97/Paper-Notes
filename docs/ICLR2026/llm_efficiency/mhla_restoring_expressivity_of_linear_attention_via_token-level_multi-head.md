@@ -13,6 +13,9 @@ tags:
   - "Linear Complexity"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/mhla_restoring_expressivity_of_linear_attention_via_token-level_multi-head/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/mhla_restoring_expressivity_of_linear_attention_via_token-level_multi-head/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MHLA: Restoring Expressivity of Linear Attention via Token-Level Multi-Head
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [dagroup-pku.github.io/MHLA](https://dagroup-pku.github.io/MHLA)（Project Page）  
 **领域**: 高效注意力 / 线性注意力架构  
 **关键词**: Linear Attention, Token-Level Multi-Head, Global Context Collapse, Rank, Linear Complexity  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/mhla_restoring_expressivity_of_linear_attention_via_token-level_multi-head/](https://papernotes.org/ICLR2026/llm_efficiency/mhla_restoring_expressivity_of_linear_attention_via_token-level_multi-head/)  
 
 ## 一句话总结
 本文指出线性注意力性能退化的根因是「全局上下文坍缩」（所有 query 共用一个固定 $d\times d$ 的全局 KV 摘要，导致注意力矩阵秩被死死卡在 $d$），提出沿 token 维度分块的多头线性注意力 MHLA，用一个可学习系数矩阵让每个 query block 对各块局部摘要做 query-conditioned 混合，从而在保持 $O(N)$ 复杂度、不引入额外卷积/门控模块的前提下把秩上界提升到 $\sum_b \min(n_b,d)$，恢复了 softmax 注意力的表达力。

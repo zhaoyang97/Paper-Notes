@@ -13,13 +13,17 @@ tags:
   - "检索增强生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/audio_speech/clamp_3_universal_music_information_retrieval_across_unaligned_modalities_and_un/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/clamp_3_universal_music_information_retrieval_across_unaligned_modalities_and_un/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLaMP 3: Universal Music Information Retrieval Across Unaligned Modalities and Unseen Languages
 
 **会议**: ACL 2025  
 **arXiv**: [2502.10362](https://arxiv.org/abs/2502.10362)  
 **代码**: [https://github.com/sanderwood/clamp3](https://github.com/sanderwood/clamp3)  
 **领域**: 语音  
-**关键词**: 音乐信息检索, 多模态对齐, 跨语言泛化, 对比学习, 检索增强生成
+**关键词**: 音乐信息检索, 多模态对齐, 跨语言泛化, 对比学习, 检索增强生成  
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/clamp_3_universal_music_information_retrieval_across_unaligned_modalities_and_un/](https://papernotes.org/ACL2025/audio_speech/clamp_3_universal_music_information_retrieval_across_unaligned_modalities_and_un/)  
 
 ## 一句话总结
 

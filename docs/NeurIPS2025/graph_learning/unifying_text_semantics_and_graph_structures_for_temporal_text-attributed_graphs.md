@@ -13,13 +13,17 @@ tags:
   - "Cross框架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/graph_learning/unifying_text_semantics_and_graph_structures_for_temporal_text-attributed_graphs/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/unifying_text_semantics_and_graph_structures_for_temporal_text-attributed_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unifying Text Semantics and Graph Structures for Temporal Text-attributed Graphs with LLMs
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.14411](https://arxiv.org/abs/2503.14411)  
 **代码**: 待确认  
 **领域**: 图学习 / NLP  
-**关键词**: 时序文本属性图, LLM, 语义-结构协同编码, 链接预测, Cross框架
+**关键词**: 时序文本属性图, LLM, 语义-结构协同编码, 链接预测, Cross框架  
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/unifying_text_semantics_and_graph_structures_for_temporal_text-attributed_graphs/](https://papernotes.org/NeurIPS2025/graph_learning/unifying_text_semantics_and_graph_structures_for_temporal_text-attributed_graphs/)  
 
 ## 一句话总结
 提出 Cross 框架——用 LLM 在策略采样的时间点上动态总结节点邻域的语义演变（Temporal Reasoning Chain），然后通过语义-结构协同编码器双向融合文本语义和图结构时序信息，在时序链接预测上平均 MRR 提升 24.7%，工业数据（微信）上 AUC 提升 3.7%。

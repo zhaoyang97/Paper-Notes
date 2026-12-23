@@ -13,6 +13,9 @@ tags:
   - "异构计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/asynchronous_policy_gradient_aggregation_for_efficient_distributed_reinforcement/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/asynchronous_policy_gradient_aggregation_for_efficient_distributed_reinforcement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Asynchronous Policy Gradient Aggregation for Efficient Distributed Reinforcement Learning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 强化学习 / 分布式强化学习  
 **关键词**: 异步策略梯度、分布式强化学习、NIGT、通信效率、异构计算  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/asynchronous_policy_gradient_aggregation_for_efficient_distributed_reinforcement/](https://papernotes.org/ICLR2026/reinforcement_learning/asynchronous_policy_gradient_aggregation_for_efficient_distributed_reinforcement/)  
 
 ## 一句话总结
 这篇论文把 normalized implicit gradient transport（NIGT）改造成可异步聚合的分布式策略梯度算法，提出同构环境下的 Rennala NIGT 和异构环境下的 Malenia NIGT，在理论复杂度和 MuJoCo 实验中都比 AFedPG 更能利用快 worker、慢通信和异构环境。

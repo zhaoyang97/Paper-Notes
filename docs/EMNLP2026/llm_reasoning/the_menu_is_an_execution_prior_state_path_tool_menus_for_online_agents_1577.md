@@ -13,6 +13,9 @@ tags:
   - "在线智能体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/the_menu_is_an_execution_prior_state_path_tool_menus_for_online_agents_1577/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/the_menu_is_an_execution_prior_state_path_tool_menus_for_online_agents_1577/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Menu Is an Execution Prior: State-Path Tool Menus for Online Agents
 
 **会议**: EMNLP 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/Met2348/State-Path](https://github.com/Met2348/State-Path)  
 **领域**: LLM推理  
 **关键词**: 工具学习, 状态路径, 工具菜单构建, 执行先验, 在线智能体  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/the_menu_is_an_execution_prior_state_path_tool_menus_for_online_agents_1577/](https://papernotes.org/EMNLP2026/llm_reasoning/the_menu_is_an_execution_prior_state_path_tool_menus_for_online_agents_1577/)  
 
 ## 一句话总结
 针对传统基于相关性检索的工具菜单因缺失前置依赖或前置顺序倒错导致智能体执行失败的问题，本文提出 State-Path Tool Menu 框架，将有限工具菜单形式化为跨工具执行状态路径的执行先验，在保持在线智能体循环和调用预算不变的前提下，通过编码器联合建模状态兼容性与路径关系、检索器覆盖完备路径角色、重排序器前置生产者工具，使 ToolBench 在线成功率由 0.737 跃升至 0.898。

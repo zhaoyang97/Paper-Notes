@@ -13,13 +13,17 @@ tags:
   - "Lyapunov 稳定性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/a_physics-inspired_optimizer_velocity_regularized_adam/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/a_physics-inspired_optimizer_velocity_regularized_adam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Physics-Inspired Optimizer: Velocity Regularized Adam
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=6BhduwrCp3](https://openreview.net/forum?id=6BhduwrCp3)  
 **代码**: 待确认  
 **领域**: 优化器 / 训练动力学  
-**关键词**: 物理启发优化器、速度正则化、稳定边缘、Adam、Lyapunov 稳定性
+**关键词**: 物理启发优化器、速度正则化、稳定边缘、Adam、Lyapunov 稳定性  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/a_physics-inspired_optimizer_velocity_regularized_adam/](https://papernotes.org/ICLR2026/image_generation/a_physics-inspired_optimizer_velocity_regularized_adam/)  
 
 ## 一句话总结
 本文提出 VRAdam（Velocity-Regularized Adam），把"四次方动能项"这一物理稳定机制翻译成一个**随速度自动收缩的全局动态学习率** $\eta_t=\alpha_0/(1+\min(\beta_3\|v_t\|^2,\alpha_1))$ 嵌进 AdamW，在权重更新过大时自动减速、抑制稳定边缘附近的震荡，并配上严格的 Lyapunov 稳定性与 $O(\ln N/\sqrt N)$ 收敛证明，在图像分类、语言建模、GFlowNets、GPT-2 预训练与 LLM 微调上普遍优于 AdamW。

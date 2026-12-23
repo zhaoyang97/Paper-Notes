@@ -13,13 +13,17 @@ tags:
   - "共识发现"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/beyond_true_or_false_retrieval-augmented_hierarchical_analysis_of_nuanced_claims/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/beyond_true_or_false_retrieval-augmented_hierarchical_analysis_of_nuanced_claims/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond True or False: Retrieval-Augmented Hierarchical Analysis of Nuanced Claims
 
 **会议**: ACL 2025  
 **arXiv**: [2506.10728](https://arxiv.org/abs/2506.10728)  
 **代码**: [有](https://github.com/pkargupta/claimspect)  
 **领域**: 信息检索  
-**关键词**: 细粒度声明分析, 层次化方面树, 检索增强生成, 立场检测, 共识发现
+**关键词**: 细粒度声明分析, 层次化方面树, 检索增强生成, 立场检测, 共识发现  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/beyond_true_or_false_retrieval-augmented_hierarchical_analysis_of_nuanced_claims/](https://papernotes.org/ACL2025/information_retrieval/beyond_true_or_false_retrieval-augmented_hierarchical_analysis_of_nuanced_claims/)  
 
 ## 一句话总结
 

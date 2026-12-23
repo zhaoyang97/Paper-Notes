@@ -13,13 +13,17 @@ tags:
   - "CLAP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/audio_speech/tape_task-adaptive_prototype_evolution_in_audio-language_models_for_fully_few-sh/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/audio_speech/tape_task-adaptive_prototype_evolution_in_audio-language_models_for_fully_few-sh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TAPE: Task-Adaptive Prototype Evolution in Audio-Language Models for Fully Few-shot Class-incremental Audio Classification
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_TAPE_Task-Adaptive_Prototype_Evolution_in_Audio-Language_Models_for_Fully_Few-shot_CVPR_2026_paper.html)  
 **代码**: https://github.com/YvoGao/TAPE  
 **领域**: 音频/语音  
-**关键词**: 音频-语言模型, 小样本类增量, 灾难性遗忘, 原型演化, CLAP
+**关键词**: 音频-语言模型, 小样本类增量, 灾难性遗忘, 原型演化, CLAP  
+**网页版**: [https://papernotes.org/CVPR2026/audio_speech/tape_task-adaptive_prototype_evolution_in_audio-language_models_for_fully_few-sh/](https://papernotes.org/CVPR2026/audio_speech/tape_task-adaptive_prototype_evolution_in_audio-language_models_for_fully_few-sh/)  
 
 ## 一句话总结
 针对"基础阶段和增量阶段都只有极少样本"的全小样本类增量音频分类（FFCAC），TAPE 不去微调 CLAP 的文本端，而是冻结其音频编码器、只学一个把音频投影到正交参考点空间的线性 Task-Adapter 来抗遗忘，并在推理阶段用低熵 query 样本动态修正类原型来抗过拟合，三个数据集上把平均准确率从 54.93% 拉到 82.76%。

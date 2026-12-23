@@ -13,13 +13,17 @@ tags:
   - "整数线性规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/object_detection/lampq_towards_accurate_layer-wise_mixed_precision_quantization_for_vision_transf/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/object_detection/lampq_towards_accurate_layer-wise_mixed_precision_quantization_for_vision_transf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LampQ: Towards Accurate Layer-wise Mixed Precision Quantization for Vision Transformers
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.10004](https://arxiv.org/abs/2511.10004)  
 **代码**: 无  
 **领域**: 目标检测 / 模型压缩  
-**关键词**: 混合精度量化, Vision Transformer, 层自适应, Fisher信息, 整数线性规划
+**关键词**: 混合精度量化, Vision Transformer, 层自适应, Fisher信息, 整数线性规划  
+**网页版**: [https://papernotes.org/AAAI2026/object_detection/lampq_towards_accurate_layer-wise_mixed_precision_quantization_for_vision_transf/](https://papernotes.org/AAAI2026/object_detection/lampq_towards_accurate_layer-wise_mixed_precision_quantization_for_vision_transf/)  
 
 ## 一句话总结
 

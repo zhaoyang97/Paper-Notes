@@ -13,6 +13,9 @@ tags:
   - "密度引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/causal_inference/density-guided_robust_counterfactual_explanations_on_tabular_data_under_model_mu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/causal_inference/density-guided_robust_counterfactual_explanations_on_tabular_data_under_model_mu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Density-Guided Robust Counterfactual Explanations on Tabular Data under Model Multiplicity
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/G-AILab/DensityFlow (有)  
 **领域**: 可解释性 / XAI / 反事实解释 / 表格数据  
 **关键词**: 反事实解释、模型多重性、Neural ODE、噪声对比估计、密度引导  
+**网页版**: [https://papernotes.org/ICML2026/causal_inference/density-guided_robust_counterfactual_explanations_on_tabular_data_under_model_mu/](https://papernotes.org/ICML2026/causal_inference/density-guided_robust_counterfactual_explanations_on_tabular_data_under_model_mu/)  
 
 ## 一句话总结
 DensityFlow 把"在模型多重性下生成鲁棒反事实解释 (RCE)"重新表述为带密度约束的最优传输问题，用 NCE 训练一个 (K+1) 类判别器同时学分类与类条件密度，再用 Neural ODE 把查询样本沿密度梯度运到目标类高密度流形上，并在黑盒场景下只对生成轨迹做局部蒸馏对齐，从而以远低于集成基线的查询量取得更高的跨模型 validity。

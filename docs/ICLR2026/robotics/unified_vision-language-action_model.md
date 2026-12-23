@@ -13,13 +13,17 @@ tags:
   - "机器人操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/unified_vision-language-action_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/unified_vision-language-action_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniVLA: Unified Vision-Language-Action Model
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PklMD8PwUy](https://openreview.net/forum?id=PklMD8PwUy)  
 **项目页**: [https://robertwyq.github.io/univla.github.io](https://robertwyq.github.io/univla.github.io)  
 **领域**: 机器人 / 具身智能 / 视觉-语言-动作（VLA）  
-**关键词**: VLA、统一离散token、世界模型、自回归、机器人操作
+**关键词**: VLA、统一离散token、世界模型、自回归、机器人操作  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/unified_vision-language-action_model/](https://papernotes.org/ICLR2026/robotics/unified_vision-language-action_model/)  
 
 ## 一句话总结
 UniVLA 把视觉、语言、动作全部离散化成共享词表里的 token，用单个自回归 Transformer 交错建模观测-动作序列，并在微调前先用"世界模型"目标在 62 万条机器人视频上做无动作标注的后训练，从而在 CALVIN、LIBERO、SimplerEnv-Bridge 上全面刷新 SOTA（LIBERO 平均 95.5%，超过 π0-FAST 的 85.5%）。

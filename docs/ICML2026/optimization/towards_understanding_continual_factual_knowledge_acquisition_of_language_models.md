@@ -13,13 +13,17 @@ tags:
   - "注意力归因"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/towards_understanding_continual_factual_knowledge_acquisition_of_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/towards_understanding_continual_factual_knowledge_acquisition_of_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Understanding Continual Factual Knowledge Acquisition of Language Models: From Theory to Algorithm
 
 **会议**: ICML 2026  
 **arXiv**: [2605.10640](https://arxiv.org/abs/2605.10640)  
 **代码**: https://github.com/WhyDwelledOnAi/continual_Factual_Knowledge_Acquision (有)  
 **领域**: 持续预训练 / 语言模型理论 / 灾难性遗忘  
-**关键词**: 持续预训练、灾难性遗忘、Transformer 训练动力学、数据回放、注意力归因
+**关键词**: 持续预训练、灾难性遗忘、Transformer 训练动力学、数据回放、注意力归因  
+**网页版**: [https://papernotes.org/ICML2026/optimization/towards_understanding_continual_factual_knowledge_acquisition_of_language_models/](https://papernotes.org/ICML2026/optimization/towards_understanding_continual_factual_knowledge_acquisition_of_language_models/)  
 
 ## 一句话总结
 作者在简化单层线性注意力 Transformer 上推出闭式训练动力学，证明正则化方法只能改变收敛速度而无法挪动收敛点（因此在 cFKA 场景几乎注定失效），数据回放则能直接改变收敛点并加大震荡幅度从而稳住旧知识，进而提出按 token 注意力贡献裁切片段、引导预训练模型生成回放语料的 STOC，在合成 + KnowEdit + IndustryCorpus 法律语料上一致比 LAMOL 更能压制遗忘。

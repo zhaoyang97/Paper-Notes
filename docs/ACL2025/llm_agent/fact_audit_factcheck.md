@@ -13,6 +13,9 @@ tags:
   - "Justification Production"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_agent/fact_audit_factcheck/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/fact_audit_factcheck/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FACT-AUDIT: An Adaptive Multi-Agent Framework for Dynamic Fact-Checking Evaluation of Large Language Models
 
 **会议**: ACL 2025 (Long Paper, acl-long.17)  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 事实核查 / LLM评测 / 多智能体框架  
 **关键词**: Fact-Checking Evaluation, Multi-Agent Framework, Importance Sampling, LLM Auditing, Justification Production  
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/fact_audit_factcheck/](https://papernotes.org/ACL2025/llm_agent/fact_audit_factcheck/)  
 
 ## 一句话总结
 提出FACT-AUDIT——一个基于重要性采样和多智能体协作的自适应动态事实核查评估框架，通过动态生成测试数据、迭代探测模型弱点、并同时评估verdict预测和justification质量，全面审计LLM的事实核查能力边界。

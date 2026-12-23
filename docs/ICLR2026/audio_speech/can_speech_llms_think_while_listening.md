@@ -13,13 +13,17 @@ tags:
   - "偏好微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/can_speech_llms_think_while_listening/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/can_speech_llms_think_while_listening/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Speech LLMs Think while Listening?
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dFVenZdVbX](https://openreview.net/forum?id=dFVenZdVbX)  
 **代码**: 无  
 **领域**: 语音LLM / 推理 / 多流架构  
-**关键词**: 语音LLM, 思维链, 流式ASR, 边听边想, 偏好微调
+**关键词**: 语音LLM, 思维链, 流式ASR, 边听边想, 偏好微调  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/can_speech_llms_think_while_listening/](https://papernotes.org/ICLR2026/audio_speech/can_speech_llms_think_while_listening/)  
 
 ## 一句话总结
 本文在多流语音 LLM（Moshi）的文本独白流里塞入文本思维链，让推理在文本空间进行使准确率平均提升 2.4 倍；又提出基于 KL 散度的「问题完整度」指标，让模型在用户还没说完时就「边听边想」提前开始推理，再配合 DPO 偏好微调，把额外推理延迟降低约 70% 而不损准确率。

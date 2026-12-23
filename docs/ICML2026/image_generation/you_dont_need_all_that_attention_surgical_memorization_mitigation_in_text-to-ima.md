@@ -13,6 +13,9 @@ tags:
   - "GUARD"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/you_dont_need_all_that_attention_surgical_memorization_mitigation_in_text-to-ima/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/you_dont_need_all_that_attention_surgical_memorization_mitigation_in_text-to-ima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # You Don't Need All That Attention: Surgical Memorization Mitigation in Text-to-Image Diffusion Models
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/kairanzhao/GUARD  
 **领域**: 图像生成 / 扩散模型 / 记忆缓解  
 **关键词**: 文生图扩散模型, 训练数据记忆, 推理时缓解, cross-attention, GUARD  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/you_dont_need_all_that_attention_surgical_memorization_mitigation_in_text-to-ima/](https://papernotes.org/ICML2026/image_generation/you_dont_need_all_that_attention_surgical_memorization_mitigation_in_text-to-ima/)  
 
 ## 一句话总结
 本文提出 GUARD，一个推理时的文生图扩散模型记忆缓解框架，通过对标准 classifier-free guidance 加入“远离原始记忆提示”的 repulsion 和“靠近安全条件预测”的 attraction，并用动态 cross-attention spike 检测与衰减实例化 positive target，在降低训练图像复现的同时尽量保持图像质量和 prompt 对齐。

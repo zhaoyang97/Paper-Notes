@@ -13,13 +13,17 @@ tags:
   - "免训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/w-edit_a_wavelet-based_frequency-aware_framework_for_text-driven_image_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/w-edit_a_wavelet-based_frequency-aware_framework_for_text-driven_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # W-Edit: A Wavelet-based Frequency-aware Framework for Text-driven Image Editing
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jIcfQb66us](https://openreview.net/forum?id=jIcfQb66us)  
 **代码**: 无  
 **领域**: 扩散模型 / 图像编辑  
-**关键词**: 文本驱动图像编辑, 小波变换, 频域调制, Diffusion Transformer, 免训练
+**关键词**: 文本驱动图像编辑, 小波变换, 频域调制, Diffusion Transformer, 免训练  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/w-edit_a_wavelet-based_frequency-aware_framework_for_text-driven_image_editing/](https://papernotes.org/ICLR2026/image_generation/w-edit_a_wavelet-based_frequency-aware_framework_for_text-driven_image_editing/)  
 
 ## 一句话总结
 W-Edit 把扩散特征用小波变换分解成多尺度频带，把"低频管结构、高频管细节"这一频域先验注入预训练 DiT 的注意力 K/V，从而免训练地在保结构和改局部之间取得平衡，在 PIE-Bench 上把 FID 降到 65.44、CLIP 提到 31.84，全面超过此前的免训练编辑方法。

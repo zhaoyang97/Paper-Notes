@@ -13,13 +13,17 @@ tags:
   - "基准测试"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/llmc_benchmarking_vision-language_model_compression_with_a_plug-and-play_toolkit/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/llmc_benchmarking_vision-language_model_compression_with_a_plug-and-play_toolkit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMC+: Benchmarking Vision-Language Model Compression with a Plug-and-play Toolkit
 
 **会议**: AAAI 2026  
 **arXiv**: [2508.09981](https://arxiv.org/abs/2508.09981)  
 **代码**: [GitHub](https://github.com/ModelTC/LightCompress)  
 **领域**: 多模态VLM / 模型压缩  
-**关键词**: 视觉语言模型, 模型压缩, token裁剪, 量化, 基准测试
+**关键词**: 视觉语言模型, 模型压缩, token裁剪, 量化, 基准测试  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/llmc_benchmarking_vision-language_model_compression_with_a_plug-and-play_toolkit/](https://papernotes.org/AAAI2026/multimodal_vlm/llmc_benchmarking_vision-language_model_compression_with_a_plug-and-play_toolkit/)  
 
 ## 一句话总结
 

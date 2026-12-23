@@ -13,13 +13,17 @@ tags:
   - "弃答"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/signals_are_not_states_neuro-symbolic_safeguards_for_culturally_aware_classroom_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/signals_are_not_states_neuro-symbolic_safeguards_for_culturally_aware_classroom_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Signals Are Not States: Neuro-Symbolic Safeguards for Culturally Aware Classroom AI
 
 **会议**: ACL 2026  
 **arXiv**: [2603.22793](https://arxiv.org/abs/2603.22793)  
 **代码**: 无（方法/立场论文，未开源实现）  
 **领域**: 安全  
-**关键词**: 课堂AI、刻板印象、神经符号、文化作用域、弃答
+**关键词**: 课堂AI、刻板印象、神经符号、文化作用域、弃答  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/signals_are_not_states_neuro-symbolic_safeguards_for_culturally_aware_classroom_/](https://papernotes.org/ACL2026/llm_safety/signals_are_not_states_neuro-symbolic_safeguards_for_culturally_aware_classroom_/)  
 
 ## 一句话总结
 论文主张课堂 AI 不该把"沉默、回避眼神、语码转换"这类文化情境化的信号直接读成"低参与、不专心、能力差"的教育判断，提出神经符号框架 NSCR：先把多模态信号落成带不确定性、来源和**文化作用域**的类型化事实，再通过可执行推理与治理策略组合出有据声明，证据不足或有刻板印象风险时**主动弃答（DEFER）**。

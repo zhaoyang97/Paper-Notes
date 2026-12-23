@@ -13,6 +13,9 @@ tags:
   - "智能体数据合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/unit_unified_multimodal_chain-of-thought_test-time_scaling/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/unit_unified_multimodal_chain-of-thought_test-time_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniT: Unified Multimodal Chain-of-Thought Test-time Scaling
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 多模态VLM  
 **关键词**: 统一多模态模型, 测试时扩展, 多模态思维链, 迭代精修, 智能体数据合成  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/unit_unified_multimodal_chain-of-thought_test-time_scaling/](https://papernotes.org/CVPR2026/vlm_reasoning/unit_unified_multimodal_chain-of-thought_test-time_scaling/)  
 
 ## 一句话总结
 UniT 把语言模型里的"测试时扩展（test-time scaling）"搬到统一多模态模型上：用一个多模型智能体流水线合成"生成→反思→精修"的多轮思维链数据，微调单个统一模型（Bagel），让它在推理时自己迭代地生成、验证、修正图像，并通过"预算强制"控制图像生成轮数，在组合生成、多轮编辑、视觉推理上都拿到显著提升。

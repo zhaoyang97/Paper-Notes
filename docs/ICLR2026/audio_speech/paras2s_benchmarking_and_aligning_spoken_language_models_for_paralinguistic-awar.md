@@ -13,13 +13,17 @@ tags:
   - "奖励模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/paras2s_benchmarking_and_aligning_spoken_language_models_for_paralinguistic-awar/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/paras2s_benchmarking_and_aligning_spoken_language_models_for_paralinguistic-awar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ParaS2S: Benchmarking and Aligning Spoken Language Models for Paralinguistic-Aware Speech-to-Speech Interaction
 
 **会议**: ICLR 2026  
 **arXiv**: [2511.08723](https://arxiv.org/abs/2511.08723)  
 **代码**: [项目页面](https://paras2sbench.github.io/)  
 **领域**: 语音对话 / 强化学习  
-**关键词**: 语音到语音, 副语言感知, benchmark, GRPO, 奖励模型
+**关键词**: 语音到语音, 副语言感知, benchmark, GRPO, 奖励模型  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/paras2s_benchmarking_and_aligning_spoken_language_models_for_paralinguistic-awar/](https://papernotes.org/ICLR2026/audio_speech/paras2s_benchmarking_and_aligning_spoken_language_models_for_paralinguistic-awar/)  
 
 ## 一句话总结
 

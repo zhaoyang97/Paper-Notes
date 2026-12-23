@@ -13,13 +13,17 @@ tags:
   - "组件分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/object_detection/univad_a_training-free_unified_model_for_few-shot_visual_anomaly_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/univad_a_training-free_unified_model_for_few-shot_visual_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniVAD: A Training-free Unified Model for Few-shot Visual Anomaly Detection
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.03342](https://arxiv.org/abs/2412.03342)  
 **代码**: [https://github.com/FantasticGNU/UniVAD](https://github.com/FantasticGNU/UniVAD)  
 **领域**: 医学图像  
-**关键词**: 视觉异常检测, 免训练, few-shot, 跨领域统一模型, 组件分割
+**关键词**: 视觉异常检测, 免训练, few-shot, 跨领域统一模型, 组件分割  
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/univad_a_training-free_unified_model_for_few-shot_visual_anomaly_detection/](https://papernotes.org/CVPR2025/object_detection/univad_a_training-free_unified_model_for_few-shot_visual_anomaly_detection/)  
 
 ## 一句话总结
 

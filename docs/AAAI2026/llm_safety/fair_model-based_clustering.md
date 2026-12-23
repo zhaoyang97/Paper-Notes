@@ -13,13 +13,17 @@ tags:
   - "可扩展性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/fair_model-based_clustering/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/fair_model-based_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fair Model-Based Clustering
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2602.21509](https://arxiv.org/abs/2602.21509)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 公平聚类, 有限混合模型, EM算法, 小批量学习, 可扩展性
+**关键词**: 公平聚类, 有限混合模型, EM算法, 小批量学习, 可扩展性  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/fair_model-based_clustering/](https://papernotes.org/AAAI2026/llm_safety/fair_model-based_clustering/)  
 
 ## 一句话总结
 提出基于有限混合模型的公平聚类算法 FMC，通过在模型参数（而非样本级赋值）上施加公平性约束，实现参数量与样本量无关的可扩展公平聚类，支持小批量学习和分类数据，在大规模数据集上显著优于现有方法。

@@ -13,13 +13,17 @@ tags:
   - "代理梯度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_nlp/spiking_transformer_with_spatial-temporal_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_nlp/spiking_transformer_with_spatial-temporal_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spiking Transformer with Spatial-Temporal Attention
 
 **会议**: CVPR 2025  
 **arXiv**: [2409.19764](https://arxiv.org/abs/2409.19764)  
 **代码**: 无  
 **领域**: 脉冲神经网络 / 高效推理  
-**关键词**: 脉冲Transformer、时空注意力、SNN、能效推理、代理梯度
+**关键词**: 脉冲Transformer、时空注意力、SNN、能效推理、代理梯度  
+**网页版**: [https://papernotes.org/CVPR2025/llm_nlp/spiking_transformer_with_spatial-temporal_attention/](https://papernotes.org/CVPR2025/llm_nlp/spiking_transformer_with_spatial-temporal_attention/)  
 
 ## 一句话总结
 将空间-时间注意力机制融入脉冲Transformer架构，通过时空解耦的注意力设计和脉冲驱动的自注意机制，在保持SNN能效优势的同时缩小与ANN的性能差距，在多个视觉基准上达到SNN SOTA。

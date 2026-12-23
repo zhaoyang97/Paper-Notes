@@ -13,13 +13,17 @@ tags:
   - "决策状态机"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/audio_speech/speaking_while_listening_a_survey_and_empirical_audit_of_full_duplex_spoken_dial/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/audio_speech/speaking_while_listening_a_survey_and_empirical_audit_of_full_duplex_spoken_dial/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Speaking While Listening: A Survey and Empirical Audit of Full-Duplex Spoken Dialogue Systems
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1126/)  
 **代码**: [https://github.com/MM-Speech/DuplexSurvey](https://github.com/MM-Speech/DuplexSurvey)  
 **领域**: 语音与音频处理  
-**关键词**: 全双工对话系统、口语对话系统、L0-L3分层体系、T×I×R交互本体、决策状态机
+**关键词**: 全双工对话系统、口语对话系统、L0-L3分层体系、T×I×R交互本体、决策状态机  
+**网页版**: [https://papernotes.org/EMNLP2026/audio_speech/speaking_while_listening_a_survey_and_empirical_audit_of_full_duplex_spoken_dial/](https://papernotes.org/EMNLP2026/audio_speech/speaking_while_listening_a_survey_and_empirical_audit_of_full_duplex_spoken_dial/)  
 
 ## 一句话总结
 本文针对学术界与工业界将机制各异的口语对话系统笼统标榜为“全双工”的认知混乱，系统提出了三维互补理论框架（L0–L3 决策分层、T×I×R 交互本体、五状态决策状态机），并基于统合的 Full-Duplex-Bench v1.5 基准实施严格实证审计，揭示出架构可行性与训练数据覆盖之间的“实现差距”（Realization Gap）。

@@ -13,13 +13,17 @@ tags:
   - "CodecFake"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/indic-codecfake_meets_satyam_towards_detecting_neural_audio_codec_synthesized_sp/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/indic-codecfake_meets_satyam_towards_detecting_neural_audio_codec_synthesized_sp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Indic-CodecFake meets SATYAM: Towards Detecting Neural Audio Codec Synthesized Speech Deepfakes in Indic Languages
 
 **会议**: ACL 2026  
 **arXiv**: [2604.19949](https://arxiv.org/abs/2604.19949)  
 **代码**: [https://helixometry.github.io/IndicFake/](https://helixometry.github.io/IndicFake/)  
 **领域**: AI安全 / 语音安全  
-**关键词**: 语音深伪检测, 神经音频编解码器, 印度语言, 双曲ALM, CodecFake
+**关键词**: 语音深伪检测, 神经音频编解码器, 印度语言, 双曲ALM, CodecFake  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/indic-codecfake_meets_satyam_towards_detecting_neural_audio_codec_synthesized_sp/](https://papernotes.org/ACL2026/audio_speech/indic-codecfake_meets_satyam_towards_detecting_neural_audio_codec_synthesized_sp/)  
 
 ## 一句话总结
 本文构建了首个多印度语言的 CodecFake 检测基准 ICF，并提出 SATYAM——一个双曲音频大语言模型，通过在双曲空间中用 Bhattacharyya 距离对齐语义和副语言表示再与提示对齐，仅训练 3.75M 参数即达到 98.32% 的检测准确率。

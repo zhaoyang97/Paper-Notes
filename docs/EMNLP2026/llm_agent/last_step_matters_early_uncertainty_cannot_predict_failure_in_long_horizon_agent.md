@@ -13,12 +13,16 @@ tags:
   - "长程推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_agent/last_step_matters_early_uncertainty_cannot_predict_failure_in_long_horizon_agent/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/last_step_matters_early_uncertainty_cannot_predict_failure_in_long_horizon_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Last Step Matters: Early Uncertainty Cannot Predict Failure in Long-Horizon Agent Tasks
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.475/)  
 **领域**: 大模型智能体  
 **关键词**: LLM智能体, 不确定性量化, 失败预测, 路径切换, 长程推理  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/last_step_matters_early_uncertainty_cannot_predict_failure_in_long_horizon_agent/](https://papernotes.org/EMNLP2026/llm_agent/last_step_matters_early_uncertainty_cannot_predict_failure_in_long_horizon_agent/)  
 
 ## 一句话总结
 本文系统评估了长程深度调研智能体中各类不确定性信号的动态演变，揭示出由于智能体在推理中频繁发生“路径切换”，轨迹中前期的不确定性指标几乎无法预测最终失败（50%进度时平均 AUROC 不足 0.60），唯有任务终步的口头置信度具备强判别力（平均 AUROC 达 0.85），从而论证了“终步置信度引导后验重试”显著优于“轨迹内干预”的设计准则。

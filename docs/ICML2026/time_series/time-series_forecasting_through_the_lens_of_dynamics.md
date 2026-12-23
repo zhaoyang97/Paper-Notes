@@ -13,13 +13,17 @@ tags:
   - "时序模型设计原则"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/time-series_forecasting_through_the_lens_of_dynamics/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/time-series_forecasting_through_the_lens_of_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Time-series Forecasting Through the Lens of Dynamics
 
 **会议**: ICML 2026  
 **arXiv**: [2507.15774](https://arxiv.org/abs/2507.15774)  
 **代码**: 无  
 **领域**: 时间序列预测 / 模型分析  
-**关键词**: 动力系统视角, PRO-DYN 命名法, LTSF-Linear, 预测器位置, 时序模型设计原则
+**关键词**: 动力系统视角, PRO-DYN 命名法, LTSF-Linear, 预测器位置, 时序模型设计原则  
+**网页版**: [https://papernotes.org/ICML2026/time_series/time-series_forecasting_through_the_lens_of_dynamics/](https://papernotes.org/ICML2026/time_series/time-series_forecasting_through_the_lens_of_dynamics/)  
 
 ## 一句话总结
 作者用 Allen 时间区间代数提出 PRO-DYN 命名法，把任意时序预测模型拆成"前处理 PRO → 动力学 DYN → 后处理 PRO"三段，发现两条经验规律：(i) DYN 必须**可学习且完整**才能打过 LTSF-Linear，(ii) DYN 必须放在**整个流程末端**（PRE-DYN 配置）才能吃到长 lookback 的红利；并通过给 Informer/FEDformer/MICN/FiLM 加一个线性 DYN 层让性能稳定提升，给 iTransformer/PatchTST/Crossformer 把 DYN 挪到前端则性能下降，用实验验证两条规律。

@@ -13,13 +13,17 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/improving_attributed_long-form_question_answering_with_intent_awareness/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/improving_attributed_long-form_question_answering_with_intent_awareness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Attributed Long-form Question Answering with Intent Awareness
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fRCm5c8x0j](https://openreview.net/forum?id=fRCm5c8x0j)  
 **代码**: https://github.com/colinzhaoust/intent-aware-deep-research  
 **领域**: LLM 其他  
-**关键词**: 意图感知, 引用归因, 长文报告生成, 深度研究系统, 知识蒸馏
+**关键词**: 意图感知, 引用归因, 长文报告生成, 深度研究系统, 知识蒸馏  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/improving_attributed_long-form_question_answering_with_intent_awareness/](https://papernotes.org/ICLR2026/llm_nlp/improving_attributed_long-form_question_answering_with_intent_awareness/)  
 
 ## 一句话总结
 针对深度研究系统生成的长文报告"引用质量差、可读性低"的问题，本文提出一套基于标签的双层意图（段落意图 + 引用意图）写作框架，既能在推理时通过 prompt 直接提升大模型，又能用带意图的合成数据蒸馏小模型——在三个科学报告生成基准上，大模型平均涨 +2.9 分、小模型涨 +12.3 分，引用指标提升尤为显著。

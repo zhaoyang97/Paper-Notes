@@ -13,13 +13,17 @@ tags:
   - "Best-of-N"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/less_diverse_less_safe_the_indirect_but_pervasive_risk_of_test-time_scaling_in_l/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/less_diverse_less_safe_the_indirect_but_pervasive_risk_of_test-time_scaling_in_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Less Diverse, Less Safe: The Indirect But Pervasive Risk of Test-Time Scaling in Large Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2510.08592](https://arxiv.org/abs/2510.08592)  
 **代码**: 无  
 **领域**: LLM 安全 / Test-Time Scaling / 越狱攻击  
-**关键词**: TTS, 多样性攻击, Shannon 熵, MCTS, Best-of-N
+**关键词**: TTS, 多样性攻击, Shannon 熵, MCTS, Best-of-N  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/less_diverse_less_safe_the_indirect_but_pervasive_risk_of_test-time_scaling_in_l/](https://papernotes.org/ICML2026/llm_reasoning/less_diverse_less_safe_the_indirect_but_pervasive_risk_of_test-time_scaling_in_l/)  
 
 ## 一句话总结
 论文揭示了 Test-Time Scaling (TTS) 一个被忽视的失效模式——只要把候选回复的多样性压低，TTS 反而比直接喂高对抗性 prompt 更容易输出不安全内容；并提出 RefDiv，一个用 Shannon 熵 + 参考引导双信号驱动的遗传算法，能在 MCTS 和 Best-of-N 上跨模型、跨闭源、跨 guardrail 地高效越狱。

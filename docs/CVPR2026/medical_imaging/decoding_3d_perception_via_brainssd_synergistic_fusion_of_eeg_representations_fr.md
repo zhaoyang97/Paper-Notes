@@ -13,13 +13,17 @@ tags:
   - "跨模态对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/decoding_3d_perception_via_brainssd_synergistic_fusion_of_eeg_representations_fr/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/decoding_3d_perception_via_brainssd_synergistic_fusion_of_eeg_representations_fr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoding 3D Perception via BrainSSD: Synergistic Fusion of EEG Representations from Static and Dynamic Visual Streams
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yao_Decoding_3D_Perception_via_BrainSSD_Synergistic_Fusion_of_EEG_Representations_CVPR_2026_paper.html)  
 **代码**: https://github.com/vziacq/BrainSSD  
 **领域**: 医学图像 / 脑信号解码（EEG）  
-**关键词**: EEG 解码, 3D 感知, 相位-幅值耦合, 双流融合, 跨模态对齐
+**关键词**: EEG 解码, 3D 感知, 相位-幅值耦合, 双流融合, 跨模态对齐  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/decoding_3d_perception_via_brainssd_synergistic_fusion_of_eeg_representations_fr/](https://papernotes.org/CVPR2026/medical_imaging/decoding_3d_perception_via_brainssd_synergistic_fusion_of_eeg_representations_fr/)  
 
 ## 一句话总结
 BrainSSD 用一个"神经科学启发"的层次化 PAC 引导融合（HPACF）模块，把人看**静态 3D 物体图**和看**物体旋转视频**两套 EEG 信号协同融合，解码出语义丰富的 3D 视觉表征，在分类/检索和 2D/3D 生成重建上全面刷新 SOTA，并首次给出了"静态流负责整体形状、动态流负责精细几何细节"的直接可视化证据。

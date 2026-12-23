@@ -14,6 +14,9 @@ tags:
   - "机制可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/evaluating_sae_interpretability_without_generating_explanations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/evaluating_sae_interpretability_without_generating_explanations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating SAE Interpretability Without Generating Explanations
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 可解释性 / 机器学习可解释性  
 **关键词**: 稀疏自编码器、SAE 评估、可解释性度量、入侵检测、嵌入打分、机制可解释性  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/evaluating_sae_interpretability_without_generating_explanations/](https://papernotes.org/ICLR2026/interpretability/evaluating_sae_interpretability_without_generating_explanations/)  
 
 ## 一句话总结
 本文提出两种**无需生成自然语言解释**的稀疏自编码器（SAE）可解释性评估方法——入侵句检测（intruder detection）与样例嵌入打分（example embedding scoring），把评估直接建立在 latent 激活样例上，并用人类标注验证 LLM 评判与人类判断高度相关。

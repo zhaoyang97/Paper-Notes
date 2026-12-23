@@ -13,6 +13,9 @@ tags:
   - "无评论家RL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_evaluation/beyond_trajectory-level_attribution_graph-based_credit_assignment_for_agentic_re/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/beyond_trajectory-level_attribution_graph-based_credit_assignment_for_agentic_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Trajectory-Level Attribution: Graph-Based Credit Assignment for Agentic Reinforcement Learning
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/langfengQ/verl-agent/tree/master/recipe/GraphGPO](https://github.com/langfengQ/verl-agent/tree/master/recipe/GraphGPO)  
 **领域**: 强化学习  
 **关键词**: 信用分配, 图结构策略优化, 多轮智能体任务, 状态转移图, 无评论家RL  
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/beyond_trajectory-level_attribution_graph-based_credit_assignment_for_agentic_re/](https://papernotes.org/ICML2026/llm_evaluation/beyond_trajectory-level_attribution_graph-based_credit_assignment_for_agentic_re/)  
 
 ## 一句话总结
 

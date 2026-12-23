@@ -13,13 +13,17 @@ tags:
   - "高效推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/pyramidalwan_on_making_pretrained_video_model_pyramidal_for_efficient_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/pyramidalwan_on_making_pretrained_video_model_pyramidal_for_efficient_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PyramidalWan: On Making Pretrained Video Model Pyramidal for Efficient Inference
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Korzhenkov_PyramidalWan_On_Making_Pretrained_Video_Model_Pyramidal_for_Efficient_Inference_CVPR_2026_paper.html)  
 **代码**: [项目页](https://qualcomm-ai-research.github.io/PyramidalWan)  
 **领域**: 模型压缩 / 视频扩散加速  
-**关键词**: 视频扩散、金字塔流匹配、步数蒸馏、DMD、高效推理
+**关键词**: 视频扩散、金字塔流匹配、步数蒸馏、DMD、高效推理  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/pyramidalwan_on_making_pretrained_video_model_pyramidal_for_efficient_inference/](https://papernotes.org/CVPR2026/model_compression/pyramidalwan_on_making_pretrained_video_model_pyramidal_for_efficient_inference/)  
 
 ## 一句话总结
 把一个**已经预训练好**的视频扩散模型（Wan2.1-1.3B）用极低成本微调改造成「金字塔」模型——高噪声阶段在低分辨率上算、低噪声阶段在高分辨率上算——在画质几乎不掉的前提下把推理 FLOPs 砍掉约 78%；再叠加针对金字塔结构定制的步数蒸馏（DMD / 对抗），做到只在目标分辨率上跑 1 步、其余阶段几步即可生成，速度与画质都逼近昂贵基线。

@@ -13,13 +13,17 @@ tags:
   - "链路预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/graph_learning/collaboration_of_fusion_and_independence_hypercomplex-driven_robust_multi-modal_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/graph_learning/collaboration_of_fusion_and_independence_hypercomplex-driven_robust_multi-modal_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Collaboration of Fusion and Independence: Hypercomplex-driven Robust Multi-Modal Knowledge Graph Completion
 
 **会议**: ACL 2026  
 **arXiv**: [2509.23714](https://arxiv.org/abs/2509.23714)  
 **代码**: https://github.com/zjukg/M-Hyper (有)  
 **领域**: 多模态融合 / 知识图谱补全 / 表示学习  
-**关键词**: 多模态知识图谱, 超复数空间, 双四元数, 模态融合, 链路预测
+**关键词**: 多模态知识图谱, 超复数空间, 双四元数, 模态融合, 链路预测  
+**网页版**: [https://papernotes.org/ACL2026/graph_learning/collaboration_of_fusion_and_independence_hypercomplex-driven_robust_multi-modal_/](https://papernotes.org/ACL2026/graph_learning/collaboration_of_fusion_and_independence_hypercomplex-driven_robust_multi-modal_/)  
 
 ## 一句话总结
 M-Hyper 把多模态知识图谱实体编码为双四元数（biquaternion）的四个正交基，分别承载结构 / 视觉 / 文本三个独立模态以及一个融合模态，通过 Hamilton 乘积同时实现"模态独立保留"和"成对充分交互"，在 DB15K / MKG-W / MKG-Y 三个数据集上以最低显存、最短训练时间打败 18 个 baseline。

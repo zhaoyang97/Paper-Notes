@@ -13,13 +13,17 @@ tags:
   - "测试时增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/towards_generalized_representations_for_low-light_understanding_when_signal_cons/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/towards_generalized_representations_for_low-light_understanding_when_signal_cons/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Generalized Representations for Low-Light Understanding: When Signal Constancy Meets Semantic Enrichment
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Towards_Generalized_Representations_for_Low-Light_Understanding_When_Signal_Constancy_Meets_CVPR_2026_paper.html)  
 **代码**: https://lyf1212.github.io/UniPrior (项目页)  
 **领域**: 低光理解 / 表示学习 / 域适应  
-**关键词**: 低光适应, 光照不变先验, 视觉基础模型, 对比学习, 测试时增强
+**关键词**: 低光适应, 光照不变先验, 视觉基础模型, 对比学习, 测试时增强  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/towards_generalized_representations_for_low-light_understanding_when_signal_cons/](https://papernotes.org/CVPR2026/image_restoration/towards_generalized_representations_for_low-light_understanding_when_signal_cons/)  
 
 ## 一句话总结
 UniPrior 把"光照不变信号先验"和"视觉基础模型（DINOv2/CLIP）的语义先验"统一起来，在**完全不用任何真实低光数据**训练的前提下，让白天训好的模型稳健泛化到各种没见过的夜间/低光场景，并在分类、分割、人脸检测三类任务上大幅刷新零样本 SOTA。

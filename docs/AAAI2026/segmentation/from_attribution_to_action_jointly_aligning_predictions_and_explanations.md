@@ -13,13 +13,17 @@ tags:
   - "掩码学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/segmentation/from_attribution_to_action_jointly_aligning_predictions_and_explanations/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/from_attribution_to_action_jointly_aligning_predictions_and_explanations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Attribution to Action: Jointly ALIGNing Predictions and Explanations
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.06944](https://arxiv.org/abs/2511.06944)  
 **代码**: 无  
 **领域**: 分割  
-**关键词**: 解释引导学习, 域泛化, 可解释性, Grad-CAM, 掩码学习
+**关键词**: 解释引导学习, 域泛化, 可解释性, Grad-CAM, 掩码学习  
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/from_attribution_to_action_jointly_aligning_predictions_and_explanations/](https://papernotes.org/AAAI2026/segmentation/from_attribution_to_action_jointly_aligning_predictions_and_explanations/)  
 
 ## 一句话总结
 

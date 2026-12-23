@@ -14,6 +14,9 @@ tags:
   - "Test-Time Training"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/mom_linear_sequence_modeling_with_mixture-of-memories/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/mom_linear_sequence_modeling_with_mixture-of-memories/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoM: Linear Sequence Modeling with Mixture-of-Memories
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 线性序列建模 / 高效注意力架构  
 **关键词**: 线性注意力, Mixture-of-Memories, 召回密集任务, 记忆干扰, Gated DeltaNet, Test-Time Training  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/mom_linear_sequence_modeling_with_mixture-of-memories/](https://papernotes.org/ICLR2026/llm_efficiency/mom_linear_sequence_modeling_with_mixture-of-memories/)  
 
 ## 一句话总结
 MoM 用一组相互独立的记忆状态 + 路由网络替换线性模型里那个唯一的固定大小记忆，让不同 token 只更新各自被分配的记忆，从而在保持线性复杂度的同时大幅扩容记忆、消除写入干扰，把召回密集任务做到逼近 Transformer。

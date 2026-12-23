@@ -12,13 +12,17 @@ tags:
   - "color coding"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/how_hard_is_it_to_rig_a_tournament_when_few_players_can_beat_or_be_beaten_by_the/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/how_hard_is_it_to_rig_a_tournament_when_few_players_can_beat_or_be_beaten_by_the/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Hard Is It to Rig a Tournament When Few Players Can Beat or Be Beaten by the Favorite?
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.08530](https://arxiv.org/abs/2601.08530)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: tournament fixing, knockout tournament, parameterized complexity, FPT, color coding
+**关键词**: tournament fixing, knockout tournament, parameterized complexity, FPT, color coding  
+**网页版**: [https://papernotes.org/AAAI2026/others/how_hard_is_it_to_rig_a_tournament_when_few_players_can_beat_or_be_beaten_by_the/](https://papernotes.org/AAAI2026/others/how_hard_is_it_to_rig_a_tournament_when_few_players_can_beat_or_be_beaten_by_the/)  
 
 ## 一句话总结
 

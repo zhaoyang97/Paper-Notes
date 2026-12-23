@@ -13,13 +13,17 @@ tags:
   - "多步推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/risk_a_framework_for_gui_agents_in_e-commerce_risk_management/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/risk_a_framework_for_gui_agents_in_e-commerce_risk_management/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RISK: A Framework for GUI Agents in E-commerce Risk Management
 
 **会议**: ACL 2026  
 **arXiv**: [2509.21982](https://arxiv.org/abs/2509.21982)  
 **代码**: [GitHub](https://github.com/RenqiChen/RISK-GUI)  
 **领域**: GUI智能体  
-**关键词**: GUI智能体, 电商风控, 强化微调, 网页交互, 多步推理
+**关键词**: GUI智能体, 电商风控, 强化微调, 网页交互, 多步推理  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/risk_a_framework_for_gui_agents_in_e-commerce_risk_management/](https://papernotes.org/ACL2026/llm_safety/risk_a_framework_for_gui_agents_in_e-commerce_risk_management/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "信息泄露防护"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/access_denied_inc_the_first_benchmark_environment_for_sensitivity_awareness/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/access_denied_inc_the_first_benchmark_environment_for_sensitivity_awareness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Access Denied Inc: The First Benchmark Environment for Sensitivity Awareness
 
 **会议**: ACL 2025  
 **arXiv**: [2506.00964](https://arxiv.org/abs/2506.00964)  
 **代码**: [GitHub](https://github.com/DrenFazlija/AccessDeniedInc)  
 **领域**: LLM评测  
-**关键词**: 敏感性感知, RBAC, 企业数据管理, LLM基准测试, 信息泄露防护
+**关键词**: 敏感性感知, RBAC, 企业数据管理, LLM基准测试, 信息泄露防护  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/access_denied_inc_the_first_benchmark_environment_for_sensitivity_awareness/](https://papernotes.org/ACL2025/llm_evaluation/access_denied_inc_the_first_benchmark_environment_for_sensitivity_awareness/)  
 
 ## 一句话总结
 

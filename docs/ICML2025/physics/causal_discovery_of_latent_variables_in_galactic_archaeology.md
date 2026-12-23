@@ -13,13 +13,17 @@ tags:
   - "恒星迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/physics/causal_discovery_of_latent_variables_in_galactic_archaeology/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/physics/causal_discovery_of_latent_variables_in_galactic_archaeology/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal Discovery of Latent Variables in Galactic Archaeology
 
 **会议**: ICML 2025  
 **arXiv**: [2507.00134](https://arxiv.org/abs/2507.00134)  
 **代码**: 无  
 **领域**: 因果推断  
-**关键词**: 因果发现, 潜变量, 银河考古学, 结构因果模型, 恒星迁移
+**关键词**: 因果发现, 潜变量, 银河考古学, 结构因果模型, 恒星迁移  
+**网页版**: [https://papernotes.org/ICML2025/physics/causal_discovery_of_latent_variables_in_galactic_archaeology/](https://papernotes.org/ICML2025/physics/causal_discovery_of_latent_variables_in_galactic_archaeology/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "蛋白质 motif"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/prism_enhancing_protein_inverse_folding_through_fine-_grained_retrieval_on_struc/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/prism_enhancing_protein_inverse_folding_through_fine-_grained_retrieval_on_struc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRISM: Enhancing Protein Inverse Folding through Fine-Grained Retrieval on Structure-Sequence Multimodal Representations
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qsthLLlCtl](https://openreview.net/forum?id=qsthLLlCtl)  
 **代码**: 无  
 **领域**: 计算生物学 / 蛋白质设计 / 检索增强生成  
-**关键词**: 逆折叠, 检索增强, 潜变量模型, 多模态表示, 蛋白质 motif
+**关键词**: 逆折叠, 检索增强, 潜变量模型, 多模态表示, 蛋白质 motif  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/prism_enhancing_protein_inverse_folding_through_fine-_grained_retrieval_on_struc/](https://papernotes.org/ICLR2026/computational_biology/prism_enhancing_protein_inverse_folding_through_fine-_grained_retrieval_on_struc/)  
 
 ## 一句话总结
 PRISM 把"检索增强生成（RAG）"搬进蛋白质逆折叠：先在已知蛋白库里为每个残基检索细粒度的结构-序列 motif 表示，再用一个混合自/交叉注意力解码器把这些检索到的局部片段融进骨架上下文，从而在几乎不增加推理开销（+14%）的前提下把 SoTA 的困惑度和氨基酸恢复率再往上推一截。

@@ -12,13 +12,17 @@ tags:
   - "机器人控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/enhancing_control_policy_smoothness_by_aligning_actions_with_predictions_from_pr/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/enhancing_control_policy_smoothness_by_aligning_actions_with_predictions_from_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Control Policy Smoothness by Aligning Actions with Predictions from Preceding States
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.18479](https://arxiv.org/abs/2601.18479)  
 **代码**: [https://github.com/AIRLABkhu/ASAP](https://github.com/AIRLABkhu/ASAP)  
 **领域**: 其他  
-**关键词**: 强化学习, 动作平滑, Lipschitz约束, 策略平滑性, 机器人控制
+**关键词**: 强化学习, 动作平滑, Lipschitz约束, 策略平滑性, 机器人控制  
+**网页版**: [https://papernotes.org/AAAI2026/others/enhancing_control_policy_smoothness_by_aligning_actions_with_predictions_from_pr/](https://papernotes.org/AAAI2026/others/enhancing_control_policy_smoothness_by_aligning_actions_with_predictions_from_pr/)  
 
 ## 一句话总结
 

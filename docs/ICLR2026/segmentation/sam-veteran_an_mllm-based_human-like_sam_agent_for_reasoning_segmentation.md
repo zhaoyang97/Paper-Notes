@@ -13,13 +13,17 @@ tags:
   - "交互式分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/segmentation/sam-veteran_an_mllm-based_human-like_sam_agent_for_reasoning_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/sam-veteran_an_mllm-based_human-like_sam_agent_for_reasoning_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAM-Veteran: An MLLM-based Human-like SAM Agent for Reasoning Segmentation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oN55r8iJJW](https://openreview.net/forum?id=oN55r8iJJW)  
 **代码**: 无  
 **领域**: 多模态VLM / 推理分割 / 强化学习  
-**关键词**: 推理分割, SAM, MLLM, GRPO, 交互式分割
+**关键词**: 推理分割, SAM, MLLM, GRPO, 交互式分割  
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/sam-veteran_an_mllm-based_human-like_sam_agent_for_reasoning_segmentation/](https://papernotes.org/ICLR2026/segmentation/sam-veteran_an_mllm-based_human-like_sam_agent_for_reasoning_segmentation/)  
 
 ## 一句话总结
 SAM-Veteran 把 MLLM 训练成一个"老练的 SAM 用户"，通过"生成初始框 → 看 SAM 掩码后补点迭代细化 → 自适应判断何时停"这一套模仿人类的交互式分割流程，并用基于 GRPO 的多任务强化学习把这套行为学进 MLLM，在推理分割的域内和域外基准上都刷到新 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "去噪器无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/ditch_the_denoiser_emergence_of_noise_robustness_in_self-supervised_learning_fro/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/ditch_the_denoiser_emergence_of_noise_robustness_in_self-supervised_learning_fro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ditch the Denoiser: Emergence of Noise Robustness in Self-Supervised Learning from Data Curriculum
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.12191](https://arxiv.org/abs/2505.12191)  
 **代码**: [https://github.com/wenquanlu/noisy_dinov2](https://github.com/wenquanlu/noisy_dinov2)  
 **领域**: 医学图像  
-**关键词**: 自监督学习, 噪声鲁棒性, 课程学习, DINOv2, 去噪器无关
+**关键词**: 自监督学习, 噪声鲁棒性, 课程学习, DINOv2, 去噪器无关  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/ditch_the_denoiser_emergence_of_noise_robustness_in_self-supervised_learning_fro/](https://papernotes.org/NeurIPS2025/medical_imaging/ditch_the_denoiser_emergence_of_noise_robustness_in_self-supervised_learning_fro/)  
 
 ## 一句话总结
 提出一种全自监督的噪声鲁棒表示学习框架，通过"去噪→噪声"的数据课程学习策略 + 去噪教师正则化，使 DINOv2 等 SSL 模型在推理时无需去噪器即可直接处理噪声输入，在 ImageNet-1k 极端高斯噪声下线性探测精度提升 4.8%。

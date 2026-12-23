@@ -13,13 +13,17 @@ tags:
   - "信息论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/self_supervised/data_augmentation_of_contrastive_learning_is_estimating_positive-incentive_noise/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/data_augmentation_of_contrastive_learning_is_estimating_positive-incentive_noise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data Augmentation of Contrastive Learning is Estimating Positive-incentive Noise
 
 **会议**: ICML 2026  
 **arXiv**: [2408.09929](https://arxiv.org/abs/2408.09929)  
 **代码**: https://github.com/hyzhang98/PiNDA  
 **领域**: 自监督 / 对比学习 / 噪声学习  
-**关键词**: Positive-incentive Noise, 数据增强, 任务熵, 可学习噪声生成器, 信息论
+**关键词**: Positive-incentive Noise, 数据增强, 任务熵, 可学习噪声生成器, 信息论  
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/data_augmentation_of_contrastive_learning_is_estimating_positive-incentive_noise/](https://papernotes.org/ICML2026/self_supervised/data_augmentation_of_contrastive_learning_is_estimating_positive-incentive_noise/)  
 
 ## 一句话总结
 作者证明对比学习里的"预定义数据增强 (旋转/裁剪/翻转)"等价于对 Positive-incentive Noise (π-noise) 的点估计, 然后把 π-noise 从"点估计"升级为可学习分布, 训练一个 π-noise 生成器在原图上加可学噪声当增强 (PiNDA), 使 SimCLR / BYOL / SimSiam / MoCo / DINO 在 vision 上稳定涨点, 且天然适配 HAR / Reuters / Epsilon 等无人工增强的非视觉数据。

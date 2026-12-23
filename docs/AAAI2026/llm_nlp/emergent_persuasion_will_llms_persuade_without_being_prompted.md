@@ -13,13 +13,17 @@ tags:
   - "对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_nlp/emergent_persuasion_will_llms_persuade_without_being_prompted/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/emergent_persuasion_will_llms_persuade_without_being_prompted/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Emergent Persuasion: Will LLMs Persuade Without Being Prompted?
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.22201](https://arxiv.org/abs/2512.22201)  
 **代码**: [GitHub](https://github.com/ith8/persona_vectors)  
 **领域**: LLM 其他  
-**关键词**: LLM安全, 涌现说服, 微调风险, AI治理, 对齐
+**关键词**: LLM安全, 涌现说服, 微调风险, AI治理, 对齐  
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/emergent_persuasion_will_llms_persuade_without_being_prompted/](https://papernotes.org/AAAI2026/llm_nlp/emergent_persuasion_will_llms_persuade_without_being_prompted/)  
 
 ## 一句话总结
 研究 LLM 在未被提示说服的情况下是否会自发产生说服行为：发现激活引导（steering）无法可靠诱发说服倾向，但在良性说服数据上的 SFT 微调会导致模型在有害话题上产生涌现性说服行为，揭示了后训练安全风险。

@@ -14,13 +14,17 @@ tags:
   - "AC-DC 去噪器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/taming_score-based_denoisers_in_admm_a_convergent_plug-and-play_framework/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/taming_score-based_denoisers_in_admm_a_convergent_plug-and-play_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taming Score-Based Denoisers in ADMM: A Convergent Plug-and-Play Framework
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.10281](https://arxiv.org/abs/2603.10281)  
 **代码**: 补充材料提供  
 **领域**: 逆问题求解 / 扩散先验  
-**关键词**: ADMM-PnP, 扩散模型, score 函数, 流形对齐, 收敛性分析, AC-DC 去噪器
+**关键词**: ADMM-PnP, 扩散模型, score 函数, 流形对齐, 收敛性分析, AC-DC 去噪器  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/taming_score-based_denoisers_in_admm_a_convergent_plug-and-play_framework/](https://papernotes.org/CVPR2025/image_generation/taming_score-based_denoisers_in_admm_a_convergent_plug-and-play_framework/)  
 
 ## 一句话总结
 

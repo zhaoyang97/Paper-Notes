@@ -13,13 +13,17 @@ tags:
   - "实时渲染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/gaussianpile_a_unified_sparse_gaussian_splatting_framework_for_slice-based_volum/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/gaussianpile_a_unified_sparse_gaussian_splatting_framework_for_slice-based_volum/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GaussianPile: A Unified Sparse Gaussian Splatting Framework for Slice-based Volumetric Reconstruction
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.20611](https://arxiv.org/abs/2603.20611)  
 **代码**: 无  
 **领域**: 医学图像 / 3D重建  
-**关键词**: 3D高斯溅射, 体数据压缩, 切片成像, 焦点感知模型, 实时渲染
+**关键词**: 3D高斯溅射, 体数据压缩, 切片成像, 焦点感知模型, 实时渲染  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/gaussianpile_a_unified_sparse_gaussian_splatting_framework_for_slice-based_volum/](https://papernotes.org/CVPR2026/medical_imaging/gaussianpile_a_unified_sparse_gaussian_splatting_framework_for_slice-based_volum/)  
 
 ## 一句话总结
 提出 GaussianPile，通过引入焦点感知的物理成像模型（Focus Gaussian），将 3D 高斯溅射从表面外观建模扩展到切片体数据重建，在超声和光片显微镜数据上实现了比 NeRF 方法快 11 倍、比体素网格储存缩小 16 倍的高质量体数据压缩与重建。

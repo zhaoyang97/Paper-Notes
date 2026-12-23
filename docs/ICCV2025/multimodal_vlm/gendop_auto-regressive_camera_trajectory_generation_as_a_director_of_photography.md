@@ -13,13 +13,17 @@ tags:
   - "数据集构建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/gendop_auto-regressive_camera_trajectory_generation_as_a_director_of_photography/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/gendop_auto-regressive_camera_trajectory_generation_as_a_director_of_photography/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenDoP: Auto-regressive Camera Trajectory Generation as a Director of Photography
 
 **会议**: ICCV 2025  
 **arXiv**: [2504.07083](https://arxiv.org/abs/2504.07083)  
 **代码**: [项目主页](https://kszpxxzmc.github.io/GenDoP/)  
 **领域**: 多模态VLM  
-**关键词**: 相机轨迹生成, 自回归模型, 电影摄影, 多模态条件生成, 数据集构建
+**关键词**: 相机轨迹生成, 自回归模型, 电影摄影, 多模态条件生成, 数据集构建  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/gendop_auto-regressive_camera_trajectory_generation_as_a_director_of_photography/](https://papernotes.org/ICCV2025/multimodal_vlm/gendop_auto-regressive_camera_trajectory_generation_as_a_director_of_photography/)  
 
 ## 一句话总结
 

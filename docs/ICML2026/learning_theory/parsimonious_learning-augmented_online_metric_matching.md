@@ -13,13 +13,17 @@ tags:
   - "竞争比"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/parsimonious_learning-augmented_online_metric_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/parsimonious_learning-augmented_online_metric_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parsimonious Learning-Augmented Online Metric Matching
 
 **会议**: ICML 2026  
 **arXiv**: [2605.26886](https://arxiv.org/abs/2605.26886)  
 **代码**: 无（论文为理论 + 数值实验）  
 **领域**: 在线优化 / 学习增强算法 / 在线度量匹配  
-**关键词**: 在线度量匹配, 学习增强算法, 节俭预测, Follow-the-Prediction, 竞争比
+**关键词**: 在线度量匹配, 学习增强算法, 节俭预测, Follow-the-Prediction, 竞争比  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/parsimonious_learning-augmented_online_metric_matching/](https://papernotes.org/ICML2026/learning_theory/parsimonious_learning-augmented_online_metric_matching/)  
 
 ## 一句话总结
 本文回答了 Im et al. (2022) 留下的公开问题：把"按动作预测的"在线度量匹配带进"节俭预测"框架——预测被昂贵地按 $k$ 步一次发放——并通过 Follow-the-Prediction 框架 + 自动补齐"虚拟预测"的元算法，给出与已知下界基本匹配的确定性和随机性竞争比上界。

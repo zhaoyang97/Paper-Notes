@@ -13,13 +13,17 @@ tags:
   - "统一建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/generative_point_tracking_and_forecasting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/generative_point_tracking_and_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Point Tracking and Forecasting
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_Generative_Point_Tracking_and_Forecasting_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 视频理解  
-**关键词**: 点跟踪, 轨迹预测, 流匹配, 扩散 Transformer, 统一建模
+**关键词**: 点跟踪, 轨迹预测, 流匹配, 扩散 Transformer, 统一建模  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/generative_point_tracking_and_forecasting/](https://papernotes.org/CVPR2026/video_understanding/generative_point_tracking_and_forecasting/)  
 
 ## 一句话总结
 把"点跟踪"（预测点现在在哪）和"轨迹预测"（预测点将来去哪）统一成同一个**视频条件下的点生成**问题——训练一个因果的、用视频特征做条件的流匹配扩散 Transformer，有视觉条件时做跟踪、撤掉视觉条件时自然切换成预测，在点预测基准上超过所有先前方法，跟踪精度也逼近高度调优的回归式 SOTA。

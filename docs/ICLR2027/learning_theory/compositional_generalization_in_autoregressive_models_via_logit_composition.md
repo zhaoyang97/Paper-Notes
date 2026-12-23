@@ -13,13 +13,17 @@ tags:
   - "模型合并"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/learning_theory/compositional_generalization_in_autoregressive_models_via_logit_composition/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/compositional_generalization_in_autoregressive_models_via_logit_composition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compositional Generalization in Autoregressive Models via Logit Composition
 
 **会议**: ICLR 2027  
 **arXiv**: [2605.28304](https://arxiv.org/abs/2605.28304)  
 **OpenReview**: [https://openreview.net/forum?id=nUFEYWpezx](https://openreview.net/forum?id=nUFEYWpezx)  
 **领域**: 学习理论  
-**关键词**: 组合泛化, 自回归模型, Logit 组合, 投影组合, 模型合并
+**关键词**: 组合泛化, 自回归模型, Logit 组合, 投影组合, 模型合并  
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/compositional_generalization_in_autoregressive_models_via_logit_composition/](https://papernotes.org/ICLR2027/learning_theory/compositional_generalization_in_autoregressive_models_via_logit_composition/)  
 
 ## 一句话总结
 本文将扩散模型的投影组合理论推广到自回归 Transformer，提出在概率空间按似然比组合基座模型与专家模型的选择性组合算子，证明其在条件因子化、联合技能因子化与特征空间重参数化下的严格正确性及长度泛化保持性，并在合成字符替换与 Gemma 2 2B 数学/代码专家组合任务中验证了有效性。

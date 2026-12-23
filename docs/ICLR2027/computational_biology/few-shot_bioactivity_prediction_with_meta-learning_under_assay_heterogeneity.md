@@ -13,13 +13,17 @@ tags:
   - "线性注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/computational_biology/few-shot_bioactivity_prediction_with_meta-learning_under_assay_heterogeneity/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/few-shot_bioactivity_prediction_with_meta-learning_under_assay_heterogeneity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Few-Shot Bioactivity Prediction with Meta-Learning under Assay Heterogeneity
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.07079](https://arxiv.org/abs/2610.07079)  
 **OpenReview**: [https://openreview.net/forum?id=1kO8b2U6Uj](https://openreview.net/forum?id=1kO8b2U6Uj)  
 **领域**: 计算生物  
-**关键词**: 少样本生物活性预测, 元学习, 实验异质性, 神经过程, 线性注意力
+**关键词**: 少样本生物活性预测, 元学习, 实验异质性, 神经过程, 线性注意力  
+**网页版**: [https://papernotes.org/ICLR2027/computational_biology/few-shot_bioactivity_prediction_with_meta-learning_under_assay_heterogeneity/](https://papernotes.org/ICLR2027/computational_biology/few-shot_bioactivity_prediction_with_meta-learning_under_assay_heterogeneity/)  
 
 ## 一句话总结
 本文系统证实了元训练任务异质性会显著削弱少样本生物活性预测的元学习性能，并提出 MetaHeta 框架，通过将相关实验的辅助数据作为条件输入并结合精确上下文自注意力与 FAVOR+ 线性辅助自注意力，在 ChEMBL（FS-Mol）与 BindingDB 回顾性贝叶斯优化中取得全面领先。

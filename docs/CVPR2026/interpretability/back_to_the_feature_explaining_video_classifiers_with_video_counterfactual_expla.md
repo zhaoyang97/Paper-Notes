@@ -13,6 +13,9 @@ tags:
   - "模型审计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/interpretability/back_to_the_feature_explaining_video_classifiers_with_video_counterfactual_expla/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/back_to_the_feature_explaining_video_classifiers_with_video_counterfactual_expla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Back to the Feature: Explaining Video Classifiers with Video Counterfactual Explanations
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://bttf.visurg.ai （项目页，含代码）  
 **领域**: 可解释性 / 视频理解  
 **关键词**: 反事实解释, 视频分类器, I2V 扩散模型, 时空特征编辑, 模型审计  
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/back_to_the_feature_explaining_video_classifiers_with_video_counterfactual_expla/](https://papernotes.org/CVPR2026/interpretability/back_to_the_feature_explaining_video_classifiers_with_video_counterfactual_expla/)  
 
 ## 一句话总结
 本文提出 BTTF，一个用 Image-to-Video 扩散模型为**视频分类器**生成反事实解释（CFE）的纯优化框架：仅靠目标分类器的梯度，反向优化初始噪声潜变量，先用"反演"把搜索锚在原视频附近、再优化到目标类别，从而生成与原视频最接近、却被分类器判成另一类的"平行视频"，让人看清模型到底依赖哪些时空特征做决策。

@@ -13,6 +13,9 @@ tags:
   - "跨数据集泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/segmentation/s3od_towards_generalizable_salient_object_detection_with_synthetic_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/s3od_towards_generalizable_salient_object_detection_with_synthetic_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # S3OD: Towards Generalizable Salient Object Detection with Synthetic Data
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [项目主页](https://s3odproject.github.io)  
 **代码**: https://s3odproject.github.io (项目页)  
 **领域**: 显著目标检测 / 合成数据 / 扩散模型 / 语义分割  
-**关键词**: 显著目标检测, 多模态扩散标注, 迭代式数据生成, 多掩码歧义建模, 跨数据集泛化
+**关键词**: 显著目标检测, 多模态扩散标注, 迭代式数据生成, 多掩码歧义建模, 跨数据集泛化  
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/s3od_towards_generalizable_salient_object_detection_with_synthetic_data/](https://papernotes.org/ICLR2026/segmentation/s3od_towards_generalizable_salient_object_detection_with_synthetic_data/)  
 
 ## 一句话总结
 针对显著目标检测（SOD）标注昂贵、数据稀缺、子任务（DIS / HR-SOD）各练各的痛点，本文用多模态扩散管线一次性生成图像+像素级掩码、配合难例反馈的迭代生成，造出 13.9 万张高分辨率合成数据集 S3OD，再用一个歧义感知的多掩码解码器统一建模，仅用合成数据训练就让跨数据集误差降低 20–50%，微调后在 DIS 与 HR-SOD 上刷到 SOTA。

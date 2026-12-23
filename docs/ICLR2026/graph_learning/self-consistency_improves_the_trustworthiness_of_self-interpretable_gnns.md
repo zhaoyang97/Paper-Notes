@@ -13,6 +13,9 @@ tags:
   - "微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/self-consistency_improves_the_trustworthiness_of_self-interpretable_gnns/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/self-consistency_improves_the_trustworthiness_of_self-interpretable_gnns/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Consistency Improves the Trustworthiness of Self-Interpretable GNNs
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/ICDM-UESTC/SelfConsistencyXGNN  
 **领域**: 图学习 / 可解释性  
 **关键词**: 自解释 GNN, 解释忠实度, 自洽性, 解释冗余, 微调  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/self-consistency_improves_the_trustworthiness_of_self-interpretable_gnns/](https://papernotes.org/ICLR2026/graph_learning/self-consistency_improves_the_trustworthiness_of_self-interpretable_gnns/)  
 
 ## 一句话总结
 自解释 GNN（SI-GNN）训练时优化的是交叉熵+简洁正则，评测时却用忠实度（faithfulness），两者错位；本文指出忠实度本质上等价于"解释自洽性"，于是加一个把第一遍解释回灌后再生成的第二遍解释对齐起来的自洽（SC）损失，做一次模型无关的微调，就能在一致性、准确度、忠实度、信息量四个维度上同时提升解释质量。

@@ -13,13 +13,17 @@ tags:
   - "人际近距离交互"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/mamma_markerless_accurate_multi-person_motion_acquisition/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/mamma_markerless_accurate_multi-person_motion_acquisition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAMMA: Markerless Accurate Multi-person Motion Acquisition
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Velasquez_MAMMA_Markerless_Accurate_Multi-person_Motion_Acquisition_CVPR_2026_paper.html)  
 **代码**: https://mamma.is.tue.mpg.de/ （项目主页）  
 **领域**: 人体理解 / 多人动作捕捉  
-**关键词**: 无标记动捕, SMPL-X, 稠密表面标志点, 多视角对应, 人际近距离交互
+**关键词**: 无标记动捕, SMPL-X, 稠密表面标志点, 多视角对应, 人际近距离交互  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/mamma_markerless_accurate_multi-person_motion_acquisition/](https://papernotes.org/CVPR2026/human_understanding/mamma_markerless_accurate_multi-person_motion_acquisition/)  
 
 ## 一句话总结
 MAMMA 是一套无标记多人动作捕捉流水线：从多视角视频出发，用一个为每个标志点学独立 query 的 Transformer（MammaNet）预测 512 个接触感知、可见性感知的稠密 2D 表面标志点，再据此拟合 SMPL-X，在近距离双人交互场景下达到与商用 marker-based 系统（Vicon）仅差 0.862mm 的精度，却省掉了繁琐的贴标记和人工清洗。

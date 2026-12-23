@@ -13,6 +13,9 @@ tags:
   - "状态空间模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/uniql_unified_quantization_and_low-rank_compression_for_adaptive_edge_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/uniql_unified_quantization_and_low-rank_compression_for_adaptive_edge_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniQL: Unified Quantization and Low-Rank Compression for Adaptive Edge LLMs
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/enyac-group/UniQL (待开源)  
 **领域**: 模型压缩  
 **关键词**: 后训练量化, 结构化剪枝, 低秩分解, 端侧 LLM, 状态空间模型  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/uniql_unified_quantization_and_low-rank_compression_for_adaptive_edge_llms/](https://papernotes.org/ICLR2026/model_compression/uniql_unified_quantization_and_low-rank_compression_for_adaptive_edge_llms/)  
 
 ## 一句话总结
 UniQL 把后训练量化和结构化低秩剪枝统一到一条"云端跑一次、端侧按需裁"的流水线里，通过免伪逆的权重排序、量化感知 SVD 和状态感知排序，让 Transformer、SSM、混合模型都能在一次压缩后按设备实时负载在端上配置 0–35% 的剪枝率，做到 4×–5.7× 显存压缩和 2.7×–3.4× 吞吐提升，精度仍贴近原模型。

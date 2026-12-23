@@ -13,12 +13,16 @@ tags:
   - "压缩与泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/model_compression/compression_in_transformer_language_models_has_a_surprising_relationship_with_pe/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/compression_in_transformer_language_models_has_a_surprising_relationship_with_pe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compression in Transformer Language Models Has a Surprising Relationship with Performance
 
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: 信息论, Transformer压缩, 语言模型性能, 最小描述长度, 压缩与泛化
+**关键词**: 信息论, Transformer压缩, 语言模型性能, 最小描述长度, 压缩与泛化  
+**网页版**: [https://papernotes.org/ACL2025/model_compression/compression_in_transformer_language_models_has_a_surprising_relationship_with_pe/](https://papernotes.org/ACL2025/model_compression/compression_in_transformer_language_models_has_a_surprising_relationship_with_pe/)  
 
 ## 一句话总结
 本文从信息论角度研究Transformer语言模型中压缩（权重的可压缩性）与模型性能之间的关系，发现了一个反直觉的现象：在一定范围内，更容易被压缩的模型反而具有更好的泛化性能，这与最小描述长度（MDL）原理的预测一致。

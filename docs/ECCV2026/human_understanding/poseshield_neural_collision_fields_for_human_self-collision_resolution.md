@@ -13,13 +13,17 @@ tags:
   - "人体运动生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/human_understanding/poseshield_neural_collision_fields_for_human_self-collision_resolution/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/poseshield_neural_collision_fields_for_human_self-collision_resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PoseShield: Neural Collision Fields for Human Self-Collision Resolution
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.29686](https://arxiv.org/abs/2606.29686)  
 **代码**: 无  
 **领域**: 人体理解  
-**关键词**: SMPL自碰撞消除、神经碰撞场、Eikonal正则化、约束优化、人体运动生成
+**关键词**: SMPL自碰撞消除、神经碰撞场、Eikonal正则化、约束优化、人体运动生成  
+**网页版**: [https://papernotes.org/ECCV2026/human_understanding/poseshield_neural_collision_fields_for_human_self-collision_resolution/](https://papernotes.org/ECCV2026/human_understanding/poseshield_neural_collision_fields_for_human_self-collision_resolution/)  
 
 ## 一句话总结
 PoseShield 在 SMPL 姿态空间内学习一个带 Eikonal 正则化的神经碰撞场（近似姿态空间 SDF），将其作为可微约束函数嵌入 SLSQP 等梯度约束优化器中，实现从自穿透姿态到最近无碰撞姿态的后处理修正；该方法无需重训下游运动生成模型即可扩展到运动序列碰撞修正，在自建 HwC 数据集上达到 95.8% 的成功率，远超 COAP（44.6%）。

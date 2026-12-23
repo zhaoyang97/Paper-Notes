@@ -13,13 +13,17 @@ tags:
   - "人在回路"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/reliable_weak-to-strong_monitoring_of_llm_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/reliable_weak-to-strong_monitoring_of_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reliable Weak-to-Strong Monitoring of LLM Agents
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WV7xIboTDK](https://openreview.net/forum?id=WV7xIboTDK)  
 **代码**: 已开源（论文承诺 release code/data/logs，具体地址待确认）  
 **领域**: AI 安全 / Agent 监控 / AI Control  
-**关键词**: 监控红队、隐蔽破坏检测、弱监强、监控脚手架、人在回路
+**关键词**: 监控红队、隐蔽破坏检测、弱监强、监控脚手架、人在回路  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/reliable_weak-to-strong_monitoring_of_llm_agents/](https://papernotes.org/ICLR2026/llm_safety/reliable_weak-to-strong_monitoring_of_llm_agents/)  
 
 ## 一句话总结
 本文提出 Monitor Red Teaming（MRT）这套标准化"压力测试"流程，用威胁模型 + 逃逸策略 + 两个 sabotage 基准（含新建的 computer-use 基准 CUA-SHADE-Arena）系统性地考验"检测 LLM agent 隐蔽作恶"的监控系统，并设计了一个"层次化 + 顺序化"的混合监控脚手架，让弱模型也能可靠地监督更强的 agent。

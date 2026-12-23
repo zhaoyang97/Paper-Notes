@@ -13,13 +13,17 @@ tags:
   - "低秩约束"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/dynamics_and_representation_structure_of_local_approximations_to_gradient-based_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/dynamics_and_representation_structure_of_local_approximations_to_gradient-based_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamics and Representation Structure of Local Approximations to Gradient-Based Learning in Linear Recurrent Neural Networks
 
 **会议**: ICML 2026  
 **arXiv**: [2606.00243](https://arxiv.org/abs/2606.00243)  
 **代码**: 待确认  
 **领域**: 优化 / 学习理论 / 神经科学  
-**关键词**: 线性 RNN, RFLO, tBPTT, 学习动力学, 低秩约束
+**关键词**: 线性 RNN, RFLO, tBPTT, 学习动力学, 低秩约束  
+**网页版**: [https://papernotes.org/ICML2026/optimization/dynamics_and_representation_structure_of_local_approximations_to_gradient-based_/](https://papernotes.org/ICML2026/optimization/dynamics_and_representation_structure_of_local_approximations_to_gradient-based_/)  
 
 ## 一句话总结
 本文在 student–teacher 数据对齐的线性 RNN 上，把 BPTT、one-step tBPTT、RFLO 的更新写成可解析的 ODE，比较它们的不动点流形、稳定性、收敛速率，发现 RFLO 缺少 BPTT/tBPTT 那条非最优鞍流形但代价是稳定性依赖符号、收敛更慢，并且**局限于初始权重的低秩扰动**——这一低秩限制可推广到非数据对齐的设定。

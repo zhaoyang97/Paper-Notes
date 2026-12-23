@@ -13,13 +13,17 @@ tags:
   - "Wasserstein距离"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/language_model_fine-tuning_on_scaled_survey_data_for_predicting_distributions_of/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/language_model_fine-tuning_on_scaled_survey_data_for_predicting_distributions_of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Model Fine-Tuning on Scaled Survey Data for Predicting Distributions of Public Opinions
 
 **会议**: ACL 2025  
 **arXiv**: [2502.16761](https://arxiv.org/abs/2502.16761)  
 **代码**: [GitHub](https://github.com/JosephJeesungSuh/subpop)  
 **领域**: 公众舆论预测 / LLM微调  
-**关键词**: 公众舆论, 分布预测, 调查数据, LoRA微调, Wasserstein距离
+**关键词**: 公众舆论, 分布预测, 调查数据, LoRA微调, Wasserstein距离  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/language_model_fine-tuning_on_scaled_survey_data_for_predicting_distributions_of/](https://papernotes.org/ACL2025/llm_nlp/language_model_fine-tuning_on_scaled_survey_data_for_predicting_distributions_of/)  
 
 ## 一句话总结
 

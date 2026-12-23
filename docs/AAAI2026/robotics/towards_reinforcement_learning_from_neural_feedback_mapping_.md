@@ -14,13 +14,17 @@ tags:
   - "NEURO-LOOP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/robotics/towards_reinforcement_learning_from_neural_feedback_mapping_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/towards_reinforcement_learning_from_neural_feedback_mapping_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Reinforcement Learning from Neural Feedback: Mapping fNIRS Signals to Agent Performance
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.12844](https://arxiv.org/abs/2511.12844)  
 **代码**: [数据集公开](https://github.com/your-profile/fNIRS2RL) / [分类代码](https://github.com/your-profile/NeuroLoop-Classification/tree/aaai26)  
 **领域**: 人机交互 / 强化学习 / 脑机接口  
-**关键词**: RLNF, fNIRS, 神经反馈, 隐式信号, 跨被试泛化, NEURO-LOOP
+**关键词**: RLNF, fNIRS, 神经反馈, 隐式信号, 跨被试泛化, NEURO-LOOP  
+**网页版**: [https://papernotes.org/AAAI2026/robotics/towards_reinforcement_learning_from_neural_feedback_mapping_/](https://papernotes.org/AAAI2026/robotics/towards_reinforcement_learning_from_neural_feedback_mapping_/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "嵌入缓存"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/lightretriever_a_llm-based_text_retrieval_architecture_with_extremely_faster_que/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/lightretriever_a_llm-based_text_retrieval_architecture_with_extremely_faster_que/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LightRetriever: A LLM-based Text Retrieval Architecture with Extremely Faster Query Inference
 
 **会议**: ICLR 2026  
 **arXiv**: [2505.12260](https://arxiv.org/abs/2505.12260)  
 **代码**: [GitHub](https://github.com/caskcsg/lightretriever)  
 **领域**: 信息检索  
-**关键词**: LLM检索, 不对称编码器, 极速查询推理, 混合检索, 嵌入缓存
+**关键词**: LLM检索, 不对称编码器, 极速查询推理, 混合检索, 嵌入缓存  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/lightretriever_a_llm-based_text_retrieval_architecture_with_extremely_faster_que/](https://papernotes.org/ICLR2026/information_retrieval/lightretriever_a_llm-based_text_retrieval_architecture_with_extremely_faster_que/)  
 
 ## 一句话总结
 提出 LightRetriever，一种极端不对称的LLM检索架构：文档端保留完整LLM编码器，查询端完全去除深度建模——稠密检索仅需嵌入查表+平均，稀疏检索仅需token计数——实现查询编码1000倍加速、端到端10倍吞吐提升，同时保持95%的检索性能。

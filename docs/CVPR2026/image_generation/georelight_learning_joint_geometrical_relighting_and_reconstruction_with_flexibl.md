@@ -13,13 +13,17 @@ tags:
   - "混合数据训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/georelight_learning_joint_geometrical_relighting_and_reconstruction_with_flexibl/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/georelight_learning_joint_geometrical_relighting_and_reconstruction_with_flexibl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoRelight: Learning Joint Geometrical Relighting and Reconstruction with Flexible Multi-Modal Diffusion Transformers
 
 **会议**: CVPR2026  
 **arXiv**: [2604.20715](https://arxiv.org/abs/2604.20715)  
 **代码**: 项目页 https://yuxuan-xue.com/georelight  
 **领域**: 图像生成 / 重光照 / 多模态扩散 / 单图 3D 重建  
-**关键词**: 人像重光照, 多模态 DiT, 联合几何重建, iNOD 深度表征, 混合数据训练
+**关键词**: 人像重光照, 多模态 DiT, 联合几何重建, iNOD 深度表征, 混合数据训练  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/georelight_learning_joint_geometrical_relighting_and_reconstruction_with_flexibl/](https://papernotes.org/CVPR2026/image_generation/georelight_learning_joint_geometrical_relighting_and_reconstruction_with_flexibl/)  
 
 ## 一句话总结
 GeoRelight 把"人像重光照"和"3D 几何重建"塞进同一个多模态扩散 Transformer 里**联合去噪**——用一个 VAE 友好的无畸变深度表征 iNOD 让 3D 几何能进潜空间、再用合成+自动标注真实数据的混合训练弥合 sim-to-real gap，单图就能同时拿到照片级重光照、内在反照率、法线和高保真 3D 形状，且在重光照、几何、内在估计三项上全面超过各自的专用 SOTA。

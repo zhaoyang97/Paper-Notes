@@ -13,13 +13,17 @@ tags:
   - "空间语料库"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/spatialscore_towards_comprehensive_evaluation_for_spatial_intelligence/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/spatialscore_towards_comprehensive_evaluation_for_spatial_intelligence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpatialScore: Towards Comprehensive Evaluation for Spatial Intelligence
 
 **会议**: CVPR 2026 Highlight  
 **arXiv**: [2505.17012](https://arxiv.org/abs/2505.17012)  
 **代码**: [https://github.com/haoningwu3639/SpatialScore/](https://github.com/haoningwu3639/SpatialScore/)  
 **领域**: 多模态VLM  
-**关键词**: 空间智能, 多模态评测, 空间推理, Agent系统, 空间语料库
+**关键词**: 空间智能, 多模态评测, 空间推理, Agent系统, 空间语料库  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/spatialscore_towards_comprehensive_evaluation_for_spatial_intelligence/](https://papernotes.org/CVPR2026/multimodal_vlm/spatialscore_towards_comprehensive_evaluation_for_spatial_intelligence/)  
 
 ## 一句话总结
 本文提出了目前最全面的多模态空间智能基准 SpatialScore（5K样本/30任务），并通过数据驱动的 SpatialCorpus（331K QA）微调方案和免训练的 SpatialAgent（12个工具）两条互补路径来提升 MLLM 的空间理解能力。

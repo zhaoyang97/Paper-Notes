@@ -13,13 +13,17 @@ tags:
   - "分层奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/hicogen_hierarchical_compositional_text-to-image_generation_in_diffusion_models_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/hicogen_hierarchical_compositional_text-to-image_generation_in_diffusion_models_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiCoGen: Hierarchical Compositional Text-to-Image Generation in Diffusion Models via Reinforcement Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_HiCoGen_Hierarchical_Compositional_Text-to-Image_Generation_in_Diffusion_Models_via_Reinforcement_CVPR_2026_paper.html)  
 **代码**: 无（论文称 HiCoPrompt 数据集将开源）  
 **领域**: 扩散模型 / 组合式文生图  
-**关键词**: 组合式文生图, 合成链, 扩散 RL, GRPO, 分层奖励
+**关键词**: 组合式文生图, 合成链, 扩散 RL, GRPO, 分层奖励  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/hicogen_hierarchical_compositional_text-to-image_generation_in_diffusion_models_/](https://papernotes.org/CVPR2026/image_generation/hicogen_hierarchical_compositional_text-to-image_generation_in_diffusion_models_/)  
 
 ## 一句话总结
 面对"多主体 + 分层属性"的复杂 prompt，HiCoGen 不再让扩散模型一口气画完，而是用 LLM 把 prompt 拆成最小语义单元、按"合成链（Chain of Synthesis）"一个一个画并把已生成图当作下一步的视觉上下文逐步拼装，再配上分层奖励 + 衰减随机性调度的 GRPO 强化学习，把概念覆盖率（Acc$_{exist}$ 0.71）和组合准确率显著拉到现有 T2I/主体驱动模型之上。

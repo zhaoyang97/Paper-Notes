@@ -13,13 +13,17 @@ tags:
   - "Flow Matching"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/how_to_build_a_consistency_model_learning_flow_maps_via_self-distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/how_to_build_a_consistency_model_learning_flow_maps_via_self-distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How to Build a Consistency Model: Learning Flow Maps via Self-Distillation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.18825](https://arxiv.org/abs/2505.18825)  
 **代码**: [nmboffi/flow-maps](https://github.com/nmboffi/flow-maps)  
 **领域**: 图像生成  
-**关键词**: Flow Map, Consistency Model, Self-Distillation, 加速推理, Flow Matching
+**关键词**: Flow Map, Consistency Model, Self-Distillation, 加速推理, Flow Matching  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/how_to_build_a_consistency_model_learning_flow_maps_via_self-distillation/](https://papernotes.org/NeurIPS2025/model_compression/how_to_build_a_consistency_model_learning_flow_maps_via_self-distillation/)  
 
 ## 一句话总结
 提出统一的自蒸馏（Self-Distillation）框架来直接学习 flow map（即 consistency model 的一般化形式），通过 tangent condition 将任意蒸馏方案转化为无需预训练教师的直接训练算法，并导出三大算法族（Eulerian / Lagrangian / Progressive），其中 Lagrangian 方法避免了空间梯度和自举引导，训练最稳定、性能最优。

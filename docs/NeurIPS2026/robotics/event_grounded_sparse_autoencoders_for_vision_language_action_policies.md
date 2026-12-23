@@ -13,13 +13,17 @@ tags:
   - "闭环因果干预"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/event_grounded_sparse_autoencoders_for_vision_language_action_policies/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/event_grounded_sparse_autoencoders_for_vision_language_action_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Event-Grounded Sparse Autoencoders for Vision-Language-Action Policies
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.17204](https://arxiv.org/abs/2605.17204)  
 **代码**: [https://github.com/xc-j/Event-SAE](https://github.com/xc-j/Event-SAE)  
 **领域**: 机器人  
-**关键词**: 视觉语言动作策略, 机械可解释性, 稀疏自编码器, 事件锚定, 闭环因果干预
+**关键词**: 视觉语言动作策略, 机械可解释性, 稀疏自编码器, 事件锚定, 闭环因果干预  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/event_grounded_sparse_autoencoders_for_vision_language_action_policies/](https://papernotes.org/NeurIPS2026/robotics/event_grounded_sparse_autoencoders_for_vision_language_action_policies/)  
 
 ## 一句话总结
 针对视觉语言动作（VLA）策略输出动作空间难以直接利用语言词表进行特征解释的瓶颈，提出一种基于运动学关键帧聚类的事件锚定稀疏自编码器（SAE）分析管线，通过无监督的动作流事件聚类与残差保持隐式编辑，实现了 VLA 潜空间特征与闭环物理行为的无人工标注因果解释。

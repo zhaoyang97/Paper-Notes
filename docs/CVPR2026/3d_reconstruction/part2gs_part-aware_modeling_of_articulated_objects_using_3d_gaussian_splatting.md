@@ -13,6 +13,9 @@ tags:
   - "物理约束"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/part2gs_part-aware_modeling_of_articulated_objects_using_3d_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/part2gs_part-aware_modeling_of_articulated_objects_using_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Part$^{2}$GS: Part-aware Modeling of Articulated Objects using 3D Gaussian Splatting
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://plan-lab.github.io/part2gs （项目页）  
 **领域**: 重建与渲染  
 **关键词**: 3D高斯泼溅, 关节物体, 数字孪生, 部件分解, 物理约束  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/part2gs_part-aware_modeling_of_articulated_objects_using_3d_gaussian_splatting/](https://papernotes.org/CVPR2026/3d_reconstruction/part2gs_part-aware_modeling_of_articulated_objects_using_3d_gaussian_splatting/)  
 
 ## 一句话总结
 Part$^{2}$GS 给每个 3D 高斯挂上一个可学习的「部件身份嵌入」，配合运动感知规范化、排斥点和物理约束，从多视角图像里同时重建出关节物体的高保真几何与物理一致的运动，在 Chamfer Distance 上比 SOTA 最多降低约 10 倍（运动部件）。

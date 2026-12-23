@@ -13,13 +13,17 @@ tags:
   - "自动驾驶"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/3d_reconstruction/flux4d_flow-based_unsupervised_4d_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/flux4d_flow-based_unsupervised_4d_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flux4D: Flow-based Unsupervised 4D Reconstruction
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.03210](https://arxiv.org/abs/2512.03210)  
 **代码**: [https://waabi.ai/flux4d](https://waabi.ai/flux4d)  
 **领域**: 重建与渲染  
-**关键词**: 4D重建, 无监督, 3D高斯, 场景流, 自动驾驶
+**关键词**: 4D重建, 无监督, 3D高斯, 场景流, 自动驾驶  
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/flux4d_flow-based_unsupervised_4d_reconstruction/](https://papernotes.org/NeurIPS2025/3d_reconstruction/flux4d_flow-based_unsupervised_4d_reconstruction/)  
 
 ## 一句话总结
 提出 Flux4D，一个无监督且可泛化的 4D 动态驾驶场景重建框架，通过前馈网络直接预测 3D 高斯及其运动速度，仅用光度损失和静态偏好正则化实现大规模场景重建，在 PandaSet 和 Waymo 上超越所有无监督方法并接近有监督方法的性能。

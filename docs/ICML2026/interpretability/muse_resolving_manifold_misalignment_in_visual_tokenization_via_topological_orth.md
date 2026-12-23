@@ -13,13 +13,17 @@ tags:
   - "多模态理解-生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/muse_resolving_manifold_misalignment_in_visual_tokenization_via_topological_orth/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/muse_resolving_manifold_misalignment_in_visual_tokenization_via_topological_orth/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MUSE: Resolving Manifold Misalignment in Visual Tokenization via Topological Orthogonality
 
 **会议**: ICML 2026  
 **arXiv**: [2605.05646](https://arxiv.org/abs/2605.05646)  
 **代码**: 有（论文标注 GitHub，仓库地址需查正文）  
 **领域**: 可解释性 / 多模态 / 视觉 Tokenizer  
-**关键词**: 统一视觉 tokenizer, 流形对齐, 梯度正交, 拓扑对齐, 多模态理解-生成
+**关键词**: 统一视觉 tokenizer, 流形对齐, 梯度正交, 拓扑对齐, 多模态理解-生成  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/muse_resolving_manifold_misalignment_in_visual_tokenization_via_topological_orth/](https://papernotes.org/ICML2026/interpretability/muse_resolving_manifold_misalignment_in_visual_tokenization_via_topological_orth/)  
 
 ## 一句话总结
 MUSE 把统一视觉 tokenizer 的"理解-生成"零和困境归因于流形错配，提出梯度正交假设——把语义注入 $W_V$ 而结构梯度走 $W_{Q,K}$——并通过 Synergistic Block + DINOv3 拓扑对齐 + NCE 语义锚定彻底解耦，最终 gFID 3.08 与 linear probing 85.2%（甚至超过 InternViT-300M 老师 82.5%）共存，首次实现真正的"互相强化"而非折中。

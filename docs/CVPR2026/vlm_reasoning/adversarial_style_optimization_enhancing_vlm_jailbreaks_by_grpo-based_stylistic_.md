@@ -13,13 +13,17 @@ tags:
   - "即插即用红队"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/adversarial_style_optimization_enhancing_vlm_jailbreaks_by_grpo-based_stylistic_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/adversarial_style_optimization_enhancing_vlm_jailbreaks_by_grpo-based_stylistic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adversarial Style Optimization: Enhancing VLM Jailbreaks by GRPO-based Stylistic Triggers Optimization
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luo_Adversarial_Style_Optimization_Enhancing_VLM_Jailbreaks_by_GRPO-based_Stylistic_Triggers_CVPR_2026_paper.html)  
 **代码**: https://github.com/bingjunluo/ASO  
 **领域**: 多模态VLM / 安全红队  
-**关键词**: VLM 越狱攻击, 风格敏感性, GRPO 强化学习, 分层奖励, 即插即用红队
+**关键词**: VLM 越狱攻击, 风格敏感性, GRPO 强化学习, 分层奖励, 即插即用红队  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/adversarial_style_optimization_enhancing_vlm_jailbreaks_by_grpo-based_stylistic_/](https://papernotes.org/CVPR2026/vlm_reasoning/adversarial_style_optimization_enhancing_vlm_jailbreaks_by_grpo-based_stylistic_/)  
 
 ## 一句话总结
 作者发现 VLM 存在「风格不一致」漏洞——它能看懂任何画风的内容，却会被特定视觉风格触发器轻易绕过安全对齐；据此提出 ASO，用 GRPO 微调一个图像编辑模型，把最优风格叠加到现有对抗图像上，在 4 个 SOTA VLM 上一致提升各类越狱攻击的成功率（ASR）。

@@ -13,13 +13,17 @@ tags:
   - "机制可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/interpretability/beyond_top_activations_efficient_and_reliable_crowdsourced_evaluation_of_automat/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/beyond_top_activations_efficient_and_reliable_crowdsourced_evaluation_of_automat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Top Activations: Efficient and Reliable Crowdsourced Evaluation of Automated Interpretability
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Oikarinen_Beyond_Top_Activations_Efficient_and_Reliable_Crowdsourced_Evaluation_of_Automated_CVPR_2026_paper.html)  
 **代码**: https://github.com/Trustworthy-MLLab/Efficient-Interpretability-Eval  
 **领域**: 可解释性评测  
-**关键词**: 神经元解释, 众包评测, 重要性采样, 贝叶斯聚合, 机制可解释性
+**关键词**: 神经元解释, 众包评测, 重要性采样, 贝叶斯聚合, 机制可解释性  
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/beyond_top_activations_efficient_and_reliable_crowdsourced_evaluation_of_automat/](https://papernotes.org/CVPR2026/interpretability/beyond_top_activations_efficient_and_reliable_crowdsourced_evaluation_of_automat/)  
 
 ## 一句话总结
 针对「自动神经元解释好不好」这个评测问题，本文用**模型引导的重要性采样（MG-IS）**挑出最有信息量的输入交给众包标注、用**贝叶斯评分聚合（BRAgg）**去除标注噪声，把一次可靠的全分布相关性评测成本从约 \$90k 砍到 \$2.16k（约 40×），并据此在多个视觉模型上系统比较了主流解释方法，发现 Linear Explanations 总体最好、反而胜过近期的 LLM-based 方法。

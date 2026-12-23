@@ -13,13 +13,17 @@ tags:
   - "实体中心建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/grounded_latents_for_entity-centric_4d_scene_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/grounded_latents_for_entity-centric_4d_scene_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grounded Latents for Entity-Centric 4D Scene Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Park_Grounded_Latents_for_Entity-Centric_4D_Scene_Generation_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 3D生成与编辑  
-**关键词**: 4D场景生成, 接地隐表示, 语义占据, 扩散模型, 实体中心建模
+**关键词**: 4D场景生成, 接地隐表示, 语义占据, 扩散模型, 实体中心建模  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/grounded_latents_for_entity-centric_4d_scene_generation/](https://papernotes.org/CVPR2026/3d_generation/grounded_latents_for_entity-centric_4d_scene_generation/)  
 
 ## 一句话总结
 LatentWorld 把驾驶场景从"稠密体素体"换成"稀疏的、带 (X,Y,Z) 坐标和语义类别的接地 3D 隐点集"，用布局扩散 + 特征扩散生成可编辑的 3D 场景，再用运动扩散驱动这些持久隐点穿越时间，在 CarlaSC 和 Waymo 上拿到 SOTA 的 4D 占据生成质量，尤其大幅减少前景目标的合并/闪烁/分裂伪影。

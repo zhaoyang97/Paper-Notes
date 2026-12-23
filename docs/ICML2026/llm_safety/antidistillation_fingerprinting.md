@@ -13,6 +13,9 @@ tags:
   - "统计假设检验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/antidistillation_fingerprinting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/antidistillation_fingerprinting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Antidistillation Fingerprinting
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/YixuanEvenXu/antidistillation-fingerprinting  
 **领域**: 安全  
 **关键词**: 模型指纹, 反蒸馏, 文本水印, 蒸馏检测, 统计假设检验  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/antidistillation_fingerprinting/](https://papernotes.org/ICML2026/llm_safety/antidistillation_fingerprinting/)  
 
 ## 一句话总结
 这篇论文提出 Antidistillation Fingerprinting (ADFP)，用代理学生模型估计哪些水印 token 最容易被蒸馏过程吸收，从而在几乎不牺牲教师输出质量的情况下，更可靠地检测第三方模型是否训练过教师模型输出。

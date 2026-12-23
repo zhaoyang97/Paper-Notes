@@ -13,6 +13,9 @@ tags:
   - "智能体评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/agenttime_can_agents_estimate_and_control_their_own_runtime/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/agenttime_can_agents_estimate_and_control_their_own_runtime/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentTime: Can Agents Estimate and Control Their Own Runtime?
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=yUZKHTlbNE](https://openreview.net/forum?id=yUZKHTlbNE)  
 **代码**: [https://github.com/michaelofengenden/agenttimebench](https://github.com/michaelofengenden/agenttimebench)  
 **领域**: LLM Agent  
-**关键词**: LLM 智能体, 运行时控制, 时间自我意识, 时长遵循, 智能体评测
+**关键词**: LLM 智能体, 运行时控制, 时间自我意识, 时长遵循, 智能体评测  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/agenttime_can_agents_estimate_and_control_their_own_runtime/](https://papernotes.org/ICLR2027/llm_agent/agenttime_can_agents_estimate_and_control_their_own_runtime/)  
 
 ## 一句话总结
 本文提出 AgentTime 基准，在原生 CLI 框架中围绕 18 个来源的 222 个任务系统评测智能体的时长遵循、运行时预测与事后耗时估计三项能力，发现模型能否按时结束主要取决于模型本身而非框架，且按时返回并不等同于持续有效工作。

@@ -13,13 +13,17 @@ tags:
   - "选择性参数编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/hallucination/mitigating_hallucinations_in_large_vision-language_models_without_performance_de/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/mitigating_hallucinations_in_large_vision-language_models_without_performance_de/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Hallucinations in Large Vision-Language Models without Performance Degradation
 
 **会议**: ACL 2026 Oral  
 **arXiv**: [2604.20366](https://arxiv.org/abs/2604.20366)  
 **代码**: 无  
 **领域**: 幻觉检测  
-**关键词**: 视觉语言模型, 对象幻觉, 表示干预, 正交投影, 选择性参数编辑
+**关键词**: 视觉语言模型, 对象幻觉, 表示干预, 正交投影, 选择性参数编辑  
+**网页版**: [https://papernotes.org/ACL2026/hallucination/mitigating_hallucinations_in_large_vision-language_models_without_performance_de/](https://papernotes.org/ACL2026/hallucination/mitigating_hallucinations_in_large_vision-language_models_without_performance_de/)  
 
 ## 一句话总结
 本文提出 MPD 框架，通过语义感知正交子空间投影分离幻觉成分，并仅选择性更新与幻觉最相关的少量参数，在减少 23.4% 幻觉的同时保持 97.4% 的通用生成能力，不引入额外推理开销。

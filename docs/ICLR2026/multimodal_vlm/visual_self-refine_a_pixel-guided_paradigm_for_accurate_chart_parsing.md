@@ -13,13 +13,17 @@ tags:
   - "视觉感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/visual_self-refine_a_pixel-guided_paradigm_for_accurate_chart_parsing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/visual_self-refine_a_pixel-guided_paradigm_for_accurate_chart_parsing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Self-Refine: A Pixel-Guided Paradigm for Accurate Chart Parsing
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RI0oNr1b0y](https://openreview.net/forum?id=RI0oNr1b0y)  
 **代码**: https://github.com/InternLM/VSR  
 **领域**: 多模态VLM  
-**关键词**: 图表解析, 视觉自精炼, 像素级定位, 视觉反馈, 视觉感知
+**关键词**: 图表解析, 视觉自精炼, 像素级定位, 视觉反馈, 视觉感知  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/visual_self-refine_a_pixel-guided_paradigm_for_accurate_chart_parsing/](https://papernotes.org/ICLR2026/multimodal_vlm/visual_self-refine_a_pixel-guided_paradigm_for_accurate_chart_parsing/)  
 
 ## 一句话总结
 针对视觉密集型图表解析中大模型容易漏点、错位、幻觉的问题，本文提出"视觉自精炼"(VSR) 范式——让模型先输出像素级定位坐标、把坐标可视化标记后喂回自己迭代纠错，再以校验过的坐标当"手指锚点"解析数值，在自建的高难度 ChartP-Bench 上以 3B 小模型反超 Gemini-2.5-Pro。

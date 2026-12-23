@@ -13,6 +13,9 @@ tags:
   - "物理合理性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/video_generation/wbench_a_comprehensive_multi-turn_benchmark_for_interactive_world_model_evaluati/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/wbench_a_comprehensive_multi-turn_benchmark_for_interactive_world_model_evaluati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WBench: A Comprehensive Multi-turn Benchmark for Interactive World Model Evaluation
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=PQdqz0vaG5](https://openreview.net/forum?id=PQdqz0vaG5)  
 **代码**: [https://github.com/meituan-longcat/WBench](https://github.com/meituan-longcat/WBench)  
 **领域**: 视频生成  
-**关键词**: 交互式世界模型, 视频生成评测, 多轮交互基准, 空间一致性, 物理合理性
+**关键词**: 交互式世界模型, 视频生成评测, 多轮交互基准, 空间一致性, 物理合理性  
+**网页版**: [https://papernotes.org/ICLR2027/video_generation/wbench_a_comprehensive_multi-turn_benchmark_for_interactive_world_model_evaluati/](https://papernotes.org/ICLR2027/video_generation/wbench_a_comprehensive_multi-turn_benchmark_for_interactive_world_model_evaluati/)  
 
 ## 一句话总结
 WBench 构建了包含 289 个多轮交互案例（1,058 轮交互）与 22 项自动指标的交互式视频世界模型评测基准，通过统一文本、6-DoF 相机位姿与离散动作接口对 20 个主流模型完成跨范式诊断，揭示了渲染质量、导航控制、长期一致性与物理规律尚未在单一模型中统一。

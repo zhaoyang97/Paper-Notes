@@ -14,6 +14,9 @@ tags:
   - "上下文学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/hot_pate_private_aggregation_of_distributions_for_diverse_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/hot_pate_private_aggregation_of_distributions_for_diverse_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hot PATE: Private Aggregation of Distributions for Diverse Tasks
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 隐私 / 差分隐私 / PATE  
 **关键词**: PATE, 差分隐私, 多样性保留, 协调采样, 合成数据生成, 上下文学习  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/hot_pate_private_aggregation_of_distributions_for_diverse_tasks/](https://papernotes.org/ICLR2026/llm_safety/hot_pate_private_aggregation_of_distributions_for_diverse_tasks/)  
 
 ## 一句话总结
 本文提出 Hot PATE，用「协调采样（coordinated sampling）」让 teacher 集成在共享随机性下投票，使隐私直方图变得峰锐且高方差，从而在不增加隐私代价的前提下把生成模型的输出多样性无损地转移给学生，彻底改善了 Cold PATE 在多样性场景下的隐私-效用权衡。

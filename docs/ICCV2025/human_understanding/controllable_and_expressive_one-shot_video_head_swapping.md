@@ -13,13 +13,17 @@ tags:
   - "视频生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/human_understanding/controllable_and_expressive_one-shot_video_head_swapping/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/controllable_and_expressive_one-shot_video_head_swapping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Controllable and Expressive One-Shot Video Head Swapping
 
 **会议**: ICCV 2025  
 **arXiv**: [2506.16852](https://arxiv.org/abs/2506.16852)  
 **代码**: [https://humanaigc.github.io/SwapAnyHead/](https://humanaigc.github.io/SwapAnyHead/)  
 **领域**: 人体理解 / 人脸生成  
-**关键词**: 头部替换, 扩散模型, 表情迁移, 身份保持, 视频生成
+**关键词**: 头部替换, 扩散模型, 表情迁移, 身份保持, 视频生成  
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/controllable_and_expressive_one-shot_video_head_swapping/](https://papernotes.org/ICCV2025/human_understanding/controllable_and_expressive_one-shot_video_head_swapping/)  
 
 ## 一句话总结
 

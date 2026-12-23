@@ -13,13 +13,17 @@ tags:
   - "子集优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_efficiency/harp_efficient_data_selection_for_finetuning_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/harp_efficient_data_selection_for_finetuning_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HARP: Efficient Data Selection for Finetuning Large Language Models
 
 **会议**: ICLR 2027  
 **arXiv**: [2606.07690](https://arxiv.org/abs/2606.07690)  
 **OpenReview**: [https://openreview.net/forum?id=ntDX6zio1N](https://openreview.net/forum?id=ntDX6zio1N)  
 **领域**: LLM效率  
-**关键词**: 大语言模型微调, 数据选择, 层次化聚类, 经验贝叶斯, 子集优化
+**关键词**: 大语言模型微调, 数据选择, 层次化聚类, 经验贝叶斯, 子集优化  
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/harp_efficient_data_selection_for_finetuning_large_language_models/](https://papernotes.org/ICLR2027/llm_efficiency/harp_efficient_data_selection_for_finetuning_large_language_models/)  
 
 ## 一句话总结
 本文提出层次化主动区域剪枝框架 HARP，通过将微调语料组织为节点—叶子两级层次结构、仅评测少量代表性叶子并用经验贝叶斯后验推断未测叶子效用，再结合保守与扩展两种领域包络动态截断最佳前缀，在 36 组 LLM 微调设置上以少约 9 倍（相较 10k 预算基线）和 75 倍（相较全量微调）的样本量取得 64.2% 的最高平均准确率。

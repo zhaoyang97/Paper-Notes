@@ -13,13 +13,17 @@ tags:
   - "点云"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/leader_lidar_relocalization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/leader_lidar_relocalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LEADER: Learning Reliable Local-to-Global Correspondences for LiDAR Relocalization
 
 **会议**: CVPR 2026 Highlight  
 **arXiv**: [2604.11355](https://arxiv.org/abs/2604.11355)  
 **代码**: [https://github.com/JiansW/LEADER](https://github.com/JiansW/LEADER)  
 **领域**: 自动驾驶  
-**关键词**: LiDAR重定位, 场景坐标回归, 偏航不变, 可靠性估计, 点云
+**关键词**: LiDAR重定位, 场景坐标回归, 偏航不变, 可靠性估计, 点云  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/leader_lidar_relocalization/](https://papernotes.org/CVPR2026/autonomous_driving/leader_lidar_relocalization/)  
 
 ## 一句话总结
 LEADER 通过鲁棒的投影式几何编码器（偏航不变）和截断相对可靠性损失（抑制不可靠点），在 LiDAR 重定位任务上分别实现 24.1% 和 73.9% 的位置误差相对降低。

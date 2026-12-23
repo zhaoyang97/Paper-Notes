@@ -13,13 +13,17 @@ tags:
   - "闭环训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/viper_empowering_the_self-evolution_of_visual_perception_abilities_in_vision-lan/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/viper_empowering_the_self-evolution_of_visual_perception_abilities_in_vision-lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViPER: Empowering the Self-Evolution of Visual Perception Abilities in Vision-Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uxea0QCT0e](https://openreview.net/forum?id=uxea0QCT0e)  
 **代码**: https://github.com/Icarus1216/ViPER  
 **领域**: 多模态VLM  
-**关键词**: 视觉感知, 自进化, 强化微调, 数据合成, 闭环训练
+**关键词**: 视觉感知, 自进化, 强化微调, 数据合成, 闭环训练  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/viper_empowering_the_self-evolution_of_visual_perception_abilities_in_vision-lan/](https://papernotes.org/ICLR2026/multimodal_vlm/viper_empowering_the_self-evolution_of_visual_perception_abilities_in_vision-lan/)  
 
 ## 一句话总结
 ViPER 把"提升 VLM 细粒度视觉感知"重构成一个由粗到细的两阶段任务，并用一个"模型自己造数据、自己学"的闭环框架——靠扩散模型把文字描述还原成图像来给 VLM 当 critic、再配两阶段强化学习——在不依赖外部蒸馏和冷启动的前提下，让 Qwen2.5-VL 自我进化出更强的感知力（细粒度感知最高 +6.0%）。

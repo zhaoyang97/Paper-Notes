@@ -13,13 +13,17 @@ tags:
   - "多视角"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/zoo3d_zero-shot_3d_object_detection_at_scene_level/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/zoo3d_zero-shot_3d_object_detection_at_scene_level/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zoo3D: Zero-Shot 3D Object Detection at Scene Level
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lemeshko_Zoo3D_Zero-Shot_3D_Object_Detection_at_Scene_Level_CVPR_2026_paper.html)  
 **代码**: https://github.com/col14m/zoo3d  
 **领域**: 3D表示与场景理解  
-**关键词**: 零样本检测, 开放词表, 3D目标检测, 免训练, 多视角
+**关键词**: 零样本检测, 开放词表, 3D目标检测, 免训练, 多视角  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/zoo3d_zero-shot_3d_object_detection_at_scene_level/](https://papernotes.org/CVPR2026/3d_understanding/zoo3d_zero-shot_3d_object_detection_at_scene_level/)  
 
 ## 一句话总结
 Zoo3D 提出第一个**完全免训练（zero-shot）**的场景级 3D 目标检测框架：用 2D 实例掩码的图聚类直接拼出 3D 框、再用一个带「最佳视角选择 + SAM 精修 + 多尺度 CLIP」的开放词表模块打语义标签，并借 DUSt3R 把输入从点云一路放宽到无位姿的纯图像，在 ScanNet200／ARKitScenes 上零样本就超过了所有自监督方法。

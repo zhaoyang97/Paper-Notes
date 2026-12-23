@@ -13,13 +13,17 @@ tags:
   - "关键点匹配评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/flowfixer_towards_detail-preserving_subject-driven_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/flowfixer_towards_detail-preserving_subject-driven_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowFixer: Towards Detail-Preserving Subject-Driven Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jun_FlowFixer_Towards_Detail-Preserving_Subject-Driven_Generation_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 扩散模型 / 主体驱动生成  
-**关键词**: 主体驱动生成, 细节保真, 自监督伪配对, 一步去噪, 关键点匹配评测
+**关键词**: 主体驱动生成, 细节保真, 自监督伪配对, 一步去噪, 关键点匹配评测  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/flowfixer_towards_detail-preserving_subject-driven_generation/](https://papernotes.org/CVPR2026/image_generation/flowfixer_towards_detail-preserving_subject-driven_generation/)  
 
 ## 一句话总结
 FlowFixer 是一个「模型无关、零文本提示」的精修器：它不重新生成场景，而是拿任意主体驱动生成（SDG）模型吐出的图当输入、原始主体图当参考，用纯图到图的双流扩散把丢失的 logo、文字、纹理这些高频细节补回来；训练数据靠「一步去噪」自监督地把干净图退化成「只坏细节、不坏布局」的伪配对，再配上基于关键点匹配的免真值评测指标（AKI / KGain），在三种主流 SDG 主干上把主体保真度刷到新高（平均 KGain 77.3%，人评胜率压倒一切对手）。

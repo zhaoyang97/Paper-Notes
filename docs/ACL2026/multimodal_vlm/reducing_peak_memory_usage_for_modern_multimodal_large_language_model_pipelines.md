@@ -13,13 +13,17 @@ tags:
   - "视觉token"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/reducing_peak_memory_usage_for_modern_multimodal_large_language_model_pipelines/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/reducing_peak_memory_usage_for_modern_multimodal_large_language_model_pipelines/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reducing Peak Memory Usage for Modern Multimodal Large Language Model Pipelines
 
 **会议**: ACL 2026  
 **arXiv**: [2604.16734](https://arxiv.org/abs/2604.16734)  
 **代码**: 未公开  
 **领域**: 多模态VLM / 推理效率 / KV Cache压缩  
-**关键词**: 多模态大模型、KV缓存、prefill压缩、显存优化、视觉token
+**关键词**: 多模态大模型、KV缓存、prefill压缩、显存优化、视觉token  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/reducing_peak_memory_usage_for_modern_multimodal_large_language_model_pipelines/](https://papernotes.org/ACL2026/multimodal_vlm/reducing_peak_memory_usage_for_modern_multimodal_large_language_model_pipelines/)  
 
 ## 一句话总结
 论文把多模态大模型的显存瓶颈从“解码阶段的长上下文缓存”前移到“prefill 阶段的视觉 token 峰值缓存”，提出在 prefill 过程中边计算边压缩的结构感知 KV-cache 框架，在固定缓存预算下把峰值显存控制住，同时尽量保留图像和视频理解能力。

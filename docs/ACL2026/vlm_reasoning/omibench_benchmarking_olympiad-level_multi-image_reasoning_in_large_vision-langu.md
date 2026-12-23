@@ -13,13 +13,17 @@ tags:
   - "科学推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/vlm_reasoning/omibench_benchmarking_olympiad-level_multi-image_reasoning_in_large_vision-langu/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/omibench_benchmarking_olympiad-level_multi-image_reasoning_in_large_vision-langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OMIBench: Benchmarking Olympiad-Level Multi-Image Reasoning in Large Vision-Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2604.20806](https://arxiv.org/abs/2604.20806)  
 **代码**: [GitHub](https://github.com/LightChen233/OMIBench)  
 **领域**: 多模态VLM / LLM评估  
-**关键词**: 多图推理, 奥赛级推理, 视觉语言模型基准, 跨图关联, 科学推理
+**关键词**: 多图推理, 奥赛级推理, 视觉语言模型基准, 跨图关联, 科学推理  
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/omibench_benchmarking_olympiad-level_multi-image_reasoning_in_large_vision-langu/](https://papernotes.org/ACL2026/vlm_reasoning/omibench_benchmarking_olympiad-level_multi-image_reasoning_in_large_vision-langu/)  
 
 ## 一句话总结
 本文提出 OMIBench——首个面向奥赛级多图推理的大规模基准，涵盖生物、化学、数学、物理四学科超 1000 道竞赛题，发现即使最强 LVLM（Gemini-3-Pro）也仅达约 50% 准确率，比单图基准下降超 25%。

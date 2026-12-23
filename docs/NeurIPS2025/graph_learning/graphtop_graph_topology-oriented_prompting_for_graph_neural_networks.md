@@ -13,13 +13,17 @@ tags:
   - "Gumbel-Softmax"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/graph_learning/graphtop_graph_topology-oriented_prompting_for_graph_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/graphtop_graph_topology-oriented_prompting_for_graph_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GraphTOP: Graph Topology-Oriented Prompting for Graph Neural Networks
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22451](https://arxiv.org/abs/2510.22451)  
 **代码**: [https://github.com/xbfu/GraphTOP](https://github.com/xbfu/GraphTOP)  
 **领域**: 图学习 / Graph Prompting  
-**关键词**: Graph Prompting, Topology, Edge Rewiring, Pre-training, Gumbel-Softmax
+**关键词**: Graph Prompting, Topology, Edge Rewiring, Pre-training, Gumbel-Softmax  
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/graphtop_graph_topology-oriented_prompting_for_graph_neural_networks/](https://papernotes.org/NeurIPS2025/graph_learning/graphtop_graph_topology-oriented_prompting_for_graph_neural_networks/)  
 
 ## 一句话总结
 提出首个图拓扑导向的 prompting 框架 GraphTOP，通过将 topology-oriented prompting 建模为边重连问题并用 Gumbel-Softmax 松弛到连续空间，在 5 个数据集 4 种预训练策略下超越 6 个基线方法。

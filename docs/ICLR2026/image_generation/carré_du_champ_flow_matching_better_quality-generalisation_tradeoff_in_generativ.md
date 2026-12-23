@@ -14,6 +14,9 @@ tags:
   - "Carré du champ"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/carré_du_champ_flow_matching_better_quality-generalisation_tradeoff_in_generativ/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/carré_du_champ_flow_matching_better_quality-generalisation_tradeoff_in_generativ/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Carré du champ Flow Matching: 用几何感知噪声改善生成模型的质量-泛化权衡
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 生成模型 / Flow Matching  
 **关键词**: Flow Matching, 记忆化, 泛化, 数据流形, 各向异性噪声, Carré du champ  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/carré_du_champ_flow_matching_better_quality-generalisation_tradeoff_in_generativ/](https://papernotes.org/ICLR2026/image_generation/carré_du_champ_flow_matching_better_quality-generalisation_tradeoff_in_generativ/)  
 
 ## 一句话总结
 本文提出 **CDC-FM（Carré du champ Flow Matching）**，把标准 Flow Matching 里各向同性的同质高斯噪声换成由数据流形局部几何决定的**各向异性、空间变化噪声**，从而在不牺牲样本质量的前提下显著抑制记忆化、提升泛化，尤其适合数据稀疏或几何结构强的科学场景。

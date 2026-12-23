@@ -13,13 +13,17 @@ tags:
   - "泛化界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/understanding_transformers_for_time_series_forecasting_a_case_study_on_moirai/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/understanding_transformers_for_time_series_forecasting_a_case_study_on_moirai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Transformers in Time Series Forecasting: A Case Study on MOIRAI
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=iAPSx90gwJ](https://openreview.net/forum?id=iAPSx90gwJ)  
 **代码**: 无  
 **领域**: 时间序列  
-**关键词**: 时序预测、Transformer 理论、In-context Learning、自回归、泛化界
+**关键词**: 时序预测、Transformer 理论、In-context Learning、自回归、泛化界  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/understanding_transformers_for_time_series_forecasting_a_case_study_on_moirai/](https://papernotes.org/ICLR2026/time_series/understanding_transformers_for_time_series_forecasting_a_case_study_on_moirai/)  
 
 ## 一句话总结
 这篇论文从理论上回答"为什么 Transformer（尤其是 MOIRAI）在时序预测上这么强"——证明存在一个 Transformer 能通过 in-context learning 用梯度下降在输入序列上拟合自回归（AR）模型，并进一步证明 MOIRAI 的 any-variate 编码与注意力机制能把任意数目协变量的 AR 回归自动并行装进同一套权重，最后在 Dobrushin 条件下给出预训练的 $O(1/\sqrt{nT})$ 泛化界。

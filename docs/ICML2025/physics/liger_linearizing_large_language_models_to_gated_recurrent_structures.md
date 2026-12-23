@@ -13,13 +13,17 @@ tags:
   - "滑动窗口注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/physics/liger_linearizing_large_language_models_to_gated_recurrent_structures/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/physics/liger_linearizing_large_language_models_to_gated_recurrent_structures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Liger: Linearizing Large Language Models to Gated Recurrent Structures
 
 **会议**: ICML2025  
 **arXiv**: [2503.01496](https://arxiv.org/abs/2503.01496)  
 **代码**: [OpenSparseLLMs/Linearization](https://github.com/OpenSparseLLMs/Linearization)  
 **领域**: 模型压缩  
-**关键词**: LLM线性化, 门控线性循环, 线性注意力, LoRA, 滑动窗口注意力
+**关键词**: LLM线性化, 门控线性循环, 线性注意力, LoRA, 滑动窗口注意力  
+**网页版**: [https://papernotes.org/ICML2025/physics/liger_linearizing_large_language_models_to_gated_recurrent_structures/](https://papernotes.org/ICML2025/physics/liger_linearizing_large_language_models_to_gated_recurrent_structures/)  
 
 ## 一句话总结
 Liger 将预训练 Transformer LLM 无额外参数地转换为门控线性循环结构，利用 Key 投影矩阵复用构建门控机制，仅需 0.02% 预训练 token 即可恢复原模型 93% 的性能，同时获得线性时间推理和恒定显存开销。

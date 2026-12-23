@@ -13,13 +13,17 @@ tags:
   - "物理着色分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/ssd-gs_scattering_and_shadow_decomposition_for_relightable_3d_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/ssd-gs_scattering_and_shadow_decomposition_for_relightable_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SSD-GS: Scattering and Shadow Decomposition for Relightable 3D Gaussian Splatting
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7m2Dqz9g05](https://openreview.net/forum?id=7m2Dqz9g05)  
 **代码**: https://github.com/irisfreesiri/SSD-GS  
 **领域**: 重建与渲染  
-**关键词**: 可重光照, 3D高斯泼溅, 次表面散射, 软阴影, 物理着色分解
+**关键词**: 可重光照, 3D高斯泼溅, 次表面散射, 软阴影, 物理着色分解  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/ssd-gs_scattering_and_shadow_decomposition_for_relightable_3d_gaussian_splatting/](https://papernotes.org/ICLR2026/3d_reconstruction/ssd-gs_scattering_and_shadow_decomposition_for_relightable_3d_gaussian_splatting/)  
 
 ## 一句话总结
 SSD-GS 在 3D 高斯泼溅里把外观从「球谐系数」换成「漫反射 + 镜面 + 阴影 + 次表面散射」四项物理可解释的着色分解，配合可学习偶极子散射、遮挡感知两阶段软阴影和渐进式训练，让重光照在金属、半透明等复杂材质上的保真度显著超过现有方法。

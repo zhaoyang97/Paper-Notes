@@ -13,13 +13,17 @@ tags:
   - "测试时推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/learning_with_dual-level_noisy_correspondence_for_multi-modal_entity_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/learning_with_dual-level_noisy_correspondence_for_multi-modal_entity_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning with Dual-level Noisy Correspondence for Multi-modal Entity Alignment
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mytIKuRsSE](https://openreview.net/forum?id=mytIKuRsSE)  
 **代码**: https://github.com/XLearning-SCU/2026-ICLR-RULE  
 **领域**: 多模态知识图谱 / 实体对齐 / 噪声标注鲁棒学习  
-**关键词**: 多模态实体对齐, 噪声对应, 不确定性, 共识, 测试时推理
+**关键词**: 多模态实体对齐, 噪声对应, 不确定性, 共识, 测试时推理  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/learning_with_dual-level_noisy_correspondence_for_multi-modal_entity_alignment/](https://papernotes.org/ICLR2026/graph_learning/learning_with_dual-level_noisy_correspondence_for_multi-modal_entity_alignment/)  
 
 ## 一句话总结
 针对多模态知识图谱实体对齐中普遍存在的"双层噪声对应"（实体-属性层 + 跨图层），本文提出 RULE 框架：用"不确定性 + 共识"两条准则估计每个对应关系的可靠度，据此在属性融合和跨图对齐时抑制噪声，并在测试时用 MLLM 推理挖掘隐含的属性关联，在五个基准上平均 H@1 比第二名高出 5 个点以上。

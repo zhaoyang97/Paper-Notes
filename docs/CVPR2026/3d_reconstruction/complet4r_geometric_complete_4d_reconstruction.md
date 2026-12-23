@@ -13,6 +13,9 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/complet4r_geometric_complete_4d_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/complet4r_geometric_complete_4d_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Complet4R: Geometric Complete 4D Reconstruction
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待开源（作者承诺 release）  
 **领域**: 重建与渲染  
 **关键词**: 4D重建, 动态场景, 几何补全, 3D点追踪, decoder-only transformer  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/complet4r_geometric_complete_4d_reconstruction/](https://papernotes.org/CVPR2026/3d_reconstruction/complet4r_geometric_complete_4d_reconstruction/)  
 
 ## 一句话总结
 Complet4R 把"动态场景 4D 重建"重新定义成"对每一个目标时刻，把整段视频里所有帧观测到的几何（包括该帧被遮挡、但别的帧看得到的部分）聚合过来补成完整几何"，用一个 decoder-only transformer 加一组可切换目标时刻的聚合 token 端到端实现，在自建 4D 完整重建 benchmark 和 3D 点追踪上都拿到 SOTA。

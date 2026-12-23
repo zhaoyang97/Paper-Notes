@@ -15,13 +15,17 @@ tags:
   - "LLM alignment"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/discriminative_policy_optimization_for_token-level_reward_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/discriminative_policy_optimization_for_token-level_reward_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discriminative Policy Optimization for Token-Level Reward Models
 
 **会议**: ICML2025  
 **arXiv**: [2505.23363](https://arxiv.org/abs/2505.23363)  
 **代码**: [homzer/Q-RM](https://github.com/homzer/Q-RM)  
 **领域**: 图像生成  
-**关键词**: token-level reward model, process reward model, Q-function, discriminative policy, PPO, REINFORCE, LLM alignment
+**关键词**: token-level reward model, process reward model, Q-function, discriminative policy, PPO, REINFORCE, LLM alignment  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/discriminative_policy_optimization_for_token-level_reward_models/](https://papernotes.org/ICML2025/image_generation/discriminative_policy_optimization_for_token-level_reward_models/)  
 
 ## 一句话总结
 

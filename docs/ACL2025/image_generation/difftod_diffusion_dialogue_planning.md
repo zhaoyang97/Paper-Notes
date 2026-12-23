@@ -13,6 +13,9 @@ tags:
   - "轨迹生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/image_generation/difftod_diffusion_dialogue_planning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/image_generation/difftod_diffusion_dialogue_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Planning with Diffusion Models for Target-Oriented Dialogue Systems
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/ninglab/DiffTOD](https://github.com/ninglab/DiffTOD)  
 **领域**: 图像生成  
 **关键词**: 对话规划, 扩散模型, 目标导向对话, 非顺序规划, 轨迹生成  
+**网页版**: [https://papernotes.org/ACL2025/image_generation/difftod_diffusion_dialogue_planning/](https://papernotes.org/ACL2025/image_generation/difftod_diffusion_dialogue_planning/)  
 
 ## 一句话总结
 DiffTOD 将对话规划建模为轨迹生成问题，利用掩码扩散语言模型实现非顺序对话规划，并设计三种引导机制（词级/语义级/搜索级）灵活控制对话朝目标推进，在谈判/推荐/闲聊三种场景上显著超越基线。

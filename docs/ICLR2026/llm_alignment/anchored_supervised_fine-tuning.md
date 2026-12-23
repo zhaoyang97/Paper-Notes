@@ -13,6 +13,9 @@ tags:
   - "分布漂移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/anchored_supervised_fine-tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/anchored_supervised_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anchored Supervised Fine-Tuning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/zhuchichi56/ASFT](https://github.com/zhuchichi56/ASFT)  
 **领域**: LLM 对齐 / 后训练 (Post-training)  
 **关键词**: 监督微调, Dynamic Fine-Tuning, reward-weighted regression, KL 锚定, 分布漂移  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/anchored_supervised_fine-tuning/](https://papernotes.org/ICLR2026/llm_alignment/anchored_supervised_fine-tuning/)  
 
 ## 一句话总结
 本文用 reward-weighted regression (RWR) 框架严格解释了 DFT「更紧但会漂移」的本质，并提出在 DFT 重加权目标上叠加轻量级 KL 锚定项的 ASFT，以 SFT 级算力同时拿下推理与知识两类任务的稳定增益。

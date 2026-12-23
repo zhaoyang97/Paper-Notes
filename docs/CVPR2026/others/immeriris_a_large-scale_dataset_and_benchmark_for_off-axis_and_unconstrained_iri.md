@@ -12,13 +12,17 @@ tags:
   - "人脸识别范式"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/immeriris_a_large-scale_dataset_and_benchmark_for_off-axis_and_unconstrained_iri/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/immeriris_a_large-scale_dataset_and_benchmark_for_off-axis_and_unconstrained_iri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ImmerIris: A Large-Scale Dataset and Benchmark for Off-Axis and Unconstrained Iris Recognition in Immersive Applications
 
 **会议**: CVPR 2026  
 **arXiv**: [2510.10113](https://arxiv.org/abs/2510.10113)  
 **代码**: 待确认（论文承诺公开数据集）  
 **领域**: 生物特征识别 / 数据集与基准 / 虹膜识别  
-**关键词**: 虹膜识别、沉浸式应用、离轴成像、归一化无关、人脸识别范式
+**关键词**: 虹膜识别、沉浸式应用、离轴成像、归一化无关、人脸识别范式  
+**网页版**: [https://papernotes.org/CVPR2026/others/immeriris_a_large-scale_dataset_and_benchmark_for_off-axis_and_unconstrained_iri/](https://papernotes.org/CVPR2026/others/immeriris_a_large-scale_dataset_and_benchmark_for_off-axis_and_unconstrained_iri/)  
 
 ## 一句话总结
 为 XR/VR 头显场景下"离轴、非约束"虹膜识别造了一个 546 人、49.98 万张眼部图像的大规模数据集 ImmerIris，配套 8 套难度递增的评测协议，并指出传统两阶段方法卡在"归一化"上，提出一个直接吃裁剪眼部图、套人脸识别骨干的 NormFree 范式，简单却在多数协议上反超归一化 SOTA。

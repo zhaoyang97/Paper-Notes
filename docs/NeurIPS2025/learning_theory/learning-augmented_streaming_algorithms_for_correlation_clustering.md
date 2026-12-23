@@ -13,9 +13,13 @@ tags:
   - "近似算法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/learning_theory/learning-augmented_streaming_algorithms_for_correlation_clustering/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/learning_theory/learning-augmented_streaming_algorithms_for_correlation_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning-Augmented Streaming Algorithms for Correlation Clustering
 
-**会议**: NeurIPS 2025
+**会议**: NeurIPS 2025  
+**网页版**: [https://papernotes.org/NeurIPS2025/learning_theory/learning-augmented_streaming_algorithms_for_correlation_clustering/](https://papernotes.org/NeurIPS2025/learning_theory/learning-augmented_streaming_algorithms_for_correlation_clustering/)  
 
 **arXiv**: [2510.10705](https://arxiv.org/abs/2510.10705)
 

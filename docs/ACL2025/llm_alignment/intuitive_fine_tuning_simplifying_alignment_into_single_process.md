@@ -13,13 +13,17 @@ tags:
   - "时序残差连接"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_alignment/intuitive_fine_tuning_simplifying_alignment_into_single_process/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/intuitive_fine_tuning_simplifying_alignment_into_single_process/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intuitive Fine-Tuning: Towards Simplifying Alignment into a Single Process
 
 **会议**: ACL 2025  
 **arXiv**: [2405.11870](https://arxiv.org/abs/2405.11870)  
 **代码**: [https://github.com/TsinghuaC3I/Intuitive-Fine-Tuning](https://github.com/TsinghuaC3I/Intuitive-Fine-Tuning)  
 **领域**: LLM对齐  
-**关键词**: SFT, 偏好优化, 统一对齐, MDP, 时序残差连接
+**关键词**: SFT, 偏好优化, 统一对齐, MDP, 时序残差连接  
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/intuitive_fine_tuning_simplifying_alignment_into_single_process/](https://papernotes.org/ACL2025/llm_alignment/intuitive_fine_tuning_simplifying_alignment_into_single_process/)  
 
 ## 一句话总结
 通过 MDP 框架统一分析 SFT 和偏好优化（PO），发现 SFT 是 PO 的特例但偏好估计和转移优化均不充分，提出 IFT（Intuitive Fine-Tuning）通过时序残差连接让模型在不需要偏好数据的情况下获得接近甚至超越 SFT+PO 流水线的对齐效果。

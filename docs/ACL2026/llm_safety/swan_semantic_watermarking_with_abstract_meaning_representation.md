@@ -13,6 +13,9 @@ tags:
   - "文本溯源"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/swan_semantic_watermarking_with_abstract_meaning_representation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/swan_semantic_watermarking_with_abstract_meaning_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SWAN: Semantic Watermarking with Abstract Meaning Representation
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: LLM安全 / 文本水印 / 语义表示  
 **关键词**: 语义水印, AMR, paraphrase robustness, S2match, 文本溯源  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/swan_semantic_watermarking_with_abstract_meaning_representation/](https://papernotes.org/ACL2026/llm_safety/swan_semantic_watermarking_with_abstract_meaning_representation/)  
 
 ## 一句话总结
 SWAN 用 Abstract Meaning Representation 模板把水印嵌入句子的语义图结构，而不是 token 或 embedding 区域，因此在保持原意的 paraphrase 后仍能通过 AMR 解析、模板匹配和比例 z 检验检测出水印。

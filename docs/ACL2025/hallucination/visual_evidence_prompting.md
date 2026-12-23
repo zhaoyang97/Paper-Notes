@@ -13,12 +13,16 @@ tags:
   - "场景图生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/hallucination/visual_evidence_prompting/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/hallucination/visual_evidence_prompting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Evidence Prompting Mitigates Hallucinations in Large Vision-Language Models
 
 **会议**: ACL 2025 (Long Paper)  
 **代码**: 未公开  
 **领域**: 幻觉检测  
 **关键词**: LVLM幻觉, Visual Evidence Prompting, 小模型辅助大模型, 目标检测, 场景图生成  
+**网页版**: [https://papernotes.org/ACL2025/hallucination/visual_evidence_prompting/](https://papernotes.org/ACL2025/hallucination/visual_evidence_prompting/)  
 
 ## 一句话总结
 提出Visual Evidence Prompting (VEP)，利用小型视觉专家模型（目标检测器、场景图生成器）的输出作为文本化"视觉证据"输入LVLM，无需训练即可在11个LVLM上显著降低幻觉——LLaVA-1.5在POPE上提升7.2%、Claude 3上提升12.1%。

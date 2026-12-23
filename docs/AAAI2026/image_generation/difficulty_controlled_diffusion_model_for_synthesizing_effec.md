@@ -13,13 +13,17 @@ tags:
   - "难度编码器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/difficulty_controlled_diffusion_model_for_synthesizing_effec/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/difficulty_controlled_diffusion_model_for_synthesizing_effec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Difficulty Controlled Diffusion Model for Synthesizing Effective Training Data
 
 **会议**: AAAI 2026  
 **arXiv**: [2411.18109](https://arxiv.org/abs/2411.18109)  
 **代码**: [https://github.com/komejisatori/Difficulty-Aware-Synthesis](https://github.com/komejisatori/Difficulty-Aware-Synthesis)  
 **领域**: 图像生成 / 数据合成  
-**关键词**: 扩散模型, 难度可控生成, 训练数据合成, 课程学习, 难度编码器
+**关键词**: 扩散模型, 难度可控生成, 训练数据合成, 课程学习, 难度编码器  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/difficulty_controlled_diffusion_model_for_synthesizing_effec/](https://papernotes.org/AAAI2026/image_generation/difficulty_controlled_diffusion_model_for_synthesizing_effec/)  
 
 ## 一句话总结
 在Stable Diffusion中引入难度编码器（MLP，输入类别+难度分数），通过LoRA微调解耦"域对齐"和"难度控制"两个目标，使生成数据的学习难度可控——仅用10%额外合成数据即超过Real-Fake的最佳结果，节省63.4 GPU小时。

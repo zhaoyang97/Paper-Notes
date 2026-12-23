@@ -13,13 +13,17 @@ tags:
   - "不确定性估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/social_computing/adaptive_debiasing_tsallis_entropy_for_test-time_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/social_computing/adaptive_debiasing_tsallis_entropy_for_test-time_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Debiasing Tsallis Entropy for Test-Time Adaptation
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.11743](https://arxiv.org/abs/2602.11743)  
 **代码**: [https://github.com/Jinx630/ADTE](https://github.com/Jinx630/ADTE)  
 **领域**: 社会计算  
-**关键词**: 测试时自适应, Tsallis entropy, CLIP, 去偏, 不确定性估计
+**关键词**: 测试时自适应, Tsallis entropy, CLIP, 去偏, 不确定性估计  
+**网页版**: [https://papernotes.org/ICLR2026/social_computing/adaptive_debiasing_tsallis_entropy_for_test-time_adaptation/](https://papernotes.org/ICLR2026/social_computing/adaptive_debiasing_tsallis_entropy_for_test-time_adaptation/)  
 
 ## 一句话总结
 提出将 Tsallis 熵（SE 的广义形式）引入 VLM 的 Test-Time Adaptation，并进一步发展为自适应去偏 Tsallis 熵（ADTE），为每个类别定制去偏参数 $q^l$，在不引入分布特定超参数的情况下比 Shannon 熵选择更可靠的高置信视图，在 ImageNet 及其 5 个变体和 10 个跨域 benchmark 上均超越 SOTA。

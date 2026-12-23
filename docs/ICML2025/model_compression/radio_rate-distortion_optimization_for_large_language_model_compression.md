@@ -13,13 +13,17 @@ tags:
   - "信息论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/radio_rate-distortion_optimization_for_large_language_model_compression/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/radio_rate-distortion_optimization_for_large_language_model_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RADIO: Rate-Distortion Optimization for Large Language Model Compression
 
 **会议**: ICML 2025  
 **arXiv**: [2505.03031](https://arxiv.org/abs/2505.03031)  
 **代码**: 无公开代码  
 **领域**: 模型压缩 / LLM量化  
-**关键词**: 率失真理论, 后训练量化, 码率-失真优化, LLM压缩, 信息论
+**关键词**: 率失真理论, 后训练量化, 码率-失真优化, LLM压缩, 信息论  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/radio_rate-distortion_optimization_for_large_language_model_compression/](https://papernotes.org/ICML2025/model_compression/radio_rate-distortion_optimization_for_large_language_model_compression/)  
 
 ## 一句话总结
 RADIO 从信息论中的率失真理论（Rate-Distortion Theory）出发，为 LLM 量化建立了理论基础，并提出了一种基于率失真优化的简洁量化技术，可扩展至数千亿参数模型，且允许用户灵活指定目标模型大小或精度进行后训练压缩。

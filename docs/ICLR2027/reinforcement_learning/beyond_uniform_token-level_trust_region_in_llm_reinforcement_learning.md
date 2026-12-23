@@ -13,6 +13,9 @@ tags:
   - "可验证奖励强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/beyond_uniform_token-level_trust_region_in_llm_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/beyond_uniform_token-level_trust_region_in_llm_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Uniform Token-Level Trust Region in LLM Reinforcement Learning
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=XPE0YgOE6H](https://openreview.net/forum?id=XPE0YgOE6H)  
 **论文**: [Project Page](https://hunyuan-cppo.github.io)  
 **领域**: 强化学习  
-**关键词**: 大语言模型强化学习, 信赖域, 策略优化, 累积前缀散度, 可验证奖励强化学习
+**关键词**: 大语言模型强化学习, 信赖域, 策略优化, 累积前缀散度, 可验证奖励强化学习  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/beyond_uniform_token-level_trust_region_in_llm_reinforcement_learning/](https://papernotes.org/ICLR2027/reinforcement_learning/beyond_uniform_token-level_trust_region_in_llm_reinforcement_learning/)  
 
 ## 一句话总结
 本文提出累积前缀散度策略优化（CPPO），通过位置递减权重与动态累积前缀预算构成的即插即用 token 级掩码，取代 RLVR 中位置无关的均匀信赖域阈值，在四个 Qwen3 规模上均取得最优 AIME24/25/26 Avg@16 成绩，并在 30B-A3B MoE 的 16k 长序列训练中较 DPPO 提升 5.56 个百分点。

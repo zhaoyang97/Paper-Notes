@@ -13,13 +13,17 @@ tags:
   - "训练无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/information_retrieval/self-augmenting_retrieval_for_diffusion_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/self-augmenting_retrieval_for_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Augmenting Retrieval for Diffusion Language Models
 
 **会议**: ICML2026  
 **arXiv**: [2606.06474](https://arxiv.org/abs/2606.06474)  
 **代码**: https://github.com/pauljngr/SARDI  
 **领域**: 信息检索 / RAG / 扩散语言模型  
-**关键词**: 扩散语言模型, 动态检索, 多跳问答, 并行解码, 训练无关
+**关键词**: 扩散语言模型, 动态检索, 多跳问答, 并行解码, 训练无关  
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/self-augmenting_retrieval_for_diffusion_language_models/](https://papernotes.org/ICML2026/information_retrieval/self-augmenting_retrieval_for_diffusion_language_models/)  
 
 ## 一句话总结
 利用扩散语言模型在去噪过程中对所有位置同时给出的"暂定预测"作为前瞻信号，在每一步去噪时用这些尚未提交的 token 重新检索证据，提出训练无关、检索器无关的动态 RAG 框架 SARDI，在 5 个多跳 QA 基准上同时打败扩散和自回归的训练无关检索基线，且吞吐量最高快 8 倍。

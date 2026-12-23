@@ -13,13 +13,17 @@ tags:
   - "成本感知路由"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_efficiency/tandem_riding_together_with_large_and_small_language_models_for_efficient_reason/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_efficiency/tandem_riding_together_with_large_and_small_language_models_for_efficient_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tandem: Riding Together with Large and Small Language Models for Efficient Reasoning
 
 **会议**: ACL2026 Findings  
 **arXiv**: [2604.23623](https://arxiv.org/abs/2604.23623)  
 **代码**: https://github.com/Applied-Machine-Learning-Lab/ACL2026_Tandem  
 **领域**: LLM推理 / 模型协作 / 推理效率  
-**关键词**: 大小模型协作, 结构化思维提示, 推理加速, 不确定性判断, 成本感知路由
+**关键词**: 大小模型协作, 结构化思维提示, 推理加速, 不确定性判断, 成本感知路由  
+**网页版**: [https://papernotes.org/ACL2026/llm_efficiency/tandem_riding_together_with_large_and_small_language_models_for_efficient_reason/](https://papernotes.org/ACL2026/llm_efficiency/tandem_riding_together_with_large_and_small_language_models_for_efficient_reason/)  
 
 ## 一句话总结
 Tandem 让大模型只生成 Goal / Planning / Retrieval / Action 四类短思维线索，再由小模型用困惑度和熵判断线索是否足够并完成答案，在 MATH、GSM8K 和 HumanEval 上用约 60% 的计算成本达到或超过单独大模型推理效果。

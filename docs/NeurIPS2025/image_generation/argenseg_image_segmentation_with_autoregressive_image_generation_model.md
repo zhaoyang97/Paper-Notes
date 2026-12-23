@@ -13,6 +13,9 @@ tags:
   - "理解与生成统一"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/argenseg_image_segmentation_with_autoregressive_image_generation_model/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/argenseg_image_segmentation_with_autoregressive_image_generation_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARGenSeg: Image Segmentation with Autoregressive Image Generation Model
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 图像分割 / 多模态大模型  
 **关键词**: 自回归图像生成, VQ-VAE分割, MLLM统一框架, Next-Scale Prediction, 理解与生成统一  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/argenseg_image_segmentation_with_autoregressive_image_generation_model/](https://papernotes.org/NeurIPS2025/image_generation/argenseg_image_segmentation_with_autoregressive_image_generation_model/)  
 
 ## 一句话总结
 提出ARGenSeg——首个利用自回归图像生成范式实现图像分割的统一MLLM框架，让模型直接输出visual tokens并通过VQ-VAE解码为分割mask，无需额外分割头，搭配next-scale prediction并行生成策略实现4×加速，在RefCOCO/+/g上以更少训练数据超越SOTA。

@@ -13,13 +13,17 @@ tags:
   - "SWE-Bench"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/code_intelligence/swe-qa_can_language_models_answer_repository-level_code_questions/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/swe-qa_can_language_models_answer_repository-level_code_questions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SWE-QA: Can Language Models Answer Repository-level Code Questions?
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2509.14635](https://arxiv.org/abs/2509.14635)  
 **代码**: https://github.com/peng-weihan/SWE-QA-Bench  
 **领域**: 代码智能 / 仓库级问答  
-**关键词**: 仓库级代码理解, Code QA, RAG, 软件工程 Agent, SWE-Bench
+**关键词**: 仓库级代码理解, Code QA, RAG, 软件工程 Agent, SWE-Bench  
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/swe-qa_can_language_models_answer_repository-level_code_questions/](https://papernotes.org/ACL2026/code_intelligence/swe-qa_can_language_models_answer_repository-level_code_questions/)  
 
 ## 一句话总结
 SWE-QA 构建了一个覆盖 15 个真实 Python 仓库、720 个高质量问答对的仓库级代码问答基准，用 GitHub issue 归纳问题类型并用人工校验答案，实验显示单纯 LLM 直接回答很弱，RAG 与 OpenHands/SWE-agent 这类工具化 agent 才能接近真实开发问答需求。

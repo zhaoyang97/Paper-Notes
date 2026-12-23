@@ -13,13 +13,17 @@ tags:
   - "通信压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/model_compression/rethinking_parameter_sharing_for_llm_fine-tuning_with_multiple_loras/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/rethinking_parameter_sharing_for_llm_fine-tuning_with_multiple_loras/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Parameter Sharing for LLM Fine-Tuning with Multiple LoRAs
 
 **会议**: ACL2026 Findings  
 **arXiv**: [2509.25414](https://arxiv.org/abs/2509.25414)  
 **代码**: https://github.com/OptMN-Lab/ALoRA  
 **领域**: 模型压缩 / 参数高效微调 / 联邦微调  
-**关键词**: LoRA、参数共享、多任务微调、联邦学习、通信压缩
+**关键词**: LoRA、参数共享、多任务微调、联邦学习、通信压缩  
+**网页版**: [https://papernotes.org/ACL2026/model_compression/rethinking_parameter_sharing_for_llm_fine-tuning_with_multiple_loras/](https://papernotes.org/ACL2026/model_compression/rethinking_parameter_sharing_for_llm_fine-tuning_with_multiple_loras/)  
 
 ## 一句话总结
 本文推翻了“多 LoRA 应共享 A 矩阵”的常见假设，证明 A 的相似性主要来自相同初始化而非共享知识，并提出共享 B 矩阵的 ALoRA / Fed-ALoRA，在多任务和联邦微调中兼顾性能、均衡性与通信效率。

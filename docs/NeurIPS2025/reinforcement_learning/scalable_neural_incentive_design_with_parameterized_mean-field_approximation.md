@@ -13,13 +13,17 @@ tags:
   - "multi-agent"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/scalable_neural_incentive_design_with_parameterized_mean-field_approximation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/scalable_neural_incentive_design_with_parameterized_mean-field_approximation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Neural Incentive Design with Parameterized Mean-Field Approximation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21442](https://arxiv.org/abs/2510.21442)  
 **代码**: 无  
 **领域**: 强化学习 / 博弈论  
-**关键词**: incentive design, mean-field game, Nash equilibrium, auction, multi-agent
+**关键词**: incentive design, mean-field game, Nash equilibrium, auction, multi-agent  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/scalable_neural_incentive_design_with_parameterized_mean-field_approximation/](https://papernotes.org/NeurIPS2025/reinforcement_learning/scalable_neural_incentive_design_with_parameterized_mean-field_approximation/)  
 
 ## 一句话总结
 提出 AMID 算法，将多智能体激励设计（ID）问题形式化为参数化平均场博弈（PMFG），证明有限$N$智能体目标以$\mathscr{O}(1/\sqrt{N})$速率逼近无限种群极限，在多种拍卖场景大幅提升收益。

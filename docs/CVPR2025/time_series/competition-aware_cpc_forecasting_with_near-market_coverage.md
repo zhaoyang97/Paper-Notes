@@ -13,13 +13,17 @@ tags:
   - "图神经网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/time_series/competition-aware_cpc_forecasting_with_near-market_coverage/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/time_series/competition-aware_cpc_forecasting_with_near-market_coverage/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Competition-Aware CPC Forecasting with Near-Market Coverage
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.13059](https://arxiv.org/abs/2603.13059)  
 **代码**: 待确认  
 **领域**: 时间序列 / 广告预测 / 图神经网络  
-**关键词**: CPC预测, 竞争代理, 语义图, 时间序列Foundation Model, 时空GNN
+**关键词**: CPC预测, 竞争代理, 语义图, 时间序列Foundation Model, 时空GNN  
+**网页版**: [https://papernotes.org/CVPR2025/time_series/competition-aware_cpc_forecasting_with_near-market_coverage/](https://papernotes.org/CVPR2025/time_series/competition-aware_cpc_forecasting_with_near-market_coverage/)  
 
 ## 一句话总结
 将付费搜索CPC预测重构为"部分可观测竞争下的预测"问题，通过语义邻域（Transformer嵌入）、行为邻域（DTW对齐）和地理意图三类竞争代理逼近不可观测的竞争状态，在1811个关键词×127周的Google Ads数据上显示竞争感知增强在中长期预测（6/12周）上显著优于单变量和弱上下文baseline。

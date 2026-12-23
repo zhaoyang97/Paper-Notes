@@ -13,13 +13,17 @@ tags:
   - "自监督增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/object_detection/s2-fracmix_label-preserving_self-saliency_mixup_augmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/object_detection/s2-fracmix_label-preserving_self-saliency_mixup_augmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # $S^{2}$-FracMix: Label-Preserving Self-Saliency Mixup Augmentation
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.25784](https://arxiv.org/abs/2606.25784)  
 **代码**: 无（项目页: fracmix-data-augmentation.github.io）  
 **领域**: 目标检测 / 图像分类  
-**关键词**: 数据增强, Mixup, 显著性引导, 分形混合, 自监督增强
+**关键词**: 数据增强, Mixup, 显著性引导, 分形混合, 自监督增强  
+**网页版**: [https://papernotes.org/ECCV2026/object_detection/s2-fracmix_label-preserving_self-saliency_mixup_augmentation/](https://papernotes.org/ECCV2026/object_detection/s2-fracmix_label-preserving_self-saliency_mixup_augmentation/)  
 
 ## 一句话总结
 S²-FracMix 提出一种保标签的自显著性混合增强框架：在同一张图像内提取多尺度显著性 patch，经旋转、模糊、分形纹理注入后重新混合回原图，避免跨样本语义干扰；搭配多模式高层混合策略，在分类、检测、鲁棒性等 7 个 benchmark 上全面超越 AdAutoMix 等 SOTA 方法，同时训练开销极低。

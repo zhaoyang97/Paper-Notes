@@ -13,13 +13,17 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/otil_accelerating_diffusion_model_inference_via_communication-efficient_multi-gp/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/otil_accelerating_diffusion_model_inference_via_communication-efficient_multi-gp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Otil: Accelerating Diffusion Model Inference via Communication-Efficient Multi-GPU Parallelism
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Otil_Accelerating_Diffusion_Model_Inference_via_Communication-Efficient_Multi-GPU_Parallelism_CVPR_2026_paper.html)  
 **代码**: https://github.com/uplaoli/OTIL-PROJECT  
 **领域**: 模型压缩 / 扩散模型推理加速  
-**关键词**: 多GPU并行, 扩散模型, 通信优化, 推理加速, 即插即用
+**关键词**: 多GPU并行, 扩散模型, 通信优化, 推理加速, 即插即用  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/otil_accelerating_diffusion_model_inference_via_communication-efficient_multi-gp/](https://papernotes.org/CVPR2026/model_compression/otil_accelerating_diffusion_model_inference_via_communication-efficient_multi-gp/)  
 
 ## 一句话总结
 Otil 发现扩散去噪相邻两步的 latent 激活只在少数空间区域显著变化，于是在多 GPU 并行推理时**只传输变化最大的少数子块**，再用动态轮询保证所有区域终会被覆盖，把 GPU-GPU 通信量最多砍掉 87.5%，在 PCIe 互联下实现 1.8×（2 卡 SD1.5）到 2.6×（4 卡 SDXL）的加速，且无需重训、兼容 few-step 采样器和 LoRA。

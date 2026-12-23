@@ -15,12 +15,16 @@ tags:
   - "去偏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/eliminating_inductive_bias_in_reward_models_with_information-theoretic_guidance/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/eliminating_inductive_bias_in_reward_models_with_information-theoretic_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Eliminating Inductive Bias in Reward Models with Information-Theoretic Guidance
 
 **会议**: ICLR 2026  
 **代码**: [https://github.com/Qwen-Applications/DIR](https://github.com/Qwen-Applications/DIR)  
 **领域**: llm_alignment  
 **关键词**: 奖励模型, RLHF, 归纳偏置, 奖励黑客, 互信息, 信息瓶颈, 去偏  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/eliminating_inductive_bias_in_reward_models_with_information-theoretic_guidance/](https://papernotes.org/ICLR2026/llm_alignment/eliminating_inductive_bias_in_reward_models_with_information-theoretic_guidance/)  
 
 ## 一句话总结
 DIR 把奖励模型去偏建模成一个信息论优化问题——最大化「奖励预测↔人类偏好」的互信息、同时最小化「奖励隐表示↔偏置属性」的互信息，用 BA 下界和 CLUB 上界两个变分估计落地，统一处理长度、谄媚、格式等非线性归纳偏置。

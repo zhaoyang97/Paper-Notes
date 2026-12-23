@@ -13,13 +13,17 @@ tags:
   - "Curriculum Training"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/unified_multimodal_understanding_via_byte-pair_visual_encoding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/unified_multimodal_understanding_via_byte-pair_visual_encoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified Multimodal Understanding via Byte-Pair Visual Encoding
 
 **会议**: ICCV2025  
 **arXiv**: [2506.23639](https://arxiv.org/abs/2506.23639)  
 **代码**: [https://beingbeyond.github.io/Being-VL-0.5](https://beingbeyond.github.io/Being-VL-0.5)  
 **领域**: 多模态VLM  
-**关键词**: BPE Visual Tokenization, Discrete Visual Tokens, Multimodal LLM, Vocabulary Construction, Curriculum Training
+**关键词**: BPE Visual Tokenization, Discrete Visual Tokens, Multimodal LLM, Vocabulary Construction, Curriculum Training  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/unified_multimodal_understanding_via_byte-pair_visual_encoding/](https://papernotes.org/ICCV2025/multimodal_vlm/unified_multimodal_understanding_via_byte-pair_visual_encoding/)  
 
 ## 一句话总结
 将 NLP 中的 Byte-Pair Encoding (BPE) 策略应用于视觉 token 化，提出优先级引导的编码方案（融合频率和空间一致性）、课程式数据混合和渐进式参数解冻三阶段训练策略，构建的 Being-VL-0.5（8B）在离散 token 路线上接近连续 embedding 方法的主流水平。

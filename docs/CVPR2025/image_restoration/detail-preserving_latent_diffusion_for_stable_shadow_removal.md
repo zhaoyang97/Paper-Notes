@@ -13,13 +13,17 @@ tags:
   - "跨数据集泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_restoration/detail-preserving_latent_diffusion_for_stable_shadow_removal/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/detail-preserving_latent_diffusion_for_stable_shadow_removal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detail-Preserving Latent Diffusion for Stable Shadow Removal
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.17630](https://arxiv.org/abs/2412.17630)  
 **代码**: 无  
 **领域**: 图像恢复  
-**关键词**: 阴影去除, 潜在扩散模型, Stable Diffusion微调, 细节注入, 跨数据集泛化
+**关键词**: 阴影去除, 潜在扩散模型, Stable Diffusion微调, 细节注入, 跨数据集泛化  
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/detail-preserving_latent_diffusion_for_stable_shadow_removal/](https://papernotes.org/CVPR2025/image_restoration/detail-preserving_latent_diffusion_for_stable_shadow_removal/)  
 
 ## 一句话总结
 本文提出两阶段Stable Diffusion微调方案用于阴影去除：第一阶段在latent空间微调去噪器完成主要阴影消除，第二阶段通过阴影感知的Detail Injection模块从VAE编码器提取特征调制解码器，恢复第一阶段丢失的高频细节，实现高质量且泛化性强的阴影去除。

@@ -13,9 +13,13 @@ tags:
   - "下界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/learning_theory/revisiting_agnostic_boosting/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/learning_theory/revisiting_agnostic_boosting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Agnostic Boosting
 
-**会议**: NeurIPS 2025
+**会议**: NeurIPS 2025  
+**网页版**: [https://papernotes.org/NeurIPS2025/learning_theory/revisiting_agnostic_boosting/](https://papernotes.org/NeurIPS2025/learning_theory/revisiting_agnostic_boosting/)  
 
 **arXiv**: [2503.09384](https://arxiv.org/abs/2503.09384)
 

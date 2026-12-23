@@ -13,13 +13,17 @@ tags:
   - "查询点预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/astgi_adaptive_spatio-temporal_graph_interactions_for_irregular_multivariate_tim/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/astgi_adaptive_spatio-temporal_graph_interactions_for_irregular_multivariate_tim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ASTGI: Adaptive Spatio-Temporal Graph Interactions for Irregular Multivariate Time Series Forecasting
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Wg9Rx5rjgo](https://openreview.net/forum?id=Wg9Rx5rjgo)  
 **代码**: https://github.com/decisionintelligence/ASTGI  
 **领域**: 不规则多变量时间序列 / 时序预测 / 图神经网络  
-**关键词**: 不规则多变量时间序列, 时空点表示, 自适应因果图, 关系感知传播, 查询点预测
+**关键词**: 不规则多变量时间序列, 时空点表示, 自适应因果图, 关系感知传播, 查询点预测  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/astgi_adaptive_spatio-temporal_graph_interactions_for_irregular_multivariate_tim/](https://papernotes.org/ICLR2026/time_series/astgi_adaptive_spatio-temporal_graph_interactions_for_irregular_multivariate_tim/)  
 
 ## 一句话总结
 ASTGI 把不规则多变量时间序列里的每个离散观测直接编码成一个可学习时空空间里的"点"，不做插值/对齐就保住原始采样结构，再为每个点用最近邻搜索动态建一张因果图、按相对时空位置做关系感知消息传播，最终把预测统一成"给一个查询点聚合邻域信息做回归"，在 4 个公开数据集上 MSE 较次优方法降约 6%。

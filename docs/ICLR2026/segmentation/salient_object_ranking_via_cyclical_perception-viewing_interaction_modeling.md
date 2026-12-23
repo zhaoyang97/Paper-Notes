@@ -13,13 +13,17 @@ tags:
   - "物体查询"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/segmentation/salient_object_ranking_via_cyclical_perception-viewing_interaction_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/salient_object_ranking_via_cyclical_perception-viewing_interaction_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Salient Object Ranking via Cyclical Perception-Viewing Interaction Modeling
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RDOlvzwSyF](https://openreview.net/forum?id=RDOlvzwSyF)  
 **代码**: 有（论文中标注 "Codes are available here"，具体仓库地址以原文为准）  
 **领域**: 显著性实例分割 / 显著物体排序  
-**关键词**: 显著物体排序、自顶向下认知、图像描述生成、循环交互、物体查询
+**关键词**: 显著物体排序、自顶向下认知、图像描述生成、循环交互、物体查询  
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/salient_object_ranking_via_cyclical_perception-viewing_interaction_modeling/](https://papernotes.org/ICLR2026/segmentation/salient_object_ranking_via_cyclical_perception-viewing_interaction_modeling/)  
 
 ## 一句话总结
 针对显著物体排序（SOR）长期只依赖自底向上图像特征的问题，本文提出用"循环感知-观看交互"显式建模自顶向下的认知过程：让一个图像描述生成模块（SP）和一个显著性排序模块（GR）互相喂结果、迭代 K 轮，在 ASSR 与 IRSR 两个基准上把 SA-SOR 刷到 0.787 / 0.624，超过此前最优 QAGNet。

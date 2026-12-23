@@ -14,6 +14,9 @@ tags:
   - "path patching"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/function_induction_and_task_generalization_an_interpretability_study_with_off-by/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/function_induction_and_task_generalization_an_interpretability_study_with_off-by/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Function Induction and Task Generalization: An Interpretability Study with Off-by-One Addition
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [INK-USC/function-induction](https://github.com/INK-USC/function-induction)  
 **领域**: LLM/NLP  
 **关键词**: mechanistic interpretability, in-context learning, induction heads, function vectors, task generalization, path patching  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/function_induction_and_task_generalization_an_interpretability_study_with_off-by/](https://papernotes.org/ICLR2026/causal_inference/function_induction_and_task_generalization_an_interpretability_study_with_off-by/)  
 
 ## 一句话总结
 

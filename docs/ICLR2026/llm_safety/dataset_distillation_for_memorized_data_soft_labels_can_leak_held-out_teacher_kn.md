@@ -14,6 +14,9 @@ tags:
   - "温度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/dataset_distillation_for_memorized_data_soft_labels_can_leak_held-out_teacher_kn/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/dataset_distillation_for_memorized_data_soft_labels_can_leak_held-out_teacher_kn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dataset Distillation for Memorized Data: Soft Labels can Leak Held-Out Teacher Knowledge
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/SPOC-group/dataset-distillation-memorization](https://github.com/SPOC-group/dataset-distillation-memorization)  
 **领域**: 安全  
 **关键词**: 软标签蒸馏, 记忆泄漏, 隐私风险, 教师函数恢复, 可识别性阈值, 温度  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/dataset_distillation_for_memorized_data_soft_labels_can_leak_held-out_teacher_kn/](https://papernotes.org/ICLR2026/llm_safety/dataset_distillation_for_memorized_data_soft_labels_can_leak_held-out_teacher_kn/)  
 
 ## 一句话总结
 本文系统地证明：在数据蒸馏中，只用教师的**软标签**训练学生，学生能在自己从未见过、且无法靠泛化推断的"被记忆数据"上取得远超随机的准确率——这既是高效迁移记忆知识的途径，也是一条隐性的隐私泄漏通道，其强弱由样本复杂度和 softmax 温度精确调控。

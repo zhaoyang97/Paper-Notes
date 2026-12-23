@@ -13,13 +13,17 @@ tags:
   - "指令微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/evaluating_robustness_of_large_language_models_against_multilingual_typographica/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/evaluating_robustness_of_large_language_models_against_multilingual_typographica/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Robustness of Large Language Models Against Multilingual Typographical Errors
 
 **会议**: ACL 2026  
 **arXiv**: [2510.09536](https://arxiv.org/abs/2510.09536)  
 **代码**: <https://github.com/cisnlp/multypo>  
 **领域**: 多语言 / 鲁棒性 / LLM 评测  
-**关键词**: 多语言 typo、键盘布局、鲁棒性评测、MulTypo、指令微调
+**关键词**: 多语言 typo、键盘布局、鲁棒性评测、MulTypo、指令微调  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/evaluating_robustness_of_large_language_models_against_multilingual_typographica/](https://papernotes.org/ACL2026/multilingual_mt/evaluating_robustness_of_large_language_models_against_multilingual_typographica/)  
 
 ## 一句话总结
 本文提出 MulTypo——一个基于各语言键盘布局和 10 指打字习惯的多语种 typo 生成算法，并用它系统评测 18 个开源 LLM 在 12 种语言、5 类下游任务上的鲁棒性，证明 typo 对生成与推理任务影响最大、指令微调反而更脆弱、且 typo 影响存在跨语种和跨方向的非对称性。

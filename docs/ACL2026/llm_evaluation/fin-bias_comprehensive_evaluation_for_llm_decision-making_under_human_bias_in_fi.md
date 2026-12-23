@@ -13,13 +13,17 @@ tags:
   - "DPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/fin-bias_comprehensive_evaluation_for_llm_decision-making_under_human_bias_in_fi/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/fin-bias_comprehensive_evaluation_for_llm_decision-making_under_human_bias_in_fi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fin-Bias: Comprehensive Evaluation for LLM Decision-Making under human bias in Finance Domain
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.09106](https://arxiv.org/abs/2605.09106)  
 **代码**: https://github.com/Xiaoyu1216/Fin-Bias.git (有)  
 **领域**: LLM 评测 / 金融决策 / 行为偏差  
-**关键词**: Herding、分析师报告、投资评级、MPQA Lexicon、DPO
+**关键词**: Herding、分析师报告、投资评级、MPQA Lexicon、DPO  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/fin-bias_comprehensive_evaluation_for_llm_decision-making_under_human_bias_in_fi/](https://papernotes.org/ACL2026/llm_evaluation/fin-bias_comprehensive_evaluation_for_llm_decision-making_under_human_bias_in_fi/)  
 
 ## 一句话总结
 Fin-Bias 用 8868 份长篇分析师报告构造了一个"原始 / 去掉评级 / 替换为假评级"三版输入的对照基准，证明 18 个 LLM（含 GPT-5、Claude-4-Sonnet）在金融投资评级时严重"羊群" — 即使是无中生有的 fake rating 也会被 30% 的样本盲从，而用 MPQA 主观词典过滤上下文里的人类观点 + DPO 微调可以把开源 8B 模型反推到比 GPT-5 还准的水准。

@@ -13,6 +13,9 @@ tags:
   - "模型基强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/learning_to_be_uncertain_pre-training_world_models_with_horizon-calibrated_uncer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/learning_to_be_uncertain_pre-training_world_models_with_horizon-calibrated_uncer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Be Uncertain: Pre-training World Models with Horizon-Calibrated Uncertainty
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: reinforcement learning  
 **关键词**: 世界模型, 无动作视频预训练, 不确定性校准, 集成模型, 模型基强化学习  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/learning_to_be_uncertain_pre-training_world_models_with_horizon-calibrated_uncer/](https://papernotes.org/ICLR2026/reinforcement_learning/learning_to_be_uncertain_pre-training_world_models_with_horizon-calibrated_uncer/)  
 
 ## 一句话总结
 针对无动作视频预训练世界模型时"被迫预测单一确定性未来"的痛点，本文提出 HAUWM，用集成动力学头 + 可变时域预测，并通过一个 Horizon-Calibrated Uncertainty (HCU) 损失显式逼迫预测方差随预测时域单调增长，从而学到"对时间有信心衰减意识"的隐空间，下游控制任务上显著超过 SOTA。

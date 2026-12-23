@@ -14,13 +14,17 @@ tags:
   - "无监督跟踪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/variational_inference_for_cyclic_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/variational_inference_for_cyclic_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Variational Inference for Cyclic Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=c1jWNZ1Zqg](https://openreview.net/forum?id=c1jWNZ1Zqg)  
 **代码**: 有（CycleGN 与 CycleTrack 源码公开，论文未给具体链接）  
 **领域**: 学习理论 / 弱监督学习 / 变分推断  
-**关键词**: 循环一致性, 变分推断, ELBO, EM 算法, 无监督跟踪
+**关键词**: 循环一致性, 变分推断, ELBO, EM 算法, 无监督跟踪  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/variational_inference_for_cyclic_learning/](https://papernotes.org/ICLR2026/learning_theory/variational_inference_for_cyclic_learning/)  
 
 ## 一句话总结
 本文把循环学习（cyclic learning）里的中间数据点视作潜变量、把跨域映射写成条件概率，从而用变分推断把"循环一致性"目标推导成一个证据下界（ELBO），并据此给出两种通用训练策略——单步联合优化与 EM 交替优化；该框架既为 CycleGAN 提供了理论解释、给出无 GAN 的替代品 CycleGN，又在无监督跟踪上做出 SOTA 的 CycleTrack / CycleTrack-EM。

@@ -13,6 +13,9 @@ tags:
   - "关键路径延迟"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_reasoning/the_era_of_agentic_organization_learning_to_organize_with_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/the_era_of_agentic_organization_learning_to_organize_with_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Era of Agentic Organization: Learning to Organize with Language Models
 
 **会议**: NeurIPS 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://aka.ms/GeneralAI](https://aka.ms/GeneralAI)  
 **领域**: LLM 推理  
 **关键词**: 智能体组织、异步思考、强化学习、Fork-Join协议、关键路径延迟  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/the_era_of_agentic_organization_learning_to_organize_with_language_models/](https://papernotes.org/NeurIPS2026/llm_reasoning/the_era_of_agentic_organization_learning_to_organize_with_language_models/)  
 
 ## 一句话总结
 

@@ -12,13 +12,17 @@ tags:
   - "非参与客户端"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/deploying_models_to_non-participating_clients_in_federated_learning_without_fine/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/deploying_models_to_non-participating_clients_in_federated_learning_without_fine/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deploying Models to Non-participating Clients in Federated Learning without Fine-tuning: A Hypernetwork-based Approach
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=9XkmuBR0r1](https://openreview.net/forum?id=9XkmuBR0r1)  
 **代码**: https://github.com/Soptq/hyperfedzero-public  
 **领域**: 联邦学习 / 分布泛化  
-**关键词**: 联邦学习, 超网络, 零样本个性化, 域内分布偏移, 非参与客户端
+**关键词**: 联邦学习, 超网络, 零样本个性化, 域内分布偏移, 非参与客户端  
+**网页版**: [https://papernotes.org/ICLR2026/others/deploying_models_to_non-participating_clients_in_federated_learning_without_fine/](https://papernotes.org/ICLR2026/others/deploying_models_to_non-participating_clients_in_federated_learning_without_fine/)  
 
 ## 一句话总结
 HyperFedZero 用一个以"分布嵌入"为条件的超网络，在联邦学习里直接为没参与训练、且数据分布有域内偏移的新客户端**动态生成分类器参数**，从而在零微调、几乎零额外开销的前提下完成个性化部署，在 7 个数据集、5 个模型上稳定超过现有方法。

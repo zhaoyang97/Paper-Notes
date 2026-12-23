@@ -13,12 +13,16 @@ tags:
   - "姿态感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/human_understanding/posesor_human_pose_can_guide_our_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/posesor_human_pose_can_guide_our_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PoseSOR: Human Pose Can Guide Our Attention
 
 **会议**: ECCV 2024  
 **代码**: [https://github.com/guanhuankang/ECCV24PoseSOR](https://github.com/guanhuankang/ECCV24PoseSOR)  
 **领域**: 人体理解 / 显著性检测  
-**关键词**: 显著目标排序, 人体姿态, 注意力引导, 高层交互, 姿态感知
+**关键词**: 显著目标排序, 人体姿态, 注意力引导, 高层交互, 姿态感知  
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/posesor_human_pose_can_guide_our_attention/](https://papernotes.org/ECCV2024/human_understanding/posesor_human_pose_can_guide_our_attention/)  
 
 ## 一句话总结
 本文首次将人体姿态信息引入显著目标排序(SOR)任务，通过提出姿态感知交互模块(PAI)和姿态驱动排序模块(PDR)来建模人体活动与注意力转移的关系，在复杂场景中显著提升了SOR性能并达到SOTA。

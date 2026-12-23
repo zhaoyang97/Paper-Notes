@@ -13,13 +13,17 @@ tags:
   - "采样效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/treegrpo_tree-advantage_grpo_for_online_rl_post-training_of_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/treegrpo_tree-advantage_grpo_for_online_rl_post-training_of_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TreeGRPO: Tree-Advantage GRPO for Online RL Post-Training of Diffusion Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3rZdp4TmUb](https://openreview.net/forum?id=3rZdp4TmUb)  
 **代码**: https://treegrpo.github.io （项目主页）  
 **领域**: 扩散模型 / 强化学习对齐  
-**关键词**: GRPO, 扩散模型 RL 后训练, 树搜索, 信用分配, 采样效率
+**关键词**: GRPO, 扩散模型 RL 后训练, 树搜索, 信用分配, 采样效率  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/treegrpo_tree-advantage_grpo_for_online_rl_post-training_of_diffusion_models/](https://papernotes.org/ICLR2026/image_generation/treegrpo_tree-advantage_grpo_for_online_rl_post-training_of_diffusion_models/)  
 
 ## 一句话总结
 把扩散/流模型的去噪过程重新看作一棵搜索树——从共享噪声出发、只在调度好的 SDE 窗口里分叉、ODE 步骤复用公共前缀，再把叶子奖励沿树回传得到逐步（per-edge）优势来做 GRPO 更新，从而在同样采样预算下训练快 2.4×、并在效率-奖励的 Pareto 前沿上全面超过 DanceGRPO / MixGRPO。

@@ -13,6 +13,9 @@ tags:
   - "注意力分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/emergent_extreme-view_geometry_in_3d_foundation_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/emergent_extreme-view_geometry_in_3d_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Emergent Extreme-View Geometry in 3D Foundation Models
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（项目页 https://ext-3dfms.github.io/ ）  
 **领域**: 几何匹配与定位  
 **关键词**: 3D基础模型, 极端视角, 相对位姿估计, 偏置微调, 注意力分析  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/emergent_extreme-view_geometry_in_3d_foundation_models/](https://papernotes.org/CVPR2026/localization_slam/emergent_extreme-view_geometry_in_3d_foundation_models/)  
 
 ## 一句话总结
 作者发现像 VGGT 这类 3D 基础模型（3DFM）虽然只在有重叠的图像上训练，却"涌现"出了对极端/无重叠视角的几何理解，并据此提出只调骨干网络中约 8 万个偏置参数（冻结所有解码头）的轻量对齐方案，把无重叠图像对的中位旋转误差从 42.4°降到 13.1°，同时不损害深度和点图质量。

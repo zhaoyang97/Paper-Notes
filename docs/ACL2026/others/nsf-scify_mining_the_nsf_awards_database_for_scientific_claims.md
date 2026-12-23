@@ -13,13 +13,17 @@ tags:
   - "元科学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/others/nsf-scify_mining_the_nsf_awards_database_for_scientific_claims/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/others/nsf-scify_mining_the_nsf_awards_database_for_scientific_claims/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NSF-SciFy: Mining the NSF Awards Database for Scientific Claims
 
 **会议**: ACL2026  
 **arXiv**: [2503.08600](https://arxiv.org/abs/2503.08600)  
 **代码**: https://github.com/darpa-scify/NSFSciFy  
 **领域**: 科学文本挖掘 / 数据集构建  
-**关键词**: 科学 claim 抽取, NSF 奖项摘要, 科学可行性, LoRA 微调, 元科学
+**关键词**: 科学 claim 抽取, NSF 奖项摘要, 科学可行性, LoRA 微调, 元科学  
+**网页版**: [https://papernotes.org/ACL2026/others/nsf-scify_mining_the_nsf_awards_database_for_scientific_claims/](https://papernotes.org/ACL2026/others/nsf-scify_mining_the_nsf_awards_database_for_scientific_claims/)  
 
 ## 一句话总结
 NSF-SciFy 从 NSF 奖项摘要中抽取 2.8M 科学 claims 和 investigation proposals，构建了比现有科学 claim 数据集大几个数量级的资源，并展示了它能显著提升 claim / proposal 抽取模型。

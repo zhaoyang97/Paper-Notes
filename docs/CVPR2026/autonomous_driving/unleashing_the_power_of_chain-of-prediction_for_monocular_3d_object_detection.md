@@ -13,13 +13,17 @@ tags:
   - "深度估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/unleashing_the_power_of_chain-of-prediction_for_monocular_3d_object_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/unleashing_the_power_of_chain-of-prediction_for_monocular_3d_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unleashing the Power of Chain-of-Prediction for Monocular 3D Object Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Unleashing_the_Power_of_Chain-of-Prediction_for_Monocular_3D_Object_Detection_CVPR_2026_paper.html)  
 **代码**: https://github.com/alanzhangcs/MonoCoP  
 **领域**: 自动驾驶  
-**关键词**: 单目3D检测, 属性相关性, 链式预测, 不确定性路由, 深度估计
+**关键词**: 单目3D检测, 属性相关性, 链式预测, 不确定性路由, 深度估计  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/unleashing_the_power_of_chain-of-prediction_for_monocular_3d_object_detection/](https://papernotes.org/CVPR2026/autonomous_driving/unleashing_the_power_of_chain-of-prediction_for_monocular_3d_object_detection/)  
 
 ## 一句话总结
 MonoCoP 把单目 3D 检测里互相耦合的尺寸/朝向/深度三个属性，从"各自并行预测"改成**特征层面的链式预测**（size→orientation→depth 逐级传播再残差聚合），并用一个**按深度不确定性动态切换链式/并行**的选择器，让 KITTI、nuScenes、Waymo 上的 3D 检测尤其是远处目标显著涨点。

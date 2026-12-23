@@ -13,13 +13,17 @@ tags:
   - "长度压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/pear_phase_entropy_aware_reward_for_efficient_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/pear_phase_entropy_aware_reward_for_efficient_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PEAR: Phase Entropy Aware Reward for Efficient Reasoning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HLc2igXEA3](https://openreview.net/forum?id=HLc2igXEA3)  
 **代码**: https://github.com/iNLP-Lab/PEAR  
 **领域**: LLM推理  
-**关键词**: 高效推理, 熵奖励, GRPO, 思考阶段, 长度压缩
+**关键词**: 高效推理, 熵奖励, GRPO, 思考阶段, 长度压缩  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/pear_phase_entropy_aware_reward_for_efficient_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/pear_phase_entropy_aware_reward_for_efficient_reasoning/)  
 
 ## 一句话总结
 本文发现大推理模型（LRM）的 token 熵与回复长度正相关、且「思考阶段」熵远高于「最终答案阶段」，据此提出 PEAR——一个把分阶段熵塞进 GRPO 奖励里的奖励机制：惩罚思考阶段的过高熵、对答案阶段保留适度探索，在六个 benchmark 上把回复长度砍掉 32%–57% 而准确率几乎不变（掉点 <1%），且对训练分布外任务有很强鲁棒性。

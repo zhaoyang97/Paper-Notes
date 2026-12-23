@@ -13,13 +13,17 @@ tags:
   - "翻译质量评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/alleviating_distribution_shift_in_synthetic_data_for_machine_translation_quality/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/alleviating_distribution_shift_in_synthetic_data_for_machine_translation_quality/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alleviating Distribution Shift in Synthetic Data for Machine Translation Quality Estimation
 
 **会议**: ACL 2025  
 **arXiv**: [2502.19941](https://arxiv.org/abs/2502.19941)  
 **代码**: [https://github.com/NJUNLP/njuqe](https://github.com/NJUNLP/njuqe)  
 **领域**: 多语言翻译  
-**关键词**: Quality Estimation, 分布偏移, 合成数据, MQM标注, 翻译质量评估
+**关键词**: Quality Estimation, 分布偏移, 合成数据, MQM标注, 翻译质量评估  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/alleviating_distribution_shift_in_synthetic_data_for_machine_translation_quality/](https://papernotes.org/ACL2025/multilingual_mt/alleviating_distribution_shift_in_synthetic_data_for_machine_translation_quality/)  
 
 ## 一句话总结
 

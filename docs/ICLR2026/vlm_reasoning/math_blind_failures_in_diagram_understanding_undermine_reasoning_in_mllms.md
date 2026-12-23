@@ -14,6 +14,9 @@ tags:
   - "结构化图示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/math_blind_failures_in_diagram_understanding_undermine_reasoning_in_mllms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/math_blind_failures_in_diagram_understanding_undermine_reasoning_in_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Math Blind: Failures in Diagram Understanding Undermine Reasoning in MLLMs
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: viocean/MATHEMETRIC（项目主页）  
 **领域**: 多模态 VLM / 数学视觉推理  
 **关键词**: 数学图示感知, MLLM, 几何感知, 视觉定位, 感知-推理迁移, 结构化图示  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/math_blind_failures_in_diagram_understanding_undermine_reasoning_in_mllms/](https://papernotes.org/ICLR2026/vlm_reasoning/math_blind_failures_in_diagram_understanding_undermine_reasoning_in_mllms/)  
 
 ## 一句话总结
 本文提出诊断基准 MATHEMETRIC 把"感知"从"推理"中剥离出来，揭示当前 MLLM 在数学图示上的基础感知（形状/计数/关系/定位）极差、尤其细粒度定位接近 0，从而"盲信文本"（即 Math Blind）；进而用图结构化的几何感知数据集 GEOMETRIC 训练后，定位任务 +79%，且这种感知增益无需额外 CoT 数据就能迁移到推理，四个公开基准 +3~4%。

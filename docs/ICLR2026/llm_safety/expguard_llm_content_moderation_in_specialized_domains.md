@@ -13,13 +13,17 @@ tags:
   - "financial/medical/legal"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/expguard_llm_content_moderation_in_specialized_domains/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/expguard_llm_content_moderation_in_specialized_domains/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExpGuard: LLM Content Moderation in Specialized Domains
 
 **会议**: ICLR2026  
 **arXiv**: [2603.02588](https://arxiv.org/abs/2603.02588)  
 **代码**: [brightjade/ExpGuard](https://github.com/brightjade/ExpGuard)  
 **领域**: LLM 安全  
-**关键词**: LLM safety, guardrail model, content moderation, domain-specific, financial/medical/legal
+**关键词**: LLM safety, guardrail model, content moderation, domain-specific, financial/medical/legal  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/expguard_llm_content_moderation_in_specialized_domains/](https://papernotes.org/ICLR2026/llm_safety/expguard_llm_content_moderation_in_specialized_domains/)  
 
 ## 一句话总结
 提出面向金融、医疗、法律等专业领域的安全护栏模型 ExpGuard 及配套数据集 ExpGuardMix（58,928 样本），在领域特定测试集上 prompt 分类 F1 超 WildGuard 8.9%、response 分类超 15.3%，同时在通用安全基准上保持 SOTA 水平。

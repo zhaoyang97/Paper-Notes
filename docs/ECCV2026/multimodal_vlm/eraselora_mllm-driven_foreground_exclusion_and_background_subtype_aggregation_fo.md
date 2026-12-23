@@ -15,13 +15,17 @@ tags:
   - "无数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/multimodal_vlm/eraselora_mllm-driven_foreground_exclusion_and_background_subtype_aggregation_fo/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/eraselora_mllm-driven_foreground_exclusion_and_background_subtype_aggregation_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EraseLoRA: MLLM-Driven Foreground Exclusion and Background Subtype Aggregation for Dataset-Free Object Removal
 
 **会议**: ECCV 2026  
 **arXiv**: [2512.21545](https://arxiv.org/abs/2512.21545)  
 **代码**: [https://shjo-april.github.io/EraseLoRA](https://shjo-april.github.io/EraseLoRA) (有)  
 **领域**: 多模态VLM / 图像恢复  
-**关键词**: 物体移除, 背景感知推理, MLLM, 测试时自适应, LoRA, 扩散模型, 无数据集
+**关键词**: 物体移除, 背景感知推理, MLLM, 测试时自适应, LoRA, 扩散模型, 无数据集  
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/eraselora_mllm-driven_foreground_exclusion_and_background_subtype_aggregation_fo/](https://papernotes.org/ECCV2026/multimodal_vlm/eraselora_mllm-driven_foreground_exclusion_and_background_subtype_aggregation_fo/)  
 
 ## 一句话总结
 EraseLoRA 提出一种无数据集的物体移除框架：先用 MLLM 对单张图像做三路分割（目标前景 / 非目标前景 / 背景子类型），再通过测试时 LoRA 自适应优化将多个背景子类型聚合重建到 mask 区域，全程不需要任何训练数据、不做 self-attention 的显式遮挡或重定向，在背景保真度上比此前 dataset-free 方法提升至少 23%、前景再生率近乎减半，且超越所有 dataset-driven 方法。

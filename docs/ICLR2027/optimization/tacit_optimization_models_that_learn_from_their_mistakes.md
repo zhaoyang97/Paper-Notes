@@ -13,13 +13,17 @@ tags:
   - "割平面与模板"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/tacit_optimization_models_that_learn_from_their_mistakes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/tacit_optimization_models_that_learn_from_their_mistakes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TACIT: Optimization Models that Learn from Their Mistakes
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.38434](https://arxiv.org/abs/2609.38434)  
 **OpenReview**: [https://openreview.net/forum?id=VCf1kb8ntA](https://openreview.net/forum?id=VCf1kb8ntA)  
 **领域**: 优化/理论  
-**关键词**: 优化建模修复, 逆优化, 混合整数线性规划, 大语言模型, 割平面与模板
+**关键词**: 优化建模修复, 逆优化, 混合整数线性规划, 大语言模型, 割平面与模板  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/tacit_optimization_models_that_learn_from_their_mistakes/](https://papernotes.org/ICLR2027/optimization/tacit_optimization_models_that_learn_from_their_mistakes/)  
 
 ## 一句话总结
 本文提出 TACIT 框架，将大语言模型的领域语义推理与数学优化的严格求解结合，通过自底向上的割平面语境化与自顶向下的模板参数补全，仅依赖历史推荐解与人工修正解即可自动修复错配的 LP/MILP 优化模型，在 38 个跨领域基准场景上达到 78.9% 的可恢复率（显著超过最佳基线 60.5%）。

@@ -13,13 +13,17 @@ tags:
   - "LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/making_fetch_happen_finding_emergent_dog_whistles_through_common_habitats/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/making_fetch_happen_finding_emergent_dog_whistles_through_common_habitats/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Making FETCH! Happen: Finding Emergent Dog Whistles Through Common Habitats
 
 **会议**: ACL 2025  
 **arXiv**: [2412.12072](https://arxiv.org/abs/2412.12072)  
 **代码**: [https://github.com/KuleenS/FETCH-Dog-Whistle](https://github.com/KuleenS/FETCH-Dog-Whistle)  
 **领域**: 其他  
-**关键词**: 隐式仇恨言论, 暗语检测, 新兴词汇发现, 向量数据库, LLM
+**关键词**: 隐式仇恨言论, 暗语检测, 新兴词汇发现, 向量数据库, LLM  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/making_fetch_happen_finding_emergent_dog_whistles_through_common_habitats/](https://papernotes.org/ACL2025/llm_nlp/making_fetch_happen_finding_emergent_dog_whistles_through_common_habitats/)  
 
 ## 一句话总结
 

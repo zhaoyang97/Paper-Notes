@@ -13,13 +13,17 @@ tags:
   - "稠密视频预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/timebridge_self-supervised_video_representation_learning_via_start-end_joint_emb/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/timebridge_self-supervised_video_representation_learning_via_start-end_joint_emb/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TimeBridge: Self-Supervised Video Representation Learning via Start-End Joint Embedding and In-Between Frame Prediction
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_TimeBridge_Self-Supervised_Video_Representation_Learning_via_Start-End_Joint_Embedding_and_CVPR_2026_paper.html)  
 **代码**: 未公开  
 **领域**: 视频理解 / 自监督学习  
-**关键词**: 自监督视频表示, 联合嵌入, 中间帧重建, iBOT, 稠密视频预测
+**关键词**: 自监督视频表示, 联合嵌入, 中间帧重建, iBOT, 稠密视频预测  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/timebridge_self-supervised_video_representation_learning_via_start-end_joint_emb/](https://papernotes.org/CVPR2026/video_understanding/timebridge_self-supervised_video_representation_learning_via_start-end_joint_emb/)  
 
 ## 一句话总结
 TimeBridge 在 iBOT 联合嵌入框架上加一个辅助任务——只给视频的首帧和尾帧，逼模型把中间几帧"补"出来，从而学到帧间真实的时间变换；在 DAVIS、VIP 等稠密视频预测基准上以 400 epoch 训练就刷新了 SOTA（DAVIS 73.5 J&F、VIP 47.5 mIoU）。

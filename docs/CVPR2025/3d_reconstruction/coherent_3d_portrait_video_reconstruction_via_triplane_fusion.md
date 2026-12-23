@@ -13,13 +13,17 @@ tags:
   - "单目视频"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/coherent_3d_portrait_video_reconstruction_via_triplane_fusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/coherent_3d_portrait_video_reconstruction_via_triplane_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coherent 3D Portrait Video Reconstruction via Triplane Fusion
 
 **会议**: CVPR 2025  
 **arXiv**: [2405.00794](https://arxiv.org/abs/2405.00794)  
 **代码**: [https://research.nvidia.com/labs/amri/projects/stable3d](https://research.nvidia.com/labs/amri/projects/stable3d)  
 **领域**: 重建与渲染  
-**关键词**: 3D人像重建, 三平面融合, 时间一致性, 远程呈现, 单目视频
+**关键词**: 3D人像重建, 三平面融合, 时间一致性, 远程呈现, 单目视频  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/coherent_3d_portrait_video_reconstruction_via_triplane_fusion/](https://papernotes.org/CVPR2025/3d_reconstruction/coherent_3d_portrait_video_reconstruction_via_triplane_fusion/)  
 
 ## 一句话总结
 

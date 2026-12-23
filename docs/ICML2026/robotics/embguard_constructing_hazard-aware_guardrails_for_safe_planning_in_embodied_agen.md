@@ -13,13 +13,17 @@ tags:
   - "MLLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/embguard_constructing_hazard-aware_guardrails_for_safe_planning_in_embodied_agen/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/embguard_constructing_hazard-aware_guardrails_for_safe_planning_in_embodied_agen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EMBGuard: Constructing Hazard-Aware Guardrails for Safe Planning in Embodied Agents
 
 **会议**: ICML 2026  
 **arXiv**: [2605.30924](https://arxiv.org/abs/2605.30924)  
 **代码**: 论文承诺公开（code/data/models）  
 **领域**: 具身智能 / AI 安全 / 多模态 VLM  
-**关键词**: 具身 agent、安全护栏、动作条件风险、合成数据、MLLM
+**关键词**: 具身 agent、安全护栏、动作条件风险、合成数据、MLLM  
+**网页版**: [https://papernotes.org/ICML2026/robotics/embguard_constructing_hazard-aware_guardrails_for_safe_planning_in_embodied_agen/](https://papernotes.org/ICML2026/robotics/embguard_constructing_hazard-aware_guardrails_for_safe_planning_in_embodied_agen/)  
 
 ## 一句话总结
 EmbGuard 把"具身 agent 的物理安全判断"从策略里剥离成独立的小模型 guardrail——输入 (观察图, 候选动作)，输出 (是否危险, 风险类别, 危险解释)；2B/4B 规模就追平 GPT-5.1/Gemini-2.5-Pro，并把 baseline 普遍存在的"动不动就 false positive"问题压下去。

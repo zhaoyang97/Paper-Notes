@@ -13,6 +13,9 @@ tags:
   - "物理仿真"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/a_supervised_multi-task_framework_for_joint_cryo-et_restoration_enabled_by_gener/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/a_supervised_multi-task_framework_for_joint_cryo-et_restoration_enabled_by_gener/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Supervised Multi-task Framework for Joint cryo-ET Restoration Enabled by Generative Physical Simulation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/ZhidongYang/CryoDeRec  
 **领域**: 医学图像 / 图像恢复  
 **关键词**: 冷冻电子断层成像, 去噪, 缺失楔修复, 多任务学习, 物理仿真  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/a_supervised_multi-task_framework_for_joint_cryo-et_restoration_enabled_by_gener/](https://papernotes.org/CVPR2026/medical_imaging/a_supervised_multi-task_framework_for_joint_cryo-et_restoration_enabled_by_gener/)  
 
 ## 一句话总结
 cryoDeRec 用一条「生成式噪声建模 + 物理成像仿真」流水线造出"含噪输入 ↔ 干净 GT"的成对断层图，把一直只能靠自监督做的 cryo-ET 去噪与缺失楔（missing wedge）修复改成**全监督多任务训练**，单个 U-Net 同时干两件事，在 4 个真实 + 2 个仿真数据集上全面超过 Topaz-Denoise / SC-Net / IsoNet。

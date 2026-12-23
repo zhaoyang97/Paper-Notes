@@ -13,13 +13,17 @@ tags:
   - "重参数化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/diffusion-dfl_decision-focused_diffusion_models_for_stochastic_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/diffusion-dfl_decision-focused_diffusion_models_for_stochastic_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion-DFL: Decision-focused Diffusion Models for Stochastic Optimization
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=uhv3f80jmG](https://openreview.net/forum?id=uhv3f80jmG)  
 **代码**: https://github.com/GT-KOALA/Diffusion_DFL  
 **领域**: 决策聚焦学习 / 随机优化  
-**关键词**: 决策聚焦学习, 扩散模型, 随机优化, 评分函数估计, 重参数化
+**关键词**: 决策聚焦学习, 扩散模型, 随机优化, 评分函数估计, 重参数化  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/diffusion-dfl_decision-focused_diffusion_models_for_stochastic_optimization/](https://papernotes.org/ICLR2026/optimization/diffusion-dfl_decision-focused_diffusion_models_for_stochastic_optimization/)  
 
 ## 一句话总结
 这篇论文首次把扩散模型塞进决策聚焦学习（DFL）框架，用条件扩散模型刻画不确定参数的完整分布、再用从分布采样的样本求解随机优化，并给出两套端到端梯度算法——精确但吃显存的重参数化估计器，和用 ELBO 梯度近似评分函数、显存从 60.75 GB 砍到 0.13 GB 的轻量评分函数估计器；在三个真实优化任务上决策质量稳定超过所有基线。

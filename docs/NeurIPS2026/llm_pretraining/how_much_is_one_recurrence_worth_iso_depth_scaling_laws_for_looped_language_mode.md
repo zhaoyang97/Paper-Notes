@@ -14,12 +14,16 @@ tags:
   - "隐式推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_pretraining/how_much_is_one_recurrence_worth_iso_depth_scaling_laws_for_looped_language_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_pretraining/how_much_is_one_recurrence_worth_iso_depth_scaling_laws_for_looped_language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Much Is One Recurrence Worth? Iso-Depth Scaling Laws for Looped Language Models
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.21106](https://arxiv.org/abs/2604.21106)  
 **领域**: 预训练  
-**关键词**: 循环语言模型, 等深度标度律, 循环等效指数, 计算分配, 隐式推理
+**关键词**: 循环语言模型, 等深度标度律, 循环等效指数, 计算分配, 隐式推理  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_pretraining/how_much_is_one_recurrence_worth_iso_depth_scaling_laws_for_looped_language_mode/](https://papernotes.org/NeurIPS2026/llm_pretraining/how_much_is_one_recurrence_worth_iso_depth_scaling_laws_for_looped_language_mode/)  
 
 ## 一句话总结
 本文在 20 层有效深度下比较四种循环次数，拟合出循环等效指数 $\varphi = 0.46$：共享块执行 $r$ 次的等效参数贡献按 $r^{0.46}$ 增长，并可通过重拟合观察训练或架构改动如何影响这一贡献。

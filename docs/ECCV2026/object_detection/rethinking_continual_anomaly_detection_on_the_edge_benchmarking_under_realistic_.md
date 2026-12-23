@@ -14,13 +14,17 @@ tags:
   - "零遗忘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/object_detection/rethinking_continual_anomaly_detection_on_the_edge_benchmarking_under_realistic_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/object_detection/rethinking_continual_anomaly_detection_on_the_edge_benchmarking_under_realistic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Continual Anomaly Detection on the Edge: Benchmarking Under Realistic Industrial Conditions
 
 **会议**: ECCV 2026  
 **arXiv**: [2605.24251](https://arxiv.org/abs/2605.24251)  
 **代码**: [https://github.com/Continue-Edge-AI-Lab/Rethinking-Continual-AD](https://github.com/Continue-Edge-AI-Lab/Rethinking-Continual-AD) (有)  
 **领域**: 目标检测  
-**关键词**: 连续异常检测, 工业缺陷检测, 边缘部署, 核心集选择, DINOv3, 零遗忘
+**关键词**: 连续异常检测, 工业缺陷检测, 边缘部署, 核心集选择, DINOv3, 零遗忘  
+**网页版**: [https://papernotes.org/ECCV2026/object_detection/rethinking_continual_anomaly_detection_on_the_edge_benchmarking_under_realistic_/](https://papernotes.org/ECCV2026/object_detection/rethinking_continual_anomaly_detection_on_the_edge_benchmarking_under_realistic_/)  
 
 ## 一句话总结
 本文构建了首个统一基准对现有连续异常检测方法进行头对头比较、连续漂移评估和边缘端效率测试，发现专用CAD方法并不优于带简单经验回放的传统异常检测基线，并由此提出DINOSaur——一种完全冻结DINOv3骨干+空间索引核心集记忆库的无训练方法，在零遗忘前提下以亚100ms边缘推理性达到SOTA。

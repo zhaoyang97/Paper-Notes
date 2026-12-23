@@ -13,13 +13,17 @@ tags:
   - "LLM量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/is_finer_better_the_limits_of_microscaling_formats_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/is_finer_better_the_limits_of_microscaling_formats_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is Finer Better? The Limits of Microscaling Formats in Large Language Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2601.19026](https://arxiv.org/abs/2601.19026)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: 微缩放量化, FP4, 量化异常, 动态范围, LLM量化
+**关键词**: 微缩放量化, FP4, 量化异常, 动态范围, LLM量化  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/is_finer_better_the_limits_of_microscaling_formats_in_large_language_models/](https://papernotes.org/ICLR2026/model_compression/is_finer_better_the_limits_of_microscaling_formats_in_large_language_models/)  
 
 ## 一句话总结
 发现并解释了微缩放（microscaling）量化中"更细粒度反而更差"的反直觉异常——当block size减小到阈值以下时，FP8 UE4M3 scale的有限动态范围导致窄分布张量的量化误差反而增大，并提出 FP8 UE5M3 scale格式作为硬件友好的解决方案。

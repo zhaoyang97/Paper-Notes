@@ -13,6 +13,9 @@ tags:
   - "序列生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/controlling_repetition_in_protein_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/controlling_repetition_in_protein_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Controlling Repetition in Protein Language Models
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 蛋白质/AI4Science  
 **关键词**: 蛋白质语言模型, 重复控制, 对比引导, 表示工程, 序列生成  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/controlling_repetition_in_protein_language_models/](https://papernotes.org/ICLR2026/computational_biology/controlling_repetition_in_protein_language_models/)  
 
 ## 一句话总结
 首次系统性研究蛋白质语言模型（PLM）中的病态重复问题，提出统一的重复度量指标 $R(x)$ 和效用指标 $U(x)$，并设计 UCCS（Utility-Controlled Contrastive Steering）方法，通过在隐层注入与重复解耦的引导向量，在不重训模型的前提下有效抑制重复同时保持折叠可信度。

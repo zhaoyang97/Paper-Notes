@@ -13,13 +13,17 @@ tags:
   - "交通流建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/unfv_unsupervised_neural_finite_volume_methods_for_solving_hyperbolic_pdes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/unfv_unsupervised_neural_finite_volume_methods_for_solving_hyperbolic_pdes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # (U)NFV: (Un)supervised Neural Finite Volume Methods for Solving Hyperbolic PDEs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AhtDnPyfOE](https://openreview.net/forum?id=AhtDnPyfOE)  
 **代码**: https://nathanlichtle.com/research/nfv  
 **领域**: 神经PDE求解 / 科学计算  
-**关键词**: 双曲守恒律, 有限体积法, 神经算子, 弱形式残差, 交通流建模
+**关键词**: 双曲守恒律, 有限体积法, 神经算子, 弱形式残差, 交通流建模  
+**网页版**: [https://papernotes.org/ICLR2026/physics/unfv_unsupervised_neural_finite_volume_methods_for_solving_hyperbolic_pdes/](https://papernotes.org/ICLR2026/physics/unfv_unsupervised_neural_finite_volume_methods_for_solving_hyperbolic_pdes/)  
 
 ## 一句话总结
 把经典有限体积法（FV）里"手工设计的数值通量"换成一个轻量 CNN，在保留 FV 守恒更新结构的前提下学习跨更大时空 stencil 的通量近似，既能监督训练（NFV）也能用弱形式残差无监督训练（UNFV），在一维双曲守恒律上误差比 Godunov 低最多 10 倍、逼近 DG 而实现复杂度只跟 FV 一样。

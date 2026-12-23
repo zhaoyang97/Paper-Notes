@@ -13,6 +13,9 @@ tags:
   - "反事实推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/vlm_reasoning/asking_the_world_generalist_physical_reasoning_through_agentic_world_modeling_an/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/vlm_reasoning/asking_the_world_generalist_physical_reasoning_through_agentic_world_modeling_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Asking the World: Generalist Physical Reasoning through Agentic World Modeling and Probing
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=68GxE5Vrso](https://openreview.net/forum?id=68GxE5Vrso)  
 **论文**: [Project Page](https://asking-the-world.github.io/)  
 **领域**: VLM Reasoning  
-**关键词**: 物理推理, 智能体世界建模, 多物理场仿真, 系统辨识, 反事实推理
+**关键词**: 物理推理, 智能体世界建模, 多物理场仿真, 系统辨识, 反事实推理  
+**网页版**: [https://papernotes.org/ICLR2027/vlm_reasoning/asking_the_world_generalist_physical_reasoning_through_agentic_world_modeling_an/](https://papernotes.org/ICLR2027/vlm_reasoning/asking_the_world_generalist_physical_reasoning_through_agentic_world_modeling_an/)  
 
 ## 一句话总结
 本文提出免训练的通用物理推理智能体 Asking the World（ATW），通过「世界建模」与「世界探测」两阶段自适应机制，基于 Warp 构建的 PolyWorld Engine 多物理场仿真器与 CEM 系统辨识动态重建并盘问可执行物理世界，在 CLEVRER（80.82%）、ContPhy（70.56%）及真实场景（71.67%）上全面大幅超越主流 VLM 与物理推理基线。

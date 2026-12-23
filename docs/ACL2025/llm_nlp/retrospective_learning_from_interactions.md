@@ -13,13 +13,17 @@ tags:
   - "参考游戏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/retrospective_learning_from_interactions/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/retrospective_learning_from_interactions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retrospective Learning from Interactions
 
 **会议**: ACL 2025  
 **arXiv**: [2410.13852](https://arxiv.org/abs/2410.13852)  
 **代码**: [https://lil-lab.github.io/respect](https://lil-lab.github.io/respect)  
 **领域**: 其他  
-**关键词**: 隐式反馈, 交互学习, 持续学习, 多模态LLM, 参考游戏
+**关键词**: 隐式反馈, 交互学习, 持续学习, 多模态LLM, 参考游戏  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/retrospective_learning_from_interactions/](https://papernotes.org/ACL2025/llm_nlp/retrospective_learning_from_interactions/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "隐私数据理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/personabench_evaluating_ai_models_on_understanding_personal_information_through_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/personabench_evaluating_ai_models_on_understanding_personal_information_through_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PersonaBench: Evaluating AI Models on Understanding Personal Information through Accessing (Synthetic) Private User Data
 
 **会议**: ACL 2025  
 **arXiv**: [2502.20616](https://arxiv.org/abs/2502.20616)  
 **代码**: 无（数据集计划开源但不含 ground-truth profiles）  
 **领域**: NLP / 个性化 AI  
-**关键词**: 个性化, RAG, 合成数据, 用户画像, 隐私数据理解
+**关键词**: 个性化, RAG, 合成数据, 用户画像, 隐私数据理解  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/personabench_evaluating_ai_models_on_understanding_personal_information_through_/](https://papernotes.org/ACL2025/information_retrieval/personabench_evaluating_ai_models_on_understanding_personal_information_through_/)  
 
 ## 一句话总结
 

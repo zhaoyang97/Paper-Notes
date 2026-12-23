@@ -13,13 +13,17 @@ tags:
   - "计算最优"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/scaling_laws_and_symmetry_evidence_from_neural_force_fields/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/scaling_laws_and_symmetry_evidence_from_neural_force_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Laws and Symmetry, Evidence from Neural Force Fields
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qyjaVda7t2](https://openreview.net/forum?id=qyjaVda7t2)  
 **代码**: https://github.com/nnkhang19/scaling-laws-and-symmetry  
 **领域**: 神经网络力场 / 标度律 / 几何深度学习  
-**关键词**: 标度律, 等变性, 对称性, 原子间势, 计算最优
+**关键词**: 标度律, 等变性, 对称性, 原子间势, 计算最优  
+**网页版**: [https://papernotes.org/ICLR2026/physics/scaling_laws_and_symmetry_evidence_from_neural_force_fields/](https://papernotes.org/ICLR2026/physics/scaling_laws_and_symmetry_evidence_from_neural_force_fields/)  
 
 ## 一句话总结
 这篇论文在「神经网络原子间势（NNIP）」这个几何任务上做了一套系统的标度律实验，发现幂律指数是**架构相关**的——架构编码的旋转/置换对称性越强、张量阶越高，随数据/参数/算力增长的标度指数就越大，因此性能差距会随规模**扩大**而非缩小，从而对「规模够大就该抛弃等变性、让模型自己学对称」的流行观点给出了反证。

@@ -13,6 +13,9 @@ tags:
   - "图像与语音恢复"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_restoration/livin_on_a_prior_likelihood_score_approximation_for_inverse_problems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_restoration/livin_on_a_prior_likelihood_score_approximation_for_inverse_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Livin' on a Prior: Likelihood Score Approximation for Inverse Problems
 
 **会议**: ICLR 2027  
@@ -20,6 +23,7 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=PojV5P2w7y](https://openreview.net/forum?id=PojV5P2w7y)  
 **领域**: 图像恢复  
 **关键词**: 逆问题, 似然分数近似, 扩散模型, 随机插值, 图像与语音恢复  
+**网页版**: [https://papernotes.org/ICLR2027/image_restoration/livin_on_a_prior_likelihood_score_approximation_for_inverse_problems/](https://papernotes.org/ICLR2027/image_restoration/livin_on_a_prior_likelihood_score_approximation_for_inverse_problems/)  
 
 ## 一句话总结
 本文提出 Likelihood Score Approximation (LSA)，在冻结预训练无条件生成先验的前提下，仅用少量真实配对样本或先验自生成样本学习一个独立轻量的似然分数近似网络，在语音与图像逆问题上以低至数十分之一的函数评估次数超越主流后验采样与低数据适配方法，并支持训练后免重训的先验热替换。

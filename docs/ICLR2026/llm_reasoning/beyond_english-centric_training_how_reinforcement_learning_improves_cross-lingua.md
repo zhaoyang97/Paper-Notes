@@ -13,13 +13,17 @@ tags:
   - "语言不一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/beyond_english-centric_training_how_reinforcement_learning_improves_cross-lingua/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/beyond_english-centric_training_how_reinforcement_learning_improves_cross-lingua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond English-Centric Training: How Reinforcement Learning Improves Cross-Lingual Reasoning in LLMs
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=hdrG6SaTcA](https://openreview.net/forum?id=hdrG6SaTcA)  
 **代码**: 待确认  
 **领域**: LLM推理 / 跨语言泛化 / 强化学习  
-**关键词**: 跨语言推理, RL vs SFT, GRPO, 多语言泛化, 语言不一致性
+**关键词**: 跨语言推理, RL vs SFT, GRPO, 多语言泛化, 语言不一致性  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/beyond_english-centric_training_how_reinforcement_learning_improves_cross-lingua/](https://papernotes.org/ICLR2026/llm_reasoning/beyond_english-centric_training_how_reinforcement_learning_improves_cross-lingua/)  
 
 ## 一句话总结
 作者用 Qwen2.5-3B-Base 做受控对比，首次系统证明：在多语言推理上 RL（GRPO）比 SFT 拥有显著更强的跨语言泛化，而且反直觉地——用**非英语**（德语/中文）数据做 RL，效果还优于用英语数据，并从「推理时语言不一致、采样探索、语义空间漂移」三个角度给出机制解释。

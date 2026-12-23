@@ -13,13 +13,17 @@ tags:
   - "out-of-distribution generalization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/object_detection/detree_detecting_human-ai_collaborative_texts_via_tree-structured_hierarchical_r/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/object_detection/detree_detecting_human-ai_collaborative_texts_via_tree-structured_hierarchical_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DETree: DEtecting Human-AI Collaborative Texts via Tree-Structured Hierarchical Representation Learning
 
 **会议**: NEURIPS2025  
 **arXiv**: [2510.17489](https://arxiv.org/abs/2510.17489)  
 **代码**: [heyongxin233/DETree](https://github.com/heyongxin233/DETree)  
 **领域**: 目标检测  
-**关键词**: AI text detection, human-AI collaborative text, hierarchical representation learning, contrastive learning, out-of-distribution generalization
+**关键词**: AI text detection, human-AI collaborative text, hierarchical representation learning, contrastive learning, out-of-distribution generalization  
+**网页版**: [https://papernotes.org/NeurIPS2025/object_detection/detree_detecting_human-ai_collaborative_texts_via_tree-structured_hierarchical_r/](https://papernotes.org/NeurIPS2025/object_detection/detree_detecting_human-ai_collaborative_texts_via_tree-structured_hierarchical_r/)  
 
 ## 一句话总结
 

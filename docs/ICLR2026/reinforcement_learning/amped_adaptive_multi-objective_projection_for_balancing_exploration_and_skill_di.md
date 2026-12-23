@@ -13,6 +13,9 @@ tags:
   - "多目标RL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/amped_adaptive_multi-objective_projection_for_balancing_exploration_and_skill_di/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/amped_adaptive_multi-objective_projection_for_balancing_exploration_and_skill_di/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AMPED: Adaptive Multi-objective Projection for balancing Exploration and skill Diversification
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/Cho-Geonwoo/amped](https://github.com/Cho-Geonwoo/amped)  
 **领域**: 强化学习 / 技能发现  
 **关键词**: 无监督技能学习, 梯度手术, 探索-多样性平衡, 技能选择器, 多目标RL  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/amped_adaptive_multi-objective_projection_for_balancing_exploration_and_skill_di/](https://papernotes.org/ICLR2026/reinforcement_learning/amped_adaptive_multi-objective_projection_for_balancing_exploration_and_skill_di/)  
 
 ## 一句话总结
 提出AMPED框架，在技能预训练阶段用梯度手术（PCGrad）平衡探索（熵+RND）和技能多样性（AnInfoNCE）之间的梯度冲突，在微调阶段用SAC-based技能选择器自适应选择最优技能，在Maze和URLB基准上超越DIAYN/CeSD/CIC等SBRL基线。

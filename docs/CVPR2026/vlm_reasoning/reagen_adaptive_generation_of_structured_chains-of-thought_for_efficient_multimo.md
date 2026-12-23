@@ -13,13 +13,17 @@ tags:
   - "推理效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/reagen_adaptive_generation_of_structured_chains-of-thought_for_efficient_multimo/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/reagen_adaptive_generation_of_structured_chains-of-thought_for_efficient_multimo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReaGEN: Adaptive Generation of Structured Chains-of-Thought for Efficient Multimodal Reasoning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tian_ReaGEN_Adaptive_Generation_of_Structured_Chains-of-Thought_for_Efficient_Multimodal_Reasoning_CVPR_2026_paper.html)  
 **代码**: https://github.com/AISmartPerception/ReaGEN  
 **领域**: 多模态VLM / LLM推理  
-**关键词**: 多模态推理, 结构化思维链, 注意力反馈, 进化式搜索, 推理效率
+**关键词**: 多模态推理, 结构化思维链, 注意力反馈, 进化式搜索, 推理效率  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/reagen_adaptive_generation_of_structured_chains-of-thought_for_efficient_multimo/](https://papernotes.org/CVPR2026/vlm_reasoning/reagen_adaptive_generation_of_structured_chains-of-thought_for_efficient_multimo/)  
 
 ## 一句话总结
 ReaGEN 不微调视觉语言模型本体，而是用一个仅 18M 参数的轻量生成器，根据每道题的注意力流自适应地"排出"一条结构化思维链（哪几个推理阶段、按什么顺序），从而以单遍推理拿到接近深度搜索的精度——在 Qwen3-VL-4B 上相对 VReST 最高提升 +26 个准确率点，同时把推理 token 用量平均压掉约 53%（部分基准达 79%）。

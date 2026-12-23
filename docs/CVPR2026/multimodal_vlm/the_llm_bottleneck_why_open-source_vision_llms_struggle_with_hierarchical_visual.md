@@ -13,13 +13,17 @@ tags:
   - "视觉问答"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/the_llm_bottleneck_why_open-source_vision_llms_struggle_with_hierarchical_visual/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/the_llm_bottleneck_why_open-source_vision_llms_struggle_with_hierarchical_visual/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The LLM Bottleneck: Why Open-Source Vision LLMs Struggle with Hierarchical Visual Recognition
 
 **会议**: CVPR2026  
 **arXiv**: [2505.24840](https://arxiv.org/abs/2505.24840)  
 **代码**: [yuanqing-ai.github.io/llm-hierarchy](https://yuanqing-ai.github.io/llm-hierarchy/)  
 **领域**: 多模态VLM  
-**关键词**: 层次视觉识别, 分类一致性, LLM瓶颈, 分类法知识, 视觉问答
+**关键词**: 层次视觉识别, 分类一致性, LLM瓶颈, 分类法知识, 视觉问答  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/the_llm_bottleneck_why_open-source_vision_llms_struggle_with_hierarchical_visual/](https://papernotes.org/CVPR2026/multimodal_vlm/the_llm_bottleneck_why_open-source_vision_llms_struggle_with_hierarchical_visual/)  
 
 ## 一句话总结
 揭示开源LLM缺乏关于视觉世界的层次分类知识（甚至不知道基本的生物分类体系），这使得LLM成为Vision LLM层次视觉识别的瓶颈。

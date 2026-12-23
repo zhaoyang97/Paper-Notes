@@ -13,13 +13,17 @@ tags:
   - "scientific integrity"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/aigc_detection/is_your_paper_being_reviewed_by_an_llm_benchmarking_ai_text_detection_in_peer_re/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/is_your_paper_being_reviewed_by_an_llm_benchmarking_ai_text_detection_in_peer_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is Your Paper Being Reviewed by an LLM? Benchmarking AI Text Detection in Peer Review
 
 **会议**: ICLR2026  
 **arXiv**: [2502.19614](https://arxiv.org/abs/2502.19614)  
 **代码**: [IntelLabs/AI-Peer-Review-Detection-Benchmark](https://huggingface.co/datasets/IntelLabs/AI-Peer-Review-Detection-Benchmark)  
 **领域**: AIGC检测  
-**关键词**: AI text detection, peer review, LLM-generated text, benchmark, scientific integrity
+**关键词**: AI text detection, peer review, LLM-generated text, benchmark, scientific integrity  
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/is_your_paper_being_reviewed_by_an_llm_benchmarking_ai_text_detection_in_peer_re/](https://papernotes.org/ICLR2026/aigc_detection/is_your_paper_being_reviewed_by_an_llm_benchmarking_ai_text_detection_in_peer_re/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "长期滚动预报"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/storm_synergistic_cross-scale_spatio-temporal_modeling_for_weather_forecasting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/storm_synergistic_cross-scale_spatio-temporal_modeling_for_weather_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STORM: Synergistic Cross-Scale Spatio-Temporal Modeling for Weather Forecasting
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/h505023992/STORM  
 **领域**: 时间序列 / 时空建模 / 天气预报  
 **关键词**: 天气预报, 多尺度建模, 时空预测, ERA5, 长期滚动预报  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/storm_synergistic_cross-scale_spatio-temporal_modeling_for_weather_forecasting/](https://papernotes.org/ICLR2026/time_series/storm_synergistic_cross-scale_spatio-temporal_modeling_for_weather_forecasting/)  
 
 ## 一句话总结
 STORM 把全球气象场显式拆成细到粗的多尺度表征，并通过跨尺度消息传递、轻量时间演化编码和层级对齐解码，在 ERA5 全球与区域天气预报上同时提升短期精度和 7-10 天长期稳定性。

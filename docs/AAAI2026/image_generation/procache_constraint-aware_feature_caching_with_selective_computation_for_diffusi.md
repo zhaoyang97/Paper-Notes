@@ -13,13 +13,17 @@ tags:
   - "Token选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/procache_constraint-aware_feature_caching_with_selective_computation_for_diffusi/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/procache_constraint-aware_feature_caching_with_selective_computation_for_diffusi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProCache: Constraint-Aware Feature Caching with Selective Computation for Diffusion Transformer Acceleration
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.17298](https://arxiv.org/abs/2512.17298)  
 **代码**: [https://github.com/macovaseas/ProCache](https://github.com/macovaseas/ProCache)  
 **领域**: 图像生成  
-**关键词**: 扩散Transformer加速, 特征缓存, 免训练推理, 动态调度, Token选择
+**关键词**: 扩散Transformer加速, 特征缓存, 免训练推理, 动态调度, Token选择  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/procache_constraint-aware_feature_caching_with_selective_computation_for_diffusi/](https://papernotes.org/AAAI2026/image_generation/procache_constraint-aware_feature_caching_with_selective_computation_for_diffusi/)  
 
 ## 一句话总结
 

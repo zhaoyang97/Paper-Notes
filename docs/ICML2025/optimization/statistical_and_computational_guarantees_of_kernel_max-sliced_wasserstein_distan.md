@@ -14,13 +14,17 @@ tags:
   - "维度灾难"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/optimization/statistical_and_computational_guarantees_of_kernel_max-sliced_wasserstein_distan/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/statistical_and_computational_guarantees_of_kernel_max-sliced_wasserstein_distan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Statistical and Computational Guarantees of Kernel Max-Sliced Wasserstein Distances
 
 **会议**: ICML2025  
 **arXiv**: [2405.15441](https://arxiv.org/abs/2405.15441)  
 **代码**: 未公开  
 **领域**: 优化 / 最优传输  
-**关键词**: Wasserstein距离, 核方法, 半定松弛, 样本复杂度, 非参数检验, 维度灾难
+**关键词**: Wasserstein距离, 核方法, 半定松弛, 样本复杂度, 非参数检验, 维度灾难  
+**网页版**: [https://papernotes.org/ICML2025/optimization/statistical_and_computational_guarantees_of_kernel_max-sliced_wasserstein_distan/](https://papernotes.org/ICML2025/optimization/statistical_and_computational_guarantees_of_kernel_max-sliced_wasserstein_distan/)  
 
 ## 一句话总结
 

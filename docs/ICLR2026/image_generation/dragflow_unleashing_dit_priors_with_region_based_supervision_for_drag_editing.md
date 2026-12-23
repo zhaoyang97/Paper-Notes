@@ -13,6 +13,9 @@ tags:
   - "Affine Transformation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/dragflow_unleashing_dit_priors_with_region_based_supervision_for_drag_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/dragflow_unleashing_dit_priors_with_region_based_supervision_for_drag_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DragFlow: Unleashing DiT Priors with Region Based Supervision for Drag Editing
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/Edennnnnnnnnn/DragFlow)  
 **领域**: 扩散模型 / 图像编辑  
 **关键词**: Drag Editing, DiT, Region-Based Supervision, FLUX, Affine Transformation  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/dragflow_unleashing_dit_priors_with_region_based_supervision_for_drag_editing/](https://papernotes.org/ICLR2026/image_generation/dragflow_unleashing_dit_priors_with_region_based_supervision_for_drag_editing/)  
 
 ## 一句话总结
 首个将 FLUX (DiT) 的强生成先验引入拖拽编辑的框架，通过区域级仿射监督替代传统点级监督，配合梯度掩码硬约束和 adapter 增强反演，大幅提升拖拽编辑质量。

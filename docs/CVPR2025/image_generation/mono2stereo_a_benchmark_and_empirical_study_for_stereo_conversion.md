@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/mono2stereo_a_benchmark_and_empirical_study_for_stereo_conversion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/mono2stereo_a_benchmark_and_empirical_study_for_stereo_conversion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mono2Stereo: A Benchmark and Empirical Study for Stereo Conversion
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.22262](https://arxiv.org/abs/2503.22262)  
 **代码**: [mono2stereo-bench.github.io](https://mono2stereo-bench.github.io)  
 **领域**: 图像生成  
-**关键词**: stereo conversion, dual-condition diffusion, SIoU metric, Edge Consistency loss, benchmark
+**关键词**: stereo conversion, dual-condition diffusion, SIoU metric, Edge Consistency loss, benchmark  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/mono2stereo_a_benchmark_and_empirical_study_for_stereo_conversion/](https://papernotes.org/CVPR2025/image_generation/mono2stereo_a_benchmark_and_empirical_study_for_stereo_conversion/)  
 
 ## 一句话总结
 

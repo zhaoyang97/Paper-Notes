@@ -13,13 +13,17 @@ tags:
   - "注意力分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/compose_and_fuse_revisiting_the_foundational_bottlenecks_in_multimodal_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/compose_and_fuse_revisiting_the_foundational_bottlenecks_in_multimodal_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compose and Fuse: Revisiting the Foundational Bottlenecks in Multimodal Reasoning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=oIvIsK5AwB](https://openreview.net/forum?id=oIvIsK5AwB)  
 **代码**: 待确认（论文称随附）  
 **领域**: 多模态VLM / LLM推理  
-**关键词**: 多模态推理, 模态融合, 逻辑推理评测, 可解释性, 注意力分析
+**关键词**: 多模态推理, 模态融合, 逻辑推理评测, 可解释性, 注意力分析  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/compose_and_fuse_revisiting_the_foundational_bottlenecks_in_multimodal_reasoning/](https://papernotes.org/ICLR2026/vlm_reasoning/compose_and_fuse_revisiting_the_foundational_bottlenecks_in_multimodal_reasoning/)  
 
 ## 一句话总结
 这篇论文用一套基于命题逻辑、把事实跨模态拆分的"六种交互模式"评测框架，系统证明了多模态大模型（MLLM）推理的真正瓶颈不在感知而在"整合"——并通过注意力探针和因果干预定位出两个根因：**任务组合瓶颈**（识别与推理无法在一次前向里联合完成）和**融合瓶颈**（早期层的模态融合引入偏置），还给出了"两步提示"和"早层注意力升温"两个轻量补救。

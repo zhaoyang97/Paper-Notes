@@ -13,13 +13,17 @@ tags:
   - "视觉幻觉"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/multimodal_vlm/brave_broadening_the_visual_encoding_of_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/brave_broadening_the_visual_encoding_of_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BRAVE: Broadening the Visual Encoding of Vision-Language Models
 
 **会议**: ECCV 2024  
 **arXiv**: [2404.07204](https://arxiv.org/abs/2404.07204)  
 **代码**: [项目主页](https://brave-vlms.epfl.ch)  
 **领域**: 多模态VLM  
-**关键词**: 多编码器融合, Q-Former, 视觉编码, VQA, 视觉幻觉
+**关键词**: 多编码器融合, Q-Former, 视觉编码, VQA, 视觉幻觉  
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/brave_broadening_the_visual_encoding_of_vision-language_models/](https://papernotes.org/ECCV2024/multimodal_vlm/brave_broadening_the_visual_encoding_of_vision-language_models/)  
 
 ## 一句话总结
 

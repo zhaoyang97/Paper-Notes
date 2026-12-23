@@ -13,13 +13,17 @@ tags:
   - "人机差距"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/spot_the_ball_a_benchmark_for_visual_social_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/spot_the_ball_a_benchmark_for_visual_social_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spot The Ball: A Benchmark for Visual Social Inference
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Balamurugan_Spot_The_Ball_A_Benchmark_for_Visual_Social_Inference_CVPR_2026_paper.html)  
 **代码**: 无（原文称推理与评测代码在 GitHub、3,000 张扩展图在 HuggingFace，但未给出具体 URL，⚠️ 以原文为准）  
 **领域**: 多模态VLM  
-**关键词**: 视觉社会推理, VLM benchmark, 心智理论, 注视/姿态线索, 人机差距
+**关键词**: 视觉社会推理, VLM benchmark, 心智理论, 注视/姿态线索, 人机差距  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/spot_the_ball_a_benchmark_for_visual_social_inference/](https://papernotes.org/CVPR2026/multimodal_vlm/spot_the_ball_a_benchmark_for_visual_social_inference/)  
 
 ## 一句话总结
 这篇论文提出 SPOT THE BALL 基准：从「抹掉球的体育画面」里让人和 VLM 反推球的位置，发现人类靠球员的注视与姿态等社会线索推理、准确率是模型的 2–3 倍，而四个主流 VLM 只会用「猜中心 / 猜球员附近」的肤浅空间启发式，揭示出当前 VLM 在视觉社会推理上的系统性短板。

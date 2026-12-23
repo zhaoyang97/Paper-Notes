@@ -13,13 +13,17 @@ tags:
   - "跨文化泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/dvmap_fine-grained_pluralistic_value_alignment_via_high-consensus_demographic-va/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/dvmap_fine-grained_pluralistic_value_alignment_via_high-consensus_demographic-va/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DVMap: Fine-Grained Pluralistic Value Alignment via High-Consensus Demographic-Value Mapping
 
 **会议**: ACL 2026  
 **arXiv**: [2605.14420](https://arxiv.org/abs/2605.14420)  
 **代码**: https://github.com/EnlightenedAI/DVMap  
 **领域**: LLM 对齐 / 价值观  
-**关键词**: 多元价值对齐、Demographic Archetype、Structured CoT、GRPO、跨文化泛化
+**关键词**: 多元价值对齐、Demographic Archetype、Structured CoT、GRPO、跨文化泛化  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/dvmap_fine-grained_pluralistic_value_alignment_via_high-consensus_demographic-va/](https://papernotes.org/ACL2026/llm_reasoning/dvmap_fine-grained_pluralistic_value_alignment_via_high-consensus_demographic-va/)  
 
 ## 一句话总结
 DVMap 把 LLM 的"多元价值对齐"从粗粒度的国家标签下沉到 11 维 demographic 属性档案，先用 Shannon 熵 = 0 的"高一致性档案"过滤出 5.6 万条 WVS 数据，再用 Structured CoT + GRPO（二值奖励）训练 Qwen3-8B，使其在 cross-demographic / cross-country / cross-value 三重泛化测试中超越 DeepSeek-v3.2、并和 GPT-4o 持平。

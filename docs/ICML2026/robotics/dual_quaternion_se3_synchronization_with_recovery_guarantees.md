@@ -13,6 +13,9 @@ tags:
   - "多扫描点云配准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/dual_quaternion_se3_synchronization_with_recovery_guarantees/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/dual_quaternion_se3_synchronization_with_recovery_guarantees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual Quaternion SE(3) Synchronization with Recovery Guarantees
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/jnzhao333/dq_sync  
 **领域**: 3D视觉 / 优化 / 位姿同步  
 **关键词**: SE(3) 同步、对偶四元数、谱方法、广义幂法、多扫描点云配准  
+**网页版**: [https://papernotes.org/ICML2026/robotics/dual_quaternion_se3_synchronization_with_recovery_guarantees/](https://papernotes.org/ICML2026/robotics/dual_quaternion_se3_synchronization_with_recovery_guarantees/)  
 
 ## 一句话总结
 本文用单位对偶四元数（UDQ）替代 $4\times4$ 矩阵来参数化 SE(3) 同步问题，先用 Hermitian 对偶四元数矩阵的幂迭代算出谱初始化，再用每步逐元投影到 $\mathrm{UDQ}^n$ 的广义幂法（DQGPM）做迭代精化，首次给出 SE(3) 同步的有限步线性收敛与显式误差界，并在多扫描点云配准上把旋转/平移误差和算法时间都打到了矩阵方法之下。

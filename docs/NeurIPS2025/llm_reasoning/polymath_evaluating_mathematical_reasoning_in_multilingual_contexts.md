@@ -13,13 +13,17 @@ tags:
   - "推理效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/polymath_evaluating_mathematical_reasoning_in_multilingual_contexts/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/polymath_evaluating_mathematical_reasoning_in_multilingual_contexts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PolyMath: Evaluating Mathematical Reasoning in Multilingual Contexts
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.18428](https://arxiv.org/abs/2504.18428)  
 **代码**: [GitHub](https://github.com/kaiwenw/value-guided-search)  
 **领域**: 其他  
-**关键词**: 价值模型, 块级搜索, 束搜索, VGS, 推理效率
+**关键词**: 价值模型, 块级搜索, 束搜索, VGS, 推理效率  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/polymath_evaluating_mathematical_reasoning_in_multilingual_contexts/](https://papernotes.org/NeurIPS2025/llm_reasoning/polymath_evaluating_mathematical_reasoning_in_multilingual_contexts/)  
 
 ## 一句话总结
 提出Value-Guided Search(VGS)——通过token级价值模型指导块级束搜索，无需预定义"步骤"，相对多数投票在竞赛数学上准确度提升+14.5%，同时推理计算效率提升30%，超越现有PRM方案。

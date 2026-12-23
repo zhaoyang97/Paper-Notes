@@ -15,6 +15,9 @@ tags:
   - "PutnamBench"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/hilbert_recursively_building_formal_proofs_with_informal_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/hilbert_recursively_building_formal_proofs_with_informal_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hilbert: Recursively Building Formal Proofs with Informal Reasoning
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/Rose-STL-Lab/ml-hilbert](https://github.com/Rose-STL-Lab/ml-hilbert)  
 **领域**: LLM 推理 / 形式化定理证明 / 智能体框架  
 **关键词**: 形式化定理证明, Lean 4, 递归分解, 检索增强, 智能体, miniF2F, PutnamBench  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/hilbert_recursively_building_formal_proofs_with_informal_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/hilbert_recursively_building_formal_proofs_with_informal_reasoning/)  
 
 ## 一句话总结
 HILBERT 用"通用推理 LLM + 专用证明 LLM + 验证器 + 定理检索器"四件套搭成一个智能体，通过递归把难题拆成子目标、逐层证明再拼回去，把形式化证明的成功率从十几个百分点拉到 PutnamBench 70%、miniF2F 99.2%，第一次让公开模型在形式化证明上逼近通用 LLM 的非形式化水平。

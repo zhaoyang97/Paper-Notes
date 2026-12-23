@@ -13,13 +13,17 @@ tags:
   - "Sinkhorn算法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/semantic-aware_wasserstein_policy_regularization_for_large_language_model_alignm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/semantic-aware_wasserstein_policy_regularization_for_large_language_model_alignm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic-aware Wasserstein Policy Regularization for Large Language Model Alignment
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.01685](https://arxiv.org/abs/2602.01685)  
 **代码**: [https://github.com/aailab-kaist/WPR](https://github.com/aailab-kaist/WPR)  
 **领域**: 对齐RLHF  
-**关键词**: Wasserstein距离, RLHF正则化, 语义感知, 最优传输, Sinkhorn算法
+**关键词**: Wasserstein距离, RLHF正则化, 语义感知, 最优传输, Sinkhorn算法  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/semantic-aware_wasserstein_policy_regularization_for_large_language_model_alignm/](https://papernotes.org/ICLR2026/llm_alignment/semantic-aware_wasserstein_policy_regularization_for_large_language_model_alignm/)  
 
 ## 一句话总结
 指出 RLHF 中标准 KL 散度正则化仅比较相同索引处的 token 概率而忽略语义相似性，提出基于熵正则化 Wasserstein 距离的语义感知策略正则化（WPR），通过对偶公式将正则化转化为 token 级惩罚项，在对话生成和摘要任务上一致优于 KL 及各类 f-散度基线。

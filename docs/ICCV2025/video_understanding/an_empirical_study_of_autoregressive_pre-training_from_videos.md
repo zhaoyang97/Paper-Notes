@@ -13,13 +13,17 @@ tags:
   - "表征学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_understanding/an_empirical_study_of_autoregressive_pre-training_from_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/an_empirical_study_of_autoregressive_pre-training_from_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Empirical Study of Autoregressive Pre-training from Videos
 
 **会议**: ICCV 2025  
 **arXiv**: [2501.05453](https://arxiv.org/abs/2501.05453)  
 **代码**: 无  
 **领域**: 视觉表征学习 / 视频理解  
-**关键词**: 自回归预训练, 视频模型, 视觉Token, 缩放规律, 表征学习
+**关键词**: 自回归预训练, 视频模型, 视觉Token, 缩放规律, 表征学习  
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/an_empirical_study_of_autoregressive_pre-training_from_videos/](https://papernotes.org/ICCV2025/video_understanding/an_empirical_study_of_autoregressive_pre-training_from_videos/)  
 
 ## 一句话总结
 系统性地研究了从视频进行自回归预训练的方法（称为Toto），在超过1万亿视觉token上训练因果Transformer，发现尽管归纳偏置极少，自回归预训练在图像识别、视频分类、目标跟踪和机器人操控等多个下游任务上均具有竞争力，且展现出类似语言模型的缩放规律（但速率较慢）。

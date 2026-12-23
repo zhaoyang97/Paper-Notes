@@ -14,13 +14,17 @@ tags:
   - "SLAM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/lightloc_learning_outdoor_lidar_localization_at_light_speed/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/lightloc_learning_outdoor_lidar_localization_at_light_speed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LightLoc: Learning Outdoor LiDAR Localization at Light Speed
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.17814](https://arxiv.org/abs/2503.17814)  
 **代码**: [liw95/LightLoc](https://github.com/liw95/LightLoc)  
 **领域**: 自动驾驶  
-**关键词**: LiDAR定位, 场景坐标回归, 训练加速, 样本分类引导, 冗余下采样, SLAM
+**关键词**: LiDAR定位, 场景坐标回归, 训练加速, 样本分类引导, 冗余下采样, SLAM  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/lightloc_learning_outdoor_lidar_localization_at_light_speed/](https://papernotes.org/CVPR2025/autonomous_driving/lightloc_learning_outdoor_lidar_localization_at_light_speed/)  
 
 ## 一句话总结
 

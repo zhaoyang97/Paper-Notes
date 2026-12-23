@@ -13,13 +13,17 @@ tags:
   - "体渲染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/positionic_unified_position_and_identity_consistency_for_image_customization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/positionic_unified_position_and_identity_consistency_for_image_customization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PositionIC: Unified Position and Identity Consistency for Image Customization
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_PositionIC_Unified_Position_and_Identity_Consistency_for_Image_Customization_CVPR_2026_paper.html)  
 **代码**: https://github.com/MeiGenAI/PositionIC  
 **领域**: 扩散模型 / 图像定制  
-**关键词**: 主体定制、位置控制、身份一致性、可见性注意力、体渲染
+**关键词**: 主体定制、位置控制、身份一致性、可见性注意力、体渲染  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/positionic_unified_position_and_identity_consistency_for_image_customization/](https://papernotes.org/CVPR2026/image_generation/positionic_unified_position_and_identity_consistency_for_image_customization/)  
 
 ## 一句话总结
 PositionIC 用一条自动数据合成管线（BMPDS）造出带位置标注的多主体配对数据，再用一个 NeRF 体渲染启发的「可见性感知注意力」把每个参考主体的注意力范围锁死在指定 bounding box 内，从而在不加任何训练参数和推理开销的前提下，让多主体定制生成同时拿到 SOTA 的身份保真度和空间可控性。

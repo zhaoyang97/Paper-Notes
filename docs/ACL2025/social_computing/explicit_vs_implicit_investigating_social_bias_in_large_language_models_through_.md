@@ -13,13 +13,17 @@ tags:
   - "social psychology"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/social_computing/explicit_vs_implicit_investigating_social_bias_in_large_language_models_through_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/explicit_vs_implicit_investigating_social_bias_in_large_language_models_through_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explicit vs. Implicit: Investigating Social Bias in Large Language Models through Self-Reflection
 
 **会议**: ACL 2025  
 **arXiv**: [2501.02295](https://arxiv.org/abs/2501.02295)  
 **代码**: 无  
 **领域**: 社会计算  
-**关键词**: implicit bias, explicit bias, IAT, self-reflection, social psychology
+**关键词**: implicit bias, explicit bias, IAT, self-reflection, social psychology  
+**网页版**: [https://papernotes.org/ACL2025/social_computing/explicit_vs_implicit_investigating_social_bias_in_large_language_models_through_/](https://papernotes.org/ACL2025/social_computing/explicit_vs_implicit_investigating_social_bias_in_large_language_models_through_/)  
 
 ## 一句话总结
 借鉴社会心理学中隐式联想测验（IAT）和自我报告评估（SRA），提出自反思评估框架系统研究 LLM 的显式和隐式偏见，发现 LLM 与人类一样存在显式-隐式偏见不一致——显式偏见轻微但隐式偏见强烈，且模型越大/对齐训练越多，这种不一致越严重。

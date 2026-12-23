@@ -13,13 +13,17 @@ tags:
   - "静动态分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/worldsplat_gaussian-centric_feed-forward_4d_scene_generation_for_autonomous_driv/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/worldsplat_gaussian-centric_feed-forward_4d_scene_generation_for_autonomous_driv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WorldSplat: Gaussian-Centric Feed-Forward 4D Scene Generation for Autonomous Driving
 
 **会议**: ICLR 2026  
 **论文**: [Project Page](https://wm-research.github.io/worldsplat/)  
 **代码**: 见项目页（暂未明确开源链接）  
 **领域**: 自动驾驶 / 世界模型 / 4D 场景生成 / 3D 高斯  
-**关键词**: 驾驶世界模型, 前馈式 4D 高斯, 新视角合成, 潜在扩散, 静动态分解
+**关键词**: 驾驶世界模型, 前馈式 4D 高斯, 新视角合成, 潜在扩散, 静动态分解  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/worldsplat_gaussian-centric_feed-forward_4d_scene_generation_for_autonomous_driv/](https://papernotes.org/ICLR2026/autonomous_driving/worldsplat_gaussian-centric_feed-forward_4d_scene_generation_for_autonomous_driv/)  
 
 ## 一句话总结
 WorldSplat 把"驾驶视频生成"和"3D/4D 场景重建"合二为一：先用一个 4D-aware 潜在扩散模型从布局/文字/轨迹等条件生成含 RGB+深度+语义的多模态 latent，再用前馈解码器一次性吐出像素对齐的 4D 高斯场，沿任意自定义轨迹渲染出几何一致的多轨新视角视频，最后用增强扩散补全瑕疵，在 nuScenes 上同时刷新了驾驶视频生成和新视角合成的 SOTA。

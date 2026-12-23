@@ -13,13 +13,17 @@ tags:
   - "伪标签"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/attribute-preserving_pseudo-labeling_for_diffusion-based_face_swapping/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/attribute-preserving_pseudo-labeling_for_diffusion-based_face_swapping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attribute-Preserving Pseudo-Labeling for Diffusion-Based Face Swapping
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kang_Attribute-Preserving_Pseudo-Labeling_for_Diffusion-Based_Face_Swapping_CVPR_2026_paper.html)  
 **代码**: https://cvlab-kaist.github.io/APPLE （项目页）  
 **领域**: 扩散模型 / 换脸  
-**关键词**: 换脸, 扩散模型, 教师-学生, 属性保持, 伪标签
+**关键词**: 换脸, 扩散模型, 教师-学生, 属性保持, 伪标签  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/attribute-preserving_pseudo-labeling_for_diffusion-based_face_swapping/](https://papernotes.org/CVPR2026/image_generation/attribute-preserving_pseudo-labeling_for_diffusion-based_face_swapping/)  
 
 ## 一句话总结
 APPLE 用一个"先训好教师、再用教师造高质量伪标签喂学生"的纯扩散教师-学生框架做换脸：教师靠**条件去模糊**（而非给整张脸打掩码）保住目标的肤色/光照/姿态，再用**属性感知反演**把目标的细粒度属性（妆容、眼镜）锚进噪声里，造出干净的伪标签；学生只看这些干净伪标签学习，最终在属性保持上达到 SOTA（FFHQ FID 2.18、Pose 1.85），同时 ID 相似度仍有竞争力。

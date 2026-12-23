@@ -13,13 +13,17 @@ tags:
   - "PINN"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/physics-informed_inference_time_scaling_for_solving_high-dimensional_partial_dif/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/physics-informed_inference_time_scaling_for_solving_high-dimensional_partial_dif/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physics-Informed Inference Time Scaling for Solving High-Dimensional Partial Differential Equations via Defect Correction
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=d2pUyiXwcm](https://openreview.net/forum?id=d2pUyiXwcm)  
 **代码**: 无  
 **领域**: 科学计算 / 物理信息机器学习  
-**关键词**: 高维偏微分方程, 推理时扩展, 缺陷修正, Multilevel Picard, PINN
+**关键词**: 高维偏微分方程, 推理时扩展, 缺陷修正, Multilevel Picard, PINN  
+**网页版**: [https://papernotes.org/ICLR2026/physics/physics-informed_inference_time_scaling_for_solving_high-dimensional_partial_dif/](https://papernotes.org/ICLR2026/physics/physics-informed_inference_time_scaling_for_solving_high-dimensional_partial_dif/)  
 
 ## 一句话总结
 SCaSML 把一个预训练好的 PDE 代理模型（PINN / 高斯过程）的误差本身也写成一个保结构的半线性 PDE，在推理时用蒙特卡洛随机模拟解出这个"误差方程"并加回去，无需重训就能把高维 PDE（最高 160 维）的解误差降低 20–80%，并且证明了最终误差是"代理误差 × 模拟误差"的乘积。

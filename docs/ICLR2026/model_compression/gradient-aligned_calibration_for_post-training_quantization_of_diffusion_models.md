@@ -14,6 +14,9 @@ tags:
   - "Bi-level Optimization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/gradient-aligned_calibration_for_post-training_quantization_of_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/gradient-aligned_calibration_for_post-training_quantization_of_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gradient-Aligned Calibration for Post-Training Quantization of Diffusion Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 模型压缩 / 扩散模型量化  
 **关键词**: Post-Training Quantization, Diffusion Models, Gradient Conflict, Sample Reweighting, Meta-Learning, Bi-level Optimization  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/gradient-aligned_calibration_for_post-training_quantization_of_diffusion_models/](https://papernotes.org/ICLR2026/model_compression/gradient-aligned_calibration_for_post-training_quantization_of_diffusion_models/)  
 
 ## 一句话总结
 通过元学习给不同时间步的校准样本学习一组重要性权重，使量化模型在各时间步上的梯度方向对齐、缓解梯度冲突，从而把扩散模型的训练后量化（PTQ）做得更好。

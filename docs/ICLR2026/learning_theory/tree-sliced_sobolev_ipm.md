@@ -15,13 +15,17 @@ tags:
   - "球面分布"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/tree-sliced_sobolev_ipm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/tree-sliced_sobolev_ipm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tree-sliced Sobolev IPM
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HHNQSXaLkF](https://openreview.net/forum?id=HHNQSXaLkF)  
 **代码**: https://github.com/thanhquangtran/TS-Sobolev  
 **领域**: 最优传输 / 概率度量 / 表示学习  
-**关键词**: 积分概率度量, Sobolev IPM, Tree-Sliced Wasserstein, 高阶最优传输, 球面分布
+**关键词**: 积分概率度量, Sobolev IPM, Tree-Sliced Wasserstein, 高阶最优传输, 球面分布  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/tree-sliced_sobolev_ipm/](https://papernotes.org/ICLR2026/learning_theory/tree-sliced_sobolev_ipm/)  
 
 ## 一句话总结
 本文用「树上可闭式求解的正则化 Sobolev IPM」替换 Tree-Sliced Wasserstein (TSW) 内核里那个只能在 $p=1$ 闭式求解的 1-Wasserstein，得到 TS-Sobolev：一族对任意阶 $p\ge 1$ 都能高效计算的树切片度量，$p=1$ 时精确退回 TSW，$p>1$ 时计算复杂度与 $p=1$ 的 TSW 完全相同，并在梯度流、扩散模型、自监督和主题建模等下游任务上全面超越 SW/TSW 系列。

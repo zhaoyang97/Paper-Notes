@@ -13,13 +13,17 @@ tags:
   - "多数据集训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/autonomous_driving/unitraj_a_unified_framework_for_scalable_vehicle_trajectory_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/unitraj_a_unified_framework_for_scalable_vehicle_trajectory_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniTraj: A Unified Framework for Scalable Vehicle Trajectory Prediction
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.15098](https://arxiv.org/abs/2403.15098)  
 **代码**: [https://github.com/vita-epfl/UniTraj](https://github.com/vita-epfl/UniTraj)  
 **领域**: 自动驾驶  
-**关键词**: 轨迹预测, 统一框架, 跨数据集泛化, 数据规模扩展, 多数据集训练
+**关键词**: 轨迹预测, 统一框架, 跨数据集泛化, 数据规模扩展, 多数据集训练  
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/unitraj_a_unified_framework_for_scalable_vehicle_trajectory_prediction/](https://papernotes.org/ECCV2024/autonomous_driving/unitraj_a_unified_framework_for_scalable_vehicle_trajectory_prediction/)  
 
 ## 一句话总结
 UniTraj 构建了一个统一多数据集（nuScenes、Argoverse 2、WOMD）、多模型（AutoBot、MTR、Wayformer）和多评估策略的车辆轨迹预测框架，揭示模型跨数据集泛化能力显著下降，但通过扩大数据规模和多样性可大幅提升性能，合并训练在 nuScenes 排行榜达到第 1 名。

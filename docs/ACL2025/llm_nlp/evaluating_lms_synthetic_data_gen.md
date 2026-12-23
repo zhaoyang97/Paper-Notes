@@ -13,13 +13,17 @@ tags:
   - "训练数据质量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/evaluating_lms_synthetic_data_gen/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/evaluating_lms_synthetic_data_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Language Models as Synthetic Data Generators
 
 **会议**: ACL 2025  
 **arXiv**: [2412.03679](https://arxiv.org/abs/2412.03679)  
 **代码**: [https://github.com/neulab/data-agora](https://github.com/neulab/data-agora)  
 **领域**: LLM/NLP  
-**关键词**: 合成数据, 数据生成, benchmark, LLM评估, 训练数据质量
+**关键词**: 合成数据, 数据生成, benchmark, LLM评估, 训练数据质量  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/evaluating_lms_synthetic_data_gen/](https://papernotes.org/ACL2025/llm_nlp/evaluating_lms_synthetic_data_gen/)  
 
 ## 一句话总结
 提出 AgoraBench 基准，系统评估 6 个 LLM 在 3 个领域×3 种数据生成方式下的数据生成能力，通过训练 99 个学生模型发现：LLM 的数据生成能力与问题求解能力不直接相关，GPT-4o 在实例生成上最强而 Claude-3.5-Sonnet 在质量增强上最强。

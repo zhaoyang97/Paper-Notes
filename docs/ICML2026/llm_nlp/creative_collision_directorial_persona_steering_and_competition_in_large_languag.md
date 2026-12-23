@@ -13,13 +13,17 @@ tags:
   - "残差流几何"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/creative_collision_directorial_persona_steering_and_competition_in_large_languag/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/creative_collision_directorial_persona_steering_and_competition_in_large_languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Creative Collision: Directorial Persona Steering and Competition in Large Language Models
 
 **会议**: ICML2026  
 **arXiv**: [2606.16240](https://arxiv.org/abs/2606.16240)  
 **代码**: https://github.com/SubramanyamSahoo/Creative-Collision  
 **领域**: 可解释性 / 激活引导 / 可控生成  
-**关键词**: 激活引导, 表示工程, 向量竞争, 道德基调, 残差流几何
+**关键词**: 激活引导, 表示工程, 向量竞争, 道德基调, 残差流几何  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/creative_collision_directorial_persona_steering_and_competition_in_large_languag/](https://papernotes.org/ICML2026/llm_nlp/creative_collision_directorial_persona_steering_and_competition_in_large_languag/)  
 
 ## 一句话总结
 把两个语义对立的"导演人格"引导向量（Spielberg 乐观救赎 vs Scorsese 阴暗道德模糊）同时注入大模型残差流，系统刻画两个方向相互竞争时的道德基调、连贯度与几何变化，发现了"方向支配"、"连贯度低谷"和"第 28 层道德枢纽"三个反直觉现象。

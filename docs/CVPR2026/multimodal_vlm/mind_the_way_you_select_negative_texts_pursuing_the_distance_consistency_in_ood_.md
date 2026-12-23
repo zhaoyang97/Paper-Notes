@@ -13,13 +13,17 @@ tags:
   - "零样本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/mind_the_way_you_select_negative_texts_pursuing_the_distance_consistency_in_ood_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/mind_the_way_you_select_negative_texts_pursuing_the_distance_consistency_in_ood_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mind the Way You Select Negative Texts: Pursuing the Distance Consistency in OOD Detection with VLMs
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.02618](https://arxiv.org/abs/2603.02618)  
 **代码**: [https://github.com/ZhikangXu0112/InterNeg](https://github.com/ZhikangXu0112/InterNeg)  
 **领域**: 多模态VLM  
-**关键词**: OOD检测, CLIP, 跨模态距离, 负文本选择, 零样本
+**关键词**: OOD检测, CLIP, 跨模态距离, 负文本选择, 零样本  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/mind_the_way_you_select_negative_texts_pursuing_the_distance_consistency_in_ood_/](https://papernotes.org/CVPR2026/multimodal_vlm/mind_the_way_you_select_negative_texts_pursuing_the_distance_consistency_in_ood_/)  
 
 ## 一句话总结
 指出现有基于 VLM 的 OOD 检测方法使用模态内距离（文本-文本或图像-图像）选择负文本，与 CLIP 优化的跨模态距离不一致，提出 InterNeg 从文本和视觉两个视角系统地利用跨模态距离，在 ImageNet 上实现 FPR95 降低 3.47%。

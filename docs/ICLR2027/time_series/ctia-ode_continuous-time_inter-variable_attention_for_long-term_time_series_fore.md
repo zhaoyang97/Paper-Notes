@@ -13,6 +13,9 @@ tags:
   - "鲁棒混合损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/time_series/ctia-ode_continuous-time_inter-variable_attention_for_long-term_time_series_fore/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/time_series/ctia-ode_continuous-time_inter-variable_attention_for_long-term_time_series_fore/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CTIA-ODE: Continuous-Time Inter-Variable Attention for Long-Term Time Series Forecasting
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=qhxK4rCa5z](https://openreview.net/forum?id=qhxK4rCa5z)  
 **代码**: [https://anonymous.4open.science/r/CTIA-ODE-15A6/](https://anonymous.4open.science/r/CTIA-ODE-15A6/)  
 **领域**: 时间序列  
-**关键词**: 长周期时间序列预测, 连续时间注意力, 神经常微分方程, 外生变量融合, 鲁棒混合损失
+**关键词**: 长周期时间序列预测, 连续时间注意力, 神经常微分方程, 外生变量融合, 鲁棒混合损失  
+**网页版**: [https://papernotes.org/ICLR2027/time_series/ctia-ode_continuous-time_inter-variable_attention_for_long-term_time_series_fore/](https://papernotes.org/ICLR2027/time_series/ctia-ode_continuous-time_inter-variable_attention_for_long-term_time_series_fore/)  
 
 ## 一句话总结
 针对离散时间多变量预测模型在融合异构外生变量时依赖严格时间对齐且易在长周期下发生误差累积的问题，本文提出 CTIA-ODE，在 RK4 常微分方程积分轨迹中嵌入非对称连续时间跨变量注意力（CTIA）以动态查询静态外生上下文，并辅以线性残差增强（LRA）和抗离群点混合损失（ORHL）稳定连续潜动态，在 8 个基准数据集的 80 项指标中取得 44 项第一，且可在 4GB 显存下以 6.8 ms/样本的延迟推理。

@@ -13,13 +13,17 @@ tags:
   - "LLM评估器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/a_multi-agent_framework_for_feature-constrained_difficulty_control_in_reading_co/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/a_multi-agent_framework_for_feature-constrained_difficulty_control_in_reading_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Multi-Agent Framework for Feature-Constrained Difficulty Control in Reading Comprehension Item Generation
 
 **会议**: ACL2026  
 **arXiv**: [2605.19316](https://arxiv.org/abs/2605.19316)  
 **代码**: https://github.com/SeonjeongHwang/mafig  
 **领域**: LLM Agent  
-**关键词**: 多智能体生成, 阅读理解题生成, 难度控制, 约束满足, LLM评估器
+**关键词**: 多智能体生成, 阅读理解题生成, 难度控制, 约束满足, LLM评估器  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/a_multi-agent_framework_for_feature-constrained_difficulty_control_in_reading_co/](https://papernotes.org/ACL2026/llm_agent/a_multi-agent_framework_for_feature-constrained_difficulty_control_in_reading_co/)  
 
 ## 一句话总结
 本文提出 MAFIG，一个用多智能体协作、特征级评估器和迭代修订来生成阅读理解选择题的框架，相比单轮提示能显著提高题目对词汇、篇幅、句长、推理复杂度、事实性和选项中立性等约束的满足率，并带来更稳定的难度递增。

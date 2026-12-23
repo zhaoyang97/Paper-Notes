@@ -13,13 +13,17 @@ tags:
   - "覆盖率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/certified_evaluation_of_model-level_explanations_for_graph_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/certified_evaluation_of_model-level_explanations_for_graph_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Certified Evaluation of Model-Level Explanations for Graph Neural Networks
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=h6VtqCN9m3](https://openreview.net/forum?id=h6VtqCN9m3)  
 **代码**: 待确认  
 **领域**: 可解释性 / 图神经网络  
-**关键词**: 模型级解释, GNN 可解释性, 充分性风险, 认证评估, 覆盖率
+**关键词**: 模型级解释, GNN 可解释性, 充分性风险, 认证评估, 覆盖率  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/certified_evaluation_of_model-level_explanations_for_graph_neural_networks/](https://papernotes.org/ICLR2026/interpretability/certified_evaluation_of_model-level_explanations_for_graph_neural_networks/)  
 
 ## 一句话总结
 这篇论文把"GNN 的模型级解释到底够不够好"这个一直只能靠 class score 和肉眼比对的问题，形式化成一个叫**充分性风险（sufficiency risk）**的回归损失，并推导出分布无关的认证上界，进而给出 Coverage、GGA、Overlap 三个可计算指标（外加有限样本置信区间），让不同解释器之间第一次能做有统计保证的比较。

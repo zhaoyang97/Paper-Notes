@@ -14,13 +14,17 @@ tags:
   - "Dual IoU"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/object_detection/traceable_evidence_enhanced_visual_grounded_reasoning_evaluation_and_methodology/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/traceable_evidence_enhanced_visual_grounded_reasoning_evaluation_and_methodology/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Traceable Evidence Enhanced Visual Grounded Reasoning: Evaluation and Method
 
 **会议**: ICLR 2026  
 **arXiv**: [2507.07999](https://arxiv.org/abs/2507.07999)  
 **代码**: [GitHub](https://github.com/Haochen-Wang409/TreeVGR)  
 **领域**: 目标检测  
-**关键词**: 视觉定位推理, 可追溯证据, 二阶推理, TreeBench, 强化学习, Dual IoU
+**关键词**: 视觉定位推理, 可追溯证据, 二阶推理, TreeBench, 强化学习, Dual IoU  
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/traceable_evidence_enhanced_visual_grounded_reasoning_evaluation_and_methodology/](https://papernotes.org/ICLR2026/object_detection/traceable_evidence_enhanced_visual_grounded_reasoning_evaluation_and_methodology/)  
 
 ## 一句话总结
 

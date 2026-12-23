@@ -13,13 +13,17 @@ tags:
   - "自然语言引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_safety/geminio_language-guided_gradient_inversion_attacks_in_federated_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/geminio_language-guided_gradient_inversion_attacks_in_federated_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geminio: Language-Guided Gradient Inversion Attacks in Federated Learning
 
 **会议**: ICCV 2025  
 **arXiv**: [2411.14937](https://arxiv.org/abs/2411.14937)  
 **代码**: [GitHub](https://github.com/HKU-TASR/Geminio)  
 **领域**: AI安全  
-**关键词**: 联邦学习, 梯度反转攻击, 视觉语言模型, 隐私攻击, 自然语言引导
+**关键词**: 联邦学习, 梯度反转攻击, 视觉语言模型, 隐私攻击, 自然语言引导  
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/geminio_language-guided_gradient_inversion_attacks_in_federated_learning/](https://papernotes.org/ICCV2025/llm_safety/geminio_language-guided_gradient_inversion_attacks_in_federated_learning/)  
 
 ## 一句话总结
 本文提出Geminio，首个利用视觉语言模型（VLM）实现自然语言引导的梯度反转攻击（GIA），使联邦学习中的恶意服务器可以用自然语言描述想要窃取的数据类型，并从大batch梯度中精准定位和重建匹配的隐私样本，同时不影响正常的FL模型训练。

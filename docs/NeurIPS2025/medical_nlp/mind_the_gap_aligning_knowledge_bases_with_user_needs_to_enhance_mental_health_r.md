@@ -13,13 +13,17 @@ tags:
   - "corpus expansion"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_nlp/mind_the_gap_aligning_knowledge_bases_with_user_needs_to_enhance_mental_health_r/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_nlp/mind_the_gap_aligning_knowledge_bases_with_user_needs_to_enhance_mental_health_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mind the Gap: Aligning Knowledge Bases with User Needs to Enhance Mental Health Retrieval
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.13626](https://arxiv.org/abs/2509.13626)  
 **代码**: 无  
 **领域**: 医疗NLP  
-**关键词**: RAG, knowledge base augmentation, mental health, gap analysis, corpus expansion
+**关键词**: RAG, knowledge base augmentation, mental health, gap analysis, corpus expansion  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_nlp/mind_the_gap_aligning_knowledge_bases_with_user_needs_to_enhance_mental_health_r/](https://papernotes.org/NeurIPS2025/medical_nlp/mind_the_gap_aligning_knowledge_bases_with_user_needs_to_enhance_mental_health_r/)  
 
 ## 一句话总结
 

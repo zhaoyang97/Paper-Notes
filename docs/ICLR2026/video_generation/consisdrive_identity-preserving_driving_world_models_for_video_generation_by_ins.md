@@ -13,13 +13,17 @@ tags:
   - "nuScenes"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/consisdrive_identity-preserving_driving_world_models_for_video_generation_by_ins/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/consisdrive_identity-preserving_driving_world_models_for_video_generation_by_ins/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConsisDrive: Identity-Preserving Driving World Models for Video Generation by Instance Mask
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=zgqFQM8VNe](https://openreview.net/forum?id=zgqFQM8VNe)  
 **代码**: 项目页 https://shanpoyang654.github.io/ConsisDrive/page.html  
 **领域**: 视频生成 / 自动驾驶世界模型  
-**关键词**: 驾驶世界模型, 身份一致性, 实例掩码注意力, 时序一致性, nuScenes
+**关键词**: 驾驶世界模型, 身份一致性, 实例掩码注意力, 时序一致性, nuScenes  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/consisdrive_identity-preserving_driving_world_models_for_video_generation_by_ins/](https://papernotes.org/ICLR2026/video_generation/consisdrive_identity-preserving_driving_world_models_for_video_generation_by_ins/)  
 
 ## 一句话总结
 ConsisDrive 在扩散式驾驶世界模型里用「实例掩码」把注意力和损失都约束到单个物体上——既让每个视觉 token 只能与自己实例的身份/轨迹 token 交互（防止 bus 慢慢变 truck、红车变黑车），又把监督重心压到前景，从而在 nuScenes 上把 FVD 降到 37.23、FID 降到 3.88，并显著提升下游感知/跟踪指标。

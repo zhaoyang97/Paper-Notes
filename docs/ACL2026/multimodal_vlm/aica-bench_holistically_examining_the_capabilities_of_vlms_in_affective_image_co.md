@@ -13,13 +13,17 @@ tags:
   - "提示工程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/aica-bench_holistically_examining_the_capabilities_of_vlms_in_affective_image_co/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/aica-bench_holistically_examining_the_capabilities_of_vlms_in_affective_image_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AICA-Bench: Holistically Examining the Capabilities of VLMs in Affective Image Content Analysis
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.05900](https://arxiv.org/abs/2604.05900)  
 **代码**: 无  
 **领域**: 多模态VLM / 情感计算  
-**关键词**: 情感分析, 视觉语言模型, 基准测试, 情感推理, 提示工程
+**关键词**: 情感分析, 视觉语言模型, 基准测试, 情感推理, 提示工程  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/aica-bench_holistically_examining_the_capabilities_of_vlms_in_affective_image_co/](https://papernotes.org/ACL2026/multimodal_vlm/aica-bench_holistically_examining_the_capabilities_of_vlms_in_affective_image_co/)  
 
 ## 一句话总结
 提出 AICA-Bench，一个涵盖情感理解（EU）、情感推理（ER）和情感引导内容生成（EGCG）三个维度的综合基准，评估 23 个 VLM 后发现模型存在强度校准失败和描述浅薄两大缺陷，并提出 GAT Prompting 训练无关框架来缓解这些问题。

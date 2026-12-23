@@ -13,13 +13,17 @@ tags:
   - "分布匹配蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/transition_matching_distillation_for_fast_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/transition_matching_distillation_for_fast_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transition Matching Distillation for Fast Video Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nie_Transition_Matching_Distillation_for_Fast_Video_Generation_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 视频生成 / 扩散模型蒸馏  
-**关键词**: 视频扩散蒸馏, 少步生成, Transition Matching, MeanFlow, 分布匹配蒸馏
+**关键词**: 视频扩散蒸馏, 少步生成, Transition Matching, MeanFlow, 分布匹配蒸馏  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/transition_matching_distillation_for_fast_video_generation/](https://papernotes.org/CVPR2026/video_generation/transition_matching_distillation_for_fast_video_generation/)  
 
 ## 一句话总结
 TMD 把视频扩散教师模型拆成「主干（提语义）+ 轻量 flow head（迭代精修细节）」的解耦学生，再用「TM-MeanFlow 预训练 flow head + 带 flow head 展开的 DMD2-v 分布匹配蒸馏」两阶段训练，把 Wan2.1 1.3B/14B 蒸成 1~4 步生成器，在可比推理成本下视觉保真度和文本对齐都超过现有蒸馏方法。

@@ -13,13 +13,17 @@ tags:
   - "Coconut"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/reasoning_by_superposition_a_theoretical_perspective_on_chain_of_continuous_thou/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/reasoning_by_superposition_a_theoretical_perspective_on_chain_of_continuous_thou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning by Superposition: A Theoretical Perspective on Chain of Continuous Thought
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.12514](https://arxiv.org/abs/2505.12514)  
 **代码**: [GitHub](https://github.com/Ber666/reasoning-by-superposition)  
 **领域**: LLM推理  
-**关键词**: 连续思维链, 叠加态推理, 图可达性, Transformer表达力, Coconut
+**关键词**: 连续思维链, 叠加态推理, 图可达性, Transformer表达力, Coconut  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/reasoning_by_superposition_a_theoretical_perspective_on_chain_of_continuous_thou/](https://papernotes.org/NeurIPS2025/interpretability/reasoning_by_superposition_a_theoretical_perspective_on_chain_of_continuous_thou/)  
 
 ## 一句话总结
 本文从理论上证明了连续思维链（Coconut）在有向图可达性问题上的表达优势：两层Transformer使用D步连续思维即可解决直径为D的图可达性问题，而离散CoT需要O(n²)步，其核心机制是连续思维向量以"叠加态"同时编码多条搜索前沿，实现隐式并行BFS。

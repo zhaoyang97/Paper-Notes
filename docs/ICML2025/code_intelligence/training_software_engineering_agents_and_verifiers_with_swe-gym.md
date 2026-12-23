@@ -13,13 +13,17 @@ tags:
   - "推理时扩展"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/code_intelligence/training_software_engineering_agents_and_verifiers_with_swe-gym/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/code_intelligence/training_software_engineering_agents_and_verifiers_with_swe-gym/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training Software Engineering Agents and Verifiers with SWE-Gym
 
 **会议**: ICML 2025  
 **arXiv**: [2412.21139](https://arxiv.org/abs/2412.21139)  
 **代码**: 有（公开发布 SWE-Gym 环境、模型和轨迹数据）  
 **领域**: 代码智能  
-**关键词**: 软件工程Agent, SWE-Bench, 训练环境, Verifier, 推理时扩展
+**关键词**: 软件工程Agent, SWE-Bench, 训练环境, Verifier, 推理时扩展  
+**网页版**: [https://papernotes.org/ICML2025/code_intelligence/training_software_engineering_agents_and_verifiers_with_swe-gym/](https://papernotes.org/ICML2025/code_intelligence/training_software_engineering_agents_and_verifiers_with_swe-gym/)  
 
 ## 一句话总结
 本文提出 SWE-Gym——首个用于训练软件工程 Agent 的环境，包含来自 11 个开源 Python 仓库的 2438 个真实任务实例，通过在 SWE-Gym 上进行拒绝采样微调训练 SWE Agent 和 Verifier，在 SWE-Bench Verified/Lite 上最终达到 32.0%/26.0% 的解决率，创造了开源权重 SWE Agent 的新 SOTA。

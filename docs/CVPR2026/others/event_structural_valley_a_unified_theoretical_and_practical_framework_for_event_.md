@@ -13,6 +13,9 @@ tags:
   - "神经形态视觉"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/event_structural_valley_a_unified_theoretical_and_practical_framework_for_event_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/event_structural_valley_a_unified_theoretical_and_practical_framework_for_event_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Event Structural Valley: A Unified Theoretical and Practical Framework for Event Camera Autofocus
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 其他  
 **关键词**: 事件相机, 自动对焦, 双峰-谷结构, 事件率曲线, 神经形态视觉  
+**网页版**: [https://papernotes.org/CVPR2026/others/event_structural_valley_a_unified_theoretical_and_practical_framework_for_event_/](https://papernotes.org/CVPR2026/others/event_structural_valley_a_unified_theoretical_and_practical_framework_for_event_/)  
 
 ## 一句话总结
 论文从事件生成的物理机制出发，推翻了"对焦最清晰处事件率最高"的传统假设，证明真正的对焦点对应事件率曲线上**两个峰之间的谷（局部极小值）**，并据此提出无需图像重建、无需监督的 ESVA 框架，在多个合成与真实数据集上把对焦误差降到 SOTA。

@@ -13,6 +13,9 @@ tags:
   - "cost-aware scheduling"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/agent_jit_compilation_for_latency-optimizing_web_agent_planning_and_scheduling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/agent_jit_compilation_for_latency-optimizing_web_agent_planning_and_scheduling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agent JIT Compilation for Latency-Optimizing Web Agent Planning and Scheduling
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无公开代码  
 **领域**: LLM Agent / Web 自动化  
 **关键词**: computer-use agent, JIT compilation, web automation, tool protocol, cost-aware scheduling  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/agent_jit_compilation_for_latency-optimizing_web_agent_planning_and_scheduling/](https://papernotes.org/ICML2026/llm_agent/agent_jit_compilation_for_latency-optimizing_web_agent_planning_and_scheduling/)  
 
 ## 一句话总结
 这篇论文把网页 Computer-Use Agent 从逐步截图-调用 LLM-执行的循环，改造成类似 JIT 编译器的系统：把自然语言任务编译成可校验、可缓存、可并行调度的代码计划，从而让 JIT-Planner 比 Browser-Use 快 10.4×且准确率高 28pp，让 JIT-Scheduler 比 OpenAI CUA 快 2.4×且准确率高 9pp。

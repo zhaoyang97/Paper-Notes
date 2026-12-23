@@ -14,6 +14,9 @@ tags:
   - "interchange intervention"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/mixing_mechanisms_how_language_models_retrieve_bound_entities_in-context/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/mixing_mechanisms_how_language_models_retrieve_bound_entities_in-context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mixing Mechanisms: How Language Models Retrieve Bound Entities In-Context
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/yoavgur/mixing-mechs](https://github.com/yoavgur/mixing-mechs)  
 **领域**: 机制可解释性 / In-Context 推理  
 **关键词**: 实体绑定, 变量绑定, 机制可解释性, 因果抽象, lost-in-the-middle, interchange intervention  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/mixing_mechanisms_how_language_models_retrieve_bound_entities_in-context/](https://papernotes.org/ICLR2026/interpretability/mixing_mechanisms_how_language_models_retrieve_bound_entities_in-context/)  
 
 ## 一句话总结
 本文揭示语言模型在上下文中检索"绑定实体"并非单纯依赖此前公认的**位置机制**，而是混合使用位置、词汇、反身三种机制，并据此构建出一个位置加权的因果模型，能以 95% 的一致度复现模型的下一词分布，并解释长上下文中的"lost-in-the-middle"现象。

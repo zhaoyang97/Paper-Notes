@@ -13,13 +13,17 @@ tags:
   - "reward-free RL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/human-inspired_multi-level_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/human-inspired_multi-level_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Human-Inspired Multi-Level Reinforcement Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2501.07502](https://arxiv.org/abs/2501.07502)  
 **代码**: 无  
 **领域**: 强化学习  
-**关键词**: rating-based RL, KL divergence, human feedback, multi-level learning, reward-free RL
+**关键词**: rating-based RL, KL divergence, human feedback, multi-level learning, reward-free RL  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/human-inspired_multi-level_reinforcement_learning/](https://papernotes.org/NeurIPS2025/reinforcement_learning/human-inspired_multi-level_reinforcement_learning/)  
 
 ## 一句话总结
 本文提出 RbRL-KL，在 rating-based RL 基础上增加 KL 散度驱动的策略损失项，利用不同评分等级的失败经验以不同权重推开当前策略，在 6 个 DeepMind Control 环境中超越标准 RbRL。

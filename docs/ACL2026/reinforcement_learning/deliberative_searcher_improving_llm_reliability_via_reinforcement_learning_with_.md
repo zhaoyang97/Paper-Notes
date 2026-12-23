@@ -13,13 +13,17 @@ tags:
   - "推理效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/reinforcement_learning/deliberative_searcher_improving_llm_reliability_via_reinforcement_learning_with_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/deliberative_searcher_improving_llm_reliability_via_reinforcement_learning_with_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deliberative Searcher: Improving LLM Reliability via Reinforcement Learning with Constraints
 
 **会议**: ACL 2026  
 **arXiv**: [2507.16727](https://arxiv.org/abs/2507.16727)  
 **代码**: 无  
 **领域**: 强化学习  
-**关键词**: 置信度校准, 搜索增强LLM, 约束强化学习, 可靠性, 推理效率
+**关键词**: 置信度校准, 搜索增强LLM, 约束强化学习, 可靠性, 推理效率  
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/deliberative_searcher_improving_llm_reliability_via_reinforcement_learning_with_/](https://papernotes.org/ACL2026/reinforcement_learning/deliberative_searcher_improving_llm_reliability_via_reinforcement_learning_with_/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "双耳音频"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/human_understanding/mospa_human_motion_generation_driven_by_spatial_audio/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/human_understanding/mospa_human_motion_generation_driven_by_spatial_audio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MOSPA: Human Motion Generation Driven by Spatial Audio
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2507.11949](https://arxiv.org/abs/2507.11949)  
 **代码**: 有（项目页公开）  
 **领域**: 人体运动生成 / 空间音频  
-**关键词**: 空间音频, 运动生成, 扩散模型, SAM 数据集, 双耳音频
+**关键词**: 空间音频, 运动生成, 扩散模型, SAM 数据集, 双耳音频  
+**网页版**: [https://papernotes.org/NeurIPS2025/human_understanding/mospa_human_motion_generation_driven_by_spatial_audio/](https://papernotes.org/NeurIPS2025/human_understanding/mospa_human_motion_generation_driven_by_spatial_audio/)  
 
 ## 一句话总结
 

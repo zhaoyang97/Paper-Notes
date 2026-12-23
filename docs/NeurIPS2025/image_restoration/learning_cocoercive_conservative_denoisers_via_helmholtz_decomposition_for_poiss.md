@@ -13,13 +13,17 @@ tags:
   - "收敛性保证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_restoration/learning_cocoercive_conservative_denoisers_via_helmholtz_decomposition_for_poiss/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_restoration/learning_cocoercive_conservative_denoisers_via_helmholtz_decomposition_for_poiss/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Cocoercive Conservative Denoisers via Helmholtz Decomposition for Poisson Inverse Problems
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.08909](https://arxiv.org/abs/2505.08909)  
 **代码**: [https://github.com/FizzzFizzz/CoCo-PnP](https://github.com/FizzzFizzz/CoCo-PnP)  
 **领域**: 图像复原  
-**关键词**: 即插即用, Poisson逆问题, 共循环去噪器, Helmholtz分解, 收敛性保证
+**关键词**: 即插即用, Poisson逆问题, 共循环去噪器, Helmholtz分解, 收敛性保证  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_restoration/learning_cocoercive_conservative_denoisers_via_helmholtz_decomposition_for_poiss/](https://papernotes.org/NeurIPS2025/image_restoration/learning_cocoercive_conservative_denoisers_via_helmholtz_decomposition_for_poiss/)  
 
 ## 一句话总结
 提出共循环保守(CoCo)去噪器概念，通过广义Helmholtz分解设计新的训练策略——Hamiltonian正则化促进保守性 + 谱正则化促进共循环性——使去噪器成为隐式弱凸先验的近端算子，从而在Poisson逆问题（光子受限去卷积、低剂量CT等）中实现有收敛保证且性能优越的PnP方法。

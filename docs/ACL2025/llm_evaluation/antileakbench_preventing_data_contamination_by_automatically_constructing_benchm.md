@@ -13,13 +13,17 @@ tags:
   - "自动化评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/antileakbench_preventing_data_contamination_by_automatically_constructing_benchm/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/antileakbench_preventing_data_contamination_by_automatically_constructing_benchm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AntiLeakBench: Preventing Data Contamination by Automatically Constructing Benchmarks with Updated Real-World Knowledge
 
 **会议**: ACL 2025  
 **arXiv**: [2412.13670](https://arxiv.org/abs/2412.13670)  
 **代码**: [https://github.com/bobxwu/AntiLeakBench](https://github.com/bobxwu/AntiLeakBench)  
 **领域**: LLM评测 / 数据污染  
-**关键词**: 数据污染, 基准构建, 知识更新, Wikidata, 自动化评测
+**关键词**: 数据污染, 基准构建, 知识更新, Wikidata, 自动化评测  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/antileakbench_preventing_data_contamination_by_automatically_constructing_benchm/](https://papernotes.org/ACL2025/llm_evaluation/antileakbench_preventing_data_contamination_by_automatically_constructing_benchm/)  
 
 ## 一句话总结
 

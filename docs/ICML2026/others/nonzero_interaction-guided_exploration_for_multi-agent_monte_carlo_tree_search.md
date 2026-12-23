@@ -12,13 +12,17 @@ tags:
   - "asinh-GLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/nonzero_interaction-guided_exploration_for_multi-agent_monte_carlo_tree_search/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/nonzero_interaction-guided_exploration_for_multi-agent_monte_carlo_tree_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NonZero: Interaction-Guided Exploration for Multi-Agent Monte Carlo Tree Search
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.00751](https://arxiv.org/abs/2605.00751)  
 **代码**: 无  
 **领域**: 多智能体强化学习 / 蒙特卡洛树搜索 / 非线性 bandit  
-**关键词**: MCTS、joint action 爆炸、二阶差分交互、curvature-aware exploration、asinh-GLM
+**关键词**: MCTS、joint action 爆炸、二阶差分交互、curvature-aware exploration、asinh-GLM  
+**网页版**: [https://papernotes.org/ICML2026/others/nonzero_interaction-guided_exploration_for_multi-agent_monte_carlo_tree_search/](https://papernotes.org/ICML2026/others/nonzero_interaction-guided_exploration_for_multi-agent_monte_carlo_tree_search/)  
 
 ## 一句话总结
 用一个 asinh 链接的 GLM surrogate 把多智能体 MCTS 的 joint-action 空间 $d^n$ 压成 low-dim 非线性 bandit，再用"一阶差分量 + 二阶 mixed difference"作为 NonUCT 提议规则，只在每个节点维护小候选集 $\mathcal{C}(s)$，证明 $\widetilde{O}(T^{3/4})$ 的局部 regret（与 $d^n$ 无关），在 MatGame/SMAC/SMACv2 上 sample efficiency 和最终性能都好过 MAZero 等强 baseline。

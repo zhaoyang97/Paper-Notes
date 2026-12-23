@@ -14,13 +14,17 @@ tags:
   - "鞅偏移复杂度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/physics-informed_learning_under_mixing_how_physical_knowledge_speeds_up_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/physics-informed_learning_under_mixing_how_physical_knowledge_speeds_up_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physics-informed learning under mixing: How physical knowledge speeds up learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IvLVPbeoRx](https://openreview.net/forum?id=IvLVPbeoRx)  
 **代码**: 待确认  
 **领域**: 学习理论 / 统计学习  
-**关键词**: 物理信息正则化, 依赖数据, 超额风险界, Sobolev 极小极大率, 鞅偏移复杂度
+**关键词**: 物理信息正则化, 依赖数据, 超额风险界, Sobolev 极小极大率, 鞅偏移复杂度  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/physics-informed_learning_under_mixing_how_physical_knowledge_speeds_up_learning/](https://papernotes.org/ICLR2026/learning_theory/physics-informed_learning_under_mixing_how_physical_knowledge_speeds_up_learning/)  
 
 ## 一句话总结
 本文为"带物理信息正则化的经验风险最小化"在**非独立同分布（依赖/混合）数据**下推导出超额风险的高概率界与期望界，证明只要物理先验与真值"对齐"（$\|D(f^\star)\|_{L^2}^2\simeq 0$），学习率就能从慢的 Sobolev 极小极大率 $O(T^{-d})$ 一路加速到与 i.i.d. 最优率一致的 $O(1/T)$，且**不会因为数据依赖而损失有效样本量**。

@@ -13,13 +13,17 @@ tags:
   - "跨域泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/interpretability/cut_to_the_chase_training-free_multimodal_summarization_via_chain-of-events/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/cut_to_the_chase_training-free_multimodal_summarization_via_chain-of-events/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cut to the Chase: Training-free Multimodal Summarization via Chain-of-Events
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.06213](https://arxiv.org/abs/2603.06213)  
 **代码**: [GitHub](https://github.com/youxiaoxing/CoE)  
 **领域**: 可解释性  
-**关键词**: 多模态摘要, 免训练, 事件链推理, 层次事件图, 跨域泛化
+**关键词**: 多模态摘要, 免训练, 事件链推理, 层次事件图, 跨域泛化  
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/cut_to_the_chase_training-free_multimodal_summarization_via_chain-of-events/](https://papernotes.org/CVPR2026/interpretability/cut_to_the_chase_training-free_multimodal_summarization_via_chain-of-events/)  
 
 ## 一句话总结
 

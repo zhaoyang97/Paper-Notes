@@ -13,13 +13,17 @@ tags:
   - "模仿学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/egobridge_domain_adaptation_for_generalizable_imitation_from_egocentric_human_da/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/egobridge_domain_adaptation_for_generalizable_imitation_from_egocentric_human_da/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoBridge: Domain Adaptation for Generalizable Imitation from Egocentric Human Data
 
 **会议**: NeurIPS 2025 Oral  
 **arXiv**: [2509.19626](https://arxiv.org/abs/2509.19626)  
 **代码**: [ego-bridge.github.io](https://ego-bridge.github.io/)  
 **领域**: 强化学习  
-**关键词**: cross-embodiment, 域适应, 最优传输, egocentric, 模仿学习
+**关键词**: cross-embodiment, 域适应, 最优传输, egocentric, 模仿学习  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/egobridge_domain_adaptation_for_generalizable_imitation_from_egocentric_human_da/](https://papernotes.org/NeurIPS2025/robotics/egobridge_domain_adaptation_for_generalizable_imitation_from_egocentric_human_da/)  
 
 ## 一句话总结
 提出 EgoBridge 框架，利用最优传输(OT)在策略潜在空间中对齐人类和机器人数据的联合分布（特征+动作），结合动态时间规整(DTW)构建伪配对，实现从第一人称人类数据到机器人的跨具身知识迁移，在真实世界任务中绝对成功率提升达 44%。

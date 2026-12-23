@@ -12,13 +12,17 @@ tags:
   - "鲁棒指纹"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/social_computing/flips_instance-fingerprinting_for_llms_via_pseudo-random_sequences/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/social_computing/flips_instance-fingerprinting_for_llms_via_pseudo-random_sequences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FLIPS: Instance-Fingerprinting for LLMs via Pseudo-Random Sequences
 
 **会议**: ICML 2026  
 **arXiv**: [2605.29110](https://arxiv.org/abs/2605.29110)  
 **代码**: 待确认  
 **领域**: LLM 安全 / 模型水印 / 知识产权保护  
-**关键词**: 模型指纹, 伪随机序列, 黑盒检测, 鲁棒指纹
+**关键词**: 模型指纹, 伪随机序列, 黑盒检测, 鲁棒指纹  
+**网页版**: [https://papernotes.org/ICML2026/social_computing/flips_instance-fingerprinting_for_llms_via_pseudo-random_sequences/](https://papernotes.org/ICML2026/social_computing/flips_instance-fingerprinting_for_llms_via_pseudo-random_sequences/)  
 
 ## 一句话总结
 FLIPS 通过设计**伪随机种子序列**（仅模型所有者知晓种子）来生成模型独特"指纹响应"——攻击者即便微调或剪枝模型也无法消除指纹，黑盒查询场景下检测率 > 99%、误报率 < 1%。

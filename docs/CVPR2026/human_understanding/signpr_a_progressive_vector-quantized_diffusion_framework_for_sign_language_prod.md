@@ -13,13 +13,17 @@ tags:
   - "时序连贯"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/signpr_a_progressive_vector-quantized_diffusion_framework_for_sign_language_prod/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/signpr_a_progressive_vector-quantized_diffusion_framework_for_sign_language_prod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SignPR: A Progressive Vector-Quantized Diffusion Framework for Sign Language Production
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_SignPR_A_Progressive_Vector-Quantized_Diffusion_Framework_for_Sign_Language_Production_CVPR_2026_paper.html)  
 **代码**: 未提及  
 **领域**: 人体理解  
-**关键词**: 手语生成, Text2Pose, 向量量化扩散, 离散扩散, 时序连贯
+**关键词**: 手语生成, Text2Pose, 向量量化扩散, 离散扩散, 时序连贯  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/signpr_a_progressive_vector-quantized_diffusion_framework_for_sign_language_prod/](https://papernotes.org/CVPR2026/human_understanding/signpr_a_progressive_vector-quantized_diffusion_framework_for_sign_language_prod/)  
 
 ## 一句话总结
 SignPR 针对无 gloss 的 Text2Pose 手语生成任务，提出一个「结构 + 时序」双重渐进的向量量化扩散框架：用结构化 VQVAE 把每帧位姿拆成语义级（整体）和区域级（手/脸/身）两层离散 token，扩散先生成语义一致的粗位姿再细化区域细节，并在推理时用块级因果渐进细化保证时序连贯，在 Phoenix14T / CSL-Daily / USTC-CSL 上全面超过此前 T2P 方法。

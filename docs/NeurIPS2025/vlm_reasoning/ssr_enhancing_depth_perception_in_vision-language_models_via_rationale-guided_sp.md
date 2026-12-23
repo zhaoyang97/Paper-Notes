@@ -13,13 +13,17 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/vlm_reasoning/ssr_enhancing_depth_perception_in_vision-language_models_via_rationale-guided_sp/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_reasoning/ssr_enhancing_depth_perception_in_vision-language_models_via_rationale-guided_sp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SSR: Enhancing Depth Perception in VLMs via Rationale-Guided Spatial Reasoning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.12448](https://arxiv.org/abs/2505.12448)  
 **代码**: [https://yliu-cs.github.io/SSR](https://yliu-cs.github.io/SSR)  
 **领域**: 多模态VLM  
-**关键词**: 空间推理, 深度感知, 视觉语言模型, Chain-of-Thought, 知识蒸馏
+**关键词**: 空间推理, 深度感知, 视觉语言模型, Chain-of-Thought, 知识蒸馏  
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_reasoning/ssr_enhancing_depth_perception_in_vision-language_models_via_rationale-guided_sp/](https://papernotes.org/NeurIPS2025/vlm_reasoning/ssr_enhancing_depth_perception_in_vision-language_models_via_rationale-guided_sp/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "几何锚点调度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_generation/geoshrink_accelerating_diffusion_transformers_with_two_lines_of_code/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/geoshrink_accelerating_diffusion_transformers_with_two_lines_of_code/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoShrink: Accelerating Diffusion Transformers with Two Lines of Code
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.33723](https://arxiv.org/abs/2609.33723)  
 **OpenReview**: [https://openreview.net/forum?id=JPPvmnym2h](https://openreview.net/forum?id=JPPvmnym2h)  
 **领域**: 图像生成  
-**关键词**: 扩散 Transformer, 免训练推理加速, 求解器接口预测, 几何收缩, 几何锚点调度
+**关键词**: 扩散 Transformer, 免训练推理加速, 求解器接口预测, 几何收缩, 几何锚点调度  
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/geoshrink_accelerating_diffusion_transformers_with_two_lines_of_code/](https://papernotes.org/ICLR2027/image_generation/geoshrink_accelerating_diffusion_transformers_with_two_lines_of_code/)  
 
 ## 一句话总结
 GeoShrink 是一种完全工作在求解器接口层、无需训练的扩散 Transformer 加速方法：它保留原始稠密采样网格，只在按几何间距排布的稀疏锚点步做真实前向计算，其余跳过步则依据最近三次精确输出的转向角与预测跨度自适应收缩最新变化量来补全输出，在约 $5\times$ 加速下将 FLUX.1-dev 与 HunyuanVideo 的 PSNR 分别提升 3.10 dB 和 5.44 dB。

@@ -13,13 +13,17 @@ tags:
   - "切向分量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/tcfg_tangential_damping_classifier-free_guidance/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/tcfg_tangential_damping_classifier-free_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TCFG: Tangential Damping Classifier-Free Guidance
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.18137](https://arxiv.org/abs/2503.18137)  
 **代码**: 无  
 **领域**: 扩散模型  
-**关键词**: 分类器自由引导, 流形假设, 奇异值分解, 扩散模型采样, 切向分量
+**关键词**: 分类器自由引导, 流形假设, 奇异值分解, 扩散模型采样, 切向分量  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/tcfg_tangential_damping_classifier-free_guidance/](https://papernotes.org/CVPR2025/image_generation/tcfg_tangential_damping_classifier-free_guidance/)  
 
 ## 一句话总结
 从数据流形几何视角出发，通过 SVD 分解去除无条件 score 中与条件 score 不对齐的切向分量，以极低计算开销改善 CFG 采样质量，在 SD1.5/SDXL/SD3/DiT 上均降低 FID。

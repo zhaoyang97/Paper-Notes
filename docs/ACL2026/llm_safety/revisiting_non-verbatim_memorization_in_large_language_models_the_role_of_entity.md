@@ -13,13 +13,17 @@ tags:
   - "RedirectQA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/revisiting_non-verbatim_memorization_in_large_language_models_the_role_of_entity/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/revisiting_non-verbatim_memorization_in_large_language_models_the_role_of_entity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Non-Verbatim Memorization in Large Language Models: The Role of Entity Surface Forms
 
 **会议**: ACL 2026  
 **arXiv**: [2604.21882](https://arxiv.org/abs/2604.21882)  
 **代码**: [https://huggingface.co/datasets/naist-nlp/RedirectQA](https://huggingface.co/datasets/naist-nlp/RedirectQA) (数据集)  
 **领域**: LLM/NLP  
-**关键词**: 非逐字记忆, 实体表面形式, 事实问答, 频率分析, RedirectQA
+**关键词**: 非逐字记忆, 实体表面形式, 事实问答, 频率分析, RedirectQA  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/revisiting_non-verbatim_memorization_in_large_language_models_the_role_of_entity/](https://papernotes.org/ACL2026/llm_safety/revisiting_non-verbatim_memorization_in_large_language_models_the_role_of_entity/)  
 
 ## 一句话总结
 本文通过构建 RedirectQA 数据集（利用 Wikipedia 重定向信息将同一实体关联到多种表面形式），系统研究了 LLM 的非逐字记忆如何受实体命名变体的影响，发现事实记忆既非纯粹依赖特定表面形式也非完全表面无关，且实体级频率在表面频率之外仍有独立贡献。

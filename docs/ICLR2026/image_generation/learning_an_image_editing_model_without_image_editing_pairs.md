@@ -13,13 +13,17 @@ tags:
   - "少步扩散"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/learning_an_image_editing_model_without_image_editing_pairs/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/learning_an_image_editing_model_without_image_editing_pairs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning an Image Editing Model without Image Editing Pairs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OHqZ61ZqNO](https://openreview.net/forum?id=OHqZ61ZqNO)  
 **代码**: 无  
 **领域**: 扩散模型 / 图像编辑  
-**关键词**: 图像编辑, 无配对训练, VLM 反馈, 分布匹配蒸馏, 少步扩散
+**关键词**: 图像编辑, 无配对训练, VLM 反馈, 分布匹配蒸馏, 少步扩散  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/learning_an_image_editing_model_without_image_editing_pairs/](https://papernotes.org/ICLR2026/image_generation/learning_an_image_editing_model_without_image_editing_pairs/)  
 
 ## 一句话总结
 本文提出 NP-Edit（No-Pair Edit），一种**完全不需要"编辑前-编辑后"配对数据**的图像编辑训练范式：在训练中展开少步扩散生成器、用视觉语言模型（VLM）的可微梯度反馈判断"是否执行了指令、是否保住了无关内容"，再叠加分布匹配损失（DMD）把输出拉回真实图像流形；在 4 步采样设定下与一众用大规模配对数据监督训练的编辑模型打平，并超过同样用 VLM 当奖励的 RL 方法 Flow-GRPO。

@@ -13,6 +13,9 @@ tags:
   - "稀疏注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_efficiency/squeezed_attention_accelerating_long_context_length_llm_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/squeezed_attention_accelerating_long_context_length_llm_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Squeezed Attention: Accelerating Long Context Length LLM Inference
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/SqueezeAILab/SqueezedAttention)  
 **领域**: LLM效率  
 **关键词**: 长上下文推理, 注意力加速, KV缓存压缩, K-means聚类, 稀疏注意力  
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/squeezed_attention_accelerating_long_context_length_llm_inference/](https://papernotes.org/ACL2025/llm_efficiency/squeezed_attention_accelerating_long_context_length_llm_inference/)  
 
 ## 一句话总结
 

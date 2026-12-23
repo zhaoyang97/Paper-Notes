@@ -13,6 +13,9 @@ tags:
   - "符号校验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/reactod_bounded_neuro-symbolic_agentic_nlu_for_zero-shot_dialogue_state_tracking/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/reactod_bounded_neuro-symbolic_agentic_nlu_for_zero-shot_dialogue_state_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReacTOD: Bounded Neuro-Symbolic Agentic NLU for Zero-Shot Dialogue State Tracking
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未在缓存中提供  
 **领域**: LLM 其他  
 **关键词**: 零样本DST, 神经符号系统, ReAct, 工具调用, 符号校验  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/reactod_bounded_neuro-symbolic_agentic_nlu_for_zero-shot_dialogue_state_tracking/](https://papernotes.org/ACL2026/llm_nlp/reactod_bounded_neuro-symbolic_agentic_nlu_for_zero-shot_dialogue_state_tracking/)  
 
 ## 一句话总结
 ReacTOD 将任务型对话状态跟踪拆成受限工具调用，并用确定性符号校验器拦截和反馈 LLM 错误，使 8B 到 32B 级模型也能在零样本 MultiWOZ 和 SGD 上获得强于先前大模型提示方法的 JGA。

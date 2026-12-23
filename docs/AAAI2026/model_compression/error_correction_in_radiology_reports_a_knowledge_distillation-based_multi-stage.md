@@ -13,13 +13,17 @@ tags:
   - "医学错误检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/model_compression/error_correction_in_radiology_reports_a_knowledge_distillation-based_multi-stage/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/error_correction_in_radiology_reports_a_knowledge_distillation-based_multi-stage/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Error Correction in Radiology Reports: A Knowledge Distillation-Based Multi-Stage Framework
 
 **会议**: AAAI 2026  
 **arXiv**: [2406.15045](https://arxiv.org/abs/2406.15045)  
 **代码**: [https://github.com/knowlab/MedKIC-Radiology-Proofreading](https://github.com/knowlab/MedKIC-Radiology-Proofreading)  
 **领域**: 医学图像  
-**关键词**: 放射学报告校对, 大语言模型, 知识图谱蒸馏, 分阶段推理, 医学错误检测
+**关键词**: 放射学报告校对, 大语言模型, 知识图谱蒸馏, 分阶段推理, 医学错误检测  
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/error_correction_in_radiology_reports_a_knowledge_distillation-based_multi-stage/](https://papernotes.org/AAAI2026/model_compression/error_correction_in_radiology_reports_a_knowledge_distillation-based_multi-stage/)  
 
 ## 一句话总结
 

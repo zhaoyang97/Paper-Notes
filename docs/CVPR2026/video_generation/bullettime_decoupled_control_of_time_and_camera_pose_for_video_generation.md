@@ -13,6 +13,9 @@ tags:
   - "视频扩散"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/bullettime_decoupled_control_of_time_and_camera_pose_for_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/bullettime_decoupled_control_of_time_and_camera_pose_for_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BulletTime: Decoupled Control of Time and Camera Pose for Video Generation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://19reborn.github.io/Bullet4D/ （项目页，代码/数据/模型作者承诺开源，暂未释出）  
 **领域**: 视频生成 / 可控视频生成 / 扩散模型  
 **关键词**: 4D 可控生成, 时间-相机解耦, Time-RoPE, AdaLN, 视频扩散  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/bullettime_decoupled_control_of_time_and_camera_pose_for_video_generation/](https://papernotes.org/CVPR2026/video_generation/bullettime_decoupled_control_of_time_and_camera_pose_for_video_generation/)  
 
 ## 一句话总结
 针对视频扩散模型把"场景动态"和"相机运动"混在同一条 video-time 轴上、无法独立控制的问题，BulletTime 把它拆成正交的「世界时间 $\tau_{world}$」和「相机位姿 $c$」两路条件，用 Time-RoPE + AdaLN 注入连续时间、用 4D-RoPE + Camera-AdaLN 注入视角，并配一套时间/相机独立变化的合成数据集来监督解耦，从而支持子弹时间（相机动、时间冻）这类自由的 4D 控制，在合成与真实视频上控制精度全面超过把相机方法硬接时间重映射的两段式 baseline。

@@ -13,13 +13,17 @@ tags:
   - "大语言模型智能体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/reinforcement_learning/instructing_llms_to_negotiate_using_reinforcement_learning_with_verifiable_rewar/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/instructing_llms_to_negotiate_using_reinforcement_learning_with_verifiable_rewar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Instructing LLMs to Negotiate using Reinforcement Learning with Verifiable Rewards
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.09855](https://arxiv.org/abs/2604.09855)  
 **OpenReview**: [https://openreview.net/forum?id=DzsyxOSHOZ](https://openreview.net/forum?id=DzsyxOSHOZ)  
 **领域**: 强化学习  
-**关键词**: 双边价格博弈, 可验证奖励强化学习, GRPO, 战略议价, 大语言模型智能体
+**关键词**: 双边价格博弈, 可验证奖励强化学习, GRPO, 战略议价, 大语言模型智能体  
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/instructing_llms_to_negotiate_using_reinforcement_learning_with_verifiable_rewar/](https://papernotes.org/NeurIPS2026/reinforcement_learning/instructing_llms_to_negotiate_using_reinforcement_learning_with_verifiable_rewar/)  
 
 ## 一句话总结
 本文提出面向双边谈判博弈的可验证奖励强化学习（RLVR）框架，通过客观经济剩余与严格预算约束驱动 GRPO 训练，使 30B 买家模型展现出从低价锚定到多轮说服的四阶段战略演化，大幅超越 10 倍以上参数的顶尖推理模型。

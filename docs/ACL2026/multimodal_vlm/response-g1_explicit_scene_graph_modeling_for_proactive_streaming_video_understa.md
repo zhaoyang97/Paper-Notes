@@ -13,13 +13,17 @@ tags:
   - "Video-LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/response-g1_explicit_scene_graph_modeling_for_proactive_streaming_video_understa/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/response-g1_explicit_scene_graph_modeling_for_proactive_streaming_video_understa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Response-G1: Explicit Scene Graph Modeling for Proactive Streaming Video Understanding
 
 **会议**: ACL2026  
 **arXiv**: [2605.07575](https://arxiv.org/abs/2605.07575)  
 **代码**: https://github.com/kadmkbl/Response-G1  
 **领域**: 视频理解  
-**关键词**: 流式视频理解、主动响应、场景图、检索增强、Video-LLM
+**关键词**: 流式视频理解、主动响应、场景图、检索增强、Video-LLM  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/response-g1_explicit_scene_graph_modeling_for_proactive_streaming_video_understa/](https://papernotes.org/ACL2026/multimodal_vlm/response-g1_explicit_scene_graph_modeling_for_proactive_streaming_video_understa/)  
 
 ## 一句话总结
 Response-G1 用查询引导的在线场景图、历史场景图检索和带时间戳的触发提示，把流式视频中的视觉证据和用户查询的响应条件显式对齐，在无需微调的情况下显著提升 Video-LLM 判断“现在是否该回答”的能力。

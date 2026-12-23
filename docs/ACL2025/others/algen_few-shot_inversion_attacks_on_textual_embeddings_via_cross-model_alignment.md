@@ -12,13 +12,17 @@ tags:
   - "隐私泄露"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/algen_few-shot_inversion_attacks_on_textual_embeddings_via_cross-model_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/algen_few-shot_inversion_attacks_on_textual_embeddings_via_cross-model_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ALGEN: Few-Shot Inversion Attacks on Textual Embeddings via Cross-Model Alignment
 
 **会议**: ACL 2025  
 **arXiv**: [2502.11308](https://arxiv.org/abs/2502.11308)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 文本嵌入反转攻击、少样本攻击、跨模型对齐、向量数据库安全、隐私泄露
+**关键词**: 文本嵌入反转攻击、少样本攻击、跨模型对齐、向量数据库安全、隐私泄露  
+**网页版**: [https://papernotes.org/ACL2025/others/algen_few-shot_inversion_attacks_on_textual_embeddings_via_cross-model_alignment/](https://papernotes.org/ACL2025/others/algen_few-shot_inversion_attacks_on_textual_embeddings_via_cross-model_alignment/)  
 
 ## 一句话总结
 本文提出ALGEN，一种少样本文本嵌入反转攻击方法，通过将受害者的嵌入空间与攻击者的嵌入空间进行线性对齐，再利用训练好的嵌入到文本生成器重建原始文本，仅需1个泄露样本即可发起部分成功的攻击，1000个样本时Rouge-L达45.75。

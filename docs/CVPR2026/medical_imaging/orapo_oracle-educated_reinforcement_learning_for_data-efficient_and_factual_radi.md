@@ -14,13 +14,17 @@ tags:
   - "临床事实评分"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/orapo_oracle-educated_reinforcement_learning_for_data-efficient_and_factual_radi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/orapo_oracle-educated_reinforcement_learning_for_data-efficient_and_factual_radi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OraPO: Oracle-educated Reinforcement Learning for Data-efficient and Factual Radiology Report Generation
 
 **会议**: CVPR2026  
 **arXiv**: [2509.18600](https://arxiv.org/abs/2509.18600)  
 **代码**: 待确认  
 **领域**: 医学图像  
-**关键词**: 放射报告生成, GRPO, DPO, 强化学习, 数据高效, 临床事实评分
+**关键词**: 放射报告生成, GRPO, DPO, 强化学习, 数据高效, 临床事实评分  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/orapo_oracle-educated_reinforcement_learning_for_data-efficient_and_factual_radi/](https://papernotes.org/CVPR2026/medical_imaging/orapo_oracle-educated_reinforcement_learning_for_data-efficient_and_factual_radi/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "细粒度评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/hallucination/fiha_autonomous_hallucination_evaluation_in_vision-language_models_with_davidson/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/hallucination/fiha_autonomous_hallucination_evaluation_in_vision-language_models_with_davidson/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FIHA: Autonomous Fine-grained Hallucination Evaluation in Vision-Language Models with Davidson Scene Graphs
 
 **会议**: ACL 2025  
 **arXiv**: [2409.13612](https://arxiv.org/abs/2409.13612)  
 **代码**: [https://github.com/confidentzzzs/FIHA](https://github.com/confidentzzzs/FIHA)  
 **领域**: 幻觉检测  
-**关键词**: 幻觉评估, 大视觉语言模型, Davidson场景图, 无LLM评估, 细粒度评估
+**关键词**: 幻觉评估, 大视觉语言模型, Davidson场景图, 无LLM评估, 细粒度评估  
+**网页版**: [https://papernotes.org/ACL2025/hallucination/fiha_autonomous_hallucination_evaluation_in_vision-language_models_with_davidson/](https://papernotes.org/ACL2025/hallucination/fiha_autonomous_hallucination_evaluation_in_vision-language_models_with_davidson/)  
 
 ## 一句话总结
 本文提出 FIHA，一个无需 LLM 和人工标注的自动化细粒度幻觉评估框架，通过从图像和描述中提取实体、属性和关系生成 Q&A 对，并引入 Davidson 场景图（DSG）建模问题间的依赖关系，构建了 FIHA-v1 基准，全面评估了主流大视觉语言模型的幻觉水平。

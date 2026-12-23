@@ -13,13 +13,17 @@ tags:
   - "智能体框架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/march_evaluating_the_intersection_of_ambiguity_interpretation_and_multi-hop_infe/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/march_evaluating_the_intersection_of_ambiguity_interpretation_and_multi-hop_infe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MARCH: Evaluating the Intersection of Ambiguity Interpretation and Multi-hop Inference
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2509.22750](https://arxiv.org/abs/2509.22750)  
 **代码**: [GitHub](https://github.com/jeonghyunpark2002/MARCH)  
 **领域**: LLM Reasoning / Question Answering  
-**关键词**: 多跳推理, 歧义解析, 基准构建, 分层不确定性, 智能体框架
+**关键词**: 多跳推理, 歧义解析, 基准构建, 分层不确定性, 智能体框架  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/march_evaluating_the_intersection_of_ambiguity_interpretation_and_multi-hop_infe/](https://papernotes.org/ACL2026/llm_evaluation/march_evaluating_the_intersection_of_ambiguity_interpretation_and_multi-hop_infe/)  
 
 ## 一句话总结
 

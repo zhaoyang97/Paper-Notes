@@ -13,13 +13,17 @@ tags:
   - "模型剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/superficial_safety_alignment_hypothesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/superficial_safety_alignment_hypothesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Superficial Safety Alignment Hypothesis
 
 **会议**: ICLR 2026  
 **arXiv**: [2410.10862](https://arxiv.org/abs/2410.10862)  
 **代码**: [https://ssa-h.github.io/](https://ssa-h.github.io/)  
 **领域**: AI安全 / LLM对齐  
-**关键词**: 安全对齐, 安全脆弱性, 神经元级分析, 对齐税, 模型剪枝
+**关键词**: 安全对齐, 安全脆弱性, 神经元级分析, 对齐税, 模型剪枝  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/superficial_safety_alignment_hypothesis/](https://papernotes.org/ICLR2026/llm_alignment/superficial_safety_alignment_hypothesis/)  
 
 ## 一句话总结
 提出"浅层安全对齐假说"(SSAH)：安全对齐本质上是教模型做一个隐式的二分类任务（执行还是拒绝），只需约1.3%的神经元即可建立安全护栏；冻结这些安全关键单元可在微调时保持安全性，利用冗余单元作为"对齐预算"可消除对齐税。

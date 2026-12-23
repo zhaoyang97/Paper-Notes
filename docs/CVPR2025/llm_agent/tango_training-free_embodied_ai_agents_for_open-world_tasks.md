@@ -13,13 +13,17 @@ tags:
   - "开放世界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_agent/tango_training-free_embodied_ai_agents_for_open-world_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_agent/tango_training-free_embodied_ai_agents_for_open-world_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TANGO: Training-free Embodied AI Agents for Open-world Tasks
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.10402](https://arxiv.org/abs/2412.10402)  
 **代码**: 待确认  
 **领域**: LLM Agent  
-**关键词**: Embodied AI, 导航, LLM程序合成, 零样本, 开放世界
+**关键词**: Embodied AI, 导航, LLM程序合成, 零样本, 开放世界  
+**网页版**: [https://papernotes.org/CVPR2025/llm_agent/tango_training-free_embodied_ai_agents_for_open-world_tasks/](https://papernotes.org/CVPR2025/llm_agent/tango_training-free_embodied_ai_agents_for_open-world_tasks/)  
 
 ## 一句话总结
 提出 TANGO，通过 LLM 的程序组合能力编排两个最小化的导航基础原语（PointGoal Navigation + 记忆驱动探索策略），无需任何任务特定训练，仅用 few-shot 示例即可在 Open-Set ObjectGoal Navigation、Multi-Modal Lifelong Navigation 和 Open Embodied QA 三个不同的具身 AI 任务上达到 SOTA，体现了"最小原语集 + LLM 组合"的通用性。

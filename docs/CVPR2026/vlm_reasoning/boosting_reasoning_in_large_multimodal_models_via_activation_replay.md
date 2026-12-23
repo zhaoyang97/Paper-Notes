@@ -13,13 +13,17 @@ tags:
   - "测试时优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/boosting_reasoning_in_large_multimodal_models_via_activation_replay/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/boosting_reasoning_in_large_multimodal_models_via_activation_replay/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosting Reasoning in Large Multimodal Models via Activation Replay
 
 **会议**: CVPR2026  
 **arXiv**: [2511.19972](https://arxiv.org/abs/2511.19972)  
 **代码**: https://github.com/latentcraft/replay.git  
 **领域**: 多模态VLM / LLM推理 / 强化学习  
-**关键词**: RLVR、激活回放、低熵激活、logit lens、测试时优化
+**关键词**: RLVR、激活回放、低熵激活、logit lens、测试时优化  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/boosting_reasoning_in_large_multimodal_models_via_activation_replay/](https://papernotes.org/CVPR2026/vlm_reasoning/boosting_reasoning_in_large_multimodal_models_via_activation_replay/)  
 
 ## 一句话总结
 作者用 logit lens 发现 RLVR 后训练会"过度"扰动多模态大模型的低熵输入激活，进而提出 Activation Replay——一种免训练、测试时通过优化一组可学习视觉 token、把 RLVR 模型的低熵激活拉回 base 模型分布的方法，在数学、o3 式视觉智能体和视频推理上一致涨点。

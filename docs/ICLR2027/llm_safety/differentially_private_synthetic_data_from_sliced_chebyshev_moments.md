@@ -13,6 +13,9 @@ tags:
   - "表格数据生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_safety/differentially_private_synthetic_data_from_sliced_chebyshev_moments/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/differentially_private_synthetic_data_from_sliced_chebyshev_moments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentially Private Synthetic Data from Sliced Chebyshev Moments
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=abP8U1HyAH](https://openreview.net/forum?id=abP8U1HyAH)  
 **代码**: [https://github.com/lurosenb/splice](https://github.com/lurosenb/splice)  
 **领域**: 安全  
-**关键词**: 差分隐私, 合成数据, 切片 Wasserstein 距离, 切比雪夫矩匹配, 表格数据生成
+**关键词**: 差分隐私, 合成数据, 切片 Wasserstein 距离, 切比雪夫矩匹配, 表格数据生成  
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/differentially_private_synthetic_data_from_sliced_chebyshev_moments/](https://papernotes.org/ICLR2027/llm_safety/differentially_private_synthetic_data_from_sliced_chebyshev_moments/)  
 
 ## 一句话总结
 本文提出差分隐私合成数据算法 SPLICE，通过沿多项式数量随机方向发布带噪切比雪夫多项式矩并拟合类别-高斯乘积混合分布，首次在无维度依赖的 $\tilde{O}(1/\sqrt{n\epsilon})$ 切片 Wasserstein-1 理论误差界下，在 209 个 TALENT 表格数据集基准上同时领先分布保真度与下游预测效用。

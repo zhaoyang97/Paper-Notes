@@ -13,13 +13,17 @@ tags:
   - "物理一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_generation/self-refining_video_sampling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/self-refining_video_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Refining Video Sampling
 
 **会议**: ICML 2026  
 **arXiv**: [2601.18577](https://arxiv.org/abs/2601.18577)  
 **代码**: https://agwmon.github.io/self-refine-video/ (项目页)  
 **领域**: 视频生成 / 扩散模型 / 推理时采样  
-**关键词**: 视频扩散, Flow Matching, 自精炼采样, 去噪自编码器, 物理一致性
+**关键词**: 视频扩散, Flow Matching, 自精炼采样, 去噪自编码器, 物理一致性  
+**网页版**: [https://papernotes.org/ICML2026/video_generation/self-refining_video_sampling/](https://papernotes.org/ICML2026/video_generation/self-refining_video_sampling/)  
 
 ## 一句话总结
 把预训练 flow matching 视频生成器自身当作"去噪自编码器"，在推理时同一噪声层级内用 Predict-and-Perturb 内循环反复纠偏 latent，再用模型自洽性算出的不确定度 mask 只精修动态区域，从而在不引入任何外部 verifier、不做任何额外训练的前提下显著改善视频的运动连贯性与物理合理性，人评偏好率超 70%。

@@ -13,13 +13,17 @@ tags:
   - "光流引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/video_understanding/mavfusion_efficient_infrared_and_visible_video_fusion_via_motion-aware_sparse_in/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/video_understanding/mavfusion_efficient_infrared_and_visible_video_fusion_via_motion-aware_sparse_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAVFusion: Efficient Infrared and Visible Video Fusion via Motion-Aware Sparse Interaction
 
 **会议**: ECCV2026  
 **arXiv**: [2604.01958](https://arxiv.org/abs/2604.01958)  
 **代码**: [https://github.com/ixilai/MAVFusion](https://github.com/ixilai/MAVFusion)  
 **领域**: 视频理解  
-**关键词**: 红外与可见光视频融合, 运动感知, 稀疏注意力, 动静解耦, 光流引导
+**关键词**: 红外与可见光视频融合, 运动感知, 稀疏注意力, 动静解耦, 光流引导  
+**网页版**: [https://papernotes.org/ECCV2026/video_understanding/mavfusion_efficient_infrared_and_visible_video_fusion_via_motion-aware_sparse_in/](https://papernotes.org/ECCV2026/video_understanding/mavfusion_efficient_infrared_and_visible_video_fusion_via_motion-aware_sparse_in/)  
 
 ## 一句话总结
 

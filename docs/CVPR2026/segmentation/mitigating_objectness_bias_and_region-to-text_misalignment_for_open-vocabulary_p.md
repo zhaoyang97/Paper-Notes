@@ -13,13 +13,17 @@ tags:
   - "FC-CLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/mitigating_objectness_bias_and_region-to-text_misalignment_for_open-vocabulary_p/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/mitigating_objectness_bias_and_region-to-text_misalignment_for_open-vocabulary_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Objectness Bias and Region-to-Text Misalignment for Open-Vocabulary Panoptic Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kormushev_Mitigating_Objectness_Bias_and_Region-to-Text_Misalignment_for_Open-Vocabulary_Panoptic_Segmentation_CVPR_2026_paper.html)  
 **代码**: 有（论文称已开源，仓库地址原文未给出，⚠️ 以原文为准）  
 **领域**: 开放词汇全景分割 / 视觉-语言模型  
-**关键词**: 开放词汇全景分割, objectness 偏置, CLIP, mask-to-text 对齐, FC-CLIP
+**关键词**: 开放词汇全景分割, objectness 偏置, CLIP, mask-to-text 对齐, FC-CLIP  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/mitigating_objectness_bias_and_region-to-text_misalignment_for_open-vocabulary_p/](https://papernotes.org/CVPR2026/segmentation/mitigating_objectness_bias_and_region-to-text_misalignment_for_open-vocabulary_p/)  
 
 ## 一句话总结
 OVRCOAT 用一个轻量的「CLIP 置信度反向修正 mask transformer 的 objectness 分数（COAT）」+「mask 级别的图文对齐微调（OVR）」两件套，专治开放词汇全景分割里"训练时没见过的物体被当成背景丢弃"和"CLIP 区域特征对不准类别"两个老毛病，在 ADE20K 上把 PQ 推到新 SOTA（相对 +5.5%），且比之前的全量微调方案省显存。

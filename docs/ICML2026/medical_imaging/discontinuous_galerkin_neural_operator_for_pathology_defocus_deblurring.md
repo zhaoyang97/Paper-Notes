@@ -13,13 +13,17 @@ tags:
   - "界面通量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/medical_imaging/discontinuous_galerkin_neural_operator_for_pathology_defocus_deblurring/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/discontinuous_galerkin_neural_operator_for_pathology_defocus_deblurring/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DGNO: Discontinuous Galerkin Neural Operator for Pathology Defocus Deblurring
 
 **会议**: ICML 2026  
 **arXiv**: [2605.23282](https://arxiv.org/abs/2605.23282)  
 **代码**: https://github.com/DeepMed-Lab-ECNU/Single-Image-Deblur  
 **领域**: 医学图像 / 神经算子 / 图像复原  
-**关键词**: 病理图像去模糊, 神经算子, 不连续 Galerkin, 元素级局部算子, 界面通量
+**关键词**: 病理图像去模糊, 神经算子, 不连续 Galerkin, 元素级局部算子, 界面通量  
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/discontinuous_galerkin_neural_operator_for_pathology_defocus_deblurring/](https://papernotes.org/ICML2026/medical_imaging/discontinuous_galerkin_neural_operator_for_pathology_defocus_deblurring/)  
 
 ## 一句话总结
 DGNO 把病理显微图像的散焦去模糊重新表述为"空间变化积分算子"的反问题，用不连续 Galerkin 风格把全局核拆成元素局部积分算子 + 界面数值通量，既保留神经算子的物理可解释性，又能处理病理图像本质上的局部不连续模糊；在 BBBC006w1 等数据集上超越 NAFNet / Restormer / MambaIRv2 等 SOTA。

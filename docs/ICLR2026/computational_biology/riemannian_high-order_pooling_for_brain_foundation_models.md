@@ -13,13 +13,17 @@ tags:
   - "全局协方差池化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/riemannian_high-order_pooling_for_brain_foundation_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/riemannian_high-order_pooling_for_brain_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Riemannian High-Order Pooling for Brain Foundation Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=66h1sCMm7F](https://openreview.net/forum?id=66h1sCMm7F)  
 **代码**: https://github.com/ChenHu-ML/RHOP  
 **领域**: 脑信号基础模型 / EEG 解码 / 黎曼几何 / 二阶池化  
-**关键词**: EEG 基础模型, SPD 流形, 商高斯嵌入, 黎曼高斯, 全局协方差池化
+**关键词**: EEG 基础模型, SPD 流形, 商高斯嵌入, 黎曼高斯, 全局协方差池化  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/riemannian_high-order_pooling_for_brain_foundation_models/](https://papernotes.org/ICLR2026/computational_biology/riemannian_high-order_pooling_for_brain_foundation_models/)  
 
 ## 一句话总结
 针对 EEG 基础模型普遍只用单个 CLS token、丢掉时空二阶统计的问题，本文提出即插即用的黎曼高阶池化头 RHOP：把每个 token 编码成尺度不变的商高斯并嵌入 SPD 流形，再用黎曼高斯（Fréchet 均值 + 切空间协方差）跨 token 聚合，最后稀疏逆协方差化后与 CLS token 拼接分类，在 4 个 EEG 基准、3 种训练范式下都以千级参数量稳定提点。

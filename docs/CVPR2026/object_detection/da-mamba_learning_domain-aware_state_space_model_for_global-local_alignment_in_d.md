@@ -14,13 +14,17 @@ tags:
   - "CNN-SSM混合架构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/da-mamba_learning_domain-aware_state_space_model_for_global-local_alignment_in_d/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/da-mamba_learning_domain-aware_state_space_model_for_global-local_alignment_in_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DA-Mamba: Learning Domain-Aware State Space Model for Global-Local Alignment in Domain Adaptive Object Detection
 
 **会议**: CVPR2026  
 **arXiv**: [2603.18757](https://arxiv.org/abs/2603.18757)  
 **代码**: 待确认  
 **领域**: 目标检测  
-**关键词**: 域自适应目标检测, 状态空间模型, Mamba, 全局-局部对齐, 特征对齐, CNN-SSM混合架构
+**关键词**: 域自适应目标检测, 状态空间模型, Mamba, 全局-局部对齐, 特征对齐, CNN-SSM混合架构  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/da-mamba_learning_domain-aware_state_space_model_for_global-local_alignment_in_d/](https://papernotes.org/CVPR2026/object_detection/da-mamba_learning_domain-aware_state_space_model_for_global-local_alignment_in_d/)  
 
 ## 一句话总结
 

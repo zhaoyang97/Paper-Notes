@@ -12,13 +12,17 @@ tags:
   - "医学图像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/on_revisiting_entropy_for_identifying_mislabeled_images/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/on_revisiting_entropy_for_identifying_mislabeled_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Revisiting Entropy for Identifying Mislabeled Images
 
 **会议**: ICML 2026  
 **arXiv**: [2605.31090](https://arxiv.org/abs/2605.31090)  
 **代码**: https://github.com/MedAITech/SEI  
 **领域**: 噪声标签 / 鲁棒学习 / 表示学习 / 训练动力学  
-**关键词**: 错误标签检测, 训练动力学, 符号熵, CLIP, 医学图像
+**关键词**: 错误标签检测, 训练动力学, 符号熵, CLIP, 医学图像  
+**网页版**: [https://papernotes.org/ICML2026/others/on_revisiting_entropy_for_identifying_mislabeled_images/](https://papernotes.org/ICML2026/others/on_revisiting_entropy_for_identifying_mislabeled_images/)  
 
 ## 一句话总结
 作者发现"错标样本的预测熵在整个训练中持续偏高"这一现象不足以区分错标样本和困难干净样本，于是把熵乘上一个"预测是否对齐给定标签"的符号位得到 **signed entropy**，并沿训练 epoch 累积成 **SEI** 统计量，在 ISIC/DeepDRiD/PANDA/CheXpert 等多个医学数据集和 CIFAR-100N 上以纯插拔方式刷新错标检测 SOTA（最高领先 11%+）。

@@ -13,13 +13,17 @@ tags:
   - "智能眼镜功耗"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/skillsight_efficient_first-person_skill_assessment_with_gaze/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/skillsight_efficient_first-person_skill_assessment_with_gaze/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SkillSight: Efficient First-Person Skill Assessment with Gaze
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_SkillSight_Efficient_First-Person_Skill_Assessment_with_Gaze_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 视频理解  
-**关键词**: 第一人称视角, 技能评估, 视线/注视, 知识蒸馏, 智能眼镜功耗
+**关键词**: 第一人称视角, 技能评估, 视线/注视, 知识蒸馏, 智能眼镜功耗  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/skillsight_efficient_first-person_skill_assessment_with_gaze/](https://papernotes.org/CVPR2026/video_understanding/skillsight_efficient_first-person_skill_assessment_with_gaze/)  
 
 ## 一句话总结
 SkillSight 用第一人称视频 + 视线（gaze）联合建模技能水平，先训一个看「视频+视线」的教师模型拿 SOTA，再蒸馏出一个推理时**只看视线、关掉摄像头**的学生模型，在三个跨领域数据集上以 14~73 倍更低功耗逼近甚至超过重型视频方法。

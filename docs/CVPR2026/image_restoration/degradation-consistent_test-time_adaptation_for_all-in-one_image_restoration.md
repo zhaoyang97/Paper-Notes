@@ -13,13 +13,17 @@ tags:
   - "源free域适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/degradation-consistent_test-time_adaptation_for_all-in-one_image_restoration/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/degradation-consistent_test-time_adaptation_for_all-in-one_image_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Degradation-Consistent Test-Time Adaptation for All-in-One Image Restoration
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_Degradation-Consistent_Test-Time_Adaptation_for_All-in-One_Image_Restoration_CVPR_2026_paper.html)  
 **代码**: https://github.com/tonia86/DCTTA  
 **领域**: 图像复原  
-**关键词**: 测试时自适应, 全能图像复原, 退化一致性, 扩散退化生成, 源free域适应
+**关键词**: 测试时自适应, 全能图像复原, 退化一致性, 扩散退化生成, 源free域适应  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/degradation-consistent_test-time_adaptation_for_all-in-one_image_restoration/](https://papernotes.org/CVPR2026/image_restoration/degradation-consistent_test-time_adaptation_for_all-in-one_image_restoration/)  
 
 ## 一句话总结
 针对全能图像复原（AiOIR）模型在测试退化分布偏离训练分布时性能骤降的问题，本文提出 DCTTA：在测试时用扩散退化生成器把"伪干净图→退化图"的过程学出来，构造"退化–再退化"自监督对，靠复原一致性在线微调模型，并只更新退化敏感参数以稳住预训练知识，在 Rain100H 上单数据集最高带来 +4.57 dB PSNR。

@@ -14,6 +14,9 @@ tags:
   - "自适应重规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/masked_generative_policy_for_robotic_control/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/masked_generative_policy_for_robotic_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Masked Generative Policy for Robotic Control
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 机器人操作 / 视觉运动模仿学习  
 **关键词**: 掩码生成、动作 token、模仿学习、并行解码、非马尔可夫任务、自适应重规划  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/masked_generative_policy_for_robotic_control/](https://papernotes.org/ICLR2026/robotics/masked_generative_policy_for_robotic_control/)  
 
 ## 一句话总结
 把机器人动作离散化成 token，用图像生成里的"掩码生成 Transformer"一次并行预测整段动作、再只重采样低置信 token，从而同时甩掉扩散策略的多步去噪和自回归策略的逐 token 解码两个瓶颈，并借此在动态、缺观测、非马尔可夫任务上做到全局连贯的可靠控制。

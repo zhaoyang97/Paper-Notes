@@ -12,13 +12,17 @@ tags:
   - "KV cache"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_efficiency/jet-nemotron_efficient_language_model_with_post_neural_architecture_search/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/jet-nemotron_efficient_language_model_with_post_neural_architecture_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Jet-Nemotron: Efficient Language Model with Post Neural Architecture Search
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.15884](https://arxiv.org/abs/2508.15884)  
 **代码**: [https://github.com/NVlabs/Jet-Nemotron](https://github.com/NVlabs/Jet-Nemotron)  
 **领域**: LLM效率  
-**关键词**: hybrid attention, linear attention, neural architecture search, efficient LLM, KV cache
+**关键词**: hybrid attention, linear attention, neural architecture search, efficient LLM, KV cache  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/jet-nemotron_efficient_language_model_with_post_neural_architecture_search/](https://papernotes.org/NeurIPS2025/llm_efficiency/jet-nemotron_efficient_language_model_with_post_neural_architecture_search/)  
 
 ## 一句话总结
 NVIDIA 提出 PostNAS 流水线——从预训练全注意力模型出发，冻结 MLP 权重，通过四步搜索（全注意力层放置→线性注意力块选择→新注意力块 JetBlock 设计→硬件感知超参搜索）得到混合架构 Jet-Nemotron，2B 模型在 MMLU-Pro 上超越 Qwen3-1.7B 同时生成吞吐提升 47×。

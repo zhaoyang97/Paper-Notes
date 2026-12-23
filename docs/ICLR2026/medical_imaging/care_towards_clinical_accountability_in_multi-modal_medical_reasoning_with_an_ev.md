@@ -13,13 +13,17 @@ tags:
   - "临床可问责性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/care_towards_clinical_accountability_in_multi-modal_medical_reasoning_with_an_ev/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/care_towards_clinical_accountability_in_multi-modal_medical_reasoning_with_an_ev/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CARE: Towards Clinical Accountability in Multi-Modal Medical Reasoning with an Evidence-Grounded Agentic Framework
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.01607](https://arxiv.org/abs/2603.01607)  
 **代码**: [https://xypb.github.io/CARE-Project-Page/](https://xypb.github.io/CARE-Project-Page/)  
 **领域**: 医学图像 / 多模态VLM / Agent  
-**关键词**: 医学VQA, 证据引导推理, Agent框架, 指称分割, 临床可问责性
+**关键词**: 医学VQA, 证据引导推理, Agent框架, 指称分割, 临床可问责性  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/care_towards_clinical_accountability_in_multi-modal_medical_reasoning_with_an_ev/](https://papernotes.org/ICLR2026/medical_imaging/care_towards_clinical_accountability_in_multi-modal_medical_reasoning_with_an_ev/)  
 
 ## 一句话总结
 提出 CARE 框架——将医学 VQA 拆分为"实体提议→指称分割→证据引导问答"三阶段专家管道，用 RLVR 微调各 VLM，并引入 GPT-5 作为动态协调器进行工具规划与 CoT 审查，在 4 个医学 VQA 基准上以 10B 参数量（77.54% 平均准确率）超越 32B 端到端 SOTA（72.29%）。

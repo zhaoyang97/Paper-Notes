@@ -12,13 +12,17 @@ tags:
   - "偏好对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/reinforcement_learning/msrl_scaling_generative_multimodal_reward_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/reinforcement_learning/msrl_scaling_generative_multimodal_reward_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MSRL: Scaling Generative Multimodal Reward Modeling via Multi-Stage Reinforcement Learning
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.25108](https://arxiv.org/abs/2603.25108)  
 **代码**: [GitHub](https://github.com/wangclnlp/MSRL)  
 **领域**: Reinforcement Learning / Multimodal Reward Modeling  
-**关键词**: 多模态奖励模型, 强化学习, 跨模态迁移, 知识蒸馏, 偏好对齐
+**关键词**: 多模态奖励模型, 强化学习, 跨模态迁移, 知识蒸馏, 偏好对齐  
+**网页版**: [https://papernotes.org/CVPR2026/reinforcement_learning/msrl_scaling_generative_multimodal_reward_modeling/](https://papernotes.org/CVPR2026/reinforcement_learning/msrl_scaling_generative_multimodal_reward_modeling/)  
 
 ## 一句话总结
 

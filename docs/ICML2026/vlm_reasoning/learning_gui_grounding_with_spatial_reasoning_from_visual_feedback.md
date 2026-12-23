@@ -13,13 +13,17 @@ tags:
   - "空间推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/vlm_reasoning/learning_gui_grounding_with_spatial_reasoning_from_visual_feedback/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/learning_gui_grounding_with_spatial_reasoning_from_visual_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning GUI Grounding with Spatial Reasoning from Visual Feedback
 
 **会议**: ICML 2026  
 **arXiv**: [2509.21552](https://arxiv.org/abs/2509.21552)  
 **代码**: 无  
 **领域**: LLM Agent / GUI Grounding / 多模态VLM / 强化学习  
-**关键词**: GUI grounding, 虚拟光标, 视觉反馈, GRPO, 空间推理
+**关键词**: GUI grounding, 虚拟光标, 视觉反馈, GRPO, 空间推理  
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/learning_gui_grounding_with_spatial_reasoning_from_visual_feedback/](https://papernotes.org/ICML2026/vlm_reasoning/learning_gui_grounding_with_spatial_reasoning_from_visual_feedback/)  
 
 ## 一句话总结
 把 GUI grounding 从「一次性预测坐标」改写成「在屏幕上挪鼠标找目标」的交互式搜索，用一个带轨迹惩罚的稠密奖励 + GRPO 训练 VLM，让模型从渲染出来的光标得到视觉反馈来对齐数字坐标与屏幕位置，仅用 8K 样本就在 ScreenSpot-Pro 上把 GTA1 的 50.1% 提到 58.1%。

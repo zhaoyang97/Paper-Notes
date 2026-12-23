@@ -13,6 +13,9 @@ tags:
   - "单图个性化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/audioavatar_personalized_audio-driven_whole-body_talking_avatars/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/audioavatar_personalized_audio-driven_whole-body_talking_avatars/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AudioAvatar: Personalized Audio-driven Whole-body Talking Avatars
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 人体理解 / 数字人 / 3D视觉  
 **关键词**: 音频驱动数字人, 3D高斯, 粒子形变场, 扩散蒸馏, 单图个性化  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/audioavatar_personalized_audio-driven_whole-body_talking_avatars/](https://papernotes.org/CVPR2026/human_understanding/audioavatar_personalized_audio-driven_whole-body_talking_avatars/)  
 
 ## 一句话总结
 AudioAvatar 用一张人像照片重建一个 canonical 的 3D 高斯全身数字人，并让音频**直接**调制每个高斯粒子的运动轨迹（跳过"音频→参数化姿态→渲染"这条有损中间链），再借大型音频驱动视频扩散模型做特征蒸馏，从而在嘴形同步、面部微表情和手势自然度上全面超过姿态驱动的基线。

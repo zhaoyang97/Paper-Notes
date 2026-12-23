@@ -13,13 +13,17 @@ tags:
   - "冻结VLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/personalized_image_descriptions_from_attention_sequences/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/personalized_image_descriptions_from_attention_sequences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Personalized Image Descriptions from Attention Sequences
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xue_Personalized_Image_Descriptions_from_Attention_Sequences_CVPR_2026_paper.html)  
 **代码**: https://github.com/cvlab-stonybrook/Personalized-Image-Description  
 **领域**: 多模态VLM  
-**关键词**: 个性化图像描述, 人类注意力轨迹, 主体嵌入, 少样本个性化, 冻结VLM
+**关键词**: 个性化图像描述, 人类注意力轨迹, 主体嵌入, 少样本个性化, 冻结VLM  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/personalized_image_descriptions_from_attention_sequences/](https://papernotes.org/CVPR2026/multimodal_vlm/personalized_image_descriptions_from_attention_sequences/)  
 
 ## 一句话总结
 DEPER 第一次把"每个人怎么看图"（注意力扫视轨迹）当成个性化信号，蒸馏出一个跨图像稳定的主体嵌入，再用一个轻量 adapter 把它注入冻结的 Qwen2-VL，让模型在不需要测试时注视数据、不需要逐人微调的情况下，生成符合个人风格的图像描述，四个数据集平均提升约 24%。

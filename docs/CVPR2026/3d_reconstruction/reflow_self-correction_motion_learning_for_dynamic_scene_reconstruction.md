@@ -13,13 +13,17 @@ tags:
   - "运动监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/reflow_self-correction_motion_learning_for_dynamic_scene_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/reflow_self-correction_motion_learning_for_dynamic_scene_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReFlow: Self-correction Motion Learning for Dynamic Scene Reconstruction
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liang_ReFlow_Self-correction_Motion_Learning_for_Dynamic_Scene_Reconstruction_CVPR_2026_paper.html)  
 **代码**: 项目页（论文中标注，具体地址待确认）  
 **领域**: 重建与渲染  
-**关键词**: 单目动态重建, 4D 重建, 自校正光流匹配, 3D 高斯泼溅, 运动监督
+**关键词**: 单目动态重建, 4D 重建, 自校正光流匹配, 3D 高斯泼溅, 运动监督  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/reflow_self-correction_motion_learning_for_dynamic_scene_reconstruction/](https://papernotes.org/CVPR2026/3d_reconstruction/reflow_self-correction_motion_learning_for_dynamic_scene_reconstruction/)  
 
 ## 一句话总结
 ReFlow 提出一种"自校正"的单目动态场景重建框架，用视频帧间差异本身直接监督 3D 运动，无需外部光流/追踪先验，配合完整规范空间初始化与静动态解耦，在 NVIDIA Monocular 与 Nerfies-HyperNeRF 上把重建质量推到新 SOTA（NVIDIA 均值 PSNR 28.20 dB）。

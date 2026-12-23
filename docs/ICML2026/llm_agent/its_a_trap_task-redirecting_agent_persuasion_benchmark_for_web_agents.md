@@ -13,13 +13,17 @@ tags:
   - "评测基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/its_a_trap_task-redirecting_agent_persuasion_benchmark_for_web_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/its_a_trap_task-redirecting_agent_persuasion_benchmark_for_web_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # It's a TRAP! Task-Redirecting Agent Persuasion Benchmark for Web Agents
 
 **会议**: ICML 2026  
 **arXiv**: [2512.23128](https://arxiv.org/abs/2512.23128)  
 **代码**: 待确认（论文承诺开源可扩展框架）  
 **领域**: LLM Agent / 提示注入安全 / 社会工程 / 评测基准  
-**关键词**: Web Agent, 提示注入, 社会工程, 说服原则, 评测基准
+**关键词**: Web Agent, 提示注入, 社会工程, 说服原则, 评测基准  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/its_a_trap_task-redirecting_agent_persuasion_benchmark_for_web_agents/](https://papernotes.org/ICML2026/llm_agent/its_a_trap_task-redirecting_agent_persuasion_benchmark_for_web_agents/)  
 
 ## 一句话总结
 TRAP 是一个面向 Web Agent 的"任务重定向说服"评测基准，把提示注入拆成"界面 × 说服"五个可组合维度共 630 个任务-注入组合，在六个真实网站克隆上测六款前沿模型，发现它们平均 25% 的任务会被注入劫持（GPT-5 仅 13%、DeepSeek-R1 高达 43%），且按钮注入比超链接有效三倍多、轻量上下文裁剪能把成功率拉高近六倍。

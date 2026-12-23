@@ -13,13 +13,17 @@ tags:
   - "测试时适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/interpretability/medlime_a_distribution-aligned_and_evidence-supported_framework_for_medical_sali/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/medlime_a_distribution-aligned_and_evidence-supported_framework_for_medical_sali/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedLIME: A Distribution-Aligned and Evidence-Supported Framework for Medical Saliency Explanations
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Magazine_MedLIME_A_Distribution-Aligned_and_Evidence-Supported_Framework_for_Medical_Saliency_Explanations_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 可解释性 / 医学图像  
-**关键词**: 可解释AI, 显著图, LIME, 黑盒解释, 测试时适应
+**关键词**: 可解释AI, 显著图, LIME, 黑盒解释, 测试时适应  
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/medlime_a_distribution-aligned_and_evidence-supported_framework_for_medical_sali/](https://papernotes.org/CVPR2026/interpretability/medlime_a_distribution-aligned_and_evidence-supported_framework_for_medical_sali/)  
 
 ## 一句话总结
 MedLIME 在经典黑盒解释方法 LIME 之上加三件套——用 MAE 生成式掩码保证扰动样本在分布内、用监督测试时适应把输入对齐到模型分布、用 kNN+核估计引入历史病例证据——把医学影像异常定位的显著图质量（AUPRC）相比各类基线提升最多约 30%。

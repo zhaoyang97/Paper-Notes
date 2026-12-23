@@ -13,13 +13,17 @@ tags:
   - "内部表征分散度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/learning_uncertainty_from_sequential_internal_dispersion_in_large_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/learning_uncertainty_from_sequential_internal_dispersion_in_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Uncertainty from Sequential Internal Dispersion in Large Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2604.15741](https://arxiv.org/abs/2604.15741)  
 **代码**: [GitHub](https://github.com/ponhvoan/internal-variance)  
 **领域**: 不确定性估计 / 幻觉检测  
-**关键词**: 不确定性估计, 幻觉检测, 隐藏状态方差, 序列聚合, 内部表征分散度
+**关键词**: 不确定性估计, 幻觉检测, 隐藏状态方差, 序列聚合, 内部表征分散度  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/learning_uncertainty_from_sequential_internal_dispersion_in_large_language_model/](https://papernotes.org/ACL2026/llm_safety/learning_uncertainty_from_sequential_internal_dispersion_in_large_language_model/)  
 
 ## 一句话总结
 

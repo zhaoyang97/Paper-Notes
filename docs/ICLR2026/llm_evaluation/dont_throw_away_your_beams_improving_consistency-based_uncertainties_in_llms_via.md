@@ -13,6 +13,9 @@ tags:
   - "Prediction-Rejection"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/dont_throw_away_your_beams_improving_consistency-based_uncertainties_in_llms_via/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/dont_throw_away_your_beams_improving_consistency-based_uncertainties_in_llms_via/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Don't Throw Away Your Beams: Improving Consistency-based Uncertainties in LLMs via Beam Search
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/IINemo/lm-polygraph/tree/beam-uncertainty  
 **领域**: LLM评估 / 不确定性估计  
 **关键词**: LLM不确定性估计, 一致性评估, Beam Search, 短答案问答, Prediction-Rejection  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/dont_throw_away_your_beams_improving_consistency-based_uncertainties_in_llms_via/](https://papernotes.org/ICLR2026/llm_evaluation/dont_throw_away_your_beams_improving_consistency-based_uncertainties_in_llms_via/)  
 
 ## 一句话总结
 这篇论文指出短答案问答里的多项式采样会大量重复高概率答案、导致一致性式不确定性估计方差很大，并用概率加权的 beam search 候选替代采样候选，在六个 QA 数据集和六个模型上稳定提升 PRR、ROC-AUC 与 PR-AUC。

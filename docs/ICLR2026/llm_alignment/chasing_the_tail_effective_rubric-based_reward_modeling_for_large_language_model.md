@@ -13,13 +13,17 @@ tags:
   - "off-policy data"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/chasing_the_tail_effective_rubric-based_reward_modeling_for_large_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/chasing_the_tail_effective_rubric-based_reward_modeling_for_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chasing the Tail: Effective Rubric-based Reward Modeling for Large Language Model Post-Training
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.21500](https://arxiv.org/abs/2509.21500)  
 **代码**: [https://github.com/Jun-Kai-Zhang/rubrics](https://github.com/Jun-Kai-Zhang/rubrics)  
 **领域**: 对齐RLHF  
-**关键词**: reward over-optimization, rubric-based reward, reinforcement fine-tuning, high-reward tail, off-policy data
+**关键词**: reward over-optimization, rubric-based reward, reinforcement fine-tuning, high-reward tail, off-policy data  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/chasing_the_tail_effective_rubric-based_reward_modeling_for_large_language_model/](https://papernotes.org/ICLR2026/llm_alignment/chasing_the_tail_effective_rubric-based_reward_modeling_for_large_language_model/)  
 
 ## 一句话总结
 理论证明奖励过优化主要源于高奖励尾部区域的奖励模型错误规范，提出基于 rubric 的奖励建模方法：利用 off-policy 数据（强模型生成的优秀回复）构造评分细则，通过渐进式区分"优秀 vs 更优秀"来精细化 rubric，有效缓解奖励过优化。

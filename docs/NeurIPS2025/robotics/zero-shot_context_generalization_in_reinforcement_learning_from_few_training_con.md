@@ -13,13 +13,17 @@ tags:
   - "零样本迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/zero-shot_context_generalization_in_reinforcement_learning_from_few_training_con/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/zero-shot_context_generalization_in_reinforcement_learning_from_few_training_con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Shot Context Generalization in Reinforcement Learning from Few Training Contexts
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.07348](https://arxiv.org/abs/2507.07348)  
 **代码**: [https://github.com/chapman20j/ZeroShotGeneralization-CMDPs](https://github.com/chapman20j/ZeroShotGeneralization-CMDPs)  
 **领域**: Reinforcement Learning  
-**关键词**: 上下文泛化, 上下文MDP, 数据增强, Bellman方程, 零样本迁移
+**关键词**: 上下文泛化, 上下文MDP, 数据增强, Bellman方程, 零样本迁移  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/zero-shot_context_generalization_in_reinforcement_learning_from_few_training_con/](https://papernotes.org/NeurIPS2025/robotics/zero-shot_context_generalization_in_reinforcement_learning_from_few_training_con/)  
 
 ## 一句话总结
 提出 Context-Enhanced Bellman Equation (CEBE) 和 Context Sample Enhancement (CSE) 方法，通过利用环境动力学和奖励函数对上下文参数的一阶导数信息，在仅训练于单一上下文的情况下实现对未见上下文的零样本泛化。

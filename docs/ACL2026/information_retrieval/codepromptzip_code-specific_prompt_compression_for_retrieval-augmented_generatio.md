@@ -13,13 +13,17 @@ tags:
   - "编码任务"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/codepromptzip_code-specific_prompt_compression_for_retrieval-augmented_generatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/codepromptzip_code-specific_prompt_compression_for_retrieval-augmented_generatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CodePromptZip: Code-specific Prompt Compression for Retrieval-Augmented Generation in Coding Tasks with LMs
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2502.14925](https://arxiv.org/abs/2502.14925)  
 **代码**: 无  
 **领域**: 信息检索  
-**关键词**: 代码提示压缩, RAG, 类型感知优先级, copy机制, 编码任务
+**关键词**: 代码提示压缩, RAG, 类型感知优先级, copy机制, 编码任务  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/codepromptzip_code-specific_prompt_compression_for_retrieval-augmented_generatio/](https://papernotes.org/ACL2026/information_retrieval/codepromptzip_code-specific_prompt_compression_for_retrieval-augmented_generatio/)  
 
 ## 一句话总结
 

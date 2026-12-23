@@ -13,13 +13,17 @@ tags:
   - "潜在动作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/latent_particle_world_models_self-supervised_object-centric_stochastic_dynamics_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/latent_particle_world_models_self-supervised_object-centric_stochastic_dynamics_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LPWM: Latent Particle World Models for Object-Centric Stochastic Dynamics
 
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2603.04553](https://arxiv.org/abs/2603.04553)  
 **代码**: [项目页](https://taldatech.github.io/lpwm-web)  
 **领域**: 世界模型 / 物体中心表示 / 视频预测  
-**关键词**: 物体中心, 潜在粒子, 自监督, 世界模型, 随机动力学, 潜在动作
+**关键词**: 物体中心, 潜在粒子, 自监督, 世界模型, 随机动力学, 潜在动作  
+**网页版**: [https://papernotes.org/ICLR2026/others/latent_particle_world_models_self-supervised_object-centric_stochastic_dynamics_/](https://papernotes.org/ICLR2026/others/latent_particle_world_models_self-supervised_object-centric_stochastic_dynamics_/)  
 
 ## 一句话总结
 LPWM 是首个能扩展到真实世界多物体数据集的自监督物体中心世界模型，核心创新是为每个粒子学习独立的潜在动作分布（per-particle latent actions），通过因果时空 Transformer 并行编码所有帧，支持动作/语言/图像目标/多视角等多种条件生成，在视频预测上达到 SOTA 并展示了模仿学习能力（OGBench task3 成功率 89%）。

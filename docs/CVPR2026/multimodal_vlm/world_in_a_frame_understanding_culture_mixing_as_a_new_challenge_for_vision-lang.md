@@ -13,13 +13,17 @@ tags:
   - "背景偏置"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/world_in_a_frame_understanding_culture_mixing_as_a_new_challenge_for_vision-lang/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/world_in_a_frame_understanding_culture_mixing_as_a_new_challenge_for_vision-lang/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # World in a Frame: Understanding Culture Mixing as a New Challenge for Vision-Language Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_World_in_a_Frame_Understanding_Culture_Mixing_as_a_New_CVPR_2026_paper.html)  
 **代码**: https://huggingface.co/datasets/EunsuKim/CultureMix (数据集已开源)  
 **领域**: 多模态VLM  
-**关键词**: 文化混合, 食物VQA, 跨文化理解, 评测基准, 背景偏置
+**关键词**: 文化混合, 食物VQA, 跨文化理解, 评测基准, 背景偏置  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/world_in_a_frame_understanding_culture_mixing_as_a_new_challenge_for_vision-lang/](https://papernotes.org/CVPR2026/multimodal_vlm/world_in_a_frame_understanding_culture_mixing_as_a_new_challenge_for_vision-lang/)  
 
 ## 一句话总结
 作者提出 **CultureMix** 这个食物 VQA 基准——用扩散模型合成 2.3 万张「多种文化元素同框」的图片（4 个子任务），评测 10 个大视觉语言模型（LVLM）在文化混合场景下识别食物及其原产国的能力，发现模型严重依赖背景线索、会被「干扰文化」带偏预测（加背景后准确率掉 14%），并初步验证了监督微调（SFT）能显著缓解这一脆弱性。

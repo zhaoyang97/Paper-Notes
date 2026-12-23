@@ -13,6 +13,9 @@ tags:
   - "语义分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/remote_sensing/terrafm_a_scalable_foundation_model_for_unified_multisensor_earth_observation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/remote_sensing/terrafm_a_scalable_foundation_model_for_unified_multisensor_earth_observation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TerraFM: A Scalable Foundation Model for Unified Multisensor Earth Observation
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/mbzuai-oryx/TerraFM  
 **领域**: 遥感 / 地球观测基础模型  
 **关键词**: 遥感基础模型, 多传感器融合, Sentinel-1/2, 自监督学习, 语义分割  
+**网页版**: [https://papernotes.org/ICLR2026/remote_sensing/terrafm_a_scalable_foundation_model_for_unified_multisensor_earth_observation/](https://papernotes.org/ICLR2026/remote_sensing/terrafm_a_scalable_foundation_model_for_unified_multisensor_earth_observation/)  
 
 ## 一句话总结
 TerraFM 面向多传感器地球观测数据，把 Sentinel-1 SAR 与 Sentinel-2 光学影像当作同一地点的天然增强视图，通过模态专属 patch embedding、逐位置 cross-attention 融合和面向长尾地表覆盖的 dual-centering DINO 训练，在 GEO-Bench 与 Copernicus-Bench 的分类和分割任务上取得了强泛化表现。

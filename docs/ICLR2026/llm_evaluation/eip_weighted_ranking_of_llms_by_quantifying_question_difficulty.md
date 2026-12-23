@@ -13,6 +13,9 @@ tags:
   - "非参数评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/eip_weighted_ranking_of_llms_by_quantifying_question_difficulty/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/eip_weighted_ranking_of_llms_by_quantifying_question_difficulty/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EIP: Weighted Ranking of LLMs by Quantifying Question Difficulty
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Leozz04/EIP  
 **领域**: LLM 评测 / Benchmarking  
 **关键词**: 题目难度建模, 双向传播, 模型能力排序, 人类一致性, 非参数评测  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/eip_weighted_ranking_of_llms_by_quantifying_question_difficulty/](https://papernotes.org/ICLR2026/llm_evaluation/eip_weighted_ranking_of_llms_by_quantifying_question_difficulty/)  
 
 ## 一句话总结
 这篇论文提出 EIP（Empirical Interaction Propagation），把“模型答对/答错题目”的二值交互建成双向图传播系统，联合估计题目难度和模型能力，从而实现比纯准确率更细粒度、且与人类难度判断高度一致（90%）的 LLM 排名。

@@ -14,6 +14,9 @@ tags:
   - "贝叶斯推断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/gensr_symbolic_regression_based_on_equation_generative_space/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/gensr_symbolic_regression_based_on_equation_generative_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenSR: Symbolic Regression based on Equation Generative Space
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/tokaka22/ICLR26-GENSR](https://github.com/tokaka22/ICLR26-GENSR)  
 **领域**: 符号回归 / AI for Science / 生成式隐空间搜索  
 **关键词**: Symbolic Regression、CVAE、生成式隐空间、CMA-ES、ELBO、贝叶斯推断  
+**网页版**: [https://papernotes.org/ICLR2026/physics/gensr_symbolic_regression_based_on_equation_generative_space/](https://papernotes.org/ICLR2026/physics/gensr_symbolic_regression_based_on_equation_generative_space/)  
 
 ## 一句话总结
 GenSR 用双分支 CVAE 把离散的方程空间重参数化成一个"既全局符号连续、又局部数值平滑"的生成式隐空间（一张方程世界的"地图"），再按"建图→粗定位→精搜索"范式用退化版 CMA-ES 在隐空间里高效找方程，从贝叶斯视角把符号回归重写成最大化 $p(\text{Equ.}\mid\text{Num.})$ 的 ELBO 优化。

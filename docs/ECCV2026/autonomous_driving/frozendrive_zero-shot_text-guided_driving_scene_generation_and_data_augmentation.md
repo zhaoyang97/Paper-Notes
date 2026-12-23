@@ -13,13 +13,17 @@ tags:
   - "长尾数据增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/autonomous_driving/frozendrive_zero-shot_text-guided_driving_scene_generation_and_data_augmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/frozendrive_zero-shot_text-guided_driving_scene_generation_and_data_augmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FrozenDrive: Zero-Shot Text-Guided Driving Scene Generation and Data Augmentation
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.20110](https://arxiv.org/abs/2606.20110)    
 **代码**: 无（论文提及补充材料，未给出仓库链接）  
 **领域**: 扩散模型 / 自动驾驶 / 可控生成 / 数据增强  
-**关键词**: 冻结扩散模型、零样本文本引导、多视角一致性、驾驶场景生成、长尾数据增强
+**关键词**: 冻结扩散模型、零样本文本引导、多视角一致性、驾驶场景生成、长尾数据增强  
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/frozendrive_zero-shot_text-guided_driving_scene_generation_and_data_augmentation/](https://papernotes.org/ECCV2026/autonomous_driving/frozendrive_zero-shot_text-guided_driving_scene_generation_and_data_augmentation/)  
 
 ## 一句话总结
 FrozenDrive 把预训练 Stable Diffusion 主干**完全冻结、零新增参数**，仅通过重排 self-attention 的输入（拼接多视角特征、注入前一帧参考）就同时拿到多视角与时序一致性，从而保住原始扩散先验、实现零样本文本引导的驾驶场景生成，并用文本 prompt 定向合成夜/雨/雪等稀有恶劣天气数据显著提升下游感知与规划鲁棒性。

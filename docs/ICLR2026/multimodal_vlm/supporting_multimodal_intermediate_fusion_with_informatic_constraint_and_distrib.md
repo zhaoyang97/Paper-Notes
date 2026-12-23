@@ -13,6 +13,9 @@ tags:
   - "多模态泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/supporting_multimodal_intermediate_fusion_with_informatic_constraint_and_distrib/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/supporting_multimodal_intermediate_fusion_with_informatic_constraint_and_distrib/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Supporting Multimodal Intermediate Fusion with Informatic Constraint and Distribution Coherence
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 随 supplementary 提供，未见公开仓库  
 **领域**: 多模态融合 / 多模态表示学习  
 **关键词**: 中间融合, 信息约束, 分布一致性, Wasserstein距离, 多模态泛化  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/supporting_multimodal_intermediate_fusion_with_informatic_constraint_and_distrib/](https://papernotes.org/ICLR2026/multimodal_vlm/supporting_multimodal_intermediate_fusion_with_informatic_constraint_and_distrib/)  
 
 ## 一句话总结
 本文从泛化误差角度重新分析多模态中间融合（IF）与后期融合（LF）的差异，提出 IID：用信息约束保证 IF 的线性目标映射满足理论条件，再用带 RIP 降维的 Wasserstein 分布一致化降低模态间分布不协调，从而在视觉-语言分类、场景识别和多模态知识图谱链接预测上稳定提升性能。

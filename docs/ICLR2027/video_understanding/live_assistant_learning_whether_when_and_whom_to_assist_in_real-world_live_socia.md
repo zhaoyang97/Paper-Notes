@@ -13,13 +13,17 @@ tags:
   - "多轮强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/video_understanding/live_assistant_learning_whether_when_and_whom_to_assist_in_real-world_live_socia/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/video_understanding/live_assistant_learning_whether_when_and_whom_to_assist_in_real-world_live_socia/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Live Assistant: Learning Whether, When, and Whom to Assist in Real-World Live Social Streams
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.27303](https://arxiv.org/abs/2609.27303)  
 **OpenReview**: [https://openreview.net/forum?id=LmDEPsjxJH](https://openreview.net/forum?id=LmDEPsjxJH)  
 **领域**: 视频理解  
-**关键词**: 流式视频理解, 直播助手, 混合主动决策, 多模态大模型, 多轮强化学习
+**关键词**: 流式视频理解, 直播助手, 混合主动决策, 多模态大模型, 多轮强化学习  
+**网页版**: [https://papernotes.org/ICLR2027/video_understanding/live_assistant_learning_whether_when_and_whom_to_assist_in_real-world_live_socia/](https://papernotes.org/ICLR2027/video_understanding/live_assistant_learning_whether_when_and_whom_to_assist_in_real-world_live_socia/)  
 
 ## 一句话总结
 本文提出 LiveAssistant 框架，将真实直播场景下的辅助任务形式化为融合原生音视频、弹幕评论与平台信号的混合主动多方决策问题，并通过标记感知多轮微调（MA-MSFT）与流式多轮组序列策略优化（SM-GSPO）联合解决「是否介入、何时介入、服务谁、说什么」，在自建真实直播评测基准上将状态决策准确率、对象路由准确率与端到端任务准确率分别提升至 71.14%、72.67% 和 58.41%。

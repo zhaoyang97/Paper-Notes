@@ -13,6 +13,9 @@ tags:
   - "公平性审计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_evaluation/whose_alignment_comparing_llm_process_alignment_across_diverse_organizational_de/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/whose_alignment_comparing_llm_process_alignment_across_diverse_organizational_de/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Whose Alignment? Comparing LLM Process Alignment Across Diverse Organizational Decision Contexts
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未见公开代码  
 **领域**: LLM评测 / 对齐评估 / 组织决策  
 **关键词**: pluralistic alignment, process alignment, Brunswik lens model, 组织决策, 公平性审计  
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/whose_alignment_comparing_llm_process_alignment_across_diverse_organizational_de/](https://papernotes.org/ICML2026/llm_evaluation/whose_alignment_comparing_llm_process_alignment_across_diverse_organizational_de/)  
 
 ## 一句话总结
 这篇论文提出 CALM 来评估 LLM 是否按组织真实决策过程而不只是输出结果对齐，并通过 ECHR 法律裁判与 German Credit 信贷决策的对比说明：在规范稳定的领域过程对齐能预测准确率，而在价值争议领域，高过程对齐既难实现也未必应该追求。

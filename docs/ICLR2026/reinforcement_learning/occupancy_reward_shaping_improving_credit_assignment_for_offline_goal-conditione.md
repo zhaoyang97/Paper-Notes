@@ -14,13 +14,17 @@ tags:
   - "最优传输"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/occupancy_reward_shaping_improving_credit_assignment_for_offline_goal-conditione/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/occupancy_reward_shaping_improving_credit_assignment_for_offline_goal-conditione/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Occupancy Reward Shaping: Improving Credit Assignment for Offline Goal-Conditioned Reinforcement Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EW8DskWQ1K](https://openreview.net/forum?id=EW8DskWQ1K)  
 **代码**: https://github.com/aravindvenu7/occupancy_reward_shaping (有)  
 **领域**: 强化学习 / 离线目标条件RL  
-**关键词**: 离线 GCRL、信用分配、奖励塑形、占用度量、流匹配、最优传输
+**关键词**: 离线 GCRL、信用分配、奖励塑形、占用度量、流匹配、最优传输  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/occupancy_reward_shaping_improving_credit_assignment_for_offline_goal-conditione/](https://papernotes.org/ICLR2026/reinforcement_learning/occupancy_reward_shaping_improving_credit_assignment_for_offline_goal-conditione/)  
 
 ## 一句话总结
 本文提出 Occupancy Reward Shaping (ORS)，先用流匹配学一个"占用度量"（未来状态分布）生成模型，再用最优传输把这个模型里隐含的世界几何（状态到目标的最短路距离）抽取成一个稠密奖励，从而在离线目标条件强化学习的稀疏奖励场景下显著缓解信用分配难题——在 13 个长程任务上平均提升 2.2×，且可证明不改变最优策略。

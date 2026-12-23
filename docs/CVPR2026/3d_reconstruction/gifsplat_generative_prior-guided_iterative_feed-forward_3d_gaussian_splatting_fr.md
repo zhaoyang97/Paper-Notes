@@ -13,13 +13,17 @@ tags:
   - "扩散增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/gifsplat_generative_prior-guided_iterative_feed-forward_3d_gaussian_splatting_fr/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/gifsplat_generative_prior-guided_iterative_feed-forward_3d_gaussian_splatting_fr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GIFSplat: Generative Prior-Guided Iterative Feed-Forward 3D Gaussian Splatting from Sparse Views
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_GIFSplat_Generative_Prior-Guided_Iterative_Feed-Forward_3D_Gaussian_Splatting_from_Sparse_CVPR_2026_paper.html)  
 **代码**: [项目页](https://terencepp.github.io/gifsplat-project-page/)  
 **领域**: 重建与渲染  
-**关键词**: 前馈高斯泼溅、稀疏视角重建、迭代残差精修、生成先验、扩散增强
+**关键词**: 前馈高斯泼溅、稀疏视角重建、迭代残差精修、生成先验、扩散增强  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/gifsplat_generative_prior-guided_iterative_feed-forward_3d_gaussian_splatting_fr/](https://papernotes.org/CVPR2026/3d_reconstruction/gifsplat_generative_prior-guided_iterative_feed-forward_3d_gaussian_splatting_fr/)  
 
 ## 一句话总结
 GIFSplat 把前馈 3D 高斯泼溅从"一锤定音的单次预测"改成"多步纯前向残差精修"，每步用渲染-观测的特征差以及冻结扩散模型的增强差当作高斯级线索去预测残差更新，从而在不做任何测试时梯度优化、不需要相机位姿、保持秒级推理的前提下，把稀疏视角与跨域场景的重建质量在 DTU 上提升超过 2 dB。

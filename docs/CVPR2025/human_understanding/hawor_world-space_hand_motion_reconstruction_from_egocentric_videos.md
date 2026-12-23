@@ -13,13 +13,17 @@ tags:
   - "运动补全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/hawor_world-space_hand_motion_reconstruction_from_egocentric_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/hawor_world-space_hand_motion_reconstruction_from_egocentric_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HaWoR: World-Space Hand Motion Reconstruction from Egocentric Videos
 
 **会议**: CVPR 2025  
 **arXiv**: [2501.02973](https://arxiv.org/abs/2501.02973)  
 **代码**: [https://github.com/ZJHTerry18/HaWoR](https://github.com/ZJHTerry18/HaWoR)  
 **领域**: 人体理解  
-**关键词**: 手部运动重建, 世界坐标系, 第一人称视频, SLAM, 运动补全
+**关键词**: 手部运动重建, 世界坐标系, 第一人称视频, SLAM, 运动补全  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/hawor_world-space_hand_motion_reconstruction_from_egocentric_videos/](https://papernotes.org/CVPR2025/human_understanding/hawor_world-space_hand_motion_reconstruction_from_egocentric_videos/)  
 
 ## 一句话总结
 HaWoR 首次实现了从第一人称视频重建世界坐标系下的3D手部运动，通过将任务解耦为相机空间手部重建 + 自适应SLAM相机轨迹估计，并引入运动补全网络处理手部出视野的情况，在 HOT3D 数据集上取得 SOTA 的全局轨迹精度（ATE 3.36mm）和手部重建质量（PA-MPJPE 4.79mm）。

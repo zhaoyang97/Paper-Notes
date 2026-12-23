@@ -13,13 +13,17 @@ tags:
   - "强化学习推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/vgent_visual_grounding_via_modular_design_for_disentangling_reasoning_and_predic/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/vgent_visual_grounding_via_modular_design_for_disentangling_reasoning_and_predic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VGent: Visual Grounding via Modular Design for Disentangling Reasoning and Prediction
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kang_VGent_Visual_Grounding_via_Modular_Design_for_Disentangling_Reasoning_and_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 多模态VLM（视觉定位）  
-**关键词**: 视觉定位, 多目标grounding, 模块化设计, 冻结MLLM, 强化学习推理
+**关键词**: 视觉定位, 多目标grounding, 模块化设计, 冻结MLLM, 强化学习推理  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/vgent_visual_grounding_via_modular_design_for_disentangling_reasoning_and_predic/](https://papernotes.org/CVPR2026/vlm_reasoning/vgent_visual_grounding_via_modular_design_for_disentangling_reasoning_and_predic/)  
 
 ## 一句话总结
 VGent 把视觉定位拆成"高层推理"和"低层框预测"两件事——用一个冻结的多模态大模型（MLLM）当编码器只负责推理、用现成检测器产生候选框、再用一个解码器去 cross-attend 编码器的隐状态来"挑出"目标框，从而避开自回归逐字解码的慢与幻觉，在多目标定位基准上 F1 大涨 +20.6%，同时推理延迟恒定。

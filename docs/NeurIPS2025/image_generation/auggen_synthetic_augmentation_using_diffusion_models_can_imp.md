@@ -13,13 +13,17 @@ tags:
   - "自包含框架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/auggen_synthetic_augmentation_using_diffusion_models_can_imp/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/auggen_synthetic_augmentation_using_diffusion_models_can_imp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AugGen: Synthetic Augmentation using Diffusion Models Can Improve Recognition
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.11544](https://arxiv.org/abs/2503.11544)  
 **代码**: [https://parsa-ra.github.io/auggen/](https://parsa-ra.github.io/auggen/) (项目页面)  
 **领域**: 图像生成 / 合成数据增强  
-**关键词**: 合成数据增强, 类条件扩散模型, 人脸识别, 类别混合, 自包含框架
+**关键词**: 合成数据增强, 类条件扩散模型, 人脸识别, 类别混合, 自包含框架  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/auggen_synthetic_augmentation_using_diffusion_models_can_imp/](https://papernotes.org/NeurIPS2025/image_generation/auggen_synthetic_augmentation_using_diffusion_models_can_imp/)  
 
 ## 一句话总结
 

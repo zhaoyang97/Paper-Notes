@@ -13,13 +13,17 @@ tags:
   - "目标检测验证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/hallucination/mitigating_object_hallucinations_via_sentence-level_early_intervention/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/hallucination/mitigating_object_hallucinations_via_sentence-level_early_intervention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Object Hallucinations via Sentence-Level Early Intervention
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.12455](https://arxiv.org/abs/2507.12455)  
 **代码**: [GitHub](https://github.com/pspdada/SENTINEL)  
 **领域**: 幻觉检测  
-**关键词**: 多模态大模型幻觉, 偏好学习, 早期干预, DPO, 目标检测验证
+**关键词**: 多模态大模型幻觉, 偏好学习, 早期干预, DPO, 目标检测验证  
+**网页版**: [https://papernotes.org/ICCV2025/hallucination/mitigating_object_hallucinations_via_sentence-level_early_intervention/](https://papernotes.org/ICCV2025/hallucination/mitigating_object_hallucinations_via_sentence-level_early_intervention/)  
 
 ## 一句话总结
 本文提出SENTINEL框架，基于"幻觉在生成早期出现并向后传播"的关键观察，通过域内候选引导、双检测器交叉验证构建句子级偏好数据，使用上下文感知DPO（C-DPO）实现早期干预，在Object HalBench上减少92%幻觉且保持通用能力。

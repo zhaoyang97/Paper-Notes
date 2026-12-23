@@ -13,13 +13,17 @@ tags:
   - "因果重要性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/time_series/decomposition_of_small_transformer_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/decomposition_of_small_transformer_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decomposition of Small Transformer Models
 
 **会议**: NeurIPS 2025 (Workshop: Mechanistic Interpretability)  
 **arXiv**: [2511.08854](https://arxiv.org/abs/2511.08854)  
 **代码**: 无（基于 SPD 开源框架扩展）  
 **领域**: 时间序列  
-**关键词**: 参数空间分解, Stochastic Parameter Decomposition, Induction Head, GPT-2, 因果重要性
+**关键词**: 参数空间分解, Stochastic Parameter Decomposition, Induction Head, GPT-2, 因果重要性  
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/decomposition_of_small_transformer_models/](https://papernotes.org/NeurIPS2025/time_series/decomposition_of_small_transformer_models/)  
 
 ## 一句话总结
 将 Stochastic Parameter Decomposition (SPD) 扩展到 Transformer，设计适用于序列数据的因果重要性函数和新损失函数，在玩具 induction head 上恢复期望两步电路，在 GPT-2-small 上定位到"高尔夫""篮球"等可解释概念对应的 rank-1 参数子空间。

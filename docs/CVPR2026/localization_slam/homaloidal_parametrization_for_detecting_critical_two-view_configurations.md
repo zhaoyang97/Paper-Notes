@@ -13,13 +13,17 @@ tags:
   - "同伦网"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/homaloidal_parametrization_for_detecting_critical_two-view_configurations/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/homaloidal_parametrization_for_detecting_critical_two-view_configurations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Homaloidal parametrization for detecting critical two-view configurations
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Madhavan_Homaloidal_parametrization_for_detecting_critical_two-view_configurations_CVPR_2026_paper.html)  
 **代码**: https://github.com/rakshith95/degeneracy-homoloidal  
 **领域**: 几何匹配与定位  
-**关键词**: 基础矩阵, 临界构型, 退化检测, 二次变换, 同伦网
+**关键词**: 基础矩阵, 临界构型, 退化检测, 二次变换, 同伦网  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/homaloidal_parametrization_for_detecting_critical_two-view_configurations/](https://papernotes.org/CVPR2026/localization_slam/homaloidal_parametrization_for_detecting_critical_two-view_configurations/)  
 
 ## 一句话总结
 本文用射影几何里的"同伦二次曲线网（homaloidal net of conics）"给两视图临界曲面退化检测设计了一个全新的二次变换参数化，使得只需对 7 组图像对应点解一个**线性系统**就能拟合二次变换、再用第 8 点做检验，从而在**不预先估计基础矩阵**的前提下判定一组对应点是否退化，比唯一可比的 Luong–Faugeras 方法精度更高、速度快约 200×。

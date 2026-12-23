@@ -13,13 +13,17 @@ tags:
   - "大规模图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/graph_learning/gt-snt_a_linear-time_transformer_for_large-scale_graphs_via_spiking_node_tokeniz/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/gt-snt_a_linear-time_transformer_for_large-scale_graphs_via_spiking_node_tokeniz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GT-SNT: A Linear-Time Transformer for Large-Scale Graphs via Spiking Node Tokenization
 
 **会议**: AAAI 2026  
 **arXiv**: [2504.11840](https://arxiv.org/abs/2504.11840)  
 **代码**: [https://github.com/Zhhuizhe/GT-SNT](https://github.com/Zhhuizhe/GT-SNT)  
 **领域**: Graph Learning  
-**关键词**: 图Transformer, 脉冲神经网络, 节点分词, 线性复杂度, 大规模图
+**关键词**: 图Transformer, 脉冲神经网络, 节点分词, 线性复杂度, 大规模图  
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/gt-snt_a_linear-time_transformer_for_large-scale_graphs_via_spiking_node_tokeniz/](https://papernotes.org/AAAI2026/graph_learning/gt-snt_a_linear-time_transformer_for_large-scale_graphs_via_spiking_node_tokeniz/)  
 
 ## 一句话总结
 提出 GT-SNT，将脉冲神经网络（SNN）用作图节点分词器（tokenizer），通过多步特征传播生成紧凑的脉冲计数嵌入作为节点 token，再利用码本引导自注意力（CGSA）在线性时间内捕获全局上下文，在 9 个节点分类基准上取得可比性能的同时实现最高 130× 的推理加速。

@@ -13,13 +13,17 @@ tags:
   - "流匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/vision-language-action_instruction_tuning_from_understanding_to_manipulation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/vision-language-action_instruction_tuning_from_understanding_to_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision-Language-Action Instruction Tuning: From Understanding to Manipulation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tsxwloasw5](https://openreview.net/forum?id=tsxwloasw5)  
 **代码**: 有（见项目主页）  
 **领域**: 机器人 / 具身智能 / VLA  
-**关键词**: 视觉-语言-动作模型, 指令微调, 混合专家, 潜动作, 流匹配
+**关键词**: 视觉-语言-动作模型, 指令微调, 混合专家, 潜动作, 流匹配  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/vision-language-action_instruction_tuning_from_understanding_to_manipulation/](https://papernotes.org/ICLR2026/robotics/vision-language-action_instruction_tuning_from_understanding_to_manipulation/)  
 
 ## 一句话总结
 InstructVLA 提出"视觉-语言-动作指令微调（VLA-IT）"范式，用一个 VLM 同时承担多模态推理与潜动作规划、再交给流匹配动作专家解码动作，并通过混合专家（MoE）适配在动作训练中保住 VLM 的多模态能力，让推理直接反哺操作——在 SimplerEnv 上比 SpatialVLA 高 33%，在新基准 SimplerEnv-Instruct 上比微调版 OpenVLA 高 96%。

@@ -13,6 +13,9 @@ tags:
   - "RALA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/physics/breaking_the_low-rank_dilemma_of_linear_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/physics/breaking_the_low-rank_dilemma_of_linear_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking the Low-Rank Dilemma of Linear Attention
 
 **会议**: CVPR 2025  
@@ -21,7 +24,8 @@ tags:
 **作者**: Qihang Fan, Huaibo Huang, Ran He  
 **机构**: CRIPAC, Institute of Automation, CAS; University of CAS  
 **领域**: 物理/科学计算  
-**关键词**: 线性注意力, 秩增强, Vision Transformer, 高效注意力, RALA
+**关键词**: 线性注意力, 秩增强, Vision Transformer, 高效注意力, RALA  
+**网页版**: [https://papernotes.org/CVPR2025/physics/breaking_the_low-rank_dilemma_of_linear_attention/](https://papernotes.org/CVPR2025/physics/breaking_the_low-rank_dilemma_of_linear_attention/)  
 
 ## 一句话总结
 从理论上揭示线性注意力性能不及 Softmax 注意力的根本原因是输出特征的低秩问题，提出秩增强线性注意力（RALA），通过增强 KV 缓存秩和输出特征秩两种互补策略，在保持线性复杂度的同时追平甚至超越 Softmax 注意力的表现。

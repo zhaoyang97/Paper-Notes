@@ -13,12 +13,16 @@ tags:
   - "校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/ensembling_pruned_attention_heads_for_uncertainty-aware_efficient_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/ensembling_pruned_attention_heads_for_uncertainty-aware_efficient_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ensembling Pruned Attention Heads for Uncertainty-Aware Efficient Transformers
 
 **会议**: ICLR 2026  
 **代码**: 待发布（论文承诺发布）  
 **领域**: 模型压缩  
-**关键词**: 注意力头剪枝、不确定性量化、高效集成学习、Transformer、校准
+**关键词**: 注意力头剪枝、不确定性量化、高效集成学习、Transformer、校准  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/ensembling_pruned_attention_heads_for_uncertainty-aware_efficient_transformers/](https://papernotes.org/ICLR2026/model_compression/ensembling_pruned_attention_heads_for_uncertainty-aware_efficient_transformers/)  
 
 ## 一句话总结
 

@@ -14,6 +14,9 @@ tags:
   - "Theorem Proving"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_reasoning/fmc_formalization_of_natural_language_mathematical_competition_problems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_reasoning/fmc_formalization_of_natural_language_mathematical_competition_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FMC: Formalization of Natural Language Mathematical Competition Problems
 
 **会议**: ICML 2025 (AI4MATH Workshop)  
@@ -21,6 +24,7 @@ tags:
 **代码**: —  
 **领域**: LLM推理 / 数学形式化 / 自动定理证明  
 **关键词**: Autoformalization, Lean, Error Feedback, Olympiad Math, Formal Reasoning, Theorem Proving  
+**网页版**: [https://papernotes.org/ICML2025/llm_reasoning/fmc_formalization_of_natural_language_mathematical_competition_problems/](https://papernotes.org/ICML2025/llm_reasoning/fmc_formalization_of_natural_language_mathematical_competition_problems/)  
 
 ## 一句话总结
 

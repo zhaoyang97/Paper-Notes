@@ -12,6 +12,9 @@ tags:
   - "预训练动力学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/learning_is_forgetting_llm_training_as_lossy_compression/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/learning_is_forgetting_llm_training_as_lossy_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning is Forgetting: LLM Training As Lossy Compression
 
 **会议**: ICLR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 待确认（论文承诺开源）  
 **领域**: 可解释性 / 表示学习理论  
 **关键词**: Information Bottleneck, Rate Distortion Theory, 表示压缩, 预训练动力学, 可解释性  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/learning_is_forgetting_llm_training_as_lossy_compression/](https://papernotes.org/ICLR2026/interpretability/learning_is_forgetting_llm_training_as_lossy_compression/)  
 
 ## 一句话总结
 把 LLM 预训练看成一次"有损压缩"：用率失真理论（Rate Distortion Theory）和信息瓶颈（Information Bottleneck）刻画模型如何在训练中先扩张、后压缩表示，并证明"模型压缩得有多接近最优"以及"压缩后留下了什么信息"能直接预测下游 benchmark 表现。

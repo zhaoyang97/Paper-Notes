@@ -14,6 +14,9 @@ tags:
   - "似然估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/falcon_few-step_accurate_likelihoods_for_continuous_flows/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/falcon_few-step_accurate_likelihoods_for_continuous_flows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FALCON: Few-step Accurate Likelihoods for Continuous Flows
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/danyalrehman/FALCON](https://github.com/danyalrehman/FALCON)  
 **领域**: 生成模型 / 流模型 / 玻尔兹曼生成器 / 分子采样  
 **关键词**: Flow Map, Boltzmann Generator, 少步生成, 可逆性, 重要性采样, 似然估计  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/falcon_few-step_accurate_likelihoods_for_continuous_flows/](https://papernotes.org/ICLR2026/image_generation/falcon_few-step_accurate_likelihoods_for_continuous_flows/)  
 
 ## 一句话总结
 FALCON 给少步 flow map 加了一项"循环可逆性"正则，使其在 4–16 步内既能快速采样、又能廉价精确地算似然，从而把连续流玻尔兹曼生成器的推理成本压低两个数量级，并全面超过当前最强的离散归一化流。

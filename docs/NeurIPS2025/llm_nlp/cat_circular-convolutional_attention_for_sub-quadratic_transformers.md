@@ -13,13 +13,17 @@ tags:
   - "EIT框架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_nlp/cat_circular-convolutional_attention_for_sub-quadratic_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/cat_circular-convolutional_attention_for_sub-quadratic_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAT: Circular-Convolutional Attention for Sub-Quadratic Transformers
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.06704](https://arxiv.org/abs/2504.06704)  
 **代码**: 无（作者未公开）  
 **领域**: LLM/NLP / Transformer 效率  
-**关键词**: 循环卷积, FFT注意力, 次二次复杂度, softmax保持, EIT框架
+**关键词**: 循环卷积, FFT注意力, 次二次复杂度, softmax保持, EIT框架  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/cat_circular-convolutional_attention_for_sub-quadratic_transformers/](https://papernotes.org/NeurIPS2025/llm_nlp/cat_circular-convolutional_attention_for_sub-quadratic_transformers/)  
 
 ## 一句话总结
 

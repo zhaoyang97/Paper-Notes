@@ -13,13 +13,17 @@ tags:
   - "数据偏差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/human_understanding/cleanpose_category-level_object_pose_estimation_via_causal_learning_and_knowledg/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/cleanpose_category-level_object_pose_estimation_via_causal_learning_and_knowledg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CleanPose: Category-Level Object Pose Estimation via Causal Learning and Knowledge Distillation
 
 **会议**: ICCV 2025  
 **arXiv**: [2502.01312](https://arxiv.org/abs/2502.01312)  
 **代码**: [https://github.com/chrislin0621/CleanPose](https://github.com/chrislin0621/CleanPose)  
 **领域**: 人体理解  
-**关键词**: 类别级位姿估计, 因果推理, 知识蒸馏, 前门调整, 数据偏差
+**关键词**: 类别级位姿估计, 因果推理, 知识蒸馏, 前门调整, 数据偏差  
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/cleanpose_category-level_object_pose_estimation_via_causal_learning_and_knowledg/](https://papernotes.org/ICCV2025/human_understanding/cleanpose_category-level_object_pose_estimation_via_causal_learning_and_knowledg/)  
 
 ## 一句话总结
 

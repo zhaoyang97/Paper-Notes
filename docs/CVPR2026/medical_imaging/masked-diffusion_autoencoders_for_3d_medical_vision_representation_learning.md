@@ -13,13 +13,17 @@ tags:
   - "表示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/masked-diffusion_autoencoders_for_3d_medical_vision_representation_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/masked-diffusion_autoencoders_for_3d_medical_vision_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Masked-Diffusion Autoencoders for 3D Medical Vision Representation Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tu_Masked-Diffusion_Autoencoders_for_3D_Medical_Vision_Representation_Learning_CVPR_2026_paper.html)  
 **代码**: 项目页 https://jiachentu.github.io/MDAE/ （以原文为准）  
 **领域**: 医学图像 / 自监督表示学习  
-**关键词**: 3D 医学影像、自监督学习、掩码自编码、扩散去噪、表示学习
+**关键词**: 3D 医学影像、自监督学习、掩码自编码、扩散去噪、表示学习  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/masked-diffusion_autoencoders_for_3d_medical_vision_representation_learning/](https://papernotes.org/CVPR2026/medical_imaging/masked-diffusion_autoencoders_for_3d_medical_vision_representation_learning/)  
 
 ## 一句话总结
 MDAE 把"空间掩码"和"扩散加噪"两种破坏同时施加到 3D 脑 MRI 体数据上，让一个时间条件化的网络同时学会重建被掩盖区域（抓全局解剖结构）和给可见区域去噪（抓细粒度组织纹理），在 16 个临床基准上把自监督预训练的平均 AUROC 推到域内 73.6%、跨模态 78.6%。

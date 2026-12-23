@@ -13,13 +13,17 @@ tags:
   - "后训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/reinforcing_diffusion_models_by_direct_group_preference_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/reinforcing_diffusion_models_by_direct_group_preference_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reinforcing Diffusion Models by Direct Group Preference Optimization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jymuXl8GYi](https://openreview.net/forum?id=jymuXl8GYi)  
 **代码**: https://github.com/Luo-Yihong/DGPO  
 **领域**: 扩散模型 / 对齐RLHF  
-**关键词**: 扩散模型, 偏好优化, GRPO, ODE 采样, 后训练
+**关键词**: 扩散模型, 偏好优化, GRPO, ODE 采样, 后训练  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/reinforcing_diffusion_models_by_direct_group_preference_optimization/](https://papernotes.org/ICLR2026/image_generation/reinforcing_diffusion_models_by_direct_group_preference_optimization/)  
 
 ## 一句话总结
 本文提出 DGPO（Direct Group Preference Optimization），把 GRPO 的"群内相对偏好"思想从 policy-gradient 框架里解耦出来，让扩散模型可以直接用高效的确定性 ODE 采样器做在线 RL 后训练，在 GenEval 上把 SD3.5-M 从 0.63 提到 0.97，且训练比 Flow-GRPO 快约 20×（GenEval 上近 30×）。

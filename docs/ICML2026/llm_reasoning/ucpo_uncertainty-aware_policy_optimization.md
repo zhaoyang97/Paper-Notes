@@ -13,6 +13,9 @@ tags:
   - "过度自信缓解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/ucpo_uncertainty-aware_policy_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/ucpo_uncertainty-aware_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UCPO：不确定性感知的策略优化
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/xzhouzeng/ucpo  
 **领域**: LLM推理  
 **关键词**: 不确定性表达, 强化学习, 策略优化, 可信AI, 过度自信缓解  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/ucpo_uncertainty-aware_policy_optimization/](https://papernotes.org/ICML2026/llm_reasoning/ucpo_uncertainty-aware_policy_optimization/)  
 
 ## 一句话总结
 UCPO 通过三元优势解耦（TAD）和动态不确定性奖励调整（DURA）两个机制，解决了现有RL范式中固定不确定性奖励导致的优势偏差问题，使LLM能在知识边界处可靠地表达不确定性，在Qwen3-8B上数学推理PAQ达到79.63%。

@@ -13,13 +13,17 @@ tags:
   - "推理时优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/remember_me_bridging_the_long-range_gap_in_lvlms_with_three-step_inference-only_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/remember_me_bridging_the_long-range_gap_in_lvlms_with_three-step_inference-only_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Remember Me: Bridging the Long-Range Gap in LVLMs with Three-Step Inference-Only Decay Resilience Strategies
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.09868](https://arxiv.org/abs/2511.09868)  
 **代码**: [https://github.com/labixiaoq-qq/Remember-me](https://github.com/labixiaoq-qq/Remember-me)  
 **领域**: 多模态VLM  
-**关键词**: 大视觉语言模型, 位置编码, RoPE, 长距离注意力衰减, 推理时优化
+**关键词**: 大视觉语言模型, 位置编码, RoPE, 长距离注意力衰减, 推理时优化  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/remember_me_bridging_the_long-range_gap_in_lvlms_with_three-step_inference-only_/](https://papernotes.org/AAAI2026/multimodal_vlm/remember_me_bridging_the_long-range_gap_in_lvlms_with_three-step_inference-only_/)  
 
 ## 一句话总结
 

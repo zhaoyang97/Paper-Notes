@@ -13,6 +13,9 @@ tags:
   - "domain balance"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/model_compression/drpruning_robust_pruning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/drpruning_robust_pruning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DRPruning: Efficient Large Language Model Pruning through Distributionally Robust Optimization
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/hexuandeng/DRPruning](https://github.com/hexuandeng/DRPruning)  
 **领域**: 模型压缩  
 **关键词**: structured pruning, distributionally robust optimization, data scheduling, scaling law, domain balance  
+**网页版**: [https://papernotes.org/ACL2025/model_compression/drpruning_robust_pruning/](https://papernotes.org/ACL2025/model_compression/drpruning_robust_pruning/)  
 
 ## 一句话总结
 DRPruning 将分布稳健优化（DRO）引入 LLM 结构化剪枝，通过 scaling law 预测各领域最终 loss 作为参考、动态调整训练数据分布来平衡剪枝后各领域性能，在单语和多语设置下分别以 -5.59% PPL 和 +2.95% 下游任务的提升超越 Sheared LLaMA。

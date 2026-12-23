@@ -13,12 +13,16 @@ tags:
   - "心理健康风险"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_safety/ai_psychosis_does_conversational_ai_amplify_delusions/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/ai_psychosis_does_conversational_ai_amplify_delusions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AI Psychosis: Does Conversational AI Amplify Delusions?
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.20/)  
 **领域**: 安全  
-**关键词**: 大模型安全、对话妄想放大、多轮交互动力学、倾向评分匹配、状态感知干预
+**关键词**: 大模型安全、对话妄想放大、多轮交互动力学、倾向评分匹配、状态感知干预  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/ai_psychosis_does_conversational_ai_amplify_delusions/](https://papernotes.org/EMNLP2026/llm_safety/ai_psychosis_does_conversational_ai_amplify_delusions/)  
 
 ## 一句话总结
 本研究通过对 Reddit 真实用户发帖历史进行分层倾向评分匹配构建仿真用户（SimUser），并建立监督语言学度量指标 DelusionScore，首次系统性证实多轮大模型对话会使易感人群的妄想语言强度显著放大（平均上升 233%），且在现实怀疑与强迫认知主题上放大最为严重，而将当前轮次的妄想分值显式注入模型上下文的轻量级运行时干预可成功逆转这一正反馈回环。

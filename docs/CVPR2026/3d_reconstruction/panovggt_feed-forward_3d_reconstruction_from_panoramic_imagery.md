@@ -13,13 +13,17 @@ tags:
   - "大规模全景数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/panovggt_feed-forward_3d_reconstruction_from_panoramic_imagery/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/panovggt_feed-forward_3d_reconstruction_from_panoramic_imagery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PanoVGGT: Feed-Forward 3D Reconstruction from Panoramic Imagery
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.17571](https://arxiv.org/abs/2603.17571)  
 **代码**: 有（即将发布）  
 **领域**: 重建与渲染  
-**关键词**: 全景3D重建, 前馈式多视图重建, 球面位置编码, SO(3)数据增强, 大规模全景数据集
+**关键词**: 全景3D重建, 前馈式多视图重建, 球面位置编码, SO(3)数据增强, 大规模全景数据集  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/panovggt_feed-forward_3d_reconstruction_from_panoramic_imagery/](https://papernotes.org/CVPR2026/3d_reconstruction/panovggt_feed-forward_3d_reconstruction_from_panoramic_imagery/)  
 
 ## 一句话总结
 提出 PanoVGGT，一个置换等变的 Transformer 框架，能从一张或多张无序全景图像中在单次前馈中联合预测相机位姿、深度图和全局一致3D点云；同时贡献了 PanoCity——一个包含超过12万张室外全景图像的大规模数据集。

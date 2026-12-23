@@ -13,6 +13,9 @@ tags:
   - "多模态基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/multimodal_vlm/moground_measuring_and_mitigating_modality_distraction_in_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/multimodal_vlm/moground_measuring_and_mitigating_modality_distraction_in_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoGround: Measuring and Mitigating Modality Distraction in Vision-Language Models
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=aTR4IGyJOr](https://openreview.net/forum?id=aTR4IGyJOr)  
 **代码**: [https://github.com/LuckerZOfficiaL/Modality-Distraction](https://github.com/LuckerZOfficiaL/Modality-Distraction)  
 **领域**: 多模态 VLM  
-**关键词**: 模态干扰, 模态锚定, 视觉语言模型, 权重空间鲁棒向量, 多模态基准
+**关键词**: 模态干扰, 模态锚定, 视觉语言模型, 权重空间鲁棒向量, 多模态基准  
+**网页版**: [https://papernotes.org/ICLR2027/multimodal_vlm/moground_measuring_and_mitigating_modality_distraction_in_vision-language_models/](https://papernotes.org/ICLR2027/multimodal_vlm/moground_measuring_and_mitigating_modality_distraction_in_vision-language_models/)  
 
 ## 一句话总结
 本文发布跨四类视觉领域的单模态可答性验证数据集 MoGround，首次精准隔离并度量了视觉语言模型（VLM）的“模态干扰”现象，发现更易受干扰的模态由模型自身在该模态上的锚定强度决定（$r=-0.90$），并基于任务算术式的权重空间鲁棒向量将七个开源 VLM 的视觉模态干扰降低 29%–51%，且通用多模态能力平均仅损失 0.1 个百分点。

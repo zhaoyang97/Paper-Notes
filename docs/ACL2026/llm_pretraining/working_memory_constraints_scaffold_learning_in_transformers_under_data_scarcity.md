@@ -13,13 +13,17 @@ tags:
   - "认知对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_pretraining/working_memory_constraints_scaffold_learning_in_transformers_under_data_scarcity/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_pretraining/working_memory_constraints_scaffold_learning_in_transformers_under_data_scarcity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Working Memory Constraints Scaffold Learning in Transformers under Data Scarcity
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.20789](https://arxiv.org/abs/2604.20789)  
 **代码**: 无  
 **领域**: 认知建模 / 语言模型预训练  
-**关键词**: 工作记忆, 注意力约束, 归纳偏置, 数据稀缺, 认知对齐
+**关键词**: 工作记忆, 注意力约束, 归纳偏置, 数据稀缺, 认知对齐  
+**网页版**: [https://papernotes.org/ACL2026/llm_pretraining/working_memory_constraints_scaffold_learning_in_transformers_under_data_scarcity/](https://papernotes.org/ACL2026/llm_pretraining/working_memory_constraints_scaffold_learning_in_transformers_under_data_scarcity/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "骨骼姿态估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/human_understanding/piavatar_physically_interactive_avatars_via_deformation_gradient_decoupling/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/piavatar_physically_interactive_avatars_via_deformation_gradient_decoupling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PIAvatar: Physically Interactive Avatars via Deformation Gradient Decoupling
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.21162](https://arxiv.org/abs/2606.21162)  
 **代码**: 无  
 **领域**: 人体理解  
-**关键词**: 物理仿真, 3D人体化身, 变形梯度解耦, MPM, 骨骼姿态估计
+**关键词**: 物理仿真, 3D人体化身, 变形梯度解耦, MPM, 骨骼姿态估计  
+**网页版**: [https://papernotes.org/ECCV2026/human_understanding/piavatar_physically_interactive_avatars_via_deformation_gradient_decoupling/](https://papernotes.org/ECCV2026/human_understanding/piavatar_physically_interactive_avatars_via_deformation_gradient_decoupling/)  
 
 ## 一句话总结
 PIAvatar 提出基于 MPM 的物理可交互 3D 人体化身框架，通过将用户定义的 kinematic velocity 从变形梯度更新中显式解耦，消除运动驱动时产生的非预期内部应力，并嵌入骨骼结构以闭式优化实现形变后姿态的实时追踪，首次在统一 MPM 仿真框架内同时支持人-人、人-物的双向物理交互与非刚性表面形变。

@@ -13,13 +13,17 @@ tags:
   - "稀疏化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/mostly_text_smart_visuals_asymmetric_text-visual_pruning_for_large_vision-langua/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/mostly_text_smart_visuals_asymmetric_text-visual_pruning_for_large_vision-langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mostly Text, Smart Visuals: Asymmetric Text-Visual Pruning for Large Vision-Language Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.16001](https://arxiv.org/abs/2603.16001)  
 **代码**: [https://github.com/LezJ/ATV-Pruning](https://github.com/LezJ/ATV-Pruning)  
 **领域**: 多模态VLM  
-**关键词**: 权重剪枝, LVLM, 模态不对称, 校准策略, 稀疏化
+**关键词**: 权重剪枝, LVLM, 模态不对称, 校准策略, 稀疏化  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/mostly_text_smart_visuals_asymmetric_text-visual_pruning_for_large_vision-langua/](https://papernotes.org/CVPR2026/multimodal_vlm/mostly_text_smart_visuals_asymmetric_text-visual_pruning_for_large_vision-langua/)  
 
 ## 一句话总结
 通过 MoT 探针实验揭示 LVLM 中文本通路和视觉通路对剪枝的不对称敏感性——文本通路高度敏感必须用文本 token 校准、视觉通路高度冗余可承受 60% 稀疏度，据此提出 ATV-Pruning 使用全部文本 token + 逐层自适应选择的少量视觉 token 构建校准池。

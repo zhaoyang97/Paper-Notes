@@ -13,6 +13,9 @@ tags:
   - "指令编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/lato_landmark-tokenized_diffusion_transformer_for_fine-grained_human_face_editin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/lato_landmark-tokenized_diffusion_transformer_for_fine-grained_human_face_editin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LaTo: Landmark-tokenized Diffusion Transformer for Fine-grained Human Face Editing
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/alibaba/landmark-tokenized-dit](https://github.com/alibaba/landmark-tokenized-dit)  
 **领域**: 图像生成 / 人脸编辑  
 **关键词**: 人脸编辑, 关键点 token 化, Diffusion Transformer, 身份保持, 指令编辑  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/lato_landmark-tokenized_diffusion_transformer_for_fine-grained_human_face_editin/](https://papernotes.org/ICLR2026/image_generation/lato_landmark-tokenized_diffusion_transformer_for_fine-grained_human_face_editin/)  
 
 ## 一句话总结
 LaTo 把人脸关键点坐标直接 VQ-VAE 量化成离散 token 喂进 DiT（而非渲染成图再过 VAE），配合位置映射的位置编码和关键点感知 CFG，实现指令驱动、细粒度可控且强身份保持的人脸编辑。

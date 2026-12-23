@@ -13,13 +13,17 @@ tags:
   - "免训练推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/reasoning_with_sampling_your_base_model_is_smarter_than_you_think/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/reasoning_with_sampling_your_base_model_is_smarter_than_you_think/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning with Sampling: Your Base Model is Smarter Than You Think
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Vsgq2ldr4K](https://openreview.net/forum?id=Vsgq2ldr4K)  
 **代码**: 待确认  
 **领域**: LLM推理  
-**关键词**: 测试时采样, 幂分布, MCMC, Metropolis-Hastings, 免训练推理
+**关键词**: 测试时采样, 幂分布, MCMC, Metropolis-Hastings, 免训练推理  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/reasoning_with_sampling_your_base_model_is_smarter_than_you_think/](https://papernotes.org/ICLR2026/llm_reasoning/reasoning_with_sampling_your_base_model_is_smarter_than_you_think/)  
 
 ## 一句话总结
 本文提出一种**免训练、免数据集、免验证器**的测试时采样算法：用 MCMC（Metropolis-Hastings）近似地从基座模型自身似然的"幂分布" $p^\alpha$ 中采样，在 MATH500、HumanEval、GPQA、AlpacaEval 等单样本推理任务上把基座模型的表现拉到与 GRPO（RL 后训练）相当甚至更好，同时不损失多样本（pass@k）多样性。

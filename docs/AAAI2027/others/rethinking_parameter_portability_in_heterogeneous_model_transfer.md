@@ -12,12 +12,16 @@ tags:
   - "匹配归因"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/others/rethinking_parameter_portability_in_heterogeneous_model_transfer/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/others/rethinking_parameter_portability_in_heterogeneous_model_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Parameter Portability in Heterogeneous Model Transfer
 
 **会议**: AAAI 2027（录用据作者版脚注，未独立核验）  
 **arXiv**: [2612.06865](https://arxiv.org/abs/2612.06865)  
 **领域**: 其他  
 **关键词**: 异构模型迁移、参数可移植性、条件恢复、激活对应、匹配归因  
+**网页版**: [https://papernotes.org/AAAI2027/others/rethinking_parameter_portability_in_heterogeneous_model_transfer/](https://papernotes.org/AAAI2027/others/rethinking_parameter_portability_in_heterogeneous_model_transfer/)  
 
 ## 一句话总结
 

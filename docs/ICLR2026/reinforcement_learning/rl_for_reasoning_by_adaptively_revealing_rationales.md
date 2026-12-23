@@ -13,12 +13,16 @@ tags:
   - "自适应回溯"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/rl_for_reasoning_by_adaptively_revealing_rationales/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/rl_for_reasoning_by_adaptively_revealing_rationales/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RL for Reasoning by Adaptively Revealing Rationales
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wdbgTG5kib](https://openreview.net/forum?id=wdbgTG5kib)  
 **领域**: LLM推理 / 强化学习  
-**关键词**: 课程学习, 部分监督, GRPO, 推理链, 自适应回溯
+**关键词**: 课程学习, 部分监督, GRPO, 推理链, 自适应回溯  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/rl_for_reasoning_by_adaptively_revealing_rationales/](https://papernotes.org/ICLR2026/reinforcement_learning/rl_for_reasoning_by_adaptively_revealing_rationales/)  
 
 ## 一句话总结
 本文提出 **AdaBack（自适应回溯）**：在 RL 训练中按样本动态揭示目标推理链的一段前缀作为提示，并用奖励反馈对"揭示比例"做随机二分搜索，让模型从"补最后一步"逐步过渡到"从零生成全链"，从而在 SFT 和标准 RL 都学不会的稀疏奖励任务上学到全新的推理能力。

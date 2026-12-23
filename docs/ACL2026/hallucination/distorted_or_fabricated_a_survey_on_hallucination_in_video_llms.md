@@ -13,13 +13,17 @@ tags:
   - "多模态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/hallucination/distorted_or_fabricated_a_survey_on_hallucination_in_video_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/distorted_or_fabricated_a_survey_on_hallucination_in_video_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distorted or Fabricated? A Survey on Hallucination in Video LLMs
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.12944](https://arxiv.org/abs/2604.12944)  
 **代码**: [GitHub](https://github.com/hukcc/Awesome-Video-Hallucination)  
 **领域**: 幻觉检测  
-**关键词**: 视频LLM幻觉, 动态失真, 内容捏造, 时空推理, 多模态
+**关键词**: 视频LLM幻觉, 动态失真, 内容捏造, 时空推理, 多模态  
+**网页版**: [https://papernotes.org/ACL2026/hallucination/distorted_or_fabricated_a_survey_on_hallucination_in_video_llms/](https://papernotes.org/ACL2026/hallucination/distorted_or_fabricated_a_survey_on_hallucination_in_video_llms/)  
 
 ## 一句话总结
 本文首次对视频大语言模型（Vid-LLM）中的幻觉现象进行系统分类，提出"动态失真"（时空关系和引用一致性错误）和"内容捏造"（统计先验驱动和音视频冲突）的机制驱动分类体系，综述评估基准、缓解策略和根因分析。

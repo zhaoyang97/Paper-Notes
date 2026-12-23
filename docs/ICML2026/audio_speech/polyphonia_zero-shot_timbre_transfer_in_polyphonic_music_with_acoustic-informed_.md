@@ -13,13 +13,17 @@ tags:
   - "AudioLDM 2"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/audio_speech/polyphonia_zero-shot_timbre_transfer_in_polyphonic_music_with_acoustic-informed_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/polyphonia_zero-shot_timbre_transfer_in_polyphonic_music_with_acoustic-informed_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Polyphonia: Zero-Shot Timbre Transfer in Polyphonic Music with Acoustic-Informed Attention Calibration
 
 **会议**: ICML 2026  
 **arXiv**: [2605.10203](https://arxiv.org/abs/2605.10203)  
 **代码**: 无  
 **领域**: 扩散模型 / 音乐生成 / 零样本编辑 / 音频信号处理  
-**关键词**: 音色转换, 注意力校准, Ideal Ratio Mask, 多轨混音, AudioLDM 2
+**关键词**: 音色转换, 注意力校准, Ideal Ratio Mask, 多轨混音, AudioLDM 2  
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/polyphonia_zero-shot_timbre_transfer_in_polyphonic_music_with_acoustic-informed_/](https://papernotes.org/ICML2026/audio_speech/polyphonia_zero-shot_timbre_transfer_in_polyphonic_music_with_acoustic-informed_/)  
 
 ## 一句话总结
 Polyphonia 把 zero-shot 音色转换从单轨扩展到密集多轨混音：用盲源分离得到的 Ideal Ratio Mask（IRM）当外部声学先验，先在 pre-softmax 注意力 logit 里做"源插值 + 声学调制"，让目标声部（如人声）的频谱被新音色（如小提琴）替换的同时把背景伴奏严格保住，相比 SOTA 在 target alignment 上提升 15.5%。

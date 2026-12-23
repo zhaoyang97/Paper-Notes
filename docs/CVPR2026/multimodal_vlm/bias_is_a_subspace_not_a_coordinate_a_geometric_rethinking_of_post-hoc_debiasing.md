@@ -13,6 +13,9 @@ tags:
   - "公平性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/bias_is_a_subspace_not_a_coordinate_a_geometric_rethinking_of_post-hoc_debiasing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/bias_is_a_subspace_not_a_coordinate_a_geometric_rethinking_of_post-hoc_debiasing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bias Is a Subspace, Not a Coordinate: A Geometric Rethinking of Post-hoc Debiasing in Vision-Language Models
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/zhendashen896/SPD  
 **领域**: 多模态VLM  
 **关键词**: 后处理去偏, 子空间投影, INLP, 视觉语言模型, 公平性  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/bias_is_a_subspace_not_a_coordinate_a_geometric_rethinking_of_post-hoc_debiasing/](https://papernotes.org/CVPR2026/multimodal_vlm/bias_is_a_subspace_not_a_coordinate_a_geometric_rethinking_of_post-hoc_debiasing/)  
 
 ## 一句话总结
 作者发现 VLM 嵌入里的人口学偏见并不集中在少数几个坐标维度上、而是分布在若干个线性子空间里，于是提出 SPD：用 INLP 迭代学出"能线性预测敏感属性"的整个偏见子空间，把嵌入投影到它的正交补（零空间）以彻底抹掉可解码的属性信号，再回注一个中性均值保住语义；在零样本分类、文搜图检索、图像生成三类任务上，四个公平性指标平均提升 18.5% 而几乎不掉精度。

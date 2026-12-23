@@ -13,13 +13,17 @@ tags:
   - "时序一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/scene-centric_unsupervised_video_panoptic_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/scene-centric_unsupervised_video_panoptic_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scene-Centric Unsupervised Video Panoptic Segmentation
 
 **会议**: CVPR 2026  
 **arXiv**: [2606.04925](https://arxiv.org/abs/2606.04925)  
 **代码**: https://github.com/visinf/videocups （有，项目页 https://visinf.github.io/videocups/）  
 **领域**: 视频理解 / 全景分割  
-**关键词**: 无监督全景分割, 视频全景分割, 伪标签, 自监督深度与光流, 时序一致性
+**关键词**: 无监督全景分割, 视频全景分割, 伪标签, 自监督深度与光流, 时序一致性  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/scene-centric_unsupervised_video_panoptic_segmentation/](https://papernotes.org/CVPR2026/video_understanding/scene-centric_unsupervised_video_panoptic_segmentation/)  
 
 ## 一句话总结
 本文首次提出**完全无监督的视频全景分割（VPS）**任务，给出方法 VideoCUPS：从单目"场景中心"视频出发，用自监督的深度、运动和视觉线索生成**时序一致**的全景伪标签，再用一个新的 **Video DropLoss** 在伪标签上训练 VPS 模型，在 Cityscapes-VPS / KITTI-STEP / Waymo / MOTS 上全面超过四个强基线，且展现出很强的标签高效迁移能力。

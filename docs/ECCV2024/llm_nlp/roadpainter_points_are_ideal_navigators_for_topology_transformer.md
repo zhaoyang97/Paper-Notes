@@ -13,13 +13,17 @@ tags:
   - "SD地图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/llm_nlp/roadpainter_points_are_ideal_navigators_for_topology_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_nlp/roadpainter_points_are_ideal_navigators_for_topology_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoadPainter: Points Are Ideal Navigators for Topology Transformer
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.15349](https://arxiv.org/abs/2407.15349)  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: 拓扑推理, 车道中心线检测, BEV感知, 实例分割, SD地图
+**关键词**: 拓扑推理, 车道中心线检测, BEV感知, 实例分割, SD地图  
+**网页版**: [https://papernotes.org/ECCV2024/llm_nlp/roadpainter_points_are_ideal_navigators_for_topology_transformer/](https://papernotes.org/ECCV2024/llm_nlp/roadpainter_points_are_ideal_navigators_for_topology_transformer/)  
 
 ## 一句话总结
 

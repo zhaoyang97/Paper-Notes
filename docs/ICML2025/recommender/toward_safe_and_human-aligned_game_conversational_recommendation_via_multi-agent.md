@@ -13,13 +13,17 @@ tags:
   - "可解释推荐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/recommender/toward_safe_and_human-aligned_game_conversational_recommendation_via_multi-agent/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/recommender/toward_safe_and_human-aligned_game_conversational_recommendation_via_multi-agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MATCHA: Toward Safe and Human-Aligned Game Conversational Recommendation via Multi-Agent Decomposition
 
 **会议**: ICML 2025  
 **arXiv**: [2504.20094](https://arxiv.org/abs/2504.20094)  
 **代码**: 无（Roblox 内部系统）  
 **领域**: 推荐系统  
-**关键词**: 对话推荐, 多 Agent, 游戏推荐, 安全控制, 可解释推荐
+**关键词**: 对话推荐, 多 Agent, 游戏推荐, 安全控制, 可解释推荐  
+**网页版**: [https://papernotes.org/ICML2025/recommender/toward_safe_and_human-aligned_game_conversational_recommendation_via_multi-agent/](https://papernotes.org/ICML2025/recommender/toward_safe_and_human-aligned_game_conversational_recommendation_via_multi-agent/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "MMDiT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/vsf_simple_efficient_and_effective_negative_guidance_in_few-step_image_generatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/vsf_simple_efficient_and_effective_negative_guidance_in_few-step_image_generatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VSF: Simple, Efficient, and Effective Negative Guidance in Few-Step Image Generation Models By Value Sign Flip
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=W2NINfoVtN](https://openreview.net/forum?id=W2NINfoVtN)  
 **代码**: https://github.com/weathon/VSF  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 负向引导, few-step 扩散, 注意力调制, 值符号翻转, MMDiT
+**关键词**: 负向引导, few-step 扩散, 注意力调制, 值符号翻转, MMDiT  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/vsf_simple_efficient_and_effective_negative_guidance_in_few-step_image_generatio/](https://papernotes.org/ICLR2026/image_generation/vsf_simple_efficient_and_effective_negative_guidance_in_few-step_image_generatio/)  
 
 ## 一句话总结
 针对蒸馏后的 few-step（1-8 步）扩散/流匹配模型无法用 CFG 做负向提示的问题，本文提出 Value Sign Flip（VSF）：在注意力计算内部把负向提示的 value 符号翻转，用 token 级、随层/步/区域自适应的方式抵消不想要的内容，几乎零额外开销就把负向遵循度从 0.32–0.38 提到 0.42–0.55，还超过了非 few-step 模型的 CFG。

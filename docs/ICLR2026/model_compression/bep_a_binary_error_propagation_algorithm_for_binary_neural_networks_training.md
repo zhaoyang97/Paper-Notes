@@ -13,13 +13,17 @@ tags:
   - "边缘设备"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/bep_a_binary_error_propagation_algorithm_for_binary_neural_networks_training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/bep_a_binary_error_propagation_algorithm_for_binary_neural_networks_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BEP: A Binary Error Propagation Algorithm for Binary Neural Networks Training
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jxtCMoZIu8](https://openreview.net/forum?id=jxtCMoZIu8)  
 **代码**: https://github.com/AI-Tech-Research-Lab/BEP  
 **领域**: 模型压缩 / 二值神经网络  
-**关键词**: 二值神经网络, 反向传播, 无梯度学习, 位运算, 边缘设备
+**关键词**: 二值神经网络, 反向传播, 无梯度学习, 位运算, 边缘设备  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/bep_a_binary_error_propagation_algorithm_for_binary_neural_networks_training/](https://papernotes.org/ICLR2026/model_compression/bep_a_binary_error_propagation_algorithm_for_binary_neural_networks_training/)  
 
 ## 一句话总结
 BEP 提出了反向传播链式法则的**纯二值离散版本**：让误差信号以 ±1 二值向量的形式逐层反向传播，整个前向和反向过程只用 XNOR、Popcount 和加减 1 这些位运算完成，从而首次实现了二值 MLP 和二值 RNN 的端到端全二值训练，相比之前的局部学习规则在 MLP 上提升最多 +6.89%、在 RNN 上平均提升 +10.57%。

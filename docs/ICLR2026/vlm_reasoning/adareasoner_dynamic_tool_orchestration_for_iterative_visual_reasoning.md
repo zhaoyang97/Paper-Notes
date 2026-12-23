@@ -13,13 +13,17 @@ tags:
   - "自适应工具使用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/adareasoner_dynamic_tool_orchestration_for_iterative_visual_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/adareasoner_dynamic_tool_orchestration_for_iterative_visual_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaReasoner: Dynamic Tool Orchestration for Iterative Visual Reasoning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=nUGPEmQ2ut](https://openreview.net/forum?id=nUGPEmQ2ut)  
 **代码**: https://github.com/ssmisya/AdaReasoner  
 **领域**: 多模态VLM / 视觉推理 / 工具增强  
-**关键词**: 多模态推理, 工具编排, 多轮 GRPO, 视觉工具, 自适应工具使用
+**关键词**: 多模态推理, 工具编排, 多轮 GRPO, 视觉工具, 自适应工具使用  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/adareasoner_dynamic_tool_orchestration_for_iterative_visual_reasoning/](https://papernotes.org/ICLR2026/vlm_reasoning/adareasoner_dynamic_tool_orchestration_for_iterative_visual_reasoning/)  
 
 ## 一句话总结
 AdaReasoner 教多模态大模型（MLLM）在多轮视觉推理中**动态编排一组视觉工具**——通过"工具冷启动 + 多轮 Tool GRPO"两阶段训练，让 7B 小模型学会自主选用、丢弃和调节工具使用频率，平均涨点 +38.7%，在 VSP 上做到 97.6% 的近满分，反超 GPT-5 与 Claude Sonnet 4。

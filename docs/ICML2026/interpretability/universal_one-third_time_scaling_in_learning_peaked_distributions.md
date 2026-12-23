@@ -13,13 +13,17 @@ tags:
   - "峰值分布"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/universal_one-third_time_scaling_in_learning_peaked_distributions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/universal_one-third_time_scaling_in_learning_peaked_distributions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 学习尖峰分布中的通用 1/3 时间缩放
 
 **会议**: ICML 2026  
 **arXiv**: [2602.03685](https://arxiv.org/abs/2602.03685)  
 **代码**: https://github.com/liuyz0/TimeScaling  
 **领域**: 可解释性 / 模型缩放规律 / 优化动力学  
-**关键词**: 神经缩放律, 时间缩放指数, 幂律收敛, softmax-交叉熵, 峰值分布
+**关键词**: 神经缩放律, 时间缩放指数, 幂律收敛, softmax-交叉熵, 峰值分布  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/universal_one-third_time_scaling_in_learning_peaked_distributions/](https://papernotes.org/ICML2026/interpretability/universal_one-third_time_scaling_in_learning_peaked_distributions/)  
 
 ## 一句话总结
 通过分析 softmax 与交叉熵在学习峰值概率分布时的数学性质，论文揭示了 LLM 训练损失呈现通用 1/3 幂律衰减的根本原因——这是一个与数据结构无关的架构层面的优化瓶颈。

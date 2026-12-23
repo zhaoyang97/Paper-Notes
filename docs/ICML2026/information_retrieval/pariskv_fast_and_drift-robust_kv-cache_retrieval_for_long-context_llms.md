@@ -13,13 +13,17 @@ tags:
   - "UVA 卸载"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/information_retrieval/pariskv_fast_and_drift-robust_kv-cache_retrieval_for_long-context_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/pariskv_fast_and_drift-robust_kv-cache_retrieval_for_long-context_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ParisKV: Fast and Drift-Robust KV-Cache Retrieval for Long-Context LLMs
 
 **会议**: ICML 2026  
 **arXiv**: [2602.07721](https://arxiv.org/abs/2602.07721)  
 **代码**: https://github.com/amy-77/ParisKV/tree/main  
 **领域**: LLM效率 / 长上下文推理 / KV-Cache 检索  
-**关键词**: KV-Cache 检索, 长上下文, 漂移鲁棒, GPU 原生, UVA 卸载
+**关键词**: KV-Cache 检索, 长上下文, 漂移鲁棒, GPU 原生, UVA 卸载  
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/pariskv_fast_and_drift-robust_kv-cache_retrieval_for_long-context_llms/](https://papernotes.org/ICML2026/information_retrieval/pariskv_fast_and_drift-robust_kv-cache_retrieval_for_long-context_llms/)  
 
 ## 一句话总结
 ParisKV 通过把 key/query 归一化并随机正交旋转到单位超球上、用"数据无关的解析质心"代替从 prefill 学习出来的质心，再叠加一个 GPU 原生的"碰撞投票 + 4-bit 量化重排"两阶段检索 + UVA 按需取 KV，在百万 token 上下文上把 Top-$k$ KV 检索的解码延迟相比 MagicPIG/PQCache 降低 17–44×，并在 9 个长生成任务里 7 个达到或超过 full attention 精度。

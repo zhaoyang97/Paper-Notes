@@ -13,13 +13,17 @@ tags:
   - "上下文效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/when_cloud_agents_meet_device_agents_lessons_from_hybrid_multi-agent_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/when_cloud_agents_meet_device_agents_lessons_from_hybrid_multi-agent_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Cloud Agents Meet Device Agents: Lessons from Hybrid Multi-Agent Systems
 
 **会议**: ICML2026  
 **arXiv**: [2605.30102](https://arxiv.org/abs/2605.30102)  
 **代码**: 无  
 **领域**: LLM Agent  
-**关键词**: 混合多智能体, 云端模型, 端侧模型, Agent 评测, 上下文效率
+**关键词**: 混合多智能体, 云端模型, 端侧模型, Agent 评测, 上下文效率  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/when_cloud_agents_meet_device_agents_lessons_from_hybrid_multi-agent_systems/](https://papernotes.org/ICML2026/llm_agent/when_cloud_agents_meet_device_agents_lessons_from_hybrid_multi-agent_systems/)  
 
 ## 一句话总结
 这篇论文系统研究云端 GPT-4o 监督者与端侧 Qwen3 执行者组成的混合多智能体系统，发现 PEVR 和 EVA 在 UI assistance 与 deep search 上各有优势，更多云端介入不一定更好，而上下文重置与摘要能显著改善端侧长任务的成本和 KV-cache 压力。

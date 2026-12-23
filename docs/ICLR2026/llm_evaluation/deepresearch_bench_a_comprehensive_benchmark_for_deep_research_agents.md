@@ -13,6 +13,9 @@ tags:
   - "自动化评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/deepresearch_bench_a_comprehensive_benchmark_for_deep_research_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/deepresearch_bench_a_comprehensive_benchmark_for_deep_research_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepResearch Bench: A Comprehensive Benchmark for Deep Research Agents
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/Ayanami0730/deep_research_bench](https://github.com/Ayanami0730/deep_research_bench)  
 **领域**: LLM 评测 / Deep Research Agent / Benchmark  
 **关键词**: Deep Research Agent、长文报告评测、引用可信度、LLM-as-a-Judge、自动化评测  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/deepresearch_bench_a_comprehensive_benchmark_for_deep_research_agents/](https://papernotes.org/ICLR2026/llm_evaluation/deepresearch_bench_a_comprehensive_benchmark_for_deep_research_agents/)  
 
 ## 一句话总结
 针对"深度研究智能体（DRA）"提出首个系统性基准 **DeepResearch Bench**——100 个由领域专家精心打磨、覆盖 22 个学科的 PhD 级研究任务，并配套两套全自动且高度对齐人类的评测框架：RACE 评报告质量、FACT 评信息检索与引用可信度。

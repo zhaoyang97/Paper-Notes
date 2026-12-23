@@ -13,13 +13,17 @@ tags:
   - "可验证强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/openmobile-2_building_versatile_mobile_agents_with_scalable_environments_and_app/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/openmobile-2_building_versatile_mobile_agents_with_scalable_environments_and_app/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenMobile-2: Building Versatile Mobile Agents with Scalable Environments and App-Native Tools
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.14157](https://arxiv.org/abs/2610.14157)  
 **OpenReview**: [https://openreview.net/forum?id=y9sRfrKe7T](https://openreview.net/forum?id=y9sRfrKe7T)  
 **领域**: LLM Agent  
-**关键词**: 移动智能体, 仿真环境扩展, 商业应用复刻, 混合GUI与原生工具, 可验证强化学习
+**关键词**: 移动智能体, 仿真环境扩展, 商业应用复刻, 混合GUI与原生工具, 可验证强化学习  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/openmobile-2_building_versatile_mobile_agents_with_scalable_environments_and_app/](https://papernotes.org/ICLR2027/llm_agent/openmobile-2_building_versatile_mobile_agents_with_scalable_environments_and_app/)  
 
 ## 一句话总结
 OpenMobile-2 构建了覆盖 110+ 应用的可扩展仿真与模拟器训练环境 MobileGym++，开源 1.16 万条轨迹与 2,475 个可验证 RL 任务，并探索共享状态下的混合 GUI 与应用原生工具交互，使 27B 模型在 AndroidWorld 达到 79.9、MobileWorld 达到 50.4，并在真机 SPA-Bench 上从 31.9 提升至 59.6。

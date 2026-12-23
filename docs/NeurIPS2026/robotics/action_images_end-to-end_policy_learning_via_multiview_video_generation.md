@@ -13,6 +13,9 @@ tags:
   - "机器人具身控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/action_images_end-to-end_policy_learning_via_multiview_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/action_images_end-to-end_policy_learning_via_multiview_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Action Images: End-to-End Policy Learning via Multiview Video Generation
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [https://arxiv.org/abs/2604.06168](https://arxiv.org/abs/2604.06168)  
 **代码**: [https://ActionImages.github.io](https://ActionImages.github.io)  
 **领域**: 机器人  
-**关键词**: 世界动作模型, 多视角视频生成, 像素锚定动作, 零样本策略, 机器人具身控制
+**关键词**: 世界动作模型, 多视角视频生成, 像素锚定动作, 零样本策略, 机器人具身控制  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/action_images_end-to-end_policy_learning_via_multiview_video_generation/](https://papernotes.org/NeurIPS2026/robotics/action_images_end-to-end_policy_learning_via_multiview_video_generation/)  
 
 ## 一句话总结
 将机器人 7-DoF 控制动作转化为多视角像素级高斯热图动作图像，统一视频预测与策略控制于 Wan 2.2 视频生成底座，无需独立控制头即可实现端到端零样本机器人操作。

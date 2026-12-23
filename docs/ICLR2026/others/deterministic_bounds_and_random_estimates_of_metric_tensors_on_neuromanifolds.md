@@ -12,13 +12,17 @@ tags:
   - "谱分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/deterministic_bounds_and_random_estimates_of_metric_tensors_on_neuromanifolds/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/deterministic_bounds_and_random_estimates_of_metric_tensors_on_neuromanifolds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deterministic Bounds and Random Estimates of Metric Tensors on Neuromanifolds
 
 **会议**: ICLR 2026  
 **arXiv**: [2505.13614](https://arxiv.org/abs/2505.13614)  
 **代码**: 无  
 **领域**: 信息几何 / 深度学习理论  
-**关键词**: Fisher信息矩阵, 神经流形, Hutchinson估计, 度量张量, 谱分析
+**关键词**: Fisher信息矩阵, 神经流形, Hutchinson估计, 度量张量, 谱分析  
+**网页版**: [https://papernotes.org/ICLR2026/others/deterministic_bounds_and_random_estimates_of_metric_tensors_on_neuromanifolds/](https://papernotes.org/ICLR2026/others/deterministic_bounds_and_random_estimates_of_metric_tensors_on_neuromanifolds/)  
 
 ## 一句话总结
 本文通过分析低维概率分布核空间的Fisher信息矩阵(FIM)谱性质，为神经网络参数空间(神经流形)上的度量张量建立了确定性上下界，并基于Hutchinson迹估计器引入了一族有界方差的无偏随机估计方法，仅需单次反向传播即可高效计算。

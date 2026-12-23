@@ -13,13 +13,17 @@ tags:
   - "Legislator-Executor"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/mathagent_adversarial_evolution_of_constraint_graphs_for_mathematical_reasoning_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/mathagent_adversarial_evolution_of_constraint_graphs_for_mathematical_reasoning_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MathAgent: Adversarial Evolution of Constraint Graphs for Mathematical Reasoning Data Synthesis
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.11188](https://arxiv.org/abs/2604.11188)  
 **代码**: 无  
 **领域**: 数据合成 / LLM推理  
-**关键词**: 数学推理, 数据合成, 约束图, 对抗进化, Legislator-Executor
+**关键词**: 数学推理, 数据合成, 约束图, 对抗进化, Legislator-Executor  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/mathagent_adversarial_evolution_of_constraint_graphs_for_mathematical_reasoning_/](https://papernotes.org/ACL2026/llm_reasoning/mathagent_adversarial_evolution_of_constraint_graphs_for_mathematical_reasoning_/)  
 
 ## 一句话总结
 提出基于约束图对抗进化的分层数据合成框架 MathAgent，将数据合成从文本生成任务重构为约束图的无监督优化问题，通过 Legislator 三Agent系统进化问题骨架再由 Executor 实例化为自然语言，仅 1K 合成样本即超越 LIMO 和 s1K 在八个数学基准上的表现。

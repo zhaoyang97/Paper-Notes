@@ -13,12 +13,16 @@ tags:
   - "无监督分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/linearly_controllable_gan_unsupervised_feature_categorization_and_decomposition_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/linearly_controllable_gan_unsupervised_feature_categorization_and_decomposition_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Linearly Controllable GAN: Unsupervised Feature Categorization and Decomposition for Image Generation and Manipulation
 
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: GAN可控生成, 特征解耦, 对比学习, 谱正则化, 无监督分解
+**关键词**: GAN可控生成, 特征解耦, 对比学习, 谱正则化, 无监督分解  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/linearly_controllable_gan_unsupervised_feature_categorization_and_decomposition_/](https://papernotes.org/ECCV2024/image_generation/linearly_controllable_gan_unsupervised_feature_categorization_and_decomposition_/)  
 
 ## 一句话总结
 本文提出LC-GAN，通过对比特征分类和谱正则化实现GAN潜在空间的无监督几何-外观特征解耦，使得生成图像的各个属性可以被线性独立控制，在FFHQ、CelebA-HQ和AFHQ-V2上达到SOTA生成质量。

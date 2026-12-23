@@ -13,6 +13,9 @@ tags:
   - "视觉刺激设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/mindpilot_closed-loop_visual_stimulation_optimization_for_brain_modulation_with_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/mindpilot_closed-loop_visual_stimulation_optimization_for_brain_modulation_with_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MindPilot: Closed-loop Visual Stimulation Optimization for Brain Modulation with EEG-guided Diffusion
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/ncclab-sustech/MindPilot](https://github.com/ncclab-sustech/MindPilot)  
 **领域**: 计算神经科学 / 脑机接口 / EEG-guided 生成  
 **关键词**: EEG, 闭环脑调控, 黑盒优化, 扩散模型, 视觉刺激设计  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/mindpilot_closed-loop_visual_stimulation_optimization_for_brain_modulation_with_/](https://papernotes.org/ICLR2026/computational_biology/mindpilot_closed-loop_visual_stimulation_optimization_for_brain_modulation_with_/)  
 
 ## 一句话总结
 MindPilot 把人脑当成一个不可微的黑盒函数，用非侵入式 EEG 信号作为优化反馈、配合一个"伪模型 (pseudo-model)"提供替代梯度，闭环迭代地生成/检索能把大脑神经状态推向指定目标的自然图像，首次在语义与频谱两类神经目标上验证了"用图像反向调控大脑"的可行性。

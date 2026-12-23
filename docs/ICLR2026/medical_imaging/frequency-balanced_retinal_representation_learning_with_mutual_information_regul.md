@@ -13,6 +13,9 @@ tags:
   - "信息瓶颈"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/frequency-balanced_retinal_representation_learning_with_mutual_information_regul/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/frequency-balanced_retinal_representation_learning_with_mutual_information_regul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frequency-Balanced Retinal Representation Learning with Mutual Information Regularization
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 医学影像 / 自监督表示学习  
 **关键词**: 视网膜眼底图像, Masked Autoencoder, 频率偏置, 互信息正则, 信息瓶颈  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/frequency-balanced_retinal_representation_learning_with_mutual_information_regul/](https://papernotes.org/ICLR2026/medical_imaging/frequency-balanced_retinal_representation_learning_with_mutual_information_regul/)  
 
 ## 一句话总结
 作者从空间频率视角剖析 MAE，发现它偏爱低频背景、欠编码诊断关键的高频细节，进而在互信息框架下提出 RetMAE：不改架构，仅加一个高频互信息正则（HighFreqMI），就让视网膜编码器学到"频率平衡"的表征，仅用约 25.6k 张无标注眼底图就刷过现有眼底基础模型。

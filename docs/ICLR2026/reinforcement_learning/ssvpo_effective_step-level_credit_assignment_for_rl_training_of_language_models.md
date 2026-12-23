@@ -13,13 +13,17 @@ tags:
   - "推理效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/ssvpo_effective_step-level_credit_assignment_for_rl_training_of_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/ssvpo_effective_step-level_credit_assignment_for_rl_training_of_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SSVPO：面向语言模型 RL 训练的有效步级信用分配
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=g33DGvnHYd](https://openreview.net/forum?id=g33DGvnHYd)  
 **代码**: 匿名仓库（论文录用后开源，见 Appendix F）  
 **领域**: 强化学习 / LLM 推理 / 信用分配  
-**关键词**: 步级信用分配, Sequential Shapley Value, Insertion MDP, RLVR, 推理效率
+**关键词**: 步级信用分配, Sequential Shapley Value, Insertion MDP, RLVR, 推理效率  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/ssvpo_effective_step-level_credit_assignment_for_rl_training_of_language_models/](https://papernotes.org/ICLR2026/reinforcement_learning/ssvpo_effective_step-level_credit_assignment_for_rl_training_of_language_models/)  
 
 ## 一句话总结
 SSVPO 借鉴多智能体 RL 的 Shapley 值，把推理链里的每一步当成一个"智能体"，通过 Insertion MDP 把步骤重排成各种新链来度量每一步的边际贡献（Sequential Shapley Value），再把它当成 PPO 的优势基线做策略优化——既给部分正确的推理链做出公平的步级信用分配，又能识别零贡献步骤来缩短推理链，在 7 个数学推理基准上比 RLOO/GRPO/DAPO/VinePPO/SPO 都强，准确率最高 +11.6%、token 用量 -18.1%、推理效率 1.6 倍。

@@ -13,13 +13,17 @@ tags:
   - "T2V"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/vga-bench_a_unified_benchmark_and_multi-model_framework_for_video_aesthetics_and/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/vga-bench_a_unified_benchmark_and_multi-model_framework_for_video_aesthetics_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VGA-Bench: A Unified Benchmark and Multi-Model Framework for Video Aesthetics and Generation Quality Evaluation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_VGA-Bench_A_Unified_Benchmark_and_Multi-Model_Framework_for_Video_Aesthetics_CVPR_2026_paper.html)  
 **代码**: 待确认（论文承诺发布 benchmark、评测模型 API 与全部生成视频）  
 **领域**: 视频生成 / AIGC 评测 / 视频美学  
-**关键词**: 视频生成评测, 视频美学, AIGC benchmark, 多任务评测网络, T2V
+**关键词**: 视频生成评测, 视频美学, AIGC benchmark, 多任务评测网络, T2V  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/vga-bench_a_unified_benchmark_and_multi-model_framework_for_video_aesthetics_and/](https://papernotes.org/CVPR2026/video_generation/vga-bench_a_unified_benchmark_and_multi-model_framework_for_video_aesthetics_and/)  
 
 ## 一句话总结
 VGA-Bench 把文生视频（T2V）的评测从"真不真"扩展到"美不美"，用「美学质量 / 美学标签 / 生成质量」三维 52 个细粒度子维度、1016 条维度对齐的 prompt、12 个模型生成的 6 万段视频，并训练 VAQA-Net / VTag-Net / VGQA-Net 三个专用网络做端到端自动打分，摆脱对外部模型的依赖，给出与人类判断对齐的跨模型横评。

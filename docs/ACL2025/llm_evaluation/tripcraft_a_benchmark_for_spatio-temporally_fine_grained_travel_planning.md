@@ -13,13 +13,17 @@ tags:
   - "连续评估指标"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/tripcraft_a_benchmark_for_spatio-temporally_fine_grained_travel_planning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/tripcraft_a_benchmark_for_spatio-temporally_fine_grained_travel_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TripCraft: A Benchmark for Spatio-Temporally Fine Grained Travel Planning
 
 **会议**: ACL 2025  
 **arXiv**: [2502.20508](https://arxiv.org/abs/2502.20508)  
 **代码**: 无（论文声明接受后公开）  
 **领域**: LLM评测  
-**关键词**: 旅行规划基准、时空约束、LLM评估、个性化行程生成、连续评估指标
+**关键词**: 旅行规划基准、时空约束、LLM评估、个性化行程生成、连续评估指标  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/tripcraft_a_benchmark_for_spatio-temporally_fine_grained_travel_planning/](https://papernotes.org/ACL2025/llm_evaluation/tripcraft_a_benchmark_for_spatio-temporally_fine_grained_travel_planning/)  
 
 ## 一句话总结
 

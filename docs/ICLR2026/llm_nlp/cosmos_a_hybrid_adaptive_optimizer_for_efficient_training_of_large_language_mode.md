@@ -13,13 +13,17 @@ tags:
   - "MUON"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/cosmos_a_hybrid_adaptive_optimizer_for_efficient_training_of_large_language_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/cosmos_a_hybrid_adaptive_optimizer_for_efficient_training_of_large_language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COSMOS: A Hybrid Adaptive Optimizer for Efficient Training of Large Language Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=j2QTOOtM8R](https://openreview.net/forum?id=j2QTOOtM8R)  
 **代码**: 待确认  
 **领域**: LLM效率 / 优化器  
-**关键词**: 自适应优化器, 内存高效, 特征子空间, SOAP, MUON
+**关键词**: 自适应优化器, 内存高效, 特征子空间, SOAP, MUON  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/cosmos_a_hybrid_adaptive_optimizer_for_efficient_training_of_large_language_mode/](https://papernotes.org/ICLR2026/llm_nlp/cosmos_a_hybrid_adaptive_optimizer_for_efficient_training_of_large_language_mode/)  
 
 ## 一句话总结
 COSMOS 把梯度矩阵按特征子空间拆成"主方向 + 残差"两部分，对信息量最大的低维主子空间用 SOAP 式二阶预条件、对剩下的高维残差用计算便宜的 MUON，从而以接近 MUON 的内存（约为 SOAP 的 1/5）拿到不输甚至略胜 SOAP 的预训练收敛效果。

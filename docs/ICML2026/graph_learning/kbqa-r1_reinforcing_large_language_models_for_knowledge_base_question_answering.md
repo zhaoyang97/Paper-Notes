@@ -13,13 +13,17 @@ tags:
   - "动作空间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/graph_learning/kbqa-r1_reinforcing_large_language_models_for_knowledge_base_question_answering/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/kbqa-r1_reinforcing_large_language_models_for_knowledge_base_question_answering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KBQA-R1: Reinforcing Large Language Models for Knowledge Base Question Answering
 
 **会议**: ICML 2026  
 **arXiv**: [2512.10999](https://arxiv.org/abs/2512.10999)  
 **代码**: https://github.com/sunxin000/KBQA-R1 (有)  
 **领域**: LLM推理 / 强化学习 / 知识图谱问答  
-**关键词**: KBQA, 多轮强化学习, GRPO, 参考拒绝采样, 动作空间
+**关键词**: KBQA, 多轮强化学习, GRPO, 参考拒绝采样, 动作空间  
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/kbqa-r1_reinforcing_large_language_models_for_knowledge_base_question_answering/](https://papernotes.org/ICML2026/graph_learning/kbqa-r1_reinforcing_large_language_models_for_knowledge_base_question_answering/)  
 
 ## 一句话总结
 把 KBQA 从"一次性生成逻辑表达式"重新定义为"多轮决策过程"，先用 Referenced Rejection Sampling 在金标动作序列的引导下生成可执行的推理轨迹做 SFT 冷启动，再用 GRPO 基于 F1 结果奖励优化策略，让 8B Llama 在 WebQSP / GrailQA / GraphQ 三个 benchmark 上同时超过 GPT-4 提示方法与图检索 SOTA。

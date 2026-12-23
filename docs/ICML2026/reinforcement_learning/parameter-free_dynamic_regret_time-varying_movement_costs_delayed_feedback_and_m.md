@@ -13,6 +13,9 @@ tags:
   - "无约束 OCO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/parameter-free_dynamic_regret_time-varying_movement_costs_delayed_feedback_and_m/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/parameter-free_dynamic_regret_time-varying_movement_costs_delayed_feedback_and_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parameter-free Dynamic Regret: Time-varying Movement Costs, Delayed Feedback, and Memory
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（理论论文）  
 **领域**: 在线凸优化 / 动态遗憾 / Parameter-free 算法  
 **关键词**: 动态遗憾, 移动代价, 延迟反馈, 在线学习记忆, 无约束 OCO  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/parameter-free_dynamic_regret_time-varying_movement_costs_delayed_feedback_and_m/](https://papernotes.org/ICML2026/reinforcement_learning/parameter-free_dynamic_regret_time-varying_movement_costs_delayed_feedback_and_m/)  
 
 ## 一句话总结
 本文给出第一个针对**无约束**在线凸优化、**时变移动代价**与**动态比较序列**三重设定的 parameter-free 算法，把延迟反馈与时变记忆都规约为带时变移动代价的 OCO，从而统一刷新这三个场景的动态遗憾上界。

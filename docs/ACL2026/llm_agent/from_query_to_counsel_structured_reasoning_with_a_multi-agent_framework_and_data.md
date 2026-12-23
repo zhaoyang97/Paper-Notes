@@ -12,13 +12,17 @@ tags:
   - "中文法律"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/from_query_to_counsel_structured_reasoning_with_a_multi-agent_framework_and_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/from_query_to_counsel_structured_reasoning_with_a_multi-agent_framework_and_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Query to Counsel: Structured Reasoning with a Multi-Agent Framework and Dataset for Legal Consultation
 
 **会议**: ACL 2026  
 **arXiv**: [2604.10470](https://arxiv.org/abs/2604.10470)  
 **代码**: 无  
 **领域**: LLM Agent  
-**关键词**: 法律咨询问答、多智能体、法律元素图、任务分解、中文法律
+**关键词**: 法律咨询问答、多智能体、法律元素图、任务分解、中文法律  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/from_query_to_counsel_structured_reasoning_with_a_multi-agent_framework_and_data/](https://papernotes.org/ACL2026/llm_agent/from_query_to_counsel_structured_reasoning_with_a_multi-agent_framework_and_data/)  
 
 ## 一句话总结
 本文构建了JurisCQAD——一个包含43000+真实中文法律咨询的大规模数据集，并提出JurisMA多智能体框架，通过法律元素图进行结构化任务分解和动态多Agent协作（管理Agent+格式检查+法条检索），在LawBench上显著优于通用和法律专用LLM。

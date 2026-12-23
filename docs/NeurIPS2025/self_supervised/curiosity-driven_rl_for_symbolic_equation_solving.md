@@ -13,13 +13,17 @@ tags:
   - "表达式树"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/self_supervised/curiosity-driven_rl_for_symbolic_equation_solving/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/curiosity-driven_rl_for_symbolic_equation_solving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Curiosity-driven RL for Symbolic Equation Solving
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.17022](https://arxiv.org/abs/2510.17022)  
 **代码**: 无  
 **领域**: 自监督  
-**关键词**: 强化学习, 符号数学, 好奇心驱动探索, PPO, 表达式树
+**关键词**: 强化学习, 符号数学, 好奇心驱动探索, PPO, 表达式树  
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/curiosity-driven_rl_for_symbolic_equation_solving/](https://papernotes.org/NeurIPS2025/self_supervised/curiosity-driven_rl_for_symbolic_equation_solving/)  
 
 ## 一句话总结
 

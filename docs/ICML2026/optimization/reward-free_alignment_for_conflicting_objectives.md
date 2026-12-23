@@ -13,13 +13,17 @@ tags:
   - "DPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/reward-free_alignment_for_conflicting_objectives/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/reward-free_alignment_for_conflicting_objectives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RACO: Reward-free Alignment for Conflicting Objectives
 
 **会议**: ICML 2026 Oral  
 **arXiv**: [2602.02495](https://arxiv.org/abs/2602.02495)  
 **代码**: 待确认  
 **领域**: 优化 / LLM 对齐 / 多目标优化  
-**关键词**: 多目标对齐, 梯度冲突, CAGrad-Clip, 帕累托关键点, DPO
+**关键词**: 多目标对齐, 梯度冲突, CAGrad-Clip, 帕累托关键点, DPO  
+**网页版**: [https://papernotes.org/ICML2026/optimization/reward-free_alignment_for_conflicting_objectives/](https://papernotes.org/ICML2026/optimization/reward-free_alignment_for_conflicting_objectives/)  
 
 ## 一句话总结
 RACO 把多目标 LLM 偏好对齐做成多目标优化问题——每个目标走自己的 DPO 损失，用 clipped CAGrad（CAGrad + 按用户权重剪裁系数）解决梯度冲突；理论证明收敛到尊重 user-specified 权重的 Pareto-critical 点（两目标场景下 clipping 严格加速），实证在 Qwen 3 / Llama 3 / Gemma 3 多模型族上一致拿到更好的 Pareto 折中。

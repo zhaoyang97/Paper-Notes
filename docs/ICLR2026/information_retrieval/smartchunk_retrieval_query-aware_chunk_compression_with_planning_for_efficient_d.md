@@ -13,6 +13,9 @@ tags:
   - "长文档问答"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/smartchunk_retrieval_query-aware_chunk_compression_with_planning_for_efficient_d/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/smartchunk_retrieval_query-aware_chunk_compression_with_planning_for_efficient_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SmartChunk Retrieval: Query-Aware Chunk Compression with Planning for Efficient Document RAG
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 信息检索 / 文档 RAG / LLM 效率  
 **关键词**: 查询自适应检索, chunk 压缩, 文档 RAG, 强化学习规划器, 长文档问答  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/smartchunk_retrieval_query-aware_chunk_compression_with_planning_for_efficient_d/](https://papernotes.org/ICLR2026/information_retrieval/smartchunk_retrieval_query-aware_chunk_compression_with_planning_for_efficient_d/)  
 
 ## 一句话总结
 SmartChunk Retrieval 用一个低延迟 planner 为每个查询选择合适的 chunk 粒度范围，并用轻量压缩编码器直接生成高层 chunk embedding，从而在长文档 RAG 中以更低成本获得接近甚至超过树/图式 RAG 的问答效果。

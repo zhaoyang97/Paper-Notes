@@ -13,13 +13,17 @@ tags:
   - "NSFW检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_safety/hyperbolic_safety-aware_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/hyperbolic_safety-aware_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hyperbolic Safety-Aware Vision-Language Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.12127](https://arxiv.org/abs/2503.12127)  
 **代码**: [https://github.com/aimagelab/HySAC](https://github.com/aimagelab/HySAC)  
 **领域**: 多模态VLM  
-**关键词**: 双曲空间, 内容安全, CLIP, 蕴含学习, NSFW检测
+**关键词**: 双曲空间, 内容安全, CLIP, 蕴含学习, NSFW检测  
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/hyperbolic_safety-aware_vision-language_models/](https://papernotes.org/CVPR2025/llm_safety/hyperbolic_safety-aware_vision-language_models/)  
 
 ## 一句话总结
 HySAC 提出在双曲空间中构建安全感知的视觉语言模型，通过蕴含锥（entailment cone）将安全/不安全内容映射到双曲空间的不同区域（安全内容靠近原点、不安全内容远离原点），使模型具备安全内容分类和动态重定向能力，在检索安全性和NSFW检测上显著超越现有遗忘方法。

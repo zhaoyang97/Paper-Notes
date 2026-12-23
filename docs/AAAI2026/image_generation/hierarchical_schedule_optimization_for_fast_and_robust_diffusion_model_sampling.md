@@ -7,6 +7,9 @@ tags:
   - "图像生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/hierarchical_schedule_optimization_for_fast_and_robust_diffusion_model_sampling/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/hierarchical_schedule_optimization_for_fast_and_robust_diffusion_model_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Schedule Optimization for Fast and Robust Diffusion Model Sampling
 
 ## 论文信息
@@ -16,6 +19,7 @@ tags:
 - **代码**: [https://github.com/chappy0/HSO.git](https://github.com/chappy0/HSO.git)
 - **领域**: 扩散模型加速 / 采样调度优化
 - **关键词**: 扩散模型, 采样加速, 调度优化, 双层优化, 免训练, FID, 低NFE
+- **网页版**: [https://papernotes.org/AAAI2026/image_generation/hierarchical_schedule_optimization_for_fast_and_robust_diffusion_model_sampling/](https://papernotes.org/AAAI2026/image_generation/hierarchical_schedule_optimization_for_fast_and_robust_diffusion_model_sampling/)
 
 ## 一句话总结
 

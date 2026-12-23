@@ -13,13 +13,17 @@ tags:
   - "周期性视觉校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/vlm_reasoning/tvc_mitigating_visual_forgetting/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/vlm_reasoning/tvc_mitigating_visual_forgetting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Visual Forgetting via Take-along Visual Conditioning for Multi-modal Long CoT Reasoning
 
 **会议**: ACL 2025  
 **arXiv**: [2503.13360](https://arxiv.org/abs/2503.13360)  
 **代码**: [TVC 项目页](https://sun-hailong.github.io/projects/TVC)  
 **领域**: 多模态推理  
-**关键词**: 视觉遗忘, Take-along Visual Conditioning, 长链 CoT 推理, 动态视觉重确认, 周期性视觉校准
+**关键词**: 视觉遗忘, Take-along Visual Conditioning, 长链 CoT 推理, 动态视觉重确认, 周期性视觉校准  
+**网页版**: [https://papernotes.org/ACL2025/vlm_reasoning/tvc_mitigating_visual_forgetting/](https://papernotes.org/ACL2025/vlm_reasoning/tvc_mitigating_visual_forgetting/)  
 
 ## 一句话总结
 

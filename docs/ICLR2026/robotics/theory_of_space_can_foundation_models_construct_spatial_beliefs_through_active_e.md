@@ -14,13 +14,17 @@ tags:
   - "belief inertia"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/theory_of_space_can_foundation_models_construct_spatial_beliefs_through_active_e/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/theory_of_space_can_foundation_models_construct_spatial_beliefs_through_active_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Theory of Space: Can Foundation Models Construct Spatial Beliefs through Active Exploration?
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.07055](https://arxiv.org/abs/2602.07055)  
 **代码**: [GitHub](https://github.com/mll-lab-nu/Theory-of-Space)  
 **领域**: 空间智能 / Embodied AI  
-**关键词**: Theory of Space, active exploration, spatial belief, cognitive map, partial observability, belief inertia
+**关键词**: Theory of Space, active exploration, spatial belief, cognitive map, partial observability, belief inertia  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/theory_of_space_can_foundation_models_construct_spatial_beliefs_through_active_e/](https://papernotes.org/ICLR2026/robotics/theory_of_space_can_foundation_models_construct_spatial_beliefs_through_active_e/)  
 
 ## 一句话总结
 

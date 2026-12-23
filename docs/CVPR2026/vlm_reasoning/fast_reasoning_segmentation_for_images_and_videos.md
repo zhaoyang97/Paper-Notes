@@ -13,6 +13,9 @@ tags:
   - "边缘部署"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/fast_reasoning_segmentation_for_images_and_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/fast_reasoning_segmentation_for_images_and_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast Reasoning Segmentation for Images and Videos
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未开源（论文未给出仓库链接）  
 **领域**: 推理分割 / 语义分割  
 **关键词**: 推理分割, 数字孪生表征, 知识蒸馏, 强化学习, 边缘部署  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/fast_reasoning_segmentation_for_images_and_videos/](https://papernotes.org/CVPR2026/vlm_reasoning/fast_reasoning_segmentation_for_images_and_videos/)  
 
 ## 一句话总结
 FastReasonSeg 把"看图"和"推理"彻底拆开——先用 SAM-2/深度/检测把场景压成结构化的数字孪生 JSON，再让小 LLM 只在这个 JSON 上做多步推理来检索目标 mask；配合"教师生成推理链 → 学生 SFT + RL 双阶段蒸馏"，让 0.6B 的小模型在四个图像/视频推理分割基准上反超参数量 20× 的模型，同时跑到 7.79 FPS、只占 2.1GB 显存。

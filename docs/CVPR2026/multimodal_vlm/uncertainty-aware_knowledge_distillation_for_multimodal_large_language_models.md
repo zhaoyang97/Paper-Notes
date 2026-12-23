@@ -13,13 +13,17 @@ tags:
   - "多任务平衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/uncertainty-aware_knowledge_distillation_for_multimodal_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/uncertainty-aware_knowledge_distillation_for_multimodal_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncertainty-Aware Knowledge Distillation for Multimodal Large Language Models
 
 **会议**: CVPR2026  
 **arXiv**: [2603.21426](https://arxiv.org/abs/2603.21426)  
 **代码**: [github.com/Jingchensun/beta-kd](https://github.com/Jingchensun/beta-kd)  
 **领域**: 多模态VLM  
-**关键词**: 知识蒸馏, 不确定性加权, 贝叶斯推断, Gibbs先验, 多任务平衡
+**关键词**: 知识蒸馏, 不确定性加权, 贝叶斯推断, Gibbs先验, 多任务平衡  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/uncertainty-aware_knowledge_distillation_for_multimodal_large_language_models/](https://papernotes.org/CVPR2026/multimodal_vlm/uncertainty-aware_knowledge_distillation_for_multimodal_large_language_models/)  
 
 ## 一句话总结
 提出Beta-KD，一种基于贝叶斯视角的不确定性感知知识蒸馏框架，通过将教师监督建模为Gibbs先验并用Laplace近似推导闭形解，自动调节数据与教师信号的平衡，在多模态VQA基准上持续提升蒸馏效果。

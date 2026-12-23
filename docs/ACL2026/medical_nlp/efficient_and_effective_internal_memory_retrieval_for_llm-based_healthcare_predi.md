@@ -13,13 +13,17 @@ tags:
   - "交叉注意力重排"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/medical_nlp/efficient_and_effective_internal_memory_retrieval_for_llm-based_healthcare_predi/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/efficient_and_effective_internal_memory_retrieval_for_llm-based_healthcare_predi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient and Effective Internal Memory Retrieval for LLM-Based Healthcare Prediction
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.07659](https://arxiv.org/abs/2604.07659)  
 **代码**: [https://anonymous.4open.science/r/K2K-2390/](https://anonymous.4open.science/r/K2K-2390/)  
 **领域**: 医疗NLP  
-**关键词**: 内部记忆检索、FFN键值记忆、医疗预测、知识注入、交叉注意力重排
+**关键词**: 内部记忆检索、FFN键值记忆、医疗预测、知识注入、交叉注意力重排  
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/efficient_and_effective_internal_memory_retrieval_for_llm-based_healthcare_predi/](https://papernotes.org/ACL2026/medical_nlp/efficient_and_effective_internal_memory_retrieval_for_llm-based_healthcare_predi/)  
 
 ## 一句话总结
 本文提出K2K框架，将LLM的FFN参数空间视为可检索的知识库，通过LoRA注入临床知识、激活引导的探针构建精确检索、交叉注意力重排序自适应整合，实现了无需外部检索延迟的医疗预测SOTA。

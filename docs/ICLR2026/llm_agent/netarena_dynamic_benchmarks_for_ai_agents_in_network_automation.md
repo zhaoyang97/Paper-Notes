@@ -14,6 +14,9 @@ tags:
   - "网络仿真器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/netarena_dynamic_benchmarks_for_ai_agents_in_network_automation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/netarena_dynamic_benchmarks_for_ai_agents_in_network_automation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NetArena: Dynamic Benchmarks for AI Agents in Network Automation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/Froot-NetSys/NetArena](https://github.com/Froot-NetSys/NetArena)  
 **领域**: LLM Agent / 网络系统自动化 / 动态基准评测  
 **关键词**: AI Agent, Network Automation, Dynamic Benchmark, 状态-动作抽象, 安全评测, 网络仿真器  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/netarena_dynamic_benchmarks_for_ai_agents_in_network_automation/](https://papernotes.org/ICLR2026/llm_agent/netarena_dynamic_benchmarks_for_ai_agents_in_network_automation/)  
 
 ## 一句话总结
 NetArena 用一套统一的「状态-动作」抽象 + 网络仿真器集成，把网络运维任务变成可无限动态生成查询、并能在仿真中自动核验正确性/安全性/时延的活基准，揭示当前 AI agent 在真实大规模网络任务上正确率仅 13–38%。

@@ -13,13 +13,17 @@ tags:
   - "target existence discrimination"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/social_computing/propvg_end-to-end_proposal-driven_visual_grounding_with_multi-granularity_discri/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/social_computing/propvg_end-to-end_proposal-driven_visual_grounding_with_multi-granularity_discri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PropVG: End-to-End Proposal-Driven Visual Grounding with Multi-Granularity Discrimination
 
 **会议**: ICCV 2025  
 **arXiv**: [2509.04833](https://arxiv.org/abs/2509.04833)  
 **代码**: [GitHub](https://github.com/Dmmm1997/PropVG)  
 **领域**: 社会计算  
-**关键词**: visual grounding, proposal-based, contrastive learning, referring expression, target existence discrimination
+**关键词**: visual grounding, proposal-based, contrastive learning, referring expression, target existence discrimination  
+**网页版**: [https://papernotes.org/ICCV2025/social_computing/propvg_end-to-end_proposal-driven_visual_grounding_with_multi-granularity_discri/](https://papernotes.org/ICCV2025/social_computing/propvg_end-to-end_proposal-driven_visual_grounding_with_multi-granularity_discri/)  
 
 ## 一句话总结
 提出PropVG，首个无需预训练检测器的端到端proposal-based视觉定位框架，将视觉定位分解为前景proposal生成+基于对比学习的指代评分两阶段，并引入多粒度目标判别模块（MTD）融合物体级和语义级信息判断目标是否存在，在10个数据集上刷新SOTA且推理速度比传统proposal方法快4倍。

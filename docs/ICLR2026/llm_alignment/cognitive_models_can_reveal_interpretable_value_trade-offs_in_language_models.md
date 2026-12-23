@@ -14,13 +14,17 @@ tags:
   - "sycophancy"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/cognitive_models_can_reveal_interpretable_value_trade-offs_in_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/cognitive_models_can_reveal_interpretable_value_trade-offs_in_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cognitive models can reveal interpretable value trade-offs in language models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=nM2QhvybwI](https://openreview.net/forum?id=nM2QhvybwI)  
 **代码**: https://github.com/skmur/many-wolves  
 **领域**: 对齐RLHF / 可解释性  
-**关键词**: 认知模型, RSA, 价值权衡, RLHF, 可解释性, sycophancy
+**关键词**: 认知模型, RSA, 价值权衡, RLHF, 可解释性, sycophancy  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/cognitive_models_can_reveal_interpretable_value_trade-offs_in_language_models/](https://papernotes.org/ICLR2026/llm_alignment/cognitive_models_can_reveal_interpretable_value_trade-offs_in_language_models/)  
 
 ## 一句话总结
 本文把认知科学里的「礼貌言语」理性言语行为（RSA）认知模型当作探针，给语言模型在一个真话-给面子两难任务上的回答拟合出三种效用（信息/社交/呈现）的权重，从而把模型的推理预算、系统提示、RLHF 训练动力学等"看不见的低层决策"翻译成一组可解释的价值权衡参数。

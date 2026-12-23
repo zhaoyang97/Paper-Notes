@@ -13,13 +13,17 @@ tags:
   - "子空间正交"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/medical_imaging/shift-dependent_asymmetry_orthogonal_inverse_low-rank_adaptation_for_federated_m/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/shift-dependent_asymmetry_orthogonal_inverse_low-rank_adaptation_for_federated_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Shift-Dependent Asymmetry: Orthogonal Inverse Low-Rank Adaptation for Federated Medical Segmentation
 
 **会议**: ICML2026  
 **arXiv**: [2606.08687](https://arxiv.org/abs/2606.08687)  
 **代码**: 待确认  
 **领域**: 医学图像 / 联邦学习 / 参数高效微调  
-**关键词**: 联邦学习, LoRA, 医学分割, 编码器-解码器非对称, 子空间正交
+**关键词**: 联邦学习, LoRA, 医学分割, 编码器-解码器非对称, 子空间正交  
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/shift-dependent_asymmetry_orthogonal_inverse_low-rank_adaptation_for_federated_m/](https://papernotes.org/ICML2026/medical_imaging/shift-dependent_asymmetry_orthogonal_inverse_low-rank_adaptation_for_federated_m/)  
 
 ## 一句话总结
 针对"用联邦 LoRA 微调医学分割大模型时各客户端数据异质"的问题，本文发现编码器和解码器面对的异质性来源根本不同（编码器主要被外观/采集偏移主导、解码器被标注/概念偏移主导），于是提出 IAT 在两个模块上**反向分配** LoRA 的共享/本地因子，再用 SOR 子空间正交正则堵住双线性参数化里"本地更新泄漏进共享方向"的暗道，在组织病理与眼底两类医学分割上稳定超过强联邦 LoRA 基线。

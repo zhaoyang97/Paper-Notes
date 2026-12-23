@@ -13,6 +13,9 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/recommender/bid_farewell_to_seesaw_towards_accurate_long-tail_session-based_recommendation_v/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/recommender/bid_farewell_to_seesaw_towards_accurate_long-tail_session-based_recommendation_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bid Farewell to Seesaw: Towards Accurate Long-tail Session-based Recommendation via Dual Constraints of Hybrid Intents
 
 **会议**: AAAI 2026 Oral  
@@ -21,6 +24,7 @@ tags:
 **代码**: 未公开  
 **领域**: 推荐系统  
 **关键词**: 会话推荐, 长尾分布, 混合意图, 谱聚类, 对比学习  
+**网页版**: [https://papernotes.org/AAAI2026/recommender/bid_farewell_to_seesaw_towards_accurate_long-tail_session-based_recommendation_v/](https://papernotes.org/AAAI2026/recommender/bid_farewell_to_seesaw_towards_accurate_long-tail_session-based_recommendation_v/)  
 
 ## 一句话总结
 

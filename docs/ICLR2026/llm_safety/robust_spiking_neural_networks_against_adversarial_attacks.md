@@ -13,13 +13,17 @@ tags:
   - "噪声LIF模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/robust_spiking_neural_networks_against_adversarial_attacks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/robust_spiking_neural_networks_against_adversarial_attacks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Spiking Neural Networks Against Adversarial Attacks
 
 **会议**: ICLR2026  
 **arXiv**: [2602.20548](https://arxiv.org/abs/2602.20548)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 脉冲神经网络, 对抗鲁棒性, 膜电位优化, 阈值邻近神经元, 噪声LIF模型
+**关键词**: 脉冲神经网络, 对抗鲁棒性, 膜电位优化, 阈值邻近神经元, 噪声LIF模型  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/robust_spiking_neural_networks_against_adversarial_attacks/](https://papernotes.org/ICLR2026/llm_safety/robust_spiking_neural_networks_against_adversarial_attacks/)  
 
 ## 一句话总结
 从理论上证明阈值邻近脉冲神经元是直接训练SNN对抗鲁棒性的关键瓶颈（它们既设定了对抗攻击强度的理论上界，又最容易发生状态翻转），并提出Threshold Guarding Optimization (TGO) 方法——通过膜电位约束+噪声LIF神经元双管齐下，在多种对抗攻击场景下取得SOTA鲁棒性，且推理阶段零额外开销。

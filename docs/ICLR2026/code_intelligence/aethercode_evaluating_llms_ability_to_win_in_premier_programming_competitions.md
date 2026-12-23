@@ -13,13 +13,17 @@ tags:
   - "LLM Benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/aethercode_evaluating_llms_ability_to_win_in_premier_programming_competitions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/aethercode_evaluating_llms_ability_to_win_in_premier_programming_competitions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AetherCode: Evaluating LLMs' Ability to Win In Premier Programming Competitions
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=lSM6MtjQcM](https://openreview.net/forum?id=lSM6MtjQcM)  
 **代码**: 待确认（论文提及有 online leaderboard）  
 **领域**: 代码智能 / LLM 评测 / 竞赛编程 Benchmark  
-**关键词**: 竞赛编程, 代码推理, 测试用例质量, IOI/ICPC, LLM Benchmark
+**关键词**: 竞赛编程, 代码推理, 测试用例质量, IOI/ICPC, LLM Benchmark  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/aethercode_evaluating_llms_ability_to_win_in_premier_programming_competitions/](https://papernotes.org/ICLR2026/code_intelligence/aethercode_evaluating_llms_ability_to_win_in_premier_programming_competitions/)  
 
 ## 一句话总结
 AetherCode 是首个系统性从 IOI、ICPC 等顶级编程竞赛收集 456 道高难度题目、并用「自动生成 + 67 位专家人工标注」混合方法把每道题的测试用例做到 100% TPR / 100% TNR 的代码推理 benchmark，结果显示即便最强的 o4-mini-high 也只有 35.5% 的 Pass@1，揭穿了「LLM 已征服竞赛编程」的错觉。

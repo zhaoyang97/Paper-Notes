@@ -13,13 +13,17 @@ tags:
   - "Agent轨迹优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/waking_up_blind_cold-start_optimization_of_supervision-free_agentic_trajectories/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/waking_up_blind_cold-start_optimization_of_supervision-free_agentic_trajectories/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Waking Up Blind: Cold-Start Optimization of Supervision-Free Agentic Trajectories
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.17475](https://arxiv.org/abs/2604.17475)  
 **代码**: [GitHub](https://github.com/ab-iitd/spectra)  
 **领域**: 多模态Agent / 视觉推理  
-**关键词**: 小型VLM, 工具调用, 冷启动强化学习, 多目标奖励, Agent轨迹优化
+**关键词**: 小型VLM, 工具调用, 冷启动强化学习, 多目标奖励, Agent轨迹优化  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/waking_up_blind_cold-start_optimization_of_supervision-free_agentic_trajectories/](https://papernotes.org/ACL2026/llm_agent/waking_up_blind_cold-start_optimization_of_supervision-free_agentic_trajectories/)  
 
 ## 一句话总结
 

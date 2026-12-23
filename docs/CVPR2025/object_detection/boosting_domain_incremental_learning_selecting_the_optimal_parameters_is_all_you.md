@@ -11,13 +11,17 @@ tags:
   - "continual learning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/object_detection/boosting_domain_incremental_learning_selecting_the_optimal_parameters_is_all_you/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/boosting_domain_incremental_learning_selecting_the_optimal_parameters_is_all_you/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosting Domain Incremental Learning: Selecting the Optimal Parameters Is All You Need
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.23744](https://arxiv.org/abs/2505.23744)  
 **代码**: 无  
 **领域**: 目标检测  
-**关键词**: domain incremental learning, parameter selection, continual learning, object detection
+**关键词**: domain incremental learning, parameter selection, continual learning, object detection  
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/boosting_domain_incremental_learning_selecting_the_optimal_parameters_is_all_you/](https://papernotes.org/CVPR2025/object_detection/boosting_domain_incremental_learning_selecting_the_optimal_parameters_is_all_you/)  
 
 ## 一句话总结
 发现在域增量学习中选择最优参数子集比微调全部参数更有效，提出参数选择策略解决域增量目标检测的灾难性遗忘

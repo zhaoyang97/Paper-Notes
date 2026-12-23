@@ -13,13 +13,17 @@ tags:
   - "大规模多模态模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/question-guided_visual_compression_with_memory_feedback_for_long-term_video_unde/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/question-guided_visual_compression_with_memory_feedback_for_long-term_video_unde/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Question-guided Visual Compression with Memory Feedback for Long-Term Video Understanding
 
 **会议**: CVPR2026  
 **arXiv**: [2603.15167](https://arxiv.org/abs/2603.15167)  
 **代码**: [FujitsuResearch/QViC-MF](https://github.com/FujitsuResearch/QViC-MF)  
 **领域**: 视频理解  
-**关键词**: 长视频理解, 视觉压缩, 记忆反馈, 问题引导注意力, 大规模多模态模型
+**关键词**: 长视频理解, 视觉压缩, 记忆反馈, 问题引导注意力, 大规模多模态模型  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/question-guided_visual_compression_with_memory_feedback_for_long-term_video_unde/](https://papernotes.org/CVPR2026/video_understanding/question-guided_visual_compression_with_memory_feedback_for_long-term_video_unde/)  
 
 ## 一句话总结
 

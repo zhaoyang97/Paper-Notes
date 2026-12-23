@@ -13,13 +13,17 @@ tags:
   - "安全控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/reliable_policy_transfer_for_safety-aware_end-to-end_driving_with_deep_reinforce/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/reliable_policy_transfer_for_safety-aware_end-to-end_driving_with_deep_reinforce/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reliable Policy Transfer for Safety-Aware End-to-End Driving with Deep Reinforcement Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Borhan_Reliable_Policy_Transfer_for_Safety-Aware_End-to-End_Driving_with_Deep_Reinforcement_CVPR_2026_paper.html)  
 **代码**: https://github.com/szu-ai/safe-driving-drl/  
 **领域**: 自动驾驶  
-**关键词**: 端到端驾驶, 深度强化学习, 不确定性建模, 策略迁移, 安全控制
+**关键词**: 端到端驾驶, 深度强化学习, 不确定性建模, 策略迁移, 安全控制  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/reliable_policy_transfer_for_safety-aware_end-to-end_driving_with_deep_reinforce/](https://papernotes.org/CVPR2026/autonomous_driving/reliable_policy_transfer_for_safety-aware_end-to-end_driving_with_deep_reinforce/)  
 
 ## 一句话总结
 本文提出一个围绕「控制层可靠性接口」组织的端到端驾驶深度强化学习框架：用同一个归一化不确定性信号 $\bar{\sigma}$ 同时驱动以自车为中心的关系注意力、门控策略熵、并正则化跨域迁移对齐，在 CARLA 恶劣天气与跨城闭环测试中比强基线显著提升成功率、降低违规率并改善车道贴合。

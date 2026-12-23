@@ -13,6 +13,9 @@ tags:
   - "自由演化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/interpretability/navigating_by_old_maps_the_pitfalls_of_static_mechanistic_localization_in_llm_po/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/navigating_by_old_maps_the_pitfalls_of_static_mechanistic_localization_in_llm_po/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Navigating by Old Maps: The Pitfalls of Static Mechanistic Localization in LLM Post-Training
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=mpKLCN943S](https://openreview.net/forum?id=mpKLCN943S)  
 **代码**: [https://github.com/Zodiark-ch/MechLocalization](https://github.com/Zodiark-ch/MechLocalization)  
 **领域**: 可解释性  
-**关键词**: 机制可解释性、后训练优化、回路发现、静态定位时滞、自由演化
+**关键词**: 机制可解释性、后训练优化、回路发现、静态定位时滞、自由演化  
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/navigating_by_old_maps_the_pitfalls_of_static_mechanistic_localization_in_llm_po/](https://papernotes.org/NeurIPS2026/interpretability/navigating_by_old_maps_the_pitfalls_of_static_mechanistic_localization_in_llm_po/)  
 
 ## 一句话总结
 本文通过系统追踪大语言模型微调全流程中 Transformer 计算回路的动态演化，揭示了任务机制在参数更新中存在显著的“自由演化”现象，证明基于静态参数定位的“先定位后更新”范式存在严重的时间时滞，并打破了现有定位方法在知识密集型任务上的“有效性假象”。

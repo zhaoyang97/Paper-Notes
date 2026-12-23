@@ -14,13 +14,17 @@ tags:
   - "lazy training"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/on_the_convergence_of_two-layer_kolmogorov-arnold_networks_with_first-layer_trai/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/on_the_convergence_of_two-layer_kolmogorov-arnold_networks_with_first-layer_trai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Convergence of Two-Layer Kolmogorov-Arnold Networks with First-Layer Training
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=buuwRBYfrP](https://openreview.net/forum?id=buuwRBYfrP)  
 **代码**: 待确认  
 **领域**: 学习理论 / 优化收敛  
-**关键词**: Kolmogorov-Arnold 网络, 切核 (NTK), 过参数化, 全局收敛, lazy training
+**关键词**: Kolmogorov-Arnold 网络, 切核 (NTK), 过参数化, 全局收敛, lazy training  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/on_the_convergence_of_two-layer_kolmogorov-arnold_networks_with_first-layer_trai/](https://papernotes.org/ICLR2026/learning_theory/on_the_convergence_of_two-layer_kolmogorov-arnold_networks_with_first-layer_trai/)  
 
 ## 一句话总结
 本文在过参数化、只训练第一层系数的设定下，证明两层 KAN 用梯度下降必然收敛到全局最优（零训练误差），给出一个由"标签在 KAN 切核特征谱上的投影"决定的细粒度收敛速率，并指出 KAN 只需 $m=O(n^2)$ 的隐层宽度就能保证收敛——相比经典 ReLU 两层网络的 $m=O(n^6)$ 是一个多项式级的巨大改进。

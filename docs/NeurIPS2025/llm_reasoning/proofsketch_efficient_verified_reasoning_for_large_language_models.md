@@ -13,13 +13,17 @@ tags:
   - "logical reasoning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/proofsketch_efficient_verified_reasoning_for_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/proofsketch_efficient_verified_reasoning_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProofSketch: Efficient Verified Reasoning for Large Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.24811](https://arxiv.org/abs/2510.24811)  
 **代码**: [https://github.com/tanishka66/ProofSketch](https://github.com/tanishka66/ProofSketch)  
 **领域**: LLM推理  
-**关键词**: verified reasoning, symbolic closure, sketch generation, token efficiency, logical reasoning
+**关键词**: verified reasoning, symbolic closure, sketch generation, token efficiency, logical reasoning  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/proofsketch_efficient_verified_reasoning_for_large_language_models/](https://papernotes.org/NeurIPS2025/llm_reasoning/proofsketch_efficient_verified_reasoning_for_large_language_models/)  
 
 ## 一句话总结
 提出 ProofSketch 框架，通过符号闭包前向推理+短sketch生成+形式验证的多阶段pipeline，在降低token用量的同时提供逻辑推理的形式化正确性保证。

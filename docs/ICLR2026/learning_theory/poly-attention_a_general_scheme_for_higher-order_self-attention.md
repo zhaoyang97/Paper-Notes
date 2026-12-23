@@ -14,13 +14,17 @@ tags:
   - "表达力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/poly-attention_a_general_scheme_for_higher-order_self-attention/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/poly-attention_a_general_scheme_for_higher-order_self-attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Poly-attention: a general scheme for higher-order self-attention
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=amivrmQyvQ](https://openreview.net/forum?id=amivrmQyvQ)  
 **代码**: 待确认  
 **领域**: 学习理论 / 注意力机制 / 计算复杂度  
-**关键词**: 高阶注意力, 函数复合, 细粒度复杂度, 表达力, tree-attention
+**关键词**: 高阶注意力, 函数复合, 细粒度复杂度, 表达力, tree-attention  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/poly-attention_a_general_scheme_for_higher-order_self-attention/](https://papernotes.org/ICLR2026/learning_theory/poly-attention_a_general_scheme_for_higher-order_self-attention/)  
 
 ## 一句话总结
 本文提出 poly-attention——一类用「注意力多项式」$h$ 统一刻画的高阶自注意力机制（自注意力、张量注意力、Strassen 注意力都是其特例），系统给出每种机制精确/近似计算的时间复杂度与表达力的紧匹配刻画，并由此找到一个新机制 tree-attention：它能在与自注意力相同的二次时间内完成任意 $r$ 折函数复合，而此前所有能做复合的机制都需要超二次时间。

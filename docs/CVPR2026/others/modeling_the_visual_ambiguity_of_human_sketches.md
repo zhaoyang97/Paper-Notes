@@ -12,13 +12,17 @@ tags:
   - "形状-纹理解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/modeling_the_visual_ambiguity_of_human_sketches/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/modeling_the_visual_ambiguity_of_human_sketches/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Modeling the Visual Ambiguity of Human Sketches
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_Modeling_the_Visual_Ambiguity_of_Human_Sketches_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 草图理解 / 跨模态检索  
-**关键词**: 草图视觉歧义, 零样本草图检索, 噪声监督, 弹性匹配, 形状-纹理解耦
+**关键词**: 草图视觉歧义, 零样本草图检索, 噪声监督, 弹性匹配, 形状-纹理解耦  
+**网页版**: [https://papernotes.org/CVPR2026/others/modeling_the_visual_ambiguity_of_human_sketches/](https://papernotes.org/CVPR2026/others/modeling_the_visual_ambiguity_of_human_sketches/)  
 
 ## 一句话总结
 这篇论文指出"一张草图能对应多张合理图像"的**视觉歧义**会把草图-图像匹配训练拖垮，提出用 CLIP 算出的 **AmbiScore** 量化每对草图-图像的歧义程度，再用 **DisAmb** 框架（弹性匹配按歧义动态调监督强度 + 提纯匹配用 Grounded SAM 掩码做形状拼图与纹理交换）显式建模并消解歧义，在 ZS-SBIR / FG-ZS-SBIR 上大幅刷新 SOTA，且不增加任何推理开销。

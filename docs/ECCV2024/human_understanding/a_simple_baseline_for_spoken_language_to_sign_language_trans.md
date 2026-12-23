@@ -13,6 +13,9 @@ tags:
   - "co-articulation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/human_understanding/a_simple_baseline_for_spoken_language_to_sign_language_trans/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/a_simple_baseline_for_spoken_language_to_sign_language_trans/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Simple Baseline for Spoken Language to Sign Language Translation with 3D Avatars
 
 **会议**: ECCV 2024  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/FangyunWei/SLRT](https://github.com/FangyunWei/SLRT)  
 **领域**: 3D视觉 / 手语翻译 / 人体姿态估计  
 **关键词**: Spoken2Sign, 手语生产, SMPLSign-X, 3D Avatar, co-articulation  
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/a_simple_baseline_for_spoken_language_to_sign_language_trans/](https://papernotes.org/ECCV2024/human_understanding/a_simple_baseline_for_spoken_language_to_sign_language_trans/)  
 
 ## 一句话总结
 提出首个基于3D Avatar输出的Spoken2Sign翻译基线系统，通过三步流程（字典构建→SMPLSign-X 3D手语估计→检索-连接-渲染翻译）将口语文本翻译为3D手语动画，在Phoenix-2014T上back-translation BLEU-4达25.46，同时其3D手语副产品（关键点增强和多视角理解）显著提升了手语理解任务性能。

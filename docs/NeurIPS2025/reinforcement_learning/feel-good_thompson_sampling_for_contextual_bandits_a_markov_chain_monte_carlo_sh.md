@@ -13,13 +13,17 @@ tags:
   - "后验采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/feel-good_thompson_sampling_for_contextual_bandits_a_markov_chain_monte_carlo_sh/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/feel-good_thompson_sampling_for_contextual_bandits_a_markov_chain_monte_carlo_sh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Feel-Good Thompson Sampling for Contextual Bandits: a Markov Chain Monte Carlo Showdown
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.15290](https://arxiv.org/abs/2507.15290)  
 **代码**: [GitHub](https://github.com/SarahLiaw/ctx-bandits-mcmc-showdown)  
 **领域**: 强化学习  
-**关键词**: Thompson Sampling, 上下文赌博机, MCMC, 探索-利用, 后验采样
+**关键词**: Thompson Sampling, 上下文赌博机, MCMC, 探索-利用, 后验采样  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/feel-good_thompson_sampling_for_contextual_bandits_a_markov_chain_monte_carlo_sh/](https://papernotes.org/NeurIPS2025/reinforcement_learning/feel-good_thompson_sampling_for_contextual_bandits_a_markov_chain_monte_carlo_sh/)  
 
 ## 一句话总结
 首次系统性实证评估 Feel-Good Thompson Sampling (FG-TS) 及其平滑变体 SFG-TS 在近似后验下的表现，横跨线性/逻辑/神经三类上下文赌博机设置和十四个基准，发现 FG-TS 在精确后验场景（线性/逻辑）下优于标准 TS，但在神经赌博机中反而退化，揭示了乐观偏差与采样噪声之间的关键权衡。

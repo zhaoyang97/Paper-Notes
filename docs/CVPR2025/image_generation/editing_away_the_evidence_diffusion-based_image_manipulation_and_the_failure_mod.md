@@ -13,13 +13,17 @@ tags:
   - "内容溯源"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/editing_away_the_evidence_diffusion-based_image_manipulation_and_the_failure_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/editing_away_the_evidence_diffusion-based_image_manipulation_and_the_failure_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Editing Away the Evidence: Diffusion-Based Image Manipulation and the Failure Modes of Robust Watermarking
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12949](https://arxiv.org/abs/2603.12949)  
 **代码**: 无  
 **领域**: 图像生成 / 数字水印  
-**关键词**: 扩散模型编辑, 鲁棒水印, 水印移除, 信息论分析, 内容溯源
+**关键词**: 扩散模型编辑, 鲁棒水印, 水印移除, 信息论分析, 内容溯源  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/editing_away_the_evidence_diffusion-based_image_manipulation_and_the_failure_mod/](https://papernotes.org/CVPR2025/image_generation/editing_away_the_evidence_diffusion-based_image_manipulation_and_the_failure_mod/)  
 
 ## 一句话总结
 

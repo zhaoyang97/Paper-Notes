@@ -13,13 +13,17 @@ tags:
   - "MNAR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_restoration/refidiff_progressive_refinement_diffusion_for_efficient_missing_data_imputation/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_restoration/refidiff_progressive_refinement_diffusion_for_efficient_missing_data_imputation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RefiDiff: Progressive Refinement Diffusion for Efficient Missing Data Imputation
 
 **会议**: AAAI 2026  
 **arXiv**: [2505.14451](https://arxiv.org/abs/2505.14451)  
 **代码**: [GitHub](https://github.com/Atik-Ahamed/RefiDiff)  
 **领域**: Data Imputation / Tabular Data  
-**关键词**: missing data imputation, diffusion model, Mamba, tabular data, MNAR
+**关键词**: missing data imputation, diffusion model, Mamba, tabular data, MNAR  
+**网页版**: [https://papernotes.org/AAAI2026/image_restoration/refidiff_progressive_refinement_diffusion_for_efficient_missing_data_imputation/](https://papernotes.org/AAAI2026/image_restoration/refidiff_progressive_refinement_diffusion_for_efficient_missing_data_imputation/)  
 
 ## 一句话总结
 提出 RefiDiff 四阶段框架（预处理→warm-up→扩散→polish），首次将 predictive 和 generative 缺失值填补范式渐进统一，结合 Mamba-based denoising 在 9 个数据集上取得 SOTA，速度比 DIFFPUTER 快 4 倍。

@@ -13,13 +13,17 @@ tags:
   - "VLM微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/autonomous_driving/stride-qa_visual_question_answering_dataset_for_spatiotemporal_reasoning_in_urba/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/stride-qa_visual_question_answering_dataset_for_spatiotemporal_reasoning_in_urba/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STRIDE-QA: Visual Question Answering Dataset for Spatiotemporal Reasoning in Urban Driving Scenes
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2508.10427](https://arxiv.org/abs/2508.10427)  
 **代码**: [turingmotors/stride-qa](https://turingmotors.github.io/stride-qa/)  
 **领域**: 自动驾驶 / 视觉问答 / 时空推理  
-**关键词**: VQA, 时空推理, 自车视角, 3D标注, VLM微调
+**关键词**: VQA, 时空推理, 自车视角, 3D标注, VLM微调  
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/stride-qa_visual_question_answering_dataset_for_spatiotemporal_reasoning_in_urba/](https://papernotes.org/AAAI2026/autonomous_driving/stride-qa_visual_question_answering_dataset_for_spatiotemporal_reasoning_in_urba/)  
 
 ## 一句话总结
 构建了自动驾驶领域最大规模时空推理VQA数据集STRIDE-QA（270K帧、16M QA对），定义了三类时空推理任务（物体间空间/自车空间/自车时空），通过微调VLM使空间定位成功率从近零提升至55%、时序一致性从0提升至28.4%。

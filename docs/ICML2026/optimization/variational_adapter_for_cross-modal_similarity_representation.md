@@ -13,13 +13,17 @@ tags:
   - "CLIP 微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/variational_adapter_for_cross-modal_similarity_representation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/variational_adapter_for_cross-modal_similarity_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 变分适配器跨模态相似度表示
 
 **会议**: ICML 2026  
 **arXiv**: [2605.30968](https://arxiv.org/abs/2605.30968)  
 **代码**: 待确认  
 **领域**: 多模态 VLM  
-**关键词**: 跨模态检索, 变分自编码器, 二元标注问题, 虚假负样本, CLIP 微调
+**关键词**: 跨模态检索, 变分自编码器, 二元标注问题, 虚假负样本, CLIP 微调  
+**网页版**: [https://papernotes.org/ICML2026/optimization/variational_adapter_for_cross-modal_similarity_representation/](https://papernotes.org/ICML2026/optimization/variational_adapter_for_cross-modal_similarity_representation/)  
 
 ## 一句话总结
 通过变分推理框架学习连续的跨模态相似度分布——用自适应不确定度权重缓解二元标注导致的虚假负样本问题，显著提升 VLM 在跨模态检索和域泛化任务中的性能。

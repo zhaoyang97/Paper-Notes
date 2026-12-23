@@ -13,13 +13,17 @@ tags:
   - "准确率-简洁性权衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/dynamicgtr_leveraging_graph_topology_representation_preferences_to_boost_vlm_cap/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/dynamicgtr_leveraging_graph_topology_representation_preferences_to_boost_vlm_cap/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DynamicGTR: Leveraging Graph Topology Representation Preferences to Boost VLM Capabilities on Graph QAs
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.21864](https://arxiv.org/abs/2602.21864)  
 **代码**: 待确认  
 **领域**: 多模态VLM  
-**关键词**: 图问答, 图拓扑表示, VLM零样本推理, 动态路由, 准确率-简洁性权衡
+**关键词**: 图问答, 图拓扑表示, VLM零样本推理, 动态路由, 准确率-简洁性权衡  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/dynamicgtr_leveraging_graph_topology_representation_preferences_to_boost_vlm_cap/](https://papernotes.org/CVPR2026/multimodal_vlm/dynamicgtr_leveraging_graph_topology_representation_preferences_to_boost_vlm_cap/)  
 
 ## 一句话总结
 

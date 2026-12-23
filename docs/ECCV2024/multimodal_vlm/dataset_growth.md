@@ -13,13 +13,17 @@ tags:
   - "多模态预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/multimodal_vlm/dataset_growth/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/dataset_growth/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dataset Growth (InfoGrowth)
 
 **会议**: ECCV2024  
 **arXiv**: [2405.18347](https://arxiv.org/abs/2405.18347)  
 **代码**: [https://github.com/NUS-HPC-AI-Lab/InfoGrowth](https://github.com/NUS-HPC-AI-Lab/InfoGrowth)  
 **领域**: 多模态VLM  
-**关键词**: 数据清洗, 在线数据选择, 次模函数, 数据效率, 多模态预训练
+**关键词**: 数据清洗, 在线数据选择, 次模函数, 数据效率, 多模态预训练  
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/dataset_growth/](https://papernotes.org/ECCV2024/multimodal_vlm/dataset_growth/)  
 
 ## 一句话总结
 提出 InfoGrowth，一种高效的在线数据清洗与选择算法，通过近邻搜索估计每个样本的信息增益，实现数据集的持续增长，同时保证清洁度和多样性，在 CC3M 上仅用 1/6 数据即超过全量训练效果。

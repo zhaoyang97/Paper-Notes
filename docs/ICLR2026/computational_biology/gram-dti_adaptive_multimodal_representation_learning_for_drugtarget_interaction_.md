@@ -13,6 +13,9 @@ tags:
   - "IC50 弱监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/gram-dti_adaptive_multimodal_representation_learning_for_drugtarget_interaction_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/gram-dti_adaptive_multimodal_representation_learning_for_drugtarget_interaction_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GRAM-DTI: Adaptive Multimodal Representation Learning for Drug-Target Interaction Prediction
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/uta-smile/GRAM-DTI  
 **领域**: 计算生物学 / 药物-靶点相互作用预测  
 **关键词**: 药物-靶点相互作用, 多模态预训练, Gramian volume alignment, 自适应模态 dropout, IC50 弱监督  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/gram-dti_adaptive_multimodal_representation_learning_for_drugtarget_interaction_/](https://papernotes.org/ICLR2026/computational_biology/gram-dti_adaptive_multimodal_representation_learning_for_drugtarget_interaction_/)  
 
 ## 一句话总结
 GRAM-DTI 把药物 SMILES、分子文本、分子层级分类标注和蛋白序列放进同一个预训练框架，用 Gramian 体积对齐、自适应模态 dropout 和 IC50 弱监督学习更稳健的药物-靶点表示，并在 DTI / MoA 预测和零样本检索上整体超过强基线。

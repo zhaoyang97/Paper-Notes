@@ -13,13 +13,17 @@ tags:
   - "参数高效微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/sculpting_subspaces_constrained_full_fine-tuning_in_llms_for_continual_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/sculpting_subspaces_constrained_full_fine-tuning_in_llms_for_continual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sculpting Subspaces: Constrained Full Fine-Tuning in LLMs for Continual Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vQcyqsGJDw](https://openreview.net/forum?id=vQcyqsGJDw)  
 **代码**: https://github.com/Red-Hat-AI-Innovation-Team/mini_trainer (有)  
 **领域**: 模型压缩 / 持续学习 / 参数高效微调  
-**关键词**: 持续学习, 灾难性遗忘, SVD, 正交梯度投影, 参数高效微调
+**关键词**: 持续学习, 灾难性遗忘, SVD, 正交梯度投影, 参数高效微调  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/sculpting_subspaces_constrained_full_fine-tuning_in_llms_for_continual_learning/](https://papernotes.org/ICLR2026/model_compression/sculpting_subspaces_constrained_full_fine-tuning_in_llms_for_continual_learning/)  
 
 ## 一句话总结
 本文提出 OSFT（Orthogonal Subspace Fine-Tuning）：对每层权重做 SVD，把大奇异值对应的"高秩子空间"当作旧知识冻结，只在与之正交的"低秩子空间"里做全参数更新，从而在固定参数量、不存任务梯度的前提下持续学新任务，几乎不遗忘旧任务——在 15 任务基准上比 O-LoRA 高 1.7 个点，在 TRACE 上平均准确率高出约 7 个点。

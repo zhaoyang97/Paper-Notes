@@ -13,13 +13,17 @@ tags:
   - "多模态大模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/carebench_a_fine-grained_benchmark_for_video_captioning_and_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/carebench_a_fine-grained_benchmark_for_video_captioning_and_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CaReBench: A Fine-grained Benchmark for Video Captioning and Retrieval
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=OZtGhb9x7C](https://openreview.net/forum?id=OZtGhb9x7C)  
 **代码**: https://carebench.github.io （项目主页）  
 **领域**: 视频理解  
-**关键词**: 视频字幕, 视频检索, 细粒度评测, 时空偏置, 多模态大模型
+**关键词**: 视频字幕, 视频检索, 细粒度评测, 时空偏置, 多模态大模型  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/carebench_a_fine-grained_benchmark_for_video_captioning_and_retrieval/](https://papernotes.org/ICLR2026/video_understanding/carebench_a_fine-grained_benchmark_for_video_captioning_and_retrieval/)  
 
 ## 一句话总结
 CaReBench 用 1000 个人工标注、字幕长达 200+ 词且**显式拆成空间/时间两份**的视频，搭起一个能同时考视频细粒度字幕（captioning）和检索（retrieval）的 benchmark，配套两个新指标 ReBias 与 CapST 专门量化 VLM 的时空偏置，并顺手给出一个把字幕和检索统一进单个 MLLM 的两阶段 SFT 基线 CARE。

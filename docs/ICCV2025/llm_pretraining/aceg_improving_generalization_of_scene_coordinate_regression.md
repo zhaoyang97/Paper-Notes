@@ -13,6 +13,9 @@ tags:
   - "map code"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_pretraining/aceg_improving_generalization_of_scene_coordinate_regression/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_pretraining/aceg_improving_generalization_of_scene_coordinate_regression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ACE-G: Improving Generalization of Scene Coordinate Regression Through Query Pre-Training
 
 **会议**: ICCV 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [nianticspatial/ace-g](https://github.com/nianticspatial/ace-g) (有，含预训练模型)  
 **领域**: 视觉定位  
 **关键词**: 场景坐标回归, 视觉重定位, Transformer预训练, 泛化性, map code  
+**网页版**: [https://papernotes.org/ICCV2025/llm_pretraining/aceg_improving_generalization_of_scene_coordinate_regression/](https://papernotes.org/ICCV2025/llm_pretraining/aceg_improving_generalization_of_scene_coordinate_regression/)  
 
 ## 一句话总结
 将场景坐标回归器拆分为「场景无关的Transformer」和「场景特定的map code」，通过在数万场景上进行交替的mapping/query预训练，显著提升SCR方法在光照、视角变化下的泛化能力，同时保持轻量化的计算开销。

@@ -12,13 +12,17 @@ tags:
   - "冷启动"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/teaching_language_models_to_evolve_with_users_dynamic_profile_modeling_for_perso/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/teaching_language_models_to_evolve_with_users_dynamic_profile_modeling_for_perso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Teaching Language Models to Evolve with Users: Dynamic Profile Modeling for Personalized Alignment
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.15456](https://arxiv.org/abs/2505.15456)  
 **代码**: [GitHub](https://github.com/XingYuSSS/RLPA)  
 **领域**: 强化学习  
-**关键词**: 个性化对齐, 用户画像建模, 强化学习, 多轮对话, 冷启动
+**关键词**: 个性化对齐, 用户画像建模, 强化学习, 多轮对话, 冷启动  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/teaching_language_models_to_evolve_with_users_dynamic_profile_modeling_for_perso/](https://papernotes.org/NeurIPS2025/reinforcement_learning/teaching_language_models_to_evolve_with_users_dynamic_profile_modeling_for_perso/)  
 
 ## 一句话总结
 

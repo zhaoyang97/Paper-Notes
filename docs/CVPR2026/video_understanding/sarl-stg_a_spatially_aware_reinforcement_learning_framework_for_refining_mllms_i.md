@@ -13,13 +13,17 @@ tags:
   - "空间判别器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/sarl-stg_a_spatially_aware_reinforcement_learning_framework_for_refining_mllms_i/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/sarl-stg_a_spatially_aware_reinforcement_learning_framework_for_refining_mllms_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SARL-STG: A Spatially Aware Reinforcement Learning Framework for Refining MLLMs in Spatio-Temporal Video Grounding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_SARL-STG_A_Spatially_Aware_Reinforcement_Learning_Framework_for_Refining_MLLMs_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 视频理解 / 时空视频接地 / 多模态VLM / 强化学习  
-**关键词**: 时空视频接地, MLLM, 可验证奖励强化学习(RLVR), GRPO, 空间判别器
+**关键词**: 时空视频接地, MLLM, 可验证奖励强化学习(RLVR), GRPO, 空间判别器  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/sarl-stg_a_spatially_aware_reinforcement_learning_framework_for_refining_mllms_i/](https://papernotes.org/CVPR2026/video_understanding/sarl-stg_a_spatially_aware_reinforcement_learning_framework_for_refining_mllms_i/)  
 
 ## 一句话总结
 SARL-STG 把一个预训练 MLLM（管时间定位）和一个开集检测器（管空间定位）串成统一框架，再用「先 SFT 打底、后 GRPO 精修」两阶段训练，并设计了一个让空间接地质量反过来当奖励信号去校准时间边界的动态时空奖励，从而第一次把强化学习引入时空视频接地（STVG）并在 HCSTVG、VidSTG、Charades 等多个基准上刷到 SOTA。

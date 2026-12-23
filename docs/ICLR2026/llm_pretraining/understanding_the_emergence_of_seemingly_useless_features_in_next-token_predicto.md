@@ -13,13 +13,17 @@ tags:
   - "机械可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/understanding_the_emergence_of_seemingly_useless_features_in_next-token_predicto/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/understanding_the_emergence_of_seemingly_useless_features_in_next-token_predicto/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding the Emergence of Seemingly Useless Features in Next-Token Predictors
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.14087](https://arxiv.org/abs/2603.14087)  
 **代码**: [https://github.com/Markfryazino/useless-features-iclr-code](https://github.com/Markfryazino/useless-features-iclr-code)  
 **领域**: LLM预训练  
-**关键词**: 下一token预测, 特征涌现, pre-caching, circuit sharing, 机械可解释性
+**关键词**: 下一token预测, 特征涌现, pre-caching, circuit sharing, 机械可解释性  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/understanding_the_emergence_of_seemingly_useless_features_in_next-token_predicto/](https://papernotes.org/ICLR2026/llm_pretraining/understanding_the_emergence_of_seemingly_useless_features_in_next-token_predicto/)  
 
 ## 一句话总结
 通过将训练梯度信号分解为 direct、pre-cached 和 circuit sharing 三种成分，解释了为什么 NTP 训练的 Transformer 会学到对预测当前下一token"无用"的特征，并在 OthelloGPT、小型语言模型和预训练 LLM（Gemma 2）上验证了这一框架的解释力。

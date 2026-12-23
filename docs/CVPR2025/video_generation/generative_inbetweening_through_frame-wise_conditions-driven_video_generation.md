@@ -13,13 +13,17 @@ tags:
   - "时序稳定性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/generative_inbetweening_through_frame-wise_conditions-driven_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/generative_inbetweening_through_frame-wise_conditions-driven_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Inbetweening through Frame-wise Conditions-Driven Video Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.11755](https://arxiv.org/abs/2412.11755)  
 **代码**: [https://fcvg-inbetween.github.io/](https://fcvg-inbetween.github.io/)  
 **领域**: 视频生成  
-**关键词**: 视频插帧, 生成式中间帧, 扩散模型, 帧级条件控制, 时序稳定性
+**关键词**: 视频插帧, 生成式中间帧, 扩散模型, 帧级条件控制, 时序稳定性  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/generative_inbetweening_through_frame-wise_conditions-driven_video_generation/](https://papernotes.org/CVPR2025/video_generation/generative_inbetweening_through_frame-wise_conditions-driven_video_generation/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "公平性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/aigc_detection/who_writes_what_ai_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/aigc_detection/who_writes_what_ai_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Who Writes What: Unveiling the Impact of Author Roles on AI-generated Text Detection
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/leejamesss/AuthorAwareDetection](https://github.com/leejamesss/AuthorAwareDetection)  
 **领域**: AIGC检测  
 **关键词**: AI文本检测, 社会语言学偏差, 作者属性, ANOVA, 公平性  
+**网页版**: [https://papernotes.org/ACL2025/aigc_detection/who_writes_what_ai_detection/](https://papernotes.org/ACL2025/aigc_detection/who_writes_what_ai_detection/)  
 
 ## 一句话总结
 揭示作者的社会语言学属性（性别、CEFR水平、学科领域、语言环境）会系统性地影响AI生成文本检测器的准确率，其中语言水平和语言环境的偏差最为显著且一致，提出了基于多因素WLS+ANOVA的偏差量化框架。

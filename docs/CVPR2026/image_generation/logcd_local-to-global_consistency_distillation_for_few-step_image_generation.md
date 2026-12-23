@@ -13,6 +13,9 @@ tags:
   - "SDXL/FLUX"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/logcd_local-to-global_consistency_distillation_for_few-step_image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/logcd_local-to-global_consistency_distillation_for_few-step_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LogCD: Local-to-global Consistency Distillation for Few-step Image Generation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 扩散模型 / 图像生成  
 **关键词**: 扩散加速, 一致性蒸馏, 少步采样, 无图蒸馏, SDXL/FLUX  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/logcd_local-to-global_consistency_distillation_for_few-step_image_generation/](https://papernotes.org/CVPR2026/image_generation/logcd_local-to-global_consistency_distillation_for_few-step_image_generation/)  
 
 ## 一句话总结
 LogCD 用"先局部、后全局"两阶段一致性蒸馏，把 SDXL / FLUX.1-dev 这类大扩散/整流流模型压成统一的 2–4 步采样模型，全程不需要任何训练图片，仅 70 A100 小时就让 SDXL 在 3 步采样下达到 33.5 的 CLIP score，逼近 25 步教师模型。

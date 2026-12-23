@@ -13,12 +13,16 @@ tags:
   - "稀疏激活"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_efficiency/efficient_data_driven_mixture-of-expert_extraction_from_trained_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_efficiency/efficient_data_driven_mixture-of-expert_extraction_from_trained_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Data Driven Mixture-of-Expert Extraction from Trained Networks
 
 **会议**: CVPR 2025  
 **代码**: 待确认  
 **领域**: LLM效率  
-**关键词**: MoE, ViT, 模型压缩, 专家提取, 稀疏激活
+**关键词**: MoE, ViT, 模型压缩, 专家提取, 稀疏激活  
+**网页版**: [https://papernotes.org/CVPR2025/llm_efficiency/efficient_data_driven_mixture-of-expert_extraction_from_trained_networks/](https://papernotes.org/CVPR2025/llm_efficiency/efficient_data_driven_mixture-of-expert_extraction_from_trained_networks/)  
 
 ## 一句话总结
 提出一种从预训练 ViT 中自动提取 MoE（Mixture-of-Experts）变体的方法：先聚类 MLP 层的输出激活模式，再据此抽取对应的子网络作为专家，无需从头训练 MoE，在 ImageNet-1k 上仅需少量微调即可恢复 98% 原始性能，同时将 FLOPs 和模型大小分别减少 36% 和 32%。

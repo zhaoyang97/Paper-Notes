@@ -13,6 +13,9 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/rectok_reconstruction_distillation_along_rectified_flow/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/rectok_reconstruction_distillation_along_rectified_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RecTok: Reconstruction Distillation along Rectified Flow
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://shi-qingyu.github.io/rectok.github.io/  
 **领域**: 图像生成 / 扩散模型 / 视觉 tokenizer  
 **关键词**: 视觉 tokenizer, 流匹配, 语义蒸馏, 高维隐空间, 扩散模型  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/rectok_reconstruction_distillation_along_rectified_flow/](https://papernotes.org/CVPR2026/image_generation/rectok_reconstruction_distillation_along_rectified_flow/)  
 
 ## 一句话总结
 针对高维视觉 tokenizer「隐空间维度越高、生成质量反而越差」的矛盾，本文提出 RecTok——不再像以往那样只给干净隐变量 $x_0$ 注入语义，而是沿整条 rectified flow 的前向轨迹 $\{x_t\}$ 做语义蒸馏（FSD）并叠加掩码重建对齐（RAD），从而打破维度瓶颈，让重建/生成/判别性能随维度提升而一致变好，在 ImageNet 256 上无 CFG 即取得 gFID 1.34 的 SOTA，且收敛比以往快 7.75 倍。

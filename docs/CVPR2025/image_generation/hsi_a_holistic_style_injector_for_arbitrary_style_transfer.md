@@ -13,13 +13,17 @@ tags:
   - "逐元素乘法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/hsi_a_holistic_style_injector_for_arbitrary_style_transfer/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/hsi_a_holistic_style_injector_for_arbitrary_style_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HSI: A Holistic Style Injector for Arbitrary Style Transfer
 
 **会议**: CVPR 2025  
 **arXiv**: [2502.04369](https://arxiv.org/abs/2502.04369)  
 **代码**: 无  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 风格迁移, 注意力机制, 线性复杂度, 全局风格, 逐元素乘法
+**关键词**: 风格迁移, 注意力机制, 线性复杂度, 全局风格, 逐元素乘法  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/hsi_a_holistic_style_injector_for_arbitrary_style_transfer/](https://papernotes.org/CVPR2025/image_generation/hsi_a_holistic_style_injector_for_arbitrary_style_transfer/)  
 
 ## 一句话总结
 HSI提出了一种基于全局风格统计特征和逐元素乘法的风格迁移模块，用线性复杂度替代自注意力的二次复杂度，同时通过双关系学习机制提升风格化质量，在效果和效率上均超越现有方法。

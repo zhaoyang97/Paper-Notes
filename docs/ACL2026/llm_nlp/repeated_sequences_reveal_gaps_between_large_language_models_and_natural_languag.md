@@ -13,13 +13,17 @@ tags:
   - "熵增长分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/repeated_sequences_reveal_gaps_between_large_language_models_and_natural_languag/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/repeated_sequences_reveal_gaps_between_large_language_models_and_natural_languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Repeated Sequences Reveal Gaps between Large Language Models and Natural Language
 
 **会议**: ACL 2026  
 **arXiv**: [2605.24850](https://arxiv.org/abs/2605.24850)  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: 重复子序列, Rényi熵, LLM评估, 长程结构, 熵增长分析
+**关键词**: 重复子序列, Rényi熵, LLM评估, 长程结构, 熵增长分析  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/repeated_sequences_reveal_gaps_between_large_language_models_and_natural_languag/](https://papernotes.org/ACL2026/llm_nlp/repeated_sequences_reveal_gaps_between_large_language_models_and_natural_languag/)  
 
 ## 一句话总结
 本文提出基于重复子序列分布的评估框架，通过高阶 Rényi 熵刻画文本的熵增长行为，发现自然语言呈现稳定的次线性熵增长模式，而 GPT 生成文本的熵指数随模型规模单调增大，揭示了 LLM 在长程统计组织上与自然语言的系统性差异。

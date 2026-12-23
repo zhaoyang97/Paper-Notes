@@ -13,6 +13,9 @@ tags:
   - "夸克胶子等离子体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/latent_representation_learning_in_heavy-ion_collisions_with_maskpoint_transforme/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/latent_representation_learning_in_heavy-ion_collisions_with_maskpoint_transforme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Representation Learning in Heavy-Ion Collisions with MaskPoint Transformer
 
 **会议**: NEURIPS2025 (Workshop: ML and Physical Sciences)  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/Giovanni-Sforza/MaskPoint-AMPT](https://github.com/Giovanni-Sforza/MaskPoint-AMPT)  
 **领域**: 物理学  
 **关键词**: 重离子碰撞, 掩码自编码器, Transformer, 自监督预训练, 夸克胶子等离子体  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/latent_representation_learning_in_heavy-ion_collisions_with_maskpoint_transforme/](https://papernotes.org/NeurIPS2025/physics/latent_representation_learning_in_heavy-ion_collisions_with_maskpoint_transforme/)  
 
 ## 一句话总结
 将掩码点云 Transformer 自编码器引入重离子碰撞分析，通过自监督预训练+监督微调的两阶段范式，学习到比 PointNet 更强的非线性潜在表征（PC1 分布重叠从 2.42% 降至 0.27%），为 QGP 性质研究提供了通用特征学习框架。

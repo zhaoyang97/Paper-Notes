@@ -14,13 +14,17 @@ tags:
   - "集成投票"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/llms_as_annotators_of_credibility_assessment_in_danish_asylum_decisions_evaluati/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/llms_as_annotators_of_credibility_assessment_in_danish_asylum_decisions_evaluati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMs as annotators of credibility assessment in Danish asylum decisions: evaluating classification performance and errors beyond aggregated metrics
 
 **会议**: ACL 2026  
 **arXiv**: [2605.13412](https://arxiv.org/abs/2605.13412)  
 **代码**: https://github.com/glhr/RAB-Cred (有)  
 **领域**: LLM 标注 / 法律 NLP  
-**关键词**: LLM-as-annotator, 难民庇护, 可信度评估, 提示工程, 错误分析, 集成投票
+**关键词**: LLM-as-annotator, 难民庇护, 可信度评估, 提示工程, 错误分析, 集成投票  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/llms_as_annotators_of_credibility_assessment_in_danish_asylum_decisions_evaluati/](https://papernotes.org/ACL2026/llm_evaluation/llms_as_annotators_of_credibility_assessment_in_danish_asylum_decisions_evaluati/)  
 
 ## 一句话总结
 在丹麦难民上诉委员会 (RAB) 的 273 份庇护决定文书上构建了 RAB-Cred 这个三类 ("Absent / Positive / Negative") 可信度评估专家标注数据集，系统跑了 21 个开源 LLM × 30 种 system×user prompt 组合，发现 prompt 设计比模型选择更重要、phi-4 (14B) 在零样本下能拿 94.7% F1 但单模型一致会犯"不可接受"的错，于是建议用"15 个最优模型-prompt 组合多数投票"的 ensemble，正确率能再涨 1.5 pp 到 96%。

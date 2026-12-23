@@ -13,13 +13,17 @@ tags:
   - "神经符号框架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/enigmatom_improve_llms_theory-of-mind_reasoning_capabilities_with_neural_knowled/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/enigmatom_improve_llms_theory-of-mind_reasoning_capabilities_with_neural_knowled/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EnigmaToM: Improve LLMs' Theory-of-Mind Reasoning Capabilities with Neural Knowledge Base of Entity States
 
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2503.03340](https://arxiv.org/abs/2503.03340)  
 **代码**: [GitHub](https://github.com/seacowx/EnigmaToM)  
 **领域**: LLM/NLP  
-**关键词**: 心智理论, 神经知识库, 实体状态追踪, 信念推理, 神经符号框架
+**关键词**: 心智理论, 神经知识库, 实体状态追踪, 信念推理, 神经符号框架  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/enigmatom_improve_llms_theory-of-mind_reasoning_capabilities_with_neural_knowled/](https://papernotes.org/ACL2025/llm_nlp/enigmatom_improve_llms_theory-of-mind_reasoning_capabilities_with_neural_knowled/)  
 
 ## 一句话总结
 

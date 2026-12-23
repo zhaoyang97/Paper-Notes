@@ -13,13 +13,17 @@ tags:
   - "自然度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/lost_in_literalism_how_supervised_training_shapes_translationese_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/lost_in_literalism_how_supervised_training_shapes_translationese_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lost in Literalism: How Supervised Training Shapes Translationese in LLMs
 
 **会议**: ACL 2025  
 **arXiv**: [2503.04369](https://arxiv.org/abs/2503.04369)  
 **代码**: [github](https://github.com/yafuly/LLM_Translationese)  
 **领域**: LLM/NLP  
-**关键词**: 机器翻译, 翻译腔, 监督微调, 数据质量, 自然度
+**关键词**: 机器翻译, 翻译腔, 监督微调, 数据质量, 自然度  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/lost_in_literalism_how_supervised_training_shapes_translationese_in_llms/](https://papernotes.org/ACL2025/llm_nlp/lost_in_literalism_how_supervised_training_shapes_translationese_in_llms/)  
 
 ## 一句话总结
 

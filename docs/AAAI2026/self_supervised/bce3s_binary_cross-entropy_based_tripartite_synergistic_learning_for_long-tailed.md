@@ -13,13 +13,17 @@ tags:
   - "神经坍缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/self_supervised/bce3s_binary_cross-entropy_based_tripartite_synergistic_learning_for_long-tailed/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/self_supervised/bce3s_binary_cross-entropy_based_tripartite_synergistic_learning_for_long-tailed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BCE3S: Binary Cross-Entropy Based Tripartite Synergistic Learning for Long-tailed Recognition
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.14097](https://arxiv.org/abs/2511.14097)  
 **代码**: [https://github.com/wakinghours-github/BCE3S](https://github.com/wakinghours-github/BCE3S)  
 **领域**: 自监督 / 长尾识别  
-**关键词**: 长尾识别, 二元交叉熵, 对比学习, 分类器均匀性, 神经坍缩
+**关键词**: 长尾识别, 二元交叉熵, 对比学习, 分类器均匀性, 神经坍缩  
+**网页版**: [https://papernotes.org/AAAI2026/self_supervised/bce3s_binary_cross-entropy_based_tripartite_synergistic_learning_for_long-tailed/](https://papernotes.org/AAAI2026/self_supervised/bce3s_binary_cross-entropy_based_tripartite_synergistic_learning_for_long-tailed/)  
 
 ## 一句话总结
 提出 BCE3S，一种基于二元交叉熵（BCE）的三方协同学习框架，将 BCE 式联合学习、BCE 式对比学习和 BCE 式分类器均匀性学习集成在一起，通过 Sigmoid 解耦不同类别的度量来抑制长尾不平衡效应，在 CIFAR10/100-LT、ImageNet-LT 和 iNaturalist2018 上均取得 SOTA。

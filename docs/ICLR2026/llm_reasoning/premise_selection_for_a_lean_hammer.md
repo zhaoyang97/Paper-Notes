@@ -13,13 +13,17 @@ tags:
   - "神经符号"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/premise_selection_for_a_lean_hammer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/premise_selection_for_a_lean_hammer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Premise Selection for a Lean Hammer
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=m04JJNeRK6](https://openreview.net/forum?id=m04JJNeRK6)  
 **代码**: https://github.com/hanwenzhu/premise-selection ; https://github.com/JOSHCLUNE/LeanHammer  
 **领域**: LLM推理 / 形式化定理证明 / 神经符号  
-**关键词**: 前提选择、Lean、Hammer、对比学习、神经符号
+**关键词**: 前提选择、Lean、Hammer、对比学习、神经符号  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/premise_selection_for_a_lean_hammer/](https://papernotes.org/ICLR2026/llm_reasoning/premise_selection_for_a_lean_hammer/)  
 
 ## 一句话总结
 本文提出神经前提选择器 LeanPremise（对比学习训练的句子编码器）并把它接入 Aesop / Lean-auto / Duper，造出 Lean 上第一个端到端通用 hammer 工具 LeanHammer，相比现有前提选择器多证明 21% 的定理，并能泛化到训练时没见过的库。

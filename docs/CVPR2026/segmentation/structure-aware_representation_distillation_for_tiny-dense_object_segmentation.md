@@ -13,13 +13,17 @@ tags:
   - "特征空间对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/structure-aware_representation_distillation_for_tiny-dense_object_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/structure-aware_representation_distillation_for_tiny-dense_object_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structure-Aware Representation Distillation for Tiny-Dense Object Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Structure-Aware_Representation_Distillation_for_Tiny-Dense_Object_Segmentation_CVPR_2026_paper.html)  
 **代码**: https://github.com/liuuuuuuxuesong/SARD  
 **领域**: 语义分割 / 知识蒸馏  
-**关键词**: 微小密集目标、表示蒸馏、结构张量、边界IoU、特征空间对齐
+**关键词**: 微小密集目标、表示蒸馏、结构张量、边界IoU、特征空间对齐  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/structure-aware_representation_distillation_for_tiny-dense_object_segmentation/](https://papernotes.org/CVPR2026/segmentation/structure-aware_representation_distillation_for_tiny-dense_object_segmentation/)  
 
 ## 一句话总结
 SARD 把分割知识蒸馏从"模仿 mask"改成"对齐特征空间几何"，用一张由边界、曲率、空间拥挤度合成的"结构重要度图" $W(i)$ 给特征蒸馏损失加权，让轻量学生把容量集中到边界和密集接触区，在 Cityscapes / ADE20K / 工业岩石碎裂 RockFrag 上一致提升 mIoU 和边界 IoU（RockFrag 上比 CWD 提 +4.3 mIoU / +6.7 bIoU），且推理零额外开销。

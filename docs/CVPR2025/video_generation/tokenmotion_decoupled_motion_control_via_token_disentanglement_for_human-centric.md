@@ -13,13 +13,17 @@ tags:
   - "人体姿态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/tokenmotion_decoupled_motion_control_via_token_disentanglement_for_human-centric/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/tokenmotion_decoupled_motion_control_via_token_disentanglement_for_human-centric/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TokenMotion: Decoupled Motion Control via Token Disentanglement for Human-centric Video Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.08181](https://arxiv.org/abs/2504.08181)  
 **代码**: 无  
 **领域**: 扩散模型 / 视频生成  
-**关键词**: 视频扩散模型, 运动控制, token解耦, 相机运动, 人体姿态
+**关键词**: 视频扩散模型, 运动控制, token解耦, 相机运动, 人体姿态  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/tokenmotion_decoupled_motion_control_via_token_disentanglement_for_human-centric/](https://papernotes.org/CVPR2025/video_generation/tokenmotion_decoupled_motion_control_via_token_disentanglement_for_human-centric/)  
 
 ## 一句话总结
 TokenMotion 提出首个基于 DiT 的视频扩散框架，通过将相机轨迹和人体姿态表示为时空 token，并利用"解耦-融合"策略与人体感知动态掩码，实现对相机运动与人体运动的精细联合控制，在 text-to-video 和 image-to-video 范式上均超越现有 SOTA。

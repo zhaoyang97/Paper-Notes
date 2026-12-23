@@ -13,13 +13,17 @@ tags:
   - "SO(3)"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/take_note_your_molecular_dataset_is_probably_aligned/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/take_note_your_molecular_dataset_is_probably_aligned/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Take Note: Your Molecular Dataset Is Probably Aligned
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zrCGvLOrTL](https://openreview.net/forum?id=zrCGvLOrTL)  
 **代码**: https://github.com/sciai-lab/are-my-molecules-aligned  
 **领域**: 几何深度学习 / 分子机器学习  
-**关键词**: 朝向偏置, 等变性, 数据增强, QM9, SO(3)
+**关键词**: 朝向偏置, 等变性, 数据增强, QM9, SO(3)  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/take_note_your_molecular_dataset_is_probably_aligned/](https://papernotes.org/ICLR2026/computational_biology/take_note_your_molecular_dataset_is_probably_aligned/)  
 
 ## 一句话总结
 这篇论文系统性地揭露并量化了 QM9、QMugs、OMol25 等主流分子数据集中"分子并非随机朝向"这一被机器学习新人普遍忽视的陷阱：一个简单分类器就能把原始样本和随机旋转后的样本高精度区分开，神经网络甚至能"只看朝向"就预测出分子性质，从而提醒大家——非等变模型若不做旋转增强，其测试性能会被这种虚假信号人为抬高。

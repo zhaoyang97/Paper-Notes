@@ -13,6 +13,9 @@ tags:
   - "稀疏3D卷积"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/alphamatte4k_mumatting_dataset_and_model_for_ultra-micro_precision_alpha_video_m/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/alphamatte4k_mumatting_dataset_and_model_for_ultra-micro_precision_alpha_video_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # $\alpha$Matte4K & $\mu$Matting: Dataset and Model for Ultra-Micro Precision Alpha Video Matting
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/kadatec/mu-Matting  
 **领域**: 视频理解 / 视频抠图  
 **关键词**: 视频抠图, alpha matting, 4K高分辨率, PBR合成数据集, 稀疏3D卷积  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/alphamatte4k_mumatting_dataset_and_model_for_ultra-micro_precision_alpha_video_m/](https://papernotes.org/CVPR2026/video_understanding/alphamatte4k_mumatting_dataset_and_model_for_ultra-micro_precision_alpha_video_m/)  
 
 ## 一句话总结
 针对 4K 人像视频抠图，本文一边用物理渲染（PBR）造了一个像素级精确、前景背景物理自洽的大规模数据集 $\alpha$Matte4K，一边提出 $\mu$Matting——先用人像先验 MAE 出一张粗 alpha 并圈出"难点区域"，再只对这些稀疏区域做 3D 卷积细化，从而首次实现不降采样的全分辨率 4K 视频抠图，精度和时序一致性都超过现有 SOTA。

@@ -13,6 +13,9 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_generation/worldcache_accelerating_world_models_for_free_via_heterogeneous_token_caching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/worldcache_accelerating_world_models_for_free_via_heterogeneous_token_caching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WorldCache: Accelerating World Models for Free via Heterogeneous Token Caching
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/FofGofx/WorldCache  
 **领域**: 视频生成 / 世界模型加速  
 **关键词**: 扩散世界模型, 特征缓存, 异构 token, 自适应跳步, 推理加速  
+**网页版**: [https://papernotes.org/ICML2026/video_generation/worldcache_accelerating_world_models_for_free_via_heterogeneous_token_caching/](https://papernotes.org/ICML2026/video_generation/worldcache_accelerating_world_models_for_free_via_heterogeneous_token_caching/)  
 
 ## 一句话总结
 WorldCache 针对扩散式 world model 中 RGB/深度等多模态 token 演化不均匀的问题，用曲率把 token 分成稳定、线性和混沌三类并自适应触发完整前向，在 HunyuanVoyager、Aether 等模型上最高实现 3.65 倍到 3.7 倍端到端加速，同时基本保持世界生成和 3D 重建质量。

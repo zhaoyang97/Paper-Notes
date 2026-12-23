@@ -13,13 +13,17 @@ tags:
   - "共现腐蚀"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/audio_speech/textttavrobustbench_benchmarking_the_robustness_of_audio-visual_recognition_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/textttavrobustbench_benchmarking_the_robustness_of_audio-visual_recognition_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AVRobustBench: Benchmarking the Robustness of Audio-Visual Recognition Models at Test-Time
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.00358](https://arxiv.org/abs/2506.00358)  
 **代码**: 有（论文中提及）  
 **领域**: 音频/语音 (多模态鲁棒性)  
-**关键词**: 音视频鲁棒性, 分布偏移, 测试时适应, 多模态基准, 共现腐蚀
+**关键词**: 音视频鲁棒性, 分布偏移, 测试时适应, 多模态基准, 共现腐蚀  
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/textttavrobustbench_benchmarking_the_robustness_of_audio-visual_recognition_mode/](https://papernotes.org/NeurIPS2025/audio_speech/textttavrobustbench_benchmarking_the_robustness_of_audio-visual_recognition_mode/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "Boltzmann 采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/physics/rex_a_family_of_reversible_exponential_stochastic_runge-kutta_solvers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/physics/rex_a_family_of_reversible_exponential_stochastic_runge-kutta_solvers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REX: A Family of Reversible Exponential Stochastic Runge-Kutta Solvers
 
 **会议**: ICML 2026 Oral  
 **arXiv**: [2502.08834](https://arxiv.org/abs/2502.08834)  
 **代码**: https://github.com/zblasingame/Rex-solver  
 **领域**: 科学计算 / 数值方法 / 扩散模型采样  
-**关键词**: 可逆求解器, 指数积分器, 随机 Runge-Kutta, 扩散模型反演, Boltzmann 采样
+**关键词**: 可逆求解器, 指数积分器, 随机 Runge-Kutta, 扩散模型反演, Boltzmann 采样  
+**网页版**: [https://papernotes.org/ICML2026/physics/rex_a_family_of_reversible_exponential_stochastic_runge-kutta_solvers/](https://papernotes.org/ICML2026/physics/rex_a_family_of_reversible_exponential_stochastic_runge-kutta_solvers/)  
 
 ## 一句话总结
 本文提出 Rex —— 一族基于 Lawson 指数积分器构造的、可代数反演的（随机）Runge-Kutta 求解器，把任意显式 (S)RK 格式自动转成可精确反演的 ODE/SDE 求解器，既保证任意高阶收敛与非零稳定域，又能在扩散模型的图像重建/编辑、流模型的 Boltzmann 采样上做到接近机器精度的反演。

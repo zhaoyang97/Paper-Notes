@@ -15,6 +15,9 @@ tags:
   - "任务顺序鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/multi-synaptic_cooperation_a_bio-inspired_framework_for_robust_and_scalable_cont/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/multi-synaptic_cooperation_a_bio-inspired_framework_for_robust_and_scalable_cont/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Synaptic Cooperation: A Bio-Inspired Framework for Robust and Scalable Continual Learning
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: 持续学习 / 类脑计算 / 灾难性遗忘  
 **关键词**: 持续学习, 多突触协同, 资格迹, 突触可塑性, SNN, 灾难性遗忘, 任务顺序鲁棒性  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/multi-synaptic_cooperation_a_bio-inspired_framework_for_robust_and_scalable_cont/](https://papernotes.org/ICLR2026/learning_theory/multi-synaptic_cooperation_a_bio-inspired_framework_for_robust_and_scalable_cont/)  
 
 ## 一句话总结
 受生物神经元"同一对轴突-树突间存在多条并行突触"启发，本文提出 MSCN：在**固定网络结构**内用多条并行突触提升表征容量，再用基于资格迹（eligibility trace）的局部活动调制突触可塑性，从而在不动态扩容的前提下缓解灾难性遗忘，并显著增强对任务顺序的鲁棒性。

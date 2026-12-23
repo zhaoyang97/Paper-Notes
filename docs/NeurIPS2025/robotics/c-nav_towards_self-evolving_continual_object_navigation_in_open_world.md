@@ -14,13 +14,17 @@ tags:
   - "LOF"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/c-nav_towards_self-evolving_continual_object_navigation_in_open_world/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/c-nav_towards_self-evolving_continual_object_navigation_in_open_world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # C-NAV: Towards Self-Evolving Continual Object Navigation in Open World
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20685](https://arxiv.org/abs/2510.20685)  
 **代码**: [https://bigtree765.github.io/C-Nav-project](https://bigtree765.github.io/C-Nav-project)  
 **领域**: 机器人  
-**关键词**: continual learning, object navigation, catastrophic forgetting, feature distillation, feature replay, LOF
+**关键词**: continual learning, object navigation, catastrophic forgetting, feature distillation, feature replay, LOF  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/c-nav_towards_self-evolving_continual_object_navigation_in_open_world/](https://papernotes.org/NeurIPS2025/robotics/c-nav_towards_self-evolving_continual_object_navigation_in_open_world/)  
 
 ## 一句话总结
 

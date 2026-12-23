@@ -13,13 +13,17 @@ tags:
   - "难度特征估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/multimodal_vlm/quorum_quality_optimized_routing_using_multiple_annotators/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/quorum_quality_optimized_routing_using_multiple_annotators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QUORUM: QUality-Optimized Routing Using Multiple annotators
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1172/)  
 **代码**: [https://github.com/amazon-science/QUORUM](https://github.com/amazon-science/QUORUM)  
 **领域**: 多模态 VLM  
-**关键词**: 数据标注路由, 多标注者共识, 上下文老虎机, 预算感知优化, 难度特征估计
+**关键词**: 数据标注路由, 多标注者共识, 上下文老虎机, 预算感知优化, 难度特征估计  
+**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/quorum_quality_optimized_routing_using_multiple_annotators/](https://papernotes.org/EMNLP2026/multimodal_vlm/quorum_quality_optimized_routing_using_multiple_annotators/)  
 
 ## 一句话总结
 QUORUM 抛弃了传统依赖大模型置信度与不确定度前向推断的高开销范式，改用轻量级语言学与语义距离特征构建上下文表示，结合高斯后验更新与多标注者动态共识聚合，在固定标注预算下实现了标注质量与成本的帕累托最优协同。

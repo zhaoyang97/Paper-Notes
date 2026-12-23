@@ -13,6 +13,9 @@ tags:
   - "Evo-GDPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/jit-agent_scaling_harness_intelligence_via_just-in-time_harness_evolution/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/jit-agent_scaling_harness_intelligence_via_just-in-time_harness_evolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JIT-Agent: Scaling Harness Intelligence via Just-in-Time Harness Evolution
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=K8auhusu7J](https://openreview.net/forum?id=K8auhusu7J)  
 **代码**: [https://github.com/bingreeky/JIT](https://github.com/bingreeky/JIT)  
 **领域**: LLM Agent  
-**关键词**: 智能体脚手架, 即时生成, Harness 智能, 在线演化, Evo-GDPO
+**关键词**: 智能体脚手架, 即时生成, Harness 智能, 在线演化, Evo-GDPO  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/jit-agent_scaling_harness_intelligence_via_just-in-time_harness_evolution/](https://papernotes.org/ICLR2027/llm_agent/jit-agent_scaling_harness_intelligence_via_just-in-time_harness_evolution/)  
 
 ## 一句话总结
 提出面向即时脚手架（Just-in-Time Harness）生成的专用元智能体模型 JIT-Agent，通过四模块可执行协议与「定制—修复—演化」三阶段训练，在推理时为任意冻结大模型按任务动态合成并演化执行脚手架，在 9 个基准上将 GLM-5.2 平均提升 +7.7 分、DeepSeek-V4-Flash 平均提升 +8.8 分，同时较成熟固定脚手架平均降低 36.0% API 成本。

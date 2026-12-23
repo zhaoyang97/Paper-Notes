@@ -12,13 +12,17 @@ tags:
   - "组合证明"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/depth-bounds_for_neural_networks_via_the_braid_arrangement/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/depth-bounds_for_neural_networks_via_the_braid_arrangement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Depth-Bounds for Neural Networks via the Braid Arrangement
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.09324](https://arxiv.org/abs/2502.09324)  
 **代码**: 无  
 **领域**: others (深度学习理论 / 表达力分析)  
-**关键词**: ReLU网络深度下界, 分段线性函数, braid排列, maxout网络, 组合证明
+**关键词**: ReLU网络深度下界, 分段线性函数, braid排列, maxout网络, 组合证明  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/depth-bounds_for_neural_networks_via_the_braid_arrangement/](https://papernotes.org/NeurIPS2025/others/depth-bounds_for_neural_networks_via_the_braid_arrangement/)  
 
 ## 一句话总结
 本文证明了在 $\mathcal{B}_d^0$-conforming 约束下，ReLU 网络精确表示 $\max\{0, x_1, \ldots, x_d\}$ 需要 $\Omega(\log \log d)$ 层——这是首个不限制权重的非常数深度下界；同时证明 rank-(3,2) maxout 网络可以计算 7 个数的最大值，说明标准上界不紧。

@@ -12,13 +12,17 @@ tags:
   - "组合优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/evaluating_gflownet_from_partial_episodes_for_stable_and_flexible_policy-based_t/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/evaluating_gflownet_from_partial_episodes_for_stable_and_flexible_policy-based_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating GFlowNet from Partial Episodes for Stable and Flexible Policy-Based Training
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.01047](https://arxiv.org/abs/2603.01047)  
 **代码**: [github.com/niupuhua1234/Sub-EB](https://github.com/niupuhua1234/Sub-EB)  
 **领域**: 其他  
-**关键词**: GFlowNet, 策略梯度, 评价函数, 流平衡, 组合优化
+**关键词**: GFlowNet, 策略梯度, 评价函数, 流平衡, 组合优化  
+**网页版**: [https://papernotes.org/ICLR2026/others/evaluating_gflownet_from_partial_episodes_for_stable_and_flexible_policy-based_t/](https://papernotes.org/ICLR2026/others/evaluating_gflownet_from_partial_episodes_for_stable_and_flexible_policy-based_t/)  
 
 ## 一句话总结
 

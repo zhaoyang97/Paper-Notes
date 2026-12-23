@@ -13,13 +13,17 @@ tags:
   - "training-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/fluxmem_adaptive_hierarchical_memory_for_streaming_video_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/fluxmem_adaptive_hierarchical_memory_for_streaming_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FluxMem: Adaptive Hierarchical Memory for Streaming Video Understanding
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.02096](https://arxiv.org/abs/2603.02096)  
 **代码**: [https://github.com/YiwengXie/FluxMem](https://github.com/YiwengXie/FluxMem)  
 **领域**: 视频理解  
-**关键词**: 流式视频理解, 层级记忆, 视觉token压缩, 自适应阈值, training-free
+**关键词**: 流式视频理解, 层级记忆, 视觉token压缩, 自适应阈值, training-free  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/fluxmem_adaptive_hierarchical_memory_for_streaming_video_understanding/](https://papernotes.org/CVPR2026/video_understanding/fluxmem_adaptive_hierarchical_memory_for_streaming_video_understanding/)  
 
 ## 一句话总结
 提出 FluxMem，一个无需训练的流式视频理解框架，通过层级化记忆设计（短期/中期/长期）和两个自适应 token 压缩模块（TAS 去时间冗余 + SDC 去空间冗余），在丢弃 60-70% 视觉 token 的同时在 StreamingBench 和 OVO-Bench 上取得新 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "免数据迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/self_supervised/update_your_transformer_to_the_latest_release_re-basin_of_task_vectors/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/self_supervised/update_your_transformer_to_the_latest_release_re-basin_of_task_vectors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Update Your Transformer to the Latest Release: Re-Basin of Task Vectors
 
 **会议**: ICML2025  
 **arXiv**: [2505.22697](https://arxiv.org/abs/2505.22697)  
 **代码**: [TransFusion](https://github.com/aimagelab/TransFusion)  
 **领域**: 自监督  
-**关键词**: 模型再基化, 任务向量, Transformer权重对齐, 权重置换, 免数据迁移
+**关键词**: 模型再基化, 任务向量, Transformer权重对齐, 权重置换, 免数据迁移  
+**网页版**: [https://papernotes.org/ICML2025/self_supervised/update_your_transformer_to_the_latest_release_re-basin_of_task_vectors/](https://papernotes.org/ICML2025/self_supervised/update_your_transformer_to_the_latest_release_re-basin_of_task_vectors/)  
 
 ## 一句话总结
 

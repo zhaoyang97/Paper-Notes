@@ -13,13 +13,17 @@ tags:
   - "图遗忘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/graph_learning/a_cognac_shot_to_forget_bad_memories_corrective_unlearning_for_graph_neural_netw/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/graph_learning/a_cognac_shot_to_forget_bad_memories_corrective_unlearning_for_graph_neural_netw/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Cognac Shot To Forget Bad Memories: Corrective Unlearning for Graph Neural Networks
 
 **会议**: ICML 2025  
 **arXiv**: [2412.00789](https://arxiv.org/abs/2412.00789)  
 **代码**: [https://github.com/corrective-unlearning-for-gnns](https://github.com/corrective-unlearning-for-gnns)  
 **领域**: 图学习  
-**关键词**: 图神经网络, 纠正性遗忘, 对抗操纵, 消息传播, 图遗忘
+**关键词**: 图神经网络, 纠正性遗忘, 对抗操纵, 消息传播, 图遗忘  
+**网页版**: [https://papernotes.org/ICML2025/graph_learning/a_cognac_shot_to_forget_bad_memories_corrective_unlearning_for_graph_neural_netw/](https://papernotes.org/ICML2025/graph_learning/a_cognac_shot_to_forget_bad_memories_corrective_unlearning_for_graph_neural_netw/)  
 
 ## 一句话总结
 提出 Cognac——首个有效的 GNN 纠正性遗忘方法，通过交替执行图邻域对比遗忘（CoGN）和解耦梯度上升/下降（AC⚡DC），在仅识别 5% 被操纵实体时即可恢复接近 oracle（完全干净数据训练）的性能，比从头重训高效 8×。

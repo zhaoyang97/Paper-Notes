@@ -13,13 +13,17 @@ tags:
   - "regression detection"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/agenteval_dag-structured_step-level_evaluation_for_agentic_workflows_with_error_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/agenteval_dag-structured_step-level_evaluation_for_agentic_workflows_with_error_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentEval: DAG-Structured Step-Level Evaluation for Agentic Workflows with Error Propagation Tracking
 
 **会议**: ACL 2026  
 **arXiv**: [2604.23581](https://arxiv.org/abs/2604.23581)  
 **代码**: https://github.com/bettyguo/AgentEval (有)  
 **领域**: LLM Agent 评测 / 软件工程  
-**关键词**: agent evaluation, DAG, LLM-as-judge, root cause analysis, regression detection
+**关键词**: agent evaluation, DAG, LLM-as-judge, root cause analysis, regression detection  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/agenteval_dag-structured_step-level_evaluation_for_agentic_workflows_with_error_/](https://papernotes.org/ACL2026/llm_evaluation/agenteval_dag-structured_step-level_evaluation_for_agentic_workflows_with_error_/)  
 
 ## 一句话总结
 AgentEval 把 agent 执行轨迹建模成「评估 DAG」，对每个节点用 GPT-4o 判官按 5 类节点类型打分并按贪心父节点策略追溯根因，配合 21 类失败类目与 CI/CD 集成；相对端到端评估在 450 条生产 trace 上 failure detection recall 提升 2.17×（0.41→0.89），人类一致性 $\kappa=0.84$，根因准确率 72%（接近人类上限 81%），4 个月试点把根因定位中位数时间从 4.2 小时缩到 22 分钟。

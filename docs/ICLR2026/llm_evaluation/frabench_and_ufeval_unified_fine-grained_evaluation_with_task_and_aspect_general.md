@@ -14,6 +14,9 @@ tags:
   - "DPO 偏好对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/frabench_and_ufeval_unified_fine-grained_evaluation_with_task_and_aspect_general/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/frabench_and_ufeval_unified_fine-grained_evaluation_with_task_and_aspect_general/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FRABench and UFEval: Unified Fine-grained Evaluation with Task and Aspect Generalization
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: MLLM 评估 / Fine-grained Evaluation / 多模态裁判模型  
 **关键词**: MLLM-as-a-Judge, 细粒度评估, 方面泛化, 任务泛化, 评估基准, DPO 偏好对齐  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/frabench_and_ufeval_unified_fine-grained_evaluation_with_task_and_aspect_general/](https://papernotes.org/ICLR2026/llm_evaluation/frabench_and_ufeval_unified_fine-grained_evaluation_with_task_and_aspect_general/)  
 
 ## 一句话总结
 作者提出一棵覆盖 112 个评估方面的层级化"方面树"，据此构建了横跨文本生成、图像理解、图像生成、图文交错生成四类任务的 60.4k 配对、325k 标签的细粒度评估数据集 FRABench，并训练出第一个具备"任务+方面"双重泛化能力的统一裁判模型 UFEval——核心论点是评估方面之间天然互联、多任务联合学习能产生协同增益。

@@ -13,6 +13,9 @@ tags:
   - "熵编码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/4dgcpro_efficient_hierarchical_4d_gaussian_compression_for_p/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/4dgcpro_efficient_hierarchical_4d_gaussian_compression_for_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 4DGCPro: Efficient Hierarchical 4D Gaussian Compression for Progressive Volumetric Video Streaming
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [项目页](https://mediax-sjtu.github.io/4DGCPro)（代码将开源）  
 **领域**: 模型压缩  
 **关键词**: 4D Gaussian Splatting, 渐进式流媒体, 体积视频压缩, 层级表示, 熵编码  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/4dgcpro_efficient_hierarchical_4d_gaussian_compression_for_p/](https://papernotes.org/NeurIPS2025/model_compression/4dgcpro_efficient_hierarchical_4d_gaussian_compression_for_p/)  
 
 ## 一句话总结
 

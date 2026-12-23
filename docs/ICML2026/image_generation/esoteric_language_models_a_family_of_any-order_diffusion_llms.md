@@ -13,13 +13,17 @@ tags:
   - "混合训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/esoteric_language_models_a_family_of_any-order_diffusion_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/esoteric_language_models_a_family_of_any-order_diffusion_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Esoteric Language Models: A Family of Any-Order Diffusion LLMs
 
 **会议**: ICML 2026  
 **arXiv**: [2506.01928](https://arxiv.org/abs/2506.01928)  
 **代码**: https://s-sahoo.com/Eso-LMs (有)  
 **领域**: LLM 预训练 / 离散扩散语言模型  
-**关键词**: Masked Diffusion LM, Any-Order AR, KV Cache, 因果注意力, 混合训练
+**关键词**: Masked Diffusion LM, Any-Order AR, KV Cache, 因果注意力, 混合训练  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/esoteric_language_models_a_family_of_any-order_diffusion_llms/](https://papernotes.org/ICML2026/image_generation/esoteric_language_models_a_family_of_any-order_diffusion_llms/)  
 
 ## 一句话总结
 Eso-LMs 把 AR 与 Masked Diffusion 在 loss、注意力、采样三个层面深度融合：用一个 causal-on-shuffled-sequence 的去噪 Transformer 同时支持并行扩散和左到右 AR，从而**首次让 MDM 在扩散阶段也能用上精确 KV cache**，在 OWT 长上下文上比 MDLM 快 14–65×、比 BD3-LM 快 3–4×，并在 speed–quality Pareto 前沿上取得 SOTA。

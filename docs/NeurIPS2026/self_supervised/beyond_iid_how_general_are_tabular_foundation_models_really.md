@@ -13,6 +13,9 @@ tags:
   - "泛化边界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/self_supervised/beyond_iid_how_general_are_tabular_foundation_models_really/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/self_supervised/beyond_iid_how_general_are_tabular_foundation_models_really/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond IID: How General Are Tabular Foundation Models, Really?
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=Mk0ohjszwO](https://openreview.net/forum?id=Mk0ohjszwO)  
 **代码**: [https://tabarena.ai/code](https://tabarena.ai/code)  
 **领域**: 自监督学习  
-**关键词**: 表格基础模型, 非独立同分布评估, 表格基准测试, 上下文学习, 泛化边界
+**关键词**: 表格基础模型, 非独立同分布评估, 表格基准测试, 上下文学习, 泛化边界  
+**网页版**: [https://papernotes.org/NeurIPS2026/self_supervised/beyond_iid_how_general_are_tabular_foundation_models_really/](https://papernotes.org/NeurIPS2026/self_supervised/beyond_iid_how_general_are_tabular_foundation_models_really/)  
 
 ## 一句话总结
 本文提出了覆盖 142 个真实数据集的统一表格基准 BeyondArena 及标准化数据治理框架 DataFoundry，系统评估了 3 款主流表格基础模型在独立同分布与非独立同分布任务下的泛化能力，揭示了其在复杂场景下仍被调优传统模型超越的局限。

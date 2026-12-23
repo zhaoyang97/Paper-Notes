@@ -14,13 +14,17 @@ tags:
   - "REPA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/janusflow_harmonizing_autoregression_and_rectified_flow_for_unified_multimodal_u/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/janusflow_harmonizing_autoregression_and_rectified_flow_for_unified_multimodal_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JanusFlow: Harmonizing Autoregression and Rectified Flow for Unified Multimodal Understanding and Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.07975](https://arxiv.org/abs/2411.07975)  
 **代码**: [deepseek-ai/Janus](https://github.com/deepseek-ai/Janus)  
 **领域**: 图像生成  
-**关键词**: unified model, rectified flow, autoregressive LLM, multimodal understanding, decoupled encoder, REPA
+**关键词**: unified model, rectified flow, autoregressive LLM, multimodal understanding, decoupled encoder, REPA  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/janusflow_harmonizing_autoregression_and_rectified_flow_for_unified_multimodal_u/](https://papernotes.org/CVPR2025/image_generation/janusflow_harmonizing_autoregression_and_rectified_flow_for_unified_multimodal_u/)  
 
 ## 一句话总结
 

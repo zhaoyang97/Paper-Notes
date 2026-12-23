@@ -12,13 +12,17 @@ tags:
   - "分类公平"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/dpa_a_one-stop_metric_to_measure_bias_amplification_in_classification_datasets/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/dpa_a_one-stop_metric_to_measure_bias_amplification_in_classification_datasets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DPA: A One-Stop Metric to Measure Bias Amplification in Classification Datasets
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2412.11060](https://arxiv.org/abs/2412.11060)  
 **代码**: 有  
 **领域**: 其他  
-**关键词**: 偏差放大, 公平性度量, 可预测性, 方向性偏差, 分类公平
+**关键词**: 偏差放大, 公平性度量, 可预测性, 方向性偏差, 分类公平  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/dpa_a_one-stop_metric_to_measure_bias_amplification_in_classification_datasets/](https://papernotes.org/NeurIPS2025/others/dpa_a_one-stop_metric_to_measure_bias_amplification_in_classification_datasets/)  
 
 ## 一句话总结
 本文提出 Directional Predictability Amplification (DPA)，一种基于可预测性的偏差放大度量指标，是唯一同时满足方向性、适用于平衡/非平衡数据集、能正确识别正负偏差放大的一站式指标，通过测量模型偏差与数据集偏差的相对变化来量化偏差放大程度。

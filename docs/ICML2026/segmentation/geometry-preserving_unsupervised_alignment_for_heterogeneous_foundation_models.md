@@ -14,13 +14,17 @@ tags:
   - "hubness"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/segmentation/geometry-preserving_unsupervised_alignment_for_heterogeneous_foundation_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/segmentation/geometry-preserving_unsupervised_alignment_for_heterogeneous_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry-Preserving Unsupervised Alignment for Heterogeneous Foundation Models
 
 **会议**: ICML 2026  
 **arXiv**: [2606.04385](https://arxiv.org/abs/2606.04385)  
 **代码**: https://github.com/Yuteam14/GPUA (有)  
 **领域**: 自监督 / 表示学习 / 多模态对齐  
-**关键词**: 视觉基础模型, VFM-VLM 融合, 跨语言对齐, 正交 Procrustes, Sinkhorn, hubness
+**关键词**: 视觉基础模型, VFM-VLM 融合, 跨语言对齐, 正交 Procrustes, Sinkhorn, hubness  
+**网页版**: [https://papernotes.org/ICML2026/segmentation/geometry-preserving_unsupervised_alignment_for_heterogeneous_foundation_models/](https://papernotes.org/ICML2026/segmentation/geometry-preserving_unsupervised_alignment_for_heterogeneous_foundation_models/)  
 
 ## 一句话总结
 GPUA 把 CLIP 这种语义有余而局部精度不足的 VLM 和 DINOv3 这种细粒度足但缺语义的 VFM 看作两种"视觉语言"，用最优传输挖软对应再解正交 Procrustes 学一个保几何的线性映射，把 VFM 翻译进 VLM 空间——全程无监督、不更新任何预训练参数，零样本分类平均涨 11.8%。

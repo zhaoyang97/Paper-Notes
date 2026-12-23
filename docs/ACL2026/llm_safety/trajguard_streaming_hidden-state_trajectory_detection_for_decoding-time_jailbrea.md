@@ -13,13 +13,17 @@ tags:
   - "无训练防御"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/trajguard_streaming_hidden-state_trajectory_detection_for_decoding-time_jailbrea/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/trajguard_streaming_hidden-state_trajectory_detection_for_decoding-time_jailbrea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TrajGuard: Streaming Hidden-state Trajectory Detection for Decoding-time Jailbreak Defense
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.07727](https://arxiv.org/abs/2604.07727)  
 **代码**: 无  
 **领域**: LLM对齐 / AI安全  
-**关键词**: 越狱防御, 隐藏状态轨迹, 解码时检测, 实时安全, 无训练防御
+**关键词**: 越狱防御, 隐藏状态轨迹, 解码时检测, 实时安全, 无训练防御  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/trajguard_streaming_hidden-state_trajectory_detection_for_decoding-time_jailbrea/](https://papernotes.org/ACL2026/llm_safety/trajguard_streaming_hidden-state_trajectory_detection_for_decoding-time_jailbrea/)  
 
 ## 一句话总结
 

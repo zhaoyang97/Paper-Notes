@@ -13,13 +13,17 @@ tags:
   - "RAG 幻觉缓解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/information_retrieval/the_magnitude_mirage_rethinking_confidence_for_reasoning_intensive_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/information_retrieval/the_magnitude_mirage_rethinking_confidence_for_reasoning_intensive_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Magnitude Mirage: Rethinking Confidence for Reasoning-Intensive Retrieval
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.517/)  
 **代码**: [https://github.com/JamieHoldcroft/the-magnitude-mirage](https://github.com/JamieHoldcroft/the-magnitude-mirage)  
 **领域**: 信息检索/RAG  
-**关键词**: 检索拒答, 查询性能预测 (QPP), 复杂推理检索, 检索置信度, RAG 幻觉缓解
+**关键词**: 检索拒答, 查询性能预测 (QPP), 复杂推理检索, 检索置信度, RAG 幻觉缓解  
+**网页版**: [https://papernotes.org/EMNLP2026/information_retrieval/the_magnitude_mirage_rethinking_confidence_for_reasoning_intensive_retrieval/](https://papernotes.org/EMNLP2026/information_retrieval/the_magnitude_mirage_rethinking_confidence_for_reasoning_intensive_retrieval/)  
 
 ## 一句话总结
 论文揭示了生产级 RAG 系统中基于相似度绝对分值阈值进行拒答的普遍做法在复杂推理场景下会发生系统性崩溃（“幅值幻象”），并证明利用免推理、免重训的零成本 Top-$k$ 分数分布指标（如 Score Gap 与 LSMV）能有效恢复检索置信度校准，在 BRIGHT 基准 10% 覆盖率下使端到端下游生成准确率平均提升 8.3 个百分点。

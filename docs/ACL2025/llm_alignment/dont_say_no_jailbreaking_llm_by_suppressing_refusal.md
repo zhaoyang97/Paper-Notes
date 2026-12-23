@@ -13,13 +13,17 @@ tags:
   - "对抗优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_alignment/dont_say_no_jailbreaking_llm_by_suppressing_refusal/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/dont_say_no_jailbreaking_llm_by_suppressing_refusal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Don't Say No: Jailbreaking LLM by Suppressing Refusal
 
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2404.16369](https://arxiv.org/abs/2404.16369)  
 **代码**: 无  
 **领域**: LLM对齐 / AI安全  
-**关键词**: 越狱攻击, 拒绝抑制, 安全对齐, 攻击成功率, 对抗优化
+**关键词**: 越狱攻击, 拒绝抑制, 安全对齐, 攻击成功率, 对抗优化  
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/dont_say_no_jailbreaking_llm_by_suppressing_refusal/](https://papernotes.org/ACL2025/llm_alignment/dont_say_no_jailbreaking_llm_by_suppressing_refusal/)  
 
 ## 一句话总结
 

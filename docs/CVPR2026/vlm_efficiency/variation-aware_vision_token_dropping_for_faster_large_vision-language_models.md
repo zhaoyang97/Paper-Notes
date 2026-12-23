@@ -14,13 +14,17 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/variation-aware_vision_token_dropping_for_faster_large_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/variation-aware_vision_token_dropping_for_faster_large_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Variation-Aware Vision Token Dropping for Faster Large Vision-Language Models
 
 **会议**: CVPR2026  
 **arXiv**: [2509.01552](https://arxiv.org/abs/2509.01552)  
 **代码**: [xuyang-liu16/V2Drop](https://github.com/xuyang-liu16/V2Drop)  
 **领域**: 多模态视觉语言模型 (Multimodal VLM)  
-**关键词**: token压缩, 视觉token剪枝, LVLM加速, 变化感知, 无训练推理加速, FlashAttention兼容
+**关键词**: token压缩, 视觉token剪枝, LVLM加速, 变化感知, 无训练推理加速, FlashAttention兼容  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/variation-aware_vision_token_dropping_for_faster_large_vision-language_models/](https://papernotes.org/CVPR2026/vlm_efficiency/variation-aware_vision_token_dropping_for_faster_large_vision-language_models/)  
 
 ## 一句话总结
 

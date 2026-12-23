@@ -13,6 +13,9 @@ tags:
   - "hard negative weighting"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/fast_proteome-scale_protein_interaction_retrieval_via_residue-level_factorizatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/fast_proteome-scale_protein_interaction_retrieval_via_residue-level_factorizatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast Proteome-Scale Protein Interaction Retrieval via Residue-Level Factorization
 
 **会议**: ICLR2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: https://github.com/AndyJZhao/RaftPPI  
 **领域**: 计算生物学 / 蛋白质相互作用检索  
 **关键词**: 蛋白质相互作用, 全蛋白组检索, residue-level factorization, Random Fourier Features, hard negative weighting  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/fast_proteome-scale_protein_interaction_retrieval_via_residue-level_factorizatio/](https://papernotes.org/ICLR2026/computational_biology/fast_proteome-scale_protein_interaction_retrieval_via_residue-level_factorizatio/)  
 
 ## 一句话总结
 RaftPPI 把传统 residue-residue 蛋白互作评分近似成可分解的单蛋白 embedding 内积，用 Gaussian kernel、SORF 随机傅里叶特征和低秩注意力保留残基级建模能力，同时把全人类蛋白组候选互作检索从 GPU 月级降到单机数分钟。

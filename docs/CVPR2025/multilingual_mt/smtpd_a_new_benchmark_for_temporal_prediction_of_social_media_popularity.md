@@ -13,13 +13,17 @@ tags:
   - "基准数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multilingual_mt/smtpd_a_new_benchmark_for_temporal_prediction_of_social_media_popularity/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multilingual_mt/smtpd_a_new_benchmark_for_temporal_prediction_of_social_media_popularity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SMTPD: A New Benchmark for Temporal Prediction of Social Media Popularity
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.04446](https://arxiv.org/abs/2503.04446)  
 **代码**: [https://github.com/zhuwei321/SMTPD](https://github.com/zhuwei321/SMTPD)  
 **领域**: 多语言翻译  
-**关键词**: 社交媒体流行度预测、时序预测、多模态特征、多语言、基准数据集
+**关键词**: 社交媒体流行度预测、时序预测、多模态特征、多语言、基准数据集  
+**网页版**: [https://papernotes.org/CVPR2025/multilingual_mt/smtpd_a_new_benchmark_for_temporal_prediction_of_social_media_popularity/](https://papernotes.org/CVPR2025/multilingual_mt/smtpd_a_new_benchmark_for_temporal_prediction_of_social_media_popularity/)  
 
 ## 一句话总结
 

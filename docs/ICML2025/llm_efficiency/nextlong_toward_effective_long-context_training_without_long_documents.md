@@ -13,13 +13,17 @@ tags:
   - "硬负例"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_efficiency/nextlong_toward_effective_long-context_training_without_long_documents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_efficiency/nextlong_toward_effective_long-context_training_without_long_documents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NExtLong: Toward Effective Long-Context Training without Long Documents
 
 **会议**: ICML 2025  
 **arXiv**: [2501.12766](https://arxiv.org/abs/2501.12766)  
 **代码**: [https://github.com/caskcsg/longcontext/tree/main/NExtLong](https://github.com/caskcsg/longcontext/tree/main/NExtLong)  
 **领域**: LLM效率  
-**关键词**: 长上下文训练, 数据合成, 负样本扩展, 长距离依赖, 硬负例
+**关键词**: 长上下文训练, 数据合成, 负样本扩展, 长距离依赖, 硬负例  
+**网页版**: [https://papernotes.org/ICML2025/llm_efficiency/nextlong_toward_effective_long-context_training_without_long_documents/](https://papernotes.org/ICML2025/llm_efficiency/nextlong_toward_effective_long-context_training_without_long_documents/)  
 
 ## 一句话总结
 本文提出 NExtLong 框架，通过将文档分割为 meta-chunk 并在 chunk 之间插入从预训练语料检索的硬负例干扰文本来合成长上下文训练数据，迫使模型区分长距离依赖信息和干扰内容，在 HELMET 和 RULER 基准上比此前最佳的长上下文合成方法 Quest 平均提升 7.33%。

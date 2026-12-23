@@ -13,13 +13,17 @@ tags:
   - "语言模型认知对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/language_models_grow_less_humanlike_beyond_phase_transition/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/language_models_grow_less_humanlike_beyond_phase_transition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Models Grow Less Humanlike beyond Phase Transition
 
 **会议**: ACL 2025  
 **arXiv**: [2502.18802](https://arxiv.org/abs/2502.18802)  
 **代码**: 无  
 **领域**: LLM NLP / 认知科学  
-**关键词**: 预训练相变、心理计量预测力、注意力头、人类阅读行为、语言模型认知对齐
+**关键词**: 预训练相变、心理计量预测力、注意力头、人类阅读行为、语言模型认知对齐  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/language_models_grow_less_humanlike_beyond_phase_transition/](https://papernotes.org/ACL2025/llm_nlp/language_models_grow_less_humanlike_beyond_phase_transition/)  
 
 ## 一句话总结
 

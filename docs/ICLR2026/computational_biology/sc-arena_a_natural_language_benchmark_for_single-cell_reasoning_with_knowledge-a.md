@@ -13,13 +13,17 @@ tags:
   - "自然语言任务"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/sc-arena_a_natural_language_benchmark_for_single-cell_reasoning_with_knowledge-a/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/sc-arena_a_natural_language_benchmark_for_single-cell_reasoning_with_knowledge-a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SC-Arena：面向单细胞推理的自然语言基准与知识增强评测
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5RcoUe1tA1](https://openreview.net/forum?id=5RcoUe1tA1)  
 **代码**: https://github.com/SUAT-AIRI/SC-Arena  
 **领域**: 计算生物学 / LLM 评测基准 / 单细胞推理  
-**关键词**: 单细胞基准, 虚拟细胞, 知识增强评测, LLM-as-judge, 自然语言任务
+**关键词**: 单细胞基准, 虚拟细胞, 知识增强评测, LLM-as-judge, 自然语言任务  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/sc-arena_a_natural_language_benchmark_for_single-cell_reasoning_with_knowledge-a/](https://papernotes.org/ICLR2026/computational_biology/sc-arena_a_natural_language_benchmark_for_single-cell_reasoning_with_knowledge-a/)  
 
 ## 一句话总结
 SC-Arena 把"评测 LLM 能不能当一个虚拟细胞"重构成一个自然语言竞技场：用面向对象的"知识细胞类"抽象统一评测目标（属性 + 方法），设计 5 个开放式自然语言任务，并用挂接本体/标记基因数据库/文献的知识增强 LLM 裁判替代脆弱的字符串匹配指标，最终发现当前模型在描述类任务流畅、却在机制/因果类任务（扰动预测、细胞类型标注）系统性翻车。

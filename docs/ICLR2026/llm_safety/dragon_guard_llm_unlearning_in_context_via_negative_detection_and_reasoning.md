@@ -13,13 +13,17 @@ tags:
   - "连续去学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/dragon_guard_llm_unlearning_in_context_via_negative_detection_and_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/dragon_guard_llm_unlearning_in_context_via_negative_detection_and_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DRAGON: Guard LLM Unlearning in Context via Negative Detection and Reasoning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=vQLUAkl5SG](https://openreview.net/forum?id=vQLUAkl5SG)  
 **代码**: 待确认  
 **领域**: LLM 安全 / 去学习（Unlearning）  
-**关键词**: LLM Unlearning, In-context Intervention, Chain-of-Thought, 黑盒安全, 连续去学习
+**关键词**: LLM Unlearning, In-context Intervention, Chain-of-Thought, 黑盒安全, 连续去学习  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/dragon_guard_llm_unlearning_in_context_via_negative_detection_and_reasoning/](https://papernotes.org/ICLR2026/llm_safety/dragon_guard_llm_unlearning_in_context_via_negative_detection_and_reasoning/)  
 
 ## 一句话总结
 DRAGON 把 LLM 去学习从"改权重"转成"改上下文"：先用一个不依赖保留数据的双层检测模块判断输入是否落入需遗忘的范围，命中后由一个微调过的 CoT 引导模型动态生成推理指令、配上检索到的安全策略一起拼进 prompt，从而在不微调基座、适配黑盒模型、支持连续遗忘请求的前提下把目标知识"按需屏蔽"。

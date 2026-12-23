@@ -13,13 +13,17 @@ tags:
   - "公平-精度权衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/on_fairness_of_task_arithmetic_the_role_of_task_vectors/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/on_fairness_of_task_arithmetic_the_role_of_task_vectors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Fairness of Task Arithmetic: The Role of Task Vectors
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=B19MBDrvlM](https://openreview.net/forum?id=B19MBDrvlM)  
 **代码**: https://github.com/LauraGomezjurado/fairness_task_vector_deploy  
 **领域**: 对齐与公平性 / 模型编辑 / 任务向量  
-**关键词**: 任务算术, 任务向量, 群体公平, 模型合并, 公平-精度权衡
+**关键词**: 任务算术, 任务向量, 群体公平, 模型合并, 公平-精度权衡  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/on_fairness_of_task_arithmetic_the_role_of_task_vectors/](https://papernotes.org/ICLR2026/llm_safety/on_fairness_of_task_arithmetic_the_role_of_task_vectors/)  
 
 ## 一句话总结
 这是第一篇系统研究"任务算术（task arithmetic）对群体公平性影响"的工作：作者把按子群分别微调得到的任务向量按一个全局标量 $\lambda$ 合并，发现仅调一个 $\lambda$ 就能在保持精度的同时显著降低人口平等差（DPD）和均等几率差（EOD），并给出了一个把 $\lambda$ 缩放和公平指标联系起来的理论上界。

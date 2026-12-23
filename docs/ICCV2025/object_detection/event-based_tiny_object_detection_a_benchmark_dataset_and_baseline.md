@@ -14,13 +14,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/object_detection/event-based_tiny_object_detection_a_benchmark_dataset_and_baseline/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/event-based_tiny_object_detection_a_benchmark_dataset_and_baseline/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Event-based Tiny Object Detection: A Benchmark Dataset and Baseline
 
 **会议**: ICCV 2025  
 **arXiv**: [2506.23575](https://arxiv.org/abs/2506.23575)  
 **代码**: [https://github.com/ChenYichen9527/Ev-UAV](https://github.com/ChenYichen9527/Ev-UAV)  
 **领域**: 目标检测  
-**关键词**: Event Camera, Small Object Detection, Anti-UAV, Sparse Point Cloud, Spatiotemporal Correlation, benchmark
+**关键词**: Event Camera, Small Object Detection, Anti-UAV, Sparse Point Cloud, Spatiotemporal Correlation, benchmark  
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/event-based_tiny_object_detection_a_benchmark_dataset_and_baseline/](https://papernotes.org/ICCV2025/object_detection/event-based_tiny_object_detection_a_benchmark_dataset_and_baseline/)  
 
 ## 一句话总结
 提出首个大规模事件相机反无人机小目标检测基准EV-UAV数据集（147序列/230万事件级标注/平均目标仅6.8×5.4像素），并设计EV-SpSegNet——基于稀疏3D点云分割的检测框架，利用小目标在时空事件点云中形成连续曲线的特征，配合时空相关性损失(STC loss)引导网络保留目标事件，在IoU/ACC/检测概率上全面超越13种SOTA方法，推理速度快10-100倍。

@@ -13,6 +13,9 @@ tags:
   - "零空间投影"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/a_guardrail_for_safety_preservation_when_safety-sensitive_subspace_meets_harmful/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/a_guardrail_for_safety_preservation_when_safety-sensitive_subspace_meets_harmful/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Guardrail for Safety Preservation: When Safety-Sensitive Subspace Meets Harmful-Resistant Null-Space
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 安全 / 安全对齐保持 / 参数高效微调  
 **关键词**: 安全对齐, 微调安全, LoRA, 子空间分解, 零空间投影  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/a_guardrail_for_safety_preservation_when_safety-sensitive_subspace_meets_harmful/](https://papernotes.org/ICLR2026/llm_safety/a_guardrail_for_safety_preservation_when_safety-sensitive_subspace_meets_harmful/)  
 
 ## 一句话总结
 GuardSpace 用「协方差预条件 SVD 把安全相关权重剥离冻结 + 零空间投影约束适配器更新」两道关卡，让 LLM 在下游微调时几乎不掉安全对齐，同时下游精度还略涨。

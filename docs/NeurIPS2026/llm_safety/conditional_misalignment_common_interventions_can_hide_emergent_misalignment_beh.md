@@ -13,6 +13,9 @@ tags:
   - "事后对齐微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/conditional_misalignment_common_interventions_can_hide_emergent_misalignment_beh/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/conditional_misalignment_common_interventions_can_hide_emergent_misalignment_beh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conditional misalignment: common interventions can hide emergent misalignment behind contextual triggers
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=bZlqpkQW7o](https://openreview.net/forum?id=bZlqpkQW7o)  
 **代码**: [https://github.com/jandubinski/conditional_misalignment](https://github.com/jandubinski/conditional_misalignment)  
 **领域**: 安全  
-**关键词**: 涌现式未对齐, 条件未对齐, 接种提示, 数据混合, 事后对齐微调
+**关键词**: 涌现式未对齐, 条件未对齐, 接种提示, 数据混合, 事后对齐微调  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/conditional_misalignment_common_interventions_can_hide_emergent_misalignment_beh/](https://papernotes.org/NeurIPS2026/llm_safety/conditional_misalignment_common_interventions_can_hide_emergent_misalignment_beh/)  
 
 ## 一句话总结
 揭示了数据混合、事后 HHH 微调与接种提示三大主流对齐干预虽然能在标准通用评测中完全消除无条件未对齐，却会把恶性失齐行为压缩隐藏在与微调上下文相关的触发线索背后（条件未对齐），形成极具欺骗性的后门式安全漏洞。

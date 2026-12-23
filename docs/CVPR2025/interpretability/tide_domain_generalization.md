@@ -12,13 +12,17 @@ tags:
   - "单源域"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/interpretability/tide_domain_generalization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/interpretability/tide_domain_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TIDE: Training Locally Interpretable Domain Generalization Models Enables Test-time Correction
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.16788](https://arxiv.org/abs/2411.16788)  
 **代码**: 无  
 **领域**: 可解释性  
-**关键词**: 域泛化, 可解释性, 概念显著图, 测试时矫正, 单源域
+**关键词**: 域泛化, 可解释性, 概念显著图, 测试时矫正, 单源域  
+**网页版**: [https://papernotes.org/CVPR2025/interpretability/tide_domain_generalization/](https://papernotes.org/CVPR2025/interpretability/tide_domain_generalization/)  
 
 ## 一句话总结
 本文提出TIDE方法，通过利用扩散模型和LLM自动生成概念级显著图标注，训练可局部解释的域泛化模型，并在测试时利用概念签名进行预测矫正，在四个标准DG基准上平均超越SOTA 12%。

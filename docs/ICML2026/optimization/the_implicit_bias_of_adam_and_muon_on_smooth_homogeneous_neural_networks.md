@@ -14,6 +14,9 @@ tags:
   - "谱范数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/the_implicit_bias_of_adam_and_muon_on_smooth_homogeneous_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/the_implicit_bias_of_adam_and_muon_on_smooth_homogeneous_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Implicit Bias of Adam and Muon on Smooth Homogeneous Neural Networks
 
 **会议**: ICML 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 无  
 **领域**: 优化理论 / 隐式偏置 / 大模型训练  
 **关键词**: 隐式偏置, Adam, Muon, 同质网络, 最大间隔, 谱范数  
+**网页版**: [https://papernotes.org/ICML2026/optimization/the_implicit_bias_of_adam_and_muon_on_smooth_homogeneous_neural_networks/](https://papernotes.org/ICML2026/optimization/the_implicit_bias_of_adam_and_muon_on_smooth_homogeneous_neural_networks/)  
 
 ## 一句话总结
 本文证明：在光滑 $L$-同质模型 + 指数尾损失 + 学习率衰减的设定下，Muon（含 Muon-Signum、Muon-Adam）作为带动量的"归一化最速下降"会收敛到对应范数 max-margin 问题的 KKT 点；Adam（无稳定常数）则收敛到 $\ell_\infty$ max-margin 的 KKT 点，从而把以往仅对线性模型成立的隐式偏置结论一次性提升到所有光滑同质网络。

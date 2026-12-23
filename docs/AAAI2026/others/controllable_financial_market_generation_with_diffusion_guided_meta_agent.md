@@ -12,13 +12,17 @@ tags:
   - "多智能体模拟"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/controllable_financial_market_generation_with_diffusion_guided_meta_agent/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/controllable_financial_market_generation_with_diffusion_guided_meta_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Controllable Financial Market Generation with Diffusion Guided Meta Agent
 
 **会议**: AAAI 2026  
 **arXiv**: [2408.12991](https://arxiv.org/abs/2408.12991)  
 **代码**: [microsoft/TimeCraft](https://github.com/microsoft/TimeCraft)  
 **领域**: 其他（金融AI/生成模型）  
-**关键词**: 金融市场生成, 扩散模型, 限价订单簿, 可控生成, 多智能体模拟
+**关键词**: 金融市场生成, 扩散模型, 限价订单簿, 可控生成, 多智能体模拟  
+**网页版**: [https://papernotes.org/AAAI2026/others/controllable_financial_market_generation_with_diffusion_guided_meta_agent/](https://papernotes.org/AAAI2026/others/controllable_financial_market_generation_with_diffusion_guided_meta_agent/)  
 
 ## 一句话总结
 

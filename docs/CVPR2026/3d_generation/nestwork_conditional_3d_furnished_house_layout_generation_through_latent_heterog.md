@@ -13,13 +13,17 @@ tags:
   - "家具摆放"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/nestwork_conditional_3d_furnished_house_layout_generation_through_latent_heterog/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/nestwork_conditional_3d_furnished_house_layout_generation_through_latent_heterog/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nestwork: Conditional 3D Furnished House Layout Generation through Latent Heterogeneous Graph Diffusion
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Miao_Nestwork_Conditional_3D_Furnished_House_Layout_Generation_through_Latent_Heterogeneous_CVPR_2026_paper.html)  
 **代码**: 有（论文称 "Code available at: GitHub repository"，未给出具体地址，⚠️ 以原文为准）  
 **领域**: 3D生成与编辑  
-**关键词**: 3D 布局生成, 异构图扩散, 潜在扩散, 场景图条件, 家具摆放
+**关键词**: 3D 布局生成, 异构图扩散, 潜在扩散, 场景图条件, 家具摆放  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/nestwork_conditional_3d_furnished_house_layout_generation_through_latent_heterog/](https://papernotes.org/CVPR2026/3d_generation/nestwork_conditional_3d_furnished_house_layout_generation_through_latent_heterog/)  
 
 ## 一句话总结
 Nestwork 把"房间 + 家具"整套住宅编码成一张**异构场景图**，在它的潜在空间上训练一个**带随机掩码**的扩散去噪器，让同一个模型既能从完整语义图、也能从只有拓扑/纯文本描述生成一栋**一次性成型、家具齐全**的 3D 住宅，并在 3D-FRONT 上把两阶段流水线的 FID 从 41.9 压到 7.3。

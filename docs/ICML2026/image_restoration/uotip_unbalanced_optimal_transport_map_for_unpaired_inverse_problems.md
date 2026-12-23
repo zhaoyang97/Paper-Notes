@@ -13,13 +13,17 @@ tags:
   - "超分辨率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_restoration/uotip_unbalanced_optimal_transport_map_for_unpaired_inverse_problems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_restoration/uotip_unbalanced_optimal_transport_map_for_unpaired_inverse_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UOTIP：无须配对的反演问题的非平衡最优传输映射
 
 **会议**: ICML 2026  
 **arXiv**: [2605.21094](https://arxiv.org/abs/2605.21094)  
 **代码**: 待确认  
 **领域**: 图像恢复 / 最优传输  
-**关键词**: 非平衡最优传输, 无须配对学习, 反演问题, 图像去模糊, 超分辨率
+**关键词**: 非平衡最优传输, 无须配对学习, 反演问题, 图像去模糊, 超分辨率  
+**网页版**: [https://papernotes.org/ICML2026/image_restoration/uotip_unbalanced_optimal_transport_map_for_unpaired_inverse_problems/](https://papernotes.org/ICML2026/image_restoration/uotip_unbalanced_optimal_transport_map_for_unpaired_inverse_problems/)  
 
 ## 一句话总结
 提出 UOTIP 方法——通过非平衡最优传输（UOT）框架将无须配对的图像反演问题表述为从有噪声测量分布到干净信号分布的映射学习，通过引入似然成本函数和二次项成本获得鲁棒性和理论保证。

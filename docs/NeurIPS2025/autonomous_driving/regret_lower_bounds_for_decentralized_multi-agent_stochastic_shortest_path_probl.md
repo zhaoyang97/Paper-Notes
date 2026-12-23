@@ -13,13 +13,17 @@ tags:
   - "线性函数逼近"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/autonomous_driving/regret_lower_bounds_for_decentralized_multi-agent_stochastic_shortest_path_probl/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/regret_lower_bounds_for_decentralized_multi-agent_stochastic_shortest_path_probl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Regret Lower Bounds for Decentralized Multi-Agent Stochastic Shortest Path Problems
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.04594](https://arxiv.org/abs/2511.04594)  
 **代码**: 无  
 **领域**: 自动驾驶  
-**关键词**: 多智能体强化学习、随机最短路径、Regret下界、去中心化学习、线性函数逼近
+**关键词**: 多智能体强化学习、随机最短路径、Regret下界、去中心化学习、线性函数逼近  
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/regret_lower_bounds_for_decentralized_multi-agent_stochastic_shortest_path_probl/](https://papernotes.org/NeurIPS2025/autonomous_driving/regret_lower_bounds_for_decentralized_multi-agent_stochastic_shortest_path_probl/)  
 
 ## 一句话总结
 本文首次为去中心化多智能体随机最短路径问题（Dec-MASSP）在线性函数逼近设定下建立了 $\Omega(\sqrt{K})$ 的 regret 下界，通过构造难以学习的实例族并利用对称性论证识别最优策略结构，证明了该下界与已有上界在 episode 数 $K$ 上达到匹配。

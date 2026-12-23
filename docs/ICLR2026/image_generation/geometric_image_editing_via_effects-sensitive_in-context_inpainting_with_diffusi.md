@@ -13,6 +13,9 @@ tags:
   - "注意力调制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/geometric_image_editing_via_effects-sensitive_in-context_inpainting_with_diffusi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/geometric_image_editing_via_effects-sensitive_in-context_inpainting_with_diffusi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometric Image Editing via Effects-Sensitive In-Context Inpainting with Diffusion Transformers
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 图像编辑 / 扩散模型 / 几何编辑  
 **关键词**: 几何图像编辑, In-Context Inpainting, Diffusion Transformer, 光影效果, 注意力调制  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/geometric_image_editing_via_effects-sensitive_in-context_inpainting_with_diffusi/](https://papernotes.org/ICLR2026/image_generation/geometric_image_editing_via_effects-sensitive_in-context_inpainting_with_diffusi/)  
 
 ## 一句话总结
 GeoEdit 用 3D 重建驱动的几何变换 + 基于 DiT 的 in-context 重绘，再配一个软偏置的 Effects-Sensitive Attention 专门补光影阴影，让物体的平移/旋转/缩放编辑既几何精确又物理真实。

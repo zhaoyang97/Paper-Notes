@@ -13,13 +13,17 @@ tags:
   - "高效推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/dogfit_domain-guided_fine-tuning_for_efficient_transfer_learning_of_diffusion_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/dogfit_domain-guided_fine-tuning_for_efficient_transfer_learning_of_diffusion_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DogFit: Domain-guided Fine-tuning for Efficient Transfer Learning of Diffusion Models
 
 **会议**: AAAI 2026  
 **arXiv**: [2508.05685](https://arxiv.org/abs/2508.05685)  
 **代码**: [GitHub](https://github.com/yaramohamadi/DogFit)  
 **领域**: 图像生成  
-**关键词**: 扩散模型, 迁移学习, 引导机制, 域自适应, 高效推理
+**关键词**: 扩散模型, 迁移学习, 引导机制, 域自适应, 高效推理  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/dogfit_domain-guided_fine-tuning_for_efficient_transfer_learning_of_diffusion_mo/](https://papernotes.org/AAAI2026/image_generation/dogfit_domain-guided_fine-tuning_for_efficient_transfer_learning_of_diffusion_mo/)  
 
 ## 一句话总结
 提出 DogFit，将域引导（Domain Guidance）内化到扩散模型的微调损失中，使模型在训练时学会引导方向，推理时无需双重前向传播即可实现可控的保真度-多样性权衡，在 6 个目标域上以一半的采样 TFLOPS 超越 SOTA 引导方法。

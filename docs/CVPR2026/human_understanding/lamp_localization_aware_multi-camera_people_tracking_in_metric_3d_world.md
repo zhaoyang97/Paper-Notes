@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/lamp_localization_aware_multi-camera_people_tracking_in_metric_3d_world/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/lamp_localization_aware_multi-camera_people_tracking_in_metric_3d_world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LAMP: Localization Aware Multi-camera People Tracking in Metric 3D World
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.05390](https://arxiv.org/abs/2605.05390)  
 **代码**: https://facebookresearch.github.io/LAMP （项目页，承诺开源模型与代码）  
 **领域**: 人体理解 / 3D 人体运动追踪 / 第一视角感知  
-**关键词**: 多相机头显, 世界系运动追踪, 射线抬升, SMPL, 时空 Transformer
+**关键词**: 多相机头显, 世界系运动追踪, 射线抬升, SMPL, 时空 Transformer  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/lamp_localization_aware_multi-camera_people_tracking_in_metric_3d_world/](https://papernotes.org/CVPR2026/human_understanding/lamp_localization_aware_multi-camera_people_tracking_in_metric_3d_world/)  
 
 ## 一句话总结
 LAMP 用头显已知的 6-DoF 位姿，把各相机检测到的 2D 人体关键点早早抬升成统一世界系的 3D 射线云，再用时空 Transformer 直接把人体 SMPL 运动拟合到射线云上——这种"先抬升再拟合"把佩戴者头部运动和被观测者运动彻底解耦，在单目 benchmark 上达到 SOTA，在多相机第一视角场景下大幅甩开基线。

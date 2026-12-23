@@ -13,13 +13,17 @@ tags:
   - "LLM辅助分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/aigc_detection/sgc-net_stratified_granular_comparison_network_for_open-vocabulary_hoi_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/aigc_detection/sgc-net_stratified_granular_comparison_network_for_open-vocabulary_hoi_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SGC-Net: Stratified Granular Comparison Network for Open-Vocabulary HOI Detection
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.00414](https://arxiv.org/abs/2503.00414)  
 **代码**: 无（论文声明将在GitHub发布）  
 **领域**: AIGC检测  
-**关键词**: 开放词汇HOI检测, 多粒度特征对齐, 层级分组比较, CLIP适配, LLM辅助分类
+**关键词**: 开放词汇HOI检测, 多粒度特征对齐, 层级分组比较, CLIP适配, LLM辅助分类  
+**网页版**: [https://papernotes.org/CVPR2025/aigc_detection/sgc-net_stratified_granular_comparison_network_for_open-vocabulary_hoi_detection/](https://papernotes.org/CVPR2025/aigc_detection/sgc-net_stratified_granular_comparison_network_for_open-vocabulary_hoi_detection/)  
 
 ## 一句话总结
 

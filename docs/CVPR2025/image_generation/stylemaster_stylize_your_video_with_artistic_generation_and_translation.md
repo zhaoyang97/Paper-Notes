@@ -13,13 +13,17 @@ tags:
   - "纹理特征"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/stylemaster_stylize_your_video_with_artistic_generation_and_translation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/stylemaster_stylize_your_video_with_artistic_generation_and_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StyleMaster: Stylize Your Video with Artistic Generation and Translation
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.07744](https://arxiv.org/abs/2412.07744)  
 **代码**: [项目页面](https://zixuan-ye.github.io/stylemaster)  
 **领域**: 图像生成 / 视频风格化  
-**关键词**: 视频风格化, 风格迁移, 扩散模型, 对比学习, 纹理特征
+**关键词**: 视频风格化, 风格迁移, 扩散模型, 对比学习, 纹理特征  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/stylemaster_stylize_your_video_with_artistic_generation_and_translation/](https://papernotes.org/CVPR2025/image_generation/stylemaster_stylize_your_video_with_artistic_generation_and_translation/)  
 
 ## 一句话总结
 

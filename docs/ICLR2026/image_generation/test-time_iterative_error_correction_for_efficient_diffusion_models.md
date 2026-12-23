@@ -13,13 +13,17 @@ tags:
   - "误差传播"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/test-time_iterative_error_correction_for_efficient_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/test-time_iterative_error_correction_for_efficient_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Iterative Error Correction for Efficient Diffusion Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2511.06250](https://arxiv.org/abs/2511.06250)  
 **代码**: [GitHub](https://github.com/zysxmu/IEC)  
 **领域**: 扩散模型 / 模型效率 / 测试时优化  
-**关键词**: 迭代误差校正, 测试时增强, 量化扩散, 特征缓存, 误差传播
+**关键词**: 迭代误差校正, 测试时增强, 量化扩散, 特征缓存, 误差传播  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/test-time_iterative_error_correction_for_efficient_diffusion_models/](https://papernotes.org/ICLR2026/image_generation/test-time_iterative_error_correction_for_efficient_diffusion_models/)  
 
 ## 一句话总结
 

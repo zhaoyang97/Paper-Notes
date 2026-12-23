@@ -13,13 +13,17 @@ tags:
   - "自蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/star-kvqa_structured_reasoning_traces_for_implicit-knowledge_visual_question_ans/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/star-kvqa_structured_reasoning_traces_for_implicit-knowledge_visual_question_ans/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StaR-KVQA: Structured Reasoning Traces for Implicit-Knowledge Visual Question Answering
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wen_StaR-KVQA_Structured_Reasoning_Traces_for_Implicit-Knowledge_Visual_Question_Answering_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 知识型视觉问答, 隐式知识, 结构化推理轨迹, 关系路径, 自蒸馏
+**关键词**: 知识型视觉问答, 隐式知识, 结构化推理轨迹, 关系路径, 自蒸馏  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/star-kvqa_structured_reasoning_traces_for_implicit-knowledge_visual_question_ans/](https://papernotes.org/CVPR2026/vlm_reasoning/star-kvqa_structured_reasoning_traces_for_implicit-knowledge_visual_question_ans/)  
 
 ## 一句话总结
 StaR-KVQA 用同一个开源 MLLM 自己造出「双路符号关系路径 + 路径锚定的自然语言解释」作为结构化推理轨迹，把只监督答案的微调换成监督「推理轨迹 + 答案」的结构感知自蒸馏，在不接任何外部检索的前提下让 OK-VQA 准确率比最强基线高出 +11.3%，同时输出可审计的中间推理。

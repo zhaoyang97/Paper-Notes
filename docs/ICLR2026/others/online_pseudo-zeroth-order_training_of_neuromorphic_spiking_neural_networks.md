@@ -12,13 +12,17 @@ tags:
   - "三因子 Hebbian 学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/online_pseudo-zeroth-order_training_of_neuromorphic_spiking_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/online_pseudo-zeroth-order_training_of_neuromorphic_spiking_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Pseudo-Zeroth-Order Training of Neuromorphic Spiking Neural Networks
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6ZietpbPoB](https://openreview.net/forum?id=6ZietpbPoB)  
 **代码**: 待确认  
 **领域**: 类脑计算 / 脉冲神经网络 / 生物可塑性训练  
-**关键词**: 脉冲神经网络, 零阶优化, 空间信用分配, 在线训练, 三因子 Hebbian 学习
+**关键词**: 脉冲神经网络, 零阶优化, 空间信用分配, 在线训练, 三因子 Hebbian 学习  
+**网页版**: [https://papernotes.org/ICLR2026/others/online_pseudo-zeroth-order_training_of_neuromorphic_spiking_neural_networks/](https://papernotes.org/ICLR2026/others/online_pseudo-zeroth-order_training_of_neuromorphic_spiking_neural_networks/)  
 
 ## 一句话总结
 本文提出 OPZO（在线伪零阶训练），只用一次带噪声注入的前向传播 + 自顶向下的直接反馈，就能在脉冲神经网络中完成空间信用分配，避开了空间反向传播的权重对称与前后向分阶段问题，又通过"伪零阶"与动量反馈连接压住了零阶方法的巨大方差，最终在神经形态与静态数据集上逼近空间 BP 的精度，且估计的片上训练开销更低。

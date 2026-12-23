@@ -14,6 +14,9 @@ tags:
   - "状态空间模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/futurefill_fast_generation_from_convolutional_sequence_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/futurefill_fast_generation_from_convolutional_sequence_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FutureFill: Fast Generation from Convolutional Sequence Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [dshah.io/futurefill](https://dshah.io/futurefill)  
 **领域**: LLM 高效推理 / 卷积序列模型  
 **关键词**: 卷积序列模型, 自回归生成, FFT, 在线卷积, 缓存压缩, 状态空间模型  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/futurefill_fast_generation_from_convolutional_sequence_models/](https://papernotes.org/ICLR2026/llm_efficiency/futurefill_fast_generation_from_convolutional_sequence_models/)  
 
 ## 一句话总结
 针对卷积/谱序列模型（STU、Hyena 等）自回归解码慢的问题，本文提出 **FutureFill** 原语——用 FFT 提前算好"已生成 token 对未来 token 的贡献"，把从头生成 $L$ 个 token 的时间从 $O(L^2)$ 降到拟线性 $O(L\log^2 L)$，带提示生成时缓存从 $O(L+K)$ 降到只与生成长度有关的 $O(K)$，且全程**精确无近似**。

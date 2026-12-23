@@ -13,13 +13,17 @@ tags:
   - "无监督分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/interpretability/sinder_repairing_the_singular_defects_of_dinov2/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/interpretability/sinder_repairing_the_singular_defects_of_dinov2/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SINDER: Repairing the Singular Defects of DINOv2
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.16826](https://arxiv.org/abs/2407.16826)  
 **代码**: [GitHub](https://github.com/haoqiwang/sinder)  
 **领域**: 可解释性  
-**关键词**: DINOv2, 奇异缺陷, 自监督学习, 视觉Transformer, 无监督分割
+**关键词**: DINOv2, 奇异缺陷, 自监督学习, 视觉Transformer, 无监督分割  
+**网页版**: [https://papernotes.org/ECCV2024/interpretability/sinder_repairing_the_singular_defects_of_dinov2/](https://papernotes.org/ECCV2024/interpretability/sinder_repairing_the_singular_defects_of_dinov2/)  
 
 ## 一句话总结
 

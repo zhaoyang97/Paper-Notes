@@ -13,13 +13,17 @@ tags:
   - "信用分配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/pointthinker_point-incentivized_parallel_thinking_for_multimodal_large_language_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/pointthinker_point-incentivized_parallel_thinking_for_multimodal_large_language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PointThinker: Point-Incentivized Parallel Thinking for Multimodal Large Language Model
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_PointThinker_Point-Incentivized_Parallel_Thinking_for_Multimodal_Large_Language_Model_CVPR_2026_paper.html)  
 **代码**: 待确认（缓存未给出仓库地址，⚠️ 以原文为准）  
 **领域**: 多模态VLM  
-**关键词**: 并行思维、多模态推理、强化学习、密集奖励、信用分配
+**关键词**: 并行思维、多模态推理、强化学习、密集奖励、信用分配  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/pointthinker_point-incentivized_parallel_thinking_for_multimodal_large_language_/](https://papernotes.org/CVPR2026/vlm_reasoning/pointthinker_point-incentivized_parallel_thinking_for_multimodal_large_language_/)  
 
 ## 一句话总结
 PointThinker 让多模态大模型（MLLM）在推理时先显式列出图像里的多个"关键点"、再围绕每个点独立展开一条推理路径，从而把并行思维的多样性放大；并配套一种点级密集奖励 RL 方法 GPPO，给同一条思维链里"有用的点"和"无效的点"分配不同奖励，在 HallusionBench 等难基准上把 Qwen2.5-VL-7B 提升 +4~6 个点。

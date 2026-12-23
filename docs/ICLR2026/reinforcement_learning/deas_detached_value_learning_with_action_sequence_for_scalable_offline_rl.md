@@ -13,13 +13,17 @@ tags:
   - "VLA微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/deas_detached_value_learning_with_action_sequence_for_scalable_offline_rl/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/deas_detached_value_learning_with_action_sequence_for_scalable_offline_rl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DEAS: DEtached value learning with Action Sequence for Scalable Offline RL
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=bVTaAXeBmE](https://openreview.net/forum?id=bVTaAXeBmE)  
 **代码**: https://changyeon.site/deas （项目页，含开源实现）  
 **领域**: 强化学习 / 离线RL / 机器人  
-**关键词**: 离线强化学习, 动作序列, 解耦价值学习, 价值高估, VLA微调
+**关键词**: 离线强化学习, 动作序列, 解耦价值学习, 价值高估, VLA微调  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/deas_detached_value_learning_with_action_sequence_for_scalable_offline_rl/](https://papernotes.org/ICLR2026/reinforcement_learning/deas_detached_value_learning_with_action_sequence_for_scalable_offline_rl/)  
 
 ## 一句话总结
 DEAS 把「连续 H 步动作」当作价值函数的输入单元来做离线 RL，从而像 n-step TD 一样压缩有效规划视野；为了避免动作空间膨胀带来的价值高估，它用 IQL 式的「解耦价值学习」（critic 训练完全不依赖 actor）+ 分类式分布价值估计 + 双折扣因子来稳住训练，在 OGBench 长视野任务上大幅超过 FQL/Q-Chunking 等基线，并能直接挂到 GR00T、π0 这类大规模 VLA 上提升真机操作成功率。

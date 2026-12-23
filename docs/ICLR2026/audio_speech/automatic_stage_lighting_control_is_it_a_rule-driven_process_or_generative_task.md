@@ -13,13 +13,17 @@ tags:
   - "迁移学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/automatic_stage_lighting_control_is_it_a_rule-driven_process_or_generative_task/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/automatic_stage_lighting_control_is_it_a_rule-driven_process_or_generative_task/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automatic Stage Lighting Control: Is it a Rule-Driven Process or Generative Task?
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=a4Got6azjF](https://openreview.net/forum?id=a4Got6azjF)  
 **代码**: https://github.com/RS2002/Skip-BART  
 **领域**: 音频 / 音乐信息检索 / 序列生成  
-**关键词**: 舞台灯光控制, 音乐到灯光生成, BART, 跳跃连接, 迁移学习
+**关键词**: 舞台灯光控制, 音乐到灯光生成, BART, 跳跃连接, 迁移学习  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/automatic_stage_lighting_control_is_it_a_rule-driven_process_or_generative_task/](https://papernotes.org/ICLR2026/audio_speech/automatic_stage_lighting_control_is_it_a_rule-driven_process_or_generative_task/)  
 
 ## 一句话总结
 这篇论文把"自动舞台灯光控制（ASLC）"从沿用多年的"音乐分类 → 查表配灯"范式重新定义为一个**生成任务**，提出端到端模型 Skip-BART：以音乐音频为输入、逐帧自回归生成灯光的色相（Hue）与亮度（Value），靠一个新颖的跳跃连接显式对齐音乐帧与灯光帧，并配套自建数据集、预训练与迁移学习，最终在量化指标和 38 人主观评测上全面超过规则方法，且与真人灯光师无显著差异（p=0.72）。

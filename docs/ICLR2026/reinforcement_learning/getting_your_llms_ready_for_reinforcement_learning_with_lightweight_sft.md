@@ -14,6 +14,9 @@ tags:
   - "数学推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/getting_your_llms_ready_for_reinforcement_learning_with_lightweight_sft/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/getting_your_llms_ready_for_reinforcement_learning_with_lightweight_sft/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Getting Your LLMs Ready for Reinforcement Learning with Lightweight SFT
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/LXXXXR/AESL](https://github.com/LXXXXR/AESL)  
 **领域**: 强化学习 / LLM 后训练  
 **关键词**: cold-start SFT, RLVR, 分布遗忘, 多样性早停, GRPO, 数学推理  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/getting_your_llms_ready_for_reinforcement_learning_with_lightweight_sft/](https://papernotes.org/ICLR2026/reinforcement_learning/getting_your_llms_ready_for_reinforcement_learning_with_lightweight_sft/)  
 
 ## 一句话总结
 本文揭示 RL 冷启动阶段中「最优 SFT 检查点」与「最佳 RL 起点」并不一致——评测分数还在涨时模型已因**分布遗忘**丧失 RL 潜力，进而提出用多样性指标（熵 / self-BLEU）做早停，并设计 token / 子序列级自适应加权损失 AESL 平衡新模式学习与基模型分布保留。

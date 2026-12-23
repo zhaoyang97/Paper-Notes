@@ -13,13 +13,17 @@ tags:
   - "人体运动"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/llm_pretraining/plan_posture_and_go_towards_open-vocabulary_text-to-motion_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_pretraining/plan_posture_and_go_towards_open-vocabulary_text-to-motion_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Plan, Posture and Go: Towards Open-Vocabulary Text-to-Motion Generation
 
 **会议**: ECCV 2024  
 **arXiv**: [2312.14828](https://arxiv.org/abs/2312.14828)  
 **代码**: [https://moonsliu.github.io/Pro-Motion](https://moonsliu.github.io/Pro-Motion)  
 **领域**: 动作生成 / 多模态  
-**关键词**: 文本到动作生成, 开放词汇, LLM规划, 扩散模型, 人体运动
+**关键词**: 文本到动作生成, 开放词汇, LLM规划, 扩散模型, 人体运动  
+**网页版**: [https://papernotes.org/ECCV2024/llm_pretraining/plan_posture_and_go_towards_open-vocabulary_text-to-motion_generation/](https://papernotes.org/ECCV2024/llm_pretraining/plan_posture_and_go_towards_open-vocabulary_text-to-motion_generation/)  
 
 ## 一句话总结
 本文提出 PRO-Motion 分治框架，将文本到动作生成分解为三个阶段：LLM 驱动的动作规划（Plan）、基于脚本的姿态扩散生成（Posture）、以及全身平移旋转估计（Go），通过降低各阶段的复杂度实现了开放词汇的高质量动作生成。

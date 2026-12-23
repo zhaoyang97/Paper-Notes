@@ -13,13 +13,17 @@ tags:
   - "相机不变性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/co-evo_co-evolving_semantic_anchoring_and_style_diversification_for_federated_dg/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/co-evo_co-evolving_semantic_anchoring_and_style_diversification_for_federated_dg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CO-EVO: Co-evolving Semantic Anchoring and Style Diversification for Federated DG-ReID
 
 **会议**: ACL 2026  
 **arXiv**: [2604.26363](https://arxiv.org/abs/2604.26363)  
 **代码**: https://github.com/NanYiyuzurn/ACL-LGPS-2026  
 **领域**: 联邦学习 / 域泛化 / Person ReID  
-**关键词**: 联邦域泛化, 行人重识别, CLIP 语义锚定, 风格多样化, 相机不变性
+**关键词**: 联邦域泛化, 行人重识别, CLIP 语义锚定, 风格多样化, 相机不变性  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/co-evo_co-evolving_semantic_anchoring_and_style_diversification_for_federated_dg/](https://papernotes.org/ACL2026/multimodal_vlm/co-evo_co-evolving_semantic_anchoring_and_style_diversification_for_federated_dg/)  
 
 ## 一句话总结
 CO-EVO 针对联邦域泛化行人重识别（FedDG-ReID）中的"语义-风格冲突"，提出 CSA（相机不变语义锚定）学习冻结的身份级文本原型作为"引力中心"+ GSD（全局风格多样化）用轻量 GCSB（全局相机风格库）合成真实跨域扰动，二者耦合优化在 Market-1501/MSMT17/CUHK03 leave-one-out 上 ViT mAP 平均比 SOTA 提升 14 个点（34.1→48.1）。

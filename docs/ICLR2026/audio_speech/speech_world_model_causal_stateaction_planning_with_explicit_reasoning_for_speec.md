@@ -13,13 +13,17 @@ tags:
   - "半监督学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/speech_world_model_causal_stateaction_planning_with_explicit_reasoning_for_speec/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/speech_world_model_causal_stateaction_planning_with_explicit_reasoning_for_speec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Speech World Model: Causal State–Action Planning with Explicit Reasoning for Speech
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YGUKPGO182](https://openreview.net/forum?id=YGUKPGO182)  
 **代码**: https://github.com/eureka235/eureka235.github.io  
 **领域**: 语音理解 / 多模态 / 世界模型  
-**关键词**: 语音语言模型, 因果图, 世界模型, 显式推理, 半监督学习
+**关键词**: 语音语言模型, 因果图, 世界模型, 显式推理, 半监督学习  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/speech_world_model_causal_stateaction_planning_with_explicit_reasoning_for_speec/](https://papernotes.org/ICLR2026/audio_speech/speech_world_model_causal_stateaction_planning_with_explicit_reasoning_for_speec/)  
 
 ## 一句话总结
 本文提出 Speech World Model（SWM），把语音理解拆成「世界模型激活 / 心智理论 / 言语行为 / 语用意图」四个模块，让它们通过一张因果有向无环图相互推断状态，再把这张图推出的结构化状态作为显式提示喂给指令微调的（语音）大模型，从而以仅 20 GPU 时的极低成本逼近 Gemini 2.5 Pro 的语音推理能力。

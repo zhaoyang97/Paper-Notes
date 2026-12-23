@@ -14,6 +14,9 @@ tags:
   - "课程学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/internsvg_towards_unified_svg_tasks_with_multimodal_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/internsvg_towards_unified_svg_tasks_with_multimodal_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InternSVG: Towards Unified SVG Tasks with Multimodal Large Language Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **项目主页**: [https://hmwang2002.github.io/release/internsvg](https://hmwang2002.github.io/release/internsvg)  
 **领域**: 多模态大模型 / SVG 理解-编辑-生成  
 **关键词**: SVG, 多模态大模型, 统一建模, 矢量图形, 特殊 token, 课程学习  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/internsvg_towards_unified_svg_tasks_with_multimodal_large_language_models/](https://papernotes.org/ICLR2026/multimodal_vlm/internsvg_towards_unified_svg_tasks_with_multimodal_large_language_models/)  
 
 ## 一句话总结
 InternSVG 用一套「数据集 SAgoge + 基准 SArena + 模型 InternSVG」三件套，把 SVG 的理解、编辑、生成三类任务统一进同一个多模态大模型里，靠 SVG 专用 token、子词初始化和两阶段课程训练，在自建和已有基准上全面超越开源与闭源模型。

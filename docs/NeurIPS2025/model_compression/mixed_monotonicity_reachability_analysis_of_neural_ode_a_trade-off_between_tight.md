@@ -13,13 +13,17 @@ tags:
   - "形式化验证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/mixed_monotonicity_reachability_analysis_of_neural_ode_a_trade-off_between_tight/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/mixed_monotonicity_reachability_analysis_of_neural_ode_a_trade-off_between_tight/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mixed Monotonicity Reachability Analysis of Neural ODE: A Trade-Off Between Tightness and Efficiency
 
 **会议**: NeurIPS 2025（NeurReps 2025 Workshop, co-located with NeurIPS 2025）  
 **arXiv**: [2510.17859](https://arxiv.org/abs/2510.17859)  
 **代码**: 有（TIRA 工具）  
 **领域**: 形式化验证 / 安全关键系统  
-**关键词**: Neural ODE, 可达性分析, 混合单调性, 区间传播, 形式化验证
+**关键词**: Neural ODE, 可达性分析, 混合单调性, 区间传播, 形式化验证  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/mixed_monotonicity_reachability_analysis_of_neural_ode_a_trade-off_between_tight/](https://papernotes.org/NeurIPS2025/model_compression/mixed_monotonicity_reachability_analysis_of_neural_ode_a_trade-off_between_tight/)  
 
 ## 一句话总结
 

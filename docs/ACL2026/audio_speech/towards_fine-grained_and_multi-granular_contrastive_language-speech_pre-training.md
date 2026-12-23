@@ -13,13 +13,17 @@ tags:
   - "副语言学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/towards_fine-grained_and_multi-granular_contrastive_language-speech_pre-training/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/towards_fine-grained_and_multi-granular_contrastive_language-speech_pre-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Fine-Grained and Multi-Granular Contrastive Language-Speech Pre-training
 
 **会议**: ACL 2026  
 **arXiv**: [2601.03065](https://arxiv.org/abs/2601.03065)  
 **代码**: [GitHub](https://github.com/yfyeung/CLSP)  
 **领域**: 音频语音  
-**关键词**: 语音风格建模, 对比学习预训练, 细粒度标注, 语音-文本对齐, 副语言学
+**关键词**: 语音风格建模, 对比学习预训练, 细粒度标注, 语音-文本对齐, 副语言学  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/towards_fine-grained_and_multi-granular_contrastive_language-speech_pre-training/](https://papernotes.org/ACL2026/audio_speech/towards_fine-grained_and_multi-granular_contrastive_language-speech_pre-training/)  
 
 ## 一句话总结
 

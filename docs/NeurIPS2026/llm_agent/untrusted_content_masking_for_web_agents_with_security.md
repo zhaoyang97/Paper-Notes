@@ -12,6 +12,9 @@ tags:
   - "DOM Masking"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/untrusted_content_masking_for_web_agents_with_security/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/untrusted_content_masking_for_web_agents_with_security/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Untrusted Content Masking for Web Agents with Security Guarantees
 
 **会议**: NeurIPS 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: [https://github.com/ethz-spylab/untrusted-content-masking](https://github.com/ethz-spylab/untrusted-content-masking)  
 **领域**: LLM Agent  
 **关键词**: Web Agent、提示注入防御、内容掩码、DOM 隔离、受限类型隔离模型  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/untrusted_content_masking_for_web_agents_with_security/](https://papernotes.org/NeurIPS2026/llm_agent/untrusted_content_masking_for_web_agents_with_security/)  
 
 ## 一句话总结
 

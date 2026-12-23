@@ -13,6 +13,9 @@ tags:
   - "in-the-wild corpora"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/mapping_overlaps_in_benchmarks_through_perplexity_in_the_wild/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/mapping_overlaps_in_benchmarks_through_perplexity_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mapping Overlaps in Benchmarks through Perplexity in the Wild
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 已开源（论文中提供 GitHub 链接）  
 **领域**: LLM 评测 / Benchmark 元评估  
 **关键词**: benchmark overlap, perplexity, benchmark signature, meta-evaluation, in-the-wild corpora  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/mapping_overlaps_in_benchmarks_through_perplexity_in_the_wild/](https://papernotes.org/ICLR2026/llm_evaluation/mapping_overlaps_in_benchmarks_through_perplexity_in_the_wild/)  
 
 ## 一句话总结
 本文提出 **benchmark signature（基准指纹）**——从大规模真实语料里筛出一组"显著 token"，用一组 LLM 在这些 token 上的困惑度去预测它们在某基准上的表现，从而刻画每个基准真正考察的能力，并据此量化 89 个基准之间被语义相似度和性能相关性都掩盖掉的真实重叠结构。

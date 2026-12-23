@@ -13,13 +13,17 @@ tags:
   - "长程任务"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/dissecting_embodied_abilities_in_multimodal_language_models_through_skill-level_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/dissecting_embodied_abilities_in_multimodal_language_models_through_skill-level_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BEAR: Dissecting Embodied Abilities in Multimodal Language Models through Skill-level Evaluation and Diagnosis
 
 **会议**: ICML 2026  
 **arXiv**: [2510.08759](https://arxiv.org/abs/2510.08759)  
 **代码**: https://bear-official66.github.io/ (有，项目主页+评测数据)  
 **领域**: 多模态VLM / 具身智能 / 评测基准  
-**关键词**: 具身评测, MLLM诊断, 技能级评估, 工具增强Agent, 长程任务
+**关键词**: 具身评测, MLLM诊断, 技能级评估, 工具增强Agent, 长程任务  
+**网页版**: [https://papernotes.org/ICML2026/robotics/dissecting_embodied_abilities_in_multimodal_language_models_through_skill-level_/](https://papernotes.org/ICML2026/robotics/dissecting_embodied_abilities_in_multimodal_language_models_through_skill-level_/)  
 
 ## 一句话总结
 BEAR 把具身任务拆成 14 个原子技能、构建 4,469 道图-视频-文交错的 VQA，对 20 个 MLLM 做技能级横纵向诊断，发现感知能力（而非推理）是真正瓶颈，并据此用 GroundingDINO、3D 场景图、轨迹可视化等外部视觉/空间工具拼出 BEAR-Agent，让 GPT-5 在该基准上相对提升 17.5%、在真实机器人抓取上提升 20.17%。

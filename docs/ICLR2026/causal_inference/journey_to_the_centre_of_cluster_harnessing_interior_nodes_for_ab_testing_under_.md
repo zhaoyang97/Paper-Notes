@@ -13,13 +13,17 @@ tags:
   - "GATE estimation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/journey_to_the_centre_of_cluster_harnessing_interior_nodes_for_ab_testing_under_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/journey_to_the_centre_of_cluster_harnessing_interior_nodes_for_ab_testing_under_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Journey to the Centre of Cluster: Harnessing Interior Nodes for A/B Testing under Network Interference
 
 **会议**: ICLR2026  
 **arXiv**: [2602.04457](https://arxiv.org/abs/2602.04457)  
 **代码**: [GitHub](https://github.com/Cqyiiii/AMII-Harnessing-Interior-Nodes-for-Network-Experiments)  
 **领域**: 因果推理  
-**关键词**: A/B testing, network interference, causal inference, cluster randomization, GATE estimation
+**关键词**: A/B testing, network interference, causal inference, cluster randomization, GATE estimation  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/journey_to_the_centre_of_cluster_harnessing_interior_nodes_for_ab_testing_under_/](https://papernotes.org/ICLR2026/causal_inference/journey_to_the_centre_of_cluster_harnessing_interior_nodes_for_ab_testing_under_/)  
 
 ## 一句话总结
 

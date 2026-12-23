@@ -13,13 +13,17 @@ tags:
   - "深度估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/self-supervised_sparse_sensor_fusion_for_long_range_perception/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/self-supervised_sparse_sensor_fusion_for_long_range_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Supervised Sparse Sensor Fusion for Long Range Perception
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.13995](https://arxiv.org/abs/2508.13995)  
 **代码**: [https://light.princeton.edu/LRS4Fusion](https://light.princeton.edu/LRS4Fusion)  
 **领域**: 自动驾驶  
-**关键词**: 长距离感知, 稀疏体素融合, 自监督预训练, LiDAR-Camera融合, 深度估计
+**关键词**: 长距离感知, 稀疏体素融合, 自监督预训练, LiDAR-Camera融合, 深度估计  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/self-supervised_sparse_sensor_fusion_for_long_range_perception/](https://papernotes.org/ICCV2025/autonomous_driving/self-supervised_sparse_sensor_fusion_for_long_range_perception/)  
 
 ## 一句话总结
 

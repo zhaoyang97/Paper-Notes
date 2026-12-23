@@ -13,13 +13,17 @@ tags:
   - "文本奖励 RL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/samtok_representing_any_mask_with_two_words/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/samtok_representing_any_mask_with_two_words/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAMTok: Representing Any Mask with Two Words
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_SAMTok_Representing_Any_Mask_with_Two_Words_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://zhouyiks.github.io/projects/SAMTok/）  
 **领域**: 分割 / 像素级多模态 VLM  
-**关键词**: mask tokenizer, 残差向量量化, 像素级 MLLM, 指代分割, 文本奖励 RL
+**关键词**: mask tokenizer, 残差向量量化, 像素级 MLLM, 指代分割, 文本奖励 RL  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/samtok_representing_any_mask_with_two_words/](https://papernotes.org/CVPR2026/segmentation/samtok_representing_any_mask_with_two_words/)  
 
 ## 一句话总结
 SAMTok 把任意区域 mask 压成两个离散文本 token，让普通 MLLM（如 QwenVL）只靠 next-token prediction 就能像处理文字一样理解和生成 mask，无需任何分割解码头或定制损失，并因为 mask 变成了"文字"而首次可以用纯字符匹配的奖励做强化学习。

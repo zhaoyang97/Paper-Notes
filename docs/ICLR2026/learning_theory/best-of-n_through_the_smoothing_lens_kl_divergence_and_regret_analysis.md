@@ -14,13 +14,17 @@ tags:
   - "奖励过优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/best-of-n_through_the_smoothing_lens_kl_divergence_and_regret_analysis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/best-of-n_through_the_smoothing_lens_kl_divergence_and_regret_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Best-of-N through the Smoothing Lens: KL Divergence and Regret Analysis
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=tCv1D3M7Lb](https://openreview.net/forum?id=tCv1D3M7Lb)  
 **代码**: 待确认  
 **领域**: 学习理论 / LLM 对齐  
-**关键词**: Best-of-N、推理时对齐、KL 散度、遗憾界、奖励过优化
+**关键词**: Best-of-N、推理时对齐、KL 散度、遗憾界、奖励过优化  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/best-of-n_through_the_smoothing_lens_kl_divergence_and_regret_analysis/](https://papernotes.org/ICLR2026/learning_theory/best-of-n_through_the_smoothing_lens_kl_divergence_and_regret_analysis/)  
 
 ## 一句话总结
 本文把推理时对齐里最常用的 Best-of-N（BoN）放进"软化"框架 Soft Best-of-N（SBoN）来分析，给出 SBoN/BoN 相对参考策略的 KL 散度上界、相对最优策略的遗憾（regret）上下界，并证明：当代理奖励模型质量差、发生过优化时，存在一个有限的逆温度 $\beta$ 使 SBoN 的遗憾界比 BoN 更紧，从而缓解 reward hacking。

@@ -14,13 +14,17 @@ tags:
   - "奖励模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/generate_any_scene_scene_graph_driven_data_synthesis_for_visual_generation_train/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/generate_any_scene_scene_graph_driven_data_synthesis_for_visual_generation_train/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generate Any Scene: Scene Graph Driven Data Synthesis for Visual Generation Training
 
 **会议**: ICLR 2026  
 **arXiv**: [2412.08221](https://arxiv.org/abs/2412.08221)  
 **代码**: [GitHub](https://github.com/RAIVNLab/GenerateAnyScene)  
 **领域**: 图像生成 / 数据合成  
-**关键词**: 场景图, 组合生成, 数据引擎, 自我改进, 定向蒸馏, 奖励模型
+**关键词**: 场景图, 组合生成, 数据引擎, 自我改进, 定向蒸馏, 奖励模型  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/generate_any_scene_scene_graph_driven_data_synthesis_for_visual_generation_train/](https://papernotes.org/ICLR2026/image_generation/generate_any_scene_scene_graph_driven_data_synthesis_for_visual_generation_train/)  
 
 ## 一句话总结
 提出 Generate Any Scene 数据引擎，基于 28K 物体×1.5K 属性×10K 关系的视觉元素分类法系统枚举场景图并转化为标题+VQA 对，支持四种应用：自我改进（SD1.5 +4%）、定向蒸馏（<800 条数据 TIFA +10%）、场景图奖励模型（DPG-Bench +5% vs CLIP）和内容审核增强。

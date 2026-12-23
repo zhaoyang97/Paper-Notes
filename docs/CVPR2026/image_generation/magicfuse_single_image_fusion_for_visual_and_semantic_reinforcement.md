@@ -13,13 +13,17 @@ tags:
   - "语义分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/magicfuse_single_image_fusion_for_visual_and_semantic_reinforcement/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/magicfuse_single_image_fusion_for_visual_and_semantic_reinforcement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MagicFuse: Single Image Fusion for Visual and Semantic Reinforcement
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.01760](https://arxiv.org/abs/2602.01760)  
 **代码**: https://github.com/zhayanping/MagicFuse (有)  
 **领域**: 扩散模型 / 图像融合 / 多模态  
-**关键词**: 单图融合, 红外可见光融合, 潜在扩散模型, 跨光谱知识生成, 语义分割
+**关键词**: 单图融合, 红外可见光融合, 潜在扩散模型, 跨光谱知识生成, 语义分割  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/magicfuse_single_image_fusion_for_visual_and_semantic_reinforcement/](https://papernotes.org/CVPR2026/image_generation/magicfuse_single_image_fusion_for_visual_and_semantic_reinforcement/)  
 
 ## 一句话总结
 针对"现实中往往只有可见光相机、没有红外相机"的痛点，本文提出"单图融合 (Single Image Fusion, SIF)"新范式：用两条扩散流分别从一张低质可见光图里**强化可见光内知识**、**凭空生成红外光知识**，再在噪声层面把两者融合，得到一张兼顾人眼观感与下游语义决策的 MagImg——在只用单张退化可见光图的条件下，视觉/语义指标可与用红外-可见光配对输入的 SOTA 融合方法持平甚至反超。

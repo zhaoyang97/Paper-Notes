@@ -13,13 +13,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_pretraining/vocabulary_customization_for_efficient_domain-specific_llm_deployment/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/vocabulary_customization_for_efficient_domain-specific_llm_deployment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vocabulary Customization for Efficient Domain-Specific LLM Deployment
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.26124](https://arxiv.org/abs/2509.26124)  
 **代码**: 无  
 **领域**: LLM预训练  
-**关键词**: 词表扩展, tokenizer适配, 域适应, BPE, 推理加速
+**关键词**: 词表扩展, tokenizer适配, 域适应, BPE, 推理加速  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/vocabulary_customization_for_efficient_domain-specific_llm_deployment/](https://papernotes.org/NeurIPS2025/llm_pretraining/vocabulary_customization_for_efficient_domain-specific_llm_deployment/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "提示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/learning_to_steer_input-dependent_steering_for_multimodal_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/learning_to_steer_input-dependent_steering_for_multimodal_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Steer: Input-dependent Steering for Multimodal LLMs
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/jayneelparekh/learn-to-steer](https://github.com/jayneelparekh/learn-to-steer)  
 **领域**: 多模态VLM / 模型安全 / 幻觉缓解 / 表示引导  
 **关键词**: steering, input-dependent, hallucination mitigation, safety enforcement, contrastive prompting  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/learning_to_steer_input-dependent_steering_for_multimodal_llms/](https://papernotes.org/NeurIPS2025/multimodal_vlm/learning_to_steer_input-dependent_steering_for_multimodal_llms/)  
 
 ## 一句话总结
 针对现有模型引导(steering)方法使用固定方向向量无法适配不同输入的局限，提出 L2S (Learn-to-Steer)：先通过输入特定的对比提示生成理想的引导向量（P2S），再训练一个轻量 2 层 MLP 从输入上下文预测该向量，以极低开销实现了输入依赖的行为引导，在安全执行和幻觉缓解两个应用上显著优于静态 steering 基线。

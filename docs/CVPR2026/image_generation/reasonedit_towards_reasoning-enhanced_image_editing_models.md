@@ -13,13 +13,17 @@ tags:
   - "多阶段训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/reasonedit_towards_reasoning-enhanced_image_editing_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/reasonedit_towards_reasoning-enhanced_image_editing_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReasonEdit: Towards Reasoning-Enhanced Image Editing Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yin_ReasonEdit_Towards_Reasoning-Enhanced_Image_Editing_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/stepfun-ai/Step1X-Edit  
 **领域**: 扩散模型 / 图像编辑 / 多模态VLM  
-**关键词**: 指令图像编辑, 推理增强, 思考-编辑-反思, 测试时扩展, 多阶段训练
+**关键词**: 指令图像编辑, 推理增强, 思考-编辑-反思, 测试时扩展, 多阶段训练  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/reasonedit_towards_reasoning-enhanced_image_editing_models/](https://papernotes.org/CVPR2026/image_generation/reasonedit_towards_reasoning-enhanced_image_editing_models/)  
 
 ## 一句话总结
 现有"MLLM 编码器 + 扩散解码器"的指令编辑模型把 MLLM 冻住、推理能力没被用上，ReasonEdit 通过联合优化解锁 MLLM 的「思考」（把抽象指令翻成具体可执行步骤）与「反思」（多轮自审自纠并决定何时停），形成 thinking–editing–reflection 闭环，在 Step1X-Edit 与 Qwen-Image-Edit 两个基座上分别带来 ImgEdit/GEdit/Kris 多项一致提升。

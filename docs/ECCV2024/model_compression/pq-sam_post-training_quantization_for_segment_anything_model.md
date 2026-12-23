@@ -13,12 +13,16 @@ tags:
   - "低比特量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/model_compression/pq-sam_post-training_quantization_for_segment_anything_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/model_compression/pq-sam_post-training_quantization_for_segment_anything_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PQ-SAM: Post-training Quantization for Segment Anything Model
 
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 模型压缩 / 量化  
-**关键词**: 训练后量化, SAM, 激活分布变换, 异常值聚类, 低比特量化
+**关键词**: 训练后量化, SAM, 激活分布变换, 异常值聚类, 低比特量化  
+**网页版**: [https://papernotes.org/ECCV2024/model_compression/pq-sam_post-training_quantization_for_segment_anything_model/](https://papernotes.org/ECCV2024/model_compression/pq-sam_post-training_quantization_for_segment_anything_model/)  
 
 ## 一句话总结
 本文提出PQ-SAM，首个专为Segment Anything Model定制的训练后量化方法，通过分组激活分布变换(GADT)和两阶段异常值层次聚类(OHC)方案解决SAM的高度不对称激活分布和有害异常值问题，将4-bit量化的SAM推进到可用水平。

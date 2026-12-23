@@ -13,13 +13,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/vvs_accelerating_speculative_decoding_for_visual_autoregressive_generation_via_p/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/vvs_accelerating_speculative_decoding_for_visual_autoregressive_generation_via_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VVS: Accelerating Speculative Decoding for Visual Autoregressive Generation via Partial Verification Skipping
 
 **会议**: CVPR2026  
 **arXiv**: [2511.13587](https://arxiv.org/abs/2511.13587)  
 **代码**: https://github.com/HyattDD/VVS （有）  
 **领域**: 模型压缩 / 推理加速 / 视觉自回归生成  
-**关键词**: 投机解码、视觉自回归、验证跳过、特征缓存、推理加速
+**关键词**: 投机解码、视觉自回归、验证跳过、特征缓存、推理加速  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/vvs_accelerating_speculative_decoding_for_visual_autoregressive_generation_via_p/](https://papernotes.org/CVPR2026/vlm_efficiency/vvs_accelerating_speculative_decoding_for_visual_autoregressive_generation_via_p/)  
 
 ## 一句话总结
 VVS 第一次在视觉自回归生成的投机解码（SD）中"部分跳过验证"——靠免验证 token 选择 + 陈旧特征缓存复用 + 相似度驱动的跳过调度，把目标模型的前向次数最多砍掉 2.86×、端到端加速 1.76×，且图像质量基本不掉，打破了 SD"草稿一步、验证一步"无法显式减少前向次数的天花板。

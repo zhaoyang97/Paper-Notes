@@ -13,13 +13,17 @@ tags:
   - "仿真基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/robotics/robotwin_dual-arm_robot_benchmark_with_generative_digital_twins/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/robotwin_dual-arm_robot_benchmark_with_generative_digital_twins/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoboTwin: Dual-Arm Robot Benchmark with Generative Digital Twins
 
 **会议**: CVPR 2025 (Highlight)  
 **arXiv**: [2504.13059](https://arxiv.org/abs/2504.13059)  
 **代码**: [https://github.com/robotwin-Platform/RoboTwin](https://github.com/robotwin-Platform/RoboTwin)  
 **领域**: 机器人  
-**关键词**: 双臂机器人, 数字孪生, 3D生成, 大语言模型, 仿真基准
+**关键词**: 双臂机器人, 数字孪生, 3D生成, 大语言模型, 仿真基准  
+**网页版**: [https://papernotes.org/CVPR2025/robotics/robotwin_dual-arm_robot_benchmark_with_generative_digital_twins/](https://papernotes.org/CVPR2025/robotics/robotwin_dual-arm_robot_benchmark_with_generative_digital_twins/)  
 
 ## 一句话总结
 

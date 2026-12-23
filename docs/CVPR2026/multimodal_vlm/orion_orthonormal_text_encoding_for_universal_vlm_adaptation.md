@@ -13,13 +13,17 @@ tags:
   - "即插即用分类器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/orion_orthonormal_text_encoding_for_universal_vlm_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/orion_orthonormal_text_encoding_for_universal_vlm_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ORION: ORthonormal Text Encoding for Universal VLM Adaptation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chakraborty_ORION_ORthonormal_Text_Encoding_for_Universal_VLM_AdaptatION_CVPR_2026_paper.html)  
 **代码**: https://github.com/ORION ⚠️ 缓存中仅给出占位链接，以原文为准  
 **领域**: 多模态VLM  
-**关键词**: CLIP, 文本编码器微调, 正交正则, LoRA, 即插即用分类器
+**关键词**: CLIP, 文本编码器微调, 正交正则, LoRA, 即插即用分类器  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/orion_orthonormal_text_encoding_for_universal_vlm_adaptation/](https://papernotes.org/CVPR2026/multimodal_vlm/orion_orthonormal_text_encoding_for_universal_vlm_adaptation/)  
 
 ## 一句话总结
 ORION 只用类别名（不碰任何图像）对 CLIP 文本编码器做 LoRA 微调，损失里加一项把各类文本原型推向两两正交的 Frobenius 惩罚、同时约束不偏离原始零样本原型，造出一组角度更分散、判别力更强的"通用文本分类器"，作为即插即用替换品在零样本、少样本、测试时自适应三种设定、11 个数据集、3 个 backbone 上一致涨点。

@@ -13,12 +13,16 @@ tags:
   - "任务分工"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_agent/collaborative_tree_search_for_enhancing_embodied_multi-agent_collaboration/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_agent/collaborative_tree_search_for_enhancing_embodied_multi-agent_collaboration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Collaborative Tree Search for Enhancing Embodied Multi-Agent Collaboration
 
 **会议**: CVPR 2025  
 **代码**: 待确认  
 **领域**: LLM Agent  
-**关键词**: 具身智能, 多智能体, 协作规划, 蒙特卡洛树搜索, LLM, 任务分工
+**关键词**: 具身智能, 多智能体, 协作规划, 蒙特卡洛树搜索, LLM, 任务分工  
+**网页版**: [https://papernotes.org/CVPR2025/llm_agent/collaborative_tree_search_for_enhancing_embodied_multi-agent_collaboration/](https://papernotes.org/CVPR2025/llm_agent/collaborative_tree_search_for_enhancing_embodied_multi-agent_collaboration/)  
 
 ## 一句话总结
 提出 Cooperative Tree Search (CoTS) 框架，将修改版蒙特卡洛树搜索与 LLM 驱动的奖励函数结合，引导多个具身智能体进行长期战略规划和高效协作，并通过计划评估模块避免频繁计划更新带来的行为混乱，在 CWAH 和 TDW-MAT 环境上显著超越现有方法。

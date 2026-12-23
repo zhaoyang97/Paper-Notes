@@ -13,13 +13,17 @@ tags:
   - "评测基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/groupmembench_benchmarking_llm_agent_memory_in_multi_party_conversations/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/groupmembench_benchmarking_llm_agent_memory_in_multi_party_conversations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GroupMemBench: Benchmarking LLM Agent Memory in Multi-Party Conversations
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.14498](https://arxiv.org/abs/2605.14498)  
 **代码**: [https://github.com/Jingbo-Y/GroupMemBench](https://github.com/Jingbo-Y/GroupMemBench)  
 **领域**: LLM Agent  
-**关键词**: 智能体记忆, 多人多方对话, 群体动态, 心智模型, 评测基准
+**关键词**: 智能体记忆, 多人多方对话, 群体动态, 心智模型, 评测基准  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/groupmembench_benchmarking_llm_agent_memory_in_multi_party_conversations/](https://papernotes.org/NeurIPS2026/llm_agent/groupmembench_benchmarking_llm_agent_memory_in_multi_party_conversations/)  
 
 ## 一句话总结
 针对现有 LLM Agent 记忆系统局限于一对一单用户交互的盲区，本文提出首个面向多人多方对话的群组长程记忆评测基准 GroupMemBench，揭示出现有领先记忆系统在多用户结构瓦解与心智模型词汇漂移下的系统性性能崩溃（平均准确率仅 46.0%）。

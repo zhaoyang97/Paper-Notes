@@ -7,6 +7,9 @@ tags:
   - "目标检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/object_detection/towards_anomaly-aware_pre-training_and_fine-tuning_for_graph_anomaly_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/towards_anomaly-aware_pre-training_and_fine-tuning_for_graph_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Anomaly-Aware Pre-Training and Fine-Tuning for Graph Anomaly Detection
 
 ## 论文信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: [https://github.com/Cloudy1225/APF](https://github.com/Cloudy1225/APF)
 - **领域**: LLM评测
 - **关键词**: GAD, 预训练微调, Rayleigh 商, 同质性差异, 双滤波器, 门控融合
+- **网页版**: [https://papernotes.org/ICLR2026/object_detection/towards_anomaly-aware_pre-training_and_fine-tuning_for_graph_anomaly_detection/](https://papernotes.org/ICLR2026/object_detection/towards_anomaly-aware_pre-training_and_fine-tuning_for_graph_anomaly_detection/)
 
 ## 一句话总结
 提出 APF 框架，通过 Rayleigh 商引导的异常感知预训练和粒度自适应微调，解决图异常检测中标签稀缺和同质性差异的双重挑战。

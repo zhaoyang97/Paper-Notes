@@ -13,13 +13,17 @@ tags:
   - "系统级设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/measuring_agents_in_production/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/measuring_agents_in_production/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measuring Agents in Production
 
 **会议**: ICML 2026  
 **arXiv**: [2512.04123](https://arxiv.org/abs/2512.04123)  
 **代码**: 待确认  
 **领域**: LLM Agent / 实证研究 / 生产部署  
-**关键词**: 生产环境 agent, 实证调研, 部署实践, 可靠性, 系统级设计
+**关键词**: 生产环境 agent, 实证调研, 部署实践, 可靠性, 系统级设计  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/measuring_agents_in_production/](https://papernotes.org/ICML2026/llm_agent/measuring_agents_in_production/)  
 
 ## 一句话总结
 这是第一项系统性研究"生产环境里的 LLM agent 到底是怎么被造出来、怎么被评估的"的实证工作——作者通过 20 个深度访谈案例 + 306 份从业者问卷（筛出 86 个已部署/试点系统）跨 26 个领域收集一手数据，发现生产 agent 普遍走"简单、可控"路线（68% 在人工介入前执行 ≤10 步、70% 直接 prompt 现成模型不做权重微调、74% 主要靠人工评估），而**可靠性**是头号挑战、从业者主要靠系统级设计而非算法/模型层创新来解决它。

@@ -13,6 +13,9 @@ tags:
   - "SVD/PCA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/consign_conformal_segmentation_informed_by_spatial_groupings_via_decomposition/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/consign_conformal_segmentation_informed_by_spatial_groupings_via_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CONSIGN: Conformal Segmentation Informed by Spatial Groupings via Decomposition
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 医学图像 / 不确定性量化 / 共形预测  
 **关键词**: Conformal Prediction, Conformal Risk Control, Image Segmentation, Uncertainty Quantification, SVD/PCA, Medical Imaging  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/consign_conformal_segmentation_informed_by_spatial_groupings_via_decomposition/](https://papernotes.org/ICLR2026/medical_imaging/consign_conformal_segmentation_informed_by_spatial_groupings_via_decomposition/)  
 
 ## 一句话总结
 CONSIGN 用 SVD 从分割模型的多次采样里提取空间相关的"主不确定性方向"，构造出能联合改变的空间感知共形预测集，在保持统计覆盖保证的同时把预测集体积压到比逐像素方法小几个数量级。

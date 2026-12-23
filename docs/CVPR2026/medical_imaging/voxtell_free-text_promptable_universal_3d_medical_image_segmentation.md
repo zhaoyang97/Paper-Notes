@@ -13,13 +13,17 @@ tags:
   - "UNet"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/voxtell_free-text_promptable_universal_3d_medical_image_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/voxtell_free-text_promptable_universal_3d_medical_image_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VoxTell: Free-Text Promptable Universal 3D Medical Image Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Rokuss_VoxTell_Free-Text_Promptable_Universal_3D_Medical_Image_Segmentation_CVPR_2026_paper.html)  
 **代码**: https://github.com/MIC-DKFZ/VoxTell  
 **领域**: 医学图像  
-**关键词**: 3D医学分割, 文本提示分割, 视觉-语言融合, 开放集泛化, UNet
+**关键词**: 3D医学分割, 文本提示分割, 视觉-语言融合, 开放集泛化, UNet  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/voxtell_free-text_promptable_universal_3d_medical_image_segmentation/](https://papernotes.org/CVPR2026/medical_imaging/voxtell_free-text_promptable_universal_3d_medical_image_segmentation/)  
 
 ## 一句话总结
 VoxTell 是一个 3D 视觉-语言分割模型，用一句话（单词到整段临床报告）作为提示就能直接生成体积掩码，靠在 UNet 解码器每一层反复注入文本引导（多阶段融合）+ 深监督，在 11 个未见数据集上零样本平均 Dice 70.85，远超此前最强文本可提示方法 SAT（51.23）。

@@ -13,13 +13,17 @@ tags:
   - "概率训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/autonomous_driving/towards_metric-agnostic_trajectory_forecasting/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/towards_metric-agnostic_trajectory_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Metric-Agnostic Trajectory Forecasting
 
 **会议**: ECCV 2026  
 **arXiv**: [2607.01133](https://arxiv.org/abs/2607.01133)  
 **代码**: [https://vision.rwth-aachen.de/TraDiE-policies](https://vision.rwth-aachen.de/TraDiE-policies)  
 **领域**: 自动驾驶 / 轨迹预测  
-**关键词**: 轨迹预测, 预测分布, 评测指标解耦, 采样策略, 概率训练
+**关键词**: 轨迹预测, 预测分布, 评测指标解耦, 采样策略, 概率训练  
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/towards_metric-agnostic_trajectory_forecasting/](https://papernotes.org/ECCV2026/autonomous_driving/towards_metric-agnostic_trajectory_forecasting/)  
 
 ## 一句话总结
 本文主张轨迹预测应该只学一个「校准良好的预测分布」，把 minFDE / soft mAP 这些互相打架的指标当成下游任务，用一组免重训的采样策略（TraDiE policies）在评测时从同一个分布里挑出每个指标各自最优的 K 条轨迹，从而让单个 DONUT-NLL 模型在 Waymo 上同时刷到距离类和窗口类指标的 SOTA。

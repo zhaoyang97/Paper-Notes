@@ -13,13 +13,17 @@ tags:
   - "VQ-VAE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/diveq_differentiable_vector_quantization_using_the_reparameterization_trick/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/diveq_differentiable_vector_quantization_using_the_reparameterization_trick/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiVeQ: Differentiable Vector Quantization Using the Reparameterization Trick
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KRVnpTbx7R](https://openreview.net/forum?id=KRVnpTbx7R)  
 **代码**: https://github.com/AaltoML/DiVeQ （另有 PyPI 包 `diveq`）  
 **领域**: 表示学习 / 向量量化 / 自监督  
-**关键词**: 向量量化, 重参数化技巧, 离散表示, 码本坍缩, VQ-VAE
+**关键词**: 向量量化, 重参数化技巧, 离散表示, 码本坍缩, VQ-VAE  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/diveq_differentiable_vector_quantization_using_the_reparameterization_trick/](https://papernotes.org/ICLR2026/self_supervised/diveq_differentiable_vector_quantization_using_the_reparameterization_trick/)  
 
 ## 一句话总结
 DiVeQ 把"把潜变量映射到最近码字"这个不可导操作，重写成"给潜变量加一个方向对准最近码字、长度等于量化误差的误差向量"，从而前向保持硬量化、反向让梯度顺畅流过；其空间填充变体 SF-DiVeQ 进一步把量化目标从离散码字推广到码字间的连线段，在图像压缩、图像生成和语音编码三类任务上都比 STE / EMA / Rotation Trick / Gumbel-Softmax / NSVQ 重建更准、且无需任何辅助损失或温度退火。

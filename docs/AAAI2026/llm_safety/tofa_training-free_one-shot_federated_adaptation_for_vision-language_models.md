@@ -13,13 +13,17 @@ tags:
   - "训练无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/tofa_training-free_one-shot_federated_adaptation_for_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/tofa_training-free_one-shot_federated_adaptation_for_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TOFA: Training-Free One-Shot Federated Adaptation for Vision-Language Models
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.16423](https://arxiv.org/abs/2511.16423)  
 **代码**: 待确认  
 **领域**: 多模态VLM  
-**关键词**: 联邦学习, CLIP适配, One-Shot FL, 层次贝叶斯, 训练无关
+**关键词**: 联邦学习, CLIP适配, One-Shot FL, 层次贝叶斯, 训练无关  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/tofa_training-free_one-shot_federated_adaptation_for_vision-language_models/](https://papernotes.org/AAAI2026/llm_safety/tofa_training-free_one-shot_federated_adaptation_for_vision-language_models/)  
 
 ## 一句话总结
 提出TOFA框架，在联邦学习场景下通过层次贝叶斯模型学习个性化视觉prototype分布 + 全局对齐的LLM文本增强 + 自适应模态融合，实现无需训练、仅一轮通信的CLIP高效适配，在9个数据集上超越one-shot基线甚至部分多轮训练方法。

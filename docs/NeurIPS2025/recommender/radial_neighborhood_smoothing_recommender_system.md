@@ -13,13 +13,17 @@ tags:
   - "Cold-start"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/recommender/radial_neighborhood_smoothing_recommender_system/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/recommender/radial_neighborhood_smoothing_recommender_system/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Radial Neighborhood Smoothing Recommender System
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.09952](https://arxiv.org/abs/2507.09952)  
 **代码**: 待确认  
 **领域**: 推荐系统 / 矩阵补全  
-**关键词**: Recommender System, Collaborative Filtering, SVD, Kernel Smoothing, Cold-start
+**关键词**: Recommender System, Collaborative Filtering, SVD, Kernel Smoothing, Cold-start  
+**网页版**: [https://papernotes.org/NeurIPS2025/recommender/radial_neighborhood_smoothing_recommender_system/](https://papernotes.org/NeurIPS2025/recommender/radial_neighborhood_smoothing_recommender_system/)  
 
 ## 一句话总结
 提出 Radial Neighborhood Estimator (RNE)，通过将隐空间距离用观测矩阵的行/列 L2 范数近似估计，构建同时包含重叠和部分重叠用户-物品对的径向邻域，用局部核回归做平滑插补，在理论保证和实验中均优于传统协同过滤和矩阵分解方法，并天然缓解冷启动问题。

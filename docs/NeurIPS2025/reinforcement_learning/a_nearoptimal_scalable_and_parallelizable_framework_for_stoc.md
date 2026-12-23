@@ -13,13 +13,17 @@ tags:
   - "parallelizable"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/a_nearoptimal_scalable_and_parallelizable_framework_for_stoc/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/a_nearoptimal_scalable_and_parallelizable_framework_for_stoc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Near-optimal, Scalable and Parallelizable Framework for Stochastic Bandits Robust to Adversarial Corruptions and Beyond
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.07514](https://arxiv.org/abs/2502.07514)  
 **代码**: 无  
 **领域**: 强化学习  
-**关键词**: adversarial corruptions, multi-armed bandits, elimination-based algorithm, regret bound, parallelizable
+**关键词**: adversarial corruptions, multi-armed bandits, elimination-based algorithm, regret bound, parallelizable  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/a_nearoptimal_scalable_and_parallelizable_framework_for_stoc/](https://papernotes.org/NeurIPS2025/reinforcement_learning/a_nearoptimal_scalable_and_parallelizable_framework_for_stoc/)  
 
 ## 一句话总结
 提出 BARBAT 框架，改进了经典的 BARBAR 算法，通过固定 epoch 长度和逐 epoch 调整失败概率，将对抗腐蚀下随机多臂老虎机的 regret 从 $O(\sqrt{K}C)$ 降至近最优的 $O(C)$（消除了 $\sqrt{K}$ 因子），并成功扩展到多智能体、图老虎机、组合半老虎机和批量老虎机等多种场景。

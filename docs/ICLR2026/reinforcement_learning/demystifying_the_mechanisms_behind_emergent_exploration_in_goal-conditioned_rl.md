@@ -13,13 +13,17 @@ tags:
   - "低秩表征"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/demystifying_the_mechanisms_behind_emergent_exploration_in_goal-conditioned_rl/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/demystifying_the_mechanisms_behind_emergent_exploration_in_goal-conditioned_rl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Demystifying The Mechanisms Behind Emergent Exploration in Goal-Conditioned RL
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=mwgYORsqtv](https://openreview.net/forum?id=mwgYORsqtv)  
 **代码**: 项目页 https://mahsa-bastankhah.github.io/demystifying-single-goal-exploration/  
 **领域**: 强化学习  
-**关键词**: 目标条件RL, 涌现探索, 对比学习, 隐式奖励, 低秩表征
+**关键词**: 目标条件RL, 涌现探索, 对比学习, 隐式奖励, 低秩表征  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/demystifying_the_mechanisms_behind_emergent_exploration_in_goal-conditioned_rl/](https://papernotes.org/ICLR2026/reinforcement_learning/demystifying_the_mechanisms_behind_emergent_exploration_in_goal-conditioned_rl/)  
 
 ## 一句话总结
 本文用认知科学的"理性分析 + 干预实验 + 简化建模"三件套，拆解了无奖励的 Single-Goal Contrastive RL（SGCRL）为什么能自发探索——结论是：actor 实际在最大化一个由 critic 表征塑造出来的隐式奖励（状态与目标的表征相似度 $\psi$-similarity），而这套探索-利用动态来自对比学习得到的**低秩表征**，而非神经网络函数逼近。

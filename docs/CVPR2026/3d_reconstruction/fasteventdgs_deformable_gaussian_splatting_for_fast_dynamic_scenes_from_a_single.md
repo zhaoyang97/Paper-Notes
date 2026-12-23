@@ -13,6 +13,9 @@ tags:
   - "单目"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/fasteventdgs_deformable_gaussian_splatting_for_fast_dynamic_scenes_from_a_single/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/fasteventdgs_deformable_gaussian_splatting_for_fast_dynamic_scenes_from_a_single/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FastEventDGS: Deformable Gaussian Splatting for Fast Dynamic Scenes from a Single Event Camera
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/daizijia/FastEventDGS  
 **领域**: 重建与渲染  
 **关键词**: 可变形高斯泼溅, 事件相机, 动态场景重建, 4D 重建, 单目  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/fasteventdgs_deformable_gaussian_splatting_for_fast_dynamic_scenes_from_a_single/](https://papernotes.org/CVPR2026/3d_reconstruction/fasteventdgs_deformable_gaussian_splatting_for_fast_dynamic_scenes_from_a_single/)  
 
 ## 一句话总结
 FastEventDGS 第一次只用**一台单目事件相机**就训练出动态场景的可变形高斯泼溅（Deformable 3DGS），靠连续轨迹参数化 + 双事件生成模型 + 局部 patch 运动损失 + 专家深度精修，在合成和真实快速运动数据集上把 PSNR 从 ~16 dB 拉到 22–24 dB。

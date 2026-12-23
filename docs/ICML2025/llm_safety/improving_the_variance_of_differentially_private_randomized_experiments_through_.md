@@ -14,13 +14,17 @@ tags:
   - "标签差分隐私"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/improving_the_variance_of_differentially_private_randomized_experiments_through_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/improving_the_variance_of_differentially_private_randomized_experiments_through_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving the Variance of Differentially Private Randomized Experiments through Clustering
 
 **会议**: ICML 2025  
 **arXiv**: [2308.00957](https://arxiv.org/abs/2308.00957)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 差分隐私, 因果推断, 随机实验, 聚类, 方差缩减, 标签差分隐私
+**关键词**: 差分隐私, 因果推断, 随机实验, 聚类, 方差缩减, 标签差分隐私  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/improving_the_variance_of_differentially_private_randomized_experiments_through_/](https://papernotes.org/ICML2025/llm_safety/improving_the_variance_of_differentially_private_randomized_experiments_through_/)  
 
 ## 一句话总结
 

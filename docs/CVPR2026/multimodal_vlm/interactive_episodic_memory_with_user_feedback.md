@@ -13,13 +13,17 @@ tags:
   - "即插即用模块"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/interactive_episodic_memory_with_user_feedback/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/interactive_episodic_memory_with_user_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interactive Episodic Memory with User Feedback
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.24893](https://arxiv.org/abs/2604.24893)  
 **代码**: https://nsubedi11.github.io/refocus (项目主页)  
 **领域**: 多模态VLM / 第一视角视频 / 情景记忆检索  
-**关键词**: 情景记忆, 自然语言查询定位, 用户反馈, 交互式检索, 即插即用模块
+**关键词**: 情景记忆, 自然语言查询定位, 用户反馈, 交互式检索, 即插即用模块  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/interactive_episodic_memory_with_user_feedback/](https://papernotes.org/CVPR2026/multimodal_vlm/interactive_episodic_memory_with_user_feedback/)  
 
 ## 一句话总结
 针对"在长第一视角视频里用自然语言找出回答问题的那一刻"（EM-NLQ）只能一次出结果、无法纠错的问题，本文提出可交互的 EM-QnF 任务、一套无需人工标注的合成反馈数据生成配方，以及即插即用的反馈对齐模块 FALM——它给每个视频片段打"与反馈对齐分"并重加权原模型特征，让现有 EM-NLQ 模型在不引入笨重 LLM 的前提下，根据用户反馈把焦点移到正确片段，三个基准上 R1/R5 最高提升 +4.9/+5.4。

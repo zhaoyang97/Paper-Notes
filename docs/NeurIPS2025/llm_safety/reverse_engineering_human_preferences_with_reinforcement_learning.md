@@ -13,9 +13,13 @@ tags:
   - "可检测性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/reverse_engineering_human_preferences_with_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/reverse_engineering_human_preferences_with_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reverse Engineering Human Preferences with Reinforcement Learning
 
-**会议**: NeurIPS 2025 (Spotlight)
+**会议**: NeurIPS 2025 (Spotlight)  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/reverse_engineering_human_preferences_with_reinforcement_learning/](https://papernotes.org/NeurIPS2025/llm_safety/reverse_engineering_human_preferences_with_reinforcement_learning/)  
 
 **arXiv**: [2505.15795](https://arxiv.org/abs/2505.15795)
 

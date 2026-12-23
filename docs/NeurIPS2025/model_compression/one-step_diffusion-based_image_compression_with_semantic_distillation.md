@@ -13,13 +13,17 @@ tags:
   - "生成式编解码器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/one-step_diffusion-based_image_compression_with_semantic_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/one-step_diffusion-based_image_compression_with_semantic_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One-Step Diffusion-Based Image Compression with Semantic Distillation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.16687](https://arxiv.org/abs/2505.16687)  
 **代码**: [onedc-codec.github.io](https://onedc-codec.github.io/)  
 **领域**: 模型压缩  
-**关键词**: 图像压缩, 一步扩散模型, 语义蒸馏, hyperprior, 生成式编解码器
+**关键词**: 图像压缩, 一步扩散模型, 语义蒸馏, hyperprior, 生成式编解码器  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/one-step_diffusion-based_image_compression_with_semantic_distillation/](https://papernotes.org/NeurIPS2025/model_compression/one-step_diffusion-based_image_compression_with_semantic_distillation/)  
 
 ## 一句话总结
 提出OneDC——首个一步扩散生成式图像编解码器，将超先验（hyperprior）替代文本作为扩散模型的语义引导并通过语义蒸馏增强其表示能力，实现了比多步扩散编解码器节省39%码率、解码加速20倍的SOTA感知质量。

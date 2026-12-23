@@ -13,13 +13,17 @@ tags:
   - "零样本/少样本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/simple-vilmedsam_simple_text_prompts_meet_vision-language_models_for_medical_ima/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/simple-vilmedsam_simple_text_prompts_meet_vision-language_models_for_medical_ima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Simple-ViLMedSAM: Simple Text Prompts Meet Vision-Language Models for Medical Image Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qian_Simple-ViLMedSAM_Simple_Text_Prompts_Meet_Vision-Language_Models_for_Medical_Image_CVPR_2026_paper.html)  
 **代码**: https://github.com/qcc001/Simple-ViLMedSAM  
 **领域**: 医学图像  
-**关键词**: 医学图像分割, CLIP-SAM, 文本提示, 信息瓶颈, 零样本/少样本
+**关键词**: 医学图像分割, CLIP-SAM, 文本提示, 信息瓶颈, 零样本/少样本  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/simple-vilmedsam_simple_text_prompts_meet_vision-language_models_for_medical_ima/](https://papernotes.org/CVPR2026/medical_imaging/simple-vilmedsam_simple_text_prompts_meet_vision-language_models_for_medical_ima/)  
 
 ## 一句话总结
 Simple-ViLMedSAM 用一个「隐式位置提示器（IPP）+ 双向交互解码器（BID）」把 CLIP 和 SAM 串起来，让用户只输入「polyp」「lung」这类**最朴素的类别词**就能驱动医学图像分割——不再需要专家点框，也不需要堆砌的临床描述，在四个公开数据集的零样本/少样本任务上全面超过现有 SAM 系方法。

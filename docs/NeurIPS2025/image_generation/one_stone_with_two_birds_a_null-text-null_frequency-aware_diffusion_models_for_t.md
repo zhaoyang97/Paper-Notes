@@ -13,13 +13,17 @@ tags:
   - "语义一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/one_stone_with_two_birds_a_null-text-null_frequency-aware_diffusion_models_for_t/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/one_stone_with_two_birds_a_null-text-null_frequency-aware_diffusion_models_for_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Stone with Two Birds: A Null-Text-Null Frequency-Aware Diffusion Models for Text-Guided Image Inpainting
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.08273](https://arxiv.org/abs/2510.08273)  
 **代码**: [GitHub](https://github.com/htyjers/NTN-Diff)  
 **领域**: 扩散模型 / 图像修复  
-**关键词**: 文本引导图像修复, 频率感知, 空文本去噪, 扩散模型, 语义一致性
+**关键词**: 文本引导图像修复, 频率感知, 空文本去噪, 扩散模型, 语义一致性  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/one_stone_with_two_birds_a_null-text-null_frequency-aware_diffusion_models_for_t/](https://papernotes.org/NeurIPS2025/image_generation/one_stone_with_two_birds_a_null-text-null_frequency-aware_diffusion_models_for_t/)  
 
 ## 一句话总结
 

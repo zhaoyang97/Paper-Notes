@@ -14,6 +14,9 @@ tags:
   - "推测执行"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/libra_effective_yet_efficient_load_balancing_for_large-scale_moe_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/libra_effective_yet_efficient_load_balancing_for_large-scale_moe_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Libra: Effective yet Efficient Load Balancing for Large-scale MoE Inference
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/SNU-ARC/Libra](https://github.com/SNU-ARC/Libra)  
 **领域**: LLM 高效推理 / MoE 系统 / 负载均衡  
 **关键词**: Mixture-of-Experts, Expert Parallelism, 专家负载均衡, 热专家复制, Token Sharding, 推测执行  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/libra_effective_yet_efficient_load_balancing_for_large-scale_moe_inference/](https://papernotes.org/ICLR2026/llm_efficiency/libra_effective_yet_efficient_load_balancing_for_large-scale_moe_inference/)  
 
 ## 一句话总结
 Libra 通过"推测执行预测下一层专家激活 + 两阶段局部性感知执行流"，把 MoE 推理中负载均衡所需的专家复制与 token 分片开销完全藏到 MoE 计算背后，在 8 卡 H200 上对 Qwen3MoE 与 GLM-4.5 实现近乎完美的负载均衡，prefill 吞吐最高提升 19.2%。

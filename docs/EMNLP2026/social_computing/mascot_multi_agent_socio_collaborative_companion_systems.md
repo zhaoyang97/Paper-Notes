@@ -13,13 +13,17 @@ tags:
   - "RLAIF"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/social_computing/mascot_multi_agent_socio_collaborative_companion_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/social_computing/mascot_multi_agent_socio_collaborative_companion_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MASCOT: Multi-Agent Socio-Collaborative Companion Systems
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.878/)  
 **代码**: [https://github.com/hello-diana/MASCOT](https://github.com/hello-diana/MASCOT)  
 **领域**: 社会计算  
-**关键词**: 多智能体系统, 社交协作伴侣, 角色坍缩, 双层优化, RLAIF
+**关键词**: 多智能体系统, 社交协作伴侣, 角色坍缩, 双层优化, RLAIF  
+**网页版**: [https://papernotes.org/EMNLP2026/social_computing/mascot_multi_agent_socio_collaborative_companion_systems/](https://papernotes.org/EMNLP2026/social_computing/mascot_multi_agent_socio_collaborative_companion_systems/)  
 
 ## 一句话总结
 针对传统陪伴系统中单智能体角色冲突以及多智能体交互中角色坍缩与社交奉承（阿谀偏差）痛点，MASCOT 提出了一种双层优化框架，结合基于 RLAIF 的个体角色行为对齐与基于导演策略的群体协作对话优化，显著提升了多视角社交支持的一致性与贡献度。

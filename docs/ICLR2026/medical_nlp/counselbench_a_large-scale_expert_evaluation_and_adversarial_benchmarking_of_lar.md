@@ -13,13 +13,17 @@ tags:
   - "开放式生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_nlp/counselbench_a_large-scale_expert_evaluation_and_adversarial_benchmarking_of_lar/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_nlp/counselbench_a_large-scale_expert_evaluation_and_adversarial_benchmarking_of_lar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CounselBench: A Large-Scale Expert Evaluation and Adversarial Benchmarking of Large Language Models in Mental Health Question Answering
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=8MBYRZHVWT](https://openreview.net/forum?id=8MBYRZHVWT)  
 **代码**: https://github.com/llm-eval-mental-health/CounselBench  
 **领域**: NLP理解 / 医学QA / LLM评测  
-**关键词**: 心理健康问答、专家评测、对抗基准、LLM-as-Judge、开放式生成
+**关键词**: 心理健康问答、专家评测、对抗基准、LLM-as-Judge、开放式生成  
+**网页版**: [https://papernotes.org/ICLR2026/medical_nlp/counselbench_a_large-scale_expert_evaluation_and_adversarial_benchmarking_of_lar/](https://papernotes.org/ICLR2026/medical_nlp/counselbench_a_large-scale_expert_evaluation_and_adversarial_benchmarking_of_lar/)  
 
 ## 一句话总结
 作者联合 100 位持证心理咨询专业人士，构建了一个面向**开放式心理健康问答**的双组件基准 CounselBench：一组是 2000 条专家逐维度打分 + 跨度标注的评估集（CounselBench-Eval），一组是 120 道临床医生手写、专门用来诱发特定失败模式的对抗题（CounselBench-Adv），系统揭示了 LLM 在心理咨询场景下"高分但仍有安全隐患"的现状，并实证了 LLM-as-Judge 在该高风险领域不可靠。

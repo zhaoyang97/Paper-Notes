@@ -13,13 +13,17 @@ tags:
   - "乐观外梯度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/unlocking_the_potential_of_weighting_methods_in_federated_learning_through_commu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/unlocking_the_potential_of_weighting_methods_in_federated_learning_through_commu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlocking the Potential of Weighting Methods in Federated Learning through Communication Compression
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zOWljZMbCm](https://openreview.net/forum?id=zOWljZMbCm)  
 **代码**: 无  
 **领域**: 联邦学习 / 分布式优化 / 通信压缩  
-**关键词**: 加权联邦学习, 通信压缩, 鞍点问题, DIANA, 乐观外梯度
+**关键词**: 加权联邦学习, 通信压缩, 鞍点问题, DIANA, 乐观外梯度  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/unlocking_the_potential_of_weighting_methods_in_federated_learning_through_commu/](https://papernotes.org/ICLR2026/optimization/unlocking_the_potential_of_weighting_methods_in_federated_learning_through_commu/)  
 
 ## 一句话总结
 本文提出 ADI（Agnostic DIANA），把 DIANA 式的"差分压缩"嵌入到 agnostic 加权联邦学习的鞍点问题求解中，让"自动加权"与"通信压缩"两条原本互不兼容的路线第一次同时成立——既能用 $\min_\theta\max_\pi$ 的加权框架对抗数据异质性，又只需上传压缩后的差分向量与一个标量损失，从而打破通信瓶颈；理论上覆盖精确梯度、随机梯度与部分参与三种场景，实验在 CIFAR-10 异质划分上收敛优于纯压缩 baseline。

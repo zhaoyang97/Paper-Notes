@@ -13,13 +13,17 @@ tags:
   - "物理一致生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/physical_simulator_in-the-loop_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/physical_simulator_in-the-loop_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physical Simulator In-the-Loop Video Generation
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.06408](https://arxiv.org/abs/2603.06408)  
 **代码**: [https://vcai.mpi-inf.mpg.de/projects/PSIVG](https://vcai.mpi-inf.mpg.de/projects/PSIVG)  
 **领域**: 视频生成 / 物理一致性  
-**关键词**: 物理模拟器在环, 视频扩散模型, MPM模拟, 测试时优化, 物理一致生成
+**关键词**: 物理模拟器在环, 视频扩散模型, MPM模拟, 测试时优化, 物理一致生成  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/physical_simulator_in-the-loop_video_generation/](https://papernotes.org/CVPR2026/video_generation/physical_simulator_in-the-loop_video_generation/)  
 
 ## 一句话总结
 提出PSIVG——首个将物理模拟器嵌入视频扩散生成循环的训练-free推理时框架：从模板视频中重建4D场景和物体网格，在MPM模拟器中生成物理一致轨迹，用光流引导视频生成，并通过TTCO测试时优化保证运动物体纹理一致性，用户偏好率达82.3%。

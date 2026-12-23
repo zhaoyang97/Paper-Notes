@@ -13,13 +13,17 @@ tags:
   - "RAG"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/welfarist_formulations_for_diverse_similarity_search/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/welfarist_formulations_for_diverse_similarity_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Welfarist Formulations for Diverse Similarity Search
 
 **会议**: ICLR 2026  
 **论文**: [OpenReview](https://openreview.net/forum?id=welfarist_formulations_for_diverse_similarity_search)（⚠️ 链接以原文为准）  
 **代码**: 无  
 **领域**: 信息检索 / 近邻搜索  
-**关键词**: 近邻搜索, 多样性, Nash 社会福利, ANN, RAG
+**关键词**: 近邻搜索, 多样性, Nash 社会福利, ANN, RAG  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/welfarist_formulations_for_diverse_similarity_search/](https://papernotes.org/ICLR2026/information_retrieval/welfarist_formulations_for_diverse_similarity_search/)  
 
 ## 一句话总结
 本文把"检索结果的属性多样性"建模成数理经济学里的**福利函数最大化**问题——把每个属性当成一个 agent，用 **Nash 社会福利（几何均值）**取代标准近邻搜索的相似度求和，从而在"相关性"和"多样性"之间做**随查询自适应**的权衡，并给出可套在任意 ANN 之上、带可证明近似保证的高效算法。

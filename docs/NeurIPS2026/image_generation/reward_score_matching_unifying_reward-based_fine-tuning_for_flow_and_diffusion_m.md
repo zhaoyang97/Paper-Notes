@@ -13,6 +13,9 @@ tags:
   - "强化学习对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/reward_score_matching_unifying_reward-based_fine-tuning_for_flow_and_diffusion_m/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/reward_score_matching_unifying_reward-based_fine-tuning_for_flow_and_diffusion_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 <!-- 由 src/gen_stubs.py 自动生成 -->
 # Reward Score Matching: Unifying Reward-based Fine-tuning for Flow and Diffusion Models
 
@@ -21,7 +24,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=1kkqc5AcDy](https://openreview.net/forum?id=1kkqc5AcDy)  
 **代码**: [https://github.com/jaylee2000/rsm](https://github.com/jaylee2000/rsm)  
 **领域**: 图像生成  
-**关键词**: 扩散模型, 流匹配, 奖励微调, 价值得分匹配, 强化学习对齐
+**关键词**: 扩散模型, 流匹配, 奖励微调, 价值得分匹配, 强化学习对齐  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/reward_score_matching_unifying_reward-based_fine-tuning_for_flow_and_diffusion_m/](https://papernotes.org/NeurIPS2026/image_generation/reward_score_matching_unifying_reward-based_fine-tuning_for_flow_and_diffusion_m/)  
 
 ## 一句话总结
 提出奖励得分匹配（RSM）通用框架，将基于强化学习、最优控制和直接奖励反传等分散的流与扩散模型微调方法统一为针对价值引导目标的分数匹配，揭示了阶数与时间步权重的偏差-方差权衡，并据此设计出计算代价削减高达 5 倍的优化方案。

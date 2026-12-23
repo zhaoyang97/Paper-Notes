@@ -13,6 +13,9 @@ tags:
   - "统一视觉感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/detect_anything_via_next_point_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/detect_anything_via_next_point_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detect Anything via Next Point Prediction
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/IDEA-Research/Rex-Omni  
 **领域**: 目标检测 / 多模态VLM  
 **关键词**: 开放词表检测, MLLM检测, 量化坐标token, GRPO强化学习, 统一视觉感知  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/detect_anything_via_next_point_prediction/](https://papernotes.org/CVPR2026/object_detection/detect_anything_via_next_point_prediction/)  
 
 ## 一句话总结
 把目标检测重新表述成"用 MLLM 生成量化坐标 token 序列"，靠三件套——可学习坐标 token + 自建数据引擎造 2200 万标注 + SFT 后接 GRPO 强化训练修行为——做出一个 3B 模型 Rex-Omni，在 COCO 等基准上零样本超过 DINO / Grounding DINO 这类回归式检测器，同时还能做指代、指点、GUI 定位、OCR 等八类任务。

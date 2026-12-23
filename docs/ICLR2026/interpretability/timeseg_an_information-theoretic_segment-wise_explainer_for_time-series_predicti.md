@@ -13,13 +13,17 @@ tags:
   - "PPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/timeseg_an_information-theoretic_segment-wise_explainer_for_time-series_predicti/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/timeseg_an_information-theoretic_segment-wise_explainer_for_time-series_predicti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TimeSeg: An Information-Theoretic Segment-Wise Explainer for Time-Series Predictions
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=alt9mSWULk](https://openreview.net/forum?id=alt9mSWULk)  
 **代码**: 有（论文 footnote 提供，仓库地址见原文）  
 **领域**: 可解释性 / 时间序列 / 信息论 / 强化学习  
-**关键词**: 时间序列解释, 片段级解释, 互信息, 条件互信息, PPO
+**关键词**: 时间序列解释, 片段级解释, 互信息, 条件互信息, PPO  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/timeseg_an_information-theoretic_segment-wise_explainer_for_time-series_predicti/](https://papernotes.org/ICLR2026/interpretability/timeseg_an_information-theoretic_segment-wise_explainer_for_time-series_predicti/)  
 
 ## 一句话总结
 TimeSeg 把"为黑盒时序模型做解释"重新定义成"挑出一组连续子序列、让它们与模型预测的联合互信息最大"，再用链式法则把这个不可解的联合优化拆成逐步选段的强化学习问题，从而在严格黑盒（只能看输入输出）条件下产出对齐真值、边界精准的变长片段解释。

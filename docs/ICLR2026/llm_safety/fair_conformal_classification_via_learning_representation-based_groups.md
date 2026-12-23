@@ -13,13 +13,17 @@ tags:
   - "表示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/fair_conformal_classification_via_learning_representation-based_groups/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/fair_conformal_classification_via_learning_representation-based_groups/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fair Conformal Classification via Learning Representation-Based Groups
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=aa91WoBZeg](https://openreview.net/forum?id=aa91WoBZeg)  
 **代码**: https://github.com/Xusr1123/FaReG  
 **领域**: 安全  
-**关键词**: 共形预测, 公平性, 等化覆盖, 变分信息瓶颈, 表示学习
+**关键词**: 共形预测, 公平性, 等化覆盖, 变分信息瓶颈, 表示学习  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/fair_conformal_classification_via_learning_representation-based_groups/](https://papernotes.org/ICLR2026/llm_safety/fair_conformal_classification_via_learning_representation-based_groups/)  
 
 ## 一句话总结
 FAREG 把"找出被算法歧视的子群"这件事从原始特征空间搬到一个由变分信息瓶颈学出来的隐表示空间，因此能捕捉到像异或这种非线性组合定义的不公平子群，再对这些子群单独做共形校准，在保证自适应等化覆盖的同时把预测集做得又小又快（复杂度 $O(N+M)$，远低于 AFCP 的 $O(N\log N+NM)$）。

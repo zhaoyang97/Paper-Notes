@@ -13,13 +13,17 @@ tags:
   - "LLM 路由"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/model_compression/introlm_introspective_language_models_via_prefilling-time_self-evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/introlm_introspective_language_models_via_prefilling-time_self-evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IntroLM: Introspective Language Models via Prefilling-Time Self-Evaluation
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.03511](https://arxiv.org/abs/2601.03511)  
 **代码**: https://github.com/hhosseini1377/LLM_routing (有)  
 **领域**: LLM 推理 / 模型路由 / 内省自评  
-**关键词**: 自评估, 复杂度预测, prefilling, token-conditional LoRA, LLM 路由
+**关键词**: 自评估, 复杂度预测, prefilling, token-conditional LoRA, LLM 路由  
+**网页版**: [https://papernotes.org/ACL2026/model_compression/introlm_introspective_language_models_via_prefilling-time_self-evaluation/](https://papernotes.org/ACL2026/model_compression/introlm_introspective_language_models_via_prefilling-time_self-evaluation/)  
 
 ## 一句话总结
 IntroLM 在 prompt 尾部追加特殊 `[CPX]` 内省 token，再通过"只对该 token 生效的 token-conditional LoRA"在 prefilling 阶段一次性算出"这个 prompt 我能不能答对"，整套自评不进 KV cache、不影响生成，在 HotpotQA 等长上下文 QA 上 ROC-AUC 比 DeBERTa-v3-Large 高 14 个点，用作模型路由能省下最多 50% 大模型调用、33% 端到端延迟。

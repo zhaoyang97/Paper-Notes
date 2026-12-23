@@ -13,13 +13,17 @@ tags:
   - "可解释网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/dual_graph_regularized_deep_unfolding_network_for_guided_depth_map_super-resolut/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/dual_graph_regularized_deep_unfolding_network_for_guided_depth_map_super-resolut/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual Graph Regularized Deep Unfolding Network for Guided Depth Map Super-resolution
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhong_Dual_Graph_Regularized_Deep_Unfolding_Network_for_Guided_Depth_Map_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 图像恢复 / 引导深度图超分 / 深度展开网络  
-**关键词**: 引导深度超分, 双图拉普拉斯先验, 深度展开, ADMM, 可解释网络
+**关键词**: 引导深度超分, 双图拉普拉斯先验, 深度展开, ADMM, 可解释网络  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/dual_graph_regularized_deep_unfolding_network_for_guided_depth_map_super-resolut/](https://papernotes.org/CVPR2026/image_restoration/dual_graph_regularized_deep_unfolding_network_for_guided_depth_map_super-resolut/)  
 
 ## 一句话总结
 本文提出 LapNet，把"行/列双图拉普拉斯先验 + 深度隐式先验"写进一个统一变分模型，用 ADMM 推出闭式更新后展开成可解释的多阶段网络，在把图构造复杂度从 $O(H^3W^3)$ 压到 $O(H^3+W^3)$ 的同时，以 3.84M 参数刷到引导深度超分（GDSR）的 SOTA。

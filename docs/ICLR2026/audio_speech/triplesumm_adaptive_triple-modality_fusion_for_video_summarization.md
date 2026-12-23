@@ -13,13 +13,17 @@ tags:
   - "大规模数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/triplesumm_adaptive_triple-modality_fusion_for_video_summarization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/triplesumm_adaptive_triple-modality_fusion_for_video_summarization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TripleSumm: Adaptive Triple-Modality Fusion for Video Summarization
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.01169](https://arxiv.org/abs/2603.01169)  
 **代码**: [https://github.com/smkim37/TripleSumm](https://github.com/smkim37/TripleSumm)  
 **领域**: 音频语音  
-**关键词**: 视频摘要, 三模态融合, 自适应权重, 多尺度时序, 大规模数据集
+**关键词**: 视频摘要, 三模态融合, 自适应权重, 多尺度时序, 大规模数据集  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/triplesumm_adaptive_triple-modality_fusion_for_video_summarization/](https://papernotes.org/ICLR2026/audio_speech/triplesumm_adaptive_triple-modality_fusion_for_video_summarization/)  
 
 ## 一句话总结
 提出 TripleSumm，通过多尺度时序块（层级滑动窗口注意力）和跨模态融合块（融合 token 自适应加权视觉/文本/音频），实现帧级模态重要性动态调整，并发布首个大规模三模态视频摘要数据集 MoSu（52678 视频），在 4 个 benchmark 上达到 SOTA。

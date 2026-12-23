@@ -12,13 +12,17 @@ tags:
   - "推理基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/automixer_checkpoint_artifacts_as_automatic_data_mixers/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/automixer_checkpoint_artifacts_as_automatic_data_mixers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoMixer: Checkpoint Artifacts as Automatic Data Mixers
 
 **会议**: ACL 2025  
 **arXiv**: [2506.21910](https://arxiv.org/abs/2506.21910)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 数据混合、检查点利用、影响函数、预训练、推理基准
+**关键词**: 数据混合、检查点利用、影响函数、预训练、推理基准  
+**网页版**: [https://papernotes.org/ACL2025/others/automixer_checkpoint_artifacts_as_automatic_data_mixers/](https://papernotes.org/ACL2025/others/automixer_checkpoint_artifacts_as_automatic_data_mixers/)  
 
 ## 一句话总结
 

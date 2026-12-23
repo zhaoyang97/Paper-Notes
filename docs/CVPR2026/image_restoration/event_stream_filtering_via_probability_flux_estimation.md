@@ -13,6 +13,9 @@ tags:
   - "实时滤波"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/event_stream_filtering_via_probability_flux_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/event_stream_filtering_via_probability_flux_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Event Stream Filtering via Probability Flux Estimation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未找到开源链接  
 **领域**: 图像恢复  
 **关键词**: 事件相机, 事件去噪, 概率通量, 随机微分方程, 实时滤波  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/event_stream_filtering_via_probability_flux_estimation/](https://papernotes.org/CVPR2026/image_restoration/event_stream_filtering_via_probability_flux_estimation/)  
 
 ## 一句话总结
 把事件相机的成像过程重新解释成"对数辐照度轨迹穿越对比度阈值的随机过程"，事件就是阈值边界上"漏出"的概率通量样本；据此提出生成式滤波器 EDFilter，用时序核密度估计 + 运动感知空间平滑 + 异步重采样，以 O(1) 复杂度实时重建一条干净、连续、物理可解释的事件流。

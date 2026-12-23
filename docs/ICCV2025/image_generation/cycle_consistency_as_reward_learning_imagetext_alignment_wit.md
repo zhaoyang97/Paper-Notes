@@ -14,13 +14,17 @@ tags:
   - "自监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/cycle_consistency_as_reward_learning_imagetext_alignment_wit/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/cycle_consistency_as_reward_learning_imagetext_alignment_wit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cycle Consistency as Reward: Learning Image-Text Alignment without Human Preferences
 
 **会议**: ICCV 2025  
 **arXiv**: [2506.02095](https://arxiv.org/abs/2506.02095)  
 **代码**: [https://cyclereward.github.io/](https://cyclereward.github.io/)  
 **领域**: 图像生成  
-**关键词**: cycle consistency, 奖励模型, image-text alignment, 偏好学习, DPO, 自监督
+**关键词**: cycle consistency, 奖励模型, image-text alignment, 偏好学习, DPO, 自监督  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/cycle_consistency_as_reward_learning_imagetext_alignment_wit/](https://papernotes.org/ICCV2025/image_generation/cycle_consistency_as_reward_learning_imagetext_alignment_wit/)  
 
 ## 一句话总结
 提出CycleReward，利用cycle consistency作为自监督信号替代人工偏好标注——将caption用T2I模型重建为图像再比较相似度来排序，构建866K偏好对数据集CyclePrefDB，训练的奖励模型在detailed captioning上比HPSv2/PickScore/ImageReward高6%+，且DPO训练后提升VLM在多个VL任务上的性能，无需任何人工标注。

@@ -13,13 +13,17 @@ tags:
   - "仿射不变损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/autodv_an_end-to-end_deep_learning_model_for_high-dimensional_data_visualization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/autodv_an_end-to-end_deep_learning_model_for_high-dimensional_data_visualization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoDV: An End-to-End Deep Learning Model for High-Dimensional Data Visualization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vaflHrZhlY](https://openreview.net/forum?id=vaflHrZhlY)  
 **代码**: https://github.com/DryDew/AutoDV (有)  
 **领域**: 自监督 / 表示学习（降维与高维数据可视化）  
-**关键词**: 高维数据可视化, 降维, 图Transformer, 端到端, 仿射不变损失
+**关键词**: 高维数据可视化, 降维, 图Transformer, 端到端, 仿射不变损失  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/autodv_an_end-to-end_deep_learning_model_for_high-dimensional_data_visualization/](https://papernotes.org/ICLR2026/self_supervised/autodv_an_end-to-end_deep_learning_model_for_high-dimensional_data_visualization/)  
 
 ## 一句话总结
 AutoDV 把"对每个数据集都要调参 + 迭代优化"的传统可视化（t-SNE / UMAP）改造成一个一次训练、即插即用的端到端模型：先把任意维度的数据集转成多尺度相似图，再用多图 GNN + 图 Transformer 直接吐出 2D/3D 嵌入，配合仿射不变损失训练；在没见过的 CIFAR-10 上达到 t-SNE 89.37%、UMAP 91.05% 的相对精度，在基因和 UCI 表格数据上甚至超过 t-SNE/UMAP 本身。

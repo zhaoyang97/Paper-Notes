@@ -13,6 +13,9 @@ tags:
   - "开放式环境合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_evaluation/ai_gamestore_scalable_open-ended_evaluation_of_machine_general_intelligence_with/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/ai_gamestore_scalable_open-ended_evaluation_of_machine_general_intelligence_with/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AI GAMESTORE: Scalable, Open-Ended Evaluation of Machine General Intelligence with Human Games
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=zFv5xwDcsy](https://openreview.net/forum?id=zFv5xwDcsy)  
 **代码**: [https://aigamestore.org](https://aigamestore.org)  
 **领域**: LLM评测  
-**关键词**: 通用人工智能评测, 交互式游戏基准, 多模态大模型, 认知能力剖析, 开放式环境合成
+**关键词**: 通用人工智能评测, 交互式游戏基准, 多模态大模型, 认知能力剖析, 开放式环境合成  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/ai_gamestore_scalable_open-ended_evaluation_of_machine_general_intelligence_with/](https://papernotes.org/NeurIPS2026/llm_evaluation/ai_gamestore_scalable_open-ended_evaluation_of_machine_general_intelligence_with/)  
 
 ## 一句话总结
 针对传统 AI 基准任务静态狭窄且易饱和过拟合的问题，本文提出以人类游戏全空间（Multiverse of Human Games）作为通用智能评测代理，构建包含 LLM 程序生成与人机协同迭代的开放式评测平台 AI GAMESTORE，并在首批 100 款游戏上揭示前沿视觉语言模型平均仅达人类中位数得分不足 10% 的认知能力瓶颈。

@@ -15,6 +15,9 @@ tags:
   - "多轮精炼"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/metaspatial_reinforcing_3d_spatial_reasoning_in_vlms_for_the_metaverse/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/metaspatial_reinforcing_3d_spatial_reasoning_in_vlms_for_the_metaverse/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MetaSpatial: Reinforcing 3D Spatial Reasoning in VLMs for the Metaverse
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: VLM 推理 / 3D 场景布局生成 / 强化学习  
 **关键词**: 3D 空间推理, VLM, 强化学习, GRPO, 场景布局生成, 物理约束, 多轮精炼  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/metaspatial_reinforcing_3d_spatial_reasoning_in_vlms_for_the_metaverse/](https://papernotes.org/ICLR2026/vlm_reasoning/metaspatial_reinforcing_3d_spatial_reasoning_in_vlms_for_the_metaverse/)  
 
 ## 一句话总结
 MetaSpatial 把 3D 室内场景布局生成建模成 RL 策略学习问题，提出 3D-SPO 算法——在 GRPO 基础上对坐标 token 注入物理感知的优势调制，并叠加训练期多轮精炼轨迹的折扣回报，让 VLM 无需任何真值标注或后处理就能直接吐出物理合理、格式稳定的 (x,y,z) 布局。

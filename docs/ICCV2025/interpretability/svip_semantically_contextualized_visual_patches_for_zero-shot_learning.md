@@ -13,13 +13,17 @@ tags:
   - "属性定位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/interpretability/svip_semantically_contextualized_visual_patches_for_zero-shot_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/interpretability/svip_semantically_contextualized_visual_patches_for_zero-shot_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SVIP: Semantically Contextualized Visual Patches for Zero-Shot Learning
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.10252](https://arxiv.org/abs/2503.10252)  
 **代码**: [https://github.com/uqzhichen/SVIP](https://github.com/uqzhichen/SVIP)  
 **领域**: Self-Supervised Learning / Zero-Shot Learning  
-**关键词**: 零样本学习, 语义对齐, ViT, patch选择, 属性定位
+**关键词**: 零样本学习, 语义对齐, ViT, patch选择, 属性定位  
+**网页版**: [https://papernotes.org/ICCV2025/interpretability/svip_semantically_contextualized_visual_patches_for_zero-shot_learning/](https://papernotes.org/ICCV2025/interpretability/svip_semantically_contextualized_visual_patches_for_zero-shot_learning/)  
 
 ## 一句话总结
 

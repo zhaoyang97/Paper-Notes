@@ -13,13 +13,17 @@ tags:
   - "联合优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_reconstruction/invertible_neural_warp_for_nerf/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/invertible_neural_warp_for_nerf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Invertible Neural Warp for NeRF
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.12354](https://arxiv.org/abs/2407.12354)  
 **代码**: [项目主页](https://sfchng.github.io/ineurowarping-github.io/)  
 **领域**: 重建与渲染  
-**关键词**: NeRF, 位姿估计, 可逆神经网络, 过参数化, 联合优化
+**关键词**: NeRF, 位姿估计, 可逆神经网络, 过参数化, 联合优化  
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/invertible_neural_warp_for_nerf/](https://papernotes.org/ECCV2024/3d_reconstruction/invertible_neural_warp_for_nerf/)  
 
 ## 一句话总结
 

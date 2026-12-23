@@ -13,13 +13,17 @@ tags:
   - "可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_nlp/chatsparent_an_interactive_system_for_detecting_and_mitigating_cognitive_fatigue/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/chatsparent_an_interactive_system_for_detecting_and_mitigating_cognitive_fatigue/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chatsparent: An Interactive System for Detecting and Mitigating Cognitive Fatigue in LLMs
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.11526](https://arxiv.org/abs/2601.11526)  
 **代码**: 无  
 **领域**: LLM 其他  
-**关键词**: 认知疲劳, 大语言模型, 注意力衰减, 熵坍缩, 可解释性
+**关键词**: 认知疲劳, 大语言模型, 注意力衰减, 熵坍缩, 可解释性  
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/chatsparent_an_interactive_system_for_detecting_and_mitigating_cognitive_fatigue/](https://papernotes.org/AAAI2026/llm_nlp/chatsparent_an_interactive_system_for_detecting_and_mitigating_cognitive_fatigue/)  
 
 ## 一句话总结
 

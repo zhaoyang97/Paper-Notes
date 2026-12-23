@@ -13,13 +13,17 @@ tags:
   - "视觉生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/k-sort_eval_efficient_preference_evaluation_for_visual_generation_via_corrected_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/k-sort_eval_efficient_preference_evaluation_for_visual_generation_via_corrected_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # K-Sort Eval: Efficient Preference Evaluation for Visual Generation via Corrected VLM-as-a-Judge
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.09411](https://arxiv.org/abs/2602.09411)  
 **代码**: [GitHub](https://github.com/zkkli/K-Sort-Eval)  
 **领域**: 多模态VLM  
-**关键词**: VLM-as-a-Judge, 偏好评估, 后验校正, 动态匹配, 视觉生成
+**关键词**: VLM-as-a-Judge, 偏好评估, 后验校正, 动态匹配, 视觉生成  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/k-sort_eval_efficient_preference_evaluation_for_visual_generation_via_corrected_/](https://papernotes.org/ICLR2026/multimodal_vlm/k-sort_eval_efficient_preference_evaluation_for_visual_generation_via_corrected_/)  
 
 ## 一句话总结
 提出 K-Sort Eval 框架，通过后验校正和动态匹配策略，使 VLM 能可靠高效地替代人类进行视觉生成模型的偏好评估，通常只需不到 90 次模型运行即可得出与人类 Arena 一致的结果。

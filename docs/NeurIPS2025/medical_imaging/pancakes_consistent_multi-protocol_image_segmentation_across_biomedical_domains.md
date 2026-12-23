@@ -13,13 +13,17 @@ tags:
   - "无监督分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/pancakes_consistent_multi-protocol_image_segmentation_across_biomedical_domains/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/pancakes_consistent_multi-protocol_image_segmentation_across_biomedical_domains/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pancakes: Consistent Multi-Protocol Image Segmentation Across Biomedical Domains
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.13534](https://arxiv.org/abs/2512.13534)  
 **代码**: 暂无  
 **领域**: 医学图像 / 图像分割  
-**关键词**: 多协议分割, 语义一致性, 基础模型, 生物医学图像, 无监督分割
+**关键词**: 多协议分割, 语义一致性, 基础模型, 生物医学图像, 无监督分割  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/pancakes_consistent_multi-protocol_image_segmentation_across_biomedical_domains/](https://papernotes.org/NeurIPS2025/medical_imaging/pancakes_consistent_multi-protocol_image_segmentation_across_biomedical_domains/)  
 
 ## 一句话总结
 

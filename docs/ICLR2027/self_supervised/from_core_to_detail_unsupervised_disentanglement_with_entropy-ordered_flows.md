@@ -13,13 +13,17 @@ tags:
   - "非线性主成分分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/self_supervised/from_core_to_detail_unsupervised_disentanglement_with_entropy-ordered_flows/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/self_supervised/from_core_to_detail_unsupervised_disentanglement_with_entropy-ordered_flows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Core to Detail: Unsupervised Disentanglement with Entropy-Ordered Flows
 
 **会议**: ICLR 2027  
 **arXiv**: [2602.06940](https://arxiv.org/abs/2602.06940)  
 **OpenReview**: [https://openreview.net/forum?id=gXi2tEYJiw](https://openreview.net/forum?id=gXi2tEYJiw)  
 **领域**: 自监督/表示学习  
-**关键词**: 无监督解耦, 标准化流, 独立机制分析, 流形熵, 非线性主成分分析
+**关键词**: 无监督解耦, 标准化流, 独立机制分析, 流形熵, 非线性主成分分析  
+**网页版**: [https://papernotes.org/ICLR2027/self_supervised/from_core_to_detail_unsupervised_disentanglement_with_entropy-ordered_flows/](https://papernotes.org/ICLR2027/self_supervised/from_core_to_detail_unsupervised_disentanglement_with_entropy-ordered_flows/)  
 
 ## 一句话总结
 本文提出熵排序流（EOFlows），通过将随机 Hadamard 正交正则与噪声膨胀引入标准化流，在像素级图像尺度下实现无需预设瓶颈维度的无监督几何解耦与流形熵排序，在 CelebA 上跨随机种子稳定复现高达 154 个稀疏且可解释的特征（比调优后的 $\beta$-VAE 变体多一个数量级）。

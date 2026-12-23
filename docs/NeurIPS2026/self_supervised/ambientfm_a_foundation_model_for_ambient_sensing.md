@@ -12,6 +12,9 @@ tags:
   - "泛化感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/self_supervised/ambientfm_a_foundation_model_for_ambient_sensing/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/self_supervised/ambientfm_a_foundation_model_for_ambient_sensing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AmbientFM: A Foundation Model for Ambient Sensing
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [https://arxiv.org/abs/2602.11200](https://arxiv.org/abs/2602.11200)  
 **代码**: [https://ai-sensing.github.io/ambient-fm/index.html](https://ai-sensing.github.io/ambient-fm/index.html)  
 **领域**: 自监督学习  
-**关键词**: WiFi感知, 无线信道状态信息 (CSI), 基础模型, 自监督学习, 泛化感知
+**关键词**: WiFi感知, 无线信道状态信息 (CSI), 基础模型, 自监督学习, 泛化感知  
+**网页版**: [https://papernotes.org/NeurIPS2026/self_supervised/ambientfm_a_foundation_model_for_ambient_sensing/](https://papernotes.org/NeurIPS2026/self_supervised/ambientfm_a_foundation_model_for_ambient_sensing/)  
 
 ## 一句话总结
 AmbientFM 在 439 天涵盖 20 类商用 IoT 设备采集的 920 万条未标注真实 WiFi CSI 信号上预训练统一骨干，融合自适应频率聚合、无线定制对比学习、掩码重构及自相关函数预测目标，仅凭轻量级微调即可跨 9 项下游感知任务取得 0.90 以上的 AUROC。

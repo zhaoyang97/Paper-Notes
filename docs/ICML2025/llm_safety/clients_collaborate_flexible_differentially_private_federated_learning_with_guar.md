@@ -13,13 +13,17 @@ tags:
   - "语义互补"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/clients_collaborate_flexible_differentially_private_federated_learning_with_guar/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/clients_collaborate_flexible_differentially_private_federated_learning_with_guar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Clients Collaborate: Flexible Differentially Private Federated Learning with Guaranteed Improvement of Utility-Privacy Trade-off
 
 **会议**: ICML 2025  
 **arXiv**: [2402.07002](https://arxiv.org/abs/2402.07002)  
 **代码**: [https://github.com/6lyc/FedCEO_Collaborate-with-Each-Other](https://github.com/6lyc/FedCEO_Collaborate-with-Each-Other)  
 **领域**: 安全  
-**关键词**: 联邦学习, 差分隐私, 效用-隐私权衡, 张量低秩, 语义互补
+**关键词**: 联邦学习, 差分隐私, 效用-隐私权衡, 张量低秩, 语义互补  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/clients_collaborate_flexible_differentially_private_federated_learning_with_guar/](https://papernotes.org/ICML2025/llm_safety/clients_collaborate_flexible_differentially_private_federated_learning_with_guar/)  
 
 ## 一句话总结
 提出 FedCEO 框架，通过在服务器端对堆叠的客户端模型参数进行张量低秩近端优化，利用不同客户端间的语义互补性恢复 DP 噪声破坏的语义信息，将效用-隐私权衡界改进了 $O(\sqrt{d})$ 量级。

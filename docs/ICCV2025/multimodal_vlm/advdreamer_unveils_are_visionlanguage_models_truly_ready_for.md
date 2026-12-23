@@ -13,6 +13,9 @@ tags:
   - "视觉定位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/advdreamer_unveils_are_visionlanguage_models_truly_ready_for/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/advdreamer_unveils_are_visionlanguage_models_truly_ready_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdvDreamer Unveils: Are Vision-Language Models Truly Ready for Real-World 3D Variations?
 
 **会议**: ICCV 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无公开（含MM3DTBench基准）  
 **领域**: AI安全 / 多模态VLM / 3D鲁棒性  
 **关键词**: VLM鲁棒性, 对抗3D变换, 单目姿态操作, 自然度奖励模型, 视觉定位  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/advdreamer_unveils_are_visionlanguage_models_truly_ready_for/](https://papernotes.org/ICCV2025/multimodal_vlm/advdreamer_unveils_are_visionlanguage_models_truly_ready_for/)  
 
 ## 一句话总结
 提出AdvDreamer框架从单张图像生成物理可复现的对抗性3D变换(Adv-3DT)样本，通过零样本单目姿态操作+自然度奖励模型+逆语义概率损失，揭示当前VLM（包括GPT-4o）在3D变化下性能下降高达50-80%，并建立首个3D变化鲁棒性VQA基准MM3DTBench。

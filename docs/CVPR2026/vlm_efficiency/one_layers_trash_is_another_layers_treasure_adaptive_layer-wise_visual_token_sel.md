@@ -13,13 +13,17 @@ tags:
   - "免训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/one_layers_trash_is_another_layers_treasure_adaptive_layer-wise_visual_token_sel/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/one_layers_trash_is_another_layers_treasure_adaptive_layer-wise_visual_token_sel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Layer's Trash is Another Layer's Treasure: Adaptive Layer-wise Visual Token Selection in LVLMs
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_One_Layers_Trash_is_Another_Layers_Treasure_Adaptive_Layer-wise_Visual_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: 视觉 token 压缩, LVLM 推理加速, 逐层动态选择, 低秩注意力近似, 免训练
+**关键词**: 视觉 token 压缩, LVLM 推理加速, 逐层动态选择, 低秩注意力近似, 免训练  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/one_layers_trash_is_another_layers_treasure_adaptive_layer-wise_visual_token_sel/](https://papernotes.org/CVPR2026/vlm_efficiency/one_layers_trash_is_another_layers_treasure_adaptive_layer-wise_visual_token_sel/)  
 
 ## 一句话总结
 针对大型视觉语言模型（LVLM）里视觉 token 太多拖慢推理的问题，ALVTS 不再像 FastV 那样在某一层一次性永久剪掉 token，而是在**每个解码层都重新挑一遍**——用一个低秩近似的轻量选择器给所有视觉 token 打分，重要的进层参与计算、不重要的直接跳过该层、之后再合并回完整序列，从而在压缩 89% token 的情况下保留 96.7% 的原始精度。

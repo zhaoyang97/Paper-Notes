@@ -13,13 +13,17 @@ tags:
   - "谱图理论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/graph_learning/path_laplacian_encodings_for_directed_graphs/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/graph_learning/path_laplacian_encodings_for_directed_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Path Laplacian Encodings for Directed Graphs
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.04657](https://arxiv.org/abs/2610.04657)  
 **OpenReview**: [https://openreview.net/forum?id=VqlLg2Hug1](https://openreview.net/forum?id=VqlLg2Hug1)  
 **领域**: 图学习  
-**关键词**: 有向图, 路径拉普拉斯, 位置编码, 图神经网络, 谱图理论
+**关键词**: 有向图, 路径拉普拉斯, 位置编码, 图神经网络, 谱图理论  
+**网页版**: [https://papernotes.org/ICLR2027/graph_learning/path_laplacian_encodings_for_directed_graphs/](https://papernotes.org/ICLR2027/graph_learning/path_laplacian_encodings_for_directed_graphs/)  
 
 ## 一句话总结
 本文提出基于有向路径复形拉普拉斯算子的实值谱位置编码 PathLapPE 及边级不变编码器 EdgeSPE，无需调节复相位超参数即可同时提供节点级和边级高阶有向结构特征，在多个节点级与图级有向图基准上稳定超越或持平磁拉普拉斯等现有谱位置编码。

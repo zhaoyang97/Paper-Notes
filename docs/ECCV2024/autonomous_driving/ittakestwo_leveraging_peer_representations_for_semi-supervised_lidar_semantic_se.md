@@ -13,13 +13,17 @@ tags:
   - "高斯混合模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/autonomous_driving/ittakestwo_leveraging_peer_representations_for_semi-supervised_lidar_semantic_se/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/ittakestwo_leveraging_peer_representations_for_semi-supervised_lidar_semantic_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ItTakesTwo: Leveraging Peer Representations for Semi-supervised LiDAR Semantic Segmentation
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.07171](https://arxiv.org/abs/2407.07171)  
 **代码**: [https://github.com/yyliu01/IT2](https://github.com/yyliu01/IT2)  
 **领域**: 自动驾驶 / 3D语义分割  
-**关键词**: 半监督学习, LiDAR语义分割, 对等表示一致性, 对比学习, 高斯混合模型
+**关键词**: 半监督学习, LiDAR语义分割, 对等表示一致性, 对比学习, 高斯混合模型  
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/ittakestwo_leveraging_peer_representations_for_semi-supervised_lidar_semantic_se/](https://papernotes.org/ECCV2024/autonomous_driving/ittakestwo_leveraging_peer_representations_for_semi-supervised_lidar_semantic_se/)  
 
 ## 一句话总结
 

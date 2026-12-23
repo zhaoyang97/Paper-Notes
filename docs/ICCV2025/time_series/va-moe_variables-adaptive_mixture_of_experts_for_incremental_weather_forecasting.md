@@ -13,13 +13,17 @@ tags:
   - "灾难性遗忘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/time_series/va-moe_variables-adaptive_mixture_of_experts_for_incremental_weather_forecasting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/time_series/va-moe_variables-adaptive_mixture_of_experts_for_incremental_weather_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VA-MoE: Variables-Adaptive Mixture of Experts for Incremental Weather Forecasting
 
 **会议**: ICCV 2025  
 **arXiv**: [2412.02503](https://arxiv.org/abs/2412.02503)  
 **代码**: [https://github.com/chenhao-zju/VAMoE](https://github.com/chenhao-zju/VAMoE)  
 **领域**: 时序预测 / 气象预报  
-**关键词**: 天气预报, 增量学习, 混合专家模型, 变量自适应, 灾难性遗忘
+**关键词**: 天气预报, 增量学习, 混合专家模型, 变量自适应, 灾难性遗忘  
+**网页版**: [https://papernotes.org/ICCV2025/time_series/va-moe_variables-adaptive_mixture_of_experts_for_incremental_weather_forecasting/](https://papernotes.org/ICCV2025/time_series/va-moe_variables-adaptive_mixture_of_experts_for_incremental_weather_forecasting/)  
 
 ## 一句话总结
 

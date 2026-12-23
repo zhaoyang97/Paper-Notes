@@ -17,6 +17,9 @@ tags:
   - "非渐近分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/non-asymptotic_analysis_of_sticky_track-and-stop/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/non-asymptotic_analysis_of_sticky_track-and-stop/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Non-Asymptotic Analysis of (Sticky) Track-and-Stop
 
 **会议**: ICLR 2026  
@@ -24,6 +27,7 @@ tags:
 **代码**: 待确认  
 **领域**: 学习理论 / 纯探索 / 多臂老虎机  
 **关键词**: pure exploration, best-arm identification, Track-and-Stop, Sticky Track-and-Stop, 有限置信度, 样本复杂度, 非渐近分析  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/non-asymptotic_analysis_of_sticky_track-and-stop/](https://papernotes.org/ICLR2026/learning_theory/non-asymptotic_analysis_of_sticky_track-and-stop/)  
 
 ## 一句话总结
 本文为纯探索领域两大经典算法 Track-and-Stop（TAS）与 Sticky Track-and-Stop（S-TAS）首次给出了**非渐近（有限置信度）样本复杂度上界**，填补了它们"只在 $\delta\to0$ 时被证明最优、却不知有限 $\delta$ 下表现如何"的理论空白。

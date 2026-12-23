@@ -13,13 +13,17 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/continual_learning_with_vision-language_models_via_semantic-geometry_preservatio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/continual_learning_with_vision-language_models_via_semantic-geometry_preservatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continual Learning with Vision-Language Models via Semantic-Geometry Preservation
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12055](https://arxiv.org/abs/2603.12055)  
 **代码**: 待确认  
 **领域**: 多模态VLM  
-**关键词**: continual learning, VLM, semantic geometry, adversarial anchor, knowledge distillation
+**关键词**: continual learning, VLM, semantic geometry, adversarial anchor, knowledge distillation  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/continual_learning_with_vision-language_models_via_semantic-geometry_preservatio/](https://papernotes.org/CVPR2025/multimodal_vlm/continual_learning_with_vision-language_models_via_semantic-geometry_preservatio/)  
 
 ## 一句话总结
 提出 SeGP-CL 框架，通过对抗性锚点（DPGD）精准探测新旧任务语义边界的脆弱区域，结合跨模态几何蒸馏（ACGD）和文本语义正则化（TSGR）保护 VLM 的跨模态几何结构，在五个持续学习 benchmark 上达到 SOTA。

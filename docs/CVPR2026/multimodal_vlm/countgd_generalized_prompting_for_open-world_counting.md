@@ -13,13 +13,17 @@ tags:
   - "LLM 视觉专家 Agent"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/countgd_generalized_prompting_for_open-world_counting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/countgd_generalized_prompting_for_open-world_counting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CountGD++: Generalized Prompting for Open-World Counting
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.23351](https://arxiv.org/abs/2512.23351)  
 **代码**: https://github.com/niki-amini-naieni/CountGDPlusPlus/ (有)  
 **领域**: 多模态VLM / 开放世界计数  
-**关键词**: 开放世界计数, 正负提示, 伪示例, 外部/合成示例, LLM 视觉专家 Agent
+**关键词**: 开放世界计数, 正负提示, 伪示例, 外部/合成示例, LLM 视觉专家 Agent  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/countgd_generalized_prompting_for_open-world_counting/](https://papernotes.org/CVPR2026/multimodal_vlm/countgd_generalized_prompting_for_open-world_counting/)  
 
 ## 一句话总结
 CountGD++ 把开放世界目标计数的"提示"做泛化：既能用文本+视觉示例说"数什么"，也能用文本+视觉示例说"别数什么"，还能让模型自己生成视觉示例（伪示例）、从外部/合成图借示例，并把自己包装成 LLM 调用的计数专家 Agent——在 8 个数据集上不微调就大幅提升计数与检测精度（血细胞 MAE 从 ~11.5 降到 1.52）。

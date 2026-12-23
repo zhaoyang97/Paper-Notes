@@ -13,13 +13,17 @@ tags:
   - "深度学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/self_supervised/boss_a_best-of-strategies_selector_as_an_oracle_for_deep_active_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/self_supervised/boss_a_best-of-strategies_selector_as_an_oracle_for_deep_active_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BoSS: A Best-of-Strategies Selector as an Oracle for Deep Active Learning
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.13109](https://arxiv.org/abs/2603.13109)  
 **代码**: 待确认  
 **领域**: 主动学习 / 数据选择  
-**关键词**: 主动学习, Oracle策略, 策略集成, 批量选择, 深度学习
+**关键词**: 主动学习, Oracle策略, 策略集成, 批量选择, 深度学习  
+**网页版**: [https://papernotes.org/CVPR2025/self_supervised/boss_a_best-of-strategies_selector_as_an_oracle_for_deep_active_learning/](https://papernotes.org/CVPR2025/self_supervised/boss_a_best-of-strategies_selector_as_an_oracle_for_deep_active_learning/)  
 
 ## 一句话总结
 提出BoSS——一种可扩展的主动学习oracle策略，通过集成多种选择策略生成候选批次、冻结backbone仅重训最后一层来评估性能增益，选择最优批次；在ImageNet等大规模数据集上首次展示了oracle性能，揭示SOTA主动学习策略仍有显著提升空间。

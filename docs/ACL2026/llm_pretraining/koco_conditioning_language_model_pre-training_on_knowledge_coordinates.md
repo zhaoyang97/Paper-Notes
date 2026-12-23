@@ -13,13 +13,17 @@ tags:
   - "预训练加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_pretraining/koco_conditioning_language_model_pre-training_on_knowledge_coordinates/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_pretraining/koco_conditioning_language_model_pre-training_on_knowledge_coordinates/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KoCo: Conditioning Language Model Pre-training on Knowledge Coordinates
 
 **会议**: ACL 2026  
 **arXiv**: [2604.12397](https://arxiv.org/abs/2604.12397)  
 **代码**: 无  
 **领域**: LLM Safety / Pre-training  
-**关键词**: 知识坐标, 条件预训练, 幻觉缓解, 数据上下文化, 预训练加速
+**关键词**: 知识坐标, 条件预训练, 幻觉缓解, 数据上下文化, 预训练加速  
+**网页版**: [https://papernotes.org/ACL2026/llm_pretraining/koco_conditioning_language_model_pre-training_on_knowledge_coordinates/](https://papernotes.org/ACL2026/llm_pretraining/koco_conditioning_language_model_pre-training_on_knowledge_coordinates/)  
 
 ## 一句话总结
 

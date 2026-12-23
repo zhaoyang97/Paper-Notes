@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/learning_visual_generative_priors_without_text/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/learning_visual_generative_priors_without_text/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Visual Generative Priors without Text
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.07767](https://arxiv.org/abs/2412.07767)  
 **代码**: [https://ant-research.github.io/lumos](https://ant-research.github.io/lumos) (项目页)  
 **领域**: 图像生成  
-**关键词**: 图像到图像生成, 视觉生成先验, 自监督学习, 预训练, 扩散模型
+**关键词**: 图像到图像生成, 视觉生成先验, 自监督学习, 预训练, 扩散模型  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/learning_visual_generative_priors_without_text/](https://papernotes.org/CVPR2025/image_generation/learning_visual_generative_priors_without_text/)  
 
 ## 一句话总结
 提出Lumos框架，通过纯视觉的图像到图像（I2I）自监督预训练学习视觉生成先验，然后仅用1/10的文本-图像对微调即可达到甚至超越现有T2I模型的效果，并在文本无关的视觉任务（I2V、NVS）上展现出优于T2I先验的性能。

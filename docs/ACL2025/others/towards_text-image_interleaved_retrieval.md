@@ -12,13 +12,17 @@ tags:
   - "MLLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/towards_text-image_interleaved_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/towards_text-image_interleaved_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Text-Image Interleaved Retrieval
 
 **会议**: ACL 2025  
 **arXiv**: [2502.12799](https://arxiv.org/abs/2502.12799)  
 **代码**: [https://github.com/vec-ai/wikiHow-TIIR](https://github.com/vec-ai/wikiHow-TIIR)  
 **领域**: 其他  
-**关键词**: interleaved retrieval, multimodal retrieval, visual token compression, Matryoshka embedding, MLLM
+**关键词**: interleaved retrieval, multimodal retrieval, visual token compression, Matryoshka embedding, MLLM  
+**网页版**: [https://papernotes.org/ACL2025/others/towards_text-image_interleaved_retrieval/](https://papernotes.org/ACL2025/others/towards_text-image_interleaved_retrieval/)  
 
 ## 一句话总结
 定义文本-图像交错检索（TIIR）新任务，构建基于 wikiHow 的首个 TIIR 基准数据集（155K 文档、7654 测试对），并提出 Matryoshka Multimodal Embedder（MME）通过多粒度视觉 token 压缩解决 MLLM 中视觉 token 过多导致的效率和语义偏差问题，大幅提升检索性能。

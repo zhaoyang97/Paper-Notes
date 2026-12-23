@@ -13,13 +13,17 @@ tags:
   - "数学推理评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/hallucination/treecut_a_synthetic_unanswerable_math_word_problem_dataset_for_llm_hallucination/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/hallucination/treecut_a_synthetic_unanswerable_math_word_problem_dataset_for_llm_hallucination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TreeCut: A Synthetic Unanswerable Math Word Problem Dataset for LLM Hallucination Evaluation
 
 **会议**: ACL2025  
 **arXiv**: [2502.13442](https://arxiv.org/abs/2502.13442)  
 **代码**: [j-bagel/treecut-math](https://github.com/j-bagel/treecut-math)  
 **领域**: 幻觉检测  
-**关键词**: 不可回答数学题, LLM幻觉, 合成数据集, 树结构, 数学推理评估
+**关键词**: 不可回答数学题, LLM幻觉, 合成数据集, 树结构, 数学推理评估  
+**网页版**: [https://papernotes.org/ACL2025/hallucination/treecut_a_synthetic_unanswerable_math_word_problem_dataset_for_llm_hallucination/](https://papernotes.org/ACL2025/hallucination/treecut_a_synthetic_unanswerable_math_word_problem_dataset_for_llm_hallucination/)  
 
 ## 一句话总结
 提出 TreeCut，一种基于树结构的合成数据集生成方法，通过在树路径上移除必要条件边来系统性生成无穷多的不可回答数学应用题，用以评估 LLM 在面对不可解问题时的幻觉行为。

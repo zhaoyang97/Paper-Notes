@@ -13,6 +13,9 @@ tags:
   - "layer recombining"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_pretraining/xtransfer_modality-agnostic_few-shot_model_transfer_for_human_sensing_at_the_edg/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/xtransfer_modality-agnostic_few-shot_model_transfer_for_human_sensing_at_the_edg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # XTransfer: Modality-Agnostic Few-Shot Model Transfer for Human Sensing at the Edge
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/zhangy10/XTransfer  
 **领域**: 人体理解 / 人体感知 / 边缘智能  
 **关键词**: human sensing, few-shot transfer, cross-modality, edge deployment, layer recombining  
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/xtransfer_modality-agnostic_few-shot_model_transfer_for_human_sensing_at_the_edg/](https://papernotes.org/ICML2026/llm_pretraining/xtransfer_modality-agnostic_few-shot_model_transfer_for_human_sensing_at_the_edg/)  
 
 ## 一句话总结
 XTransfer 面向边缘设备上的人体感知任务，用少量目标传感器数据把来自图像、文本、音频或传感器等任意模态的预训练模型迁移过来，通过 layer-wise model repairing 和 resource-constrained layer recombining 缓解跨模态特征错位，同时提升少样本精度与边缘部署效率。

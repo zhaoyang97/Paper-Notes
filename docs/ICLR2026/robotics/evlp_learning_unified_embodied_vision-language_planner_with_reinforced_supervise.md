@@ -13,6 +13,9 @@ tags:
   - "世界模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/evlp_learning_unified_embodied_vision-language_planner_with_reinforced_supervise/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/evlp_learning_unified_embodied_vision-language_planner_with_reinforced_supervise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EVLP: Learning Unified Embodied Vision-Language Planner with Reinforced Supervised Fine-Tuning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 具身智能 / 机器人长程操作规划  
 **关键词**: 具身规划, 统一多模态生成, 视觉-语言规划, 强化监督微调, 世界模型  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/evlp_learning_unified_embodied_vision-language_planner_with_reinforced_supervise/](https://papernotes.org/ICLR2026/robotics/evlp_learning_unified_embodied_vision-language_planner_with_reinforced_supervise/)  
 
 ## 一句话总结
 EVLP 用一个统一的多模态生成框架同时建模语言推理与视觉想象，配合"双向动态感知预训练 + 强化监督微调（RSFT）"，让模型从高层指令一步生成下一步语言动作和子目标图像，在长程操作任务上显著超越语言规划/视觉规划/多模态规划各类基线。

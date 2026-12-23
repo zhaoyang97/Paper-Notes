@@ -14,12 +14,16 @@ tags:
   - "链式思维"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/explain_in_your_own_words_improving_reasoning_via_token-selective_dual_knowledge/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/explain_in_your_own_words_improving_reasoning_via_token-selective_dual_knowledge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explain in Your Own Words: Improving Reasoning via Token-Selective Dual Knowledge Distillation
 
 **会议**: ICLR 2026  
 **代码**: [github.com/kmswin1/TSD-KD](https://github.com/kmswin1/TSD-KD)  
 **领域**: LLM 推理 / 知识蒸馏  
 **关键词**: 知识蒸馏, 推理蒸馏, on-policy KD, 偏好排序, token 熵, 链式思维  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/explain_in_your_own_words_improving_reasoning_via_token-selective_dual_knowledge/](https://papernotes.org/ICLR2026/llm_reasoning/explain_in_your_own_words_improving_reasoning_via_token-selective_dual_knowledge/)  
 
 ## 一句话总结
 TSD-KD 让小学生模型「用自己的话」推理：只在响应开头的高熵关键 token 上做蒸馏，结合「教师只对学生候选打分」的间接偏好蒸馏和「专挑学生不确定、教师却确定的 token」的直接蒸馏，再加熵正则，在 10 个推理基准上把 1.5B 学生推到 SOTA，部分任务甚至反超 14B 教师。

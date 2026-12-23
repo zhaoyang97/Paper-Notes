@@ -13,13 +13,17 @@ tags:
   - "过度自信"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_reasoning/cot-uq_improving_response-wise_uncertainty_quantification_in_llms_with_chain-of-/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/cot-uq_improving_response-wise_uncertainty_quantification_in_llms_with_chain-of-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoT-UQ: Improving Response-wise Uncertainty Quantification in LLMs with Chain-of-Thought
 
 **会议**: ACL 2025  
 **arXiv**: [2502.17214](https://arxiv.org/abs/2502.17214)  
 **代码**: [https://github.com/ZBox1005/CoT-UQ](https://github.com/ZBox1005/CoT-UQ)  
 **领域**: LLM推理  
-**关键词**: 不确定性量化, Chain-of-Thought, 关键词提取, 置信度校准, 过度自信
+**关键词**: 不确定性量化, Chain-of-Thought, 关键词提取, 置信度校准, 过度自信  
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/cot-uq_improving_response-wise_uncertainty_quantification_in_llms_with_chain-of-/](https://papernotes.org/ACL2025/llm_reasoning/cot-uq_improving_response-wise_uncertainty_quantification_in_llms_with_chain-of-/)  
 
 ## 一句话总结
 针对 LLM 在推理任务中过度自信的问题，提出 CoT-UQ 框架，将 CoT 推理步骤中的关键词提取和重要性评分整合到不确定性量化过程中，在逻辑和数学推理任务上 AUROC 平均提升 5.9%。

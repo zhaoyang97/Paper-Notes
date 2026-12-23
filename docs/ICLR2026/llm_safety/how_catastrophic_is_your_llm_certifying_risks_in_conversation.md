@@ -14,13 +14,17 @@ tags:
   - "红队"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/how_catastrophic_is_your_llm_certifying_risks_in_conversation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/how_catastrophic_is_your_llm_certifying_risks_in_conversation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Catastrophic is Your LLM? Certifying Risks in Conversation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yt9TW2WtpG](https://openreview.net/forum?id=yt9TW2WtpG)  
 **代码**: 见论文 GitHub 仓库（论文中标注）  
 **领域**: LLM 安全 / 多轮对话风险认证  
-**关键词**: 灾难性风险, 统计认证, 多轮越狱, Markov 过程, 置信区间, 红队
+**关键词**: 灾难性风险, 统计认证, 多轮越狱, Markov 过程, 置信区间, 红队  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/how_catastrophic_is_your_llm_certifying_risks_in_conversation/](https://papernotes.org/ICLR2026/llm_safety/how_catastrophic_is_your_llm_certifying_risks_in_conversation/)  
 
 ## 一句话总结
 本文提出 **C3LLM**——第一个对 LLM 多轮对话灾难性风险给出**统计认证下界**的框架：把对话建模为查询图上的 Markov 过程，对整个对话分布（而非固定攻击序列）采样，用 Clopper–Pearson 置信区间证明"该模型在某分布下产生灾难性输出的概率至少为 p"，对前沿模型测出最高 70%+ 的认证下界。

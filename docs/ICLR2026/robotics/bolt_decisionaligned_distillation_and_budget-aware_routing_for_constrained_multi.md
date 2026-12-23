@@ -13,13 +13,17 @@ tags:
   - "校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/bolt_decisionaligned_distillation_and_budget-aware_routing_for_constrained_multi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/bolt_decisionaligned_distillation_and_budget-aware_routing_for_constrained_multi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BOLT: Decision‑Aligned Distillation and Budget-Aware Routing for Constrained Multimodal QA on Robots
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Vsy3nAnaX6](https://openreview.net/forum?id=Vsy3nAnaX6)
 **代码**: https://github.com/A-leyenda/BOLT  
 **领域**: VLM效率 / 知识蒸馏 / 自适应推理 / 机器人多模态问答  
-**关键词**: 决策对齐蒸馏, 预算感知路由, 受限解码, 紧凑VLM, 校准
+**关键词**: 决策对齐蒸馏, 预算感知路由, 受限解码, 紧凑VLM, 校准  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/bolt_decisionaligned_distillation_and_budget-aware_routing_for_constrained_multi/](https://papernotes.org/ICLR2026/robotics/bolt_decisionaligned_distillation_and_budget-aware_routing_for_constrained_multi/)  
 
 ## 一句话总结
 BOLT 把"机器人上的受限多选题问答"拆成训练期的**选项级决策蒸馏**（让 2B 小模型直接对齐 13B 教师在选项集上的偏好）和推理期的**预算感知路由**（只在便宜信号预示有正收益时才触发高分辨复评/同类检索/问题分解），用 2B 学生在 Robo2VLM-1 上做到 50.50% 准确率、反超 36.74% 的 13B 教师，同时把显存从 26.9GB 压到 3.8GB、能耗降 82.5%。

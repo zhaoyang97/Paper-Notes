@@ -13,6 +13,9 @@ tags:
   - "再生核希尔伯特空间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/time_series/deep_time-series_forecasting_needs_kernelized_moment_balancing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/time_series/deep_time-series_forecasting_needs_kernelized_moment_balancing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Time-series Forecasting Needs Kernelized Moment Balancing
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=ljPSxZ0wVZ](https://openreview.net/forum?id=ljPSxZ0wVZ)  
 **代码**: [https://anonymous.4open.science/r/KMB-DF-403C](https://anonymous.4open.science/r/KMB-DF-403C)  
 **领域**: 时间序列  
-**关键词**: 时间序列预测, 核化矩平衡, 分布平衡, 标签自相关, 再生核希尔伯特空间
+**关键词**: 时间序列预测, 核化矩平衡, 分布平衡, 标签自相关, 再生核希尔伯特空间  
+**网页版**: [https://papernotes.org/ICLR2027/time_series/deep_time-series_forecasting_needs_kernelized_moment_balancing/](https://papernotes.org/ICLR2027/time_series/deep_time-series_forecasting_needs_kernelized_moment_balancing/)  
 
 ## 一句话总结
 针对现有时间序列预测损失函数仅在少数预定义变换上对齐统计量、无法满足完整分布平衡的问题，本文提出核化矩平衡直接预测目标 KMB-DF，在再生核希尔伯特空间中自适应筛选最具判别力的 Top-$K$ 指数核平衡函数并结合软间隔铰链松弛，在 7 个公开基准和 5 种主流预测骨干上一致刷新 SOTA。

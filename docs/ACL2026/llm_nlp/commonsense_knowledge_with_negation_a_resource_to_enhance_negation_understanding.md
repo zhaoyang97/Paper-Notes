@@ -13,13 +13,17 @@ tags:
   - "预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/commonsense_knowledge_with_negation_a_resource_to_enhance_negation_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/commonsense_knowledge_with_negation_a_resource_to_enhance_negation_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Commonsense Knowledge with Negation: A Resource to Enhance Negation Understanding
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.19921](https://arxiv.org/abs/2604.19921)  
 **代码**: [https://github.com/wang-zijie/commonsense_with_negation](https://github.com/wang-zijie/commonsense_with_negation)  
 **领域**: LLM 其他  
-**关键词**: 常识知识、否定理解、知识库增强、否定推理、预训练
+**关键词**: 常识知识、否定理解、知识库增强、否定推理、预训练  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/commonsense_knowledge_with_negation_a_resource_to_enhance_negation_understanding/](https://papernotes.org/ACL2026/llm_nlp/commonsense_knowledge_with_negation_a_resource_to_enhance_negation_understanding/)  
 
 ## 一句话总结
 

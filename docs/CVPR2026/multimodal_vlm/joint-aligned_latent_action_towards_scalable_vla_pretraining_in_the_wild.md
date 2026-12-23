@@ -13,13 +13,17 @@ tags:
   - "机器人操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/joint-aligned_latent_action_towards_scalable_vla_pretraining_in_the_wild/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/joint-aligned_latent_action_towards_scalable_vla_pretraining_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Joint-Aligned Latent Action: Towards Scalable VLA Pretraining in the Wild
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.21736](https://arxiv.org/abs/2602.21736)  
 **代码**: [https://research.beingbeyond.com/jala](https://research.beingbeyond.com/jala)  
 **领域**: 多模态VLM  
-**关键词**: VLA预训练, 潜在动作, 人类视频, 手部运动, 机器人操作
+**关键词**: VLA预训练, 潜在动作, 人类视频, 手部运动, 机器人操作  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/joint-aligned_latent_action_towards_scalable_vla_pretraining_in_the_wild/](https://papernotes.org/CVPR2026/multimodal_vlm/joint-aligned_latent_action_towards_scalable_vla_pretraining_in_the_wild/)  
 
 ## 一句话总结
 提出 JALA 框架，通过联合对齐预测嵌入与逆动力学生成的潜在动作，构建统一的潜在动作空间，使 VLA 能同时从标注数据和未标注的野外人类视频中学习，配合 7.5M 样本的 UniHand-Mix 数据集显著提升机器人操作泛化性。

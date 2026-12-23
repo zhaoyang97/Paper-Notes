@@ -13,13 +13,17 @@ tags:
   - "可解释模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/fact_faithful_concept_traces_for_explaining_neural_network_decisions/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/fact_faithful_concept_traces_for_explaining_neural_network_decisions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FaCT: Faithful Concept Traces for Explaining Neural Network Decisions
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.25512](https://arxiv.org/abs/2510.25512)  
 **代码**: [https://github.com/m-parchami/FaCT](https://github.com/m-parchami/FaCT)  
 **领域**: 可解释性 / 概念解释  
-**关键词**: 概念解释, 忠实归因, B-cos 网络, 稀疏自编码器, 可解释模型
+**关键词**: 概念解释, 忠实归因, B-cos 网络, 稀疏自编码器, 可解释模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/fact_faithful_concept_traces_for_explaining_neural_network_decisions/](https://papernotes.org/NeurIPS2025/interpretability/fact_faithful_concept_traces_for_explaining_neural_network_decisions/)  
 
 ## 一句话总结
 提出 FaCT，一种结合 B-cos 变换和稀疏自编码器 (SAE) 的内在可解释模型，能够**忠实地**将模型预测分解为概念贡献（Logit = $\sum$ 概念贡献），并将每个概念忠实地可视化到输入像素级别（概念激活 = $\sum$ 像素贡献），同时提出基于 DINOv2 的 C²-score 用于评估概念一致性。

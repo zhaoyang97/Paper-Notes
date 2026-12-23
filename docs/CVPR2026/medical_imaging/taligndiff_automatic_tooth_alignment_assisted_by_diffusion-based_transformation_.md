@@ -13,13 +13,17 @@ tags:
   - "变换矩阵"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/taligndiff_automatic_tooth_alignment_assisted_by_diffusion-based_transformation_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/taligndiff_automatic_tooth_alignment_assisted_by_diffusion-based_transformation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TAlignDiff: Automatic Tooth Alignment assisted by Diffusion-based Transformation Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_TAlignDiff_Automatic_Tooth_Alignment_assisted_by_Diffusion-based_Transformation_Learning_CVPR_2026_paper.html)  
 **代码**: 无（论文称录用后开源）  
 **领域**: 医学图像 / 3D视觉  
-**关键词**: 自动牙齿排列、正畸、点云回归、扩散模型、变换矩阵
+**关键词**: 自动牙齿排列、正畸、点云回归、扩散模型、变换矩阵  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/taligndiff_automatic_tooth_alignment_assisted_by_diffusion-based_transformation_/](https://papernotes.org/CVPR2026/medical_imaging/taligndiff_automatic_tooth_alignment_assisted_by_diffusion-based_transformation_/)  
 
 ## 一句话总结
 TAlignDiff 用一个点云回归网络（PRN）从术前牙齿点云直接预测每颗牙的 4×4 变换矩阵，再训一个轻量扩散模型（DTMD）把"临床上合法的变换矩阵长什么样"学成隐分布，用一条对比去噪损失把回归输出往这个分布拉，从而在点云几何对齐之外额外约束了变换矩阵的统计特性，TRE/AAE 误差全面优于现有方法。

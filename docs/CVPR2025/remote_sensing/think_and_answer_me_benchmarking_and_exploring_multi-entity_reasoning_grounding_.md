@@ -13,13 +13,17 @@ tags:
   - "视觉语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/remote_sensing/think_and_answer_me_benchmarking_and_exploring_multi-entity_reasoning_grounding_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/remote_sensing/think_and_answer_me_benchmarking_and_exploring_multi-entity_reasoning_grounding_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Think and Answer ME: Benchmarking and Exploring Multi-Entity Reasoning Grounding in Remote Sensing
 
 **会议**: CVPR2025  
 **arXiv**: [2603.12788](https://arxiv.org/abs/2603.12788)  
 **代码**: [github.com/CV-ShuchangLyu/ME-RSRG](https://github.com/CV-ShuchangLyu/ME-RSRG)  
 **领域**: 遥感  
-**关键词**: 遥感视觉定位, 多实体推理, 强化学习, GRPO, 视觉语言模型
+**关键词**: 遥感视觉定位, 多实体推理, 强化学习, GRPO, 视觉语言模型  
+**网页版**: [https://papernotes.org/CVPR2025/remote_sensing/think_and_answer_me_benchmarking_and_exploring_multi-entity_reasoning_grounding_/](https://papernotes.org/CVPR2025/remote_sensing/think_and_answer_me_benchmarking_and_exploring_multi-entity_reasoning_grounding_/)  
 
 ## 一句话总结
 

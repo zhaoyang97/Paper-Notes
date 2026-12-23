@@ -13,6 +13,9 @@ tags:
   - "心理健康安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/social_computing/figsim_a_dataset_for_fine-grained_suicide_severity_and_figurative_language_in_su/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/figsim_a_dataset_for_fine-grained_suicide_severity_and_figurative_language_in_su/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FigSIM: A Dataset for Fine-grained Suicide Severity and Figurative Language in Suicide Memes
 
 **会议**: ACL2026 Findings  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/LiuliuChen/FigSIM  
 **领域**: 社交计算 / 安全与心理健康 NLP  
 **关键词**: suicide memes, 细粒度风险标注, 具象语言, 多模态审核, 心理健康安全  
+**网页版**: [https://papernotes.org/ACL2026/social_computing/figsim_a_dataset_for_fine-grained_suicide_severity_and_figurative_language_in_su/](https://papernotes.org/ACL2026/social_computing/figsim_a_dataset_for_fine-grained_suicide_severity_and_figurative_language_in_su/)  
 
 ## 一句话总结
 FigSIM 构建了首个面向自杀相关 meme 的细粒度多模态数据集，标注 figurative phenomenon、自杀严重度和自杀相关内容，并用 16 类模型验证了当前模型在隐喻、讽刺和高严重度风险识别上仍会系统性低估。

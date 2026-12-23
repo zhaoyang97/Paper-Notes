@@ -13,13 +13,17 @@ tags:
   - "参数高效微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/sfr-net_steering-fusion-refining_network_in_multi-label_zero-shot_sewer_defect_d/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/sfr-net_steering-fusion-refining_network_in_multi-label_zero-shot_sewer_defect_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SFR-Net: Steering-Fusion-Refining Network in Multi-label Zero-Shot Sewer Defect Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_SFR-Net_Steering-Fusion-Refining_Network_in_Multi-label_Zero-Shot_Sewer_Defect_Detection_CVPR_2026_paper.html)  
 **代码**: https://github.com/infinitycan/SFR-Net (有)  
 **领域**: 多标签零样本 / 工业缺陷检测 / 视觉-语言对齐  
-**关键词**: 多标签零样本学习, 下水道缺陷检测, CLIP域适配, 图卷积, 参数高效微调
+**关键词**: 多标签零样本学习, 下水道缺陷检测, CLIP域适配, 图卷积, 参数高效微调  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/sfr-net_steering-fusion-refining_network_in_multi-label_zero-shot_sewer_defect_d/](https://papernotes.org/CVPR2026/object_detection/sfr-net_steering-fusion-refining_network_in_multi-label_zero-shot_sewer_defect_d/)  
 
 ## 一句话总结
 SFR-Net 用「调向（RS）→ 融合（MEF）→ 精修（GR）」三段式流水线把 CLIP 改造到下水道缺陷场景，先用轻量适配器把表征引向管道域、再融合全局与局部证据出初始分、最后用 GCN 从可见类学到一套可迁移的"打分修正逻辑"补到未见类上，在 Sewer-ML 和自建 WZ-Pipe 两个数据集的多标签零样本任务上刷到 SOTA（Sewer-ML ML-ZSL mAP 12.58%，约为次优方法的两倍）。

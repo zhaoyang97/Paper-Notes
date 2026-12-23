@@ -13,13 +13,17 @@ tags:
   - "结冰指数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/physics/aviasafe_a_physics-informed_data-driven_model_for_aviation_safety-critical_cloud/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/physics/aviasafe_a_physics-informed_data-driven_model_for_aviation_safety-critical_cloud/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AviaSafe: A Physics-Informed Data-Driven Model for Aviation Safety-Critical Cloud Forecasts
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_AviaSafe_A_Physics-Informed_Data-Driven_Model_for_Aviation_Safety-Critical_Cloud_Forecasts_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 物理信息神经网络 / 气象预报 / 时空预测  
-**关键词**: 物理信息神经网络, 云微物理预报, 航空安全, 层级化架构, 结冰指数
+**关键词**: 物理信息神经网络, 云微物理预报, 航空安全, 层级化架构, 结冰指数  
+**网页版**: [https://papernotes.org/CVPR2026/physics/aviasafe_a_physics-informed_data-driven_model_for_aviation_safety-critical_cloud/](https://papernotes.org/CVPR2026/physics/aviasafe_a_physics-informed_data-driven_model_for_aviation_safety-critical_cloud/)  
 
 ## 一句话总结
 AviaSafe 把"先用掩码定位云在哪、再回归云有多浓"的层级化思路和航空气象里验证多年的"结冰条件指数(IC)"嵌进一个 Swin Transformer 预报骨干里，第一次实现了全球、逐 6 小时、可分相态（冰/液/雨/雪）的云微物理量预报，在 93.7% 的变量-时效组合上优于 FuXi 基线，并在 7 天时效的关键背景变量上追平甚至超过业务级数值预报 ECMWF HRES。

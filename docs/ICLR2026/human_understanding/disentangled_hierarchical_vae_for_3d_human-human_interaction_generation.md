@@ -13,6 +13,9 @@ tags:
   - "物理合理性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/disentangled_hierarchical_vae_for_3d_human-human_interaction_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/disentangled_hierarchical_vae_for_3d_human-human_interaction_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disentangled Hierarchical VAE for 3D Human-Human Interaction Generation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/ZenGengChin/dhvae-official](https://github.com/ZenGengChin/dhvae-official)  
 **领域**: 3D 人体运动生成 / 双人交互生成  
 **关键词**: Human-Human Interaction, 解耦层级 VAE, 隐空间扩散, 对比学习, 物理合理性  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/disentangled_hierarchical_vae_for_3d_human-human_interaction_generation/](https://papernotes.org/ICLR2026/human_understanding/disentangled_hierarchical_vae_for_3d_human-human_interaction_generation/)  
 
 ## 一句话总结
 DHVAE 把双人交互运动显式拆成「A 个人动作 / B 个人动作 / 全局交互上下文」三个解耦隐变量，并在全局隐变量上加对比学习约束接触合理性，再用 DDIM 在层级隐空间做扩散去噪，以更小更快的模型在 InterHuman / InterX 上刷新 SOTA。

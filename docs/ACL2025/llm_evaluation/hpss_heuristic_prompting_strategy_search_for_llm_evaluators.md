@@ -13,13 +13,17 @@ tags:
   - "自动评估优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/hpss_heuristic_prompting_strategy_search_for_llm_evaluators/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/hpss_heuristic_prompting_strategy_search_for_llm_evaluators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HPSS: Heuristic Prompting Strategy Search for LLM Evaluators
 
 **会议**: ACL 2025  
 **arXiv**: [2502.13031](https://arxiv.org/abs/2502.13031)  
 **代码**: [https://github.com/thu-coai/HPSS](https://github.com/thu-coai/HPSS)  
 **领域**: LLM评测  
-**关键词**: LLM评估, 提示策略搜索, 遗传算法, 启发式函数, 自动评估优化
+**关键词**: LLM评估, 提示策略搜索, 遗传算法, 启发式函数, 自动评估优化  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/hpss_heuristic_prompting_strategy_search_for_llm_evaluators/](https://papernotes.org/ACL2025/llm_evaluation/hpss_heuristic_prompting_strategy_search_for_llm_evaluators/)  
 
 ## 一句话总结
 

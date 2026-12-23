@@ -14,13 +14,17 @@ tags:
   - "线性模块更新"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/featcal_feature_calibration_for_post_merging_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/featcal_feature_calibration_for_post_merging_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FeatCal: Feature Calibration for Post-Merging Models
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.13030](https://arxiv.org/abs/2605.13030)  
 **代码**: [https://github.com/egangu/featcal](https://github.com/egangu/featcal)  
 **领域**: 模型压缩  
-**关键词**: 模型合并, 特征漂移, 特征校准, 闭式解, 线性模块更新
+**关键词**: 模型合并, 特征漂移, 特征校准, 闭式解, 线性模块更新  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/featcal_feature_calibration_for_post_merging_models/](https://papernotes.org/NeurIPS2026/model_compression/featcal_feature_calibration_for_post_merging_models/)  
 
 ## 一句话总结
 针对模型合并后多任务表现相比独立微调专家存在明显性能缺口的问题，本文提出基于前向逐层特征漂移分解的无迭代特征校准方法 FeatCal，通过少量校准样本和线性模块的闭式岭回归更新，在无需梯度下降和不引入任何推理外挂模块的前提下显著恢复多任务准确率。

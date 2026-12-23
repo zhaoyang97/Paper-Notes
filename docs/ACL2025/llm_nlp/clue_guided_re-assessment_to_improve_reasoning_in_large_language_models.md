@@ -13,11 +13,15 @@ tags:
   - "逐步验证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/clue_guided_re-assessment_to_improve_reasoning_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/clue_guided_re-assessment_to_improve_reasoning_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Clue Guided Re-Assessment to Improve Reasoning in Large Language Models
 
 **会议**: ACL 2025  
 **领域**: LLM/NLP  
-**关键词**: 线索引导, 反思推理, 自我修正, 推理增强, 逐步验证
+**关键词**: 线索引导, 反思推理, 自我修正, 推理增强, 逐步验证  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/clue_guided_re-assessment_to_improve_reasoning_in_large_language_models/](https://papernotes.org/ACL2025/llm_nlp/clue_guided_re-assessment_to_improve_reasoning_in_large_language_models/)  
 
 ## 一句话总结
 本文提出"线索引导的重新评估"（Clue Guided Re-Assessment）方法，通过在LLM推理过程中提取关键线索并引导模型对初始推理进行反思和修正，显著提升了多步骤推理任务的准确率。

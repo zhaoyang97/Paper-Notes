@@ -13,6 +13,9 @@ tags:
   - "flow matching"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/fc-tts_style_and_timbre_control_in_zero-shot_text-to-speech_with_disentangled_sp/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/fc-tts_style_and_timbre_control_in_zero-shot_text-to-speech_with_disentangled_sp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FC-TTS: Style and Timbre Control in Zero-Shot Text-to-Speech with Disentangled Speech Representations
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: Audio demo: https://qualcomm-ai-research.github.io/fc-tts  
 **领域**: 语音合成 / 可控 TTS  
 **关键词**: 零样本 TTS, 音色控制, 风格控制, FACodec, flow matching  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/fc-tts_style_and_timbre_control_in_zero-shot_text-to-speech_with_disentangled_sp/](https://papernotes.org/ACL2026/audio_speech/fc-tts_style_and_timbre_control_in_zero-shot_text-to-speech_with_disentangled_sp/)  
 
 ## 一句话总结
 FC-TTS 用 FACodec 的解耦语音表示作为条件来源，再通过两阶段谱图生成、VQ-VAE 风格编码和条件一致性损失，把零样本 TTS 中原本纠缠在同一 reference 里的音色和说话风格拆成两个可独立控制的输入。

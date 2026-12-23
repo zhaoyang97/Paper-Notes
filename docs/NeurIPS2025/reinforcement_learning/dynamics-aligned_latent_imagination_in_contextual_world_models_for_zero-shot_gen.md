@@ -13,13 +13,17 @@ tags:
   - "latent context"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/dynamics-aligned_latent_imagination_in_contextual_world_models_for_zero-shot_gen/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/dynamics-aligned_latent_imagination_in_contextual_world_models_for_zero-shot_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamics-Aligned Latent Imagination in Contextual World Models for Zero-Shot Generalization
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.20294](https://arxiv.org/abs/2508.20294)  
 **代码**: [github.com/frankroeder/DALI](https://github.com/frankroeder/DALI)  
 **领域**: 强化学习  
-**关键词**: contextual MDP, world model, zero-shot generalization, DreamerV3, latent context
+**关键词**: contextual MDP, world model, zero-shot generalization, DreamerV3, latent context  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/dynamics-aligned_latent_imagination_in_contextual_world_models_for_zero-shot_gen/](https://papernotes.org/NeurIPS2025/reinforcement_learning/dynamics-aligned_latent_imagination_in_contextual_world_models_for_zero-shot_gen/)  
 
 ## 一句话总结
 在 DreamerV3 架构中引入自监督上下文编码器 DALI，从交互历史中推断潜在环境参数（如重力、摩擦力），在 cMDP 基准上无需重训练即可实现零样本泛化，在外推任务上比 ground-truth context-aware 基线高出最多 96.4%。

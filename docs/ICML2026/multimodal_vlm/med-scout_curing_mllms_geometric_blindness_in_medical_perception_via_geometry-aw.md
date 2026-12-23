@@ -13,13 +13,17 @@ tags:
   - "稠密奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/med-scout_curing_mllms_geometric_blindness_in_medical_perception_via_geometry-aw/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/med-scout_curing_mllms_geometric_blindness_in_medical_perception_via_geometry-aw/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Med-Scout: Curing MLLMs' Geometric Blindness in Medical Perception via Geometry-Aware RL Post-Training
 
 **会议**: ICML 2026  
 **arXiv**: [2601.23220](https://arxiv.org/abs/2601.23220)  
 **代码**: https://github.com/HKUSTGZ-ML4Health-Lab/Med-Scout  
 **领域**: 医学图像  
-**关键词**: 医学 MLLM, GRPO, 几何感知, 代理任务, 稠密奖励
+**关键词**: 医学 MLLM, GRPO, 几何感知, 代理任务, 稠密奖励  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/med-scout_curing_mllms_geometric_blindness_in_medical_perception_via_geometry-aw/](https://papernotes.org/ICML2026/multimodal_vlm/med-scout_curing_mllms_geometric_blindness_in_medical_perception_via_geometry-aw/)  
 
 ## 一句话总结
 Med-Scout 把"医学 MLLM 在病灶定位时不遵守图像几何约束"这一系统性缺陷定义为"几何盲"，用三个不需要专家标注的几何代理任务（多尺度定位 / 拓扑拼图 / 异常一致性）配合稠密几何奖励（DGR）在 GRPO 下做后训练，并发布 Med-Scout-Bench 用于量化几何盲，在四个 backbone、八个医学基准上一致提升，开源模型甚至反超 GPT-5 / Gemini-3-Flash。

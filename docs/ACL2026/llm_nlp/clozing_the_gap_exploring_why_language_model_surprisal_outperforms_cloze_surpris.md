@@ -13,13 +13,17 @@ tags:
   - "认知建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/clozing_the_gap_exploring_why_language_model_surprisal_outperforms_cloze_surpris/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/clozing_the_gap_exploring_why_language_model_surprisal_outperforms_cloze_surpris/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Clozing the Gap: Exploring Why Language Model Surprisal Outperforms Cloze Surprisal
 
 **会议**: ACL2026  
 **arXiv**: [2601.09886](https://arxiv.org/abs/2601.09886)  
 **代码**: https://github.com/sathvikn/cloze-surprisal  
 **领域**: NLP理解 / 心理语言学 / LM surprisal  
-**关键词**: cloze surprisal、LM surprisal、阅读时间、语言预测、认知建模
+**关键词**: cloze surprisal、LM surprisal、阅读时间、语言预测、认知建模  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/clozing_the_gap_exploring_why_language_model_surprisal_outperforms_cloze_surpris/](https://papernotes.org/ACL2026/llm_nlp/clozing_the_gap_exploring_why_language_model_surprisal_outperforms_cloze_surpris/)  
 
 ## 一句话总结
 论文系统比较 cloze 反应和 GPT2 surprisal 对人类逐词阅读时间的解释力，并通过三类概率干预证明 LM surprisal 的优势主要来自更高概率分辨率、能区分语义相近词和能给低频词分配细粒度概率。

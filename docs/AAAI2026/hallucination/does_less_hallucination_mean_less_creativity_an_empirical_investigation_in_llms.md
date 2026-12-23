@@ -13,13 +13,17 @@ tags:
   - "收敛性思维"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/hallucination/does_less_hallucination_mean_less_creativity_an_empirical_investigation_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/hallucination/does_less_hallucination_mean_less_creativity_an_empirical_investigation_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Does Less Hallucination Mean Less Creativity? An Empirical Investigation in LLMs
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.11509](https://arxiv.org/abs/2512.11509)  
 **代码**: 无  
 **领域**: 幻觉检测  
-**关键词**: 幻觉缓解, 创造力, LLM, 发散性思维, 收敛性思维
+**关键词**: 幻觉缓解, 创造力, LLM, 发散性思维, 收敛性思维  
+**网页版**: [https://papernotes.org/AAAI2026/hallucination/does_less_hallucination_mean_less_creativity_an_empirical_investigation_in_llms/](https://papernotes.org/AAAI2026/hallucination/does_less_hallucination_mean_less_creativity_an_empirical_investigation_in_llms/)  
 
 ## 一句话总结
 系统研究三种幻觉缓解方法（CoVe、DoLa、RAG）对LLM创造力的影响，发现它们对发散性创造力有截然相反的效果——CoVe增强、DoLa抑制、RAG无影响——而收敛性创造力基本不受影响，这一规律跨模型家族和参数规模一致成立。

@@ -13,13 +13,17 @@ tags:
   - "LLM as annotator"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_evaluation/from_human-level_ai_tales_to_ai_leveling_human_scales/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/from_human-level_ai_tales_to_ai_leveling_human_scales/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Human-Level AI Tales to AI Leveling Human Scales
 
 **会议**: ICML 2026  
 **arXiv**: [2602.18911](https://arxiv.org/abs/2602.18911)  
 **代码**: 无  
 **领域**: AI 评测 / 心理测量  
-**关键词**: AI evaluation, psychometrics, ADeLe, world population calibration, LLM as annotator
+**关键词**: AI evaluation, psychometrics, ADeLe, world population calibration, LLM as annotator  
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/from_human-level_ai_tales_to_ai_leveling_human_scales/](https://papernotes.org/ICML2026/llm_evaluation/from_human-level_ai_tales_to_ai_leveling_human_scales/)  
 
 ## 一句话总结
 本文用 LLM 当人口外推器，把 18 个能力维度按"全世界人口正确率"对数刻度 $L=-\log_B p_W$ 校准，并发现 Volume / Attention 维度真实 base $B \gg 10$、Comprehension 维度 $B \approx 1$，揭示现行 AI 与人类的比较其实严重失调。

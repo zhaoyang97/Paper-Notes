@@ -13,13 +13,17 @@ tags:
   - "相似性推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/medical_imaging/interactive_medical_image_analysis_with_concept-based_similarity_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/interactive_medical_image_analysis_with_concept-based_similarity_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interactive Medical Image Analysis with Concept-based Similarity Reasoning
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.06873](https://arxiv.org/abs/2503.06873)  
 **代码**: [https://github.com/tadeephuy/InteractCSR](https://github.com/tadeephuy/InteractCSR)  
 **领域**: 医学图像 / 可解释AI  
-**关键词**: 可解释医学影像, 概念瓶颈模型, 原型学习, 空间交互, 相似性推理
+**关键词**: 可解释医学影像, 概念瓶颈模型, 原型学习, 空间交互, 相似性推理  
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/interactive_medical_image_analysis_with_concept-based_similarity_reasoning/](https://papernotes.org/CVPR2025/medical_imaging/interactive_medical_image_analysis_with_concept-based_similarity_reasoning/)  
 
 ## 一句话总结
 本文提出 CSR（Concept-based Similarity Reasoning）网络，通过学习概念原型在图像局部区域的相似性来进行分类推理，同时支持医生在训练和测试时从空间级和概念级两个维度进行交互式干预，在三个医学数据集上以高达 4.5% 的 F1 提升超越了现有可解释方法。

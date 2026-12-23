@@ -13,13 +13,17 @@ tags:
   - "质量-一致性权衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/hölder_improving_the_quality-coherence_trade-off_in_multimodal_vaes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/hölder_improving_the_quality-coherence_trade-off_in_multimodal_vaes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hölder++: Improving the Quality-Coherence Trade-off in Multimodal VAEs
 
 **会议**: ICML2026  
 **arXiv**: [2606.13381](https://arxiv.org/abs/2606.13381)  
 **代码**: 待确认  
 **领域**: 多模态生成 / 变分自编码器  
-**关键词**: 多模态VAE, Hölder池化, 共享-私有表示, 层次推断, 质量-一致性权衡
+**关键词**: 多模态VAE, Hölder池化, 共享-私有表示, 层次推断, 质量-一致性权衡  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/hölder_improving_the_quality-coherence_trade-off_in_multimodal_vaes/](https://papernotes.org/ICML2026/image_generation/hölder_improving_the_quality-coherence_trade-off_in_multimodal_vaes/)  
 
 ## 一句话总结
 针对多模态 VAE 长期存在的「生成质量 vs 跨模态一致性」难以兼得的问题，本文提出 Hölder++：首次给出对称 Hölder 池化（$\alpha=0.5$）的精确实现作为模态聚合器，再叠加共享/私有子空间分离与自顶向下层次推断两项架构改进，在四个基准上把质量-一致性的 Pareto 前沿整体推到 SOTA。

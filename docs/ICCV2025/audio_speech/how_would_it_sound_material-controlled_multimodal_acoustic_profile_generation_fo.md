@@ -13,13 +13,17 @@ tags:
   - "声学模拟"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/audio_speech/how_would_it_sound_material-controlled_multimodal_acoustic_profile_generation_fo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/audio_speech/how_would_it_sound_material-controlled_multimodal_acoustic_profile_generation_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Would It Sound? Material-Controlled Multimodal Acoustic Profile Generation for Objects
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.02905](https://arxiv.org/abs/2508.02905)  
 **代码**: [项目页面](https://mahnoor-fatima-saad.github.io/m-capa.html)  
 **领域**: 音频语音  
-**关键词**: 房间脉冲响应, 材质控制, 音视觉学习, RIR生成, 声学模拟
+**关键词**: 房间脉冲响应, 材质控制, 音视觉学习, RIR生成, 声学模拟  
+**网页版**: [https://papernotes.org/ICCV2025/audio_speech/how_would_it_sound_material-controlled_multimodal_acoustic_profile_generation_fo/](https://papernotes.org/ICCV2025/audio_speech/how_would_it_sound_material-controlled_multimodal_acoustic_profile_generation_fo/)  
 
 ## 一句话总结
 

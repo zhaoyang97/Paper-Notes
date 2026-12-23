@@ -13,6 +13,9 @@ tags:
   - "诊断基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/same_content_different_representations_a_controlled_study_for_t/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/same_content_different_representations_a_controlled_study_for_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Same Content, Different Representations: A Controlled Study for Table QA
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/megagonlabs/RePairTQA](https://github.com/megagonlabs/RePairTQA)  
 **领域**: LLM评测  
 **关键词**: Table QA, 结构化表格, 半结构化表格, 表示形式, 诊断基准  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/same_content_different_representations_a_controlled_study_for_t/](https://papernotes.org/ICLR2026/llm_evaluation/same_content_different_representations_a_controlled_study_for_t/)  
 
 ## 一句话总结
 首个控制变量研究：在保持表格内容完全相同的条件下变换表示形式（结构化 vs 半结构化），系统评估 NL2SQL、LLM、混合三类方法在不同表格大小/模式质量/查询复杂度下的鲁棒性，发现表示形式是影响 Table QA 性能的一阶因素。

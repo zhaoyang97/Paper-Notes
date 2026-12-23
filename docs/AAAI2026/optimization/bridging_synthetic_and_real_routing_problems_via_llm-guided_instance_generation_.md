@@ -14,6 +14,9 @@ tags:
   - "泛化能力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/optimization/bridging_synthetic_and_real_routing_problems_via_llm-guided_instance_generation_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/optimization/bridging_synthetic_and_real_routing_problems_via_llm-guided_instance_generation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Synthetic and Real Routing Problems via LLM-Guided Instance Generation and Progressive Adaptation
 
 **会议**: AAAI 2026  
@@ -21,7 +24,8 @@ tags:
 **作者**: Jianghan Zhu, Yaoxin Wu, Zhuoyi Lin, Zhengyuan Zhang, Haiyan Yin, Zhiguang Cao, Senthilnath Jayavelu, Xiaoli Li
 **代码**: [GitHub](https://github.com/HenryZhu1029/EvoReal)  
 **领域**: 优化  
-**关键词**: 神经组合优化, 车辆路径问题, LLM引导进化, 数据生成器, 渐进式微调, 泛化能力
+**关键词**: 神经组合优化, 车辆路径问题, LLM引导进化, 数据生成器, 渐进式微调, 泛化能力  
+**网页版**: [https://papernotes.org/AAAI2026/optimization/bridging_synthetic_and_real_routing_problems_via_llm-guided_instance_generation_/](https://papernotes.org/AAAI2026/optimization/bridging_synthetic_and_real_routing_problems_via_llm-guided_instance_generation_/)  
 
 ## 一句话总结
 

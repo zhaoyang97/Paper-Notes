@@ -14,6 +14,9 @@ tags:
   - "提示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/library-like_behavior_in_language_models_is_enhanced_by_self-referencing_causal_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/library-like_behavior_in_language_models_is_enhanced_by_self-referencing_causal_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReCall: Library-Like Behavior In Language Models is Enhanced by Self-Referencing Causal Cycles
 
 **会议**: ACL2025  
@@ -21,6 +24,7 @@ tags:
 **代码**: [samunaai/remember](https://github.com/samunaai/remember)  
 **领域**: LLM/NLP  
 **关键词**: reversal curse, causal cycle, cycle tokens, autoregressive model, information retrieval, prompting  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/library-like_behavior_in_language_models_is_enhanced_by_self-referencing_causal_/](https://papernotes.org/ACL2025/llm_nlp/library-like_behavior_in_language_models_is_enhanced_by_self-referencing_causal_/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "城市场景分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/concept-aware_lora_for_domain-aligned_segmentation_dataset_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/concept-aware_lora_for_domain-aligned_segmentation_dataset_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Concept-Aware LoRA for Domain-Aligned Segmentation Dataset Generation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 分割数据集生成 / 扩散模型 / 语义分割  
 **关键词**: 数据集生成, LoRA选择性微调, 文生图扩散, 域对齐, 城市场景分割  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/concept-aware_lora_for_domain-aligned_segmentation_dataset_generation/](https://papernotes.org/CVPR2026/segmentation/concept-aware_lora_for_domain-aligned_segmentation_dataset_generation/)  
 
 ## 一句话总结
 针对"用文生图模型合成分割训练数据"时"微调会过拟合、不微调又域不对齐"的两难，本文提出 Concept-Aware LoRA（CA-LoRA）：先用一个"概念损失"度量出 T2I 模型里对某个目标概念（视角 / 风格）最敏感的投影层，再只对这 top-k% 层做 LoRA 微调，从而只学想要的概念、保留预训练知识，生成既对齐目标域又多样的图像-标签对，在 Cityscapes few-shot 上 +2.30% mIoU、域泛化平均 +1.53% mIoU。

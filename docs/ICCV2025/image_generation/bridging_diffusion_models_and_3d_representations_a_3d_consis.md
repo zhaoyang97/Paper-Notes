@@ -13,6 +13,9 @@ tags:
   - "去噪引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/bridging_diffusion_models_and_3d_representations_a_3d_consis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/bridging_diffusion_models_and_3d_representations_a_3d_consis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3DSR: Bridging Diffusion Models and 3D Representations for 3D Consistent Super-Resolution
 
 **会议**: ICCV 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://consistent3dsr.github.io/](https://consistent3dsr.github.io/)  
 **领域**: 图像生成  
 **关键词**: 3D一致超分, 扩散模型, 3DGS, 多视角一致性, 去噪引导  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/bridging_diffusion_models_and_3d_representations_a_3d_consis/](https://papernotes.org/ICCV2025/image_generation/bridging_diffusion_models_and_3d_representations_a_3d_consis/)  
 
 ## 一句话总结
 提出3DSR——将扩散超分模型与3DGS表示交替迭代实现3D一致超分：每步去噪后将SR图像训练到3DGS中获得3D一致渲染→重编码回潜在空间引导下一步去噪，无需微调任何模型即显式保证跨视角一致性，在LLFF上PSNR提升1.16dB+FID降低50%(vs StableSR)。

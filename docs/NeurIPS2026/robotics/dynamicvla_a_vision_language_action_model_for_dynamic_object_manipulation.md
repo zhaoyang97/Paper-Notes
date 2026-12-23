@@ -13,13 +13,17 @@ tags:
   - "异步流式推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/dynamicvla_a_vision_language_action_model_for_dynamic_object_manipulation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/dynamicvla_a_vision_language_action_model_for_dynamic_object_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DynamicVLA: A Vision-Language-Action Model for Dynamic Object Manipulation
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.22153](https://arxiv.org/abs/2601.22153)  
 **代码**: [https://haozhexie.com/project/dynamic-vla](https://haozhexie.com/project/dynamic-vla)  
 **领域**: 机器人  
-**关键词**: 具身智能, 视觉-语言-动作模型, 动态物体抓取, 延迟感知控制, 异步流式推理
+**关键词**: 具身智能, 视觉-语言-动作模型, 动态物体抓取, 延迟感知控制, 异步流式推理  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/dynamicvla_a_vision_language_action_model_for_dynamic_object_manipulation/](https://papernotes.org/NeurIPS2026/robotics/dynamicvla_a_vision_language_action_model_for_dynamic_object_manipulation/)  
 
 ## 一句话总结
 针对动态物体操作中推理延迟导致的感知-执行时空错位难题，DynamicVLA 提出了 0.4B 紧凑架构结合非阻塞连续推理与延迟感知动作流（LAAS），并构建了包含 200K 仿真与 2K 免示教真机数据的 DOM 基准，在移动物体抓取与放置任务中大幅超越主流 VLA。

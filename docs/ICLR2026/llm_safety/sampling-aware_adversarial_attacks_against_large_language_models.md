@@ -13,12 +13,16 @@ tags:
   - "熵最大化目标"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/sampling-aware_adversarial_attacks_against_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/sampling-aware_adversarial_attacks_against_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sampling-aware Adversarial Attacks against Large Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vBmRQHW7en](https://openreview.net/forum?id=vBmRQHW7en)  
 **领域**: AI安全 / LLM对抗攻击  
-**关键词**: 对抗攻击, 越狱, 采样, 算力分配, 熵最大化目标
+**关键词**: 对抗攻击, 越狱, 采样, 算力分配, 熵最大化目标  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/sampling-aware_adversarial_attacks_against_large_language_models/](https://papernotes.org/ICLR2026/llm_safety/sampling-aware_adversarial_attacks_against_large_language_models/)  
 
 ## 一句话总结
 本文指出现有 LLM 对抗攻击只看「单点贪心生成」是否有害，系统性低估了模型风险；作者把攻击重新表述为「优化 prompt」与「重复采样输出」之间的算力分配问题，证明把采样当作一等攻击向量后，能在等算力下把攻击成功率提升最多 37 个百分点、把算力开销降低最多两个数量级。

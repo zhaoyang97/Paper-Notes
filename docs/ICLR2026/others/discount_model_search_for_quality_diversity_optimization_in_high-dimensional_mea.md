@@ -12,6 +12,9 @@ tags:
   - "High-Dimensional Measure Space"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/discount_model_search_for_quality_diversity_optimization_in_high-dimensional_mea/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/discount_model_search_for_quality_diversity_optimization_in_high-dimensional_mea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discount Model Search for Quality Diversity Optimization in High-Dimensional Measure Spaces
 
 **会议**: ICLR2026 Oral  
@@ -19,6 +22,7 @@ tags:
 **代码**: [discount-models.github.io](https://discount-models.github.io)  
 **领域**: LLM评测  
 **关键词**: Quality Diversity, MAP-Elites, CMA-MAE, Discount Model, High-Dimensional Measure Space  
+**网页版**: [https://papernotes.org/ICLR2026/others/discount_model_search_for_quality_diversity_optimization_in_high-dimensional_mea/](https://papernotes.org/ICLR2026/others/discount_model_search_for_quality_diversity_optimization_in_high-dimensional_mea/)  
 
 ## 一句话总结
 

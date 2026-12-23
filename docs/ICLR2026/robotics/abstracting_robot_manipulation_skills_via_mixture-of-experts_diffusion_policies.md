@@ -13,13 +13,17 @@ tags:
   - "正交基"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/abstracting_robot_manipulation_skills_via_mixture-of-experts_diffusion_policies/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/abstracting_robot_manipulation_skills_via_mixture-of-experts_diffusion_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Abstracting Robot Manipulation Skills via Mixture-of-Experts Diffusion Policies
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=VSWjHIveqZ](https://openreview.net/forum?id=VSWjHIveqZ)  
 **代码**: 待确认  
 **领域**: 机器人 / 具身智能  
-**关键词**: 扩散策略, 混合专家, 技能抽象, 双臂操作, 正交基
+**关键词**: 扩散策略, 混合专家, 技能抽象, 双臂操作, 正交基  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/abstracting_robot_manipulation_skills_via_mixture-of-experts_diffusion_policies/](https://papernotes.org/ICLR2026/robotics/abstracting_robot_manipulation_skills_via_mixture-of-experts_diffusion_policies/)  
 
 ## 一句话总结
 SMP（Skill Mixture-of-Experts Policy）把扩散策略的动作生成拆解到一组**状态自适应的正交技能基**上，用缓变的「黏性」门控只激活少数与当前阶段相关的专家，从而在中等模型规模下实现可复用、可迁移的多任务双臂操作，并把推理时的激活参数压到约自身的 30%（约为 RDT 的 7%），成功率反而高于大扩散基线。

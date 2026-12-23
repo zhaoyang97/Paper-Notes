@@ -13,13 +13,17 @@ tags:
   - "KV缓存"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/video_generation/self_forcing_bridging_the_train-test_gap_in_autoregressive_video_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_generation/self_forcing_bridging_the_train-test_gap_in_autoregressive_video_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self Forcing: Bridging the Train-Test Gap in Autoregressive Video Diffusion
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.08009](https://arxiv.org/abs/2506.08009)  
 **代码**: [https://github.com/self-forcing](https://github.com/self-forcing) (项目页面: [https://self-forcing.github.io/](https://self-forcing.github.io/))  
 **领域**: 视频生成 / 自回归扩散模型  
-**关键词**: 自回归视频生成, 暴露偏差, 分布匹配, 实时视频生成, KV缓存
+**关键词**: 自回归视频生成, 暴露偏差, 分布匹配, 实时视频生成, KV缓存  
+**网页版**: [https://papernotes.org/NeurIPS2025/video_generation/self_forcing_bridging_the_train-test_gap_in_autoregressive_video_diffusion/](https://papernotes.org/NeurIPS2025/video_generation/self_forcing_bridging_the_train-test_gap_in_autoregressive_video_diffusion/)  
 
 ## 一句话总结
 

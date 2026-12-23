@@ -13,13 +13,17 @@ tags:
   - "自由能"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/boltznce_learning_likelihoods_for_boltzmann_generation_with_stochastic_interpola/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/boltznce_learning_likelihoods_for_boltzmann_generation_with_stochastic_interpola/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BoltzNCE: Learning Likelihoods for Boltzmann Generation with Stochastic Interpolants
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.00846](https://arxiv.org/abs/2507.00846)  
 **代码**: 有  
 **领域**: 生成模型 / 分子模拟  
-**关键词**: Boltzmann分布, 噪声对比估计, 随机插值, 分子构象, 自由能
+**关键词**: Boltzmann分布, 噪声对比估计, 随机插值, 分子构象, 自由能  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/boltznce_learning_likelihoods_for_boltzmann_generation_with_stochastic_interpola/](https://papernotes.org/NeurIPS2025/image_generation/boltznce_learning_likelihoods_for_boltzmann_generation_with_stochastic_interpola/)  
 
 ## 一句话总结
 BoltzNCE 用 Score Matching + InfoNCE 混合训练 Energy-Based Model 来近似 Boltzmann Generator 的似然，避免了昂贵的 Jacobian trace 计算，在丙氨酸二肽构象生成上实现 100× 推理加速且自由能误差仅 0.02 $k_BT$。

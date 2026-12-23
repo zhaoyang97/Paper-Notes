@@ -15,6 +15,9 @@ tags:
   - "VLM 空间推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/mindcube_spatial_mental_modeling_from_limited_views/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/mindcube_spatial_mental_modeling_from_limited_views/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MindCube: Spatial Mental Modeling from Limited Views
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [项目主页 / Code / Dataset 已开源](https://openreview.net/forum?id=0FhrtdKLtD)  
 **领域**: 多模态 VLM / 空间推理 / Benchmark + 训练  
 **关键词**: 空间心智模型, 认知地图, Cognitive Map, 视图插值, map-then-reason, GRPO, VLM 空间推理  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/mindcube_spatial_mental_modeling_from_limited_views/](https://papernotes.org/ICLR2026/vlm_reasoning/mindcube_spatial_mental_modeling_from_limited_views/)  
 
 ## 一句话总结
 提出 MindCube 基准（21,154 题 / 3,268 图）系统暴露 VLM 在「有限视角下重建未见空间」上几乎等同随机猜测的缺陷，并通过「先画认知地图、再在地图上推理」（map-then-reason）的 SFT + RL 方案，把 Qwen2.5-VL-3B 的准确率从 37.8% 拉到 61.3%。

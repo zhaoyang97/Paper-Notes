@@ -13,6 +13,9 @@ tags:
   - "少步采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/gas_improving_discretization_of_diffusion_odes_via_generalized_adversarial_solve/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/gas_improving_discretization_of_diffusion_odes_via_generalized_adversarial_solve/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GAS: Improving Discretization of Diffusion ODEs via Generalized Adversarial Solver
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/3145tttt/GAS](https://github.com/3145tttt/GAS)  
 **领域**: 图像生成 / 扩散模型加速  
 **关键词**: 扩散 ODE 求解器, 求解器蒸馏, 时间步学习, 对抗训练, 少步采样  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/gas_improving_discretization_of_diffusion_odes_via_generalized_adversarial_solve/](https://papernotes.org/ICLR2026/image_generation/gas_improving_discretization_of_diffusion_odes_via_generalized_adversarial_solve/)  
 
 ## 一句话总结
 本文提出 **Generalized Adversarial Solver (GAS)**：用一个无需训练技巧的"广义求解器"参数化（在理论求解器系数上学加性修正 + 把全部历史点也纳入线性多步签名），再叠加对抗损失，在 4~10 步少步采样下把扩散模型的 FID 系统性压到现有 solver 蒸馏方法之下。

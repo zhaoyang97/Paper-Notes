@@ -13,13 +13,17 @@ tags:
   - "InfoNCE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/distributional_vision-language_alignment_by_cauchy-schwarz_divergence/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/distributional_vision-language_alignment_by_cauchy-schwarz_divergence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distributional Vision-Language Alignment by Cauchy-Schwarz Divergence
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=UUAjF4xL0e](https://openreview.net/forum?id=UUAjF4xL0e)  
 **代码**: 待确认  
 **领域**: 多模态VLM / 视觉-语言对齐 / 表示学习  
-**关键词**: 视觉-语言对齐, Cauchy-Schwarz 散度, 分布对齐, 模态鸿沟, InfoNCE
+**关键词**: 视觉-语言对齐, Cauchy-Schwarz 散度, 分布对齐, 模态鸿沟, InfoNCE  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/distributional_vision-language_alignment_by_cauchy-schwarz_divergence/](https://papernotes.org/ICLR2026/multimodal_vlm/distributional_vision-language_alignment_by_cauchy-schwarz_divergence/)  
 
 ## 一句话总结
 针对 CLIP 用 InfoNCE 做视觉-语言对齐时残留的"模态鸿沟"，本文提出 CS-Aligner：在最大化互信息的基础上额外用 Cauchy-Schwarz（CS）散度拉近图、文两个**特征分布**，既补齐了 InfoNCE 只对齐成对样本、忽略整体分布的短板，又自然化解了 InfoNCE 内部 alignment 与 uniformity 的冲突，在文生图（FID）与图文检索上都明显超过 Eclipse、Long-CLIP、LLM2CLIP 等对齐方法。

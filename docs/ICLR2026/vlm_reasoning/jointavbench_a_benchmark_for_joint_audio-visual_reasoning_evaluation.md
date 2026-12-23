@@ -13,6 +13,9 @@ tags:
   - "多场景推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/jointavbench_a_benchmark_for_joint_audio-visual_reasoning_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/jointavbench_a_benchmark_for_joint_audio-visual_reasoning_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JointAVBench: A Benchmark for Joint Audio-Visual Reasoning Evaluation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [Project Page](https://roverx12345.github.io/jointavbench_webpage/)  
 **领域**: 多模态评测 / 音视频联合推理 / Omni-LLM Benchmark  
 **关键词**: Audio-Visual Reasoning, Omni-LLM, Benchmark, 音视频强相关, 多场景推理  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/jointavbench_a_benchmark_for_joint_audio-visual_reasoning_evaluation/](https://papernotes.org/ICLR2026/vlm_reasoning/jointavbench_a_benchmark_for_joint_audio-visual_reasoning_evaluation/)  
 
 ## 一句话总结
 JointAVBench 是首个面向 Omni-LLM 的"音视频强相关"联合推理基准，覆盖 5 个认知维度、4 类音频信号、3 种场景跨度共 15 个任务，用半自动管线从电影里合成 2853 道必须音视频协同才能答对的选择题，最强模型也只到 65.3% 准确率。

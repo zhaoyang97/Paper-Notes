@@ -13,13 +13,17 @@ tags:
   - "因果表征"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/self-supervised_learning_from_structural_invariance/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/self-supervised_learning_from_structural_invariance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Supervised Learning from Structural Invariance
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.02381](https://arxiv.org/abs/2602.02381)  
 **代码**: [https://github.com/SkrighYZ/AdaSSL](https://github.com/SkrighYZ/AdaSSL)  
 **领域**: 自监督学习 / 因果表征学习  
-**关键词**: 自监督学习, 潜变量模型, 结构不变性, 异方差性, 因果表征
+**关键词**: 自监督学习, 潜变量模型, 结构不变性, 异方差性, 因果表征  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/self-supervised_learning_from_structural_invariance/](https://papernotes.org/ICLR2026/causal_inference/self-supervised_learning_from_structural_invariance/)  
 
 ## 一句话总结
 提出 AdaSSL，通过引入潜变量建模正样本对之间的条件不确定性，推导出互信息的变分下界，使 SSL 能够处理自然配对数据中的复杂（多模态、异方差）条件分布，在因果表征学习、细粒度图像理解和视频世界模型上均优于基线。

@@ -13,13 +13,17 @@ tags:
   - "特征调制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/video_generation/geonvs_geometry_grounded_video_diffusion_for_novel_view_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/geonvs_geometry_grounded_video_diffusion_for_novel_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoNVS: Geometry Grounded Video Diffusion for Novel View Synthesis
 
 **会议**: ECCV 2026  
 **arXiv**: [2603.14965](https://arxiv.org/abs/2603.14965)  
 **代码**: 有（项目页，见论文 Project page）  
 **领域**: 视频生成 / 新视角合成 / 扩散模型  
-**关键词**: 新视角合成, 视频扩散, 3D 高斯, 几何先验, 特征调制
+**关键词**: 新视角合成, 视频扩散, 3D 高斯, 几何先验, 特征调制  
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/geonvs_geometry_grounded_video_diffusion_for_novel_view_synthesis/](https://papernotes.org/ECCV2026/video_generation/geonvs_geometry_grounded_video_diffusion_for_novel_view_synthesis/)  
 
 ## 一句话总结
 GeoNVS 提出即插即用的 GS-Adapter，把参考视角的扩散特征"抬升"到 3D 高斯里再渲染回目标视角，在**特征空间**而非图像输入端注入几何先验，从而在相机可控性和几何一致性上大幅超越 SEVA / CameraCtrl，平移误差最多降 2 倍、Chamfer 距离最多降 7 倍。

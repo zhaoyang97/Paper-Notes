@@ -13,6 +13,9 @@ tags:
   - "辅助任务"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/coordinate_denoising_for_non-equilibrium_molecular_representation_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/coordinate_denoising_for_non-equilibrium_molecular_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coordinate Denoising for Non-Equilibrium Molecular Representation Learning
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 分子表示学习 / 计算化学  
 **关键词**: 坐标去噪, 非平衡态分子, 力场学习, 有限差分, 辅助任务  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/coordinate_denoising_for_non-equilibrium_molecular_representation_learning/](https://papernotes.org/CVPR2026/image_restoration/coordinate_denoising_for_non-equilibrium_molecular_representation_learning/)  
 
 ## 一句话总结
 针对"坐标去噪等价于力场学习"这一结论只在平衡态成立的缺陷，本文用势能面的二阶有限差分推导出对任意构象都成立的去噪目标 NDeM，把它做成一个即插即用、无需预训练的辅助任务，在 MD17 / QM9 / OC20 上稳定提升各种等变 GNN 的力预测精度。

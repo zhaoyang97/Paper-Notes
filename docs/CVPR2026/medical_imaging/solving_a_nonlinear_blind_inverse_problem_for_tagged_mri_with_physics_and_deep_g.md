@@ -13,13 +13,17 @@ tags:
   - "图像超分辨"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/solving_a_nonlinear_blind_inverse_problem_for_tagged_mri_with_physics_and_deep_g/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/solving_a_nonlinear_blind_inverse_problem_for_tagged_mri_with_physics_and_deep_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Solving a Nonlinear Blind Inverse Problem for Tagged MRI with Physics and Deep Generative Priors
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.00882](https://arxiv.org/abs/2603.00882)  
 **代码**: 无  
 **领域**: 医学图像  
-**关键词**: Tagged MRI, 逆问题, 扩散先验, 运动估计, 图像超分辨
+**关键词**: Tagged MRI, 逆问题, 扩散先验, 运动估计, 图像超分辨  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/solving_a_nonlinear_blind_inverse_problem_for_tagged_mri_with_physics_and_deep_g/](https://papernotes.org/CVPR2026/medical_imaging/solving_a_nonlinear_blind_inverse_problem_for_tagged_mri_with_physics_and_deep_g/)  
 
 ## 一句话总结
 

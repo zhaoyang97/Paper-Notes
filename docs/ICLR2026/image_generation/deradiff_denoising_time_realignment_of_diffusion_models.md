@@ -14,6 +14,9 @@ tags:
   - "奖励黑客"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/deradiff_denoising_time_realignment_of_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/deradiff_denoising_time_realignment_of_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeRaDiff: Denoising Time Realignment of Diffusion Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [github.com/itsShahain/DeRaDiff](https://github.com/itsShahain/DeRaDiff)  
 **领域**: 图像生成 / 扩散模型对齐  
 **关键词**: 扩散模型, RLHF, KL 正则, 推理时对齐, decoding-time realignment, 奖励黑客  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/deradiff_denoising_time_realignment_of_diffusion_models/](https://papernotes.org/ICLR2026/image_generation/deradiff_denoising_time_realignment_of_diffusion_models/)  
 
 ## 一句话总结
 DeRaDiff 把语言模型里的"解码时再对齐"搬到扩散模型上：只对齐一次，就能在采样时用一个标量 $\lambda$ 在线模拟出任意 KL 正则强度训练出的对齐模型，从而免去昂贵的正则强度扫参。

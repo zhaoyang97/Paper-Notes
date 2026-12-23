@@ -13,6 +13,9 @@ tags:
   - "贝叶斯实验设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/physics/ballast_bayesian_active_learning_with_look-ahead_amendment_for_sea-drifter_traje/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/physics/ballast_bayesian_active_learning_with_look-ahead_amendment_for_sea-drifter_traje/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BALLAST: Bayesian Active Learning with Look-ahead Amendment for Sea-drifter Trajectories under Spatio-Temporal Vector Fields
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/ShuSheng3927/BALLAST  
 **领域**: 科学计算  
 **关键词**: 主动学习, 高斯过程, 海洋漂流器, 时空向量场, 贝叶斯实验设计  
+**网页版**: [https://papernotes.org/ICML2026/physics/ballast_bayesian_active_learning_with_look-ahead_amendment_for_sea-drifter_traje/](https://papernotes.org/ICML2026/physics/ballast_bayesian_active_learning_with_look-ahead_amendment_for_sea-drifter_traje/)  
 
 ## 一句话总结
 

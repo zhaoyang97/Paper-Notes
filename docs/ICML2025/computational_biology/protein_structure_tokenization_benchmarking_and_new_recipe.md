@@ -7,13 +7,17 @@ tags:
   - "计算生物"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/computational_biology/protein_structure_tokenization_benchmarking_and_new_recipe/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/protein_structure_tokenization_benchmarking_and_new_recipe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Protein Structure Tokenization: Benchmarking and New Recipe
 
 > **会议**: ICML 2025
 > **arXiv**: [2503.00089](https://arxiv.org/abs/2503.00089)
 > **代码**: [GitHub](https://github.com/KatarinaYuan/StructTokenBench)
 > **领域**: 蛋白质结构 / 分词评估
-> **关键词**: 蛋白质结构分词, VQ-VAE, codebook collapse, 基准测试, ESM3
+> **关键词**: 蛋白质结构分词, VQ-VAE, codebook collapse, 基准测试, ESM3  
+> **网页版**: [https://papernotes.org/ICML2025/computational_biology/protein_structure_tokenization_benchmarking_and_new_recipe/](https://papernotes.org/ICML2025/computational_biology/protein_structure_tokenization_benchmarking_and_new_recipe/)  
 
 ## 一句话总结
 

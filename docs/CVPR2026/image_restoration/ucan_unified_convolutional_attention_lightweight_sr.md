@@ -13,13 +13,17 @@ tags:
   - "参数共享"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/ucan_unified_convolutional_attention_lightweight_sr/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/ucan_unified_convolutional_attention_lightweight_sr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UCAN: Unified Convolutional Attention Network for Expansive Receptive Fields in Lightweight Super-Resolution
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.11680](https://arxiv.org/abs/2603.11680)  
 **代码**: [https://github.com/hokiyoshi/UCAN](https://github.com/hokiyoshi/UCAN)  
 **领域**: 图像修复 / 轻量级超分辨率  
-**关键词**: 轻量级超分辨率, Hedgehog注意力, 大核蒸馏, 感受野扩展, 参数共享
+**关键词**: 轻量级超分辨率, Hedgehog注意力, 大核蒸馏, 感受野扩展, 参数共享  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/ucan_unified_convolutional_attention_lightweight_sr/](https://papernotes.org/CVPR2026/image_restoration/ucan_unified_convolutional_attention_lightweight_sr/)  
 
 ## 一句话总结
 

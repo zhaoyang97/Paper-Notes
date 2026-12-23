@@ -12,13 +12,17 @@ tags:
   - "不等式约束"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/harpoon_generalised_manifold_guidance_for_conditional_tabular_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/harpoon_generalised_manifold_guidance_for_conditional_tabular_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Harpoon: Generalised Manifold Guidance for Conditional Tabular Diffusion
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.07875](https://arxiv.org/abs/2602.07875)  
 **代码**: [GitHub](https://github.com/adis98/Harpoon)  
 **领域**: 扩散模型/表格数据  
-**关键词**: 表格数据, 流形引导, 条件生成, 推理时引导, 不等式约束
+**关键词**: 表格数据, 流形引导, 条件生成, 推理时引导, 不等式约束  
+**网页版**: [https://papernotes.org/ICLR2026/others/harpoon_generalised_manifold_guidance_for_conditional_tabular_diffusion/](https://papernotes.org/ICLR2026/others/harpoon_generalised_manifold_guidance_for_conditional_tabular_diffusion/)  
 
 ## 一句话总结
 将流形理论从图像扩展到表格数据扩散模型，证明任意可微推理时损失的梯度都位于数据流形切线空间中（不限于平方误差损失），据此提出Harpoon方法在推理时沿流形引导无条件样本满足多样化表格约束。

@@ -13,13 +13,17 @@ tags:
   - "BRIDGE基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/completing_missing_annotation_multi-agent_debate_for_accurate_and_scalable_relev/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/completing_missing_annotation_multi-agent_debate_for_accurate_and_scalable_relev/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Completing Missing Annotation: Multi-Agent Debate for Accurate and Scalable Relevance Assessment
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.06526](https://arxiv.org/abs/2602.06526)  
 **代码**: [GitHub](https://github.com/DISL-Lab/DREAM-ICLR-26)  
 **领域**: LLM Agent  
-**关键词**: 信息检索评测, 多Agent辩论, 相关性标注, 人机协作, BRIDGE基准
+**关键词**: 信息检索评测, 多Agent辩论, 相关性标注, 人机协作, BRIDGE基准  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/completing_missing_annotation_multi-agent_debate_for_accurate_and_scalable_relev/](https://papernotes.org/ICLR2026/llm_agent/completing_missing_annotation_multi-agent_debate_for_accurate_and_scalable_relev/)  
 
 ## 一句话总结
 

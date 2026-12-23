@@ -13,6 +13,9 @@ tags:
   - "并行生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/image_generation/from_ar_to_diffusion_efficiently_adapting_large_language_models_with_strictly_ca/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/image_generation/from_ar_to_diffusion_efficiently_adapting_large_language_models_with_strictly_ca/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From AR to Diffusion: Efficiently Adapting Large Language Models with Strictly Causal and Elastic Horizons
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://huggingface.co/MYTH-Lab/FLUID  
 **领域**: LLM生成 / 扩散语言模型 / 推理加速  
 **关键词**: 扩散语言模型, 自回归适配, 因果注意力, 动态步长, 并行生成  
+**网页版**: [https://papernotes.org/ACL2026/image_generation/from_ar_to_diffusion_efficiently_adapting_large_language_models_with_strictly_ca/](https://papernotes.org/ACL2026/image_generation/from_ar_to_diffusion_efficiently_adapting_large_language_models_with_strictly_ca/)  
 
 ## 一句话总结
 本文提出 FLUID，用严格因果注意力和熵感知 Elastic Horizon 把预训练自回归 LLM 高效适配为扩散式并行生成模型，在只用 2.7B 适配 tokens 的情况下取得接近强 AR 模型、优于现有扩散基线的推理和代码生成表现。

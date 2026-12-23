@@ -7,6 +7,9 @@ tags:
   - "模型压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/sere_similarity-based_expert_re-routing_for_efficient_batch_decoding_in_moe_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/sere_similarity-based_expert_re-routing_for_efficient_batch_decoding_in_moe_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SERE: Similarity-based Expert Re-routing for Efficient Batch Decoding in MoE Models
 
 ## 基本信息
@@ -16,6 +19,7 @@ tags:
 - **代码**: [GitHub](https://github.com/JL-Cheng/SERE)
 - **领域**: 模型压缩 / 高效推理
 - **关键词**: Mixture-of-Experts, Batch Decoding, Expert Skipping, CUDA Kernel, vLLM
+- **网页版**: [https://papernotes.org/ICLR2026/model_compression/sere_similarity-based_expert_re-routing_for_efficient_batch_decoding_in_moe_mode/](https://papernotes.org/ICLR2026/model_compression/sere_similarity-based_expert_re-routing_for_efficient_batch_decoding_in_moe_mode/)
 
 ## 一句话总结
 

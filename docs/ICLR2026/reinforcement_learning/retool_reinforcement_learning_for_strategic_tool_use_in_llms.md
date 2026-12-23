@@ -13,13 +13,17 @@ tags:
   - "数学推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/retool_reinforcement_learning_for_strategic_tool_use_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/retool_reinforcement_learning_for_strategic_tool_use_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReTool: Reinforcement Learning for Strategic Tool Use in LLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tRk1nofSmz](https://openreview.net/forum?id=tRk1nofSmz)  
 **代码**: 待确认  
 **领域**: 强化学习 / LLM 推理 / 工具调用  
-**关键词**: 工具集成推理, 代码解释器, PPO, 结果奖励, 数学推理
+**关键词**: 工具集成推理, 代码解释器, PPO, 结果奖励, 数学推理  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/retool_reinforcement_learning_for_strategic_tool_use_in_llms/](https://papernotes.org/ICLR2026/reinforcement_learning/retool_reinforcement_learning_for_strategic_tool_use_in_llms/)  
 
 ## 一句话总结
 ReTool 用一套"冷启动 SFT + 工具增强 RL"的训练框架，让 LLM 在长链推理中自主学会"何时、如何调用代码解释器"，仅用结果对错作奖励，把 32B 模型在 AIME2024 上做到 67.0%，大幅超过纯文本 RL 基线（40.0%）且训练步数只用了它的三分之一。

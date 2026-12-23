@@ -13,13 +13,17 @@ tags:
   - "多任务学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/lavin-dit_large_vision_diffusion_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/lavin-dit_large_vision_diffusion_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LaVin-DiT: Large Vision Diffusion Transformer
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.11505](https://arxiv.org/abs/2411.11505)  
 **代码**: [https://derrickwang005.github.io/LaVin-DiT/](https://derrickwang005.github.io/LaVin-DiT/)  
 **领域**: 扩散模型 / 多模态VLM  
-**关键词**: 大视觉模型, 扩散Transformer, In-Context Learning, 统一视觉框架, 多任务学习
+**关键词**: 大视觉模型, 扩散Transformer, In-Context Learning, 统一视觉框架, 多任务学习  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/lavin-dit_large_vision_diffusion_transformer/](https://papernotes.org/CVPR2025/image_generation/lavin-dit_large_vision_diffusion_transformer/)  
 
 ## 一句话总结
 LaVin-DiT 提出一种基于扩散 Transformer 的大视觉基础模型，通过空间-时序 VAE 编码、联合扩散 Transformer 去噪、以及 in-context learning 实现超过 20 种视觉任务的统一处理，从 0.1B 扩展至 3.4B 参数，在多项任务上显著超越自回归式大视觉模型 LVM。

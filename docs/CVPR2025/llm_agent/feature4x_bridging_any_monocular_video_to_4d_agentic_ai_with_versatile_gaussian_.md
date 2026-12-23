@@ -15,13 +15,17 @@ tags:
   - "InternVideo2"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_agent/feature4x_bridging_any_monocular_video_to_4d_agentic_ai_with_versatile_gaussian_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_agent/feature4x_bridging_any_monocular_video_to_4d_agentic_ai_with_versatile_gaussian_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Feature4X: Bridging Any Monocular Video to 4D Agentic AI with Versatile Gaussian Feature Fields
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.20776](https://arxiv.org/abs/2503.20776)  
 **代码**: 无  
 **领域**: LLM Agent / 3D视觉  
-**关键词**: 4D场景理解, 高斯特征场, 单目视频, 智能体 AI, 特征蒸馏, SAM2, InternVideo2
+**关键词**: 4D场景理解, 高斯特征场, 单目视频, 智能体 AI, 特征蒸馏, SAM2, InternVideo2  
+**网页版**: [https://papernotes.org/CVPR2025/llm_agent/feature4x_bridging_any_monocular_video_to_4d_agentic_ai_with_versatile_gaussian_/](https://papernotes.org/CVPR2025/llm_agent/feature4x_bridging_any_monocular_video_to_4d_agentic_ai_with_versatile_gaussian_/)  
 
 ## 一句话总结
 提出 Feature4X，一个通用框架，从任意单目视频通过动态优化策略将多种 2D 视觉基础模型（SAM2、InternVideo2 等）的功能蒸馏到统一的 4D 高斯特征场中，首次实现基于 Gaussian Splatting 的视频基础模型 4D 特征提升，支持新视角下的 segment anything、几何/外观编辑和自由形式 VQA。

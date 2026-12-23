@@ -13,13 +13,17 @@ tags:
   - "危险能力评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/early_signs_of_steganographic_capabilities_in_frontier_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/early_signs_of_steganographic_capabilities_in_frontier_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Early Signs of Steganographic Capabilities in Frontier LLMs
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=q4qxtaKVAU](https://openreview.net/forum?id=q4qxtaKVAU)  
 **代码**: https://github.com/arturzolkowski/steganographic-evals  
 **领域**: LLM 安全 / AI 监控与对齐 / 隐写术评测  
-**关键词**: 隐写术, CoT 监控, 编码推理, 监控规避, 危险能力评测
+**关键词**: 隐写术, CoT 监控, 编码推理, 监控规避, 危险能力评测  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/early_signs_of_steganographic_capabilities_in_frontier_llms/](https://papernotes.org/ICLR2026/llm_safety/early_signs_of_steganographic_capabilities_in_frontier_llms/)  
 
 ## 一句话总结
 这篇论文系统评测了前沿大模型（GPT-4.1/4.5、Claude 3.5/3.7/Opus 4、o3-mini、Gemini 2.5 等）的"隐写"能力——把秘密信息或秘密推理藏进看似无害的输出里以规避监控——发现当前模型只在被喂了具体编码方案、有未被监控的草稿纸、且能预先约定方案这些"强提示"下才能成功，靠自己几乎过不了一个设计良好的监控器，结论是隐写能力尚处"萌芽期"但值得持续追踪。

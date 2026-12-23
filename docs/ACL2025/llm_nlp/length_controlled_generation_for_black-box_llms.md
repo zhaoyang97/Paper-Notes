@@ -14,6 +14,9 @@ tags:
   - "无需微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/length_controlled_generation_for_black-box_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/length_controlled_generation_for_black-box_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Length Controlled Generation for Black-box LLMs
 
 **会议**: ACL 2025  
@@ -22,7 +25,8 @@ tags:
 **作者**: Yuxuan Gu, Wenjie Wang, Xiaocheng Feng, Weihong Zhong, Kun Zhu, Lei Huang, Tat-Seng Chua, Bing Qin  
 **机构**: Harbin Institute of Technology, National University of Singapore, Peng Cheng Laboratory  
 **领域**: LLM/NLP / 可控文本生成  
-**关键词**: 长度控制, 黑盒LLM, Metropolis-Hastings采样, 重要性采样, 迭代推理, 无需微调
+**关键词**: 长度控制, 黑盒LLM, Metropolis-Hastings采样, 重要性采样, 迭代推理, 无需微调  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/length_controlled_generation_for_black-box_llms/](https://papernotes.org/ACL2025/llm_nlp/length_controlled_generation_for_black-box_llms/)  
 
 ## 一句话总结
 

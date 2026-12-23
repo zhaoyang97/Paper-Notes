@@ -13,6 +13,9 @@ tags:
   - "模式覆盖-模式寻优"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/continuously_augmented_discrete_diffusion_model_for_categorical_generative_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/continuously_augmented_discrete_diffusion_model_for_categorical_generative_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuously Augmented Discrete Diffusion model for Categorical Generative Modeling
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/apple/ml-CADD  
 **领域**: 扩散模型 / 离散生成  
 **关键词**: 离散扩散, 掩码扩散, 连续隐变量, 类别生成, 模式覆盖-模式寻优  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/continuously_augmented_discrete_diffusion_model_for_categorical_generative_model/](https://papernotes.org/ICLR2026/image_generation/continuously_augmented_discrete_diffusion_model_for_categorical_generative_model/)  
 
 ## 一句话总结
 CADD 给离散掩码扩散的每个 `[MASK]` 位置额外配一条"连续隐变量"轨道——被掩的 token 不再坍缩成毫无信息的吸收态，而是带着一个逐步加噪但仍保留语义的连续向量，去噪时把它当作"软提示"来引导离散预测，从而在文本、图像、代码三类生成上一致超过纯掩码扩散基线。

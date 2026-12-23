@@ -13,13 +13,17 @@ tags:
   - "PPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/can_compact_language_models_search_like_agents_distillation-guided_policy_optimi/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/can_compact_language_models_search_like_agents_distillation-guided_policy_optimi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Compact Language Models Search Like Agents? Distillation-Guided Policy Optimization for Preserving Agentic RAG Capabilities
 
 **会议**: ACL 2026  
 **arXiv**: [2508.20324](https://arxiv.org/abs/2508.20324)  
 **代码**: https://github.com/omron-sinicx/dgpo  
 **领域**: 信息检索 / LLM Agent  
-**关键词**: Agentic RAG, 知识蒸馏, 强化学习, 紧凑模型, PPO
+**关键词**: Agentic RAG, 知识蒸馏, 强化学习, 紧凑模型, PPO  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/can_compact_language_models_search_like_agents_distillation-guided_policy_optimi/](https://papernotes.org/ACL2026/information_retrieval/can_compact_language_models_search_like_agents_distillation-guided_policy_optimi/)  
 
 ## 一句话总结
 本文提出 DGPO：用教师 demonstration 做冷启动 KD 初始化，再在 PPO 阶段对"错误样本"施加 KL 蒸馏惩罚，让 0.5B 紧凑模型获得 Agentic RAG 能力，在 7 个 QA benchmark 上平均 EM 从 0.006 提升到 0.329，部分数据集甚至反超 3B 教师。

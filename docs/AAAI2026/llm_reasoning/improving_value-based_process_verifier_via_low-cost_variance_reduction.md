@@ -13,6 +13,9 @@ tags:
   - "测试时scaling"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_reasoning/improving_value-based_process_verifier_via_low-cost_variance_reduction/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/improving_value-based_process_verifier_via_low-cost_variance_reduction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Value-based Process Verifier via Low-Cost Variance Reduction
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: LLM推理  
 **关键词**: 过程验证器, 方差缩减, 蒙特卡罗采样, 数学推理, 测试时scaling  
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/improving_value-based_process_verifier_via_low-cost_variance_reduction/](https://papernotes.org/AAAI2026/llm_reasoning/improving_value-based_process_verifier_via_low-cost_variance_reduction/)  
 
 ## 一句话总结
 针对基于值的过程验证器(PRM)训练中蒙特卡罗(MC)估计因采样数有限导致的高方差问题，提出Compound Monte Carlo Sampling (ComMCS)方法，通过线性组合当前步和后续步的MC估计量来无偏地降低方差，无需额外LLM推理开销，在MATH-500上Best-of-32实验中提升2.2个点。

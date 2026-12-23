@@ -12,13 +12,17 @@ tags:
   - "对抗训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/interpretability/concept-based_unsupervised_domain_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/interpretability/concept-based_unsupervised_domain_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Concept-Based Unsupervised Domain Adaptation
 
 **会议**: ICML 2025  
 **arXiv**: [2505.05195](https://arxiv.org/abs/2505.05195)  
 **代码**: 无  
 **领域**: 可解释性  
-**关键词**: 概念瓶颈模型, 域适应, 可解释性, 松弛对齐, 对抗训练
+**关键词**: 概念瓶颈模型, 域适应, 可解释性, 松弛对齐, 对抗训练  
+**网页版**: [https://papernotes.org/ICML2025/interpretability/concept-based_unsupervised_domain_adaptation/](https://papernotes.org/ICML2025/interpretability/concept-based_unsupervised_domain_adaptation/)  
 
 ## 一句话总结
 提出 CUDA 框架——将概念瓶颈模型（CBM）与无监督域适应（UDA）结合，通过松弛一致性对齐概念表示（允许域间小差异）和目标域的无标注概念推断，首次在域偏移下同时提供可解释性和跨域泛化，并提供理论保证。

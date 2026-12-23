@@ -13,6 +13,9 @@ tags:
   - "扩散策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/pa3fflearning_part-aware_dense_3d_feature_field_for_generalizable_articulated_ob/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/pa3fflearning_part-aware_dense_3d_feature_field_for_generalizable_articulated_ob/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PA3FF：面向可泛化铰接物体操作的部件感知稠密 3D 特征场
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [Project Page](https://pa3ff.github.io/)  
 **代码**: https://pa3ff.github.io/ (项目页)  
 **领域**: 机器人/具身智能 / 3D视觉 / 模仿学习  
-**关键词**: 铰接物体操作, 3D 特征场, 部件感知, 对比学习, 扩散策略
+**关键词**: 铰接物体操作, 3D 特征场, 部件感知, 对比学习, 扩散策略  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/pa3fflearning_part-aware_dense_3d_feature_field_for_generalizable_articulated_ob/](https://papernotes.org/ICLR2026/robotics/pa3fflearning_part-aware_dense_3d_feature_field_for_generalizable_articulated_ob/)  
 
 ## 一句话总结
 本文提出 PA3FF——一个直接从点云前馈预测、特征距离反映"是否属于同一功能部件"的稠密 3D 特征场，并在其之上搭建部件感知扩散策略 PADP，用很少的示范就能让机器人泛化地操作各类铰接物体（门把手、旋钮、盖子等），在 PartInstruct 仿真和 8 个真机任务上显著超过 CLIP / DINOv2 / Grounded-SAM 等 2D/3D 表征。

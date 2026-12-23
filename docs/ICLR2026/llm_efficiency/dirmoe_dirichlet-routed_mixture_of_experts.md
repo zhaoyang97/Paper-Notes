@@ -14,6 +14,9 @@ tags:
   - "专家特化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/dirmoe_dirichlet-routed_mixture_of_experts/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/dirmoe_dirichlet-routed_mixture_of_experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DirMoE: Dirichlet-Routed Mixture of Experts
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 高效化 / MoE 路由  
 **关键词**: Mixture-of-Experts, 可微路由, Dirichlet 变分, Gumbel-Sigmoid, 稀疏性控制, 专家特化  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/dirmoe_dirichlet-routed_mixture_of_experts/](https://papernotes.org/ICLR2026/llm_efficiency/dirmoe_dirichlet-routed_mixture_of_experts/)  
 
 ## 一句话总结
 DirMoE 把 MoE 路由拆成"选哪些专家(Bernoulli/Gumbel-Sigmoid)"和"选中专家间如何分配权重(Dirichlet)"两个解耦决策，用一个 Dirichlet 变分自编码器框架做到全程端到端可微，并给出一个有理论保证的"稀疏旋钮" λ 来直接校准稀疏度，无需辅助负载均衡损失即可提升专家特化。

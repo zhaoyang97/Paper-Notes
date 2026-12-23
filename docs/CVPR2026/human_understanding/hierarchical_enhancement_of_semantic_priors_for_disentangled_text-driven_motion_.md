@@ -13,13 +13,17 @@ tags:
   - "分层注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/hierarchical_enhancement_of_semantic_priors_for_disentangled_text-driven_motion_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/hierarchical_enhancement_of_semantic_priors_for_disentangled_text-driven_motion_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Enhancement of Semantic Priors for Disentangled Text-Driven Motion Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lv_Hierarchical_Enhancement_of_Semantic_Priors_for_Disentangled_Text-Driven_Motion_Generation_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 人体理解 / 文本驱动动作生成 / 扩散模型  
-**关键词**: 文本到动作、潜空间解耦、自适应高斯先验、跨模态记忆、分层注意力
+**关键词**: 文本到动作、潜空间解耦、自适应高斯先验、跨模态记忆、分层注意力  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/hierarchical_enhancement_of_semantic_priors_for_disentangled_text-driven_motion_/](https://papernotes.org/CVPR2026/human_understanding/hierarchical_enhancement_of_semantic_priors_for_disentangled_text-driven_motion_/)  
 
 ## 一句话总结
 HESP 用一个把潜空间显式拆成多个语义子流形的自适应高斯 VAE（AG-VAE），再配合动态跨模态记忆（DCMM）和分层跨模态注意力（HCA），让文本驱动的 3D 人体动作生成更可控、更可解释，在 HumanML3D 和 KIT-ML 上的 FID、R-Precision 都优于 SALAD、MoMask、MDM 等基线。

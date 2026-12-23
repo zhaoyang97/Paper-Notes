@@ -13,13 +13,17 @@ tags:
   - "修订采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/from_failure_to_feedback_group_revision_unlocks_hard_cases_in_object-level_groun/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/from_failure_to_feedback_group_revision_unlocks_hard_cases_in_object-level_groun/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Failure to Feedback: Group Revision Unlocks Hard Cases in Object-Level Grounding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_From_Failure_to_Feedback_Group_Revision_Unlocks_Hard_Cases_in_CVPR_2026_paper.html)  
 **代码**: https://github.com/yyliu01/GroupRevision  
 **领域**: 多模态VLM  
-**关键词**: 物体级 grounding、GRPO、强化微调、reward shaping、修订采样
+**关键词**: 物体级 grounding、GRPO、强化微调、reward shaping、修订采样  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/from_failure_to_feedback_group_revision_unlocks_hard_cases_in_object-level_groun/](https://papernotes.org/CVPR2026/multimodal_vlm/from_failure_to_feedback_group_revision_unlocks_hard_cases_in_object-level_groun/)  
 
 ## 一句话总结
 针对 GRPO 微调视觉语言模型时「难样本一组全失败、奖励全为零、学不到东西」的痛点，本文提出 **group-revision** 范式：先采一个初始回答，再让模型对它做一组「修订」回答，并用匈牙利匹配算出每个修订相对初始的改进量（shaping signal），同时用它来加权奖励和放大优势，从而在分割、REC、计数等任务上稳定超过现有 GRPO 方法。

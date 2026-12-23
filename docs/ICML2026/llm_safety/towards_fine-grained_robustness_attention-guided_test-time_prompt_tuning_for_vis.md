@@ -13,13 +13,17 @@ tags:
   - "细粒度分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/towards_fine-grained_robustness_attention-guided_test-time_prompt_tuning_for_vis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/towards_fine-grained_robustness_attention-guided_test-time_prompt_tuning_for_vis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Fine-Grained Robustness: Attention-Guided Test-Time Prompt Tuning for Vision-Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2605.19956](https://arxiv.org/abs/2605.19956)  
 **代码**: https://github.com/SEU-VIPGroup/A-TPT (有)  
 **领域**: 安全  
-**关键词**: CLIP, 测试时 prompt tuning, 对抗鲁棒, 注意力 rollout, 细粒度分类
+**关键词**: CLIP, 测试时 prompt tuning, 对抗鲁棒, 注意力 rollout, 细粒度分类  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/towards_fine-grained_robustness_attention-guided_test-time_prompt_tuning_for_vis/](https://papernotes.org/ICML2026/llm_safety/towards_fine-grained_robustness_attention-guided_test-time_prompt_tuning_for_vis/)  
 
 ## 一句话总结
 A-TPT 用一种针对对抗扰动加固的 Gradient Attention Rollout 提取 CLIP 视觉端"语义锚点"，再以该注意力图为引导对多视图做空间非均匀增强、并按各视图注意力的 Total Variation 进行加权集成做 prompt tuning，在 9 个数据集上同时提升细粒度场景下的对抗精度和干净精度。

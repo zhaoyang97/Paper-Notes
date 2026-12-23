@@ -13,13 +13,17 @@ tags:
   - "知识增强VQA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/social_computing/grace_graph-based_contextual_debiasing_for_fair_visual_question_answering/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/social_computing/grace_graph-based_contextual_debiasing_for_fair_visual_question_answering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GRACE: Graph-Based Contextual Debiasing for Fair Visual Question Answering
 
 **会议**: ECCV 2024  
 **DOI**: [10.1007/978-3-031-72643-9_11](https://doi.org/10.1007/978-3-031-72643-9_11)  
 **代码**: [GitHub](https://github.com/SuperJohnZhang/ContextGraphKVQA)  
 **领域**: 社会计算  
-**关键词**: 视觉问答, 公平性去偏, 图结构学习, 上下文学习, 知识增强VQA
+**关键词**: 视觉问答, 公平性去偏, 图结构学习, 上下文学习, 知识增强VQA  
+**网页版**: [https://papernotes.org/ECCV2024/social_computing/grace_graph-based_contextual_debiasing_for_fair_visual_question_answering/](https://papernotes.org/ECCV2024/social_computing/grace_graph-based_contextual_debiasing_for_fair_visual_question_answering/)  
 
 ## 一句话总结
 

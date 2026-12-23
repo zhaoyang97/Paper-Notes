@@ -14,13 +14,17 @@ tags:
   - "潜在扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/stablematerials_enhancing_diversity_in_material_generation_via_semi-supervised_l/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/stablematerials_enhancing_diversity_in_material_generation_via_semi-supervised_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StableMaterials: Enhancing Diversity in Material Generation via Semi-Supervised Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Vecchio_StableMaterials_Enhancing_Diversity_in_Material_Generation_via_Semi-Supervised_Learning_CVPR_2026_paper.html)  
 **代码**: https://gvecchio.com/stablematerials  
 **领域**: 图像生成 / 扩散模型  
-**关键词**: 材质生成, PBR, SVBRDF, 半监督学习, 对抗蒸馏, 潜在扩散模型
+**关键词**: 材质生成, PBR, SVBRDF, 半监督学习, 对抗蒸馏, 潜在扩散模型  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/stablematerials_enhancing_diversity_in_material_generation_via_semi-supervised_l/](https://papernotes.org/CVPR2026/image_generation/stablematerials_enhancing_diversity_in_material_generation_via_semi-supervised_l/)  
 
 ## 一句话总结
 StableMaterials 是一个基于潜在扩散模型的 PBR 材质生成方法，通过"半监督对抗蒸馏"把大规模图像模型 SDXL 的多样性知识迁移进材质域——在只有约 6,200 个有标注材质的窘境下，用 SDXL 生成的无标注纹理补足训练分布，再配合少步 LCM 蒸馏、特征滚动平铺和扩散精修，做到了快速、可平铺、高分辨率且多样的材质生成。

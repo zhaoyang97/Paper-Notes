@@ -13,13 +13,17 @@ tags:
   - "LLM基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_agent/llmtm_benchmarking_and_optimizing_llms_for_temporal_motif_analysis_in_dynamic_gr/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/llmtm_benchmarking_and_optimizing_llms_for_temporal_motif_analysis_in_dynamic_gr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMTM: Benchmarking and Optimizing LLMs for Temporal Motif Analysis in Dynamic Graphs
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.22266](https://arxiv.org/abs/2512.22266)  
 **代码**: [https://github.com/Wjerry5/LLMTM](https://github.com/Wjerry5/LLMTM)  
 **领域**: LLM Agent / 图分析  
-**关键词**: 时序图, 时序motif, 动态图, 结构感知路由, LLM基准
+**关键词**: 时序图, 时序motif, 动态图, 结构感知路由, LLM基准  
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/llmtm_benchmarking_and_optimizing_llms_for_temporal_motif_analysis_in_dynamic_gr/](https://papernotes.org/AAAI2026/llm_agent/llmtm_benchmarking_and_optimizing_llms_for_temporal_motif_analysis_in_dynamic_gr/)  
 
 ## 一句话总结
 提出 LLMTM——首个评估 LLM 处理动态图中时序 motif 分析能力的综合基准，包含 6 类任务覆盖 9 种时序 motif 类型，评估 9 个模型后发现 LLM 对时序 motif 的识别能力随 motif 复杂度快速下降。提出结构感知分派器（Structure-Aware Dispatcher），根据图的结构属性和认知负荷智能路由查询到标准 LLM 提示或工具增强 Agent，在维持高准确率的同时降低计算成本。

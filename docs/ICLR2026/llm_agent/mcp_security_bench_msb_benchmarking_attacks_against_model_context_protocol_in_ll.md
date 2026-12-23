@@ -12,6 +12,9 @@ tags:
   - "攻击 Benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/mcp_security_bench_msb_benchmarking_attacks_against_model_context_protocol_in_ll/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/mcp_security_bench_msb_benchmarking_attacks_against_model_context_protocol_in_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MCP Security Bench (MSB): Benchmarking Attacks Against Model Context Protocol in LLM Agents
 
 **会议**: ICLR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: [https://github.com/dongsenzhang/MSB](https://github.com/dongsenzhang/MSB)  
 **领域**: LLM Agent / MCP 安全 / Benchmark  
 **关键词**: Model Context Protocol, LLM Agent, Tool-use 安全, Prompt Injection, 攻击 Benchmark  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/mcp_security_bench_msb_benchmarking_attacks_against_model_context_protocol_in_ll/](https://papernotes.org/ICLR2026/llm_agent/mcp_security_bench_msb_benchmarking_attacks_against_model_context_protocol_in_ll/)  
 
 ## 一句话总结
 MSB 是首个面向 Model Context Protocol（MCP）的端到端安全评测基准，覆盖「任务规划→工具调用→响应处理」全流程的 12 类攻击，用真实可执行的恶意工具（而非模拟输出）测了 10 个 LLM agent，发现 MCP 专属攻击普遍奏效（峰值 ASR 75.83%），且能力越强的模型反而越脆弱。

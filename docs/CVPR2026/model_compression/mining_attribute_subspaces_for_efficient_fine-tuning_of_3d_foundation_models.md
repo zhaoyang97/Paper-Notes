@@ -13,13 +13,17 @@ tags:
   - "合成数据微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/mining_attribute_subspaces_for_efficient_fine-tuning_of_3d_foundation_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/mining_attribute_subspaces_for_efficient_fine-tuning_of_3d_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mining Attribute Subspaces for Efficient Fine-tuning of 3D Foundation Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_Mining_Attribute_Subspaces_for_Efficient_Fine-tuning_of_3D_Foundation_Models_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 模型压缩 / 高效微调（PEFT）  
-**关键词**: LoRA子空间, 3D基础模型, VGGT, 属性解耦, 合成数据微调
+**关键词**: LoRA子空间, 3D基础模型, VGGT, 属性解耦, 合成数据微调  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/mining_attribute_subspaces_for_efficient_fine-tuning_of_3d_foundation_models/](https://papernotes.org/CVPR2026/model_compression/mining_attribute_subspaces_for_efficient_fine-tuning_of_3d_foundation_models/)  
 
 ## 一句话总结
 针对 VGGT 这类 3D 基础模型，作者用受控合成数据为纹理、几何、相机、光照四种 3D 变化各自提炼出一个"共享 LoRA 子空间"，证明它们近似正交，把它们拼成一组精简的 LoRA 基底后只需训练一个小矩阵就能高效微调，在 3D 人脸防伪、着衣人体重建、透明物体重建上用更少参数（约 4M 对比 LoRA 16M）取得更优的下游精度。

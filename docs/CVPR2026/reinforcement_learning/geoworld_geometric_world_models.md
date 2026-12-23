@@ -12,13 +12,17 @@ tags:
   - "长期规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/reinforcement_learning/geoworld_geometric_world_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/reinforcement_learning/geoworld_geometric_world_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoWorld: Geometric World Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.23058](https://arxiv.org/abs/2602.23058)  
 **代码**: [https://steve-zeyu-zhang.github.io/GeoWorld](https://steve-zeyu-zhang.github.io/GeoWorld)  
 **领域**: 强化学习  
-**关键词**: 几何世界模型、双曲空间、JEPA、强化学习、长期规划
+**关键词**: 几何世界模型、双曲空间、JEPA、强化学习、长期规划  
+**网页版**: [https://papernotes.org/CVPR2026/reinforcement_learning/geoworld_geometric_world_models/](https://papernotes.org/CVPR2026/reinforcement_learning/geoworld_geometric_world_models/)  
 
 ## 一句话总结
 GeoWorld 将预测式世界模型的潜在表征从欧氏空间映射到双曲流形上，通过 Hyperbolic JEPA 保持几何结构和层级关系，并提出 Geometric Reinforcement Learning 来优化多步规划，在 CrossTask 和 COIN 上实现了约 3% SR（3步）和 2% SR（4步）的提升。

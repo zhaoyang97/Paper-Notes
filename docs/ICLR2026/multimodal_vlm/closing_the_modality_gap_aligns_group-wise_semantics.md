@@ -13,13 +13,17 @@ tags:
   - "多模态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/closing_the_modality_gap_aligns_group-wise_semantics/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/closing_the_modality_gap_aligns_group-wise_semantics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Closing the Modality Gap Aligns Group-Wise Semantics
 
 **会议**: ICLR2026  
 **arXiv**: [2601.18525](https://arxiv.org/abs/2601.18525)  
 **代码**: [https://github.com/ispamm/ModGap](https://github.com/ispamm/ModGap)  
 **领域**: 多模态VLM  
-**关键词**: modality gap, contrastive learning, CLIP, clustering, multimodal alignment
+**关键词**: modality gap, contrastive learning, CLIP, clustering, multimodal alignment  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/closing_the_modality_gap_aligns_group-wise_semantics/](https://papernotes.org/ICLR2026/multimodal_vlm/closing_the_modality_gap_aligns_group-wise_semantics/)  
 
 ## 一句话总结
 证明 CLIP 中的 modality gap 对实例级任务（检索）无关紧要但严重损害群组级任务（聚类），并提出由 Align True Pairs loss + Centroid Uniformity loss 组成的新目标函数，在双模态和三模态设置中将 gap 几乎降为零，大幅提升聚类 V-Measure（+10-17 分），同时保持检索性能。

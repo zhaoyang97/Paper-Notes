@@ -13,13 +13,17 @@ tags:
   - "sample efficiency"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/bridgevla_input-output_alignment_for_efficient_3d_manipulation_learning_with_vis/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/bridgevla_input-output_alignment_for_efficient_3d_manipulation_learning_with_vis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BridgeVLA: Input-Output Alignment for Efficient 3D Manipulation Learning with Vision-Language Models
 
 **会议**: NEURIPS2025  
 **arXiv**: [2506.07961](https://arxiv.org/abs/2506.07961)  
 **代码**: [项目主页](https://bridgevla.github.io/)  
 **领域**: 多模态VLM  
-**关键词**: Vision-Language-Action, 3D Manipulation, Heatmap Prediction, Robot Learning, sample efficiency
+**关键词**: Vision-Language-Action, 3D Manipulation, Heatmap Prediction, Robot Learning, sample efficiency  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/bridgevla_input-output_alignment_for_efficient_3d_manipulation_learning_with_vis/](https://papernotes.org/NeurIPS2025/multimodal_vlm/bridgevla_input-output_alignment_for_efficient_3d_manipulation_learning_with_vis/)  
 
 ## 一句话总结
 提出 BridgeVLA，通过将 3D 点云投影为多视角 2D 图像并以 2D 热力图作为中间表示来对齐输入输出空间，实现了高效且有效的 3D 机器人操作学习。

@@ -13,6 +13,9 @@ tags:
   - "激活引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/watch_the_weights_unsupervised_monitoring_and_control_of_fine-tuned_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/watch_the_weights_unsupervised_monitoring_and_control_of_fine-tuned_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Watch the Weights: Unsupervised Monitoring and Control of Fine-tuned LLMs
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [Project Page](https://fjzzq2002.github.io/WeightWatch)  
 **代码**: https://fjzzq2002.github.io/WeightWatch (项目页)  
 **领域**: 可解释性 / LLM安全  
-**关键词**: 权重可解释性, 后门检测, 遗忘验证, 奇异值分解, 激活引导
+**关键词**: 权重可解释性, 后门检测, 遗忘验证, 奇异值分解, 激活引导  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/watch_the_weights_unsupervised_monitoring_and_control_of_fine-tuned_llms/](https://papernotes.org/ICLR2026/interpretability/watch_the_weights_unsupervised_monitoring_and_control_of_fine-tuned_llms/)  
 
 ## 一句话总结
 不看激活、只看权重——把微调模型与基座模型的权重差分 $\Delta W$ 做 SVD，发现它的头部奇异向量恰好编码了微调期间新学到的行为，于是无需任何微调数据就能监控、引导甚至恢复这些行为，对后门触发器的检出率最高达 100%（误报 <1%），对遗忘内容的检出率最高 95.42%。

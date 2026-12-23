@@ -13,13 +13,17 @@ tags:
   - "特征工程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/medical_imaging/which_anatomy_matters_under_limited_labels_a_data-efficient_anatomy-aware_benchm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/which_anatomy_matters_under_limited_labels_a_data-efficient_anatomy-aware_benchm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Which Anatomy Matters Under Limited Labels? A Data-Efficient Anatomy-Aware Benchmark for Cardiac Pathology Prediction
 
 **会议**: ICML 2026  
 **arXiv**: [2606.06509](https://arxiv.org/abs/2606.06509)  
 **代码**: 待确认  
 **领域**: 医学图像 / 心脏 MRI / 低标注基准  
-**关键词**: 解剖感知表征、低标注、心脏病理分类、ACDC、特征工程
+**关键词**: 解剖感知表征、低标注、心脏病理分类、ACDC、特征工程  
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/which_anatomy_matters_under_limited_labels_a_data-efficient_anatomy-aware_benchm/](https://papernotes.org/ICML2026/medical_imaging/which_anatomy_matters_under_limited_labels_a_data-efficient_anatomy-aware_benchm/)  
 
 ## 一句话总结
 本文在公开 ACDC 心脏 MRI 数据集上构建了一个「低标注 + 受限算力」的解剖感知基准，用分割掩码导出的患者级形状描述符做 5 类心脏病理分类，系统性地证明：在标签稀缺时，**选对解剖表征比堆模型复杂度更重要**——其中心肌（MYO）是单结构里信号最强的，多结构组合整体最佳。

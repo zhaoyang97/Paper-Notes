@@ -13,6 +13,9 @@ tags:
   - "LoRA适配器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/singer_a_clearer_voice_distills_vision_transformers_further/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/singer_a_clearer_voice_distills_vision_transformers_further/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SiNGER: A Clearer Voice Distills Vision Transformers Further
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [github.com/AIRLABkhu/SiNGER](https://github.com/AIRLABkhu/SiNGER)  
 **领域**: 音频语音  
 **关键词**: Vision Transformer, 知识蒸馏, 高范数伪影, 零空间引导, LoRA适配器  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/singer_a_clearer_voice_distills_vision_transformers_further/](https://papernotes.org/ICLR2026/audio_speech/singer_a_clearer_voice_distills_vision_transformers_further/)  
 
 ## 一句话总结
 提出 SiNGER（Singular Nullspace-Guided Energy Reallocation）框架，通过在教师特征的零空间方向施加扰动来抑制 ViT 中的高范数伪影，同时保留信息信号，结合轻量 LoRA 适配器实现高效蒸馏，在多个下游任务上取得 SOTA 性能并生成更清晰可解释的表征。

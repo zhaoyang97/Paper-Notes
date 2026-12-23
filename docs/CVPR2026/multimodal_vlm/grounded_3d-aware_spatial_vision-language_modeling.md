@@ -13,13 +13,17 @@ tags:
   - "区域提示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/grounded_3d-aware_spatial_vision-language_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/grounded_3d-aware_spatial_vision-language_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grounded 3D-Aware Spatial Vision-Language Modeling
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.30307](https://arxiv.org/abs/2605.30307)  
 **代码**: https://www.anjiecheng.me/gr3d (项目页)  
 **领域**: 多模态VLM / 3D视觉 / 空间理解  
-**关键词**: 空间VLM, 隐式grounding, 单目3D检测, 视觉思维链, 区域提示
+**关键词**: 空间VLM, 隐式grounding, 单目3D检测, 视觉思维链, 区域提示  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/grounded_3d-aware_spatial_vision-language_modeling/](https://papernotes.org/CVPR2026/multimodal_vlm/grounded_3d-aware_spatial_vision-language_modeling/)  
 
 ## 一句话总结
 GR3D 把「显式 2D grounding + 隐式 2D grounding + 单目 3D grounding」三种定位能力统一进同一个空间 VLM，让模型在生成空间思维链时一边说一边把提到的物体定位成区域 token 插回文本流，再用这些 grounded 区域作为 query 直接预测相机视角下的 3D 框，从而在 Omni3D 3D 检测和多个空间推理 benchmark 上同时刷出提升。

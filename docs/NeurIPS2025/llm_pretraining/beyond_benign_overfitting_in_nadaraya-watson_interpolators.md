@@ -14,13 +14,17 @@ tags:
   - "过拟合相变"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_pretraining/beyond_benign_overfitting_in_nadaraya-watson_interpolators/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/beyond_benign_overfitting_in_nadaraya-watson_interpolators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Benign Overfitting in Nadaraya-Watson Interpolators
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.07480](https://arxiv.org/abs/2502.07480)  
 **代码**: 无  
 **领域**: 统计学习理论  
-**关键词**: 良性过拟合, Nadaraya-Watson, 核回归, 插值, 泛化理论, 过拟合相变
+**关键词**: 良性过拟合, Nadaraya-Watson, 核回归, 插值, 泛化理论, 过拟合相变  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/beyond_benign_overfitting_in_nadaraya-watson_interpolators/](https://papernotes.org/NeurIPS2025/llm_pretraining/beyond_benign_overfitting_in_nadaraya-watson_interpolators/)  
 
 ## 一句话总结
 通过调节 Nadaraya-Watson 插值器中的单一带宽参数 $\beta$，精确刻画了从灾难性过拟合（$\beta < d$）→ 良性过拟合（$\beta = d$）→ 温和过拟合（$\beta > d$）的完整相变谱，证明高估数据内禀维度比低估更安全。

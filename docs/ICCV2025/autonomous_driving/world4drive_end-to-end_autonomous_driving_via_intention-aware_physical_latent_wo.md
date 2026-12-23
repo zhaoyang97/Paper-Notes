@@ -7,6 +7,9 @@ tags:
   - "自动驾驶"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/world4drive_end-to-end_autonomous_driving_via_intention-aware_physical_latent_wo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/world4drive_end-to-end_autonomous_driving_via_intention-aware_physical_latent_wo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # World4Drive: End-to-End Autonomous Driving via Intention-aware Physical Latent World Model
 
 ## 元信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: [GitHub](https://github.com/ucaszyp/World4Drive)
 - **领域**: 自动驾驶
 - **关键词**: 端到端自动驾驶, 世界模型, 多模态意图, 视觉基础模型, 自监督学习
+- **网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/world4drive_end-to-end_autonomous_driving_via_intention-aware_physical_latent_wo/](https://papernotes.org/ICCV2025/autonomous_driving/world4drive_end-to-end_autonomous_driving_via_intention-aware_physical_latent_wo/)
 
 ## 一句话总结
 

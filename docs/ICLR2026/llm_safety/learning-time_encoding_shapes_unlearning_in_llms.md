@@ -13,6 +13,9 @@ tags:
   - "隐私合规"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/learning-time_encoding_shapes_unlearning_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/learning-time_encoding_shapes_unlearning_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning-Time Encoding Shapes Unlearning in LLMs
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 安全 / 知识遗忘（Unlearning）  
 **关键词**: LLM Unlearning, 知识编码, 释义增强, 文本纠缠, 隐私合规  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/learning-time_encoding_shapes_unlearning_in_llms/](https://papernotes.org/ICLR2026/llm_safety/learning-time_encoding_shapes_unlearning_in_llms/)  
 
 ## 一句话总结
 本文系统性地揭示了一个被忽视的因素——知识在**训练阶段如何被文本编码**（用单条文本还是多条释义、是否与其他事实纠缠在同一段落里）——会从根本上决定该知识日后能否被有效遗忘，并据此提出"释义"和"分离"两条提升 unlearning 效率的实操策略。

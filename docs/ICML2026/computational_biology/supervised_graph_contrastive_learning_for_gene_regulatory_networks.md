@@ -13,13 +13,17 @@ tags:
   - "癌症亚型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/supervised_graph_contrastive_learning_for_gene_regulatory_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/supervised_graph_contrastive_learning_for_gene_regulatory_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Supervised Graph Contrastive Learning for Gene Regulatory Networks
 
 **会议**: ICML2026  
 **arXiv**: [2505.17786](https://arxiv.org/abs/2505.17786)  
 **代码**: https://github.com/shobioinfo/SupGCL （数据集见 Zenodo 15496012）  
 **领域**: 计算生物学 / 图对比学习 / 表示学习  
-**关键词**: 基因调控网络, 图对比学习, 基因敲低, 监督增广, 癌症亚型
+**关键词**: 基因调控网络, 图对比学习, 基因敲低, 监督增广, 癌症亚型  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/supervised_graph_contrastive_learning_for_gene_regulatory_networks/](https://papernotes.org/ICML2026/computational_biology/supervised_graph_contrastive_learning_for_gene_regulatory_networks/)  
 
 ## 一句话总结
 把"基因敲低实验"当作监督信号喂给图对比学习，让基因调控网络（GRN）的图增广不再依赖随机扰动而是基于真实生物扰动，在三种癌症的患者特异 GRN 上拿到更清晰的疾病亚型聚类，并在 13 个下游任务上稳定超过现有图表示学习基线。

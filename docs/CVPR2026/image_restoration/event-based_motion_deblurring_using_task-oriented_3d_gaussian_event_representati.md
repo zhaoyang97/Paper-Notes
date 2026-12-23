@@ -13,6 +13,9 @@ tags:
   - "双向注意力融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/event-based_motion_deblurring_using_task-oriented_3d_gaussian_event_representati/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/event-based_motion_deblurring_using_task-oriented_3d_gaussian_event_representati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Event-Based Motion Deblurring Using Task-Oriented 3D Gaussian Event Representations
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 图像恢复 / 事件相机去模糊  
 **关键词**: 事件相机, 运动去模糊, 可学习事件表示, 3D高斯核, 双向注意力融合  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/event-based_motion_deblurring_using_task-oriented_3d_gaussian_event_representati/](https://papernotes.org/CVPR2026/image_restoration/event-based_motion_deblurring_using_task-oriented_3d_gaussian_event_representati/)  
 
 ## 一句话总结
 针对现有事件去模糊普遍使用「固定权重核」把稀疏事件聚合成事件帧、无法适配局部运动快慢差异的问题，本文提出一个**可学习的 3D 高斯事件表示**：根据模糊图内容与事件密度自适应采样关键时空坐标、用 3D 高斯核加权聚合事件，再配一个两阶段融合网络（局部细节增强 + 1D 高斯全局对齐），在 GoPro/HS-ERGB/REBlur 三个数据集上 PSNR 全面超越 SOTA。

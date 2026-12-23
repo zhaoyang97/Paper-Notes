@@ -13,13 +13,17 @@ tags:
   - "Mask 引导融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/directedit_step-level_accurate_inversion_for_flow-based_image_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/directedit_step-level_accurate_inversion_for_flow-based_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DirectEdit: Step-Level Accurate Inversion for Flow-Based Image Editing
 
 **会议**: ICML 2026  
 **arXiv**: [2605.02417](https://arxiv.org/abs/2605.02417)  
 **代码**: https://desongyang.github.io/Directedit (有)  
 **领域**: 扩散模型 / 图像编辑 / Rectified Flow  
-**关键词**: 流模型反演、训练无关图像编辑、步级精确重建、特征注入、Mask 引导融合
+**关键词**: 流模型反演、训练无关图像编辑、步级精确重建、特征注入、Mask 引导融合  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/directedit_step-level_accurate_inversion_for_flow-based_image_editing/](https://papernotes.org/ICML2026/image_generation/directedit_step-level_accurate_inversion_for_flow-based_image_editing/)  
 
 ## 一句话总结
 DirectEdit 通过在 Rectified Flow 反演过程中记录每一步的潜变量残差 $\Delta\mathbf{Z}_t$ 并在前向路径中提前注入，让重建路径与反演轨迹严格逐步对齐，从而在不增加任何 NFE 的前提下实现"步级精确重建"，并结合 MLLM+SAM 多分支 mask 噪声融合与注意力 Value 注入，在 PIE-Bench 上以综合排名 4.0 (FLUX) / 2.43 (SD3.5) 显著优于 RF-Inversion、FireFlow、FTEdit、DNAEdit 等所有现有训练无关方法。

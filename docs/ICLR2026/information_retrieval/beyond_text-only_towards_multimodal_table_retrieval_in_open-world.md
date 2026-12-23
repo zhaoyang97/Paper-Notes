@@ -13,13 +13,17 @@ tags:
   - "RAG"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/beyond_text-only_towards_multimodal_table_retrieval_in_open-world/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/beyond_text-only_towards_multimodal_table_retrieval_in_open-world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Text-Only: Towards Multimodal Table Retrieval in Open-World
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=4QPgqdQmYn](https://openreview.net/forum?id=4QPgqdQmYn)  
 **代码**: https://github.com/Trustworthy-Information-Access/Tab-ViR  
 **领域**: 信息检索 / 多模态  
-**关键词**: 表格检索, 多模态检索, 图像表格, 基准数据集, RAG
+**关键词**: 表格检索, 多模态检索, 图像表格, 基准数据集, RAG  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/beyond_text-only_towards_multimodal_table_retrieval_in_open-world/](https://papernotes.org/ICLR2026/information_retrieval/beyond_text-only_towards_multimodal_table_retrieval_in_open-world/)  
 
 ## 一句话总结
 这篇论文指出"把表格序列化成文本再检索"会丢掉表格的结构和图像信息，于是把开放域表格检索重新定义成"以表格截图为单位的多模态检索"，并据此构建了首个图像化表格检索基准 TaR-ViR；实验证明多模态检索器在召回率上能追平甚至超过文本检索器，且省掉了易出错的表格转文本环节。

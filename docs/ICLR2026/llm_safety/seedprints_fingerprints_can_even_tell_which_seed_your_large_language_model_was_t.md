@@ -13,13 +13,17 @@ tags:
   - "大规模预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/seedprints_fingerprints_can_even_tell_which_seed_your_large_language_model_was_t/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/seedprints_fingerprints_can_even_tell_which_seed_your_large_language_model_was_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SeedPrints: Fingerprints Can Even Tell Which Seed Your Large Language Model Was Trained From
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Kan6Z0zzZi](https://openreview.net/forum?id=Kan6Z0zzZi)  
 **代码**: https://github.com/YnezT0311/SeedPrints  
 **领域**: LLM 安全 / 模型指纹 / 版权溯源  
-**关键词**: 模型指纹, 初始化偏置, 血缘验证, 假设检验, 大规模预训练
+**关键词**: 模型指纹, 初始化偏置, 血缘验证, 假设检验, 大规模预训练  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/seedprints_fingerprints_can_even_tell_which_seed_your_large_language_model_was_t/](https://papernotes.org/ICLR2026/llm_safety/seedprints_fingerprints_can_even_tell_which_seed_your_large_language_model_was_t/)  
 
 ## 一句话总结
 本文提出 SeedPrints，利用随机初始化种子在模型输出维度上留下的、训练后依然可统计检测到的"偏好偏置"作为 LLM 的内在指纹，把指纹从"训练完才出现的事后特征"提前到"出生即存在"，从而在大规模预训练早期到微调全生命周期都能用一个 p 值给出血缘判定，并在 LeaFBench 等真实基准上匹配最强基线。

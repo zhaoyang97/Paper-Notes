@@ -12,13 +12,17 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/life_machine_learning_and_the_search_for_habitability_predicting_biosignature_fl/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/life_machine_learning_and_the_search_for_habitability_predicting_biosignature_fl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Life, Machine Learning, and the Search for Habitability: Predicting Biosignature Fluxes for the Habitable Worlds Observatory
 
 **会议**: AAAI 2026 (IAAI Emerging Applications)  
 **arXiv**: [2601.12557](https://arxiv.org/abs/2601.12557)  
 **代码**: 无  
 **领域**: 科学应用 / 天文学  
-**关键词**: 系外行星, 生物标志物, 光谱分析, 贝叶斯CNN, 注意力机制
+**关键词**: 系外行星, 生物标志物, 光谱分析, 贝叶斯CNN, 注意力机制  
+**网页版**: [https://papernotes.org/AAAI2026/others/life_machine_learning_and_the_search_for_habitability_predicting_biosignature_fl/](https://papernotes.org/AAAI2026/others/life_machine_learning_and_the_search_for_habitability_predicting_biosignature_fl/)  
 
 ## 一句话总结
 

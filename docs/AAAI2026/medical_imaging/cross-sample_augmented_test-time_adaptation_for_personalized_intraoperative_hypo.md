@@ -13,13 +13,17 @@ tags:
   - "个性化医疗"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/cross-sample_augmented_test-time_adaptation_for_personalized_intraoperative_hypo/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/cross-sample_augmented_test-time_adaptation_for_personalized_intraoperative_hypo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Sample Augmented Test-Time Adaptation for Personalized Intraoperative Hypotension Prediction
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.15762](https://arxiv.org/abs/2512.15762)  
 **代码**: [GitHub](https://github.com/kanxueli/CSA-TTA)  
 **领域**: 医学图像  
-**关键词**: 术中低血压预测, 测试时自适应, 跨样本检索, 时间序列预测, 个性化医疗
+**关键词**: 术中低血压预测, 测试时自适应, 跨样本检索, 时间序列预测, 个性化医疗  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/cross-sample_augmented_test-time_adaptation_for_personalized_intraoperative_hypo/](https://papernotes.org/AAAI2026/medical_imaging/cross-sample_augmented_test-time_adaptation_for_personalized_intraoperative_hypo/)  
 
 ## 一句话总结
 

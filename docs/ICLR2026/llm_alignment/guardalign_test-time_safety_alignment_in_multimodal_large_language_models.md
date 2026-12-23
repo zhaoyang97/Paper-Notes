@@ -13,13 +13,17 @@ tags:
   - "视觉安全检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/guardalign_test-time_safety_alignment_in_multimodal_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/guardalign_test-time_safety_alignment_in_multimodal_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GuardAlign: Test-time Safety Alignment in Multimodal Large Language Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.24027](https://arxiv.org/abs/2602.24027)  
 **代码**: 无  
 **领域**: LLM对齐  
-**关键词**: LVLM安全, 最优传输, 注意力校准, 推理时防御, 视觉安全检测
+**关键词**: LVLM安全, 最优传输, 注意力校准, 推理时防御, 视觉安全检测  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/guardalign_test-time_safety_alignment_in_multimodal_large_language_models/](https://papernotes.org/ICLR2026/llm_alignment/guardalign_test-time_safety_alignment_in_multimodal_large_language_models/)  
 
 ## 一句话总结
 提出 GuardAlign，一个无需训练的多模态大模型推理时安全防御框架：用最优传输(OT)精确检测图像中的不安全区域并遮蔽，再通过跨模态注意力校准保持安全前缀的影响力不衰减，在6个LVLM上将不安全响应率降低最多39%，同时保持甚至提升通用能力。

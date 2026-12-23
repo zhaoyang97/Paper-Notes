@@ -13,13 +13,17 @@ tags:
   - "code-as-policies"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/cross-domain_demo-to-code_via_neurosymbolic_counterfactual_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/cross-domain_demo-to-code_via_neurosymbolic_counterfactual_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Domain Demo-to-Code via Neurosymbolic Counterfactual Reasoning
 
 **会议**: CVPR2026  
 **arXiv**: [2603.18495](https://arxiv.org/abs/2603.18495)  
 **代码**: 待确认  
 **领域**: 机器人  
-**关键词**: video-instructed robotic programming, cross-domain adaptation, neurosymbolic reasoning, counterfactual reasoning, code-as-policies
+**关键词**: video-instructed robotic programming, cross-domain adaptation, neurosymbolic reasoning, counterfactual reasoning, code-as-policies  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/cross-domain_demo-to-code_via_neurosymbolic_counterfactual_reasoning/](https://papernotes.org/CVPR2026/robotics/cross-domain_demo-to-code_via_neurosymbolic_counterfactual_reasoning/)  
 
 ## 一句话总结
 

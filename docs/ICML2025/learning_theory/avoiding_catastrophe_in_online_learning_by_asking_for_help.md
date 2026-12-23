@@ -15,13 +15,17 @@ tags:
   - "Littlestone维"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/learning_theory/avoiding_catastrophe_in_online_learning_by_asking_for_help/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/learning_theory/avoiding_catastrophe_in_online_learning_by_asking_for_help/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Avoiding Catastrophe in Online Learning by Asking for Help
 
 **会议**: ICML2025  
 **arXiv**: [2402.08062](https://arxiv.org/abs/2402.08062)  
 **代码**: 无  
 **领域**: 在线学习 / AI安全  
-**关键词**: 在线学习, 灾难性风险, 求助机制, 后悔界, Local Generalization, VC维, Littlestone维
+**关键词**: 在线学习, 灾难性风险, 求助机制, 后悔界, Local Generalization, VC维, Littlestone维  
+**网页版**: [https://papernotes.org/ICML2025/learning_theory/avoiding_catastrophe_in_online_learning_by_asking_for_help/](https://papernotes.org/ICML2025/learning_theory/avoiding_catastrophe_in_online_learning_by_asking_for_help/)  
 
 ## 一句话总结
 提出一个全新的在线学习理论框架来处理灾难性（不可逆）错误：将回报定义为避灾概率、目标函数为回报之积（总体避灾概率），引入导师求助机制和Local Generalization假设，证明不可能结果（不求助则必灾难）和可能结果（策略类可学则后悔和求助率同时趋零），将标准在线学习的子线性后悔提升为子常数后悔。

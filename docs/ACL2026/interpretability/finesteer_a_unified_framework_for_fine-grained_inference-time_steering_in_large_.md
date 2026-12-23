@@ -13,13 +13,17 @@ tags:
   - "幻觉缓解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/finesteer_a_unified_framework_for_fine-grained_inference-time_steering_in_large_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/finesteer_a_unified_framework_for_fine-grained_inference-time_steering_in_large_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FineSteer: A Unified Framework for Fine-Grained Inference-Time Steering in Large Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2604.15488](https://arxiv.org/abs/2604.15488)  
 **代码**: [GitHub](https://github.com/YukinoAsuna/FineSteer)  
 **领域**: 多模态VLM  
-**关键词**: 推理时转向, 条件转向, 混合专家转向, 越狱防御, 幻觉缓解
+**关键词**: 推理时转向, 条件转向, 混合专家转向, 越狱防御, 幻觉缓解  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/finesteer_a_unified_framework_for_fine-grained_inference-time_steering_in_large_/](https://papernotes.org/ACL2026/interpretability/finesteer_a_unified_framework_for_fine-grained_inference-time_steering_in_large_/)  
 
 ## 一句话总结
 FineSteer 将推理时转向分解为两个互补阶段：子空间引导的条件转向（SCS）决定"何时转向"——用 IR 查询子空间的能量比做门控；混合转向专家（MoSE）决定"如何转向"——通过注意力门控网络动态聚合原型专家+残差精炼生成查询特异性转向向量，在安全和真实性 benchmark 上超越 SOTA。

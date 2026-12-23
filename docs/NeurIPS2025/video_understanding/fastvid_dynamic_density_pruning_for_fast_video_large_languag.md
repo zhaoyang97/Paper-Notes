@@ -7,6 +7,9 @@ tags:
   - "视频理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/video_understanding/fastvid_dynamic_density_pruning_for_fast_video_large_languag/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/fastvid_dynamic_density_pruning_for_fast_video_large_languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FastVID: Dynamic Density Pruning for Fast Video Large Language Models
 
 ## 基本信息
@@ -15,6 +18,7 @@ tags:
 - **作者**: Leqi Shen, Guoqiang Gong, Tao He, Yifeng Zhang, Pengzhang Liu, Sicheng Zhao, Guiguang Ding
 - **机构**: Tsinghua University, JD.com
 - **代码**: https://github.com/LunarShen/FastVID
+- **网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/fastvid_dynamic_density_pruning_for_fast_video_large_languag/](https://papernotes.org/NeurIPS2025/video_understanding/fastvid_dynamic_density_pruning_for_fast_video_large_languag/)
 
 ## 一句话总结
 提出 FastVID，通过动态时序分割 (DySeg) + 密度空时剪枝 (STPrune) 从时间和视觉两个维度系统性消除视频 token 冗余，在 LLaVA-OneVision-7B 上剪掉 90.3% 视频 token 后仍保留 98% 精度，LLM prefill 阶段加速 7.1×。

@@ -13,13 +13,17 @@ tags:
   - "无需重训"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/model_compression/tell-tale_task_efficient_llms_with_task_aware_layer_elimination/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/tell-tale_task_efficient_llms_with_task_aware_layer_elimination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TELL-TALE: Task Efficient LLMs with Task Aware Layer Elimination
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2510.22767](https://arxiv.org/abs/2510.22767)  
 **代码**: https://github.com/omyokun/tale/  
 **领域**: 模型压缩 / LLM 效率  
-**关键词**: 任务感知剪枝、层删除、推理加速、验证集搜索、无需重训
+**关键词**: 任务感知剪枝、层删除、推理加速、验证集搜索、无需重训  
+**网页版**: [https://papernotes.org/ACL2026/model_compression/tell-tale_task_efficient_llms_with_task_aware_layer_elimination/](https://papernotes.org/ACL2026/model_compression/tell-tale_task_efficient_llms_with_task_aware_layer_elimination/)  
 
 ## 一句话总结
 TALE 用一个无需重训的贪心搜索过程，为每个下游任务直接删除“拖后腿”的 Transformer 层，在 5 个开源 LLM 和 9 个 benchmark 上同时提升任务准确率并减少推理成本。

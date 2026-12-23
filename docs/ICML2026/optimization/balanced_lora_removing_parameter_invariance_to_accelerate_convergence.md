@@ -13,6 +13,9 @@ tags:
   - "收敛加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/balanced_lora_removing_parameter_invariance_to_accelerate_convergence/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/balanced_lora_removing_parameter_invariance_to_accelerate_convergence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Balanced LoRA: Removing Parameter Invariance to Accelerate Convergence
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/vcastin/balora  
 **领域**: 优化  
 **关键词**: LoRA微调, 参数不变性, 条件数优化, 平衡流形投影, 收敛加速  
+**网页版**: [https://papernotes.org/ICML2026/optimization/balanced_lora_removing_parameter_invariance_to_accelerate_convergence/](https://papernotes.org/ICML2026/optimization/balanced_lora_removing_parameter_invariance_to_accelerate_convergence/)  
 
 ## 一句话总结
 

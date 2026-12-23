@@ -13,13 +13,17 @@ tags:
   - "极线几何"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/segmentation/unsupervised_moving_object_segmentation_with_atmospheric_turbulence/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/unsupervised_moving_object_segmentation_with_atmospheric_turbulence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unsupervised Moving Object Segmentation with Atmospheric Turbulence
 
 **会议**: ECCV 2024  
 **arXiv**: [2311.03572](https://arxiv.org/abs/2311.03572)  
 **代码**: 无（数据集页面：[https://turb-research.github.io/DOST/](https://turb-research.github.io/DOST/)）  
 **领域**: 分割  
-**关键词**: 无监督分割, 大气湍流, 运动分割, 区域生长, 极线几何
+**关键词**: 无监督分割, 大气湍流, 运动分割, 区域生长, 极线几何  
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/unsupervised_moving_object_segmentation_with_atmospheric_turbulence/](https://papernotes.org/ECCV2024/segmentation/unsupervised_moving_object_segmentation_with_atmospheric_turbulence/)  
 
 ## 一句话总结
 本文提出一种无监督方法，通过"检测-生长"（detect-then-grow）策略分割大气湍流视频中的运动目标：先用基于 Sampson 距离的极线几何一致性检查分离真实运动与湍流运动，再从高置信种子像素出发区域生长生成分割掩码，最后用时空一致性损失精细化，在首个真实湍流视频数据集 DOST 上大幅超越现有方法（IoU 提升 60.1%）。

@@ -13,6 +13,9 @@ tags:
   - "场景理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_understanding/3d-llava_towards_generalist_3d_lmms_with_omni_superpoint_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/3d-llava_towards_generalist_3d_lmms_with_omni_superpoint_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D-LLaVA: Towards Generalist 3D LMMs with Omni Superpoint Transformer
 
 **会议**: CVPR 2025  
@@ -20,7 +23,8 @@ tags:
 **代码**: [https://github.com/djiajunustc/3D-LLaVA](https://github.com/djiajunustc/3D-LLaVA)  
 **领域**: 3D表示与场景理解  
 **关键词**: 3D LMM, Superpoint Transformer, Visual Connector, Referring Segmentation, Scene Understanding  
-**作者**: Jiajun Deng, Tianyu He, Li Jiang, Tianyu Wang, Feras Dayoub, Ian Reid
+**作者**: Jiajun Deng, Tianyu He, Li Jiang, Tianyu Wang, Feras Dayoub, Ian Reid  
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/3d-llava_towards_generalist_3d_lmms_with_omni_superpoint_transformer/](https://papernotes.org/CVPR2025/3d_understanding/3d-llava_towards_generalist_3d_lmms_with_omni_superpoint_transformer/)  
 
 ## 一句话总结
 

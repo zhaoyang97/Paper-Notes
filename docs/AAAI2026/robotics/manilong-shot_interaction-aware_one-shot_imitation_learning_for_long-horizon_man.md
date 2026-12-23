@@ -13,13 +13,17 @@ tags:
   - "任务分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/robotics/manilong-shot_interaction-aware_one-shot_imitation_learning_for_long-horizon_man/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/manilong-shot_interaction-aware_one-shot_imitation_learning_for_long-horizon_man/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ManiLong-Shot: Interaction-Aware One-Shot Imitation Learning for Long-Horizon Manipulation
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.16302](https://arxiv.org/abs/2512.16302)  
 **代码**: [网站](https://sites.google.com/view/manilong-shot)  
 **领域**: 强化学习  
-**关键词**: 单次模仿学习, 长序列操作, 交互感知, 不变区域, 任务分解
+**关键词**: 单次模仿学习, 长序列操作, 交互感知, 不变区域, 任务分解  
+**网页版**: [https://papernotes.org/AAAI2026/robotics/manilong-shot_interaction-aware_one-shot_imitation_learning_for_long-horizon_man/](https://papernotes.org/AAAI2026/robotics/manilong-shot_interaction-aware_one-shot_imitation_learning_for_long-horizon_man/)  
 
 ## 一句话总结
 

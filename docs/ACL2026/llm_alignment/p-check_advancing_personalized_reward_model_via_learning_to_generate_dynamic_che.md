@@ -13,13 +13,17 @@ tags:
   - "可解释对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_alignment/p-check_advancing_personalized_reward_model_via_learning_to_generate_dynamic_che/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/p-check_advancing_personalized_reward_model_via_learning_to_generate_dynamic_che/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # P-Check: Advancing Personalized Reward Model via Learning to Generate Dynamic Checklist
 
 **会议**: ACL2026  
 **arXiv**: [2601.02986](https://arxiv.org/abs/2601.02986)  
 **代码**: 论文页标注 CODE，缓存中未解析到具体 URL  
 **领域**: 可解释性 / 个性化奖励模型  
-**关键词**: 个性化奖励模型, 动态检查清单, LLM-as-a-Judge, 偏好对比学习, 可解释对齐
+**关键词**: 个性化奖励模型, 动态检查清单, LLM-as-a-Judge, 偏好对比学习, 可解释对齐  
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/p-check_advancing_personalized_reward_model_via_learning_to_generate_dynamic_che/](https://papernotes.org/ACL2026/llm_alignment/p-check_advancing_personalized_reward_model_via_learning_to_generate_dynamic_che/)  
 
 ## 一句话总结
 P-Check 把个性化奖励建模从“给用户历史塞进 judge”改成“先为当前用户和当前问题生成带权重的动态评价 checklist，再用它指导奖励打分”，在 PRISM、Arena、BESPOKE 的个性化偏好预测和下游生成任务上都显著优于 persona、记忆检索和微调奖励模型基线。

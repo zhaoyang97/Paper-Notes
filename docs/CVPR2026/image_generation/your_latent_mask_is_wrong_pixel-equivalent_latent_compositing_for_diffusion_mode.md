@@ -13,11 +13,15 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/your_latent_mask_is_wrong_pixel-equivalent_latent_compositing_for_diffusion_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/your_latent_mask_is_wrong_pixel-equivalent_latent_compositing_for_diffusion_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Your Latent Mask is Wrong: Pixel-Equivalent Latent Compositing for Diffusion Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bradbury_Your_Latent_Mask_is_Wrong_Pixel-Equivalent_Latent_Compositing_for_Diffusion_CVPR_2026_paper.html)  
-**关键词**: 潜空间合成, 扩散修复, VAE, 软掩码, 即插即用
+**关键词**: 潜空间合成, 扩散修复, VAE, 软掩码, 即插即用  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/your_latent_mask_is_wrong_pixel-equivalent_latent_compositing_for_diffusion_mode/](https://papernotes.org/CVPR2026/image_generation/your_latent_mask_is_wrong_pixel-equivalent_latent_compositing_for_diffusion_mode/)  
 
 ## 一句话总结
 这篇论文指出"在 VAE 潜空间里按掩码线性插值两个 latent"这个被广泛使用的修复/编辑套路在数学上是错的，提出"潜空间合成应当与像素空间合成等价（Pixel-Equivalent）"的原则，并用一个仅 7.7M 参数、不动主干的 transformer（DecFormer）学出这个等价算子，把掩码边界误差降低最多 53%，且 FLOP 开销仅约 3.5%。

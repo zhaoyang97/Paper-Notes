@@ -13,13 +13,17 @@ tags:
   - "异常检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/human_understanding/bi-level_optimization_for_self-supervised_ai-generated_face_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/bi-level_optimization_for_self-supervised_ai-generated_face_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bi-Level Optimization for Self-Supervised AI-Generated Face Detection
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.22824](https://arxiv.org/abs/2507.22824)  
 **代码**: [github.com/MZMMSEC/AIGFD_BLO](https://github.com/MZMMSEC/AIGFD_BLO)  
 **领域**: 人脸理解 / AI生成检测  
-**关键词**: AI生成人脸检测, 双层优化, 自监督学习, EXIF元数据, 异常检测
+**关键词**: AI生成人脸检测, 双层优化, 自监督学习, EXIF元数据, 异常检测  
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/bi-level_optimization_for_self-supervised_ai-generated_face_detection/](https://papernotes.org/ICCV2025/human_understanding/bi-level_optimization_for_self-supervised_ai-generated_face_detection/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "因果干预"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/hidden_error_awareness_in_chain-of-thought_reasoning_the_signal_is_diagnostic_no/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/hidden_error_awareness_in_chain-of-thought_reasoning_the_signal_is_diagnostic_no/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hidden Error Awareness in Chain-of-Thought Reasoning: The Signal Is Diagnostic, Not Causal
 
 **会议**: ICML 2026  
 **arXiv**: [2605.09502](https://arxiv.org/abs/2605.09502)  
 **代码**: 论文附录给出关键代码片段  
 **领域**: LLM 推理 / 机制可解释性 / CoT 忠实性  
-**关键词**: 思维链, 隐藏状态探针, 错误检测, 激活引导, 因果干预
+**关键词**: 思维链, 隐藏状态探针, 错误检测, 激活引导, 因果干预  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/hidden_error_awareness_in_chain-of-thought_reasoning_the_signal_is_diagnostic_no/](https://papernotes.org/ICML2026/llm_reasoning/hidden_error_awareness_in_chain-of-thought_reasoning_the_signal_is_diagnostic_no/)  
 
 ## 一句话总结
 用一个简单的逻辑回归探针在 LLM 思维链生成时的隐藏状态上能以 0.95 AUROC 预测整条推理是否会出错（从第 1 步就有 0.79），但文本表面同样训出来的分类器只有 0.59；可惜 4 种干预手段（激活引导、探针引导 best-of-N、自我修正、激活补丁）全部失败——这个错误信号是"诊断性"的而非"因果性"的。

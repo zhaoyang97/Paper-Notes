@@ -13,13 +13,17 @@ tags:
   - "实例级融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/cooptrack_exploring_end-to-end_learning_for_efficient_cooperative_sequential_per/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/cooptrack_exploring_end-to-end_learning_for_efficient_cooperative_sequential_per/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoopTrack: Exploring End-to-End Learning for Efficient Cooperative Sequential Perception
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.19239](https://arxiv.org/abs/2507.19239)  
 **代码**: [GitHub](https://github.com/zhongjiaru/CoopTrack)  
 **领域**: 自动驾驶  
-**关键词**: 协同感知, 3D多目标跟踪, 端到端学习, 车路协同, 实例级融合
+**关键词**: 协同感知, 3D多目标跟踪, 端到端学习, 车路协同, 实例级融合  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/cooptrack_exploring_end-to-end_learning_for_efficient_cooperative_sequential_per/](https://papernotes.org/ICCV2025/autonomous_driving/cooptrack_exploring_end-to-end_learning_for_efficient_cooperative_sequential_per/)  
 
 ## 一句话总结
 

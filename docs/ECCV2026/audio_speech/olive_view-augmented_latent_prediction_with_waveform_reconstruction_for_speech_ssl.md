@@ -13,13 +13,17 @@ tags:
   - "GAN"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OLIVE: View-Augmented Latent Prediction with Waveform Reconstruction for Speech SSL
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.30356](https://arxiv.org/abs/2606.30356)  
 **代码**: 有（训练后将公开）  
 **领域**: 语音处理 / 自监督学习 / 语音生成  
-**关键词**: 语音自监督学习、分析-合成联合建模、掩码蒸馏、波形重建、HiFi-GAN
+**关键词**: 语音自监督学习、分析-合成联合建模、掩码蒸馏、波形重建、HiFi-GAN  
+**网页版**: [https://papernotes.org/ECCV2026/](https://papernotes.org/ECCV2026/)  
 
 ## 一句话总结
 OLIVE 提出一种同时优化「分析」（视图增强掩码蒸馏）与「合成」（波形重建）的语音自监督学习框架，通过在早期编码器特征上施加重建约束、后期上下文表征由不变性蒸馏主导，使单一预训练模型兼顾下游判别任务与高质量波形生成。

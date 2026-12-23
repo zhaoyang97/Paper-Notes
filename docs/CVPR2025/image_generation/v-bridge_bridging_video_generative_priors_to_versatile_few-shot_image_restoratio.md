@@ -13,13 +13,17 @@ tags:
   - "all-in-one restoration"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/v-bridge_bridging_video_generative_priors_to_versatile_few-shot_image_restoratio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/v-bridge_bridging_video_generative_priors_to_versatile_few-shot_image_restoratio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # V-Bridge: Bridging Video Generative Priors to Versatile Few-shot Image Restoration
 
 **会议**: CVPR2025  
 **arXiv**: [2603.13089](https://arxiv.org/abs/2603.13089)  
 **代码**: [V-Bridge](https://github.com/Shenghe-Zheng/V-Bridge) (开源项目)  
 **领域**: 图像生成  
-**关键词**: video generative prior, few-shot image restoration, progressive restoration, drift correction, all-in-one restoration
+**关键词**: video generative prior, few-shot image restoration, progressive restoration, drift correction, all-in-one restoration  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/v-bridge_bridging_video_generative_priors_to_versatile_few-shot_image_restoratio/](https://papernotes.org/CVPR2025/image_generation/v-bridge_bridging_video_generative_priors_to_versatile_few-shot_image_restoratio/)  
 
 ## 一句话总结
 将图像复原重新定义为**渐进式视频生成过程**，利用预训练视频生成模型（Wan2.2-TI2V-5B）的先验知识，仅用 1,000 个多任务训练样本（不到现有方法的 2%）即可实现竞争力的多任务图像复原。

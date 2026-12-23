@@ -13,13 +13,17 @@ tags:
   - "大型算子模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/f-adapter_frequency-adaptive_parameter-efficient_fine-tuning_in_scientific_machi/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/f-adapter_frequency-adaptive_parameter-efficient_fine-tuning_in_scientific_machi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # F-Adapter: Frequency-Adaptive Parameter-Efficient Fine-Tuning in Scientific Machine Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.23173](https://arxiv.org/abs/2509.23173)  
 **代码**: [有](https://github.com/)  
 **领域**: 科学计算  
-**关键词**: 参数高效微调, 傅里叶神经算子, 频率自适应, 科学机器学习, 大型算子模型
+**关键词**: 参数高效微调, 傅里叶神经算子, 频率自适应, 科学机器学习, 大型算子模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/f-adapter_frequency-adaptive_parameter-efficient_fine-tuning_in_scientific_machi/](https://papernotes.org/NeurIPS2025/physics/f-adapter_frequency-adaptive_parameter-efficient_fine-tuning_in_scientific_machi/)  
 
 ## 一句话总结
 本文首次系统研究了科学机器学习中预训练大型算子模型(LOM)的参数高效微调(PEFT)，发现 LoRA 在傅里叶层中存在深度放大的近似误差下界，而 Adapter 保留了通用逼近能力；据此提出频率自适应 Adapter（F-Adapter），按频谱能量分配 Adapter 容量，在 3D Navier-Stokes 预测任务上仅调参不到 2% 即达到 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "DDPG"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/fedrain-lite_federated_reinforcement_algorithms_for_improving_idealised_numerica/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/fedrain-lite_federated_reinforcement_algorithms_for_improving_idealised_numerica/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedRAIN-Lite: Federated Reinforcement Algorithms for Improving Idealised Numerical Weather and Climate Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.14315](https://arxiv.org/abs/2508.14315)  
 **代码**: [GitHub](https://github.com/p3jitnath/climate-rl-fedrl)  
 **领域**: 强化学习  
-**关键词**: 联邦强化学习, 气候模型, 参数化, 能量平衡模型, DDPG
+**关键词**: 联邦强化学习, 气候模型, 参数化, 能量平衡模型, DDPG  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/fedrain-lite_federated_reinforcement_algorithms_for_improving_idealised_numerica/](https://papernotes.org/NeurIPS2025/reinforcement_learning/fedrain-lite_federated_reinforcement_algorithms_for_improving_idealised_numerica/)  
 
 ## 一句话总结
 提出 FedRAIN-Lite 联邦强化学习框架，将 RL 智能体分配到不同纬度带学习局部气候参数化策略并定期全局聚合，在层次化理想能量平衡模型上验证 DDPG 在热带和中纬度区域可将面积加权 RMSE 降低 50% 以上，为 RL 扩展到全尺度 GCM 提供了可行路径。

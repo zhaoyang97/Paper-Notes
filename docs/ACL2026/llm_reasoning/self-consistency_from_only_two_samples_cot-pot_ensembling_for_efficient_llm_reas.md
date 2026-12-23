@@ -13,13 +13,17 @@ tags:
   - "贝叶斯早停"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/self-consistency_from_only_two_samples_cot-pot_ensembling_for_efficient_llm_reas/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/self-consistency_from_only_two_samples_cot-pot_ensembling_for_efficient_llm_reas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Consistency from Only Two Samples: CoT-PoT Ensembling for Efficient LLM Reasoning
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.17433](https://arxiv.org/abs/2604.17433)  
 **代码**: 无  
 **领域**: LLM推理效率  
-**关键词**: 自一致性, 思维链, 程序化思维, 跨模态集成, 贝叶斯早停
+**关键词**: 自一致性, 思维链, 程序化思维, 跨模态集成, 贝叶斯早停  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/self-consistency_from_only_two_samples_cot-pot_ensembling_for_efficient_llm_reas/](https://papernotes.org/ACL2026/llm_reasoning/self-consistency_from_only_two_samples_cot-pot_ensembling_for_efficient_llm_reas/)  
 
 ## 一句话总结
 

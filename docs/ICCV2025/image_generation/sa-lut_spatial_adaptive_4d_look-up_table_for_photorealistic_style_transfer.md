@@ -13,13 +13,17 @@ tags:
   - "实时色彩分级"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/sa-lut_spatial_adaptive_4d_look-up_table_for_photorealistic_style_transfer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/sa-lut_spatial_adaptive_4d_look-up_table_for_photorealistic_style_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SA-LUT: Spatial Adaptive 4D Look-Up Table for Photorealistic Style Transfer
 
 **会议**: ICCV 2025  
 **arXiv**: [2506.13465](https://arxiv.org/abs/2506.13465)  
 **代码**: [https://github.com/Ry3nG/SA-LUT](https://github.com/Ry3nG/SA-LUT)  
 **领域**: 图像生成 / 风格迁移  
-**关键词**: 写实风格迁移, 4D LUT, 空间自适应, 上下文映射, 实时色彩分级
+**关键词**: 写实风格迁移, 4D LUT, 空间自适应, 上下文映射, 实时色彩分级  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/sa-lut_spatial_adaptive_4d_look-up_table_for_photorealistic_style_transfer/](https://papernotes.org/ICCV2025/image_generation/sa-lut_spatial_adaptive_4d_look-up_table_for_photorealistic_style_transfer/)  
 
 ## 一句话总结
 

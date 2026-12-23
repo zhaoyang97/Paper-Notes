@@ -13,13 +13,17 @@ tags:
   - "imitation learning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/act_to_see_see_to_act_diffusion-driven_perception-action_interplay_for_adaptive_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/act_to_see_see_to_act_diffusion-driven_perception-action_interplay_for_adaptive_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Act to See, See to Act: Diffusion-Driven Perception-Action Interplay for Adaptive Policies
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.25822](https://arxiv.org/abs/2509.25822)  
 **代码**: [项目主页](https://jingwang18.github.io/dp-ag.github.io/)  
 **领域**: 扩散模型 / 机器人学习 / 模仿学习  
-**关键词**: diffusion policy, perception-action loop, VJP, variational inference, imitation learning
+**关键词**: diffusion policy, perception-action loop, VJP, variational inference, imitation learning  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/act_to_see_see_to_act_diffusion-driven_perception-action_interplay_for_adaptive_/](https://papernotes.org/NeurIPS2025/robotics/act_to_see_see_to_act_diffusion-driven_perception-action_interplay_for_adaptive_/)  
 
 ## 一句话总结
 提出 DP-AG（Action-Guided Diffusion Policy），通过将扩散策略的噪声预测的 Vector-Jacobian Product (VJP) 作为结构化随机力驱动隐观测特征在扩散步骤间动态演化，并用循环一致对比损失闭合感知-动作环路，在 Push-T 上提升 6%、Dynamic Push-T 上提升 13%、真实 UR5 机器人上成功率提升 23%+。

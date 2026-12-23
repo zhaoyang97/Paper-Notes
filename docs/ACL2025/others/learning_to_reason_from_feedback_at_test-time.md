@@ -12,13 +12,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/learning_to_reason_from_feedback_at_test-time/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/learning_to_reason_from_feedback_at_test-time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Reason from Feedback at Test-Time
 
 **会议**: ACL 2025  
 **arXiv**: [2502.15771](https://arxiv.org/abs/2502.15771)  
 **代码**: 有  
 **领域**: 其他  
-**关键词**: 测试时计算, 反馈利用, 测试时优化, 推理可扩展性, 强化学习
+**关键词**: 测试时计算, 反馈利用, 测试时优化, 推理可扩展性, 强化学习  
+**网页版**: [https://papernotes.org/ACL2025/others/learning_to_reason_from_feedback_at_test-time/](https://papernotes.org/ACL2025/others/learning_to_reason_from_feedback_at_test-time/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "自纠错"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/beyond_masks_efficient_flexible_diffusion_language_models_via_deletion-insertion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/beyond_masks_efficient_flexible_diffusion_language_models_via_deletion-insertion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Masks: Efficient, Flexible Diffusion Language Models via Deletion-Insertion Processes
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VbvXjs5f72](https://openreview.net/forum?id=VbvXjs5f72)  
 **代码**: https://github.com/FMD-NEXT/DID  
 **领域**: 扩散语言模型 / 语言模型预训练  
-**关键词**: 离散扩散、删除-插入过程、插入分数、变长生成、自纠错
+**关键词**: 离散扩散、删除-插入过程、插入分数、变长生成、自纠错  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/beyond_masks_efficient_flexible_diffusion_language_models_via_deletion-insertion/](https://papernotes.org/ICLR2026/llm_efficiency/beyond_masks_efficient_flexible_diffusion_language_models_via_deletion-insertion/)  
 
 ## 一句话总结
 DID 把扩散语言模型的「掩码-去掩码」彻底换成「删除-插入」两条连续时间马尔可夫链：前向把 token 逐个删到空序列、后向从空序列逐个插回去，再配一套基于「插入分数」的 DISE 训练目标和并行动态规划，既扔掉了占一半算力的 `<MASK>`/`<PAD>` token，又天然支持变长和生成中自纠错，定长/变长两种设定下训练加速最高 3.42×、推理加速最高 3.79×。

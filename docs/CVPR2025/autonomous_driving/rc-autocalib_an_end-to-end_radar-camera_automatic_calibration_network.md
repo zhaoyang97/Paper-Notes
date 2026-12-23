@@ -13,13 +13,17 @@ tags:
   - "噪声抗性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/rc-autocalib_an_end-to-end_radar-camera_automatic_calibration_network/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/rc-autocalib_an_end-to-end_radar-camera_automatic_calibration_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RC-AutoCalib: An End-to-End Radar-Camera Automatic Calibration Network
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.22427](https://arxiv.org/abs/2505.22427)  
 **代码**: [https://github.com/nycu-acm/RC-AutoCalib](https://github.com/nycu-acm/RC-AutoCalib)  
 **领域**: 自动驾驶 / 传感器标定  
-**关键词**: 雷达-相机标定, 在线自标定, 双视角表示, 特征匹配, 噪声抗性
+**关键词**: 雷达-相机标定, 在线自标定, 双视角表示, 特征匹配, 噪声抗性  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/rc-autocalib_an_end-to-end_radar-camera_automatic_calibration_network/](https://papernotes.org/CVPR2025/autonomous_driving/rc-autocalib_an_end-to-end_radar-camera_automatic_calibration_network/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "视频问答数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/learning_to_reason_in_4d_dynamic_spatial_understanding_for_vision_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/learning_to_reason_in_4d_dynamic_spatial_understanding_for_vision_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Reason in 4D: Dynamic Spatial Understanding for Vision Language Models
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/TencentARC/DSR_Suite  
 **领域**: 多模态VLM / 空间推理  
 **关键词**: 动态空间推理, 4D 理解, VLM, Q-Former, 视频问答数据集  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/learning_to_reason_in_4d_dynamic_spatial_understanding_for_vision_language_model/](https://papernotes.org/CVPR2026/vlm_reasoning/learning_to_reason_in_4d_dynamic_spatial_understanding_for_vision_language_model/)  
 
 ## 一句话总结
 针对 VLM 普遍不会"动态空间推理"（理解物体在 3D 空间中随时间如何运动/相对关系如何变化）的问题，本文提出 DSR Suite：用视觉基础模型从野外视频自动生成带几何线索的多选问答，构建训练集 DSR-Train 和人工精修的评测基准 DSR-Bench，并设计一个轻量的几何选择模块 GSM（双 Q-Former）把"问题相关"的 3D 先验注入 Qwen2.5-VL-7B，使其在 DSR-Bench 上以 58.9% 大幅超越所有对手（次优 38.4%），同时不牺牲通用视频理解能力。

@@ -13,13 +13,17 @@ tags:
   - "Reconstruct to Discriminate"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/social_computing/how_does_misinformation_affect_large_language/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/how_does_misinformation_affect_large_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How does Misinformation Affect Large Language Model Behaviors and Preferences?
 
 **会议**: ACL 2025  
 **arXiv**: [2505.21608](https://arxiv.org/abs/2505.21608)  
 **代码**: [https://github.com/GKNL/MisBench](https://github.com/GKNL/MisBench)  
 **领域**: 社会计算  
-**关键词**: misinformation, knowledge conflict, MisBench, LLM robustness, Reconstruct to Discriminate
+**关键词**: misinformation, knowledge conflict, MisBench, LLM robustness, Reconstruct to Discriminate  
+**网页版**: [https://papernotes.org/ACL2025/social_computing/how_does_misinformation_affect_large_language/](https://papernotes.org/ACL2025/social_computing/how_does_misinformation_affect_large_language/)  
 
 ## 一句话总结
 构建了目前最大的误信息评估基准 MisBench（1034 万条误信息），从知识冲突类型和文本风格两个维度系统分析 LLM 对误信息的行为和偏好，并提出 RtD 方法结合外部知识源提升误信息检测能力。

@@ -13,13 +13,17 @@ tags:
   - "corruption robustness"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/panda_test-time_adaptation_with_negative_data_augmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/panda_test-time_adaptation_with_negative_data_augmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Panda: Test-Time Adaptation with Negative Data Augmentation
 
 **会议**: AAAI2026  
 **arXiv**: [2511.10481](https://arxiv.org/abs/2511.10481)  
 **代码**: [ruxideng/Panda](https://github.com/ruxideng/Panda)  
 **领域**: 多模态VLM  
-**关键词**: test-time adaptation, negative data augmentation, CLIP, prediction bias, corruption robustness
+**关键词**: test-time adaptation, negative data augmentation, CLIP, prediction bias, corruption robustness  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/panda_test-time_adaptation_with_negative_data_augmentation/](https://papernotes.org/AAAI2026/multimodal_vlm/panda_test-time_adaptation_with_negative_data_augmentation/)  
 
 ## 一句话总结
 提出 Panda，通过负数据增强（patch 打乱重组）生成保留 corruption 但破坏语义的图像，用其特征偏移原始嵌入以抑制 corruption 引起的预测偏差，以极低开销（<10%）即插即用提升各类 TTA 方法的鲁棒性。

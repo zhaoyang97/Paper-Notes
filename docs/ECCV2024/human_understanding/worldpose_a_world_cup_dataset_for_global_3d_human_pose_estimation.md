@@ -13,13 +13,17 @@ tags:
   - "体育分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/human_understanding/worldpose_a_world_cup_dataset_for_global_3d_human_pose_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/worldpose_a_world_cup_dataset_for_global_3d_human_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WorldPose: A World Cup Dataset for Global 3D Human Pose Estimation
 
 **会议**: ECCV 2024  
 **arXiv**: [2501.02771](https://arxiv.org/abs/2501.02771)  
 **代码**: [https://eth-ait.github.io/WorldPoseDataset/](https://eth-ait.github.io/WorldPoseDataset/) (数据集页面)  
 **领域**: 人体理解  
-**关键词**: 多人姿态估计, 全局轨迹, SMPL, 数据集, 体育分析
+**关键词**: 多人姿态估计, 全局轨迹, SMPL, 数据集, 体育分析  
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/worldpose_a_world_cup_dataset_for_global_3d_human_pose_estimation/](https://papernotes.org/ECCV2024/human_understanding/worldpose_a_world_cup_dataset_for_global_3d_human_pose_estimation/)  
 
 ## 一句话总结
 利用2022年FIFA世界杯体育场部署的多视角静态摄像机基础设施，构建了首个大规模多人全局3D姿态估计数据集WorldPose，包含约250万个3D姿态和超过120公里的全局轨迹，并揭示了现有全局姿态估计方法在多人场景下面临的严峻挑战。

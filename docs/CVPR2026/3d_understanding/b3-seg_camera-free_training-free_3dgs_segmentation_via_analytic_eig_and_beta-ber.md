@@ -13,6 +13,9 @@ tags:
   - "开放词汇"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/b3-seg_camera-free_training-free_3dgs_segmentation_via_analytic_eig_and_beta-ber/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/b3-seg_camera-free_training-free_3dgs_segmentation_via_analytic_eig_and_beta-ber/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # B³-Seg: Camera-Free, Training-Free 3DGS Segmentation via Analytic EIG and Beta-Bernoulli Bayesian Updates
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开（论文未给出仓库链接）  
 **领域**: 3D表示与场景理解  
 **关键词**: 3DGS分割, 贝叶斯更新, 主动视角选择, 期望信息增益, 开放词汇  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/b3-seg_camera-free_training-free_3dgs_segmentation_via_analytic_eig_and_beta-ber/](https://papernotes.org/CVPR2026/3d_understanding/b3-seg_camera-free_training-free_3dgs_segmentation_via_analytic_eig_and_beta-ber/)  
 
 ## 一句话总结
 B³-Seg 把"在一份现成 3DGS 资产上分割指定物体"这件事重写成一串 Beta-Bernoulli 贝叶斯更新，并用解析形式的期望信息增益（EIG）主动挑下一个最有信息量的相机视角，做到无相机轨迹、无训练、开放词汇、几秒出结果，精度可逼近耗时几十分钟的监督方法。

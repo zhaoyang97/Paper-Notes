@@ -13,13 +13,17 @@ tags:
   - "critical reasoning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/llm_robustness_incorrect_mcq/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/llm_robustness_incorrect_mcq/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Wait, that's not an option: LLMs Robustness with Incorrect Multiple-Choice Options
 
 **会议**: ACL 2025  
 **arXiv**: [2409.00113](https://arxiv.org/abs/2409.00113)  
 **代码**: [GitHub](https://github.com/GracjanGoral/When-All-Options-Are-Wrong)  
 **领域**: LLM/NLP  
-**关键词**: reflective judgment, LLM alignment, multiple-choice, instruction following, critical reasoning
+**关键词**: reflective judgment, LLM alignment, multiple-choice, instruction following, critical reasoning  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/llm_robustness_incorrect_mcq/](https://papernotes.org/ACL2025/llm_nlp/llm_robustness_incorrect_mcq/)  
 
 ## 一句话总结
 提出"反思判断力"（Reflective Judgment）概念来衡量 LLM 在所有选项都错误的选择题中拒绝选择的能力，发现对齐后的模型（GPT-4o 等）往往盲目服从指令选择错误选项，而基座模型反而表现更好，且该能力随模型规模增大而涌现。

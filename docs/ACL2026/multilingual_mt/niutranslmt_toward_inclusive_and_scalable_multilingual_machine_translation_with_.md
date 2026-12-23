@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/niutranslmt_toward_inclusive_and_scalable_multilingual_machine_translation_with_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/niutranslmt_toward_inclusive_and_scalable_multilingual_machine_translation_with_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NiuTrans.LMT: Toward Inclusive and Scalable Multilingual Machine Translation with LLMs
 
 **会议**: ACL 2026  
 **arXiv**: [2511.07003](https://arxiv.org/abs/2511.07003)  
 **代码**: <https://github.com/NiuTrans/LMT>  
 **领域**: 机器翻译 / 多语言 / LLM适配  
-**关键词**: 多语言机器翻译、方向退化、Strategic Downsampling、Parallel Multilingual Prompting、GRPO
+**关键词**: 多语言机器翻译、方向退化、Strategic Downsampling、Parallel Multilingual Prompting、GRPO  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/niutranslmt_toward_inclusive_and_scalable_multilingual_machine_translation_with_/](https://papernotes.org/ACL2026/multilingual_mt/niutranslmt_toward_inclusive_and_scalable_multilingual_machine_translation_with_/)  
 
 ## 一句话总结
 本文发布 NiuTrans.LMT，一个覆盖 60 种语言、234 个中英双中心翻译方向、0.6B/1.7B/4B/8B 四种规模的开源 LLM 机器翻译套件，并指出多路平行数据在对称 SFT 中会造成 X→中/英方向退化，再用 Strategic Downsampling、Parallel Multilingual Prompting 和 COMET 奖励的 GRPO 把质量拉回到强开源 MMT 系统水平。

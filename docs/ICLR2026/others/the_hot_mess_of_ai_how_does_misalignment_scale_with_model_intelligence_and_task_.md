@@ -12,13 +12,17 @@ tags:
   - "AI对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/the_hot_mess_of_ai_how_does_misalignment_scale_with_model_intelligence_and_task_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/the_hot_mess_of_ai_how_does_misalignment_scale_with_model_intelligence_and_task_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Hot Mess of AI: How Does Misalignment Scale With Model Intelligence and Task Complexity?
 
 **会议**: ICLR 2026  
 **arXiv**: [2601.23045](https://arxiv.org/abs/2601.23045)  
 **代码**: 有  
 **领域**: 其他 / AI安全  
-**关键词**: 偏差-方差分解, AI不连贯性, 推理长度, 模型规模, AI对齐
+**关键词**: 偏差-方差分解, AI不连贯性, 推理长度, 模型规模, AI对齐  
+**网页版**: [https://papernotes.org/ICLR2026/others/the_hot_mess_of_ai_how_does_misalignment_scale_with_model_intelligence_and_task_/](https://papernotes.org/ICLR2026/others/the_hot_mess_of_ai_how_does_misalignment_scale_with_model_intelligence_and_task_/)  
 
 ## 一句话总结
 将AI模型错误分解为偏差（systematic misalignment）和方差（incoherent behavior），发现：推理越长→越不连贯；更大模型在困难任务上更不连贯。这暗示未来超级AI更可能表现为"工业事故"式的不可预测失败，而非一致追求错误目标。

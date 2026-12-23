@@ -13,13 +13,17 @@ tags:
   - "推理时缩放"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/scaling_group_inference_for_diverse_and_high-quality_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/scaling_group_inference_for_diverse_and_high-quality_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Group Inference for Diverse and High-Quality Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IyTNxjTuWT](https://openreview.net/forum?id=IyTNxjTuWT)  
 **代码**: 无（补充材料含匿名代码）  
 **领域**: 扩散模型 / 图像生成 / 推理时缩放  
-**关键词**: 群体推理, 多样性, 二次整数规划, 渐进式剪枝, 推理时缩放
+**关键词**: 群体推理, 多样性, 二次整数规划, 渐进式剪枝, 推理时缩放  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/scaling_group_inference_for_diverse_and_high-quality_generation/](https://papernotes.org/ICLR2026/image_generation/scaling_group_inference_for_diverse_and_high-quality_generation/)  
 
 ## 一句话总结
 针对"用户一次看到一组图（4-8 张）但 i.i.d. 采样出来的图高度雷同"这个痛点，本文把"为一个 prompt 生成一组图"重新表述成一个**二次整数规划（QIP）选择问题**——从大候选池里挑一个子集，同时最大化单图质量（一元项）和组内多样性（二元项）；再用"中间预测可作为最终图的可靠预览"这一观察做**渐进式剪枝**，把复杂度从 $O(MT)$ 降到 $O(M+KT)$，在质量-多样性 Pareto 前沿上全面压过 CFG、Interval Guidance、Particle Guidance 等基线。

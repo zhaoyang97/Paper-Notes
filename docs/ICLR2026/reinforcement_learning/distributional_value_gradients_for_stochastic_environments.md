@@ -13,13 +13,17 @@ tags:
   - "最大均值差异"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/distributional_value_gradients_for_stochastic_environments/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/distributional_value_gradients_for_stochastic_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distributional value gradients for stochastic environments
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=6hZAo6fZvJ](https://openreview.net/forum?id=6hZAo6fZvJ)  
 **代码**: https://github.com/BaptisteDebes/Distributional-value-gradients （有，JAX）  
 **领域**: 强化学习  
-**关键词**: 分布式强化学习, 价值梯度, Sobolev 训练, 世界模型, 最大均值差异
+**关键词**: 分布式强化学习, 价值梯度, Sobolev 训练, 世界模型, 最大均值差异  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/distributional_value_gradients_for_stochastic_environments/](https://papernotes.org/ICLR2026/reinforcement_learning/distributional_value_gradients_for_stochastic_environments/)  
 
 ## 一句话总结
 针对 MAGE 这类"用价值梯度做信用分配"的方法在随机/噪声环境里失灵的问题，本文把分布式强化学习从"建模回报分布"扩展到"同时建模回报及其对动作的梯度的联合分布"，提出 Sobolev 分布式 Bellman 算子、可微世界模型与 max-sliced MMD 度量，给出梯度感知 RL 的首个收缩性证明，并在带噪 MuJoCo 上比确定性梯度方法更鲁棒。

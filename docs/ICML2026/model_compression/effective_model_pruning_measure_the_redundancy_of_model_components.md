@@ -13,6 +13,9 @@ tags:
   - "通用阈值"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/effective_model_pruning_measure_the_redundancy_of_model_components/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/effective_model_pruning_measure_the_redundancy_of_model_components/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Effective Model Pruning: Measure the Redundancy of Model Components
 
 **会议**: ICML 2026 Spotlight  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/noMushroomw/Effective-model-pruning  
 **领域**: 模型压缩  
 **关键词**: 模型剪枝、有效样本量、逆 Simpson 指数、自适应稀疏度、通用阈值  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/effective_model_pruning_measure_the_redundancy_of_model_components/](https://papernotes.org/ICML2026/model_compression/effective_model_pruning_measure_the_redundancy_of_model_components/)  
 
 ## 一句话总结
 本文借鉴粒子滤波中的「有效样本量」概念，把任意打分向量直接映射到一个自适应保留个数 $N_{\text{eff}} = \lfloor 1/\sum_i \omega_i^2 \rfloor$，作为剪枝阈值，避免人工设定稀疏度并给出剪枝前后损失变化的理论上界。

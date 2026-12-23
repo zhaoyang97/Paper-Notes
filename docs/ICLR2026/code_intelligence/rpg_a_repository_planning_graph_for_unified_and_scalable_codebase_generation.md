@@ -13,13 +13,17 @@ tags:
   - "test-driven 开发"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/rpg_a_repository_planning_graph_for_unified_and_scalable_codebase_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/rpg_a_repository_planning_graph_for_unified_and_scalable_codebase_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RPG: A Repository Planning Graph for Unified and Scalable Codebase Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VAQq3Y8tIF](https://openreview.net/forum?id=VAQq3Y8tIF)  
 **代码**: https://github.com/microsoft/RPG-ZeroRepo  
 **领域**: 代码智能 / 仓库级代码生成 / LLM Agent  
-**关键词**: 仓库级代码生成、规划图、结构化规划、ZeroRepo、test-driven 开发
+**关键词**: 仓库级代码生成、规划图、结构化规划、ZeroRepo、test-driven 开发  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/rpg_a_repository_planning_graph_for_unified_and_scalable_codebase_generation/](https://papernotes.org/ICLR2026/code_intelligence/rpg_a_repository_planning_graph_for_unified_and_scalable_codebase_generation/)  
 
 ## 一句话总结
 本文提出 Repository Planning Graph（RPG），把"建什么功能（proposal）"和"怎么实现（implementation）"统一编码进一张显式的图（节点是能力/文件/函数，边是数据流与层级），并基于它构建 ZeroRepo 框架，按"提案级建图 → 实现级建图 → 图引导代码生成"三阶段从零生成整仓代码，在自建的 RepoCraft 基准上做到 81.5% 覆盖率、69.7% 通过率、平均 36K 行代码，规模是最强 baseline（Claude Code）的 3.9×。

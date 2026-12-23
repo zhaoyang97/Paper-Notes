@@ -13,13 +13,17 @@ tags:
   - "强对数凹分布"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/acceleration_and_its_limits_in_gaussian_variational_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/acceleration_and_its_limits_in_gaussian_variational_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Acceleration and its Limits in Gaussian Variational Inference
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.21020](https://arxiv.org/abs/2610.21020)  
 **OpenReview**: [https://openreview.net/forum?id=mKsRKa8Rbj](https://openreview.net/forum?id=mKsRKa8Rbj)  
 **领域**: 优化/理论  
-**关键词**: 高斯变分推断, 动量加速, 查询复杂度下界, 方差缩减, 强对数凹分布
+**关键词**: 高斯变分推断, 动量加速, 查询复杂度下界, 方差缩减, 强对数凹分布  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/acceleration_and_its_limits_in_gaussian_variational_inference/](https://papernotes.org/ICLR2027/optimization/acceleration_and_its_limits_in_gaussian_variational_inference/)  
 
 ## 一句话总结
 本文系统刻画了强对数凹目标下全协方差高斯变分推断（GVI）中动量加速的能力边界：在精确期望下可达到经典 $O(\sqrt{\kappa}\log(1/\varepsilon))$ 速率，但在仅能逐点查询导数时证明了任意随机算法都需要 $\kappa^{1-o(1)}$ 次查询的下界，并进一步在 Hessian Lipschitz 条件下构造出带方差缩减的随机加速算法以重新恢复 $\sqrt{\kappa}$ 复杂度。

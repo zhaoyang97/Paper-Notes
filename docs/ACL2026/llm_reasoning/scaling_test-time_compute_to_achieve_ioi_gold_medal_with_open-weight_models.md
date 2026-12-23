@@ -13,13 +13,17 @@ tags:
   - "开源模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/scaling_test-time_compute_to_achieve_ioi_gold_medal_with_open-weight_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/scaling_test-time_compute_to_achieve_ioi_gold_medal_with_open-weight_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Test-Time Compute to Achieve IOI Gold Medal with Open-Weight Models
 
 **会议**: ACL 2026  
 **arXiv**: [2510.14232](https://arxiv.org/abs/2510.14232)  
 **代码**: [NVIDIA-NeMo/Skills](https://github.com/NVIDIA-NeMo/Skills/tree/main/recipes)  
 **领域**: LLM推理  
-**关键词**: 测试时计算, 竞赛编程, IOI, 行为聚类, 开源模型
+**关键词**: 测试时计算, 竞赛编程, IOI, 行为聚类, 开源模型  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/scaling_test-time_compute_to_achieve_ioi_gold_medal_with_open-weight_models/](https://papernotes.org/ACL2026/llm_reasoning/scaling_test-time_compute_to_achieve_ioi_gold_medal_with_open-weight_models/)  
 
 ## 一句话总结
 

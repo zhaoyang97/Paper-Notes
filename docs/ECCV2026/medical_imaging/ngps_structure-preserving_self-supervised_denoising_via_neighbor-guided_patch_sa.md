@@ -13,13 +13,17 @@ tags:
   - "patch匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/medical_imaging/ngps_structure-preserving_self-supervised_denoising_via_neighbor-guided_patch_sa/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/medical_imaging/ngps_structure-preserving_self-supervised_denoising_via_neighbor-guided_patch_sa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NGPS: Structure-Preserving Self-Supervised Denoising via Neighbor-Guided Patch Sampling
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.23200](https://arxiv.org/abs/2606.23200)  
 **代码**: [https://github.com/cv-cho/NGPS](https://github.com/cv-cho/NGPS) (有)  
 **领域**: 医学图像 / 自监督学习  
-**关键词**: 自监督去噪, 邻片监督, 医学影像, 错位处理, patch匹配
+**关键词**: 自监督去噪, 邻片监督, 医学影像, 错位处理, patch匹配  
+**网页版**: [https://papernotes.org/ECCV2026/medical_imaging/ngps_structure-preserving_self-supervised_denoising_via_neighbor-guided_patch_sa/](https://papernotes.org/ECCV2026/medical_imaging/ngps_structure-preserving_self-supervised_denoising_via_neighbor-guided_patch_sa/)  
 
 ## 一句话总结
 NGPS 提出一种轻量级邻片自监督去噪框架：对层间错位区域，在噪声衰减引导图上做局部 patch 匹配，但训练目标从原始噪声邻片的匹配坐标取像素值，从而实现"结构匹配与信号检索解耦"，无需密集形变场估计，在低剂量 CT 和 MRI 上一致提升保真度与结构敏感指标。

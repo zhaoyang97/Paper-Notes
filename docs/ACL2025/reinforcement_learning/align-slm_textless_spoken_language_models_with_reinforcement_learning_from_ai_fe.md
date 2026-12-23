@@ -13,13 +13,17 @@ tags:
   - "semantic alignment"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/reinforcement_learning/align-slm_textless_spoken_language_models_with_reinforcement_learning_from_ai_fe/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/reinforcement_learning/align-slm_textless_spoken_language_models_with_reinforcement_learning_from_ai_fe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Align-SLM: Textless Spoken Language Models with Reinforcement Learning from AI Feedback
 
 **会议**: ACL 2025  
 **arXiv**: [2411.01834](https://arxiv.org/abs/2411.01834)  
 **代码**: 无（基于开源 TWIST 模型）  
 **领域**: 强化学习 / 语音语言模型  
-**关键词**: Spoken Language Model, DPO, RLAIF, preference optimization, semantic alignment
+**关键词**: Spoken Language Model, DPO, RLAIF, preference optimization, semantic alignment  
+**网页版**: [https://papernotes.org/ACL2025/reinforcement_learning/align-slm_textless_spoken_language_models_with_reinforcement_learning_from_ai_fe/](https://papernotes.org/ACL2025/reinforcement_learning/align-slm_textless_spoken_language_models_with_reinforcement_learning_from_ai_fe/)  
 
 ## 一句话总结
 

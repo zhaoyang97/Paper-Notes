@@ -14,6 +14,9 @@ tags:
   - "数据效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/learning_koopman_representations_with_controllability_guarantees/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/learning_koopman_representations_with_controllability_guarantees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Koopman Representations with Controllability Guarantees
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/KYMiao/Controllable-Koopman](https://github.com/KYMiao/Controllable-Koopman)  
 **领域**: 时间序列 / 动力系统学习 (系统辨识与控制)  
 **关键词**: Koopman 算子, 可控性, Neural ODE, 系统辨识, 模型预测控制 (MPC), 数据效率  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/learning_koopman_representations_with_controllability_guarantees/](https://papernotes.org/ICLR2026/time_series/learning_koopman_representations_with_controllability_guarantees/)  
 
 ## 一句话总结
 把"可控性"作为**结构先验**直接编进 Koopman 表示学习里——用一个新的可控规范型 (canonical form) 参数化潜空间线性算子，使学到的 Neural ODE 模型**天生可控**，从而在数据稀缺时仍能拟合准确、并直接用于 MPC 控制。

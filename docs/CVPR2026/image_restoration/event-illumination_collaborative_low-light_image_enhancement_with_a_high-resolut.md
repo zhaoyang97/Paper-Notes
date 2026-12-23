@@ -13,6 +13,9 @@ tags:
   - "事件去噪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/event-illumination_collaborative_low-light_image_enhancement_with_a_high-resolut/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/event-illumination_collaborative_low-light_image_enhancement_with_a_high-resolut/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Event-Illumination Collaborative Low-light Image Enhancement with a High-resolution Real-world Dataset
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/QUEAHREN/EIC-LIE  
 **领域**: 图像恢复 / 低光增强  
 **关键词**: 事件相机, 低光增强, Retinex, 双向交互, 事件去噪  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/event-illumination_collaborative_low-light_image_enhancement_with_a_high-resolut/](https://papernotes.org/CVPR2026/image_restoration/event-illumination_collaborative_low-light_image_enhancement_with_a_high-resolut/)  
 
 ## 一句话总结
 EIC-LIE 让事件信号（提供 HDR 细节）和图像光照先验（提供全局亮度）通过一个"前向汇聚 + 反向注入、复用注意力矩阵"的双向交互模块协同增强，再用图像亮度统计驱动一个动态事件滤波器压噪声，并配套了首个 1024×768 高分辨率真实事件低光数据集 RLE，在五个数据集上 PSNR 最高超 SOTA 1.24dB。

@@ -13,13 +13,17 @@ tags:
   - "实时分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/zeros_can_be_informative_masked_binary_u-net_for_image_segmentation_on_tensor_co/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/zeros_can_be_informative_masked_binary_u-net_for_image_segmentation_on_tensor_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zeros Can Be Informative: Masked Binary U-Net for Image Segmentation on Tensor Cores
 
 **会议**: ICLR 2026  
 **论文**: [OpenReview](https://openreview.net/forum?id=zeros-can-be-informative)（⚠️ 链接以原文为准）  
 **代码**: https://github.com/ChunshuWu/MBU-Net  
 **领域**: 模型压缩 / 量化 / 高效推理  
-**关键词**: 二值网络, 三值量化, U-Net, Tensor Core, 实时分割
+**关键词**: 二值网络, 三值量化, U-Net, Tensor Core, 实时分割  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/zeros_can_be_informative_masked_binary_u-net_for_image_segmentation_on_tensor_co/](https://papernotes.org/ICLR2026/model_compression/zeros_can_be_informative_masked_binary_u-net_for_image_segmentation_on_tensor_co/)  
 
 ## 一句话总结
 作者发现给二值 U-Net 的权重加一个显式的「零」状态能让稀疏度飙到 90%+ 并大幅回血精度，于是提出按"性价比"挑选关键层做零掩码的 **MBU-Net**，再用一套"减法位编码"把这种掩码二值权重直接映射到 GPU 的二值 Tensor Core（BMMA）上，在 3 个分割数据集上做到接近全精度的精度（平均掉 3%）的同时相比 FP16 U-Net 提速 2.04×、能耗降 3.54×。

@@ -13,6 +13,9 @@ tags:
   - "持续预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/expanding_the_capability_frontier_of_llm_agents_with_zpd-guided_data_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/expanding_the_capability_frontier_of_llm_agents_with_zpd-guided_data_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Expanding the Capability Frontier of LLM Agents with ZPD-Guided Data Synthesis
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM Agent / 数据合成  
 **关键词**: 智能体训练数据, 最近发展区(ZPD), 知识融合, 自演化基准, 持续预训练  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/expanding_the_capability_frontier_of_llm_agents_with_zpd-guided_data_synthesis/](https://papernotes.org/ICLR2026/llm_agent/expanding_the_capability_frontier_of_llm_agents_with_zpd-guided_data_synthesis/)  
 
 ## 一句话总结
 借用教育心理学的"最近发展区(ZPD)"理论，用一个能自动把题目难度精确校准到模型能力边界的数据合成引擎，造出可用于持续预训练和后训练的高价值智能体数据，把 30B-A3B 的小模型在 HLE 上推到 28.6%，超过若干闭源 deep-research 智能体。

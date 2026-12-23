@@ -13,13 +13,17 @@ tags:
   - "数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/simspine_a_biomechanics-aware_simulation_framework_for_3d_spine_motion_annotatio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/simspine_a_biomechanics-aware_simulation_framework_for_3d_spine_motion_annotatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SIMSPINE: A Biomechanics-Aware Simulation Framework for 3D Spine Motion Annotation and Benchmarking
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Khan_SIMSPINE_A_Biomechanics-Aware_Simulation_Framework_for_3D_Spine_Motion_Annotation_CVPR_2026_paper.html)  
 **代码**: https://saifkhichi96.github.io/research/simspine/ （项目页，宣称将开源）  
 **领域**: 医学图像 / 3D视觉 / 人体姿态  
-**关键词**: 脊柱运动、生物力学、肌骨建模、3D关键点、数据集
+**关键词**: 脊柱运动、生物力学、肌骨建模、3D关键点、数据集  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/simspine_a_biomechanics-aware_simulation_framework_for_3d_spine_motion_annotatio/](https://papernotes.org/CVPR2026/medical_imaging/simspine_a_biomechanics-aware_simulation_framework_for_3d_spine_motion_annotatio/)  
 
 ## 一句话总结
 作者把现成的 2D 脊柱检测器、多视角几何三角化和 OpenSim 肌骨逆运动学串成一条"生物力学感知"的模拟标注流水线，给 Human3.6M 自动补上 15 个解剖一致的椎体级 3D 关键点与逐椎旋转，做出首个开放的 3D 脊柱运动数据集 SIMSPINE（214 万帧），并配齐 2D/3D 基线把室内脊柱跟踪的 AUC 从 0.63 提到 0.80。

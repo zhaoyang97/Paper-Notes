@@ -13,13 +13,17 @@ tags:
   - "多模态融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/aigc_detection/asciibench_evaluating_language-model-based_understanding_of_visually-oriented_te/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/aigc_detection/asciibench_evaluating_language-model-based_understanding_of_visually-oriented_te/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ASCIIBench: Evaluating Language-Model-Based Understanding of Visually-Oriented Text
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.04125](https://arxiv.org/abs/2512.04125)  
 **代码**: [https://github.com/ASCIIBench/ASCIIBench](https://github.com/ASCIIBench/ASCIIBench)  
 **领域**: AIGC检测  
-**关键词**: ASCII艺术, LLM评测, 空间推理, CLIP, 多模态融合
+**关键词**: ASCII艺术, LLM评测, 空间推理, CLIP, 多模态融合  
+**网页版**: [https://papernotes.org/NeurIPS2025/aigc_detection/asciibench_evaluating_language-model-based_understanding_of_visually-oriented_te/](https://papernotes.org/NeurIPS2025/aigc_detection/asciibench_evaluating_language-model-based_understanding_of_visually-oriented_te/)  
 
 ## 一句话总结
 

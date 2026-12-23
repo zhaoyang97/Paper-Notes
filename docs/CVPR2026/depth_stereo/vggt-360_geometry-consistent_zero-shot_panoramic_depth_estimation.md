@@ -13,13 +13,17 @@ tags:
   - "几何一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/depth_stereo/vggt-360_geometry-consistent_zero-shot_panoramic_depth_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/vggt-360_geometry-consistent_zero-shot_panoramic_depth_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VGGT-360: Geometry-Consistent Zero-Shot Panoramic Depth Estimation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yuan_VGGT-360_Geometry-Consistent_Zero-Shot_Panoramic_Depth_Estimation_CVPR_2026_paper.html)  
 **代码**: https://github.com/Yuanjiayii/VGGT-360  
 **领域**: 深度、法线与立体  
-**关键词**: 全景深度估计, 零样本, VGGT, 训练无关, 几何一致性
+**关键词**: 全景深度估计, 零样本, VGGT, 训练无关, 几何一致性  
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/vggt-360_geometry-consistent_zero-shot_panoramic_depth_estimation/](https://papernotes.org/CVPR2026/depth_stereo/vggt-360_geometry-consistent_zero-shot_panoramic_depth_estimation/)  
 
 ## 一句话总结
 VGGT-360 把全景单目深度估计重新表述为"先用 VGGT 类 3D 基础模型从多视角重建一个全局一致的 3D 模型、再投影回全景"的问题，通过三个免训练即插即用模块（不确定性引导的自适应投影、结构显著性增强注意力、相关性加权 3D 修正）把过去各视角独立推理的碎片化深度统一成跨视图一致的结果，在多个室内外数据集上零样本超过有监督和免训练 SOTA。

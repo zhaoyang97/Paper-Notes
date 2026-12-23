@@ -13,13 +13,17 @@ tags:
   - "code efficiency"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/code_intelligence/codedpo_code_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/code_intelligence/codedpo_code_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CodeDPO: Aligning Code Models with Self Generated and Verified Source Code
 
 **会议**: ACL 2025  
 **arXiv**: [2410.05605](https://arxiv.org/abs/2410.05605)  
 **代码**: [https://anonymous.4open.science/r/CodeDPO/](https://anonymous.4open.science/r/CodeDPO/)  
 **领域**: LLM对齐 / 代码生成  
-**关键词**: code generation, DPO, self-validation, PageRank, code efficiency
+**关键词**: code generation, DPO, self-validation, PageRank, code efficiency  
+**网页版**: [https://papernotes.org/ACL2025/code_intelligence/codedpo_code_alignment/](https://papernotes.org/ACL2025/code_intelligence/codedpo_code_alignment/)  
 
 ## 一句话总结
 提出 CodeDPO，通过 PageRank 启发的自验证评分机制从自生成代码中构造高质量偏好对（93K 正确性 + 21K 效率），DPO 训练后在 8 个代码模型上 HumanEval 平均提升 10+ 分，同时提升代码执行效率 1.25-1.45×。

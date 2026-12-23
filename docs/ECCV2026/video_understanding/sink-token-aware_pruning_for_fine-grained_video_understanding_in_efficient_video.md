@@ -13,13 +13,17 @@ tags:
   - "免训练加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/video_understanding/sink-token-aware_pruning_for_fine-grained_video_understanding_in_efficient_video/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/video_understanding/sink-token-aware_pruning_for_fine-grained_video_understanding_in_efficient_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sink-Token-Aware Pruning for Fine-Grained Video Understanding in Efficient Video LLMs
 
 **会议**: ECCV 2026  
 **arXiv**: [2604.20937](https://arxiv.org/abs/2604.20937)  
 **代码**: [https://github.com/rlqja1107/SToP](https://github.com/rlqja1107/SToP)  
 **领域**: 视频理解 / 模型压缩  
-**关键词**: 视觉token剪枝, sink token, 细粒度视频理解, Video LLM, 免训练加速
+**关键词**: 视觉token剪枝, sink token, 细粒度视频理解, Video LLM, 免训练加速  
+**网页版**: [https://papernotes.org/ECCV2026/video_understanding/sink-token-aware_pruning_for_fine-grained_video_understanding_in_efficient_video/](https://papernotes.org/ECCV2026/video_understanding/sink-token-aware_pruning_for_fine-grained_video_understanding_in_efficient_video/)  
 
 ## 一句话总结
 本文发现注意力剪枝中高注意力但无语义的"sink token"是细粒度视频理解崩溃的关键障碍，提出 SToP 方法——定义跨帧 sink score 量化 token 的 sink 倾向，并分别注入空间剪枝（STSP，降低 sink token 保留优先级）和时序剪枝（STTP，提高 sink token 被剪概率），在 10% 极端保留率下将幻觉和组合推理的性能损失大幅收窄（如 FastVid 从 15.69% 降至 6.32%，VisionZip 从 16.79% 降至 6.87%）。

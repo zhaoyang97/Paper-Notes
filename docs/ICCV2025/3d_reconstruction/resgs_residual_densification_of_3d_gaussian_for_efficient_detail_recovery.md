@@ -7,6 +7,9 @@ tags:
   - "重建与渲染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_reconstruction/resgs_residual_densification_of_3d_gaussian_for_efficient_detail_recovery/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/resgs_residual_densification_of_3d_gaussian_for_efficient_detail_recovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ResGS: Residual Densification of 3D Gaussian for Efficient Detail Recovery
 
 ## 元信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: [项目页面](https://yanzhelyu.github.io/resgs.github.io/)
 - **领域**: 3D视觉 · 新视角合成
 - **关键词**: 3D高斯溅射, 残差稠密化, 渐进式训练, 新视角合成, 细节恢复
+- **网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/resgs_residual_densification_of_3d_gaussian_for_efficient_detail_recovery/](https://papernotes.org/ICCV2025/3d_reconstruction/resgs_residual_densification_of_3d_gaussian_for_efficient_detail_recovery/)
 
 ## 一句话总结
 提出残差分裂（residual split）操作替代3D-GS中split/clone的二元选择机制，配合图像金字塔渐进监督和可变梯度阈值选择策略，自适应地同时解决过重建和欠重建问题，在减少高斯数量的同时实现SOTA渲染质量。

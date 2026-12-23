@@ -13,13 +13,17 @@ tags:
   - "槽注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/segmentation/hierarchical_spatial_and_channel_aggregation_for_cross-domain_few-shot_segmentat/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/segmentation/hierarchical_spatial_and_channel_aggregation_for_cross-domain_few-shot_segmentat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Spatial and Channel Aggregation for Cross-domain Few-shot Segmentation
 
 **会议**: ECCV2026  
 **arXiv**: [2606.24296](https://arxiv.org/abs/2606.24296)  
 **代码**: 待确认  
 **领域**: 语义分割  
-**关键词**: 跨域少样本分割, 语义过对齐, 属性过对齐, 层次聚合, 槽注意力
+**关键词**: 跨域少样本分割, 语义过对齐, 属性过对齐, 层次聚合, 槽注意力  
+**网页版**: [https://papernotes.org/ECCV2026/segmentation/hierarchical_spatial_and_channel_aggregation_for_cross-domain_few-shot_segmentat/](https://papernotes.org/ECCV2026/segmentation/hierarchical_spatial_and_channel_aggregation_for_cross-domain_few-shot_segmentat/)  
 
 ## 一句话总结
 

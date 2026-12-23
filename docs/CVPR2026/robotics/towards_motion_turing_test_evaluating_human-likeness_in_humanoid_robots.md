@@ -13,13 +13,17 @@ tags:
   - "评测基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/towards_motion_turing_test_evaluating_human-likeness_in_humanoid_robots/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/towards_motion_turing_test_evaluating_human-likeness_in_humanoid_robots/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Motion Turing Test: Evaluating Human-Likeness in Humanoid Robots
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Towards_Motion_Turing_Test_Evaluating_Human-Likeness_in_Humanoid_Robots_CVPR_2026_paper.html)  
 **代码**: http://www.lidarhumanmotion.net/mtt/ （承诺开源数据集+代码+benchmark）  
 **领域**: 机器人 / 具身智能（人形机器人运动评测）  
-**关键词**: 人形机器人, 类人性评估, 运动图灵测试, SMPL-X, 评测基准
+**关键词**: 人形机器人, 类人性评估, 运动图灵测试, SMPL-X, 评测基准  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/towards_motion_turing_test_evaluating_human-likeness_in_humanoid_robots/](https://papernotes.org/CVPR2026/robotics/towards_motion_turing_test_evaluating_human-likeness_in_humanoid_robots/)  
 
 ## 一句话总结
 作者借鉴图灵测试提出「运动图灵测试」（Motion Turing Test）——只看运动（剥离外观）让人判断一段姿态序列是人还是人形机器人，并发布含 1000 段、15 类动作、11 款机器人 + 真人的 HHMotion 数据集（每段由人工打 0–5 类人度分），同时给出一个简单回归基线 PTR-Net，结果显示当前机器人运动离真人仍有明显差距、连 SOTA 多模态大模型都打不准这个分。

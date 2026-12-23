@@ -13,13 +13,17 @@ tags:
   - "ImageNet 压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/unifying_dataset_pruning_and_distillation_for_efficient_large-scale_compression/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/unifying_dataset_pruning_and_distillation_for_efficient_large-scale_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unifying Dataset Pruning and Distillation for Efficient Large-scale Compression
 
 **会议**: ICML 2026  
 **arXiv**: [2502.06434](https://arxiv.org/abs/2502.06434)  
 **代码**: 有（论文称已开源于 GitHub）  
 **领域**: 模型压缩 / 数据集压缩  
-**关键词**: 数据集蒸馏, 数据集剪枝, 软标签, 硬标签, ImageNet 压缩
+**关键词**: 数据集蒸馏, 数据集剪枝, 软标签, 硬标签, ImageNet 压缩  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/unifying_dataset_pruning_and_distillation_for_efficient_large-scale_compression/](https://papernotes.org/ICML2026/model_compression/unifying_dataset_pruning_and_distillation_for_efficient_large-scale_compression/)  
 
 ## 一句话总结
 本文先用一个统一的数据集压缩基准戳破"数据集蒸馏（DD）优于剪枝"的假象——DD 的增益主要来自软标签而非合成图像，然后提出**只用硬标签**的 PCA（Prune-Combine-Augment）框架，在 ImageNet-1K 的极限压缩比下大幅超越现有 DD 与 DP 方法，同时省掉占图像存储 40 倍的软标签。

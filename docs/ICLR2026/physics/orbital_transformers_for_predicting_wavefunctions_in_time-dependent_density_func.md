@@ -13,13 +13,17 @@ tags:
   - "自回归 rollout"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/orbital_transformers_for_predicting_wavefunctions_in_time-dependent_density_func/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/orbital_transformers_for_predicting_wavefunctions_in_time-dependent_density_func/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Orbital Transformers for Predicting Wavefunctions in Time-Dependent Density Functional Theory
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=06I7jcrkW2](https://openreview.net/forum?id=06I7jcrkW2)  
 **代码**: https://github.com/divelab/AIRS/ （作为 AIRS 库一部分）  
 **领域**: AI4Science / 量子动力学 / 等变图 Transformer  
-**关键词**: TDDFT, 波函数演化, SO(2) 等变, 密度矩阵, 自回归 rollout
+**关键词**: TDDFT, 波函数演化, SO(2) 等变, 密度矩阵, 自回归 rollout  
+**网页版**: [https://papernotes.org/ICLR2026/physics/orbital_transformers_for_predicting_wavefunctions_in_time-dependent_density_func/](https://papernotes.org/ICLR2026/physics/orbital_transformers_for_predicting_wavefunctions_in_time-dependent_density_func/)  
 
 ## 一句话总结
 本文提出 OrbEvo——一个等变图 Transformer，把实时含时密度泛函理论（RT-TDDFT）中所有占据态的 Kohn-Sham 波函数（用原子轨道线性组合系数表示）的时间演化学出来，用约 1 秒的网络推理替代数小时的数值传播，并能在 QM9 上泛化、准确还原偶极矩与吸收光谱。

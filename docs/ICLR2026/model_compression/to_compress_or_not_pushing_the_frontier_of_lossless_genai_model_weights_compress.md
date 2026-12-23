@@ -13,13 +13,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/to_compress_or_not_pushing_the_frontier_of_lossless_genai_model_weights_compress/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/to_compress_or_not_pushing_the_frontier_of_lossless_genai_model_weights_compress/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # To Compress or Not? Pushing the Frontier of Lossless GenAI Model Weights Compression with Exponent Concentration
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XI1CeufywD](https://openreview.net/forum?id=XI1CeufywD)  
 **代码**: https://github.com/zeyuyang8/ecf8  
 **领域**: 模型压缩  
-**关键词**: 无损压缩, FP8, 指数集中, Huffman 编码, 推理加速
+**关键词**: 无损压缩, FP8, 指数集中, Huffman 编码, 推理加速  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/to_compress_or_not_pushing_the_frontier_of_lossless_genai_model_weights_compress/](https://papernotes.org/ICLR2026/model_compression/to_compress_or_not_pushing_the_frontier_of_lossless_genai_model_weights_compress/)  
 
 ## 一句话总结
 本文发现训练后 GenAI 权重的浮点指数普遍呈现「指数集中」（低熵）现象，从 α-稳定分布理论上证明指数熵有界、对应约 FP4.67 的压缩极限，并据此设计了无损 FP8 压缩框架 ECF8（熵感知 Huffman 编码 + GPU 并行解码 + 即时张量管理），在最多 671B 参数的 LLM 与 DiT 上实现最高 26.9% 显存节省、177.1% 吞吐提升，且输出逐比特无任何偏差。

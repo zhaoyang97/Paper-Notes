@@ -13,13 +13,17 @@ tags:
   - "Consistency Verification"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_reasoning/nestr_a_neuro-symbolic_abductive_framework_for_temporal_reasoning_in_large_langu/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/nestr_a_neuro-symbolic_abductive_framework_for_temporal_reasoning_in_large_langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeSTR: A Neuro-Symbolic Abductive Framework for Temporal Reasoning in Large Language Models
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.07218](https://arxiv.org/abs/2512.07218)  
 **代码**: [https://github.com/fungloeng/NeSTR.git](https://github.com/fungloeng/NeSTR.git)  
 **领域**: LLM评测  
-**关键词**: Temporal QA, Neuro-Symbolic Reasoning, Abductive Reasoning, LLM Prompting, Consistency Verification
+**关键词**: Temporal QA, Neuro-Symbolic Reasoning, Abductive Reasoning, LLM Prompting, Consistency Verification  
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/nestr_a_neuro-symbolic_abductive_framework_for_temporal_reasoning_in_large_langu/](https://papernotes.org/AAAI2026/llm_reasoning/nestr_a_neuro-symbolic_abductive_framework_for_temporal_reasoning_in_large_langu/)  
 
 ## 一句话总结
 提出 NeSTR 神经符号提示策略，通过将自然语言时间事实转化为结构化符号谓词，结合一致性验证和溯因反思修正，在零样本设置下让 LLM 实现高质量时间推理，GPT-4o-mini 上平均 F1 达 89.7（相比 vanilla 64.9 和 TISER 85.8）。

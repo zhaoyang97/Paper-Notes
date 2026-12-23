@@ -14,13 +14,17 @@ tags:
   - "数据增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/zero-shot_generalization_of_vision-based_rl_without_data_augmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/zero-shot_generalization_of_vision-based_rl_without_data_augmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Shot Generalization of Vision-Based RL Without Data Augmentation
 
 **会议**: ICML2025  
 **arXiv**: [2410.07441](https://arxiv.org/abs/2410.07441)  
 **代码**: 待确认  
 **领域**: 强化学习  
-**关键词**: 解耦表示学习, 联想记忆, Hopfield网络, 零样本泛化, 视觉强化学习, 数据增强
+**关键词**: 解耦表示学习, 联想记忆, Hopfield网络, 零样本泛化, 视觉强化学习, 数据增强  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/zero-shot_generalization_of_vision-based_rl_without_data_augmentation/](https://papernotes.org/ICML2025/reinforcement_learning/zero-shot_generalization_of_vision-based_rl_without_data_augmentation/)  
 
 ## 一句话总结
 

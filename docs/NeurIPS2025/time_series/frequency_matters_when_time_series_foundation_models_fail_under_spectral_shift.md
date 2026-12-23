@@ -13,13 +13,17 @@ tags:
   - "游戏玩家预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/time_series/frequency_matters_when_time_series_foundation_models_fail_under_spectral_shift/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/frequency_matters_when_time_series_foundation_models_fail_under_spectral_shift/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frequency Matters: When Time Series Foundation Models Fail Under Spectral Shift
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.05619](https://arxiv.org/abs/2511.05619)  
 **代码**: 无  
 **领域**: 时间序列 / 基础模型  
-**关键词**: 时间序列基础模型, 频谱偏移, 泛化失败, MOMENT, 游戏玩家预测
+**关键词**: 时间序列基础模型, 频谱偏移, 泛化失败, MOMENT, 游戏玩家预测  
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/frequency_matters_when_time_series_foundation_models_fail_under_spectral_shift/](https://papernotes.org/NeurIPS2025/time_series/frequency_matters_when_time_series_foundation_models_fail_under_spectral_shift/)  
 
 ## 一句话总结
 揭示时间序列基础模型（TSFM）在工业场景中泛化失败的关键原因——频谱偏移（downstream 数据主频与预训练数据不重叠），通过工业级手游玩家参与预测任务和受控合成实验验证了这一假说。

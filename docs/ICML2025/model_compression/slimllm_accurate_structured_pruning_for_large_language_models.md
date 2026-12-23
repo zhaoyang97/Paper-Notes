@@ -13,12 +13,16 @@ tags:
   - "线性回归恢复"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/slimllm_accurate_structured_pruning_for_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/slimllm_accurate_structured_pruning_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SlimLLM: Accurate Structured Pruning for Large Language Models
 
 **会议**: ICML2025  
 **arXiv**: [2505.22689](https://arxiv.org/abs/2505.22689)  
 **领域**: 模型压缩  
-**关键词**: 结构化剪枝, LLM压缩, 通道重要性, 注意力头剪枝, 线性回归恢复
+**关键词**: 结构化剪枝, LLM压缩, 通道重要性, 注意力头剪枝, 线性回归恢复  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/slimllm_accurate_structured_pruning_for_large_language_models/](https://papernotes.org/ICML2025/model_compression/slimllm_accurate_structured_pruning_for_large_language_models/)  
 
 ## 一句话总结
 提出SlimLLM——LLM结构化剪枝方法：用特征空间重要性（考虑权重方向和幅度）评估通道，用Pearson相似度整体评估注意力头，配合简单线性回归恢复策略和层级剪枝比例分配，在LLaMA上20%剪枝保留98.7%性能。

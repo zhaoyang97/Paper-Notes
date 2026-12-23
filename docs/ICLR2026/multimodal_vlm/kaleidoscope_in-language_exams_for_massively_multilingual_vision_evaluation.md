@@ -14,6 +14,9 @@ tags:
   - "MCQA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/kaleidoscope_in-language_exams_for_massively_multilingual_vision_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/kaleidoscope_in-language_exams_for_massively_multilingual_vision_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Kaleidoscope: In-language Exams for Massively Multilingual Vision Evaluation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码/数据**: 待确认  
 **领域**: 多模态 / 视觉语言模型评测  
 **关键词**: 多语言, 多模态, VLM 评测, in-language 考试, 文化包容性, MCQA  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/kaleidoscope_in-language_exams_for_massively_multilingual_vision_evaluation/](https://papernotes.org/ICLR2026/multimodal_vlm/kaleidoscope_in-language_exams_for_massively_multilingual_vision_evaluation/)  
 
 ## 一句话总结
 KALEIDOSCOPE 通过全球开放科学协作，手工收集 18 种语言、14 个学科、共 20,911 道真实考试多选题（55% 需看图），构建出迄今最大的"原生语言（in-language）"多语言多模态 VLM 评测基准，揭示出当前 VLM 在低资源语言、多模态推理和 STEM 学科上的系统性短板。

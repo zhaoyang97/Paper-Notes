@@ -13,13 +13,17 @@ tags:
   - "PAC学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/incentives_in_federated_learning_with_heterogeneous_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/incentives_in_federated_learning_with_heterogeneous_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Incentives in Federated Learning with Heterogeneous Agents
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.21612](https://arxiv.org/abs/2509.21612)  
 **代码**: 无  
 **领域**: 医学图像  
-**关键词**: 联邦学习, 激励机制, 异构性, 博弈论, PAC学习
+**关键词**: 联邦学习, 激励机制, 异构性, 博弈论, PAC学习  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/incentives_in_federated_learning_with_heterogeneous_agents/](https://papernotes.org/ICLR2026/optimization/incentives_in_federated_learning_with_heterogeneous_agents/)  
 
 ## 一句话总结
 从博弈论视角分析异构联邦学习中的激励问题，证明在异构数据分布和 PAC 准确率目标下纯策略纳什均衡的存在性，并提出基于线性规划的近似算法来确定最优贡献量。

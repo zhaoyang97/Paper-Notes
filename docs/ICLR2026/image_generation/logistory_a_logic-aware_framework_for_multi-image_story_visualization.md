@@ -13,6 +13,9 @@ tags:
   - "多图序列生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/logistory_a_logic-aware_framework_for_multi-image_story_visualization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/logistory_a_logic-aware_framework_for_multi-image_story_visualization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LogiStory: A Logic-Aware Framework for Multi-Image Story Visualization
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 图像生成 / 故事可视化  
 **关键词**: 故事可视化, 视觉逻辑, 多智能体, 因果推理, 多图序列生成  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/logistory_a_logic-aware_framework_for_multi-image_story_visualization/](https://papernotes.org/ICLR2026/image_generation/logistory_a_logic-aware_framework_for_multi-image_story_visualization/)  
 
 ## 一句话总结
 提出"视觉逻辑"(visual logic)这一概念，用一个多智能体规划 + 因果验证的框架 LogiStory，把多图故事可视化从"画好看的孤立图片"变成"显式建模角色-动作-场景之间因果连贯性"的推理问题，并配套构建带因果标注的 LogicTale 基准。

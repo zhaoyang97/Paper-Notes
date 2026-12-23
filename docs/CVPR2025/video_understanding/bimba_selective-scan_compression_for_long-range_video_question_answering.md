@@ -13,13 +13,17 @@ tags:
   - "多模态大模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_understanding/bimba_selective-scan_compression_for_long-range_video_question_answering/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/bimba_selective-scan_compression_for_long-range_video_question_answering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BIMBA: Selective-Scan Compression for Long-Range Video Question Answering
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.09590](https://arxiv.org/abs/2503.09590)  
 **代码**: [https://sites.google.com/view/bimba-mllm](https://sites.google.com/view/bimba-mllm)  
 **领域**: 视频理解 / 长视频问答  
-**关键词**: 状态空间模型、Mamba、视频压缩、长视频QA、多模态大模型
+**关键词**: 状态空间模型、Mamba、视频压缩、长视频QA、多模态大模型  
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/bimba_selective-scan_compression_for_long-range_video_question_answering/](https://papernotes.org/CVPR2025/video_understanding/bimba_selective-scan_compression_for_long-range_video_question_answering/)  
 
 ## 一句话总结
 本文提出 BIMBA，基于 Mamba selective scan 的时空 token 选择器，将长视频的 10万+ token 序列压缩 16 倍至 6400 个包含关键信息的 token，在 7 个长视频 VQA 基准上取得 SOTA。

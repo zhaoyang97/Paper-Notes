@@ -13,6 +13,9 @@ tags:
   - "图核"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/federated_graph-level_clustering_network_with_dual_knowledge_separation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/federated_graph-level_clustering_network_with_dual_knowledge_separation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Federated Graph-Level Clustering Network with Dual Knowledge Separation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 联邦图学习 / 图聚类  
 **关键词**: 联邦图聚类, 不变图学习, 子图解耦, 个性化聚合, 图核  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/federated_graph-level_clustering_network_with_dual_knowledge_separation/](https://papernotes.org/ICLR2026/graph_learning/federated_graph-level_clustering_network_with_dual_knowledge_separation/)  
 
 ## 一句话总结
 FGCN-DKS 把每张图拆成「面向聚类的共享不变子图」和「客户端私有的个性化子图」，只上传不变子图的模式摘要到服务器，再用图核计算簇间亲和度做个性化聚合，从而解决联邦图级聚类里"想共享一切反而导致服务器共识失败"的难题。

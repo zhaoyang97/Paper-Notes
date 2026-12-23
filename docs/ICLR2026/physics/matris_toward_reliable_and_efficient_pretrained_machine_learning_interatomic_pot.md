@@ -13,6 +13,9 @@ tags:
   - "Matbench-Discovery"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/matris_toward_reliable_and_efficient_pretrained_machine_learning_interatomic_pot/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/matris_toward_reliable_and_efficient_pretrained_machine_learning_interatomic_pot/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MatRIS: Toward Reliable and Efficient Pretrained Machine Learning Interatomic Potentials
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 机器学习原子间势 / 计算材料科学 / 等变 vs 不变网络  
 **关键词**: MLIP, 三体相互作用, 线性复杂度注意力, 不变模型, Matbench-Discovery  
+**网页版**: [https://papernotes.org/ICLR2026/physics/matris_toward_reliable_and_efficient_pretrained_machine_learning_interatomic_pot/](https://papernotes.org/ICLR2026/physics/matris_toward_reliable_and_efficient_pretrained_machine_learning_interatomic_pot/)  
 
 ## 一句话总结
 MatRIS 用一套 O(N) 复杂度的「可分离注意力」显式建模三体（键角）相互作用，证明精心设计的**不变模型**可以在材料发现等基准上达到甚至超过昂贵的等变模型精度，同时把训练成本压低 6–13 倍。

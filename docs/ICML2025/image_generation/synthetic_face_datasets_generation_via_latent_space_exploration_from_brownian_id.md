@@ -13,13 +13,17 @@ tags:
   - "人脸识别"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/synthetic_face_datasets_generation_via_latent_space_exploration_from_brownian_id/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/synthetic_face_datasets_generation_via_latent_space_exploration_from_brownian_id/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synthetic Face Datasets Generation via Latent Space Exploration from Brownian Identity Diffusion
 
 **会议**: ICML 2025  
 **arXiv**: [2405.00228](https://arxiv.org/abs/2405.00228)  
 **代码**: 无  
 **领域**: Image Generation  
-**关键词**: 合成人脸数据, 隐空间探索, 布朗运动, 身份扩散, 人脸识别
+**关键词**: 合成人脸数据, 隐空间探索, 布朗运动, 身份扩散, 人脸识别  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/synthetic_face_datasets_generation_via_latent_space_exploration_from_brownian_id/](https://papernotes.org/ICML2025/image_generation/synthetic_face_datasets_generation_via_latent_space_exploration_from_brownian_id/)  
 
 ## 一句话总结
 受物理中软粒子布朗运动的启发，本文提出在潜空间中通过随机力驱动的身份采样方法（Langevin、Dispersion、DisCo 三种算法），生成大规模多样化的合成人脸数据集用于训练人脸识别模型，同时防止训练数据泄漏。

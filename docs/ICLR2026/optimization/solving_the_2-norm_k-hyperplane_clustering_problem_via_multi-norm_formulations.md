@@ -13,6 +13,9 @@ tags:
   - "混合整数规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/solving_the_2-norm_k-hyperplane_clustering_problem_via_multi-norm_formulations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/solving_the_2-norm_k-hyperplane_clustering_problem_via_multi-norm_formulations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Solving the 2-norm k-hyperplane clustering problem via multi-norm formulations
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/stefanoconiglio/khc-multinorm  
 **领域**: 优化 / 聚类  
 **关键词**: k-超平面聚类, 全局优化, 空间分支定界, 多范数松弛, 混合整数规划  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/solving_the_2-norm_k-hyperplane_clustering_problem_via_multi-norm_formulations/](https://papernotes.org/ICLR2026/optimization/solving_the_2-norm_k-hyperplane_clustering_problem_via_multi-norm_formulations/)  
 
 ## 一句话总结
 

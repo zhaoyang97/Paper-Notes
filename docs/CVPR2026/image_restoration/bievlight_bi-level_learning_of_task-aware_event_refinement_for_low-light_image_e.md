@@ -13,13 +13,17 @@ tags:
   - "梯度引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/bievlight_bi-level_learning_of_task-aware_event_refinement_for_low-light_image_e/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/bievlight_bi-level_learning_of_task-aware_event_refinement_for_low-light_image_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BiEvLight: Bi-level Learning of Task-Aware Event Refinement for Low-Light Image Enhancement
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yao_BiEvLight_Bi-level_Learning_of_Task-Aware_Event_Refinement_for_Low-Light_Image_CVPR_2026_paper.html)  
 **代码**: https://github.com/iijjlk/BiEvlight  
 **领域**: 图像恢复 / 低光增强 / 事件相机  
-**关键词**: 低光图像增强, 事件相机, 事件去噪, 双层优化, 梯度引导
+**关键词**: 低光图像增强, 事件相机, 事件去噪, 双层优化, 梯度引导  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/bievlight_bi-level_learning_of_task-aware_event_refinement_for_low-light_image_e/](https://papernotes.org/CVPR2026/image_restoration/bievlight_bi-level_learning_of_task-aware_event_refinement_for_low-light_image_e/)  
 
 ## 一句话总结
 针对事件相机辅助低光增强中"事件流被 BA 噪声污染、去噪与增强割裂"的痛点，BiEvLight 把事件去噪从静态预处理改写成受增强任务约束的双层优化问题，让下层增强的增益反馈去校准上层去噪，再配一个用图像梯度引导的空间自适应去噪先验，在真实噪声数据集 SDE 上平均涨 1.30dB PSNR / 0.047 SSIM。

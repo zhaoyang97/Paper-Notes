@@ -13,13 +13,17 @@ tags:
   - "Data-Free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_generation/exploring_data-free_lora_transferability_for_video_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/exploring_data-free_lora_transferability_for_video_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Data-Free LoRA Transferability for Video Diffusion Models
 
 **会议**: ICML 2026  
 **arXiv**: [2605.01929](https://arxiv.org/abs/2605.01929)  
 **代码**: https://github.com/Noahwangyuchen/CASA  
 **领域**: 视频扩散模型 / LoRA / 参数高效迁移  
-**关键词**: Video Diffusion、LoRA 迁移、SVD 奇异子空间、Spectral Routing、Data-Free
+**关键词**: Video Diffusion、LoRA 迁移、SVD 奇异子空间、Spectral Routing、Data-Free  
+**网页版**: [https://papernotes.org/ICML2026/video_generation/exploring_data-free_lora_transferability_for_video_diffusion_models/](https://papernotes.org/ICML2026/video_generation/exploring_data-free_lora_transferability_for_video_diffusion_models/)  
 
 ## 一句话总结
 本文首次对视频扩散模型（VDM）的 full fine-tune (FFT) 和 LoRA 做权重空间分析，发现两者都"保留奇异谱、只旋转奇异子空间"，但在 head clusters 上路由方向冲突；据此提出 CASA——一个 data-free 的"按聚类做谱仲裁"的 LoRA 迁移方法，把基座 Wan2.1 上训的 LoRA 直接迁到 FastWan 等蒸馏后变体，无需任何用户数据/重训。

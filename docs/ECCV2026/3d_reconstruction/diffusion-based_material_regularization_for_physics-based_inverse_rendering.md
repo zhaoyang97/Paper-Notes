@@ -13,13 +13,17 @@ tags:
   - "联合双边滤波"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/3d_reconstruction/diffusion-based_material_regularization_for_physics-based_inverse_rendering/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_reconstruction/diffusion-based_material_regularization_for_physics-based_inverse_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion-Based Material Regularization for Physics-Based Inverse Rendering
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.31065](https://arxiv.org/abs/2606.31065)  
 **代码**: 无  
 **领域**: 重建与渲染  
-**关键词**: 逆渲染, 材质正则化, 扩散模型, 物理渲染, 联合双边滤波
+**关键词**: 逆渲染, 材质正则化, 扩散模型, 物理渲染, 联合双边滤波  
+**网页版**: [https://papernotes.org/ECCV2026/3d_reconstruction/diffusion-based_material_regularization_for_physics-based_inverse_rendering/](https://papernotes.org/ECCV2026/3d_reconstruction/diffusion-based_material_regularization_for_physics-based_inverse_rendering/)  
 
 ## 一句话总结
 本文提出一种将扩散模型预测的 G-buffer（反照率、粗糙度、金属度、法向）作为相似性核来正则化物理解耦逆渲染的方法——不是把扩散预测当目标值去拟合，而是用它定义表面区域间的材质相似度，通过联合双边滤波约束同一材质区域的优化参数趋于一致，从而抑制"光照烘焙进材质"的伪影，在 Stanford-ORB 上显著超越 Neural-PBIR 和 MaterialFusion 等 SOTA 方法。

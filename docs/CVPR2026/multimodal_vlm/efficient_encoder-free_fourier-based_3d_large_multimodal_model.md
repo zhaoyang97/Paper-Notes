@@ -13,6 +13,9 @@ tags:
   - "超点 tokenizer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/efficient_encoder-free_fourier-based_3d_large_multimodal_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/efficient_encoder-free_fourier-based_3d_large_multimodal_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Encoder-Free Fourier-based 3D Large Multimodal Model
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 项目页 https://tev-fbk.github.io/Fase3D （未见开源代码）  
 **领域**: 多模态VLM（3D 场景大模型）  
 **关键词**: 3D大模型, 点云, 无编码器, 傅里叶变换, 超点 tokenizer  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/efficient_encoder-free_fourier-based_3d_large_multimodal_model/](https://papernotes.org/CVPR2026/multimodal_vlm/efficient_encoder-free_fourier-based_3d_large_multimodal_model/)  
 
 ## 一句话总结
 Fase3D 提出首个**无视觉编码器、基于傅里叶变换**的 3D 场景大模型——用「超点池化 + 空间填充曲线序列化 + 窗口 FFT」做轻量 tokenizer 直接处理原始点云，并用 Fourier 增强的 LoRA 把全局频域上下文注入冻结 LLM，在 ScanQA/SQA3D/ScanRefer/Nr3D 上**用约 1/6～1/12 的视觉参数、约 1/20 的 FLOP** 达到与重编码器方法（3D-LLaVA、PerLA）相当的效果。

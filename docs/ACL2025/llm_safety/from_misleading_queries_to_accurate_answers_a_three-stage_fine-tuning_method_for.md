@@ -13,13 +13,17 @@ tags:
   - "鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_safety/from_misleading_queries_to_accurate_answers_a_three-stage_fine-tuning_method_for/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/from_misleading_queries_to_accurate_answers_a_three-stage_fine-tuning_method_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Misleading Queries to Accurate Answers: A Three-Stage Fine-Tuning Method for LLMs
 
 **会议**: ACL 2025  
 **arXiv**: [2504.11277](https://arxiv.org/abs/2504.11277)  
 **代码**: [https://github.com/cong03/FMQAA](https://github.com/cong03/FMQAA)  
 **领域**: LLM安全  
-**关键词**: misleading queries, 幻觉, 微调, query correction, 鲁棒性
+**关键词**: misleading queries, 幻觉, 微调, query correction, 鲁棒性  
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/from_misleading_queries_to_accurate_answers_a_three-stage_fine-tuning_method_for/](https://papernotes.org/ACL2025/llm_safety/from_misleading_queries_to_accurate_answers_a_three-stage_fine-tuning_method_for/)  
 
 ## 一句话总结
 提出三阶段微调方法（误导检测->查询纠正->准确回答）增强 LLM 处理含误导信息输入的能力，在误导检测和 QA 任务上显著提升准确率，同时减少幻觉生成。

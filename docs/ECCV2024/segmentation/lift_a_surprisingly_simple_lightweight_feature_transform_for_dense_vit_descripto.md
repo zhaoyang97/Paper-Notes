@@ -13,13 +13,17 @@ tags:
   - "轻量化模块"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/segmentation/lift_a_surprisingly_simple_lightweight_feature_transform_for_dense_vit_descripto/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/lift_a_surprisingly_simple_lightweight_feature_transform_for_dense_vit_descripto/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiFT: A Surprisingly Simple Lightweight Feature Transform for Dense ViT Descriptors
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.14625](https://arxiv.org/abs/2403.14625)  
 **代码**: [项目页面](https://github.com/saksham-s/LiFT)  
 **领域**: 图像分割 / 特征密集化  
-**关键词**: ViT特征增强, 自监督学习, 特征上采样, 密集预测, 轻量化模块
+**关键词**: ViT特征增强, 自监督学习, 特征上采样, 密集预测, 轻量化模块  
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/lift_a_surprisingly_simple_lightweight_feature_transform_for_dense_vit_descripto/](https://papernotes.org/ECCV2024/segmentation/lift_a_surprisingly_simple_lightweight_feature_transform_for_dense_vit_descripto/)  
 
 ## 一句话总结
 

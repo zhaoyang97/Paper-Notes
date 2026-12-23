@@ -13,13 +13,17 @@ tags:
   - "多模态MRI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/sequential_information_bottleneck_fusion_towards_robust_and_generalizable_multi-/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/sequential_information_bottleneck_fusion_towards_robust_and_generalizable_multi-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sequential Information Bottleneck Fusion: Towards Robust and Generalizable Multi-Modal Brain Tumor Segmentation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tmV2sOZ8TV](https://openreview.net/forum?id=tmV2sOZ8TV)  
 **代码**: 无  
 **领域**: 医学图像  
-**关键词**: 脑肿瘤分割, 缺失模态, 信息瓶颈, 序列融合, 多模态MRI
+**关键词**: 脑肿瘤分割, 缺失模态, 信息瓶颈, 序列融合, 多模态MRI  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/sequential_information_bottleneck_fusion_towards_robust_and_generalizable_multi-/](https://papernotes.org/ICLR2026/medical_imaging/sequential_information_bottleneck_fusion_towards_robust_and_generalizable_multi-/)  
 
 ## 一句话总结
 针对多模态 MRI 脑肿瘤分割中常见的"模态缺失"问题，本文提出用**序列信息瓶颈融合**逐步把各模态信息压进一个共享潜表示，从信息论角度论证它比主流的并行融合更鲁棒、泛化上界更紧，并据此设计 SMSN 网络，在 BRATS18/20 上全面超越并行融合基线，还能不微调地从胶质瘤迁移到脑转移瘤。

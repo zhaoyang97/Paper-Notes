@@ -15,13 +15,17 @@ tags:
   - "LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/sft_doesnt_always_hurt_general_capabilities_revisiting_domain-specific_fine-tuni/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/sft_doesnt_always_hurt_general_capabilities_revisiting_domain-specific_fine-tuni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SFT Doesn't Always Hurt General Capabilities: Revisiting Domain-Specific Fine-Tuning in LLMs
 
 **会议**: ICLR2026  
 **arXiv**: [2509.20758](https://arxiv.org/abs/2509.20758)  
 **代码**: 未开源  
 **领域**: 模型压缩  
-**关键词**: SFT, 领域微调, 通用能力退化, 学习率, token自适应重加权, 持续学习, LLM
+**关键词**: SFT, 领域微调, 通用能力退化, 学习率, token自适应重加权, 持续学习, LLM  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/sft_doesnt_always_hurt_general_capabilities_revisiting_domain-specific_fine-tuni/](https://papernotes.org/ICLR2026/model_compression/sft_doesnt_always_hurt_general_capabilities_revisiting_domain-specific_fine-tuni/)  
 
 ## 一句话总结
 

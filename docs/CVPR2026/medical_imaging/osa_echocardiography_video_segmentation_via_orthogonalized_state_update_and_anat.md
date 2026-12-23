@@ -13,13 +13,17 @@ tags:
   - "秩坍缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/osa_echocardiography_video_segmentation_via_orthogonalized_state_update_and_anat/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/osa_echocardiography_video_segmentation_via_orthogonalized_state_update_and_anat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OSA: Echocardiography Video Segmentation via Orthogonalized State Update and Anatomical Prior-aware Feature Enhancement
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_OSA_Echocardiography_Video_Segmentation_via_Orthogonalized_State_Update_and_Anatomical_CVPR_2026_paper.html)  
 **代码**: https://github.com/wangrui2025/OSA  
 **领域**: 医学图像 / 视频分割  
-**关键词**: 超声心动图、左心室分割、线性递归、Stiefel 流形、秩坍缩
+**关键词**: 超声心动图、左心室分割、线性递归、Stiefel 流形、秩坍缩  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/osa_echocardiography_video_segmentation_via_orthogonalized_state_update_and_anat/](https://papernotes.org/CVPR2026/medical_imaging/osa_echocardiography_video_segmentation_via_orthogonalized_state_update_and_anat/)  
 
 ## 一句话总结
 OSA 把超声心动图视频里的左心室时序记忆更新约束到 Stiefel 流形上（正交化状态更新），再配一个把解剖结构和散斑噪声物理解耦的特征增强模块，在 CAMUS 和 EchoNet-Dynamic 上以实时速度刷新了分割精度与时序稳定性。

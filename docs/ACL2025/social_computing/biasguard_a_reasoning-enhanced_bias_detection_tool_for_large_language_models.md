@@ -14,13 +14,17 @@ tags:
   - "CoT reasoning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/social_computing/biasguard_a_reasoning-enhanced_bias_detection_tool_for_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/biasguard_a_reasoning-enhanced_bias_detection_tool_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BiasGuard: A Reasoning-Enhanced Bias Detection Tool for Large Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2504.21299](https://arxiv.org/abs/2504.21299)  
 **代码**: 无  
 **领域**: 社会计算  
-**关键词**: 偏见检测, 推理增强, 公平性规范, SFT, DPO, CoT reasoning
+**关键词**: 偏见检测, 推理增强, 公平性规范, SFT, DPO, CoT reasoning  
+**网页版**: [https://papernotes.org/ACL2025/social_computing/biasguard_a_reasoning-enhanced_bias_detection_tool_for_large_language_models/](https://papernotes.org/ACL2025/social_computing/biasguard_a_reasoning-enhanced_bias_detection_tool_for_large_language_models/)  
 
 ## 一句话总结
 提出 BiasGuard，通过显式推理公平性规范来检测 LLM 输出偏见：第一阶段用教师模型生成推理轨迹做 SFT 初始化，第二阶段用 DPO 强化推理质量，在 5 个数据集上超越分类器和 LLM-as-Judge 方法且降低过度公平误判。

@@ -13,6 +13,9 @@ tags:
   - "流校正"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/flowdirector_training-free_flow_steering_for_precise_text-to-video_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/flowdirector_training-free_flow_steering_for_precise_text-to-video_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowDirector: Training-Free Flow Steering for Precise Text-to-Video Editing
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 论文称将开源（地址待确认）  
 **领域**: 视频生成 / 视频编辑 / 扩散模型  
 **关键词**: 文本驱动视频编辑, training-free, 无反演编辑, Rectified Flow, 流校正  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/flowdirector_training-free_flow_steering_for_precise_text-to-video_editing/](https://papernotes.org/CVPR2026/video_generation/flowdirector_training-free_flow_steering_for_precise_text-to-video_editing/)  
 
 ## 一句话总结
 FlowDirector 把文本驱动视频编辑建模为数据空间里由 ODE 驱动的"直接演化"，彻底绕开传统的反演（inversion）步骤，再用三个免训练的流校正策略（方向感知 / 运动-外观解耦 / 差分平均引导）分别管好"改得彻底""动作不变""轨迹不抖"，在指令遵循、时序一致性和背景保持上同时刷到 SOTA。

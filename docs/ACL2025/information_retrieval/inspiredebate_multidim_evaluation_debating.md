@@ -13,6 +13,9 @@ tags:
   - "事实验证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/inspiredebate_multidim_evaluation_debating/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/inspiredebate_multidim_evaluation_debating/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InspireDebate: Multi-Dimensional Evaluation-Guided Reasoning for Debating
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/fywang12/InspireDebate](https://github.com/fywang12/InspireDebate)  
 **领域**: 其他  
 **关键词**: 辩论优化, 多维评估, DPO, CoT推理, 事实验证  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/inspiredebate_multidim_evaluation_debating/](https://papernotes.org/ACL2025/information_retrieval/inspiredebate_multidim_evaluation_debating/)  
 
 ## 一句话总结
 提出双组件框架：InspireScore（融合4个主观维度+2个客观维度的辩论评估系统）和 InspireDebate（通过CoT-SFT + 多维DPO + Web-RAG 三阶段优化的辩论框架），评估系统与专家判断相关性提高 44%，辩论性能超越基线 57%。

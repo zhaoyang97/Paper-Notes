@@ -12,13 +12,17 @@ tags:
   - "迭代优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/reinforcement_learning/seeing_is_improving_visual_feedback_for_iterative_text_layout_refinement/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/reinforcement_learning/seeing_is_improving_visual_feedback_for_iterative_text_layout_refinement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing is Improving: Visual Feedback for Iterative Text Layout Refinement
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.22187](https://arxiv.org/abs/2603.22187)  
 **代码**: [https://github.com/FolSpark/VFLM](https://github.com/FolSpark/VFLM)  
 **领域**: 强化学习 / 多模态生成  
-**关键词**: 视觉反馈, 文本排版, 布局生成, 强化学习, 迭代优化
+**关键词**: 视觉反馈, 文本排版, 布局生成, 强化学习, 迭代优化  
+**网页版**: [https://papernotes.org/CVPR2026/reinforcement_learning/seeing_is_improving_visual_feedback_for_iterative_text_layout_refinement/](https://papernotes.org/CVPR2026/reinforcement_learning/seeing_is_improving_visual_feedback_for_iterative_text_layout_refinement/)  
 
 ## 一句话总结
 

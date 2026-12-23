@@ -13,13 +13,17 @@ tags:
   - "鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_reasoning/improving_chain-of-thought_reasoning_via_quasi-symbolic_abstractions/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/improving_chain-of-thought_reasoning_via_quasi-symbolic_abstractions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Chain-of-Thought Reasoning via Quasi-Symbolic Abstractions
 
 **会议**: ACL 2025  
 **arXiv**: [2502.12616](https://arxiv.org/abs/2502.12616)  
 **代码**: 无  
 **领域**: LLM推理  
-**关键词**: Chain-of-Thought, 准符号推理, 抽象表示, 上下文学习, 鲁棒性
+**关键词**: Chain-of-Thought, 准符号推理, 抽象表示, 上下文学习, 鲁棒性  
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/improving_chain-of-thought_reasoning_via_quasi-symbolic_abstractions/](https://papernotes.org/ACL2025/llm_reasoning/improving_chain-of-thought_reasoning_via_quasi-symbolic_abstractions/)  
 
 ## 一句话总结
 本文提出QuaSAR（Quasi-Symbolic Abstract Reasoning），一种CoT变体方法，通过引导LLM先对问题进行符号化抽象（提取变量/谓词）、再用半形式化表示重构问题、最后基于准符号推理链求解，在GPT-4o上相比CoT提高最多8%准确率，并显著增强了对对抗性变体（选项打乱、数值替换）的鲁棒性。

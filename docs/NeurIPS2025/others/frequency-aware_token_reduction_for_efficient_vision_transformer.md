@@ -12,13 +12,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/frequency-aware_token_reduction_for_efficient_vision_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/frequency-aware_token_reduction_for_efficient_vision_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frequency-Aware Token Reduction for Efficient Vision Transformer
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.21477](https://arxiv.org/abs/2511.21477)  
 **代码**: [GitHub](https://github.com/jhtwosun/frequency-aware-token-pruning)  
 **领域**: 其他  
-**关键词**: token reduction, rank collapse, over-smoothing, frequency analysis, vision transformer
+**关键词**: token reduction, rank collapse, over-smoothing, frequency analysis, vision transformer  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/frequency-aware_token_reduction_for_efficient_vision_transformer/](https://papernotes.org/NeurIPS2025/others/frequency-aware_token_reduction_for_efficient_vision_transformer/)  
 
 ## 一句话总结
 从频域视角提出 frequency-aware token reduction，将 token 分为高频（HF）和低频（LF）两组，选择性保留 HF token 并将 LF token 聚合为 DC token，在缓解 rank collapse 的同时减少 ViT 的计算量，在 30% token 减少率下多个模型上超越现有 SOTA。

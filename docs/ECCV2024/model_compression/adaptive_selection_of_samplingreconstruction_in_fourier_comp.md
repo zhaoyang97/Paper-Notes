@@ -13,13 +13,17 @@ tags:
   - "MRI重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/model_compression/adaptive_selection_of_samplingreconstruction_in_fourier_comp/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/model_compression/adaptive_selection_of_samplingreconstruction_in_fourier_comp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Selection of Sampling-Reconstruction in Fourier Compressed Sensing
 
 **会议**: ECCV 2024  
 **arXiv**: [2409.11738](https://arxiv.org/abs/2409.11738)  
 **代码**: [https://smhongok.github.io/ada-sel.html](https://smhongok.github.io/ada-sel.html) (有项目页)  
 **领域**: Model Compression / Compressed Sensing  
-**关键词**: 傅里叶压缩感知, 自适应采样, 采样-重建选择, 贝叶斯不确定性, MRI重建
+**关键词**: 傅里叶压缩感知, 自适应采样, 采样-重建选择, 贝叶斯不确定性, MRI重建  
+**网页版**: [https://papernotes.org/ECCV2024/model_compression/adaptive_selection_of_samplingreconstruction_in_fourier_comp/](https://papernotes.org/ECCV2024/model_compression/adaptive_selection_of_samplingreconstruction_in_fourier_comp/)  
 
 ## 一句话总结
 本文提出"自适应选择采样-重建对"($\mathcal{H}_{1.5}$)框架，利用超分辨率空间生成模型量化高频贝叶斯不确定性，为每个输入数据选择最佳的采样掩码-重建网络对，在理论和实验上同时优于非自适应联合优化方法（$\mathcal{H}_1$）和自适应采样方法（$\mathcal{H}_2$），在人脸图像和多线圈 MRI 重建中取得显著 SSIM 提升。

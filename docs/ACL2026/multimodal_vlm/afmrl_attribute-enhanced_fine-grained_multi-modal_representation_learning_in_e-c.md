@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/afmrl_attribute-enhanced_fine-grained_multi-modal_representation_learning_in_e-c/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/afmrl_attribute-enhanced_fine-grained_multi-modal_representation_learning_in_e-c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AFMRL: Attribute-Enhanced Fine-Grained Multi-Modal Representation Learning in E-commerce
 
 **会议**: ACL 2026  
 **arXiv**: [2604.20135](https://arxiv.org/abs/2604.20135)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: 电商检索, 细粒度表示学习, 属性生成, 强化学习对齐, 对比学习
+**关键词**: 电商检索, 细粒度表示学习, 属性生成, 强化学习对齐, 对比学习  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/afmrl_attribute-enhanced_fine-grained_multi-modal_representation_learning_in_e-c/](https://papernotes.org/ACL2026/multimodal_vlm/afmrl_attribute-enhanced_fine-grained_multi-modal_representation_learning_in_e-c/)  
 
 ## 一句话总结
 提出 AFMRL 框架，将电商产品的细粒度理解定义为属性生成任务，通过 MLLM 生成关键属性来增强对比学习（AGCL），并用检索性能作为奖励信号反向优化属性生成器（RAR），在大规模电商数据集上实现 SOTA 检索性能。

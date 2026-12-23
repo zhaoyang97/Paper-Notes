@@ -13,13 +13,17 @@ tags:
   - "弱到强对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/when_weak_llms_speak_with_confidence_preference_alignment_gets_stronger/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/when_weak_llms_speak_with_confidence_preference_alignment_gets_stronger/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Weak LLMs Speak with Confidence, Preference Alignment Gets Stronger
 
 **会议**: ICLR 2026  
 **论文**: [Project Website](https://brbiclab.epfl.ch/projects/CW-PO)（EPFL，含代码；缓存未给 arXiv 号）  
 **代码**: https://brbiclab.epfl.ch/projects/CW-PO (有)  
 **领域**: 对齐RLHF / 偏好优化  
-**关键词**: 偏好对齐, 弱模型标注, 置信度加权, DPO, 弱到强对齐
+**关键词**: 偏好对齐, 弱模型标注, 置信度加权, DPO, 弱到强对齐  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/when_weak_llms_speak_with_confidence_preference_alignment_gets_stronger/](https://papernotes.org/ICLR2026/llm_alignment/when_weak_llms_speak_with_confidence_preference_alignment_gets_stronger/)  
 
 ## 一句话总结
 用一个不到 0.5B 的弱 LLM 当偏好标注器，再按它对每个样本的"置信度"给偏好优化目标逐样本加权（CW-PO），结果只用 20%~30% 的人工标注就能在多个数据集上反超用 100% 人工标注训练的 DPO，且兼容 DPO/IPO/rDPO 各种目标。

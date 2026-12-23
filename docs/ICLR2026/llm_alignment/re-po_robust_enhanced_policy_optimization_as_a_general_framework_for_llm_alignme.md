@@ -13,13 +13,17 @@ tags:
   - "DPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/re-po_robust_enhanced_policy_optimization_as_a_general_framework_for_llm_alignme/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/re-po_robust_enhanced_policy_optimization_as_a_general_framework_for_llm_alignme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RE-PO: Robust Enhanced Policy Optimization as a General Framework for LLM Alignment
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jDKpOvTCM8](https://openreview.net/forum?id=jDKpOvTCM8)  
 **代码**: https://repo-alignment.github.io  
 **领域**: 对齐RLHF  
-**关键词**: 偏好对齐, 标签噪声, EM算法, 标注者可靠性, DPO
+**关键词**: 偏好对齐, 标签噪声, EM算法, 标注者可靠性, DPO  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/re-po_robust_enhanced_policy_optimization_as_a_general_framework_for_llm_alignme/](https://papernotes.org/ICLR2026/llm_alignment/re-po_robust_enhanced_policy_optimization_as_a_general_framework_for_llm_alignme/)  
 
 ## 一句话总结
 RE-PO 把每条偏好标签的"正确与否"当成隐变量，用 EM 算法在训练中边推断每条数据的置信度边更新策略，从而对含噪偏好数据做自适应降权；它还把 DPO/IPO/SimPO/CPO 等一大类偏好损失统一接入同一概率框架，使它们都能被"鲁棒化"，在 AlpacaEval 2 上最多提升 7.0 个百分点。

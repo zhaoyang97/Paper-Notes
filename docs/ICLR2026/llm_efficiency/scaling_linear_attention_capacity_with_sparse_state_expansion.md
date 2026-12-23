@@ -13,6 +13,9 @@ tags:
   - "小模型推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/scaling_linear_attention_capacity_with_sparse_state_expansion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/scaling_linear_attention_capacity_with_sparse_state_expansion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Linear Attention Capacity with Sparse State Expansion
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM效率 / 线性注意力 / 长上下文建模  
 **关键词**: 线性注意力, 稀疏状态扩展, 长上下文检索, 混合架构, 小模型推理  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/scaling_linear_attention_capacity_with_sparse_state_expansion/](https://papernotes.org/ICLR2026/llm_efficiency/scaling_linear_attention_capacity_with_sparse_state_expansion/)  
 
 ## 一句话总结
 这篇论文把线性注意力的状态更新重新解释为“信息分类”，在此基础上提出 Sparse State Expansion（SSE）：用行稀疏写入和分区扩展显著增加固定状态容量，在不明显增加参数量的前提下提升长上下文检索与数学推理能力。

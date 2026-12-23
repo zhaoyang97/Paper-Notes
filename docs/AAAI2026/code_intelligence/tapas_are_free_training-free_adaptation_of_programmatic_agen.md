@@ -13,6 +13,9 @@ tags:
   - "符号动作空间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/code_intelligence/tapas_are_free_training-free_adaptation_of_programmatic_agen/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/code_intelligence/tapas_are_free_training-free_adaptation_of_programmatic_agen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TAPA: Training-Free Adaptation of Programmatic Agents via LLM-Guided Program Synthesis in Dynamic Environments
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 代码智能  
 **关键词**: 程序化Agent, LLM引导的程序合成, 动态环境适应, 逻辑原语, 符号动作空间  
+**网页版**: [https://papernotes.org/AAAI2026/code_intelligence/tapas_are_free_training-free_adaptation_of_programmatic_agen/](https://papernotes.org/AAAI2026/code_intelligence/tapas_are_free_training-free_adaptation_of_programmatic_agen/)  
 
 ## 一句话总结
 TAPA 将 LLM 定位为符号动作空间的"智能调制器"而非直接决策者，通过 LLM 引导的程序合成动态适配程序化 Agent 的符号动作，无需重新训练即可适应动态环境，在网络安全 DDoS 防御（77.7% 网络正常运行率）和群体智能编队控制中表现优异。

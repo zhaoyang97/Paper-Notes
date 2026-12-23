@@ -13,6 +13,9 @@ tags:
   - "收敛速率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/can_adaptive_gradient_methods_converge_under_heavy-tailed_noise_a_case_study_of_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/can_adaptive_gradient_methods_converge_under_heavy-tailed_noise_a_case_study_of_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Adaptive Gradient Methods Converge under Heavy-Tailed Noise? A Case Study of AdaGrad
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 优化  
 **关键词**: 自适应梯度方法, 重尾噪声, AdaGrad, 非凸优化, 收敛速率  
+**网页版**: [https://papernotes.org/ICML2026/optimization/can_adaptive_gradient_methods_converge_under_heavy-tailed_noise_a_case_study_of_/](https://papernotes.org/ICML2026/optimization/can_adaptive_gradient_methods_converge_under_heavy-tailed_noise_a_case_study_of_/)  
 
 ## 一句话总结
 首次证明 AdaGrad 在重尾噪声（$p \in (4/3, 2]$）下无需任何算法修改即可收敛，同时给出算法依赖的下界表明 AdaGrad 无法达到 minimax 最优速率，并证明 AdaGrad-Norm 在有界目标函数假设下可获得更快的 $O(1/T^{(p-1)/(2p)})$ 速率。

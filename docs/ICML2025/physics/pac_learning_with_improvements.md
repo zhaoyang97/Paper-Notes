@@ -14,13 +14,17 @@ tags:
   - "zero-error"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/physics/pac_learning_with_improvements/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/physics/pac_learning_with_improvements/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PAC Learning with Improvements
 
 **会议**: ICML 2025  
 **arXiv**: [2503.03184](https://arxiv.org/abs/2503.03184)  
 **代码**: [https://github.com/idanattias/PAC-Learning-with-Improvements](https://github.com/idanattias/PAC-Learning-with-Improvements)  
 **领域**: 学习理论  
-**关键词**: PAC learning, strategic improvement, sample complexity, VC dimension, intersection-closed, zero-error
+**关键词**: PAC learning, strategic improvement, sample complexity, VC dimension, intersection-closed, zero-error  
+**网页版**: [https://papernotes.org/ICML2025/physics/pac_learning_with_improvements/](https://papernotes.org/ICML2025/physics/pac_learning_with_improvements/)  
 
 ## 一句话总结
 

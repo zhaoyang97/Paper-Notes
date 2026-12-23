@@ -13,13 +13,17 @@ tags:
   - "广告平台"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/beyond_last-click_an_optimal_mechanism_for_ad_attribution/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/beyond_last-click_an_optimal_mechanism_for_ad_attribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Last-Click: An Optimal Mechanism for Ad Attribution
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.22918](https://arxiv.org/abs/2511.22918)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: Last-Click, 策略操纵, 占优策略激励兼容, Peer-Validated, 广告平台
+**关键词**: Last-Click, 策略操纵, 占优策略激励兼容, Peer-Validated, 广告平台  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/beyond_last-click_an_optimal_mechanism_for_ad_attribution/](https://papernotes.org/NeurIPS2025/llm_safety/beyond_last-click_an_optimal_mechanism_for_ad_attribution/)  
 
 ## 一句话总结
 从博弈论角度分析广告归因中 Last-Click 机制的策略操纵漏洞——平台可以通过篡改时间戳获取不公正的归因信用，提出 Peer-Validated Mechanism（PVM）——每个平台的信用仅取决于其他平台的报告（类比同行评审），理论证明 PVM 是占优策略激励兼容（DSIC）且在同质设置下最优，准确率从 34% 提升到 75%（2 平台）。

@@ -13,13 +13,17 @@ tags:
   - "错误级联"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/saas-bench_can_computer-use_agents_leverage_real-world_saas_to_solve_professiona/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/saas-bench_can_computer-use_agents_leverage_real-world_saas_to_solve_professiona/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SaaS-Bench: Can Computer-Use Agents Leverage Real-World SaaS to Solve Professional Workflows?
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.15777](https://arxiv.org/abs/2605.15777)  
 **代码**: [https://github.com/UniPat-AI/SaaS-Bench](https://github.com/UniPat-AI/SaaS-Bench)  
 **领域**: LLM Agent  
-**关键词**: 计算机使用智能体, SaaS 基准评测, 长程工作流, 跨应用协同, 错误级联
+**关键词**: 计算机使用智能体, SaaS 基准评测, 长程工作流, 跨应用协同, 错误级联  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/saas-bench_can_computer-use_agents_leverage_real-world_saas_to_solve_professiona/](https://papernotes.org/NeurIPS2026/llm_agent/saas-bench_can_computer-use_agents_leverage_real-world_saas_to_solve_professiona/)  
 
 ## 一句话总结
 提出了基于 23 个真实可部署 SaaS 系统的计算机使用智能体评测基准 SaaS-Bench，设计了覆盖 6 个专业领域的 106 个长程工作流任务，揭示了前沿大模型在真实企业级端到端任务上解决率低于 4% 的脆弱性与级联失败机制。

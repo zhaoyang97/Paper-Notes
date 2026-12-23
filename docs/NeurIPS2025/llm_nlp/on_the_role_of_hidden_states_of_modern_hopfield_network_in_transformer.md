@@ -15,13 +15,17 @@ tags:
   - "GPT-2"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_nlp/on_the_role_of_hidden_states_of_modern_hopfield_network_in_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/on_the_role_of_hidden_states_of_modern_hopfield_network_in_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Role of Hidden States of Modern Hopfield Network in Transformer
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.20698](https://arxiv.org/abs/2511.20698)  
 **代码**: 待确认  
 **领域**: LLM/NLP  
-**关键词**: Modern Hopfield Network, self-attention, rank collapse, token uniformity, hidden state, Vision Transformer, GPT-2
+**关键词**: Modern Hopfield Network, self-attention, rank collapse, token uniformity, hidden state, Vision Transformer, GPT-2  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/on_the_role_of_hidden_states_of_modern_hopfield_network_in_transformer/](https://papernotes.org/NeurIPS2025/llm_nlp/on_the_role_of_hidden_states_of_modern_hopfield_network_in_transformer/)  
 
 ## 一句话总结
 

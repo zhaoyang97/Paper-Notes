@@ -13,6 +13,9 @@ tags:
   - "Token Packing"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/object_detection/enhancing_vision_transformers_for_object_detection_via_context-aware_token_selec/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/enhancing_vision_transformers_for_object_detection_via_context-aware_token_selec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Vision Transformers for Object Detection via Context-Aware Token Selection and Packing
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 高效 Transformer / 稀疏注意力 / 目标检测  
 **关键词**: 稀疏注意力, Token 选择, 目标检测, Vision Transformer, 多尺度监督, Token Packing  
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/enhancing_vision_transformers_for_object_detection_via_context-aware_token_selec/](https://papernotes.org/ICLR2026/object_detection/enhancing_vision_transformers_for_object_detection_via_context-aware_token_selec/)  
 
 ## 一句话总结
 提出 Select and Pack Attention（SPA）：用一个轻量门控层在多尺度物体标签监督下**动态**挑出每张图里真正有信息的 token，再把数量参差不齐的 token **打包**进定长容器恢复批并行，从而在目标检测上同时拿到 +0.5~2.7 AP 的精度提升和 10.9%~24.9% 的计算量下降。

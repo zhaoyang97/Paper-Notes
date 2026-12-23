@@ -13,13 +13,17 @@ tags:
   - "公平性分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/social_computing/synthia_scalable_grounded_persona_generation_from_social_media_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/synthia_scalable_grounded_persona_generation_from_social_media_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synthia: Scalable Grounded Persona Generation from Social Media Data
 
 **会议**: ACL 2026  
 **arXiv**: [2507.14922](https://arxiv.org/abs/2507.14922)  
 **代码**: 无  
 **领域**: 计算社会科学 / 人格建模  
-**关键词**: 人格生成, 虚拟人口, 社交媒体, 社会调查模拟, 公平性分析
+**关键词**: 人格生成, 虚拟人口, 社交媒体, 社会调查模拟, 公平性分析  
+**网页版**: [https://papernotes.org/ACL2026/social_computing/synthia_scalable_grounded_persona_generation_from_social_media_data/](https://papernotes.org/ACL2026/social_computing/synthia_scalable_grounded_persona_generation_from_social_media_data/)  
 
 ## 一句话总结
 提出 Synthia 框架，基于真实社交媒体帖子（Bluesky）生成有根据的 LLM 人格叙事，在社会调查对齐度上比 SOTA 提升最高 11.6%，同时使用更小的模型，并保留社交网络拓扑结构支持网络感知分析。

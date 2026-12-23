@@ -13,13 +13,17 @@ tags:
   - "ARM/DLM 通用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/ets_energy-guided_test-time_scaling_for_training-free_rl_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/ets_energy-guided_test-time_scaling_for_training-free_rl_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ETS: Energy-Guided Test-Time Scaling for Training-Free RL Alignment
 
 **会议**: ICML 2026  
 **arXiv**: [2601.21484](https://arxiv.org/abs/2601.21484)  
 **代码**: https://github.com/sheriyuo/ETS (有)  
 **领域**: LLM 推理 / 测试时扩展 / 训练免对齐  
-**关键词**: KL 正则 RL 闭式解、能量重加权、Monte Carlo、重要性采样、ARM/DLM 通用
+**关键词**: KL 正则 RL 闭式解、能量重加权、Monte Carlo、重要性采样、ARM/DLM 通用  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/ets_energy-guided_test-time_scaling_for_training-free_rl_alignment/](https://papernotes.org/ICML2026/llm_reasoning/ets_energy-guided_test-time_scaling_for_training-free_rl_alignment/)  
 
 ## 一句话总结
 ETS 直接从 KL 正则化 RLHF 目标的**闭式最优解**采样，把它写成「参考策略 × 指数 reward 的条件期望（能量项）」，再用 Monte Carlo + 自归一化重要性采样在测试时近似这个能量项，从而**不训练**就达到甚至超过经过 RL 后训练的策略，并通过 lightweight proposal + Fast-dLLM 把延迟控制在可用范围。

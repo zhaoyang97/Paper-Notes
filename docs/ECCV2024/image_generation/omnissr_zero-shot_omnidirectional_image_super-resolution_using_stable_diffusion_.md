@@ -8,11 +8,15 @@ tags:
   - "图像生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/omnissr_zero-shot_omnidirectional_image_super-resolution_using_stable_diffusion_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/omnissr_zero-shot_omnidirectional_image_super-resolution_using_stable_diffusion_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniSSR: Zero-shot Omnidirectional Image Super-Resolution using Stable Diffusion Model
 
 **会议**: ECCV 2024  
 **arXiv**: [2404.10312](https://arxiv.org/abs/2404.10312)  
-**领域**: 图像生成
+**领域**: 图像生成  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/omnissr_zero-shot_omnidirectional_image_super-resolution_using_stable_diffusion_/](https://papernotes.org/ECCV2024/image_generation/omnissr_zero-shot_omnidirectional_image_super-resolution_using_stable_diffusion_/)  
 
 ## 一句话总结
 

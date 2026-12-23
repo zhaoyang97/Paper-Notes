@@ -13,13 +13,17 @@ tags:
   - "对极几何"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/teso_online_tracking_of_essential_matrix_by_stochastic_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/teso_online_tracking_of_essential_matrix_by_stochastic_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TESO: Online Tracking of Essential Matrix by Stochastic Optimization
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.19420](https://arxiv.org/abs/2604.19420)  
 **代码**: https://github.com/moravecj/teso （有）  
 **领域**: 几何匹配与定位  
-**关键词**: 本质矩阵、在线立体标定、核相关、随机优化、对极几何
+**关键词**: 本质矩阵、在线立体标定、核相关、随机优化、对极几何  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/teso_online_tracking_of_essential_matrix_by_stochastic_optimization/](https://papernotes.org/CVPR2026/localization_slam/teso_online_tracking_of_essential_matrix_by_stochastic_optimization/)  
 
 ## 一句话总结
 TESO 把双目相机的在线外参标定问题，建模成"在本质矩阵流形上对一个鲁棒核化对极误差做自适应随机优化"，无需任何数据训练、只有两个超参，就能以 0.12° 级精度实时跟踪相机标定漂移，且单帧优化精度可媲美基于神经网络的方法。

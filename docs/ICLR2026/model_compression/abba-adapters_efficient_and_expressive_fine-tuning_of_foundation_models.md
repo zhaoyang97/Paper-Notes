@@ -13,6 +13,9 @@ tags:
   - "Khatri-Rao分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/abba-adapters_efficient_and_expressive_fine-tuning_of_foundation_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/abba-adapters_efficient_and_expressive_fine-tuning_of_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ABBA-Adapters: Efficient and Expressive Fine-Tuning of Foundation Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/CERT-Lab/abba](https://github.com/CERT-Lab/abba)  
 **领域**: 模型压缩 / PEFT  
 **关键词**: 参数高效微调, LoRA, Hadamard积, 低秩适应, Khatri-Rao分解  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/abba-adapters_efficient_and_expressive_fine-tuning_of_foundation_models/](https://papernotes.org/ICLR2026/model_compression/abba-adapters_efficient_and_expressive_fine-tuning_of_foundation_models/)  
 
 ## 一句话总结
 提出 ABBA 适配器，将权重更新参数化为两个独立可学习的低秩矩阵的 Hadamard 积 $\Delta W = s(B_1A_1) \odot (B_2A_2)$，在相同参数预算下实现远高于 LoRA 的有效秩（$r_1 \cdot r_2$ vs $r$），并通过 Khatri-Rao 重构实现与 LoRA 相当的内存效率，在算术和常识推理任务上显著超越现有 PEFT 方法。

@@ -13,13 +13,17 @@ tags:
   - "不确定性量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/end-to-end_probabilistic_framework_for_learning_with_hard_constraints/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/end-to-end_probabilistic_framework_for_learning_with_hard_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # End-to-End Probabilistic Framework for Learning with Hard Constraints
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RPowYXiRmW](https://openreview.net/forum?id=RPowYXiRmW)  
 **代码**: [amazon-science/probharde2e](https://github.com/amazon-science/probharde2e)  
 **领域**: 时间序列 / 科学机器学习  
-**关键词**: 硬约束、概率预测、可微投影层、CRPS、不确定性量化
+**关键词**: 硬约束、概率预测、可微投影层、CRPS、不确定性量化  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/end-to-end_probabilistic_framework_for_learning_with_hard_constraints/](https://papernotes.org/ICLR2026/time_series/end-to-end_probabilistic_framework_for_learning_with_hard_constraints/)  
 
 ## 一句话总结
 

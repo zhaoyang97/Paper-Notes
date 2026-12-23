@@ -12,6 +12,9 @@ tags:
   - "冗余代码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/code_intelligence/slopcodebench_benchmarking_how_coding_agents_degrade_over_long-horizon_iterative/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/slopcodebench_benchmarking_how_coding_agents_degrade_over_long-horizon_iterative/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SlopCodeBench: Benchmarking How Coding Agents Degrade Over Long-Horizon Iterative Tasks
 
 **会议**: NeurIPS 2026  
@@ -19,7 +22,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=xxD8UZjGl8](https://openreview.net/forum?id=xxD8UZjGl8)  
 **代码**: [https://scbench.ai](https://scbench.ai)  
 **领域**: 代码智能  
-**关键词**: 代码智能, 智能体评测, 软件工程演化, 结构退化, 冗余代码
+**关键词**: 代码智能, 智能体评测, 软件工程演化, 结构退化, 冗余代码  
+**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/slopcodebench_benchmarking_how_coding_agents_degrade_over_long-horizon_iterative/](https://papernotes.org/NeurIPS2026/code_intelligence/slopcodebench_benchmarking_how_coding_agents_degrade_over_long-horizon_iterative/)  
 
 ## 一句话总结
 提出了包含 36 个长程演化任务与 196 个检查点的基准测试 SlopCodeBench，揭示了代码智能体在多轮自主迭代扩展自身代码时架构持续侵蚀且冗余膨胀的核心退化规律。

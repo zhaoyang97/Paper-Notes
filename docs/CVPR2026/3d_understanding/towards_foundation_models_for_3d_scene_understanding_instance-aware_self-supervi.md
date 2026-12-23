@@ -13,12 +13,16 @@ tags:
   - "3D基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/towards_foundation_models_for_3d_scene_understanding_instance-aware_self-supervi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/towards_foundation_models_for_3d_scene_understanding_instance-aware_self-supervi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Foundation Models for 3D Scene Understanding: Instance-Aware Self-Supervised Learning for Point Clouds
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Towards_Foundation_Models_for_3D_Scene_Understanding_Instance-Aware_Self-Supervised_Learning_CVPR_2026_paper.html)  
 **领域**: 3D表示与场景理解  
-**关键词**: 点云自监督, 实例感知, 偏移回归, 自蒸馏, 3D基础模型
+**关键词**: 点云自监督, 实例感知, 偏移回归, 自蒸馏, 3D基础模型  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/towards_foundation_models_for_3d_scene_understanding_instance-aware_self-supervi/](https://papernotes.org/CVPR2026/3d_understanding/towards_foundation_models_for_3d_scene_understanding_instance-aware_self-supervi/)  
 
 ## 一句话总结
 PointINS 给点云自监督预训练加了一条「偏移分支」，让模型在没有标签的情况下学会预测每个点指向其所属实例中心的偏移向量，并用两个互补正则项（对齐全局统计先验的 ODR、强制局部聚拢的 SCR）防止塌缩，从而把过去只擅长语义、不擅长实例的 SSL 表征补成「既懂语义又懂几何」，在 5 个室内外数据集上把室内实例分割平均提了 +3.5% mAP、室外全景分割提了 +4.1% PQ。

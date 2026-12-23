@@ -13,13 +13,17 @@ tags:
   - "训练无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/refracting_reality_generating_images_with_realistic_transparent_objects/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/refracting_reality_generating_images_with_realistic_transparent_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Refracting Reality: Generating Images with Realistic Transparent Objects
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.17340](https://arxiv.org/abs/2511.17340)  
 **代码**: 无  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 透明物体生成, 折射, 斯涅尔定律, 跨视角同步, 训练无关
+**关键词**: 透明物体生成, 折射, 斯涅尔定律, 跨视角同步, 训练无关  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/refracting_reality_generating_images_with_realistic_transparent_objects/](https://papernotes.org/CVPR2026/image_generation/refracting_reality_generating_images_with_realistic_transparent_objects/)  
 
 ## 一句话总结
 针对文生图模型画不对透明物体折射的老毛病，本文提出训练无关的 Snellcaster：在 FLUX 生成轨迹的每一步用斯涅尔定律对折射光线做"自变形"，再借一张以透明物体为中心的全景图补上相机看不到的被折射表面，把折射/反射严格约束到物理正确，masked PSNR 从 ~12.7 提到 16.5、LPIPS 从 0.47 降到 0.24。

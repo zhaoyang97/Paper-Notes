@@ -13,13 +13,17 @@ tags:
   - "跨模态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/audio_speech/improving_language_and_modality_transfer_in/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/improving_language_and_modality_transfer_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Language and Modality Transfer in Translation by Character-level Modeling
 
 **会议**: ACL 2025  
 **arXiv**: [2505.24561](https://arxiv.org/abs/2505.24561)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: character-level, multilingual translation, speech translation, SONAR, cross-modal transfer
+**关键词**: character-level, multilingual translation, speech translation, SONAR, cross-modal transfer  
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/improving_language_and_modality_transfer_in/](https://papernotes.org/ACL2025/audio_speech/improving_language_and_modality_transfer_in/)  
 
 ## 一句话总结
 提出基于字符级编码器 charSONAR 的跨语言跨模态翻译方法，通过 teacher-student 训练获得字符级文本编码器，再用轻量适配器连接 1000+ 语言的 CTC ASR 模型（MMS），在 75 语言文本翻译和 33 语言语音翻译上实现 SOTA，零资源低资源场景表现尤其突出。

@@ -14,6 +14,9 @@ tags:
   - "检索增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/in-context_compositional_q-learning_for_offline_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/in-context_compositional_q-learning_for_offline_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In-Context Compositional Q-Learning for Offline Reinforcement Learning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 强化学习 / 离线 RL  
 **关键词**: 离线强化学习, 上下文学习, 线性 Transformer, 局部 Q 函数, 组合性价值估计, 检索增强  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/in-context_compositional_q-learning_for_offline_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/in-context_compositional_q-learning_for_offline_reinforcement_learning/)  
 
 ## 一句话总结
 ICQL 把离线 RL 的 Q 学习重写成"上下文推断"问题——给定查询状态先从离线数据集检索 top-k 相似 transition，再用线性 Transformer 从这组局部上下文里**就地推断出一个局部 Q 函数**，从而绕过"一个全局 Q 网络硬拟合所有子任务"的困境，在 D4RL 的 Kitchen / MuJoCo / Adroit 上分别提升最高 16.4% / 8.8% / 6.3%。

@@ -14,13 +14,17 @@ tags:
   - "agentic evaluation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/can_external_validation_tools_improve_annotation_quality_for_llm-as-a-judge/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/can_external_validation_tools_improve_annotation_quality_for_llm-as-a-judge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can External Validation Tools Improve Annotation Quality for LLM-as-a-Judge?
 
 **会议**: ACL 2025  
 **arXiv**: [2507.17015](https://arxiv.org/abs/2507.17015)  
 **代码**: [GitHub](https://github.com/apple/ml-agent-evaluator)  
 **领域**: LLM / 评估  
-**关键词**: LLM-as-a-Judge, 工具增强, 事实验证, 代码执行, 标注质量, agentic evaluation
+**关键词**: LLM-as-a-Judge, 工具增强, 事实验证, 代码执行, 标注质量, agentic evaluation  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/can_external_validation_tools_improve_annotation_quality_for_llm-as-a-judge/](https://papernotes.org/ACL2025/llm_evaluation/can_external_validation_tools_improve_annotation_quality_for_llm-as-a-judge/)  
 
 ## 一句话总结
 提出 Evaluation Agent，一个工具增强的 LLM-as-a-Judge 框架，通过集成网络搜索（事实核查）、代码执行和数学验证工具，在长文本事实验证上将与人类一致性从 63% 提升到 81%，在编程评估上从 31% 提升到 71%，且对无关领域几乎无退化。

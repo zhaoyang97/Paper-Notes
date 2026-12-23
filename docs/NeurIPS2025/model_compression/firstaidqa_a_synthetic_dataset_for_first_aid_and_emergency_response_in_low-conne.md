@@ -14,13 +14,17 @@ tags:
   - "指令调优"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/firstaidqa_a_synthetic_dataset_for_first_aid_and_emergency_response_in_low-conne/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/firstaidqa_a_synthetic_dataset_for_first_aid_and_emergency_response_in_low-conne/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FirstAidQA: A Synthetic Dataset for First Aid and Emergency Response in Low-Connectivity Settings
 
 **会议**: NeurIPS 2025 (Workshop: Muslims in ML)  
 **arXiv**: [2511.01289](https://arxiv.org/abs/2511.01289)  
 **代码**: [HuggingFace](https://huggingface.co/datasets/i-am-mushfiq/FirstAidQA)  
 **领域**: 数据集构建 / 医疗NLP  
-**关键词**: 合成数据集, 急救问答, 离线AI, 低资源部署, 小语言模型, 指令调优
+**关键词**: 合成数据集, 急救问答, 离线AI, 低资源部署, 小语言模型, 指令调优  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/firstaidqa_a_synthetic_dataset_for_first_aid_and_emergency_response_in_low-conne/](https://papernotes.org/NeurIPS2025/model_compression/firstaidqa_a_synthetic_dataset_for_first_aid_and_emergency_response_in_low-conne/)  
 
 ## 一句话总结
 构建 FirstAidQA，一个包含 5500 条合成急救问答对的数据集，基于认证急救教材用 ChatGPT-4o-mini 生成，经人工验证，旨在支撑低连接/离线环境下急救 AI 系统的微调训练。

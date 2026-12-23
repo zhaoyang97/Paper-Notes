@@ -13,6 +13,9 @@ tags:
   - "多模态大语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/video_understanding/bridging_videoqa_and_video-guided_agentic_tasks_via_generalized_keyframe_extract/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/video_understanding/bridging_videoqa_and_video-guided_agentic_tasks_via_generalized_keyframe_extract/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging VideoQA and Video-Guided Agentic Tasks via Generalized Keyframe Extraction
 
 **会议**: ECCV 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/VG-GUI-TASKER/VG-GUI-TASKER](https://github.com/VG-GUI-TASKER/VG-GUI-TASKER) (有)  
 **领域**: 视频理解  
 **关键词**: 关键帧提取, 视频问答, GUI Agent, 图搜索, 多模态大语言模型  
+**网页版**: [https://papernotes.org/ECCV2026/video_understanding/bridging_videoqa_and_video-guided_agentic_tasks_via_generalized_keyframe_extract/](https://papernotes.org/ECCV2026/video_understanding/bridging_videoqa_and_video-guided_agentic_tasks_via_generalized_keyframe_extract/)  
 
 ## 一句话总结
 本文提出 TASKER，一种将关键帧提取形式化为图搜索问题的通用算法——MLLM 同时评估任务相关性（缺什么信息）和场景动态（哪里变化大）来指导搜索方向，配合双路置信度投票决定何时终止，在 EgoSchema 和 NExT-QA 上分别以仅约 15% 的帧数超越此前最佳基线 2.0% 和 1.8%，并配套发布 VG-GUI-Bench 基准以评估模型从视频教程中学习操作步骤并迁移到 GUI agent 任务的能力。

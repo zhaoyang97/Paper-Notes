@@ -13,13 +13,17 @@ tags:
   - "相机控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/dynavid_learning_to_generate_highly_dynamic_videos_using_synthetic_motion_data/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/dynavid_learning_to_generate_highly_dynamic_videos_using_synthetic_motion_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DynaVid: Learning to Generate Highly Dynamic Videos using Synthetic Motion Data
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.01666](https://arxiv.org/abs/2604.01666)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: 视频扩散模型, 合成运动数据, 光流, 动态运动生成, 相机控制
+**关键词**: 视频扩散模型, 合成运动数据, 光流, 动态运动生成, 相机控制  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/dynavid_learning_to_generate_highly_dynamic_videos_using_synthetic_motion_data/](https://papernotes.org/CVPR2026/image_generation/dynavid_learning_to_generate_highly_dynamic_videos_using_synthetic_motion_data/)  
 
 ## 一句话总结
 DynaVid 提出利用计算机图形学渲染的合成光流（而非合成视频）来训练视频扩散模型，通过运动生成器+运动引导视频生成器的两阶段框架，实现了高度动态运动的逼真视频合成和精细相机控制。

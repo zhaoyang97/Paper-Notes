@@ -13,6 +13,9 @@ tags:
   - "推理效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/ultramemv2_memory_networks_scaling_to_120b_parameters_with_superior_long-context/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/ultramemv2_memory_networks_scaling_to_120b_parameters_with_superior_long-context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UltraMemV2: Memory Networks Scaling to 120B Parameters with Superior Long-Context Learning
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM效率  
 **关键词**: 稀疏模型, 记忆层, 长上下文学习, MoE替代架构, 推理效率  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/ultramemv2_memory_networks_scaling_to_120b_parameters_with_superior_long-context/](https://papernotes.org/ICLR2026/llm_efficiency/ultramemv2_memory_networks_scaling_to_120b_parameters_with_superior_long-context/)  
 
 ## 一句话总结
 UltraMemV2 重新设计了 memory-layer 稀疏架构，把记忆层放进每个 Transformer block，并用更高效的检索、value 处理、初始化和计算配比，让 memory network 在相同激活计算下接近 8-expert MoE，同时在长上下文记忆与 in-context learning 上更强、推理访存更低。

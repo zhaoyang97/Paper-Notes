@@ -13,13 +13,17 @@ tags:
   - "语言生成评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/coreference_as_an_indicator_of_context_scope_in_multimodal_narrative/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/coreference_as_an_indicator_of_context_scope_in_multimodal_narrative/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coreference as an Indicator of Context Scope in Multimodal Narrative
 
 **会议**: ACL 2025 (GEM2 Workshop)  
 **arXiv**: [2503.05298](https://arxiv.org/abs/2503.05298)  
 **代码**: [https://github.com/GU-CLASP/coreference-context-scope](https://github.com/GU-CLASP/coreference-context-scope)  
 **领域**: 多模态VLM / 语篇分析  
-**关键词**: 共指消解, 多模态叙事, 视觉故事讲述, 上下文范围, 语言生成评估
+**关键词**: 共指消解, 多模态叙事, 视觉故事讲述, 上下文范围, 语言生成评估  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/coreference_as_an_indicator_of_context_scope_in_multimodal_narrative/](https://papernotes.org/ACL2025/multimodal_vlm/coreference_as_an_indicator_of_context_scope_in_multimodal_narrative/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "数据集设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/camera_control_for_text-to-image_generation_via_learning_viewpoint_tokens/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/camera_control_for_text-to-image_generation_via_learning_viewpoint_tokens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Camera Control for Text-to-Image Generation via Learning Viewpoint Tokens
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_Camera_Control_for_Text-to-Image_Generation_via_Learning_Viewpoint_Tokens_CVPR_2026_paper.html)  
 **代码**: [项目页](https://randdl.github.io/viewtoken_control/)  
 **领域**: 图像生成 / 可控生成 / 文生图  
-**关键词**: 相机视角控制, 视角 token, 文生图, 几何解耦, 数据集设计
+**关键词**: 相机视角控制, 视角 token, 文生图, 几何解耦, 数据集设计  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/camera_control_for_text-to-image_generation_via_learning_viewpoint_tokens/](https://papernotes.org/CVPR2026/image_generation/camera_control_for_text-to-image_generation_via_learning_viewpoint_tokens/)  
 
 ## 一句话总结
 本文给文生图模型加了一个把 5 维相机参数编码成 token 的轻量 MLP，并和文本 token 拼在一起联合微调，配合"3D 渲染图（几何监督）+ 真实感增强图（外观多样）"的两段式数据集，让模型能按 azimuth/elevation/距离/俯仰/偏航精确生成指定视角的图，且能泛化到训练时没见过的物体类别。

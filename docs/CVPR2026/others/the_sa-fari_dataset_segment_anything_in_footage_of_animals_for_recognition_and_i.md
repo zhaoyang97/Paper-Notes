@@ -12,13 +12,17 @@ tags:
   - "masklet 标注"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/the_sa-fari_dataset_segment_anything_in_footage_of_animals_for_recognition_and_i/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/the_sa-fari_dataset_segment_anything_in_footage_of_animals_for_recognition_and_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The SA-FARI Dataset: Segment Anything in Footage of Animals for Recognition and Identification
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wasmuht_The_SA-FARI_Dataset_Segment_Anything_in_Footage_of_Animals_for_CVPR_2026_paper.html)  
 **代码**: https://conservationxlabs.com/SA-FARI （数据集主页）  
 **领域**: 视频分割 / 多目标跟踪  
-**关键词**: 多动物跟踪、视频分割、相机陷阱、野生动物保护、masklet 标注
+**关键词**: 多动物跟踪、视频分割、相机陷阱、野生动物保护、masklet 标注  
+**网页版**: [https://papernotes.org/CVPR2026/others/the_sa-fari_dataset_segment_anything_in_footage_of_animals_for_recognition_and_i/](https://papernotes.org/CVPR2026/others/the_sa-fari_dataset_segment_anything_in_footage_of_animals_for_recognition_and_i/)  
 
 ## 一句话总结
 SA-FARI 是迄今最大的野外多动物跟踪（MAT）数据集——汇集横跨 4 大洲、741 个站点、99 个物种、长达 10 年的 11,609 段相机陷阱视频，并首次提供大规模**人工核验的时空分割 masklet**（16,224 条个体轨迹、94 万个框/掩码），实验证明用它训练能让 SAM 3 在 HOTA 类指标上提升 20 点以上。

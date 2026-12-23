@@ -13,13 +13,17 @@ tags:
   - "收敛加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/improving_controllable_generation_faster_training_and_better_performance_via_x0-/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/improving_controllable_generation_faster_training_and_better_performance_via_x0-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Controllable Generation: Faster Training and Better Performance via x0-Supervision
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sangare_Improving_Controllable_Generation_Faster_Training_and_Better_Performance_via_x0-Supervision_CVPR_2026_paper.html)  
 **代码**: https://github.com/CEA-LIST/x0-supervision  
 **领域**: 图像生成  
-**关键词**: 可控生成, ControlNet, x0监督, 扩散训练, 收敛加速
+**关键词**: 可控生成, ControlNet, x0监督, 扩散训练, 收敛加速  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/improving_controllable_generation_faster_training_and_better_performance_via_x0-/](https://papernotes.org/CVPR2026/image_generation/improving_controllable_generation_faster_training_and_better_performance_via_x0-/)  
 
 ## 一句话总结
 本文指出 ControlNet 这类可控生成方法沿用底模的 $\epsilon$-监督损失其实是次优的——因为 $\epsilon$-损失等价于按信噪比加权的 $x_0$-损失，会把决定全局布局的早期去噪步几乎压成零权重；改成直接监督干净图像 $x_0$（即去掉这个加权），在 ControlNet / T2I-Adapter / GLIGEN / OminiControl 上把收敛速度最高加快约 2×（用作者新提的 mAUCC 指标衡量），同时画质和控制保真度也一起提升。

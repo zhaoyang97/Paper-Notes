@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/iterresearch_rethinking_long-horizon_agents_with_interaction_scaling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/iterresearch_rethinking_long-horizon_agents_with_interaction_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IterResearch: Rethinking Long-Horizon Agents with Interaction Scaling
 
 **会议**: ICLR 2026  
 **arXiv**: [2511.07327](https://arxiv.org/abs/2511.07327)  
 **代码**: 有  
 **领域**: LLM效率  
-**关键词**: 深度研究Agent, 迭代工作区, MDP框架, 交互扩展, 强化学习
+**关键词**: 深度研究Agent, 迭代工作区, MDP框架, 交互扩展, 强化学习  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/iterresearch_rethinking_long-horizon_agents_with_interaction_scaling/](https://papernotes.org/ICLR2026/llm_efficiency/iterresearch_rethinking_long-horizon_agents_with_interaction_scaling/)  
 
 ## 一句话总结
 提出 IterResearch，一种基于MDP的迭代深度研究范式，通过周期性工作区重构替代单上下文线性累积，使Agent在40K上下文长度下扩展到2048次交互（性能从3.5%提升至42.5%），在6个benchmark上平均超出开源Agent 14.5个百分点。

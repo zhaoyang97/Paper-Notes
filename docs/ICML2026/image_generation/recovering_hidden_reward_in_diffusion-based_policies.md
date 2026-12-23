@@ -13,13 +13,17 @@ tags:
   - "反向 RL shaping"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/recovering_hidden_reward_in_diffusion-based_policies/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/recovering_hidden_reward_in_diffusion-based_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Recovering Hidden Reward in Diffusion-Based Policies
 
 **会议**: ICML 2026  
 **arXiv**: [2605.00623](https://arxiv.org/abs/2605.00623)  
 **代码**: https://github.com/sotaagi/EnergyFlow  
 **领域**: 扩散策略 / 逆强化学习 / 能量模型 / 机器人操作  
-**关键词**: diffusion policy, IRL, energy-based model, 保守场, 反向 RL shaping
+**关键词**: diffusion policy, IRL, energy-based model, 保守场, 反向 RL shaping  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/recovering_hidden_reward_in_diffusion-based_policies/](https://papernotes.org/ICML2026/image_generation/recovering_hidden_reward_in_diffusion-based_policies/)  
 
 ## 一句话总结
 EnergyFlow 把 diffusion policy 的 score field 显式参数化为一个标量 energy function 的负梯度，论证了 maximum-entropy 最优下 score = 软 Q-函数梯度，从而在不做对抗优化的情况下"白送"一个可用作下游 RL shaping reward 的标量信号，同时保守场约束改善 OOD 泛化。

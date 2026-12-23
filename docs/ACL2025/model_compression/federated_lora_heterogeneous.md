@@ -14,6 +14,9 @@ tags:
   - "Communication Efficiency"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/model_compression/federated_lora_heterogeneous/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/federated_lora_heterogeneous/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Robust and Efficient Federated Low-Rank Adaptation with Heterogeneous Clients
 
 **会议**: ACL 2025 (Long Paper, pp. 416–429)  
@@ -21,7 +24,8 @@ tags:
 **作者**: Jabin Koo, Minwoo Jang, Jungseul Ok (POSTECH, 韩国)
 **代码**: 无公开  
 **领域**: 联邦学习 / 参数高效微调 / 大语言模型  
-**关键词**: federated learning, LoRA, Aggregation Discordance, Alternating Freeze, Adaptive Rank Selection, Communication Efficiency
+**关键词**: federated learning, LoRA, Aggregation Discordance, Alternating Freeze, Adaptive Rank Selection, Communication Efficiency  
+**网页版**: [https://papernotes.org/ACL2025/model_compression/federated_lora_heterogeneous/](https://papernotes.org/ACL2025/model_compression/federated_lora_heterogeneous/)  
 
 ## 一句话总结
 提出 LoRA-A²（Low Rank Adaptation with Alternating freeze and Adaptive rank selection），通过交替冻结 A/B 矩阵解决联邦 LoRA 聚合不一致问题，并结合自适应秩选择机制在大幅压缩上传参数量（最高减少 99.8%）的同时保持鲁棒性，尤其在低秩+高数据异构场景下显著优于现有方法。

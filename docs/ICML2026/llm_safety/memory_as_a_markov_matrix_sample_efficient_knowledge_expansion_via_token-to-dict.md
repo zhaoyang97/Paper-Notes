@@ -13,13 +13,17 @@ tags:
   - "样本复杂度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/memory_as_a_markov_matrix_sample_efficient_knowledge_expansion_via_token-to-dict/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/memory_as_a_markov_matrix_sample_efficient_knowledge_expansion_via_token-to-dict/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memory as a Markov Matrix: Sample Efficient Knowledge Expansion via Token-to-Dictionary Mapping
 
 **会议**: ICML 2026  
 **arXiv**: [2605.04308](https://arxiv.org/abs/2605.04308)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: Markov 过程, 词表扩展, embedding tuning, 零遗忘, 样本复杂度
+**关键词**: Markov 过程, 词表扩展, embedding tuning, 零遗忘, 样本复杂度  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/memory_as_a_markov_matrix_sample_efficient_knowledge_expansion_via_token-to-dict/](https://papernotes.org/ICML2026/llm_safety/memory_as_a_markov_matrix_sample_efficient_knowledge_expansion_via_token-to-dict/)  
 
 ## 一句话总结
 把自回归 LLM 的下一个 token 分布解释成一条 Markov 链的状态转移矩阵，于是「学新词」就变成「在状态空间里加新状态、并把它表示为已有状态的稀疏组合」，理论上只需 $O(s)$ 样本（$s$ 为映射到的旧 token 数），实践中只 finetune 新 token 的 embedding 即可在严格零遗忘下完成跨语种/新概念扩展。

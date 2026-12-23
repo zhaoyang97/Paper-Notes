@@ -13,13 +13,17 @@ tags:
   - "parameter-efficient adapter"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/robotics/mitigating_the_human-robot_domain_discrepancy_in_visual_pre-training_for_robotic/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/mitigating_the_human-robot_domain_discrepancy_in_visual_pre-training_for_robotic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating the Human-Robot Domain Discrepancy in Visual Pre-training for Robotic Manipulation
 
 **会议**: CVPR 2025  
 **arXiv**: [2406.14235](https://arxiv.org/abs/2406.14235)  
 **代码**: [项目主页](https://jiaming-zhou.github.io/projects/HumanRobotAlign)  
 **领域**: 机器人  
-**关键词**: robotic manipulation, visual pre-training, human-robot domain gap, contrastive alignment, parameter-efficient adapter
+**关键词**: robotic manipulation, visual pre-training, human-robot domain gap, contrastive alignment, parameter-efficient adapter  
+**网页版**: [https://papernotes.org/CVPR2025/robotics/mitigating_the_human-robot_domain_discrepancy_in_visual_pre-training_for_robotic/](https://papernotes.org/CVPR2025/robotics/mitigating_the_human-robot_domain_discrepancy_in_visual_pre-training_for_robotic/)  
 
 ## 一句话总结
 

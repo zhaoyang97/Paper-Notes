@@ -13,13 +13,17 @@ tags:
   - "内容一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/edival-agent_an_object-centric_framework_for_automated_fine-grained_evaluation_o/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/edival-agent_an_object-centric_framework_for_automated_fine-grained_evaluation_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EdiVal-Agent: An Object-Centric Framework for Automated, Fine-Grained Evaluation of Multi-Turn Editing
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YkV0fnXgJA](https://openreview.net/forum?id=YkV0fnXgJA)  
 **代码**: https://github.com/TianyuCodings/EdiVal  
 **领域**: 图像生成 / 图像编辑评测  
-**关键词**: 多轮图像编辑, 自动化评测, 对象中心评估, 指令跟随, 内容一致性
+**关键词**: 多轮图像编辑, 自动化评测, 对象中心评估, 指令跟随, 内容一致性  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/edival-agent_an_object-centric_framework_for_automated_fine-grained_evaluation_o/](https://papernotes.org/ICLR2026/image_generation/edival-agent_an_object-centric_framework_for_automated_fine-grained_evaluation_o/)  
 
 ## 一句话总结
 EdiVal-Agent 把多轮图像编辑评测拆成对象分解、对象状态跟踪、指令生成和工具辅助打分，用 EdiVal-IF、EdiVal-CC、EdiVal-VQ 三类指标更细粒度地评估编辑模型是否改对目标、保住未编辑内容，并维持视觉质量。

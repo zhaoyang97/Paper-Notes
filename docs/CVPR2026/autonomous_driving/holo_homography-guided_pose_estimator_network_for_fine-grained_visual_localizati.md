@@ -13,13 +13,17 @@ tags:
   - "3-DoF位姿"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/holo_homography-guided_pose_estimator_network_for_fine-grained_visual_localizati/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/holo_homography-guided_pose_estimator_network_for_fine-grained_visual_localizati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HOLO: Homography-Guided Pose Estimator Network for Fine-Grained Visual Localization on SD Maps
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhong_HOLO_Homography-Guided_Pose_Estimator_Network_for_Fine-Grained_Visual_Localization_on_CVPR_2026_paper.html)  
 **代码**: 待确认（论文称将公开）  
 **领域**: 自动驾驶 / 视觉定位 / BEV感知  
-**关键词**: 视觉定位, SD地图, 单应估计, BEV, 3-DoF位姿
+**关键词**: 视觉定位, SD地图, 单应估计, BEV, 3-DoF位姿  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/holo_homography-guided_pose_estimator_network_for_fine-grained_visual_localizati/](https://papernotes.org/CVPR2026/autonomous_driving/holo_homography-guided_pose_estimator_network_for_fine-grained_visual_localizati/)  
 
 ## 一句话总结
 HOLO 把"环视图像在标清（SD）地图上的细粒度定位"重构成 **BEV 特征与地图块之间的单应估计**问题：先用语义对齐把两模态拉成满足单应约束的特征对，再用单应关系引导特征融合、并把位姿输出约束在可行解空间内，从而比"注意力融合 + 直接回归 3-DoF 位姿"的旧方法收敛更快、定位更准，在 nuScenes 上 Recall@1m/2m 提升约 16%。

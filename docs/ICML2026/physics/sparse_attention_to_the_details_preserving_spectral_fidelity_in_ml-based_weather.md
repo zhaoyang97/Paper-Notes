@@ -13,13 +13,17 @@ tags:
   - "概率集合预报"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/physics/sparse_attention_to_the_details_preserving_spectral_fidelity_in_ml-based_weather/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/physics/sparse_attention_to_the_details_preserving_spectral_fidelity_in_ml-based_weather/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # (Sparse) Attention to the Details: Preserving Spectral Fidelity in ML-based Weather Forecasting Models
 
 **会议**: ICML 2026  
 **arXiv**: [2604.16429](https://arxiv.org/abs/2604.16429)  
 **代码**: https://github.com/maxxxzdn/mosaic (有)  
 **领域**: 物理/科学计算  
-**关键词**: 天气预报, 稀疏注意力, HEALPix mesh, 频谱保真, 概率集合预报
+**关键词**: 天气预报, 稀疏注意力, HEALPix mesh, 频谱保真, 概率集合预报  
+**网页版**: [https://papernotes.org/ICML2026/physics/sparse_attention_to_the_details_preserving_spectral_fidelity_in_ml-based_weather/](https://papernotes.org/ICML2026/physics/sparse_attention_to_the_details_preserving_spectral_fidelity_in_ml-based_weather/)  
 
 ## 一句话总结
 MOSAIC 用"概率扰动 + 在 HEALPix 球面网格上的 mesh-aligned 块稀疏注意力"同时解决了 ML 天气预报模型的两类频谱退化（确定性平均带来的谱衰减 + 粗化潜空间带来的高频走样），在 1.5° 分辨率上仅 214M 参数就匹敌甚至超过 6× 高分辨率的模型，单 H100 12 秒生成 24 成员 10 天预报。

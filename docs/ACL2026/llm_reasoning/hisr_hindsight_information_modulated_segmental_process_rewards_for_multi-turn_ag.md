@@ -13,13 +13,17 @@ tags:
   - "PPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/hisr_hindsight_information_modulated_segmental_process_rewards_for_multi-turn_ag/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/hisr_hindsight_information_modulated_segmental_process_rewards_for_multi-turn_ag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HISR: Hindsight Information Modulated Segmental Process Rewards for Multi-turn Agentic Reinforcement Learning
 
 **会议**: ACL 2026  
 **arXiv**: [2603.18683](https://arxiv.org/abs/2603.18683)  
 **代码**: 即将开源  
 **领域**: LLM Agent / 多轮强化学习 / 过程奖励  
-**关键词**: agentic RL, segmental process reward, hindsight model, credit assignment, PPO
+**关键词**: agentic RL, segmental process reward, hindsight model, credit assignment, PPO  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/hisr_hindsight_information_modulated_segmental_process_rewards_for_multi-turn_ag/](https://papernotes.org/ACL2026/llm_reasoning/hisr_hindsight_information_modulated_segmental_process_rewards_for_multi-turn_ag/)  
 
 ## 一句话总结
 HISR 用 GPT-4o 把 agent 轨迹切成与 sub-goal 对齐的 segment，再让一个 hindsight 模型与 policy 模型的似然比给每段算一个 importance 分数，去 modulate 段级过程奖励——在 Alfworld / Virtualhome / Webshop 上把信用分配做得更靠谱，平均得分较 SPA 涨 5+。

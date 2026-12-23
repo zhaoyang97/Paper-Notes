@@ -13,13 +13,17 @@ tags:
   - "自适应修正"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/vog_enhancing_llm_reasoning_through_stepwise_verification_on_knowledge_graphs/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/vog_enhancing_llm_reasoning_through_stepwise_verification_on_knowledge_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VoG: Enhancing LLM Reasoning through Stepwise Verification on Knowledge Graphs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0RdAmwfVku](https://openreview.net/forum?id=0RdAmwfVku)  
 **代码**: https://github.com/WenxinAZhao/VoG  
 **领域**: LLM推理  
-**关键词**: 知识图谱问答, 多跳推理, 逐步验证, 多臂老虎机, 自适应修正
+**关键词**: 知识图谱问答, 多跳推理, 逐步验证, 多臂老虎机, 自适应修正  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/vog_enhancing_llm_reasoning_through_stepwise_verification_on_knowledge_graphs/](https://papernotes.org/ICLR2026/llm_reasoning/vog_enhancing_llm_reasoning_through_stepwise_verification_on_knowledge_graphs/)  
 
 ## 一句话总结
 VoG 用「计划—检索—验证—修正」三智能体迭代回环让 LLM 在知识图谱上做多跳推理：每一步都拿检索回来的 KG 三元组去核对当前推理计划，一旦发现不一致就用多臂老虎机自适应挑选上下文范围去改写计划，从而在三个 KGQA 基准上同时提升了准确率和效率（token 消耗反而比基线更低）。

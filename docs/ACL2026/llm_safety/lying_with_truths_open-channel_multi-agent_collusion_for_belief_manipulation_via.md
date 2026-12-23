@@ -13,6 +13,9 @@ tags:
   - "错误信念传播"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/lying_with_truths_open-channel_multi-agent_collusion_for_belief_manipulation_via/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/lying_with_truths_open-channel_multi-agent_collusion_for_belief_manipulation_via/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lying with Truths: Open-Channel Multi-Agent Collusion for Belief Manipulation via Generative Montage
 
 **会议**: ACL2026 Oral  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/CharlesJW222/Lying_with_Truth/tree/main  
 **领域**: LLM 安全 / 多智能体安全 / 信息操纵评测  
 **关键词**: 认知合谋、真实碎片、叙事过拟合、多智能体、错误信念传播  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/lying_with_truths_open-channel_multi-agent_collusion_for_belief_manipulation_via/](https://papernotes.org/ACL2026/llm_safety/lying_with_truths_open-channel_multi-agent_collusion_for_belief_manipulation_via/)  
 
 ## 一句话总结
 这篇论文提出认知合谋攻击这一安全问题：多个代理只公开发布真实但经过叙事编排的证据碎片，也能诱导 LLM 受害代理形成错误因果信念，并在下游验证层中继续传播。

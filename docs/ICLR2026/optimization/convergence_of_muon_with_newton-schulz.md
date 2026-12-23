@@ -13,13 +13,17 @@ tags:
   - "convergence analysis"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/convergence_of_muon_with_newton-schulz/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/convergence_of_muon_with_newton-schulz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Convergence of Muon with Newton-Schulz
 
 **会议**: ICLR2026  
 **arXiv**: [2601.19156](https://arxiv.org/abs/2601.19156)  
 **代码**: 待确认  
 **领域**: 优化/理论  
-**关键词**: Muon optimizer, Newton-Schulz, polar decomposition, matrix optimization, convergence analysis
+**关键词**: Muon optimizer, Newton-Schulz, polar decomposition, matrix optimization, convergence analysis  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/convergence_of_muon_with_newton-schulz/](https://papernotes.org/ICLR2026/optimization/convergence_of_muon_with_newton-schulz/)  
 
 ## 一句话总结
 首次为实际使用的 Muon 优化器（使用 Newton-Schulz 近似而非精确 SVD 极坐标分解）提供非凸收敛保证：证明收敛速率匹配 SVD 理想化版本（差一个常数因子），该因子随 Newton-Schulz 步数 $q$ 双指数衰减，且 Muon 比向量对应物 SGD-M 少 $\sqrt{r}$ 倍秩损失。

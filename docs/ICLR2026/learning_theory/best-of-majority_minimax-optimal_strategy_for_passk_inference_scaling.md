@@ -14,13 +14,17 @@ tags:
   - "多数投票"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/best-of-majority_minimax-optimal_strategy_for_passk_inference_scaling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/best-of-majority_minimax-optimal_strategy_for_passk_inference_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Best-of-Majority: Minimax-Optimal Strategy for Pass@k Inference Scaling
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=a6CVQpjbXq](https://openreview.net/forum?id=a6CVQpjbXq)  
 **代码**: 待确认  
 **领域**: 学习理论 / 测试时计算  
-**关键词**: Pass@k 推理, 推理缩放, 极小极大最优, Best-of-N, 多数投票
+**关键词**: Pass@k 推理, 推理缩放, 极小极大最优, Best-of-N, 多数投票  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/best-of-majority_minimax-optimal_strategy_for_passk_inference_scaling/](https://papernotes.org/ICLR2026/learning_theory/best-of-majority_minimax-optimal_strategy_for_passk_inference_scaling/)  
 
 ## 一句话总结
 本文把 LLM 的 Pass@k 推理（采 $N$ 个候选、提交至多 $k$ 个、只看最好那个）形式化为一个 regret 最小化问题，证明多数投票和 Best-of-N 在这个设定下都不是最优的，提出"先按出现频率预筛、再按奖励取 top-$k$"的 Best-of-Majority（BoM）策略，给出 $\tilde O(\epsilon_{\mathrm{opt}}+\sqrt{C^*\epsilon_{\mathrm{RM}}^2/k})$ 的 regret 上界并配上匹配的下界，从而首次给出 Pass@k 推理的极小极大最优算法。

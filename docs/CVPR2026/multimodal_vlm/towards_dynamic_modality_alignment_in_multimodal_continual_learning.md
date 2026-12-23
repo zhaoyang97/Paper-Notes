@@ -13,13 +13,17 @@ tags:
   - "提示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/towards_dynamic_modality_alignment_in_multimodal_continual_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/towards_dynamic_modality_alignment_in_multimodal_continual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Dynamic Modality Alignment in Multimodal Continual Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tan_Towards_Dynamic_Modality_Alignment_in_Multimodal_Continual_Learning_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 多模态VLM / 持续学习  
-**关键词**: 多模态持续学习, 模态对齐, 图正则, 灾难性遗忘, 提示学习
+**关键词**: 多模态持续学习, 模态对齐, 图正则, 灾难性遗忘, 提示学习  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/towards_dynamic_modality_alignment_in_multimodal_continual_learning/](https://papernotes.org/CVPR2026/multimodal_vlm/towards_dynamic_modality_alignment_in_multimodal_continual_learning/)  
 
 ## 一句话总结
 这篇论文指出"模态对齐不是一次定型的静态约束、而是随任务和网络层动态演化的过程"，于是为每个任务构建一张「动态对齐图」（节点是跨模态聚类质心、层内边刻画 token 交互、层间边刻画表示传播），再用三级图正则把旧类子图的演化锁住、新类子图放开，从而阻止浅层错位像滚雪球一样传到深层；在 MTIL 11 数据集上以 1.8M 可训练参数把 Avg./Last 推到 79.4%/87.1%，超过此前最强基线 DIKI 约 +3.1%/+2.0%。

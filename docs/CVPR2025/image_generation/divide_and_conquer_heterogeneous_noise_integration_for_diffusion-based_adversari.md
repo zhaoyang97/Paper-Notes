@@ -13,13 +13,17 @@ tags:
   - "对抗防御"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/divide_and_conquer_heterogeneous_noise_integration_for_diffusion-based_adversari/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/divide_and_conquer_heterogeneous_noise_integration_for_diffusion-based_adversari/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Divide and Conquer: Heterogeneous Noise Integration for Diffusion-based Adversarial Purification
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.01407](https://arxiv.org/abs/2503.01407)  
 **代码**: [GitHub](https://github.com/GaozhengPei/Purification)  
 **领域**: 图像生成/对抗鲁棒性  
-**关键词**: 对抗净化, 扩散模型, 异构噪声, 注意力掩码, 对抗防御
+**关键词**: 对抗净化, 扩散模型, 异构噪声, 注意力掩码, 对抗防御  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/divide_and_conquer_heterogeneous_noise_integration_for_diffusion-based_adversari/](https://papernotes.org/CVPR2025/image_generation/divide_and_conquer_heterogeneous_noise_integration_for_diffusion-based_adversari/)  
 
 ## 一句话总结
 

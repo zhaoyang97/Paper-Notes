@@ -13,6 +13,9 @@ tags:
   - "数据集构建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/rethinking_bottlenecks_in_safety_fine-tuning_of_vision_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/rethinking_bottlenecks_in_safety_fine-tuning_of_vision_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Bottlenecks in Safety Fine-Tuning of Vision Language Models
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **项目主页**: https://dripnowhy.github.io/MIS/  
 **代码**: 见项目主页  
 **领域**: 多模态VLM / AI安全 / 安全微调  
-**关键词**: VLM安全, 多图推理, 安全CoT, 过度保守, 数据集构建
+**关键词**: VLM安全, 多图推理, 安全CoT, 过度保守, 数据集构建  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/rethinking_bottlenecks_in_safety_fine-tuning_of_vision_language_models/](https://papernotes.org/ICLR2026/llm_safety/rethinking_bottlenecks_in_safety_fine-tuning_of_vision_language_models/)  
 
 ## 一句话总结
 作者先诊断出现有 VLM 安全微调的两大病根——"输入构成单一"和"标签清一色拒答"，再构建首个**多图安全数据集 MIS**（有害意图藏在两张图的组合关系里），用带视觉感知+推理的 safety CoT 标签微调出 MIRage，在多图安全任务上把攻击成功率从 ~80% 压到接近 0，同时通用能力反而小涨 0.83%。

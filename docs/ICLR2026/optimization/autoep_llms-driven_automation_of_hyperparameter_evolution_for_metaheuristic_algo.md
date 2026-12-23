@@ -14,6 +14,9 @@ tags:
   - "组合优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/autoep_llms-driven_automation_of_hyperparameter_evolution_for_metaheuristic_algo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/autoep_llms-driven_automation_of_hyperparameter_evolution_for_metaheuristic_algo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoEP: LLMs-Driven Automation of Hyperparameter Evolution for Metaheuristic Algorithms
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/YiZheZhang12/AutoEP](https://github.com/YiZheZhang12/AutoEP)  
 **领域**: optimization  
 **关键词**: 元启发式算法, 超参数动态调优, 大语言模型, 探索性景观分析(ELA), 零样本控制, 组合优化  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/autoep_llms-driven_automation_of_hyperparameter_evolution_for_metaheuristic_algo/](https://papernotes.org/ICLR2026/optimization/autoep_llms-driven_automation_of_hyperparameter_evolution_for_metaheuristic_algo/)  
 
 ## 一句话总结
 AutoEP 把"在线探索性景观分析(ELA)量化指标"喂给一条多 LLM 推理链，让大模型在**零训练**前提下逐代动态调节遗传算法/PSO/蚁群等元启发式的超参数，靠数据接地避免幻觉，使开源 30B 模型也能逼平 GPT-4 的调参效果。

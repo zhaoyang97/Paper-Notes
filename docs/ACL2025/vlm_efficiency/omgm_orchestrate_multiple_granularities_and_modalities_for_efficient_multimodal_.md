@@ -14,6 +14,9 @@ tags:
   - "粗到细检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/vlm_efficiency/omgm_orchestrate_multiple_granularities_and_modalities_for_efficient_multimodal_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/vlm_efficiency/omgm_orchestrate_multiple_granularities_and_modalities_for_efficient_multimodal_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OMGM: Orchestrate Multiple Granularities and Modalities for Efficient Multimodal Retrieval
 
 **会议**: ACL 2025  
@@ -21,7 +24,8 @@ tags:
 **作者**: Wei Yang, Jingjing Fu, Rui Wang, Jinyu Wang, Lei Song, Jiang Bian (Microsoft Research Asia)
 **代码**: 未公开  
 **领域**: 多模态VLM  
-**关键词**: 多模态检索, 知识增强VQA, RAG, 粒度对齐, 多模态融合重排序, 粗到细检索
+**关键词**: 多模态检索, 知识增强VQA, RAG, 粒度对齐, 多模态融合重排序, 粗到细检索  
+**网页版**: [https://papernotes.org/ACL2025/vlm_efficiency/omgm_orchestrate_multiple_granularities_and_modalities_for_efficient_multimodal_/](https://papernotes.org/ACL2025/vlm_efficiency/omgm_orchestrate_multiple_granularities_and_modalities_for_efficient_multimodal_/)  
 
 ## 一句话总结
 

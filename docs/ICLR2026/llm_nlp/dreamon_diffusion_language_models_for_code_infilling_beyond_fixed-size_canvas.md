@@ -12,13 +12,17 @@ tags:
   - "DLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/dreamon_diffusion_language_models_for_code_infilling_beyond_fixed-size_canvas/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/dreamon_diffusion_language_models_for_code_infilling_beyond_fixed-size_canvas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DreamOn: Diffusion Language Models For Code Infilling Beyond Fixed-size Canvas
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.01326](https://arxiv.org/abs/2602.01326)  
 **代码**: [https://github.com/DreamLM/DreamOn](https://github.com/DreamLM/DreamOn)  
 **领域**: LLM/NLP  
-**关键词**: diffusion language model, code infilling, variable-length generation, discrete diffusion, DLM
+**关键词**: diffusion language model, code infilling, variable-length generation, discrete diffusion, DLM  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/dreamon_diffusion_language_models_for_code_infilling_beyond_fixed-size_canvas/](https://papernotes.org/ICLR2026/llm_nlp/dreamon_diffusion_language_models_for_code_infilling_beyond_fixed-size_canvas/)  
 
 ## 一句话总结
 DreamOn 通过引入 [expand] 和 [delete] 两个特殊状态解决了扩散语言模型（DLM）的固定长度生成限制，无需架构修改即可实现变长代码填充，在 HumanEval-Infilling 上比扩散基线平均提升 26.4%，达到与 SOTA 自回归模型持平的水平。

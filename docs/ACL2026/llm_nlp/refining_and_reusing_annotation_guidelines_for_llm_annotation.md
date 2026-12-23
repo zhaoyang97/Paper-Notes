@@ -13,6 +13,9 @@ tags:
   - "moderation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/refining_and_reusing_annotation_guidelines_for_llm_annotation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/refining_and_reusing_annotation_guidelines_for_llm_annotation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Refining and Reusing Annotation Guidelines for LLM Annotation
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/KonWooKim/llm-guideline-moderation  
 **领域**: LLM 其他  
 **关键词**: 标注规范, LLM注释, 生物医学NER, guideline refinement, moderation  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/refining_and_reusing_annotation_guidelines_for_llm_annotation/](https://papernotes.org/ACL2026/llm_nlp/refining_and_reusing_annotation_guidelines_for_llm_annotation/)  
 
 ## 一句话总结
 这篇论文把传统人工标注项目中的 guideline reuse 和 moderation 流程迁移到 LLM 标注中，证明显式标注规范、推理型模型和少量 gold discrepancy 驱动的迭代规范细化，都能提升生物医学 NER 的严格 span+type F1。

@@ -13,13 +13,17 @@ tags:
   - "层间预算分配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/defensivekv_taming_the_fragility_of_kv_cache_eviction_in_llm_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/defensivekv_taming_the_fragility_of_kv_cache_eviction_in_llm_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DefensiveKV: Taming the Fragility of KV Cache Eviction in LLM Inference
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=nJgS06sX3O](https://openreview.net/forum?id=nJgS06sX3O)  
 **代码**: https://github.com/FFY0/DefensiveKV  
 **领域**: LLM效率 / KV Cache 压缩  
-**关键词**: KV Cache 驱逐, 最坏情况风险, 防御性聚合, 长上下文推理, 层间预算分配
+**关键词**: KV Cache 驱逐, 最坏情况风险, 防御性聚合, 长上下文推理, 层间预算分配  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/defensivekv_taming_the_fragility_of_kv_cache_eviction_in_llm_inference/](https://papernotes.org/ICLR2026/llm_efficiency/defensivekv_taming_the_fragility_of_kv_cache_eviction_in_llm_inference/)  
 
 ## 一句话总结
 针对 KV cache 驱逐普遍依赖的"重要性稳定假设"其实很脆弱、而主流的均值聚合在极端时刻会跟着崩这一问题，本文提出线性时间的"防御性聚合"（用历史观测的最大值估计最坏风险 + 自适应先验校正），据此构建 DefensiveKV 与跨层版 Layer-DefensiveKV，在 18 个数据集、20% cache 预算下把生成质量损失相比最强 baseline 缩小 2.3× 与 4.3×。

@@ -14,6 +14,9 @@ tags:
   - "零初始化 MLP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/faster_vision_transformers_with_adaptive_patches/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/faster_vision_transformers_with_adaptive_patches/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Faster Vision Transformers with Adaptive Patches
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 有项目主页（论文 abstract 注明 project page，未给具体仓库）  
 **领域**: 模型压缩 / ViT 加速 / Token 缩减  
 **关键词**: Vision Transformer, 自适应 Patch, 熵, Token 缩减, 序列打包, 零初始化 MLP  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/faster_vision_transformers_with_adaptive_patches/](https://papernotes.org/ICLR2026/model_compression/faster_vision_transformers_with_adaptive_patches/)  
 
 ## 一句话总结
 APT（Adaptive Patch Transformer）让一张图里用多种 patch 尺寸——平坦区域用大 patch、复杂区域用小 patch，从源头减少 token 数量，给任意预训练 ViT 带来 30~50% 加速且几乎不掉点，微调 1 个 epoch 即可收敛。

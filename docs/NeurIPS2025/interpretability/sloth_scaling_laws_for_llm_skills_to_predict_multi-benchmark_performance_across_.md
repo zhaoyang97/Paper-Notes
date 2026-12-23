@@ -13,13 +13,17 @@ tags:
   - "performance prediction"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/sloth_scaling_laws_for_llm_skills_to_predict_multi-benchmark_performance_across_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/sloth_scaling_laws_for_llm_skills_to_predict_multi-benchmark_performance_across_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sloth: Scaling Laws for LLM Skills to Predict Multi-Benchmark Performance Across Families
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2412.06540](https://arxiv.org/abs/2412.06540)  
 **代码**: [https://github.com/felipemaiapolo/sloth](https://github.com/felipemaiapolo/sloth)  
 **领域**: 可解释性  
-**关键词**: scaling laws, LLM benchmarks, latent skills, factor analysis, performance prediction
+**关键词**: scaling laws, LLM benchmarks, latent skills, factor analysis, performance prediction  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/sloth_scaling_laws_for_llm_skills_to_predict_multi-benchmark_performance_across_/](https://papernotes.org/NeurIPS2025/interpretability/sloth_scaling_laws_for_llm_skills_to_predict_multi-benchmark_performance_across_/)  
 
 ## 一句话总结
 提出Skills Scaling Laws (Sloth)，通过假设LLM性能由低维潜在技能（如推理、指令遵循）驱动，利用benchmark间的相关性构建跨模型家族的缩放定律，用少量家族数据即可预测大模型在多个benchmark上的表现。

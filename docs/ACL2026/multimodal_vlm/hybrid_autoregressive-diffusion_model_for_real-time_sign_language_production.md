@@ -13,6 +13,9 @@ tags:
   - "low latency"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/hybrid_autoregressive-diffusion_model_for_real-time_sign_language_production/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/hybrid_autoregressive-diffusion_model_for_real-time_sign_language_production/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hybrid Autoregressive-Diffusion Model for Real-Time Sign Language Production
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未在缓存中找到  
 **领域**: 人体理解 / 手语生成 / 动作生成  
 **关键词**: Sign Language Production, autoregressive diffusion, HybridSign, confidence-aware attention, low latency  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/hybrid_autoregressive-diffusion_model_for_real-time_sign_language_production/](https://papernotes.org/ACL2026/multimodal_vlm/hybrid_autoregressive-diffusion_model_for_real-time_sign_language_production/)  
 
 ## 一句话总结
 这篇论文提出 HybridSign，把自回归逐帧生成和 flow-based diffusion 细化结合起来，并加入三专家多尺度姿态表示与 confidence-aware causal attention，在 PHOENIX14T 和 How2Sign 上取得更好的手语生成质量-延迟折中。

@@ -13,13 +13,17 @@ tags:
   - "合成数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_agent/learning_to_generate_and_extract_a_multi-agent_collaboration_framework_for_zero-/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/learning_to_generate_and_extract_a_multi-agent_collaboration_framework_for_zero-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Generate and Extract: A Multi-Agent Collaboration Framework for Zero-shot Document-level Event Arguments Extraction
 
 **会议**: AAAI 2026  
 **arXiv**: [2603.02909](https://arxiv.org/abs/2603.02909)  
 **代码**: [github](https://github.com/GJZhang2866/GenExtract)  
 **领域**: LLM Agent  
-**关键词**: 零样本学习, 文档级事件论元提取, 多智能体协作, 强化学习, 合成数据
+**关键词**: 零样本学习, 文档级事件论元提取, 多智能体协作, 强化学习, 合成数据  
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/learning_to_generate_and_extract_a_multi-agent_collaboration_framework_for_zero-/](https://papernotes.org/AAAI2026/llm_agent/learning_to_generate_and_extract_a_multi-agent_collaboration_framework_for_zero-/)  
 
 ## 一句话总结
 

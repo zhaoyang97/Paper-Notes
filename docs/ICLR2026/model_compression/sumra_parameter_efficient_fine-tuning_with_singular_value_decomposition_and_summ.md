@@ -13,12 +13,16 @@ tags:
   - "多语种 ASR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/sumra_parameter_efficient_fine-tuning_with_singular_value_decomposition_and_summ/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/sumra_parameter_efficient_fine-tuning_with_singular_value_decomposition_and_summ/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SumRA: Parameter Efficient Fine-Tuning with Singular Value Decomposition and Summed Orthogonal Basis
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=v23Pqcm6qp](https://openreview.net/forum?id=v23Pqcm6qp)  
 **领域**: 模型压缩 / 参数高效微调  
-**关键词**: PEFT, LoRA, 奇异值分解, 初始化策略, 多语种 ASR
+**关键词**: PEFT, LoRA, 奇异值分解, 初始化策略, 多语种 ASR  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/sumra_parameter_efficient_fine-tuning_with_singular_value_decomposition_and_summ/](https://papernotes.org/ICLR2026/model_compression/sumra_parameter_efficient_fine-tuning_with_singular_value_decomposition_and_summ/)  
 
 ## 一句话总结
 SumRA 把预训练权重 SVD 得到的**全部**奇异向量按"不相交且负载均衡"的方式求和压缩进 LoRA 的下投影矩阵 $A$，再冻结 $A$ 只训上投影矩阵 $B$，从而在可训练参数减半、且 $A$ 可跨任务共享的前提下，把 Whisper 适配五个新语种的 WER 从 LoRA 的 14.42% 降到 12.41%。

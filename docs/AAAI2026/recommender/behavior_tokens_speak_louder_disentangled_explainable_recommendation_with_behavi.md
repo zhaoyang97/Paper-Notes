@@ -13,6 +13,9 @@ tags:
   - "Disentangled Representation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/recommender/behavior_tokens_speak_louder_disentangled_explainable_recommendation_with_behavi/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/recommender/behavior_tokens_speak_louder_disentangled_explainable_recommendation_with_behavi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Behavior Tokens Speak Louder: Disentangled Explainable Recommendation with Behavior Vocabulary
 
 **会议**: AAAI2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [fxsxjtu/BEAT](https://github.com/fxsxjtu/BEAT)  
 **领域**: 推荐系统  
 **关键词**: Explainable Recommendation, Behavior Tokenization, VQ-VAE, LLM, Disentangled Representation  
+**网页版**: [https://papernotes.org/AAAI2026/recommender/behavior_tokens_speak_louder_disentangled_explainable_recommendation_with_behavi/](https://papernotes.org/AAAI2026/recommender/behavior_tokens_speak_louder_disentangled_explainable_recommendation_with_behavi/)  
 
 ## 一句话总结
 提出 BEAT 框架，通过向量量化自编码将用户/物品的行为表征离散化为可解释的 behavior tokens，结合多层级语义监督将协同过滤信号对齐到冻结 LLM 的语义空间，实现零样本可解释推荐。

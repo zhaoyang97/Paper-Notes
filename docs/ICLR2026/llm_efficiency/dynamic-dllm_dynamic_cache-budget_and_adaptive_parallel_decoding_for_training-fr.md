@@ -13,13 +13,17 @@ tags:
   - "自适应阈值"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/dynamic-dllm_dynamic_cache-budget_and_adaptive_parallel_decoding_for_training-fr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/dynamic-dllm_dynamic_cache-budget_and_adaptive_parallel_decoding_for_training-fr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic-dLLM: Dynamic Cache-Budget and Adaptive Parallel Decoding for Training-Free Acceleration of Diffusion LLM
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=SdnkB5pGbq](https://openreview.net/forum?id=SdnkB5pGbq)  
 **代码**: https://github.com/TianyiWu233/DYNAMIC-DLLM  
 **领域**: LLM效率 / 扩散语言模型 / 推理加速  
-**关键词**: 扩散LLM、免训练加速、动态缓存、并行解码、自适应阈值
+**关键词**: 扩散LLM、免训练加速、动态缓存、并行解码、自适应阈值  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/dynamic-dllm_dynamic_cache-budget_and_adaptive_parallel_decoding_for_training-fr/](https://papernotes.org/ICLR2026/llm_efficiency/dynamic-dllm_dynamic_cache-budget_and_adaptive_parallel_decoding_for_training-fr/)  
 
 ## 一句话总结
 Dynamic-dLLM 是一个免训练的扩散 LLM 推理加速框架，针对 token 在不同层、不同解码步上的"动态性"差异，用动态缓存更新（DCU）按层自适应分配缓存更新预算、用自适应并行解码（APD）按 token 动态校准解码阈值，在 LLaDA/Dream 等模型上平均提速 3× 以上、最高 4.48×，几乎不掉精度。

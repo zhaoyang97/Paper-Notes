@@ -13,13 +13,17 @@ tags:
   - "共享任务系统"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/nürnberg_nlp_at_psydefdetect_multi-axis_voter_ensembles_for_psychological_defenc/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/nürnberg_nlp_at_psydefdetect_multi-axis_voter_ensembles_for_psychological_defenc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nürnberg NLP at PsyDefDetect: Multi-Axis Voter Ensembles for Psychological Defence Mechanism Classification
 
 **会议**: ACL2026  
 **arXiv**: [2605.07606](https://arxiv.org/abs/2605.07606)  
 **代码**: https://github.com/th-nuernberg/nuernberg-nlp-psydefdetect  
 **领域**: NLP理解 / 心理健康 NLP  
-**关键词**: 防御机制识别, 心理健康对话, 模型集成, 类别不均衡, 共享任务系统
+**关键词**: 防御机制识别, 心理健康对话, 模型集成, 类别不均衡, 共享任务系统  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/nürnberg_nlp_at_psydefdetect_multi-axis_voter_ensembles_for_psychological_defenc/](https://papernotes.org/ACL2026/llm_nlp/nürnberg_nlp_at_psydefdetect_multi-axis_voter_ensembles_for_psychological_defenc/)  
 
 ## 一句话总结
 这篇 BioNLP 2026 PsyDefDetect 共享任务系统论文把心理防御机制分类看成一个边界模糊、标注一致性有限的问题，用 9 个跨粒度、跨训练方式、跨基座模型的投票器做集成，在隐藏测试集上取得 F1=.420，并在 21 支注册队伍中排名第一。

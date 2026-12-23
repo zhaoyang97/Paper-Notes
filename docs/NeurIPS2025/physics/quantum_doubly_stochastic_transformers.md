@@ -13,13 +13,17 @@ tags:
   - "Birkhoff多面体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/quantum_doubly_stochastic_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/quantum_doubly_stochastic_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantum Doubly Stochastic Transformers
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2504.16275](https://arxiv.org/abs/2504.16275)  
 **代码**: 无  
 **领域**: 量子计算 / Transformer  
-**关键词**: 量子变分电路, 双随机矩阵, 注意力机制, ViT, Birkhoff多面体
+**关键词**: 量子变分电路, 双随机矩阵, 注意力机制, ViT, Birkhoff多面体  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/quantum_doubly_stochastic_transformers/](https://papernotes.org/NeurIPS2025/physics/quantum_doubly_stochastic_transformers/)  
 
 ## 一句话总结
 

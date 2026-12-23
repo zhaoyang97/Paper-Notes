@@ -13,13 +13,17 @@ tags:
   - "数据净化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/whats_in_my_human_feedback_learning_interpretable_descriptions_of_preference_dat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/whats_in_my_human_feedback_learning_interpretable_descriptions_of_preference_dat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What's In My Human Feedback? Learning Interpretable Descriptions of Preference Data
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sC6A1bFDUt](https://openreview.net/forum?id=sC6A1bFDUt)  
 **代码**: https://github.com/rmovva/wimhf (有)  
 **领域**: 对齐RLHF / 可解释性 / 偏好数据分析  
-**关键词**: 偏好数据, 稀疏自编码器, RLHF, 可解释特征, 数据净化
+**关键词**: 偏好数据, 稀疏自编码器, RLHF, 可解释特征, 数据净化  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/whats_in_my_human_feedback_learning_interpretable_descriptions_of_preference_dat/](https://papernotes.org/ICLR2026/llm_alignment/whats_in_my_human_feedback_learning_interpretable_descriptions_of_preference_dat/)  
 
 ## 一句话总结
 WIMHF 用稀疏自编码器（SAE）在「两个候选回复的嵌入差」上学出一小批人类可读的特征，再用逻辑回归量化每个特征对偏好标签的影响，从而自动地、无需预设假设地说清楚一份偏好数据集「能测什么偏好」和「标注者实际偏好什么」，并把这些特征当作数据净化和个性化的可控杠杆。

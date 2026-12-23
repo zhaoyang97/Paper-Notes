@@ -13,13 +13,17 @@ tags:
   - "迭代 DPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/legaldrill_diagnosis-driven_synthesis_for_legal_reasoning_in_small_language_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/legaldrill_diagnosis-driven_synthesis_for_legal_reasoning_in_small_language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LegalDrill: Diagnosis-Driven Synthesis for Legal Reasoning in Small Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2604.23809](https://arxiv.org/abs/2604.23809)  
 **代码**: 待确认  
 **领域**: 法律 / 小模型 / 知识蒸馏 / DPO  
-**关键词**: 法律推理、SLM 蒸馏、诊断驱动合成、Difficulty Score、迭代 DPO
+**关键词**: 法律推理、SLM 蒸馏、诊断驱动合成、Difficulty Score、迭代 DPO  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/legaldrill_diagnosis-driven_synthesis_for_legal_reasoning_in_small_language_mode/](https://papernotes.org/ACL2026/llm_reasoning/legaldrill_diagnosis-driven_synthesis_for_legal_reasoning_in_small_language_mode/)  
 
 ## 一句话总结
 LegalDrill 用 Audit Agent 诊断 0.6B/1.7B 小模型在法律推理上的具体错误模式，让强 teacher（GPT-4o / Qwen3-30B）按错误指令"刻意复现+修正"生成偏好对，再用学生自己的 forced-choice 概率算 Difficulty Score 过滤掉它已会的样本，迭代 SFT+DPO 后 1.7B 学生在 LegalBench 多个子集上逼近 30B teacher。

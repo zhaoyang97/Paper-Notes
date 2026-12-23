@@ -12,13 +12,17 @@ tags:
   - "标签噪声鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/others/is_meta-learning_out_rethinking_unsupervised_few-shot_classification_with_limite/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/others/is_meta-learning_out_rethinking_unsupervised_few-shot_classification_with_limite/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is Meta-Learning Out? Rethinking Unsupervised Few-Shot Classification with Limited Entropy
 
 **会议**: ICCV 2025  
 **arXiv**: [2509.13185](https://arxiv.org/abs/2509.13185)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 元学习, 少样本分类, 无监督学习, 泛化界, 标签噪声鲁棒性
+**关键词**: 元学习, 少样本分类, 无监督学习, 泛化界, 标签噪声鲁棒性  
+**网页版**: [https://papernotes.org/ICCV2025/others/is_meta-learning_out_rethinking_unsupervised_few-shot_classification_with_limite/](https://papernotes.org/ICCV2025/others/is_meta-learning_out_rethinking_unsupervised_few-shot_classification_with_limite/)  
 
 ## 一句话总结
 

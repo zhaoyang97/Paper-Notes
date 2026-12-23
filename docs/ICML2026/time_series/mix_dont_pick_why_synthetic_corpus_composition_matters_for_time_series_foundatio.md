@@ -13,13 +13,17 @@ tags:
   - "零样本预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/mix_dont_pick_why_synthetic_corpus_composition_matters_for_time_series_foundatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/mix_dont_pick_why_synthetic_corpus_composition_matters_for_time_series_foundatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mix, Don't Pick: Why Synthetic Corpus Composition Matters for Time Series Foundation Model Pretraining
 
 **会议**: ICML 2026  
 **arXiv**: [2606.09912](https://arxiv.org/abs/2606.09912)  
 **代码**: 待确认  
 **领域**: 时间序列 / 基础模型预训练  
-**关键词**: 时序基础模型, 合成数据, 语料组成, 预训练, 零样本预测
+**关键词**: 时序基础模型, 合成数据, 语料组成, 预训练, 零样本预测  
+**网页版**: [https://papernotes.org/ICML2026/time_series/mix_dont_pick_why_synthetic_corpus_composition_matters_for_time_series_foundatio/](https://papernotes.org/ICML2026/time_series/mix_dont_pick_why_synthetic_corpus_composition_matters_for_time_series_foundatio/)  
 
 ## 一句话总结
 这篇论文用 11 个合成时序生成器 × 2 个从头训练的时序基础模型做系统对照，发现"选哪个生成器"在不同架构间排名都不稳定、最好与最差之间预测误差差到 2 倍，于是干脆不去解选择难题——把所有生成器等权一锅混（Mixed11）就能追平甚至超过最佳单一生成器，再掺入真实数据得到最强语料；结论是合成预训练是一个"语料组成"问题，而非"生成器选择"问题，且组成方案必须按模型架构逐一验证。

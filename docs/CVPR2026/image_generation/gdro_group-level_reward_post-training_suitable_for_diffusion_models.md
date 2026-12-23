@@ -13,6 +13,9 @@ tags:
   - "rectified flow"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/gdro_group-level_reward_post-training_suitable_for_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/gdro_group-level_reward_post-training_suitable_for_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GDRO: Group-level Reward Post-training Suitable for Diffusion Models
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 扩散模型 / 对齐RLHF  
 **关键词**: 扩散模型后训练, 群组奖励, 离线对齐, reward hacking, rectified flow  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/gdro_group-level_reward_post-training_suitable_for_diffusion_models/](https://papernotes.org/CVPR2026/image_generation/gdro_group-level_reward_post-training_suitable_for_diffusion_models/)  
 
 ## 一句话总结
 GDRO 把 LLM 里的群组奖励（GRPO）对齐思路搬到 rectified flow 扩散模型上，但用 DPO 式的"隐式奖励函数"在任意噪声时间步直接计算奖励，从而做到**完全离线训练**（不用反复在线采样）和**采样器无关**（不用把 ODE 近似成 SDE），在 OCR / GenEval 文生图任务上以 2–3.7× 的效率逼近甚至超过 Flow-GRPO，同时显著缓解 reward hacking。

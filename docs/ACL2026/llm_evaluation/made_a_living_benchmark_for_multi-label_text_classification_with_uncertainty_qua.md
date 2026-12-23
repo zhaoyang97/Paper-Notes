@@ -13,13 +13,17 @@ tags:
   - "长尾分布"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/made_a_living_benchmark_for_multi-label_text_classification_with_uncertainty_qua/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/made_a_living_benchmark_for_multi-label_text_classification_with_uncertainty_qua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MADE: A Living Benchmark for Multi-Label Text Classification with Uncertainty Quantification
 
 **会议**: ACL 2026  
 **arXiv**: [2604.15203](https://arxiv.org/abs/2604.15203)  
 **代码**: [https://hhi.fraunhofer.de/aml-demonstrator/made-benchmark](https://hhi.fraunhofer.de/aml-demonstrator/made-benchmark)  
 **领域**: LLM评测  
-**关键词**: 多标签分类, 不确定性量化, 医疗设备, 活基准, 长尾分布
+**关键词**: 多标签分类, 不确定性量化, 医疗设备, 活基准, 长尾分布  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/made_a_living_benchmark_for_multi-label_text_classification_with_uncertainty_qua/](https://papernotes.org/ACL2026/llm_evaluation/made_a_living_benchmark_for_multi-label_text_classification_with_uncertainty_qua/)  
 
 ## 一句话总结
 

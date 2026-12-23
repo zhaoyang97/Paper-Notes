@@ -13,13 +13,17 @@ tags:
   - "数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/egodex_learning_dexterous_manipulation_from_large-scale_egocentric_video/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/egodex_learning_dexterous_manipulation_from_large-scale_egocentric_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoDex: Learning Dexterous Manipulation from Large-Scale Egocentric Video
 
 **会议**: ICLR 2026  
 **arXiv**: [2505.11709](https://arxiv.org/abs/2505.11709)  
 **代码**: [https://github.com/apple/ml-egodex](https://github.com/apple/ml-egodex)  
 **领域**: 自动驾驶/机器人  
-**关键词**: 第一人称视频, dexterous manipulation, 模仿学习, hand pose, 数据集
+**关键词**: 第一人称视频, dexterous manipulation, 模仿学习, hand pose, 数据集  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/egodex_learning_dexterous_manipulation_from_large-scale_egocentric_video/](https://papernotes.org/ICLR2026/autonomous_driving/egodex_learning_dexterous_manipulation_from_large-scale_egocentric_video/)  
 
 ## 一句话总结
 Apple 使用 Vision Pro 采集了 829 小时的第一人称视频 + 3D 手部关节追踪数据（EgoDex），覆盖 194 种桌面操作任务，并在此数据集上系统评估了模仿学习策略（BC/DDPM/FM + Transformer），为灵巧操作的扩展训练提供了迄今最大规模的数据基础。

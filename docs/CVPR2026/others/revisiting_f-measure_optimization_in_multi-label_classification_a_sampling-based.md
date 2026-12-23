@@ -12,13 +12,17 @@ tags:
   - "FFT 加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/revisiting_f-measure_optimization_in_multi-label_classification_a_sampling-based/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/revisiting_f-measure_optimization_in_multi-label_classification_a_sampling-based/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting F-measure Optimization in Multi-Label Classification: A Sampling-based Approach
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Revisiting_F-measure_Optimization_in_Multi-Label_Classification_A_Sampling-based_Approach_CVPR_2026_paper.html)  
 **代码**: https://github.com/ZixunWang/MLC-F1-Sampling  
 **领域**: 多标签分类 / F-measure 优化  
-**关键词**: 多标签分类、F-measure 优化、贝叶斯决策规则、自回归采样、FFT 加速
+**关键词**: 多标签分类、F-measure 优化、贝叶斯决策规则、自回归采样、FFT 加速  
+**网页版**: [https://papernotes.org/CVPR2026/others/revisiting_f-measure_optimization_in_multi-label_classification_a_sampling-based/](https://papernotes.org/CVPR2026/others/revisiting_f-measure_optimization_in_multi-label_classification_a_sampling-based/)  
 
 ## 一句话总结
 针对多标签分类中 F-measure 的最优预测，本文把贝叶斯规则里 $O(q^3)$ 的矩阵乘法用 Hankel 结构改写成卷积、再用 FFT 降到 $O(q^2\log q)$，并用「训 $q$ 个二元估计器 + 自回归采样 + 蒙特卡洛积分」替代原来难训的 $q$ 个多分类估计器，缓解稀疏分布问题，在六个数据集上一致超过过去十年的标准做法。

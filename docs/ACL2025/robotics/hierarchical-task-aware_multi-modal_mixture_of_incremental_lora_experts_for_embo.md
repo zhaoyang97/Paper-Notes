@@ -13,13 +13,17 @@ tags:
   - "灾难性遗忘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/robotics/hierarchical-task-aware_multi-modal_mixture_of_incremental_lora_experts_for_embo/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/robotics/hierarchical-task-aware_multi-modal_mixture_of_incremental_lora_experts_for_embo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task-aware MoILE: Hierarchical-Task-Aware Multi-modal Mixture of Incremental LoRA Experts for Embodied Continual Learning
 
 **会议**: ACL 2025  
 **arXiv**: [2506.04595](https://arxiv.org/abs/2506.04595)  
 **代码**: 无  
 **领域**: 机器人 / 持续学习  
-**关键词**: 具身持续学习, MoE-LoRA, SVD正交训练, 任务聚类, 灾难性遗忘
+**关键词**: 具身持续学习, MoE-LoRA, SVD正交训练, 任务聚类, 灾难性遗忘  
+**网页版**: [https://papernotes.org/ACL2025/robotics/hierarchical-task-aware_multi-modal_mixture_of_incremental_lora_experts_for_embo/](https://papernotes.org/ACL2025/robotics/hierarchical-task-aware_multi-modal_mixture_of_incremental_lora_experts_for_embo/)  
 
 ## 一句话总结
 提出层次化具身持续学习设置（HEC），将 agent 学习分为高层指令和低层动作两级，并设计 Task-aware MoILE 方法——通过跨模态聚类识别任务、双路由器选择 LoRA 专家、SVD 正交训练保留旧知识，在 5 种增量学习场景中遗忘率降至 3.37%（vs 前 SOTA 7.44%）。

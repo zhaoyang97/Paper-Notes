@@ -13,6 +13,9 @@ tags:
   - "内部纹理生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/physics/gaussianfluent_gaussian_simulation_for_dynamic_scenes_with_mixed_materials/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/physics/gaussianfluent_gaussian_simulation_for_dynamic_scenes_with_mixed_materials/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GaussianFluent: Gaussian Simulation for Dynamic Scenes with Mixed Materials
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（仅项目页 <https://hb-pencil-zero.github.io/GaussianFluent/>）  
 **领域**: 物理/科学计算  
 **关键词**: 3D Gaussian Splatting, 物理仿真, 脆性断裂, CD-MPM, 内部纹理生成  
+**网页版**: [https://papernotes.org/CVPR2026/physics/gaussianfluent_gaussian_simulation_for_dynamic_scenes_with_mixed_materials/](https://papernotes.org/CVPR2026/physics/gaussianfluent_gaussian_simulation_for_dynamic_scenes_with_mixed_materials/)  
 
 ## 一句话总结
 GaussianFluent 给只建表面的 3DGS 补上"内部"——先用生成模型把物体内部填满带真实纹理的高斯，再把一套改稳、改并行的连续损伤材料点法（CD-MPM）接进高斯仿真，让 3DGS 第一次能以实时速度、在混合材质下真实地模拟脆性断裂、切割、子弹击穿等会暴露内部结构的剧烈动态。

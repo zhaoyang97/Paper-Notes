@@ -13,13 +13,17 @@ tags:
   - "跨域泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/detect_any_ai-counterfeited_text_image/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/detect_any_ai-counterfeited_text_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detect Any AI-Counterfeited Text Image
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qu_Detect_Any_AI-Counterfeited_Text_Image_CVPR_2026_paper.html)  
 **代码**: https://github.com/qcf-568/DanceText  
 **领域**: 安全  
-**关键词**: AI伪造文本图像检测, 取证溯源, 伪影解耦, 篡改定位, 跨域泛化
+**关键词**: AI伪造文本图像检测, 取证溯源, 伪影解耦, 篡改定位, 跨域泛化  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/detect_any_ai-counterfeited_text_image/](https://papernotes.org/CVPR2026/llm_safety/detect_any_ai-counterfeited_text_image/)  
 
 ## 一句话总结
 针对生成式 AI 伪造文本图像的检测，作者用 MLLM 驱动的 Creative Proposer 流水线造出了规模超前作 100 倍的 DanceText 数据集，并提出 DS-Net——靠"伪影-内容解耦编码器"借非文本域海量假图学通用伪影、靠"协同去噪解码器"让图像级分类和区域级定位互相纠错，在跨生成器/跨语言/真实软件等八个 out-of-domain 测试集上把平均 F1 从 49.4 抬到 53.9。

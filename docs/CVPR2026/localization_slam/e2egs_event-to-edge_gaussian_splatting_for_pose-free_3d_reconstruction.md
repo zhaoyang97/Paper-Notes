@@ -13,13 +13,17 @@ tags:
   - "视觉里程计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/e2egs_event-to-edge_gaussian_splatting_for_pose-free_3d_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/e2egs_event-to-edge_gaussian_splatting_for_pose-free_3d_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # E2EGS: Event-to-Edge Gaussian Splatting for Pose-Free 3D Reconstruction
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.14684](https://arxiv.org/abs/2603.14684)  
 **代码**: 待确认  
 **领域**: 几何匹配与定位  
-**关键词**: 事件相机, 3D高斯溅射, 边缘检测, 无位姿重建, 视觉里程计
+**关键词**: 事件相机, 3D高斯溅射, 边缘检测, 无位姿重建, 视觉里程计  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/e2egs_event-to-edge_gaussian_splatting_for_pose-free_3d_reconstruction/](https://papernotes.org/CVPR2026/localization_slam/e2egs_event-to-edge_gaussian_splatting_for_pose-free_3d_reconstruction/)  
 
 ## 一句话总结
 

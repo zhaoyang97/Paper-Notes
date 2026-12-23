@@ -13,13 +13,17 @@ tags:
   - "parameter-efficient fine-tuning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/model_compression/state_offset_tuning_ssm_peft/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/state_offset_tuning_ssm_peft/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # State-offset Tuning: State-based Parameter-Efficient Fine-Tuning for State Space Models
 
 **会议**: ACL 2025  
 **arXiv**: [2503.03499](https://arxiv.org/abs/2503.03499)  
 **代码**: [https://github.com/furiosa-ai/ssm-state-tuning](https://github.com/furiosa-ai/ssm-state-tuning)  
 **领域**: 模型压缩  
-**关键词**: state space model, Mamba, PEFT, state-based tuning, parameter-efficient fine-tuning
+**关键词**: state space model, Mamba, PEFT, state-based tuning, parameter-efficient fine-tuning  
+**网页版**: [https://papernotes.org/ACL2025/model_compression/state_offset_tuning_ssm_peft/](https://papernotes.org/ACL2025/model_compression/state_offset_tuning_ssm_peft/)  
 
 ## 一句话总结
 针对 SSM（如 Mamba）提出 State-offset Tuning，一种新的"状态基"PEFT 方法家族，通过在每个时间步直接注入可训练的状态偏移量 $h'$ 替代 Prefix-Tuning 的虚拟 token，解决了 prompt-based 方法在 SSM 上表达能力受限的问题，在更少参数量下持续优于 LoRA 和 Prefix-Tuning。

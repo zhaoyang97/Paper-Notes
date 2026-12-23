@@ -13,13 +13,17 @@ tags:
   - "数据质量与多样性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/video_generation/data-juicer_sandbox_a_feedback-driven_suite_for_multimodal_data-model_co-develop/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/video_generation/data-juicer_sandbox_a_feedback-driven_suite_for_multimodal_data-model_co-develop/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data-Juicer Sandbox: A Feedback-Driven Suite for Multimodal Data-Model Co-development
 
 **会议**: ICML 2025 Spotlight  
 **arXiv**: [2407.11784](https://arxiv.org/abs/2407.11784)  
 **代码**: [modelscope/data-juicer](https://modelscope.github.io/data-juicer/en/main/docs/Sandbox.html)  
 **领域**: 视频生成  
-**关键词**: 数据-模型协同开发, 多模态大模型, 数据处理算子, 沙箱实验, 数据质量与多样性
+**关键词**: 数据-模型协同开发, 多模态大模型, 数据处理算子, 沙箱实验, 数据质量与多样性  
+**网页版**: [https://papernotes.org/ICML2025/video_generation/data-juicer_sandbox_a_feedback-driven_suite_for_multimodal_data-model_co-develop/](https://papernotes.org/ICML2025/video_generation/data-juicer_sandbox_a_feedback-driven_suite_for_multimodal_data-model_co-develop/)  
 
 ## 一句话总结
 

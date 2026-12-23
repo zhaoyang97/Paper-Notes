@@ -13,13 +13,17 @@ tags:
   - "可动画化身"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/video_generation/ahoy_animatable_humans_under_occlusion_from_youtube_videos_with_gaussian_splatti/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/ahoy_animatable_humans_under_occlusion_from_youtube_videos_with_gaussian_splatti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AHOY! Animatable Humans under Occlusion from YouTube Videos with Gaussian Splatting and Video Diffusion Priors
 
 **会议**: ECCV 2026  
 **arXiv**: [2603.17975](https://arxiv.org/abs/2603.17975)  
 **代码**: 待确认  
 **领域**: 视频生成 / 3D视觉 / 人体重建  
-**关键词**: 3D高斯化身, 人体重建, 视频扩散模型, 遮挡重建, 可动画化身
+**关键词**: 3D高斯化身, 人体重建, 视频扩散模型, 遮挡重建, 可动画化身  
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/ahoy_animatable_humans_under_occlusion_from_youtube_videos_with_gaussian_splatti/](https://papernotes.org/ECCV2026/video_generation/ahoy_animatable_humans_under_occlusion_from_youtube_videos_with_gaussian_splatti/)  
 
 ## 一句话总结
 

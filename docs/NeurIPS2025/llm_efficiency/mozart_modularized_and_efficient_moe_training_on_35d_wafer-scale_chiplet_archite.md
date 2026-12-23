@@ -13,13 +13,17 @@ tags:
   - "algorithm-hardware co-design"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_efficiency/mozart_modularized_and_efficient_moe_training_on_35d_wafer-scale_chiplet_archite/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/mozart_modularized_and_efficient_moe_training_on_35d_wafer-scale_chiplet_archite/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mozart: Modularized and Efficient MoE Training on 3.5D Wafer-Scale Chiplet Architectures
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2603.07006](https://arxiv.org/abs/2603.07006)  
 **代码**: 无  
 **领域**: LLM效率 / 硬件协同设计  
-**关键词**: MoE, chiplet architecture, expert parallelism, wafer-scale, algorithm-hardware co-design
+**关键词**: MoE, chiplet architecture, expert parallelism, wafer-scale, algorithm-hardware co-design  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/mozart_modularized_and_efficient_moe_training_on_35d_wafer-scale_chiplet_archite/](https://papernotes.org/NeurIPS2025/llm_efficiency/mozart_modularized_and_efficient_moe_training_on_35d_wafer-scale_chiplet_archite/)  
 
 ## 一句话总结
 提出 Mozart 算法-硬件协同设计框架，通过专家聚类分配、细粒度流式调度和 3.5D 晶粒架构（NoP-Tree + 分层存储），在三个 MoE-LLM 上实现 1.9× 以上的训练加速。

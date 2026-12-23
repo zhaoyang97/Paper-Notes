@@ -13,13 +13,17 @@ tags:
   - "辛积分"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/hamipose_hamiltonian_optimization_for_unsupervised_domain_adaptive_pose_estimati/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/hamipose_hamiltonian_optimization_for_unsupervised_domain_adaptive_pose_estimati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HamiPose: Hamiltonian Optimization for Unsupervised Domain Adaptive Pose Estimation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_HamiPose_Hamiltonian_Optimization_for_Unsupervised_Domain_Adaptive_Pose_Estimation_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 人体理解 / 姿态估计 / 无监督域适应  
-**关键词**: 姿态估计, 无监督域适应, 梯度冲突, 哈密顿优化, 辛积分
+**关键词**: 姿态估计, 无监督域适应, 梯度冲突, 哈密顿优化, 辛积分  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/hamipose_hamiltonian_optimization_for_unsupervised_domain_adaptive_pose_estimati/](https://papernotes.org/CVPR2026/human_understanding/hamipose_hamiltonian_optimization_for_unsupervised_domain_adaptive_pose_estimati/)  
 
 ## 一句话总结
 针对合成→真实域姿态估计中"源监督梯度 vs 目标一致性梯度"互相打架导致的训练震荡，HamiPose 先按关键点把目标梯度正交分解、用置信度门控只放行不冲突的成分，再用带辛积分器的哈密顿优化器给更新加上"受控动量"压住高频抖动，在多个 UDA 姿态基准上拿到 SOTA。

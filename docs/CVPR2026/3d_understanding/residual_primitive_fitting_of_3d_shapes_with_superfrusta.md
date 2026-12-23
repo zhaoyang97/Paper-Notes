@@ -13,13 +13,17 @@ tags:
   - "残差拟合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/residual_primitive_fitting_of_3d_shapes_with_superfrusta/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/residual_primitive_fitting_of_3d_shapes_with_superfrusta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Residual Primitive Fitting of 3D Shapes with SuperFrusta
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ganeshan_Residual_Primitive_Fitting_of_3D_Shapes_with_SuperFrusta_CVPR_2026_paper.html)  
 **代码**: 待开源（论文称 "Code will be open-sourced upon acceptance"）  
 **领域**: 3D表示与场景理解  
-**关键词**: 基元拟合, 形状分解, 解析SDF, 可编辑3D资产, 残差拟合
+**关键词**: 基元拟合, 形状分解, 解析SDF, 可编辑3D资产, 残差拟合  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/residual_primitive_fitting_of_3d_shapes_with_superfrusta/](https://papernotes.org/CVPR2026/3d_understanding/residual_primitive_fitting_of_3d_shapes_with_superfrusta/)  
 
 ## 一句话总结
 本文把一个 3D 形状转成"少而准"的解析基元装配体：提出一种 8 参数、可表达/可编辑/可优化三者兼得的统一解析基元 **SuperFrustum**，再用 **ResFit** 这种"分析—优化交替、每轮拟合残差"的无监督流程把基元一颗颗补上去，在多个 3D 基准上 IoU 提升 9 个点的同时基元数量只用了前作的约一半。

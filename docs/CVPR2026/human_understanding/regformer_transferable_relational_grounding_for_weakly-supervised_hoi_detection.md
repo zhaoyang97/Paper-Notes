@@ -13,13 +13,17 @@ tags:
   - "零样本迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/regformer_transferable_relational_grounding_for_weakly-supervised_hoi_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/regformer_transferable_relational_grounding_for_weakly-supervised_hoi_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RegFormer: Transferable Relational Grounding for Efficient Weakly-Supervised HOI Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Park_RegFormer_Transferable_Relational_Grounding_for_Efficient_Weakly-Supervised_Human-Object_Interaction_Detection_CVPR_2026_paper.html)  
 **代码**: [https://github.com/mlvlab/RegFormer](https://github.com/mlvlab/RegFormer)  
 **领域**: 人体理解 / 人-物交互检测 (HOI) / 弱监督  
-**关键词**: 人-物交互检测, 弱监督, 空间接地查询, 交互性评分, 零样本迁移
+**关键词**: 人-物交互检测, 弱监督, 空间接地查询, 交互性评分, 零样本迁移  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/regformer_transferable_relational_grounding_for_weakly-supervised_hoi_detection/](https://papernotes.org/CVPR2026/human_understanding/regformer_transferable_relational_grounding_for_weakly-supervised_hoi_detection/)  
 
 ## 一句话总结
 RegFormer 把弱监督 HOI 检测从「枚举所有人-物对、逐对裁切区域分类」改成「在 CLIP 空间特征图上把人和物的关系接地成查询、再用交互性分数门控非交互对」，只用图像级标注训练却能直接迁到实例级检测、单次主干前向、HICO-DET 上配 H-DETR 达到 38.14 mAP 反超全监督方法。

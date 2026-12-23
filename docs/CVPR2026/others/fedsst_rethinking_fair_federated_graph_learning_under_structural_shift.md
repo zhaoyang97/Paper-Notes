@@ -12,6 +12,9 @@ tags:
   - "探针图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/fedsst_rethinking_fair_federated_graph_learning_under_structural_shift/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/fedsst_rethinking_fair_federated_graph_learning_under_structural_shift/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedSST: Rethinking Fair Federated Graph Learning under Structural Shift
 
 **会议**: CVPR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 未公开  
 **领域**: 联邦优化 / 图联邦学习  
 **关键词**: 联邦图学习, 泛化公平, 结构异质性, 自适应聚合, 探针图  
+**网页版**: [https://papernotes.org/CVPR2026/others/fedsst_rethinking_fair_federated_graph_learning_under_structural_shift/](https://papernotes.org/CVPR2026/others/fedsst_rethinking_fair_federated_graph_learning_under_structural_shift/)  
 
 ## 一句话总结
 FedSST 用一张共享"探针图"探测各客户端 GNN 的结构偏好、压成一个标量信号并映射成"偏爱中间客户端"的公平权重，再用这个权重同时驱动差异化的本地训练轮数分配（SLTA）和两级自适应聚合（SSCA），在跨域图分类上同时提升平均精度与降低客户端间精度方差。

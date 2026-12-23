@@ -13,13 +13,17 @@ tags:
   - "频域定位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/wavelet-driven_3d_anomaly_detection_under_pose-agnostic_and_sparse-view/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/wavelet-driven_3d_anomaly_detection_under_pose-agnostic_and_sparse-view/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Wavelet-Driven 3D Anomaly Detection under Pose-Agnostic and Sparse-View
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shao_Wavelet-Driven_3D_Anomaly_Detection_under_Pose-Agnostic_and_Sparse-View_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 3D表示与场景理解  
-**关键词**: 位姿无关异常检测, 稀疏视角, 小波变换, 3D高斯, 频域定位
+**关键词**: 位姿无关异常检测, 稀疏视角, 小波变换, 3D高斯, 频域定位  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/wavelet-driven_3d_anomaly_detection_under_pose-agnostic_and_sparse-view/](https://papernotes.org/CVPR2026/3d_understanding/wavelet-driven_3d_anomaly_detection_under_pose-agnostic_and_sparse-view/)  
 
 ## 一句话总结
 针对稀疏视角下位姿无关异常检测（PAD）会因观测不足而过拟合、位姿估计失准的问题，本文提出 Wave-Pose3D，把 3D 高斯重建、位姿估计、异常打分三个环节全部搬到小波频域里做，用低频管全局结构、高频管细节，在 10%/20% 稀疏视角下取得 SOTA。

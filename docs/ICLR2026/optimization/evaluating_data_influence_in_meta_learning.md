@@ -15,6 +15,9 @@ tags:
   - "模型编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/evaluating_data_influence_in_meta_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/evaluating_data_influence_in_meta_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Data Influence in Meta Learning
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: 双层优化 / 数据归因 / 元学习  
 **关键词**: 影响函数, 数据归因, 元学习, 双层优化, MAML, 数据评估, 模型编辑  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/evaluating_data_influence_in_meta_learning/](https://papernotes.org/ICLR2026/optimization/evaluating_data_influence_in_meta_learning/)  
 
 ## 一句话总结
 把影响函数从单层 M-estimator 推广到元学习的双层优化结构，提出 task-IF 和 instance-IF 两套闭式公式，用「总梯度 / 总 Hessian」精确刻画一个任务或一条样本对元参数的直接与间接贡献，并用 EK-FAC + Neumann 级数加速，实现免重训的有害数据识别与模型编辑。

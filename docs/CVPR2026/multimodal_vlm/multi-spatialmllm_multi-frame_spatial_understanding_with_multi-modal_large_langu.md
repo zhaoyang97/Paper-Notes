@@ -13,13 +13,17 @@ tags:
   - "数据引擎"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/multi-spatialmllm_multi-frame_spatial_understanding_with_multi-modal_large_langu/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/multi-spatialmllm_multi-frame_spatial_understanding_with_multi-modal_large_langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-SpatialMLLM: Multi-Frame Spatial Understanding with Multi-Modal Large Language Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2505.17015](https://arxiv.org/abs/2505.17015)  
 **代码**: 无（FAIR, Meta；项目提供数据/benchmark，论文未明确开源仓库，⚠️ 以官方为准）  
 **领域**: 多模态VLM / 空间理解 / 具身智能  
-**关键词**: 多帧空间理解、深度感知、视觉对应、相机/物体运动、数据引擎
+**关键词**: 多帧空间理解、深度感知、视觉对应、相机/物体运动、数据引擎  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/multi-spatialmllm_multi-frame_spatial_understanding_with_multi-modal_large_langu/](https://papernotes.org/CVPR2026/multimodal_vlm/multi-spatialmllm_multi-frame_spatial_understanding_with_multi-modal_large_langu/)  
 
 ## 一句话总结
 针对 MLLM 只会单图空间推理、连左右都分不清的问题，本文用已标注的 3D/4D 场景数据集自动生成 2700 万条多帧空间问答（MultiSPA），把深度、视觉对应、动态感知三大基础能力灌进 InternVL2，训出的 Multi-SpatialMLLM 在自建 benchmark 上平均比基座涨 36%，甚至追平闭源大模型和专用 3D 模型。

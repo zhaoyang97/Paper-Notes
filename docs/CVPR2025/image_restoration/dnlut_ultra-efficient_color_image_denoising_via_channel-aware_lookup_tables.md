@@ -13,13 +13,17 @@ tags:
   - "轻量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_restoration/dnlut_ultra-efficient_color_image_denoising_via_channel-aware_lookup_tables/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/dnlut_ultra-efficient_color_image_denoising_via_channel-aware_lookup_tables/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DnLUT: Ultra-Efficient Color Image Denoising via Channel-Aware Lookup Tables
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.15931](https://arxiv.org/abs/2503.15931)  
 **代码**: [GitHub](https://github.com/Stephen0808/DnLUT)  
 **领域**: 图像复原  
-**关键词**: 查找表, 彩色图像去噪, 边缘设备部署, 通道相关性, 轻量化
+**关键词**: 查找表, 彩色图像去噪, 边缘设备部署, 通道相关性, 轻量化  
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/dnlut_ultra-efficient_color_image_denoising_via_channel-aware_lookup_tables/](https://papernotes.org/CVPR2025/image_restoration/dnlut_ultra-efficient_color_image_denoising_via_channel-aware_lookup_tables/)  
 
 ## 一句话总结
 

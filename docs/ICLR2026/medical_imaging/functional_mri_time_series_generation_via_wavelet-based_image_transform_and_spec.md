@@ -14,6 +14,9 @@ tags:
   - "脑网络分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/functional_mri_time_series_generation_via_wavelet-based_image_transform_and_spec/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/functional_mri_time_series_generation_via_wavelet-based_image_transform_and_spec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Functional MRI Time Series Generation via Wavelet-Based Image Transform and Spectral Flow Matching for Brain Disorder Identification
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/htew0001/DSFM](https://github.com/htew0001/DSFM)  
 **领域**: 医学影像 / fMRI 生成 / 脑疾病分类  
 **关键词**: fMRI 生成, BOLD 信号, 离散小波变换 (DWT), 离散余弦变换 (DCT), 流匹配 (Flow Matching), 脑网络分类  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/functional_mri_time_series_generation_via_wavelet-based_image_transform_and_spec/](https://papernotes.org/ICLR2026/medical_imaging/functional_mri_time_series_generation_via_wavelet-based_image_transform_and_spec/)  
 
 ## 一句话总结
 DSFM 把 fMRI 的 BOLD 时间序列先经小波变换（DWT）转成多尺度时-频图像、再经分块 DCT 压到低频稀疏域，然后在 DCT 频域里用"热扩散式"流匹配做类别条件生成，反变换回时域 BOLD 信号做数据增强，从而提升下游脑疾病的功能连接（FC）分类性能。

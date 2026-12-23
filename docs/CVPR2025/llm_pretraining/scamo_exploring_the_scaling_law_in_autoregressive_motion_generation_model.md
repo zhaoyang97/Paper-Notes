@@ -13,13 +13,17 @@ tags:
   - "vocabulary scaling"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_pretraining/scamo_exploring_the_scaling_law_in_autoregressive_motion_generation_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_pretraining/scamo_exploring_the_scaling_law_in_autoregressive_motion_generation_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ScaMo: Exploring the Scaling Law in Autoregressive Motion Generation Model
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.14559](https://arxiv.org/abs/2412.14559)  
 **代码**: [github.com/shunlinlu/ScaMo](https://github.com/shunlinlu/ScaMo)  
 **领域**: 动作生成 / 缩放律  
-**关键词**: scaling law, autoregressive motion generation, FSQ-VAE, text-prefix transformer, vocabulary scaling
+**关键词**: scaling law, autoregressive motion generation, FSQ-VAE, text-prefix transformer, vocabulary scaling  
+**网页版**: [https://papernotes.org/CVPR2025/llm_pretraining/scamo_exploring_the_scaling_law_in_autoregressive_motion_generation_model/](https://papernotes.org/CVPR2025/llm_pretraining/scamo_exploring_the_scaling_law_in_autoregressive_motion_generation_model/)  
 
 ## 一句话总结
 首次在人类动作生成领域系统验证缩放律，提出包含Motion FSQ-VAE（解决codebook collapse）、260小时MotionUnion数据集和文本前缀自回归Transformer的可扩展系统ScaMo，发现归一化测试损失与FLOPs的对数律以及词汇参数/模型参数/数据量与FLOPs的幂律关系，并在$1\times 10^{18}$FLOPs预算下成功预测最优配置。

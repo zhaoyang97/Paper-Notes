@@ -12,6 +12,9 @@ tags:
   - "大语言模型架构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_pretraining/xhc_expanded_hyper-connections/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_pretraining/xhc_expanded_hyper-connections/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # xHC: Expanded Hyper-Connections
 
 **会议**: NeurIPS 2026  
@@ -19,7 +22,8 @@ tags:
 **论文**: [https://arxiv.org/abs/2607.14530](https://arxiv.org/abs/2607.14530)  
 **代码**: [https://github.com/aHapBean/xHC](https://github.com/aHapBean/xHC)  
 **领域**: 预训练  
-**关键词**: 超连接, 残差流扩展, 稀疏残差更新, 时序特征增强, 大语言模型架构
+**关键词**: 超连接, 残差流扩展, 稀疏残差更新, 时序特征增强, 大语言模型架构  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_pretraining/xhc_expanded_hyper-connections/](https://papernotes.org/NeurIPS2026/llm_pretraining/xhc_expanded_hyper-connections/)  
 
 ## 一句话总结
 针对超连接架构在扩展流数量超过4时遭遇的收益递减与计算量激增瓶颈，xHC通过因果卷积时序特征增强丰富写回信息，并结合固定加路由的稀疏残差更新与全流稠密读取，首次实现了高效可扩展至16条残差流的超连接模型，在18B与28B MoE模型上以微小开销显著提升了下游推理与知识性能。

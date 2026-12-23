@@ -12,13 +12,17 @@ tags:
   - "评估指标"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/others/training-free_neural_architecture_search_through_variance_of_knowledge_of_deep_n/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/others/training-free_neural_architecture_search_through_variance_of_knowledge_of_deep_n/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VKDNW: Training-free Neural Architecture Search through Variance of Knowledge of Deep Network Weights
 
 **会议**: CVPR 2025  
 **arXiv**: [2502.04975](https://arxiv.org/abs/2502.04975)  
 **代码**: [GitHub](https://www.github.com/ondratybl/VKDNW)  
 **领域**: 其他（神经架构搜索）  
-**关键词**: 神经架构搜索, 训练无关代理, Fisher信息矩阵, Cramér-Rao界, 评估指标
+**关键词**: 神经架构搜索, 训练无关代理, Fisher信息矩阵, Cramér-Rao界, 评估指标  
+**网页版**: [https://papernotes.org/CVPR2025/others/training-free_neural_architecture_search_through_variance_of_knowledge_of_deep_n/](https://papernotes.org/CVPR2025/others/training-free_neural_architecture_search_through_variance_of_knowledge_of_deep_n/)  
 
 ## 一句话总结
 

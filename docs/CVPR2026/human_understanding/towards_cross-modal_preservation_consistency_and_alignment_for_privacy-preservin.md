@@ -13,13 +13,17 @@ tags:
   - "匿名化偏移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/towards_cross-modal_preservation_consistency_and_alignment_for_privacy-preservin/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/towards_cross-modal_preservation_consistency_and_alignment_for_privacy-preservin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Cross-Modal Preservation, Consistency and Alignment for Privacy-Preserving Visible-Infrared Person Re-Identification
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xie_Towards_Cross-Modal_Preservation_Consistency_and_Alignment_for_Privacy-Preserving_Visible-Infrared_Person_CVPR_2026_paper.html)  
 **代码**: https://github.com/Dige945/PPA_CVPR26  
 **领域**: 人体理解 / 行人重识别 / 隐私保护  
-**关键词**: 隐私保护ReID, 可见光-红外, 跨模态对齐, 关键点正则, 匿名化偏移
+**关键词**: 隐私保护ReID, 可见光-红外, 跨模态对齐, 关键点正则, 匿名化偏移  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/towards_cross-modal_preservation_consistency_and_alignment_for_privacy-preservin/](https://papernotes.org/CVPR2026/human_understanding/towards_cross-modal_preservation_consistency_and_alignment_for_privacy-preservin/)  
 
 ## 一句话总结
 本文提出全新任务 PP-VI-ReID（隐私保护的可见光-红外行人重识别），用一个 PPA 框架同时解决"匿名化破坏身份信息"和"匿名化扭曲在两模态间不一致"两大难题——KPR 模块借人体姿态先验做结构感知的精准匿名，DCMA 模块把匿名化扰动当作可学习的稳定偏移来对齐跨模态特征，在 SYSU-MM01 / RegDB 上大幅超越改造版 SecureReID，确立强基线。

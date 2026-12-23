@@ -13,13 +13,17 @@ tags:
   - "轻量级模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/robotics/showui_one_vision-language-action_model_for_gui_visual_agent/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/showui_one_vision-language-action_model_for_gui_visual_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShowUI: One Vision-Language-Action Model for GUI Visual Agent
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.17465](https://arxiv.org/abs/2411.17465)  
 **代码**: [https://github.com/showlab/ShowUI](https://github.com/showlab/ShowUI) (开源)  
 **领域**: 机器人  
-**关键词**: GUI视觉代理、视觉token选择、交错式VLA流、UI连通图、轻量级模型
+**关键词**: GUI视觉代理、视觉token选择、交错式VLA流、UI连通图、轻量级模型  
+**网页版**: [https://papernotes.org/CVPR2025/robotics/showui_one_vision-language-action_model_for_gui_visual_agent/](https://papernotes.org/CVPR2025/robotics/showui_one_vision-language-action_model_for_gui_visual_agent/)  
 
 ## 一句话总结
 ShowUI 基于 Qwen2-VL-2B，通过 UI 连通图引导的视觉 token 选择减少 33% 冗余 token 并加速 1.4 倍，配合交错式视觉-语言-动作流和精选 256K 训练数据，仅 2B 参数即在零样本 ScreenSpot 上达到 75.1% 的 SOTA 精度。

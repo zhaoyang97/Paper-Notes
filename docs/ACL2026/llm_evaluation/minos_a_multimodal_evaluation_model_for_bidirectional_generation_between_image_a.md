@@ -13,13 +13,17 @@ tags:
   - "reference-free 打分"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/minos_a_multimodal_evaluation_model_for_bidirectional_generation_between_image_a/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/minos_a_multimodal_evaluation_model_for_bidirectional_generation_between_image_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Minos: A Multimodal Evaluation Model for Bidirectional Generation Between Image and Text
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2506.02494](https://arxiv.org/abs/2506.02494)  
 **代码**: https://github.com/reroze/MINOS  
 **领域**: 多模态评测 / MLLM-as-a-Judge / 偏好对齐  
-**关键词**: 多模态评测、数据质量控制、I2T/T2I 双向评测、DPO 对齐、reference-free 打分
+**关键词**: 多模态评测、数据质量控制、I2T/T2I 双向评测、DPO 对齐、reference-free 打分  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/minos_a_multimodal_evaluation_model_for_bidirectional_generation_between_image_a/](https://papernotes.org/ACL2026/llm_evaluation/minos_a_multimodal_evaluation_model_for_bidirectional_generation_between_image_a/)  
 
 ## 一句话总结
 作者通过"严格的数据质量控制 + SFT + DPO 对齐"三步走，用不到现有工作一半规模的 57K 条高质量评测样本，训练出能同时给 I2T 与 T2I 双向多模态生成任务打分的 8B 评测模型 Minos，在 16 个 out-of-domain 任务上超过所有开源 MLLM-评测模型，并接近 GPT-4o。

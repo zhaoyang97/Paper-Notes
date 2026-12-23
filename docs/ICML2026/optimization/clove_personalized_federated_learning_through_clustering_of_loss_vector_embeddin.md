@@ -13,13 +13,17 @@ tags:
   - "非IID"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/clove_personalized_federated_learning_through_clustering_of_loss_vector_embeddin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/clove_personalized_federated_learning_through_clustering_of_loss_vector_embeddin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLoVE: Personalized Federated Learning through Clustering of Loss Vector Embeddings
 
 **会议**: ICML 2026  
 **arXiv**: [2506.22427](https://arxiv.org/abs/2506.22427)  
 **代码**: https://github.com/Nokia-Bell-Labs/Loss-Vector-based-Clustered-Federated-Learning  
 **领域**: 联邦学习 / 优化  
-**关键词**: 聚类联邦学习, 个性化联邦学习, 损失向量嵌入, 客户端聚类, 非IID
+**关键词**: 聚类联邦学习, 个性化联邦学习, 损失向量嵌入, 客户端聚类, 非IID  
+**网页版**: [https://papernotes.org/ICML2026/optimization/clove_personalized_federated_learning_through_clustering_of_loss_vector_embeddin/](https://papernotes.org/ICML2026/optimization/clove_personalized_federated_learning_through_clustering_of_loss_vector_embeddin/)  
 
 ## 一句话总结
 CLoVE 用「每个客户端在所有候选模型上的损失向量」当作客户端嵌入来做聚类联邦学习，靠「同簇客户端损失模式相近、异簇损失模式迥异」这一观察，在不需要精心初始化模型的前提下，几轮通信内就恢复出正确的客户端簇并训练出各簇专属模型，在大量非 IID 设置下达到 SOTA。

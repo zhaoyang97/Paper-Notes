@@ -13,13 +13,17 @@ tags:
   - "PPO/GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/rlver_reinforcement_learning_with_verifiable_emotion_rewards_for_empathetic_agen/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/rlver_reinforcement_learning_with_verifiable_emotion_rewards_for_empathetic_agen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RLVER: Reinforcement Learning with Verifiable Emotion Rewards for Empathetic Agents
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=P7wBg0vPTh](https://openreview.net/forum?id=P7wBg0vPTh)  
 **代码**: https://github.com/Tencent/DigitalHuman/tree/main/RLVER  
 **领域**: 对齐RLHF / 强化学习 / 共情对话  
-**关键词**: 可验证奖励, 情绪奖励, 共情智能体, 用户模拟器, PPO/GRPO
+**关键词**: 可验证奖励, 情绪奖励, 共情智能体, 用户模拟器, PPO/GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/rlver_reinforcement_learning_with_verifiable_emotion_rewards_for_empathetic_agen/](https://papernotes.org/ICLR2026/reinforcement_learning/rlver_reinforcement_learning_with_verifiable_emotion_rewards_for_empathetic_agen/)  
 
 ## 一句话总结
 RLVER 把一个会自洽更新情绪分的「情感用户模拟器」当成 RL 训练环境，用模拟用户在多轮对话结束时给出的情绪分作为可验证奖励，端到端地训练 LLM 学会共情——让 Qwen2.5-7B-Instruct 在 Sentient Benchmark 上从 13.3 飙到 79.2，逼近顶级闭源模型，同时几乎不损失数学和代码能力。

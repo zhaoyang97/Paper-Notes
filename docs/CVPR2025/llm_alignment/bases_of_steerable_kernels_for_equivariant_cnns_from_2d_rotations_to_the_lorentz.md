@@ -15,13 +15,17 @@ tags:
   - "Lorentz群"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_alignment/bases_of_steerable_kernels_for_equivariant_cnns_from_2d_rotations_to_the_lorentz/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_alignment/bases_of_steerable_kernels_for_equivariant_cnns_from_2d_rotations_to_the_lorentz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bases of Steerable Kernels for Equivariant CNNs: From 2D Rotations to the Lorentz Group
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12459](https://arxiv.org/abs/2603.12459)  
 **代码**: 无  
 **领域**: 3D视觉 (注：本文应归入等变网络/几何深度学习方向，被误分类到 llm_alignment)  
-**关键词**: 等变CNN, 可转向核, 群表示论, Clebsch-Gordan系数, SO(2), SO(3), Lorentz群
+**关键词**: 等变CNN, 可转向核, 群表示论, Clebsch-Gordan系数, SO(2), SO(3), Lorentz群  
+**网页版**: [https://papernotes.org/CVPR2025/llm_alignment/bases_of_steerable_kernels_for_equivariant_cnns_from_2d_rotations_to_the_lorentz/](https://papernotes.org/CVPR2025/llm_alignment/bases_of_steerable_kernels_for_equivariant_cnns_from_2d_rotations_to_the_lorentz/)  
 
 ## 一句话总结
 提出一种求解可转向等变 CNN 核约束方程的替代方法，通过在不动点处求解更简单的不变性条件再"转向"到任意点，绕过了计算 Clebsch-Gordan 系数的需要，为 SO(2)、O(2)、SO(3)、O(3) 及 Lorentz 群给出了显式的核基底公式。

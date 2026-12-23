@@ -13,13 +13,17 @@ tags:
   - "低秩近似"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/qsvd_efficient_low-rank_approximation_for_unified_query-key-value_weight_compres/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/qsvd_efficient_low-rank_approximation_for_unified_query-key-value_weight_compres/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QSVD: Efficient Low-Rank Approximation for Unified Query-Key-Value Weight Compression
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.16292](https://arxiv.org/abs/2510.16292)  
 **代码**: [https://github.com/SAI-Lab-NYU/QSVD](https://github.com/SAI-Lab-NYU/QSVD)  
 **领域**: 多模态VLM / 模型压缩  
-**关键词**: VLM压缩, SVD, KV缓存, 量化, 低秩近似
+**关键词**: VLM压缩, SVD, KV缓存, 量化, 低秩近似  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/qsvd_efficient_low-rank_approximation_for_unified_query-key-value_weight_compres/](https://papernotes.org/NeurIPS2025/model_compression/qsvd_efficient_low-rank_approximation_for_unified_query-key-value_weight_compres/)  
 
 ## 一句话总结
 

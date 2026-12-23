@@ -13,13 +13,17 @@ tags:
   - "VLA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/stamo_unsupervised_learning_of_generalizable_robot_motion_from_compact_state_rep/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/stamo_unsupervised_learning_of_generalizable_robot_motion_from_compact_state_rep/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StaMo: Unsupervised Learning of Generalizable Robot Motion from Compact State Representation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_StaMo_Unsupervised_Learning_of_Generalizable_Robot_Motion_from_Compact_State_CVPR_2026_paper.html)  
 **代码**: https://aim-uofa.github.io/StaMo/ (项目页)  
 **领域**: 机器人 / 具身智能  
-**关键词**: 紧凑状态表示, 隐式动作, 扩散自编码器, 世界模型, VLA
+**关键词**: 紧凑状态表示, 隐式动作, 扩散自编码器, 世界模型, VLA  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/stamo_unsupervised_learning_of_generalizable_robot_motion_from_compact_state_rep/](https://papernotes.org/CVPR2026/robotics/stamo_unsupervised_learning_of_generalizable_robot_motion_from_compact_state_rep/)  
 
 ## 一句话总结
 StaMo 用一个轻量编码器 + 预训练 DiT 解码器，把一张静态图像无监督压成仅 2 个 1024 维 token 的紧凑状态表示，并发现「两个状态 token 之差」天然就是可执行的机器人动作（latent action）——无需任何视频与时序建模，就把 VLA 在 LIBERO 上提升 11.6%、真机成功率提升 31%。

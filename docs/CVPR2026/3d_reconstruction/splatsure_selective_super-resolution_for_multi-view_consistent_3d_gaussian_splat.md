@@ -13,13 +13,17 @@ tags:
   - "几何感知监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/splatsure_selective_super-resolution_for_multi-view_consistent_3d_gaussian_splat/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/splatsure_selective_super-resolution_for_multi-view_consistent_3d_gaussian_splat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SplatSuRe: Selective Super-Resolution for Multi-view Consistent 3D Gaussian Splatting
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Asthana_SplatSuRe_Selective_Super-Resolution_for_Multi-view_Consistent_3D_Gaussian_Splatting_CVPR_2026_paper.html)  
 **代码**: https://splatsure.github.io （项目页）  
 **领域**: 重建与渲染  
-**关键词**: 高斯泼溅, 超分辨率, 多视角一致性, 新视角合成, 几何感知监督
+**关键词**: 高斯泼溅, 超分辨率, 多视角一致性, 新视角合成, 几何感知监督  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/splatsure_selective_super-resolution_for_multi-view_consistent_3d_gaussian_splat/](https://papernotes.org/CVPR2026/3d_reconstruction/splatsure_selective_super-resolution_for_multi-view_consistent_3d_gaussian_splat/)  
 
 ## 一句话总结
 SplatSuRe 不再把超分（SR）均匀地灌进所有像素，而是先算一个"每个高斯被各视角采样得有多充分"的保真度分数、再渲染成逐视角权重图，只在缺乏高频观测的欠采样区域注入 SR 监督，从而在不加任何神经组件、不改 3DGS 主干的前提下得到更锐利且多视角一致的高分辨率重建。

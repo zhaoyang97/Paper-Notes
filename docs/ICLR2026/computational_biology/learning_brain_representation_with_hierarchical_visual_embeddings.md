@@ -14,6 +14,9 @@ tags:
   - "扩散重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/learning_brain_representation_with_hierarchical_visual_embeddings/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/learning_brain_representation_with_hierarchical_visual_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Brain Representation with Hierarchical Visual Embeddings
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 神经科学 / 脑视觉解码 / 跨模态对齐  
 **关键词**: 脑信号解码, EEG/MEG, 层级视觉表征, 对比学习, Fusion Prior, 扩散重建  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/learning_brain_representation_with_hierarchical_visual_embeddings/](https://papernotes.org/ICLR2026/computational_biology/learning_brain_representation_with_hierarchical_visual_embeddings/)  
 
 ## 一句话总结
 用多个具有不同归纳偏置的预训练视觉编码器（CLIP 语义 + VAE 像素）拼出"层级视觉表征"作为对齐目标，再配一个在大规模图像上预训练好的 Fusion Prior 把融合特征稳定地映射到扩散条件，从而让 EEG/MEG 脑信号同时对齐到高层语义和低层像素，兼顾零样本检索精度与重建保真度。

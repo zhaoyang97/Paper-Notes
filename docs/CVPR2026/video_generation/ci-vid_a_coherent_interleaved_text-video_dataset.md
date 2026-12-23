@@ -13,13 +13,17 @@ tags:
   - "T&V2V"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/ci-vid_a_coherent_interleaved_text-video_dataset/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/ci-vid_a_coherent_interleaved_text-video_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CI-VID: A Coherent Interleaved Text-Video Dataset
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ju_CI-VID_A_Coherent_Interleaved_Text-Video_Dataset_CVPR_2026_paper.html)  
 **代码**: https://github.com/ymju-BAAI/CI-VID  
 **领域**: 视频生成  
-**关键词**: 文本-视频数据集, 多镜头视频生成, 交错文本视频, 数据构建pipeline, T&V2V
+**关键词**: 文本-视频数据集, 多镜头视频生成, 交错文本视频, 数据构建pipeline, T&V2V  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/ci-vid_a_coherent_interleaved_text-video_dataset/](https://papernotes.org/CVPR2026/video_generation/ci-vid_a_coherent_interleaved_text-video_dataset/)  
 
 ## 一句话总结
 CI-VID 构建了一个 34 万样本的「交错文本-视频」数据集——每个样本是一段语义连贯的多镜头视频序列，配上既描述单镜头又描述相邻镜头之间「延续/变化」的交错字幕，让模型从「孤立的文本→视频」走向「文本+前序视频→后续视频」，从而能生成有故事性、转场平滑、角色与风格一致的多镜头视频。

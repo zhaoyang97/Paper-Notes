@@ -13,13 +13,17 @@ tags:
   - "自动驾驶安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/invisible_triggers_visible_threats_road-style_adversarial_creation_attack_for_vi/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/invisible_triggers_visible_threats_road-style_adversarial_creation_attack_for_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Invisible Triggers, Visible Threats! Road-Style Adversarial Creation Attack for Visual 3D Detection in Autonomous Driving
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.08015](https://arxiv.org/abs/2511.08015)  
 **代码**: [https://github.com/WangJian981002/AdvRoad](https://github.com/WangJian981002/AdvRoad)  
 **领域**: 自动驾驶安全 / 对抗攻击  
-**关键词**: 对抗攻击, 3D目标检测, 误检攻击, 自然风格对抗, 自动驾驶安全
+**关键词**: 对抗攻击, 3D目标检测, 误检攻击, 自然风格对抗, 自动驾驶安全  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/invisible_triggers_visible_threats_road-style_adversarial_creation_attack_for_vi/](https://papernotes.org/AAAI2026/llm_safety/invisible_triggers_visible_threats_road-style_adversarial_creation_attack_for_vi/)  
 
 ## 一句话总结
 

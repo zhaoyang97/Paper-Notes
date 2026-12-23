@@ -13,13 +13,17 @@ tags:
   - "交互式编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_agent/paper2figure_a_multi-agent_collaborative_system_for_figure_generation_towards_ac/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/paper2figure_a_multi-agent_collaborative_system_for_figure_generation_towards_ac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Paper2Figure: A Multi-Agent Collaborative System for Figure Generation Towards Academic Research Paper
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Han_Paper2Figure_A_Multi-Agent_Collaborative_System_for_Figure_Generation_Towards_Academic_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: Agent / 多模态VLM  
-**关键词**: 多智能体, 论文配图生成, 结构化中间语言, 自我精修, 交互式编辑
+**关键词**: 多智能体, 论文配图生成, 结构化中间语言, 自我精修, 交互式编辑  
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/paper2figure_a_multi-agent_collaborative_system_for_figure_generation_towards_ac/](https://papernotes.org/CVPR2026/llm_agent/paper2figure_a_multi-agent_collaborative_system_for_figure_generation_towards_ac/)  
 
 ## 一句话总结
 Paper2Figure 用「生成智能体 + 精修智能体」双多智能体系统，先把论文文字描述翻译成自研的结构化中间语言 FigScript、渲染成图，再让一组批评-修订智能体闭环自纠，配上可交互的 Web 编辑器把人类控制权交还给作者，在自建的 Paper2Figure Bench 上准确性、美观度、完整度全面超过 SVG/Mermaid 代码生成和文生图基线（综合 +14.1%）。

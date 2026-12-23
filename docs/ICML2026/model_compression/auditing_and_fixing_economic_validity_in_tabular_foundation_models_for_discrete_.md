@@ -13,6 +13,9 @@ tags:
   - "政策评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/auditing_and_fixing_economic_validity_in_tabular_foundation_models_for_discrete_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/auditing_and_fixing_economic_validity_in_tabular_foundation_models_for_discrete_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Auditing and Fixing Economic Validity in Tabular Foundation Models for Discrete Choice
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 其他 / 表格基础模型与离散选择  
 **关键词**: 表格基础模型, 离散选择, 经济有效性, 行为约束, 政策评估  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/auditing_and_fixing_economic_validity_in_tabular_foundation_models_for_discrete_/](https://papernotes.org/ICML2026/model_compression/auditing_and_fixing_economic_validity_in_tabular_foundation_models_for_discrete_/)  
 
 ## 一句话总结
 本文发现TabPFN和Mitra等表格基础模型在离散选择任务中虽然准确率高，却会违反价格-需求单调性和值得信任的时间价值估计，因此提出两阶段行为适配器，把TFM预测嵌入受经济理论约束的效用模型中，在保持100%行为有效性的同时回收大部分准确率收益。

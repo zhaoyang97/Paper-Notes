@@ -14,13 +14,17 @@ tags:
   - "安全人机交互"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/bridging_embodiment_gaps_deploying_vision-language-action_models_on_soft_robots/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/bridging_embodiment_gaps_deploying_vision-language-action_models_on_soft_robots/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Embodiment Gaps: Deploying Vision-Language-Action Models on Soft Robots
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.17369](https://arxiv.org/abs/2510.17369)  
 **代码**: [https://huggingface.co/HCSuMoss](https://huggingface.co/HCSuMoss) （开源了首个软体机器人操纵示范数据集）  
 **领域**: 机器人 / 软体机器人 / VLA / 实体迁移 / 安全人机交互  
-**关键词**: Vision-Language-Action, 软体连续体机械臂, 实体差异桥接, OpenVLA-OFT, π₀, 安全人机交互
+**关键词**: Vision-Language-Action, 软体连续体机械臂, 实体差异桥接, OpenVLA-OFT, π₀, 安全人机交互  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/bridging_embodiment_gaps_deploying_vision-language-action_models_on_soft_robots/](https://papernotes.org/NeurIPS2025/robotics/bridging_embodiment_gaps_deploying_vision-language-action_models_on_soft_robots/)  
 
 ## 一句话总结
 

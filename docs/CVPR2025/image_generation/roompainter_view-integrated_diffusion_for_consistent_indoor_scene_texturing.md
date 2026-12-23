@@ -13,13 +13,17 @@ tags:
   - "遮挡修复"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/roompainter_view-integrated_diffusion_for_consistent_indoor_scene_texturing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/roompainter_view-integrated_diffusion_for_consistent_indoor_scene_texturing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoomPainter: View-Integrated Diffusion for Consistent Indoor Scene Texturing
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.16778](https://arxiv.org/abs/2412.16778)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: 室内场景纹理, 扩散模型, 多视角一致性, 零样本纹理合成, 遮挡修复
+**关键词**: 室内场景纹理, 扩散模型, 多视角一致性, 零样本纹理合成, 遮挡修复  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/roompainter_view-integrated_diffusion_for_consistent_indoor_scene_texturing/](https://papernotes.org/CVPR2025/image_generation/roompainter_view-integrated_diffusion_for_consistent_indoor_scene_texturing/)  
 
 ## 一句话总结
 

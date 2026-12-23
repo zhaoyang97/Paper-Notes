@@ -13,13 +13,17 @@ tags:
   - "视觉感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/compodistill_attention_distillation_for_compositional_reasoning_in_multimodal_ll/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/compodistill_attention_distillation_for_compositional_reasoning_in_multimodal_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CompoDistill: Attention Distillation for Compositional Reasoning in Multimodal LLMs
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Wa9Bg9b50B](https://openreview.net/forum?id=Wa9Bg9b50B)  
 **代码**: 待确认  
 **领域**: 多模态VLM / LLM推理 / 知识蒸馏  
-**关键词**: 多模态大模型, 知识蒸馏, 视觉注意力对齐, 组合推理, 视觉感知
+**关键词**: 多模态大模型, 知识蒸馏, 视觉注意力对齐, 组合推理, 视觉感知  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/compodistill_attention_distillation_for_compositional_reasoning_in_multimodal_ll/](https://papernotes.org/ICLR2026/vlm_reasoning/compodistill_attention_distillation_for_compositional_reasoning_in_multimodal_ll/)  
 
 ## 一句话总结
 CompoDistill 发现现有多模态大模型（MLLM）知识蒸馏只学会了"视觉识别"却学不会"视觉感知"，根因是师生在视觉理解层上的注意力分布错位；它用一个把学生视觉注意力对齐到教师的 VAT 模块、加一个让学生复用教师 adapter 的 TAF 模块，配合三阶段训练，在组合推理任务上把 2B 学生从 61.5 拉到 66.7（CR 平均），逼近 4B 教师，同时不掉 VQA。

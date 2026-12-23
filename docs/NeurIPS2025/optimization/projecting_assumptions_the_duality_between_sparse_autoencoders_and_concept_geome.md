@@ -13,13 +13,17 @@ tags:
   - "对偶性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/projecting_assumptions_the_duality_between_sparse_autoencoders_and_concept_geome/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/projecting_assumptions_the_duality_between_sparse_autoencoders_and_concept_geome/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Projecting Assumptions: The Duality Between Sparse Autoencoders and Concept Geometry
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.01822](https://arxiv.org/abs/2503.01822)  
 **代码**: [GitHub](https://github.com/Sai-Sumedh/SaeConceptDuality-SpaDE)  
 **领域**: 优化  
-**关键词**: 稀疏自编码器, 概念几何, 投影非线性, 可解释性, 对偶性
+**关键词**: 稀疏自编码器, 概念几何, 投影非线性, 可解释性, 对偶性  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/projecting_assumptions_the_duality_between_sparse_autoencoders_and_concept_geome/](https://papernotes.org/NeurIPS2025/optimization/projecting_assumptions_the_duality_between_sparse_autoencoders_and_concept_geome/)  
 
 ## 一句话总结
 

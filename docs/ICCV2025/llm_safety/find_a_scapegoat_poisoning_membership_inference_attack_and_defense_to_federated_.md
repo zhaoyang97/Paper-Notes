@@ -13,13 +13,17 @@ tags:
   - "隐私保护"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_safety/find_a_scapegoat_poisoning_membership_inference_attack_and_defense_to_federated_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/find_a_scapegoat_poisoning_membership_inference_attack_and_defense_to_federated_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Find a Scapegoat: Poisoning Membership Inference Attack and Defense to Federated Learning
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.00423](https://arxiv.org/abs/2507.00423)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 联邦学习, 成员推理攻击, 投毒攻击, 拜占庭鲁棒聚合, 隐私保护
+**关键词**: 联邦学习, 成员推理攻击, 投毒攻击, 拜占庭鲁棒聚合, 隐私保护  
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/find_a_scapegoat_poisoning_membership_inference_attack_and_defense_to_federated_/](https://papernotes.org/ICCV2025/llm_safety/find_a_scapegoat_poisoning_membership_inference_attack_and_defense_to_federated_/)  
 
 ## 一句话总结
 

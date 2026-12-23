@@ -13,13 +13,17 @@ tags:
   - "平滑正则"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/token-based_audio_inpainting_via_discrete_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/token-based_audio_inpainting_via_discrete_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Token-based Audio Inpainting via Discrete Diffusion
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9ZogqiyWXm](https://openreview.net/forum?id=9ZogqiyWXm)  
 **代码**: https://github.com/iftachShoham/AIDD  
 **领域**: 音频语音 / 扩散模型 / 音频修复  
-**关键词**: 音频 inpainting、离散扩散、音频 tokenizer、跨度掩码、平滑正则
+**关键词**: 音频 inpainting、离散扩散、音频 tokenizer、跨度掩码、平滑正则  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/token-based_audio_inpainting_via_discrete_diffusion/](https://papernotes.org/ICLR2026/audio_speech/token-based_audio_inpainting_via_discrete_diffusion/)  
 
 ## 一句话总结
 本文提出 AIDD，把音频先用预训练 tokenizer（WavTokenizer）压成离散 token 序列，再在这个离散 token 空间上做吸收态扩散（discrete diffusion）来填补缺失片段，配合跨度掩码与导数平滑正则两项训练改进，在 MusicNet / MAESTRO 上对 150–750 ms 的中长 gap 比强扩散基线（CQT-Diff+ 等）更稳、失真更低，且模型更小、推理更快。

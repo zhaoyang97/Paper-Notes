@@ -14,13 +14,17 @@ tags:
   - "人机协作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/sketchagent_language-driven_sequential_sketch_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/sketchagent_language-driven_sequential_sketch_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SketchAgent: Language-Driven Sequential Sketch Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.17673](https://arxiv.org/abs/2411.17673)  
 **代码**: 待确认  
 **领域**: 多模态VLM / Agent  
-**关键词**: 草图生成、语言驱动、零训练、贝塞尔曲线、逐笔画、人机协作
+**关键词**: 草图生成、语言驱动、零训练、贝塞尔曲线、逐笔画、人机协作  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/sketchagent_language-driven_sequential_sketch_generation/](https://papernotes.org/CVPR2025/multimodal_vlm/sketchagent_language-driven_sequential_sketch_generation/)  
 
 ## 一句话总结
 SketchAgent 无需任何训练或微调，通过为预训练多模态 LLM 设计网格画布坐标系统 + 上下文示例 + 贝塞尔曲线拟合的后处理流水线，使模型以逐笔画方式生成语义丰富、接近人类风格的草图，Top-1 识别率达人类水平的 85%，并支持交互式协作绘图和对话编辑。

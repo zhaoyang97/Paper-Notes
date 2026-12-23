@@ -14,13 +14,17 @@ tags:
   - "序列生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/a_unification_of_discrete_gaussian_and_simplicial_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/a_unification_of_discrete_gaussian_and_simplicial_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Unification of Discrete, Gaussian, and Simplicial Diffusion
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=1taAXRcm21](https://openreview.net/forum?id=1taAXRcm21)  
 **代码**: https://github.com/yucenli/unify-diffusion （有）  
 **领域**: 扩散模型 / 生成模型理论  
-**关键词**: 离散扩散, 高斯扩散, 单纯形扩散, Wright-Fisher 模型, 序列生成
+**关键词**: 离散扩散, 高斯扩散, 单纯形扩散, Wright-Fisher 模型, 序列生成  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/a_unification_of_discrete_gaussian_and_simplicial_diffusion/](https://papernotes.org/ICLR2026/learning_theory/a_unification_of_discrete_gaussian_and_simplicial_diffusion/)  
 
 ## 一句话总结
 这篇论文证明了离散扩散、高斯扩散、单纯形扩散这三套看似互不相干的离散序列生成方法，其实都是群体遗传学里 **Wright-Fisher 模型** 的不同参数化极限，用这套统一理论既稳住了一直数值发散的单纯形扩散（在条件 DNA 生成上刷到 SOTA），又让单个网络在测试时能任意切换三种扩散域。

@@ -13,13 +13,17 @@ tags:
   - "多镜头"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/univbench_towards_unified_evaluation_for_video_foundation_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/univbench_towards_unified_evaluation_for_video_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniVBench: Towards Unified Evaluation for Video Foundation Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wei_UniVBench_Towards_Unified_Evaluation_for_Video_Foundation_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/JianhuiWei7/UniVBench  
 **领域**: 视频理解 / 视频基础模型评测  
-**关键词**: 统一视频模型、评测基准、智能体评测、视频重建、多镜头
+**关键词**: 统一视频模型、评测基准、智能体评测、视频重建、多镜头  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/univbench_towards_unified_evaluation_for_video_foundation_models/](https://papernotes.org/CVPR2026/video_understanding/univbench_towards_unified_evaluation_for_video_foundation_models/)  
 
 ## 一句话总结
 UniVBench 用 200 段人工创作、无版权的多镜头视频和一套智能体评测系统 UniV-Eval，把视频理解、生成、编辑、以及新提出的"视频重建"四类能力放进同一把尺子里，第一次能在统一框架下回答"统一视频模型到底有没有把感知和生成都做好"。

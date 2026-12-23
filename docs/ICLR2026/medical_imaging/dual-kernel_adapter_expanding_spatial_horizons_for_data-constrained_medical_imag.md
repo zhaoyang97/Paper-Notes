@@ -13,13 +13,17 @@ tags:
   - "医学影像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/dual-kernel_adapter_expanding_spatial_horizons_for_data-constrained_medical_imag/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/dual-kernel_adapter_expanding_spatial_horizons_for_data-constrained_medical_imag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-Kernel Adapter: Expanding Spatial Horizons for Data-Constrained Medical Image Analysis
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Z6KGt1veeP](https://openreview.net/forum?id=Z6KGt1veeP)  
 **代码**: https://github.com/misswayguy/DKA  
 **领域**: 医学图像 / 参数高效微调  
-**关键词**: Adapter, 有效感受野, 大核卷积, 低数据, 医学影像
+**关键词**: Adapter, 有效感受野, 大核卷积, 低数据, 医学影像  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/dual-kernel_adapter_expanding_spatial_horizons_for_data-constrained_medical_imag/](https://papernotes.org/ICLR2026/medical_imaging/dual-kernel_adapter_expanding_spatial_horizons_for_data-constrained_medical_imag/)  
 
 ## 一句话总结
 作者先系统地证明：在医学影像这种极端缺数据的场景下，标准 Adapter 不仅没用、甚至比纯线性探测还差，根因是训练数据一少，Adapter 的有效感受野（ERF）会急剧收缩；据此提出双核适配器 DKA——用一条大核（51×51）深度卷积撑开 ERF、一条小核（5×5）深度卷积保住局部细节并联融合，在分类与分割、自然预训练与医学预训练骨干上都刷出新 SOTA。

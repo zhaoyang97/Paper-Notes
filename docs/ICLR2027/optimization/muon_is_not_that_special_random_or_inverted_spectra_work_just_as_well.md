@@ -13,13 +13,17 @@ tags:
   - "Schatten 拟范数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/muon_is_not_that_special_random_or_inverted_spectra_work_just_as_well/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/muon_is_not_that_special_random_or_inverted_spectra_work_just_as_well/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Muon is Not That Special: Random or Inverted Spectra Work Just as Well
 
 **会议**: ICLR 2027  
 **arXiv**: [2605.11181](https://arxiv.org/abs/2605.11181)  
 **OpenReview**: [https://openreview.net/forum?id=708MZ9pBGw](https://openreview.net/forum?id=708MZ9pBGw)  
 **领域**: 优化/理论  
-**关键词**: 谱优化器, Muon, 非欧几里得优化, 线性最小化预言机, Schatten 拟范数
+**关键词**: 谱优化器, Muon, 非欧几里得优化, 线性最小化预言机, Schatten 拟范数  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/muon_is_not_that_special_random_or_inverted_spectra_work_just_as_well/](https://papernotes.org/ICLR2027/optimization/muon_is_not_that_special_random_or_inverted_spectra_work_just_as_well/)  
 
 ## 一句话总结
 本文通过提出 Schatten 拟范数优化器 Freon 与混沌随机谱优化器 Kaon，证伪了 Muon 依赖精确非欧几何与线性最小化预言机（LMO）的传统解释，揭示真正主导谱优化器性能的是局部批梯度对齐度、方向下降潜能与步长稳定性之间的权衡。

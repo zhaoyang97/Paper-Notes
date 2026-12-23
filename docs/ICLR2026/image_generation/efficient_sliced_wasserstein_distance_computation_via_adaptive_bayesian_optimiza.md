@@ -13,6 +13,9 @@ tags:
   - "最优传输"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/efficient_sliced_wasserstein_distance_computation_via_adaptive_bayesian_optimiza/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/efficient_sliced_wasserstein_distance_computation_via_adaptive_bayesian_optimiza/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Sliced Wasserstein Distance Computation via Adaptive Bayesian Optimization
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 论文称已提供可复现代码与固定随机种子（具体仓库链接见补充材料）  
 **领域**: image generation / optimal transport  
 **关键词**: Sliced Wasserstein、Bayesian Optimization、QSW、方向采样、最优传输  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/efficient_sliced_wasserstein_distance_computation_via_adaptive_bayesian_optimiza/](https://papernotes.org/ICLR2026/image_generation/efficient_sliced_wasserstein_distance_computation_via_adaptive_bayesian_optimiza/)  
 
 ## 一句话总结
 这篇论文把 Sliced Wasserstein 距离中的“投影方向选择”从固定的低差异采样改成可学习的贝叶斯优化过程，提出 BOSW/RBOSW/ABOSW/ARBOSW 四种可插拔策略，在不改下游损失和梯度公式的前提下，在多个 SW-in-the-loop 任务上达到或逼近 SOTA。

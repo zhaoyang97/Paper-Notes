@@ -13,13 +13,17 @@ tags:
   - "纠缠图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/clare-ty_amid_chaos_quantifying_representational_entanglement_to_predict_ripple_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/clare-ty_amid_chaos_quantifying_representational_entanglement_to_predict_ripple_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLaRE-ty Amid Chaos: Quantifying Representational Entanglement to Predict Ripple Effects in LLM Editing
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2603.19297](https://arxiv.org/abs/2603.19297)  
 **代码**: [https://github.com/manitbaser/CLaRE](https://github.com/manitbaser/CLaRE)  
 **领域**: LLM 其他  
-**关键词**: 模型编辑, 连锁效应, 表示纠缠, 前向激活, 纠缠图
+**关键词**: 模型编辑, 连锁效应, 表示纠缠, 前向激活, 纠缠图  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/clare-ty_amid_chaos_quantifying_representational_entanglement_to_predict_ripple_/](https://papernotes.org/ACL2026/llm_nlp/clare-ty_amid_chaos_quantifying_representational_entanglement_to_predict_ripple_/)  
 
 ## 一句话总结
 

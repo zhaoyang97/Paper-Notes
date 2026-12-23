@@ -13,13 +13,17 @@ tags:
   - "分布保证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/guided_speculative_inference_for_efficient_test-time_alignment_of_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/guided_speculative_inference_for_efficient_test-time_alignment_of_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Guided Speculative Inference for Efficient Test-Time Alignment of LLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=miNzDqDENd](https://openreview.net/forum?id=miNzDqDENd)  
 **代码**: https://github.com/j-geuter/GSI  
 **领域**: LLM效率 / 测试时对齐 / 投机解码  
-**关键词**: 投机解码, 奖励引导解码, soft best-of-n, 测试时扩展, 分布保证
+**关键词**: 投机解码, 奖励引导解码, soft best-of-n, 测试时扩展, 分布保证  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/guided_speculative_inference_for_efficient_test-time_alignment_of_llms/](https://papernotes.org/ICLR2026/llm_efficiency/guided_speculative_inference_for_efficient_test-time_alignment_of_llms/)  
 
 ## 一句话总结
 GSI 用一个小草稿模型先采样推理步、再用「奖励 + 对数似然比」修正后的 tilted reward 做 soft best-of-n，并在分数过低时回退到大模型重采，在数学推理基准上既逼近甚至超过大模型 best-of-n 的精度，又把端到端延迟最多降低 28%，且是首个对最优 tilted 策略有分布保证的投机式测试时扩展方法。

@@ -13,6 +13,9 @@ tags:
   - "幻觉抑制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/vlm_efficiency/paying_more_attention_to_visual_tokens_in_self-evolving_large_multimodal_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_efficiency/paying_more_attention_to_visual_tokens_in_self-evolving_large_multimodal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Paying More Attention to Visual Tokens in Self-Evolving Large Multimodal Models
 
 **会议**: ECCV 2026  
@@ -20,7 +23,8 @@ tags:
 **代码**: [github.com/mbzuai-oryx/VISE](https://github.com/mbzuai-oryx/VISE)  
 **项目页**: [mbzuai-oryx.github.io/VISE](https://mbzuai-oryx.github.io/VISE/)  
 **领域**: 多模态VLM  
-**关键词**: 自演化、视觉欠条件化、不变性奖励、多模态大模型、幻觉抑制
+**关键词**: 自演化、视觉欠条件化、不变性奖励、多模态大模型、幻觉抑制  
+**网页版**: [https://papernotes.org/ECCV2026/vlm_efficiency/paying_more_attention_to_visual_tokens_in_self-evolving_large_multimodal_models/](https://papernotes.org/ECCV2026/vlm_efficiency/paying_more_attention_to_visual_tokens_in_self-evolving_large_multimodal_models/)  
 
 ## 一句话总结
 VISE 提出纯无监督的单模型自演化框架，用几何不变性和语义不变性两种奖励信号直接正则化解码器的视觉条件化策略（而非优化答案一致性），在 Qwen3-VL-2B 上 COCO CIDEr 提升 +16.85、TextCaps CIDEr 提升 +19.66、幻觉 Chair-I 降低 5.0 点，且跨 4 个模型规模（2B/4B/8B/32B）与 4 种架构主干一致有效，无任何任务间的 tradeoff。

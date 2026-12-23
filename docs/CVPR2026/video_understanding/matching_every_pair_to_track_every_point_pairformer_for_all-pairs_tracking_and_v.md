@@ -13,13 +13,17 @@ tags:
   - "合成数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/matching_every_pair_to_track_every_point_pairformer_for_all-pairs_tracking_and_v/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/matching_every_pair_to_track_every_point_pairformer_for_all-pairs_tracking_and_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Matching Every Pair to Track Every Point: PairFormer for All-Pairs Tracking and Video Trajectory Fields
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Matching_Every_Pair_to_Track_Every_Point_PairFormer_for_All-Pairs_CVPR_2026_paper.html)  
 **代码**: 待发布（论文称 will be released upon publication）  
 **领域**: 视频理解 / 点追踪  
-**关键词**: 全对追踪, 点追踪 TAP, 轨迹场, 前馈 Transformer, 合成数据
+**关键词**: 全对追踪, 点追踪 TAP, 轨迹场, 前馈 Transformer, 合成数据  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/matching_every_pair_to_track_every_point_pairformer_for_all-pairs_tracking_and_v/](https://papernotes.org/CVPR2026/video_understanding/matching_every_pair_to_track_every_point_pairformer_for_all-pairs_tracking_and_v/)  
 
 ## 一句话总结
 PairFormer 把视频运动建模从"追查询的几个点"升级成"预测任意帧对的稠密位移+可见性场"（All-Pairs Tracking, APT），用一个前馈 Transformer（时空编码器 + CorrBank + 广播运动混合器 + 轨迹场解码器）一次前向就吐出全序列一致的稠密轨迹场，并配套合成数据平台 PAIRender 提供 all-to-all 监督与基准，在 APT-Bench 上 SOTA、在标准 TAP 基准上也有竞争力。

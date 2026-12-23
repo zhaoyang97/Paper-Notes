@@ -13,6 +13,9 @@ tags:
   - "behavioral evidence"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/multimodal_llm-assisted_evolutionary_search_for_programmatic_control_policies/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/multimodal_llm-assisted_evolutionary_search_for_programmatic_control_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal LLM-assisted Evolutionary Search for Programmatic Control Policies
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/QingL2000/MLES](https://github.com/QingL2000/MLES)  
 **领域**: 强化学习 / 可解释控制策略 / LLM 辅助演化搜索  
 **关键词**: programmatic policy, multimodal LLM, evolutionary search, interpretable RL, behavioral evidence  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/multimodal_llm-assisted_evolutionary_search_for_programmatic_control_policies/](https://papernotes.org/ICLR2026/reinforcement_learning/multimodal_llm-assisted_evolutionary_search_for_programmatic_control_policies/)  
 
 ## 一句话总结
 MLES 把多模态大模型当作"会看回放的策略程序员"，配合演化搜索直接生成可读的程序化控制策略——用执行画面（行为证据）诊断失败模式并定向修改代码，在 Lunar Lander 和 Car Racing 上做到了和 PPO 相当的性能，同时全程透明可追溯。

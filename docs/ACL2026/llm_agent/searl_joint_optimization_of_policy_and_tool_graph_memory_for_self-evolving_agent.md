@@ -13,13 +13,17 @@ tags:
   - "MCP工具"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/searl_joint_optimization_of_policy_and_tool_graph_memory_for_self-evolving_agent/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/searl_joint_optimization_of_policy_and_tool_graph_memory_for_self-evolving_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEARL: Joint Optimization of Policy and Tool Graph Memory for Self-Evolving Agents
 
 **会议**: ACL2026  
 **arXiv**: [2604.07791](https://arxiv.org/abs/2604.07791)  
 **代码**: https://github.com/circles-post/SEARL  
 **领域**: LLM Agent / 强化学习  
-**关键词**: 自进化智能体、工具图记忆、RLVR、信用分配、MCP工具
+**关键词**: 自进化智能体、工具图记忆、RLVR、信用分配、MCP工具  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/searl_joint_optimization_of_policy_and_tool_graph_memory_for_self-evolving_agent/](https://papernotes.org/ACL2026/llm_agent/searl_joint_optimization_of_policy_and_tool_graph_memory_for_self-evolving_agent/)  
 
 ## 一句话总结
 SEARL 将 agent 的策略参数和外部 Tool Graph Memory 联合优化，用工具锚定的 step-level advantage 与过程奖励解决长轨迹信用分配，使小模型在多跳问答和复杂数学任务中能持续创建、复用和整合工具。

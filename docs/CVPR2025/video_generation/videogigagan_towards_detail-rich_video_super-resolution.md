@@ -13,13 +13,17 @@ tags:
   - "抗锯齿"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/videogigagan_towards_detail-rich_video_super-resolution/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/videogigagan_towards_detail-rich_video_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoGigaGAN: Towards Detail-rich Video Super-Resolution
 
 **会议**: CVPR 2025  
 **arXiv**: [2404.12388](https://arxiv.org/abs/2404.12388)  
 **代码**: [项目页面](http://videogigagan.github.io)  
 **领域**: 视频生成  
-**关键词**: 视频超分辨率, GAN, 时序一致性, 高频细节, 抗锯齿
+**关键词**: 视频超分辨率, GAN, 时序一致性, 高频细节, 抗锯齿  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/videogigagan_towards_detail-rich_video_super-resolution/](https://papernotes.org/CVPR2025/video_generation/videogigagan_towards_detail-rich_video_super-resolution/)  
 
 ## 一句话总结
 

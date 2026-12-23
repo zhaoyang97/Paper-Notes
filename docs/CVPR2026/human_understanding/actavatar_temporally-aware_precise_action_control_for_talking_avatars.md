@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/actavatar_temporally-aware_precise_action_control_for_talking_avatars/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/actavatar_temporally-aware_precise_action_control_for_talking_avatars/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ActAvatar: Temporally-Aware Precise Action Control for Talking Avatars
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Peng_ActAvatar_Temporally-Aware_Precise_Action_Control_for_Talking_Avatars_CVPR_2026_paper.html)  
 **代码**: [项目页](https://ziqiaopeng.github.io/ActAvatar/)（未见公开仓库）  
 **领域**: 数字人 / 视频生成 / 多模态  
-**关键词**: 说话人视频生成, 动作控制, 时序对齐, 跨注意力, 扩散 Transformer
+**关键词**: 说话人视频生成, 动作控制, 时序对齐, 跨注意力, 扩散 Transformer  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/actavatar_temporally-aware_precise_action_control_for_talking_avatars/](https://papernotes.org/CVPR2026/human_understanding/actavatar_temporally-aware_precise_action_control_for_talking_avatars/)  
 
 ## 一句话总结
 ActAvatar 用「结构化文本提示 + 相位感知跨注意力」让说话人视频在指定时间窗口精确做出指定动作，再配合「按层深递增的音频影响」和「两阶段训练」，在不依赖姿态骨架的前提下同时保住唇音同步、动作准确度和画质，5B 模型达到 14B 级效果。

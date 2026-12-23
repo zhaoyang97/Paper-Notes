@@ -13,13 +13,17 @@ tags:
   - "language model"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/continuous_diffusion_model_for_language_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/continuous_diffusion_model_for_language_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous Diffusion Model for Language Modeling
 
 **会议**: NeurIPS2025  
 **arXiv**: [2502.11564](https://arxiv.org/abs/2502.11564)  
 **代码**: [GitHub](https://github.com/harryjo97/RDLM)  
 **领域**: 生成模型 / 语言建模  
-**关键词**: [Riemannian diffusion, statistical manifold, discrete data, sphere, language model]
+**关键词**: [Riemannian diffusion, statistical manifold, discrete data, sphere, language model]  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/continuous_diffusion_model_for_language_modeling/](https://papernotes.org/NeurIPS2025/image_generation/continuous_diffusion_model_for_language_modeling/)  
 
 ## 一句话总结
 

@@ -15,6 +15,9 @@ tags:
   - "sensor corruption"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/admn_a_layerwise_adaptive_multimodal_network_for_dynamic_inp/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/admn_a_layerwise_adaptive_multimodal_network_for_dynamic_inp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ADMN: A Layer-Wise Adaptive Multimodal Network for Dynamic Input Noise and Compute Resources
 
 **会议**: NeurIPS 2025  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/nesl/ADMN](https://github.com/nesl/ADMN)  
 **领域**: 多模态VLM / 模型压缩  
 **关键词**: multimodal, adaptive depth, LayerDrop, quality-of-information, dynamic compute budget, layer allocation, sensor corruption  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/admn_a_layerwise_adaptive_multimodal_network_for_dynamic_inp/](https://papernotes.org/NeurIPS2025/multimodal_vlm/admn_a_layerwise_adaptive_multimodal_network_for_dynamic_inp/)  
 
 ## 一句话总结
 提出 ADMN（Adaptive Depth Multimodal Network），通过两阶段训练——(1) Multimodal LayerDrop 微调使 backbone 适应任意层配置，(2) QoI感知控制器动态分配层预算给各模态——在严格计算约束下根据每个模态的信息质量(QoI)自适应分配层数，匹配全量模型精度同时减少 75% FLOPs 和 60% 延迟。

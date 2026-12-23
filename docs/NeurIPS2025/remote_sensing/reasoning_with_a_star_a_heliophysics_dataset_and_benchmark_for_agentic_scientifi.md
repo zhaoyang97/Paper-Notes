@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/remote_sensing/reasoning_with_a_star_a_heliophysics_dataset_and_benchmark_for_agentic_scientifi/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/remote_sensing/reasoning_with_a_star_a_heliophysics_dataset_and_benchmark_for_agentic_scientifi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning With a Star: A Heliophysics Dataset and Benchmark for Agentic Scientific Reasoning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.20694](https://arxiv.org/abs/2511.20694)  
 **代码**: HuggingFace - SpaceML/ReasoningWithAStar  
 **领域**: 遥感  
-**关键词**: scientific reasoning, multi-agent, heliophysics, systems engineering, benchmark
+**关键词**: scientific reasoning, multi-agent, heliophysics, systems engineering, benchmark  
+**网页版**: [https://papernotes.org/NeurIPS2025/remote_sensing/reasoning_with_a_star_a_heliophysics_dataset_and_benchmark_for_agentic_scientifi/](https://papernotes.org/NeurIPS2025/remote_sensing/reasoning_with_a_star_a_heliophysics_dataset_and_benchmark_for_agentic_scientifi/)  
 
 ## 一句话总结
 提出 Reasoning With a Star (RWS)，一个源自 NASA 太阳物理暑期学校问题集的 158 道科学推理 benchmark（含数值/符号/文本三类答案），配合 unit-aware 评分器，比较了四种多 agent 协调模式（HMAW/PACE/PHASE/SCHEMA），发现没有单一模式在所有任务上占优——系统工程启发的 SCHEMA 在需要严格约束验证的任务上最强。

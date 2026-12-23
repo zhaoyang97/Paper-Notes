@@ -13,13 +13,17 @@ tags:
   - "图像修复"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/phac_promptable_human_amodal_completion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/phac_promptable_human_amodal_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PHAC: Promptable Human Amodal Completion
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.14741](https://arxiv.org/abs/2603.14741)  
 **代码**: 无  
 **领域**: 目标检测  
-**关键词**: 人体非模态补全, 扩散模型, ControlNet, 姿态引导生成, 图像修复
+**关键词**: 人体非模态补全, 扩散模型, ControlNet, 姿态引导生成, 图像修复  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/phac_promptable_human_amodal_completion/](https://papernotes.org/CVPR2026/object_detection/phac_promptable_human_amodal_completion/)  
 
 ## 一句话总结
 

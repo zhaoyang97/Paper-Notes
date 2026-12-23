@@ -13,6 +13,9 @@ tags:
   - "Raster-level F1"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/remote_sensing/selvabox_a_highresolution_dataset_for_tropical_tree_crown_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/remote_sensing/selvabox_a_highresolution_dataset_for_tropical_tree_crown_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SelvaBox: A high-resolution dataset for tropical tree crown detection
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/hugobaudchon/CanopyRS；https://github.com/hugobaudchon/geodataset  
 **领域**: 遥感 / 热带森林树冠检测数据集  
 **关键词**: 热带森林, 树冠检测, 无人机遥感, 多分辨率训练, Raster-level F1  
+**网页版**: [https://papernotes.org/ICLR2026/remote_sensing/selvabox_a_highresolution_dataset_for_tropical_tree_crown_detection/](https://papernotes.org/ICLR2026/remote_sensing/selvabox_a_highresolution_dataset_for_tropical_tree_crown_detection/)  
 
 ## 一句话总结
 SelvaBox 构建了目前最大规模的开放热带森林高分辨率无人机 RGB 树冠检测数据集，并用统一的多分辨率检测基准证明：高分辨率输入、DINO-Swin 检测器和跨数据集训练能显著提升热带树冠检测的域内与零样本泛化表现。

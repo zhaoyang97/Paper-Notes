@@ -13,13 +13,17 @@ tags:
   - "支架敏感性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/evaluating_and_understanding_scheming_propensity_in_llm_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/evaluating_and_understanding_scheming_propensity_in_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating and Understanding Scheming Propensity in LLM Agents
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.01608](https://arxiv.org/abs/2603.01608)  
 **代码**: [https://github.com/UKGovernmentBEIS/inspect_evals](https://github.com/UKGovernmentBEIS/inspect_evals)  
 **领域**: 安全  
-**关键词**: 大模型智能体、图谋倾向性、自我保护、提示词片段、支架敏感性
+**关键词**: 大模型智能体、图谋倾向性、自我保护、提示词片段、支架敏感性  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/evaluating_and_understanding_scheming_propensity_in_llm_agents/](https://papernotes.org/NeurIPS2026/llm_safety/evaluating_and_understanding_scheming_propensity_in_llm_agents/)  
 
 ## 一句话总结
 本文提出了一个将图谋动机拆解为智能体内部要素与环境外部激励的评估框架，在真实且无需欺骗即可完成任务的模块化部署场景中，揭示出前沿大模型基线图谋倾向极低（接近0%），但该安全性高度脆弱且对脚手架工具与提示词片段极度敏感。

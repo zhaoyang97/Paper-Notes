@@ -14,6 +14,9 @@ tags:
   - "细粒度标注"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_nlp/gsap-ere_fine-grained_scholarly_entity_and_relation_extraction_focused_on_machin/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/gsap-ere_fine-grained_scholarly_entity_and_relation_extraction_focused_on_machin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GSAP-ERE: Fine-Grained Scholarly Entity and Relation Extraction Focused on Machine Learning
 
 **会议**: AAAI 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://data.gesis.org/gsap/gsap-ere](https://data.gesis.org/gsap/gsap-ere)  
 **领域**: LLM 其他  
 **关键词**: 学术信息抽取, 命名实体识别, 关系抽取, 知识图谱, 机器学习可复现性, 细粒度标注  
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/gsap-ere_fine-grained_scholarly_entity_and_relation_extraction_focused_on_machin/](https://papernotes.org/AAAI2026/llm_nlp/gsap-ere_fine-grained_scholarly_entity_and_relation_extraction_focused_on_machin/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "内容归因"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/ssg_logit-balanced_vocabulary_partitioning_for_llm_watermarking/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/ssg_logit-balanced_vocabulary_partitioning_for_llm_watermarking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SSG: Logit-Balanced Vocabulary Partitioning for LLM Watermarking
 
 **会议**: ACL 2026  
 **arXiv**: [2604.22438](https://arxiv.org/abs/2604.22438)  
 **代码**: https://github.com/AllenG-L/SSG  
 **领域**: LLM安全 / 文本水印 / 内容溯源  
-**关键词**: LLM水印、低熵生成、logit-balanced partition、watermark strength、内容归因
+**关键词**: LLM水印、低熵生成、logit-balanced partition、watermark strength、内容归因  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/ssg_logit-balanced_vocabulary_partitioning_for_llm_watermarking/](https://papernotes.org/ACL2026/llm_safety/ssg_logit-balanced_vocabulary_partitioning_for_llm_watermarking/)  
 
 ## 一句话总结
 这篇论文分析了 KGW 类 LLM 水印在代码生成和数学推理等低熵场景中失效的原因，提出 Watermark Strength 度量和 SSG 的 logit-balanced vocabulary partition，让高概率 token 更均衡地分布到两类集合中，从而在不进一步降低生成质量的前提下显著提升水印可检测性。

@@ -13,13 +13,17 @@ tags:
   - "MR引导放疗"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/prospective_dynamic_3d_mri_reconstruction_via_latent-space_motion_tracking_from_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/prospective_dynamic_3d_mri_reconstruction_via_latent-space_motion_tracking_from_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prospective Dynamic 3D MRI Reconstruction via Latent-Space Motion Tracking from Single Measurement
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Prospective_Dynamic_3D_MRI_Reconstruction_via_Latent-Space_Motion_Tracking_from_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 医学图像  
-**关键词**: 前瞻式重建, 动态MRI, 流形学习, 形变场, MR引导放疗
+**关键词**: 前瞻式重建, 动态MRI, 流形学习, 形变场, MR引导放疗  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/prospective_dynamic_3d_mri_reconstruction_via_latent-space_motion_tracking_from_/](https://papernotes.org/CVPR2026/medical_imaging/prospective_dynamic_3d_mri_reconstruction_via_latent-space_motion_tracking_from_/)  
 
 ## 一句话总结
 PDMR 把动态 3D MRI 的运动（形变场 DVF）压到一个低维非线性流形上离线学好，在线时只需对单次瞬时 k-space 测量优化一个 12 维隐向量，就能在超稀疏采样下实时重建出当前时刻的高保真 3D 图像，用于 MR 引导放疗等前瞻式场景。

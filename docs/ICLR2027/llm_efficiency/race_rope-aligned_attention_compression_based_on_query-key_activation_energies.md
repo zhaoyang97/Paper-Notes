@@ -13,6 +13,9 @@ tags:
   - "长上下文推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_efficiency/race_rope-aligned_attention_compression_based_on_query-key_activation_energies/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/race_rope-aligned_attention_compression_based_on_query-key_activation_energies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RACE: RoPE-Aligned Attention Compression Based On Query-Key Activation Energies
 
 **会议**: ICLR 2027  
@@ -20,6 +23,7 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=MLdEdeBNWU](https://openreview.net/forum?id=MLdEdeBNWU)  
 **领域**: LLM效率  
 **关键词**: KV 缓存压缩, 旋转位置编码, 注意力头降维, 近似矩阵乘法, 长上下文推理  
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/race_rope-aligned_attention_compression_based_on_query-key_activation_energies/](https://papernotes.org/ICLR2027/llm_efficiency/race_rope-aligned_attention_compression_based_on_query-key_activation_energies/)  
 
 ## 一句话总结
 RACE 提出了一种无需运行时重构和定制算子的后训练注意力头降维方法：通过证明坐标选择与预训练 RoPE 可交换的充要条件是保留完整旋转对，并基于联合 Q/K 激活能量挑选旋转对与低秩 Value 子空间、折叠进投影权重，在 50% KV 缓存保留率与 256K 上下文下将总推理 FLOPs 降低 47.8%、吞吐提升 1.79 倍，同时质量与重构类方法持平。

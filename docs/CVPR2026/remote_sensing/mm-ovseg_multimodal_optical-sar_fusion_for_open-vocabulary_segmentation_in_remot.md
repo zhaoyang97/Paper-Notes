@@ -12,13 +12,17 @@ tags:
   - "云遮挡鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/mm-ovseg_multimodal_optical-sar_fusion_for_open-vocabulary_segmentation_in_remot/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/mm-ovseg_multimodal_optical-sar_fusion_for_open-vocabulary_segmentation_in_remot/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MM-OVSeg: Multimodal Optical-SAR Fusion for Open-Vocabulary Segmentation in Remote Sensing
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wei_MM-OVSeg_Multimodal_Optical-SAR_Fusion_for_Open-Vocabulary_Segmentation_in_Remote_Sensing_CVPR_2026_paper.html)  
 **代码**: https://github.com/Jimmyxichen/MM-OVSeg  
 **领域**: 遥感 / 开放词汇分割 / 多模态融合  
-**关键词**: 开放词汇分割, 光学-SAR 融合, 遥感, 跨模态对齐, 云遮挡鲁棒性
+**关键词**: 开放词汇分割, 光学-SAR 融合, 遥感, 跨模态对齐, 云遮挡鲁棒性  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/mm-ovseg_multimodal_optical-sar_fusion_for_open-vocabulary_segmentation_in_remot/](https://papernotes.org/CVPR2026/remote_sensing/mm-ovseg_multimodal_optical-sar_fusion_for_open-vocabulary_segmentation_in_remot/)  
 
 ## 一句话总结
 MM-OVSeg 把 SAR 引入遥感开放词汇分割，用对比蒸馏让 SAR 特征对齐到 RGB 视觉基础模型的表示空间（CMU），再用双编码器融合把 CLIP 全局语义和 DINO 密集结构特征与文本对齐（DEF），从而在多云/雾霾天气下依旧能按任意文本类别做像素级分割，六个基准平均 mIoU 51.7%，比此前最好的单模态方法高 6.1 个点。

@@ -13,13 +13,17 @@ tags:
   - "强化学习奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/advancing_ligand-based_virtual_screening_and_molecular_generation_with_pretraine/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/advancing_ligand-based_virtual_screening_and_molecular_generation_with_pretraine/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Advancing Ligand-based Virtual Screening and Molecular Generation with Pretrained Molecular Embedding Distance
 
 **会议**: ICML 2026  
 **arXiv**: [2604.24474](https://arxiv.org/abs/2604.24474)  
 **代码**: 待确认  
 **领域**: 计算生物学 / 药物发现  
-**关键词**: 配体虚拟筛选, 分子生成, 预训练分子嵌入, 分子相似度, 强化学习奖励
+**关键词**: 配体虚拟筛选, 分子生成, 预训练分子嵌入, 分子相似度, 强化学习奖励  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/advancing_ligand-based_virtual_screening_and_molecular_generation_with_pretraine/](https://papernotes.org/ICML2026/computational_biology/advancing_ligand-based_virtual_screening_and_molecular_generation_with_pretraine/)  
 
 ## 一句话总结
 这篇论文提出直接用**冻结的预训练分子模型**（GeoDiff、MoLFormer）算嵌入之间的距离（PED）当分子相似度，不做任何相似度专项训练，就能同时用于虚拟筛选的候选排序和分子生成的奖励信号；它和工业标准的 3D 相似度（ROCS/ROSHAMBO2）强相关，在 LIT-PCBA 上 EF1% 反超传统度量，还把生成采样最高提速 3.3×。

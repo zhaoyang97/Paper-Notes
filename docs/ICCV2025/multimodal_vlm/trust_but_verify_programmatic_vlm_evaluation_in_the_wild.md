@@ -14,13 +14,17 @@ tags:
   - "有用性-真实性权衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/trust_but_verify_programmatic_vlm_evaluation_in_the_wild/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/trust_but_verify_programmatic_vlm_evaluation_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trust but Verify: Programmatic VLM Evaluation in the Wild
 
 **会议**: ICCV 2025  
 **arXiv**: [2410.13121](https://arxiv.org/abs/2410.13121)  
 **代码**: [项目页面](https://prove-explorer.netlify.app/)  
 **领域**: 多模态VLM  
-**关键词**: VLM评测, 幻觉检测, 场景图, 程序化验证, 开放式问答, 有用性-真实性权衡
+**关键词**: VLM评测, 幻觉检测, 场景图, 程序化验证, 开放式问答, 有用性-真实性权衡  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/trust_but_verify_programmatic_vlm_evaluation_in_the_wild/](https://papernotes.org/ICCV2025/multimodal_vlm/trust_but_verify_programmatic_vlm_evaluation_in_the_wild/)  
 
 ## 一句话总结
 

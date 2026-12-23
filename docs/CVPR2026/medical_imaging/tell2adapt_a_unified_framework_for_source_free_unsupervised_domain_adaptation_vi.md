@@ -13,6 +13,9 @@ tags:
   - "提示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/tell2adapt_a_unified_framework_for_source_free_unsupervised_domain_adaptation_vi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/tell2adapt_a_unified_framework_for_source_free_unsupervised_domain_adaptation_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tell2Adapt: A Unified Framework for Source Free Unsupervised Domain Adaptation via Vision Foundation Model
 
 **会议**: CVPR 2026  
@@ -20,7 +23,8 @@ tags:
 **作者**: Yulong Shi, Shijie Li, Ziyi Li, Lin Qi
 **代码**: [derekshiii/Tell2Adapt](https://github.com/derekshiii/Tell2Adapt)  
 **领域**: 医学图像  
-**关键词**: source-free domain adaptation, vision foundation model, medical image segmentation, pseudo label, prompt regularization
+**关键词**: source-free domain adaptation, vision foundation model, medical image segmentation, pseudo label, prompt regularization  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/tell2adapt_a_unified_framework_for_source_free_unsupervised_domain_adaptation_vi/](https://papernotes.org/CVPR2026/medical_imaging/tell2adapt_a_unified_framework_for_source_free_unsupervised_domain_adaptation_vi/)  
 
 ## 一句话总结
 

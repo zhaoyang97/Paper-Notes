@@ -13,13 +13,17 @@ tags:
   - "未授权微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/train_in_vain_functionality-preserving_poisoning_to_prevent_unauthorized_use_of_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/train_in_vain_functionality-preserving_poisoning_to_prevent_unauthorized_use_of_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Train in Vain: Functionality-Preserving Poisoning to Prevent Unauthorized Use of Code Datasets
 
 **会议**: ACL2026 Findings  
 **arXiv**: [2604.22291](https://arxiv.org/abs/2604.22291)  
 **代码**: 待确认（论文称开源，但本地缓存未给出仓库 URL）  
 **领域**: 代码大模型 / 数据治理  
-**关键词**: 代码数据保护, 数据投毒, 功能保持, CodeLLM, 未授权微调
+**关键词**: 代码数据保护, 数据投毒, 功能保持, CodeLLM, 未授权微调  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/train_in_vain_functionality-preserving_poisoning_to_prevent_unauthorized_use_of_/](https://papernotes.org/ACL2026/llm_safety/train_in_vain_functionality-preserving_poisoning_to_prevent_unauthorized_use_of_/)  
 
 ## 一句话总结
 这篇论文提出 FunPoison，在保持 Java 代码可编译、可执行和功能等价的前提下，把执行惰性的弱使用片段注入真实执行路径，只污染 10% 数据就能显著削弱未授权 CodeLLM 微调收益，并对格式化、重写、静态分析和检测清洗表现出较强鲁棒性。

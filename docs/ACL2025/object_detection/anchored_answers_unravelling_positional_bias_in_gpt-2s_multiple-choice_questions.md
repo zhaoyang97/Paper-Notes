@@ -13,13 +13,17 @@ tags:
   - "MLP值向量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/object_detection/anchored_answers_unravelling_positional_bias_in_gpt-2s_multiple-choice_questions/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/object_detection/anchored_answers_unravelling_positional_bias_in_gpt-2s_multiple-choice_questions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anchored Answers: Unravelling Positional Bias in GPT-2's Multiple-Choice Questions
 
 **会议**: ACL 2025  
 **arXiv**: [2405.03205](https://arxiv.org/abs/2405.03205)  
 **代码**: [GitHub](https://github.com/ruizheliUOA/Anchored_Bias_GPT2)  
 **领域**: 目标检测  
-**关键词**: 锚定偏差, GPT-2, 机械可解释性, Logit Lens, MLP值向量
+**关键词**: 锚定偏差, GPT-2, 机械可解释性, Logit Lens, MLP值向量  
+**网页版**: [https://papernotes.org/ACL2025/object_detection/anchored_answers_unravelling_positional_bias_in_gpt-2s_multiple-choice_questions/](https://papernotes.org/ACL2025/object_detection/anchored_answers_unravelling_positional_bias_in_gpt-2s_multiple-choice_questions/)  
 
 ## 一句话总结
 

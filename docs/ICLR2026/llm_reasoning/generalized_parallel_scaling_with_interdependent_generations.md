@@ -13,6 +13,9 @@ tags:
   - "张量视角"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/generalized_parallel_scaling_with_interdependent_generations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/generalized_parallel_scaling_with_interdependent_generations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalized Parallel Scaling with Interdependent Generations
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 推理 / 测试时扩展  
 **关键词**: 并行采样, 测试时扩展, RLVR, 跨样本注意力, 张量视角  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/generalized_parallel_scaling_with_interdependent_generations/](https://papernotes.org/ICLR2026/llm_reasoning/generalized_parallel_scaling_with_interdependent_generations/)  
 
 ## 一句话总结
 本文提出 **Bridge**：把一个 prompt 的 N 条并行采样轨迹看成一个整体 3-D 张量而非独立切片，在每个时间步沿 batch 轴做"跨样本注意力"，让 N 条生成互相交换信息，仅加 2.8%–5.1% 参数就把 RLVR 的相对增益最高提升 39%，且训练一次即可泛化到任意生成宽度。

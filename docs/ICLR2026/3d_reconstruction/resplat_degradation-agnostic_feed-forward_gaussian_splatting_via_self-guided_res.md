@@ -13,13 +13,17 @@ tags:
   - "新视角合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/resplat_degradation-agnostic_feed-forward_gaussian_splatting_via_self-guided_res/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/resplat_degradation-agnostic_feed-forward_gaussian_splatting_via_self-guided_res/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReSplat: Degradation-agnostic Feed-forward Gaussian Splatting via Self-guided Residual Diffusion
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=461VpgnLsi](https://openreview.net/forum?id=461VpgnLsi)  
 **代码**: https://github.com/yh-yoon/ReSplat  
 **领域**: 重建与渲染  
-**关键词**: 前馈高斯泼溅, 退化无关复原, 残差扩散, 多视角对齐, 新视角合成
+**关键词**: 前馈高斯泼溅, 退化无关复原, 残差扩散, 多视角对齐, 新视角合成  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/resplat_degradation-agnostic_feed-forward_gaussian_splatting_via_self-guided_res/](https://papernotes.org/ICLR2026/3d_reconstruction/resplat_degradation-agnostic_feed-forward_gaussian_splatting_via_self-guided_res/)  
 
 ## 一句话总结
 ReSplat 把一个扩散式通用图像复原模型和一个前馈 3D 高斯泼溅模型耦合成互导闭环——复原模型用扩散采样中途生成的 3D 高斯中心做"自引导"实现多视角一致的复原，复原后的图又喂给高斯模型重建场景，从而在模糊/低光/雾/雨/雪等任意退化下都能做出更清晰、更鲁棒的新视角合成。

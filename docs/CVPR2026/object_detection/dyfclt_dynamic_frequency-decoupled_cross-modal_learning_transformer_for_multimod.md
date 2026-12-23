@@ -13,6 +13,9 @@ tags:
   - "噪声抑制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/dyfclt_dynamic_frequency-decoupled_cross-modal_learning_transformer_for_multimod/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/dyfclt_dynamic_frequency-decoupled_cross-modal_learning_transformer_for_multimod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DyFCLT: Dynamic Frequency-Decoupled Cross-Modal Learning Transformer for Multimodal Tiny Object Detection
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 多模态目标检测  
 **关键词**: RGBT微小目标检测、频域学习、跨模态注意力、动态频带解耦、噪声抑制  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/dyfclt_dynamic_frequency-decoupled_cross-modal_learning_transformer_for_multimod/](https://papernotes.org/CVPR2026/object_detection/dyfclt_dynamic_frequency-decoupled_cross-modal_learning_transformer_for_multimod/)  
 
 ## 一句话总结
 针对可见光-红外（RGBT）微小目标检测，DyFCLT 先用可学习的动态频带把跨模态特征拆成低/中/高频子带、在每个子带内做跨模态注意力交互（DFCA），再用一个前景掩码引导的选择性平滑模块（SSE）抑制背景噪声、增强前景细节，在两个 RGBT 微小目标基准上把 AP 拉到 SOTA（RGBT-Tiny 48.2 AP，比上一名多模态方法 +9.5）。

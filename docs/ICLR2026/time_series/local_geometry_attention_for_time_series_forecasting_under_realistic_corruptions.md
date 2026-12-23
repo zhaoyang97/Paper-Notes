@@ -13,6 +13,9 @@ tags:
   - "PatchTST"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/local_geometry_attention_for_time_series_forecasting_under_realistic_corruptions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/local_geometry_attention_for_time_series_forecasting_under_realistic_corruptions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Local Geometry Attention for Time Series Forecasting under Realistic Corruptions
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/dongbeank/LGA](https://github.com/dongbeank/LGA)  
 **领域**: 时间序列预测 / 鲁棒注意力 / 高斯过程  
 **关键词**: Local Geometry Attention, Gaussian Process, Mahalanobis 距离, 鲁棒性基准, PatchTST  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/local_geometry_attention_for_time_series_forecasting_under_realistic_corruptions/](https://papernotes.org/ICLR2026/time_series/local_geometry_attention_for_time_series_forecasting_under_realistic_corruptions/)  
 
 ## 一句话总结
 用局部高斯过程把注意力打分从欧氏点积换成「查询自适应的负马氏距离」，让 Transformer 在 spike / level-shift 等真实污染下不被异常点带偏，并配套提出首个统计学接地的时序鲁棒性基准 TSRBench。

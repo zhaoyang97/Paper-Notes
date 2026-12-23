@@ -13,6 +13,9 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/physics/distribution_transformers_fast_approximate_bayesian_inference_with_on-the-fly_pr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/physics/distribution_transformers_fast_approximate_bayesian_inference_with_on-the-fly_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distribution Transformers: Fast Approximate Bayesian Inference With On-The-Fly Prior Adaptation
 
 **会议**: ICML 2026 Spotlight  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/GWhittle110/distribution-transformers  
 **领域**: 科学计算 / 贝叶斯推断 / Transformer 摊销推断  
 **关键词**: 摊销贝叶斯推断, 先验自适应, 高斯混合模型, 序贯滤波, Transformer  
+**网页版**: [https://papernotes.org/ICML2026/physics/distribution_transformers_fast_approximate_bayesian_inference_with_on-the-fly_pr/](https://papernotes.org/ICML2026/physics/distribution_transformers_fast_approximate_bayesian_inference_with_on-the-fly_pr/)  
 
 ## 一句话总结
 Distribution Transformer (DT) 把"先验分布"显式 token 化为一组高斯混合分量、把"观测"通过交叉注意力注入解码器，端到端学一个"先验+数据 → 后验"的映射，在保持与先验同族（GMM→GMM）以支持序贯滤波的同时，把推断时间从分钟级压到毫秒级，并允许测试时任意更换先验而无需重训。

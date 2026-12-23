@@ -13,13 +13,17 @@ tags:
   - "采样偏差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/adversarial_cooperative_rationalization_the_risk_of_spurious_correlations_in_eve/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/adversarial_cooperative_rationalization_the_risk_of_spurious_correlations_in_eve/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adversarial Cooperative Rationalization: The Risk of Spurious Correlations in Even Clean Datasets
 
 **会议**: ICML 2025  
 **arXiv**: [2505.02118](https://arxiv.org/abs/2505.02118)  
 **代码**: [https://github.com/jugechengzi/Rationalization-A2I](https://github.com/jugechengzi/Rationalization-A2I)  
 **领域**: 强化学习/可解释性  
-**关键词**: 自解释模型, 理据化, 虚假相关, 对抗攻击, 采样偏差
+**关键词**: 自解释模型, 理据化, 虚假相关, 对抗攻击, 采样偏差  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/adversarial_cooperative_rationalization_the_risk_of_spurious_correlations_in_eve/](https://papernotes.org/ICML2025/reinforcement_learning/adversarial_cooperative_rationalization_the_risk_of_spurious_correlations_in_eve/)  
 
 ## 一句话总结
 揭示协作理据化框架（RNP）中的隐蔽缺陷——即使在干净数据集上，生成器的采样偏差也会引入理据与标签间的虚假相关，提出对抗检测+指令干预方法，在文本和图分类上显著超越现有方法。

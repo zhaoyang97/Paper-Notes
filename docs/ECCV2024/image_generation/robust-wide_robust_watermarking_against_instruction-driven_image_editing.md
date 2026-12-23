@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/robust-wide_robust_watermarking_against_instruction-driven_image_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/robust-wide_robust_watermarking_against_instruction-driven_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust-Wide: Robust Watermarking against Instruction-driven Image Editing
 
 **会议**: ECCV 2024  
 **arXiv**: [2402.12688](https://arxiv.org/abs/2402.12688)  
 **代码**: [https://github.com/hurunyi/Robust-Wide](https://github.com/hurunyi/Robust-Wide)  
 **领域**: 图像生成  
-**关键词**: 鲁棒水印, 图像编辑, InstructPix2Pix, 语义级扰动, 扩散模型
+**关键词**: 鲁棒水印, 图像编辑, InstructPix2Pix, 语义级扰动, 扩散模型  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/robust-wide_robust_watermarking_against_instruction-driven_image_editing/](https://papernotes.org/ECCV2024/image_generation/robust-wide_robust_watermarking_against_instruction-driven_image_editing/)  
 
 ## 一句话总结
 本文提出 Robust-Wide，首个针对指令驱动图像编辑的鲁棒水印方法，核心创新是部分指令驱动去噪采样引导（PIDSG）模块——在训练中将编辑过程的最后k步梯度打通，迫使水印嵌入到语义感知区域，实现编辑后仅约2.6% 的64位水印误码率。

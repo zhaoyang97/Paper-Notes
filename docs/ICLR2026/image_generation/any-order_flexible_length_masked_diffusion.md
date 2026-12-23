@@ -13,13 +13,17 @@ tags:
   - "连续时间马尔可夫链"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/any-order_flexible_length_masked_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/any-order_flexible_length_masked_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Any-Order Flexible Length Masked Diffusion
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ttuNnMRI6H](https://openreview.net/forum?id=ttuNnMRI6H)  
 **代码**: https://github.com/brianlck/FlexMDM  
 **领域**: 离散扩散 / 语言模型预训练  
-**关键词**: 掩码扩散, 变长生成, 任意顺序, 随机插值, 连续时间马尔可夫链
+**关键词**: 掩码扩散, 变长生成, 任意顺序, 随机插值, 连续时间马尔可夫链  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/any-order_flexible_length_masked_diffusion/](https://papernotes.org/ICLR2026/image_generation/any-order_flexible_length_masked_diffusion/)  
 
 ## 一句话总结
 本文提出 FlexMDM，一种能在生成过程中**插入新 token、从而建模变长序列**的掩码扩散模型，它在理论上保留了掩码扩散"任意顺序并行解码"的能力，困惑度与定长掩码扩散持平但长度分布拟合显著更好，并且只需 16 张 H100 三天就能把预训练好的 LLaDA-8B 改造成变长模型，在 GSM8K（58%→67%）和代码填空（52%→65%）上明显提升。

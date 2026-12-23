@@ -13,6 +13,9 @@ tags:
   - "轻量级护栏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/monitoring_decomposition_attacks_with_lightweight_sequential_monitors/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/monitoring_decomposition_attacks_with_lightweight_sequential_monitors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Monitoring Decomposition Attacks with Lightweight Sequential Monitors
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [github.com/YuehHanChen/Monitoring-Decomposition-Attack](https://github.com/YuehHanChen/Monitoring-Decomposition-Attack)  
 **领域**: LLM 安全 / Agent 防御  
 **关键词**: 分解攻击, 序列监控, LLM Agent 安全, 越狱防御, 轻量级护栏  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/monitoring_decomposition_attacks_with_lightweight_sequential_monitors/](https://papernotes.org/ICLR2026/llm_safety/monitoring_decomposition_attacks_with_lightweight_sequential_monitors/)  
 
 ## 一句话总结
 针对"把有害目标拆成一串看似无害子任务"的分解攻击，本文构建了最大规模数据集 DecomposedHarm（4,634 对任务），并提出一个**累积式序列监控框架**：精心提示工程后的轻量模型（如 GPT-4o-mini）即可达到 93% 防御成功率，超过 Llama-Guard-4 与 o3-mini，同时成本降 90%、延迟降 50%。

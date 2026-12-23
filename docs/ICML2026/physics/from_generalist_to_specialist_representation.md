@@ -13,13 +13,17 @@ tags:
   - "world model"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/physics/from_generalist_to_specialist_representation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/physics/from_generalist_to_specialist_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Generalist to Specialist Representation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.12733](https://arxiv.org/abs/2605.12733)  
 **代码**: 无  
 **领域**: 表示学习理论 / 因果可识别性  
-**关键词**: identifiability, task-relevant representation, nonparametric, sparsity, world model
+**关键词**: identifiability, task-relevant representation, nonparametric, sparsity, world model  
+**网页版**: [https://papernotes.org/ICML2026/physics/from_generalist_to_specialist_representation/](https://papernotes.org/ICML2026/physics/from_generalist_to_specialist_representation/)  
 
 ## 一句话总结
 本文给出第一个完全非参数（无 intervention、无 functional 约束）的两层 hierarchical 可识别性证明：时间-任务结构由 collider 视角下的 CI test 可识别，任务相关 latent 由 sparsity 正则可从 generalist 表示中分离出来。

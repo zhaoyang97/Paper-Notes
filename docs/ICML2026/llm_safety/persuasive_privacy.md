@@ -13,13 +13,17 @@ tags:
   - "确定性机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/persuasive_privacy/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/persuasive_privacy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Persuasive Privacy
 
 **会议**: ICML 2026  
 **arXiv**: [2601.22945](https://arxiv.org/abs/2601.22945)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 差分隐私, 贝叶斯说服, 评分规则, Stackelberg 博弈, 确定性机制
+**关键词**: 差分隐私, 贝叶斯说服, 评分规则, Stackelberg 博弈, 确定性机制  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/persuasive_privacy/](https://papernotes.org/ICML2026/llm_safety/persuasive_privacy/)  
 
 ## 一句话总结
 本文用 Sender–Receiver 两方 Stackelberg 博弈 + Bayesian Persuasion 思想，把"隐私"重新表述为 Receiver 在最坏 data-prior 下的相对评分规则损失，给出统一定义 $(\mathcal{S},\mathcal{Q}_x,\kappa,\delta)$-PP，同时把 pure DP 和 probabilistic DP 收编为特例，并首次为**确定性算法**（如无噪经验均值）给出非平凡的形式化隐私保证。

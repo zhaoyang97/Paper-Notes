@@ -13,13 +13,17 @@ tags:
   - "内窥镜图像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/unreflectanything_rgb-only_highlight_removal_by_rendering_synthetic_specular_sup/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/unreflectanything_rgb-only_highlight_removal_by_rendering_synthetic_specular_sup/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UnReflectAnything: RGB-Only Highlight Removal by Rendering Synthetic Specular Supervision
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Rota_UnReflectAnything_RGB-Only_Highlight_Removal_by_Rendering_Synthetic_Specular_Supervision_CVPR_2026_paper.html)  
 **代码**: https://alberto-rota.github.io/UnReflectAnything （项目页）  
 **领域**: 图像恢复 / 高光去除  
-**关键词**: 高光去除, 镜面反射, 合成监督, Token-space inpainting, 内窥镜图像
+**关键词**: 高光去除, 镜面反射, 合成监督, Token-space inpainting, 内窥镜图像  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/unreflectanything_rgb-only_highlight_removal_by_rendering_synthetic_specular_sup/](https://papernotes.org/CVPR2026/image_restoration/unreflectanything_rgb-only_highlight_removal_by_rendering_synthetic_specular_sup/)  
 
 ## 一句话总结
 用单目几何 + Blinn-Phong/Fresnel 渲染在任意 RGB 图上"凭空"造出物理合理的合成高光，从而无需成对数据就能训练；模型在 DINOv3 特征空间里把高光遮挡的 token 修补回扩散反射的样子，再解码成去高光图像，在自然与手术（内窥镜）多个数据集上取得有竞争力到 SOTA 的结果。

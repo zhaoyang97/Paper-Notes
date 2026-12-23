@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/be_yourself_bounded_attention_for_multisubject_texttoimage_g/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/be_yourself_bounded_attention_for_multisubject_texttoimage_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Be Yourself: Bounded Attention for Multi-Subject Text-to-Image Generation
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.16990](https://arxiv.org/abs/2403.16990)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: 多主体图像生成, 语义泄漏, 注意力机制, 文本到图像, Stable Diffusion
+**关键词**: 多主体图像生成, 语义泄漏, 注意力机制, 文本到图像, Stable Diffusion  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/be_yourself_bounded_attention_for_multisubject_texttoimage_g/](https://papernotes.org/ECCV2024/image_generation/be_yourself_bounded_attention_for_multisubject_texttoimage_g/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/benchmarking_stochastic_approximation_algorithms_for_fairness-constrained_traini/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/benchmarking_stochastic_approximation_algorithms_for_fairness-constrained_traini/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking Stochastic Approximation Algorithms for Fairness-Constrained Training of Deep Neural Networks
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=JxmjzC6syB](https://openreview.net/forum?id=JxmjzC6syB)  
 **代码**: https://github.com/humancompatible/train  
 **领域**: 安全  
-**关键词**: 公平性约束、约束 ERM、随机近似、增广拉格朗日、benchmark
+**关键词**: 公平性约束、约束 ERM、随机近似、增广拉格朗日、benchmark  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/benchmarking_stochastic_approximation_algorithms_for_fairness-constrained_traini/](https://papernotes.org/ICLR2026/llm_safety/benchmarking_stochastic_approximation_algorithms_for_fairness-constrained_traini/)  
 
 ## 一句话总结
 这篇论文把"训练公平的深度网络"统一形式化成**带不等式约束的随机优化问题**（约束子群之间的损失差），指出当前没有任何算法能在"随机+不等式+非凸+非光滑"全场景下给出收敛保证，于是从文献里挑出三类最贴近该场景、但此前一直没人实现的随机近似算法，把它们全部实现进一个 Python 工具箱，并在美国人口普查真实大规模数据（Folktables/ACSIncome）上首次系统对比它们的优化性能与公平性表现。

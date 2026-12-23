@@ -13,13 +13,17 @@ tags:
   - "近似算法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/better_learning-augmented_spanning_tree_algorithms_via_metric_forest_completion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/better_learning-augmented_spanning_tree_algorithms_via_metric_forest_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Better Learning-Augmented Spanning Tree Algorithms via Metric Forest Completion
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TWmS4o41oA](https://openreview.net/forum?id=TWmS4o41oA)  
 **代码**: 待确认（基于前作 MFC-Approx 的开源 C++ 实现扩展）  
 **领域**: 学习增强算法 / 图与度量空间  
-**关键词**: 度量最小生成树, 学习增强算法, 度量森林补全, k-center, 近似算法
+**关键词**: 度量最小生成树, 学习增强算法, 度量森林补全, k-center, 近似算法  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/better_learning-augmented_spanning_tree_algorithms_via_metric_forest_completion/](https://papernotes.org/ICLR2026/learning_theory/better_learning-augmented_spanning_tree_algorithms_via_metric_forest_completion/)  
 
 ## 一句话总结
 本文把前作"一个组件选一个代表点"的度量森林补全（MFC）近似算法推广成"每个组件选一组代表点"的 MultiRepMFC，用一个可廉价计算的 cost 函数给出实例相关的 $\alpha$ 近似界，顺带把最坏情况近似比从 $2.62$（MFC）和 $2\gamma+1$（度量 MST）收紧到 $2$ 和 $2\gamma$ 并证明其紧性，且只需少量额外计算就能把生成树质量逼近最优。

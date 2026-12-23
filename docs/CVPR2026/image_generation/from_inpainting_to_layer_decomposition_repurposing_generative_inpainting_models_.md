@@ -13,13 +13,17 @@ tags:
   - "参数高效微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/from_inpainting_to_layer_decomposition_repurposing_generative_inpainting_models_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/from_inpainting_to_layer_decomposition_repurposing_generative_inpainting_models_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Inpainting to Layer Decomposition: Repurposing Generative Inpainting Models for Image Layer Decomposition
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.20996](https://arxiv.org/abs/2511.20996)  
 **代码**: [https://inpaintinglayerdecomp.github.io/](https://inpaintinglayerdecomp.github.io/)  
 **领域**: 扩散模型 / 图像编辑  
-**关键词**: 图层分解, 图像修复, 扩散模型, 前景提取, 参数高效微调
+**关键词**: 图层分解, 图像修复, 扩散模型, 前景提取, 参数高效微调  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/from_inpainting_to_layer_decomposition_repurposing_generative_inpainting_models_/](https://papernotes.org/CVPR2026/image_generation/from_inpainting_to_layer_decomposition_repurposing_generative_inpainting_models_/)  
 
 ## 一句话总结
 本文观察到图像图层分解（layer decomposition）与图像修复/外绘（inpainting/outpainting）任务之间的内在联系，提出 Outpaint-and-Remove 方法，通过轻量级 LoRA 微调将预训练的 inpainting DiT 模型（FLUX.1-Fill-dev）高效适配为图层分解模型，同时引入多模态上下文融合模块保留细节，仅用 10 万合成训练数据即达到 SOTA 性能。

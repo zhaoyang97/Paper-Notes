@@ -13,13 +13,17 @@ tags:
   - "Steiner树"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/visual_diffusion_models_are_geometric_solvers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/visual_diffusion_models_are_geometric_solvers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Diffusion Models are Geometric Solvers
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Goren_Visual_Diffusion_Models_are_Geometric_Solvers_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 扩散模型  
-**关键词**: 扩散模型, 几何求解, 像素空间推理, 内接正方形, Steiner树
+**关键词**: 扩散模型, 几何求解, 像素空间推理, 内接正方形, Steiner树  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/visual_diffusion_models_are_geometric_solvers/](https://papernotes.org/CVPR2026/image_generation/visual_diffusion_models_are_geometric_solvers/)  
 
 ## 一句话总结
 作者发现一个标准的视觉扩散模型（U-Net 去噪器），只要把几何难题画成图像、把扩散采样当成"从噪声生成有效解"的过程，就能直接在像素空间里逼近一批 NP-hard 的几何问题（内接正方形、Steiner 最小树、最大面积简单多边形），三个问题共用同一套架构、只换训练数据。

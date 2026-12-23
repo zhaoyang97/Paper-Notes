@@ -13,6 +13,9 @@ tags:
   - "大规模结构装配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/efficient_prediction_of_large_protein_complexes_via_subunit-guided_hierarchical_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/efficient_prediction_of_large_protein_complexes_via_subunit-guided_hierarchical_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Prediction of Large Protein Complexes via Subunit-Guided Hierarchical Refinement
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Luchixiang/HierAFold  
 **领域**: 计算生物学 / 蛋白复合物结构预测  
 **关键词**: 蛋白复合物预测, AlphaFold3, PAE, 子单元分解, 大规模结构装配  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/efficient_prediction_of_large_protein_complexes_via_subunit-guided_hierarchical_/](https://papernotes.org/ICLR2026/computational_biology/efficient_prediction_of_large_protein_complexes_via_subunit-guided_hierarchical_/)  
 
 ## 一句话总结
 HIERAFOLD 用 PAE 从粗粒度两两预测中自动切出刚性子单元和跨链接口，再只对“焦点链 + 相关接口子单元”做高精度精修，最后用置信度加权对齐装配，从而在接近 AlphaFold3 准确率的同时把大蛋白复合物的峰值显存压到可运行范围。

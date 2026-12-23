@@ -13,13 +13,17 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/mindforge_empowering_embodied_agents_with_theory_of_mind_for_lifelong_cultural_l/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/mindforge_empowering_embodied_agents_with_theory_of_mind_for_lifelong_cultural_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MindForge: Empowering Embodied Agents with Theory of Mind for Lifelong Cultural Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2411.12977](https://arxiv.org/abs/2411.12977)  
 **代码**: [https://github.com/tapri-lab/mindforge](https://github.com/tapri-lab/mindforge)  
 **领域**: LLM Agent / 具身智能  
-**关键词**: Theory of Mind, 文化学习, 多智能体协作, Minecraft, 知识蒸馏
+**关键词**: Theory of Mind, 文化学习, 多智能体协作, Minecraft, 知识蒸馏  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/mindforge_empowering_embodied_agents_with_theory_of_mind_for_lifelong_cultural_l/](https://papernotes.org/NeurIPS2025/robotics/mindforge_empowering_embodied_agents_with_theory_of_mind_for_lifelong_cultural_l/)  
 
 ## 一句话总结
 MindForge 为 LLM 驱动的具身智能体引入显式的心智理论（ToM）表征、自然语言通信和多组件记忆系统，使开源 LLM 智能体通过与专家协作对话（无需梯度更新）大幅提升任务完成率，在 Minecraft 中比 Voyager 多获得 3× 科技树里程碑和 2.3× 独特物品。

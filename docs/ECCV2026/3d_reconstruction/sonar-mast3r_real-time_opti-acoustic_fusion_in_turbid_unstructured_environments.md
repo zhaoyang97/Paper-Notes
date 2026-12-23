@@ -13,6 +13,9 @@ tags:
   - "浑浊环境"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sonar-MASt3R: Real-Time Opti-Acoustic Fusion in Turbid, Unstructured Environments
 
 **会议**: ECCV 2026  
@@ -20,7 +23,8 @@ tags:
 **项目主页**: https://sonar-mast3r.github.io/  
 **代码**: 有（项目主页开源）  
 **领域**: 重建与渲染  
-**关键词**: 水下三维重建, 声光融合, MASt3R, 实时重建, 浑浊环境
+**关键词**: 水下三维重建, 声光融合, MASt3R, 实时重建, 浑浊环境  
+**网页版**: [https://papernotes.org/ECCV2026/](https://papernotes.org/ECCV2026/)  
 
 ## 一句话总结
 Sonar-MASt3R 将 MASt3R 的稠密光学匹配与声纳重建的尺度信息实时融合，在浑浊水体中实现带公尺度的高质量三维重建，经实验验证在 0.5—12 NTU 的浊度范围内均保持鲁棒。

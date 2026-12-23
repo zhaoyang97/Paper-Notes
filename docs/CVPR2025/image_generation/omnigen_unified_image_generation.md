@@ -13,13 +13,17 @@ tags:
   - "Rectified Flow"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/omnigen_unified_image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/omnigen_unified_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniGen: Unified Image Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2409.11340](https://arxiv.org/abs/2409.11340)  
 **代码**: [https://github.com/VectorSpaceLab/OmniGen](https://github.com/VectorSpaceLab/OmniGen)  
 **领域**: 图像生成 / 统一模型  
-**关键词**: 统一图像生成, 扩散模型, 多任务, 知识迁移, Rectified Flow
+**关键词**: 统一图像生成, 扩散模型, 多任务, 知识迁移, Rectified Flow  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/omnigen_unified_image_generation/](https://papernotes.org/CVPR2025/image_generation/omnigen_unified_image_generation/)  
 
 ## 一句话总结
 

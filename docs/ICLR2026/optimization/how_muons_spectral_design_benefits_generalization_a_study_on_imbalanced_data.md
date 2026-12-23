@@ -14,6 +14,9 @@ tags:
   - "谱感知优化器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/how_muons_spectral_design_benefits_generalization_a_study_on_imbalanced_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/how_muons_spectral_design_benefits_generalization_a_study_on_imbalanced_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Muon's Spectral Design Benefits Generalization: A Study on Imbalanced Data
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 优化理论 / 泛化分析  
 **关键词**: Muon, Shampoo, Spectral Gradient Descent, 隐式正则化, 类别不平衡, 谱感知优化器  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/how_muons_spectral_design_benefits_generalization_a_study_on_imbalanced_data/](https://papernotes.org/ICLR2026/optimization/how_muons_spectral_design_benefits_generalization_a_study_on_imbalanced_data/)  
 
 ## 一句话总结
 本文把 Muon/Shampoo 抽象成 Spectral Gradient Descent（SpecGD），在高斯混合不平衡数据上给出闭式训练轨迹，证明 SpecGD 以**相同速率学习所有谱分量**（而 GD 优先学主分量），从而在早停时取得更优的最差类/类平衡泛化，并揭示这正是 Muon 在不平衡数据上超越 SGD 的机制。

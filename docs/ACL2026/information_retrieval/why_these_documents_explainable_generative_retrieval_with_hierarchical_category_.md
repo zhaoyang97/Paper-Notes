@@ -13,13 +13,17 @@ tags:
   - "路径感知排序"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/why_these_documents_explainable_generative_retrieval_with_hierarchical_category_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/why_these_documents_explainable_generative_retrieval_with_hierarchical_category_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why These Documents? Explainable Generative Retrieval with Hierarchical Category Paths
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2411.05572](https://arxiv.org/abs/2411.05572)  
 **代码**: [GitHub](https://augustinlib.github.io/HyPE/)  
 **领域**: 信息检索  
-**关键词**: 生成式检索, 可解释检索, 层级类别路径, 文档标识符, 路径感知排序
+**关键词**: 生成式检索, 可解释检索, 层级类别路径, 文档标识符, 路径感知排序  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/why_these_documents_explainable_generative_retrieval_with_hierarchical_category_/](https://papernotes.org/ACL2026/information_retrieval/why_these_documents_explainable_generative_retrieval_with_hierarchical_category_/)  
 
 ## 一句话总结
 提出 HyPE 框架，在生成式检索中通过先生成层级类别路径（如 "Government >> Government by cities"）再解码文档标识符，为检索结果提供查询相关的可解释路径，同时提升检索准确率。

@@ -13,13 +13,17 @@ tags:
   - "免标定"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/zerovo_visual_odometry_with_minimal_assumptions/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/zerovo_visual_odometry_with_minimal_assumptions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ZeroVO: Visual Odometry with Minimal Assumptions
 
 **会议**: CVPR 2025  
 **arXiv**: [2506.08005](https://arxiv.org/abs/2506.08005)  
 **代码**: [https://zvocvpr.github.io/](https://zvocvpr.github.io/)  
 **领域**: 自动驾驶 / 视觉里程计  
-**关键词**: 视觉里程计, 零样本泛化, 语言先验, 半监督学习, 免标定
+**关键词**: 视觉里程计, 零样本泛化, 语言先验, 半监督学习, 免标定  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/zerovo_visual_odometry_with_minimal_assumptions/](https://papernotes.org/CVPR2025/autonomous_driving/zerovo_visual_odometry_with_minimal_assumptions/)  
 
 ## 一句话总结
 本文提出 ZeroVO，一种基于 Transformer 的单目视觉里程计方法，通过免标定的几何感知网络结构、语言先验融合和半监督训练范式，在 KITTI、nuScenes、Argoverse 2 和自建 GTA 数据集上实现了超过 30% 的零样本泛化性能提升。

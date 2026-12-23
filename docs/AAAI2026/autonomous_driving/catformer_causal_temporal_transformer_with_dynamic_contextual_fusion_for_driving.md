@@ -13,13 +13,17 @@ tags:
   - "counterfactual reasoning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/autonomous_driving/catformer_causal_temporal_transformer_with_dynamic_contextual_fusion_for_driving/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/catformer_causal_temporal_transformer_with_dynamic_contextual_fusion_for_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CaTFormer: Causal Temporal Transformer with Dynamic Contextual Fusion for Driving Intention Prediction
 
 **会议**: AAAI2026  
 **arXiv**: [2507.13425](https://arxiv.org/abs/2507.13425)  
 **代码**: [srwang0506/CaTFormer](https://github.com/srwang0506/CaTFormer)  
 **领域**: 自动驾驶  
-**关键词**: driving intention prediction, causal inference, Transformer, dual-stream fusion, counterfactual reasoning
+**关键词**: driving intention prediction, causal inference, Transformer, dual-stream fusion, counterfactual reasoning  
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/catformer_causal_temporal_transformer_with_dynamic_contextual_fusion_for_driving/](https://papernotes.org/AAAI2026/autonomous_driving/catformer_causal_temporal_transformer_with_dynamic_contextual_fusion_for_driving/)  
 
 ## 一句话总结
 

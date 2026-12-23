@@ -13,6 +13,9 @@ tags:
   - "视觉基础模型适配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/depth_any_endoscopy_towards_self-supervised_generalizable_depth_estimation_in_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/depth_any_endoscopy_towards_self-supervised_generalizable_depth_estimation_in_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Depth Any Endoscopy: Towards Self-Supervised Generalizable Depth Estimation in Monocular Endoscopy
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/ShuweiShao/DAE  
 **领域**: 医学图像  
 **关键词**: 内窥镜深度估计, 自监督, 跨域泛化, 混合专家MoE, 视觉基础模型适配  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/depth_any_endoscopy_towards_self-supervised_generalizable_depth_estimation_in_mo/](https://papernotes.org/CVPR2026/medical_imaging/depth_any_endoscopy_towards_self-supervised_generalizable_depth_estimation_in_mo/)  
 
 ## 一句话总结
 DAE 用「双层 MoE 适配 + 可学习梯度协调 + 语义分布校准」把视觉基础模型（Depth Anything v2）改造成一个统一的自监督内窥镜深度网络，无需深度标注就能在腹腔镜、结肠镜等差异巨大的术式上同时取得 SOTA 的零样本与同域深度估计精度。

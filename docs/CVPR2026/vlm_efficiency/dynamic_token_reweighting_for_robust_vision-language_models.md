@@ -13,13 +13,17 @@ tags:
   - "refusal direction"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/dynamic_token_reweighting_for_robust_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/dynamic_token_reweighting_for_robust_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Token Reweighting for Robust Vision-Language Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2505.17132](https://arxiv.org/abs/2505.17132)  
 **代码**: [GitHub](https://github.com/TanqiuJiang/DTR)  
 **领域**: 多模态VLM  
-**关键词**: VLM safety, jailbreak defense, KV cache optimization, token reweighting, refusal direction
+**关键词**: VLM safety, jailbreak defense, KV cache optimization, token reweighting, refusal direction  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/dynamic_token_reweighting_for_robust_vision-language_models/](https://papernotes.org/CVPR2026/vlm_efficiency/dynamic_token_reweighting_for_robust_vision-language_models/)  
 
 ## 一句话总结
 提出Dtr（Dynamic Token Reweighting），首个通过优化VLM的KV缓存来防御多模态越狱攻击的推理时防御方法，通过定义"反向安全偏移"（RSS）来识别导致安全退化的视觉token，动态调整其权重以恢复模型的安全对齐能力，同时保持良性任务性能。

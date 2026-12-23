@@ -14,13 +14,17 @@ tags:
   - "基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/shape-of-you_fused_gromov-wasserstein_optimal_transport_for_semantic_corresponde/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/shape-of-you_fused_gromov-wasserstein_optimal_transport_for_semantic_corresponde/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Shape-of-You: Fused Gromov-Wasserstein Optimal Transport for Semantic Correspondence in-the-Wild
 
 **会议**: CVPR2026  
 **arXiv**: [2603.11618](https://arxiv.org/abs/2603.11618)  
 **代码**: [Shape-of-You](https://github.com/im-jiin/Shape-of-You)  
 **领域**: 自监督  
-**关键词**: 语义对应, 最优传输, Gromov-Wasserstein, 3D几何约束, 伪标签, 基础模型
+**关键词**: 语义对应, 最优传输, Gromov-Wasserstein, 3D几何约束, 伪标签, 基础模型  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/shape-of-you_fused_gromov-wasserstein_optimal_transport_for_semantic_corresponde/](https://papernotes.org/CVPR2026/self_supervised/shape-of-you_fused_gromov-wasserstein_optimal_transport_for_semantic_corresponde/)  
 
 ## 一句话总结
 

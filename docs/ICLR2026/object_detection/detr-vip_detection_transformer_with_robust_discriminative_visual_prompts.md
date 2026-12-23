@@ -13,13 +13,17 @@ tags:
   - "关系蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/object_detection/detr-vip_detection_transformer_with_robust_discriminative_visual_prompts/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/detr-vip_detection_transformer_with_robust_discriminative_visual_prompts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DETR-ViP: Detection Transformer with Robust Discriminative Visual Prompts
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=2KKDWERRm3](https://openreview.net/forum?id=2KKDWERRm3)  
 **代码**: https://github.com/MIV-XJTU/DETR-ViP  
 **领域**: 目标检测 / 开放词表检测  
-**关键词**: 视觉提示检测, 开放词表检测, Grounding DINO, 提示判别性, 关系蒸馏
+**关键词**: 视觉提示检测, 开放词表检测, Grounding DINO, 提示判别性, 关系蒸馏  
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/detr-vip_detection_transformer_with_robust_discriminative_visual_prompts/](https://papernotes.org/ICLR2026/object_detection/detr-vip_detection_transformer_with_robust_discriminative_visual_prompts/)  
 
 ## 一句话总结
 DETR-ViP 把"视觉提示为什么打不过文本提示"归因于视觉提示缺乏全局判别性，通过全局提示整合扩充负样本、用文本提示关系蒸馏重塑视觉提示空间拓扑、再加选择性融合稳住推理，在 COCO / LVIS / ODinW / Roboflow100 上把视觉提示检测显著推到新 SOTA（COCO 比 T-Rex2-T 高 +4.4 AP）。

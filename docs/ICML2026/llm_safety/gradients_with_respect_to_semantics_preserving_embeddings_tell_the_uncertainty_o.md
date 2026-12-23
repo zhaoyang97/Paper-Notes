@@ -13,13 +13,17 @@ tags:
   - "多有效答案"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/gradients_with_respect_to_semantics_preserving_embeddings_tell_the_uncertainty_o/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/gradients_with_respect_to_semantics_preserving_embeddings_tell_the_uncertainty_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SemGrad: Gradients w.r.t. Semantics-Preserving Embeddings Tell LLM Uncertainty
 
 **会议**: ICML 2026  
 **arXiv**: [2605.04638](https://arxiv.org/abs/2605.04638)  
 **代码**: https://github.com/mingdali6717/SemGrad (有)  
 **领域**: 安全  
-**关键词**: 自由生成 UQ, 语义梯度, 语义保留分, 单前向+反向, 多有效答案
+**关键词**: 自由生成 UQ, 语义梯度, 语义保留分, 单前向+反向, 多有效答案  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/gradients_with_respect_to_semantics_preserving_embeddings_tell_the_uncertainty_o/](https://papernotes.org/ICML2026/llm_safety/gradients_with_respect_to_semantics_preserving_embeddings_tell_the_uncertainty_o/)  
 
 ## 一句话总结
 SemGrad 首次把"基于梯度"的不确定性量化搬到 LLM 自由生成场景——用语义保留分 (SPS) 找到能编码输入语义的隐藏态，把对它们求出的对数似然梯度范数当作 LLM 自信度的度量，无需采样、单次反向即可在 3 个 QA 数据集上击败 11 个 SOTA baseline，特别在多有效答案的 TruthfulQA 上比 SAR 高 3.27 AUROC。

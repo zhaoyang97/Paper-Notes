@@ -13,13 +13,17 @@ tags:
   - "样本高效"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/noise-guided_transport_for_imitation_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/noise-guided_transport_for_imitation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Noise-Guided Transport: Imitation Learning from Random Priors
 
 **会议**: ICML 2026  
 **arXiv**: [2509.26294](https://arxiv.org/abs/2509.26294)  
 **代码**: 待确认  
 **领域**: 强化学习 / 模仿学习  
-**关键词**: 模仿学习, 最优传输, 随机先验, 对抗训练, 样本高效
+**关键词**: 模仿学习, 最优传输, 随机先验, 对抗训练, 样本高效  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/noise-guided_transport_for_imitation_learning/](https://papernotes.org/ICML2026/reinforcement_learning/noise-guided_transport_for_imitation_learning/)  
 
 ## 一句话总结
 把模仿学习改写成「让一个预测网络在专家数据上去拟合一个冻结随机先验网络、在智能体数据上反着拟合」的对抗训练，证明这个目标等价于在最小化专家与智能体分布之间的最优传输距离（EMD），从而得到一个不需要梯度惩罚、在只有 20 条转移的超低数据下也能学会人形机器人步态的轻量方法。

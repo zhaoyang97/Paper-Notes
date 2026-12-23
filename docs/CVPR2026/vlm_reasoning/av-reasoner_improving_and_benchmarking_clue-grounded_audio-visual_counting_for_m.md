@@ -13,6 +13,9 @@ tags:
   - "线索锚定评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/av-reasoner_improving_and_benchmarking_clue-grounded_audio-visual_counting_for_m/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/av-reasoner_improving_and_benchmarking_clue-grounded_audio-visual_counting_for_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AV-Reasoner: Improving and Benchmarking Clue-Grounded Audio-Visual Counting for MLLMs
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 论文未给出（待确认）  
 **领域**: 多模态VLM  
 **关键词**: 音视频计数, 多模态大模型, GRPO强化学习, 课程学习, 线索锚定评测  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/av-reasoner_improving_and_benchmarking_clue-grounded_audio-visual_counting_for_m/](https://papernotes.org/CVPR2026/vlm_reasoning/av-reasoner_improving_and_benchmarking_clue-grounded_audio-visual_counting_for_m/)  
 
 ## 一句话总结
 针对多模态大模型"数不清楚"的老毛病，本文一手做了 CG-AV-Counting——首个面向长视频、跨音视频模态、带细粒度"计数线索"标注的可解释计数基准；一手提出 AV-Reasoner，用 GRPO + 课程学习从定位/问答等相关任务里**迁移**出计数能力，在多个音视频推理基准上刷到 SOTA，但也诚实地指出语言空间里的显式推理在域外几乎没帮助。

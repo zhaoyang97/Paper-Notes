@@ -13,13 +13,17 @@ tags:
   - "非序列生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/recommender/discrete_diffusion_for_bundle_construction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/discrete_diffusion_for_bundle_construction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discrete Diffusion for Bundle Construction
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=dKyhgfe50H](https://openreview.net/forum?id=dKyhgfe50H)  
 **代码**: https://github.com/LiAi16/DDBC  
 **领域**: 推荐系统 / 生成式推荐 / 离散扩散  
-**关键词**: 捆绑构建、离散扩散、残差向量量化、掩码去噪、非序列生成
+**关键词**: 捆绑构建、离散扩散、残差向量量化、掩码去噪、非序列生成  
+**网页版**: [https://papernotes.org/ICLR2026/recommender/discrete_diffusion_for_bundle_construction/](https://papernotes.org/ICLR2026/recommender/discrete_diffusion_for_bundle_construction/)  
 
 ## 一句话总结
 DDBC 把"捆绑构建"（从大商品库里挑一组商品凑成一个完整 bundle，或补全一个残缺 bundle）重新建模成**掩码离散扩散**过程：用残差向量量化（RVQ）把每件商品压成几位共享码本里的离散码以化解海量商品库带来的维度灾难，再用一个双向 Transformer 以顺序无关的方式逐步把 `[MASK]` 去噪还原成完整 bundle，在长 bundle 数据集上相对最强基线取得 100%+ 的相对提升。

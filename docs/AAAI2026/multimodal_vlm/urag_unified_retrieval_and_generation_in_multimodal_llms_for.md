@@ -13,6 +13,9 @@ tags:
   - "Token效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/urag_unified_retrieval_and_generation_in_multimodal_llms_for/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/urag_unified_retrieval_and_generation_in_multimodal_llms_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # URaG: Unified Retrieval and Generation in Multimodal LLMs for Efficient Long Document Understanding
 
 **会议**: AAAI 2026 Oral  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/shi-yx/URaG](https://github.com/shi-yx/URaG)  
 **领域**: 多模态大模型 / 文档理解  
 **关键词**: 长文档理解, 统一检索-生成, 跨模态检索, Transformer层注意力分析, Token效率  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/urag_unified_retrieval_and_generation_in_multimodal_llms_for/](https://papernotes.org/AAAI2026/multimodal_vlm/urag_unified_retrieval_and_generation_in_multimodal_llms_for/)  
 
 ## 一句话总结
 URaG 发现 MLLM 处理长文档时存在类人的"粗到细"推理模式（浅层注意力均匀分散、深层集中于证据页），基于此洞察在第 6 层插入轻量跨模态检索模块（仅占参数 0.05%），选取 Top-5 相关页面丢弃其余内容，实现 SOTA 性能的同时减少 44-56% 计算量。

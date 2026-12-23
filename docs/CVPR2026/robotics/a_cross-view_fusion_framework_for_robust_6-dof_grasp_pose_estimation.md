@@ -13,13 +13,17 @@ tags:
   - "圆柱坐标"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/a_cross-view_fusion_framework_for_robust_6-dof_grasp_pose_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/a_cross-view_fusion_framework_for_robust_6-dof_grasp_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Cross-view Fusion Framework for Robust 6-DoF Grasp Pose Estimation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_A_Cross-view_Fusion_Framework_for_Robust_6-DoF_Grasp_Pose_Estimation_CVPR_2026_paper.html)  
 **代码**: 有（论文称已开源，链接见正文 GitHub）  
 **领域**: 机器人 / 具身智能  
-**关键词**: 6-DoF 抓取, 跨视角融合, 自监督对比学习, 点云配准, 圆柱坐标
+**关键词**: 6-DoF 抓取, 跨视角融合, 自监督对比学习, 点云配准, 圆柱坐标  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/a_cross-view_fusion_framework_for_robust_6-dof_grasp_pose_estimation/](https://papernotes.org/CVPR2026/robotics/a_cross-view_fusion_framework_for_robust_6-dof_grasp_pose_estimation/)  
 
 ## 一句话总结
 针对单视角点云在「角落视角（corner view）」因遮挡丢失几何信息、导致 6-DoF 抓取不稳的问题，本文用机械臂顺手多看一眼的**辅助视角**做**后融合（post-fusion）**——用自监督对比学习把跨视角点特征拉成「空间一致 + 方向可辨」，再用一个「跨视角对齐圆柱积分」模块在抓取相关的圆柱邻域里融合两视角几何，在 GraspNet-1Billion 上 Seen 分割 AP 达 74.08（RealSense，+3.55），真实机械臂清桌成功率 96%。

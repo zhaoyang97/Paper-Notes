@@ -12,13 +12,17 @@ tags:
   - "在线统计估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/others/not_every_correction_helps_gain-guided_continual_test-time_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/others/not_every_correction_helps_gain-guided_continual_test-time_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Not Every Correction Helps: Gain-Guided Continual Test-Time Adaptation
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.36655](https://arxiv.org/abs/2609.36655)  
 **OpenReview**: [https://openreview.net/forum?id=JzjNi4rkcX](https://openreview.net/forum?id=JzjNi4rkcX)  
 **领域**: 其他  
-**关键词**: 持续测试时自适应, 无反向传播自适应, 后验预测增益, 校准稳定性, 在线统计估计
+**关键词**: 持续测试时自适应, 无反向传播自适应, 后验预测增益, 校准稳定性, 在线统计估计  
+**网页版**: [https://papernotes.org/ICLR2027/others/not_every_correction_helps_gain-guided_continual_test-time_adaptation/](https://papernotes.org/ICLR2027/others/not_every_correction_helps_gain-guided_continual_test-time_adaptation/)  
 
 ## 一句话总结
 本文提出无反向传播的持续测试时自适应框架 GAIN（Gain-Aware INtervention），遵循「历史提出修正、增益决定采纳」的原则，通过源锚定高斯后验预测评估历史修正的相对增益并沿连续证据路径自适应调节干预强度，在 ImageNet-C 上取得 61.9% 准确率与 6.0% ECE（接近源模型校准），同时推理速度达 CoTTA 的 15.9 倍。

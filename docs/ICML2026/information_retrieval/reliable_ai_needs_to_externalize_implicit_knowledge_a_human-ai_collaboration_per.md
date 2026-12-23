@@ -13,13 +13,17 @@ tags:
   - "RLHF 替代"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/information_retrieval/reliable_ai_needs_to_externalize_implicit_knowledge_a_human-ai_collaboration_per/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/reliable_ai_needs_to_externalize_implicit_knowledge_a_human-ai_collaboration_per/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Reliable AI Needs to Externalize Implicit Knowledge: A Human-AI Collaboration Perspective
 
 **会议**: ICML 2026 (Position Paper)  
 **arXiv**: [2605.02010](https://arxiv.org/abs/2605.02010)  
 **代码**: 无 (立场论文,无开源实现)  
 **领域**: AI 可靠性 / 人机协同 / 知识管理  
-**关键词**: 隐式知识, Knowledge Objects, 人在环路, 验证经济学, RLHF 替代
+**关键词**: 隐式知识, Knowledge Objects, 人在环路, 验证经济学, RLHF 替代  
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/reliable_ai_needs_to_externalize_implicit_knowledge_a_human-ai_collaboration_per/](https://papernotes.org/ICML2026/information_retrieval/reliable_ai_needs_to_externalize_implicit_knowledge_a_human-ai_collaboration_per/)  
 
 ## 一句话总结
 本文是一篇 ICML 立场论文,主张当前所有 AI 可靠性方法 (RAG / 自一致性 / RLHF / Agent Memory) 都只能验证显式知识,而 AI 真正强大的能力来自训练数据里 80-95% 未被人类正式记录的"隐式知识",作者提出 Knowledge Objects (KOs) 作为基础设施——把 AI 隐式推理外化成人类可检查、可验证、可背书的结构化产物,从而让一次人类验证的成本在群体中长期复利。

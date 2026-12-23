@@ -13,13 +13,17 @@ tags:
   - "工业部署"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/comrag_retrieval-augmented_generation_with_dynamic_vector_stores_for_real-time_c/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/comrag_retrieval-augmented_generation_with_dynamic_vector_stores_for_real-time_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ComRAG: Retrieval-Augmented Generation with Dynamic Vector Stores for Real-time Community Question Answering in Industry
 
 **会议**: ACL 2025  
 **arXiv**: [2506.21098](https://arxiv.org/abs/2506.21098)  
 **代码**: 无  
 **领域**: 信息检索  
-**关键词**: 检索增强生成, 社区问答, 动态向量存储, 质心记忆机制, 工业部署
+**关键词**: 检索增强生成, 社区问答, 动态向量存储, 质心记忆机制, 工业部署  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/comrag_retrieval-augmented_generation_with_dynamic_vector_stores_for_real-time_c/](https://papernotes.org/ACL2025/information_retrieval/comrag_retrieval-augmented_generation_with_dynamic_vector_stores_for_real-time_c/)  
 
 ## 一句话总结
 

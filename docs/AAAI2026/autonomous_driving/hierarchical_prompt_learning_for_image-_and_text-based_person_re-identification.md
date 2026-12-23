@@ -13,13 +13,17 @@ tags:
   - "统一检索框架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/autonomous_driving/hierarchical_prompt_learning_for_image-_and_text-based_person_re-identification/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/hierarchical_prompt_learning_for_image-_and_text-based_person_re-identification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Prompt Learning for Image- and Text-Based Person Re-Identification
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.13575](https://arxiv.org/abs/2511.13575)  
 **代码**: [https://github.com/LH-Z-Ac/HPL-AAAI26](https://github.com/LH-Z-Ac/HPL-AAAI26)  
 **领域**: 自动驾驶  
-**关键词**: 行人重识别, 提示学习, 跨模态对齐, CLIP, 统一检索框架
+**关键词**: 行人重识别, 提示学习, 跨模态对齐, CLIP, 统一检索框架  
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/hierarchical_prompt_learning_for_image-_and_text-based_person_re-identification/](https://papernotes.org/AAAI2026/autonomous_driving/hierarchical_prompt_learning_for_image-_and_text-based_person_re-identification/)  
 
 ## 一句话总结
 

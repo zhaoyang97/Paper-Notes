@@ -13,6 +13,9 @@ tags:
   - "协变偏移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/koopman-assisted_trajectory_synthesis_a_data_augmentation_framework_for_offline_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/koopman-assisted_trajectory_synthesis_a_data_augmentation_framework_for_offline_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Koopman-Assisted Trajectory Synthesis: A Data Augmentation Framework for Offline Imitation Learning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待发布  
 **领域**: 强化学习 / 离线模仿学习 / 轨迹合成  
 **关键词**: 离线模仿学习、Koopman算子、轨迹级数据增强、逆动力学模型、协变偏移  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/koopman-assisted_trajectory_synthesis_a_data_augmentation_framework_for_offline_/](https://papernotes.org/ICLR2026/reinforcement_learning/koopman-assisted_trajectory_synthesis_a_data_augmentation_framework_for_offline_/)  
 
 ## 一句话总结
 KATS把专家闭环行为学习成 Koopman 潜空间里的线性动力学，再用与该动力学近似对易的潜空间对称变换整条合成新轨迹，并通过逆动力学补回动作，从而在低数据多样性的离线模仿学习与少样本离线强化学习任务上显著提升策略性能。

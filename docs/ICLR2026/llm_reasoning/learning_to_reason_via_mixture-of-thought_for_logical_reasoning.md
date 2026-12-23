@@ -14,6 +14,9 @@ tags:
   - "多数投票"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/learning_to_reason_via_mixture-of-thought_for_logical_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/learning_to_reason_via_mixture-of-thought_for_logical_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Reason via Mixture-of-Thought for Logical Reasoning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 推理 / 逻辑推理  
 **关键词**: Mixture-of-Thought, 逻辑推理, 真值表推理, 自演化训练, 多模态思维, 多数投票  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/learning_to_reason_via_mixture-of-thought_for_logical_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/learning_to_reason_via_mixture-of-thought_for_logical_reasoning/)  
 
 ## 一句话总结
 本文提出 Mixture-of-Thought（MoT）框架，让单个 LLM 学会用自然语言、代码、以及新引入的"真值表"三种互补的推理范式来做逻辑推理，并通过自演化训练把三种范式的能力联合提升、推理时用多数投票融合，在 FOLIO/ProofWriter 上比单一思维链基线最高提升 +11.7pp。

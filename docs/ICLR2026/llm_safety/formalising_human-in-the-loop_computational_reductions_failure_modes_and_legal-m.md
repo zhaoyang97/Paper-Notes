@@ -16,6 +16,9 @@ tags:
   - "EU AI Act"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/formalising_human-in-the-loop_computational_reductions_failure_modes_and_legal-m/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/formalising_human-in-the-loop_computational_reductions_failure_modes_and_legal-m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Formalising Human-in-the-Loop: Computational Reductions, Failure Modes, and Legal–Moral Responsibility
 
 **会议**: ICLR 2026  
@@ -23,6 +26,7 @@ tags:
 **代码**: 无（纯理论/法律分析）  
 **领域**: 安全  
 **关键词**: Human-in-the-Loop, 可计算性理论, Oracle 机器, 计算归约, 失效模式分类, 法律责任, GDPR, EU AI Act  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/formalising_human-in-the-loop_computational_reductions_failure_modes_and_legal-m/](https://papernotes.org/ICLR2026/llm_safety/formalising_human-in-the-loop_computational_reductions_failure_modes_and_legal-m/)  
 
 ## 一句话总结
 本文用可计算性理论中的 oracle 机器与「归约」概念，把五花八门的 Human-in-the-Loop（HITL）人类监督方案严格形式化为三类——平凡监控、端点干预、深度交互，再据此建立失效模式分类法并剖析 UK/EU 法律的盲点，最终揭示出一个无法回避的「责任归属 ↔ 技术可解释性」权衡。

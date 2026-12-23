@@ -13,13 +13,17 @@ tags:
   - "攻击检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/robustness_in_text-attributed_graph_learning_insights_trade-offs_and_new_defense/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/robustness_in_text-attributed_graph_learning_insights_trade-offs_and_new_defense/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robustness in Text-Attributed Graph Learning: Insights, Trade-offs, and New Defenses
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CEJl0gN2gj](https://openreview.net/forum?id=CEJl0gN2gj)  
 **代码**: https://github.com/Leirunlin/TGRB (有)  
 **领域**: 图学习 / 对抗鲁棒性 / GraphLLM  
-**关键词**: 文本属性图, 对抗鲁棒性, GraphLLM, 文本-结构权衡, 攻击检测
+**关键词**: 文本属性图, 对抗鲁棒性, GraphLLM, 文本-结构权衡, 攻击检测  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/robustness_in_text-attributed_graph_learning_insights_trade-offs_and_new_defense/](https://papernotes.org/ICLR2026/graph_learning/robustness_in_text-attributed_graph_learning_insights_trade-offs_and_new_defense/)  
 
 ## 一句话总结
 这篇论文首次把经典 GNN、鲁棒 GNN（RGNN）和 GraphLLM 放到统一的文本属性图（TAG）对抗鲁棒性评测框架里横向比较，揭示了"模型只能防住文本攻击或结构攻击之一、防不住两者"的文本-结构权衡，并提出 SFT-auto——一个用 LLM 推理能力把"攻击检测 + 恢复 + 预测"统一进单一模型的防御框架，在两类攻击下都拿到均衡且领先的鲁棒性。

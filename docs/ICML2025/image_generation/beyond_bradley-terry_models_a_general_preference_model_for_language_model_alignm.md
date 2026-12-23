@@ -13,13 +13,17 @@ tags:
   - "奖励模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/beyond_bradley-terry_models_a_general_preference_model_for_language_model_alignm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/beyond_bradley-terry_models_a_general_preference_model_for_language_model_alignm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Bradley-Terry Models: A General Preference Model for Language Model Alignment
 
 **会议**: ICML 2025  
 **arXiv**: [2410.02197](https://arxiv.org/abs/2410.02197)  
 **代码**: [https://github.com/general-preference/general-preference-model](https://github.com/general-preference/general-preference-model)  
 **领域**: 图像生成/LLM对齐  
-**关键词**: 偏好建模, Bradley-Terry, 偏好嵌入, 不可传递偏好, 奖励模型
+**关键词**: 偏好建模, Bradley-Terry, 偏好嵌入, 不可传递偏好, 奖励模型  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/beyond_bradley-terry_models_a_general_preference_model_for_language_model_alignm/](https://papernotes.org/ICML2025/image_generation/beyond_bradley-terry_models_a_general_preference_model_for_language_model_alignm/)  
 
 ## 一句话总结
 提出偏好嵌入（Preference Embedding）——将响应嵌入到多维潜空间中捕捉复杂偏好结构（包括不可传递偏好），实现 $O(K)$ 的查询复杂度（与 BT 模型相同但表达力更强），配合 General Preference Optimization (GPO) 在 RewardBench 和 AlpacaEval2.0 上超越 BT 奖励模型。

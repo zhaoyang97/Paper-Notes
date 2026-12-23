@@ -13,6 +13,9 @@ tags:
   - "实验设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_evaluation/nonparametric_llm_evaluation_from_preference_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/nonparametric_llm_evaluation_from_preference_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nonparametric LLM Evaluation from Preference Data
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/DennisFrauen/NonparametricLLMEval  
 **领域**: LLM评估  
 **关键词**: 偏好数据排名, 去偏机器学习, 半参数有效性, 置信区间, 实验设计  
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/nonparametric_llm_evaluation_from_preference_data/](https://papernotes.org/ICML2026/llm_evaluation/nonparametric_llm_evaluation_from_preference_data/)  
 
 ## 一句话总结
 针对当前 LLM 排行榜普遍依赖参数化 Bradley–Terry 模型、在模型误设或接入黑盒 ML/LLM-as-a-judge 时无法给出有效置信区间的问题，本文提出非参数框架 **DMLRank**：把排名分数统一抽象成"上下文偏好概率的泛函"（GARS），再用去偏机器学习推出渐近有效、带合法置信区间的估计量，并进一步给出预算约束下最优的偏好采集策略。

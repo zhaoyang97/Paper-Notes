@@ -13,13 +13,17 @@ tags:
   - "局部 PŁ 条件"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/bridging_the_gap_between_homogeneous_and_heterogeneous_asynchronous_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/bridging_the_gap_between_homogeneous_and_heterogeneous_asynchronous_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging the Gap Between Homogeneous and Heterogeneous Asynchronous Optimization Is Surprisingly Difficult
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.17483](https://arxiv.org/abs/2609.17483)  
 **OpenReview**: [https://openreview.net/forum?id=XsOXBiKamY](https://openreview.net/forum?id=XsOXBiKamY)  
 **领域**: 优化/理论  
-**关键词**: 异步随机优化, 数据异构, 时间复杂度下界, 强插值, 局部 PŁ 条件
+**关键词**: 异步随机优化, 数据异构, 时间复杂度下界, 强插值, 局部 PŁ 条件  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/bridging_the_gap_between_homogeneous_and_heterogeneous_asynchronous_optimization/](https://papernotes.org/ICLR2027/optimization/bridging_the_gap_between_homogeneous_and_heterogeneous_asynchronous_optimization/)  
 
 ## 一句话总结
 本文在固定计算时间模型下系统刻画了异步随机优化中「同构 vs 异构」时间复杂度鸿沟的本质，证明一阶/二阶相似性与弱插值均无法突破异构最坏情况下的算术平均时间下界，并首次给出「强插值 + 局部 PŁ 条件」这一不可约最小假设组合，使有偏的 Rennala SGD 在非同构局部函数下也能达到与同构最优一致的调和平均类时间复杂度。

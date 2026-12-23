@@ -13,13 +13,17 @@ tags:
   - "自适应筛选"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/test-time_training_for_visual_foresight_vision-language-action_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/test-time_training_for_visual_foresight_vision-language-action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Training for Visual Foresight Vision-Language-Action Models
 
 **会议**: ICML 2026  
 **arXiv**: [2605.08215](https://arxiv.org/abs/2605.08215)  
 **代码**: https://github.com/sangwu99/T3VF.git  
 **领域**: 机器人 / 具身智能  
-**关键词**: 视觉前瞻VLA, 测试时训练, OOD鲁棒性, 自监督, 自适应筛选
+**关键词**: 视觉前瞻VLA, 测试时训练, OOD鲁棒性, 自监督, 自适应筛选  
+**网页版**: [https://papernotes.org/ICML2026/robotics/test-time_training_for_visual_foresight_vision-language-action_models/](https://papernotes.org/ICML2026/robotics/test-time_training_for_visual_foresight_vision-language-action_models/)  
 
 ## 一句话总结
 针对"先预测未来图像、再据此生成动作"的视觉前瞻 VLA（VF-VLA）在分布外（OOD）场景下双阶段同时失准的问题，本文提出 T3VF：把模型预测的未来图像与若干步后真实观测到的图像当作一对天然的自监督样本，在测试时只更新最小的视觉查询模块，并用"动作方差 + 自适应分位数缓冲"筛掉噪声步，在 LIBERO-Plus 上以约 1.3× 的推理开销把平均成功率提升约 5%（相对），且不改任何网络结构。

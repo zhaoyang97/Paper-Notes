@@ -13,13 +13,17 @@ tags:
   - "大语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/divot_diffusion_powers_video_tokenizer_for_comprehension_and_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/divot_diffusion_powers_video_tokenizer_for_comprehension_and_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Divot: Diffusion Powers Video Tokenizer for Comprehension and Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.04432](https://arxiv.org/abs/2412.04432)  
 **代码**: [GitHub](https://github.com/TencentARC/Divot)  
 **领域**: 图像生成  
-**关键词**: 视频Tokenizer, 扩散模型, 视频理解与生成统一, 高斯混合模型, 大语言模型
+**关键词**: 视频Tokenizer, 扩散模型, 视频理解与生成统一, 高斯混合模型, 大语言模型  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/divot_diffusion_powers_video_tokenizer_for_comprehension_and_generation/](https://papernotes.org/CVPR2025/image_generation/divot_diffusion_powers_video_tokenizer_for_comprehension_and_generation/)  
 
 ## 一句话总结
 本文提出Divot，一种利用扩散过程进行自监督视频表征学习的连续视频Tokenizer，通过让扩散模型以Tokenizer特征为条件进行去噪来训练表征，并用高斯混合模型（GMM）建模LLM输出的连续视频特征分布，实现了视频理解与生成的统一框架。

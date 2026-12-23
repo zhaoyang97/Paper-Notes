@@ -13,13 +13,17 @@ tags:
   - "硬负例区分"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/omni-embed-audio_leveraging_multimodal_llms_for_robust_audio-text_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/omni-embed-audio_leveraging_multimodal_llms_for_robust_audio-text_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Omni-Embed-Audio: Leveraging Multimodal LLMs for Robust Audio-Text Retrieval
 
 **会议**: ACL 2026  
 **arXiv**: [2604.18360](https://arxiv.org/abs/2604.18360)  
 **代码**: [Web Demo](https://omni-embed-audio.github.io)  
 **领域**: 多模态VLM / 音频检索  
-**关键词**: 音频文本检索, CLAP, 多模态LLM, 用户意图查询, 硬负例区分
+**关键词**: 音频文本检索, CLAP, 多模态LLM, 用户意图查询, 硬负例区分  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/omni-embed-audio_leveraging_multimodal_llms_for_robust_audio-text_retrieval/](https://papernotes.org/ACL2026/audio_speech/omni-embed-audio_leveraging_multimodal_llms_for_robust_audio-text_retrieval/)  
 
 ## 一句话总结
 本文提出 OEA（Omni-Embed-Audio），利用多模态 LLM 作为统一编码器构建检索导向的音频-文本嵌入空间，并引入 User-Intent Queries（UIQ）基准和硬负例区分指标（HNSR/TFR），发现 LLM 主干在 T2T 检索（+22%）和硬负例区分（+4.3%p HNSR@10）上显著优于 CLAP 系列方法。

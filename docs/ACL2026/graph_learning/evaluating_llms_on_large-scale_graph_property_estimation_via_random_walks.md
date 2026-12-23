@@ -13,13 +13,17 @@ tags:
   - "partial access"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/graph_learning/evaluating_llms_on_large-scale_graph_property_estimation_via_random_walks/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/graph_learning/evaluating_llms_on_large-scale_graph_property_estimation_via_random_walks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating LLMs on Large-Scale Graph Property Estimation via Random Walks
 
 **会议**: ACL 2026  
 **arXiv**: [2605.01484](https://arxiv.org/abs/2605.01484)  
 **代码**: https://zenodo.org/records/19632942  
 **领域**: 图学习 / LLM 评测 / 估计算法  
-**关键词**: large graph reasoning, random walk, LLM benchmark, graph property estimation, partial access
+**关键词**: large graph reasoning, random walk, LLM benchmark, graph property estimation, partial access  
+**网页版**: [https://papernotes.org/ACL2026/graph_learning/evaluating_llms_on_large-scale_graph_property_estimation_via_random_walks/](https://papernotes.org/ACL2026/graph_learning/evaluating_llms_on_large-scale_graph_property_estimation_via_random_walks/)  
 
 ## 一句话总结
 现有 LLM 图推理 benchmark 只用 20–50 节点的小图、还要求全图可见；本文用「随机游走统计量」把最多 2.39M 节点的真实图压成 prompt，提出 EstGraph 评估 LLM 在节点/边数、社区数、图结构、影响节点 4 项估计任务上的表现，发现 LLM 在中等规模图上可达 < 20% 相对误差并能识别图结构。

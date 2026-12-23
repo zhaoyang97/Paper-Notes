@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_nlp/in-context_learning_of_linear_dynamical_systems_with_transformers_approximation_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/in-context_learning_of_linear_dynamical_systems_with_transformers_approximation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In-Context Learning of Linear Dynamical Systems with Transformers: Approximation Bounds and Depth-Separation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.08136](https://arxiv.org/abs/2502.08136)  
 **代码**: 无  
 **领域**: LLM理论 / ICL  
-**关键词**: in-context learning, linear dynamical systems, approximation theory, depth separation, transformer expressivity
+**关键词**: in-context learning, linear dynamical systems, approximation theory, depth separation, transformer expressivity  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/in-context_learning_of_linear_dynamical_systems_with_transformers_approximation_/](https://papernotes.org/NeurIPS2025/llm_nlp/in-context_learning_of_linear_dynamical_systems_with_transformers_approximation_/)  
 
 ## 一句话总结
 分析了线性 Transformer 在噪声线性动力系统上的 ICL 近似能力：$O(\log T)$ 深度可达到 $O(\log T / T)$ 测试误差（接近最小二乘估计器），而单层线性 Transformer 存在不可消除的下界——揭示了非 IID 数据下的深度分离现象。

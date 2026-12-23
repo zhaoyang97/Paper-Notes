@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/regionroute_regional_style_transfer_with_diffusion_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/regionroute_regional_style_transfer_with_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RegionRoute: Regional Style Transfer with Diffusion Model
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_RegionRoute_Regional_Style_Transfer_with_Diffusion_Model_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 扩散模型 / 图像编辑 / 风格迁移  
-**关键词**: 局部风格迁移, 注意力监督, LoRA-MoE, 区域风格编辑评分, 扩散模型
+**关键词**: 局部风格迁移, 注意力监督, LoRA-MoE, 区域风格编辑评分, 扩散模型  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/regionroute_regional_style_transfer_with_diffusion_model/](https://papernotes.org/CVPR2026/image_generation/regionroute_regional_style_transfer_with_diffusion_model/)  
 
 ## 一句话总结
 RegionRoute 在训练阶段用目标物体的二值掩码去监督扩散模型里「风格词」对应的注意力图，把风格 token 和具体物体区域绑定起来，从而在**推理时不需要任何掩码**就能把风格只施加到单个物体上，实现真正的局部风格迁移，并配套提出了 RSE-Score 来同时衡量「区域内风格对不对」和「区域外有没有被破坏」。

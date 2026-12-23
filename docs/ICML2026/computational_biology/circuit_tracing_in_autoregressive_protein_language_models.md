@@ -13,13 +13,17 @@ tags:
   - "生物 motif"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/circuit_tracing_in_autoregressive_protein_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/circuit_tracing_in_autoregressive_protein_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Circuit Tracing in Autoregressive Protein Language Models
 
 **会议**: ICML2026  
 **arXiv**: [2606.16044](https://arxiv.org/abs/2606.16044)  
 **代码**: https://github.com/amirgroup-codes/ProGenMech （可视化器 https://protmech.github.io/）  
 **领域**: 计算生物 / 机制可解释性 / 蛋白质语言模型  
-**关键词**: 跨层转码器, 电路发现, ProGen3, 稀疏 MoE, 生物 motif
+**关键词**: 跨层转码器, 电路发现, ProGen3, 稀疏 MoE, 生物 motif  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/circuit_tracing_in_autoregressive_protein_language_models/](https://papernotes.org/ICML2026/computational_biology/circuit_tracing_in_autoregressive_protein_language_models/)  
 
 ## 一句话总结
 ProGenMech 把"跨层转码器（CLT）"这套机制可解释性工具首次搬到**自回归生成式**蛋白质语言模型 ProGen3 上，用一套零样本电路发现算法找出不到 2% 的稀疏隐变量电路，既能复现 ProGen3 的生成概率分布和零样本适应度打分，又能把电路对应到激酶 HRD/DFG 等真实保守生物 motif。

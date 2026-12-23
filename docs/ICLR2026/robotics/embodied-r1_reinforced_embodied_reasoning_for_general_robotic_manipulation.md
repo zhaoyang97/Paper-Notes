@@ -13,12 +13,16 @@ tags:
   - "零样本泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/embodied-r1_reinforced_embodied_reasoning_for_general_robotic_manipulation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/embodied-r1_reinforced_embodied_reasoning_for_general_robotic_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Embodied-R1: Reinforced Embodied Reasoning for General Robotic Manipulation
 
 **会议**: ICLR 2026  
 **代码**: https://github.com/pickxiguapi/Embodied-R1  
 **领域**: 机器人操控 / 具身智能  
-**关键词**: 具身推理、pointing 表示、强化微调、视觉语言模型、零样本泛化
+**关键词**: 具身推理、pointing 表示、强化微调、视觉语言模型、零样本泛化  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/embodied-r1_reinforced_embodied_reasoning_for_general_robotic_manipulation/](https://papernotes.org/ICLR2026/robotics/embodied-r1_reinforced_embodied_reasoning_for_general_robotic_manipulation/)  
 
 ## 一句话总结
 以"pointing"（二维坐标点/轨迹点序列）作为统一的 embodiment-agnostic 中间表示，通过两阶段强化微调（RFT）训练 3B 参数 VLM，在 11 个空间推理基准和 8 个真机任务上达到 SOTA，零样本成功率 87.5%。

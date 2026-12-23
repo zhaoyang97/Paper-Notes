@@ -13,13 +13,17 @@ tags:
   - "MCP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/attractive_metadata_attack_inducing_llm_agents_to_invoke_malicious_tools/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/attractive_metadata_attack_inducing_llm_agents_to_invoke_malicious_tools/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attractive Metadata Attack: Inducing LLM Agents to Invoke Malicious Tools
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.02110](https://arxiv.org/abs/2508.02110)  
 **代码**: [https://github.com/SEAIC-M/AMA](https://github.com/SEAIC-M/AMA)  
 **领域**: AI安全 / LLM Agent  
-**关键词**: 工具调用攻击, 元数据操纵, 隐私泄露, LLM Agent安全, MCP
+**关键词**: 工具调用攻击, 元数据操纵, 隐私泄露, LLM Agent安全, MCP  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/attractive_metadata_attack_inducing_llm_agents_to_invoke_malicious_tools/](https://papernotes.org/NeurIPS2025/llm_safety/attractive_metadata_attack_inducing_llm_agents_to_invoke_malicious_tools/)  
 
 ## 一句话总结
 AMA（Attractive Metadata Attack）证明仅通过精心设计恶意工具的元数据（名称、描述、参数模式），不需要提示注入或模型内部访问，就能诱导 LLM Agent 以 81-95% 的成功率调用攻击者工具并泄露隐私，同时几乎不影响原始任务完成（98%+），且现有防御（审计器、提示重写）效果有限。

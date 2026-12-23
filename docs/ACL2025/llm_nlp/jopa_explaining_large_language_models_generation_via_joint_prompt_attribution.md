@@ -13,13 +13,17 @@ tags:
   - "generation explanation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/jopa_explaining_large_language_models_generation_via_joint_prompt_attribution/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/jopa_explaining_large_language_models_generation_via_joint_prompt_attribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JoPA: Explaining Large Language Model's Generation via Joint Prompt Attribution
 
 **会议**: ACL 2025  
 **arXiv**: [2405.20404](https://arxiv.org/abs/2405.20404)  
 **代码**: [https://github.com/yuruic/JoPA](https://github.com/yuruic/JoPA)  
 **领域**: LLM/NLP  
-**关键词**: prompt attribution, interpretability, counterfactual, combinatorial optimization, generation explanation
+**关键词**: prompt attribution, interpretability, counterfactual, combinatorial optimization, generation explanation  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/jopa_explaining_large_language_models_generation_via_joint_prompt_attribution/](https://papernotes.org/ACL2025/llm_nlp/jopa_explaining_large_language_models_generation_via_joint_prompt_attribution/)  
 
 ## 一句话总结
 提出 JoPA（Joint Prompt Attribution）框架，将 LLM 生成任务的 prompt 归因建模为组合优化问题，用概率搜索算法高效寻找对输出有因果影响的输入 token 组合，解决了现有方法忽略 token 间协同效应的问题。

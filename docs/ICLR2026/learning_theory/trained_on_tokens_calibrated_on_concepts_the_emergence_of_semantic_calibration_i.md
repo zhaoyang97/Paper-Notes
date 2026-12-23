@@ -15,13 +15,17 @@ tags:
   - "涌现现象"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/trained_on_tokens_calibrated_on_concepts_the_emergence_of_semantic_calibration_i/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/trained_on_tokens_calibrated_on_concepts_the_emergence_of_semantic_calibration_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trained on Tokens, Calibrated on Concepts: The Emergence of Semantic Calibration in LLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0sCyk9Tr5J](https://openreview.net/forum?id=0sCyk9Tr5J)  
 **代码**: 无  
 **领域**: 学习理论 / 校准 / LLM 不确定性  
-**关键词**: 语义校准, 置信度, 局部损失最优, B-校准, 涌现现象
+**关键词**: 语义校准, 置信度, 局部损失最优, B-校准, 涌现现象  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/trained_on_tokens_calibrated_on_concepts_the_emergence_of_semantic_calibration_i/](https://papernotes.org/ICLR2026/learning_theory/trained_on_tokens_calibrated_on_concepts_the_emergence_of_semantic_calibration_i/)  
 
 ## 一句话总结
 这篇论文发现：只用 next-token 预测训练的 base LLM，竟然在**语义层面**也是良好校准的（它对自己答案"含义"的置信度能对得上真实正确率），并给出了一个基于"校准 ⟺ 局部损失最优"的理论机制来解释这种涌现，进而预测出 instruction-tuning 和 chain-of-thought 会破坏这种校准——三条预测都被实验证实。

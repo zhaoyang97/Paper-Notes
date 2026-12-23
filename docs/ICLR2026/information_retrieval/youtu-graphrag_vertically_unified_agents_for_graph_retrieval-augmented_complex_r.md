@@ -13,13 +13,17 @@ tags:
   - "知识泄漏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/youtu-graphrag_vertically_unified_agents_for_graph_retrieval-augmented_complex_r/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/youtu-graphrag_vertically_unified_agents_for_graph_retrieval-augmented_complex_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Youtu-GraphRAG: Vertically Unified Agents for Graph Retrieval-Augmented Complex Reasoning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yCtgZ2G39E](https://openreview.net/forum?id=yCtgZ2G39E)  
 **代码**: https://github.com/TencentCloudADP/Youtu-GraphRAG  
 **领域**: 检索增强生成 / GraphRAG / Agent  
-**关键词**: GraphRAG, 图谱构建, 社区检测, 智能体检索, 知识泄漏
+**关键词**: GraphRAG, 图谱构建, 社区检测, 智能体检索, 知识泄漏  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/youtu-graphrag_vertically_unified_agents_for_graph_retrieval-augmented_complex_r/](https://papernotes.org/ICLR2026/information_retrieval/youtu-graphrag_vertically_unified_agents_for_graph_retrieval-augmented_complex_r/)  
 
 ## 一句话总结
 Youtu-GraphRAG 用一份「图谱 schema」把传统上各自为政的图谱构建和图谱检索竖直串成一体——构建端用 schema 约束抽取并自动扩展，索引端用「拓扑+语义」双感知社区检测堆出四层知识树，检索端再用同一份 schema 把复杂问题拆成原子子查询并迭代反思，在 6 个基准上比 SOTA 最多省 33.60% token、提 16.62% 准确率。

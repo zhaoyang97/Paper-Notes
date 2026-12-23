@@ -14,13 +14,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/idea_enhancing_the_rule_learning_ability_of_large_language_model_agent_through_i/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/idea_enhancing_the_rule_learning_ability_of_large_language_model_agent_through_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing the Rule Learning Ability of Large Language Model Agent through Induction, Deduction, and Abduction
 
 **会议**: ACL 2025  
 **arXiv**: [2408.10455](https://arxiv.org/abs/2408.10455)  
 **代码**: [https://github.com/KaiyuHe998/RULEARN_IDEA](https://github.com/KaiyuHe998/RULEARN_IDEA)  
 **领域**: LLM/NLP  
-**关键词**: 规则学习, 归纳推理, 演绎推理, 溯因推理, 交互环境, benchmark
+**关键词**: 规则学习, 归纳推理, 演绎推理, 溯因推理, 交互环境, benchmark  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/idea_enhancing_the_rule_learning_ability_of_large_language_model_agent_through_i/](https://papernotes.org/ACL2025/llm_nlp/idea_enhancing_the_rule_learning_ability_of_large_language_model_agent_through_i/)  
 
 ## 一句话总结
 提出 RULEARN benchmark（300 个手工交互式文字环境谜题，涵盖三类场景）和 IDEA 框架（溯因假设生成→演绎计划验证→归纳反馈修正的迭代循环），在 GPT-4o 上达到 50.33% 成功率（+7% vs ReAct baseline），但仍远低于人类 63.33%，细粒度人类评估揭示了 LLM 在假设修正阶段的根本瓶颈。

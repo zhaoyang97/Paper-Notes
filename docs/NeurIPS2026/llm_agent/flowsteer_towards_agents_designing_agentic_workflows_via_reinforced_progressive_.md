@@ -13,13 +13,17 @@ tags:
   - "认知图编排"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/flowsteer_towards_agents_designing_agentic_workflows_via_reinforced_progressive_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/flowsteer_towards_agents_designing_agentic_workflows_via_reinforced_progressive_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowSteer: Towards Agents Designing Agentic Workflows via Reinforced Progressive Canvas Editing
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.01664](https://arxiv.org/abs/2602.01664)  
 **代码**: [https://anonymous.4open.science/r/FlowSteer-9B2E](https://anonymous.4open.science/r/FlowSteer-9B2E)  
 **领域**: 大语言模型智能体  
-**关键词**: 智能体工作流设计, 渐进式画布编辑, 强化学习, GRPO, 认知图编排
+**关键词**: 智能体工作流设计, 渐进式画布编辑, 强化学习, GRPO, 认知图编排  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/flowsteer_towards_agents_designing_agentic_workflows_via_reinforced_progressive_/](https://papernotes.org/NeurIPS2026/llm_agent/flowsteer_towards_agents_designing_agentic_workflows_via_reinforced_progressive_/)  
 
 ## 一句话总结
 FlowSteer 提出了“智能体设计工作流”（Agent Designing Agentic Workflows）的新范式，通过可执行的画布环境与原子编辑反馈，让轻量策略智能体以端到端强化学习自适应生成下游执行器运行的复杂工作流图。

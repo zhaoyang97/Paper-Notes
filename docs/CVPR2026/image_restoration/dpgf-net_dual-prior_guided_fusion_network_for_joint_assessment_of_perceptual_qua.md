@@ -13,6 +13,9 @@ tags:
   - "CLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/dpgf-net_dual-prior_guided_fusion_network_for_joint_assessment_of_perceptual_qua/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/dpgf-net_dual-prior_guided_fusion_network_for_joint_assessment_of_perceptual_qua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DPGF-Net: Dual-Prior Guided Fusion Network for Joint Assessment of Perceptual Quality and Semantic Consistency in AI-Generated Images
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/leeto221/AGIQA (有)  
 **领域**: 图像质量评估 / 多模态VLM  
 **关键词**: AI生成图像质量评估, AGIQA, 双先验解耦, 跨模态融合, CLIP  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/dpgf-net_dual-prior_guided_fusion_network_for_joint_assessment_of_perceptual_qua/](https://papernotes.org/CVPR2026/image_restoration/dpgf-net_dual-prior_guided_fusion_network_for_joint_assessment_of_perceptual_qua/)  
 
 ## 一句话总结
 DPGF-Net 用 Re-IQA 的双编码器抽出"失真先验 Qmap"和"内容先验 Cmap"来把渲染失真和语义内容解耦，再配合单一文本模板与"局部 TCPGA + 全局 FIM"双路自适应融合，在一个 CLIP 框架里同时打"感知质量"和"文图一致性"两个分，在三个 AGIQA 数据集和跨数据集上 12 项指标拿下 11 项第一。

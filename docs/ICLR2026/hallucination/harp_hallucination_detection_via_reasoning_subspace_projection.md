@@ -12,12 +12,16 @@ tags:
   - "Unembedding层"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/hallucination/harp_hallucination_detection_via_reasoning_subspace_projection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/harp_hallucination_detection_via_reasoning_subspace_projection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HARP: Hallucination Detection via Reasoning Subspace Projection
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ShEDWasmDG](https://openreview.net/forum?id=ShEDWasmDG)  
 **领域**: LLM幻觉检测 / 机制可解释性  
 **关键词**: 幻觉检测, 推理子空间, SVD, 隐藏态分解, Unembedding层  
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/harp_hallucination_detection_via_reasoning_subspace_projection/](https://papernotes.org/ICLR2026/hallucination/harp_hallucination_detection_via_reasoning_subspace_projection/)  
 
 ## 一句话总结
 HARP 把 LLM 的隐藏态空间分解成「语义子空间 ⊕ 推理子空间」，通过对 Unembedding 层做 SVD 找出推理子空间的基向量，再把隐藏态投影到这个仅占约 5% 维度的子空间上作为幻觉检测特征，在 TriviaQA 上把 AUROC 推到 92.8%（比此前最佳高 7.5 个百分点）。

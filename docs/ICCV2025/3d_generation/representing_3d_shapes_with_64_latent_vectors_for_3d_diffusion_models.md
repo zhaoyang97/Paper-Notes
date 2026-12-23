@@ -13,13 +13,17 @@ tags:
   - "剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_generation/representing_3d_shapes_with_64_latent_vectors_for_3d_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/representing_3d_shapes_with_64_latent_vectors_for_3d_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Representing 3D Shapes with 64 Latent Vectors for 3D Diffusion Models
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.08737](https://arxiv.org/abs/2503.08737)  
 **代码**: [GitHub](https://github.com/join16/COD-VAE)  
 **领域**: 3D生成与编辑  
-**关键词**: 3D VAE, 紧凑潜在空间, 3D扩散模型, Triplane解码, Token Pruning
+**关键词**: 3D VAE, 紧凑潜在空间, 3D扩散模型, Triplane解码, Token Pruning  
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/representing_3d_shapes_with_64_latent_vectors_for_3d_diffusion_models/](https://papernotes.org/ICCV2025/3d_generation/representing_3d_shapes_with_64_latent_vectors_for_3d_diffusion_models/)  
 
 ## 一句话总结
 

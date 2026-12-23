@@ -13,13 +13,17 @@ tags:
   - "无MD模拟"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/computational_biology/epo_diverse_and_realistic_protein_ensemble_generation_via_energy_preference_opti/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/computational_biology/epo_diverse_and_realistic_protein_ensemble_generation_via_energy_preference_opti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EPO: Diverse and Realistic Protein Ensemble Generation via Energy Preference Optimization
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.10165](https://arxiv.org/abs/2511.10165)  
 **代码**: 无  
 **领域**: 对齐RLHF / 蛋白质生成  
-**关键词**: 蛋白质构象集合, 能量偏好优化, SDE采样, Boltzmann分布, 无MD模拟
+**关键词**: 蛋白质构象集合, 能量偏好优化, SDE采样, Boltzmann分布, 无MD模拟  
+**网页版**: [https://papernotes.org/AAAI2026/computational_biology/epo_diverse_and_realistic_protein_ensemble_generation_via_energy_preference_opti/](https://papernotes.org/AAAI2026/computational_biology/epo_diverse_and_realistic_protein_ensemble_generation_via_energy_preference_opti/)  
 
 ## 一句话总结
 提出EPO（Energy Preference Optimization），将反向SDE采样与listwise能量排序偏好优化结合，用能量信号对齐预训练蛋白质生成器与目标Boltzmann分布，在Tetrapeptides/ATLAS/Fast-Folding三个基准9个指标上达到SOTA，完全消除了昂贵的分子动力学（MD）模拟需求。

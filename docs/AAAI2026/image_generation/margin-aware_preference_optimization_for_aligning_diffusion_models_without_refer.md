@@ -13,13 +13,17 @@ tags:
   - "DPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/margin-aware_preference_optimization_for_aligning_diffusion_models_without_refer/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/margin-aware_preference_optimization_for_aligning_diffusion_models_without_refer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Margin-aware Preference Optimization for Aligning Diffusion Models without Reference
 
 **会议**: AAAI 2026  
 **arXiv**: [2406.06424](https://arxiv.org/abs/2406.06424)  
 **代码**: [https://github.com/mapo-t2i/mapo](https://github.com/mapo-t2i/mapo)  
 **领域**: 扩散模型 / 对齐RLHF  
-**关键词**: 偏好对齐, 扩散模型, 文本图像生成, reference-free, DPO
+**关键词**: 偏好对齐, 扩散模型, 文本图像生成, reference-free, DPO  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/margin-aware_preference_optimization_for_aligning_diffusion_models_without_refer/](https://papernotes.org/AAAI2026/image_generation/margin-aware_preference_optimization_for_aligning_diffusion_models_without_refer/)  
 
 ## 一句话总结
 提出 MaPO（Margin-aware Preference Optimization），一种无需参考模型的偏好对齐方法，通过直接优化 Bradley-Terry 模型下偏好/非偏好输出的似然 margin 来对齐 T2I 扩散模型，在风格适配、安全生成、通用偏好对齐等 5 个领域均超越 DPO 和专用方法。

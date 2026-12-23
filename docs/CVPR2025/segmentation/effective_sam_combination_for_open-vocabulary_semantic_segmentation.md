@@ -13,13 +13,17 @@ tags:
   - "视觉语言融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/effective_sam_combination_for_open-vocabulary_semantic_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/effective_sam_combination_for_open-vocabulary_semantic_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Effective SAM Combination for Open-Vocabulary Semantic Segmentation
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.14723](https://arxiv.org/abs/2411.14723)  
 **代码**: 无  
 **领域**: 语义分割 / 开放词汇分割  
-**关键词**: 开放词汇语义分割, SAM, CLIP, 伪提示, 视觉语言融合
+**关键词**: 开放词汇语义分割, SAM, CLIP, 伪提示, 视觉语言融合  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/effective_sam_combination_for_open-vocabulary_semantic_segmentation/](https://papernotes.org/CVPR2025/segmentation/effective_sam_combination_for_open-vocabulary_semantic_segmentation/)  
 
 ## 一句话总结
 提出 ESC-Net，一种单阶段开放词汇语义分割模型，通过从 CLIP 图像-文本相关性图中生成伪提示（pseudo prompts）并将其嵌入预训练 SAM 解码器 block 中，高效利用 SAM 的类无关分割能力来增强空间聚合，配合 Vision-Language Fusion (VLF) 模块实现精确的掩码预测，在 ADE20K、PASCAL-VOC、PASCAL-Context 上均取得 SOTA 性能。

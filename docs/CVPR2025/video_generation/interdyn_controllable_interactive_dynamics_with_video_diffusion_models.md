@@ -13,13 +13,17 @@ tags:
   - "人物交互"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/interdyn_controllable_interactive_dynamics_with_video_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/interdyn_controllable_interactive_dynamics_with_video_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InterDyn: Controllable Interactive Dynamics with Video Diffusion Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.11785](https://arxiv.org/abs/2412.11785)  
 **代码**: [https://interdyn.is.tue.mpg.de/](https://interdyn.is.tue.mpg.de/)  
 **领域**: 扩散模型  
-**关键词**: 交互动力学, 视频扩散模型, 可控生成, 隐式物理模拟, 人物交互
+**关键词**: 交互动力学, 视频扩散模型, 可控生成, 隐式物理模拟, 人物交互  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/interdyn_controllable_interactive_dynamics_with_video_diffusion_models/](https://papernotes.org/CVPR2025/video_generation/interdyn_controllable_interactive_dynamics_with_video_diffusion_models/)  
 
 ## 一句话总结
 InterDyn 提出将视频扩散模型作为隐式物理引擎，通过在 Stable Video Diffusion 上引入交互控制分支（ControlNet-like），从单帧图像和驱动运动信号生成物理上合理的交互动力学视频，在 Something-Something-v2 数据集上 FVD 指标超过基线 CosHand 达 77%。

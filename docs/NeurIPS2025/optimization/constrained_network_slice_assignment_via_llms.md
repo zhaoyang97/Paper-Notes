@@ -13,13 +13,17 @@ tags:
   - "约束优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/constrained_network_slice_assignment_via_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/constrained_network_slice_assignment_via_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constrained Network Slice Assignment via Large Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.00040](https://arxiv.org/abs/2512.00040)  
 **代码**: 无  
 **领域**: 优化  
-**关键词**: 网络切片, 5G资源分配, LLM, 整数规划, 约束优化
+**关键词**: 网络切片, 5G资源分配, LLM, 整数规划, 约束优化  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/constrained_network_slice_assignment_via_llms/](https://papernotes.org/NeurIPS2025/optimization/constrained_network_slice_assignment_via_llms/)  
 
 ## 一句话总结
 探索用LLM（Claude系列）解决5G网络切片资源分配的约束优化问题，提出零样本LLM直接分配和LLM引导整数规划两种方法，发现LLM单独使用可产生合理的初始分配但可能违反约束，与ILP求解器结合则能实现100%完备性和均衡利用率。

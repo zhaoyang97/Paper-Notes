@@ -13,6 +13,9 @@ tags:
   - "SHAP/LIME"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/exploration_of_perceptual_speech_features_for_clinical_decision-support_in_menta/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/exploration_of_perceptual_speech_features_for_clinical_decision-support_in_menta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploration of Perceptual Speech Features for Clinical Decision-Support in Mental Health Care
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无公开代码（cache 未见源码仓库）  
 **领域**: 临床语音分析 / 心理健康  
 **关键词**: 语音心理健康, 可解释机器学习, 声学特征, 语言特征, SHAP/LIME  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/exploration_of_perceptual_speech_features_for_clinical_decision-support_in_menta/](https://papernotes.org/ACL2026/audio_speech/exploration_of_perceptual_speech_features_for_clinical_decision-support_in_menta/)  
 
 ## 一句话总结
 这篇论文提出一个面向心理健康临床辅助的可解释语音分析框架，用感知可理解的声学与语言特征结合 XGBoost、统计检验、SHAP 和 LIME，在压力、抑郁、焦虑、ADHD 等多个数据集上寻找稳定的语音行为线索，而不是追求黑盒端到端诊断。

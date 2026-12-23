@@ -13,13 +13,17 @@ tags:
   - "LLM-as-judge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/social_computing/beyond_the_crowd_llm-augmented_community_notes_for_governing_health_misinformati/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/beyond_the_crowd_llm-augmented_community_notes_for_governing_health_misinformati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond the Crowd: LLM-Augmented Community Notes for Governing Health Misinformation
 
 **会议**: ACL 2026  
 **arXiv**: [2510.11423](https://arxiv.org/abs/2510.11423)  
 **代码**: https://github.com/jiayingwu19/CrowdNotesPlus (有)  
 **领域**: 社会计算 / 健康误导信息治理 / LLM 应用  
-**关键词**: Community Notes, 误导信息治理, 检索增强, 分级评估, LLM-as-judge
+**关键词**: Community Notes, 误导信息治理, 检索增强, 分级评估, LLM-as-judge  
+**网页版**: [https://papernotes.org/ACL2026/social_computing/beyond_the_crowd_llm-augmented_community_notes_for_governing_health_misinformati/](https://papernotes.org/ACL2026/social_computing/beyond_the_crowd_llm-augmented_community_notes_for_governing_health_misinformati/)  
 
 ## 一句话总结
 作者用 30.8K 条 X 平台健康类 Community Notes 的实证分析揭示出"首条 helpful verdict 中位延迟 17.6 小时、87.9% 笔记永远无评级"的系统性慢响应问题，提出 CrowdNotes+ 框架——以 (1) **证据增强**和 (2) **效用引导自动化** 两种模式让 LLM 写 note，并配以"相关性→正确性→帮助性"三级评估；15 个 LLM 在新 benchmark HealthNotes 上全面超过人工 note 的 73.19% helpfulness（最高 o3 模型达 81.15%）。

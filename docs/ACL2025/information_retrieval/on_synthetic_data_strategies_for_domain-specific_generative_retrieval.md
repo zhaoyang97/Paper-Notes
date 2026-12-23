@@ -13,6 +13,9 @@ tags:
   - "文档标识符"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/on_synthetic_data_strategies_for_domain-specific_generative_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/on_synthetic_data_strategies_for_domain-specific_generative_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Synthetic Data Strategies for Domain-Specific Generative Retrieval
 
 **会议**: ACL2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 信息检索  
 **关键词**: 生成式检索, 合成数据, 偏好学习, 领域适配, 文档标识符  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/on_synthetic_data_strategies_for_domain-specific_generative_retrieval/](https://papernotes.org/ACL2025/information_retrieval/on_synthetic_data_strategies_for_domain-specific_generative_retrieval/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "MIMIC"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/medical_nlp/clinical_coding_eight_recommendations/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/clinical_coding_eight_recommendations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning AI Research with the Needs of Clinical Coding Workflows: Eight Recommendations Based on US Data Analysis and Critical Review
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 医学NLP  
 **关键词**: clinical coding, ICD coding, automated coding, evaluation methodology, MIMIC  
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/clinical_coding_eight_recommendations/](https://papernotes.org/ACL2025/medical_nlp/clinical_coding_eight_recommendations/)  
 
 ## 一句话总结
 这篇 position paper 通过对 MIMIC 数据集和现有自动化临床编码研究的深入分析，指出当前评估方法（如仅关注前50个高频编码、使用不恰当指标）与真实临床场景严重脱节，并提出八条具体建议来改进评估方法和研究方向。

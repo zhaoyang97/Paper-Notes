@@ -13,13 +13,17 @@ tags:
   - "奖励阻尼调度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/are_we_really_tilting_the_mechanics_of_reward_guidance_in_flow_and_diffusion_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/are_we_really_tilting_the_mechanics_of_reward_guidance_in_flow_and_diffusion_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are we really tilting? The mechanics of reward guidance in flow and diffusion models
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.02884](https://arxiv.org/abs/2606.02884)  
 **代码**: [https://github.com/sanjitdp/reward-guidance](https://github.com/sanjitdp/reward-guidance)  
 **领域**: 图像生成  
-**关键词**: 奖励引导, 流匹配与扩散模型, 奖励黑客, Doob h-变换, 奖励阻尼调度
+**关键词**: 奖励引导, 流匹配与扩散模型, 奖励黑客, Doob h-变换, 奖励阻尼调度  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/are_we_really_tilting_the_mechanics_of_reward_guidance_in_flow_and_diffusion_mod/](https://papernotes.org/NeurIPS2026/image_generation/are_we_really_tilting_the_mechanics_of_reward_guidance_in_flow_and_diffusion_mod/)  
 
 ## 一句话总结
 本文在理论上揭示了扩散与流模型奖励引导中“奖励黑客（reward hacking）”与模态选择失效的根本原因在于有限粒子插件（plug-in）对 Doob $h$-函数的有偏近似，进而提出零额外开销的闭式奖励阻尼调度消除模态内坍缩，并阐明 Best-of-$n$ 采样在跨模态选择中的补偿作用。

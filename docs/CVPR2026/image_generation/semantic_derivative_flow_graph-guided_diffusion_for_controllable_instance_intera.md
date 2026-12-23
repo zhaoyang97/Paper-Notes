@@ -13,13 +13,17 @@ tags:
   - "布局可控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/semantic_derivative_flow_graph-guided_diffusion_for_controllable_instance_intera/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/semantic_derivative_flow_graph-guided_diffusion_for_controllable_instance_intera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Derivative Flow: Graph-Guided Diffusion for Controllable Instance Interactions
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mei_Semantic_Derivative_Flow_Graph-Guided_Diffusion_for_Controllable_Instance_Interactions_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 图像生成 / 可控扩散  
-**关键词**: 交互生成, 图引导扩散, 派生注意力, 人-物交互, 布局可控
+**关键词**: 交互生成, 图引导扩散, 派生注意力, 人-物交互, 布局可控  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/semantic_derivative_flow_graph-guided_diffusion_for_controllable_instance_intera/](https://papernotes.org/CVPR2026/image_generation/semantic_derivative_flow_graph-guided_diffusion_for_controllable_instance_intera/)  
 
 ## 一句话总结
 把"主语→谓词→宾语"的交互关系建成一张有向无环交互图，提出"派生注意力"强制让谓词语义从主语派生、宾语语义从谓词派生，再用区域细化模块把视觉特征实时回灌图节点，从而在 HICODet 上生成语义连贯、空间合理的人-物交互图像，FID 与 HOI 检测 mAP 同时刷到 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "表格数据合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/multimodal_vlm/diffuse_everything_multimodal_diffusion_models_on_arbitrary_state_spaces/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/diffuse_everything_multimodal_diffusion_models_on_arbitrary_state_spaces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffuse Everything: Multimodal Diffusion Models on Arbitrary State Spaces
 
 **会议**: ICML 2025  
 **arXiv**: [2506.07903](https://arxiv.org/abs/2506.07903)  
 **代码**: [https://github.com/kevinjrojas/DiffuseEverything](https://github.com/kevinjrojas/DiffuseEverything)  
 **领域**: 扩散模型 / 多模态生成  
-**关键词**: 多模态扩散模型, 混合状态空间, 解耦噪声调度, 文本-图像联合生成, 表格数据合成
+**关键词**: 多模态扩散模型, 混合状态空间, 解耦噪声调度, 文本-图像联合生成, 表格数据合成  
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/diffuse_everything_multimodal_diffusion_models_on_arbitrary_state_spaces/](https://papernotes.org/ICML2025/multimodal_vlm/diffuse_everything_multimodal_diffusion_models_on_arbitrary_state_spaces/)  
 
 ## 一句话总结
 提出了一个在任意状态空间上构建多模态扩散模型的统一框架，通过为每种模态引入独立的解耦噪声调度（decoupled noise schedule），在单个模型中同时实现无条件生成和模态条件生成，无需外部的 tokenizer 或 VAE 预处理。

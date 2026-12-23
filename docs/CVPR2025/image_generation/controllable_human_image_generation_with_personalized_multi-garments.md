@@ -13,13 +13,17 @@ tags:
   - "虚拟试穿"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/controllable_human_image_generation_with_personalized_multi-garments/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/controllable_human_image_generation_with_personalized_multi-garments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BootComp: Controllable Human Image Generation with Personalized Multi-Garments
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.16801](https://arxiv.org/abs/2411.16801)  
 **代码**: [https://omnious.github.io/BootComp](https://omnious.github.io/BootComp)  
 **领域**: 可控图像生成 / 虚拟试穿  
-**关键词**: 多服装人物生成、合成数据流水线、分解网络、扩散模型组合、虚拟试穿
+**关键词**: 多服装人物生成、合成数据流水线、分解网络、扩散模型组合、虚拟试穿  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/controllable_human_image_generation_with_personalized_multi-garments/](https://papernotes.org/CVPR2025/image_generation/controllable_human_image_generation_with_personalized_multi-garments/)  
 
 ## 一句话总结
 本文提出 BootComp，通过训练分解网络从人物图像中提取产品视图服装图来构建大规模合成配对数据集，再训练双路径扩散模型实现以多件参考服装为条件的可控人物图像生成，在 MP-LPIPS 上比 SOTA 提升 30%。

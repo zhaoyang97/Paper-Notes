@@ -15,13 +15,17 @@ tags:
   - "计算成本权衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/on_the_computational_limits_of_ai4s-rl_a_unified_varepsilon-n_analysis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/on_the_computational_limits_of_ai4s-rl_a_unified_varepsilon-n_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Computational Limits of AI4S-RL：A Unified $\varepsilon$-$N$ Analysis
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BZnnIeeQox](https://openreview.net/forum?id=BZnnIeeQox)  
 **代码**: 待确认  
 **领域**: 学习理论 / 强化学习理论 / AI for Science  
-**关键词**: AI4Science、代理模型、PAC 样本复杂度、离散化误差、计算成本权衡
+**关键词**: AI4Science、代理模型、PAC 样本复杂度、离散化误差、计算成本权衡  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/on_the_computational_limits_of_ai4s-rl_a_unified_varepsilon-n_analysis/](https://papernotes.org/ICLR2026/learning_theory/on_the_computational_limits_of_ai4s-rl_a_unified_varepsilon-n_analysis/)  
 
 ## 一句话总结
 当用 AI 代理模型（neural operator）替代昂贵 PDE 求解器作为强化学习的仿真环境时，本文提出一个统一的 $\varepsilon$-$N$ 理论框架，把代理模型的离散化精度、RL 智能体的网格分辨率与策略学习质量放进同一套概率语言里，推导出在给定精度 $\varepsilon$、置信度 $1-\delta$ 下达成无偏值函数估计所需的最小计算成本 $N^*(\varepsilon)$，并给出不同物理系统下"代理精度 vs RL 精度"的闭式最优分配比例 $K^*$。

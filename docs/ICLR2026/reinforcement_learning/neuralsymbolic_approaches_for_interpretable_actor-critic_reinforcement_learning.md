@@ -14,6 +14,9 @@ tags:
   - "神经符号"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/neuralsymbolic_approaches_for_interpretable_actor-critic_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/neuralsymbolic_approaches_for_interpretable_actor-critic_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural+Symbolic Approaches for Interpretable Actor-Critic Reinforcement Learning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 可解释强化学习 / 神经符号  
 **关键词**: Actor-Critic, 规则集成, 可解释性, A2C, 正交梯度提升, 神经符号  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/neuralsymbolic_approaches_for_interpretable_actor-critic_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/neuralsymbolic_approaches_for_interpretable_actor-critic_reinforcement_learning/)  
 
 ## 一句话总结
 NSAC 把 A2C 中黑箱的 actor 换成「加性规则集成」(additive rule ensembles)，用神经网络 critic 估值、用一组 IF-THEN 规则直接做决策，并通过策略梯度 + 正交梯度提升在线学习规则，做到与 DQN/PPO/A2C 等黑箱方法相当的性能同时具备内生可解释性。

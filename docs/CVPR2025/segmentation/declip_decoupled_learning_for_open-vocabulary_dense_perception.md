@@ -13,13 +13,17 @@ tags:
   - "密集预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/declip_decoupled_learning_for_open-vocabulary_dense_perception/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/declip_decoupled_learning_for_open-vocabulary_dense_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeCLIP: Decoupled Learning for Open-Vocabulary Dense Perception
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.04410](https://arxiv.org/abs/2505.04410)  
 **代码**: [https://github.com/xiaomoguhz/DeCLIP](https://github.com/xiaomoguhz/DeCLIP)  
 **领域**: 图像分割  
-**关键词**: 开放词汇分割, CLIP, 解耦注意力, 知识蒸馏, 密集预测
+**关键词**: 开放词汇分割, CLIP, 解耦注意力, 知识蒸馏, 密集预测  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/declip_decoupled_learning_for_open-vocabulary_dense_perception/](https://papernotes.org/CVPR2025/segmentation/declip_decoupled_learning_for_open-vocabulary_dense_perception/)  
 
 ## 一句话总结
 DeCLIP 发现 CLIP 的自注意力中存在"代理 token"现象导致图像 token 无法聚合空间相关信息，提出将自注意力模块解耦为"内容"和"上下文"特征并分别用 CLIP 自蒸馏和视觉基础模型蒸馏进行优化的框架，在开放词汇目标检测和语义分割上全面超越现有方法。

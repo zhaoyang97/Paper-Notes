@@ -13,13 +13,17 @@ tags:
   - "有限样本保证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/conformal_robustness_control_a_new_strategy_for_robust_decision/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/conformal_robustness_control_a_new_strategy_for_robust_decision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conformal Robustness Control: A New Strategy for Robust Decision
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bt4Ahpemmi](https://openreview.net/forum?id=bt4Ahpemmi)  
 **代码**: 待确认  
 **领域**: 鲁棒优化 / 保形预测 / 决策理论  
-**关键词**: 保形预测, 条件鲁棒优化, 风险敏感决策, 预测集优化, 有限样本保证
+**关键词**: 保形预测, 条件鲁棒优化, 风险敏感决策, 预测集优化, 有限样本保证  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/conformal_robustness_control_a_new_strategy_for_robust_decision/](https://papernotes.org/ICLR2026/optimization/conformal_robustness_control_a_new_strategy_for_robust_decision/)  
 
 ## 一句话总结
 针对"用保形预测做鲁棒决策"中"覆盖约束过保守"的痛点，本文提出 Conformal Robustness Control（CRC），把预测集的构造**直接放到显式鲁棒性约束下优化**（而非要求覆盖率），用光滑代理 + 拉格朗日交替梯度求解，并给出非渐近理论保证与测试时有限样本校准，在组合投资、股票、电池储能等任务上拿到更低的风险证书和决策损失，同时把鲁棒性精准卡在目标水平。

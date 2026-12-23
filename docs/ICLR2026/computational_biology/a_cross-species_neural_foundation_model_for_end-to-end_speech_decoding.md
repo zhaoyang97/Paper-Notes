@@ -13,12 +13,16 @@ tags:
   - "音频大模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/a_cross-species_neural_foundation_model_for_end-to-end_speech_decoding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/a_cross-species_neural_foundation_model_for_end-to-end_speech_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Cross-Species Neural Foundation Model for End-to-End Speech Decoding
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Lp1noMpMUG](https://openreview.net/forum?id=Lp1noMpMUG)  
 **领域**: 计算神经科学 / 脑机接口 / 多模态对齐  
-**关键词**: 语音脑机接口, 神经基础模型, 跨物种预训练, 端到端解码, 音频大模型
+**关键词**: 语音脑机接口, 神经基础模型, 跨物种预训练, 端到端解码, 音频大模型  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/a_cross-species_neural_foundation_model_for_end-to-end_speech_decoding/](https://papernotes.org/ICLR2026/computational_biology/a_cross-species_neural_foundation_model_for_end-to-end_speech_decoding/)  
 
 ## 一句话总结
 本文提出 BIT，一个把皮层神经活动直接翻译成完整句子的端到端脑机接口：先用跨物种（人+猴）、跨任务的自监督掩码预训练得到一个 Transformer 神经编码器，再把它接到音频大模型上做对比对齐微调，把先前端到端方法的词错误率（WER）从 24.69% 压到 10.22%，同时在级联框架下刷新 Brain-to-Text '24/'25 榜单 SOTA。

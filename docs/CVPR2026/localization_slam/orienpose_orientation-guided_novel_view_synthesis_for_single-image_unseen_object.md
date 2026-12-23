@@ -13,13 +13,17 @@ tags:
   - "生成-比较"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/orienpose_orientation-guided_novel_view_synthesis_for_single-image_unseen_object/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/orienpose_orientation-guided_novel_view_synthesis_for_single-image_unseen_object/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OrienPose: Orientation-Guided Novel View Synthesis for Single-Image Unseen Object Pose Estimation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_OrienPose_Orientation-Guided_Novel_View_Synthesis_for_Single-Image_Unseen_Object_Pose_CVPR_2026_paper.html)  
 **代码**: https://github.com/pubyLu/OrienPose  
 **领域**: 几何匹配与定位  
-**关键词**: 物体位姿估计、新视角合成、朝向先验、未见物体、生成-比较
+**关键词**: 物体位姿估计、新视角合成、朝向先验、未见物体、生成-比较  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/orienpose_orientation-guided_novel_view_synthesis_for_single-image_unseen_object/](https://papernotes.org/CVPR2026/localization_slam/orienpose_orientation-guided_novel_view_synthesis_for_single-image_unseen_object/)  
 
 ## 一句话总结
 OrienPose 把物体的"朝向先验"显式注入到新视角合成（NVS）的参考潜变量里、并用朝向一致性损失在几何层面监督视角变换，把单张图、无 CAD 模型的未见物体位姿估计从"凭像素瞎猜变换"变成"有定义起点的几何变换"，在 ShapeNet 上 ACC30 较前 SOTA NOPE 提升 7.3%、中位误差降低 7.3°。

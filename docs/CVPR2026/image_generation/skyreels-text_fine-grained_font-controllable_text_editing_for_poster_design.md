@@ -13,13 +13,17 @@ tags:
   - "风格-内容解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/skyreels-text_fine-grained_font-controllable_text_editing_for_poster_design/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/skyreels-text_fine-grained_font-controllable_text_editing_for_poster_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SkyReels-Text: Fine-Grained Font-Controllable Text Editing for Poster Design
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.13285](https://arxiv.org/abs/2511.13285)  
 **代码**: https://github.com/SkyworkAI/SkyReels-Text (有)  
 **领域**: 扩散模型 / 图像编辑 / 视觉文字生成  
-**关键词**: 文字编辑, 字体可控, 海报设计, 双流视觉条件, 风格-内容解耦
+**关键词**: 文字编辑, 字体可控, 海报设计, 双流视觉条件, 风格-内容解耦  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/skyreels-text_fine-grained_font-controllable_text_editing_for_poster_design/](https://papernotes.org/CVPR2026/image_generation/skyreels-text_fine-grained_font-controllable_text_editing_for_poster_design/)  
 
 ## 一句话总结
 SkyReels-Text 把"换字"建模成区域级编辑任务，用一张用户裁剪的字形参考图（glyph patch）作为显式视觉条件，通过双流 VAE 注入实现零样本字体迁移——既准确替换文字内容，又精确复刻任意字体（包括手写、艺术体），在多个 benchmark 上文字保真度和字体一致性同时拿到 SOTA。

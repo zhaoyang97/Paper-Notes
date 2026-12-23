@@ -13,13 +13,17 @@ tags:
   - "数据增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/llm_evaluation/image-feature_weak-to-strong_consistency_an_enhanced_paradigm_for_semi-supervise/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_evaluation/image-feature_weak-to-strong_consistency_an_enhanced_paradigm_for_semi-supervise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Image-Feature Weak-to-Strong Consistency: An Enhanced Paradigm for Semi-Supervised Learning
 
 **会议**: ECCV 2024  
 **arXiv**: [2408.12614](https://arxiv.org/abs/2408.12614)  
 **代码**: [https://github.com/wuzhiyu/IFMatch](https://github.com/wuzhiyu/IFMatch)  
 **领域**: LLM评测  
-**关键词**: 半监督学习, 特征扰动, 一致性正则化, 朴素样本识别, 数据增强
+**关键词**: 半监督学习, 特征扰动, 一致性正则化, 朴素样本识别, 数据增强  
+**网页版**: [https://papernotes.org/ECCV2024/llm_evaluation/image-feature_weak-to-strong_consistency_an_enhanced_paradigm_for_semi-supervise/](https://papernotes.org/ECCV2024/llm_evaluation/image-feature_weak-to-strong_consistency_an_enhanced_paradigm_for_semi-supervise/)  
 
 ## 一句话总结
 

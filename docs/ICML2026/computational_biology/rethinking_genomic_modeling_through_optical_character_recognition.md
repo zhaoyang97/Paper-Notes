@@ -13,13 +13,17 @@ tags:
   - "eQTL 预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/rethinking_genomic_modeling_through_optical_character_recognition/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/rethinking_genomic_modeling_through_optical_character_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Genomic Modeling Through Optical Character Recognition
 
 **会议**: ICML 2026  
 **arXiv**: [2602.02014](https://arxiv.org/abs/2602.02014)  
 **代码**: 见 OpenReview / 项目主页（论文标注有 Code 链接）  
 **领域**: 计算生物学 / 基因组基础模型 / 视觉-语言模型  
-**关键词**: 基因组建模, OCR, 视觉 token 压缩, 长序列, eQTL 预测
+**关键词**: 基因组建模, OCR, 视觉 token 压缩, 长序列, eQTL 预测  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/rethinking_genomic_modeling_through_optical_character_recognition/](https://papernotes.org/ICML2026/computational_biology/rethinking_genomic_modeling_through_optical_character_recognition/)  
 
 ## 一句话总结
 OpticalDNA 把一维 DNA 序列**渲染成多页"文档图像"**，再用一个 OCR 式的视觉-语言模型去"阅读"它，把碱基内容压成少量可重建的视觉 token，从而在最长 45 万碱基的长序列任务上以约 $20\times$ 更少的有效 token、仅 256K 可训练参数就超过比它大 $985\times$ 的序列基础模型。

@@ -13,13 +13,17 @@ tags:
   - "空间控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/unicombine_unified_multi-conditional_combination_with_diffusion_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/unicombine_unified_multi-conditional_combination_with_diffusion_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniCombine: Unified Multi-Conditional Combination with Diffusion Transformer
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.09277](https://arxiv.org/abs/2503.09277)  
 **代码**: [https://github.com/Xuan-World/UniCombine](https://github.com/Xuan-World/UniCombine)  
 **领域**: 扩散模型 / 可控生成  
-**关键词**: 多条件生成, 扩散 Transformer, LoRA, 主体驱动生成, 空间控制
+**关键词**: 多条件生成, 扩散 Transformer, LoRA, 主体驱动生成, 空间控制  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/unicombine_unified_multi-conditional_combination_with_diffusion_transformer/](https://papernotes.org/ICCV2025/image_generation/unicombine_unified_multi-conditional_combination_with_diffusion_transformer/)  
 
 ## 一句话总结
 UniCombine 提出基于 DiT 的多条件可控生成框架，通过 Conditional MMDiT Attention 机制和 LoRA Switching 模块，实现任意条件组合（文本+空间图+主体图像）的统一生成，支持 training-free 和 training-based 两种模式，并构建了首个多条件生成数据集 SubjectSpatial200K。

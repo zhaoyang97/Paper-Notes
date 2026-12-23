@@ -13,13 +13,17 @@ tags:
   - "访问频率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/mone_replacing_redundant_experts_with_lightweight_novices_for_structured_pruning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/mone_replacing_redundant_experts_with_lightweight_novices_for_structured_pruning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoNE: Replacing Redundant Experts with Lightweight Novices for Structured Pruning of MoE
 
 **会议**: ICLR 2026  
 **arXiv**: [2507.00390](https://arxiv.org/abs/2507.00390)  
 **代码**: [GitHub](https://github.com/zxgx/mode-pd)  
 **领域**: 模型压缩  
-**关键词**: MoE剪枝, 专家冗余, 新手替换, 结构化压缩, 访问频率
+**关键词**: MoE剪枝, 专家冗余, 新手替换, 结构化压缩, 访问频率  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/mone_replacing_redundant_experts_with_lightweight_novices_for_structured_pruning/](https://papernotes.org/ICLR2026/model_compression/mone_replacing_redundant_experts_with_lightweight_novices_for_structured_pruning/)  
 
 ## 一句话总结
 提出 MoNE（Mixture-of-Novices-and-Experts），通过联合评估专家的访问频率和输出方差来识别冗余专家，并用其输出均值（"新手"常量向量）替换之，在5种MoE模型上实现比现有剪枝方法更有效且更鲁棒的压缩，25%剪枝率下平均准确率下降仅0.14。

@@ -13,6 +13,9 @@ tags:
   - "机制可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/cross_lingual_neurons_compression/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/cross_lingual_neurons_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Lingual Generalization and Compression: From Language-Specific to Shared Neurons
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/Heidelberg-NLP/cross-lingual-generalization](https://github.com/Heidelberg-NLP/cross-lingual-generalization)  
 **领域**: 多语言翻译  
 **关键词**: 多语言模型, 跨语言泛化, 压缩假说, 神经元分析, 机制可解释性  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/cross_lingual_neurons_compression/](https://papernotes.org/ACL2025/multilingual_mt/cross_lingual_neurons_compression/)  
 
 ## 一句话总结
 本文通过追踪多语言语言模型预训练过程中的检查点，发现模型从语言特定表示逐渐压缩为跨语言共享表示：中间层的语言识别能力下降、语义概念的"专家神经元"跨语言对齐，操控从西班牙语数据提取的概念神经元后模型反而生成语义相关的英语文本。

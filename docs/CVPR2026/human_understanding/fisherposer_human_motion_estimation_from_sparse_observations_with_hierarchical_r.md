@@ -13,6 +13,9 @@ tags:
   - "运动链层级解码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/fisherposer_human_motion_estimation_from_sparse_observations_with_hierarchical_r/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/fisherposer_human_motion_estimation_from_sparse_observations_with_hierarchical_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FisherPoser: Human Motion Estimation from Sparse Observations with Hierarchical Region-Wise Fisher-Matrix Uncertainty Modeling
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 人体理解 / 3D姿态估计  
 **关键词**: 稀疏VR动捕, Matrix-Fisher分布, SO(3)不确定性, 分区建模, 运动链层级解码  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/fisherposer_human_motion_estimation_from_sparse_observations_with_hierarchical_r/](https://papernotes.org/CVPR2026/human_understanding/fisherposer_human_motion_estimation_from_sparse_observations_with_hierarchical_r/)  
 
 ## 一句话总结
 FisherPoser 把"用头显+两手柄三个 6-DoF 信号估全身姿态"建模成 SO(3) 流形上的概率推断：每个关节输出一个 Matrix-Fisher 分布而非单一旋转，再用"五分区 token + 沿肢体链父到子递归"把姿态和不确定性逐级传递，在 AMASS 稀疏 VR benchmark 上 MPJPE/MPJRE 全面刷新 SOTA，同时给出校准良好的逐关节置信度。

@@ -12,13 +12,17 @@ tags:
   - "条件残差编码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/others/hytip_hybrid_temporal_information_propagation_for_masked_conditional_residual_vi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/others/hytip_hybrid_temporal_information_propagation_for_masked_conditional_residual_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HyTIP: Hybrid Temporal Information Propagation for Masked Conditional Residual Video Coding
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.02072](https://arxiv.org/abs/2508.02072)  
 **代码**: [https://github.com/NYCU-MAPL/HyTIP](https://github.com/NYCU-MAPL/HyTIP)  
 **领域**: 视频编码 / 学习式视频压缩  
-**关键词**: 视频压缩, 时序信息传播, 混合缓冲策略, RNN, 条件残差编码
+**关键词**: 视频压缩, 时序信息传播, 混合缓冲策略, RNN, 条件残差编码  
+**网页版**: [https://papernotes.org/ICCV2025/others/hytip_hybrid_temporal_information_propagation_for_masked_conditional_residual_vi/](https://papernotes.org/ICCV2025/others/hytip_hybrid_temporal_information_propagation_for_masked_conditional_residual_vi/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "产出-解读不对称"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/leveraging_human_production-interpretation_asymmetries_to_test_llm_cognitive_pla/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/leveraging_human_production-interpretation_asymmetries_to_test_llm_cognitive_pla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Leveraging Human Production-Interpretation Asymmetries to Test LLM Cognitive Plausibility
 
 **会议**: ACL 2025  
 **arXiv**: [2503.17579](https://arxiv.org/abs/2503.17579)  
 **代码**: [GitHub](https://github.com/LingMechLab/Production-Interpretation_Asymmetries_ACL2025)  
 **领域**: LLM/NLP  
-**关键词**: 认知合理性, 代词产出与解读, 隐含因果动词, 大语言模型, 产出-解读不对称
+**关键词**: 认知合理性, 代词产出与解读, 隐含因果动词, 大语言模型, 产出-解读不对称  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/leveraging_human_production-interpretation_asymmetries_to_test_llm_cognitive_pla/](https://papernotes.org/ACL2025/llm_nlp/leveraging_human_production-interpretation_asymmetries_to_test_llm_cognitive_pla/)  
 
 ## 一句话总结
 

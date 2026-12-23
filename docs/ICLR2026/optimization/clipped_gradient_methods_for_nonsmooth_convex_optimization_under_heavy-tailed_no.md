@@ -13,13 +13,17 @@ tags:
   - "有效维数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/clipped_gradient_methods_for_nonsmooth_convex_optimization_under_heavy-tailed_no/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/clipped_gradient_methods_for_nonsmooth_convex_optimization_under_heavy-tailed_no/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Clipped Gradient Methods for Nonsmooth Convex Optimization under Heavy-Tailed Noise: A Refined Analysis
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2dbLeXDe39](https://openreview.net/forum?id=2dbLeXDe39)  
 **代码**: 无（纯理论论文）  
 **领域**: optimization  
-**关键词**: 重尾噪声, 梯度裁剪, 高概率收敛, 非光滑凸优化, 有效维数
+**关键词**: 重尾噪声, 梯度裁剪, 高概率收敛, 非光滑凸优化, 有效维数  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/clipped_gradient_methods_for_nonsmooth_convex_optimization_under_heavy-tailed_no/](https://papernotes.org/ICLR2026/optimization/clipped_gradient_methods_for_nonsmooth_convex_optimization_under_heavy-tailed_no/)  
 
 ## 一句话总结
 这篇论文对重尾噪声下的 Clipped SGD 给出一套更精细的收敛分析：通过更聪明地使用 Freedman 不等式、给出更紧的裁剪误差界，把已知最优的高概率收敛率再提速一个 $\mathrm{poly}(1/d_{\mathrm{eff}})$ 因子（$d_{\mathrm{eff}}$ 是作者定义的"广义有效维数"），并在期望收敛上得到能**突破已知下界**、且与作者新证下界**完全匹配**（即最优）的新速率。

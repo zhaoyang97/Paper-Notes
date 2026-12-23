@@ -13,13 +13,17 @@ tags:
   - "分段引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/improving_diffusion_generalization_with_weak-to-strong_segmented_guidance/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/improving_diffusion_generalization_with_weak-to-strong_segmented_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Diffusion Generalization with Weak-to-Strong Segmented Guidance
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yuan_Improving_Diffusion_Generalization_with_Weak-to-Strong_Segmented_Guidance_CVPR_2026_paper.html)  
 **代码**: https://github.com/Westlake-AGI-Lab/SGG  
 **领域**: 图像生成 / 扩散模型  
-**关键词**: 扩散引导, 弱到强, CFG, AutoGuidance, 分段引导
+**关键词**: 扩散引导, 弱到强, CFG, AutoGuidance, 分段引导  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/improving_diffusion_generalization_with_weak-to-strong_segmented_guidance/](https://papernotes.org/CVPR2026/image_generation/improving_diffusion_generalization_with_weak-to-strong_segmented_guidance/)  
 
 ## 一句话总结
 把扩散采样里的引导方法统一在"弱到强（weak-to-strong, W2S）"视角下分成"条件相关引导（CDG，如 CFG）"和"条件无关引导（CAG，如 AG/SLG）"两类，用合成实验刻画各自的有效区间，进而提出按噪声水平切换两类引导的 **SGG（Segmented Guidance）**，并把这一原则进一步迁移进训练目标，让无引导模型本身的泛化能力变强。

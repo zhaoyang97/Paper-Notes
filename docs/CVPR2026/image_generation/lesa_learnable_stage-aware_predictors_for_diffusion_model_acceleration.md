@@ -15,12 +15,16 @@ tags:
   - "文生视频"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/lesa_learnable_stage-aware_predictors_for_diffusion_model_acceleration/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/lesa_learnable_stage-aware_predictors_for_diffusion_model_acceleration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LESA: Learnable Stage-Aware Predictors for Diffusion Model Acceleration
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.20497](https://arxiv.org/abs/2602.20497)  
 **领域**: 图像生成 / 扩散模型加速  
-**关键词**: 扩散模型加速, 特征缓存, KAN, 阶段感知, DiT, 文生图, 文生视频
+**关键词**: 扩散模型加速, 特征缓存, KAN, 阶段感知, DiT, 文生图, 文生视频  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/lesa_learnable_stage-aware_predictors_for_diffusion_model_acceleration/](https://papernotes.org/CVPR2026/image_generation/lesa_learnable_stage-aware_predictors_for_diffusion_model_acceleration/)  
 
 ## 一句话总结
 提出 LESA 框架，用 KAN（Kolmogorov-Arnold Network）作为可学习时序预测器，结合多阶段多专家架构和两阶段训练策略，在 FLUX 上实现 5× 加速仅 1.0% 质量下降，在 Qwen-Image 上 6.25× 加速比 TaylorSeer 质量提升 20.2%，在 HunyuanVideo 上 5× 加速 PSNR 提升 24.7%。

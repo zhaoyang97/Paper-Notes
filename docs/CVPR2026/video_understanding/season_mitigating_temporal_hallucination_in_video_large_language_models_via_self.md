@@ -13,13 +13,17 @@ tags:
   - "逐token诊断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/season_mitigating_temporal_hallucination_in_video_large_language_models_via_self/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/season_mitigating_temporal_hallucination_in_video_large_language_models_via_self/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEASON: Mitigating Temporal Hallucination in Video Large Language Models via Self-Diagnostic Contrastive Decoding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_SEASON_Mitigating_Temporal_Hallucination_in_Video_Large_Language_Models_via_CVPR_2026_paper.html)  
 **代码**: https://chriswu018.github.io/season/ （项目页）  
 **领域**: 视频理解 / 多模态VLM  
-**关键词**: 视频幻觉, 时间幻觉, 对比解码, 训练无关, 逐token诊断
+**关键词**: 视频幻觉, 时间幻觉, 对比解码, 训练无关, 逐token诊断  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/season_mitigating_temporal_hallucination_in_video_large_language_models_via_self/](https://papernotes.org/CVPR2026/video_understanding/season_mitigating_temporal_hallucination_in_video_large_language_models_via_self/)  
 
 ## 一句话总结
 SEASON 是一种**训练无关**的视频大模型解码方法：通过"时间同质化"构造只破坏时间、保留空间的硬负样本，再用一个逐 token 的自诊断机制判断当前词更可能犯时间还是空间幻觉，自适应地对相应负样本做对比解码，在三个幻觉基准上超过所有训练无关方法，同时不损伤通用视频理解能力。

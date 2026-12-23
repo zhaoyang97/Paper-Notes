@@ -14,6 +14,9 @@ tags:
   - "情感推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/mme-emotion_a_holistic_evaluation_benchmark_for_emotional_intelligence_in_multim/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/mme-emotion_a_holistic_evaluation_benchmark_for_emotional_intelligence_in_multim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MME-Emotion: A Holistic Evaluation Benchmark for Emotional Intelligence in Multimodal Large Language Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://mme-emotion.github.io/](https://mme-emotion.github.io/)  
 **领域**: 多模态大模型 / 情感计算 / 评测基准  
 **关键词**: 情感智能, MLLM, 评测基准, 多智能体评测, MLLM-as-judge, 情感推理  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/mme-emotion_a_holistic_evaluation_benchmark_for_emotional_intelligence_in_multim/](https://papernotes.org/ICLR2026/multimodal_vlm/mme-emotion_a_holistic_evaluation_benchmark_for_emotional_intelligence_in_multim/)  
 
 ## 一句话总结
 MME-Emotion 构建了迄今最大的多模态大模型情感智能基准——6500 段视频、8 类情感任务、27 种场景，并配套一个免人工标注的多智能体评测套件（识别分/推理分/CoT 分三统一指标），评测 20 个前沿 MLLM 后发现：当前模型情感智能远未达标，最强的 Gemini-2.5-Pro 也只有 39.3% 识别分。

@@ -13,6 +13,9 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/fvar_next-focus_prediction_for_visual_autoregressive_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/fvar_next-focus_prediction_for_visual_autoregressive_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FVAR: Next-Focus Prediction for Visual Autoregressive Modeling
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 视觉自回归生成  
 **关键词**: 视觉自回归, 抗锯齿, 离焦核, 多尺度金字塔, 知识蒸馏  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/fvar_next-focus_prediction_for_visual_autoregressive_modeling/](https://papernotes.org/CVPR2026/image_generation/fvar_next-focus_prediction_for_visual_autoregressive_modeling/)  
 
 ## 一句话总结
 FVAR 把视觉自回归（VAR）的「next-scale prediction」改写成「next-focus prediction」——用物理一致的离焦核构建从模糊到清晰的金字塔，从源头消除均匀下采样带来的混叠（锯齿/摩尔纹），再用一个只在训练期存在的高频残差教师把混叠信息蒸馏给原版 VAR 学生网络，做到推理零额外开销且在 ImageNet 上把 FID 全面压过 VAR / M-VAR。

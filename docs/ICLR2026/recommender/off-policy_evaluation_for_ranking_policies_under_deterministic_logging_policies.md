@@ -13,13 +13,17 @@ tags:
   - "双重稳健"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/recommender/off-policy_evaluation_for_ranking_policies_under_deterministic_logging_policies/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/off-policy_evaluation_for_ranking_policies_under_deterministic_logging_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Off-Policy Evaluation for Ranking Policies under Deterministic Logging Policies
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0ZkWWxcHKV](https://openreview.net/forum?id=0ZkWWxcHKV)  
 **代码**: 随论文以补充材料形式提供（supplementary material）  
 **领域**: 推荐系统 / 离线策略评估 (OPE) / 排序  
-**关键词**: Off-Policy Evaluation, 排序策略, 确定性日志策略, 点击重要性权重, 双重稳健
+**关键词**: Off-Policy Evaluation, 排序策略, 确定性日志策略, 点击重要性权重, 双重稳健  
+**网页版**: [https://papernotes.org/ICLR2026/recommender/off-policy_evaluation_for_ranking_policies_under_deterministic_logging_policies/](https://papernotes.org/ICLR2026/recommender/off-policy_evaluation_for_ranking_policies_under_deterministic_logging_policies/)  
 
 ## 一句话总结
 针对工业排序系统常用「完全确定性」日志策略导致传统 IPS 类估计器严重偏置的痛点，本文提出用「用户点击概率之比」代替「策略概率之比」作为重要性权重的 CIPS 估计器（及其双重稳健扩展 CDR），把无偏性所需的支撑条件从「日志策略要足够随机」放宽到「点击行为本身有随机性」，从而在确定性日志下实现低偏甚至无偏评估。

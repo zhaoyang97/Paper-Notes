@@ -13,13 +13,17 @@ tags:
   - "偏差缓解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/analyzing_political_bias_in_llms_via_target-oriented_sentiment_classification/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/analyzing_political_bias_in_llms_via_target-oriented_sentiment_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Analyzing Political Bias in LLMs via Target-Oriented Sentiment Classification
 
 **会议**: ACL 2025  
 **arXiv**: [2505.19776](https://arxiv.org/abs/2505.19776)  
 **代码**: 有 (即将发布)  
 **领域**: LLM 其他  
-**关键词**: 政治偏差, 目标情感分类, LLM偏差, 多语言分析, 偏差缓解
+**关键词**: 政治偏差, 目标情感分类, LLM偏差, 多语言分析, 偏差缓解  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/analyzing_political_bias_in_llms_via_target-oriented_sentiment_classification/](https://papernotes.org/ACL2025/llm_nlp/analyzing_political_bias_in_llms_via_target-oriented_sentiment_classification/)  
 
 ## 一句话总结
 

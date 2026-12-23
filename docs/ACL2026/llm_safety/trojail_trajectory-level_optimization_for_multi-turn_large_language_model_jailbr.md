@@ -13,13 +13,17 @@ tags:
   - "红队测试"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/trojail_trajectory-level_optimization_for_multi-turn_large_language_model_jailbr/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/trojail_trajectory-level_optimization_for_multi-turn_large_language_model_jailbr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TROJail: Trajectory-Level Optimization for Multi-Turn Large Language Model Jailbreaks with Process Rewards
 
 **会议**: ACL 2026  
 **arXiv**: [2512.07761](https://arxiv.org/abs/2512.07761)  
 **代码**: [GitHub](https://github.com/xxiqiao/TROJail)  
 **领域**: AI 安全 / LLM 推理  
-**关键词**: 多轮越狱攻击, 轨迹级优化, 过程奖励, 强化学习, 红队测试
+**关键词**: 多轮越狱攻击, 轨迹级优化, 过程奖励, 强化学习, 红队测试  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/trojail_trajectory-level_optimization_for_multi-turn_large_language_model_jailbr/](https://papernotes.org/ACL2026/llm_safety/trojail_trajectory-level_optimization_for_multi-turn_large_language_model_jailbr/)  
 
 ## 一句话总结
 

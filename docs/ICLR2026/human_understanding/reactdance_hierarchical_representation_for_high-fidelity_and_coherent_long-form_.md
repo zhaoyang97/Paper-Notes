@@ -13,6 +13,9 @@ tags:
   - "分类器自由引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/reactdance_hierarchical_representation_for_high-fidelity_and_coherent_long-form_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/reactdance_hierarchical_representation_for_high-fidelity_and_coherent_long-form_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReactDance: Hierarchical Representation for High-Fidelity and Coherent Long-Form Reactive Dance Generation
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [Project Page](https://ripemangobox.github.io/ReactDance)  
 **代码**: 待确认  
 **领域**: 人体动作生成 / 舞蹈生成  
-**关键词**: 反应式舞蹈生成, 层级量化, 扩散模型, 长序列并行采样, 分类器自由引导
+**关键词**: 反应式舞蹈生成, 层级量化, 扩散模型, 长序列并行采样, 分类器自由引导  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/reactdance_hierarchical_representation_for_high-fidelity_and_coherent_long-form_/](https://papernotes.org/ICLR2026/human_understanding/reactdance_hierarchical_representation_for_high-fidelity_and_coherent_long-form_/)  
 
 ## 一句话总结
 ReactDance 用一个层级有限标量量化（HFSQ）的多尺度运动表示，把"粗糙体态"与"高频细节"解耦，再配合非自回归的分块局部上下文（BLC）并行采样，能在 2 秒内生成超过 2000 帧（60 秒+）、高保真且长时连贯的"跟随者"反应式舞蹈。

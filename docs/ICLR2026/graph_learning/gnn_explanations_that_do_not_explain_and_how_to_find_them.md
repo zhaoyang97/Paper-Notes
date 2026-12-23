@@ -13,13 +13,17 @@ tags:
   - "EST"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/gnn_explanations_that_do_not_explain_and_how_to_find_them/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/gnn_explanations_that_do_not_explain_and_how_to_find_them/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GNN Explanations that do not Explain and How to find Them
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HBcgLe6NZD](https://openreview.net/forum?id=HBcgLe6NZD)  
 **代码**: 无  
 **领域**: 图学习 / 可解释性  
-**关键词**: 自解释 GNN, 忠实度, 退化解释, 解释审计, EST
+**关键词**: 自解释 GNN, 忠实度, 退化解释, 解释审计, EST  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/gnn_explanations_that_do_not_explain_and_how_to_find_them/](https://papernotes.org/ICLR2026/graph_learning/gnn_explanations_that_do_not_explain_and_how_to_find_them/)  
 
 ## 一句话总结
 本文揭示了自解释图神经网络（SE-GNN）的一个致命失败模式——模型可以在保持最优精度的同时输出与其真实推理过程毫无关系的"退化解释"，并证明现有大多数忠实度指标识别不出这种解释；为此作者构造了一个可控基准，并提出新指标 EST 能可靠地把这类退化解释判为不忠实。

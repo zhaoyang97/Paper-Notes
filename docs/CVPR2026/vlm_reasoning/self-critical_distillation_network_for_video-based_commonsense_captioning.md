@@ -13,13 +13,17 @@ tags:
   - "视觉接地"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/self-critical_distillation_network_for_video-based_commonsense_captioning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/self-critical_distillation_network_for_video-based_commonsense_captioning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Critical Distillation Network for Video-based Commonsense Captioning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yuan_Self-Critical_Distillation_Network_for_Video-based_Commonsense_Captioning_CVPR_2026_paper.html)  
 **代码**: https://github.com/yuan687198/scdnet  
 **领域**: 视频理解 / 视频常识描述生成  
-**关键词**: 视频常识描述, 自批判强化学习, 知识蒸馏, 级联解码器, 视觉接地
+**关键词**: 视频常识描述, 自批判强化学习, 知识蒸馏, 级联解码器, 视觉接地  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/self-critical_distillation_network_for_video-based_commonsense_captioning/](https://papernotes.org/CVPR2026/vlm_reasoning/self-critical_distillation_network_for_video-based_commonsense_captioning/)  
 
 ## 一句话总结
 SCD-Net 针对"视频→内容描述→常识"推理链导致的两大问题——常识缺乏视觉接地、各类常识相互孤立——用自批判强化学习强化视觉推理、用联合推理蒸馏框架（教师级联解码器 + 学生 + 语言自适应包装蒸馏）建立类间常识关联，在 V2C 数据集上不依赖 LLM 就超过了 LLM-based 方法。

@@ -15,13 +15,17 @@ tags:
   - "隐变量推断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/transformers_learn_latent_mixture_models_in-context_via_mirror_descent/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/transformers_learn_latent_mixture_models_in-context_via_mirror_descent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transformers Learn Latent Mixture Models In-Context via Mirror Descent
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SHidElLSVt](https://openreview.net/forum?id=SHidElLSVt)  
 **代码**: 无  
 **领域**: 学习理论 / 上下文学习 / 机制可解释性  
-**关键词**: in-context learning, mirror descent, mixture of transition distributions, 注意力机制, 隐变量推断
+**关键词**: in-context learning, mirror descent, mixture of transition distributions, 注意力机制, 隐变量推断  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/transformers_learn_latent_mixture_models_in-context_via_mirror_descent/](https://papernotes.org/ICLR2026/learning_theory/transformers_learn_latent_mixture_models_in-context_via_mirror_descent/)  
 
 ## 一句话总结
 本文提出基于「转移分布混合（MTD）」的上下文学习任务，让 transformer 在上下文中推断每个历史 token 的因果重要性（混合权重 $\lambda$），并给出一个三层 disentangled transformer 的显式构造，证明它**精确实现了一步镜像下降（Mirror Descent）**，且该一步估计量是贝叶斯最优预测器的一阶近似；从零训练的 transformer 在预测分布、注意力模式与所学转移矩阵上都与该构造高度吻合。

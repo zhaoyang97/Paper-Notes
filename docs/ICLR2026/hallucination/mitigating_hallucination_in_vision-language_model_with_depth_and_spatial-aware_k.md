@@ -14,6 +14,9 @@ tags:
   - "VLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/hallucination/mitigating_hallucination_in_vision-language_model_with_depth_and_spatial-aware_k/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/mitigating_hallucination_in_vision-language_model_with_depth_and_spatial-aware_k/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Hallucination in Vision-Language Model with Depth and Spatial-aware Key-Value Refinement
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 视觉幻觉抑制 / 多模态大模型  
 **关键词**: 视觉幻觉, KV cache, 深度先验, 空间近邻, 训练免费, VLM  
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/mitigating_hallucination_in_vision-language_model_with_depth_and_spatial-aware_k/](https://papernotes.org/ICLR2026/hallucination/mitigating_hallucination_in_vision-language_model_with_depth_and_spatial-aware_k/)  
 
 ## 一句话总结
 作者发现 VLM 的视觉幻觉源于"相邻视觉 token 的 Key 向量失去相干性、各向同性发散"，于是提出训练免费的 DSCR——用单目深度和 2D 空间近邻把同一物体上的 Key/Value 向量重新聚拢、把跨表面的推开，从而在不微调的前提下把跨模态注意力引回相关区域，在五个幻觉基准上最高带来 41.6% 的准确率提升。

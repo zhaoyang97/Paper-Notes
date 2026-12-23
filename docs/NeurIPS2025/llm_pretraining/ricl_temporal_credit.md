@@ -13,13 +13,17 @@ tags:
   - "在线学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_pretraining/ricl_temporal_credit/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/ricl_temporal_credit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retrospective In-Context Learning for Temporal Credit Assignment with Large Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2602.17497](https://arxiv.org/abs/2602.17497)  
 **代码**: 无  
 **领域**: LLM预训练  
-**关键词**: 时间信用分配, 上下文学习, 优势函数估计, 稀疏奖励, 在线学习
+**关键词**: 时间信用分配, 上下文学习, 优势函数估计, 稀疏奖励, 在线学习  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/ricl_temporal_credit/](https://papernotes.org/NeurIPS2025/llm_pretraining/ricl_temporal_credit/)  
 
 ## 一句话总结
 本文提出 RICL（回顾式上下文学习），通过比较 LLM 策略在上下文更新前后的 log-probability 差异来估计优势函数，将稀疏环境反馈转化为密集训练信号，实现高效的时间信用分配，并在 BabyAI 任务上以更高采样效率达到传统 RL 可比的收敛性能。

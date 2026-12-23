@@ -13,13 +13,17 @@ tags:
   - "零样本医学迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/medical_imaging/foundation_vaes_for_3d_ct_reconstruction_augmentation_and_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/foundation_vaes_for_3d_ct_reconstruction_augmentation_and_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Foundation VAEs for 3D CT Reconstruction, Augmentation, and Generation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.30893](https://arxiv.org/abs/2605.30893)  
 **代码**: https://github.com/qic999/Foundation-VAE  
 **领域**: 医学图像 / 3D CT / 基础模型迁移  
-**关键词**: 基础 VAE, CT 重建, CT 数据增强, 条件潜空间扩散, 零样本医学迁移
+**关键词**: 基础 VAE, CT 重建, CT 数据增强, 条件潜空间扩散, 零样本医学迁移  
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/foundation_vaes_for_3d_ct_reconstruction_augmentation_and_generation/](https://papernotes.org/ICML2026/medical_imaging/foundation_vaes_for_3d_ct_reconstruction_augmentation_and_generation/)  
 
 ## 一句话总结
 本文论证了一个反直觉但实用的发现——在自然图像/视频上预训练的 Foundation VAE 不需要任何医学微调就能作为统一接口同时支持 CT 重建、增强、生成；其重建只是去噪不偏移边界，因此重建图既可做去噪增强（pancreatic / lung tumor NSD +3.9%），其潜空间又可承载 CT 条件扩散生成（FVD −3.9%，CT-CLIP +36.2%，多疾病忠实度 AUC +2.76%）。

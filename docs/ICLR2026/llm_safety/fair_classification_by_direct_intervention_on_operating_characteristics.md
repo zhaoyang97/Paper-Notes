@@ -15,6 +15,9 @@ tags:
   - "predictive parity"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/fair_classification_by_direct_intervention_on_operating_characteristics/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/fair_classification_by_direct_intervention_on_operating_characteristics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fair Classification by Direct Intervention on Operating Characteristics
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: 安全  
 **关键词**: 群体公平、ROC 凸包、后处理、线性分式约束、demographic parity、equalized odds、predictive parity  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/fair_classification_by_direct_intervention_on_operating_characteristics/](https://papernotes.org/ICLR2026/llm_safety/fair_classification_by_direct_intervention_on_operating_characteristics/)  
 
 ## 一句话总结
 不在分类器空间里搜索，而是直接在**预训练分类器的群组级 ROC 凸包（operating characteristic 空间）**上做几何优化，先定位满足多个公平约束的最优工作点，再用最少的标签翻转把基分类器后处理到该工作点，从而以接近 oracle 的精度损失同时满足 DP、EO、PP 等多个公平指标。

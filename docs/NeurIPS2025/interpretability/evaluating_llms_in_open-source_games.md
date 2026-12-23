@@ -13,13 +13,17 @@ tags:
   - "代码透明性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/evaluating_llms_in_open-source_games/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/evaluating_llms_in_open-source_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating LLMs in Open-Source Games
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.00371](https://arxiv.org/abs/2512.00371)  
 **代码**: [https://github.com/swadeshs/llm-osgt](https://github.com/swadeshs/llm-osgt)  
 **领域**: 可解释性  
-**关键词**: 博弈论, 程序平衡, 开源游戏, 多智能体合作, 代码透明性
+**关键词**: 博弈论, 程序平衡, 开源游戏, 多智能体合作, 代码透明性  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/evaluating_llms_in_open-source_games/](https://papernotes.org/NeurIPS2025/interpretability/evaluating_llms_in_open-source_games/)  
 
 ## 一句话总结
 通过开源游戏（智能体提交程序而非原始行动）这一新范式，系统评估 LLM 在战略推理、互相学习和合作博弈中的能力，发现 LLM 可自动发现近似程序平衡。

@@ -13,13 +13,17 @@ tags:
   - "可变形注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/autonomous_driving/seed_a_simple_and_effective_3d_detr_in_point_clouds/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/seed_a_simple_and_effective_3d_detr_in_point_clouds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEED: A Simple and Effective 3D DETR in Point Clouds
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.10749](https://arxiv.org/abs/2407.10749)  
 **代码**: [https://github.com/happinesslz/SEED](https://github.com/happinesslz/SEED)  
 **领域**: 自动驾驶  
-**关键词**: 3D目标检测, DETR, 点云, Query选择, 可变形注意力
+**关键词**: 3D目标检测, DETR, 点云, Query选择, 可变形注意力  
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/seed_a_simple_and_effective_3d_detr_in_point_clouds/](https://papernotes.org/ECCV2024/autonomous_driving/seed_a_simple_and_effective_3d_detr_in_point_clouds/)  
 
 ## 一句话总结
 SEED 提出了一种简洁高效的 3D DETR 检测器，通过双重查询选择（DQS）模块以粗到精方式获取高质量查询，结合可变形网格注意力（DGA）模块利用 3D 物体的几何结构信息实现灵活的查询交互，在 Waymo 和 nuScenes 上达到新 SOTA。

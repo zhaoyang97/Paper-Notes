@@ -13,13 +13,17 @@ tags:
   - "零样本预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/time_series/spector_spectral_tree_operator_realization_for_time-series_priors/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/time_series/spector_spectral_tree_operator_realization_for_time-series_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPECTOR: Spectral Tree Operator Realization for Time-Series Priors
 
 **会议**: ICLR 2027  
 **arXiv**: [2612.08457](https://arxiv.org/abs/2612.08457)  
 **OpenReview**: [https://openreview.net/forum?id=0C0MWB7O7c](https://openreview.net/forum?id=0C0MWB7O7c)  
 **领域**: 时间序列  
-**关键词**: 时间序列基础模型, 合成数据预训练, 组合核先验, 谱树采样, 零样本预测
+**关键词**: 时间序列基础模型, 合成数据预训练, 组合核先验, 谱树采样, 零样本预测  
+**网页版**: [https://papernotes.org/ICLR2027/time_series/spector_spectral_tree_operator_realization_for_time-series_priors/](https://papernotes.org/ICLR2027/time_series/spector_spectral_tree_operator_realization_for_time-series_priors/)  
 
 ## 一句话总结
 本文提出面向组合时间序列先验的实现编译器 SPECTOR，将随机核函数的和积表达式树直接编译到谱空间、特征空间与时域递归中实现 $O(T)$ 线性采样，在 6 种预测架构、3 个基准共 210 个零样本单变量预测任务上取得 74%–91% 的成对胜率，并支持无瓶颈的在线原位预训练。

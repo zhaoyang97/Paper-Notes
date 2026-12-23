@@ -12,13 +12,17 @@ tags:
   - "训练专用蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_generation/camgeo_sparse_camera-conditioned_image-to-video_generation_with_3d_geometry_prio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/camgeo_sparse_camera-conditioned_image-to-video_generation_with_3d_geometry_prio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CamGeo: Sparse Camera-Conditioned Image-to-Video Generation with 3D Geometry Prior
 
 **会议**: ICML 2026  
 **arXiv**: [2605.30895](https://arxiv.org/abs/2605.30895)  
 **代码**: 待确认  
 **领域**: 视频生成 / 3D 视觉 / 知识蒸馏  
-**关键词**: 图像到视频生成, 稀疏相机条件, 3D 几何先验, 训练专用蒸馏
+**关键词**: 图像到视频生成, 稀疏相机条件, 3D 几何先验, 训练专用蒸馏  
+**网页版**: [https://papernotes.org/ICML2026/video_generation/camgeo_sparse_camera-conditioned_image-to-video_generation_with_3d_geometry_prio/](https://papernotes.org/ICML2026/video_generation/camgeo_sparse_camera-conditioned_image-to-video_generation_with_3d_geometry_prio/)  
 
 ## 一句话总结
 CamGeo 通过**训练专用蒸馏**（training-only distillation）从预训练 3D 视频模型（VGGT）蒸馏 3D 几何知识——仅在训练阶段提供监督信号使扩散模型能在**稀疏相机输入**条件下生成几何一致且运动平滑的高质量视频，推理时完全移除 VGGT 以保持效率。

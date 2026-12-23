@@ -13,6 +13,9 @@ tags:
   - "数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/internspatial_a_comprehensive_dataset_for_spatial_reasoning_in_vision-language_m/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/internspatial_a_comprehensive_dataset_for_spatial_reasoning_in_vision-language_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InternSpatial: A Comprehensive Dataset for Spatial Reasoning in Vision-Language Models
 
 **会议**: ICLR2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: https://github.com/dengnianchen/intern-spatial  
 **领域**: VLM空间推理 / 多模态评测 / 数据集构建  
 **关键词**: 空间推理, 视觉语言模型, 指令格式, 多视角理解, 数据集  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/internspatial_a_comprehensive_dataset_for_spatial_reasoning_in_vision-language_m/](https://papernotes.org/ICLR2026/vlm_reasoning/internspatial_a_comprehensive_dataset_for_spatial_reasoning_in_vision-language_m/)  
 
 ## 一句话总结
 InternSpatial 构建了一个面向 VLM 空间推理的大规模开放数据集与诊断评测集，用统一的数据引擎把单视角、多视角、多场景和多种视觉/文本指令格式组织成 1200 万级 QA，使模型在空间推理基准上显著提升，同时基本不损害通用多模态能力。

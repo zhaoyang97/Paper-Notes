@@ -13,13 +13,17 @@ tags:
   - "可扩展性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_agent/scalable_and_accurate_graph_reasoning_with_llm-based_multi-agents/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/scalable_and_accurate_graph_reasoning_with_llm-based_multi-agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable and Accurate Graph Reasoning with LLM-Based Multi-Agents
 
 **会议**: AAAI 2026  
 **arXiv**: [2410.05130](https://arxiv.org/abs/2410.05130)  
 **代码**: 无  
 **领域**: LLM Agent  
-**关键词**: 图推理, Multi-Agent, 分布式计算, LLM推理, 可扩展性
+**关键词**: 图推理, Multi-Agent, 分布式计算, LLM推理, 可扩展性  
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/scalable_and_accurate_graph_reasoning_with_llm-based_multi-agents/](https://papernotes.org/AAAI2026/llm_agent/scalable_and_accurate_graph_reasoning_with_llm-based_multi-agents/)  
 
 ## 一句话总结
 提出 GraphAgent-Reasoner（GAR），受分布式图计算理论启发，将图问题分解为以节点为中心的子任务分配给多个 Agent，通过邻居消息传递协作求解，将 LLM 可处理的图规模从 100 个节点扩展到 1000 个，在多项式时间图推理任务上显著超越现有最佳方法。

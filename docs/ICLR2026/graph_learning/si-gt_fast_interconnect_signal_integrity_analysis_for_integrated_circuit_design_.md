@@ -13,13 +13,17 @@ tags:
   - "EDA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/si-gt_fast_interconnect_signal_integrity_analysis_for_integrated_circuit_design_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/si-gt_fast_interconnect_signal_integrity_analysis_for_integrated_circuit_design_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Si-GT: Fast Interconnect Signal Integrity Analysis for Integrated Circuit Design via Graph Transformers
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=orO5727bSh](https://openreview.net/forum?id=orO5727bSh)  
 **代码**: https://github.com/xlab-ub/Si-GT  
 **领域**: 图学习 / 图 Transformer / EDA  
-**关键词**: 信号完整性, 串扰, 互连建模, 图 Transformer, EDA
+**关键词**: 信号完整性, 串扰, 互连建模, 图 Transformer, EDA  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/si-gt_fast_interconnect_signal_integrity_analysis_for_integrated_circuit_design_/](https://papernotes.org/ICLR2026/graph_learning/si-gt_fast_interconnect_signal_integrity_analysis_for_integrated_circuit_design_/)  
 
 ## 一句话总结
 Si-GT 把芯片互连建模成耦合 RC 电路图，用一个为串扰效应定制的图 Transformer（mesh 结构编码 + 虚拟 NET token + 内/外网注意力偏置）直接预测串扰延迟和毛刺，精度超过现有 GNN / 图 Transformer，且推理只要 4ms，比 SPICE 仿真快两个数量级。

@@ -13,13 +13,17 @@ tags:
   - "temporal/semantic groundedness"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_understanding/videoseal_mitigating_evidence_misalignment_in_agentic_long_video_understanding_b/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_understanding/videoseal_mitigating_evidence_misalignment_in_agentic_long_video_understanding_b/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoSEAL: Mitigating Evidence Misalignment in Agentic Long Video Understanding by Decoupling Answer Authority
 
 **会议**: ICML 2026  
 **arXiv**: [2605.12571](https://arxiv.org/abs/2605.12571)  
 **代码**: <https://github.com/Echochef/VideoSEAL>  
 **领域**: 视频理解 / Agentic RL / 长视频 QA  
-**关键词**: 证据失配、planner-inspector 解耦、inspector gate、GRPO、temporal/semantic groundedness
+**关键词**: 证据失配、planner-inspector 解耦、inspector gate、GRPO、temporal/semantic groundedness  
+**网页版**: [https://papernotes.org/ICML2026/video_understanding/videoseal_mitigating_evidence_misalignment_in_agentic_long_video_understanding_b/](https://papernotes.org/ICML2026/video_understanding/videoseal_mitigating_evidence_misalignment_in_agentic_long_video_understanding_b/)  
 
 ## 一句话总结
 VideoSEAL 发现现有 agentic 长视频 QA 系统存在「答对但没看到证据」的失配问题，并把根因归结为「coupled agent 把规划和回答权混在一起」，提出 planner-inspector 解耦框架：planner 负责长视距证据搜寻、inspector 持有独占回答权并在像素级证据充分时才放行，在 LVBench 上把准确率从 48.2% 拉到 55.1%（↑20.5%）且 LongVideoBench 从 52.2% 升至 62.0%。

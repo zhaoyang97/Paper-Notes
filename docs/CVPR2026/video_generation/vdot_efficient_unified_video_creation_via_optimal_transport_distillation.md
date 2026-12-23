@@ -13,13 +13,17 @@ tags:
   - "对抗判别器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/vdot_efficient_unified_video_creation_via_optimal_transport_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/vdot_efficient_unified_video_creation_via_optimal_transport_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VDOT: Efficient Unified Video Creation via Optimal Transport Distillation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_VDOT_Efficient_Unified_Video_Creation_via_Optimal_Transport_Distillation_CVPR_2026_paper.html)  
 **代码**: https://vdot-page.github.io （项目页）  
 **领域**: 视频生成 / 扩散模型蒸馏  
-**关键词**: 统一视频创作, 分布匹配蒸馏(DMD), 最优传输, 少步生成, 对抗判别器
+**关键词**: 统一视频创作, 分布匹配蒸馏(DMD), 最优传输, 少步生成, 对抗判别器  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/vdot_efficient_unified_video_creation_via_optimal_transport_distillation/](https://papernotes.org/CVPR2026/video_generation/vdot_efficient_unified_video_creation_via_optimal_transport_distillation/)  
 
 ## 一句话总结
 VDOT 把一个 14B 的统一视频创作大模型（VACE-Wan2.1）蒸馏成只需 4 步去噪的少步生成器，关键是在分布匹配蒸馏（DMD）里**首次引入熵正则最优传输（OT）距离**作为几何约束，缓解 KL 蒸馏在少步场景下的 zero-forcing / 梯度坍塌问题，再配一个对抗判别器引入真实视频，最终 4 步效果追平甚至超过教师 50 步。

@@ -16,6 +16,9 @@ tags:
   - "scaling law"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/intrinsic_entropy_of_context_length_scaling_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/intrinsic_entropy_of_context_length_scaling_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intrinsic Entropy of Context Length Scaling in LLMs
 
 **会议**: ICLR 2026  
@@ -23,6 +26,7 @@ tags:
 **代码**: [https://github.com/JingzheShi/NLPCtlScalingAndBounds](https://github.com/JingzheShi/NLPCtlScalingAndBounds)  
 **领域**: 语言模型理论 / 上下文长度 scaling / 物理学视角  
 **关键词**: 长上下文, Intrinsic Entropy, 贝叶斯风险, 近似损失, 最优上下文长度, scaling law  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/intrinsic_entropy_of_context_length_scaling_in_llms/](https://papernotes.org/ICLR2026/learning_theory/intrinsic_entropy_of_context_length_scaling_in_llms/)  
 
 ## 一句话总结
 本文把语言建模的总损失拆成"随上下文变长而下降的贝叶斯风险"与"随上下文变长而上升的近似损失"两项，并引入 **Intrinsic Entropy（内在熵）** 把贝叶斯风险与上下文长度严格联系起来，从而解释了"更长上下文不一定更好"这一反直觉现象，并推导出存在一个由训练数据量决定的**最优上下文长度**。

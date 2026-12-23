@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/syncdreamer_controllable_and_expressive_avatar_generation_beyond_the_talking_hea/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/syncdreamer_controllable_and_expressive_avatar_generation_beyond_the_talking_hea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SyncDreamer: Controllable and Expressive Avatar Generation Beyond the Talking Head
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nazarieh_SyncDreamer_Controllable_and_Expressive_Avatar_Generation_Beyond_the_Talking_Head_CVPR_2026_paper.html)  
 **代码**: 无（仅项目页 https://fnazarieh.github.io/SyncDreamerWeb/）  
 **领域**: 数字人生成 / 扩散模型 / 多模态  
-**关键词**: 音频驱动说话人、Diffusion Transformer、身份保持、文本控制运动、GRPO
+**关键词**: 音频驱动说话人、Diffusion Transformer、身份保持、文本控制运动、GRPO  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/syncdreamer_controllable_and_expressive_avatar_generation_beyond_the_talking_hea/](https://papernotes.org/CVPR2026/human_understanding/syncdreamer_controllable_and_expressive_avatar_generation_beyond_the_talking_hea/)  
 
 ## 一句话总结
 SyncDreamer 用一个 Diffusion Transformer 框架，只靠单张参考图 + 语音 + 文本提示就能生成既保身份、又有情感表现力、还能用文字精细控制手势/视线的说话人视频；它通过视觉适配器（配注意力定位损失）锁住身份、用音频动态编码器把语音节奏/能量转成表情驱动、再用 GRPO 训练的跨模态提示增强器把短文本变成真正能控运动的指令，在人像和全身两类基准上都刷到 SOTA。

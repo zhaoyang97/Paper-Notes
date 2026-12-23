@@ -13,13 +13,17 @@ tags:
   - "Chain-of-Query"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/video-bench_human-aligned_video_generation_benchmark/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/video-bench_human-aligned_video_generation_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video-Bench: Human-Aligned Video Generation Benchmark
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.04907](https://arxiv.org/abs/2504.04907)  
 **代码**: [https://github.com/Video-Bench/Video-Bench.git](https://github.com/Video-Bench/Video-Bench.git)  
 **领域**: 扩散模型  
-**关键词**: 视频生成评估, Benchmark, MLLM评估, 人类偏好对齐, Chain-of-Query
+**关键词**: 视频生成评估, Benchmark, MLLM评估, 人类偏好对齐, Chain-of-Query  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/video-bench_human-aligned_video_generation_benchmark/](https://papernotes.org/CVPR2025/video_generation/video-bench_human-aligned_video_generation_benchmark/)  
 
 ## 一句话总结
 

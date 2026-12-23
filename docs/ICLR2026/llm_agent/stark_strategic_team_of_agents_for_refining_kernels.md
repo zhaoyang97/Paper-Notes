@@ -13,13 +13,17 @@ tags:
   - "KernelBench"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/stark_strategic_team_of_agents_for_refining_kernels/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/stark_strategic_team_of_agents_for_refining_kernels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STARK: Strategic Team of Agents for Refining Kernels
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nWaZTH1JMx](https://openreview.net/forum?id=nWaZTH1JMx)  
 **代码**: 无  
 **领域**: Agent / LLM 代码生成 / GPU 内核优化  
-**关键词**: 多智能体, GPU Kernel 优化, 策略搜索, 树记忆, KernelBench
+**关键词**: 多智能体, GPU Kernel 优化, 策略搜索, 树记忆, KernelBench  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/stark_strategic_team_of_agents_for_refining_kernels/](https://papernotes.org/ICLR2026/llm_agent/stark_strategic_team_of_agents_for_refining_kernels/)  
 
 ## 一句话总结
 STARK 把 GPU kernel 优化重构成「专业团队协作 + 在树记忆上做策略搜索」的智能体框架——用 plan/code/debug 三个分工的 LLM 智能体、带锚点的 grounded instruction、按角色定制的动态上下文窗口和自适应 ε-greedy 搜索，模拟资深工程师的迭代调优流程，在 KernelBench 上相比基线智能体最高拿到 16× 的运行时加速。

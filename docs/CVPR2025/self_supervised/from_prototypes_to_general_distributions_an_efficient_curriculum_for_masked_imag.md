@@ -13,13 +13,17 @@ tags:
   - "训练加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/self_supervised/from_prototypes_to_general_distributions_an_efficient_curriculum_for_masked_imag/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/self_supervised/from_prototypes_to_general_distributions_an_efficient_curriculum_for_masked_imag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Prototypes to General Distributions: An Efficient Curriculum for Masked Image Modeling
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.10685](https://arxiv.org/abs/2411.10685)  
 **代码**: 无  
 **领域**: 自监督学习  
-**关键词**: MAE课程学习、原型样本、K-means聚类、温度采样、训练加速
+**关键词**: MAE课程学习、原型样本、K-means聚类、温度采样、训练加速  
+**网页版**: [https://papernotes.org/CVPR2025/self_supervised/from_prototypes_to_general_distributions_an_efficient_curriculum_for_masked_imag/](https://papernotes.org/CVPR2025/self_supervised/from_prototypes_to_general_distributions_an_efficient_curriculum_for_masked_imag/)  
 
 ## 一句话总结
 提出原型驱动的 MAE 课程学习——用 K-means 聚类识别数据集中的"原型"样本（靠近聚类中心的代表性图像），通过温度控制的采样策略从原型逐步过渡到全分布训练，实现 8× 训练加速（200 epoch 原型课程 ≈ 800 epoch 标准 MAE）。

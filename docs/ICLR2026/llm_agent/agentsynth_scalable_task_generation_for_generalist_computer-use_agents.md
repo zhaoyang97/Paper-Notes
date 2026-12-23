@@ -13,6 +13,9 @@ tags:
   - "长程任务基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/agentsynth_scalable_task_generation_for_generalist_computer-use_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/agentsynth_scalable_task_generation_for_generalist_computer-use_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentSynth: Scalable Task Generation for Generalist Computer-Use Agents
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/sunblaze-ucb/AgentSynth](https://github.com/sunblaze-ucb/AgentSynth)  
 **领域**: LLM Agent  
 **关键词**: 合成数据生成, 计算机使用代理, 信息不对称, 任务链式组合, 长程任务基准  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/agentsynth_scalable_task_generation_for_generalist_computer-use_agents/](https://papernotes.org/ICLR2026/llm_agent/agentsynth_scalable_task_generation_for_generalist_computer-use_agents/)  
 
 ## 一句话总结
 提出AgentSynth pipeline，利用信息不对称原理（正向逐步生成简单、反向整体求解困难）将简单子任务链式组合为复杂长程计算机使用任务，自动生成6000+多样化任务和轨迹，每条轨迹仅需$0.60，SOTA Agent在最高难度下成功率仅4%。

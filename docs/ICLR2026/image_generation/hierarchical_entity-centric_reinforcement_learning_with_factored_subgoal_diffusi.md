@@ -13,13 +13,17 @@ tags:
   - "子目标生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/hierarchical_entity-centric_reinforcement_learning_with_factored_subgoal_diffusi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/hierarchical_entity-centric_reinforcement_learning_with_factored_subgoal_diffusi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Entity-centric Reinforcement Learning with Factored Subgoal Diffusion
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.02722](https://arxiv.org/abs/2602.02722)  
 **代码**: [GitHub](https://github.com/DanHrmti/HECRL)  
 **领域**: 扩散模型  
-**关键词**: 层次强化学习, 目标条件RL, 扩散模型, 实体中心, 子目标生成
+**关键词**: 层次强化学习, 目标条件RL, 扩散模型, 实体中心, 子目标生成  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/hierarchical_entity-centric_reinforcement_learning_with_factored_subgoal_diffusi/](https://papernotes.org/ICLR2026/image_generation/hierarchical_entity-centric_reinforcement_learning_with_factored_subgoal_diffusi/)  
 
 ## 一句话总结
 提出HECRL，一个层次化实体中心离线目标条件RL框架，结合基于价值的GCRL智能体和因子化子目标扩散模型，在多实体长时域任务中实现150%+的成功率提升。

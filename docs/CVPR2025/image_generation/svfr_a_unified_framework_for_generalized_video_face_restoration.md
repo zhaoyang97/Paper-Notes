@@ -13,13 +13,17 @@ tags:
   - "统一框架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/svfr_a_unified_framework_for_generalized_video_face_restoration/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/svfr_a_unified_framework_for_generalized_video_face_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SVFR: A Unified Framework for Generalized Video Face Restoration
 
 **会议**: CVPR 2025  
 **arXiv**: [2501.01235](https://arxiv.org/abs/2501.01235)  
 **代码**: [https://github.com/wangzhiyaoo/SVFR](https://github.com/wangzhiyaoo/SVFR)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 视频人脸修复, 多任务学习, 扩散模型, 时序一致性, 统一框架
+**关键词**: 视频人脸修复, 多任务学习, 扩散模型, 时序一致性, 统一框架  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/svfr_a_unified_framework_for_generalized_video_face_restoration/](https://papernotes.org/CVPR2025/image_generation/svfr_a_unified_framework_for_generalized_video_face_restoration/)  
 
 ## 一句话总结
 本文提出 SVFR，一个基于 Stable Video Diffusion 的统一视频人脸修复框架，将盲人脸修复（BFR）、着色和修复三个任务纳入同一模型中联合训练，通过任务嵌入、统一隐空间正则化和面部先验学习等设计，在多个视频人脸修复任务上取得 SOTA 效果。

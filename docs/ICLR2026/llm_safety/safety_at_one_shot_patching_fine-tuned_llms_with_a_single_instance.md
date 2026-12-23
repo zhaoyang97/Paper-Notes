@@ -13,13 +13,17 @@ tags:
   - "单样本修补"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/safety_at_one_shot_patching_fine-tuned_llms_with_a_single_instance/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/safety_at_one_shot_patching_fine-tuned_llms_with_a_single_instance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Safety at One Shot: Patching Fine-Tuned LLMs with A Single Instance
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EyH8Fu3vtZ](https://openreview.net/forum?id=EyH8Fu3vtZ)  
 **代码**: https://github.com/Kevin-Zh-CS/safety-at-one-shot  
 **领域**: LLM 安全 / 微调攻击防御 / 对齐恢复  
-**关键词**: 微调攻击, 安全对齐恢复, 双层优化, 低秩梯度, 单样本修补
+**关键词**: 微调攻击, 安全对齐恢复, 双层优化, 低秩梯度, 单样本修补  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/safety_at_one_shot_patching_fine-tuned_llms_with_a_single_instance/](https://papernotes.org/ICLR2026/llm_safety/safety_at_one_shot_patching_fine-tuned_llms_with_a_single_instance/)  
 
 ## 一句话总结
 针对"用户上传数据微调会破坏 LLM 安全对齐"这一 LMaaS 安全隐患，本文发现只需**一条**精心挑选的安全样本、微调几个 epoch，就能把被大规模有害数据污染的模型完全拉回对齐水平（ASR 归零）且几乎不损失任务效用，并用安全梯度的低秩结构从理论上解释了为什么"一条样本"就够。

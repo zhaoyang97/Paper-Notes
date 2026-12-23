@@ -13,13 +13,17 @@ tags:
   - "训练无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/rethinking_global_text_conditioning_in_diffusion_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/rethinking_global_text_conditioning_in_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Global Text Conditioning in Diffusion Transformers
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=65Ai8mLfjI](https://openreview.net/forum?id=65Ai8mLfjI)  
 **代码**: https://github.com/quickjkee/modulation-guidance  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 扩散 Transformer, 全局文本条件, pooled embedding, 调制引导, 训练无关
+**关键词**: 扩散 Transformer, 全局文本条件, pooled embedding, 调制引导, 训练无关  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/rethinking_global_text_conditioning_in_diffusion_transformers/](https://papernotes.org/ICLR2026/image_generation/rethinking_global_text_conditioning_in_diffusion_transformers/)  
 
 ## 一句话总结
 本文系统分析了扩散 Transformer 里「pooled 文本嵌入经调制层注入」这条全局条件通路，发现它在常规用法下几乎不起作用，但把它从「条件」改用作「引导方向」后，能以训练无关、几乎零开销的方式显著提升文生图/视频和图像编辑的画质与可控性。

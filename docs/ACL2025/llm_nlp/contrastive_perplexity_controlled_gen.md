@@ -13,6 +13,9 @@ tags:
   - "硬负样本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/contrastive_perplexity_controlled_gen/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/contrastive_perplexity_controlled_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contrastive Perplexity for Controlled Generation: An Application in Detoxifying Large Language Models
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/SAP-samples/acl2025-contrastive-perplexity/](https://github.com/SAP-samples/acl2025-contrastive-perplexity/)  
 **领域**: LLM/NLP  
 **关键词**: 可控生成, 去毒化, 对比学习, 困惑度, 硬负样本  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/contrastive_perplexity_controlled_gen/](https://papernotes.org/ACL2025/llm_nlp/contrastive_perplexity_controlled_gen/)  
 
 ## 一句话总结
 提出基于原型对比困惑度（Contrastive Perplexity, CP）的框架，通过构造语义相似但毒性属性不同的正负样本对，在困惑度空间中进行对比学习来微调 LLM，实现显著的毒性降低（Mistral-7b 毒性从 33.1% 降至 4.3%）且几乎不影响下游任务性能。

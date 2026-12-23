@@ -13,13 +13,17 @@ tags:
   - "协同监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/mscd-gs_motion-separated_cooperative_deblurring_dynamic_reconstruction_via_gauss/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/mscd-gs_motion-separated_cooperative_deblurring_dynamic_reconstruction_via_gauss/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MSCD-GS: Motion-Separated Cooperative Deblurring Dynamic Reconstruction via Gaussian Splatting
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liao_MSCD-GS_Motion-Separated_Cooperative_Deblurring_Dynamic_Reconstruction_via_Gaussian_Splatting_CVPR_2026_paper.html)  
 **代码**: https://liaoyongjian1.github.io/MSCD-GS/ （项目主页）  
 **领域**: 重建与渲染  
-**关键词**: 4D高斯泼溅, 运动去模糊, 动态重建, 静动分离, 协同监督
+**关键词**: 4D高斯泼溅, 运动去模糊, 动态重建, 静动分离, 协同监督  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/mscd-gs_motion-separated_cooperative_deblurring_dynamic_reconstruction_via_gauss/](https://papernotes.org/CVPR2026/3d_reconstruction/mscd-gs_motion-separated_cooperative_deblurring_dynamic_reconstruction_via_gauss/)  
 
 ## 一句话总结
 针对单目相机拍摄的动态场景里普遍存在的运动模糊，MSCD-GS 把高斯点分成静态、动态两类分别建模其曝光时间内的运动，用两套运动感知 MLP 合成虚拟清晰图像，再配合一个去模糊网络的先验做协同正则约束，从模糊输入里重建出高质量 4D 动态场景，在 Stereo Blur 和真实模糊数据集上去模糊与新视角合成均超过现有方法且训练更快。

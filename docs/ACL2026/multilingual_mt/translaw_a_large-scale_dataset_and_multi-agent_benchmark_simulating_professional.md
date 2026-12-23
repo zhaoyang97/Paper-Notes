@@ -13,13 +13,17 @@ tags:
   - "人工评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/translaw_a_large-scale_dataset_and_multi-agent_benchmark_simulating_professional/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/translaw_a_large-scale_dataset_and_multi-agent_benchmark_simulating_professional/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TransLaw: A Large-Scale Dataset and Multi-Agent Benchmark Simulating Professional Translation of Hong Kong Case Law
 
 **会议**: ACL2026  
 **arXiv**: [2507.00875](https://arxiv.org/abs/2507.00875)  
 **代码**: 未公开代码链接（论文称释放 HKCFA Judgement 97-22 数据集）  
 **领域**: 信息检索 / 法律机器翻译 / 多智能体  
-**关键词**: 法律翻译, 香港判例法, 多智能体, RAG术语检索, 人工评测
+**关键词**: 法律翻译, 香港判例法, 多智能体, RAG术语检索, 人工评测  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/translaw_a_large-scale_dataset_and_multi-agent_benchmark_simulating_professional/](https://papernotes.org/ACL2026/multilingual_mt/translaw_a_large-scale_dataset_and_multi-agent_benchmark_simulating_professional/)  
 
 ## 一句话总结
 这篇论文构建了首个面向香港终审法院判词英中翻译的句级平行数据集 HKCFA Judgement 97-22，并提出模拟专业法律翻译流程的 TransLaw 多智能体系统，在自动指标、人类法律译者评测和成本分析上都显著优于单一翻译 agent。

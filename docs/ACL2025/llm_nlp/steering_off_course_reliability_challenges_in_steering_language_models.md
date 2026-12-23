@@ -13,13 +13,17 @@ tags:
   - "可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/steering_off_course_reliability_challenges_in_steering_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/steering_off_course_reliability_challenges_in_steering_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Steering off Course: Reliability Challenges in Steering Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2504.04635](https://arxiv.org/abs/2504.04635)  
 **代码**: [github](https://github.com/patrickdasilva/steering-off-course)  
 **领域**: LLM/NLP  
-**关键词**: 语言模型引导, 激活修补, DoLa, 功能向量, 可解释性
+**关键词**: 语言模型引导, 激活修补, DoLa, 功能向量, 可解释性  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/steering_off_course_reliability_challenges_in_steering_language_models/](https://papernotes.org/ACL2025/llm_nlp/steering_off_course_reliability_challenges_in_steering_language_models/)  
 
 ## 一句话总结
 

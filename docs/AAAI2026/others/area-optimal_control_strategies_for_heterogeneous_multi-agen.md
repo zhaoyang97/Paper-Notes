@@ -14,6 +14,9 @@ tags:
   - "零和博弈"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/area-optimal_control_strategies_for_heterogeneous_multi-agen/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/area-optimal_control_strategies_for_heterogeneous_multi-agen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Area-Optimal Control Strategies for Heterogeneous Multi-Agent Pursuit
 
 **会议**: AAAI 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 无  
 **领域**: 其他  
 **关键词**: 追逃博弈, 异构多智能体, Apollonius圆, 面积最优, 闭式控制律, 安全可达集, 零和博弈  
+**网页版**: [https://papernotes.org/AAAI2026/others/area-optimal_control_strategies_for_heterogeneous_multi-agen/](https://papernotes.org/AAAI2026/others/area-optimal_control_strategies_for_heterogeneous_multi-agen/)  
 
 ## 一句话总结
 

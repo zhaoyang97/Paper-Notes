@@ -13,6 +13,9 @@ tags:
   - "动态秩分配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/energy-structured_low-rank_adaptation_for_continual_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/energy-structured_low-rank_adaptation_for_continual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Energy-Structured Low-Rank Adaptation for Continual Learning
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 暂未公开  
 **领域**: 模型压缩 / LoRA / 持续学习  
 **关键词**: continual learning, LoRA, 正交子空间, 能量集中, 动态秩分配  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/energy-structured_low-rank_adaptation_for_continual_learning/](https://papernotes.org/ICML2026/model_compression/energy-structured_low-rank_adaptation_for_continual_learning/)  
 
 ## 一句话总结
 E2-LoRA 不在参数空间或输入特征空间做正交约束，而是把视角换到"任务引起的输出特征漂移" $\Delta \mathbf{Y}_t = \Delta \mathbf{W}_t \mathbf{X}_t$，对它做 SVD 后把 LoRA 参数重排到能量集中且按秩有序的基上，从而能丢掉低能量秩、把容量回收给新任务，并配合按能量保留率自适应分配秩的策略，在多个持续学习基准上拿到 SOTA。

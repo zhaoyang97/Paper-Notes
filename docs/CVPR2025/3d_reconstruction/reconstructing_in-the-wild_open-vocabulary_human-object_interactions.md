@@ -13,13 +13,17 @@ tags:
   - "HOI数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/reconstructing_in-the-wild_open-vocabulary_human-object_interactions/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/reconstructing_in-the-wild_open-vocabulary_human-object_interactions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reconstructing In-the-Wild Open-Vocabulary Human-Object Interactions
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.15898](https://arxiv.org/abs/2503.15898)  
 **代码**: [GitHub](https://wenboran2002.github.io/3dhoi/)  
 **领域**: 重建与渲染  
-**关键词**: 人物交互重建, 开放词汇, 3D高斯溅射, 接触区域估计, HOI数据集
+**关键词**: 人物交互重建, 开放词汇, 3D高斯溅射, 接触区域估计, HOI数据集  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/reconstructing_in-the-wild_open-vocabulary_human-object_interactions/](https://papernotes.org/CVPR2025/3d_reconstruction/reconstructing_in-the-wild_open-vocabulary_human-object_interactions/)  
 
 ## 一句话总结
 

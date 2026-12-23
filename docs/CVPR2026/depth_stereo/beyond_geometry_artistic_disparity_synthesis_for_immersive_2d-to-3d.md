@@ -13,13 +13,17 @@ tags:
   - "深度风格"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/depth_stereo/beyond_geometry_artistic_disparity_synthesis_for_immersive_2d-to-3d/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/beyond_geometry_artistic_disparity_synthesis_for_immersive_2d-to-3d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Geometry: Artistic Disparity Synthesis for Immersive 2D-to-3D
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.05906](https://arxiv.org/abs/2603.05906)  
 **代码**: 无（暂未开源）  
 **领域**: 深度、法线与立体  
-**关键词**: 2D-to-3D转换, 艺术视差合成, 立体电影, 双路径架构, 深度风格
+**关键词**: 2D-to-3D转换, 艺术视差合成, 立体电影, 双路径架构, 深度风格  
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/beyond_geometry_artistic_disparity_synthesis_for_immersive_2d-to-3d/](https://papernotes.org/CVPR2026/depth_stereo/beyond_geometry_artistic_disparity_synthesis_for_immersive_2d-to-3d/)  
 
 ## 一句话总结
 提出"艺术视差合成"新范式（Art3D），将2D-to-3D转换目标从几何精度转向艺术表达，通过双路径架构解耦全局深度风格与局部艺术效果，从专业3D电影数据中学习导演意图。

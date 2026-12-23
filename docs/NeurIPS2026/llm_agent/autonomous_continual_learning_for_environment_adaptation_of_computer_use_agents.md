@@ -13,6 +13,9 @@ tags:
   - "自动评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/autonomous_continual_learning_for_environment_adaptation_of_computer_use_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/autonomous_continual_learning_for_environment_adaptation_of_computer_use_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Autonomous Continual Learning for Environment Adaptation of Computer-Use Agents
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=FHgXFf6vU1](https://openreview.net/forum?id=FHgXFf6vU1)  
 **代码**: [https://github.com/OSU-NLP-Group/ACuRL](https://github.com/OSU-NLP-Group/ACuRL)  
 **领域**: LLM Agent  
-**关键词**: 计算机使用智能体, 终身持续学习, 强化学习, 课程学习, 自动评估
+**关键词**: 计算机使用智能体, 终身持续学习, 强化学习, 课程学习, 自动评估  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/autonomous_continual_learning_for_environment_adaptation_of_computer_use_agents/](https://papernotes.org/NeurIPS2026/llm_agent/autonomous_continual_learning_for_environment_adaptation_of_computer_use_agents/)  
 
 ## 一句话总结
 提出了首个面向计算机使用智能体（CUA）的自主课程强化学习框架 ACuRL，通过环境自主探索与上下文审查生成贴合当前能力进阶的课程任务，结合基于状态差异分析的高精度评估器 CUAJudge，实现零人工标注下的环境持续自适应与抗遗忘。

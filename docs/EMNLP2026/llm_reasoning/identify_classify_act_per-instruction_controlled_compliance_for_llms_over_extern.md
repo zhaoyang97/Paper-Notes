@@ -13,12 +13,16 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/identify_classify_act_per-instruction_controlled_compliance_for_llms_over_extern/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/identify_classify_act_per-instruction_controlled_compliance_for_llms_over_extern/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Identify, Classify, Act: Per-Instruction Controlled Compliance for LLMs over External Data
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1092/)  
 **领域**: LLM 推理  
-**关键词**: 外部数据指令分类, 间接提示注入防御, 受控合规, 生成式裁判模型, 强化学习
+**关键词**: 外部数据指令分类, 间接提示注入防御, 受控合规, 生成式裁判模型, 强化学习  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/identify_classify_act_per-instruction_controlled_compliance_for_llms_over_extern/](https://papernotes.org/EMNLP2026/llm_reasoning/identify_classify_act_per-instruction_controlled_compliance_for_llms_over_extern/)  
 
 ## 一句话总结
 针对外部数据中合法指令与恶意提示注入交织导致的“过度拒绝”与“过度顺从”困境，本文形式化了“外部数据指令分类”（EDIC）任务，通过场景对齐的反事实数据合成构建正交对比样本，并利用两阶段生成式裁判模型提供细粒度解耦奖励，引导大模型在 CoT 推理中实现逐条指令的识别、分类与受控遵循。

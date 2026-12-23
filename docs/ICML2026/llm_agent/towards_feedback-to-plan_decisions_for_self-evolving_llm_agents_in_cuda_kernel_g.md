@@ -13,13 +13,17 @@ tags:
   - "Banzhaf value"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/towards_feedback-to-plan_decisions_for_self-evolving_llm_agents_in_cuda_kernel_g/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/towards_feedback-to-plan_decisions_for_self-evolving_llm_agents_in_cuda_kernel_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Feedback-to-Plan Decisions for Self-Evolving LLM Agents in CUDA Kernel Generation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.26720](https://arxiv.org/abs/2605.26720)  
 **代码**: https://github.com/yuxuan-z19/cudanalyst (有)  
 **领域**: LLM Agent / 代码生成 / CUDA Kernel 优化  
-**关键词**: self-evolving agent, CUDA kernel, 反馈归因, 轨迹冻结, Banzhaf value
+**关键词**: self-evolving agent, CUDA kernel, 反馈归因, 轨迹冻结, Banzhaf value  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/towards_feedback-to-plan_decisions_for_self-evolving_llm_agents_in_cuda_kernel_g/](https://papernotes.org/ICML2026/llm_agent/towards_feedback-to-plan_decisions_for_self-evolving_llm_agents_in_cuda_kernel_g/)  
 
 ## 一句话总结
 针对自演化 LLM agent 写 CUDA kernel 的场景，提出 CUDAnalyst：通过"冻结某一代中间程序状态 + 选择性注入/屏蔽反馈"做生成级干预，并用 Banzhaf 联盟博弈解构 debugger / analyzer / profiler 三类反馈的边际贡献和高阶交互，得出"显式 plan 只有在反馈对齐时才有用、强模型的 plan 可向同家族弱模型迁移"等四条结论，并据此设计出 2.08×–10.32× 超过 torch.compile 的 CuGEdit 插件。

@@ -12,13 +12,17 @@ tags:
   - "FLOPs效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/asymmetric_duos_sidekicks_improve_uncertainty/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/asymmetric_duos_sidekicks_improve_uncertainty/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Asymmetric Duos: Sidekicks Improve Uncertainty
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.18636](https://arxiv.org/abs/2505.18636)  
 **代码**: [https://github.com/timgzhou/asymmetric-duos](https://github.com/timgzhou/asymmetric-duos)  
 **领域**: 不确定性估计  
-**关键词**: 不确定性量化, 深度集成, 非对称配对, 温度缩放, FLOPs效率
+**关键词**: 不确定性量化, 深度集成, 非对称配对, 温度缩放, FLOPs效率  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/asymmetric_duos_sidekicks_improve_uncertainty/](https://papernotes.org/NeurIPS2025/others/asymmetric_duos_sidekicks_improve_uncertainty/)  
 
 ## 一句话总结
 Asymmetric Duos（AD）将一个大模型与一个小"sidekick"配对——通过温度加权的 logit 平均融合两者预测，在仅增加 10-20% FLOPs 的条件下达到接近 5× 深度集成的不确定性估计质量，RN50 AD（5% FLOPs 额外开销）在 AUROC/AURC/SAC@98 上接近 m=5 深度集成（400% 额外 FLOPs）。

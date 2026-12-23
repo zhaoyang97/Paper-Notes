@@ -13,13 +13,17 @@ tags:
   - "RoPE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/resched_rethinking_flexible_job_shop_scheduling_from_a_transformer-based_archite/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/resched_rethinking_flexible_job_shop_scheduling_from_a_transformer-based_archite/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RESCHED: Rethinking Flexible Job Shop Scheduling from a Transformer-based Architecture with Simplified States
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=s5pWbwf2tk](https://openreview.net/forum?id=s5pWbwf2tk)  
 **代码**: https://github.com/XiangjieXiao/ReSched  
 **领域**: 强化学习 / 组合优化 / 神经调度  
-**关键词**: 柔性作业车间调度, 深度强化学习, Transformer, 极简状态, RoPE
+**关键词**: 柔性作业车间调度, 深度强化学习, Transformer, 极简状态, RoPE  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/resched_rethinking_flexible_job_shop_scheduling_from_a_transformer-based_archite/](https://papernotes.org/ICLR2026/reinforcement_learning/resched_rethinking_flexible_job_shop_scheduling_from_a_transformer-based_archite/)  
 
 ## 一句话总结
 RESCHED 把柔性作业车间调度（FJSP）的状态从「20+ 个手工特征 + 历史依赖」砍到只剩 4 个核心特征，再配一个针对调度量身改造的双分支 Transformer（用 RoPE 编码工序顺序、把工时边特征塞进 attention 的 value、用自连接缓解工序/机器数量失衡），仅用最朴素的 REINFORCE 训练，就在 FJSP 上超过了所有调度规则与 SOTA 的图神经网络方法，并能零改动地泛化到 JSSP 和 FFSP 两个变体。

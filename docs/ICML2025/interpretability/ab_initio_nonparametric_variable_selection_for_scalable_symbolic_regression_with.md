@@ -13,13 +13,17 @@ tags:
   - "高维数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/interpretability/ab_initio_nonparametric_variable_selection_for_scalable_symbolic_regression_with/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/interpretability/ab_initio_nonparametric_variable_selection_for_scalable_symbolic_regression_with/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ab Initio Nonparametric Variable Selection for Scalable Symbolic Regression with Large p
 
 **会议**: ICML2025  
 **arXiv**: [2410.13681](https://arxiv.org/abs/2410.13681)  
 **代码**: [GitHub - PAN_SR](https://github.com/mattsheng/PAN_SR)  
 **领域**: 可解释性  
-**关键词**: 符号回归, 变量选择, 非参数方法, BART, 高维数据
+**关键词**: 符号回归, 变量选择, 非参数方法, BART, 高维数据  
+**网页版**: [https://papernotes.org/ICML2025/interpretability/ab_initio_nonparametric_variable_selection_for_scalable_symbolic_regression_with/](https://papernotes.org/ICML2025/interpretability/ab_initio_nonparametric_variable_selection_for_scalable_symbolic_regression_with/)  
 
 ## 一句话总结
 提出 PAN+SR 框架，通过基于 BART 的非参数变量预筛选，将高维符号回归问题降维至低维子空间，使 19 种现有 SR 方法在高维场景下均获显著性能提升。

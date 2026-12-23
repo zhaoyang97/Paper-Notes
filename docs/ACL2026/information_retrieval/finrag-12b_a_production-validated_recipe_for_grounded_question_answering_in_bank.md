@@ -13,13 +13,17 @@ tags:
   - "W4A16 量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/finrag-12b_a_production-validated_recipe_for_grounded_question_answering_in_bank/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/finrag-12b_a_production-validated_recipe_for_grounded_question_answering_in_bank/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FinRAG-12B: A Production-Validated Recipe for Grounded Question Answering in Banking
 
 **会议**: ACL 2026  
 **arXiv**: [2605.05482](https://arxiv.org/abs/2605.05482)  
 **代码**: 未开源 (Stage 1 可基于 RAG-v1 复现)  
 **领域**: RAG / 金融 / 模型压缩  
-**关键词**: 金融问答, 引用 grounding, calibrated refusal, curriculum learning, W4A16 量化
+**关键词**: 金融问答, 引用 grounding, calibrated refusal, curriculum learning, W4A16 量化  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/finrag-12b_a_production-validated_recipe_for_grounded_question_answering_in_bank/](https://papernotes.org/ACL2026/information_retrieval/finrag-12b_a_production-validated_recipe_for_grounded_question_answering_in_bank/)  
 
 ## 一句话总结
 Kasisto 团队基于 Gemma 3 12B-IT，用 143M token 的数据高效配方 (LLM-as-Judge 过滤 + 引用标注 + 22% 不可回答样本 + 两阶段 curriculum) 训出 FinRAG-12B，并通过 W4A16 量化压到 8.4 GB 单卡部署——答案质量 (JudgeLM 6.21) 和引用质量 (73.1) 都超过 GPT-4.1，refusal 比例 12% 介于 base 的不安全 4.3% 和 GPT-4.1 的过度拒绝 20.2% 之间，在 40+ 家金融机构上线后查询解决率显著提升 +7.1pp ($p<0.001$)，延迟和成本相比 GPT-4.1 分别便宜 3–5× 和 20–50×。

@@ -13,13 +13,17 @@ tags:
   - "视频对象分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/3d_understanding/motion4d_learning_3d-consistent_motion_and_semantics_for_4d_scene_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_understanding/motion4d_learning_3d-consistent_motion_and_semantics_for_4d_scene_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Motion4D: Learning 3D-Consistent Motion and Semantics for 4D Scene Understanding
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.03601](https://arxiv.org/abs/2512.03601)  
 **代码**: [GitHub](https://hrzhou2.github.io/motion4d-web/)  
 **领域**: 3D表示与场景理解  
-**关键词**: 4D场景理解, 3D高斯溅射, 运动估计, 语义分割, 视频对象分割
+**关键词**: 4D场景理解, 3D高斯溅射, 运动估计, 语义分割, 视频对象分割  
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_understanding/motion4d_learning_3d-consistent_motion_and_semantics_for_4d_scene_understanding/](https://papernotes.org/NeurIPS2025/3d_understanding/motion4d_learning_3d-consistent_motion_and_semantics_for_4d_scene_understanding/)  
 
 ## 一句话总结
 

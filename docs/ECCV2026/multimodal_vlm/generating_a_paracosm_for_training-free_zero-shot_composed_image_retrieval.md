@@ -13,13 +13,17 @@ tags:
   - "合成图像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/multimodal_vlm/generating_a_paracosm_for_training-free_zero-shot_composed_image_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/generating_a_paracosm_for_training-free_zero-shot_composed_image_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generating a Paracosm for Training-Free Zero-Shot Composed Image Retrieval
 
 **会议**: ECCV 2026  
 **arXiv**: [2602.00813](https://arxiv.org/abs/2602.00813)  
 **代码**: [https://github.com/leowangtong/Paracosm/](https://github.com/leowangtong/Paracosm/)  
 **领域**: 多模态 VLM  
-**关键词**: 组合式图像检索、零样本检索、无训练、LMM、合成图像
+**关键词**: 组合式图像检索、零样本检索、无训练、LMM、合成图像  
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/generating_a_paracosm_for_training-free_zero-shot_composed_image_retrieval/](https://papernotes.org/ECCV2026/multimodal_vlm/generating_a_paracosm_for_training-free_zero-shot_composed_image_retrieval/)  
 
 ## 一句话总结
 Paracosm 首次将 LMM 的图像编辑能力引入零样本组合式图像检索，对多模态查询直接生成"心理图像"（mental image）并同时为数据库图像创建合成对等物，将查询和数据库统一到一个合成空间（paracosm）中进行匹配，以无训练方式大幅超越此前所有零样本方法，甚至媲美有监督方法。

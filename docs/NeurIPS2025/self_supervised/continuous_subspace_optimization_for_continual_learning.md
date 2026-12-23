@@ -15,13 +15,17 @@ tags:
   - "GaLore"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/self_supervised/continuous_subspace_optimization_for_continual_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/continuous_subspace_optimization_for_continual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous Subspace Optimization for Continual Learning (CoSO)
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.11816](https://arxiv.org/abs/2505.11816)  
 **作者**: Quan Cheng, Yuanyu Wan, Lingyu Wu, Chenping Hou, Lijun Zhang（南京大学、浙江大学、国防科技大学）  
 **领域**: 持续学习 / 参数高效微调  
-**关键词**: continual learning, catastrophic forgetting, Dynamic Subspace, Orthogonal Projection, Frequent Directions, LoRA, GaLore
+**关键词**: continual learning, catastrophic forgetting, Dynamic Subspace, Orthogonal Projection, Frequent Directions, LoRA, GaLore  
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/continuous_subspace_optimization_for_continual_learning/](https://papernotes.org/NeurIPS2025/self_supervised/continuous_subspace_optimization_for_continual_learning/)  
 
 ## 一句话总结
 

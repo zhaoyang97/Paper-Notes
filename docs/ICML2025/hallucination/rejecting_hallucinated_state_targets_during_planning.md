@@ -14,13 +14,17 @@ tags:
   - "可行性评估器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/hallucination/rejecting_hallucinated_state_targets_during_planning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/hallucination/rejecting_hallucinated_state_targets_during_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rejecting Hallucinated State Targets during Planning
 
 **会议**: ICML 2025  
 **arXiv**: [2410.07096](https://arxiv.org/abs/2410.07096)  
 **代码**: [https://github.com/mila-iqia/delusions](https://github.com/mila-iqia/delusions)  
 **领域**: 幻觉检测  
-**关键词**: 目标导向RL, 幻觉目标, 妄想行为, 后见重标记, OOD泛化, 可行性评估器
+**关键词**: 目标导向RL, 幻觉目标, 妄想行为, 后见重标记, OOD泛化, 可行性评估器  
+**网页版**: [https://papernotes.org/ICML2025/hallucination/rejecting_hallucinated_state_targets_during_planning/](https://papernotes.org/ICML2025/hallucination/rejecting_hallucinated_state_targets_during_planning/)  
 
 ## 一句话总结
 本文系统识别了目标导向决策规划中生成器产生不可行目标（幻觉目标）导致的"妄想行为"类型，并设计了一种可行性评估器（feasibility evaluator）作为附加模块来识别和拒绝这些不可行目标，结合离策略学习规则、分布式架构和后见重标记数据增强，在不修改原始智能体的前提下显著减少妄想行为并提升OOD泛化性能。

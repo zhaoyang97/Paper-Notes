@@ -13,6 +13,9 @@ tags:
   - "粒度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_alignment/autoregressive_direct_preference_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/autoregressive_direct_preference_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Autoregressive Direct Preference Optimization
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [项目页](https://stjohn2007.github.io/ADPO_project/)  
 **领域**: 对齐RLHF / 偏好优化  
 **关键词**: DPO, 自回归, Bradley-Terry, 前缀闭包, 粒度  
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/autoregressive_direct_preference_optimization/](https://papernotes.org/ICML2026/llm_alignment/autoregressive_direct_preference_optimization/)  
 
 ## 一句话总结
 作者发现 DPO 在推导目标函数时其实是"先按整条回答建 Bradley-Terry 偏好模型、事后才假设模型自回归",顺序反了;ADPO 把自回归假设**提前**到建 BT 模型之前——在输出空间的前缀闭包上定义能量函数,推出一个极简的新损失:把 DPO 里的求和符号从 log-sigmoid 内部**挪到外部**,并由此首次区分出"token 长度 $\mu$"与"反馈长度 $\mu'$"两个独立的长度度量,打通从整条回答到单 token 的任意粒度训练。

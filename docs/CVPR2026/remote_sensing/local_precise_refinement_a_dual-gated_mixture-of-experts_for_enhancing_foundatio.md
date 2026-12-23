@@ -13,13 +13,17 @@ tags:
   - "基础模型微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/local_precise_refinement_a_dual-gated_mixture-of-experts_for_enhancing_foundatio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/local_precise_refinement_a_dual-gated_mixture-of-experts_for_enhancing_foundatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Local Precise Refinement: A Dual-Gated Mixture-of-Experts for Enhancing Foundation Model Generalization against Spectral Shifts
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Local_Precise_Refinement_A_Dual-Gated_Mixture-of-Experts_for_Enhancing_Foundation_Model_CVPR_2026_paper.html)  
 **代码**: 项目页 https://nudt-sawlab.github.io/SpectralMoE/ （代码待开源）  
 **领域**: 遥感 / 域泛化语义分割 / 基础模型微调  
-**关键词**: 光谱遥感, 域泛化分割, 混合专家, 深度先验, 基础模型微调
+**关键词**: 光谱遥感, 域泛化分割, 混合专家, 深度先验, 基础模型微调  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/local_precise_refinement_a_dual-gated_mixture-of-experts_for_enhancing_foundatio/](https://papernotes.org/CVPR2026/remote_sensing/local_precise_refinement_a_dual-gated_mixture-of-experts_for_enhancing_foundatio/)  
 
 ## 一句话总结
 SpectralMoE 把冻结基础模型（DINOv3/DOFA）的每层特征送进一个**双门控 MoE**做逐空间位置的精细调制，并用从 RGB 波段估计出的深度结构先验通过 cross-attention 注入视觉特征，从而在七个跨传感器/跨区域/跨风格的光谱遥感域泛化分割基准上全部刷到 SOTA。

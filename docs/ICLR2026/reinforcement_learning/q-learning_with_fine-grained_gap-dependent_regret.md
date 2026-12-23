@@ -13,13 +13,17 @@ tags:
   - "tabular MDP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/q-learning_with_fine-grained_gap-dependent_regret/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/q-learning_with_fine-grained_gap-dependent_regret/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Q-Learning with Fine-Grained Gap-Dependent Regret
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fE0RJto3Na](https://openreview.net/forum?id=fE0RJto3Na)  
 **代码**: 随附补充材料（synthetic 实验）  
 **领域**: 强化学习 / 理论 / Regret 分析  
-**关键词**: model-free RL、gap-dependent regret、UCB-Hoeffding、多步自举、tabular MDP
+**关键词**: model-free RL、gap-dependent regret、UCB-Hoeffding、多步自举、tabular MDP  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/q-learning_with_fine-grained_gap-dependent_regret/](https://papernotes.org/ICLR2026/reinforcement_learning/q-learning_with_fine-grained_gap-dependent_regret/)  
 
 ## 一句话总结
 针对 episodic tabular MDP 的免模型强化学习，本文提出一套「把最优与次优状态-动作对分开统计访问频次」的细粒度分析框架，首次为 UCB-Hoeffding 证明了带单个间隙 $\Delta_h(s,a)$ 的细粒度 gap-dependent regret 上界，并据此修复了此前唯一的非 UCB 算法 AMB 在截断和鞅差条件上的两处缺陷，给出 ULCB-Hoeffding 与 Refined AMB 两个改进版本。

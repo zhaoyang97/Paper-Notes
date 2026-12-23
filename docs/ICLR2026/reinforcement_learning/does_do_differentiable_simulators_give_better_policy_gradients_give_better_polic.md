@@ -13,13 +13,17 @@ tags:
   - "不连续性检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/does_do_differentiable_simulators_give_better_policy_gradients_give_better_polic/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/does_do_differentiable_simulators_give_better_policy_gradients_give_better_polic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Does “Do Differentiable Simulators Give Better Policy Gradients?” Give Better Policy Gradients?
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=RUzxUqTpzW](https://openreview.net/forum?id=RUzxUqTpzW)  
 **代码**: 待确认  
 **领域**: 强化学习 / 策略梯度 / 可微仿真  
-**关键词**: 策略梯度、可微仿真、梯度估计、逆方差加权、不连续性检测
+**关键词**: 策略梯度、可微仿真、梯度估计、逆方差加权、不连续性检测  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/does_do_differentiable_simulators_give_better_policy_gradients_give_better_polic/](https://papernotes.org/ICLR2026/reinforcement_learning/does_do_differentiable_simulators_give_better_policy_gradients_give_better_polic/)  
 
 ## 一句话总结
 这是对 Suh et al. (2022) 同名工作的"再审视"：作者用一个只依赖函数值与梯度方差的轻量统计检验（DDCG）取代原来基于 REINFORCE 置信区间的不连续性检测，用单一超参就稳健复现并改进了原方法；更关键的是，他们提出逐步逆方差加权（IVW-H），在 MuJoCo 控制任务上无需任何不连续性检测就超过 GIPPO，从而论证：可控研究里"切换估计器"确实有用，但在实际机器人控制中，**真正的瓶颈往往是方差而非"经验偏差"**。

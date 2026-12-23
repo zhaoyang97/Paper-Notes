@@ -13,13 +13,17 @@ tags:
   - "程序性记忆"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/skill-pro_learning_reusable_skills_from_experience_via_non-parametric_ppo_for_ll/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/skill-pro_learning_reusable_skills_from_experience_via_non-parametric_ppo_for_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Skill-Pro: Learning Reusable Skills from Experience via Non-Parametric PPO for LLM Agents
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2602.01869](https://arxiv.org/abs/2602.01869)  
 **代码**: https://github.com/Miracle1207/Skill-Pro (有)  
 **领域**: LLM Agent / 程序性记忆 / 非参数优化  
-**关键词**: 可复用技能, Skill-MDP, 非参数 PPO, 语义梯度, 程序性记忆
+**关键词**: 可复用技能, Skill-MDP, 非参数 PPO, 语义梯度, 程序性记忆  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/skill-pro_learning_reusable_skills_from_experience_via_non-parametric_ppo_for_ll/](https://papernotes.org/ICML2026/llm_agent/skill-pro_learning_reusable_skills_from_experience_via_non-parametric_ppo_for_ll/)  
 
 ## 一句话总结
 Skill-Pro 把 LLM agent 的交互经验显式抽成"激活+执行+终止"三件套的 Skill，用语义梯度生成候选 Skill、再用 PPO 风格的信任域验证 (PPO Gate) 决定是否纳入，最终在 ALFWorld / Mastermind 上以 ~800 token 的极小记忆库实现 0.85+ 的复用率和显著性能提升。

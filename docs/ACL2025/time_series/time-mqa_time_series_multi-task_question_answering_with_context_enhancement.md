@@ -13,13 +13,17 @@ tags:
   - "TSQA dataset"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/time_series/time-mqa_time_series_multi-task_question_answering_with_context_enhancement/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/time_series/time-mqa_time_series_multi-task_question_answering_with_context_enhancement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Time-MQA: Time Series Multi-Task Question Answering with Context Enhancement
 
 **会议**: ACL 2025  
 **arXiv**: [2503.01875](https://arxiv.org/abs/2503.01875)  
 **代码**: [HuggingFace](https://huggingface.co/Time-MQA) (有，含数据集和模型)  
 **领域**: 时间序列/LLM  
-**关键词**: time series QA, multi-task learning, context enhancement, LLM fine-tuning, TSQA dataset
+**关键词**: time series QA, multi-task learning, context enhancement, LLM fine-tuning, TSQA dataset  
+**网页版**: [https://papernotes.org/ACL2025/time_series/time-mqa_time_series_multi-task_question_answering_with_context_enhancement/](https://papernotes.org/ACL2025/time_series/time-mqa_time_series_multi-task_question_answering_with_context_enhancement/)  
 
 ## 一句话总结
 提出Time-MQA框架和TSQA数据集（~200k QA对），将时间序列的预测、填补、异常检测、分类和开放式推理问答统一到自然语言问答范式下，通过持续预训练LLM使其具备时间序列理解和推理能力。

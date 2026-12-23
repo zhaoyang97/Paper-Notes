@@ -13,13 +13,17 @@ tags:
   - "视频理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/hope_hybrid_of_position_embedding_for_long_context_visionlan/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/hope_hybrid_of_position_embedding_for_long_context_visionlan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HoPE: Hybrid of Position Embedding for Long Context Vision-Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.20444](https://arxiv.org/abs/2505.20444)  
 **代码**: [GitHub](https://github.com/hrlics/HoPE)  
 **领域**: 多模态VLM / 位置编码  
-**关键词**: 旋转位置编码, 长上下文, 频率分配, 视觉语言模型, 视频理解
+**关键词**: 旋转位置编码, 长上下文, 频率分配, 视觉语言模型, 视频理解  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/hope_hybrid_of_position_embedding_for_long_context_visionlan/](https://papernotes.org/NeurIPS2025/multimodal_vlm/hope_hybrid_of_position_embedding_for_long_context_visionlan/)  
 
 ## 一句话总结
 

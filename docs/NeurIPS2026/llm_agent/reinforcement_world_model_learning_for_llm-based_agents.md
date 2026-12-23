@@ -13,6 +13,9 @@ tags:
   - "模拟到真实对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/reinforcement_world_model_learning_for_llm-based_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/reinforcement_world_model_learning_for_llm-based_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reinforcement World Model Learning for LLM-based Agents
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=VUh75nf7CQ](https://openreview.net/forum?id=VUh75nf7CQ)  
 **论文**: [https://arxiv.org/abs/2602.05842](https://arxiv.org/abs/2602.05842)  
 **领域**: LLM Agent  
-**关键词**: LLM智能体, 世界模型, 强化学习, GRPO, 模拟到真实对齐
+**关键词**: LLM智能体, 世界模型, 强化学习, GRPO, 模拟到真实对齐  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/reinforcement_world_model_learning_for_llm-based_agents/](https://papernotes.org/NeurIPS2026/llm_agent/reinforcement_world_model_learning_for_llm-based_agents/)  
 
 ## 一句话总结
 本文提出强化世界模型学习（RWML），无需专家轨迹或任务胜负奖励，直接利用文本嵌入空间的模拟-真实差距构建轻量化奖励，通过 GRPO 赋予单模型大语言智能体自监督动作条件环境动态建模与推理能力。

@@ -13,13 +13,17 @@ tags:
   - "AI智能体安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/reinforcement_learning/lisa_lifelong_safety_adaptation_via_conservative_policy_induction/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/lisa_lifelong_safety_adaptation_via_conservative_policy_induction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiSA: Lifelong Safety Adaptation via Conservative Policy Induction
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.14454](https://arxiv.org/abs/2605.14454)  
 **OpenReview**: [https://openreview.net/forum?id=UJDUd0ySXi](https://openreview.net/forum?id=UJDUd0ySXi)  
 **领域**: 强化学习  
-**关键词**: 安全护栏, 终身学习, 策略归纳, 保守置信度门控, AI智能体安全
+**关键词**: 安全护栏, 终身学习, 策略归纳, 保守置信度门控, AI智能体安全  
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/lisa_lifelong_safety_adaptation_via_conservative_policy_induction/](https://papernotes.org/NeurIPS2026/reinforcement_learning/lisa_lifelong_safety_adaptation_via_conservative_policy_induction/)  
 
 ## 一句话总结
 针对AI智能体在真实部署环境中面临的上下文隐私与安全规范长尾风险，LiSA提出一种基于结构化记忆的保守策略归纳框架，通过泛化策略抽象、冲突感知局部细化及Beta后验置信度门控，无需重新微调基座模型即可从稀疏且带噪的用户反馈中持续进化安全护栏。

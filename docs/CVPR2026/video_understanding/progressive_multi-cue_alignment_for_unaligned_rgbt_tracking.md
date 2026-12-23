@@ -13,13 +13,17 @@ tags:
   - "可变形注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/progressive_multi-cue_alignment_for_unaligned_rgbt_tracking/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/progressive_multi-cue_alignment_for_unaligned_rgbt_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Progressive Multi-cue Alignment for Unaligned RGBT Tracking
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jin_Progressive_Multi-cue_Alignment_for_Unaligned_RGBT_Tracking_CVPR_2026_paper.html)  
 **代码**: https://github.com/NOP1224/Unaligned_RGBT_Tracking  
 **领域**: 视频理解  
-**关键词**: RGBT 跟踪, 跨模态对齐, 渐进式估计, 难度感知专家, 可变形注意力
+**关键词**: RGBT 跟踪, 跨模态对齐, 渐进式估计, 难度感知专家, 可变形注意力  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/progressive_multi-cue_alignment_for_unaligned_rgbt_tracking/](https://papernotes.org/CVPR2026/video_understanding/progressive_multi-cue_alignment_for_unaligned_rgbt_tracking/)  
 
 ## 一句话总结
 PMATrack 把"未对齐 RGBT 跟踪"里一次性回归的跨模态对齐参数拆成"中心偏移 → 尺度变换 → 全局精修"三级渐进估计，并在每一级用难度感知路由从三种对齐线索专家里挑最划算的那个，在新建的 MUART244 等基准上以更低算力刷新 SOTA。

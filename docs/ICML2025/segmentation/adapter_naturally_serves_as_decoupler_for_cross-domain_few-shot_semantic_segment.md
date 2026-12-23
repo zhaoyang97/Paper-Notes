@@ -13,13 +13,17 @@ tags:
   - "奇异值分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/segmentation/adapter_naturally_serves_as_decoupler_for_cross-domain_few-shot_semantic_segment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/segmentation/adapter_naturally_serves_as_decoupler_for_cross-domain_few-shot_semantic_segment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adapter Naturally Serves as Decoupler for Cross-Domain Few-Shot Semantic Segmentation
 
 **会议**: ICML2025 Spotlight  
 **arXiv**: [2506.07376](https://arxiv.org/abs/2506.07376)  
 **代码**: 待确认  
 **领域**: 图像分割  
-**关键词**: 跨域少样本分割, adapter, 领域解耦, SAM, 奇异值分解
+**关键词**: 跨域少样本分割, adapter, 领域解耦, SAM, 奇异值分解  
+**网页版**: [https://papernotes.org/ICML2025/segmentation/adapter_naturally_serves_as_decoupler_for_cross-domain_few-shot_semantic_segment/](https://papernotes.org/ICML2025/segmentation/adapter_naturally_serves_as_decoupler_for_cross-domain_few-shot_semantic_segment/)  
 
 ## 一句话总结
 

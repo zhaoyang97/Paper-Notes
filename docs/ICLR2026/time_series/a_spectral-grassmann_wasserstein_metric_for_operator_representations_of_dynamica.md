@@ -13,13 +13,17 @@ tags:
   - "谱分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/a_spectral-grassmann_wasserstein_metric_for_operator_representations_of_dynamica/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/a_spectral-grassmann_wasserstein_metric_for_operator_representations_of_dynamica/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Spectral-Grassmann Wasserstein metric for operator representations of dynamical systems
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=B02EqvyiF3](https://openreview.net/forum?id=B02EqvyiF3)  
 **代码**: 暂未发现公开代码  
 **领域**: 时间序列与动力系统  
-**关键词**: Koopman算子, 动力系统度量, 最优传输, Grassmann流形, 谱分解
+**关键词**: Koopman算子, 动力系统度量, 最优传输, Grassmann流形, 谱分解  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/a_spectral-grassmann_wasserstein_metric_for_operator_representations_of_dynamica/](https://papernotes.org/ICLR2026/time_series/a_spectral-grassmann_wasserstein_metric_for_operator_representations_of_dynamica/)  
 
 ## 一句话总结
 这篇论文把动力系统的 Koopman / transfer operator 表示成“特征值 + 谱投影子空间”的离散分布，并在谱空间与 Grassmann 几何上定义 Spectral-Grassmann Optimal Transport (SGOT) 距离，使不同采样频率下的动力系统可比较、可分类、也可做 Fréchet barycenter 插值。

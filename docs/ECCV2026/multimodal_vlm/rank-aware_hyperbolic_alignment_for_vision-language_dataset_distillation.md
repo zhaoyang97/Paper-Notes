@@ -13,13 +13,17 @@ tags:
   - "最优传输"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/multimodal_vlm/rank-aware_hyperbolic_alignment_for_vision-language_dataset_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/rank-aware_hyperbolic_alignment_for_vision-language_dataset_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rank-Aware Hyperbolic Alignment for Vision–Language Dataset Distillation
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.29464](https://arxiv.org/abs/2606.29464)  
 **代码**: 有（Project Page，仓库链接见原文）  
 **领域**: 多模态VLM / 数据集蒸馏  
-**关键词**: 图文数据集蒸馏, 双曲几何, 秩感知对齐, 子空间分解, 最优传输
+**关键词**: 图文数据集蒸馏, 双曲几何, 秩感知对齐, 子空间分解, 最优传输  
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/rank-aware_hyperbolic_alignment_for_vision-language_dataset_distillation/](https://papernotes.org/ECCV2026/multimodal_vlm/rank-aware_hyperbolic_alignment_for_vision-language_dataset_distillation/)  
 
 ## 一句话总结
 把图文特征 lift 到 Lorentz 双曲空间做对比对齐（hITC），再把真实批次图文协方差按累积能量 SVD 拆成 range（主共享方向）与 residual（弱耦合方向）两个子空间，分别用 Sinkhorn 最优传输匹配相关性分布并加非对称正则，从而在极限压缩预算下**只选择性对齐信息量大的共享结构**、放行模态私有多样性，取得更好的跨架构迁移与鲁棒性。

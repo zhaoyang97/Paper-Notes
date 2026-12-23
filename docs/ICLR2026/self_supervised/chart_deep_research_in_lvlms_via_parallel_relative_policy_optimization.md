@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/chart_deep_research_in_lvlms_via_parallel_relative_policy_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/chart_deep_research_in_lvlms_via_parallel_relative_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chart Deep Research in LVLMs via Parallel Relative Policy Optimization
 
 **会议**: ICLR2026  
 **arXiv**: [2603.06677](https://arxiv.org/abs/2603.06677)  
 **代码**: 待确认  
 **领域**: 其他  
-**关键词**: chart understanding, deep research, RLHF, policy optimization, benchmark
+**关键词**: chart understanding, deep research, RLHF, policy optimization, benchmark  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/chart_deep_research_in_lvlms_via_parallel_relative_policy_optimization/](https://papernotes.org/ICLR2026/self_supervised/chart_deep_research_in_lvlms_via_parallel_relative_policy_optimization/)  
 
 ## 一句话总结
 提出 PRPO（Parallel Relative Policy Optimization），通过在奖励维度和数据类型两个层面做并行解耦优化，解决 GRPO 在多维奖励信号干扰和异构数据梯度冲突下的训练瓶颈；同时构建 MCDR-Bench，基于"错误唯一性原则"将主观生成评估转化为客观错误识别，实现图表深度研究能力的量化评估。

@@ -14,6 +14,9 @@ tags:
   - "集体共识"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/probabilistic_aggregation_and_targeted_embedding_optimization_for_collective_mor/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/probabilistic_aggregation_and_targeted_embedding_optimization_for_collective_mor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probabilistic Aggregation and Targeted Embedding Optimization for Collective Moral Reasoning
 
 **会议**: ACL 2025  
@@ -22,6 +25,7 @@ tags:
 **代码**: [GitHub](https://github.com/yuanchencn/Collective-Moral-Reasoning)  
 **领域**: LLM/NLP  
 **关键词**: 道德推理, LLM对齐, 多模型聚合, 截断正态EM, 嵌入优化, 集体共识  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/probabilistic_aggregation_and_targeted_embedding_optimization_for_collective_mor/](https://papernotes.org/ACL2025/llm_nlp/probabilistic_aggregation_and_targeted_embedding_optimization_for_collective_mor/)  
 
 ## 一句话总结
 

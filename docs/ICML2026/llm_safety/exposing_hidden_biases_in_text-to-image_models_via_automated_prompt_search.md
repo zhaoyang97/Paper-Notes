@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/exposing_hidden_biases_in_text-to-image_models_via_automated_prompt_search/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/exposing_hidden_biases_in_text-to-image_models_via_automated_prompt_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exposing Hidden Biases in Text-to-Image Models via Automated Prompt Search
 
 **会议**: ICML2026  
 **arXiv**: [2512.08724](https://arxiv.org/abs/2512.08724)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 文生图偏见, 自动提示搜索, 梯度无关解码, 公平性审计, 扩散模型
+**关键词**: 文生图偏见, 自动提示搜索, 梯度无关解码, 公平性审计, 扩散模型  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/exposing_hidden_biases_in_text-to-image_models_via_automated_prompt_search/](https://papernotes.org/ICML2026/llm_safety/exposing_hidden_biases_in_text-to-image_models_via_automated_prompt_search/)  
 
 ## 一句话总结
 本文提出 BGPS（Bias-Guided Prompt Search），用扩散模型内部激活上训练的轻量属性分类器去引导一个 LLM 的束搜索解码，自动生成"读起来自然、却能把生成图像往某个性别/种族猛推"的提示词，从而把文生图模型（包括已做过去偏的模型）里隐藏的、人工很难想到的偏见暴露出来。

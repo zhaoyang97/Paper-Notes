@@ -13,13 +13,17 @@ tags:
   - "探索-利用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/on_entropy_control_in_llm-rl_algorithms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/on_entropy_control_in_llm-rl_algorithms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Entropy Control in LLM-RL Algorithms
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.03493](https://arxiv.org/abs/2509.03493)  
 **代码**: [antgroup/AEnt](https://github.com/antgroup/AEnt)  
 **领域**: 机器人  
-**关键词**: 熵控制, RLVR, LLM-RL, 策略优化, 探索-利用
+**关键词**: 熵控制, RLVR, LLM-RL, 策略优化, 探索-利用  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/on_entropy_control_in_llm-rl_algorithms/](https://papernotes.org/ICLR2026/robotics/on_entropy_control_in_llm-rl_algorithms/)  
 
 ## 一句话总结
 从理论解释为什么传统熵正则化在LLM-RL中几乎无效（因极大动作空间+稀疏最优导致熵偏差压倒优化增益），提出AEnt方法用截断熵（在缩小的token空间上计算）+自适应系数来有效平衡偏差与收益，在数学推理上持续超越baseline。

@@ -13,6 +13,9 @@ tags:
   - "Heatmap Saliency"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/inlier-centric_post-training_quantization_for_object_detection_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/inlier-centric_post-training_quantization_for_object_detection_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inlier-Centric Post-Training Quantization for Object Detection Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 模型压缩 / 训练后量化  
 **关键词**: Post-Training Quantization, Object Detection, Inlier-Anomaly Separation, EM, Heatmap Saliency  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/inlier-centric_post-training_quantization_for_object_detection_models/](https://papernotes.org/ICLR2026/model_compression/inlier-centric_post-training_quantization_for_object_detection_models/)  
 
 ## 一句话总结
 InlierQ 把目标检测激活分成"任务相关 inlier"和"背景杂波/传感器噪声造成的 anomaly"，用梯度感知的体素显著性分数 + EM 拟合后验把两者分开，只对 inlier 集合做量化误差最小化，从而在低比特（W4A4）下显著提升 2D/3D 相机与 LiDAR 检测精度。

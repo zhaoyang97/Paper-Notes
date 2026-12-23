@@ -13,13 +13,17 @@ tags:
   - "冷启动"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/recommender/icebreaker_for_conversational_agents_breaking_the_first-message_barrier_with_per/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/recommender/icebreaker_for_conversational_agents_breaking_the_first-message_barrier_with_per/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IceBreaker for Conversational Agents: Breaking the First-Message Barrier with Personalized Starters
 
 **会议**: ACL 2026  
 **arXiv**: [2604.18375](https://arxiv.org/abs/2604.18375)  
 **代码**: 无（工业部署系统）  
 **领域**: 推荐系统 / 对话系统  
-**关键词**: 主动对话发起, 个性化会话启动, 兴趣蒸馏, 偏好对齐, 冷启动
+**关键词**: 主动对话发起, 个性化会话启动, 兴趣蒸馏, 偏好对齐, 冷启动  
+**网页版**: [https://papernotes.org/ACL2026/recommender/icebreaker_for_conversational_agents_breaking_the_first-message_barrier_with_per/](https://papernotes.org/ACL2026/recommender/icebreaker_for_conversational_agents_breaking_the_first-message_barrier_with_per/)  
 
 ## 一句话总结
 本文提出 IceBreaker，通过两步"握手"——共鸣感知兴趣蒸馏捕获触发兴趣 + 交互导向启动语生成配合个性化偏好对齐——解决对话智能体的"首条消息壁垒"，在全球最大对话产品之一的 A/B 测试中提升用户活跃天数 +1.84‰ 和点击率 +94.25‰。

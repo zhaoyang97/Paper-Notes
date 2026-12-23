@@ -13,6 +13,9 @@ tags:
   - "动态权衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/dto-kd_dynamic_trade-off_optimization_for_effective_knowledge_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/dto-kd_dynamic_trade-off_optimization_for_effective_knowledge_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DTO-KD: Dynamic Trade-off Optimization for Effective Knowledge Distillation
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 模型压缩 / 知识蒸馏  
 **关键词**: 知识蒸馏, 多目标优化, 梯度冲突, 帕累托最优, 动态权衡  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/dto-kd_dynamic_trade-off_optimization_for_effective_knowledge_distillation/](https://papernotes.org/ICLR2026/model_compression/dto-kd_dynamic_trade-off_optimization_for_effective_knowledge_distillation/)  
 
 ## 一句话总结
 DTO-KD 把知识蒸馏里"任务损失 vs 模仿教师"的权衡当成一个多目标优化问题，在梯度层面用闭式解动态算出两个损失的权重，自动消解梯度冲突与梯度支配，免去手调 loss 权重，在 ImageNet-1K 分类和 COCO 检测上都刷到 SOTA，且收敛更快（240 epoch 即追平别人 300 epoch）。

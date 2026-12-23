@@ -13,13 +13,17 @@ tags:
   - "解纠缠"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/co-occurring_associated_retained_concepts_in_diffusion_unlearning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/co-occurring_associated_retained_concepts_in_diffusion_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Co-occurring Associated REtained concepts in Diffusion Unlearning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Ryc7jKP6H9](https://openreview.net/forum?id=Ryc7jKP6H9)  
 **代码**: https://github.com/damilab/CARE  
 **领域**: 扩散模型 / 概念遗忘 / AI 安全  
-**关键词**: 扩散遗忘, 概念擦除, 共现概念保留, CARE score, 解纠缠
+**关键词**: 扩散遗忘, 概念擦除, 共现概念保留, CARE score, 解纠缠  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/co-occurring_associated_retained_concepts_in_diffusion_unlearning/](https://papernotes.org/ICLR2026/image_generation/co-occurring_associated_retained_concepts_in_diffusion_unlearning/)  
 
 ## 一句话总结
 扩散模型在擦除有害概念（如裸露）时，往往把和它共现的良性概念（如"人"）一起抹掉；本文定义了这类必须保留的共现概念 CARE 并提出 CARE score 量化指标，再用 ReCARE 框架从目标图像自动构建一份"良性共现词表"（CARE-set）来同时引导保留与擦除，在裸露 / 梵高风格 / 丁鱥三个任务上同时拿到鲁棒性、可用性和 CARE 保留的整体最优。

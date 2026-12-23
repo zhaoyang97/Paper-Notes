@@ -13,13 +13,17 @@ tags:
   - "贝叶斯流式推断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/sonata_synergistic_coreset_informed_adaptive_temporal_tensor_factorization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/sonata_synergistic_coreset_informed_adaptive_temporal_tensor_factorization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SONATA: Synergistic Coreset Informed Adaptive Temporal Tensor Factorization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=P1PZBR6a4S](https://openreview.net/forum?id=P1PZBR6a4S)  
 **代码**: https://github.com/Applied-Machine-Learning-Lab/ICLR2026_SONATA  
 **领域**: 时序张量分解 / 流式学习  
-**关键词**: 动态张量流, 张量分解, coreset 选择, 线性动力系统, 贝叶斯流式推断
+**关键词**: 动态张量流, 张量分解, coreset 选择, 线性动力系统, 贝叶斯流式推断  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/sonata_synergistic_coreset_informed_adaptive_temporal_tensor_factorization/](https://papernotes.org/ICLR2026/time_series/sonata_synergistic_coreset_informed_adaptive_temporal_tensor_factorization/)  
 
 ## 一句话总结
 SONATA 把"表达力强的动态嵌入建模"和"自适应 coreset 样本筛选"统一进一个流式张量分解框架：用 Matérn 核导出的线性动力系统（LDS）刻画实体嵌入的多尺度时序演化，再用「不确定性 + 影响力 + 新颖度 + 信息增量」四准则打分、配合 Bellman 方程动态维护一个紧凑高信息量的 coreset，从而在只扫一遍数据流的前提下，把 CA Traffic 等数据集的 RMSE 相对次优方法压低多达 61.5%。

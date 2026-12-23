@@ -13,13 +13,17 @@ tags:
   - "DQN"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/reinforcement_learning/self-emoq_plutchik-guided_value-based_planning_to_drive_streaming_emotional_tts/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/self-emoq_plutchik-guided_value-based_planning_to_drive_streaming_emotional_tts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-EmoQ: Plutchik-Guided Value-based Planning to Drive Streaming Emotional TTS
 
 **会议**: ACL 2026  
 **arXiv**: [2606.09837](https://arxiv.org/abs/2606.09837)  
 **代码**: https://sixingdeguo.github.io/EmoQ-page/ （含案例与 demo）  
 **领域**: 强化学习 / 情感对话 / 语音合成  
-**关键词**: 价值型强化学习, 情感规划, Plutchik情感轮, 流式TTS, DQN
+**关键词**: 价值型强化学习, 情感规划, Plutchik情感轮, 流式TTS, DQN  
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/self-emoq_plutchik-guided_value-based_planning_to_drive_streaming_emotional_tts/](https://papernotes.org/ACL2026/reinforcement_learning/self-emoq_plutchik-guided_value-based_planning_to_drive_streaming_emotional_tts/)  
 
 ## 一句话总结
 Self-EmoQ 把"系统该用什么情绪说话"建模成一个话语级强化学习决策问题——在生成文本之前先用价值型 RL（DQN）规划出本轮情绪，再用这个情绪同时驱动文本生成和流式情感语音合成（Emo-TTS），并用 Plutchik 情感轮理论设计的奖励让情绪选择更像真人。

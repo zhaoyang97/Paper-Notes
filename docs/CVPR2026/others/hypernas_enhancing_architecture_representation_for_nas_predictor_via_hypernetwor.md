@@ -12,13 +12,17 @@ tags:
   - "少样本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/hypernas_enhancing_architecture_representation_for_nas_predictor_via_hypernetwor/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/hypernas_enhancing_architecture_representation_for_nas_predictor_via_hypernetwor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HyperNAS: Enhancing Architecture Representation for NAS Predictor via Hypernetwork
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lv_HyperNAS_Enhancing_Architecture_Representation_for_NAS_Predictor_via_Hypernetwork_CVPR_2026_paper.html)  
 **代码**: 未公开  
 **领域**: NAS / AutoML / 神经预测器  
-**关键词**: 神经架构搜索, 性能预测器, 超网络, 多任务学习, 少样本
+**关键词**: 神经架构搜索, 性能预测器, 超网络, 多任务学习, 少样本  
+**网页版**: [https://papernotes.org/CVPR2026/others/hypernas_enhancing_architecture_representation_for_nas_predictor_via_hypernetwor/](https://papernotes.org/CVPR2026/others/hypernas_enhancing_architecture_representation_for_nas_predictor_via_hypernetwor/)  
 
 ## 一句话总结
 HyperNAS 把"超网络生成架构权重"当作一个辅助任务挂在 NAS 性能预测器旁边，让两者共享同一个 GCN 编码器，再配上带偏好系数的自适应多任务损失，从而在标注样本极少时学到泛化更好的架构表示——CIFAR-10 上用至少 5 倍更少的样本就拿到 97.60% top-1。

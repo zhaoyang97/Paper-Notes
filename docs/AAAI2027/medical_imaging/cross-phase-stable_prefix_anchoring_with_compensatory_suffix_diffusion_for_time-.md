@@ -13,12 +13,16 @@ tags:
   - "时间条件"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/medical_imaging/cross-phase-stable_prefix_anchoring_with_compensatory_suffix_diffusion_for_time-/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/medical_imaging/cross-phase-stable_prefix_anchoring_with_compensatory_suffix_diffusion_for_time-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Phase-Stable Prefix Anchoring with Compensatory Suffix Diffusion for Time-Conditioned DCE-MRI Synthesis
 
 **会议**: AAAI2027（录用为作者自报，未独立核实）  
 **arXiv**: [2612.03773](https://arxiv.org/abs/2612.03773)  
 **领域**: 医学图像  
 **关键词**: 动态对比增强 MRI、潜扩散、前缀锚定、残差再量化、时间条件  
+**网页版**: [https://papernotes.org/AAAI2027/medical_imaging/cross-phase-stable_prefix_anchoring_with_compensatory_suffix_diffusion_for_time-/](https://papernotes.org/AAAI2027/medical_imaging/cross-phase-stable_prefix_anchoring_with_compensatory_suffix_diffusion_for_time-/)  
 
 ## 一句话总结
 

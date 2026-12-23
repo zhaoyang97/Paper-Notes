@@ -13,13 +13,17 @@ tags:
   - "遥感图像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/sgma_semantic-guided_modality-aware_segmentation_for_remote_sensing_with_incompl/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/sgma_semantic-guided_modality-aware_segmentation_for_remote_sensing_with_incompl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SGMA: Semantic-Guided Modality-Aware Segmentation for Remote Sensing with Incomplete Multimodal Data
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.02505](https://arxiv.org/abs/2603.02505)  
 **代码**: 待确认  
 **领域**: 分割 / 遥感  
-**关键词**: 多模态分割, 不完整模态, 语义原型, 自适应采样, 遥感图像
+**关键词**: 多模态分割, 不完整模态, 语义原型, 自适应采样, 遥感图像  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/sgma_semantic-guided_modality-aware_segmentation_for_remote_sensing_with_incompl/](https://papernotes.org/CVPR2025/segmentation/sgma_semantic-guided_modality-aware_segmentation_for_remote_sensing_with_incompl/)  
 
 ## 一句话总结
 提出SGMA框架，通过语义引导融合(SGF)模块构建全局语义原型估计模态鲁棒性并自适应加权融合，以及模态感知采样(MAS)模块动态优先训练脆弱模态，解决遥感不完整多模态分割中的模态不平衡、类内变化和跨模态异质性三大挑战。

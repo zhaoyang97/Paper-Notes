@@ -13,13 +13,17 @@ tags:
   - "Scaling Law"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/handx_scaling_bimanual_motion_and_interaction_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/handx_scaling_bimanual_motion_and_interaction_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HandX: Scaling Bimanual Motion and Interaction Generation
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.28766](https://arxiv.org/abs/2603.28766)  
 **代码**: [https://handx-project.github.io](https://handx-project.github.io)  
 **领域**: 人体理解 / 动作生成  
-**关键词**: 双手运动生成, 灵巧手部交互, 运动捕捉数据集, 文本到运动, Scaling Law
+**关键词**: 双手运动生成, 灵巧手部交互, 运动捕捉数据集, 文本到运动, Scaling Law  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/handx_scaling_bimanual_motion_and_interaction_generation/](https://papernotes.org/CVPR2026/human_understanding/handx_scaling_bimanual_motion_and_interaction_generation/)  
 
 ## 一句话总结
 构建了 HandX——一个统一的双手运动生成基础设施（包含 54.2 小时运动数据 + 48.5 万条细粒度文本标注），提出解耦式自动标注策略（运动学特征提取 + LLM 推理生成描述），并基准测试了扩散和自回归两种生成范式，展示了明确的数据和模型 scaling 趋势。

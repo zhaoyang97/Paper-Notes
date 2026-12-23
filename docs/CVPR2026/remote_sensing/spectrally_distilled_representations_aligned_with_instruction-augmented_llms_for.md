@@ -13,13 +13,17 @@ tags:
   - "RGB推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/spectrally_distilled_representations_aligned_with_instruction-augmented_llms_for/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/spectrally_distilled_representations_aligned_with_instruction-augmented_llms_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spectrally Distilled Representations Aligned with Instruction-Augmented LLMs for Satellite Imagery
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kha_Spectrally_Distilled_Representations_Aligned_with_Instruction-Augmented_LLMs_for_Satellite_Imagery_CVPR_2026_paper.html)  
 **代码**: https://ikhado.github.io/sattxt/ (项目页)  
 **领域**: 遥感 / 视觉语言基础模型  
-**关键词**: 卫星图像, 光谱蒸馏, 视觉语言对齐, 指令增强LLM, RGB推理
+**关键词**: 卫星图像, 光谱蒸馏, 视觉语言对齐, 指令增强LLM, RGB推理  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/spectrally_distilled_representations_aligned_with_instruction-augmented_llms_for/](https://papernotes.org/CVPR2026/remote_sensing/spectrally_distilled_representations_aligned_with_instruction-augmented_llms_for/)  
 
 ## 一句话总结
 SATtxt 通过「光谱表征蒸馏 + 指令增强 LLM 对齐」两阶段训练，把多光谱先验灌进一个**只吃 RGB** 的视觉编码器、再把它与冻结的 LLM 文本嵌入对齐，只训练几个轻量 projector，就在零样本分类、检索、开放词表分割、线性探测四类卫星任务上全面超过依赖多光谱输入的 SOTA。

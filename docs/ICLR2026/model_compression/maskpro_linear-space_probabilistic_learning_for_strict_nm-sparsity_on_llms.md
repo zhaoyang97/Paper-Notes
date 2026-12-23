@@ -13,6 +13,9 @@ tags:
   - "variance reduction"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/maskpro_linear-space_probabilistic_learning_for_strict_nm-sparsity_on_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/maskpro_linear-space_probabilistic_learning_for_strict_nm-sparsity_on_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MaskPro: Linear-Space Probabilistic Learning for Strict (N:M)-Sparsity on LLMs
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/woodenchild95/Maskpro.git](https://github.com/woodenchild95/Maskpro.git)  
 **领域**: 模型压缩 / LLM 半结构化稀疏剪枝  
 **关键词**: (N:M)-sparsity, semi-structured pruning, policy gradient, LLM compression, variance reduction  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/maskpro_linear-space_probabilistic_learning_for_strict_nm-sparsity_on_llms/](https://papernotes.org/ICLR2026/model_compression/maskpro_linear-space_probabilistic_learning_for_strict_nm-sparsity_on_llms/)  
 
 ## 一句话总结
 把学习型 (N:M) 半结构化稀疏的 logits 存储从 MaskLLM 的 $O\!\left(\binom{M}{N}\frac{d}{M}\right)$ 压到线性的 $O(d)$，再用一个纯前向、无需反向传播的策略梯度（配 loss-residual + 滑动均值 tracker 降方差）来训练掩码，从而以接近规则法的显存、远低于 MaskLLM 的训练成本，学到逼近 MaskLLM 的 (2:4) 稀疏掩码。

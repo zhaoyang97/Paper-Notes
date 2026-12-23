@@ -13,6 +13,9 @@ tags:
   - "网络视频检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/llm_agent/guide_resolving_domain_bias_in_gui_agents_through_real-time_web_video_retrieval_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/llm_agent/guide_resolving_domain_bias_in_gui_agents_through_real-time_web_video_retrieval_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GUIDE: Resolving Domain Bias in GUI Agents through Real-Time Web Video Retrieval and Plug-and-Play Annotation
 
 **会议**: ECCV 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [Project Page](https://sharryXR.github.io/GUIDE/)  
 **代码**: [https://github.com/sharryXR/GUIDE](https://github.com/sharryXR/GUIDE) (有)  
 **领域**: LLM Agent / 多模态VLM  
-**关键词**: GUI Agent, 领域偏置, Video-RAG, 即插即用, 网络视频检索
+**关键词**: GUI Agent, 领域偏置, Video-RAG, 即插即用, 网络视频检索  
+**网页版**: [https://papernotes.org/ECCV2026/llm_agent/guide_resolving_domain_bias_in_gui_agents_through_real-time_web_video_retrieval_/](https://papernotes.org/ECCV2026/llm_agent/guide_resolving_domain_bias_in_gui_agents_through_real-time_web_video_retrieval_/)  
 
 ## 一句话总结
 GUIDE 是一个免训练、即插即用的框架，通过从 YouTube 教程视频中自动检索并提取领域专用的规划知识（Planning）和定位知识（Grounding），注入 GUI Agent 的对应模块来消除领域偏置（domain bias），在 OSWorld 上为三种不同架构的 agent 带来 +4.47 到 +7.48 个百分点的提升。

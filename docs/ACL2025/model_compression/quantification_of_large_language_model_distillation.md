@@ -13,13 +13,17 @@ tags:
   - "越狱攻击"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/model_compression/quantification_of_large_language_model_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/quantification_of_large_language_model_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantification of Large Language Model Distillation
 
 **会议**: ACL 2025  
 **arXiv**: [2501.12619](https://arxiv.org/abs/2501.12619)  
 **代码**: [https://github.com/Aegis1863/LLMs-Distillation-Quantification](https://github.com/Aegis1863/LLMs-Distillation-Quantification)  
 **领域**: 模型压缩  
-**关键词**: 知识蒸馏量化, 身份一致性, 响应相似性, LLM同质化, 越狱攻击
+**关键词**: 知识蒸馏量化, 身份一致性, 响应相似性, LLM同质化, 越狱攻击  
+**网页版**: [https://papernotes.org/ACL2025/model_compression/quantification_of_large_language_model_distillation/](https://papernotes.org/ACL2025/model_compression/quantification_of_large_language_model_distillation/)  
 
 ## 一句话总结
 本文提出了两种互补的LLM蒸馏量化方法——身份一致性评估（ICE）和响应相似性评估（RSE），通过越狱攻击挖掘模型身份信息泄露和多粒度响应相似性来衡量模型的蒸馏程度，发现大多数知名LLM（除Claude、Doubao和Gemini外）都表现出较高的蒸馏程度。

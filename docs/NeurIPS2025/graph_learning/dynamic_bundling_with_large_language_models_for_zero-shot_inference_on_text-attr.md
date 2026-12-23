@@ -13,13 +13,17 @@ tags:
   - "Bundle监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/graph_learning/dynamic_bundling_with_large_language_models_for_zero-shot_inference_on_text-attr/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/dynamic_bundling_with_large_language_models_for_zero-shot_inference_on_text-attr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Bundling with Large Language Models for Zero-Shot Inference on Text-Attributed Graphs
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.17599](https://arxiv.org/abs/2505.17599)  
 **代码**: 无  
 **领域**: 图学习  
-**关键词**: 文本属性图, 零样本推理, LLM, 图神经网络, Bundle监督
+**关键词**: 文本属性图, 零样本推理, LLM, 图神经网络, Bundle监督  
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/dynamic_bundling_with_large_language_models_for_zero-shot_inference_on_text-attr/](https://papernotes.org/NeurIPS2025/graph_learning/dynamic_bundling_with_large_language_models_for_zero-shot_inference_on_text-attr/)  
 
 ## 一句话总结
 DENSE 提出"文本捆绑"策略，将拓扑/语义相近的节点文本打包后查询 LLM 获取 bundle 级别标签，再用 entropy-based 和 ranking-based 损失监督 GNN 训练，并动态精炼 bundle 排除噪声节点，在 10 个 TAG 数据集上零样本推理全面超越 GPT-4o 和图基础模型。

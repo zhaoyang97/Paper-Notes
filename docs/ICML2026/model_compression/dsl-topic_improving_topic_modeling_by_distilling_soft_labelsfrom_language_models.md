@@ -13,6 +13,9 @@ tags:
   - "隐式贝叶斯推断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/dsl-topic_improving_topic_modeling_by_distilling_soft_labelsfrom_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/dsl-topic_improving_topic_modeling_by_distilling_soft_labelsfrom_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DSL-Topic: Improving Topic Modeling by Distilling Soft Labels from Language Models
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/raymondzmc/dsl-topic-models (有)  
 **领域**: NLP 理解 / 主题建模 / 知识蒸馏  
 **关键词**: 神经主题模型, 软标签蒸馏, 小语言模型, KL 重构目标, 隐式贝叶斯推断  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/dsl-topic_improving_topic_modeling_by_distilling_soft_labelsfrom_language_models/](https://papernotes.org/ICML2026/model_compression/dsl-topic_improving_topic_modeling_by_distilling_soft_labelsfrom_language_models/)  
 
 ## 一句话总结
 作者用小语言模型在"给文档生成一个主题词"提示下产生的下一 token 概率投影到主题模型词表，作为 dense 软标签替换传统的 BoW 重构目标来训练神经主题模型 (ProdLDA / ECRTM / FASTopic)，在 20NewsGroup、TweetTopic、StackOverflow 三个数据集上把分配纯度 (Purity) 拉高一大截，并给出"把 LM 隐式后验预测投影到结构化主题家族"的贝叶斯解释。

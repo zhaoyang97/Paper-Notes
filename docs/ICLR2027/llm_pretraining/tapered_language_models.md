@@ -13,13 +13,17 @@ tags:
   - "预训练架构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_pretraining/tapered_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/tapered_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tapered Language Models
 
 **会议**: ICLR 2027  
 **arXiv**: [2606.23670](https://arxiv.org/abs/2606.23670)  
 **OpenReview**: [https://openreview.net/forum?id=6AW6w2aEoB](https://openreview.net/forum?id=6AW6w2aEoB)  
 **领域**: 预训练  
-**关键词**: 渐缩语言模型, 深度容量分配, MLP 宽度调度, 残差流分析, 预训练架构
+**关键词**: 渐缩语言模型, 深度容量分配, MLP 宽度调度, 残差流分析, 预训练架构  
+**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/tapered_language_models/](https://papernotes.org/ICLR2027/llm_pretraining/tapered_language_models/)  
 
 ## 一句话总结
 本文提出渐缩语言模型（TLM），在不增加总参数量和计算量（FLOPs）的前提下，通过余弦衰减调度将 MLP 中间维度随网络深度从宽到窄平滑递减，在 4 种主流语言模型架构与 3 个参数规模上稳定降低了困惑度并提升了下游常识推理表现。

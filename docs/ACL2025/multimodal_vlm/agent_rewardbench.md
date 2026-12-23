@@ -13,13 +13,17 @@ tags:
   - "planning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/agent_rewardbench/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/agent_rewardbench/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agent-RewardBench: Towards a Unified Benchmark for Reward Modeling across Perception, Planning, and Safety in Real-World Multimodal Agents
 
 **会议**: ACL 2025  
 **arXiv**: [2506.21252](https://arxiv.org/abs/2506.21252)  
 **代码**: 有 (GitHub)  
 **领域**: 多模态VLM  
-**关键词**: reward modeling, multimodal agent, benchmark, safety, planning
+**关键词**: reward modeling, multimodal agent, benchmark, safety, planning  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/agent_rewardbench/](https://papernotes.org/ACL2025/multimodal_vlm/agent_rewardbench/)  
 
 ## 一句话总结
 本文提出Agent-RewardBench，首个评估多模态LLM作为agent奖励模型能力的基准，覆盖感知/规划/安全三个维度和7个真实场景，包含1,136条高质量step-level样本，实验揭示即使最强模型GPT-4o也仅达61.4%准确率，且强模型在安全维度反而表现更差。

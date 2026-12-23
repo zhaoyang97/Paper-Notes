@@ -13,13 +13,17 @@ tags:
   - "XCOMET"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/routelmt_learned_sample_routing_for_hybrid_llm_translation_deployment/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/routelmt_learned_sample_routing_for_hybrid_llm_translation_deployment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RouteLMT: Learned Sample Routing for Hybrid LLM Translation Deployment
 
 **会议**: ACL2026  
 **arXiv**: [2604.22520](https://arxiv.org/abs/2604.22520)  
 **代码**: 未在论文中提供公开代码  
 **领域**: 机器翻译 / LLM部署 / 样本路由  
-**关键词**: 混合翻译部署, 边际收益预测, in-model router, 预算分配, XCOMET
+**关键词**: 混合翻译部署, 边际收益预测, in-model router, 预算分配, XCOMET  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/routelmt_learned_sample_routing_for_hybrid_llm_translation_deployment/](https://papernotes.org/ACL2026/multilingual_mt/routelmt_learned_sample_routing_for_hybrid_llm_translation_deployment/)  
 
 ## 一句话总结
 RouteLMT 将混合 LLM 翻译中的路由问题形式化为固定大模型预算下的边际收益分配，并用小翻译模型最后 prompt token 的内部表示预测“大模型相对小模型能带来多少提升”，在四个翻译方向上比长度、质量估计和外部路由器获得更好的质量-预算 Pareto 前沿。

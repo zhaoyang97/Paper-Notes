@@ -13,13 +13,17 @@ tags:
   - "多样性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/information_retrieval/cobra_combinatorial_retrieval_augmentation_for_few-shot_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/information_retrieval/cobra_combinatorial_retrieval_augmentation_for_few-shot_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COBRA: COmBinatorial Retrieval Augmentation for Few-Shot Adaptation
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.17684](https://arxiv.org/abs/2412.17684)  
 **代码**: 无  
 **领域**: 信息检索  
-**关键词**: 检索增强, 少样本学习, 组合互信息, 数据选择, 多样性
+**关键词**: 检索增强, 少样本学习, 组合互信息, 数据选择, 多样性  
+**网页版**: [https://papernotes.org/CVPR2025/information_retrieval/cobra_combinatorial_retrieval_augmentation_for_few-shot_adaptation/](https://papernotes.org/CVPR2025/information_retrieval/cobra_combinatorial_retrieval_augmentation_for_few-shot_adaptation/)  
 
 ## 一句话总结
 

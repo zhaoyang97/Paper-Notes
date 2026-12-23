@@ -13,13 +13,17 @@ tags:
   - "Cold-start"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/recommender/mmpb_its_time_for_multi-modal_personalization/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/recommender/mmpb_its_time_for_multi-modal_personalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMPB: It's Time for Multi-Modal Personalization
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.22820](https://arxiv.org/abs/2509.22820)  
 **代码**: [https://aidaslab.github.io/MMPB](https://aidaslab.github.io/MMPB) (项目页)  
 **领域**: 推荐系统  
-**关键词**: VLM, Personalization, benchmark, visual question answering, Cold-start
+**关键词**: VLM, Personalization, benchmark, visual question answering, Cold-start  
+**网页版**: [https://papernotes.org/NeurIPS2025/recommender/mmpb_its_time_for_multi-modal_personalization/](https://papernotes.org/NeurIPS2025/recommender/mmpb_its_time_for_multi-modal_personalization/)  
 
 ## 一句话总结
 提出首个 VLM 个性化评测基准 MMPB，包含 111 个可个性化概念、10k+ 图文问答对和 15 种任务类型，评测了 23 个 VLM 后发现即使最强的 GPT-4o 在个性化任务上也表现不佳，揭示了 VLM 在偏好推理、视觉线索利用和安全对齐与个性化的冲突等方面的重大局限。

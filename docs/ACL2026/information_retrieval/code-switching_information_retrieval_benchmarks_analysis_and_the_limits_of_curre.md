@@ -13,13 +13,17 @@ tags:
   - "embedding 空间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/code-switching_information_retrieval_benchmarks_analysis_and_the_limits_of_curre/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/code-switching_information_retrieval_benchmarks_analysis_and_the_limits_of_curre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Code-Switching Information Retrieval: Benchmarks, Analysis, and the Limits of Current Retrievers
 
 **会议**: ACL 2026  
 **arXiv**: [2604.17632](https://arxiv.org/abs/2604.17632)  
 **代码**: GitHub + HuggingFace 数据集 (有)  
 **领域**: 信息检索 / 多语言  
-**关键词**: 代码混用, 多语言检索, MTEB 基准, 词表扩展, embedding 空间
+**关键词**: 代码混用, 多语言检索, MTEB 基准, 词表扩展, embedding 空间  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/code-switching_information_retrieval_benchmarks_analysis_and_the_limits_of_curre/](https://papernotes.org/ACL2026/information_retrieval/code-switching_information_retrieval_benchmarks_analysis_and_the_limits_of_curre/)  
 
 ## 一句话总结
 论文首次系统评估"代码混用查询"对现代 IR 系统的冲击，提出人工标注的 CSR-L 基准和 LLM 生成的 11 任务 CS-MTEB 套件，发现即使 8B 多语言强模型在 query-side code-switching 下也会掉 4–13 个 nDCG@10、reranker 甚至从 60 暴跌到 25；并证明 lexicon-based 词表扩展能缓解但无法补齐单语基线的差距。

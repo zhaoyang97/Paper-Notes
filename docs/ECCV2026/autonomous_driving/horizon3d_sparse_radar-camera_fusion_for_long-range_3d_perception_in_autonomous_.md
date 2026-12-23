@@ -13,6 +13,9 @@ tags:
   - "稀疏BEV"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/autonomous_driving/horizon3d_sparse_radar-camera_fusion_for_long-range_3d_perception_in_autonomous_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/horizon3d_sparse_radar-camera_fusion_for_long-range_3d_perception_in_autonomous_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Horizon3D: Sparse Radar-Camera Fusion for Long-Range 3D Perception in Autonomous Driving
 
 **会议**: ECCV 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [项目页](https://geonhobang.github.io/horizon3d-project-page/)  
 **代码**: 无  
 **领域**: 自动驾驶  
-**关键词**: 雷达-相机融合, 3D目标检测, 长距离感知, 高斯原语, 稀疏BEV
+**关键词**: 雷达-相机融合, 3D目标检测, 长距离感知, 高斯原语, 稀疏BEV  
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/horizon3d_sparse_radar-camera_fusion_for_long-range_3d_perception_in_autonomous_/](https://papernotes.org/ECCV2026/autonomous_driving/horizon3d_sparse_radar-camera_fusion_for_long-range_3d_perception_in_autonomous_/)  
 
 ## 一句话总结
 Horizon3D 提出一种面向长距离自动驾驶感知的稀疏雷达-相机融合框架，用高斯原语（Gaussian primitives）捕捉目标级细节、稀疏 BEV 特征编码场景级上下文，并通过双路径时序融合（BEV 路径做多帧累积 + Gaussian 路径做逐目标运动传播）同时解决远距离稀疏性和高速大位移两难问题，在 TruckScenes 上以 +3.0 NDS / +1.6 mAP 超过此前最优雷达-相机融合方法，且推理速度快于现有 BEV 融合方法。

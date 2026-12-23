@@ -13,13 +13,17 @@ tags:
   - "噪声放大"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/fedsvd_adaptive_orthogonalization_for_private_federated_learning_with_lora/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/fedsvd_adaptive_orthogonalization_for_private_federated_learning_with_lora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedSVD: Adaptive Orthogonalization for Private Federated Learning with LoRA
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.12805](https://arxiv.org/abs/2505.12805)  
 **代码**: [GitHub](https://github.com/seanie12/fed-svd)  
 **领域**: AI安全  
-**关键词**: 联邦学习, 差分隐私, LoRA, SVD, 噪声放大
+**关键词**: 联邦学习, 差分隐私, LoRA, SVD, 噪声放大  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/fedsvd_adaptive_orthogonalization_for_private_federated_learning_with_lora/](https://papernotes.org/NeurIPS2025/llm_safety/fedsvd_adaptive_orthogonalization_for_private_federated_learning_with_lora/)  
 
 ## 一句话总结
 FedSVD 提出通过 SVD 对 LoRA 矩阵进行全局重参数化，在每轮通信后用聚合的 BA 乘积的右奇异向量更新 A 矩阵，避免 DP-SGD 下的二次噪声放大同时保持 A 的自适应能力，在多个 NLU 基准上一致超越固定 A 的基线。

@@ -13,6 +13,9 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/beyond_student_an_asymmetric_network_for_neural_network_inheritance/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/beyond_student_an_asymmetric_network_for_neural_network_inheritance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Student: An Asymmetric Network for Neural Network Inheritance
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/zyy-2001/InherNet-Demo](https://github.com/zyy-2001/InherNet-Demo)  
 **领域**: 模型压缩 / 知识蒸馏 / 低秩分解  
 **关键词**: Neural Network Inheritance, SVD 初始化, 低秩分解, Mixture-of-Experts, 知识蒸馏  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/beyond_student_an_asymmetric_network_for_neural_network_inheritance/](https://papernotes.org/ICLR2026/model_compression/beyond_student_an_asymmetric_network_for_neural_network_inheritance/)  
 
 ## 一句话总结
 不再训练一个小容量学生网络去逼近老师，而是直接对老师权重做非对称低秩分解、用 SVD 初始化继承主成分知识，再以 MoE 风格的"一降维 + 多升维专家头"结构重建出一个又宽又深却轻量的"继承网络"，在同等参数下收敛更快、精度反超传统学生网络。

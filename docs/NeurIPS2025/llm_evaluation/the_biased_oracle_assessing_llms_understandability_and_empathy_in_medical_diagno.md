@@ -13,13 +13,17 @@ tags:
   - "LLM-as-Judge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_evaluation/the_biased_oracle_assessing_llms_understandability_and_empathy_in_medical_diagno/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/the_biased_oracle_assessing_llms_understandability_and_empathy_in_medical_diagno/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Biased Oracle: Assessing LLMs' Understandability and Empathy in Medical Diagnoses
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.00924](https://arxiv.org/abs/2511.00924)  
 **代码**: [https://github.com/Jeffateth/Biased_Oracle](https://github.com/Jeffateth/Biased_Oracle)  
 **领域**: 医学AI / LLM评估  
-**关键词**: 医疗沟通, 可读性, 共情评估, 人口统计偏差, LLM-as-Judge
+**关键词**: 医疗沟通, 可读性, 共情评估, 人口统计偏差, LLM-as-Judge  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/the_biased_oracle_assessing_llms_understandability_and_empathy_in_medical_diagno/](https://papernotes.org/NeurIPS2025/llm_evaluation/the_biased_oracle_assessing_llms_understandability_and_empathy_in_medical_diagno/)  
 
 ## 一句话总结
 系统评估 GPT-4o 和 Claude-3.7 在医疗诊断沟通中的可读性和共情能力，发现两者均产生超标的阅读难度（9-13 年级 vs 推荐的 6-8 年级），情感共情随诊断类型和患者教育水平显著变化，且 LLM-as-Judge 存在严重自我偏见（GPT 对自身共情评分膨胀 ~0.3 分）。

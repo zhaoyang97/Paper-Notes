@@ -13,13 +13,17 @@ tags:
   - "低延迟推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/streamingthinker_large_language_models_can_think_while_reading/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/streamingthinker_large_language_models_can_think_while_reading/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StreamingThinker: Large Language Models Can Think While Reading
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=10Iiew095e](https://openreview.net/forum?id=10Iiew095e)  
 **代码**: 有（论文称已开源，仓库见原文 footnote）  
 **领域**: LLM推理  
-**关键词**: 流式推理、思维链、注意力掩码、并行 KV cache、低延迟推理
+**关键词**: 流式推理、思维链、注意力掩码、并行 KV cache、低延迟推理  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/streamingthinker_large_language_models_can_think_while_reading/](https://papernotes.org/ICLR2026/llm_reasoning/streamingthinker_large_language_models_can_think_while_reading/)  
 
 ## 一句话总结
 StreamingThinker 让 LLM 像人一样"边读边想"——在输入逐句到达时就同步生成顺序对齐的推理片段、读完后再按需加深思考，通过流式 CoT 数据构造 + 流式注意力掩码/位置编码训练 + 并行 KV cache 推理三件套，在数学/逻辑/上下文 QA 推理上保持与传统"读完再想"相当的准确率，却把开始推理前的等待 token 砍掉约 80%、首答延迟降低 60% 以上。

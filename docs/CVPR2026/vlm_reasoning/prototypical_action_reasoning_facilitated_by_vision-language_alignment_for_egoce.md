@@ -13,13 +13,17 @@ tags:
   - "动名词解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/prototypical_action_reasoning_facilitated_by_vision-language_alignment_for_egoce/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/prototypical_action_reasoning_facilitated_by_vision-language_alignment_for_egoce/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prototypical Action Reasoning Facilitated by Vision-Language Alignment for Egocentric Action Anticipation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shao_Prototypical_Action_Reasoning_Facilitated_by_Vision-Language_Alignment_for_Egocentric_Action_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 视频理解 / 第一人称动作预测  
-**关键词**: 动作预测, 第一人称视频, 视觉-语言对齐, 原型学习, 动名词解耦
+**关键词**: 动作预测, 第一人称视频, 视觉-语言对齐, 原型学习, 动名词解耦  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/prototypical_action_reasoning_facilitated_by_vision-language_alignment_for_egoce/](https://papernotes.org/CVPR2026/vlm_reasoning/prototypical_action_reasoning_facilitated_by_vision-language_alignment_for_egoce/)  
 
 ## 一句话总结
 PAR-VLA 借助视觉-语言模型把动词、名词分别学成"解耦视觉原型"作为稳定语义锚点，把开放、无约束的未来动作预测，转化为由这些语义概念引导的条件预测，并用双流共生解码器细化动名词依赖，在 EPIC-KITCHENS-100 等三个数据集上刷新 SOTA。

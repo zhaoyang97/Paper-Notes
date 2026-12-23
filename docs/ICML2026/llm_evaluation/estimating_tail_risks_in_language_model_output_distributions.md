@@ -13,13 +13,17 @@ tags:
   - "极值理论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_evaluation/estimating_tail_risks_in_language_model_output_distributions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/estimating_tail_risks_in_language_model_output_distributions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Estimating Tail Risks in Language Model Output Distributions
 
 **会议**: ICML2026  
 **arXiv**: [2604.22167](https://arxiv.org/abs/2604.22167)  
 **代码**: 已开源（论文标注 "Code available here"）  
 **领域**: LLM 安全评估 / 稀有事件估计  
-**关键词**: 尾部风险, 重要性采样, 激活引导, 部署风险, 极值理论
+**关键词**: 尾部风险, 重要性采样, 激活引导, 部署风险, 极值理论  
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/estimating_tail_risks_in_language_model_output_distributions/](https://papernotes.org/ICML2026/llm_evaluation/estimating_tail_risks_in_language_model_output_distributions/)  
 
 ## 一句话总结
 用激活引导构造"不安全代理模型" + 重要性采样，把"安全模型在某条 query 下输出有害内容的概率"这种 $10^{-4}$ 量级稀有事件，用比暴力采样少 10–20× 的样本就估准，并进一步预测部署时的最坏风险。

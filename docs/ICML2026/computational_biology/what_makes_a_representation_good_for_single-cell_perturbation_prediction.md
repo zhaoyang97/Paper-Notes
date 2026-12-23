@@ -13,6 +13,9 @@ tags:
   - "组合泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/what_makes_a_representation_good_for_single-cell_perturbation_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/what_makes_a_representation_good_for_single-cell_perturbation_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Makes a Representation Good for Single-Cell Perturbation Prediction?
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无公开代码  
 **领域**: 科学计算 / 单细胞扰动预测  
 **关键词**: 单细胞, 扰动预测, 变分自编码器, 因果表征, 组合泛化  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/what_makes_a_representation_good_for_single-cell_perturbation_prediction/](https://papernotes.org/ICML2026/computational_biology/what_makes_a_representation_good_for_single-cell_perturbation_prediction/)  
 
 ## 一句话总结
 这篇论文提出 PerturbedVAE，认为单细胞扰动预测的好表征必须显式分离占主导的扰动不变背景程序和稀疏的扰动响应信号，并用因果结构组织后者，从而更好泛化到未见双基因组合扰动。

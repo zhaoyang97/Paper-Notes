@@ -12,13 +12,17 @@ tags:
   - "跨范式比较"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/crosshoi-bench_a_unified_benchmark_for_hoi_evaluation_across_vision-language_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/crosshoi-bench_a_unified_benchmark_for_hoi_evaluation_across_vision-language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CrossHOI-Bench: A Unified Benchmark for HOI Evaluation across Vision-Language Models and HOI-Specific Methods
 
 **会议**: CVPR 2026  
 **arXiv**: [2508.18753](https://arxiv.org/abs/2508.18753)  
 **代码**: [github.com/ChelsieLei/CrossHOI-Bench](https://github.com/ChelsieLei/CrossHOI-Bench)  
 **领域**: 多模态VLM / 人-物交互检测  
-**关键词**: HOI检测, VLM评估, 多选题基准, 跨范式比较
+**关键词**: HOI检测, VLM评估, 多选题基准, 跨范式比较  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/crosshoi-bench_a_unified_benchmark_for_hoi_evaluation_across_vision-language_mod/](https://papernotes.org/CVPR2026/multimodal_vlm/crosshoi-bench_a_unified_benchmark_for_hoi_evaluation_across_vision-language_mod/)  
 
 ## 一句话总结
 

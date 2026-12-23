@@ -13,13 +13,17 @@ tags:
   - "权重扩散生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/weight_space_representation_learning_via_neural_field_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/weight_space_representation_learning_via_neural_field_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Weight Space Representation Learning via Neural Field Adaptation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Weight_Space_Representation_Learning_via_Neural_Field_Adaptation_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 自监督 / 表示学习（权重空间表示、神经场）  
-**关键词**: 权重空间表示, 神经场 INR, 乘性 LoRA, 排列对称性, 权重扩散生成
+**关键词**: 权重空间表示, 神经场 INR, 乘性 LoRA, 排列对称性, 权重扩散生成  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/weight_space_representation_learning_via_neural_field_adaptation/](https://papernotes.org/CVPR2026/self_supervised/weight_space_representation_learning_via_neural_field_adaptation/)  
 
 ## 一句话总结
 本文提出用「预训练神经场基模型 + 乘性 LoRA（mLoRA）+ 非对称掩码」把每个样本独立拟合出来的网络权重约束成有结构的表示，让 INR 的权重本身既能高质量重建、又能在权重上跑扩散模型生成，还带语义可分性，在 FFHQ / ShapeNet 上全面超过此前的权重空间方法 HyperDiffusion。

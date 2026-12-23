@@ -13,6 +13,9 @@ tags:
   - "湿实验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/unleashing_llms_in_bayesian_optimization_preference-guided_framework_for_scienti/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/unleashing_llms_in_bayesian_optimization_preference-guided_framework_for_scienti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unleashing LLMs in Bayesian Optimization: Preference-Guided Framework for Scientific Discovery
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 暂未公开  
 **领域**: 贝叶斯优化 / 科学发现  
 **关键词**: 贝叶斯优化, 大语言模型偏好, 区域提升, 科学实验优化, 湿实验  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/unleashing_llms_in_bayesian_optimization_preference-guided_framework_for_scienti/](https://papernotes.org/ICLR2026/optimization/unleashing_llms_in_bayesian_optimization_preference-guided_framework_for_scienti/)  
 
 ## 一句话总结
 LGBO 把 LLM 对“哪里更值得试”的语义偏好持续转成 GP 代理模型的可控均值偏移，让 Bayesian optimization 在科学发现任务中既能借用领域知识加速冷启动，又不把最终选点权交给可能不稳定的 LLM。

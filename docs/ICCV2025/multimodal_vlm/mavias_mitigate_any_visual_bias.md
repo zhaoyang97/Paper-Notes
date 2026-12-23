@@ -13,13 +13,17 @@ tags:
   - "Fairness"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/mavias_mitigate_any_visual_bias/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/mavias_mitigate_any_visual_bias/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAVias: Mitigate Any Visual Bias
 
 **会议**: ICCV2025  
 **arXiv**: [2412.06632](https://arxiv.org/abs/2412.06632)  
 **代码**: [https://github.com/gsarridis/VB-Mitigator](https://github.com/gsarridis/VB-Mitigator) (VB-Mitigator library)  
 **领域**: 多模态VLM / 偏差缓解  
-**关键词**: Visual Bias Mitigation, Open-Set Bias, Foundation Models, Vision-Language Models, Fairness
+**关键词**: Visual Bias Mitigation, Open-Set Bias, Foundation Models, Vision-Language Models, Fairness  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/mavias_mitigate_any_visual_bias/](https://papernotes.org/ICCV2025/multimodal_vlm/mavias_mitigate_any_visual_bias/)  
 
 ## 一句话总结
 提出 MAVias，一个开放集视觉偏差缓解框架：利用图像标注基础模型提取视觉属性标签，用 LLM 筛选与目标类别无关的标签作为潜在偏差，再通过 vision-language embedding 编码偏差并融入训练过程以学习偏差不变表示，在 CelebA、Waterbirds、UrbanCars 和 ImageNet9 上大幅超越现有方法。

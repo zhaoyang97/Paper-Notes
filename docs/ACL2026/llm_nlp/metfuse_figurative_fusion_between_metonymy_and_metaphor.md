@@ -13,13 +13,17 @@ tags:
   - "LLM 生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/metfuse_figurative_fusion_between_metonymy_and_metaphor/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/metfuse_figurative_fusion_between_metonymy_and_metaphor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MetFuse: Figurative Fusion between Metonymy and Metaphor
 
 **会议**: ACL 2026  
 **arXiv**: [2604.12919](https://arxiv.org/abs/2604.12919)  
 **代码**: https://github.com/cincynlp/MetFuse (有)  
 **领域**: LLM 其他  
-**关键词**: 转喻、隐喻、figurative fusion、数据增强、LLM 生成
+**关键词**: 转喻、隐喻、figurative fusion、数据增强、LLM 生成  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/metfuse_figurative_fusion_between_metonymy_and_metaphor/](https://papernotes.org/ACL2026/llm_nlp/metfuse_figurative_fusion_between_metonymy_and_metaphor/)  
 
 ## 一句话总结
 作者提出一个三阶段（候选生成 → MLM 打分挑选 → LLM 润色）流水线，把一句字面句子同时改写成转喻 / 隐喻 / 混合（hybrid）三种 figurative 变体，构造出首个 1000 quadruplet × 4000 句的 MetFuse 数据集，并实证发现"隐喻动词的出现会让同句中的转喻名词变得更显性"，在 8 个 metonymy/metaphor 分类基准上做数据增强一致涨点。

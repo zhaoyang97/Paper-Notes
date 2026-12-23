@@ -13,13 +13,17 @@ tags:
   - "逆渲染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/uavlight_a_benchmark_for_illumination-robust_3d_reconstruction_in_unmanned_aeria/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/uavlight_a_benchmark_for_illumination-robust_3d_reconstruction_in_unmanned_aeria/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UAVLight: A Benchmark for Illumination-Robust 3D Reconstruction in Unmanned Aerial Vehicle (UAV) Scenes
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Du_UAVLight_A_Benchmark_for_Illumination-Robust_3D_Reconstruction_in_Unmanned_Aerial_CVPR_2026_paper.html)  
 **代码**: 项目页 https://uavlight.github.io/ （数据集 / benchmark）  
 **领域**: 重建与渲染  
-**关键词**: 无人机重建、光照鲁棒、神经渲染、3D Benchmark、逆渲染
+**关键词**: 无人机重建、光照鲁棒、神经渲染、3D Benchmark、逆渲染  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/uavlight_a_benchmark_for_illumination-robust_3d_reconstruction_in_unmanned_aeria/](https://papernotes.org/CVPR2026/3d_reconstruction/uavlight_a_benchmark_for_illumination-robust_3d_reconstruction_in_unmanned_aeria/)  
 
 ## 一句话总结
 UAVLight 构建了首个面向无人机场景、专门隔离"自然光照变化"这一单一变量的多视角 3D 重建 benchmark：18 个真实户外场景沿固定航迹在一天多个时刻重复飞行采集，几何/视角/标定保持一致而只有阳光在变，并配上 RTK 标定的厘米级地面真值点云与物理太阳方向标注，从而第一次能公平地量化"隐式 vs 显式光照建模"在跨光照条件下谁更鲁棒。

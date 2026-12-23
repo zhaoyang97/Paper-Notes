@@ -13,13 +13,17 @@ tags:
   - "最近邻匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/optimization/semi-supervised_conformal_prediction_with_unlabeled_nonconformity_score/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/semi-supervised_conformal_prediction_with_unlabeled_nonconformity_score/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semi-Supervised Conformal Prediction With Unlabeled Nonconformity Score
 
 **会议**: CVPR 2026  
 **arXiv**: [2505.21147](https://arxiv.org/abs/2505.21147)  
 **代码**: 有（TorchCP 库集成）  
 **领域**: 优化  
-**关键词**: 共形预测, 半监督学习, 不确定性量化, 预测集, 最近邻匹配
+**关键词**: 共形预测, 半监督学习, 不确定性量化, 预测集, 最近邻匹配  
+**网页版**: [https://papernotes.org/CVPR2026/optimization/semi-supervised_conformal_prediction_with_unlabeled_nonconformity_score/](https://papernotes.org/CVPR2026/optimization/semi-supervised_conformal_prediction_with_unlabeled_nonconformity_score/)  
 
 ## 一句话总结
 

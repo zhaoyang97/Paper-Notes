@@ -13,13 +13,17 @@ tags:
   - "动态记忆"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/object_detection/test-time_adaptive_object_detection_with_foundation_model/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/object_detection/test-time_adaptive_object_detection_with_foundation_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Adaptive Object Detection with Foundation Model
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.25175](https://arxiv.org/abs/2510.25175)  
 **代码**: [https://github.com/gaoyingjay/ttaod_foundation](https://github.com/gaoyingjay/ttaod_foundation)  
 **领域**: 目标检测 / 域适应  
-**关键词**: 测试时适应, 开放词汇检测, Mean-Teacher, prompt tuning, 动态记忆
+**关键词**: 测试时适应, 开放词汇检测, Mean-Teacher, prompt tuning, 动态记忆  
+**网页版**: [https://papernotes.org/NeurIPS2025/object_detection/test-time_adaptive_object_detection_with_foundation_model/](https://papernotes.org/NeurIPS2025/object_detection/test-time_adaptive_object_detection_with_foundation_model/)  
 
 ## 一句话总结
 提出无需源域数据的开放词汇测试时自适应目标检测框架（TTAOD），通过多模态 Prompt Tuning + Mean-Teacher + 实例动态记忆（IDM）+ 记忆增强/幻觉策略，在 Pascal-C 上 AP50 达 56.2%（+11.0 vs SOTA），在 13 个跨域数据集上一致有效。

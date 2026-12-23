@@ -13,6 +13,9 @@ tags:
   - "identity preservation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/magref_masked_guidance_for_any-reference_video_generation_with_subject_disentang/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/magref_masked_guidance_for_any-reference_video_generation_with_subject_disentang/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAGREF: Masked Guidance for Any-Reference Video Generation with Subject Disentanglement
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认（补充材料含 demo）  
 **领域**: 视频生成 / 主体驱动生成  
 **关键词**: any-reference video generation, masked guidance, subject disentanglement, multi-subject, identity preservation  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/magref_masked_guidance_for_any-reference_video_generation_with_subject_disentang/](https://papernotes.org/ICLR2026/video_generation/magref_masked_guidance_for_any-reference_video_generation_with_subject_disentang/)  
 
 ## 一句话总结
 MAGREF 用「区域感知掩码 + 像素级通道拼接」把任意数量、任意类别的参考主体注入预训练 I2V 骨干，并用「主体解耦」把每个文本词的语义值注射到对应视觉区域，在不改架构的前提下实现高保真、可控的任意参考视频生成。

@@ -13,13 +13,17 @@ tags:
   - "部署反馈"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/arcadia_toward_a_full-lifecycle_framework_for_embodied_lifelong_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/arcadia_toward_a_full-lifecycle_framework_for_embodied_lifelong_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Arcadia: Toward a Full-Lifecycle Framework for Embodied Lifelong Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_Arcadia_Toward_a_Full-Lifecycle_Framework_for_Embodied_Lifelong_Learning_CVPR_2026_paper.html)  
 **代码**: 论文称开源标准化评测接口，但正文未给出明确仓库链接 ⚠️ 以原文为准  
 **领域**: 机器人 / 具身智能  
-**关键词**: 具身终身学习、real-to-sim-to-real 闭环、生成式场景重建、共享多模态骨干、部署反馈
+**关键词**: 具身终身学习、real-to-sim-to-real 闭环、生成式场景重建、共享多模态骨干、部署反馈  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/arcadia_toward_a_full-lifecycle_framework_for_embodied_lifelong_learning/](https://papernotes.org/CVPR2026/robotics/arcadia_toward_a_full-lifecycle_framework_for_embodied_lifelong_learning/)  
 
 ## 一句话总结
 Arcadia 把具身学习从"单阶段优化"重新定义为"全生命周期问题"，用一条紧耦合的 real→sim→real 闭环把自主探索采数、生成式场景重建、导航/操作共享骨干、部署反馈回灌四个环节串成一个自我改进系统，在导航/操作 benchmark 上分别平均提升 7.07% / 11.08%，真机成功率远超 NaVILA、OpenVLA。

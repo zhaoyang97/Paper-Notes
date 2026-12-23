@@ -13,13 +13,17 @@ tags:
   - "VLM加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/apet_approximation-error_guided_token_compression_for_efficient_vlms/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/apet_approximation-error_guided_token_compression_for_efficient_vlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ApET: Approximation-Error Guided Token Compression for Efficient VLMs
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.19870](https://arxiv.org/abs/2602.19870)  
 **代码**: [MaQianKun0/ApET](https://github.com/MaQianKun0/ApET)  
 **领域**: 多模态VLM  
-**关键词**: Token压缩, 视觉Token冗余, 近似误差, FlashAttention兼容, VLM加速
+**关键词**: Token压缩, 视觉Token冗余, 近似误差, FlashAttention兼容, VLM加速  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/apet_approximation-error_guided_token_compression_for_efficient_vlms/](https://papernotes.org/CVPR2026/vlm_efficiency/apet_approximation-error_guided_token_compression_for_efficient_vlms/)  
 
 ## 一句话总结
 

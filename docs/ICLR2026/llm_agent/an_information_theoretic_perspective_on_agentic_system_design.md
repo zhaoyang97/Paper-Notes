@@ -14,6 +14,9 @@ tags:
   - "Deep Research"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/an_information_theoretic_perspective_on_agentic_system_design/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/an_information_theoretic_perspective_on_agentic_system_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Information Theoretic Perspective on Agentic System Design
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM Agent / 多智能体系统  
 **关键词**: 压缩器-预测器系统, 互信息估计, 率失真理论, 信息瓶颈, 本地-云端协同, Deep Research  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/an_information_theoretic_perspective_on_agentic_system_design/](https://papernotes.org/ICLR2026/llm_agent/an_information_theoretic_perspective_on_agentic_system_design/)  
 
 ## 一句话总结
 把 agentic 系统里"小模型压缩上下文、大模型读压缩后推理"的通用范式抽象成一条带噪信道，用一个可直接由推理引擎计算的互信息估计量来度量压缩质量，从而以任务无关的方式回答"该把算力堆在压缩器还是预测器"——答案是堆压缩器。

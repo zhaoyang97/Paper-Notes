@@ -13,13 +13,17 @@ tags:
   - "有害服从"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/do_llm_agents_mirror_socio-cognitive_effects_in_power-asymmetric_conversations/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/do_llm_agents_mirror_socio-cognitive_effects_in_power-asymmetric_conversations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do LLM Agents Mirror Socio-Cognitive Effects in Power-Asymmetric Conversations?
 
 **会议**: ACL2026  
 **arXiv**: [2605.17694](https://arxiv.org/abs/2605.17694)  
 **代码**: https://github.com/nvshrao/power-asymmetric-conversations  
 **领域**: LLM Agent / 社会认知评测  
-**关键词**: 权力不对称, 语言协调, 代词效应, 权威偏差, 有害服从
+**关键词**: 权力不对称, 语言协调, 代词效应, 权威偏差, 有害服从  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/do_llm_agents_mirror_socio-cognitive_effects_in_power-asymmetric_conversations/](https://papernotes.org/ACL2026/llm_agent/do_llm_agents_mirror_socio-cognitive_effects_in_power-asymmetric_conversations/)  
 
 ## 一句话总结
 这篇论文用职业角色和 persona 模拟权力不对称对话，发现 LLM agent 会复现代词使用、语言协调、权威说服和有害服从等社会认知效应，其中一些效应提升对话真实感，另一些则带来安全风险。

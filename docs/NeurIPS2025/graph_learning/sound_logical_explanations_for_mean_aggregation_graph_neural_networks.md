@@ -13,13 +13,17 @@ tags:
   - "知识图谱补全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/graph_learning/sound_logical_explanations_for_mean_aggregation_graph_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/sound_logical_explanations_for_mean_aggregation_graph_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sound Logical Explanations for Mean Aggregation Graph Neural Networks
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.11593](https://arxiv.org/abs/2511.11593)  
 **代码**: 无  
 **领域**: graph_neural_networks / AI_theory  
-**关键词**: 图神经网络, 可解释性, 逻辑规则, 均值聚合, 知识图谱补全
+**关键词**: 图神经网络, 可解释性, 逻辑规则, 均值聚合, 知识图谱补全  
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/sound_logical_explanations_for_mean_aggregation_graph_neural_networks/](https://papernotes.org/NeurIPS2025/graph_learning/sound_logical_explanations_for_mean_aggregation_graph_neural_networks/)  
 
 ## 一句话总结
 针对使用均值聚合函数的 GNN（MAGNN，即非负权重的 mean-GNN），证明了能够作为其 sound 解释的单调逻辑规则的精确类别，并构造了一个一阶逻辑的受限片段来解释任意 MAGNN 预测，实验表明限制非负权重不显著影响性能且能有效提取 sound 规则。

@@ -15,6 +15,9 @@ tags:
   - "鲁棒性证书"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/eva_evolutionary_attacks_on_graphs/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/eva_evolutionary_attacks_on_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EvA: Evolutionary Attacks on Graphs
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [github.com/UoC-tail/EvA](https://github.com/UoC-tail/EvA)  
 **领域**: 图学习 / 图对抗攻击 / 进化算法  
 **关键词**: 图神经网络, 对抗攻击, 进化算法, 组合优化, 黑盒攻击, 保形预测, 鲁棒性证书  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/eva_evolutionary_attacks_on_graphs/](https://papernotes.org/ICLR2026/graph_learning/eva_evolutionary_attacks_on_graphs/)  
 
 ## 一句话总结
 用精心设计的遗传算法直接在离散的边翻转空间里搜索对抗扰动，绕开梯度松弛与可微代理损失，在节点分类攻击上比 SOTA 的 PRBCD 平均再掉约 11% 准确率，并首次实现对保形预测和鲁棒性证书的图结构攻击。

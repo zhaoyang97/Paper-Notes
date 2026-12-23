@@ -13,13 +13,17 @@ tags:
   - "目标条件控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/strnet_visual_navigation_with_spatio-temporal_representation_through_dynamic_gra/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/strnet_visual_navigation_with_spatio-temporal_representation_through_dynamic_gra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STRNet: Visual Navigation with Spatio-Temporal Representation through Dynamic Graph Aggregation
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.02829](https://arxiv.org/abs/2604.02829)  
 **代码**: [https://github.com/hren20/STRNet](https://github.com/hren20/STRNet)  
 **领域**: 自动驾驶 / 具身智能  
-**关键词**: 视觉导航, 时空表征, 图神经网络, 扩散策略, 目标条件控制
+**关键词**: 视觉导航, 时空表征, 图神经网络, 扩散策略, 目标条件控制  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/strnet_visual_navigation_with_spatio-temporal_representation_through_dynamic_gra/](https://papernotes.org/CVPR2026/autonomous_driving/strnet_visual_navigation_with_spatio-temporal_representation_through_dynamic_gra/)  
 
 ## 一句话总结
 

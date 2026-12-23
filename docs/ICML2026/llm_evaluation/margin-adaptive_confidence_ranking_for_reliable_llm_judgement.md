@@ -13,13 +13,17 @@ tags:
   - "选择性评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_evaluation/margin-adaptive_confidence_ranking_for_reliable_llm_judgement/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/margin-adaptive_confidence_ranking_for_reliable_llm_judgement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Margin-Adaptive Confidence Ranking for Reliable LLM Judgement
 
 **会议**: ICML 2026  
 **arXiv**: [2605.15416](https://arxiv.org/abs/2605.15416)  
 **代码**: 暂无公开  
 **领域**: LLM 评估 / 选择性预测 / PAC-Bayes 泛化  
-**关键词**: LLM-as-a-judge, 置信度估计, margin ranking, PAC-Bayesian bound, 选择性评估
+**关键词**: LLM-as-a-judge, 置信度估计, margin ranking, PAC-Bayesian bound, 选择性评估  
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/margin-adaptive_confidence_ranking_for_reliable_llm_judgement/](https://papernotes.org/ICML2026/llm_evaluation/margin-adaptive_confidence_ranking_for_reliable_llm_judgement/)  
 
 ## 一句话总结
 本文针对 LLM-as-a-judge 中"置信度高就一定靠谱"这一常被违反的单调性假设，提出用一个小 MLP 把多组 in-context 预测概率映射成置信度，并通过 margin-based ranking loss + PAC-Bayes 泛化界推导出一个 margin 自适应训练策略，使学到的置信度在四个数据集与六个 judge 模型上都获得更低的 ranking loss、更高的 AUROC，并显著提升 fixed-sequence 测试的目标一致性达成率。

@@ -13,6 +13,9 @@ tags:
   - "单步生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/image_generation/flashaudio_rectified_flow_tta/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/image_generation/flashaudio_rectified_flow_tta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlashAudio: Rectified Flows for Fast and High-Fidelity Text-to-Audio Generation
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/liuhuadai/FlashAudio](https://github.com/liuhuadai/FlashAudio)  
 **领域**: 图像生成  
 **关键词**: 文本转音频, 整流流, 快速生成, 扩散模型加速, 单步生成  
+**网页版**: [https://papernotes.org/ACL2025/image_generation/flashaudio_rectified_flow_tta/](https://papernotes.org/ACL2025/image_generation/flashaudio_rectified_flow_tta/)  
 
 ## 一句话总结
 将整流流（Rectified Flow）引入文本转音频生成，通过双焦采样器优化时间步分布、不混溶流减少数据-噪声总距离、锚定优化修正 CFG 引导误差，实现单步生成 FAD=1.49 超越百步扩散模型，生成速度达实时 400 倍。

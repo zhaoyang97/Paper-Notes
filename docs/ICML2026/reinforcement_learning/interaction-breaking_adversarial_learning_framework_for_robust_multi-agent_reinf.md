@@ -13,6 +13,9 @@ tags:
   - "协作鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/interaction-breaking_adversarial_learning_framework_for_robust_multi-agent_reinf/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/interaction-breaking_adversarial_learning_framework_for_robust_multi-agent_reinf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interaction-Breaking Adversarial Learning Framework for Robust Multi-Agent Reinforcement Learning
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://sunwoolee0504.github.io/IBAL  
 **领域**: 强化学习 / 多智能体 / 鲁棒 MARL  
 **关键词**: MARL, CTDE, 互信息, 对抗训练, 协作鲁棒性  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/interaction-breaking_adversarial_learning_framework_for_robust_multi-agent_reinf/](https://papernotes.org/ICML2026/reinforcement_learning/interaction-breaking_adversarial_learning_framework_for_robust_multi-agent_reinf/)  
 
 ## 一句话总结
 本文从信息论视角出发，把多智能体之间的"互相影响"用条件互信息刻画出来，再设计同时遮挡观测和扰动动作的攻击器去最小化跨组互信息，并据此训练出能在协作部分崩溃时仍能稳定决策的 IBAL 策略，在 SMAC / SMACv2 / LBF 等多种攻击与"队友缺失"扰动下都显著超过既有鲁棒 MARL 方法。

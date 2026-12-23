@@ -13,13 +13,17 @@ tags:
   - "MCTS"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_reasoning/rethinking_external_slow-thinking_from_snowball_errors_to_probability_of_correct/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_reasoning/rethinking_external_slow-thinking_from_snowball_errors_to_probability_of_correct/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking External Slow-Thinking: From Snowball Errors to Probability of Correct Reasoning
 
 **会议**: ICML 2025  
 **arXiv**: [2501.15602](https://arxiv.org/abs/2501.15602)  
 **代码**: [ZyGan1999/Snowball-Errors-and-Probability](https://github.com/ZyGan1999/Snowball-Errors-and-Probability)  
 **领域**: LLM推理  
-**关键词**: Test-time scaling, 雪球误差, information theory, Best-of-N, MCTS
+**关键词**: Test-time scaling, 雪球误差, information theory, Best-of-N, MCTS  
+**网页版**: [https://papernotes.org/ICML2025/llm_reasoning/rethinking_external_slow-thinking_from_snowball_errors_to_probability_of_correct/](https://papernotes.org/ICML2025/llm_reasoning/rethinking_external_slow-thinking_from_snowball_errors_to_probability_of_correct/)  
 
 ## 一句话总结
 本文从信息论视角系统分析了 LLM 推理中的"雪球误差"现象，建立了雪球误差与推理正确概率之间的理论联系，证明了外部慢思考方法（如 BoN、MCTS）本质上是通过扩展搜索宽度来缓解误差累积，并在理论和实验上证明了方法效果主要取决于总推理代价和奖励函数可靠性，而非搜索框架本身。

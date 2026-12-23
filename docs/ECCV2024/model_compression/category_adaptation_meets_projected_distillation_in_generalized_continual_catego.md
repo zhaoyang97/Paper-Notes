@@ -13,13 +13,17 @@ tags:
   - "Projected Distillation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/model_compression/category_adaptation_meets_projected_distillation_in_generalized_continual_catego/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/model_compression/category_adaptation_meets_projected_distillation_in_generalized_continual_catego/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Category Adaptation Meets Projected Distillation in Generalized Continual Category Discovery
 
 **会议**: ECCV2024  
 **arXiv**: [2308.12112](https://arxiv.org/abs/2308.12112)  
 **代码**: [GitHub](https://github.com/grypesc/CAMP)  
 **领域**: 模型压缩  
-**关键词**: Generalized Continual Category Discovery, knowledge distillation, continual learning, Category Adaptation, Projected Distillation
+**关键词**: Generalized Continual Category Discovery, knowledge distillation, continual learning, Category Adaptation, Projected Distillation  
+**网页版**: [https://papernotes.org/ECCV2024/model_compression/category_adaptation_meets_projected_distillation_in_generalized_continual_catego/](https://papernotes.org/ECCV2024/model_compression/category_adaptation_meets_projected_distillation_in_generalized_continual_catego/)  
 
 ## 一句话总结
 

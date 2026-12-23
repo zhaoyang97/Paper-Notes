@@ -14,13 +14,17 @@ tags:
   - "严格适当损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/robust_amortized_bayesian_inference_with_self-consistency_losses_on_unlabeled_da/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/robust_amortized_bayesian_inference_with_self-consistency_losses_on_unlabeled_da/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Amortized Bayesian Inference with Self-Consistency Losses on Unlabeled Data
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=E1dANKwo4I](https://openreview.net/forum?id=E1dANKwo4I)  
 **代码**: https://github.com/bayesflow-org/self-consistency-real  
 **领域**: 学习理论 / 摊销贝叶斯推断 / 仿真推断  
-**关键词**: 摊销贝叶斯推断, 自洽损失, 半监督, 模型失配鲁棒性, 严格适当损失
+**关键词**: 摊销贝叶斯推断, 自洽损失, 半监督, 模型失配鲁棒性, 严格适当损失  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/robust_amortized_bayesian_inference_with_self-consistency_losses_on_unlabeled_da/](https://papernotes.org/ICLR2026/learning_theory/robust_amortized_bayesian_inference_with_self-consistency_losses_on_unlabeled_da/)  
 
 ## 一句话总结
 针对摊销贝叶斯推断（ABI）在「训练仿真数据覆盖不到的真实观测」上会严重崩溃的问题，本文把贝叶斯自洽性（Bayes 规则的边际似然恒等式）改写成一个不需要真实参数标签的严格适当损失，从而能在**无标注真实数据**上半监督训练，仅用 4 个无标注样本就能让后验在远离训练分布处仍然准确无偏。

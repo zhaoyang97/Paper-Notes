@@ -13,13 +13,17 @@ tags:
   - "表格 ICL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/self_supervised/limix-2m_mitigating_low-rank_collapse_and_attention_bottlenecks_in_tabular_found/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/limix-2m_mitigating_low-rank_collapse_and_attention_bottlenecks_in_tabular_found/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LimiX-2M: Mitigating Low-Rank Collapse and Attention Bottlenecks in Tabular Foundation Models
 
 **会议**: ICML 2026  
 **arXiv**: [2606.04485](https://arxiv.org/abs/2606.04485)  
 **代码**: https://github.com/limix-ldm-ai/LimiX  
 **领域**: 表格基础模型 / Transformer 架构 / 数值嵌入  
-**关键词**: 表格基础模型, RBF 嵌入, 低秩坍缩, 双向注意力, 表格 ICL
+**关键词**: 表格基础模型, RBF 嵌入, 低秩坍缩, 双向注意力, 表格 ICL  
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/limix-2m_mitigating_low-rank_collapse_and_attention_bottlenecks_in_tabular_found/](https://papernotes.org/ICML2026/self_supervised/limix-2m_mitigating_low-rank_collapse_and_attention_bottlenecks_in_tabular_found/)  
 
 ## 一句话总结
 针对 TabPFN-v2 等表格基础模型在浅层出现严重低秩坍缩、且最后一层 sample-attention 对预测信号贡献微弱的两个病灶，作者提出用径向基函数把每个标量扩展成一组局部响应（RaBEL）来打开"值方向"的自由度，并把双向注意力块从 F→S→N 重排成 S→N→F 以确保所有注意力路径都汇入读出，仅用 2M 参数就在主流表格 benchmark 上稳定胜过 7M 的 TabPFN-v2 和 27M 的 TabICL。

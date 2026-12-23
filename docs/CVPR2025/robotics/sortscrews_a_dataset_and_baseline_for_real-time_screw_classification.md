@@ -14,13 +14,17 @@ tags:
   - "Automated Sorting"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/robotics/sortscrews_a_dataset_and_baseline_for_real-time_screw_classification/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/sortscrews_a_dataset_and_baseline_for_real-time_screw_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SortScrews: A Dataset and Baseline for Real-time Screw Classification
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.13027](https://arxiv.org/abs/2603.13027)  
 **代码**: [https://github.com/ATATC/SortScrews](https://github.com/ATATC/SortScrews)  
 **领域**: 工业视觉 / 图像分类 / 数据集  
-**关键词**: Screw Classification, Industrial Dataset, Transfer Learning, EfficientNet, ResNet, Automated Sorting
+**关键词**: Screw Classification, Industrial Dataset, Transfer Learning, EfficientNet, ResNet, Automated Sorting  
+**网页版**: [https://papernotes.org/CVPR2025/robotics/sortscrews_a_dataset_and_baseline_for_real-time_screw_classification/](https://papernotes.org/CVPR2025/robotics/sortscrews_a_dataset_and_baseline_for_real-time_screw_classification/)  
 
 ## 一句话总结
 提出SortScrews数据集——一个包含560张512×512 RGB图像、覆盖6类螺丝的工业分类数据集，配套可复用的数据采集流水线，并以迁移学习的EfficientNet-B0和ResNet-18作为基线，ResNet-18在该数据集上达到96.4%验证准确率。

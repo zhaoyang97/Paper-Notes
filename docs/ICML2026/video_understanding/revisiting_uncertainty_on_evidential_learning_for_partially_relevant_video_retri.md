@@ -13,13 +13,17 @@ tags:
   - "查询歧义"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_understanding/revisiting_uncertainty_on_evidential_learning_for_partially_relevant_video_retri/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_understanding/revisiting_uncertainty_on_evidential_learning_for_partially_relevant_video_retri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Uncertainty: On Evidential Learning for Partially Relevant Video Retrieval
 
 **会议**: ICML 2026  
 **arXiv**: [2605.06083](https://arxiv.org/abs/2605.06083)  
 **代码**: https://github.com/ICML26-Holmes (有)  
 **领域**: 视频理解 / 跨模态检索 / 不确定性建模  
-**关键词**: PRVR、证据学习、Dirichlet 分布、最优传输、查询歧义
+**关键词**: PRVR、证据学习、Dirichlet 分布、最优传输、查询歧义  
+**网页版**: [https://papernotes.org/ICML2026/video_understanding/revisiting_uncertainty_on_evidential_learning_for_partially_relevant_video_retri/](https://papernotes.org/ICML2026/video_understanding/revisiting_uncertainty_on_evidential_learning_for_partially_relevant_video_retri/)  
 
 ## 一句话总结
 本文针对 Partially Relevant Video Retrieval (PRVR) 中"短查询 vs 长视频"导致的查询歧义与时间稀疏监督问题，提出基于 Dirichlet 分布的层次证据学习框架 Holmes，在视频间用三重原则区分精确/多义/欠定查询并自适应校准标签，在视频内用带 dustbin 的柔性最优传输获得稠密对齐，在 ActivityNet/Charades/TVR 三个数据集上取得 SOTA。

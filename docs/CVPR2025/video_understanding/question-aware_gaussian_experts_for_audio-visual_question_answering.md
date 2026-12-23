@@ -13,13 +13,17 @@ tags:
   - "时序定位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_understanding/question-aware_gaussian_experts_for_audio-visual_question_answering/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/question-aware_gaussian_experts_for_audio-visual_question_answering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QA-TIGER: Question-Aware Gaussian Experts for Audio-Visual Question Answering
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.04459](https://arxiv.org/abs/2503.04459)  
 **代码**: [项目页面](https://aim-skku.github.io/QA-TIGER/)  
 **领域**: 视频理解/多模态问答  
-**关键词**: 音视觉问答, 高斯专家混合, 时序建模, 问题感知注意力, 时序定位
+**关键词**: 音视觉问答, 高斯专家混合, 时序建模, 问题感知注意力, 时序定位  
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/question-aware_gaussian_experts_for_audio-visual_question_answering/](https://papernotes.org/CVPR2025/video_understanding/question-aware_gaussian_experts_for_audio-visual_question_answering/)  
 
 ## 一句话总结
 

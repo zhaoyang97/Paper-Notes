@@ -13,13 +13,17 @@ tags:
   - "双过程理论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/when_can_model-free_reinforcement_learning_be_enough_for_thinking/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/when_can_model-free_reinforcement_learning_be_enough_for_thinking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Can Model-Free Reinforcement Learning be Enough for Thinking?
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.17124](https://arxiv.org/abs/2506.17124)  
 **代码**: [https://github.com/prediction-action-lab/thinking-as-control](https://github.com/prediction-action-lab/thinking-as-control)  
 **领域**: 强化学习  
-**关键词**: 思考MDP, 模型无关RL, 思考行为涌现, 策略初始化, 双过程理论
+**关键词**: 思考MDP, 模型无关RL, 思考行为涌现, 策略初始化, 双过程理论  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/when_can_model-free_reinforcement_learning_be_enough_for_thinking/](https://papernotes.org/NeurIPS2025/reinforcement_learning/when_can_model-free_reinforcement_learning_be_enough_for_thinking/)  
 
 ## 一句话总结
 提出 Thought MDP 形式化框架来理解模型无关 RL 中"思考"行为的涌现条件：策略初始化是决定性因素，思考动作等价于智能体在行动前执行一步策略改进，且开源 LLM 满足思考涌现的必要条件。

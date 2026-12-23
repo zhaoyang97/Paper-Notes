@@ -13,13 +13,17 @@ tags:
   - "反事实解释"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/scalable_energy-based_models_via_adversarial_training_unifying_discrimination_an/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/scalable_energy-based_models_via_adversarial_training_unifying_discrimination_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Energy-Based Models via Adversarial Training: Unifying Discrimination and Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=I9iai932rK](https://openreview.net/forum?id=I9iai932rK)  
 **代码**: https://github.com/xuwangyin/DAT (有)  
 **领域**: 扩散模型 / 能量模型 / 图像生成 / 对抗鲁棒  
-**关键词**: 能量模型(EBM), 对抗训练, JEM, 判别-生成统一, 反事实解释
+**关键词**: 能量模型(EBM), 对抗训练, JEM, 判别-生成统一, 反事实解释  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/scalable_energy-based_models_via_adversarial_training_unifying_discrimination_an/](https://papernotes.org/ICLR2026/image_generation/scalable_energy-based_models_via_adversarial_training_unifying_discrimination_an/)  
 
 ## 一句话总结
 本文提出 Dual Adversarial Training (DAT)，用对抗训练（PGD 造对比样本 + BCE 损失）替换 JEM 中不稳定的 SGLD 采样来学习能量函数，再对判别分支也做对抗训练，配合两阶段训练策略，首次让"能量模型式判别-生成混合模型"稳定扩展到 ImageNet 256×256，同时拿到 SOTA 级鲁棒分类与生成质量（FID 3.29，比肩自回归 VAR-d16、超过 ADM-G/LDM-4-G）。

@@ -13,13 +13,17 @@ tags:
   - "元学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/generative_adaptation_of_dynamics_to_environmental_shifts_via_weight-space_diffu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/generative_adaptation_of_dynamics_to_environmental_shifts_via_weight-space_diffu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DynaDiff: Generative Adaptation of Dynamics to Environmental Shifts via Weight-space Diffusion
 
 **会议**: ICML 2026  
 **arXiv**: [2505.13919](https://arxiv.org/abs/2505.13919)  
 **代码**: https://github.com/tsinghua-fib-lab/DynaDiff (有)  
 **领域**: 扩散模型 / 科学机器学习 / 元学习  
-**关键词**: 权重空间扩散, 动力学预测, 跨环境泛化, Schrödinger-bridge 替代, 元学习
+**关键词**: 权重空间扩散, 动力学预测, 跨环境泛化, Schrödinger-bridge 替代, 元学习  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/generative_adaptation_of_dynamics_to_environmental_shifts_via_weight-space_diffu/](https://papernotes.org/ICML2026/image_generation/generative_adaptation_of_dynamics_to_environmental_shifts_via_weight-space_diffu/)  
 
 ## 一句话总结
 DynaDiff 把"为新环境训练一个预测器"的元学习问题改写成"用扩散模型直接生成完整网络权重"的条件采样问题，借助权重图 + 函数一致性损失 + 动力学感知 prompter，在 4 个 PDE 系统上平均 RMSE 比强基线再降 10.78%。

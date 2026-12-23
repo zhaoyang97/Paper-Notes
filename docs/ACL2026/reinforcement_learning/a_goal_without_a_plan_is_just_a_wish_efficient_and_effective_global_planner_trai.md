@@ -13,13 +13,17 @@ tags:
   - "executor capability gain reward"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/reinforcement_learning/a_goal_without_a_plan_is_just_a_wish_efficient_and_effective_global_planner_trai/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/a_goal_without_a_plan_is_just_a_wish_efficient_and_effective_global_planner_trai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Goal Without a Plan Is Just a Wish: Efficient and Effective Global Planner Training for Long-Horizon Agent Tasks (EAGLET)
 
 **会议**: ACL 2026  
 **arXiv**: [2510.05608](https://arxiv.org/abs/2510.05608)  
 **代码**: 论文未在 abstract 中给出公开链接  
 **领域**: 强化学习 / LLM Agent  
-**关键词**: plan-and-execute, GRPO, 全局规划器, 长程任务, executor capability gain reward
+**关键词**: plan-and-execute, GRPO, 全局规划器, 长程任务, executor capability gain reward  
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/a_goal_without_a_plan_is_just_a_wish_efficient_and_effective_global_planner_trai/](https://papernotes.org/ACL2026/reinforcement_learning/a_goal_without_a_plan_is_just_a_wish_efficient_and_effective_global_planner_trai/)  
 
 ## 一句话总结
 EAGLET 把长程 agent 任务拆成「全局 planner + 局部 executor」两个模块，通过「同源共识过滤合成 SFT 冷启动 + 用执行器能力增益作奖励的 GRPO 微调」两步训练出一个即插即用的 planner，三个长程任务上刷新 SOTA 且训练成本仅为 RL baseline 的 1/8。

@@ -13,13 +13,17 @@ tags:
   - "校准数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/entropy-based_block_pruning_for_efficient_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/entropy-based_block_pruning_for_efficient_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Entropy-Based Block Pruning for Efficient Large Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bzQvL797PS](https://openreview.net/forum?id=bzQvL797PS)  
 **代码**: https://github.com/SalesforceAIResearch/EntroDrop  
 **领域**: 模型压缩  
-**关键词**: 块级剪枝、熵增准则、LLM 高效推理、冗余分析、校准数据集
+**关键词**: 块级剪枝、熵增准则、LLM 高效推理、冗余分析、校准数据集  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/entropy-based_block_pruning_for_efficient_large_language_models/](https://papernotes.org/ICLR2026/model_compression/entropy-based_block_pruning_for_efficient_large_language_models/)  
 
 ## 一句话总结
 本文提出 EntroDrop，用隐状态的"熵增"代替传统的余弦相似度来衡量 Transformer 计算块的冗余度，发现 LLM 隐状态熵呈"先压缩后扩张"的两阶段规律，于是只在扩张阶段剪掉熵增最小的若干块，在 Llama3.1-8B 上剪掉 37.5% 注意力层仍保留 95%+ 性能，且全面优于余弦相似度类剪枝方法。

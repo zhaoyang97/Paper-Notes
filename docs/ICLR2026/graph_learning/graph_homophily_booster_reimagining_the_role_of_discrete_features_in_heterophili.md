@@ -13,13 +13,17 @@ tags:
   - "图神经网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/graph_homophily_booster_reimagining_the_role_of_discrete_features_in_heterophili/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/graph_homophily_booster_reimagining_the_role_of_discrete_features_in_heterophili/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GRAPHITE: Graph Homophily Booster — Reimagining the Role of Discrete Features in Heterophilic Graph Learning
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.07256](https://arxiv.org/abs/2602.07256)  
 **代码**: [https://github.com/q-rz/ICLR26-GRAPHITE](https://github.com/q-rz/ICLR26-GRAPHITE)  
 **领域**: 图学习  
-**关键词**: heterophilic graph, homophily boosting, graph transformation, feature nodes, GNN
+**关键词**: heterophilic graph, homophily boosting, graph transformation, feature nodes, GNN  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/graph_homophily_booster_reimagining_the_role_of_discrete_features_in_heterophili/](https://papernotes.org/ICLR2026/graph_learning/graph_homophily_booster_reimagining_the_role_of_discrete_features_in_heterophili/)  
 
 ## 一句话总结
 提出 GRAPHITE，一种通过引入"特征节点"作为 hub 间接连接共享特征的节点来**直接提升图同质性**的非学习图变换方法，首次从"改变图结构"而非"改变 GNN 架构"的角度解决异质图问题，在 Actor 等困难基准上显著超越 27 种 SOTA 方法。

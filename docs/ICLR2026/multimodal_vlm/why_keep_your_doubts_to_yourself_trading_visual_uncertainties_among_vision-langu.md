@@ -13,12 +13,16 @@ tags:
   - "Thompson Sampling"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/why_keep_your_doubts_to_yourself_trading_visual_uncertainties_among_vision-langu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/why_keep_your_doubts_to_yourself_trading_visual_uncertainties_among_vision-langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Keep Your Doubts to Yourself? Trading Visual Uncertainties among Vision-Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zeqCjGQB4U](https://openreview.net/forum?id=zeqCjGQB4U)  
 **领域**: 多模态VLM / 多智能体系统  
-**关键词**: VLM多智能体, 不确定性交易, 市场机制, 成本感知协调, Thompson Sampling
+**关键词**: VLM多智能体, 不确定性交易, 市场机制, 成本感知协调, Thompson Sampling  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/why_keep_your_doubts_to_yourself_trading_visual_uncertainties_among_vision-langu/](https://papernotes.org/ICLR2026/multimodal_vlm/why_keep_your_doubts_to_yourself_trading_visual_uncertainties_among_vision-langu/)  
 
 ## 一句话总结
 本文提出 **Agora**，把多个异构 VLM 之间的协作重构成一个「不确定性交易市场」：将认知不确定性拆成感知/语义/推理三维可交易资产，让智能体按「能不能降低系统总成本」的经济规则把不确定性卖给最擅长且最便宜的专家，并用一个扩展自 Thompson Sampling 的「市场经纪人」挑选初始智能体，在五个多模态基准上既涨点（MMMU +8.5%）又把成本砍掉 3 倍以上。

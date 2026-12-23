@@ -13,13 +13,17 @@ tags:
   - "DiT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/long_video_diffusion_generation_with_segmented_cross-attention_and_content-rich_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/long_video_diffusion_generation_with_segmented_cross-attention_and_content-rich_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Presto: Long Video Diffusion Generation with Segmented Cross-Attention and Content-Rich Video Data Curation
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.01316](https://arxiv.org/abs/2412.01316)  
 **代码**: [https://presto-video.github.io](https://presto-video.github.io) (项目页面)  
 **领域**: 扩散模型 / 视频生成  
-**关键词**: 长视频生成, 分段交叉注意力, 视频数据策展, 渐进式子描述, DiT
+**关键词**: 长视频生成, 分段交叉注意力, 视频数据策展, 渐进式子描述, DiT  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/long_video_diffusion_generation_with_segmented_cross-attention_and_content-rich_/](https://papernotes.org/CVPR2025/video_generation/long_video_diffusion_generation_with_segmented_cross-attention_and_content-rich_/)  
 
 ## 一句话总结
 

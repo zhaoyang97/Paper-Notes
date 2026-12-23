@@ -13,13 +13,17 @@ tags:
   - "无辅助评分网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/distribution_matching_distillation_without_fake_score_network/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/distribution_matching_distillation_without_fake_score_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distribution Matching Distillation without Fake Score Network
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.19256](https://arxiv.org/abs/2605.19256)  
 **OpenReview**: [https://openreview.net/forum?id=b7mPyu8rgW](https://openreview.net/forum?id=b7mPyu8rgW)  
 **领域**: 模型压缩  
-**关键词**: 扩散模型蒸馏, 概率流映射, 分布匹配, 假样本速度代理, 无辅助评分网络
+**关键词**: 扩散模型蒸馏, 概率流映射, 分布匹配, 假样本速度代理, 无辅助评分网络  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/distribution_matching_distillation_without_fake_score_network/](https://papernotes.org/NeurIPS2026/model_compression/distribution_matching_distillation_without_fake_score_network/)  
 
 ## 一句话总结
 针对少步生成中分布匹配蒸馏（DMD）依赖辅助网络估计生成分布分数的显存与优化开销，本文提出 FSF-DMD，利用流映射生成器固有的端点伪速度作为无需辅助网络的假样本速度代理，结合流映射一致的反向模拟与自教师机制，在少步生成与从头训练中均取得优于传统 DMD2 的效果。

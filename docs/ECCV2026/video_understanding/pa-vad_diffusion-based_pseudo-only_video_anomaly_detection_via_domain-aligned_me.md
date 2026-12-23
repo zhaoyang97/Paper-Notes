@@ -13,6 +13,9 @@ tags:
   - "记忆模块"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/video_understanding/pa-vad_diffusion-based_pseudo-only_video_anomaly_detection_via_domain-aligned_me/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/video_understanding/pa-vad_diffusion-based_pseudo-only_video_anomaly_detection_via_domain-aligned_me/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PA-VAD: 基于扩散模型的纯伪异常视频异常检测
 
 **会议**: ECCV2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 视频理解  
 **关键词**: 视频异常检测, 伪异常生成, 扩散模型, 领域对齐, 记忆模块  
+**网页版**: [https://papernotes.org/ECCV2026/video_understanding/pa-vad_diffusion-based_pseudo-only_video_anomaly_detection_via_domain-aligned_me/](https://papernotes.org/ECCV2026/video_understanding/pa-vad_diffusion-based_pseudo-only_video_anomaly_detection_via_domain-aligned_me/)  
 
 ## 一句话总结
 PA-VAD 提出一个无需任何真实异常视频的框架，通过 CLIP 引导的初始帧选择和 VLM 提示词精炼驱动视频扩散模型合成类感知的伪异常片段，并设计领域对齐正则化模块（DARM）抑制伪异常在特征空间中的幅度偏差，在 ShanghaiTech (98.2% AUC)、UCF-Crime (82.5%) 和 XD-Violence (95.1%) 上超越 UVAD SOTA，甚至超过部分使用真实异常视频的 WVAD 方法。

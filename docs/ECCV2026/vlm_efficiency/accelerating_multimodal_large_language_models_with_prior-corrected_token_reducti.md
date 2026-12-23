@@ -13,13 +13,17 @@ tags:
   - "多模态大语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/vlm_efficiency/accelerating_multimodal_large_language_models_with_prior-corrected_token_reducti/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_efficiency/accelerating_multimodal_large_language_models_with_prior-corrected_token_reducti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerating Multimodal Large Language Models with Prior-Corrected Token Reduction
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.24156](https://arxiv.org/abs/2606.24156)  
 **代码**: [https://github.com/CodeChildCZJ/PriorTR](https://github.com/CodeChildCZJ/PriorTR) (有)  
 **领域**: 多模态VLM / LLM效率  
-**关键词**: 视觉token剪枝, 注意力先验校正, V-可用信息, 无需训练推理加速, 多模态大语言模型
+**关键词**: 视觉token剪枝, 注意力先验校正, V-可用信息, 无需训练推理加速, 多模态大语言模型  
+**网页版**: [https://papernotes.org/ECCV2026/vlm_efficiency/accelerating_multimodal_large_language_models_with_prior-corrected_token_reducti/](https://papernotes.org/ECCV2026/vlm_efficiency/accelerating_multimodal_large_language_models_with_prior-corrected_token_reducti/)  
 
 ## 一句话总结
 PriorTR 是一种无需训练的视觉 token 剪枝方法，通过用 null token（分隔符）估计模型固有的注意力先验，再用 V-可用信息 $P \cdot \log(P/Q)$ 替代原始注意力分数进行 token 排序，在单次前向传播中完成先验校正与物理剪枝，在激进 token 预算下显著提升了 MLLM 的精度-效率权衡。

@@ -13,12 +13,16 @@ tags:
   - "Token 效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/beyond_markovian_reflective_exploration_via_bayes-adaptive_rl_for_llm_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/beyond_markovian_reflective_exploration_via_bayes-adaptive_rl_for_llm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Markovian: Reflective Exploration via Bayes-Adaptive RL for LLM Reasoning
 
 **会议**: ICLR 2026  
 **代码**: [https://github.com/shenao-zhang/BARL](https://github.com/shenao-zhang/BARL)  
 **领域**: LLM 推理 / 强化学习  
 **关键词**: Bayes-Adaptive RL, 反思探索, MDP 后验, 不确定性自适应策略, Token 效率  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/beyond_markovian_reflective_exploration_via_bayes-adaptive_rl_for_llm_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/beyond_markovian_reflective_exploration_via_bayes-adaptive_rl_for_llm_reasoning/)  
 
 ## 一句话总结
 本文用贝叶斯强化学习重新解释 LLM 的"自我反思"行为——把反思看作在 MDP 不确定性下的信息收集，并提出 BARL 算法，通过维护对候选答案的 MDP 假设后验、在信念与奖励反馈冲突时切换策略，从而在数学推理上同时提升准确率和 token 效率。

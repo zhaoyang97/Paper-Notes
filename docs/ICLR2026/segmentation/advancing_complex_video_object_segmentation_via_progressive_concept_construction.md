@@ -13,13 +13,17 @@ tags:
   - "SeCVOS"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/segmentation/advancing_complex_video_object_segmentation_via_progressive_concept_construction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/advancing_complex_video_object_segmentation_via_progressive_concept_construction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Advancing Complex Video Object Segmentation via Progressive Concept Construction
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=hDM3YphhVx](https://openreview.net/forum?id=hDM3YphhVx)  
 **代码**: 待确认  
 **领域**: 视频目标分割 / 语义分割  
-**关键词**: 视频目标分割, 概念引导, LVLM, 场景切换, SeCVOS
+**关键词**: 视频目标分割, 概念引导, LVLM, 场景切换, SeCVOS  
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/advancing_complex_video_object_segmentation_via_progressive_concept_construction/](https://papernotes.org/ICLR2026/segmentation/advancing_complex_video_object_segmentation_via_progressive_concept_construction/)  
 
 ## 一句话总结
 这篇论文提出 Segment Concept（SeC），把大视觉语言模型抽取到的目标级“概念表示”按需注入 SAM 2.1 风格的视频目标分割流程，在复杂多镜头场景下显著减少外观相似干扰与目标重现失败，并构建了专门考察语义级 VOS 能力的 SeCVOS benchmark。

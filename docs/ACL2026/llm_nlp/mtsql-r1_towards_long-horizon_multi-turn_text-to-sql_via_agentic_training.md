@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/mtsql-r1_towards_long-horizon_multi-turn_text-to-sql_via_agentic_training/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/mtsql-r1_towards_long-horizon_multi-turn_text-to-sql_via_agentic_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MTSQL-R1: Towards Long-Horizon Multi-Turn Text-to-SQL via Agentic Training
 
 **会议**: ACL2026  
 **arXiv**: [2510.12831](https://arxiv.org/abs/2510.12831)  
 **代码**: https://github.com/taichengguo/MTSQL-R1  
 **领域**: LLM 其他  
-**关键词**: 多轮Text-to-SQL、长程推理、数据库执行反馈、对话记忆、强化学习
+**关键词**: 多轮Text-to-SQL、长程推理、数据库执行反馈、对话记忆、强化学习  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/mtsql-r1_towards_long-horizon_multi-turn_text-to-sql_via_agentic_training/](https://papernotes.org/ACL2026/llm_nlp/mtsql-r1_towards_long-horizon_multi-turn_text-to-sql_via_agentic_training/)  
 
 ## 一句话总结
 MTSQL-R1把多轮 Text-to-SQL 从“一次性翻译”改造成可与数据库和对话记忆交互的长程智能体训练问题，通过自教式 warm-start SFT 与多层级 GRPO 奖励，让小规模 Qwen3 模型在 CoSQL 和 SParC 上超过强闭源提示基线与短程 SFT/RL 基线。

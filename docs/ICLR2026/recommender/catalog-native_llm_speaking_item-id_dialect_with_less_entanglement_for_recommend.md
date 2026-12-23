@@ -12,13 +12,17 @@ tags:
   - "知识干扰"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/recommender/catalog-native_llm_speaking_item-id_dialect_with_less_entanglement_for_recommend/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/catalog-native_llm_speaking_item-id_dialect_with_less_entanglement_for_recommend/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Catalog-Native LLM: Speaking Item-ID dialect with Less Entanglement for Recommendation
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ia9vDh0Ltn](https://openreview.net/forum?id=ia9vDh0Ltn)  
 **代码**: 待确认  
 **领域**: 推荐系统 / LLM  
-**关键词**: 推荐系统, 大语言模型, Mixture-of-Experts, item-ID, 知识干扰
+**关键词**: 推荐系统, 大语言模型, Mixture-of-Experts, item-ID, 知识干扰  
+**网页版**: [https://papernotes.org/ICLR2026/recommender/catalog-native_llm_speaking_item-id_dialect_with_less_entanglement_for_recommend/](https://papernotes.org/ICLR2026/recommender/catalog-native_llm_speaking_item-id_dialect_with_less_entanglement_for_recommend/)  
 
 ## 一句话总结
 针对"把 item-ID 塞进 LLM 会让协同信号和语言语义互相打架"这个问题，本文提出 IDIOMoE：把预训练 LLM 每个 block 的 FFN 拆成一个**文本专家**和一个**item 专家**，用静态的 token-type 门控按 token 类型分流（item-id token 走 item 专家，其余走文本专家），从而把"协同过滤"和"语义理解"解耦到不同子网络里，在公开和工业级数据集上都取得最强推荐效果，同时几乎不损伤原 LLM 的语言能力。

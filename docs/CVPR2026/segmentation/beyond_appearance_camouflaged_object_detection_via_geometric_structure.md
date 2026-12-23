@@ -13,13 +13,17 @@ tags:
   - "频域融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/beyond_appearance_camouflaged_object_detection_via_geometric_structure/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/beyond_appearance_camouflaged_object_detection_via_geometric_structure/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Appearance: Camouflaged Object Detection via Geometric Structure
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Han_Beyond_Appearance_Camouflaged_Object_Detection_via_Geometric_Structure_CVPR_2026_paper.html)  
 **代码**: https://depthsam.github.io/ （项目页）  
 **领域**: 语义分割 / 伪装目标检测  
-**关键词**: 伪装目标检测, 单目深度估计, 几何先验, 稀疏专家适配器, 频域融合
+**关键词**: 伪装目标检测, 单目深度估计, 几何先验, 稀疏专家适配器, 频域融合  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/beyond_appearance_camouflaged_object_detection_via_geometric_structure/](https://papernotes.org/CVPR2026/segmentation/beyond_appearance_camouflaged_object_detection_via_geometric_structure/)  
 
 ## 一句话总结
 DepthSAM 把单目深度估计基础模型 Depth Anything v2 适配到伪装目标检测：冻结主干，用稀疏 MoE 适配器（SMEA）把"重建整个场景的几何"扭转成"只突出伪装目标的几何"，再用空间-频域双流融合模块（GSFM）把几何线索和语义对齐，在 COD10K/CAMO/NC4K 三个基准上刷新 SOTA（COD10K 的 $S_\alpha$、$F^\omega_\beta$ 比次优分别高 3.0%、4.3%）。

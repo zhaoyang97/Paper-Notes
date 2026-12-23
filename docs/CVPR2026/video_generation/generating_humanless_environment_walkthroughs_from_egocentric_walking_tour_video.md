@@ -13,13 +13,17 @@ tags:
   - "第一视角行走视频"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/generating_humanless_environment_walkthroughs_from_egocentric_walking_tour_video/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/generating_humanless_environment_walkthroughs_from_egocentric_walking_tour_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generating Humanless Environment Walkthroughs from Egocentric Walking Tour Videos
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ham_Generating_Humanless_Environment_Walkthroughs_from_Egocentric_Walking_Tour_Videos_CVPR_2026_paper.html)  
 **代码**: https://crowd-eraser.github.io/  
 **领域**: 视频生成 / 视频修复  
-**关键词**: 视频去人、视频扩散修复、半合成数据集、阴影模拟、第一视角行走视频
+**关键词**: 视频去人、视频扩散修复、半合成数据集、阴影模拟、第一视角行走视频  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/generating_humanless_environment_walkthroughs_from_egocentric_walking_tour_video/](https://papernotes.org/CVPR2026/video_generation/generating_humanless_environment_walkthroughs_from_egocentric_walking_tour_video/)  
 
 ## 一句话总结
 作者把网上海量的第一视角"city walking tour"视频当成城市环境建模的素材源，但画面里挤满了行人和他们的阴影；他们构建了一个由真实素材拼接而成的半合成数据集 EgoCrowds（1000 对"有人/无人"视频片段），在此之上微调 Casper 视频扩散模型得到 CrowdEraser，能在人群密集、背景复杂的场景下把人连同阴影一起干净抹除，去人后的视频甚至能直接拿去做 3D/4D 城市重建。

@@ -13,13 +13,17 @@ tags:
   - "分类器引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/causal_inference/maskdime_adaptive_masked_diffusion_for_precise_and_efficient_visual_counterfactu/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/causal_inference/maskdime_adaptive_masked_diffusion_for_precise_and_efficient_visual_counterfactu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MaskDiME: Adaptive Masked Diffusion for Precise and Efficient Visual Counterfactual Explanations
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.18792](https://arxiv.org/abs/2602.18792)  
 **代码**: 即将公开  
 **领域**: 因果推理  
-**关键词**: 视觉反事实解释, 扩散模型, 自适应掩码, 可解释AI, 分类器引导
+**关键词**: 视觉反事实解释, 扩散模型, 自适应掩码, 可解释AI, 分类器引导  
+**网页版**: [https://papernotes.org/CVPR2026/causal_inference/maskdime_adaptive_masked_diffusion_for_precise_and_efficient_visual_counterfactu/](https://papernotes.org/CVPR2026/causal_inference/maskdime_adaptive_masked_diffusion_for_precise_and_efficient_visual_counterfactu/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "算法-系统协同优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/freekv_boosting_kv_cache_retrieval_for_efficient_llm_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/freekv_boosting_kv_cache_retrieval_for_efficient_llm_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreeKV: Boosting KV Cache Retrieval for Efficient LLM Inference
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wXAn7orB1H](https://openreview.net/forum?id=wXAn7orB1H)  
 **代码**: https://github.com/sjtu-zhao-lab/FreeKV  
 **领域**: LLM效率  
-**关键词**: KV cache、检索式压缩、推测式检索、长上下文推理、算法-系统协同优化
+**关键词**: KV cache、检索式压缩、推测式检索、长上下文推理、算法-系统协同优化  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/freekv_boosting_kv_cache_retrieval_for_efficient_llm_inference/](https://papernotes.org/ICLR2026/llm_efficiency/freekv_boosting_kv_cache_retrieval_for_efficient_llm_inference/)  
 
 ## 一句话总结
 FreeKV 是一个 **training-free 的算法-系统协同优化框架**，通过「推测式检索」把 KV 页的选择与召回挪出推理关键路径、用「细粒度纠错」补偿精度损失，再配合 CPU/GPU 混合内存布局与双缓冲流式召回，让检索式 KV cache 压缩在几乎无损精度的前提下相比 SOTA 检索方法最高提速 **13×**。

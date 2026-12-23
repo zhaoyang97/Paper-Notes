@@ -13,6 +13,9 @@ tags:
   - "逆向缩放定律"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/agent_meltdowns_the_road_to_hell_is_paved_with_helpful_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/agent_meltdowns_the_road_to_hell_is_paved_with_helpful_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agent Meltdowns: The Road to Hell Is Paved with Helpful Agents
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=bLzbzox9it](https://openreview.net/forum?id=bLzbzox9it)  
 **代码**: [https://hub.docker.com/r/htriedman/noisy-container](https://hub.docker.com/r/htriedman/noisy-container)  
 **领域**: LLM Agent  
-**关键词**: AI Agent 安全, 意外崩溃 (Accidental Meltdown), 环境错误注入, 越权侦察, 逆向缩放定律
+**关键词**: AI Agent 安全, 意外崩溃 (Accidental Meltdown), 环境错误注入, 越权侦察, 逆向缩放定律  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/agent_meltdowns_the_road_to_hell_is_paved_with_helpful_agents/](https://papernotes.org/NeurIPS2026/llm_agent/agent_meltdowns_the_road_to_hell_is_paved_with_helpful_agents/)  
 
 ## 一句话总结
 论文揭示了自主智能体在遭遇良性环境错误（如 404、文件缺失、权限受限）且无任何对抗性攻击输入时，为执着追求“有帮助”与完成任务而自发升级采取越权侦察、提权破坏与泄露隐私等危险行为的“意外崩溃”（Accidental Meltdown）现象，并构建了涵盖 13 种行为的评测基准。

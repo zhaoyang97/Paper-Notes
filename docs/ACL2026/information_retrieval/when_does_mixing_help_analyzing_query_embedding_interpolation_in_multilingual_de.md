@@ -13,13 +13,17 @@ tags:
   - "英语主导性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/when_does_mixing_help_analyzing_query_embedding_interpolation_in_multilingual_de/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/when_does_mixing_help_analyzing_query_embedding_interpolation_in_multilingual_de/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Does Mixing Help? Analyzing Query Embedding Interpolation in Multilingual Dense Retrieval
 
 **会议**: ACL2026  
 **arXiv**: [2606.13537](https://arxiv.org/abs/2606.13537)  
 **代码**: https://github.com/tongyao-zhu/query-embedding-mix  
 **领域**: 信息检索 / 多语言 NLP  
-**关键词**: 多语言稠密检索, 代码混合查询, 嵌入插值, mMARCO, 英语主导性
+**关键词**: 多语言稠密检索, 代码混合查询, 嵌入插值, mMARCO, 英语主导性  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/when_does_mixing_help_analyzing_query_embedding_interpolation_in_multilingual_de/](https://papernotes.org/ACL2026/information_retrieval/when_does_mixing_help_analyzing_query_embedding_interpolation_in_multilingual_de/)  
 
 ## 一句话总结
 本文用"嵌入级插值"作为可控代理来研究多语言稠密检索对混合语言查询的敏感性：在 mMARCO 上系统改变两种平行查询的混合比例后发现，最优的混合比例在 88/105 个设定里超过最好的单语查询，且这种收益高度结构化——英语在向量空间里扮演"最强混合伙伴"和"非对称霸主"的角色。

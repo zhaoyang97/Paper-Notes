@@ -13,13 +13,17 @@ tags:
   - "自主性分流"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/cypherturn_a_multi_turn_benchmark_for_conversational_text_to_/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/cypherturn_a_multi_turn_benchmark_for_conversational_text_to_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CYPHERTURN: A Multi-Turn Benchmark for Conversational Text-to-Cypher Evaluation and the Autonomy Divergence
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1186/)  
 **代码**: [https://github.com/BarryQ/CypherTurn](https://github.com/BarryQ/CypherTurn)  
 **领域**: 大模型推理  
-**关键词**: 知识图谱推理, 多轮对话基准, Text-to-Cypher, 自主智能体评测, 自主性分流
+**关键词**: 知识图谱推理, 多轮对话基准, Text-to-Cypher, 自主智能体评测, 自主性分流  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/cypherturn_a_multi_turn_benchmark_for_conversational_text_to_/](https://papernotes.org/EMNLP2026/llm_reasoning/cypherturn_a_multi_turn_benchmark_for_conversational_text_to_/)  
 
 ## 一句话总结
 提出了首个涵盖 721 个会话、5,927 轮查询的多轮图数据库 Text-to-Cypher 对话基准 CYPHERTURN，通过引导式与全自主双评测协议揭示了模型在多轮会话中的“自主性分流（Autonomy Divergence）”现象与错误级联瓶颈。

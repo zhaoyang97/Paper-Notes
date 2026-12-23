@@ -13,13 +13,17 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/golden_noise_for_diffusion_models_a_learning_framework/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/golden_noise_for_diffusion_models_a_learning_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Golden Noise for Diffusion Models: A Learning Framework
 
 **会议**: ICCV 2025  
 **arXiv**: [2411.09502](https://arxiv.org/abs/2411.09502)  
 **代码**: [GitHub](https://github.com/xie-lab-ml/Golden-Noise-for-Diffusion-Models)  
 **领域**: 扩散模型/图像生成  
-**关键词**: 噪声提示, 黄金噪声, 扩散模型, 图像质量提升, 即插即用
+**关键词**: 噪声提示, 黄金噪声, 扩散模型, 图像质量提升, 即插即用  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/golden_noise_for_diffusion_models_a_learning_framework/](https://papernotes.org/ICCV2025/image_generation/golden_noise_for_diffusion_models_a_learning_framework/)  
 
 ## 一句话总结
 本文提出"噪声提示"（Noise Prompt）概念，设计了一个轻量级噪声提示网络（NPNet），通过 Re-denoise Sampling 收集 10 万对噪声数据训练 NPNet，将随机高斯噪声转化为承载语义信息的"黄金噪声"，作为即插即用模块提升 SDXL 等多种扩散模型的生成质量，仅增加 3% 推理时间。

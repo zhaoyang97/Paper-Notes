@@ -13,6 +13,9 @@ tags:
   - "BAXBENCH"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/aigc_detection/autobaxbuilder_bootstrapping_code_security_benchmarking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/aigc_detection/autobaxbuilder_bootstrapping_code_security_benchmarking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoBaxBuilder: Bootstrapping Code Security Benchmarking
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/eth-sri/autobaxbuilder  
 **领域**: 代码智能 / 安全评测  
 **关键词**: 代码安全评测, LLM生成代码, 自动基准构建, 端到端安全测试, BAXBENCH  
+**网页版**: [https://papernotes.org/ICML2026/aigc_detection/autobaxbuilder_bootstrapping_code_security_benchmarking/](https://papernotes.org/ICML2026/aigc_detection/autobaxbuilder_bootstrapping_code_security_benchmarking/)  
 
 ## 一句话总结
 AUTOBAXBUILDER用LLM代理流水线自动生成Web后端安全评测场景、功能测试和端到端安全测试，把人工构建BAXBENCH式任务的成本降低约12倍，并构建出40个新场景的AUTOBAXBENCH来评估当代代码模型的正确性与安全性差距。

@@ -13,6 +13,9 @@ tags:
   - "misclassification detection"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/cupid_a_plug-in_framework_for_joint_aleatoric_and_epistemic_uncertainty_estimati/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/cupid_a_plug-in_framework_for_joint_aleatoric_and_epistemic_uncertainty_estimati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CUPID: A Plug-in Framework for Joint Aleatoric and Epistemic Uncertainty Estimation with a Single Model
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/a-Fomalhaut-a/CUPID](https://github.com/a-Fomalhaut-a/CUPID)  
 **领域**: 不确定性估计 / 可信深度学习（医学影像、OOD 检测）  
 **关键词**: aleatoric uncertainty, epistemic uncertainty, plug-in module, OOD detection, misclassification detection  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/cupid_a_plug-in_framework_for_joint_aleatoric_and_epistemic_uncertainty_estimati/](https://papernotes.org/ICLR2026/medical_imaging/cupid_a_plug-in_framework_for_joint_aleatoric_and_epistemic_uncertainty_estimati/)  
 
 ## 一句话总结
 CUPID 是一个可插入预训练网络任意中间层、无需改结构也无需重训的即插即用模块，用一次前向就联合估计数据噪声（aleatoric）和模型无知（epistemic）两类不确定性。

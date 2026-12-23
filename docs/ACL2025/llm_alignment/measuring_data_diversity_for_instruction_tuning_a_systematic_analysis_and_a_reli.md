@@ -13,13 +13,17 @@ tags:
   - "Metric Design"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_alignment/measuring_data_diversity_for_instruction_tuning_a_systematic_analysis_and_a_reli/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/measuring_data_diversity_for_instruction_tuning_a_systematic_analysis_and_a_reli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measuring Data Diversity for Instruction Tuning: A Systematic Analysis and A Reliable Metric
 
 **会议**: ACL 2025  
 **arXiv**: [2502.17184](https://arxiv.org/abs/2502.17184)  
 **代码**: [https://github.com/UmeanNever/NovelSum](https://github.com/UmeanNever/NovelSum)  
 **领域**: LLM Alignment / 数据工程  
-**关键词**: Data Diversity, instruction tuning, NovelSum, Data Selection, Metric Design
+**关键词**: Data Diversity, instruction tuning, NovelSum, Data Selection, Metric Design  
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/measuring_data_diversity_for_instruction_tuning_a_systematic_analysis_and_a_reli/](https://papernotes.org/ACL2025/llm_alignment/measuring_data_diversity_for_instruction_tuning_a_systematic_analysis_and_a_reli/)  
 
 ## 一句话总结
 系统分析 11 种现有多样性度量方法的局限性，提出 NovelSum——一种同时考虑样本间差异和信息密度的数据多样性指标，与指令微调性能达到 0.97 相关性。

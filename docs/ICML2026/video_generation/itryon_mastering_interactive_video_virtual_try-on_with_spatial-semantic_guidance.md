@@ -11,13 +11,17 @@ tags:
   - "多模态条件"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_generation/itryon_mastering_interactive_video_virtual_try-on_with_spatial-semantic_guidance/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/itryon_mastering_interactive_video_virtual_try-on_with_spatial-semantic_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # iTryOn: Mastering Interactive Video Virtual Try-On with Spatial-Semantic Guidance
 
 **会议**: ICML 2026  
 **arXiv**: [2605.21431](https://arxiv.org/abs/2605.21431)  
 **代码**: 待确认  
 **领域**: 视频生成 / 虚拟试衣  
-**关键词**: 交互式虚拟试衣, 视频生成, 扩散模型, 多模态条件
+**关键词**: 交互式虚拟试衣, 视频生成, 扩散模型, 多模态条件  
+**网页版**: [https://papernotes.org/ICML2026/video_generation/itryon_mastering_interactive_video_virtual_try-on_with_spatial-semantic_guidance/](https://papernotes.org/ICML2026/video_generation/itryon_mastering_interactive_video_virtual_try-on_with_spatial-semantic_guidance/)  
 
 ## 一句话总结
 iTryOn 首次定义"交互式视频虚拟试衣"任务——让人在视频里**主动操作衣物**（拉拉链、提衣角、拉伸衣物）而非仅被动展示。通过**3D 手部先验**解决空间歧义、**动作感知 RoPE（A-RoPE）** 把时间戳动作标题与对应帧严格对齐、**动作感知约束损失（AC Loss）** 放大稀疏交互帧的学习信号，在自建 VVT-Interact 上 ISR（交互成功率）从基线 0.397 → 0.610（+54%）。

@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/saemnesia_erasing_concepts_in_diffusion_models_with_supervised_sparse_autoencode/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/saemnesia_erasing_concepts_in_diffusion_models_with_supervised_sparse_autoencode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAEmnesia: Erasing Concepts in Diffusion Models with Supervised Sparse Autoencoders
 
 **会议**: ICML 2026  
 **arXiv**: [2509.21379](https://arxiv.org/abs/2509.21379)  
 **代码**: https://github.com/EIDOSLAB/SAEmnesia  
 **领域**: AI 安全 / 概念遗忘 / 扩散模型可解释性  
-**关键词**: 概念擦除, 稀疏自编码器, 监督训练, 特征中心化, 扩散模型
+**关键词**: 概念擦除, 稀疏自编码器, 监督训练, 特征中心化, 扩散模型  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/saemnesia_erasing_concepts_in_diffusion_models_with_supervised_sparse_autoencode/](https://papernotes.org/ICML2026/image_generation/saemnesia_erasing_concepts_in_diffusion_models_with_supervised_sparse_autoencode/)  
 
 ## 一句话总结
 通过在稀疏自编码器（SAE）训练阶段加入监督的"概念—潜变量"指派损失，强制每个目标概念集中到单个神经元（feature centralization），从而把扩散模型的概念擦除从"搜多神经元 + 调强度"的二维超参搜索压成"只调一个 multiplier"，在 UnlearnCanvas 上比 SOTA 的 SAeUron 平均提升 9.22 个点，超参搜索代价降低 96.67%，并对对抗攻击更鲁棒。

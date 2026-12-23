@@ -12,13 +12,17 @@ tags:
   - "归一化指标"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/interpretability/normalized_aopc_faithfulness_metrics/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/interpretability/normalized_aopc_faithfulness_metrics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Normalized AOPC: Fixing Misleading Faithfulness Metrics for Feature Attribution Explainability
 
 **会议**: ACL 2025  
 **arXiv**: [2408.08137](https://arxiv.org/abs/2408.08137)  
 **代码**: [https://github.com/JoakimEdin/naopc](https://github.com/JoakimEdin/naopc)  
 **领域**: NLP理解 / 可解释性  
-**关键词**: 特征归因, 可解释性, AOPC, 忠实度评估, 归一化指标
+**关键词**: 特征归因, 可解释性, AOPC, 忠实度评估, 归一化指标  
+**网页版**: [https://papernotes.org/ACL2025/interpretability/normalized_aopc_faithfulness_metrics/](https://papernotes.org/ACL2025/interpretability/normalized_aopc_faithfulness_metrics/)  
 
 ## 一句话总结
 本文揭示了广泛使用的 AOPC（扰动曲线下面积）忠实度指标在跨模型比较时会产生误导性结论（因为不同模型的 AOPC 上下界差异巨大），提出 Normalized AOPC (NAOPC) 通过 min-max 归一化消除模型间的不可比性，实验表明归一化可以根本性地改变模型忠实度排名。

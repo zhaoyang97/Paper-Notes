@@ -13,13 +13,17 @@ tags:
   - "无参考图像质量评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_restoration/real-world_adverse_weather_image_restoration_via_dual-level_reinforcement_learni/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_restoration/real-world_adverse_weather_image_restoration_via_dual-level_reinforcement_learni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Real-World Adverse Weather Image Restoration via Dual-Level Reinforcement Learning with High-Quality Cold Start
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.05095](https://arxiv.org/abs/2511.05095)  
 **代码**: [有](https://github.com/xxclfy/AgentRL-Real-Weather)  
 **领域**: 图像复原 / 恶劣天气  
-**关键词**: 恶劣天气图像复原, 强化学习, GRPO, 多智能体系统, 无参考图像质量评估
+**关键词**: 恶劣天气图像复原, 强化学习, GRPO, 多智能体系统, 无参考图像质量评估  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_restoration/real-world_adverse_weather_image_restoration_via_dual-level_reinforcement_learni/](https://papernotes.org/NeurIPS2025/image_restoration/real-world_adverse_weather_image_restoration_via_dual-level_reinforcement_learni/)  
 
 ## 一句话总结
 提出双层强化学习框架（DRL），结合物理驱动的百万级合成天气数据集HFLS-Weather进行高质量冷启动训练，通过局部扰动驱动图像质量优化（PIQO）和全局元控制器多智能体协作，实现真实恶劣天气图像的自适应复原。

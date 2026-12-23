@@ -13,13 +13,17 @@ tags:
   - "时序一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/real2sim2real_retinaldepth-64k_for_depth_estimation_in_posterior_segment_ophthal/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/real2sim2real_retinaldepth-64k_for_depth_estimation_in_posterior_segment_ophthal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Real2Sim2Real: RetinalDepth-64K for Depth Estimation in Posterior Segment Ophthalmic Surgery
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dong_Real2Sim2Real_RetinalDepth-64K_for_Depth_Estimation_in_Posterior_Segment_Ophthalmic_Surgery_CVPR_2026_paper.html)  
 **代码**: 项目页 https://retinaldepth.github.io/  
 **领域**: 医学图像 / 深度估计 / 合成数据集  
-**关键词**: 眼底手术、深度估计、合成数据、Sim2Real、时序一致性
+**关键词**: 眼底手术、深度估计、合成数据、Sim2Real、时序一致性  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/real2sim2real_retinaldepth-64k_for_depth_estimation_in_posterior_segment_ophthal/](https://papernotes.org/CVPR2026/medical_imaging/real2sim2real_retinaldepth-64k_for_depth_estimation_in_posterior_segment_ophthal/)  
 
 ## 一句话总结
 针对眼底（后段）显微手术缺乏深度真值数据这一空白，作者用 Blender 走通一条 Real2Sim2Real 流水线，构建了首个后段眼科手术合成深度数据集 RetinalDepth（44,800 对双目立体序列、896 个场景，带像素级深度/法线/器械分割/相机参数），并提出时序深度方差 TDV 指标衡量视频深度的帧间稳定性，证明在该数据上微调能显著提升单目/立体/视频深度模型在真实眼底手术场景的泛化。

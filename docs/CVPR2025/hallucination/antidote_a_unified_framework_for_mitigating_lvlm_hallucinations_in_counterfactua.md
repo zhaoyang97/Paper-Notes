@@ -13,13 +13,17 @@ tags:
   - "自校正"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/hallucination/antidote_a_unified_framework_for_mitigating_lvlm_hallucinations_in_counterfactua/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/hallucination/antidote_a_unified_framework_for_mitigating_lvlm_hallucinations_in_counterfactua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Antidote: A Unified Framework for Mitigating LVLM Hallucinations in Counterfactual Presupposition and Object Perception
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.20468](https://arxiv.org/abs/2504.20468)  
 **代码**: 无  
 **领域**: 幻觉检测  
-**关键词**: LVLM幻觉, 反事实预设, 偏好优化, CP-Bench, 自校正
+**关键词**: LVLM幻觉, 反事实预设, 偏好优化, CP-Bench, 自校正  
+**网页版**: [https://papernotes.org/CVPR2025/hallucination/antidote_a_unified_framework_for_mitigating_lvlm_hallucinations_in_counterfactua/](https://papernotes.org/CVPR2025/hallucination/antidote_a_unified_framework_for_mitigating_lvlm_hallucinations_in_counterfactua/)  
 
 ## 一句话总结
 提出Antidote——合成数据驱动的统一后训练框架，通过将事实先验注入提示实现模型自校正，将幻觉缓解解耦为偏好优化问题，在LLaVA系列上CP-Bench提升超50%，POPE提升1.8-3.3%，CHAIR/SHR降低30-50%，且无灾难性遗忘。

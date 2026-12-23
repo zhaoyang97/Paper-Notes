@@ -13,6 +13,9 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/skillos_learning_skill_curation_for_self-evolving_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/skillos_learning_skill_curation_for_self-evolving_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SkillOS: Learning Skill Curation for Self-Evolving Agents
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=ace71RDhko](https://openreview.net/forum?id=ace71RDhko)  
 **代码**: [https://github.com/google-research/google-research](https://github.com/google-research/google-research)  
 **领域**: LLM Agent  
-**关键词**: 具身智能体, 技能策展, 自我演进, 强化学习, GRPO
+**关键词**: 具身智能体, 技能策展, 自我演进, 强化学习, GRPO  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/skillos_learning_skill_curation_for_self-evolving_agents/](https://papernotes.org/NeurIPS2026/llm_agent/skillos_learning_skill_curation_for_self-evolving_agents/)  
 
 ## 一句话总结
 针对流式任务中智能体缺乏终身自演化机制的问题，SkillOS 将系统解耦为冻结的执行器与可训练的技能策展器，通过相关任务流分组与复合奖励设计，在 GRPO 下优化技能库的文件增删改操作，实现跨骨干模型与任务的高效自演进。

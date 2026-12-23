@@ -13,13 +13,17 @@ tags:
   - "复杂推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/when_the_strongest_teacher_is_not_the_best_teacher_student-centric_answer_select/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/when_the_strongest_teacher_is_not_the_best_teacher_student-centric_answer_select/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When the Strongest Teacher Is Not the Best Teacher: Student-Centric Answer Selection
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1369/)  
 **代码**: [https://github.com/ppsmk388/Student-Centric-Answer-Selection](https://github.com/ppsmk388/Student-Centric-Answer-Selection)  
 **领域**: 大模型推理  
-**关键词**: 知识蒸馏, 答案选择, 学生中心学习, 梯度分解, 复杂推理
+**关键词**: 知识蒸馏, 答案选择, 学生中心学习, 梯度分解, 复杂推理  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/when_the_strongest_teacher_is_not_the_best_teacher_student-centric_answer_select/](https://papernotes.org/EMNLP2026/llm_reasoning/when_the_strongest_teacher_is_not_the_best_teacher_student-centric_answer_select/)  
 
 ## 一句话总结
 针对“最强教师模型生成的训练答案对特定学生不一定最优”的核心瓶颈，本文提出学生中心答案采样框架（SCAS），通过对学生权重梯度的 Token 级二阶范数分解，推导出一个免反向传播的前向计算学习成本代理，在多教师验证正确答案池中自适应选择最匹配当前学生吸收能力的推理轨迹。

@@ -13,13 +13,17 @@ tags:
   - "对比损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/biologically_plausible_learning_via_bidirectional_spike-based_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/biologically_plausible_learning_via_bidirectional_spike-based_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Biologically Plausible Learning via Bidirectional Spike-Based Distillation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MmWZ2xVJ7z](https://openreview.net/forum?id=MmWZ2xVJ7z)  
 **代码**: https://github.com/alden199/Bidirectional-Spike-Based-Distillation  
 **领域**: 模型压缩 / 脉冲神经网络 / 类脑学习  
-**关键词**: 脉冲神经网络, 生物可塑性学习, 双向蒸馏, 局部学习, 对比损失
+**关键词**: 脉冲神经网络, 生物可塑性学习, 双向蒸馏, 局部学习, 对比损失  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/biologically_plausible_learning_via_bidirectional_spike-based_distillation/](https://papernotes.org/ICLR2026/model_compression/biologically_plausible_learning_via_bidirectional_spike-based_distillation/)  
 
 ## 一句话总结
 本文提出 BSD（双向脉冲蒸馏），用一个前馈脉冲网络（刺激→概念，对应感知决策）和一个反向脉冲网络（概念→刺激，对应记忆回忆）互相蒸馏脉冲特征来训练，全程只用离散二值脉冲和无符号误差信号，在图像分类/生成、文本预测、时序回归上都做到了和反向传播相当的精度，同时满足五条生物可塑性准则。

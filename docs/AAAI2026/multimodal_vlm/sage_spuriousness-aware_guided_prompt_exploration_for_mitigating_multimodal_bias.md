@@ -13,13 +13,17 @@ tags:
   - "鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/sage_spuriousness-aware_guided_prompt_exploration_for_mitigating_multimodal_bias/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/sage_spuriousness-aware_guided_prompt_exploration_for_mitigating_multimodal_bias/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAGE: Spuriousness-Aware Guided Prompt Exploration for Mitigating Multimodal Bias
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.13005](https://arxiv.org/abs/2511.13005)  
 **代码**: [https://github.com/wenqian-ye/spurious_vlm](https://github.com/wenqian-ye/spurious_vlm)  
 **领域**: 多模态VLM  
-**关键词**: 虚假相关性, CLIP, 零样本分类, 提示选择, 鲁棒性
+**关键词**: 虚假相关性, CLIP, 零样本分类, 提示选择, 鲁棒性  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/sage_spuriousness-aware_guided_prompt_exploration_for_mitigating_multimodal_bias/](https://papernotes.org/AAAI2026/multimodal_vlm/sage_spuriousness-aware_guided_prompt_exploration_for_mitigating_multimodal_bias/)  
 
 ## 一句话总结
 提出SAGE，一种无需训练、微调或外部标注的提示选择方法，通过计算提示模板在类别间的分离度得分来缓解CLIP模型中的多模态虚假偏差，在四个基准+五个骨干模型上一致提升最差组准确率（WGA）和调和均值（HM）。

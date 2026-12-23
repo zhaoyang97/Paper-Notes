@@ -14,13 +14,17 @@ tags:
   - "非配对数据翻译"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/tight_bounds_for_schrodinger_potential_estimation_in_unpaired_data_translation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/tight_bounds_for_schrodinger_potential_estimation_in_unpaired_data_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tight Bounds for Schrödinger Potential Estimation in Unpaired Data Translation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2I4a6qsesO](https://openreview.net/forum?id=2I4a6qsesO)  
 **代码**: https://github.com/denvar15/Tight-Bounds-for-Schrodinger-Potential-Estimation-in-Unpaired-Data-Translation  
 **领域**: 学习理论 / Schrödinger 桥 / 最优传输  
-**关键词**: Schrödinger 桥, 经验风险最小化, 泛化误差界, Ornstein-Uhlenbeck 过程, 非配对数据翻译
+**关键词**: Schrödinger 桥, 经验风险最小化, 泛化误差界, Ornstein-Uhlenbeck 过程, 非配对数据翻译  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/tight_bounds_for_schrodinger_potential_estimation_in_unpaired_data_translation/](https://papernotes.org/ICLR2026/learning_theory/tight_bounds_for_schrodinger_potential_estimation_in_unpaired_data_translation/)  
 
 ## 一句话总结
 本文给出了 Schrödinger 势（Schrödinger potential）经验风险最小化估计器的首个非渐近高概率泛化误差界：只用源分布和目标分布的 i.i.d. 样本，以 Ornstein-Uhlenbeck（OU）过程作参考动力学，可把估计耦合与最优耦合之间的 KL 散度控制在 $O(\log^3 n / n)$ 的快速率上，远优于此前 $O(1/\sqrt{n})$ 的结果。

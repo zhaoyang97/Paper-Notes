@@ -13,13 +13,17 @@ tags:
   - "跨注意力精炼"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/segmentation/object-centric_refinement_for_enhanced_zero-shot_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/object-centric_refinement_for_enhanced_zero-shot_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Object-Centric Refinement for Enhanced Zero-Shot Segmentation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oeWqDrTb38](https://openreview.net/forum?id=oeWqDrTb38)  
 **代码**: https://github.com/confupload/OC-ZSS  
 **领域**: 语义分割 / 零样本分割 / 视觉语言模型  
-**关键词**: 零样本分割, CLIP, 物体中心表示, 自监督提示, 跨注意力精炼
+**关键词**: 零样本分割, CLIP, 物体中心表示, 自监督提示, 跨注意力精炼  
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/object-centric_refinement_for_enhanced_zero-shot_segmentation/](https://papernotes.org/ICLR2026/segmentation/object-centric_refinement_for_enhanced_zero-shot_segmentation/)  
 
 ## 一句话总结
 针对 CLIP patch 特征"缺乏物体结构、难以聚成连贯语义区域"的痛点，OC-ZSS 在冻结的 CLIP 编码器里注入由 DINO 聚类引导的"物体提示"，再用双阶段物体精炼注意力（ORA）配合多尺度粒度注意力，把 patch 特征反复打磨成物体中心表示，在归纳 / 直推 / 跨域三种零样本分割设定下都刷到 SOTA。

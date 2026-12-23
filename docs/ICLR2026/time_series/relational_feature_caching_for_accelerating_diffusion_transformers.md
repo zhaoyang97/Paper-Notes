@@ -13,13 +13,17 @@ tags:
   - "预测精度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/relational_feature_caching_for_accelerating_diffusion_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/relational_feature_caching_for_accelerating_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Relational Feature Caching for Accelerating Diffusion Transformers
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.19506](https://arxiv.org/abs/2602.19506)  
 **代码**: [项目页面](https://cvlab.yonsei.ac.kr/projects/RFC)  
 **领域**: 扩散模型/推理加速  
-**关键词**: 特征缓存, DiT加速, 输入输出关系, 动态调度, 预测精度
+**关键词**: 特征缓存, DiT加速, 输入输出关系, 动态调度, 预测精度  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/relational_feature_caching_for_accelerating_diffusion_transformers/](https://papernotes.org/ICLR2026/time_series/relational_feature_caching_for_accelerating_diffusion_transformers/)  
 
 ## 一句话总结
 提出关系特征缓存（RFC）框架，通过利用DiT模块输入-输出特征之间的强相关性来增强缓存特征预测的精度，包括从输入变化估计输出变化幅度的RFE和用输入误差代理判断是否需要全量计算的RCS，在图像和视频生成任务上显著优于现有的基于时间外推的缓存方法。

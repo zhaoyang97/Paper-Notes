@@ -14,13 +14,17 @@ tags:
   - "密度估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/diffusion_and_flow-based_copulas_forgetting_and_remembering_dependencies/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/diffusion_and_flow-based_copulas_forgetting_and_remembering_dependencies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion and Flow-based Copulas: Forgetting and Remembering Dependencies
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=YrX77XRgku](https://openreview.net/forum?id=YrX77XRgku)
 **代码**: https://github.com/Huk-David/Diffusion-and-Flow-based-Copulas  
 **领域**: 概率生成模型 / Copula / 扩散与流  
-**关键词**: Copula、扩散过程、流模型、依赖结构建模、密度估计
+**关键词**: Copula、扩散过程、流模型、依赖结构建模、密度估计  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/diffusion_and_flow-based_copulas_forgetting_and_remembering_dependencies/](https://papernotes.org/ICLR2026/learning_theory/diffusion_and_flow-based_copulas_forgetting_and_remembering_dependencies/)  
 
 ## 一句话总结
 这篇论文把扩散和流的思想搬到 copula（联结函数）建模上：设计两个"只遗忘变量间依赖、却不动单维边缘分布"的前向随机过程，再训练模型去"记住"被遗忘的依赖，从而首次让 copula 能扩展到 $d>1000$ 的高维、多模态依赖结构（如图像），在科学数据和图像上的依赖建模全面超过经典与现有深度 copula。

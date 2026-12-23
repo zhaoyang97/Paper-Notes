@@ -13,6 +13,9 @@ tags:
   - "形式化证明"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/the_open_proof_corpus_a_large-scale_study_of_llm-generated_mathematical_proofs/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/the_open_proof_corpus_a_large-scale_study_of_llm-generated_mathematical_proofs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Open Proof Corpus: A Large-Scale Study of LLM-Generated Mathematical Proofs
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://huggingface.co/datasets/INSAIT-Institute/OPC](https://huggingface.co/datasets/INSAIT-Institute/OPC)  
 **领域**: LLM评测 / 数学推理 / 数据集与基准  
 **关键词**: 数学证明评测, 人类标注语料, LLM-as-a-judge, best-of-n, 形式化证明  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/the_open_proof_corpus_a_large-scale_study_of_llm-generated_mathematical_proofs/](https://papernotes.org/ICLR2026/llm_evaluation/the_open_proof_corpus_a_large-scale_study_of_llm-generated_mathematical_proofs/)  
 
 ## 一句话总结
 这篇论文构建了包含 5,062 条人类判分 LLM 数学证明的 Open Proof Corpus，并用它系统回答自然语言证明与形式化证明、最终答案与完整证明、best-of-n 选择和证明裁判训练之间的关键差异。

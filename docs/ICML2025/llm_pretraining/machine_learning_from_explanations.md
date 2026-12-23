@@ -13,13 +13,17 @@ tags:
   - "样本效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_pretraining/machine_learning_from_explanations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_pretraining/machine_learning_from_explanations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Machine Learning from Explanations
 
 **会议**: ICML2025  
 **arXiv**: [2507.04788](https://arxiv.org/abs/2507.04788)  
 **代码**: 待确认  
 **领域**: 机器人  
-**关键词**: 解释引导学习, 小数据学习, 虚假相关, 注意力对齐, 样本效率
+**关键词**: 解释引导学习, 小数据学习, 虚假相关, 注意力对齐, 样本效率  
+**网页版**: [https://papernotes.org/ICML2025/llm_pretraining/machine_learning_from_explanations/](https://papernotes.org/ICML2025/llm_pretraining/machine_learning_from_explanations/)  
 
 ## 一句话总结
 提出一种用简单解释信号（重要输入特征）引导机器学习的方法——通过交替优化预测准确率和注意力对齐的两阶段训练循环，在小数据、类不平衡、虚假特征场景下显著提升性能和稳定性。

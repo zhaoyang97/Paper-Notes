@@ -13,6 +13,9 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/information_retrieval/evirank_structured_relevance_evidence_for_multimodal_image_re_ranking/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/information_retrieval/evirank_structured_relevance_evidence_for_multimodal_image_re_ranking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EviRank: Structured Relevance Evidence for Multimodal Image Re-ranking
 
 **会议**: EMNLP 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.332.pdf)  
 **代码**: [https://github.com/EnjunDu/EviRank](https://github.com/EnjunDu/EviRank)  
 **领域**: 信息检索/RAG  
-**关键词**: 多模态图像重排序, 结构化相关性证据, 语义约束满足, 评分规则, 知识蒸馏
+**关键词**: 多模态图像重排序, 结构化相关性证据, 语义约束满足, 评分规则, 知识蒸馏  
+**网页版**: [https://papernotes.org/EMNLP2026/information_retrieval/evirank_structured_relevance_evidence_for_multimodal_image_re_ranking/](https://papernotes.org/EMNLP2026/information_retrieval/evirank_structured_relevance_evidence_for_multimodal_image_re_ranking/)  
 
 ## 一句话总结
 针对多模态图像重排序中黑盒嵌入表征模糊与自由形式思维链易遗漏/幻觉细粒度约束的瓶颈，EviRank将查询显式解析为包含实体、属性、动作、关系、场景与细节等六大语义槽位的正/反/忽略三元证据包，结合确定性评分准则与列表级精排实现免训练重排，并支持蒸馏出高效学生重排器。

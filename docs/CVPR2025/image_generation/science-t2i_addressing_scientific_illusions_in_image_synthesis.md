@@ -13,13 +13,17 @@ tags:
   - "基准测试"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/science-t2i_addressing_scientific_illusions_in_image_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/science-t2i_addressing_scientific_illusions_in_image_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Science-T2I: Addressing Scientific Illusions in Image Synthesis
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.13129](https://arxiv.org/abs/2504.13129)  
 **代码**: [https://github.com/Jialuo-Li/Science-T2I](https://github.com/Jialuo-Li/Science-T2I)  
 **领域**: 图像生成  
-**关键词**: 文本生成图像, 科学推理, 奖励模型, 对齐, 基准测试
+**关键词**: 文本生成图像, 科学推理, 奖励模型, 对齐, 基准测试  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/science-t2i_addressing_scientific_illusions_in_image_synthesis/](https://papernotes.org/CVPR2025/image_generation/science-t2i_addressing_scientific_illusions_in_image_synthesis/)  
 
 ## 一句话总结
 

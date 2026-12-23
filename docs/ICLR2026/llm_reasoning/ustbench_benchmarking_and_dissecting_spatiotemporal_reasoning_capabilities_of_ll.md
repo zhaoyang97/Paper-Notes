@@ -13,13 +13,17 @@ tags:
   - "Benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/ustbench_benchmarking_and_dissecting_spatiotemporal_reasoning_capabilities_of_ll/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/ustbench_benchmarking_and_dissecting_spatiotemporal_reasoning_capabilities_of_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # USTBench: Benchmarking and Dissecting Spatiotemporal Reasoning Capabilities of LLMs as Urban Agents
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ETzBStUFJy](https://openreview.net/forum?id=ETzBStUFJy)  
 **代码**: https://github.com/usail-hkust/USTBench  
 **领域**: LLM推理  
-**关键词**: 时空推理, 城市智能体, 过程级评测, 反思推理, Benchmark
+**关键词**: 时空推理, 城市智能体, 过程级评测, 反思推理, Benchmark  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/ustbench_benchmarking_and_dissecting_spatiotemporal_reasoning_capabilities_of_ll/](https://papernotes.org/ICLR2026/llm_reasoning/ustbench_benchmarking_and_dissecting_spatiotemporal_reasoning_capabilities_of_ll/)  
 
 ## 一句话总结
 USTBench 把"LLM 当城市智能体"的时空推理能力拆成**理解—预测—规划—反思**四个过程维度，在交互式城市环境 UAgentEnv 里造了 62,466 条结构化 QA + 9 个真实城市下游任务，评了 14 个主流 LLM，发现它们在理解/预测上不错、但在长程规划和反思上普遍拉胯，而且专门做过推理后训练的模型（如 DeepSeek-R1）在城市任务上并不稳定地强于普通模型。

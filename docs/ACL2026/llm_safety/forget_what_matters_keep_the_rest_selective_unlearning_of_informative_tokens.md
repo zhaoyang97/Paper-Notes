@@ -13,13 +13,17 @@ tags:
   - "选择性遗忘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/forget_what_matters_keep_the_rest_selective_unlearning_of_informative_tokens/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/forget_what_matters_keep_the_rest_selective_unlearning_of_informative_tokens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Forget What Matters, Keep the Rest: Selective Unlearning of Informative Tokens
 
 **会议**: ACL 2026  
 **arXiv**: [2604.17785](https://arxiv.org/abs/2604.17785)  
 **代码**: 无  
 **领域**: LLM 效率 / 机器遗忘  
-**关键词**: 机器遗忘, 信息性token, 熵引导, token加权, 选择性遗忘
+**关键词**: 机器遗忘, 信息性token, 熵引导, token加权, 选择性遗忘  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/forget_what_matters_keep_the_rest_selective_unlearning_of_informative_tokens/](https://papernotes.org/ACL2026/llm_safety/forget_what_matters_keep_the_rest_selective_unlearning_of_informative_tokens/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "状态特征学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/regularized_latent_dynamics_prediction_is_a_strong_baseline_for_behavioral_found/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/regularized_latent_dynamics_prediction_is_a_strong_baseline_for_behavioral_found/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Regularized Latent Dynamics Prediction is a Strong Baseline for Behavioral Foundation Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.15857](https://arxiv.org/abs/2603.15857)  
 **代码**: 无  
 **领域**: 自监督  
-**关键词**: 行为基础模型, 零样本RL, 潜空间动力学预测, 正交正则化, 状态特征学习
+**关键词**: 行为基础模型, 零样本RL, 潜空间动力学预测, 正交正则化, 状态特征学习  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/regularized_latent_dynamics_prediction_is_a_strong_baseline_for_behavioral_found/](https://papernotes.org/ICLR2026/self_supervised/regularized_latent_dynamics_prediction_is_a_strong_baseline_for_behavioral_found/)  
 
 ## 一句话总结
 提出 Regularized Latent Dynamics Prediction (RLDP)，通过在自监督的潜空间下一状态预测目标上添加简单的正交正则化来维持特征多样性，在零样本 RL 中匹配甚至超越复杂的 SOTA 表示学习方法，特别是在低覆盖率场景下优势显著。

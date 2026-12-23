@@ -13,13 +13,17 @@ tags:
   - "连续潜在空间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/audio_speech/impact_iterative_mask-based_parallel_decoding_for_text-to-audio_generation_with_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/audio_speech/impact_iterative_mask-based_parallel_decoding_for_text-to-audio_generation_with_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IMPACT: Iterative Mask-based Parallel Decoding for Text-to-Audio Generation with Diffusion Modeling
 
 **会议**: ICML2025  
 **arXiv**: [2506.00736](https://arxiv.org/abs/2506.00736)  
 **代码**: [audio-impact.github.io](https://audio-impact.github.io/)  
 **领域**: 图像生成  
-**关键词**: text-to-audio, diffusion models, mask-based generative modeling, iterative parallel decoding, 连续潜在空间
+**关键词**: text-to-audio, diffusion models, mask-based generative modeling, iterative parallel decoding, 连续潜在空间  
+**网页版**: [https://papernotes.org/ICML2025/audio_speech/impact_iterative_mask-based_parallel_decoding_for_text-to-audio_generation_with_/](https://papernotes.org/ICML2025/audio_speech/impact_iterative_mask-based_parallel_decoding_for_text-to-audio_generation_with_/)  
 
 ## 一句话总结
 提出 IMPACT 框架，将迭代掩码并行解码（MGM）与潜在扩散模型（LDM）结合，在连续潜在空间中进行文本到音频生成，以轻量 MLP 扩散头替代重型注意力层，同时引入无条件预训练阶段，在 AudioCaps 上取得 FD/FAD 指标 SOTA 且推理速度与最快的 MAGNET-S 相当。

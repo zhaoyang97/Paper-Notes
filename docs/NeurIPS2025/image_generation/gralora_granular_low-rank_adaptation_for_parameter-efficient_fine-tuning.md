@@ -14,6 +14,9 @@ tags:
   - "高秩表达"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/gralora_granular_low-rank_adaptation_for_parameter-efficient_fine-tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/gralora_granular_low-rank_adaptation_for_parameter-efficient_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GraLoRA: Granular Low-Rank Adaptation for Parameter-Efficient Fine-Tuning
 
 **会议**: NEURIPS2025  
@@ -21,7 +24,8 @@ tags:
 **作者**: Yeonjoon Jung, Daehyun Ahn, Hyungjun Kim, Taesu Kim, Eunhyeok Park (SqueezeBits, POSTECH)
 **代码**: 未开源  
 **领域**: 参数高效微调 (PEFT) / LoRA 改进  
-**关键词**: LoRA, 低秩适配, 参数高效微调, 梯度纠缠, 分块分解, 高秩表达
+**关键词**: LoRA, 低秩适配, 参数高效微调, 梯度纠缠, 分块分解, 高秩表达  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/gralora_granular_low-rank_adaptation_for_parameter-efficient_fine-tuning/](https://papernotes.org/NeurIPS2025/image_generation/gralora_granular_low-rank_adaptation_for_parameter-efficient_fine-tuning/)  
 
 ## 一句话总结
 

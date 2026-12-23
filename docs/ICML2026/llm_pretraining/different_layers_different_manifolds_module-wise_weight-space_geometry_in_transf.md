@@ -13,13 +13,17 @@ tags:
   - "softmax 饱和"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_pretraining/different_layers_different_manifolds_module-wise_weight-space_geometry_in_transf/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/different_layers_different_manifolds_module-wise_weight-space_geometry_in_transf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Different Layers, Different Manifolds: Module-Wise Weight-Space Geometry in Transformer Optimization
 
 **会议**: ICML2026（Workshop on Weight-Space Symmetries）  
 **arXiv**: [2606.13276](https://arxiv.org/abs/2606.13276)  
 **代码**: https://github.com/kiratoyoshihara/module-wise-manifold-muon  
 **领域**: LLM预训练 / 优化器几何  
-**关键词**: Manifold Muon、Stiefel 流形、DGram 约束、奇异值膨胀、softmax 饱和
+**关键词**: Manifold Muon、Stiefel 流形、DGram 约束、奇异值膨胀、softmax 饱和  
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/different_layers_different_manifolds_module-wise_weight-space_geometry_in_transf/](https://papernotes.org/ICML2026/llm_pretraining/different_layers_different_manifolds_module-wise_weight-space_geometry_in_transf/)  
 
 ## 一句话总结
 这篇 workshop 论文在 GPT-2 small 预训练中系统比较了「按模块分配流形约束」的几种方案，发现把强谱约束（Stiefel）放在注意力层、把弱约束（DGram）放在 MLP 层效果最好，而只要给注意力层用 DGram 训练就会发散——并给出了「奇异值膨胀 → logit 膨胀 → softmax 饱和 → 梯度退化」这条失稳机制解释。

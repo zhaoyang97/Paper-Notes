@@ -13,13 +13,17 @@ tags:
   - "单目深度先验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/sparse-view_localization_via_online_neural_3d_regression/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/sparse-view_localization_via_online_neural_3d_regression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparse-View Localization via Online Neural 3D Regression
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dillen_Sparse-View_Localization_via_Online_Neural_3D_Regression_CVPR_2026_paper.html)  
 **代码**: https://github.com/ludvigdillen/ON3R  
 **领域**: 几何匹配与定位  
-**关键词**: 相机定位, 稀疏视图, 无结构定位, 在线神经回归, 单目深度先验
+**关键词**: 相机定位, 稀疏视图, 无结构定位, 在线神经回归, 单目深度先验  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/sparse-view_localization_via_online_neural_3d_regression/](https://papernotes.org/CVPR2026/localization_slam/sparse-view_localization_via_online_neural_3d_regression/)  
 
 ## 一句话总结
 ON3R 针对"数据库图像几乎互不重叠（星型拓扑）、又没有预建 3D 地图"的极端稀疏视图定位场景，为每个查询图像**临时在线训练一个小 MLP**，把查询关键点回归成 3D 点（用数据库重投影残差 + 单目深度先验监督），再用 P3P-RANSAC + 轻量 BA 求绝对位姿，在 MegaDepth / Cambridge / 稀疏化 Aachen 上全面超过现有结构无关方法、甚至胜过结构化的 HLOC。

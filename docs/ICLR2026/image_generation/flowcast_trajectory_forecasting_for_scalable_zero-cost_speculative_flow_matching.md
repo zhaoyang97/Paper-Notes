@@ -13,13 +13,17 @@ tags:
   - "轨迹预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/flowcast_trajectory_forecasting_for_scalable_zero-cost_speculative_flow_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/flowcast_trajectory_forecasting_for_scalable_zero-cost_speculative_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowCast: Trajectory Forecasting for Scalable Zero-Cost Speculative Flow Matching
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.01329](https://arxiv.org/abs/2602.01329)  
 **代码**: 无  
 **领域**: 扩散模型/推理加速  
-**关键词**: Flow Matching, 推测解码, 零成本加速, 推理优化, 轨迹预测
+**关键词**: Flow Matching, 推测解码, 零成本加速, 推理优化, 轨迹预测  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/flowcast_trajectory_forecasting_for_scalable_zero-cost_speculative_flow_matching/](https://papernotes.org/ICLR2026/image_generation/flowcast_trajectory_forecasting_for_scalable_zero-cost_speculative_flow_matching/)  
 
 ## 一句话总结
 提出FlowCast框架，将投机解码思想引入Flow Matching模型，利用速度场的局部平滑性将当前速度预测作为零成本draft外推未来状态，通过MSE验证选择性跳过冗余步骤，实现>2.5×加速且无质量损失。

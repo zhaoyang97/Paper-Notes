@@ -13,13 +13,17 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/plug-and-play_fidelity_optimization_for_diffusion_transformer_acceleration_via_c/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/plug-and-play_fidelity_optimization_for_diffusion_transformer_acceleration_via_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Plug-and-Play Fidelity Optimization for Diffusion Transformer Acceleration via Cumulative Error Minimization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pt4iKnAm0M](https://openreview.net/forum?id=pt4iKnAm0M)  
 **代码**: https://github.com/leaves162/CEM  
 **领域**: 模型压缩 / 扩散模型加速  
-**关键词**: 扩散 Transformer、缓存加速、累积误差、动态规划、即插即用
+**关键词**: 扩散 Transformer、缓存加速、累积误差、动态规划、即插即用  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/plug-and-play_fidelity_optimization_for_diffusion_transformer_acceleration_via_c/](https://papernotes.org/ICLR2026/model_compression/plug-and-play_fidelity_optimization_for_diffusion_transformer_acceleration_via_c/)  
 
 ## 一句话总结
 CEM 通过离线建模"时间步×缓存间隔"的内在缓存误差，再用动态规划求出在给定加速预算下累积误差最小的缓存策略，作为零额外开销的即插即用插件接到各种缓存加速 / 量化方法上，显著提升 DiT 的生成保真度。

@@ -13,6 +13,9 @@ tags:
   - "test-time scaling"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/tokur_token-level_uncertainty_estimation_for_large_language_model_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/tokur_token-level_uncertainty_estimation_for_large_language_model_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TokUR: Token-Level Uncertainty Estimation for Large Language Model Reasoning
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Wang-ML-Lab/TokUR  
 **领域**: LLM评测 / 不确定性估计 / 推理可靠性  
 **关键词**: token级不确定性, LLM推理, 贝叶斯扰动, 错误路径检测, test-time scaling  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/tokur_token-level_uncertainty_estimation_for_large_language_model_reasoning/](https://papernotes.org/ICLR2026/llm_evaluation/tokur_token-level_uncertainty_estimation_for_large_language_model_reasoning/)  
 
 ## 一句话总结
 TokUR 用注意力权重的低秩随机扰动构造轻量级贝叶斯模型集成，在每个生成 token 上估计 total / aleatoric / epistemic uncertainty，再把这些信号聚合成推理轨迹级置信度，用于识别错误推理、筛选高质量答案并辅助测试时扩展。

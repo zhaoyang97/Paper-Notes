@@ -13,13 +13,17 @@ tags:
   - "策略防操纵"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/truth_justice_and_secrecy_cake_cutting_under_privacy_constraints/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/truth_justice_and_secrecy_cake_cutting_under_privacy_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Truth, Justice, and Secrecy: Cake Cutting Under Privacy Constraints
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.09882](https://arxiv.org/abs/2511.09882)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 蛋糕切割, 隐私保护, 安全多方计算, 无嫉妒分配, 策略防操纵
+**关键词**: 蛋糕切割, 隐私保护, 安全多方计算, 无嫉妒分配, 策略防操纵  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/truth_justice_and_secrecy_cake_cutting_under_privacy_constraints/](https://papernotes.org/AAAI2026/llm_safety/truth_justice_and_secrecy_cake_cutting_under_privacy_constraints/)  
 
 ## 一句话总结
 

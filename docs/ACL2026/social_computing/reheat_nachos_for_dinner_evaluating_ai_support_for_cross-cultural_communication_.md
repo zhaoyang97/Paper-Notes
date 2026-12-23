@@ -13,13 +13,17 @@ tags:
   - "用户研究"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/social_computing/reheat_nachos_for_dinner_evaluating_ai_support_for_cross-cultural_communication_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/reheat_nachos_for_dinner_evaluating_ai_support_for_cross-cultural_communication_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reheat Nachos for Dinner? Evaluating AI Support for Cross-Cultural Communication of Neologisms
 
 **会议**: ACL2026 Findings  
 **arXiv**: [2604.23842](https://arxiv.org/abs/2604.23842)  
 **代码**: https://github.com/dayeonki/crosscultural_communication  
 **领域**: 音频语音  
-**关键词**: 跨文化沟通、网络新词、AI语言学习、交际能力、用户研究
+**关键词**: 跨文化沟通、网络新词、AI语言学习、交际能力、用户研究  
+**网页版**: [https://papernotes.org/ACL2026/social_computing/reheat_nachos_for_dinner_evaluating_ai_support_for_cross-cultural_communication_/](https://papernotes.org/ACL2026/social_computing/reheat_nachos_for_dinner_evaluating_ai_support_for_cross-cultural_communication_/)  
 
 ## 一句话总结
 本文通过 234 名非母语者和 144 名母语评价者的人类实验比较四类 AI/非 AI 支持，发现带语境解释的 AI Explanation 最能提升非母语者使用英语网络新词时的母语者评分，但学习者的自信和真实交际能力之间仍存在明显错位。

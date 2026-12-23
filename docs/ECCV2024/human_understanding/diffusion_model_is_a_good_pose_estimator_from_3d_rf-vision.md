@@ -13,13 +13,17 @@ tags:
   - "RF-Vision"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/human_understanding/diffusion_model_is_a_good_pose_estimator_from_3d_rf-vision/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/diffusion_model_is_a_good_pose_estimator_from_3d_rf-vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Model is a Good Pose Estimator from 3D RF-Vision
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.16198](https://arxiv.org/abs/2403.16198)  
 **代码**: [https://fanjunqiao.github.io/mmDiff-site/](https://fanjunqiao.github.io/mmDiff-site/)  
 **领域**: 人体理解  
-**关键词**: 人体姿态估计, 毫米波雷达, 扩散模型, 点云, RF-Vision
+**关键词**: 人体姿态估计, 毫米波雷达, 扩散模型, 点云, RF-Vision  
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/diffusion_model_is_a_good_pose_estimator_from_3d_rf-vision/](https://papernotes.org/ECCV2024/human_understanding/diffusion_model_is_a_good_pose_estimator_from_3d_rf-vision/)  
 
 ## 一句话总结
 

@@ -14,6 +14,9 @@ tags:
   - "数据驱动控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/landing_with_the_score_riemannian_optimization_through_denoising/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/landing_with_the_score_riemannian_optimization_through_denoising/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Landing with the Score: Riemannian Optimization through Denoising
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: optimization  
 **关键词**: 黎曼优化, 扩散模型, score function, 数据流形, 去噪, 数据驱动控制  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/landing_with_the_score_riemannian_optimization_through_denoising/](https://papernotes.org/ICLR2026/optimization/landing_with_the_score_riemannian_optimization_through_denoising/)  
 
 ## 一句话总结
 当流形只能通过数据样本隐式给出时，本文用扩散模型学到的 score 函数及其 Jacobian 来近似流形上的「最近点投影」和「切空间投影」，从而把经典黎曼优化搬到了只有数据、没有显式几何的场景，并给出两个推理期算法（DLF / DRGD）与非渐近收敛保证。

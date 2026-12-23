@@ -13,13 +13,17 @@ tags:
   - "无训练推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/prototype-guided_concept_erasure_in_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/prototype-guided_concept_erasure_in_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prototype-Guided Concept Erasure in Diffusion Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.08271](https://arxiv.org/abs/2603.08271)  
 **代码**: [https://github.com/Cocteau-23/Prototype-Guided-Concept-Erasure](https://github.com/Cocteau-23/Prototype-Guided-Concept-Erasure)  
 **领域**: 图像生成  
-**关键词**: 概念擦除, 扩散模型安全, NSFW内容过滤, 原型学习, 无训练推理
+**关键词**: 概念擦除, 扩散模型安全, NSFW内容过滤, 原型学习, 无训练推理  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/prototype-guided_concept_erasure_in_diffusion_models/](https://papernotes.org/CVPR2026/image_generation/prototype-guided_concept_erasure_in_diffusion_models/)  
 
 ## 一句话总结
 针对扩散模型中宽泛概念（如暴力、色情）难以彻底擦除的问题，提出基于概念原型的 training-free 擦除方法：通过聚类 CLIP 嵌入空间中的概念差分方向获取图像原型，再优化迁移到文本原型空间，推理时选择最匹配的原型作为负引导信号进行 classifier-free guidance 式的概念抑制。

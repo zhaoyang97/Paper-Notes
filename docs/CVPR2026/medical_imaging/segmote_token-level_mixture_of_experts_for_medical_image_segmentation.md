@@ -13,13 +13,17 @@ tags:
   - "低标注成本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/segmote_token-level_mixture_of_experts_for_medical_image_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/segmote_token-level_mixture_of_experts_for_medical_image_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SegMoTE: Token-Level Mixture of Experts for Medical Image Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_SegMoTE_Token-Level_Mixture_of_Experts_for_Medical_Image_Segmentation_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 医学图像  
-**关键词**: 医学图像分割, SAM 适配, token 级专家混合, 模态自适应, 低标注成本
+**关键词**: 医学图像分割, SAM 适配, token 级专家混合, 模态自适应, 低标注成本  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/segmote_token-level_mixture_of_experts_for_medical_image_segmentation/](https://papernotes.org/CVPR2026/medical_imaging/segmote_token-level_mixture_of_experts_for_medical_image_segmentation/)  
 
 ## 一句话总结
 SegMoTE 冻结整个 SAM、只在掩码解码器里塞进一组可学习"专家 token"和一个 token 级 MoE 路由（MoTE），按成像模态动态选专家，再配一个渐进式提示 tokenization（PPT）实现免交互分割；仅训练 17M 参数、用不到现有数据集 1% 规模的 MedSeg-HQ（约 0.15M mask），就在多模态医学分割上达到 SOTA。

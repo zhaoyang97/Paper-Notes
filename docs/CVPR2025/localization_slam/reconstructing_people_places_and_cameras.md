@@ -13,13 +13,17 @@ tags:
   - "联合优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/localization_slam/reconstructing_people_places_and_cameras/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/reconstructing_people_places_and_cameras/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reconstructing People, Places, and Cameras
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.17806](https://arxiv.org/abs/2412.17806)  
 **代码**: [https://muelea.github.io/hsfm](https://muelea.github.io/hsfm)  
 **领域**: 几何匹配与定位  
-**关键词**: 多视角重建, 人体姿态估计, 结构光运动, 度量尺度恢复, 联合优化
+**关键词**: 多视角重建, 人体姿态估计, 结构光运动, 度量尺度恢复, 联合优化  
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/reconstructing_people_places_and_cameras/](https://papernotes.org/CVPR2025/localization_slam/reconstructing_people_places_and_cameras/)  
 
 ## 一句话总结
 HSfM 将人体网格估计与传统 SfM 框架统一，通过联合优化人体、场景点云和相机参数，在无标定的稀疏多视角图像上实现度量尺度的世界坐标重建，人体定位误差从 3.59m 降至 0.50m。

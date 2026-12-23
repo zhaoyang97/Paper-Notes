@@ -13,13 +13,17 @@ tags:
   - "交叉注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/universal_image_immunization_against_diffusion-based_image_editing_via_semantic_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/universal_image_immunization_against_diffusion-based_image_editing_via_semantic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Universal Image Immunization against Diffusion-based Image Editing via Semantic Injection
 
 **会议**: ECCV 2026  
 **arXiv**: [2602.14679](https://arxiv.org/abs/2602.14679)  
 **代码**: [https://ChanhuiLee1111.github.io/Universal-Immunization](https://ChanhuiLee1111.github.io/Universal-Immunization)  
 **领域**: 扩散模型 / 图像生成安全  
-**关键词**: 图像免疫, 通用对抗扰动, 扩散编辑防御, 语义注入, 交叉注意力
+**关键词**: 图像免疫, 通用对抗扰动, 扩散编辑防御, 语义注入, 交叉注意力  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/universal_image_immunization_against_diffusion-based_image_editing_via_semantic_/](https://papernotes.org/ECCV2026/image_generation/universal_image_immunization_against_diffusion-based_image_editing_via_semantic_/)  
 
 ## 一句话总结
 针对扩散模型恶意编辑，本文训练**一张与图像无关的通用对抗扰动（UAP）**，通过「注入目标语义 + 抑制源语义」两个损失让扩散模型把被保护图误认成某个目标概念（如把狗看成「Ronaldo」），从而在测试时只需一次加法就能阻断非法编辑，推理开销近乎为零。

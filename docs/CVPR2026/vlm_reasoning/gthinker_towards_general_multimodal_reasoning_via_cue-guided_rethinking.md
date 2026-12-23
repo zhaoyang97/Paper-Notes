@@ -13,6 +13,9 @@ tags:
   - "冷启动"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/gthinker_towards_general_multimodal_reasoning_via_cue-guided_rethinking/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/gthinker_towards_general_multimodal_reasoning_via_cue-guided_rethinking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GThinker: Towards General Multimodal Reasoning via Cue-Guided Rethinking
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/jefferyZhan/GThinker (有)  
 **领域**: 多模态VLM  
 **关键词**: 多模态推理, 视觉惯性, 视觉线索重审, 强化学习, 冷启动  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/gthinker_towards_general_multimodal_reasoning_via_cue-guided_rethinking/](https://papernotes.org/CVPR2026/vlm_reasoning/gthinker_towards_general_multimodal_reasoning_via_cue-guided_rethinking/)  
 
 ## 一句话总结
 GThinker 针对 MLLM "文本逻辑无懈可击却被错误的初始视觉判断带偏" 的视觉惯性问题，提出一种自由形式、以视觉线索为锚点并能自触发重审线索的 Cue-Rethinking 推理范式，再用"标注流水线 + 裁判引导选择性冷启动 + 激励式 RL"两阶段训练把这套能力灌进 Qwen2.5-VL-7B，在 M3CoT 上达到 81.5% 反超 o4-mini。

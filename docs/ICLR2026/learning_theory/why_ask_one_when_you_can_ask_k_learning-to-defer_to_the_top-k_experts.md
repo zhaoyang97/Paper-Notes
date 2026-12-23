@@ -14,13 +14,17 @@ tags:
   - "自适应基数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/why_ask_one_when_you_can_ask_k_learning-to-defer_to_the_top-k_experts/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/why_ask_one_when_you_can_ask_k_learning-to-defer_to_the_top-k_experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Ask One When You Can Ask k? Learning-to-Defer to the Top-k Experts
 
 **会议**: ICLR 2026  
 **论文**: [OpenReview](https://openreview.net/)（⚠️ 具体链接以原文为准）  
 **代码**: 有（作者声明公开发布全部代码与配置，⚠️ 具体地址以原文为准）  
 **领域**: 学习理论 / Learning-to-Defer / 代理损失一致性  
-**关键词**: Learning-to-Defer, Top-k 延迟, 代理损失, Bayes 一致性, 自适应基数
+**关键词**: Learning-to-Defer, Top-k 延迟, 代理损失, Bayes 一致性, 自适应基数  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/why_ask_one_when_you_can_ask_k_learning-to-defer_to_the_top-k_experts/](https://papernotes.org/ICLR2026/learning_theory/why_ask_one_when_you_can_ask_k_learning-to-defer_to_the_top-k_experts/)  
 
 ## 一句话总结
 本文把"学习何时把样本甩给专家"的 Learning-to-Defer（L2D）框架从"只能问一个专家"推广到"同时问 k 个最划算的实体"，给出一个**与 k 无关、训练一次即可任意切换 k** 的代理损失，并首次证明它在单阶段/两阶段两种范式下都满足 Bayes / H-一致性；进一步提出按样本难度自适应选专家数的 Top-k(x)，在精度–成本权衡上稳压只问一个专家的旧方法。

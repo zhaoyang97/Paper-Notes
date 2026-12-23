@@ -12,13 +12,17 @@ tags:
   - "表示相似性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/interpretability/inference-time_decomposition_of_activations_itda_a_scalable_approach_to_interpre/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/interpretability/inference-time_decomposition_of_activations_itda_a_scalable_approach_to_interpre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inference-Time Decomposition of Activations (ITDA): A Scalable Approach to Interpreting Large Language Models
 
 **会议**: ICML 2025  
 **arXiv**: [2505.17769](https://arxiv.org/abs/2505.17769)  
 **代码**: [github.com/pleask/itda](https://github.com/pleask/itda)  
 **领域**: 可解释性  
-**关键词**: 稀疏自编码器, 可解释性, 匹配追踪, 字典学习, 表示相似性
+**关键词**: 稀疏自编码器, 可解释性, 匹配追踪, 字典学习, 表示相似性  
+**网页版**: [https://papernotes.org/ICML2025/interpretability/inference-time_decomposition_of_activations_itda_a_scalable_approach_to_interpre/](https://papernotes.org/ICML2025/interpretability/inference-time_decomposition_of_activations_itda_a_scalable_approach_to_interpre/)  
 
 ## 一句话总结
 

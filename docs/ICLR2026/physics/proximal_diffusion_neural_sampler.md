@@ -13,13 +13,17 @@ tags:
   - "路径测度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/proximal_diffusion_neural_sampler/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/proximal_diffusion_neural_sampler/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Proximal Diffusion Neural Sampler
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XTHQqS7ObC](https://openreview.net/forum?id=XTHQqS7ObC)  
 **代码**: https://github.com/AlexandreGUO2001/PDNS  
 **领域**: 扩散模型 / 神经采样器 / 统计物理  
-**关键词**: 玻尔兹曼采样, 随机最优控制, 近端点方法, 模态崩溃, 路径测度
+**关键词**: 玻尔兹曼采样, 随机最优控制, 近端点方法, 模态崩溃, 路径测度  
+**网页版**: [https://papernotes.org/ICLR2026/physics/proximal_diffusion_neural_sampler/](https://papernotes.org/ICLR2026/physics/proximal_diffusion_neural_sampler/)  
 
 ## 一句话总结
 本文提出 PDNS（近端扩散神经采样器），把"从未归一化目标分布采样"建模成路径测度空间上的随机最优控制问题，再用**近端点方法**把一次性全局优化拆成一串带 KL 邻近约束的子问题，让采样器沿着 $\pi$ 与参考分布的几何插值路径逐步逼近目标，从而在强多模态（分子动力学、Ising/Potts 等统计物理）任务上缓解模态崩溃，多个连续与离散基准上达到 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/understanding_differential_transformer_unchains_pretrained_self-attentions/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/understanding_differential_transformer_unchains_pretrained_self-attentions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Differential Transformer Unchains Pretrained Self-Attentions
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.16333](https://arxiv.org/abs/2505.16333)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: Differential Transformer, 注意力机制分析, 注意力噪声消除, 预训练注意力解放, 可解释性
+**关键词**: Differential Transformer, 注意力机制分析, 注意力噪声消除, 预训练注意力解放, 可解释性  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/understanding_differential_transformer_unchains_pretrained_self-attentions/](https://papernotes.org/NeurIPS2025/model_compression/understanding_differential_transformer_unchains_pretrained_self-attentions/)  
 
 ## 一句话总结
 深入分析 Differential Transformer（差分注意力）的内部机制，揭示差分操作等效于一种鲁棒的注意力去噪过程——它"解放"了受 softmax 归一化约束的预训练自注意力，使注意力权重更自由地分配到真正重要的 Token 上。

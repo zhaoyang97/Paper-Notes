@@ -13,6 +13,9 @@ tags:
   - "源数据无关适配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/improving_clip_adaptation_by_breaking_tail_alignment_for_source-free_cross-domai/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/improving_clip_adaptation_by_breaking_tail_alignment_for_source-free_cross-domai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ATHA: 通过打破尾部对齐改进 CLIP 在源数据无关跨域小样本上的适配
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/shuaiyi308/ATHA  
 **领域**: 多模态VLM / 跨域小样本  
 **关键词**: CLIP 微调, 跨域小样本学习, 视觉-文本对齐, Tail Token, 源数据无关适配  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/improving_clip_adaptation_by_breaking_tail_alignment_for_source-free_cross-domai/](https://papernotes.org/ICML2026/multimodal_vlm/improving_clip_adaptation_by_breaking_tail_alignment_for_source-free_cross-domai/)  
 
 ## 一句话总结
 ATHA 提出在 CLIP 跨域小样本微调中"对齐头部 token、推开尾部 token"的非对称对齐范式——把语义稀薄的 patch 主动从文本嵌入推开,反而能减轻过拟合并把 1-shot 平均精度从 55.92% 推到 58.35%。

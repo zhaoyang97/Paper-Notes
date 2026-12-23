@@ -12,13 +12,17 @@ tags:
   - "标签消歧"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/revisiting_sparsity_constraint_under_high-rank_property_in_partial_multi-label_l/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/revisiting_sparsity_constraint_under_high-rank_property_in_partial_multi-label_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Sparsity Constraint Under High-Rank Property in Partial Multi-Label Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Si_Revisiting_Sparsity_Constraint_Under_High-Rank_Property_in_Partial_Multi-Label_Learning_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 偏标记多标签学习 / 弱监督学习  
-**关键词**: 偏标记多标签学习, 稀疏约束, 高秩性质, 核范数, 标签消歧
+**关键词**: 偏标记多标签学习, 稀疏约束, 高秩性质, 核范数, 标签消歧  
+**网页版**: [https://papernotes.org/CVPR2026/others/revisiting_sparsity_constraint_under_high-rank_property_in_partial_multi-label_l/](https://papernotes.org/CVPR2026/others/revisiting_sparsity_constraint_under_high-rank_property_in_partial_multi-label_l/)  
 
 ## 一句话总结
 本文指出偏标记多标签学习（PML）里长期并用的「噪声标签稀疏 + 真实标签低秩」两个假设其实自相矛盾，证明稀疏扰动反而会**保住**预测标签矩阵的高秩性质，据此提出 Schirn——同时对噪声矩阵加稀疏约束、对预测矩阵加高秩（核范数）约束——在 11 个数据集上全面超过 9 个 SOTA。

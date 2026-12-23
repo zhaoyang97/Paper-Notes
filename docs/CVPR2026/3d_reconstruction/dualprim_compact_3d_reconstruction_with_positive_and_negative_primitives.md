@@ -13,6 +13,9 @@ tags:
   - "结构化网格"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/dualprim_compact_3d_reconstruction_with_positive_and_negative_primitives/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/dualprim_compact_3d_reconstruction_with_positive_and_negative_primitives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DualPrim: Compact 3D Reconstruction with Positive and Negative Primitives
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 重建与渲染  
 **关键词**: 基元重建、超二次曲面、可微渲染、布尔差、结构化网格  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/dualprim_compact_3d_reconstruction_with_positive_and_negative_primitives/](https://papernotes.org/CVPR2026/3d_reconstruction/dualprim_compact_3d_reconstruction_with_positive_and_negative_primitives/)  
 
 ## 一句话总结
 DualPrim 用「正密度超二次曲面（PSQ）+ 负密度超二次曲面（NSQ）」配对组成的双基元来表示 3D 形状，让负基元像橡皮擦一样可微地"减去"局部体积，从而在保持紧凑、可微、可解释的前提下表达孔洞和凹陷，并通过可微体渲染从多视角图像端到端学习、用闭式布尔差直接导出结构化网格，重建精度与可编辑性都达到 SOTA。

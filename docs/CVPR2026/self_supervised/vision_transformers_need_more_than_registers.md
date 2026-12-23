@@ -13,13 +13,17 @@ tags:
   - "Dense Feature Alignment"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/vision_transformers_need_more_than_registers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/vision_transformers_need_more_than_registers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision Transformers Need More Than Registers
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.22394](https://arxiv.org/abs/2602.22394)  
 **代码**: [https://github.com/ChengShiest/LAST-ViT](https://github.com/ChengShiest/LAST-ViT)  
 **领域**: 自监督  
-**关键词**: Vision Transformer, Lazy Aggregation, Register Token, DINO, Dense Feature Alignment
+**关键词**: Vision Transformer, Lazy Aggregation, Register Token, DINO, Dense Feature Alignment  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/vision_transformers_need_more_than_registers/](https://papernotes.org/CVPR2026/self_supervised/vision_transformers_need_more_than_registers/)  
 
 ## 一句话总结
 这篇论文认为 ViT 在标签监督、文本监督和自监督下普遍存在的 dense feature 伪影，本质上不是单纯的 high-norm token 问题，而是模型在粗粒度监督和全局注意力共同作用下学会了用背景 patch 充当全局语义捷径；作者据此提出 LaSt-ViT，用频域稳定性引导的选择性聚合替代原始 CLS 聚合，在 12 个基准上稳定改善定位、分割和开放词汇任务。

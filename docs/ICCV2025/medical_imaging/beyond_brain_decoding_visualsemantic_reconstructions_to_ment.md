@@ -13,6 +13,9 @@ tags:
   - "多模态脑架构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/medical_imaging/beyond_brain_decoding_visualsemantic_reconstructions_to_ment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/medical_imaging/beyond_brain_decoding_visualsemantic_reconstructions_to_ment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Brain Decoding: Visual-Semantic Reconstructions to Mental Creation Extension Based on fMRI
 
 **会议**: ICCV 2025  
@@ -21,6 +24,7 @@ tags:
 **作者**: Haodong Jing, Dongyao Jiang, Yongqiang Ma, Haibo Hua, Bo Huang, Nanning Zheng（西安交通大学）  
 **领域**: 医学图像/脑科学  
 **关键词**: fMRI脑解码, 视觉-语义重建, 心理创造, 大语言模型, 多模态脑架构  
+**网页版**: [https://papernotes.org/ICCV2025/medical_imaging/beyond_brain_decoding_visualsemantic_reconstructions_to_ment/](https://papernotes.org/ICCV2025/medical_imaging/beyond_brain_decoding_visualsemantic_reconstructions_to_ment/)  
 
 ## 一句话总结
 提出NeuroCreat——一种结合LLM视觉与文本能力的脑多模态架构，将fMRI解码从单一的视觉刺激重建扩展到**图像重建 + 文本描述（captioning）+ 心理创造（creation）**三个层次，通过Prompt Variant Alignment模块有效弥合fMRI低分辨率信号与高级语义表征之间的鸿沟。

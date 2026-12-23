@@ -13,13 +13,17 @@ tags:
   - "一致性学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/compactness_and_consistency_a_conjoint_framework_for_deep_graph_clustering/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/compactness_and_consistency_a_conjoint_framework_for_deep_graph_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compactness and Consistency: A Conjoint Framework for Deep Graph Clustering
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=9jdQLmPUHW](https://openreview.net/forum?id=9jdQLmPUHW)  
 **代码**: https://github.com/juweipku/CoCo  
 **领域**: 图学习 / 深度图聚类 / 自监督表示学习  
-**关键词**: 深度图聚类, 低秩子空间, 图扩散, 局部-全局视图, 一致性学习
+**关键词**: 深度图聚类, 低秩子空间, 图扩散, 局部-全局视图, 一致性学习  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/compactness_and_consistency_a_conjoint_framework_for_deep_graph_clustering/](https://papernotes.org/ICLR2026/graph_learning/compactness_and_consistency_a_conjoint_framework_for_deep_graph_clustering/)  
 
 ## 一句话总结
 CoCo 用图卷积滤波从局部（邻接图）和全局（图扩散矩阵）两个视图提取互补的节点表示，再用一个共享的低秩子空间把两视图压成紧致嵌入以去冗余去噪（紧致性），最后用跨视图的相似度分布一致性损失打通两边语义（一致性），在五个图聚类基准上全面超过现有 SOTA。

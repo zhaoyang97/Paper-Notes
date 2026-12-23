@@ -13,6 +13,9 @@ tags:
   - "bleedthrough removal"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_restoration/scsplit_bringing_severity_cognizance_to_image_decomposition_in_fluorescence_micr/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_restoration/scsplit_bringing_severity_cognizance_to_image_decomposition_in_fluorescence_micr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # scSplit: Bringing Severity Cognizance to Image Decomposition in Fluorescence Microscopy
 
 **会议**: NEURIPS2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [juglab/scSplit](https://github.com/juglab/scSplit/)  
 **领域**: 图像复原  
 **关键词**: fluorescence microscopy, image decomposition, severity cognizance, mixing ratio, bleedthrough removal  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_restoration/scsplit_bringing_severity_cognizance_to_image_decomposition_in_fluorescence_micr/](https://papernotes.org/NeurIPS2025/image_restoration/scsplit_bringing_severity_cognizance_to_image_decomposition_in_fluorescence_micr/)  
 
 ## 一句话总结
 提出 scSplit，通过引入混合比例感知的归一化模块（SCIN）和回归网络（Reg），使基于 InDI 的迭代图像分解方法能够感知荧光显微镜图像中两种结构叠加的严重程度，在5个公开数据集上统一解决图像分离和渗透去除两个任务。

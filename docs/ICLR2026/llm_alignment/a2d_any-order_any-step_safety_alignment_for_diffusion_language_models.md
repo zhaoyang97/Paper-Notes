@@ -12,13 +12,17 @@ tags:
   - "jailbreak"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/a2d_any-order_any-step_safety_alignment_for_diffusion_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/a2d_any-order_any-step_safety_alignment_for_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A2D: Any-Order, Any-Step Safety Alignment for Diffusion Language Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.23286](https://arxiv.org/abs/2509.23286)  
 **代码**: 有  
 **领域**: LLM对齐  
-**关键词**: diffusion language model, safety alignment, token-level defense, jailbreak, masked diffusion
+**关键词**: diffusion language model, safety alignment, token-level defense, jailbreak, masked diffusion  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/a2d_any-order_any-step_safety_alignment_for_diffusion_language_models/](https://papernotes.org/ICLR2026/llm_alignment/a2d_any-order_any-step_safety_alignment_for_diffusion_language_models/)  
 
 ## 一句话总结
 提出 A2D，一种针对扩散语言模型（dLLM）的 token 级安全对齐方法，通过训练模型在遇到有害内容的 mask 位置输出 [EOS] token 来实现任意解码顺序、任意解码步的安全防御，将 DIJA 模板攻击成功率从 80%+ 降到近零（1.3%/0.0%），并支持早期拒绝实现 19.3x 加速。

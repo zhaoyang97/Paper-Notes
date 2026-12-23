@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_pretraining/the_curse_of_depth_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/the_curse_of_depth_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Curse of Depth in Large Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.05795](https://arxiv.org/abs/2502.05795)  
 **代码**: [https://github.com/wenfang-sun/LayerNorm-Scaling](https://github.com/wenfang-sun/LayerNorm-Scaling)  
 **领域**: LLM预训练  
-**关键词**: Pre-Layer Normalization, 深度诅咒, 方差控制, LayerNorm Scaling, Transformer
+**关键词**: Pre-Layer Normalization, 深度诅咒, 方差控制, LayerNorm Scaling, Transformer  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/the_curse_of_depth_in_large_language_models/](https://papernotes.org/NeurIPS2025/llm_pretraining/the_curse_of_depth_in_large_language_models/)  
 
 ## 一句话总结
 揭示 Pre-LN Transformer 中输出方差指数增长导致深层退化为恒等映射的根本原因，提出无参数的 LayerNorm Scaling（LNS）策略——仅在 LayerNorm 后乘以 $1/\sqrt{\ell}$，将方差从指数增长压缩为多项式增长，在 130M-7B 全规模上稳定改进困惑度 5-8%。

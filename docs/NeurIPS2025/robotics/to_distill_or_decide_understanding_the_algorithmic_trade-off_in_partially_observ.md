@@ -13,6 +13,9 @@ tags:
   - "算法权衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/to_distill_or_decide_understanding_the_algorithmic_trade-off_in_partially_observ/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/to_distill_or_decide_understanding_the_algorithmic_trade-off_in_partially_observ/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # To Distill or Decide? Understanding the Algorithmic Trade-off in Partially Observable Reinforcement Learning
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 强化学习 / 部分可观测RL  
 **关键词**: 部分可观测, 特权信息, 专家蒸馏, Block MDP, 算法权衡  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/to_distill_or_decide_understanding_the_algorithmic_trade-off_in_partially_observ/](https://papernotes.org/NeurIPS2025/robotics/to_distill_or_decide_understanding_the_algorithmic_trade-off_in_partially_observ/)  
 
 ## 一句话总结
 

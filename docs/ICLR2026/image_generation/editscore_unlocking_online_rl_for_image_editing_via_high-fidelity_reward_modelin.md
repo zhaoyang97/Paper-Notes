@@ -13,13 +13,17 @@ tags:
   - "Flow-GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/editscore_unlocking_online_rl_for_image_editing_via_high-fidelity_reward_modelin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/editscore_unlocking_online_rl_for_image_editing_via_high-fidelity_reward_modelin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EditScore: Unlocking Online RL for Image Editing via High-Fidelity Reward Modeling
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.23909](https://arxiv.org/abs/2509.23909)  
 **代码**: [GitHub](https://github.com/VectorSpaceLab/EditScore)  
 **领域**: 扩散模型 / 图像编辑  
-**关键词**: reward model, Reinforcement Learning, image editing, Online RL, Flow-GRPO
+**关键词**: reward model, Reinforcement Learning, image editing, Online RL, Flow-GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/editscore_unlocking_online_rl_for_image_editing_via_high-fidelity_reward_modelin/](https://papernotes.org/ICLR2026/image_generation/editscore_unlocking_online_rl_for_image_editing_via_high-fidelity_reward_modelin/)  
 
 ## 一句话总结
 提出首个系统性的"基准评测→奖励模型→强化学习训练"图像编辑 RL 管线：构建 EditReward-Bench 基准，训练 EditScore 系列奖励模型（7B-72B，超过 GPT-5），并成功将其用于 Online RL 训练显著提升编辑模型性能。

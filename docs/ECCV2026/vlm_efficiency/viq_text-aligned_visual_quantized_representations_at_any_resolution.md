@@ -13,6 +13,9 @@ tags:
   - "文本对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/vlm_efficiency/viq_text-aligned_visual_quantized_representations_at_any_resolution/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_efficiency/viq_text-aligned_visual_quantized_representations_at_any_resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViQ: Text-Aligned Visual Quantized Representations at Any Resolution
 
 **会议**: ECCV 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/yuxumin/ViQ](https://github.com/yuxumin/ViQ)  
 **领域**: 多模态 VLM / VLM 效率  
 **关键词**: 量化视觉编码器、离散表示、训练加速、任意分辨率、文本对齐  
+**网页版**: [https://papernotes.org/ECCV2026/vlm_efficiency/viq_text-aligned_visual_quantized_representations_at_any_resolution/](https://papernotes.org/ECCV2026/vlm_efficiency/viq_text-aligned_visual_quantized_representations_at_any_resolution/)  
 
 ## 一句话总结
 ViQ 提出两阶段视觉量化框架——先做文本对齐预训练让连续特征富含语义，再渐进式压缩并用量化器 FSQ 做低维离散化——使离散视觉编码器在 9 个多模态基准上首次达到与连续编码器接近甚至超越的性能，同时带来 20%-70% 的训练加速和接近 1/96 的存储压缩比。

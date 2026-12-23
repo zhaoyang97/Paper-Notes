@@ -13,13 +13,17 @@ tags:
   - "LLM-as-judge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/rubrics_as_rewards_reinforcement_learning_beyond_verifiable_domains/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/rubrics_as_rewards_reinforcement_learning_beyond_verifiable_domains/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rubrics as Rewards: Reinforcement Learning Beyond Verifiable Domains
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=c1bTcrDmt4](https://openreview.net/forum?id=c1bTcrDmt4)  
 **代码**: 数据集已开源 https://huggingface.co/collections/ScaleAI/rar  
 **领域**: 对齐RLHF / LLM推理  
-**关键词**: rubric 奖励, RLVR, GRPO, on-policy RL, LLM-as-judge
+**关键词**: rubric 奖励, RLVR, GRPO, on-policy RL, LLM-as-judge  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/rubrics_as_rewards_reinforcement_learning_beyond_verifiable_domains/](https://papernotes.org/ICLR2026/reinforcement_learning/rubrics_as_rewards_reinforcement_learning_beyond_verifiable_domains/)  
 
 ## 一句话总结
 本文提出 **Rubrics as Rewards (RaR)**，把"逐条打勾的评分细则（rubric）"当作 on-policy 强化学习的奖励函数，从而把只能用于数学/代码这类"答案可验证"任务的 RLVR 扩展到医学、科学这类没有唯一标准答案的真实推理领域；在 HealthBench 上相对流行的 LLM-as-judge Likert 基线最高提升 31%，在 GPQA-Diamond 上提升 7%。

@@ -13,13 +13,17 @@ tags:
   - "sim-to-real"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/artvip_articulated_digital_assets_of_visual_realism_modular_interaction_and_phys/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/artvip_articulated_digital_assets_of_visual_realism_modular_interaction_and_phys/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ArtVIP: Articulated Digital Assets of Visual Realism, Modular Interaction, and Physical Fidelity for Robot Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SqPLEZ66BO](https://openreview.net/forum?id=SqPLEZ66BO)  
 **代码**: https://huggingface.co/datasets/x-humanoid-robomind/ArtVIP  
 **领域**: 机器人 / 具身智能  
-**关键词**: 关节物体资产, 数字孪生, 机器人学习, 物理仿真, sim-to-real
+**关键词**: 关节物体资产, 数字孪生, 机器人学习, 物理仿真, sim-to-real  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/artvip_articulated_digital_assets_of_visual_realism_modular_interaction_and_phys/](https://papernotes.org/ICLR2026/robotics/artvip_articulated_digital_assets_of_visual_realism_modular_interaction_and_phys/)  
 
 ## 一句话总结
 ArtVIP 构建了一套 992 个高质量数字孪生关节物体和配套室内场景，通过统一建模规范、关节物理调参、资产内嵌交互行为与像素级 affordance 标注，让机器人学习算法能在更接近真实世界的仿真环境中训练、评测和迁移。

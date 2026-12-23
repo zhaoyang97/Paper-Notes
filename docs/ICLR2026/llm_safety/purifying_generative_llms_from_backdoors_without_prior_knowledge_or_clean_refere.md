@@ -13,13 +13,17 @@ tags:
   - "免疫类比签名提取"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/purifying_generative_llms_from_backdoors_without_prior_knowledge_or_clean_refere/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/purifying_generative_llms_from_backdoors_without_prior_knowledge_or_clean_refere/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Purifying Generative LLMs from Backdoors without Prior Knowledge or Clean Reference
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.13461](https://arxiv.org/abs/2603.13461)  
 **代码**: [https://bd-vax.github.io/](https://bd-vax.github.io/)  
 **领域**: AI安全 / 后门防御  
-**关键词**: LLM后门, 后门净化, 机制分析, MLP编码, 免疫类比签名提取
+**关键词**: LLM后门, 后门净化, 机制分析, MLP编码, 免疫类比签名提取  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/purifying_generative_llms_from_backdoors_without_prior_knowledge_or_clean_refere/](https://papernotes.org/ICLR2026/llm_safety/purifying_generative_llms_from_backdoors_without_prior_knowledge_or_clean_refere/)  
 
 ## 一句话总结
 提出一种无需先验知识或干净参考模型的LLM后门净化方法：通过机制分析发现后门关联冗余地分布在MLP层中，利用免疫类比从多个后门变体中提取"签名"，定位并抑制可疑神经元+轻量微调恢复，在5种攻击×3种任务上ASR降低80%+同时保持utility。

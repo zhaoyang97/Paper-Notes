@@ -13,12 +13,16 @@ tags:
   - "best-of-N"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/t1_tool-integrated_verification_for_test-time_compute_scaling_in_small_language_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/t1_tool-integrated_verification_for_test-time_compute_scaling_in_small_language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T1: Tool-Integrated Verification for Test-Time Compute Scaling in Small Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tBkLWfmugI](https://openreview.net/forum?id=tBkLWfmugI)  
 **领域**: LLM推理  
-**关键词**: 测试时计算扩展, 小语言模型, 验证器, 工具调用, best-of-N
+**关键词**: 测试时计算扩展, 小语言模型, 验证器, 工具调用, best-of-N  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/t1_tool-integrated_verification_for_test-time_compute_scaling_in_small_language_/](https://papernotes.org/ICLR2026/llm_reasoning/t1_tool-integrated_verification_for_test-time_compute_scaling_in_small_language_/)  
 
 ## 一句话总结
 小模型在测试时扩展里当验证器时，会因记不住算术/事实而误判，T1 用「先让代码解释器等外部工具过滤掉算错的候选、再让奖励模型打分」的两阶段验证，把记忆密集的活外包给工具，让 Llama-3.2-1B 在 MATH 上反超 Llama-3.1-8B。

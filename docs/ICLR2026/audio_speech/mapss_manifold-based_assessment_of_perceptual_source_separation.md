@@ -13,13 +13,17 @@ tags:
   - "自监督表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/mapss_manifold-based_assessment_of_perceptual_source_separation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/mapss_manifold-based_assessment_of_perceptual_source_separation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAPSS: Manifold-Based Assessment of Perceptual Source Separation
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.09212](https://arxiv.org/abs/2509.09212)  
 **代码**: 有（[https://github.com/Amir-Ivry/MAPSS-measures](https://github.com/Amir-Ivry/MAPSS-measures)）  
 **领域**: 音频语音  
-**关键词**: 音源分离评估, 感知度量, 扩散映射, 流形学习, 自监督表示
+**关键词**: 音源分离评估, 感知度量, 扩散映射, 流形学习, 自监督表示  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/mapss_manifold-based_assessment_of_perceptual_source_separation/](https://papernotes.org/ICLR2026/audio_speech/mapss_manifold-based_assessment_of_perceptual_source_separation/)  
 
 ## 一句话总结
 

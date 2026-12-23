@@ -15,6 +15,9 @@ tags:
   - "co-training"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/simscale_learning_to_drive_via_real-world_simulation_at_scale/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/simscale_learning_to_drive_via_real-world_simulation_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SimScale: Learning to Drive via Real-World Simulation at Scale
 
 **会议**: CVPR 2026 (Oral)  
@@ -22,7 +25,8 @@ tags:
 **代码**: [OpenDriveLab/SimScale](https://github.com/OpenDriveLab/SimScale)  
 **作者**: Haochen Tian, Tianyu Li, Haochen Liu, Jiazhi Yang 等 (CASIA, OpenDriveLab@HKU, Xiaomi EV)
 **领域**: 自动驾驶  
-**关键词**: 仿真数据, 端到端规划, 仿真到现实, 数据扩展, 伪专家轨迹, 神经渲染, co-training
+**关键词**: 仿真数据, 端到端规划, 仿真到现实, 数据扩展, 伪专家轨迹, 神经渲染, co-training  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/simscale_learning_to_drive_via_real-world_simulation_at_scale/](https://papernotes.org/CVPR2026/autonomous_driving/simscale_learning_to_drive_via_real-world_simulation_at_scale/)  
 
 ## 一句话总结
 提出 SimScale 框架，通过对现有驾驶日志进行轨迹扰动 + 反应式环境仿真 + 神经渲染生成大规模高保真模拟数据，配合伪专家轨迹监督和 sim-real co-training 策略，使端到端规划器在 NAVSIM v2 上取得显著提升（navhard +8.6 EPDMS），且性能随仿真数据量平滑扩展。

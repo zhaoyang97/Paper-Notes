@@ -13,6 +13,9 @@ tags:
   - "Best-of-N"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/roc-n-reroll_how_verifier_imperfection_affects_test-time_scaling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/roc-n-reroll_how_verifier_imperfection_affects_test-time_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ROC-n-Reroll: How Verifier Imperfection Affects Test-Time Scaling
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/socialfoundations/roc-n-reroll  
 **领域**: LLM推理  
 **关键词**: 测试时扩展, 验证器, ROC曲线, 拒绝采样, Best-of-N  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/roc-n-reroll_how_verifier_imperfection_affects_test-time_scaling/](https://papernotes.org/ICLR2026/llm_reasoning/roc-n-reroll_how_verifier_imperfection_affects_test-time_scaling/)  
 
 ## 一句话总结
 本文用经典的 ROC 曲线，给出"不完美验证器下 Best-of-N 与拒绝采样到底能扩展到多好"的精确理论刻画，并证明两个反直觉结论：固定算力下拒绝采样优于 Best-of-N，且无法从低算力表现外推高算力表现。

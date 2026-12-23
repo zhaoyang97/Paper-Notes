@@ -13,13 +13,17 @@ tags:
   - "水印窃取"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/de-mark_watermark_removal_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/de-mark_watermark_removal_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # De-mark: Watermark Removal in Large Language Models
 
 **会议**: ICML2025  
 **arXiv**: [2410.13808](https://arxiv.org/abs/2410.13808)  
 **代码**: [GitHub - De-mark](https://github.com/RayRuiboChen/De-mark)  
 **领域**: AI安全  
-**关键词**: 水印去除, LLM水印, n-gram水印, 红绿列表, 水印窃取
+**关键词**: 水印去除, LLM水印, n-gram水印, 红绿列表, 水印窃取  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/de-mark_watermark_removal_in_large_language_models/](https://papernotes.org/ICML2025/llm_safety/de-mark_watermark_removal_in_large_language_models/)  
 
 ## 一句话总结
 提出De-mark框架，通过随机选择探测(random selection probing)策略估计n-gram水印强度并重建红绿列表，无需知道哈希函数即可去除水印，并提供去除后LM分布与原始分布之间的理论差距保证。

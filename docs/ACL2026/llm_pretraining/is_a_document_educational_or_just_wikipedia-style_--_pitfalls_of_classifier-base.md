@@ -13,6 +13,9 @@ tags:
   - "Wikipedia风格改写"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_pretraining/is_a_document_educational_or_just_wikipedia-style_--_pitfalls_of_classifier-base/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_pretraining/is_a_document_educational_or_just_wikipedia-style_--_pitfalls_of_classifier-base/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is a Document Educational or Just Wikipedia-Style? -- Pitfalls of Classifier-Based Quality Filtering
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/mklimasz/cqf-pitfalls  
 **领域**: LLM预训练 / 数据质量过滤  
 **关键词**: 预训练语料, 质量过滤, 教育性分类器, 数据偏差, Wikipedia风格改写  
+**网页版**: [https://papernotes.org/ACL2026/llm_pretraining/is_a_document_educational_or_just_wikipedia-style_--_pitfalls_of_classifier-base/](https://papernotes.org/ACL2026/llm_pretraining/is_a_document_educational_or_just_wikipedia-style_--_pitfalls_of_classifier-base/)  
 
 ## 一句话总结
 这篇论文发现Classifier-based Quality Filtering会把“Wikipedia式写法”误当成“更有教育价值”，简单改写就能让低质量网页越过预训练数据过滤阈值，FineWeb-Edu约7%的样本会因此翻转过滤决策。

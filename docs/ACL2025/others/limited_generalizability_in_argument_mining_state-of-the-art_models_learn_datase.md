@@ -12,13 +12,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/limited_generalizability_in_argument_mining_state-of-the-art_models_learn_datase/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/limited_generalizability_in_argument_mining_state-of-the-art_models_learn_datase/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Limited Generalizability in Argument Mining: State-Of-The-Art Models Learn Datasets, Not Arguments
 
 **会议**: ACL 2025  
 **arXiv**: [2505.22137](https://arxiv.org/abs/2505.22137)  
 **代码**: [Limited-Generalizability](https://github.com/marcfeger/Limited-Generalizability)  
 **领域**: 其他  
-**关键词**: argument mining, generalization, shortcut learning, cross-dataset evaluation, BERT transformers
+**关键词**: argument mining, generalization, shortcut learning, cross-dataset evaluation, BERT transformers  
+**网页版**: [https://papernotes.org/ACL2025/others/limited_generalizability_in_argument_mining_state-of-the-art_models_learn_datase/](https://papernotes.org/ACL2025/others/limited_generalizability_in_argument_mining_state-of-the-art_models_learn_datase/)  
 
 ## 一句话总结
 

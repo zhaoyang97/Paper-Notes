@@ -13,13 +13,17 @@ tags:
   - "上下界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/submodular_function_minimization_with_dueling_oracle/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/submodular_function_minimization_with_dueling_oracle/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Submodular Function Minimization with Dueling Oracle
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BeMtzSH1d7](https://openreview.net/forum?id=BeMtzSH1d7)  
 **代码**: 补充材料附带（论文未给公开仓库链接）  
 **领域**: 优化 / 子模优化 / 学习理论  
-**关键词**: 子模函数最小化, 对决预言机, Lovász 扩展, 随机梯度下降, 上下界
+**关键词**: 子模函数最小化, 对决预言机, Lovász 扩展, 随机梯度下降, 上下界  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/submodular_function_minimization_with_dueling_oracle/](https://papernotes.org/ICLR2026/optimization/submodular_function_minimization_with_dueling_oracle/)  
 
 ## 一句话总结
 在只能拿到"两个集合谁的函数值更大"这种带噪声成对比较反馈（dueling oracle）、完全没有函数值的情况下做子模函数最小化，作者用 Lovász 扩展 + SGD 构造子梯度估计器，针对线性传递函数给出 $O(n^{3/2}/\sqrt{T})$ 的误差界并配上匹配下界（在受限算法类里最优），针对 sigmoid 传递函数用 Firth 偏差校正法给出 $O(n^{7/5}/T^{2/5})$ 的误差界。

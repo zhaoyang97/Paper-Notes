@@ -13,13 +13,17 @@ tags:
   - "ego-graph编码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/graph_learning/fast-and-frugal_text-graph_transformers_are_effective_link_predictors/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/graph_learning/fast-and-frugal_text-graph_transformers_are_effective_link_predictors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast-and-Frugal Text-Graph Transformers are Effective Link Predictors
 
 **会议**: ACL 2025  
 **arXiv**: [2408.06778](https://arxiv.org/abs/2408.06778)  
 **代码**: [https://github.com/idiap/fnf-tg](https://github.com/idiap/fnf-tg)  
 **领域**: 图学习  
-**关键词**: 知识图谱, 归纳链接预测, 图Transformer, 文本图融合, ego-graph编码
+**关键词**: 知识图谱, 归纳链接预测, 图Transformer, 文本图融合, ego-graph编码  
+**网页版**: [https://papernotes.org/ACL2025/graph_learning/fast-and-frugal_text-graph_transformers_are_effective_link_predictors/](https://papernotes.org/ACL2025/graph_learning/fast-and-frugal_text-graph_transformers_are_effective_link_predictors/)  
 
 ## 一句话总结
 

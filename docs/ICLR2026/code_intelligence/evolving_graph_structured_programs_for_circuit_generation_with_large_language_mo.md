@@ -13,6 +13,9 @@ tags:
   - "EDA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/evolving_graph_structured_programs_for_circuit_generation_with_large_language_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/evolving_graph_structured_programs_for_circuit_generation_with_large_language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evolving Graph Structured Programs for Circuit Generation with Large Language Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [MIRALab-USTC/CircuitEvo](https://github.com/MIRALab-USTC/CircuitEvo)  
 **领域**: 代码智能 / LLM 程序合成  
 **关键词**: 逻辑综合, 电路生成, LLM 算法设计, 进化式程序生成, EDA  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/evolving_graph_structured_programs_for_circuit_generation_with_large_language_mo/](https://papernotes.org/ICLR2026/code_intelligence/evolving_graph_structured_programs_for_circuit_generation_with_large_language_mo/)  
 
 ## 一句话总结
 CircuitEvo 把电路图编码成「图结构程序」这一 LLM 友好的文本形式，再用 LLM + 进化式提示策略迭代生成更紧凑的电路，并配一个有理论保证的「结构感知功能补全」模块兜底正确性，是首个能在保证 100% 功能正确的同时持续压缩电路规模的 LLM 逻辑综合方法。

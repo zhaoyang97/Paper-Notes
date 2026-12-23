@@ -13,6 +13,9 @@ tags:
   - "多场景TTS"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/comprehensive_benchmarking_of_long-form_speech_generation_in_diverse_scenarios/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/comprehensive_benchmarking_of_long-form_speech_generation_in_diverse_scenarios/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Comprehensive Benchmarking of Long-Form Speech Generation in Diverse Scenarios
 
 **会议**: ACL2026 Findings  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://swanaigc.github.io/#bench  
 **领域**: 音频语音 / 长文本语音生成评测  
 **关键词**: 长文本语音生成, 语音评测基准, 表达力评估, 韵律一致性, 多场景TTS  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/comprehensive_benchmarking_of_long-form_speech_generation_in_diverse_scenarios/](https://papernotes.org/ACL2026/audio_speech/comprehensive_benchmarking_of_long-form_speech_generation_in_diverse_scenarios/)  
 
 ## 一句话总结
 本文提出 SwanBench-Speech，用 1,101 个样本、17 类真实下游场景和 7 个自动评测维度系统衡量长文本语音生成，结论是当前模型在内容准确性上已接近可用，但在混响一致性、长程韵律和表达层次上仍明显落后于真实录音。

@@ -13,13 +13,17 @@ tags:
   - "DINOv3"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/beyond_tie_points_satellite_image_block_adjustment_based_on_dense_feature_consis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/beyond_tie_points_satellite_image_block_adjustment_based_on_dense_feature_consis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Tie Points: Satellite Image Block Adjustment based on Dense Feature Consistency
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Beyond_Tie_Points_Satellite_Image_Block_Adjustment_based_on_Dense_CVPR_2026_paper.html)  
 **代码**: https://github.com/YiLiu-AndyLau/BeyondTiePoints  
 **领域**: 遥感 / 卫星影像区域网平差  
-**关键词**: 平面区域网平差, 密集特征一致性, 置信度加权, RPC模型, DINOv3
+**关键词**: 平面区域网平差, 密集特征一致性, 置信度加权, RPC模型, DINOv3  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/beyond_tie_points_satellite_image_block_adjustment_based_on_dense_feature_consis/](https://papernotes.org/CVPR2026/remote_sensing/beyond_tie_points_satellite_image_block_adjustment_based_on_dense_feature_consis/)  
 
 ## 一句话总结
 针对卫星影像区域网平差（PBA）长期依赖稀疏连接点、在高楼等高视差区域误差累积的痛点，本文提出"Beyond Tie Points"范式：用预训练特征提取器抽取密集特征与置信度图，把平差直接重构成"最小化同名物方点的密集特征距离"的自监督优化问题，再配合网格化由粗到精求解，在北京/广州/圣何塞三地数据上把平均误差最多降低 75.43%。

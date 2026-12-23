@@ -13,6 +13,9 @@ tags:
   - "可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/time_series/a_unified_shape-aware_foundation_model_for_time_series_class/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/a_unified_shape-aware_foundation_model_for_time_series_class/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Unified Shape-Aware Foundation Model for Time Series Classification
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/qianlima-lab/UniShape](https://github.com/qianlima-lab/UniShape)  
 **领域**: 时间序列分类 / 基础模型  
 **关键词**: 时间序列分类, 基础模型, Shapelet, 原型学习, 可解释性  
+**网页版**: [https://papernotes.org/AAAI2026/time_series/a_unified_shape-aware_foundation_model_for_time_series_class/](https://papernotes.org/AAAI2026/time_series/a_unified_shape-aware_foundation_model_for_time_series_class/)  
 
 ## 一句话总结
 提出 UniShape——一个面向时间序列分类的基础模型，通过 shape-aware adapter 自适应聚合多尺度判别性子序列（shapelet），并结合原型对比预训练在实例和 shape 两个层面学习可迁移的 shapelet 表示，在 128 个 UCR 数据集上以 3.1M 参数达到 SOTA（平均准确率 87.08%），同时提供良好的分类可解释性。

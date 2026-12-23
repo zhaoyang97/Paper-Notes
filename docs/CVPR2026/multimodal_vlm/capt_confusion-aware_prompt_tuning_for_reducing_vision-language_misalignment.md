@@ -14,13 +14,17 @@ tags:
   - "细粒度分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/capt_confusion-aware_prompt_tuning_for_reducing_vision-language_misalignment/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/capt_confusion-aware_prompt_tuning_for_reducing_vision-language_misalignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAPT: Confusion-Aware Prompt Tuning for Reducing Vision-Language Misalignment
 
 **会议**: CVPR2026  
 **arXiv**: [2603.02557](https://arxiv.org/abs/2603.02557)  
 **代码**: [github.com/greatest-gourmet/CAPT](https://github.com/greatest-gourmet/CAPT)  
 **领域**: 多模态VLM  
-**关键词**: prompt tuning, 视觉语言对齐, 混淆感知, CLIP, 小样本, 细粒度分类
+**关键词**: prompt tuning, 视觉语言对齐, 混淆感知, CLIP, 小样本, 细粒度分类  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/capt_confusion-aware_prompt_tuning_for_reducing_vision-language_misalignment/](https://papernotes.org/CVPR2026/multimodal_vlm/capt_confusion-aware_prompt_tuning_for_reducing_vision-language_misalignment/)  
 
 ## 一句话总结
 提出 CAPT 混淆感知 prompt tuning 框架，通过语义混淆挖掘器（SEM）和样本混淆挖掘器（SAM）显式建模 VLM 的系统性误对齐模式，配合多粒度差异专家（MGDE）融合不同层次的混淆信息，在 11 个基准上取得 HM 83.90% 的最优表现。

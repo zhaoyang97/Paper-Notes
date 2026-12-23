@@ -13,13 +13,17 @@ tags:
   - "DDIM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/medical_imaging/factored_classifier-free_guidance/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/factored_classifier-free_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Factored Classifier-Free Guidance
 
 **会议**: ICML 2026  
 **arXiv**: [2506.14399](https://arxiv.org/abs/2506.14399)  
 **代码**: 无公开链接  
 **领域**: 扩散模型 / 反事实生成 / 医学图像  
-**关键词**: Classifier-Free Guidance, 反事实生成, 因果干预, 属性放大, DDIM
+**关键词**: Classifier-Free Guidance, 反事实生成, 因果干预, 属性放大, DDIM  
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/factored_classifier-free_guidance/](https://papernotes.org/ICML2026/medical_imaging/factored_classifier-free_guidance/)  
 
 ## 一句话总结
 本文识别出 CFG 在扩散模型反事实生成中存在「属性放大 (attribute amplification)」失效模式——单一全局 $\omega$ 会把本不该改变的属性一起放大，并提出 FCFG：按因果图分组、为每组属性分配独立 guidance 权重，从而在 CelebA-HQ / EMBED / MIMIC-CXR 上显著降低非目标属性漂移、改善反事实可逆性。

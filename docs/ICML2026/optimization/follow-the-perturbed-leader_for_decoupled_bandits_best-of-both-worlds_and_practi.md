@@ -13,13 +13,17 @@ tags:
   - "无凸优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/follow-the-perturbed-leader_for_decoupled_bandits_best-of-both-worlds_and_practi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/follow-the-perturbed-leader_for_decoupled_bandits_best-of-both-worlds_and_practi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Follow-the-Perturbed-Leader for Decoupled Bandits: Best-of-Both-Worlds and Practicality
 
 **会议**: ICML 2026  
 **arXiv**: [2510.12152](https://arxiv.org/abs/2510.12152)  
 **代码**: 未公开  
 **领域**: 在线学习 / Bandits / 优化  
-**关键词**: Follow-the-Perturbed-Leader, 解耦 bandits, Best-of-Both-Worlds, Pareto 扰动, 无凸优化
+**关键词**: Follow-the-Perturbed-Leader, 解耦 bandits, Best-of-Both-Worlds, Pareto 扰动, 无凸优化  
+**网页版**: [https://papernotes.org/ICML2026/optimization/follow-the-perturbed-leader_for_decoupled_bandits_best-of-both-worlds_and_practi/](https://papernotes.org/ICML2026/optimization/follow-the-perturbed-leader_for_decoupled_bandits_best-of-both-worlds_and_practi/)  
 
 ## 一句话总结
 本文给 decoupled multi-armed bandit 问题（每轮分别选一个臂"利用"、一个臂"探索"）设计了首个 Best-of-Both-Worlds (BOBW) FTPL 算法：用 Pareto 扰动做利用、用一个仅依赖累积估损排名的代理量 $q_{t,i}$ 直接定义探索分布——既不需要 FTRL 的每步凸优化，也不需要 FTPL 标准做法中的几何重采样，对抗与随机两种环境下均达到与现有最优 FTRL 算法同阶的 $\mathcal{O}(\sqrt{KT})$ / $\mathcal{O}(K/\Delta_{\min})$ 后悔界，实测对 $K=2$ 比基线快约 130×。

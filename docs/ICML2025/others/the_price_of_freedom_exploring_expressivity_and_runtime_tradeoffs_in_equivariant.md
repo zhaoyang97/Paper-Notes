@@ -13,13 +13,17 @@ tags:
   - "interatomic potentials"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/the_price_of_freedom_exploring_expressivity_and_runtime_tradeoffs_in_equivariant/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/the_price_of_freedom_exploring_expressivity_and_runtime_tradeoffs_in_equivariant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Price of Freedom: Exploring Expressivity and Runtime Tradeoffs in Equivariant Networks
 
 **会议**: ICML 2025  
 **arXiv**: [2506.13523](https://arxiv.org/abs/2506.13523)  
 **代码**: [https://github.com/atomicarchitects/PriceofFreedom](https://github.com/atomicarchitects/PriceofFreedom)  
 **领域**: 等变神经网络 / 科学计算  
-**关键词**: E(3)-equivariance, tensor product, expressivity, Gaunt tensor product, MACE, interatomic potentials
+**关键词**: E(3)-equivariance, tensor product, expressivity, Gaunt tensor product, MACE, interatomic potentials  
+**网页版**: [https://papernotes.org/ICML2025/others/the_price_of_freedom_exploring_expressivity_and_runtime_tradeoffs_in_equivariant/](https://papernotes.org/ICML2025/others/the_price_of_freedom_exploring_expressivity_and_runtime_tradeoffs_in_equivariant/)  
 
 ## 一句话总结
 本文系统分析了 $E(3)$-等变神经网络中多种张量积操作的表达力与运行时间权衡，发现理论复杂度与实际性能差距悬殊，并提出基于球面网格的简化 Gaunt 张量积实现，在 MACE 原子间势能训练中加速 30%。

@@ -13,13 +13,17 @@ tags:
   - "对偶上升"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/dual_ascent_diffusion_for_inverse_problems/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/dual_ascent_diffusion_for_inverse_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual Ascent Diffusion for Inverse Problems
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Dual_Ascent_Diffusion_for_Inverse_Problems_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 图像复原 / 扩散模型  
-**关键词**: 逆问题, 扩散先验, MAP, ADMM, 对偶上升
+**关键词**: 逆问题, 扩散先验, MAP, ADMM, 对偶上升  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/dual_ascent_diffusion_for_inverse_problems/](https://papernotes.org/CVPR2026/image_restoration/dual_ascent_diffusion_for_inverse_problems/)  
 
 ## 一句话总结
 DDiff 把求解逆问题的 MAP 优化重新组织成 ADMM 式的对偶上升框架，用一个「停留在扩散流形上」的去噪步替换掉朴素 plug-and-play 的离流形去噪，让预训练扩散先验既保住数据一致性又不引入幻觉，在超分/去模糊/相位恢复等 8 类任务上比 SOTA 更准、更抗噪、更快。

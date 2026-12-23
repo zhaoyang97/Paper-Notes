@@ -13,6 +13,9 @@ tags:
   - "无监督检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/more_than_efficiency_embedding_compression_improves_domain_adaptation_in_dense_r/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/more_than_efficiency_embedding_compression_improves_domain_adaptation_in_dense_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # More Than Efficiency: Embedding Compression Improves Domain Adaptation in Dense Retrieval
 
 **会议**: ACL 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 缓存未提供公开代码链接  
 **领域**: 信息检索 / Dense Retrieval  
 **关键词**: 稠密检索, 域适配, PCA, 向量压缩, 无监督检索  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/more_than_efficiency_embedding_compression_improves_domain_adaptation_in_dense_r/](https://papernotes.org/ACL2026/information_retrieval/more_than_efficiency_embedding_compression_improves_domain_adaptation_in_dense_r/)  
 
 ## 一句话总结
 这篇论文证明 PCA 向量压缩不只是为了提速，还能作为一种零训练的 dense retriever 域适配方法，其中只用目标域 query 拟合 PCA 在 75.4% 的模型-数据集组合上提升 NDCG@10。

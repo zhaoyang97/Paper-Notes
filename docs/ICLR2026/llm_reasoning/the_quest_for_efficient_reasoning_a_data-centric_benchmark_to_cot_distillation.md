@@ -13,13 +13,17 @@ tags:
   - "小模型推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/the_quest_for_efficient_reasoning_a_data-centric_benchmark_to_cot_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/the_quest_for_efficient_reasoning_a_data-centric_benchmark_to_cot_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Quest for Efficient Reasoning: A Data-Centric Benchmark to CoT Distillation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Dud8FtScW7](https://openreview.net/forum?id=Dud8FtScW7)  
 **代码**: 已开源（论文中以匿名仓库提供）  
 **领域**: LLM推理 / 思维链蒸馏 / 数据中心方法 / Benchmark  
-**关键词**: CoT 蒸馏, 数据增强, 数据筛选, 数据混合, 小模型推理
+**关键词**: CoT 蒸馏, 数据增强, 数据筛选, 数据混合, 小模型推理  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/the_quest_for_efficient_reasoning_a_data-centric_benchmark_to_cot_distillation/](https://papernotes.org/ICLR2026/llm_reasoning/the_quest_for_efficient_reasoning_a_data-centric_benchmark_to_cot_distillation/)  
 
 ## 一句话总结
 本文提出 DC-CoT——首个**以数据为中心**系统评估思维链（CoT）蒸馏的 benchmark，把"增强 / 筛选 / 混合"三类数据操作放在统一框架下，跨多组师生模型、多类推理任务做大规模实证，得出"数据增强（尤其 Reverse Thinking）收益最大、筛选保质、混合作用有限"等可落地结论。

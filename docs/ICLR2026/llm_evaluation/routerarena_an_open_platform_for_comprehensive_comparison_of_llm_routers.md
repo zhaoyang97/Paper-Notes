@@ -13,13 +13,17 @@ tags:
   - "自动化评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/routerarena_an_open_platform_for_comprehensive_comparison_of_llm_routers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/routerarena_an_open_platform_for_comprehensive_comparison_of_llm_routers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RouterArena: An Open Platform for Comprehensive Comparison of LLM Routers
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9HsaIi4ngF](https://openreview.net/forum?id=9HsaIi4ngF)  
 **代码**: https://routeworks.github.io/ （平台主页）  
 **领域**: LLM评测 / LLM路由 / 基准  
-**关键词**: LLM路由器、评测基准、排行榜、准确率-成本权衡、自动化评估
+**关键词**: LLM路由器、评测基准、排行榜、准确率-成本权衡、自动化评估  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/routerarena_an_open_platform_for_comprehensive_comparison_of_llm_routers/](https://papernotes.org/ICLR2026/llm_evaluation/routerarena_an_open_platform_for_comprehensive_comparison_of_llm_routers/)  
 
 ## 一句话总结
 RouterArena 是第一个面向 LLM 路由器（router）的开放评测平台，用 DDC 图书分类法构建覆盖 9 大领域、44 类、约 8400 条带难度标签的查询数据集，配合准确率、成本、路由最优性、鲁棒性、延迟五维指标和一个把准确率与成本合成的 Arena Score，再加上能自动跑新路由器并刷新榜单的框架，首次把学术与商业路由器拉到同一标尺下对比，发现没有一个路由器在所有指标上都最好、且现有方法普遍不擅长「该用小模型时用小模型」。

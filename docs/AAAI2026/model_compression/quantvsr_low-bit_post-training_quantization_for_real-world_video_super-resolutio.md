@@ -13,13 +13,17 @@ tags:
   - "时空复杂度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/model_compression/quantvsr_low-bit_post-training_quantization_for_real-world_video_super-resolutio/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/quantvsr_low-bit_post-training_quantization_for_real-world_video_super-resolutio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QuantVSR: Low-Bit Post-Training Quantization for Real-World Video Super-Resolution
 
 **会议**: AAAI 2026  
 **arXiv**: [2508.04485](https://arxiv.org/abs/2508.04485)  
 **代码**: [https://github.com/bowenchai/QuantVSR](https://github.com/bowenchai/QuantVSR)  
 **领域**: 图像生成  
-**关键词**: 视频超分辨率, 低比特量化, 后训练量化, 扩散模型压缩, 时空复杂度
+**关键词**: 视频超分辨率, 低比特量化, 后训练量化, 扩散模型压缩, 时空复杂度  
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/quantvsr_low-bit_post-training_quantization_for_real-world_video_super-resolutio/](https://papernotes.org/AAAI2026/model_compression/quantvsr_low-bit_post-training_quantization_for_real-world_video_super-resolutio/)  
 
 ## 一句话总结
 

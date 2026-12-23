@@ -13,13 +13,17 @@ tags:
   - "一致性蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/gendr_lighten_generative_detail_restoration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/gendr_lighten_generative_detail_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenDR: Lighten Generative Detail Restoration
 
 **会议**: ICLR 2026  
 **arXiv**: [2503.06790](https://arxiv.org/abs/2503.06790)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: 单步超分, 潜在空间扩展, 分数蒸馏, VAE16通道, 一致性蒸馏
+**关键词**: 单步超分, 潜在空间扩展, 分数蒸馏, VAE16通道, 一致性蒸馏  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/gendr_lighten_generative_detail_restoration/](https://papernotes.org/ICLR2026/image_generation/gendr_lighten_generative_detail_restoration/)  
 
 ## 一句话总结
 提出GenDR——面向生成式细节复原的轻量单步扩散超分模型：识别T2I和SR任务目标的根本分歧（T2I需多步+4通道 vs SR需少步+16通道）→构建定制SD2.1-VAE16基础模型（0.9B，通过REPA表示对齐扩展潜在空间而不增加模型规模）→提出CiD/CiDA一致性分数恒等蒸馏（将SR特定先验融入score distillation + 对抗学习 + 表示对齐）→极简pipeline仅含UNet+VAE→77ms推理在所有质量和效率指标上超越现有SOTA。

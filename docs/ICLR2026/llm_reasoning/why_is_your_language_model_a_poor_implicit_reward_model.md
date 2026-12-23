@@ -13,13 +13,17 @@ tags:
   - "DPO vs RLHF"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/why_is_your_language_model_a_poor_implicit_reward_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/why_is_your_language_model_a_poor_implicit_reward_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why is Your Language Model a Poor Implicit Reward Model?
 
 **会议**: ICLR 2026  
 **arXiv**: [2507.07981](https://arxiv.org/abs/2507.07981)  
 **代码**: 无  
 **领域**: LLM推理 / 对齐RLHF  
-**关键词**: 隐式奖励模型, 显式奖励模型, 泛化差距, token级线索, DPO vs RLHF
+**关键词**: 隐式奖励模型, 显式奖励模型, 泛化差距, token级线索, DPO vs RLHF  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/why_is_your_language_model_a_poor_implicit_reward_model/](https://papernotes.org/ICLR2026/llm_reasoning/why_is_your_language_model_a_poor_implicit_reward_model/)  
 
 ## 一句话总结
 本文通过理论和实验揭示了隐式奖励模型（IM-RM，如DPO）比显式奖励模型（EX-RM）泛化更差的根本原因——IM-RM过度依赖表面token级线索而非语义表示，导致在token分布偏移下准确率大幅下降，同时反驳了"生成-验证差距"假说。

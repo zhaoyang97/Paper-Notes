@@ -13,13 +13,17 @@ tags:
   - "线性规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/learning_to_solve_orienteering_problem_with_time_windows_and_variable_profits/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/learning_to_solve_orienteering_problem_with_time_windows_and_variable_profits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Solve Orienteering Problem with Time Windows and Variable Profits
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.06260](https://arxiv.org/abs/2603.06260)  
 **代码**: [GitHub](https://github.com/SwonGao/DeCoST)  
 **领域**: 组合优化/车辆路径  
-**关键词**: 定向问题, 时间窗, 可变利润, 离散-连续解耦, 线性规划
+**关键词**: 定向问题, 时间窗, 可变利润, 离散-连续解耦, 线性规划  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/learning_to_solve_orienteering_problem_with_time_windows_and_variable_profits/](https://papernotes.org/ICLR2026/optimization/learning_to_solve_orienteering_problem_with_time_windows_and_variable_profits/)  
 
 ## 一句话总结
 

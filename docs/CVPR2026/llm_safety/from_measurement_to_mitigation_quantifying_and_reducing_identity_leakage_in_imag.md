@@ -13,13 +13,17 @@ tags:
   - "开放集验证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/from_measurement_to_mitigation_quantifying_and_reducing_identity_leakage_in_imag/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/from_measurement_to_mitigation_quantifying_and_reducing_identity_leakage_in_imag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Measurement to Mitigation: Quantifying and Reducing Identity Leakage in Image Representation Encoders with Linear Subspace Removal
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/George_From_Measurement_to_Mitigation_Quantifying_and_Reducing_Identity_Leakage_in_CVPR_2026_paper.html)  
 **代码**: 暂无（作者声明将开源投影器 + 评测工具包）  
 **领域**: 安全  
-**关键词**: 身份泄漏, 人脸隐私, 表示编码器, 子空间消除, 开放集验证
+**关键词**: 身份泄漏, 人脸隐私, 表示编码器, 子空间消除, 开放集验证  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/from_measurement_to_mitigation_quantifying_and_reducing_identity_leakage_in_imag/](https://papernotes.org/CVPR2026/llm_safety/from_measurement_to_mitigation_quantifying_and_reducing_identity_leakage_in_imag/)  
 
 ## 一句话总结
 在攻击者视角下系统量化 CLIP / DINOv2/v3 / SSCD 这类冻结视觉编码器在人脸数据上的身份泄漏（开放集低 FAR 验证 + 模板反演 + 人脸-背景归因），并提出一次性闭式投影 ISP 把身份子空间从嵌入里线性抹掉，使线性探针掉到接近随机、同时几乎不损失检索/分类效用。

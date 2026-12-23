@@ -13,13 +13,17 @@ tags:
   - "多模态基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/truckdrive_long-range_autonomous_highway_driving_dataset/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/truckdrive_long-range_autonomous_highway_driving_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TruckDrive: Long-Range Autonomous Highway Driving Dataset
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ghilotti_TruckDrive_Long-Range_Autonomous_Highway_Driving_Dataset_CVPR_2026_paper.html)  
 **代码**: light.princeton.edu/TruckDrive（数据集主页 + devkit，非 GitHub 代码）  
 **领域**: 自动驾驶 / 多模态感知数据集  
-**关键词**: 长距离感知、高速公路自动驾驶、重型卡车、FMCW LiDAR、多模态基准
+**关键词**: 长距离感知、高速公路自动驾驶、重型卡车、FMCW LiDAR、多模态基准  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/truckdrive_long-range_autonomous_highway_driving_dataset/](https://papernotes.org/CVPR2026/autonomous_driving/truckdrive_long-range_autonomous_highway_driving_dataset/)  
 
 ## 一句话总结
 TruckDrive 是首个面向重型卡车高速公路场景、专为长距离感知设计的大规模多模态数据集——用 7 路 400m FMCW LiDAR + 10 路 4D 雷达 + 8MP 环视相机采集 475k 同步帧（165k 人工标注），把 3D 标注推到 400m、2D 标注推到 1km，并实证现有 SOTA 在 150m 之外性能崩塌（3D 任务掉点 31%–99%），暴露出城市数据集训练的架构无法迁移到长距离高速场景这一系统性缺口。

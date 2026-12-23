@@ -13,13 +13,17 @@ tags:
   - "随机最优控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/out_of_control_--_why_alignment_needs_formal_control_theory_and_an_alignment_con/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/out_of_control_--_why_alignment_needs_formal_control_theory_and_an_alignment_con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Out of Control -- Why Alignment Needs Formal Control Theory (and an Alignment Control Stack)
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.17846](https://arxiv.org/abs/2506.17846)  
 **代码**: 无  
 **领域**: 可解释性  
-**关键词**: AI对齐, 控制论, 对齐控制栈, 形式化验证, 随机最优控制
+**关键词**: AI对齐, 控制论, 对齐控制栈, 形式化验证, 随机最优控制  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/out_of_control_--_why_alignment_needs_formal_control_theory_and_an_alignment_con/](https://papernotes.org/NeurIPS2025/interpretability/out_of_control_--_why_alignment_needs_formal_control_theory_and_an_alignment_con/)  
 
 ## 一句话总结
 本文是一篇 position paper，主张将形式化最优控制理论作为 AI 对齐研究的核心工具，并提出"对齐控制栈"(Alignment Control Stack, ACS)——一个从物理硬件层到社会治理层的十层分层框架，用于系统地组织和分析不同对齐方法的测量、控制与互操作性。

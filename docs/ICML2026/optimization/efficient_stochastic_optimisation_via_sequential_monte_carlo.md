@@ -13,13 +13,17 @@ tags:
   - "reward tuning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/efficient_stochastic_optimisation_via_sequential_monte_carlo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/efficient_stochastic_optimisation_via_sequential_monte_carlo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Stochastic Optimisation via Sequential Monte Carlo
 
 **会议**: ICML2026  
 **arXiv**: [2601.22003](https://arxiv.org/abs/2601.22003)  
 **代码**: https://github.com/akyildiz-group/SOSMC  
 **领域**: 优化 / 蒙特卡洛采样  
-**关键词**: 序列蒙特卡洛, 难解梯度, 随机优化, 能量模型, reward tuning
+**关键词**: 序列蒙特卡洛, 难解梯度, 随机优化, 能量模型, reward tuning  
+**网页版**: [https://papernotes.org/ICML2026/optimization/efficient_stochastic_optimisation_via_sequential_monte_carlo/](https://papernotes.org/ICML2026/optimization/efficient_stochastic_optimisation_via_sequential_monte_carlo/)  
 
 ## 一句话总结
 当损失的梯度写成"对一个依赖参数的难解分布 $\pi_\theta$ 求期望"时，传统做法要在每步优化里跑一遍昂贵的 MCMC 内循环采样；本文提出 SOSMC，用序列蒙特卡洛(SMC)采样器把"随参数缓慢演化的一串分布 $(\pi_{\theta_k})_k$"串起来采，**复用上一步的粒子**得到加权梯度估计，从而砍掉内循环，既省算力又有收敛理论保证，并在能量模型 reward tuning、图像去模糊等任务上优于单/双循环基线。

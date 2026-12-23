@@ -13,13 +13,17 @@ tags:
   - "数据增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/understanding_in-context_machine_translation_for_low-resource_languages_a_case_s/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/understanding_in-context_machine_translation_for_low-resource_languages_a_case_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding In-Context Machine Translation for Low-Resource Languages: A Case Study on Manchu
 
 **会议**: ACL 2025  
 **arXiv**: [2502.11862](https://arxiv.org/abs/2502.11862)  
 **代码**: 无  
 **领域**: 多语言翻译  
-**关键词**: 低资源机器翻译、上下文学习、满语、语言资源消融、数据增强
+**关键词**: 低资源机器翻译、上下文学习、满语、语言资源消融、数据增强  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/understanding_in-context_machine_translation_for_low-resource_languages_a_case_s/](https://papernotes.org/ACL2025/multilingual_mt/understanding_in-context_machine_translation_for_low-resource_languages_a_case_s/)  
 
 ## 一句话总结
 

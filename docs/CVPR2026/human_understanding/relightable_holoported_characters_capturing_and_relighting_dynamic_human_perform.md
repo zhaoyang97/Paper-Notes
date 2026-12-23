@@ -13,13 +13,17 @@ tags:
   - "Light Stage"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/relightable_holoported_characters_capturing_and_relighting_dynamic_human_perform/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/relightable_holoported_characters_capturing_and_relighting_dynamic_human_perform/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Relightable Holoported Characters: Capturing and Relighting Dynamic Human Performance from Sparse Views
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Singh_Relightable_Holoported_Characters_Capturing_and_Relighting_Dynamic_Human_Performance_from_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 人体理解  
-**关键词**: 全身重光照, 稀疏视角, 3D高斯, 渲染方程, Light Stage
+**关键词**: 全身重光照, 稀疏视角, 3D高斯, 渲染方程, Light Stage  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/relightable_holoported_characters_capturing_and_relighting_dynamic_human_perform/](https://papernotes.org/CVPR2026/human_understanding/relightable_holoported_characters_capturing_and_relighting_dynamic_human_perform/)  
 
 ## 一句话总结
 RHC 用一个 transformer 网络 RelightNet，把"物理启发特征（几何/反照率/着色/视角）"和环境光做交叉注意力，在**单次前向**里隐式求解渲染方程，从 4 路平光相机就能对未见动作的全身人物做照片级自由视角重光照——既不用慢吞吞的 OLAT 基底采集，又比逆渲染类方法清晰得多。

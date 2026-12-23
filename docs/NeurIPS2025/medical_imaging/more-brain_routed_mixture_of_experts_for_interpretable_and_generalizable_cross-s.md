@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/more-brain_routed_mixture_of_experts_for_interpretable_and_generalizable_cross-s/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/more-brain_routed_mixture_of_experts_for_interpretable_and_generalizable_cross-s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoRE-Brain: Routed Mixture of Experts for Interpretable and Generalizable Cross-Subject fMRI Visual Decoding
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.15946](https://arxiv.org/abs/2505.15946)  
 **代码**: [GitHub](https://github.com/yuxiangwei0808/MoRE-Brain)  
 **领域**: 3D视觉  
-**关键词**: fMRI视觉解码, 混合专家模型, 可解释性, 跨被试泛化, 扩散模型
+**关键词**: fMRI视觉解码, 混合专家模型, 可解释性, 跨被试泛化, 扩散模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/more-brain_routed_mixture_of_experts_for_interpretable_and_generalizable_cross-s/](https://papernotes.org/NeurIPS2025/medical_imaging/more-brain_routed_mixture_of_experts_for_interpretable_and_generalizable_cross-s/)  
 
 ## 一句话总结
 

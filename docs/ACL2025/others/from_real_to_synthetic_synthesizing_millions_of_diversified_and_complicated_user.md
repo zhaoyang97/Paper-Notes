@@ -12,13 +12,17 @@ tags:
   - "网络文档"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/from_real_to_synthetic_synthesizing_millions_of_diversified_and_complicated_user/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/from_real_to_synthetic_synthesizing_millions_of_diversified_and_complicated_user/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Real to Synthetic: Synthesizing Millions of Diversified and Complicated User Instructions with Attributed Grounding
 
 **会议**: ACL 2025 (Outstanding Paper Award 🏆)  
 **arXiv**: [2506.03968](https://arxiv.org/abs/2506.03968)  
 **代码**: [https://github.com/Ignoramus0817/SynthQuestions](https://github.com/Ignoramus0817/SynthQuestions)  
 **领域**: 其他  
-**关键词**: 指令合成, 数据多样性, 归因式生成, LLM对齐, 网络文档
+**关键词**: 指令合成, 数据多样性, 归因式生成, LLM对齐, 网络文档  
+**网页版**: [https://papernotes.org/ACL2025/others/from_real_to_synthetic_synthesizing_millions_of_diversified_and_complicated_user/](https://papernotes.org/ACL2025/others/from_real_to_synthetic_synthesizing_millions_of_diversified_and_complicated_user/)  
 
 ## 一句话总结
 

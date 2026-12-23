@@ -12,6 +12,9 @@ tags:
   - "数据异质性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/optimization/fedrg_unleashing_the_representation_geometry_for_federated_learning_with_noisy_c/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/fedrg_unleashing_the_representation_geometry_for_federated_learning_with_noisy_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedRG: Unleashing the Representation Geometry for Federated Learning with Noisy Clients
 
 **会议**: CVPR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: https://github.com/Tianjoker/FedRG  
 **领域**: 优化/理论  
 **关键词**: 联邦学习, 噪声标签, 表征几何, vMF混合模型, 数据异质性  
+**网页版**: [https://papernotes.org/CVPR2026/optimization/fedrg_unleashing_the_representation_geometry_for_federated_learning_with_noisy_c/](https://papernotes.org/CVPR2026/optimization/fedrg_unleashing_the_representation_geometry_for_federated_learning_with_noisy_c/)  
 
 ## 一句话总结
 针对联邦学习里"客户端标注有噪声 + 数据非独立同分布"的双重难题，FedRG 抛弃了不可靠的 small-loss 启发式，改从**表征几何**判断样本干净与否——先用自监督在超球面上学出与标签无关的表征，再用 vMF 混合模型把"几何证据"和"标注标签证据"在同一空间里做一致性比对来挑出噪声样本，最后用个性化噪声吸收矩阵做鲁棒优化，在多个数据集和四种噪声场景下都拿到 SOTA。

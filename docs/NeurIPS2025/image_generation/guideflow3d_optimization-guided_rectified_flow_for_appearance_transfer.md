@@ -13,6 +13,9 @@ tags:
   - "part-aware loss"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/guideflow3d_optimization-guided_rectified_flow_for_appearance_transfer/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/guideflow3d_optimization-guided_rectified_flow_for_appearance_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GuideFlow3D: Optimization-Guided Rectified Flow For Appearance Transfer
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [项目页面](https://sayands.github.io/guideflow3d)  
 **领域**: 图像生成  
 **关键词**: 3D appearance transfer, rectified flow, universal guidance, structured latent, part-aware loss  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/guideflow3d_optimization-guided_rectified_flow_for_appearance_transfer/](https://papernotes.org/NeurIPS2025/image_generation/guideflow3d_optimization-guided_rectified_flow_for_appearance_transfer/)  
 
 ## 一句话总结
 提出 GuideFlow3D，一种无需训练的 3D 外观迁移框架，通过在预训练 rectified flow 模型的采样过程中交替注入可微引导损失（部件感知外观损失 + 自相似性损失），实现几何差异显著的物体间鲁棒的纹理与几何细节迁移。

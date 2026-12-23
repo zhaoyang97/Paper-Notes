@@ -14,13 +14,17 @@ tags:
   - "推理蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/webarbiter_a_principle-guided_reasoning_process_reward_model_for_web_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/webarbiter_a_principle-guided_reasoning_process_reward_model_for_web_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WebArbiter: A Principle-Guided Reasoning Process Reward Model for Web Agents
 
 **会议**: ICLR2026  
 **arXiv**: [2601.21872](https://arxiv.org/abs/2601.21872)  
 **代码**: [WebArbiter Project Page](https://webarbiter.github.io/)  
 **领域**: LLM Agent  
-**关键词**: Web Agent, 过程奖励模型, 推理优先, 原则引导, 强化学习, 推理蒸馏
+**关键词**: Web Agent, 过程奖励模型, 推理优先, 原则引导, 强化学习, 推理蒸馏  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/webarbiter_a_principle-guided_reasoning_process_reward_model_for_web_agents/](https://papernotes.org/ICLR2026/llm_agent/webarbiter_a_principle-guided_reasoning_process_reward_model_for_web_agents/)  
 
 ## 一句话总结
 WebArbiter 提出一种推理优先、原则引导的过程奖励模型 (WebPRM)，将奖励建模形式化为文本生成任务，通过推理蒸馏+强化学习的两阶段训练，在 WebPRMBench 上以 7B 模型超越 GPT-5 达 9.1 个百分点。

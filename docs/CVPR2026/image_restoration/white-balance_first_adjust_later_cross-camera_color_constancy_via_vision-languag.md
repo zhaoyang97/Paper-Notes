@@ -13,13 +13,17 @@ tags:
   - "迭代反馈"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/white-balance_first_adjust_later_cross-camera_color_constancy_via_vision-languag/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/white-balance_first_adjust_later_cross-camera_color_constancy_via_vision-languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # White-Balance First, Adjust Later: Cross-Camera Color Constancy via Vision-Language Evaluation
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.19613](https://arxiv.org/abs/2605.19613)  
 **代码**: https://github.com/NothingIknow/VLM-CC （有）  
 **领域**: 图像恢复 / 颜色恒常性（低层视觉）  
-**关键词**: 颜色恒常性, 自动白平衡, 跨相机泛化, 视觉语言模型, 迭代反馈
+**关键词**: 颜色恒常性, 自动白平衡, 跨相机泛化, 视觉语言模型, 迭代反馈  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/white-balance_first_adjust_later_cross-camera_color_constancy_via_vision-languag/](https://papernotes.org/CVPR2026/image_restoration/white-balance_first_adjust_later_cross-camera_color_constancy_via_vision-languag/)  
 
 ## 一句话总结
 把颜色恒常性（估计光源色）从"直接回归 RGB"改写成"先白平衡、再让 VLM 看图给反馈、迭代修正"的闭环过程：每轮用当前估计白平衡并转成 pseudo-sRGB，让一个 LoRA 微调的 VLM 判断画面还偏红/绿/蓝，据此把光源方向往对应轴旋转一个角度，直至收敛——无需目标相机的标定或重训，就在四个跨相机基准上拿到 SOTA，尤其大幅压低了最难 25% 样本的误差。

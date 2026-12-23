@@ -13,13 +13,17 @@ tags:
   - "ReAct"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/think_twice_before_you_act_enhancing_agent_behavioral_safety_with_thought_correc/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/think_twice_before_you_act_enhancing_agent_behavioral_safety_with_thought_correc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Think Twice Before You Act: Enhancing Agent Behavioral Safety with Thought Correction
 
 **会议**: ICML 2026  
 **arXiv**: [2505.11063](https://arxiv.org/abs/2505.11063)  
 **代码**: https://huggingface.co/WhitzardAgent/Thought-Aligner-7B  
 **领域**: LLM Agent / 智能体安全 / 行为安全护栏  
-**关键词**: Thought-Aligner, 思维级干预, 智能体安全, 偏好对比学习, ReAct
+**关键词**: Thought-Aligner, 思维级干预, 智能体安全, 偏好对比学习, ReAct  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/think_twice_before_you_act_enhancing_agent_behavioral_safety_with_thought_correc/](https://papernotes.org/ICML2026/llm_agent/think_twice_before_you_act_enhancing_agent_behavioral_safety_with_thought_correc/)  
 
 ## 一句话总结
 本文提出 Thought-Aligner——一个 1.5B/7B 的轻量级即插即用安全模型，在 LLM agent 的 think-act-observe 循环里、在每个动作执行前对中间思维做因果纠偏，把 6 个主流 LLM 在 ToolEmu/Agent-SafetyBench 上的行为安全率从约 50% 拉到约 90%，同时帮助度还提升约 5%。

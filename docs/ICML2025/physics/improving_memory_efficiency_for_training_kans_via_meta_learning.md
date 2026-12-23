@@ -13,13 +13,17 @@ tags:
   - "可学习激活函数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/physics/improving_memory_efficiency_for_training_kans_via_meta_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/physics/improving_memory_efficiency_for_training_kans_via_meta_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Memory Efficiency for Training KANs via Meta Learning
 
 **会议**: ICML2025  
 **arXiv**: [2506.07549](https://arxiv.org/abs/2506.07549)  
 **代码**: [GitHub](https://github.com/Murphyzc/MetaKAN)  
 **领域**: KAN训练 / 元学习 / 内存效率  
-**关键词**: Kolmogorov-Arnold Networks, Meta Learning, parameter efficiency, HyperNetwork, 可学习激活函数
+**关键词**: Kolmogorov-Arnold Networks, Meta Learning, parameter efficiency, HyperNetwork, 可学习激活函数  
+**网页版**: [https://papernotes.org/ICML2025/physics/improving_memory_efficiency_for_training_kans_via_meta_learning/](https://papernotes.org/ICML2025/physics/improving_memory_efficiency_for_training_kans_via_meta_learning/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "MAP-Elites"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/alphacontext_an_evolutionary_tree-based_psychometric_context_generator_for_creat/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/alphacontext_an_evolutionary_tree-based_psychometric_context_generator_for_creat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AlphaContext: An Evolutionary Tree-based Psychometric Context Generator for Creativity Assessment
 
 **会议**: ACL 2026  
 **arXiv**: [2604.18398](https://arxiv.org/abs/2604.18398)  
 **代码**: [https://github.com/yxwang19/AlphaContext](https://github.com/yxwang19/AlphaContext)  
 **领域**: LLM/NLP  
-**关键词**: 创造力评估, 心理测量, 进化算法, MCTS文本生成, MAP-Elites
+**关键词**: 创造力评估, 心理测量, 进化算法, MCTS文本生成, MAP-Elites  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/alphacontext_an_evolutionary_tree-based_psychometric_context_generator_for_creat/](https://papernotes.org/ACL2026/llm_nlp/alphacontext_an_evolutionary_tree-based_psychometric_context_generator_for_creat/)  
 
 ## 一句话总结
 提出 AlphaContext，一个基于进化树的心理测量情境生成器，通过 HyperTree 大纲规划、MCTS 逐句生成、MAP-Elites 多样性优化和评估引导迭代精炼四个模块，自动生成用于创造力评估的高质量长文本情境，在 7 个评估维度上平均超越竞争方法 8%。

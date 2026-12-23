@@ -13,13 +13,17 @@ tags:
   - "指令引导编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/adiee_automatic_dataset_creation_and_scorer_for_instruction-guided_image_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/adiee_automatic_dataset_creation_and_scorer_for_instruction-guided_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ADIEE: Automatic Dataset Creation and Scorer for Instruction-Guided Image Editing Evaluation
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.07317](https://arxiv.org/abs/2507.07317)  
 **代码**: [https://github.com/SherryXTChen/ADIEE.git](https://github.com/SherryXTChen/ADIEE.git)  
 **领域**: 图像生成/编辑  
-**关键词**: 图像编辑评估, 自动数据集生成, VLM评分器, 奖励模型, 指令引导编辑
+**关键词**: 图像编辑评估, 自动数据集生成, VLM评分器, 奖励模型, 指令引导编辑  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/adiee_automatic_dataset_creation_and_scorer_for_instruction-guided_image_editing/](https://papernotes.org/ICCV2025/image_generation/adiee_automatic_dataset_creation_and_scorer_for_instruction-guided_image_editing/)  
 
 ## 一句话总结
 本文提出 ADIEE，一种自动化构建指令引导图像编辑评估数据集的方法，并基于超过 10 万样本微调 LLaVA-NeXT-8B 模型作为评分器，在多个基准上超越所有开源 VLM 和 Gemini-Pro 1.5，同时可作为奖励模型提升图像编辑模型性能。

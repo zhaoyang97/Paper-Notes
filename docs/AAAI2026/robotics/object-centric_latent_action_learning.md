@@ -13,13 +13,17 @@ tags:
   - "自监督学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/robotics/object-centric_latent_action_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/object-centric_latent_action_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Object-Centric Latent Action Learning
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2502.09680](https://arxiv.org/abs/2502.09680)  
 **代码**: [https://github.com/dunnolab/object-centric-lapo](https://github.com/dunnolab/object-centric-lapo)  
 **领域**: 强化学习  
-**关键词**: 以物体为中心的表示, 潜在动作学习, 视觉干扰, 模仿学习, 自监督学习
+**关键词**: 以物体为中心的表示, 潜在动作学习, 视觉干扰, 模仿学习, 自监督学习  
+**网页版**: [https://papernotes.org/AAAI2026/robotics/object-centric_latent_action_learning/](https://papernotes.org/AAAI2026/robotics/object-centric_latent_action_learning/)  
 
 ## 一句话总结
 

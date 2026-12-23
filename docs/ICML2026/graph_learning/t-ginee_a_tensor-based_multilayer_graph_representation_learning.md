@@ -12,13 +12,17 @@ tags:
   - "跨层依赖"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/graph_learning/t-ginee_a_tensor-based_multilayer_graph_representation_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/t-ginee_a_tensor-based_multilayer_graph_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T-GINEE: A Tensor-Based Multilayer Graph Representation Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2605.28300](https://arxiv.org/abs/2605.28300)  
 **代码**: 待确认  
 **领域**: 图学习 / 表示学习  
-**关键词**: 多层图, 张量分解, 广义估计方程, 跨层依赖
+**关键词**: 多层图, 张量分解, 广义估计方程, 跨层依赖  
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/t-ginee_a_tensor-based_multilayer_graph_representation_learning/](https://papernotes.org/ICML2026/graph_learning/t-ginee_a_tensor-based_multilayer_graph_representation_learning/)  
 
 ## 一句话总结
 T-GINEE 结合 **CP 张量分解**与**广义估计方程（GEE）**显式建模多层网络中的**跨层依赖关系**——具有理论保证和优异的可扩展性，在百万级节点图（DBLP、Stack Overflow）上突破其他张量方法 OOM 的限制。

@@ -13,13 +13,17 @@ tags:
   - "隐式正则化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/generalization_below_the_edge_of_stability_the_role_of_data_geometry/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/generalization_below_the_edge_of_stability_the_role_of_data_geometry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalization Below the Edge of Stability: The Role of Data Geometry
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.18120](https://arxiv.org/abs/2510.18120)  
 **代码**: 无  
 **领域**: 学习理论 / 优化  
-**关键词**: 泛化理论, 稳定性边缘, 数据几何, ReLU 网络, 隐式正则化
+**关键词**: 泛化理论, 稳定性边缘, 数据几何, ReLU 网络, 隐式正则化  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/generalization_below_the_edge_of_stability_the_role_of_data_geometry/](https://papernotes.org/ICLR2026/optimization/generalization_below_the_edge_of_stability_the_role_of_data_geometry/)  
 
 ## 一句话总结
 

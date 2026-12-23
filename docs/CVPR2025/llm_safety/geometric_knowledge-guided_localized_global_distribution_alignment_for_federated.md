@@ -13,13 +13,17 @@ tags:
   - "协方差重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_safety/geometric_knowledge-guided_localized_global_distribution_alignment_for_federated/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/geometric_knowledge-guided_localized_global_distribution_alignment_for_federated/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometric Knowledge-Guided Localized Global Distribution Alignment for Federated Learning
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.06457](https://arxiv.org/abs/2503.06457)  
 **代码**: [https://github.com/WeiDai-David/2025CVPR_GGEUR](https://github.com/WeiDai-David/2025CVPR_GGEUR)  
 **领域**: 安全  
-**关键词**: 联邦学习、数据异质性、几何分布对齐、CLIP嵌入、协方差重建
+**关键词**: 联邦学习、数据异质性、几何分布对齐、CLIP嵌入、协方差重建  
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/geometric_knowledge-guided_localized_global_distribution_alignment_for_federated/](https://papernotes.org/CVPR2025/llm_safety/geometric_knowledge-guided_localized_global_distribution_alignment_for_federated/)  
 
 ## 一句话总结
 在联邦学习中通过从局部协方差矩阵精确重建全局协方差来获取全局嵌入分布的几何形状，沿全局主方向生成增强样本本地化全局分布信息，在 CIFAR-100 极端异质场景（β=0.01）下提升 17 个百分点。

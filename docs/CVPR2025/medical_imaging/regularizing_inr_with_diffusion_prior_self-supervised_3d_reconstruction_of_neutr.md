@@ -13,13 +13,17 @@ tags:
   - "自监督3D重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/medical_imaging/regularizing_inr_with_diffusion_prior_self-supervised_3d_reconstruction_of_neutr/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/regularizing_inr_with_diffusion_prior_self-supervised_3d_reconstruction_of_neutr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Regularizing INR with Diffusion Prior for Self-Supervised 3D Reconstruction of Neutron CT Data
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.10947](https://arxiv.org/abs/2603.10947)  
 **代码**: 待公开  
 **领域**: 医学图像  
-**关键词**: 隐式神经表示, 扩散先验, 中子CT, 稀疏视角重建, 自监督3D重建
+**关键词**: 隐式神经表示, 扩散先验, 中子CT, 稀疏视角重建, 自监督3D重建  
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/regularizing_inr_with_diffusion_prior_self-supervised_3d_reconstruction_of_neutr/](https://papernotes.org/CVPR2025/medical_imaging/regularizing_inr_with_diffusion_prior_self-supervised_3d_reconstruction_of_neutr/)  
 
 ## 一句话总结
 提出 DINR (Diffusive INR)，将隐式神经表示 (INR/SIREN) 与预训练扩散模型先验结合，通过 proximal loss 在每个 DDIM 时间步用扩散去噪输出正则化 INR 重建，在稀疏视角中子 CT（低至 4-5 个视角）上超越 FBP、纯 INR、DD3IP 和经典 MBIR(qGGMRF) 方法。

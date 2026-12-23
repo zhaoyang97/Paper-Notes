@@ -13,13 +13,17 @@ tags:
   - "ControlNet"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/spatia_video_generation_with_updatable_spatial_memory/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/spatia_video_generation_with_updatable_spatial_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatia: Video Generation with Updatable Spatial Memory
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_Spatia_Video_Generation_with_Updatable_Spatial_Memory_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://zhaojingjing713.github.io/Spatia/ ）  
 **领域**: 视频生成  
-**关键词**: 长时程视频生成, 空间记忆, 场景点云, 相机控制, ControlNet
+**关键词**: 长时程视频生成, 空间记忆, 场景点云, 相机控制, ControlNet  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/spatia_video_generation_with_updatable_spatial_memory/](https://papernotes.org/CVPR2026/video_generation/spatia_video_generation_with_updatable_spatial_memory/)  
 
 ## 一句话总结
 Spatia 给视频生成模型挂上一块"可更新的空间记忆"——把场景显式维护成一团 3D 点云，每生成一段视频就用视觉 SLAM 更新点云，再用点云投影回去约束下一段生成，从而让模型在长序列里"记得"去过的地方，同时还能干净地分离静态场景与动态物体、做显式相机控制和 3D 交互编辑。

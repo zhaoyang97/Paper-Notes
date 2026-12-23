@@ -13,13 +13,17 @@ tags:
   - "同步解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/vsrell_a_simple_baseline_for_video_super-resolution_and_enhancement_in_low-light/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/vsrell_a_simple_baseline_for_video_super-resolution_and_enhancement_in_low-light/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VSRELL: A Simple Baseline for Video Super-Resolution and Enhancement in Low-Light Environment
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hui_VSRELL_A_Simple_Baseline_for_Video_Super-Resolution_and_Enhancement_in_CVPR_2026_paper.html)  
 **代码**: https://github.com/373hdj/VSRELL  
 **领域**: 视频恢复 / 低光增强 / 视频超分  
-**关键词**: 低光视频超分、光照-噪声协同、可变形对齐、特征传播、同步解耦
+**关键词**: 低光视频超分、光照-噪声协同、可变形对齐、特征传播、同步解耦  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/vsrell_a_simple_baseline_for_video_super-resolution_and_enhancement_in_low-light/](https://papernotes.org/CVPR2026/video_generation/vsrell_a_simple_baseline_for_video_super-resolution_and_enhancement_in_low-light/)  
 
 ## 一句话总结
 VSRELL 把"低光增强（LLE）"和"视频超分（VSR）"这两个一向被拆开做的任务在一个 CNN 框架里**同步解耦**地联合求解：用 INCO 模块在时序窗口内同时建模光照与噪声、用 ISFP 模块把光照先验注入可变形对齐并给记忆特征加动态衰减，最终以 6.3M 参数在 REDS4 上把平均 PSNR 从级联/all-in-one 方法的 ~20.6 dB 拉到 25.94 dB。

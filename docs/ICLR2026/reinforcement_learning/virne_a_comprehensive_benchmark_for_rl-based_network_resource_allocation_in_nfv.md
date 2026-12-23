@@ -7,6 +7,9 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/virne_a_comprehensive_benchmark_for_rl-based_network_resource_allocation_in_nfv/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/virne_a_comprehensive_benchmark_for_rl-based_network_resource_allocation_in_nfv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Virne: A Comprehensive Benchmark for RL-based Network Resource Allocation in NFV
 
 ## 论文信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: [https://github.com/GeminiLight/Virne](https://github.com/GeminiLight/Virne)
 - **领域**: 强化学习 / 网络资源分配 / 组合优化
 - **关键词**: NFV-RA, 虚拟网络嵌入, 基准框架, GNN, PPO, 可扩展性
+- **网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/virne_a_comprehensive_benchmark_for_rl-based_network_resource_allocation_in_nfv/](https://papernotes.org/ICLR2026/reinforcement_learning/virne_a_comprehensive_benchmark_for_rl-based_network_resource_allocation_in_nfv/)
 
 ## 一句话总结
 提出 Virne——一个面向网络功能虚拟化资源分配（NFV-RA）的综合基准框架，集成 30+ 种算法和 gym 风格环境，支持云、边缘、5G 等多场景的系统评估。

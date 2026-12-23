@@ -12,13 +12,17 @@ tags:
   - "时空表示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/learning_long_range_spatio-temporal_representations_over_continuous_time_dynamic/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/learning_long_range_spatio-temporal_representations_over_continuous_time_dynamic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Long Range Spatio-Temporal Representations over Continuous Time Dynamic Graphs with State Space Models
 
 **会议**: ICML 2026  
 **arXiv**: [2606.04672](https://arxiv.org/abs/2606.04672)  
 **代码**: 待确认  
 **领域**: 时间序列 / 图学习 / 动态图  
-**关键词**: 连续时间动态图, 状态空间模型, 长距离依赖, 时空表示学习
+**关键词**: 连续时间动态图, 状态空间模型, 长距离依赖, 时空表示学习  
+**网页版**: [https://papernotes.org/ICML2026/time_series/learning_long_range_spatio-temporal_representations_over_continuous_time_dynamic/](https://papernotes.org/ICML2026/time_series/learning_long_range_spatio-temporal_representations_over_continuous_time_dynamic/)  
 
 ## 一句话总结
 CTDG-SSM 首次通过**拓扑感知 HiPPO 投影**和状态空间模型，同时捕捉动态图中的多跳长距离空间依赖（LRS）和长距离时间依赖（LRT），在链接预测 / 节点分类等任务上超越 SOTA 且参数量仅为竞争方法的 1/10。

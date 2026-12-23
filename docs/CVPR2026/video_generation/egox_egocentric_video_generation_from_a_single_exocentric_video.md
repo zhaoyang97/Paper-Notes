@@ -13,6 +13,9 @@ tags:
   - "几何引导注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/egox_egocentric_video_generation_from_a_single_exocentric_video/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/egox_egocentric_video_generation_from_a_single_exocentric_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoX: Egocentric Video Generation from a Single Exocentric Video
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（论文未提供公开实现）  
 **领域**: 视频生成 / 扩散模型  
 **关键词**: 第一人称视频生成, exo-to-ego, 视频扩散模型, 点云渲染先验, 几何引导注意力  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/egox_egocentric_video_generation_from_a_single_exocentric_video/](https://papernotes.org/CVPR2026/video_generation/egox_egocentric_video_generation_from_a_single_exocentric_video/)  
 
 ## 一句话总结
 EgoX 给定**单段**第三人称（exocentric）视频和目标第一人称相机轨迹，把它先 3D 抬升渲染成一段"自我中心先验视频"，再用宽度/通道双向拼接 + 几何引导自注意力，借助预训练视频扩散模型（Wan 2.1 14B + LoRA）生成几何一致、高保真的第一人称（egocentric）视频，在 Ego-Exo4D 上大幅超越 Exo2Ego-V 等基线。

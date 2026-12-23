@@ -13,13 +13,17 @@ tags:
   - "几何自编码器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/toward_a_unified_geometry_understanding_riemannian_diffusion_framework_for_graph/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/toward_a_unified_geometry_understanding_riemannian_diffusion_framework_for_graph/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward a Unified Geometry Understanding: Riemannian Diffusion Framework for Graph Generation and Prediction
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.04522](https://arxiv.org/abs/2510.04522)  
 **代码**: [GitHub](https://github.com/RingBDStack/GeoMancer)  
 **领域**: 扩散模型 / 图生成 / 几何学习  
-**关键词**: 图扩散模型, 黎曼流形, 积流形, 分子生成, 几何自编码器
+**关键词**: 图扩散模型, 黎曼流形, 积流形, 分子生成, 几何自编码器  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/toward_a_unified_geometry_understanding_riemannian_diffusion_framework_for_graph/](https://papernotes.org/NeurIPS2025/image_generation/toward_a_unified_geometry_understanding_riemannian_diffusion_framework_for_graph/)  
 
 ## 一句话总结
 

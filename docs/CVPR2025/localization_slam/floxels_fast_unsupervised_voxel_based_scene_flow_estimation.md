@@ -13,13 +13,17 @@ tags:
   - "自动驾驶"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/localization_slam/floxels_fast_unsupervised_voxel_based_scene_flow_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/floxels_fast_unsupervised_voxel_based_scene_flow_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Floxels: Fast Unsupervised Voxel Based Scene Flow Estimation
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.04718](https://arxiv.org/abs/2503.04718)  
 **代码**: 无  
 **领域**: 几何匹配与定位  
-**关键词**: 场景流估计, 体素网格, 无监督优化, 点云, 自动驾驶
+**关键词**: 场景流估计, 体素网格, 无监督优化, 点云, 自动驾驶  
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/floxels_fast_unsupervised_voxel_based_scene_flow_estimation/](https://papernotes.org/CVPR2025/localization_slam/floxels_fast_unsupervised_voxel_based_scene_flow_estimation/)  
 
 ## 一句话总结
 提出 Floxels，用简单的体素网格替代 MLP 作为场景流的隐式表示，结合多帧距离变换损失和聚类一致性约束，在 Argoverse 2 基准上取得仅次于 EulerFlow 的无监督方法第二名，同时将运行时间从一天缩短到10分钟（60-140倍加速）。

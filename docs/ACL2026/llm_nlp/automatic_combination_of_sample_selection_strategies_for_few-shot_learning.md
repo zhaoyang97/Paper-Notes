@@ -13,13 +13,17 @@ tags:
   - "元学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/automatic_combination_of_sample_selection_strategies_for_few-shot_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/automatic_combination_of_sample_selection_strategies_for_few-shot_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automatic Combination of Sample Selection Strategies for Few-Shot Learning
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2402.03038](https://arxiv.org/abs/2402.03038)  
 **代码**: [https://github.com/kinit-sk/ACSESS](https://github.com/kinit-sk/ACSESS)  
 **领域**: LLM/NLP  
-**关键词**: 少样本学习, 样本选择, 策略组合, 上下文学习, 元学习
+**关键词**: 少样本学习, 样本选择, 策略组合, 上下文学习, 元学习  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/automatic_combination_of_sample_selection_strategies_for_few-shot_learning/](https://papernotes.org/ACL2026/llm_nlp/automatic_combination_of_sample_selection_strategies_for_few-shot_learning/)  
 
 ## 一句话总结
 

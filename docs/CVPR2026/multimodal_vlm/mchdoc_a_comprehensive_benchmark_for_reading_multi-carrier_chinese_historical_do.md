@@ -13,13 +13,17 @@ tags:
   - "检索增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/mchdoc_a_comprehensive_benchmark_for_reading_multi-carrier_chinese_historical_do/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/mchdoc_a_comprehensive_benchmark_for_reading_multi-carrier_chinese_historical_do/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MCHDoc: A Comprehensive Benchmark for Reading Multi-Carrier Chinese Historical Documents
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sheng_MCHDoc_A_Comprehensive_Benchmark_for_Reading_Multi-Carrier_Chinese_Historical_Documents_CVPR_2026_paper.html)  
 **代码**: https://github.com/blackprotoss/MCHDoc （论文承诺发布）  
 **领域**: 多模态VLM / 文档识别基准  
-**关键词**: 中国历史文献, 多载体OCR, 后校正, MLLM评测, 检索增强
+**关键词**: 中国历史文献, 多载体OCR, 后校正, MLLM评测, 检索增强  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/mchdoc_a_comprehensive_benchmark_for_reading_multi-carrier_chinese_historical_do/](https://papernotes.org/CVPR2026/multimodal_vlm/mchdoc_a_comprehensive_benchmark_for_reading_multi-carrier_chinese_historical_do/)  
 
 ## 一句话总结
 MCHDoc 把跨越 3000 多年、来自六种书写载体（古籍纸、简牍、书法宣纸、碑刻、缣帛、甲骨）的 15,724 张高分辨率历史文献整理成一个统一基准，模仿专家"先识别再考据校正"的工作流，设计了页级识别、字级识别、纯 LLM 后校正、知识库增强后校正四类任务，系统评测 20 多个开闭源 MLLM/LLM，发现即便顶级模型也很难做到跨载体泛化。

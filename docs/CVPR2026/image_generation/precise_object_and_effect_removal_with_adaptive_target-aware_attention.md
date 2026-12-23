@@ -13,13 +13,17 @@ tags:
   - "数据集构建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/precise_object_and_effect_removal_with_adaptive_target-aware_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/precise_object_and_effect_removal_with_adaptive_target-aware_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Precise Object and Effect Removal with Adaptive Target-Aware Attention
 
 **会议**: CVPR 2026  
 **arXiv**: [2505.22636](https://arxiv.org/abs/2505.22636)  
 **代码**: [https://zjx0101.github.io/projects/ObjectClear](https://zjx0101.github.io/projects/ObjectClear)  
 **领域**: 图像生成  
-**关键词**: 物体移除, 阴影/反射消除, 扩散模型, 注意力引导融合, 数据集构建
+**关键词**: 物体移除, 阴影/反射消除, 扩散模型, 注意力引导融合, 数据集构建  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/precise_object_and_effect_removal_with_adaptive_target-aware_attention/](https://papernotes.org/CVPR2026/image_generation/precise_object_and_effect_removal_with_adaptive_target-aware_attention/)  
 
 ## 一句话总结
 提出 ObjectClear 框架，通过自适应目标感知注意力（ATA）将前景移除与背景重建解耦，配合注意力引导融合（AGF）和空间变化去噪强度（SVDS）策略，实现对目标物体及其阴影、反射等附带效果的精准移除，同时构建了首个大规模 Object-Effect Removal 数据集 OBER。

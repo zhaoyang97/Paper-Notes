@@ -13,13 +13,17 @@ tags:
   - "实时"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/realtime_video_frame_interpolation_using_one-step_diffusion_sampling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/realtime_video_frame_interpolation_using_one-step_diffusion_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Realtime Video Frame Interpolation Using One-Step Diffusion Sampling
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OiWyf1BNtC](https://openreview.net/forum?id=OiWyf1BNtC)  
 **代码**: 见项目页（论文中提及，未给出明确仓库链接）  
 **领域**: 视频生成 / 扩散模型 / 视频插帧  
-**关键词**: 视频插帧, 潜在视频扩散, 一步采样, 连续像素轨迹, 实时
+**关键词**: 视频插帧, 潜在视频扩散, 一步采样, 连续像素轨迹, 实时  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/realtime_video_frame_interpolation_using_one-step_diffusion_sampling/](https://papernotes.org/ICLR2026/video_generation/realtime_video_frame_interpolation_using_one-step_diffusion_sampling/)  
 
 ## 一句话总结
 RDVFI 把视频插帧里"用扩散模型直接画中间帧"改成"用一步扩散只生成几张稀疏潜在关键帧、再由这些关键帧拟合出高阶连续像素轨迹去 warp 输入像素"，从而在 1024×576 上跑到 17 FPS 的实时速度（比 SOTA 快约 44×），同时把大运动场景下的鬼影/形变压到最低。

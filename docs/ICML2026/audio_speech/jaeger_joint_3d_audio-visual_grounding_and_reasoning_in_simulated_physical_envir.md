@@ -13,13 +13,17 @@ tags:
   - "音视频 LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/audio_speech/jaeger_joint_3d_audio-visual_grounding_and_reasoning_in_simulated_physical_envir/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/jaeger_joint_3d_audio-visual_grounding_and_reasoning_in_simulated_physical_envir/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JAEGER: Joint 3D Audio-Visual Grounding and Reasoning in Simulated Physical Environments
 
 **会议**: ICML 2026  
 **arXiv**: [2602.18527](https://arxiv.org/abs/2602.18527)  
 **代码**: https://github.com/liuzhan22/JAEGER  
 **领域**: 多模态VLM / 音频语音 / 3D视觉  
-**关键词**: 空间音频, FOA, RGB-D, 3D 视觉接地, 音视频 LLM
+**关键词**: 空间音频, FOA, RGB-D, 3D 视觉接地, 音视频 LLM  
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/jaeger_joint_3d_audio-visual_grounding_and_reasoning_in_simulated_physical_envir/](https://papernotes.org/ICML2026/audio_speech/jaeger_joint_3d_audio-visual_grounding_and_reasoning_in_simulated_physical_envir/)  
 
 ## 一句话总结
 JAEGER 在 Qwen2.5-Omni 基础上用 LoRA 适配出一个端到端的 3D 音视频大模型，通过 RGB-D 深度位置编码 + 一阶 Ambisonics (FOA) 双路音频 + 新提出的 Neural Intensity Vector，将传统 AV-LLM 从「2D RGB + 单声道」扩展到「3D 几何 + 多通道空间音频」，并配套发布了 61k 样本的 SpatialSceneQA 仿真基准。

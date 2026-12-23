@@ -13,6 +13,9 @@ tags:
   - "数据可视化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/chartnet_a_million-scale_high-quality_multimodal_dataset_for_robust_chart_unders/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/chartnet_a_million-scale_high-quality_multimodal_dataset_for_robust_chart_unders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChartNet: A Million-Scale, High-Quality Multimodal Dataset for Robust Chart Understanding
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [HuggingFace](https://huggingface.co/datasets/ibm-granite/ChartNet)  
 **领域**: 信号通信  
 **关键词**: 图表理解、多模态数据集、代码引导合成、视觉语言模型、数据可视化  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/chartnet_a_million-scale_high-quality_multimodal_dataset_for_robust_chart_unders/](https://papernotes.org/CVPR2026/multimodal_vlm/chartnet_a_million-scale_high-quality_multimodal_dataset_for_robust_chart_unders/)  
 
 ## 一句话总结
 

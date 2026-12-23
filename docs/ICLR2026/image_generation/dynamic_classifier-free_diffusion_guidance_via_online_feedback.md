@@ -13,6 +13,9 @@ tags:
   - "Imagen 3"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/dynamic_classifier-free_diffusion_guidance_via_online_feedback/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/dynamic_classifier-free_diffusion_guidance_via_online_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Classifier-Free Diffusion Guidance via Online Feedback
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 暂未公开  
 **领域**: 图像生成 / 扩散模型  
 **关键词**: 动态CFG, 在线反馈, 潜空间评估器, 文生图采样, Imagen 3  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/dynamic_classifier-free_diffusion_guidance_via_online_feedback/](https://papernotes.org/ICLR2026/image_generation/dynamic_classifier-free_diffusion_guidance_via_online_feedback/)  
 
 ## 一句话总结
 

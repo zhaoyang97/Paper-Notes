@@ -13,13 +13,17 @@ tags:
   - "危险能力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/comparing_ai_agents_to_cybersecurity_professionals_in_real-world_penetration_tes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/comparing_ai_agents_to_cybersecurity_professionals_in_real-world_penetration_tes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Comparing AI Agents to Cybersecurity Professionals in Real-World Penetration Testing
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Us00XndbVi](https://openreview.net/forum?id=Us00XndbVi)  
 **代码**: https://github.com/Stanford-Trinity/ARTEMIS  
 **领域**: 安全  
-**关键词**: 渗透测试, AI 智能体评测, 多智能体脚手架, 攻击性安全, 危险能力
+**关键词**: 渗透测试, AI 智能体评测, 多智能体脚手架, 攻击性安全, 危险能力  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/comparing_ai_agents_to_cybersecurity_professionals_in_real-world_penetration_tes/](https://papernotes.org/ICLR2026/llm_safety/comparing_ai_agents_to_cybersecurity_professionals_in_real-world_penetration_tes/)  
 
 ## 一句话总结
 这是第一项把 AI 智能体和真人网络安全专家放进**同一个真实生产网络**（某大学约 8000 台主机）做渗透测试的对照评测：作者同时跑 10 位专业渗透测试员、6 个现有智能体脚手架和自研的多智能体框架 ARTEMIS，结果 ARTEMIS 以 9 个有效漏洞、82% 有效提交率拿下总榜第二、压过 10 人中的 9 人，而 Codex、CyAgent 等现成脚手架几乎垫底——同时暴露出 AI 在系统化枚举/并行利用/成本上的优势与高假阳率、不会操作 GUI 的短板。

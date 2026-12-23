@@ -12,13 +12,17 @@ tags:
   - "工具调用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/knowledge-based_visual_question_answer_with_multimodal_processing_retrieval_and_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/knowledge-based_visual_question_answer_with_multimodal_processing_retrieval_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Knowledge-based Visual Question Answer with Multimodal Processing, Retrieval and Filtering
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.14605](https://arxiv.org/abs/2510.14605)  
 **代码**: [GitHub](https://github.com/cqu-student/Wiki-PRF)  
 **领域**: 强化学习 / 视觉问答 / 检索增强生成  
-**关键词**: KB-VQA, RAG, 多模态检索, 强化学习, 工具调用
+**关键词**: KB-VQA, RAG, 多模态检索, 强化学习, 工具调用  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/knowledge-based_visual_question_answer_with_multimodal_processing_retrieval_and_/](https://papernotes.org/NeurIPS2025/reinforcement_learning/knowledge-based_visual_question_answer_with_multimodal_processing_retrieval_and_/)  
 
 ## 一句话总结
 

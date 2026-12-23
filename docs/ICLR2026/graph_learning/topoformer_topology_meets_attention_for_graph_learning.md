@@ -12,13 +12,17 @@ tags:
   - "分子性质预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/topoformer_topology_meets_attention_for_graph_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/topoformer_topology_meets_attention_for_graph_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TopoFormer: Topology Meets Attention for Graph Learning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=xanpQt9YZh](https://openreview.net/forum?id=xanpQt9YZh)  
 **代码**: https://github.com/joshem163/TOPOFORMER  
 **领域**: 图学习 / 拓扑图表示学习  
-**关键词**: 图学习, 拓扑数据分析, Topo-Scan, Transformer, 分子性质预测
+**关键词**: 图学习, 拓扑数据分析, Topo-Scan, Transformer, 分子性质预测  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/topoformer_topology_meets_attention_for_graph_learning/](https://papernotes.org/ICLR2026/graph_learning/topoformer_topology_meets_attention_for_graph_learning/)  
 
 ## 一句话总结
 TopoFormer 把图按节点或边滤波函数切成一串局部拓扑切片，用每个切片的 Betti 数和规模统计组成短 token 序列，再交给 Transformer 学图级表示，在图分类和分子性质预测上以较低计算成本达到接近或超过强基线的效果。

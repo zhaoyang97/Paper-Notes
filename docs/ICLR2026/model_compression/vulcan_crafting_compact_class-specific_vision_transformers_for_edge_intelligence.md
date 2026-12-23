@@ -13,13 +13,17 @@ tags:
   - "知识解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/vulcan_crafting_compact_class-specific_vision_transformers_for_edge_intelligence/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/vulcan_crafting_compact_class-specific_vision_transformers_for_edge_intelligence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vulcan: 为边缘智能裁剪紧凑的类特定视觉 Transformer
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0xE0kNdGIz](https://openreview.net/forum?id=0xE0kNdGIz)  
 **代码**: 有（论文标注 Code available，链接见 OpenReview）  
 **领域**: 模型压缩  
-**关键词**: 视觉 Transformer、结构化剪枝、类特定模型、边缘部署、知识解耦
+**关键词**: 视觉 Transformer、结构化剪枝、类特定模型、边缘部署、知识解耦  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/vulcan_crafting_compact_class-specific_vision_transformers_for_edge_intelligence/](https://papernotes.org/ICLR2026/model_compression/vulcan_crafting_compact_class-specific_vision_transformers_for_edge_intelligence/)  
 
 ## 一句话总结
 Vulcan 发现 ViT 里 FFN 存「类相关知识」、MHA 存「类无关模式」，于是用一套「先训后剪」(train-then-prune) 的后训练方法，在 FFN 上把神经元向高激活的锚神经元坍缩、在 MHA 上用截断核范数正则把投影矩阵压成低秩，从而能在给定算力预算下近乎无损地剪出一个又小又强的「只认目标类」的边缘 ViT——只用原模型 20%–40% 的体积，类特定精度反而比原 ViT 高出最多 15.12%。

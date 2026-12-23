@@ -12,13 +12,17 @@ tags:
   - "LLM 安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/proxyprompt_securing_system_prompts_against_prompt_extraction_attacks/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/proxyprompt_securing_system_prompts_against_prompt_extraction_attacks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProxyPrompt: Securing System Prompts against Prompt Extraction Attacks
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2505.11459](https://arxiv.org/abs/2505.11459)  
 **代码**: [GitHub](https://github.com/boschresearch/proxyprompt)  
 **领域**: LLM 安全 / Prompt 保护 / 系统提示词隐私  
-**关键词**: 系统提示词保护, Prompt Extraction, Soft Prompt, 语义泄露检测, LLM 安全
+**关键词**: 系统提示词保护, Prompt Extraction, Soft Prompt, 语义泄露检测, LLM 安全  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/proxyprompt_securing_system_prompts_against_prompt_extraction_attacks/](https://papernotes.org/ACL2026/llm_safety/proxyprompt_securing_system_prompts_against_prompt_extraction_attacks/)  
 
 ## 一句话总结
 ProxyPrompt 不再要求模型“不要泄露系统提示词”，而是用功能等价但语义混淆的 proxy prompt 替换原 prompt，在保持任务效用的同时让被抽取出的提示词难以复现原任务，264 个配置上达到 94.70% 保护率，显著高于过滤式和指令式防御。

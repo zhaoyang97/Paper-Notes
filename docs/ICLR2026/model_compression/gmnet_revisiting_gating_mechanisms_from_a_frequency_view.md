@@ -13,6 +13,9 @@ tags:
   - "卷积定理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/gmnet_revisiting_gating_mechanisms_from_a_frequency_view/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/gmnet_revisiting_gating_mechanisms_from_a_frequency_view/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GmNet: Revisiting Gating Mechanisms From A Frequency View
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/YFWang1999/GmNet](https://github.com/YFWang1999/GmNet)  
 **领域**: 轻量化网络 / 高效模型设计  
 **关键词**: 门控线性单元(GLU)、频率分析、低频偏置、轻量化网络、卷积定理  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/gmnet_revisiting_gating_mechanisms_from_a_frequency_view/](https://papernotes.org/ICLR2026/model_compression/gmnet_revisiting_gating_mechanisms_from_a_frequency_view/)  
 
 ## 一句话总结
 从频域视角首次系统解释门控线性单元(GLU)为何有效——逐元素乘对应频域卷积可拓宽频谱、非光滑激活保留高频能量——据此设计出极简的 GmNet，用最简单的 $\sigma(x)\cdot x$ 门控修正轻量模型的低频偏置，在 ImageNet 上刷新高效模型 SOTA。

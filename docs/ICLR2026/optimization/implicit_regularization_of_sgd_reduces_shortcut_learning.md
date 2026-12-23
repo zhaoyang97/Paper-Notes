@@ -15,12 +15,16 @@ tags:
   - "群组鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/implicit_regularization_of_sgd_reduces_shortcut_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/implicit_regularization_of_sgd_reduces_shortcut_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Implicit Regularization of SGD Reduces Shortcut Learning
 
 **会议**: ICLR 2026  
 **代码**: [github.com/mirzanahal/sgd-implicit-regularization-shortcuts](https://github.com/mirzanahal/sgd-implicit-regularization-shortcuts)  
 **领域**: optimization / 优化理论  
 **关键词**: 隐式正则化, SGD, 捷径学习, 虚假相关, 批量大小, 学习率, 群组鲁棒性  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/implicit_regularization_of_sgd_reduces_shortcut_learning/](https://papernotes.org/ICLR2026/optimization/implicit_regularization_of_sgd_reduces_shortcut_learning/)  
 
 ## 一句话总结
 本文证明 SGD 的隐式正则化（强度正比于学习率÷批量大小 $\epsilon/b$）会系统性压制模型对虚假特征的依赖，从而在不损失精度的前提下提升群组鲁棒性——而全批量 GD 不仅没有这种好处，反而可能加重捷径依赖。

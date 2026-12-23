@@ -7,12 +7,16 @@ tags:
   - "图像生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/less_is_more_improving_motion_diffusion_models_with_sparse_keyframes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/less_is_more_improving_motion_diffusion_models_with_sparse_keyframes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Less is More: Improving Motion Diffusion Models with Sparse Keyframes
 
 > **会议**: ICCV 2025
 > **arXiv**: [2503.13859](https://arxiv.org/abs/2503.13859)
 > **领域**: 动作生成·扩散模型·关键帧
-> **关键词**: motion diffusion, sparse keyframes, masking-interpolation, Visvalingam-Whyatt, Lipschitz MLP
+> **关键词**: motion diffusion, sparse keyframes, masking-interpolation, Visvalingam-Whyatt, Lipschitz MLP  
+> **网页版**: [https://papernotes.org/ICCV2025/image_generation/less_is_more_improving_motion_diffusion_models_with_sparse_keyframes/](https://papernotes.org/ICCV2025/image_generation/less_is_more_improving_motion_diffusion_models_with_sparse_keyframes/)  
 
 ## 一句话总结
 

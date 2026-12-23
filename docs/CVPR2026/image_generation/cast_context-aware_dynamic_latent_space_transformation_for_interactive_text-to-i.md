@@ -13,13 +13,17 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/cast_context-aware_dynamic_latent_space_transformation_for_interactive_text-to-i/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/cast_context-aware_dynamic_latent_space_transformation_for_interactive_text-to-i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAST: Context-Aware Dynamic Latent Space Transformation for Interactive Text-to-Image Retrieval
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_CAST_Context-Aware_Dynamic_Latent_Space_Transformation_for_Interactive_Text-to-Image_Retrieval_CVPR_2026_paper.html)  
 **代码**: https://github.com/HuiGuanLab/CAST  
 **领域**: 交互式文本图像检索 / 多模态VLM  
-**关键词**: 交互式检索, 动态隐空间, 低秩投影, 上下文调制, 即插即用
+**关键词**: 交互式检索, 动态隐空间, 低秩投影, 上下文调制, 即插即用  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/cast_context-aware_dynamic_latent_space_transformation_for_interactive_text-to-i/](https://papernotes.org/CVPR2026/image_generation/cast_context-aware_dynamic_latent_space_transformation_for_interactive_text-to-i/)  
 
 ## 一句话总结
 针对交互式文本-图像检索（I-TIR）中"所有对话轮次共用一个静态特征空间"的痛点，CAST 用一个轻量模块 CASR 根据每轮对话上下文动态地把文本和图像特征所在的隐空间"变形"一下——低秩投影器（CLP）决定往哪个语义方向变、上下文调制器（CGM）决定变多大幅度——在 VisDial 上把 10 轮平均 R@1 从 ChatIR 的 48.44% 提到 51.85%，且越到后面轮次优势越大，几乎不增加参数量。

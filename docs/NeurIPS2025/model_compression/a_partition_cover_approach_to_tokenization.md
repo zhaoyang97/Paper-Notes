@@ -13,6 +13,9 @@ tags:
   - "greedy algorithm"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/a_partition_cover_approach_to_tokenization/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/a_partition_cover_approach_to_tokenization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Partition Cover Approach for Tokenization
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/PreferredAI/pcatt/](https://github.com/PreferredAI/pcatt/)  
 **领域**: 模型压缩  
 **关键词**: tokenization, BPE, partition cover, NP-hard, greedy algorithm  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/a_partition_cover_approach_to_tokenization/](https://papernotes.org/NeurIPS2025/model_compression/a_partition_cover_approach_to_tokenization/)  
 
 ## 一句话总结
 将分词（tokenization）问题重新建模为**分区覆盖（partition cover）**优化问题，证明其为NP-hard，并提出多项式时间的贪心算法GreedTok，在压缩率和1B参数LLM预训练下游任务上均优于BPE。

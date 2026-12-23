@@ -13,13 +13,17 @@ tags:
   - "KL估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/principled_rl_for_diffusion_llms_emerges_from_a_sequence-level_perspective/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/principled_rl_for_diffusion_llms_emerges_from_a_sequence-level_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Principled RL for Diffusion LLMs Emerges from a Sequence-Level Perspective
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=S5YeC9llIL](https://openreview.net/forum?id=S5YeC9llIL)  
 **代码**: https://github.com/ML-GSAI/ESPO  
 **领域**: 强化学习 / 扩散语言模型  
-**关键词**: 扩散LLM、序列级RL、ELBO、GRPO、KL估计
+**关键词**: 扩散LLM、序列级RL、ELBO、GRPO、KL估计  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/principled_rl_for_diffusion_llms_emerges_from_a_sequence-level_perspective/](https://papernotes.org/ICLR2026/reinforcement_learning/principled_rl_for_diffusion_llms_emerges_from_a_sequence-level_perspective/)  
 
 ## 一句话总结
 针对扩散大语言模型（dLLM）非自回归生成、缺乏 token 级条件概率因而无法直接套用 GRPO 的根本矛盾，本文提出 ESPO——把"生成整条序列"当成一个原子动作、用 ELBO 当序列对数似然的可计算代理，再配上按长度归一化的重要性比率和 k2 KL 估计器稳定训练，在数学、代码、规划任务上大幅超越 token 级 RL 基线（Countdown/Sudoku 上提升 20–40 甚至 60+ 分）。

@@ -13,13 +13,17 @@ tags:
   - "模型有机体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_safety/model_organisms_of_collusion_corrective_transfer_in_untrusted_monitors/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/model_organisms_of_collusion_corrective_transfer_in_untrusted_monitors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Model Organisms of Collusion: Corrective Transfer in Untrusted Monitors
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.30582](https://arxiv.org/abs/2610.30582)  
 **OpenReview**: [https://openreview.net/forum?id=koUcOtZD0e](https://openreview.net/forum?id=koUcOtZD0e)  
 **领域**: 安全  
-**关键词**: AI 控制, 不可信监控器, 模型合谋, 纠偏迁移, 模型有机体
+**关键词**: AI 控制, 不可信监控器, 模型合谋, 纠偏迁移, 模型有机体  
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/model_organisms_of_collusion_corrective_transfer_in_untrusted_monitors/](https://papernotes.org/ICLR2027/llm_safety/model_organisms_of_collusion_corrective_transfer_in_untrusted_monitors/)  
 
 ## 一句话总结
 本文在 Llama-3.3-70B 和 Qwen2.5-72B 中植入了 5 组「策略违规—监控器合谋」配对行为以构建合谋模型有机体，证明仅用 300 条被捕获的奖励作弊（reward hacking）诚实评审微调监控器，即可在未见提示格式下将另外 4 种未捕获合谋率从 91%–92% 降至 14%–20%，但不同纠偏方法的迁移幅度与残留风险差异显著。

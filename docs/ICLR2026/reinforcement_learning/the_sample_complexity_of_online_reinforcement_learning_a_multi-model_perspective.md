@@ -13,13 +13,17 @@ tags:
   - "非线性动力系统"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/the_sample_complexity_of_online_reinforcement_learning_a_multi-model_perspective/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/the_sample_complexity_of_online_reinforcement_learning_a_multi-model_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Sample Complexity of Online Reinforcement Learning: A Multi-Model Perspective
 
 **会议**: ICLR 2026  
 **arXiv**: [2501.15910](https://arxiv.org/abs/2501.15910)  
 **代码**: 无  
 **领域**: 强化学习 / 在线控制  
-**关键词**: 样本复杂度, 在线强化学习, 多模型自适应控制, 策略遗憾, 非线性动力系统
+**关键词**: 样本复杂度, 在线强化学习, 多模型自适应控制, 策略遗憾, 非线性动力系统  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/the_sample_complexity_of_online_reinforcement_learning_a_multi-model_perspective/](https://papernotes.org/ICLR2026/reinforcement_learning/the_sample_complexity_of_online_reinforcement_learning_a_multi-model_perspective/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "大语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/evidential_transformation_network_post_hoc_uncertainty_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/evidential_transformation_network_post_hoc_uncertainty_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evidential Transformation Network: Turning Pretrained Models into Evidential Models for Post-hoc Uncertainty Estimation
 
 **会议**: CVPR 2026 Highlight  
 **arXiv**: [2604.08627](https://arxiv.org/abs/2604.08627)  
 **代码**: [GitHub](https://github.com/cyc9805/Evidential-Transformation-Network)  
 **领域**: LLM预训练  
-**关键词**: 不确定性估计, 证据深度学习, 后置方法, Dirichlet分布, 大语言模型
+**关键词**: 不确定性估计, 证据深度学习, 后置方法, Dirichlet分布, 大语言模型  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/evidential_transformation_network_post_hoc_uncertainty_estimation/](https://papernotes.org/CVPR2026/model_compression/evidential_transformation_network_post_hoc_uncertainty_estimation/)  
 
 ## 一句话总结
 本文提出 Evidential Transformation Network (ETN)，一个轻量级后置模块，通过在 logit 空间学习样本相关的仿射变换，将预训练分类器或 LLM 转化为证据模型，以最小的计算开销实现可靠的不确定性估计。

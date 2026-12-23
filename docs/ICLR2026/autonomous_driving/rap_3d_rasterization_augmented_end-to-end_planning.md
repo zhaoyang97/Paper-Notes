@@ -13,6 +13,9 @@ tags:
   - "闭环鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/rap_3d_rasterization_augmented_end-to-end_planning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/rap_3d_rasterization_augmented_end-to-end_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAP: 3D Rasterization Augmented End-to-End Planning
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [Project Page](https://alan-lanfeng.github.io/RAP/)  
 **代码**: 暂未在缓存中给出  
 **领域**: 自动驾驶 / 端到端规划  
-**关键词**: 端到端自动驾驶, 3D Rasterization, 数据增强, Raster-to-Real 对齐, 闭环鲁棒性
+**关键词**: 端到端自动驾驶, 3D Rasterization, 数据增强, Raster-to-Real 对齐, 闭环鲁棒性  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/rap_3d_rasterization_augmented_end-to-end_planning/](https://papernotes.org/ICLR2026/autonomous_driving/rap_3d_rasterization_augmented_end-to-end_planning/)  
 
 ## 一句话总结
 RAP 用轻量 3D rasterization 从真实驾驶日志生成可控的反事实视角和恢复场景，再通过特征空间的 Raster-to-Real 对齐把这些合成样本稳定迁移到真实图像规划器上，从而在 NAVSIM、WOD-E2E 和 Bench2Drive 等闭环/长尾基准上显著提升端到端自动驾驶规划鲁棒性。

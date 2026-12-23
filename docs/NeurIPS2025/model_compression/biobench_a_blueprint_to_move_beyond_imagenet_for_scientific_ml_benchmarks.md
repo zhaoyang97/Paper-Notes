@@ -13,6 +13,9 @@ tags:
   - "AI for Science"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/biobench_a_blueprint_to_move_beyond_imagenet_for_scientific_ml_benchmarks/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/biobench_a_blueprint_to_move_beyond_imagenet_for_scientific_ml_benchmarks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BioBench: A Blueprint to Move Beyond ImageNet for Scientific ML Benchmarks
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [github.com/samuelstevens/biobench](https://github.com/samuelstevens/biobench)  
 **领域**: 模型压缩  
 **关键词**: 生态图像, 视觉Benchmark, ImageNet局限性, 迁移学习, AI for Science  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/biobench_a_blueprint_to_move_beyond_imagenet_for_scientific_ml_benchmarks/](https://papernotes.org/NeurIPS2025/model_compression/biobench_a_blueprint_to_move_beyond_imagenet_for_scientific_ml_benchmarks/)  
 
 ## 一句话总结
 提出 BioBench——一个统一 9 个生态视觉任务、4 个分类界、6 种图像模态、310 万张图像的基准，证明 ImageNet top-1 准确率仅解释 34% 的生态任务方差，在 >75% 精度的前沿模型中 30% 的排名是错误的。

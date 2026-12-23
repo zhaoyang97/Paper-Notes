@@ -13,12 +13,16 @@ tags:
   - "对数障碍"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/safempo_constrained_reinforcement_learning_with_probabilistic_incremental_improv/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/safempo_constrained_reinforcement_learning_with_probabilistic_incremental_improv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SafeMPO: 基于概率增量改进的约束强化学习
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1m0EU6QXj6](https://openreview.net/forum?id=1m0EU6QXj6)  
 **领域**: 强化学习 / 安全强化学习  
-**关键词**: 约束马尔可夫决策过程, 安全强化学习, MPO, 增量改进, 对数障碍
+**关键词**: 约束马尔可夫决策过程, 安全强化学习, MPO, 增量改进, 对数障碍  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/safempo_constrained_reinforcement_learning_with_probabilistic_incremental_improv/](https://papernotes.org/ICLR2026/reinforcement_learning/safempo_constrained_reinforcement_learning_with_probabilistic_incremental_improv/)  
 
 ## 一句话总结
 SafeMPO 把"安全"建模成一个可被推断求解的概率事件，将约束强化学习从"把策略硬投影到可行域"改成"每一步只保证比上一步更安全"，借助 MPO 的 EM 框架与内点法的对数障碍构造出一个有几何收敛保证的非参数代理问题，在只有一个不影响渐近行为的超参数下，性能可与高度调参的约束 RL 基线持平甚至更优。

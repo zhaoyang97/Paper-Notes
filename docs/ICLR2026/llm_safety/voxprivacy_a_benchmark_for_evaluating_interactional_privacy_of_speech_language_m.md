@@ -13,13 +13,17 @@ tags:
   - "隐私基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/voxprivacy_a_benchmark_for_evaluating_interactional_privacy_of_speech_language_m/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/voxprivacy_a_benchmark_for_evaluating_interactional_privacy_of_speech_language_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VoxPrivacy: A Benchmark for Evaluating Interactional Privacy of Speech Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GNo1qMqgPD](https://openreview.net/forum?id=GNo1qMqgPD)  
 **代码**: Demo Page https://myflashbarry.github.io/VoxPrivacy.github.io/ （benchmark / 训练集 / 微调模型承诺开源）  
 **领域**: 语音语言模型 / AI 安全 / 隐私评测  
-**关键词**: 语音语言模型、交互式隐私、说话人感知、上下文完整性、隐私基准
+**关键词**: 语音语言模型、交互式隐私、说话人感知、上下文完整性、隐私基准  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/voxprivacy_a_benchmark_for_evaluating_interactional_privacy_of_speech_language_m/](https://papernotes.org/ICLR2026/llm_safety/voxprivacy_a_benchmark_for_evaluating_interactional_privacy_of_speech_language_m/)  
 
 ## 一句话总结
 VoxPrivacy 是首个评测语音语言模型（SLM）"交互式隐私"能力的基准——能否在多用户共享场景下，把一个用户私下说的秘密对别的用户守住——它用三层递进难度的双语 32 小时音频测了 9 个 SLM，发现大多数开源模型在条件性隐私判断上接近随机猜（约 50% 准确率），并通过 4000 小时训练集微调 Kimi-Audio 证明这个能力可以补上。

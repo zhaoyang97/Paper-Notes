@@ -13,13 +13,17 @@ tags:
   - "Cramér 距离"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/graph_learning/eralign_energy-based_representation_alignment_of_gnns_and_llms_on_text-attribute/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/eralign_energy-based_representation_alignment_of_gnns_and_llms_on_text-attribute/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ERAlign: Energy-based Representation Alignment of GNNs and LLMs on Text-attributed Graphs
 
 **会议**: ICML2026  
 **arXiv**: [2606.10461](https://arxiv.org/abs/2606.10461)  
 **代码**: 待确认  
 **领域**: 图学习 / GNN-LLM 表示对齐  
-**关键词**: 文本属性图, GNN-LLM 对齐, 能量模型, Energy Discrepancy, Cramér 距离
+**关键词**: 文本属性图, GNN-LLM 对齐, 能量模型, Energy Discrepancy, Cramér 距离  
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/eralign_energy-based_representation_alignment_of_gnns_and_llms_on_text-attribute/](https://papernotes.org/ICML2026/graph_learning/eralign_energy-based_representation_alignment_of_gnns_and_llms_on_text-attribute/)  
 
 ## 一句话总结
 针对文本属性图（TAG）上 GNN 与 LLM 表示难以对齐的问题，本文用一个**集合能量模型（set EBM）**把两路表示投到共享隐空间、用 Cramér 距离度量分布错位并逐层对齐，再用免采样的 **Energy Discrepancy（ED）** 训练把能量降下去，在 8 个 TAG 数据集上全面取得 SOTA。

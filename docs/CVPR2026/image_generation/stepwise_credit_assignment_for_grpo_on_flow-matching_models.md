@@ -13,13 +13,17 @@ tags:
   - "文生图RL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/stepwise_credit_assignment_for_grpo_on_flow-matching_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/stepwise_credit_assignment_for_grpo_on_flow-matching_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stepwise-Flow-GRPO：给流匹配模型的去噪步逐步分配信用
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Savani_Stepwise_Credit_Assignment_for_GRPO_on_Flow-Matching_Models_CVPR_2026_paper.html)  
 **代码**: 无（项目页 stepwiseflowgrpo.com）  
 **领域**: 扩散模型 / 对齐RLHF / 图像生成  
-**关键词**: Flow-GRPO, 信用分配, Tweedie公式, 增益优势, 文生图RL
+**关键词**: Flow-GRPO, 信用分配, Tweedie公式, 增益优势, 文生图RL  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/stepwise_credit_assignment_for_grpo_on_flow-matching_models/](https://papernotes.org/CVPR2026/image_generation/stepwise_credit_assignment_for_grpo_on_flow-matching_models/)  
 
 ## 一句话总结
 针对 Flow-GRPO 把"最终图像的同一个优势"平摊给所有去噪步这一缺陷，本文用 Tweedie 公式估计每一步的中间奖励、再以"相邻步奖励增益"作为逐步优势来做 GRPO，并配一个 DDIM 式 SDE 提升采样质量，在文生图 RL 上拿到更高的样本效率和更快的收敛。

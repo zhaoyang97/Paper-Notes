@@ -13,12 +13,16 @@ tags:
   - "食管癌分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/medical_imaging/a_rotation-invariant_texture_vit_for_fine-grained_recognition_of_esophageal_canc/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/medical_imaging/a_rotation-invariant_texture_vit_for_fine-grained_recognition_of_esophageal_canc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Rotation-Invariant Texture ViT for Fine-Grained Recognition of Esophageal Cancer Endoscopic Ultrasound Images
 
 **会议**: ECCV 2024  
 **代码**: [https://github.com/tianyiliu-lab/SRRM-ViT](https://github.com/tianyiliu-lab/SRRM-ViT)  
 **领域**: 医学图像  
-**关键词**: 内镜超声, 旋转不变性, 纹理特征, Vision Transformer, 食管癌分类
+**关键词**: 内镜超声, 旋转不变性, 纹理特征, Vision Transformer, 食管癌分类  
+**网页版**: [https://papernotes.org/ECCV2024/medical_imaging/a_rotation-invariant_texture_vit_for_fine-grained_recognition_of_esophageal_canc/](https://papernotes.org/ECCV2024/medical_imaging/a_rotation-invariant_texture_vit_for_fine-grained_recognition_of_esophageal_canc/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "3D 网格纹理生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_generation/flowbender_feedback-aware_training_for_self-correcting_conditional_flows/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/flowbender_feedback-aware_training_for_self-correcting_conditional_flows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowBender: Feedback-Aware Training for Self-Correcting Conditional Flows
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=kCPZKv2VbP](https://openreview.net/forum?id=kCPZKv2VbP)  
 **论文**: [Project Page](https://flow-bender.github.io/)  
 **领域**: 图像生成  
-**关键词**: 条件流匹配, 闭环自纠错, 反馈感知训练, 可控图像生成, 3D 网格纹理生成
+**关键词**: 条件流匹配, 闭环自纠错, 反馈感知训练, 可控图像生成, 3D 网格纹理生成  
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/flowbender_feedback-aware_training_for_self-correcting_conditional_flows/](https://papernotes.org/ICLR2027/image_generation/flowbender_feedback-aware_training_for_self-correcting_conditional_flows/)  
 
 ## 一句话总结
 FlowBender 将前向算子计算出的对齐误差作为一等输入引入条件流匹配模型的训练与采样闭环，使网络学会非线性自纠错策略，在图像翻译、图像恢复与 3D 网格纹理生成任务上同时提升了条件忠实度与样本真实感。

@@ -13,6 +13,9 @@ tags:
   - "条件扩散"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/egoroc_towards_egocentric_robotic_control_via_task-agnostic_visual_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/egoroc_towards_egocentric_robotic_control_via_task-agnostic_visual_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoRoC: Towards Egocentric Robotic Control via Task-Agnostic Visual Alignment
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 具身智能 / 机器人控制  
 **关键词**: 具身智能, VLA, 第一视角视觉对齐, 在线手眼标定, 条件扩散  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/egoroc_towards_egocentric_robotic_control_via_task-agnostic_visual_alignment/](https://papernotes.org/CVPR2026/robotics/egoroc_towards_egocentric_robotic_control_via_task-agnostic_visual_alignment/)  
 
 ## 一句话总结
 EgoRoC 把"机器人怎么看"从"机器人怎么做"里解耦出来，做成一个即插即用的第一视角对齐头：操作前先用腕部相机把视角对准目标、只吐出一个 6-DoF 位姿接口给下游 VLA，再配一个扩散式在线手眼标定模块把对齐动作转换/校正到末端执行器坐标系；只用静态图像对训练一次，就能跨任务、跨硬件、零样本地提升各种 VLA 的成功率（尤其长程和分布外任务）。

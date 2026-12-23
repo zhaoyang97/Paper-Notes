@@ -13,13 +13,17 @@ tags:
   - "并行解码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/diffusion_llms_can_do_faster-than-ar_inference_via_discrete_diffusion_forcing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/diffusion_llms_can_do_faster-than-ar_inference_via_discrete_diffusion_forcing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion LLMs Can Do Faster-Than-AR Inference via Discrete Diffusion Forcing
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=t5uLZSRjhF](https://openreview.net/forum?id=t5uLZSRjhF)  
 **代码**: https://github.com/SJTU-DENG-Lab/Discrete-Diffusion-Forcing  
 **领域**: LLM效率 / 扩散语言模型 / 推理加速  
-**关键词**: 扩散语言模型、离散扩散强制、块级自回归、KV 缓存、并行解码
+**关键词**: 扩散语言模型、离散扩散强制、块级自回归、KV 缓存、并行解码  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/diffusion_llms_can_do_faster-than-ar_inference_via_discrete_diffusion_forcing/](https://papernotes.org/ICLR2026/llm_efficiency/diffusion_llms_can_do_faster-than-ar_inference_via_discrete_diffusion_forcing/)  
 
 ## 一句话总结
 本文提出离散扩散强制（D2F），把预训练扩散语言模型（dLLM）改造成「块级自回归 + 块间并行解码」的 AR-扩散混合范式，靠非对称蒸馏低成本获得该能力、再配流水线并行解码，首次让开源 dLLM 的推理吞吐反超同规模自回归 LLM（GSM8K 上比 LLaMA3 快 2.5×，比原始 dLLM 快 50×）。

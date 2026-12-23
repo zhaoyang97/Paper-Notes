@@ -13,13 +13,17 @@ tags:
   - "RL 采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/predicting_llm_output_length_via_entropy-guided_representations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/predicting_llm_output_length_via_entropy-guided_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Predicting LLM Output Length via Entropy-Guided Representations
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3loQDtveWI](https://openreview.net/forum?id=3loQDtveWI)  
 **代码**: 待确认  
 **领域**: LLM效率  
-**关键词**: 输出长度预测, 推理调度, token 熵, 软标签回归, RL 采样
+**关键词**: 输出长度预测, 推理调度, token 熵, 软标签回归, RL 采样  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/predicting_llm_output_length_via_entropy-guided_representations/](https://papernotes.org/ICLR2026/llm_efficiency/predicting_llm_output_length_via_entropy-guided_representations/)  
 
 ## 一句话总结
 本文不再训练独立的辅助模型来预测 LLM 输出长度，而是直接复用主模型自身的隐藏状态，用 token 熵加权池化（EGTP）做静态预测、用逐步细化（PLP）应对 RL 采样这类"一对多"的随机生成，并发布了首个含长序列/CoT/RL 数据的长度预测基准 ForeLen，在其上把最强基线的 MAE 平均再降 29.16%，端到端吞吐显著提升。

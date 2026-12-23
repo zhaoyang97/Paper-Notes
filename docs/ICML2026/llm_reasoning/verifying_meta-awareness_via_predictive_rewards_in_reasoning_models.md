@@ -12,13 +12,17 @@ tags:
   - "预测奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/verifying_meta-awareness_via_predictive_rewards_in_reasoning_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/verifying_meta-awareness_via_predictive_rewards_in_reasoning_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Verifying Meta-Awareness via Predictive Rewards in Reasoning Models
 
 **会议**: ICML 2026  
 **arXiv**: [2510.03259](https://arxiv.org/abs/2510.03259)  
 **代码**: https://github.com/akatigre/MAPR-RL  
 **领域**: LLM 推理  
-**关键词**: 元认知, 推理模型, 强化学习, 预测奖励
+**关键词**: 元认知, 推理模型, 强化学习, 预测奖励  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/verifying_meta-awareness_via_predictive_rewards_in_reasoning_models/](https://papernotes.org/ICML2026/llm_reasoning/verifying_meta-awareness_via_predictive_rewards_in_reasoning_models/)  
 
 ## 一句话总结
 通过让推理模型自预测解法长度、通过率和所需概念，用预测结果与真实统计对齐来优化模型元认知——从而显著提升数学推理性能并加速训练。

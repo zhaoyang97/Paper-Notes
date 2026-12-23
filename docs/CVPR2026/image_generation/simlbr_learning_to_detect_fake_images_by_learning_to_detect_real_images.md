@@ -13,13 +13,17 @@ tags:
   - "DINOv3"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/simlbr_learning_to_detect_fake_images_by_learning_to_detect_real_images/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/simlbr_learning_to_detect_fake_images_by_learning_to_detect_real_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SimLBR: Learning to Detect Fake Images by Learning to Detect Real Images
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.20412](https://arxiv.org/abs/2602.20412)  
 **代码**: 有（将在HuggingFace和GitHub发布）  
 **领域**: 图像生成  
-**关键词**: 假图检测, AI生成图像, 潜空间混合正则化, 跨生成器泛化, DINOv3
+**关键词**: 假图检测, AI生成图像, 潜空间混合正则化, 跨生成器泛化, DINOv3  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/simlbr_learning_to_detect_fake_images_by_learning_to_detect_real_images/](https://papernotes.org/CVPR2026/image_generation/simlbr_learning_to_detect_fake_images_by_learning_to_detect_real_images/)  
 
 ## 一句话总结
 本文提出SimLBR，通过在DINOv3潜空间中将少量假图信息混入真图嵌入作为正则化手段，迫使检测器学习真实图像分布的紧致决策边界，从而实现对未知生成器的强泛化能力，在GenImage上平均准确率达94.54%，在硬测试集Chameleon上比AIDE提升25%准确率和70%召回率。

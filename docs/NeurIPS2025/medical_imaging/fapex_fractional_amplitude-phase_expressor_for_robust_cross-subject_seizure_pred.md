@@ -13,6 +13,9 @@ tags:
   - "phase-amplitude coupling"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/fapex_fractional_amplitude-phase_expressor_for_robust_cross-subject_seizure_pred/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/fapex_fractional_amplitude-phase_expressor_for_robust_cross-subject_seizure_pred/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FAPEX: Fractional Amplitude-Phase Expressor for Robust Cross-Subject Seizure Prediction
 
 **会议**: NEURIPS2025 Spotlight  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 医学图像  
 **关键词**: seizure prediction, EEG, fractional Fourier transform, state-space model, phase-amplitude coupling  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/fapex_fractional_amplitude-phase_expressor_for_robust_cross-subject_seizure_pred/](https://papernotes.org/NeurIPS2025/medical_imaging/fapex_fractional_amplitude-phase_expressor_for_robust_cross-subject_seizure_pred/)  
 
 ## 一句话总结
 提出 FAPEX 框架，通过可学习的分数阶神经帧算子 (FrNFO) 实现自适应时频分解，结合幅度-相位交叉编码和空间相关性聚合，在 12 个跨物种、跨模态的癫痫预测基准上全面超越 33 个基线方法。

@@ -13,6 +13,9 @@ tags:
   - "独立 Metropolis-Hastings"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/prior-amortized_in-context_bayesian_inference_for_generalized_linear_mixed-effec/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/prior-amortized_in-context_bayesian_inference_for_generalized_linear_mixed-effec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prior-Amortized In-Context Bayesian Inference for Generalized Linear Mixed-Effects Models
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=4pw2hIrq0U](https://openreview.net/forum?id=4pw2hIrq0U)  
 **代码**: [https://github.com/adkipnis/metabeta](https://github.com/adkipnis/metabeta)  
 **领域**: 优化/理论  
-**关键词**: 摊销贝叶斯推断, 广义线性混合效应模型, 先验条件化, 神经样条流, 独立 Metropolis-Hastings
+**关键词**: 摊销贝叶斯推断, 广义线性混合效应模型, 先验条件化, 神经样条流, 独立 Metropolis-Hastings  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/prior-amortized_in-context_bayesian_inference_for_generalized_linear_mixed-effec/](https://papernotes.org/ICLR2027/optimization/prior-amortized_in-context_bayesian_inference_for_generalized_linear_mixed-effec/)  
 
 ## 一句话总结
 本文提出预训练上下文贝叶斯推断模型 MetaBeta，将广义线性混合效应模型（GLMM）的结构与完整先验作为测试时上下文输入，结合分层 Set Transformer、条件神经样条流与坍缩独立 Metropolis–Hastings（IMH）精炼，在 0.09–0.12 秒（GPU）内返回与 NUTS 高度一致的渐近精确后验，速度提升最高达 5,500 倍。

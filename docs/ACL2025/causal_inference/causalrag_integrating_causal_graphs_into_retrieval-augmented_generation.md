@@ -13,13 +13,17 @@ tags:
   - "图索引"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/causal_inference/causalrag_integrating_causal_graphs_into_retrieval-augmented_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/causal_inference/causalrag_integrating_causal_graphs_into_retrieval-augmented_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CausalRAG: Integrating Causal Graphs into Retrieval-Augmented Generation
 
 **会议**: ACL 2025  
 **arXiv**: [2503.19878](https://arxiv.org/abs/2503.19878)  
 **代码**: [https://github.com/Pwnb/CausalRAG](https://github.com/Pwnb/CausalRAG)  
 **领域**: RAG / 因果推理  
-**关键词**: 检索增强生成, 因果图, 知识图谱, 文档问答, 图索引
+**关键词**: 检索增强生成, 因果图, 知识图谱, 文档问答, 图索引  
+**网页版**: [https://papernotes.org/ACL2025/causal_inference/causalrag_integrating_causal_graphs_into_retrieval-augmented_generation/](https://papernotes.org/ACL2025/causal_inference/causalrag_integrating_causal_graphs_into_retrieval-augmented_generation/)  
 
 ## 一句话总结
 提出 CausalRAG，将因果图集成到 RAG 的检索过程中——从文档构建文本图并识别因果关系，在查询时通过因果路径发现和因果摘要生成来检索上下文，在文档问答中显著提升上下文精度（92.86%）和检索召回率。

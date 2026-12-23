@@ -13,13 +13,17 @@ tags:
   - "标签层次"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/hier-cos_making_deep_features_hierarchy-aware_via_composition_of_orthogonal_subs/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/hier-cos_making_deep_features_hierarchy-aware_via_composition_of_orthogonal_subs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hier-COS: Making Deep Features Hierarchy-aware via Composition of Orthogonal Subspaces
 
 **会议**: CVPR 2026  
 **arXiv**: [2503.07853](https://arxiv.org/abs/2503.07853)  
 **代码**: [项目页面](https://sites.google.com/iiitd.ac.in/hier-cos)  
 **领域**: 自监督  
-**关键词**: 层次分类, 正交子空间, 层次感知特征, 评估指标, 标签层次
+**关键词**: 层次分类, 正交子空间, 层次感知特征, 评估指标, 标签层次  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/hier-cos_making_deep_features_hierarchy-aware_via_composition_of_orthogonal_subs/](https://papernotes.org/CVPR2026/self_supervised/hier-cos_making_deep_features_hierarchy-aware_via_composition_of_orthogonal_subs/)  
 
 ## 一句话总结
 提出 Hier-COS 框架，通过为层次树中每个节点分配正交基向量，构造理论上保证层次一致性的层次感知向量空间(HAVS)，首次统一了"层次感知细粒度分类"和"层次多级分类"，同时提出新评估指标HOPS，在4个数据集上全面超越SOTA。

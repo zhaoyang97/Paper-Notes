@@ -13,13 +13,17 @@ tags:
   - "训练加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/vmoba_mixture-of-block_attention_for_video_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/vmoba_mixture-of-block_attention_for_video_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VMoBA: Mixture-of-Block Attention for Video Diffusion Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oQaRElUdmh](https://openreview.net/forum?id=oQaRElUdmh)  
 **代码**: https://github.com/KwaiVGI/VMoBA  
 **领域**: 视频生成 / 扩散模型 / 稀疏注意力  
-**关键词**: 视频扩散模型, 稀疏注意力, 块注意力, 时空局部性, 训练加速
+**关键词**: 视频扩散模型, 稀疏注意力, 块注意力, 时空局部性, 训练加速  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/vmoba_mixture-of-block_attention_for_video_diffusion_models/](https://papernotes.org/ICLR2026/video_generation/vmoba_mixture-of-block_attention_for_video_diffusion_models/)  
 
 ## 一句话总结
 针对视频扩散模型（VDM）全注意力的二次复杂度瓶颈，VMoBA 把面向文本的 MoBA 块注意力改造成贴合视频时空特性的稀疏注意力——用「层间循环 1D-2D-3D 分块 + 全局块选择 + 阈值动态块数」三招，在 93×576×1024 长序列训练上做到 2.92× FLOPs、1.48× 训练加速，同时生成质量与全注意力相当甚至更好。

@@ -13,13 +13,17 @@ tags:
   - "钢琴Token"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/anchored_cyclic_generation_a_novel_paradigm_for_long-sequence_symbolic_music_gen/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/anchored_cyclic_generation_a_novel_paradigm_for_long-sequence_symbolic_music_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anchored Cyclic Generation: A Novel Paradigm for Long-Sequence Symbolic Music Generation
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.05343](https://arxiv.org/abs/2604.05343)  
 **代码**: 无  
 **领域**: 音频语音 / 序列生成  
-**关键词**: 符号音乐生成、误差累积、锚定循环生成、层次化框架、钢琴Token
+**关键词**: 符号音乐生成、误差累积、锚定循环生成、层次化框架、钢琴Token  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/anchored_cyclic_generation_a_novel_paradigm_for_long-sequence_symbolic_music_gen/](https://papernotes.org/ACL2026/audio_speech/anchored_cyclic_generation_a_novel_paradigm_for_long-sequence_symbolic_music_gen/)  
 
 ## 一句话总结
 本文提出锚定循环生成（ACG）范式，通过在自回归过程中用已确认的音乐内容作为锚点来校准生成方向，有效缓解长序列符号音乐生成中的误差累积问题，并构建了层次化框架Hi-ACG实现从全局到局部的音乐生成。

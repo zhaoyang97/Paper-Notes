@@ -13,13 +13,17 @@ tags:
   - "密集预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_efficiency/mixant_observation-dependent_memory_propagation_for_stochastic_dense_action_anti/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_efficiency/mixant_observation-dependent_memory_propagation_for_stochastic_dense_action_anti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MixANT: Observation-dependent Memory Propagation for Stochastic Dense Action Anticipation
 
 **会议**: ICCV 2025  
 **arXiv**: [2509.11394](https://arxiv.org/abs/2509.11394)  
 **代码**: [talalwasim.github.io/MixANT](https://talalwasim.github.io/MixANT/)  
 **领域**: LLM效率（序列建模/Mamba架构改进）  
-**关键词**: 动作预测, Mamba, 混合专家, 状态空间模型, 密集预测
+**关键词**: 动作预测, Mamba, 混合专家, 状态空间模型, 密集预测  
+**网页版**: [https://papernotes.org/ICCV2025/llm_efficiency/mixant_observation-dependent_memory_propagation_for_stochastic_dense_action_anti/](https://papernotes.org/ICCV2025/llm_efficiency/mixant_observation-dependent_memory_propagation_for_stochastic_dense_action_anti/)  
 
 ## 一句话总结
 

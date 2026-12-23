@@ -13,6 +13,9 @@ tags:
   - "跨embodiment"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/dita_scaling_diffusion_transformer_for_generalist_visionlang/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/dita_scaling_diffusion_transformer_for_generalist_visionlang/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dita: Scaling Diffusion Transformer for Generalist Vision-Language-Action Policy
 
 **会议**: ICCV 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [Project](https://robodita.github.io)  
 **领域**: 机器人策略 / VLA模型  
 **关键词**: VLA, 扩散策略, DiT, in-context conditioning, 跨embodiment  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/dita_scaling_diffusion_transformer_for_generalist_visionlang/](https://papernotes.org/ICCV2025/multimodal_vlm/dita_scaling_diffusion_transformer_for_generalist_visionlang/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "错误传播"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_reasoning/enhancing_mathematical_reasoning_in_llms_by_stepwise_correction/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/enhancing_mathematical_reasoning_in_llms_by_stepwise_correction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Mathematical Reasoning in LLMs by Stepwise Correction
 
 **会议**: ACL 2025  
 **arXiv**: [2410.12934](https://arxiv.org/abs/2410.12934)  
 **代码**: [https://github.com/wzy6642/StepCo](https://github.com/wzy6642/StepCo)  
 **领域**: LLM推理  
-**关键词**: 数学推理, 逐步修正, Process Supervised Verifier, 迭代验证, 错误传播
+**关键词**: 数学推理, 逐步修正, Process Supervised Verifier, 迭代验证, 错误传播  
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/enhancing_mathematical_reasoning_in_llms_by_stepwise_correction/](https://papernotes.org/ACL2025/llm_reasoning/enhancing_mathematical_reasoning_in_llms_by_stepwise_correction/)  
 
 ## 一句话总结
 本文提出StepCo（Stepwise Correction），一种迭代式"验证-修正"框架：利用过程监督验证器（PSV）逐步定位LLM推理路径中的首个错误步骤并触发LLM修正，在8个数学推理基准上以GPT-4o为后端取得94.1%平均准确率，超越Best-of-10方法+2.4个点，同时减少77.8%的token消耗。

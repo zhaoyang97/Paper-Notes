@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/audio_speech/how_far_can_we_go_with_synthetic_data_for_audio-visual_sound_source_localization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/audio_speech/how_far_can_we_go_with_synthetic_data_for_audio-visual_sound_source_localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Far Can We Go With Synthetic Data for Audio-Visual Sound Source Localization?
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Senocak_How_Far_Can_We_Go_With_Synthetic_Data_for_Audio-Visual_CVPR_2026_paper.html)  
 **代码**: https://github.com/swimmiing/SyntheticSSL  
 **领域**: 多模态VLM（音视频自监督）  
-**关键词**: 声源定位、合成数据、文本到图像/音频、数据中心学习、对比学习
+**关键词**: 声源定位、合成数据、文本到图像/音频、数据中心学习、对比学习  
+**网页版**: [https://papernotes.org/CVPR2026/audio_speech/how_far_can_we_go_with_synthetic_data_for_audio-visual_sound_source_localization/](https://papernotes.org/CVPR2026/audio_speech/how_far_can_we_go_with_synthetic_data_for_audio-visual_sound_source_localization/)  
 
 ## 一句话总结
 本文提出首个用 text-to-X 生成模型批量造数据来训练声源定位（SSL）模型的可扩展框架，证明纯合成数据能与真实数据打平、用合成图像替换有噪的真实中间帧能"提纯"训练集，而真实+合成混合训练在单源定位、音视分割、交互式定位三类任务上全面刷到 SOTA。

@@ -14,13 +14,17 @@ tags:
   - "RAIG"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/imagesentinel_protecting_visual_datasets_from_unauthorized_retrieval-augmented_i/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/imagesentinel_protecting_visual_datasets_from_unauthorized_retrieval-augmented_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ImageSentinel: Protecting Visual Datasets from Unauthorized Retrieval-Augmented Image Generation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.12119](https://arxiv.org/abs/2510.12119)  
 **代码**: [GitHub](https://github.com/luo-ziyuan/ImageSentinel)  
 **领域**: 图像生成 / 数据版权保护  
-**关键词**: 检索增强图像生成, 数据集保护, 哨兵图像, 水印, 版权检测, RAIG
+**关键词**: 检索增强图像生成, 数据集保护, 哨兵图像, 水印, 版权检测, RAIG  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/imagesentinel_protecting_visual_datasets_from_unauthorized_retrieval-augmented_i/](https://papernotes.org/NeurIPS2025/llm_safety/imagesentinel_protecting_visual_datasets_from_unauthorized_retrieval-augmented_i/)  
 
 ## 一句话总结
 提出 ImageSentinel 框架，通过合成与私有数据集视觉一致的哨兵图像（sentinel images）并绑定随机字符检索键，实现对检索增强图像生成（RAIG）系统未授权使用私有数据集的可靠检测——仅需 3–10 次查询即可达到接近 100% 的 AUC。

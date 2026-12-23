@@ -13,13 +13,17 @@ tags:
   - "非平稳鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/ellipsoidal_time_series_forecasting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/ellipsoidal_time_series_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ellipsoidal Time Series Forecasting
 
 **会议**: ICML 2026  
 **arXiv**: [2505.17370](https://arxiv.org/abs/2505.17370)  
 **代码**: 无  
 **领域**: 时间序列预测 / 最优传输 / 动力系统  
-**关键词**: 长期预测, SPD Jacobian, Brenier 定理, 椭球传输, 非平稳鲁棒性
+**关键词**: 长期预测, SPD Jacobian, Brenier 定理, 椭球传输, 非平稳鲁棒性  
+**网页版**: [https://papernotes.org/ICML2026/time_series/ellipsoidal_time_series_forecasting/](https://papernotes.org/ICML2026/time_series/ellipsoidal_time_series_forecasting/)  
 
 ## 一句话总结
 Fern 把长期时间序列预测重新表述为「从固定高斯源到数据相关椭球的最优传输」，借助 Brenier 定理把搜索空间限制在 SPD（对称正半定）类 Jacobian 上，用 Householder 反射的低秩谱分解把代价从 $O(n^3)$ 压到 $O(Rn)$，并在非平稳冲击场景下相对 DLinear / Koopa 等基线取得最多 790× 的稳定性提升。

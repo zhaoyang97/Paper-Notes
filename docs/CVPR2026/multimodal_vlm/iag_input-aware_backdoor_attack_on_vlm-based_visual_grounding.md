@@ -13,13 +13,17 @@ tags:
   - "VLM安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/iag_input-aware_backdoor_attack_on_vlm-based_visual_grounding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/iag_input-aware_backdoor_attack_on_vlm-based_visual_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IAG: Input-aware Backdoor Attack on VLM-based Visual Grounding
 
 **会议**: CVPR 2026  
 **arXiv**: [2508.09456](https://arxiv.org/abs/2508.09456)  
 **代码**: [https://github.com/lijunxian111/IAG](https://github.com/lijunxian111/IAG)  
 **领域**: 多模态VLM  
-**关键词**: 后门攻击, 视觉定位, 多目标攻击, 输入感知触发器, VLM安全
+**关键词**: 后门攻击, 视觉定位, 多目标攻击, 输入感知触发器, VLM安全  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/iag_input-aware_backdoor_attack_on_vlm-based_visual_grounding/](https://papernotes.org/CVPR2026/multimodal_vlm/iag_input-aware_backdoor_attack_on_vlm-based_visual_grounding/)  
 
 ## 一句话总结
 提出IAG，首个针对VLM视觉定位的多目标后门攻击方法，通过文本条件U-Net动态生成输入感知触发器，将任意指定目标物体的语义信息嵌入视觉输入中，在12种设置下的11种达到最高攻击成功率。

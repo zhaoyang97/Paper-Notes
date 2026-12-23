@@ -13,6 +13,9 @@ tags:
   - "next-scale prediction"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/head-aware_kv_cache_compression_for_efficient_visual_autoreg/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/head-aware_kv_cache_compression_for_efficient_visual_autoreg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HACK: Head-Aware KV Cache Compression for Efficient Visual Autoregressive Modeling
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/Zr2223/HACK](https://github.com/Zr2223/HACK)  
 **领域**: 图像生成 / 模型压缩  
 **关键词**: KV Cache压缩, 视觉自回归模型, VAR, attention head分类, next-scale prediction  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/head-aware_kv_cache_compression_for_efficient_visual_autoreg/](https://papernotes.org/AAAI2026/image_generation/head-aware_kv_cache_compression_for_efficient_visual_autoreg/)  
 
 ## 一句话总结
 发现VAR模型中attention head天然分为Contextual Heads（语义一致性，垂直注意力模式）和Structural Heads（空间连贯性，多对角线模式），提出HACK框架通过非对称预算分配和模式特定压缩策略，在70%压缩率下实现无损生成质量，Infinity-8B上1.75×显存减少和1.57×加速。

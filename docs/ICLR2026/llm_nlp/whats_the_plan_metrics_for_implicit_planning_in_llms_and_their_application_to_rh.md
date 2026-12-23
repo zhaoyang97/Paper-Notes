@@ -13,13 +13,17 @@ tags:
   - "rhyme generation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/whats_the_plan_metrics_for_implicit_planning_in_llms_and_their_application_to_rh/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/whats_the_plan_metrics_for_implicit_planning_in_llms_and_their_application_to_rh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What's the Plan? Metrics for Implicit Planning in LLMs and Their Application to Rhyme Generation and Question Answering
 
 **会议**: ICLR 2026  
 **arXiv**: [2601.20164](https://arxiv.org/abs/2601.20164)  
 **代码**: 有（附supplementary material）  
 **领域**: LLM 其他  
-**关键词**: implicit planning, forward planning, backward planning, activation steering, rhyme generation
+**关键词**: implicit planning, forward planning, backward planning, activation steering, rhyme generation  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/whats_the_plan_metrics_for_implicit_planning_in_llms_and_their_application_to_rh/](https://papernotes.org/ICLR2026/llm_nlp/whats_the_plan_metrics_for_implicit_planning_in_llms_and_their_application_to_rh/)  
 
 ## 一句话总结
 提出 mean activation difference steering 方法和配套定量指标，在韵律诗生成和问答两个案例上跨 23 个开放模型（1B-32B）系统性证明：目标 token（韵脚/答案）的表示在序列早期位置已形成（前向规划），且因果性地影响中间 token 生成（后向规划）——隐式规划从 1B 模型即出现，是普遍机制而非大模型专属。

@@ -13,13 +13,17 @@ tags:
   - "Agent-Based Modeling"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/hag_hierarchical_demographic_tree-based_agent_generation_for_topic-adaptive_simu/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/hag_hierarchical_demographic_tree-based_agent_generation_for_topic-adaptive_simu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HAG: Hierarchical Demographic Tree-based Agent Generation for Topic-Adaptive Simulation
 
 **会议**: ACL 2026  
 **arXiv**: [2601.05656](https://arxiv.org/abs/2601.05656)  
 **代码**: [https://github.com/Libra117/HAG](https://github.com/Libra117/HAG)  
 **领域**: LLM Agent  
-**关键词**: Agent生成, 人口模拟, 层次化决策, 主题自适应, Agent-Based Modeling
+**关键词**: Agent生成, 人口模拟, 层次化决策, 主题自适应, Agent-Based Modeling  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/hag_hierarchical_demographic_tree-based_agent_generation_for_topic-adaptive_simu/](https://papernotes.org/ACL2026/llm_agent/hag_hierarchical_demographic_tree-based_agent_generation_for_topic-adaptive_simu/)  
 
 ## 一句话总结
 提出 HAG 框架，将群体 Agent 生成形式化为两阶段层次化决策过程——先用世界知识模型构建主题自适应人口分布树实现宏观分布对齐，再通过真实数据检索与 Agent 增强保证微观个体一致性，在多领域基准上将群体对齐误差平均降低 37.7%、社会学一致性提升 18.8%。

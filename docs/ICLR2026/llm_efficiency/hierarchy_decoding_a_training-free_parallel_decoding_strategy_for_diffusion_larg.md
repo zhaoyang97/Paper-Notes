@@ -13,6 +13,9 @@ tags:
   - "inference acceleration"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/hierarchy_decoding_a_training-free_parallel_decoding_strategy_for_diffusion_larg/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/hierarchy_decoding_a_training-free_parallel_decoding_strategy_for_diffusion_larg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchy Decoding: A Training-free Parallel Decoding Strategy for Diffusion Large Language Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/inclusionAI/dInfer](https://github.com/inclusionAI/dInfer)  
 **领域**: LLM 推理加速 / 扩散语言模型并行解码  
 **关键词**: diffusion LLM, parallel decoding, divide-and-conquer, training-free, inference acceleration  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/hierarchy_decoding_a_training-free_parallel_decoding_strategy_for_diffusion_larg/](https://papernotes.org/ICLR2026/llm_efficiency/hierarchy_decoding_a_training-free_parallel_decoding_strategy_for_diffusion_larg/)  
 
 ## 一句话总结
 针对扩散大语言模型（dLLM）并行解码"一步多 token 就掉点"的痛点，本文提出训练无关的 **Hierarchy-dLLM**：用分治思想把连续掩码区递归切成稀疏的小子区并行解码，让未解码 token 保持稀疏分布以抑制分布漂移，在保持甚至略升精度的同时把解码速度最高提升 17×、比 Fast-dLLM 快约 1.5×。

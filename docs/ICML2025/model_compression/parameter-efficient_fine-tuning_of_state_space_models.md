@@ -13,13 +13,17 @@ tags:
   - "稀疏维度调优"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/parameter-efficient_fine-tuning_of_state_space_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/parameter-efficient_fine-tuning_of_state_space_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parameter-Efficient Fine-Tuning of State Space Models
 
 **会议**: ICML 2025  
 **arXiv**: [2410.09016](https://arxiv.org/abs/2410.09016)  
 **代码**: [GitHub](https://github.com/furiosa-ai/ssm-peft)  
 **领域**: 模型压缩/参数高效微调  
-**关键词**: 状态空间模型, 参数高效微调, LoRA, Mamba, 稀疏维度调优
+**关键词**: 状态空间模型, 参数高效微调, LoRA, Mamba, 稀疏维度调优  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/parameter-efficient_fine-tuning_of_state_space_models/](https://papernotes.org/ICML2025/model_compression/parameter-efficient_fine-tuning_of_state_space_models/)  
 
 ## 一句话总结
 

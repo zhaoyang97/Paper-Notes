@@ -13,13 +13,17 @@ tags:
   - "实时处理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/tacodepth_towards_efficient_radar-camera_depth_estimation_with_one-stage_fusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/tacodepth_towards_efficient_radar-camera_depth_estimation_with_one-stage_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TacoDepth: Towards Efficient Radar-Camera Depth Estimation with One-Stage Fusion
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.11773](https://arxiv.org/abs/2504.11773)  
 **代码**: [https://github.com/RaymondWang987/TacoDepth](https://github.com/RaymondWang987/TacoDepth)  
 **领域**: 自动驾驶  
-**关键词**: 深度估计, 雷达-相机融合, 单阶段融合, 图神经网络, 实时处理
+**关键词**: 深度估计, 雷达-相机融合, 单阶段融合, 图神经网络, 实时处理  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/tacodepth_towards_efficient_radar-camera_depth_estimation_with_one-stage_fusion/](https://papernotes.org/CVPR2025/autonomous_driving/tacodepth_towards_efficient_radar-camera_depth_estimation_with_one-stage_fusion/)  
 
 ## 一句话总结
 

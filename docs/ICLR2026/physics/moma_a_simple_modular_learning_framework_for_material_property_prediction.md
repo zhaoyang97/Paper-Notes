@@ -14,6 +14,9 @@ tags:
   - "少样本学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/moma_a_simple_modular_learning_framework_for_material_property_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/moma_a_simple_modular_learning_framework_for_material_property_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoMa: A Simple Modular Learning Framework for Material Property Prediction
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/GenSI-THUAIR/MoMa](https://github.com/GenSI-THUAIR/MoMa)  
 **领域**: 材料属性预测 / 模块化深度学习 / AI for Science  
 **关键词**: 模块化学习, 材料属性预测, 模型合并, kNN 代理误差, 凸优化, 少样本学习  
+**网页版**: [https://papernotes.org/ICLR2026/physics/moma_a_simple_modular_learning_framework_for_material_property_prediction/](https://papernotes.org/ICLR2026/physics/moma_a_simple_modular_learning_framework_for_material_property_prediction/)  
 
 ## 一句话总结
 MoMa 把每个材料属性任务训成一个独立"模块"存入 Hub，面对新任务时用一套训练无关、表征驱动的算法（kNN 估计性能 + 凸优化求权重 + 权重空间合并）自适应地组合出最协同的模块再微调，在 17 个材料任务上平均比最强基线提升 14%。

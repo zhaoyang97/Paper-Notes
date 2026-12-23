@@ -13,13 +13,17 @@ tags:
   - "Logit Lens"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/graph_learning/when_graph_tokens_sink_a_mechanistic_analysis_of_graph_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/graph_learning/when_graph_tokens_sink_a_mechanistic_analysis_of_graph_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Graph Tokens Sink: A Mechanistic Analysis of Graph Language Models
 
 **会议**: ICLR 2027  
 **arXiv**: [2606.03712](https://arxiv.org/abs/2606.03712)  
 **OpenReview**: [https://openreview.net/forum?id=iT6uf1KolE](https://openreview.net/forum?id=iT6uf1KolE)  
 **领域**: 图学习  
-**关键词**: 图语言模型, 注意力汇聚, 机制可解释性, 激活离群值, Logit Lens
+**关键词**: 图语言模型, 注意力汇聚, 机制可解释性, 激活离群值, Logit Lens  
+**网页版**: [https://papernotes.org/ICLR2027/graph_learning/when_graph_tokens_sink_a_mechanistic_analysis_of_graph_language_models/](https://papernotes.org/ICLR2027/graph_learning/when_graph_tokens_sink_a_mechanistic_analysis_of_graph_language_models/)  
 
 ## 一句话总结
 本文对代表性图语言模型（LLaGA 与 TEA-GLM）开展系统性机制审计，发现图汇聚 token（graph sink tokens）虽在特定隐藏维度上呈现稀疏极端激活并偏向序列前端，却既不主导查询注意力、也非下游预测的语义或结构载体，揭示了激活显著性与图语义效用之间的严重解耦。

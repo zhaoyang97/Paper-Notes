@@ -13,13 +13,17 @@ tags:
   - "生成式数据合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/hallucination/no_place_to_hide_benchmarking_video_hallucination_with_background-controlled_pai/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/hallucination/no_place_to_hide_benchmarking_video_hallucination_with_background-controlled_pai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # No Place to Hide: Benchmarking Video Hallucination with Background-Controlled Pairs
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.31933](https://arxiv.org/abs/2606.31933)  
 **代码**: 项目页公开（论文标注 "code and data are available at the project page"，未给出具体 GitHub 链接）  
 **领域**: 视频理解 / 多模态幻觉评测  
-**关键词**: 视频幻觉、对抗视频对、背景可控、benchmark、生成式数据合成
+**关键词**: 视频幻觉、对抗视频对、背景可控、benchmark、生成式数据合成  
+**网页版**: [https://papernotes.org/ECCV2026/hallucination/no_place_to_hide_benchmarking_video_hallucination_with_background-controlled_pai/](https://papernotes.org/ECCV2026/hallucination/no_place_to_hide_benchmarking_video_hallucination_with_background-controlled_pai/)  
 
 ## 一句话总结
 本文提出 VidPair-Halluc 视频幻觉 benchmark，用「背景高度相似、前景语义显著不同」的对抗视频对，把模型出错的原因从背景变化里剥离出来、干净地归因到前景幻觉；配套的 PairFlow 三阶段生成流水线借助 T2I / 视频生成模型自动造出 1K 高质量视频对与 11K 时空 QA，评测显示主流大视频模型在这种受控设置下普遍大幅掉点。

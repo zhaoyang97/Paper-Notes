@@ -14,13 +14,17 @@ tags:
   - "optimal reasoning effort"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/towards_thinking-optimal_scaling_of_test-time_compute_for_llm_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/towards_thinking-optimal_scaling_of_test-time_compute_for_llm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Thinking-Optimal Scaling of Test-Time Compute for LLM Reasoning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.18080](https://arxiv.org/abs/2502.18080)  
 **代码**: [RUCBM/TOPS](https://github.com/RUCBM/TOPS)  
 **领域**: LLM推理  
-**关键词**: 测试时计算, Chain-of-Thought, reasoning scaling, 过度思考, 自我改进, optimal reasoning effort
+**关键词**: 测试时计算, Chain-of-Thought, reasoning scaling, 过度思考, 自我改进, optimal reasoning effort  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/towards_thinking-optimal_scaling_of_test-time_compute_for_llm_reasoning/](https://papernotes.org/NeurIPS2025/llm_reasoning/towards_thinking-optimal_scaling_of_test-time_compute_for_llm_reasoning/)  
 
 ## 一句话总结
 

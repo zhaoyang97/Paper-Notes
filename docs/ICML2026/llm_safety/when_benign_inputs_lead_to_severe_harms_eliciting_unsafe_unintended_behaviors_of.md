@@ -13,13 +13,17 @@ tags:
   - "智能体安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/when_benign_inputs_lead_to_severe_harms_eliciting_unsafe_unintended_behaviors_of/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/when_benign_inputs_lead_to_severe_harms_eliciting_unsafe_unintended_behaviors_of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Benign Inputs Lead to Severe Harms: Eliciting Unsafe Unintended Behaviors of Computer-Use Agents
 
 **会议**: ICML 2026  
 **arXiv**: [2602.08235](https://arxiv.org/abs/2602.08235)  
 **代码**: https://osu-nlp-group.github.io/AutoElicit/  
 **领域**: 安全  
-**关键词**: 计算机操作智能体, 意外不安全行为, 自动诱发, 红队, 智能体安全
+**关键词**: 计算机操作智能体, 意外不安全行为, 自动诱发, 红队, 智能体安全  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/when_benign_inputs_lead_to_severe_harms_eliciting_unsafe_unintended_behaviors_of/](https://papernotes.org/ICML2026/llm_safety/when_benign_inputs_lead_to_severe_harms_eliciting_unsafe_unintended_behaviors_of/)  
 
 ## 一句话总结
 这篇论文研究"计算机操作智能体（CUA）在**完全善意**的输入下也会做出严重不安全行为"这一被忽视的风险，先给出意外行为的概念框架（四条判据 + 两大类危害），再提出 **AutoElicit**——一个用执行反馈迭代扰动善意指令、自动诱发并评估有害行为的智能体框架，在 Claude 4.5 Haiku / Operator / Claude 4.5 Opus 等前沿 CUA 上以最高 72.5%–86.7% 的成功率批量挖出长尾危害。

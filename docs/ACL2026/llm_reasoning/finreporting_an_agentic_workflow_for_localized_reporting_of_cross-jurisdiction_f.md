@@ -13,6 +13,9 @@ tags:
   - "LLM guardrail"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/finreporting_an_agentic_workflow_for_localized_reporting_of_cross-jurisdiction_f/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/finreporting_an_agentic_workflow_for_localized_reporting_of_cross-jurisdiction_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FinReporting: An Agentic Workflow for Localized Reporting of Cross-Jurisdiction Financial Disclosures
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: Demo: https://huggingface.co/spaces/BoomQ/FinReporting-Demo  
 **领域**: 金融 NLP / LLM Agent  
 **关键词**: 财务披露, 跨司法辖区, agentic workflow, canonical ontology, LLM guardrail  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/finreporting_an_agentic_workflow_for_localized_reporting_of_cross-jurisdiction_f/](https://papernotes.org/ACL2026/llm_reasoning/finreporting_an_agentic_workflow_for_localized_reporting_of_cross-jurisdiction_f/)  
 
 ## 一句话总结
 FinReporting 把跨美国、日本、中国财报本地化拆成“规则抽取 + 本体映射 + 受限 LLM 校验/修复 + 人工复核”的可审计 agent workflow，用统一 IS/BS/CF schema 缓解不同司法辖区财务披露格式和会计语义不一致的问题。

@@ -14,6 +14,9 @@ tags:
   - "REINFORCE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/forward-learned_discrete_diffusion_learning_how_to_noise_to_denoise_faster/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/forward-learned_discrete_diffusion_learning_how_to_noise_to_denoise_faster/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Forward-Learned Discrete Diffusion: Learning how to noise to denoise faster
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 生成模型 / 离散扩散  
 **关键词**: 离散扩散, 可学习前向过程, 少步生成, 非马尔可夫, 最大耦合, REINFORCE  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/forward-learned_discrete_diffusion_learning_how_to_noise_to_denoise_faster/](https://papernotes.org/ICLR2026/image_generation/forward-learned_discrete_diffusion_learning_how_to_noise_to_denoise_faster/)  
 
 ## 一句话总结
 与其费劲让因式分解的反向过程去逼近复杂目标，FLDD 反过来让**前向加噪过程变成可学习的**，使它诱导出的反向目标恰好是因式分解的、容易被现有采样器匹配的形式，从而在不改采样器、不增推理开销的前提下把离散扩散的采样步数从上百步压到 10 步。

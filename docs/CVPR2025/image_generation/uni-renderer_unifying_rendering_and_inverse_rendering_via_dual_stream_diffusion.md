@@ -13,13 +13,17 @@ tags:
   - "材质编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/uni-renderer_unifying_rendering_and_inverse_rendering_via_dual_stream_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/uni-renderer_unifying_rendering_and_inverse_rendering_via_dual_stream_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uni-Renderer: Unifying Rendering and Inverse Rendering via Dual Stream Diffusion
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.15050](https://arxiv.org/abs/2412.15050)  
 **代码**: 即将开源（论文承诺）  
 **领域**: 扩散模型 / 渲染  
-**关键词**: 渲染方程, 逆渲染, 双流扩散, 循环一致性, 材质编辑
+**关键词**: 渲染方程, 逆渲染, 双流扩散, 循环一致性, 材质编辑  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/uni-renderer_unifying_rendering_and_inverse_rendering_via_dual_stream_diffusion/](https://papernotes.org/CVPR2025/image_generation/uni-renderer_unifying_rendering_and_inverse_rendering_via_dual_stream_diffusion/)  
 
 ## 一句话总结
 

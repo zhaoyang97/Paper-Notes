@@ -13,13 +13,17 @@ tags:
   - "高动态范围"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/ae2vid_event-based_video_reconstruction_via_aperture_modulation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/ae2vid_event-based_video_reconstruction_via_aperture_modulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AE2VID: Event-based Video Reconstruction via Aperture Modulation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bai_AE2VID_Event-based_Video_Reconstruction_via_Aperture_Modulation_CVPR_2026_paper.html)  
 **代码**: https://github.com/a1henu/AE2VID/ （有，待开源）  
 **领域**: 图像/视频恢复 · 事件相机  
-**关键词**: 事件相机, 视频重建, 光圈调制, 双向循环网络, 高动态范围
+**关键词**: 事件相机, 视频重建, 光圈调制, 双向循环网络, 高动态范围  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/ae2vid_event-based_video_reconstruction_via_aperture_modulation/](https://papernotes.org/CVPR2026/image_generation/ae2vid_event-based_video_reconstruction_via_aperture_modulation/)  
 
 ## 一句话总结
 针对事件相机视频重建只靠稀疏运动事件、静态区域和误差累积难以恢复的痛点，本文主动周期性开合光圈，让事件相机在静态区域也"被动触发"出密集事件，由此解析出密集强度参考图，再用双子网络（AENet 处理光圈事件、MENet 双向融合运动事件）重建出高速高动态范围视频，在 EvAid 上 MSE 较 SOTA 降低 27.4%。

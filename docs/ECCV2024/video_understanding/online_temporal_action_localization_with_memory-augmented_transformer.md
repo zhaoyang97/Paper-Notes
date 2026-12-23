@@ -13,13 +13,17 @@ tags:
   - "滑动窗口"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/video_understanding/online_temporal_action_localization_with_memory-augmented_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/online_temporal_action_localization_with_memory-augmented_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Temporal Action Localization with Memory-Augmented Transformer
 
 **会议**: ECCV 2024  
 **arXiv**: [2408.02957](https://arxiv.org/abs/2408.02957)  
 **代码**: [https://cvlab.postech.ac.kr/research/MATR/](https://cvlab.postech.ac.kr/research/MATR/)  
 **领域**: Others (视频理解)  
-**关键词**: 在线时序动作定位, 记忆增强Transformer, 长期上下文建模, 端到端检测, 滑动窗口
+**关键词**: 在线时序动作定位, 记忆增强Transformer, 长期上下文建模, 端到端检测, 滑动窗口  
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/online_temporal_action_localization_with_memory-augmented_transformer/](https://papernotes.org/ECCV2024/video_understanding/online_temporal_action_localization_with_memory-augmented_transformer/)  
 
 ## 一句话总结
 本文提出 MATR（Memory-Augmented Transformer），通过记忆队列选择性地保存历史片段特征来建模长期上下文，并采用双 Transformer 解码器分别定位动作的结束和起始时间，在 THUMOS14 和 MUSES 两个在线时序动作定位基准上刷新了 SOTA，甚至可与部分离线方法媲美。

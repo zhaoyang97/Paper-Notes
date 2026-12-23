@@ -13,13 +13,17 @@ tags:
   - "前景-背景不平衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/glance_and_focus_reinforcement_for_pan-cancer_screening/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/glance_and_focus_reinforcement_for_pan-cancer_screening/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Glance and Focus Reinforcement for Pan-cancer Screening
 
 **会议**: ICLR 2026  
 **arXiv**: [2601.19103](https://arxiv.org/abs/2601.19103)  
 **代码**: [GitHub](https://github.com/Luffy03/GF-Screen)  
 **领域**: 医学图像/癌症筛查  
-**关键词**: 泛癌筛查, 强化学习, GRPO, CT分割, 前景-背景不平衡
+**关键词**: 泛癌筛查, 强化学习, GRPO, CT分割, 前景-背景不平衡  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/glance_and_focus_reinforcement_for_pan-cancer_screening/](https://papernotes.org/ICLR2026/medical_imaging/glance_and_focus_reinforcement_for_pan-cancer_screening/)  
 
 ## 一句话总结
 

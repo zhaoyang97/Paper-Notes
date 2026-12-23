@@ -15,6 +15,9 @@ tags:
   - "online SGD"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/learning_single-index_models_via_harmonic_decomposition/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/learning_single-index_models_via_harmonic_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Single-Index Models via Harmonic Decomposition
 
 **会议**: NeurIPS2025  
@@ -22,7 +25,8 @@ tags:
 **作者**: Nirmit Joshi (TTIC), Hugo Koubbi (Yale / ENS Paris-Saclay), Theodor Misiakiewicz (Yale), Nathan Srebro (TTIC)
 **代码**: 待确认  
 **领域**: 优化  
-**关键词**: single-index models, spherical harmonics, harmonic decomposition, sample complexity, computational complexity, tensor unfolding, online SGD
+**关键词**: single-index models, spherical harmonics, harmonic decomposition, sample complexity, computational complexity, tensor unfolding, online SGD  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/learning_single-index_models_via_harmonic_decomposition/](https://papernotes.org/NeurIPS2025/optimization/learning_single-index_models_via_harmonic_decomposition/)  
 
 ## 一句话总结
 

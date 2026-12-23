@@ -13,13 +13,17 @@ tags:
   - "动作规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/target-aware_video_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/target-aware_video_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Target-Aware Video Diffusion Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2503.18950](https://arxiv.org/abs/2503.18950)  
 **代码**: [taeksuu.github.io/tavid](https://taeksuu.github.io/tavid/)  
 **领域**: 视频生成 / 人物-物体交互  
-**关键词**: 视频扩散模型, 目标感知, 交叉注意力损失, 人物交互, 动作规划
+**关键词**: 视频扩散模型, 目标感知, 交叉注意力损失, 人物交互, 动作规划  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/target-aware_video_diffusion_models/](https://papernotes.org/ICLR2026/video_generation/target-aware_video_diffusion_models/)  
 
 ## 一句话总结
 提出 target-aware 视频扩散模型，仅需一张输入图像和目标物体的分割 mask，即可生成演员与指定目标交互的视频；核心创新是引入 [TGT] 特殊 token 并设计选择性交叉注意力损失，使模型关注目标的空间位置，在目标对齐和视频质量上全面超越基线。

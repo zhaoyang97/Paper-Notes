@@ -15,6 +15,9 @@ tags:
   - "多聚体数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/computational_biology/elucidating_the_design_space_of_multimodal_protein_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/elucidating_the_design_space_of_multimodal_protein_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Elucidating the Design Space of Multimodal Protein Language Models
 
 **会议**: ICML2025 Spotlight  
@@ -22,7 +25,8 @@ tags:
 **作者**: Cheng-Yen Hsieh, Xinyou Wang, Daiheng Zhang, Dongyu Xue, Fei Ye, Shujian Huang, Zaixiang Zheng, Quanquan Gu (ByteDance Research & UCLA & NJU)
 **代码**: [bytedance.github.io/dplm/dplm-2.1](https://bytedance.github.io/dplm/dplm-2.1)  
 **领域**: 计算生物  
-**关键词**: 多模态蛋白质语言模型, 离散结构tokenizer, 几何感知注意力, 表征对齐, 比特级分类, Flow Matching, 多聚体数据
+**关键词**: 多模态蛋白质语言模型, 离散结构tokenizer, 几何感知注意力, 表征对齐, 比特级分类, Flow Matching, 多聚体数据  
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/elucidating_the_design_space_of_multimodal_protein_language_models/](https://papernotes.org/ICML2025/computational_biology/elucidating_the_design_space_of_multimodal_protein_language_models/)  
 
 ## 一句话总结
 

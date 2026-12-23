@@ -13,13 +13,17 @@ tags:
   - "增量采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/task-aware_data_selection_via_proxy-label_enhanced_distribution_matching_for_llm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/task-aware_data_selection_via_proxy-label_enhanced_distribution_matching_for_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task-Aware Data Selection via Proxy-Label Enhanced Distribution Matching for LLM Fine-Tuning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=R40WoYbYab](https://openreview.net/forum?id=R40WoYbYab)  
 **代码**: https://github.com/tmlr-group/TADS  
 **领域**: LLM效率 / 指令微调数据选择  
-**关键词**: 任务感知数据选择, 联合分布对齐, 代理标签, 开集标签噪声, 增量采样
+**关键词**: 任务感知数据选择, 联合分布对齐, 代理标签, 开集标签噪声, 增量采样  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/task-aware_data_selection_via_proxy-label_enhanced_distribution_matching_for_llm/](https://papernotes.org/ICLR2026/llm_pretraining/task-aware_data_selection_via_proxy-label_enhanced_distribution_matching_for_llm/)  
 
 ## 一句话总结
 针对"给定一个小目标集、要从大语料池里挑出最相关指令数据来微调 LLM"这一任务，本文指出现有方法只对齐输入特征 $X$ 是不够的，提出用 LLM 推断**代理标签** $Y$、把问题重构成联合分布 $P(X,Y)$ 对齐，并配一条"标注→聚类传播→LLM 评分过滤→增量采样"的四步流水线 TADS，从 300K 池子里只选 10K 样本微调 LLaMA-3.1-8B，效果即可媲美甚至超过 LESS、TSDS 等 SOTA。

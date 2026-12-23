@@ -13,13 +13,17 @@ tags:
   - "推理时计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/robotics/closed-loop_long-horizon_robotic_planning_via_equilibrium_sequence_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/robotics/closed-loop_long-horizon_robotic_planning_via_equilibrium_sequence_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Closed-loop Long-horizon Robotic Planning via Equilibrium Sequence Modeling
 
 **会议**: ICML 2025  
 **arXiv**: [2410.01440](https://arxiv.org/abs/2410.01440)  
 **代码**: [https://github.com/Singularity0104/equilibrium-planner](https://github.com/Singularity0104/equilibrium-planner)  
 **领域**: 机器人  
-**关键词**: 机器人规划, 自精炼, 深度均衡模型, 长程规划, 推理时计算
+**关键词**: 机器人规划, 自精炼, 深度均衡模型, 长程规划, 推理时计算  
+**网页版**: [https://papernotes.org/ICML2025/robotics/closed-loop_long-horizon_robotic_planning_via_equilibrium_sequence_modeling/](https://papernotes.org/ICML2025/robotics/closed-loop_long-horizon_robotic_planning_via_equilibrium_sequence_modeling/)  
 
 ## 一句话总结
 将 LLM 的自精炼规划过程建模为不动点问题（深度均衡模型），通过隐式微分实现端到端监督训练，无需额外验证器或 RL，并设计嵌套均衡求解实现闭环长程机器人规划。

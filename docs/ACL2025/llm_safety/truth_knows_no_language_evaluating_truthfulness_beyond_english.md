@@ -13,13 +13,17 @@ tags:
   - "低资源语言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_safety/truth_knows_no_language_evaluating_truthfulness_beyond_english/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/truth_knows_no_language_evaluating_truthfulness_beyond_english/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Truth Knows No Language: Evaluating Truthfulness Beyond English
 
 **会议**: ACL 2025  
 **arXiv**: [2502.09387](https://arxiv.org/abs/2502.09387)  
 **代码**: [github.com/hitz-zentroa/truthfulqa-multi](https://github.com/hitz-zentroa/truthfulqa-multi)  
 **领域**: LLM安全  
-**关键词**: 真实性评估, TruthfulQA, 多语言, LLM-as-a-Judge, 低资源语言
+**关键词**: 真实性评估, TruthfulQA, 多语言, LLM-as-a-Judge, 低资源语言  
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/truth_knows_no_language_evaluating_truthfulness_beyond_english/](https://papernotes.org/ACL2025/llm_safety/truth_knows_no_language_evaluating_truthfulness_beyond_english/)  
 
 ## 一句话总结
 

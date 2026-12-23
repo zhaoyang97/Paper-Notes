@@ -13,13 +13,17 @@ tags:
   - "Beam Search"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/toolprm_fine-grained_inference_scaling_of_structured_outputs_for_function_callin/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/toolprm_fine-grained_inference_scaling_of_structured_outputs_for_function_callin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ToolPRM: Fine-Grained Inference Scaling of Structured Outputs for Function Calling
 
 **会议**: ACL2026  
 **arXiv**: [2510.14703](https://arxiv.org/abs/2510.14703)  
 **代码**: 待确认  
 **领域**: LLM推理 / 工具调用  
-**关键词**: 函数调用, 过程奖励模型, 结构化输出, 推理扩展, Beam Search
+**关键词**: 函数调用, 过程奖励模型, 结构化输出, 推理扩展, Beam Search  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/toolprm_fine-grained_inference_scaling_of_structured_outputs_for_function_callin/](https://papernotes.org/ACL2026/llm_reasoning/toolprm_fine-grained_inference_scaling_of_structured_outputs_for_function_callin/)  
 
 ## 一句话总结
 ToolPRM 将函数调用拆成函数名选择、参数名选择、参数值填写等细粒度决策，训练 intra-call 过程奖励模型来指导 beam search，并提出“explore more but retain less”的结构化输出推理扩展原则，在 BFCL 和 ToolAlpaca 上稳定提升 Hammer2.1 系列工具调用模型。

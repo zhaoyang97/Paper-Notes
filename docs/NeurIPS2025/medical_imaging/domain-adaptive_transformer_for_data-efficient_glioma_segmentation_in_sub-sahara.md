@@ -13,13 +13,17 @@ tags:
   - "BraTS-Africa"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/domain-adaptive_transformer_for_data-efficient_glioma_segmentation_in_sub-sahara/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/domain-adaptive_transformer_for_data-efficient_glioma_segmentation_in_sub-sahara/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Domain-Adaptive Transformer for Data-Efficient Glioma Segmentation in Sub-Saharan MRI
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.02928](https://arxiv.org/abs/2511.02928)  
 **代码**: 无  
 **领域**: 医学图像  
-**关键词**: 脑胶质瘤分割, 域自适应, Transformer, 资源受限, BraTS-Africa
+**关键词**: 脑胶质瘤分割, 域自适应, Transformer, 资源受限, BraTS-Africa  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/domain-adaptive_transformer_for_data-efficient_glioma_segmentation_in_sub-sahara/](https://papernotes.org/NeurIPS2025/medical_imaging/domain-adaptive_transformer_for_data-efficient_glioma_segmentation_in_sub-sahara/)  
 
 ## 一句话总结
 提出 SegFormer3D+，一种面向撒哈拉以南非洲异质 MRI 数据的域自适应 Transformer 架构，通过直方图匹配、影像组学分层采样、频率感知双路径编码器和双注意力机制，在仅 60 例标注数据微调下实现胶质瘤分割 mean Dice 0.81，超越 nnU-Net +2.5%。

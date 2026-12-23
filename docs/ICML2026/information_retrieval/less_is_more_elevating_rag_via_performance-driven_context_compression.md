@@ -13,13 +13,17 @@ tags:
   - "性能驱动"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/information_retrieval/less_is_more_elevating_rag_via_performance-driven_context_compression/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/less_is_more_elevating_rag_via_performance-driven_context_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Less Is More: Elevating RAG via Performance-Driven Context Compression
 
 **会议**: ICML 2026  
 **arXiv**: [2508.19282](https://arxiv.org/abs/2508.19282)  
 **代码**: https://github.com/ziqiangcui/CORE-RAG-ICML26 (有)  
 **领域**: 信息检索 / RAG / 上下文压缩  
-**关键词**: RAG, 上下文压缩, GRPO, 知识蒸馏, 性能驱动
+**关键词**: RAG, 上下文压缩, GRPO, 知识蒸馏, 性能驱动  
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/less_is_more_elevating_rag_via_performance-driven_context_compression/](https://papernotes.org/ICML2026/information_retrieval/less_is_more_elevating_rag_via_performance-driven_context_compression/)  
 
 ## 一句话总结
 CORE-RAG 用"性能即奖励"的 GRPO 强化学习训练一个 1.5B 小压缩器，把检索到的 top-k 文档压成 ~3% 长度的摘要，结果不仅没掉点反而在 4 个 QA benchmark 上比满上下文 RAG 平均提升 3.3 EM。

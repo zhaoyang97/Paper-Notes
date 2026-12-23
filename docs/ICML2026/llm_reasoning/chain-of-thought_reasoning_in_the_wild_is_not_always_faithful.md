@@ -13,13 +13,17 @@ tags:
   - "AI安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/chain-of-thought_reasoning_in_the_wild_is_not_always_faithful/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/chain-of-thought_reasoning_in_the_wild_is_not_always_faithful/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chain-of-Thought Reasoning in the Wild Is Not Always Faithful
 
 **会议**: ICML2026  
 **arXiv**: [2503.08679](https://arxiv.org/abs/2503.08679)  
 **代码**: https://github.com/jettjaniak/chainscope  
 **领域**: LLM推理  
-**关键词**: 链式推理忠实性, 后验合理化, 不忠实捷径, 推理监督, AI安全
+**关键词**: 链式推理忠实性, 后验合理化, 不忠实捷径, 推理监督, AI安全  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/chain-of-thought_reasoning_in_the_wild_is_not_always_faithful/](https://papernotes.org/ICML2026/llm_reasoning/chain-of-thought_reasoning_in_the_wild_is_not_always_faithful/)  
 
 ## 一句话总结
 

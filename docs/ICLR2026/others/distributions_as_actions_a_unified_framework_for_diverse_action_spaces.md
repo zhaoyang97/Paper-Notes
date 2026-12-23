@@ -12,6 +12,9 @@ tags:
   - "方差缩减"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/distributions_as_actions_a_unified_framework_for_diverse_action_spaces/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/distributions_as_actions_a_unified_framework_for_diverse_action_spaces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DA-AC: Distributions as Actions — A Unified RL Framework for Diverse Action Spaces
 
 **会议**: ICLR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: [GitHub](https://github.com/hejm37/da-ac)  
 **领域**: 其他  
 **关键词**: 统一动作空间, 分布参数化, 确定性策略梯度, 离散连续混合控制, 方差缩减  
+**网页版**: [https://papernotes.org/ICLR2026/others/distributions_as_actions_a_unified_framework_for_diverse_action_spaces/](https://papernotes.org/ICLR2026/others/distributions_as_actions_a_unified_framework_for_diverse_action_spaces/)  
 
 ## 一句话总结
 DA-AC 提出将动作分布的参数（如 softmax 概率或 Gaussian 均值/方差）作为 Agent 的"动作"输出，将动作采样过程移入环境，从而用统一的确定性策略梯度框架处理离散/连续/混合动作空间，理论证明方差严格低于 LR 和 RP 估计器，并在 40+ 环境上取得 competitive 或 SOTA 性能。

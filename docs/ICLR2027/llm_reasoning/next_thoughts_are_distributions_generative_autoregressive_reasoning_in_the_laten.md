@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_reasoning/next_thoughts_are_distributions_generative_autoregressive_reasoning_in_the_laten/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/next_thoughts_are_distributions_generative_autoregressive_reasoning_in_the_laten/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Next Thoughts Are Distributions: Generative Autoregressive Reasoning in the Latent Space
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.33271](https://arxiv.org/abs/2609.33271)  
 **OpenReview**: [https://openreview.net/forum?id=dPh6tE8IQm](https://openreview.net/forum?id=dPh6tE8IQm)  
 **领域**: Reasoning  
-**关键词**: 潜空间推理, 自回归思维流, 扩散头, Rectified Flow, 强化学习
+**关键词**: 潜空间推理, 自回归思维流, 扩散头, Rectified Flow, 强化学习  
+**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/next_thoughts_are_distributions_generative_autoregressive_reasoning_in_the_laten/](https://papernotes.org/ICLR2027/llm_reasoning/next_thoughts_are_distributions_generative_autoregressive_reasoning_in_the_laten/)  
 
 ## 一句话总结
 本文提出自回归思维流（Autoregressive Thought Flow, ATF），用因果 Transformer 产出条件状态并由轻量级 Rectified Flow 扩散头将下一步连续思维建模为多模态分布，在保留自回归变长推理与测试时探索能力的同时，在 OlympiadBench 上将 Pass@100 较最强基线提升 34.6 个百分点，并实现相对文本 CoT 最高 6.40× 的端到端推理加速。

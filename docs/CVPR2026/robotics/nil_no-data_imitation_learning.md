@@ -13,13 +13,17 @@ tags:
   - "运动技能"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/nil_no-data_imitation_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/nil_no-data_imitation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NIL: No-data Imitation Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Albaba_NIL_No-data_Imitation_Learning_CVPR_2026_paper.html)  
 **代码**: https://nil.is.tue.mpg.de （项目页，含视频与代码）  
 **领域**: 机器人 / 具身智能  
-**关键词**: 模仿学习, 视频扩散模型, 物理仿真, 无数据, 运动技能
+**关键词**: 模仿学习, 视频扩散模型, 物理仿真, 无数据, 运动技能  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/nil_no-data_imitation_learning/](https://papernotes.org/CVPR2026/robotics/nil_no-data_imitation_learning/)  
 
 ## 一句话总结
 NIL 用预训练视频扩散模型从「一张初始帧 + 一句任务描述」生成一段参考视频，再在物理仿真器里训练 RL 策略去模仿这段视频——奖励完全来自「视频编码相似度 + 分割掩码 IoU」而非判别器，从而在**不收集任何 3D 动捕数据**的前提下，让人形/四足等多种机器人学会走路、坐、吊单杠等全身技能。

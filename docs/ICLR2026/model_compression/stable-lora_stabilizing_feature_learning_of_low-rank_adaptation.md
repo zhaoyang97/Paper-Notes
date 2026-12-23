@@ -13,13 +13,17 @@ tags:
   - "训练动力学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/stable-lora_stabilizing_feature_learning_of_low-rank_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/stable-lora_stabilizing_feature_learning_of_low-rank_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stable-LoRA: Stabilizing Feature Learning of Low-Rank Adaptation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xSa19DAieH](https://openreview.net/forum?id=xSa19DAieH)  
 **代码**: https://github.com/Yize-Wu/Stable-LoRA  
 **领域**: 模型压缩 / 参数高效微调（LoRA）  
-**关键词**: LoRA, 特征学习稳定性, 权重收缩, 参数高效微调, 训练动力学
+**关键词**: LoRA, 特征学习稳定性, 权重收缩, 参数高效微调, 训练动力学  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/stable-lora_stabilizing_feature_learning_of_low-rank_adaptation/](https://papernotes.org/ICLR2026/model_compression/stable-lora_stabilizing_feature_learning_of_low-rank_adaptation/)  
 
 ## 一句话总结
 本文从特征学习稳定性的角度分析 LoRA 的训练动力学，证明 LoRA 在合适超参与初始化下能"自稳定"，但常用的非零初始化 $A_0$ 会长期破坏这种稳定性；为此提出 Stable-LoRA——在训练最初若干步对 $A$ 做指数收缩，既保留非零初始化的好处又消除其引入的不稳定，在多模型多任务上稳定优于 AdamW 等基线，且几乎不增加显存与计算。

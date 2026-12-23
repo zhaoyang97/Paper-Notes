@@ -13,13 +13,17 @@ tags:
   - "长视频"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/vmonarch_efficient_video_diffusion_transformers_with_structured_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/vmonarch_efficient_video_diffusion_transformers_with_structured_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VMonarch: Efficient Video Diffusion Transformers with Structured Attention
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liang_VMonarch_Efficient_Video_Diffusion_Transformers_with_Structured_Attention_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 视频生成 / 扩散模型 / 高效注意力  
-**关键词**: 视频扩散Transformer, Monarch矩阵, 结构化稀疏注意力, FlashAttention, 长视频
+**关键词**: 视频扩散Transformer, Monarch矩阵, 结构化稀疏注意力, FlashAttention, 长视频  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/vmonarch_efficient_video_diffusion_transformers_with_structured_attention/](https://papernotes.org/CVPR2026/video_generation/vmonarch_efficient_video_diffusion_transformers_with_structured_attention/)  
 
 ## 一句话总结
 VMonarch 发现视频 DiT 的注意力图天然呈高秩、块对角的稀疏结构，可以用 Monarch 结构化矩阵来逼近，于是把空间-时间维度对齐到 Monarch 因子上做次二次复杂度注意力，再配合首帧重算和融合熵计算的 FlashAttention 内核，在 VBench 上几乎不掉点的前提下把注意力 FLOPs 砍掉 17.5×、长视频加速 5× 以上。

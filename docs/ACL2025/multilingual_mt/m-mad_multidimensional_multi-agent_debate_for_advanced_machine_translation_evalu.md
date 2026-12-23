@@ -13,13 +13,17 @@ tags:
   - "多维度评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/m-mad_multidimensional_multi-agent_debate_for_advanced_machine_translation_evalu/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/m-mad_multidimensional_multi-agent_debate_for_advanced_machine_translation_evalu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # M-MAD: Multidimensional Multi-Agent Debate for Advanced Machine Translation Evaluation
 
 **会议**: ACL2025  
 **arXiv**: [2412.20127](https://arxiv.org/abs/2412.20127)  
 **代码**: [SU-JIAYUAN/M-MAD](https://github.com/SU-JIAYUAN/M-MAD)  
 **领域**: 多语言翻译  
-**关键词**: 机器翻译评估, 多智能体辩论, LLM-as-a-judge, MQM, 多维度评估
+**关键词**: 机器翻译评估, 多智能体辩论, LLM-as-a-judge, MQM, 多维度评估  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/m-mad_multidimensional_multi-agent_debate_for_advanced_machine_translation_evalu/](https://papernotes.org/ACL2025/multilingual_mt/m-mad_multidimensional_multi-agent_debate_for_advanced_machine_translation_evalu/)  
 
 ## 一句话总结
 

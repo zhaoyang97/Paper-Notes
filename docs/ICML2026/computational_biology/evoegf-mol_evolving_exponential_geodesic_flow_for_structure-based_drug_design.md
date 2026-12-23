@@ -13,13 +13,17 @@ tags:
   - "SBDD"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/evoegf-mol_evolving_exponential_geodesic_flow_for_structure-based_drug_design/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/evoegf-mol_evolving_exponential_geodesic_flow_for_structure-based_drug_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EvoEGF-Mol: Evolving Exponential Geodesic Flow for Structure-based Drug Design
 
 **会议**: ICML 2026  
 **arXiv**: [2601.22466](https://arxiv.org/abs/2601.22466)  
 **代码**: https://github.com/BLEACH366/EvoEGF-Mol (有)  
 **领域**: 科学计算 / 分子生成 / 结构基药物设计  
-**关键词**: 信息几何, 指数测地线, Fisher-Rao 度量, 流匹配, SBDD
+**关键词**: 信息几何, 指数测地线, Fisher-Rao 度量, 流匹配, SBDD  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/evoegf-mol_evolving_exponential_geodesic_flow_for_structure-based_drug_design/](https://papernotes.org/ICML2026/computational_biology/evoegf-mol_evolving_exponential_geodesic_flow_for_structure-based_drug_design/)  
 
 ## 一句话总结
 EvoEGF-Mol 把 SBDD 的连续坐标与离散原子/键类型放到同一个指数族自然参数空间里，用动态收紧的目标分布替代奇异的 Dirac 端点，沿着 Fisher-Rao 几何下的指数测地线同步演化，在 CrossDock 上把 PoseBusters 通过率推到 93.4%，逼近参考分子水平。

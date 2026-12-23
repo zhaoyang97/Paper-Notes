@@ -13,6 +13,9 @@ tags:
   - "注意力交互"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/an_efficient_token_compression_framework_for_visual_object_tracking/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/an_efficient_token_compression_framework_for_visual_object_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Efficient Token Compression Framework for Visual Object Tracking
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/PJD-WJ/ETCTrack  
 **领域**: 视频理解  
 **关键词**: 视觉目标跟踪, Token压缩, 多帧模板, 时空冗余, 注意力交互  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/an_efficient_token_compression_framework_for_visual_object_tracking/](https://papernotes.org/CVPR2026/video_understanding/an_efficient_token_compression_framework_for_visual_object_tracking/)  
 
 ## 一句话总结
 针对多帧模板跟踪中视觉 token 爆炸又冗余的问题，ETCTrack 用一个可学习的自适应 token 压缩器（ATC）先把历史模板帧压成精炼子集、再用层级交互块（HIBlock）与搜索区域深度交互，在 7 个跟踪基准上同时刷新精度并降低计算量（模板 token 减 60%、MACs 减 21.4%，精度仅掉 0.4%）。

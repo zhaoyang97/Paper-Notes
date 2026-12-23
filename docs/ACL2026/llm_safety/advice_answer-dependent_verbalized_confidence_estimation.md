@@ -13,13 +13,17 @@ tags:
   - "overconfidence"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/advice_answer-dependent_verbalized_confidence_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/advice_answer-dependent_verbalized_confidence_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ADVICE: Answer-Dependent Verbalized Confidence Estimation
 
 **会议**: ACL 2026  
 **arXiv**: [2510.10913](https://arxiv.org/abs/2510.10913)  
 **代码**: 无  
 **领域**: LLM 评测 / 置信度校准  
-**关键词**: verbalized confidence, calibration, answer-grounded, contrastive fine-tuning, overconfidence
+**关键词**: verbalized confidence, calibration, answer-grounded, contrastive fine-tuning, overconfidence  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/advice_answer-dependent_verbalized_confidence_estimation/](https://papernotes.org/ACL2026/llm_safety/advice_answer-dependent_verbalized_confidence_estimation/)  
 
 ## 一句话总结
 本文通过 JSD 与归因分析诊断出 LLM 口头置信度过自信的根因是「置信度几乎不依赖于自己生成的答案」，并提出基于对比答案对的轻量微调框架 ADVICE，用 JSD/Margin/Sum 三项损失强迫置信度分布对正确答案显著高于错误答案，在保持任务精度的同时把 Gemma2-9b 在 TriviaQA 的 ECE 从 21.9% 压到 6.2%。

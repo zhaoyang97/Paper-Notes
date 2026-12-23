@@ -13,13 +13,17 @@ tags:
   - "Mirage 数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/omniaid_decoupling_semantic_and_artifacts_for_universal_ai-generated_image_detec/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/omniaid_decoupling_semantic_and_artifacts_for_universal_ai-generated_image_detec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniAID: Decoupling Semantic and Artifacts for Universal AI-Generated Image Detection in the Wild
 
 **会议**: ICML 2026  
 **arXiv**: [2511.08423](https://arxiv.org/abs/2511.08423)  
 **代码**: https://github.com/yunncheng/OmniAID  
 **领域**: AI 安全 / AIGC 检测 / 多专家模型  
-**关键词**: AIGI 检测, MoE, 语义-伪影解耦, SVD 残差子空间, Mirage 数据集
+**关键词**: AIGI 检测, MoE, 语义-伪影解耦, SVD 残差子空间, Mirage 数据集  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/omniaid_decoupling_semantic_and_artifacts_for_universal_ai-generated_image_detec/](https://papernotes.org/ICML2026/image_generation/omniaid_decoupling_semantic_and_artifacts_for_universal_ai-generated_image_detec/)  
 
 ## 一句话总结
 OmniAID 用一个"语义专家 + 通用伪影专家"的解耦 MoE 架构，在 CLIP-ViT 注意力权重 SVD 出的低秩残差子空间里分别学习"画了什么会露馅"和"怎么画都会露馅"两类伪造线索，再配上新的现代化数据集 Mirage，在 GenImage / Chameleon / Mirage-Test 三套基准上把通用 AIGI 检测平均准确率推到 95.9% / 91.4% / 88.4%。

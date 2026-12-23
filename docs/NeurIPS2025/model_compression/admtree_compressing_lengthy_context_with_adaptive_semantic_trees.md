@@ -13,6 +13,9 @@ tags:
   - "长上下文"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/admtree_compressing_lengthy_context_with_adaptive_semantic_trees/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/admtree_compressing_lengthy_context_with_adaptive_semantic_trees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdmTree: Compressing Lengthy Context with Adaptive Semantic Trees
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（论文中未提供链接）  
 **领域**: LLM效率 / 模型压缩  
 **关键词**: 上下文压缩, 语义树, gist token, 层次化压缩, 长上下文  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/admtree_compressing_lengthy_context_with_adaptive_semantic_trees/](https://papernotes.org/NeurIPS2025/model_compression/admtree_compressing_lengthy_context_with_adaptive_semantic_trees/)  
 
 ## 一句话总结
 提出 AdmTree——一种自适应层次化上下文压缩框架,通过信息密度驱动的动态分段构建叶 gist token，再用二叉语义树底向上聚合实现多粒度语义保留，解决了显式方法丢失局部细节和隐式方法位置偏差的双重问题,在 LongBench 上比 SOTA 基线 Activation Beacon 高 10%+。

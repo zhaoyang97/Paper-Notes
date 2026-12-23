@@ -13,13 +13,17 @@ tags:
   - "通道-Token 混洗"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/relactrl_relevance-guided_efficient_control_for_diffusion_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/relactrl_relevance-guided_efficient_control_for_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RelaCtrl: Relevance-Guided Efficient Control for Diffusion Transformers
 
 **会议**: AAAI 2026  
 **arXiv**: [2502.14377](https://arxiv.org/abs/2502.14377)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: 可控生成, 扩散 Transformer, ControlNet, 参数高效, 通道-Token 混洗
+**关键词**: 可控生成, 扩散 Transformer, ControlNet, 参数高效, 通道-Token 混洗  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/relactrl_relevance-guided_efficient_control_for_diffusion_transformers/](https://papernotes.org/AAAI2026/image_generation/relactrl_relevance-guided_efficient_control_for_diffusion_transformers/)  
 
 ## 一句话总结
 

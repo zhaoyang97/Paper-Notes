@@ -13,13 +13,17 @@ tags:
   - "几何求解器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/localization_slam/relative_pose_estimation_through_affine_corrections_of_monocular_depth_priors/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/relative_pose_estimation_through_affine_corrections_of_monocular_depth_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Relative Pose Estimation through Affine Corrections of Monocular Depth Priors
 
 **会议**: CVPR 2025  
 **arXiv**: [2501.05446](https://arxiv.org/abs/2501.05446)  
 **代码**: [https://github.com/MarkYu98/madpose](https://github.com/MarkYu98/madpose)  
 **领域**: 几何匹配与定位  
-**关键词**: 相对位姿估计, 单目深度先验, 仿射校正, RANSAC, 几何求解器
+**关键词**: 相对位姿估计, 单目深度先验, 仿射校正, RANSAC, 几何求解器  
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/relative_pose_estimation_through_affine_corrections_of_monocular_depth_priors/](https://papernotes.org/CVPR2025/localization_slam/relative_pose_estimation_through_affine_corrections_of_monocular_depth_priors/)  
 
 ## 一句话总结
 本文提出三个新的相对位姿求解器，通过显式建模单目深度预测的仿射（尺度+偏移）模糊性来利用深度先验，并设计混合估计框架将深度感知求解器与经典点求解器结合，在标定和非标定设置下均大幅提升位姿估计精度。

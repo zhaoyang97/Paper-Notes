@@ -13,13 +13,17 @@ tags:
   - "Naive-RM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/basereward_a_strong_baseline_for_multimodal_reward_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/basereward_a_strong_baseline_for_multimodal_reward_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BaseReward: A Strong Baseline for Multimodal Reward Model
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=EuN5iszF0a](https://openreview.net/forum?id=EuN5iszF0a)  
 **代码**: 待确认  
 **领域**: 多模态VLM / 对齐RLHF  
-**关键词**: 多模态奖励模型, MLLM 对齐, RLHF, 偏好数据配方, Naive-RM
+**关键词**: 多模态奖励模型, MLLM 对齐, RLHF, 偏好数据配方, Naive-RM  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/basereward_a_strong_baseline_for_multimodal_reward_model/](https://papernotes.org/ICLR2026/multimodal_vlm/basereward_a_strong_baseline_for_multimodal_reward_model/)  
 
 ## 一句话总结
 这篇论文不发明新结构，而是把"怎么造一个 SOTA 多模态奖励模型（MRM）"拆成范式、奖励头、正则化、数据、骨干/规模、集成六个维度逐一做消融，得出一份明确的"食谱"，并据此搭出 BaseReward——基于 Qwen2.5-VL-7B + 两层 SiLU MLP 奖励头 + 精挑混合偏好数据的简洁强基线，在 MM-RLHF-Reward Bench、VL-Reward Bench 等主流榜上刷新 SOTA，且推理远快于生成式奖励模型。

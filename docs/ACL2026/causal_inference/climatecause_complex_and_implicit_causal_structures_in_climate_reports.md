@@ -13,13 +13,17 @@ tags:
   - "IPCC报告"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/causal_inference/climatecause_complex_and_implicit_causal_structures_in_climate_reports/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/causal_inference/climatecause_complex_and_implicit_causal_structures_in_climate_reports/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ClimateCause: Complex and Implicit Causal Structures in Climate Reports
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.14856](https://arxiv.org/abs/2604.14856)  
 **代码**: [GitHub](https://github.com/laallein/ClimateCause)  
 **领域**: 因果推理 / 数据集  
-**关键词**: 因果发现, 气候变化, 隐式因果, 嵌套因果, IPCC报告
+**关键词**: 因果发现, 气候变化, 隐式因果, 嵌套因果, IPCC报告  
+**网页版**: [https://papernotes.org/ACL2026/causal_inference/climatecause_complex_and_implicit_causal_structures_in_climate_reports/](https://papernotes.org/ACL2026/causal_inference/climatecause_complex_and_implicit_causal_structures_in_climate_reports/)  
 
 ## 一句话总结
 ClimateCause 构建了首个针对气候报告中复杂和隐式因果结构的专家标注数据集（874 条因果关系），支持嵌套因果、多事件拆解、相关性方向和时空语境标注，并提出基于因果图语义复杂度的可读性度量，LLM 基准测试显示因果链推理仍是重要挑战。

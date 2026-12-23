@@ -12,13 +12,17 @@ tags:
   - "高性能服务器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/kimina_lean_server_a_high-performance_lean_server_for_large-scale_verification/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/kimina_lean_server_a_high-performance_lean_server_for_large-scale_verification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Kimina Lean Server: A High-Performance Lean Server for Large-Scale Verification
 
 **会议**: NeurIPS 2025 (MATH-AI Workshop)  
 **arXiv**: [2504.21230](https://arxiv.org/abs/2504.21230)  
 **代码**: [GitHub](https://github.com/project-numina/kimina-lean-server)  
 **领域**: 强化学习 / 定理证明  
-**关键词**: Lean 4, 定理证明, 形式化验证, 强化学习, 高性能服务器
+**关键词**: Lean 4, 定理证明, 形式化验证, 强化学习, 高性能服务器  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/kimina_lean_server_a_high-performance_lean_server_for_large-scale_verification/](https://papernotes.org/NeurIPS2025/reinforcement_learning/kimina_lean_server_a_high-performance_lean_server_for_large-scale_verification/)  
 
 ## 一句话总结
 

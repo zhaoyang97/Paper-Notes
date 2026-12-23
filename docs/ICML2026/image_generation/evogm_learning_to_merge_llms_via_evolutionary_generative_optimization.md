@@ -13,13 +13,17 @@ tags:
   - "Cycle Consistency"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/evogm_learning_to_merge_llms_via_evolutionary_generative_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/evogm_learning_to_merge_llms_via_evolutionary_generative_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EvoGM: Learning to Merge LLMs via Evolutionary Generative Optimization
 
 **会议**: ICML 2026  
 **arXiv**: [2605.29295](https://arxiv.org/abs/2605.29295)  
 **代码**: https://github.com/JiangTao97/evogm (有)  
 **领域**: 模型压缩 / LLM 合并 / 进化搜索  
-**关键词**: 模型合并, 任务向量, 进化算法, 生成式优化, Cycle Consistency
+**关键词**: 模型合并, 任务向量, 进化算法, 生成式优化, Cycle Consistency  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/evogm_learning_to_merge_llms_via_evolutionary_generative_optimization/](https://papernotes.org/ICML2026/image_generation/evogm_learning_to_merge_llms_via_evolutionary_generative_optimization/)  
 
 ## 一句话总结
 EvoGM 把"找 task-vector 合并系数 $\bm{\lambda}$"从手工设计变异算子的进化搜索改写成可学习的生成任务：用一对带 cycle-consistency 的 MLP 生成器从历史的 winner/loser 配对里学高性能区域的分布，并在外层套多轮"基底切换"逐步刷新专家池，在 GLUE 8 任务和 Qwen2.5-1.5B 10 模型 unseen 任务上分别比 PSO-Merging 的 SOTA 平均高约 1.4% 和明显领先。

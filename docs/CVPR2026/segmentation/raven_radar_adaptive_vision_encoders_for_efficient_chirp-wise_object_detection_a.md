@@ -13,13 +13,17 @@ tags:
   - "提前退出"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/raven_radar_adaptive_vision_encoders_for_efficient_chirp-wise_object_detection_a/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/raven_radar_adaptive_vision_encoders_for_efficient_chirp-wise_object_detection_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAVEN: Radar Adaptive Vision Encoders for Efficient Chirp-wise Object Detection and Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sen_RAVEN_Radar_Adaptive_Vision_Encoders_for_Efficient_Chirp-wise_Object_Detection_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 雷达感知 / 目标检测 / 自由空间分割  
-**关键词**: FMCW 雷达、状态空间模型、虚拟 MIMO、流式逐 chirp 推理、提前退出
+**关键词**: FMCW 雷达、状态空间模型、虚拟 MIMO、流式逐 chirp 推理、提前退出  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/raven_radar_adaptive_vision_encoders_for_efficient_chirp-wise_object_detection_a/](https://papernotes.org/CVPR2026/segmentation/raven_radar_adaptive_vision_encoders_for_efficient_chirp-wise_object_detection_a/)  
 
 ## 一句话总结
 RAVEN 把毫米波 FMCW 雷达的原始 ADC 流当作"按 chirp 到达的时序"来处理：用每接收通道独立的状态空间模型保住 MIMO 阵列的相位结构，再用一个轻量 cross-attention 当"可学习波束成形器"重建虚拟天线特征，并通过逐 chirp 提前退出在一帧还没收完时就出检测/分割结果，最终在两个车载雷达数据集上拿到 SOTA，同时把计算量压低多达 170×、端到端延迟降 4×。

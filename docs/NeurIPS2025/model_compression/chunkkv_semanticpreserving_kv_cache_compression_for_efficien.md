@@ -13,13 +13,17 @@ tags:
   - "memory efficiency"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/chunkkv_semanticpreserving_kv_cache_compression_for_efficien/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/chunkkv_semanticpreserving_kv_cache_compression_for_efficien/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChunkKV: Semantic-Preserving KV Cache Compression for Efficient Long-Context LLM Inference
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.00299](https://arxiv.org/abs/2502.00299)  
 **代码**: [https://github.com/NVIDIA/kvpress](https://github.com/NVIDIA/kvpress)  
 **领域**: 模型压缩  
-**关键词**: KV cache compression, semantic chunk, layer-wise index reuse, long-context inference, memory efficiency
+**关键词**: KV cache compression, semantic chunk, layer-wise index reuse, long-context inference, memory efficiency  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/chunkkv_semanticpreserving_kv_cache_compression_for_efficien/](https://papernotes.org/NeurIPS2025/model_compression/chunkkv_semanticpreserving_kv_cache_compression_for_efficien/)  
 
 ## 一句话总结
 ChunkKV 将 KV cache 压缩的基本单元从离散 token 提升为语义 chunk（连续 token 组），通过 chunk 级 attention score 聚合来选择保留哪些语义完整的片段，并利用 chunk 带来的高跨层索引相似性实现 layer-wise index reuse，在 10% 压缩率下比 SnapKV/PyramidKV 提升最高 8.7%，吞吐量提升 26.5%。

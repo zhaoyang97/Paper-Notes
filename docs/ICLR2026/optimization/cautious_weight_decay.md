@@ -13,13 +13,17 @@ tags:
   - "Lyapunov 分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/cautious_weight_decay/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/cautious_weight_decay/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cautious Weight Decay
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Gwe6gbGng5](https://openreview.net/forum?id=Gwe6gbGng5)  
 **代码**: 待确认  
 **领域**: optimization  
-**关键词**: 权重衰减, 优化器, 隐式正则化, 滑模动力学, Lyapunov 分析
+**关键词**: 权重衰减, 优化器, 隐式正则化, 滑模动力学, Lyapunov 分析  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/cautious_weight_decay/](https://papernotes.org/ICLR2026/optimization/cautious_weight_decay/)  
 
 ## 一句话总结
 本文提出 Cautious Weight Decay（CWD），一行代码、与优化器无关的改动：只在「优化器更新方向」与「参数符号」一致的坐标上施加权重衰减，从而保留原始损失目标（不再隐式优化一个被正则化/约束的代理目标），并在到达驻点流形后产生滑模动力学、趋向局部 Pareto 最优的小范数解；在 ADAMW / LION / MUON 上不加新超参即可一致降低语言模型预训练和 ImageNet 的最终 loss 与提升精度。

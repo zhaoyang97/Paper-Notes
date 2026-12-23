@@ -13,13 +13,17 @@ tags:
   - "安全 benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/breaking_agent_backbones_evaluating_the_security_of_backbone_llms_in_ai_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/breaking_agent_backbones_evaluating_the_security_of_backbone_llms_in_ai_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking Agent Backbones: Evaluating the Security of Backbone LLMs in AI Agents
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=kga18ld70t](https://openreview.net/forum?id=kga18ld70t)  
 **代码**: 开源 benchmark + 数据集 + 评测代码（论文承诺 release，b3 benchmark）  
 **领域**: Agent 安全 / LLM 安全 / 安全评测  
-**关键词**: agent 安全, 骨干 LLM, 威胁快照, 对抗攻击, 安全 benchmark
+**关键词**: agent 安全, 骨干 LLM, 威胁快照, 对抗攻击, 安全 benchmark  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/breaking_agent_backbones_evaluating_the_security_of_backbone_llms_in_ai_agents/](https://papernotes.org/ICLR2026/llm_safety/breaking_agent_backbones_evaluating_the_security_of_backbone_llms_in_ai_agents/)  
 
 ## 一句话总结
 作者提出 **threat snapshots（威胁快照）** 框架——把 AI agent 执行流里"LLM 漏洞真正发作的那一瞬间"单独切出来建模，再用 19 万条众包对抗攻击建成 **b3 benchmark**，对 34 个主流 LLM 做骨干安全性排名，发现"推理能力提升安全、模型尺寸与安全无关"等反直觉结论。

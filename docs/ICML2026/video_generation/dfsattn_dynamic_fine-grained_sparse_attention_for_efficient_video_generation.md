@@ -11,13 +11,17 @@ tags:
   - "动态掩码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_generation/dfsattn_dynamic_fine-grained_sparse_attention_for_efficient_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/dfsattn_dynamic_fine-grained_sparse_attention_for_efficient_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DFSAttn: Dynamic Fine-Grained Sparse Attention for Efficient Video Generation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.23445](https://arxiv.org/abs/2605.23445)  
 **代码**: 待确认  
 **领域**: 视频生成 / 扩散模型 / 模型压缩  
-**关键词**: 稀疏注意力, 视频生成, Hilbert 曲线, 动态掩码
+**关键词**: 稀疏注意力, 视频生成, Hilbert 曲线, 动态掩码  
+**网页版**: [https://papernotes.org/ICML2026/video_generation/dfsattn_dynamic_fine-grained_sparse_attention_for_efficient_video_generation/](https://papernotes.org/ICML2026/video_generation/dfsattn_dynamic_fine-grained_sparse_attention_for_efficient_video_generation/)  
 
 ## 一句话总结
 DFSAttn 通过 **3D Hilbert 曲线重排序** + **分层块评分** + **自适应掩码缓存**，实现了与全注意力相媲美的质量下 **2.1× 端到端加速**——解决了块稀疏注意力在高稀疏率（>80%）下质量下降的核心问题。

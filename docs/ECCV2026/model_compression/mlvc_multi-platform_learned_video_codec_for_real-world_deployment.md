@@ -13,13 +13,17 @@ tags:
   - "DCVC-RT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/model_compression/mlvc_multi-platform_learned_video_codec_for_real-world_deployment/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/model_compression/mlvc_multi-platform_learned_video_codec_for_real-world_deployment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MLVC: 面向真实部署的多平台学习式视频编解码器
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.28027](https://arxiv.org/abs/2606.28027)   
 **代码**: 论文声明 "Code will be released"（发表时未放出）  
 **领域**: 模型压缩 / 视频编解码  
-**关键词**: 学习式视频编码、跨平台一致性、熵编码、NPU 部署、DCVC-RT
+**关键词**: 学习式视频编码、跨平台一致性、熵编码、NPU 部署、DCVC-RT  
+**网页版**: [https://papernotes.org/ECCV2026/model_compression/mlvc_multi-platform_learned_video_codec_for_real-world_deployment/](https://papernotes.org/ECCV2026/model_compression/mlvc_multi-platform_learned_video_codec_for_real-world_deployment/)  
 
 ## 一句话总结
 把熵编码所需的 scale 参数从「网络实时算出来」改成「通过 hyperprior 确定性地传出来」，让神经视频编解码器第一次能在 Apple / Intel / Qualcomm 等异构 NPU 上「A 端编码、B 端解码」而不崩溃，同时靠门控记忆、ReGLU、长期参考帧恢复等一系列改进把跨平台约束带来的码率损失补回来，在视频会议基准上相对硬件 HEVC 拿到 >70% 的 BD-rate(MOS) 提升、三平台平均 100 FPS。

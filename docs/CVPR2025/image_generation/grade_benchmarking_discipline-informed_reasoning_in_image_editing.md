@@ -13,13 +13,17 @@ tags:
   - "评估协议"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/grade_benchmarking_discipline-informed_reasoning_in_image_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/grade_benchmarking_discipline-informed_reasoning_in_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GRADE: Benchmarking Discipline-Informed Reasoning in Image Editing
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12264](https://arxiv.org/abs/2603.12264)  
 **代码**: [https://github.com/VisionXLab/GRADE](https://github.com/VisionXLab/GRADE)  
 **领域**: 扩散模型 / 图像编辑  
-**关键词**: 图像编辑基准, 学科推理, 多模态模型评估, 知识密集型编辑, 评估协议
+**关键词**: 图像编辑基准, 学科推理, 多模态模型评估, 知识密集型编辑, 评估协议  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/grade_benchmarking_discipline-informed_reasoning_in_image_editing/](https://papernotes.org/CVPR2025/image_generation/grade_benchmarking_discipline-informed_reasoning_in_image_editing/)  
 
 ## 一句话总结
 本文提出GRADE——首个评估学科知识驱动的图像编辑能力的基准，涵盖10个学科领域520个样本，通过多维评估协议揭示了当前20个SOTA多模态模型在知识密集型编辑任务上的显著不足。

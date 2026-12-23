@@ -13,13 +13,17 @@ tags:
   - "DPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/weathersyn_an_instruction_tuning_mllm_for_weather_forecasting_report_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/weathersyn_an_instruction_tuning_mllm_for_weather_forecasting_report_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WeatherSyn: An Instruction Tuning MLLM For Weather Forecasting Report Generation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.07522](https://arxiv.org/abs/2605.07522)  
 **代码**: https://github.com/compasszzn/WeatherSyn (有)  
 **领域**: 多模态VLM / 气象AI / 报告生成  
-**关键词**: 天气预报报告、指令微调、aspect-controlled prompting、RFT、DPO
+**关键词**: 天气预报报告、指令微调、aspect-controlled prompting、RFT、DPO  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/weathersyn_an_instruction_tuning_mllm_for_weather_forecasting_report_generation/](https://papernotes.org/ICML2026/multimodal_vlm/weathersyn_an_instruction_tuning_mllm_for_weather_forecasting_report_generation/)  
 
 ## 一句话总结
 WeatherSyn 把气象预报员的报告写作流程拆解成"看图→列要点→出稿"的多模态指令任务，先建了首个覆盖 31 个美国城市、8 类天气要素的 WSInstruct 数据集，再用 SFT→RFT→DPO 三段式微调 Qwen3-VL-8B，让一个 8B 开源模型在多种评测指标上稳定打过 GPT-5-Nano、Claude-3.7-Sonnet 等闭源大模型，并对未见城市有零样本泛化能力。

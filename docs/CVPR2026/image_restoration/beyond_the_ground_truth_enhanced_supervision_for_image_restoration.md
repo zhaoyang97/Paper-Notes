@@ -13,13 +13,17 @@ tags:
   - "感知质量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/beyond_the_ground_truth_enhanced_supervision_for_image_restoration/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/beyond_the_ground_truth_enhanced_supervision_for_image_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond the Ground Truth: Enhanced Supervision for Image Restoration
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.03932](https://arxiv.org/abs/2512.03932)  
 **代码**: [项目页](https://hij1112.github.io/beyond-the-ground-truth/)  
 **领域**: 图像修复  
-**关键词**: 监督增强, 频域混合, 超分辨率, 输出精修网络, 感知质量
+**关键词**: 监督增强, 频域混合, 超分辨率, 输出精修网络, 感知质量  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/beyond_the_ground_truth_enhanced_supervision_for_image_restoration/](https://papernotes.org/CVPR2026/image_restoration/beyond_the_ground_truth_enhanced_supervision_for_image_restoration/)  
 
 ## 一句话总结
 提出通过超分辨率+频域自适应混合来增强现有数据集中次优GT图像的感知质量，并训练轻量级ORNet精修模块，无需修改预训练修复模型即可提升输出的感知质量。

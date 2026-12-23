@@ -13,13 +13,17 @@ tags:
   - "实例数量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_efficiency/understanding_llm_performance_degradation_in_multi-instance_processing_the_roles/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_efficiency/understanding_llm_performance_degradation_in_multi-instance_processing_the_roles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding LLM Performance Degradation in Multi-Instance Processing: The Roles of Instance Count and Context Length
 
 **会议**: ACL2026  
 **arXiv**: [2603.22608](https://arxiv.org/abs/2603.22608)  
 **代码**: https://github.com/jingxuanchen916/multi-instance-processing  
 **领域**: LLM效率 / 长上下文评测 / 多实例处理  
-**关键词**: 多实例处理, 长上下文, 聚合推理, 失败模式, 实例数量
+**关键词**: 多实例处理, 长上下文, 聚合推理, 失败模式, 实例数量  
+**网页版**: [https://papernotes.org/ACL2026/llm_efficiency/understanding_llm_performance_degradation_in_multi-instance_processing_the_roles/](https://papernotes.org/ACL2026/llm_efficiency/understanding_llm_performance_degradation_in_multi-instance_processing_the_roles/)  
 
 ## 一句话总结
 这篇论文系统评测 16 个 LLM 在 multi-instance processing 中的退化规律，发现性能下降不只是上下文变长造成的，实例数量本身对成功率的影响更强，尤其在 1,000 个以上实例时几乎所有模型都会崩溃且很少主动提醒用户。

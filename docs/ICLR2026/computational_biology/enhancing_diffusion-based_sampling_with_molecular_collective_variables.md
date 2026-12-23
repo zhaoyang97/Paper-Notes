@@ -15,6 +15,9 @@ tags:
   - "Schrödinger Bridge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/enhancing_diffusion-based_sampling_with_molecular_collective_variables/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/enhancing_diffusion-based_sampling_with_molecular_collective_variables/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Diffusion-Based Sampling with Molecular Collective Variables
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: 计算生物 / 分子模拟 / 扩散采样器  
 **关键词**: 玻尔兹曼生成器, 扩散采样器, 增强采样, 集体变量, well-tempered metadynamics, 自由能, Schrödinger Bridge  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/enhancing_diffusion-based_sampling_with_molecular_collective_variables/](https://papernotes.org/ICLR2026/computational_biology/enhancing_diffusion-based_sampling_with_molecular_collective_variables/)  
 
 ## 一句话总结
 把分子动力学里的"well-tempered metadynamics"沿集体变量（CV）施加在线排斥偏置的思想，嫁接到 state-of-the-art 的扩散采样器 ASBS 上，得到 WT-ASBS：训练中沿低维 CV 持续累积偏置逼出稀有构象、推理时按偏置重加权恢复玻尔兹曼分布，首次用扩散采样器以远低于 metadynamics 的墙钟时间采样了带键断裂/形成的反应能面。

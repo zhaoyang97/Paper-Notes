@@ -12,13 +12,17 @@ tags:
   - "探索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/improved_exploration_in_gflownets_via_enhanced_epistemic_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/improved_exploration_in_gflownets_via_enhanced_epistemic_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improved Exploration in GFlowNets via Enhanced Epistemic Neural Networks
 
 **会议**: ICML 2025  
 **arXiv**: [2506.16313](https://arxiv.org/abs/2506.16313)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: GFlowNets, 认知不确定性, Epistemic Neural Networks, Thompson采样, 探索
+**关键词**: GFlowNets, 认知不确定性, Epistemic Neural Networks, Thompson采样, 探索  
+**网页版**: [https://papernotes.org/ICML2025/others/improved_exploration_in_gflownets_via_enhanced_epistemic_neural_networks/](https://papernotes.org/ICML2025/others/improved_exploration_in_gflownets_via_enhanced_epistemic_neural_networks/)  
 
 ## 一句话总结
 将 Epistemic Neural Networks (ENN/epinet) 集成到 GFlowNets 中实现不确定性驱动的探索，提出 ENN-GFN-Enhanced 算法，在 HyperGrid 和序列生成任务上显著改善模式发现效率和分布学习质量。

@@ -15,13 +15,17 @@ tags:
   - "robotic manipulation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/robotics/drawer_digital_reconstruction_and_articulation_with_environment_realism/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/drawer_digital_reconstruction_and_articulation_with_environment_realism/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DRAWER: Digital Reconstruction and Articulation with Environment Realism
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.15278](https://arxiv.org/abs/2504.15278)  
 **机构**: UIUC / University of Washington / Allen Institute for AI / Cornell University
 **领域**: 机器人学 / 3D 重建  
-**关键词**: digital twin, articulated objects, Gaussian splatting, SDF, game engine, real-to-sim-to-real, robotic manipulation
+**关键词**: digital twin, articulated objects, Gaussian splatting, SDF, game engine, real-to-sim-to-real, robotic manipulation  
+**网页版**: [https://papernotes.org/CVPR2025/robotics/drawer_digital_reconstruction_and_articulation_with_environment_realism/](https://papernotes.org/CVPR2025/robotics/drawer_digital_reconstruction_and_articulation_with_environment_realism/)  
 
 ## 一句话总结
 提出 DRAWER 框架，从静态场景视频自动构建可交互数字孪生，结合 SDF + 高斯泼溅双场景表示实现高保真渲染和精细几何，支持铰接体识别与仿真、Unreal Engine 游戏创建、以及 real-to-sim-to-real 机器人策略迁移。

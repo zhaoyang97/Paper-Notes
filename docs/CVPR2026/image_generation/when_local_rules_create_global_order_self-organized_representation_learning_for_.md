@@ -13,13 +13,17 @@ tags:
   - "VAE 潜空间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/when_local_rules_create_global_order_self-organized_representation_learning_for_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/when_local_rules_create_global_order_self-organized_representation_learning_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Local Rules Create Global Order: Self-Organized Representation Learning for Latent Diffusion Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lian_When_Local_Rules_Create_Global_Order_Self-Organized_Representation_Learning_for_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 扩散模型 / 表示学习  
-**关键词**: 潜在扩散模型, 自组织, 表示学习, 局部吸引与排斥, VAE 潜空间
+**关键词**: 潜在扩散模型, 自组织, 表示学习, 局部吸引与排斥, VAE 潜空间  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/when_local_rules_create_global_order_self-organized_representation_learning_for_/](https://papernotes.org/CVPR2026/image_generation/when_local_rules_create_global_order_self-organized_representation_learning_for_/)  
 
 ## 一句话总结
 本文指出潜在扩散模型（LDM）的好坏取决于其 VAE 潜空间是否同时满足「局部平滑」与「全局弥散」，并提出 SORL——一种自下而上的训练范式，只用「局部吸引」和「局部排斥」两条简单局部规则，让这两种全局结构自发涌现，从而同时提升重建保真度与生成多样性。

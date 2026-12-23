@@ -13,13 +13,17 @@ tags:
   - "LLM safety"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/can_editing_llms_inject_harm/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/can_editing_llms_inject_harm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Editing LLMs Inject Harm?
 
 **会议**: AAAI2026  
 **arXiv**: [2407.20224](https://arxiv.org/abs/2407.20224)  
 **代码**: [llm-editing/editing-attack](https://github.com/llm-editing/editing-attack)  
 **领域**: AI安全  
-**关键词**: knowledge editing, Editing Attack, Misinformation Injection, Bias Injection, LLM safety
+**关键词**: knowledge editing, Editing Attack, Misinformation Injection, Bias Injection, LLM safety  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/can_editing_llms_inject_harm/](https://papernotes.org/AAAI2026/llm_safety/can_editing_llms_inject_harm/)  
 
 ## 一句话总结
 本文将知识编辑技术重新定义为一种新型 LLM 安全威胁（Editing Attack），系统性地研究了通过 ROME、FT、ICE 三种编辑方法向 LLM 注入虚假信息和偏见的可行性，发现其效果显著且极具隐蔽性。

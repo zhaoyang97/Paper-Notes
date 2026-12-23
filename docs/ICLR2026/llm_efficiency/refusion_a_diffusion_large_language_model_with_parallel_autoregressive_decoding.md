@@ -13,6 +13,9 @@ tags:
   - "自回归填充"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/refusion_a_diffusion_large_language_model_with_parallel_autoregressive_decoding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/refusion_a_diffusion_large_language_model_with_parallel_autoregressive_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReFusion: A Diffusion Large Language Model with Parallel Autoregressive Decoding
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **代码**: https://github.com/ML-GSAI/ReFusion  
 **模型**: https://huggingface.co/GSAI-ML/ReFusion  
 **领域**: LLM效率 / 扩散语言模型  
-**关键词**: 掩码扩散模型, 并行解码, KV缓存复用, 序列重组, 自回归填充
+**关键词**: 掩码扩散模型, 并行解码, KV缓存复用, 序列重组, 自回归填充  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/refusion_a_diffusion_large_language_model_with_parallel_autoregressive_decoding/](https://papernotes.org/ICLR2026/llm_efficiency/refusion_a_diffusion_large_language_model_with_parallel_autoregressive_decoding/)  
 
 ## 一句话总结
 ReFusion 把掩码扩散语言模型的并行解码从 token 级抬升到 slot（多 token 片段）级——slot 之间用扩散方式并行挑选、slot 内部用自回归串行填充，并在每步把已生成 slot 重排到掩码 slot 前面，从而同时拿到完整 KV 缓存复用和可控的学习复杂度，相比此前扩散模型平均提升 34% 性能、加速 18×，还在保持 2.33× 速度优势的同时逼近甚至超过强自回归模型。

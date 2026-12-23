@@ -13,13 +13,17 @@ tags:
   - "open-ended evaluation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/heurekabench_a_benchmarking_framework_for_ai_co-scientist/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/heurekabench_a_benchmarking_framework_for_ai_co-scientist/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HeurekaBench: A Benchmarking Framework for AI Co-scientist
 
 **会议**: ICLR 2026  
 **arXiv**: [2601.01678](https://arxiv.org/abs/2601.01678)  
 **代码**: [brbiclab.epfl.ch/projects/heurekabench](https://brbiclab.epfl.ch/projects/heurekabench)  
 **领域**: 计算生物  
-**关键词**: AI co-scientist, benchmark, scientific agents, single-cell biology, open-ended evaluation
+**关键词**: AI co-scientist, benchmark, scientific agents, single-cell biology, open-ended evaluation  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/heurekabench_a_benchmarking_framework_for_ai_co-scientist/](https://papernotes.org/ICLR2026/computational_biology/heurekabench_a_benchmarking_framework_for_ai_co-scientist/)  
 
 ## 一句话总结
 提出 HeurekaBench，一个基于真实科学工作流构建评测基准的框架，通过多LLM流水线从论文中提取可验证的科学洞见并生成开放式研究问题，用于评估AI co-scientist在数据驱动科学发现中的端到端能力。

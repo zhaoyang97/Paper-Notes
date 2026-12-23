@@ -13,13 +13,17 @@ tags:
   - "脑区 token"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/towards_interpretable_visual_decoding_with_attention_to_brain_representations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/towards_interpretable_visual_decoding_with_attention_to_brain_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Interpretable Visual Decoding with Attention to Brain Representations
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.23566](https://arxiv.org/abs/2509.23566)  
 **代码**: [GitHub](https://github.com/kriegeskorte-lab/NeuroAdapter)  
 **领域**: 脑机接口 / 视觉解码 / 医学影像  
-**关键词**: fMRI 视觉解码, 端到端脑-图像重建, 交叉注意力条件化, 双向可解释性, 脑区 token
+**关键词**: fMRI 视觉解码, 端到端脑-图像重建, 交叉注意力条件化, 双向可解释性, 脑区 token  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/towards_interpretable_visual_decoding_with_attention_to_brain_representations/](https://papernotes.org/ICLR2026/medical_imaging/towards_interpretable_visual_decoding_with_attention_to_brain_representations/)  
 
 ## 一句话总结
 

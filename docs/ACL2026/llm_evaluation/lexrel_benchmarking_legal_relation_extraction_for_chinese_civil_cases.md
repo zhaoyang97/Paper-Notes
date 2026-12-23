@@ -13,13 +13,17 @@ tags:
   - "关系分类体系"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/lexrel_benchmarking_legal_relation_extraction_for_chinese_civil_cases/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/lexrel_benchmarking_legal_relation_extraction_for_chinese_civil_cases/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LexRel: Benchmarking Legal Relation Extraction for Chinese Civil Cases
 
 **会议**: ACL 2026  
 **arXiv**: [2512.12643](https://arxiv.org/abs/2512.12643)  
 **代码**: [GitHub](https://github.com/thunlp/LexRel)  
 **领域**: LLM评测  
-**关键词**: 法律关系抽取, 中国民事案件, 法律知识图谱, 基准测试, 关系分类体系
+**关键词**: 法律关系抽取, 中国民事案件, 法律知识图谱, 基准测试, 关系分类体系  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/lexrel_benchmarking_legal_relation_extraction_for_chinese_civil_cases/](https://papernotes.org/ACL2026/llm_evaluation/lexrel_benchmarking_legal_relation_extraction_for_chinese_civil_cases/)  
 
 ## 一句话总结
 

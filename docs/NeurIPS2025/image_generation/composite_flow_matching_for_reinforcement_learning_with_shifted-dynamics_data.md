@@ -14,13 +14,17 @@ tags:
   - "离线数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/composite_flow_matching_for_reinforcement_learning_with_shifted-dynamics_data/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/composite_flow_matching_for_reinforcement_learning_with_shifted-dynamics_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Composite Flow Matching for Reinforcement Learning with Shifted-Dynamics Data
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.23062](https://arxiv.org/abs/2505.23062)  
 **代码**: [GitHub](https://github.com/Haichuan23/CompositeFlow)  
 **领域**: 图像生成  
-**关键词**: 强化学习, 流匹配, 最优传输, 动态偏移, Wasserstein距离, 离线数据
+**关键词**: 强化学习, 流匹配, 最优传输, 动态偏移, Wasserstein距离, 离线数据  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/composite_flow_matching_for_reinforcement_learning_with_shifted-dynamics_data/](https://papernotes.org/NeurIPS2025/image_generation/composite_flow_matching_for_reinforcement_learning_with_shifted-dynamics_data/)  
 
 ## 一句话总结
 

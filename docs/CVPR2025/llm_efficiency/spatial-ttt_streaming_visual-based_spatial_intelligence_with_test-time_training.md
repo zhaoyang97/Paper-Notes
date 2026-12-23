@@ -13,13 +13,17 @@ tags:
   - "长视频理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_efficiency/spatial-ttt_streaming_visual-based_spatial_intelligence_with_test-time_training/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_efficiency/spatial-ttt_streaming_visual-based_spatial_intelligence_with_test-time_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatial-TTT: Streaming Visual-based Spatial Intelligence with Test-Time Training
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12255](https://arxiv.org/abs/2603.12255)  
 **代码**: [https://liuff19.github.io/Spatial-TTT](https://liuff19.github.io/Spatial-TTT)  
 **领域**: LLM效率 / 空间智能  
-**关键词**: 测试时训练, 流式空间理解, 快速权重, 3D空间推理, 长视频理解
+**关键词**: 测试时训练, 流式空间理解, 快速权重, 3D空间推理, 长视频理解  
+**网页版**: [https://papernotes.org/CVPR2025/llm_efficiency/spatial-ttt_streaming_visual-based_spatial_intelligence_with_test-time_training/](https://papernotes.org/CVPR2025/llm_efficiency/spatial-ttt_streaming_visual-based_spatial_intelligence_with_test-time_training/)  
 
 ## 一句话总结
 

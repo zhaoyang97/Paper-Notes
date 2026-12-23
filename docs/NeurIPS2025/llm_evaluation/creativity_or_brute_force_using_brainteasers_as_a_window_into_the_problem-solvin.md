@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_evaluation/creativity_or_brute_force_using_brainteasers_as_a_window_into_the_problem-solvin/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/creativity_or_brute_force_using_brainteasers_as_a_window_into_the_problem-solvin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Creativity or Brute Force? Using Brainteasers as a Window into the Problem-Solving Abilities of Large Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.10844](https://arxiv.org/abs/2505.10844)  
 **代码**: [https://github.com/stephenxia1/brainteasers](https://github.com/stephenxia1/brainteasers)  
 **领域**: LLM评测  
-**关键词**: 脑筋急转弯, 创造性推理, 暴力搜索, 推理策略分析, benchmark
+**关键词**: 脑筋急转弯, 创造性推理, 暴力搜索, 推理策略分析, benchmark  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/creativity_or_brute_force_using_brainteasers_as_a_window_into_the_problem-solvin/](https://papernotes.org/NeurIPS2025/llm_evaluation/creativity_or_brute_force_using_brainteasers_as_a_window_into_the_problem-solvin/)  
 
 ## 一句话总结
 构建Braingle Brainteaser基准（242数学+236逻辑谜题），系统评估LLM在脑筋急转弯上的推理策略——发现模型有时能产生创造性洞察式解法，但也常在有巧妙解法可用时退回暴力穷举，且自纠错能力有限、将叙事→数学格式翻译可小幅提升性能。

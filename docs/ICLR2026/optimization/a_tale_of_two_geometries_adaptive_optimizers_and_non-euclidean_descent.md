@@ -13,13 +13,17 @@ tags:
   - "Nesterov加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/a_tale_of_two_geometries_adaptive_optimizers_and_non-euclidean_descent/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/a_tale_of_two_geometries_adaptive_optimizers_and_non-euclidean_descent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Tale of Two Geometries: Adaptive Optimizers and Non-Euclidean Descent
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=iaoAKDRAJQ](https://openreview.net/forum?id=iaoAKDRAJQ)  
 **代码**: 无（纯理论论文）  
 **领域**: 优化理论  
-**关键词**: 自适应优化器, 非欧几何, 自适应平滑度, 收敛分析, Nesterov加速
+**关键词**: 自适应优化器, 非欧几何, 自适应平滑度, 收敛分析, Nesterov加速  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/a_tale_of_two_geometries_adaptive_optimizers_and_non-euclidean_descent/](https://papernotes.org/ICLR2026/optimization/a_tale_of_two_geometries_adaptive_optimizers_and_non-euclidean_descent/)  
 
 ## 一句话总结
 这篇论文用"两种几何 / 两种平滑度"统一刻画了 Adam/Shampoo 这类自适应优化器与 SignGD/Muon 这类归一化最速下降（NSD）的关系：两者都在利用损失函数的非欧几何，但自适应优化器依赖一个更强的「自适应平滑度」$\Lambda_{\mathcal H}(f)$，而 NSD 依赖标准平滑度 $L_{\|\cdot\|_{\mathcal H}}(f)$；论文把自适应平滑度的分析从凸推广到非凸，并证明这个更强的假设确实能换来"标准平滑度下拿不到"的好处——Nesterov 加速率 $\tilde O(T^{-2})$ 与维度无关的随机收敛率。

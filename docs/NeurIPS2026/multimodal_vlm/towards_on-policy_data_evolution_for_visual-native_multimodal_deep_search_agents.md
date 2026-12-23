@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/towards_on-policy_data_evolution_for_visual-native_multimodal_deep_search_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/towards_on-policy_data_evolution_for_visual-native_multimodal_deep_search_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards On-Policy Data Evolution for Visual-Native Multimodal Deep Search Agents
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.10832](https://arxiv.org/abs/2605.10832)  
 **代码**: [https://github.com/JoeYing1019/ODE](https://github.com/JoeYing1019/ODE)  
 **领域**: 多模态 VLM  
-**关键词**: 多模态深度搜索, 智能体工具调用, 视觉持久化状态, 在线策略数据进化, 强化学习
+**关键词**: 多模态深度搜索, 智能体工具调用, 视觉持久化状态, 在线策略数据进化, 强化学习  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/towards_on-policy_data_evolution_for_visual-native_multimodal_deep_search_agents/](https://papernotes.org/NeurIPS2026/multimodal_vlm/towards_on-policy_data_evolution_for_visual-native_multimodal_deep_search_agents/)  
 
 ## 一句话总结
 提出支持中间视觉证据持久化复用的视觉原生 Agent Harness 与闭环在线策略数据进化（ODE）框架，打通工具生成图像可再次消费的工作流，并通过策略 rollout 轨迹诊断自适应调节任务合成难度与模式，使 Qwen3-VL 在 8 个多模态深度搜索基准上大幅提分并超越 Gemini-2.5 Pro。

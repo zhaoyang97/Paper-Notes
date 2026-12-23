@@ -13,13 +13,17 @@ tags:
   - "测试时扩展"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/vlm_reasoning/vrest_tree_search_vlm_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/vlm_reasoning/vrest_tree_search_vlm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VReST: Enhancing Reasoning in Large Vision-Language Models through Tree Search and Self-Reward Mechanism
 
 **会议**: ACL 2025  
 **arXiv**: [2506.08691](https://arxiv.org/abs/2506.08691)  
 **代码**: https://github.com/GaryJiajia/VReST  
 **领域**: 多模态VLM  
-**关键词**: 视觉语言模型、多模态推理、蒙特卡洛树搜索、自奖励、测试时扩展
+**关键词**: 视觉语言模型、多模态推理、蒙特卡洛树搜索、自奖励、测试时扩展  
+**网页版**: [https://papernotes.org/ACL2025/vlm_reasoning/vrest_tree_search_vlm_reasoning/](https://papernotes.org/ACL2025/vlm_reasoning/vrest_tree_search_vlm_reasoning/)  
 
 ## 一句话总结
 VReST 把蒙特卡洛树搜索（MCTS）搬到视觉语言模型（LVLM）上做多模态数学推理：每个树节点是一个推理步、每条路径是一条完整推理链，再用一套**不引入任何额外模型**的多模态自奖励（Self-Reward）给每步打分，从而在不训练的前提下系统地探索推理空间，在三个多模态数学推理基准上拿到 SOTA，并验证了多模态任务也存在测试时扩展律。

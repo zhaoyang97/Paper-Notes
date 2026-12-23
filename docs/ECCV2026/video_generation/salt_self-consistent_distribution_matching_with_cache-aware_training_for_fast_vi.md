@@ -12,13 +12,17 @@ tags:
   - "KV缓存感知训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/video_generation/salt_self-consistent_distribution_matching_with_cache-aware_training_for_fast_vi/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/salt_self-consistent_distribution_matching_with_cache-aware_training_for_fast_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Salt: Self-Consistent Distribution Matching with Cache-Aware Training for Fast Video Generation
 
 **会议**: ECCV 2026  
 **arXiv**: [2604.03118](https://arxiv.org/abs/2604.03118)  
 **代码**: 待确认  
 **领域**: 视频生成  
-**关键词**: 视频生成, 扩散模型蒸馏, 分布匹配蒸馏, 半群正则化, KV缓存感知训练
+**关键词**: 视频生成, 扩散模型蒸馏, 分布匹配蒸馏, 半群正则化, KV缓存感知训练  
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/salt_self-consistent_distribution_matching_with_cache-aware_training_for_fast_vi/](https://papernotes.org/ECCV2026/video_generation/salt_self-consistent_distribution_matching_with_cache-aware_training_for_fast_vi/)  
 
 ## 一句话总结
 Salt 提出 SC-DMD 框架，通过半群缺陷正则化（semigroup-defect regularizer）修复分布匹配蒸馏（DMD）在多步推理中的组合性缺陷，并结合缓存感知混合步数训练进一步提升自回归视频生成的稳定性，在 2-4 NFE 的极低推理预算下显著提升生成质量。

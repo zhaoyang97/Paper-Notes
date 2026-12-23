@@ -13,13 +13,17 @@ tags:
   - "ControlNet 引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/restore_text_first_enhance_image_later_two-stage_scene_text_image_super-resoluti/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/restore_text_first_enhance_image_later_two-stage_scene_text_image_super-resoluti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Restore Text First, Enhance Image Later: Two-Stage Scene Text Image Super-Resolution with Glyph Structure Guidance
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luo_Restore_Text_First_Enhance_Image_Later_Two-Stage_Scene_Text_Image_CVPR_2026_paper.html)  
 **代码**: 项目页（论文标注 "Project page: link"，未给出具体地址 ⚠️ 以原文为准）  
 **领域**: 图像恢复 / 超分辨率  
-**关键词**: 场景文字超分、字形结构、两阶段、扩散模型、ControlNet 引导
+**关键词**: 场景文字超分、字形结构、两阶段、扩散模型、ControlNet 引导  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/restore_text_first_enhance_image_later_two-stage_scene_text_image_super-resoluti/](https://papernotes.org/CVPR2026/image_restoration/restore_text_first_enhance_image_later_two-stage_scene_text_image_super-resoluti/)  
 
 ## 一句话总结
 TiGeSR 用"先修字、后修图"的两阶段范式把场景文字超分中"图像质量"与"文字可读性"的固有取舍拆开：先用扩散模型在文字区域重建精确字形结构，再把这些字形作为条件注入 ControlNet 做全图超分，并配套发布了首个最大变焦 ×14.29 的中文场景文字数据集 UZ-ST，在 Real-CE 与 UZ-ST 上的图像质量与 OCR 准确率都拿到 SOTA。

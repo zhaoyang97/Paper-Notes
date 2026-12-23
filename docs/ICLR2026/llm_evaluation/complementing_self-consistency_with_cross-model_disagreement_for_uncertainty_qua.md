@@ -13,13 +13,17 @@ tags:
   - "选择性预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/complementing_self-consistency_with_cross-model_disagreement_for_uncertainty_qua/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/complementing_self-consistency_with_cross-model_disagreement_for_uncertainty_qua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Complementing Self-Consistency with Cross-Model Disagreement for Uncertainty Quantification
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=lOoRJo8xWy](https://openreview.net/forum?id=lOoRJo8xWy)  
 **代码**: 待确认  
 **领域**: LLM评估 / 不确定性量化  
-**关键词**: 不确定性量化, 认知不确定性, 自一致性, 跨模型分歧, 选择性预测
+**关键词**: 不确定性量化, 认知不确定性, 自一致性, 跨模型分歧, 选择性预测  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/complementing_self-consistency_with_cross-model_disagreement_for_uncertainty_qua/](https://papernotes.org/ICLR2026/llm_evaluation/complementing_self-consistency_with_cross-model_disagreement_for_uncertainty_qua/)  
 
 ## 一句话总结
 针对自一致性（self-consistency）在「模型自信地答错」时失效的问题，本文用一组同量级、跨家族的开源 LLM 之间的**语义分歧**来估计认知不确定性（EU），把它加到原有的偶然不确定性（AU）上得到总不确定性（TU），在 5 个 7–9B 模型 × 10 个长文本生成任务上，TU 的校准（AUROC）和选择性弃答都稳定优于单用 AU，且只用纯文本输出、无需训练或访问 logits。

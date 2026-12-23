@@ -14,6 +14,9 @@ tags:
   - "monolithic backbone"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/from_pixels_to_words_--_towards_native_vision-language_primitives_at_scale/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/from_pixels_to_words_--_towards_native_vision-language_primitives_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Pixels to Words -- Towards Native Vision-Language Primitives at Scale
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/EvolvingLMMs-Lab/NEO](https://github.com/EvolvingLMMs-Lab/NEO)  
 **领域**: 多模态视觉语言模型 / 原生（单体）VLM  
 **关键词**: native VLM, early fusion, Native-RoPE, mixed attention, pre-Buffer, monolithic backbone  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/from_pixels_to_words_--_towards_native_vision-language_primitives_at_scale/](https://papernotes.org/ICLR2026/multimodal_vlm/from_pixels_to_words_--_towards_native_vision-language_primitives_at_scale/)  
 
 ## 一句话总结
 本文提出 NEO——一族从第一性原理构建的**原生（单体）VLM**，用统一的「native primitive」把视觉编码、跨模态对齐与推理融进单个 decoder-only backbone，借助解耦 T/H/W 的 Native-RoPE、图文混合注意力和可复用的 pre-Buffer，仅用 390M 图文样本就把原生 VLM 与同规模顶级模块化 VLM 的差距大幅缩小。

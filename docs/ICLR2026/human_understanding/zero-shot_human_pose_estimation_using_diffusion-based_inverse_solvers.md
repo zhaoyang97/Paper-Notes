@@ -13,13 +13,17 @@ tags:
   - "ΠGDM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/zero-shot_human_pose_estimation_using_diffusion-based_inverse_solvers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/zero-shot_human_pose_estimation_using_diffusion-based_inverse_solvers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Shot Human Pose Estimation Using Diffusion-Based Inverse Solvers
 
 **会议**: ICLR 2026  
 **论文**: [OpenReview / ICLR 2026 Conference Paper](https://iclrinpose-crypto.github.io/ICLRInPose/)  
 **代码**: https://iclrinpose-crypto.github.io/ICLRInPose/ (有，项目页 + 动画)  
 **领域**: 人体理解 / 人体姿态估计 / 扩散模型 / 逆问题求解  
-**关键词**: 稀疏传感器姿态估计、扩散逆问题、零样本泛化、逆运动学引导、ΠGDM
+**关键词**: 稀疏传感器姿态估计、扩散逆问题、零样本泛化、逆运动学引导、ΠGDM  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/zero-shot_human_pose_estimation_using_diffusion-based_inverse_solvers/](https://papernotes.org/ICLR2026/human_understanding/zero-shot_human_pose_estimation_using_diffusion-based_inverse_solvers/)  
 
 ## 一句话总结
 针对「只戴 VR 头显 + 两个手柄（3 个上半身传感器）就要恢复全身 22 关节姿态」的稀疏姿态估计任务，本文提出 **InPose**：把姿态拆成「与体型无关的旋转（scale-free pose）」和「依赖体型的关节位置（scale-dependent）」两部分，只用旋转去做条件扩散先验、把位置测量当作逆运动学似然项来引导去噪，从而**无需任何微调就能零样本泛化到不同体型的用户**。

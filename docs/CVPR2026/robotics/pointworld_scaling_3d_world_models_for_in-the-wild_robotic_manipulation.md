@@ -13,13 +13,17 @@ tags:
   - "跨本体迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/pointworld_scaling_3d_world_models_for_in-the-wild_robotic_manipulation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/pointworld_scaling_3d_world_models_for_in-the-wild_robotic_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PointWorld: Scaling 3D World Models for In-The-Wild Robotic Manipulation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_PointWorld_Scaling_3D_World_Models_for_In-The-Wild_Robotic_Manipulation_CVPR_2026_paper.html)  
 **代码**: 无（作者承诺开源 code/dataset/checkpoint，point-world.github.io）  
 **领域**: 机器人  
-**关键词**: 3D 世界模型, 点流, 机器人操作, MPC, 跨本体迁移
+**关键词**: 3D 世界模型, 点流, 机器人操作, MPC, 跨本体迁移  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/pointworld_scaling_3d_world_models_for_in-the-wild_robotic_manipulation/](https://papernotes.org/CVPR2026/robotics/pointworld_scaling_3d_world_models_for_in-the-wild_robotic_manipulation/)  
 
 ## 一句话总结
 PointWorld 把场景状态和机器人动作统一表示为同一套 3D 点流（3D point flow），用一个大型预训练点云骨干在约 200 万条轨迹上学习"给定动作后全场景点会怎么动"，从而让一个 checkpoint 在零样本、单张 RGB-D 输入下驱动真实机械臂完成刚体推、形变物体、铰接物体和工具使用等任务。

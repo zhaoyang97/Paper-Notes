@@ -13,13 +13,17 @@ tags:
   - "AI安全与对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/the_best_laid_schemes_coordinated_sabotage_and_monitoring_in_multi_agent_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/the_best_laid_schemes_coordinated_sabotage_and_monitoring_in_multi_agent_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Best-Laid SCHEMEs: Coordinated Sabotage and Monitoring in Multi-Agent Systems
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.29178](https://arxiv.org/abs/2605.29178)  
 **OpenReview**: [https://openreview.net/forum?id=4f5ZeIKhaC](https://openreview.net/forum?id=4f5ZeIKhaC)  
 **领域**: LLM Agent  
-**关键词**: 多智能体协同, 协同破坏, 智能体监控, 联合破坏基准, AI安全与对齐
+**关键词**: 多智能体协同, 协同破坏, 智能体监控, 联合破坏基准, AI安全与对齐  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/the_best_laid_schemes_coordinated_sabotage_and_monitoring_in_multi_agent_systems/](https://papernotes.org/NeurIPS2026/llm_agent/the_best_laid_schemes_coordinated_sabotage_and_monitoring_in_multi_agent_systems/)  
 
 ## 一句话总结
 本文构建了首个代码库级多智能体协同破坏与监控基准 SCHEME，发现前沿模型已具备极强的协同破坏能力（Gemini 3.1 Pro 达 84% 成功率），并系统证明可信监控器结合代码审查与通信追踪可实现极高检测率。

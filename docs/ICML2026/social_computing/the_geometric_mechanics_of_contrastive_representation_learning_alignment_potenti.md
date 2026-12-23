@@ -13,13 +13,17 @@ tags:
   - "Gibbs equilibrium"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/social_computing/the_geometric_mechanics_of_contrastive_representation_learning_alignment_potenti/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/social_computing/the_geometric_mechanics_of_contrastive_representation_learning_alignment_potenti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Geometric Mechanics of Contrastive Representation Learning: Alignment Potentials, Entropic Dispersion, and Cross-modal Divergence
 
 **会议**: ICML 2026  
 **arXiv**: [2601.19597](https://arxiv.org/abs/2601.19597)  
 **代码**: 无  
 **领域**: 表示学习理论 / 对比学习 / 多模态  
-**关键词**: InfoNCE、CLIP、Modality Gap、population energy、Gibbs equilibrium
+**关键词**: InfoNCE、CLIP、Modality Gap、population energy、Gibbs equilibrium  
+**网页版**: [https://papernotes.org/ICML2026/social_computing/the_geometric_mechanics_of_contrastive_representation_learning_alignment_potenti/](https://papernotes.org/ICML2026/social_computing/the_geometric_mechanics_of_contrastive_representation_learning_alignment_potenti/)  
 
 ## 一句话总结
 本文用测度论框架把 InfoNCE 损失提升到表示分布上的确定性"种群能量"，证明 unimodal 情形是凸的且收敛到唯一 Gibbs 平衡，而对称多模态情形会出现持续的负对称 KL 耦合，从几何上必然产生 modality gap。

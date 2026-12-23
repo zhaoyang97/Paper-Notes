@@ -12,13 +12,17 @@ tags:
   - "低秩近似"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/emloc_emulator-based_memory-efficient_fine-tuning_with_lora_correction/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/emloc_emulator-based_memory-efficient_fine-tuning_with_lora_correction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EMLoC: Emulator-based Memory-efficient Fine-tuning with LoRA Correction
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.12015](https://arxiv.org/abs/2506.12015)  
 **代码**: [https://hsi-che-lin.github.io/EMLoC](https://hsi-che-lin.github.io/EMLoC)  
 **领域**: 模型压缩  
-**关键词**: 内存高效微调, LoRA, 模型压缩, SVD, 低秩近似
+**关键词**: 内存高效微调, LoRA, 模型压缩, SVD, 低秩近似  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/emloc_emulator-based_memory-efficient_fine-tuning_with_lora_correction/](https://papernotes.org/NeurIPS2025/model_compression/emloc_emulator-based_memory-efficient_fine-tuning_with_lora_correction/)  
 
 ## 一句话总结
 EMLoC 通过对原始模型做 activation-aware SVD 构建轻量级 emulator 进行 LoRA 微调，并提出 LoRA 校正算法弥补 emulator 与原模型的不对齐，使得微调内存开销降至与推理持平，在单张 24GB GPU 上即可微调 38B 模型。

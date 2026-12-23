@@ -13,13 +13,17 @@ tags:
   - "SMILES 生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/spectrallm_uncovering_the_ability_of_llms_for_molecular_structure_elucidation_fr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/spectrallm_uncovering_the_ability_of_llms_for_molecular_structure_elucidation_fr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpectraLLM: Uncovering the Ability of LLMs for Molecular Structure Elucidation from Multi-Spectral Data
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=J5XUzUW8o3](https://openreview.net/forum?id=J5XUzUW8o3)  
 **代码**: https://github.com/OPilgrim/SpectraLLM  
 **领域**: 计算生物 / AI for Science / LLM 推理  
-**关键词**: 分子结构解析, 多光谱, 大语言模型, LoRA, SMILES 生成
+**关键词**: 分子结构解析, 多光谱, 大语言模型, LoRA, SMILES 生成  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/spectrallm_uncovering_the_ability_of_llms_for_molecular_structure_elucidation_fr/](https://papernotes.org/ICLR2026/computational_biology/spectrallm_uncovering_the_ability_of_llms_for_molecular_structure_elucidation_fr/)  
 
 ## 一句话总结
 SpectraLLM 把 IR / Raman / UV-Vis / NMR / MS 等异构光谱统一翻译成自然语言提示，喂给一个 LoRA 微调的 Qwen3，让它端到端地自回归生成分子的 SMILES 结构；在四个公开基准上全面超越各单模态专用 baseline，并且越多光谱联合输入、预测越准。

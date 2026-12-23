@@ -13,6 +13,9 @@ tags:
   - "可证伪性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/causal_inference/formalizing_and_falsifying_causal_pathways_of_rare_events/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/causal_inference/formalizing_and_falsifying_causal_pathways_of_rare_events/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Formalizing and Falsifying Causal Pathways of Rare Events
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 因果推断 / 可解释 AI / 罕见事件根因分析  
 **关键词**: 因果通路, 罕见事件, 解释分数, 因果抽象, 可证伪性  
+**网页版**: [https://papernotes.org/ICML2026/causal_inference/formalizing_and_falsifying_causal_pathways_of_rare_events/](https://papernotes.org/ICML2026/causal_inference/formalizing_and_falsifying_causal_pathways_of_rare_events/)  
 
 ## 一句话总结
 本文把罕见事件的"口头因果解释"形式化为 **causal pathway**——一个由二值化事件构成的子图，并定义 **pathway explanation score** 来量化"根因 + 中介通路"对目标事件的解释力，得到一套可证伪的因果解释评价框架。

@@ -13,13 +13,17 @@ tags:
   - "安全评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_alignment/beyond_the_tip_of_efficiency_uncovering_the_submerged_threats_of_jailbreak_attac/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/beyond_the_tip_of_efficiency_uncovering_the_submerged_threats_of_jailbreak_attac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond the Tip of Efficiency: Uncovering the Submerged Threats of Jailbreak Attacks in Small Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2502.19883](https://arxiv.org/abs/2502.19883)  
 **代码**: 无  
 **领域**: LLM对齐 / AI安全  
-**关键词**: 小语言模型, 越狱攻击, SLM安全, 模型压缩, 安全评估
+**关键词**: 小语言模型, 越狱攻击, SLM安全, 模型压缩, 安全评估  
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/beyond_the_tip_of_efficiency_uncovering_the_submerged_threats_of_jailbreak_attac/](https://papernotes.org/ACL2025/llm_alignment/beyond_the_tip_of_efficiency_uncovering_the_submerged_threats_of_jailbreak_attac/)  
 
 ## 一句话总结
 系统评估 13 个 SOTA 小语言模型（<4B参数）在 5 种越狱攻击下的安全性，发现 SLM 虽能抵御直接攻击但在越狱攻击下显著比大模型脆弱，进一步分析了架构压缩、量化和知识蒸馏等 SLM 技术对安全性的影响。

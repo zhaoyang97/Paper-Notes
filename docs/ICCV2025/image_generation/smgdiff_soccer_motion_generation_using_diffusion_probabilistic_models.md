@@ -13,13 +13,17 @@ tags:
   - "character control"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/smgdiff_soccer_motion_generation_using_diffusion_probabilistic_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/smgdiff_soccer_motion_generation_using_diffusion_probabilistic_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SMGDiff: Soccer Motion Generation using Diffusion Probabilistic Models
 
 **会议**: ICCV 2025  
 **arXiv**: [2411.16216](https://arxiv.org/abs/2411.16216)  
 **代码**: [https://github.com/SMGDiff/SMGDiff](https://github.com/SMGDiff/SMGDiff)  
 **领域**: 图像生成  
-**关键词**: motion generation, diffusion model, soccer animation, human-object interaction, character control
+**关键词**: motion generation, diffusion model, soccer animation, human-object interaction, character control  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/smgdiff_soccer_motion_generation_using_diffusion_probabilistic_models/](https://papernotes.org/ICCV2025/image_generation/smgdiff_soccer_motion_generation_using_diffusion_probabilistic_models/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "优先级推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/ava_attentive_vlm_agent_for_mastering_starcraft_ii/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/ava_attentive_vlm_agent_for_mastering_starcraft_ii/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AVA: Attentive VLM Agent for Mastering StarCraft II
 
 **会议**: ACL 2026  
 **arXiv**: [2503.05383](https://arxiv.org/abs/2503.05383)  
 **代码**: https://github.com/camel-ai/VLM-Play-StarCraft2  
 **领域**: LLM Agent / 多模态游戏 / VLM 决策  
-**关键词**: 星际争霸 II, 多模态 RL, 零样本 VLM, 跨范式 benchmark, 优先级推理
+**关键词**: 星际争霸 II, 多模态 RL, 零样本 VLM, 跨范式 benchmark, 优先级推理  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/ava_attentive_vlm_agent_for_mastering_starcraft_ii/](https://papernotes.org/ACL2026/llm_agent/ava_attentive_vlm_agent_for_mastering_starcraft_ii/)  
 
 ## 一句话总结
 本文提出 AVACraft——首个同时支持 MARL 和 VLM 两种决策范式的星际争霸 II 多模态基准（21 场景 / RGB+文本+结构化状态），并给出 VLM 基线 AVA（多模态优先级推理 + RAG + 动态角色分配），实验显示在基础 3m 场景 MARL 训练 5M 步只能到 19–27% 胜率，而 VLM 零样本就能拿到 75–90%。

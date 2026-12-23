@@ -13,6 +13,9 @@ tags:
   - "安全评测基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_safety/decodingtrust-agent_platform_dtap_a_controllable_and_interactive_red-teaming_pla/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/decodingtrust-agent_platform_dtap_a_controllable_and_interactive_red-teaming_pla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DecodingTrust-Agent Platform (DTap): A Controllable and Interactive Red-Teaming Platform for AI Agents
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=q1jd5DsPfx](https://openreview.net/forum?id=q1jd5DsPfx)  
 **代码**: [https://decodingtrust-agent.com](https://decodingtrust-agent.com)  
 **领域**: LLM 安全  
-**关键词**: AI Agent 红队测试, 提示注入, 工具投毒, 可控仿真平台, 安全评测基准
+**关键词**: AI Agent 红队测试, 提示注入, 工具投毒, 可控仿真平台, 安全评测基准  
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/decodingtrust-agent_platform_dtap_a_controllable_and_interactive_red-teaming_pla/](https://papernotes.org/ICLR2027/llm_safety/decodingtrust-agent_platform_dtap_a_controllable_and_interactive_red-teaming_pla/)  
 
 ## 一句话总结
 本文提出面向 AI 智能体的全栈可控交互式红队仿真平台 DTap（覆盖 14 个高风险领域、50+ 真实应用仿真环境与 1000+ MCP 工具）、自主红队智能体 DTap-Red 以及政策驱动的 6,682 条基准数据集 DTap-Bench，系统揭示了主流智能体框架在间接与直接威胁模型下的高攻击成功率（最高分别达 55.7% 与 59.6%）及框架层安全瓶颈。

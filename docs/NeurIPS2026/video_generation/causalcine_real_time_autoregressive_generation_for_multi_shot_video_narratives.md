@@ -13,13 +13,17 @@ tags:
   - "实时生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/video_generation/causalcine_real_time_autoregressive_generation_for_multi_shot_video_narratives/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/causalcine_real_time_autoregressive_generation_for_multi_shot_video_narratives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CausalCine: Real-Time Autoregressive Generation for Multi-Shot Video Narratives
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.12496](https://arxiv.org/abs/2605.12496)  
 **论文**: [https://arxiv.org/abs/2605.12496](https://arxiv.org/abs/2605.12496)  
 **领域**: 视频生成  
-**关键词**: 自回归视频生成, 多镜头叙事, 内容感知记忆路由, 分布匹配蒸馏, 实时生成
+**关键词**: 自回归视频生成, 多镜头叙事, 内容感知记忆路由, 分布匹配蒸馏, 实时生成  
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/causalcine_real_time_autoregressive_generation_for_multi_shot_video_narratives/](https://papernotes.org/NeurIPS2026/video_generation/causalcine_real_time_autoregressive_generation_for_multi_shot_video_narratives/)  
 
 ## 一句话总结
 针对自回归长视频生成在多镜头叙事中易陷入动作停滞和语义漂移的缺陷，CausalCine 提出先在长序列多镜头数据上进行因果自回归微调、引入无参数的内容感知记忆路由（CAMR）检索跨镜头语义，再结合 DMD 与对抗正则化蒸馏出 4 步实时生成器，实现了 16 FPS 的在线多镜头流式生成。

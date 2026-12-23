@@ -13,6 +13,9 @@ tags:
   - "模型无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/muse_model-agnostic_tabular_watermarking_via_multi-sample_selection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/muse_model-agnostic_tabular_watermarking_via_multi-sample_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MUSE: Model-Agnostic Tabular Watermarking via Multi-Sample Selection
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 已开源（论文中提供链接）  
 **领域**: 安全  
 **关键词**: 表格数据水印, 生成式水印, 多采样选择, 分布保持, 模型无关  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/muse_model-agnostic_tabular_watermarking_via_multi-sample_selection/](https://papernotes.org/ICLR2026/llm_safety/muse_model-agnostic_tabular_watermarking_via_multi-sample_selection/)  
 
 ## 一句话总结
 MUSE 提出一种"多采样选择"的表格数据水印范式：对每行生成多个候选样本，用一个带密钥的打分函数挑出得分最高的那个，从而绕开扩散模型 DDIM 反演不可靠的难题，做到模型无关、可校准、低失真。

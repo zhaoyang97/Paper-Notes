@@ -13,13 +13,17 @@ tags:
   - "LLM cognitive abilities"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/theory_of_mind_llm/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/theory_of_mind_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Theory of Mind in Large Language Models: Assessment and Enhancement
 
 **会议**: ACL 2025  
 **arXiv**: [2505.00026](https://arxiv.org/abs/2505.00026)  
 **代码**: 无  
 **领域**: LLM / NLP  
-**关键词**: Theory of Mind, ToM, benchmark survey, belief reasoning, LLM cognitive abilities
+**关键词**: Theory of Mind, ToM, benchmark survey, belief reasoning, LLM cognitive abilities  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/theory_of_mind_llm/](https://papernotes.org/ACL2025/llm_nlp/theory_of_mind_llm/)  
 
 ## 一句话总结
 系统综述了 LLM 的心智理论（ToM）能力的评估基准（10+ story-based benchmarks）和增强策略（prompt-only 和 fine-tuning 两类方法），指出当前 LLM 在 ToM 推理上仍有显著不足，并提出未来方向。

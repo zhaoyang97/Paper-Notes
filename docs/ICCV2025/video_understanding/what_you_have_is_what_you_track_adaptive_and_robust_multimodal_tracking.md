@@ -13,13 +13,17 @@ tags:
   - "自适应复杂度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_understanding/what_you_have_is_what_you_track_adaptive_and_robust_multimodal_tracking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/what_you_have_is_what_you_track_adaptive_and_robust_multimodal_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What You Have is What You Track: Adaptive and Robust Multimodal Tracking
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.05899](https://arxiv.org/abs/2507.05899)  
 **代码**: 即将公开  
 **领域**: 视频理解 / 目标跟踪 / 多模态融合  
-**关键词**: 多模态跟踪, 缺失模态, Mixture-of-Experts, 视频级Masking, 自适应复杂度
+**关键词**: 多模态跟踪, 缺失模态, Mixture-of-Experts, 视频级Masking, 自适应复杂度  
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/what_you_have_is_what_you_track_adaptive_and_robust_multimodal_tracking/](https://papernotes.org/ICCV2025/video_understanding/what_you_have_is_what_you_track_adaptive_and_robust_multimodal_tracking/)  
 
 ## 一句话总结
 

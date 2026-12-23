@@ -13,13 +13,17 @@ tags:
   - "因果三平面"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/video_generation/seeing_the_wind_from_a_falling_leaf/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_generation/seeing_the_wind_from_a_falling_leaf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing the Wind from a Falling Leaf
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.00762](https://arxiv.org/abs/2512.00762)  
 **代码**: [项目页面](https://chaoren2357.github.io/seeingthewind/)  
 **领域**: 视频生成  
-**关键词**: 不可见力场恢复, 可微物理模拟, 逆图形学, 3D高斯, 因果三平面
+**关键词**: 不可见力场恢复, 可微物理模拟, 逆图形学, 3D高斯, 因果三平面  
+**网页版**: [https://papernotes.org/NeurIPS2025/video_generation/seeing_the_wind_from_a_falling_leaf/](https://papernotes.org/NeurIPS2025/video_generation/seeing_the_wind_from_a_falling_leaf/)  
 
 ## 一句话总结
 

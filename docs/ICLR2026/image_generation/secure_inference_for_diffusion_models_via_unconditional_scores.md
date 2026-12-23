@@ -13,13 +13,17 @@ tags:
   - "无条件生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/secure_inference_for_diffusion_models_via_unconditional_scores/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/secure_inference_for_diffusion_models_via_unconditional_scores/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Secure Inference for Diffusion Models via Unconditional Scores
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6t9YPOZH0w](https://openreview.net/forum?id=6t9YPOZH0w)  
 **代码**: 无  
 **领域**: 扩散模型 / 隐私保护推理  
-**关键词**: 安全推理, 扩散模型, 多项式逼近, 分数引导, 无条件生成
+**关键词**: 安全推理, 扩散模型, 多项式逼近, 分数引导, 无条件生成  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/secure_inference_for_diffusion_models_via_unconditional_scores/](https://papernotes.org/ICLR2026/image_generation/secure_inference_for_diffusion_models_via_unconditional_scores/)  
 
 ## 一句话总结
 针对扩散模型在安全多方计算（MPC）下推理太慢的问题，本文用更激进的低次多项式逼近来加速非线性算子，再用「在明文里无误差跑出的无条件分数」去纠正被逼近误差污染的条件分数，从而在几乎不增加开销的前提下把激进逼近导致的画质损失大幅找回。

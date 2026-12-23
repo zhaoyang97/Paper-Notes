@@ -13,13 +13,17 @@ tags:
   - "模态偏置"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/xmodbench_benchmarking_cross-modal_capabilities_and_consistency_in_omni-language/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/xmodbench_benchmarking_cross-modal_capabilities_and_consistency_in_omni-language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # XModBench: Benchmarking Cross-Modal Capabilities and Consistency in Omni-Language Models
 
 **会议**: ICLR 2026  
 **论文**: [Project Page](https://github.com/XingruiWang/XModBench)  
 **代码**: https://github.com/XingruiWang/XModBench (有)  
 **领域**: 多模态VLM  
-**关键词**: 全模态大模型, 跨模态一致性, 音视频文本, 评测基准, 模态偏置
+**关键词**: 全模态大模型, 跨模态一致性, 音视频文本, 评测基准, 模态偏置  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/xmodbench_benchmarking_cross-modal_capabilities_and_consistency_in_omni-language/](https://papernotes.org/ICLR2026/multimodal_vlm/xmodbench_benchmarking_cross-modal_capabilities_and_consistency_in_omni-language/)  
 
 ## 一句话总结
 XModBench 是首个"三模态全平衡"的多选题评测基准，用 6.1 万道把同一语义在 音/图/文 三种模态、6 种"上下文→候选"方向上各问一遍的题目，专门诊断全模态大模型（OLLM）到底是真做到了模态无关推理，还是在偷偷依赖某种模态的表层特征——结论是连最强的 Gemini 2.5 Pro 都远没达标。

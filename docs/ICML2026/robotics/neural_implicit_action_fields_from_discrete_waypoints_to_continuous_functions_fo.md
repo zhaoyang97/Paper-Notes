@@ -13,6 +13,9 @@ tags:
   - "动作分块"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/neural_implicit_action_fields_from_discrete_waypoints_to_continuous_functions_fo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/neural_implicit_action_fields_from_discrete_waypoints_to_continuous_functions_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Implicit Action Fields: From Discrete Waypoints to Continuous Functions for Vision-Language-Action Models
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 机器人 / VLA / 具身智能  
 **关键词**: VLA, SIREN, 隐式神经表示, 阻抗控制, 动作分块  
+**网页版**: [https://papernotes.org/ICML2026/robotics/neural_implicit_action_fields_from_discrete_waypoints_to_continuous_functions_fo/](https://papernotes.org/ICML2026/robotics/neural_implicit_action_fields_from_discrete_waypoints_to_continuous_functions_fo/)  
 
 ## 一句话总结
 NIAF 把 VLA 模型的"动作块"从一串离散 waypoint 改成一个连续时间函数 $\mathcal{A}(\tau)=\Phi(\tau;\theta)$，让 MLLM 当 SIREN 的"分层频谱调制器"输出参数 $\theta$，从而获得 $C^\infty$ 平滑轨迹、任意频率查询和解析可导的速度/加加速度信号，在 CALVIN/LIBERO 上刷 SOTA 并在真机阻抗控制上消除抖动。

@@ -13,13 +13,17 @@ tags:
   - "相似度矩阵"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/time_series/sattc_structure-aware_label-free_test-time_calibration_for_cross-subject_eeg-to-/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/time_series/sattc_structure-aware_label-free_test-time_calibration_for_cross-subject_eeg-to-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SATTC: Structure-Aware Label-Free Test-Time Calibration for Cross-Subject EEG-to-Image Retrieval
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.20738](https://arxiv.org/abs/2603.20738)  
 **代码**: [https://github.com/QunjieHuang/SATTC-CVPR2026](https://github.com/QunjieHuang/SATTC-CVPR2026)  
 **领域**: 时间序列  
-**关键词**: EEG解码, 跨被试检索, 无标签校准, hubness缓解, 相似度矩阵
+**关键词**: EEG解码, 跨被试检索, 无标签校准, hubness缓解, 相似度矩阵  
+**网页版**: [https://papernotes.org/CVPR2026/time_series/sattc_structure-aware_label-free_test-time_calibration_for_cross-subject_eeg-to-/](https://papernotes.org/CVPR2026/time_series/sattc_structure-aware_label-free_test-time_calibration_for_cross-subject_eeg-to-/)  
 
 ## 一句话总结
 

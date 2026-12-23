@@ -13,13 +13,17 @@ tags:
   - "证据链推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/medtvt-r1_a_multimodal_llm_empowering_medical_reasoning_and_diagnosis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/medtvt-r1_a_multimodal_llm_empowering_medical_reasoning_and_diagnosis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedTVT-R1: A Multimodal LLM Empowering Medical Reasoning and Diagnosis
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_MedTVT-R1_A_Multimodal_LLM_Empowering_Medical_Reasoning_and_Diagnosis_CVPR_2026_paper.html)  
 **代码**: https://github.com/keke-nice/MedTVT-R1 （有）  
 **领域**: 医学图像 / 多模态VLM  
-**关键词**: 多模态医学诊断、ECG-CXR-LAB 三模态、模态感知层、GRPO、证据链推理
+**关键词**: 多模态医学诊断、ECG-CXR-LAB 三模态、模态感知层、GRPO、证据链推理  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/medtvt-r1_a_multimodal_llm_empowering_medical_reasoning_and_diagnosis/](https://papernotes.org/CVPR2026/medical_imaging/medtvt-r1_a_multimodal_llm_empowering_medical_reasoning_and_diagnosis/)  
 
 ## 一句话总结
 MedTVT-R1 把同一病人的心电图（时序）、胸片（图像）和化验单（表格）三种异构数据统一喂进一个 MLLM，靠"模态感知层 + 证据链指令数据 + GRPO 强化微调"实现可解释的多病共诊，在临床效价（F1、AUC）和长文本诊断生成上同时超过通用与医疗专用 MLLM。

@@ -13,13 +13,17 @@ tags:
   - "解码策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/cyclicreflex_improving_reasoning_models_via_cyclical_reflection_token_scheduling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/cyclicreflex_improving_reasoning_models_via_cyclical_reflection_token_scheduling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CyclicReflex: Improving Reasoning Models via Cyclical Reflection Token Scheduling
 
 **会议**: ICLR 2026  
 **arXiv**: [2506.11077](https://arxiv.org/abs/2506.11077)  
 **代码**: [https://github.com/OPTML-Group/CyclicReflex](https://github.com/OPTML-Group/CyclicReflex)  
 **领域**: LLM Reasoning  
-**关键词**: 大语言推理模型, 反思token调度, 测试时缩放, 周期性学习率, 解码策略
+**关键词**: 大语言推理模型, 反思token调度, 测试时缩放, 周期性学习率, 解码策略  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/cyclicreflex_improving_reasoning_models_via_cyclical_reflection_token_scheduling/](https://papernotes.org/ICLR2026/llm_reasoning/cyclicreflex_improving_reasoning_models_via_cyclical_reflection_token_scheduling/)  
 
 ## 一句话总结
 将推理过程中的反思token（如"wait"、"but"）视为可调度的"资源"，借鉴优化中周期性学习率的思想，提出CyclicReflex——一种免训练的解码策略，通过三角波形动态调控反思token的logit，在多个数学推理基准上（MATH500, AIME2024/2025, AMC2023）一致性提升1.5B-8B模型准确率。

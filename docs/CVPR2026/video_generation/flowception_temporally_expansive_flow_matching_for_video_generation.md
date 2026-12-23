@@ -12,13 +12,17 @@ tags:
   - "帧插入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/flowception_temporally_expansive_flow_matching_for_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/flowception_temporally_expansive_flow_matching_for_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flowception: Temporally Expansive Flow Matching for Video Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ifriqi_Flowception_Temporally_Expansive_Flow_Matching_for_Video_Generation_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 视频生成 / 流匹配  
-**关键词**: 流匹配, 视频生成, 非自回归, 变长生成, 帧插入
+**关键词**: 流匹配, 视频生成, 非自回归, 变长生成, 帧插入  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/flowception_temporally_expansive_flow_matching_for_video_generation/](https://papernotes.org/CVPR2026/video_generation/flowception_temporally_expansive_flow_matching_for_video_generation/)  
 
 ## 一句话总结
 Flowception 把"连续流匹配去噪"和"离散帧插入"两件事编织进同一条概率路径，让一个非自回归模型在采样过程中既能任意顺序地往序列里插帧、又能同时把已有帧逐步去噪，从而做到变长视频生成，并在 FVD / VBench 上同时超过全序列与自回归两条基线，训练 FLOPs 还省了约 3 倍。

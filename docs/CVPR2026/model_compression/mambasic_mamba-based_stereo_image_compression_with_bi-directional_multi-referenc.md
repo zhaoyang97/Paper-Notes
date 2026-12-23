@@ -13,13 +13,17 @@ tags:
   - "视角间冗余"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/mambasic_mamba-based_stereo_image_compression_with_bi-directional_multi-referenc/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/mambasic_mamba-based_stereo_image_compression_with_bi-directional_multi-referenc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MambaSIC: Mamba-based Stereo Image Compression with Bi-directional Multi-reference Entropy Model
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qin_MambaSIC_Mamba-based_Stereo_Image_Compression_with_Bi-directional_Multi-reference_Entropy_Model_CVPR_2026_paper.html)  
 **代码**: 无（论文未公开链接）  
 **领域**: 模型压缩 / 图像压缩 / 状态空间模型  
-**关键词**: 立体图像压缩、Mamba、视觉状态空间、棋盘熵模型、视角间冗余
+**关键词**: 立体图像压缩、Mamba、视觉状态空间、棋盘熵模型、视角间冗余  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/mambasic_mamba-based_stereo_image_compression_with_bi-directional_multi-referenc/](https://papernotes.org/CVPR2026/model_compression/mambasic_mamba-based_stereo_image_compression_with_bi-directional_multi-referenc/)  
 
 ## 一句话总结
 MambaSIC 用线性复杂度的 Mamba 视觉状态空间块（Stereo VSSB）替代立体图像压缩中昂贵的交叉注意力来传递视角间上下文，并配上一个棋盘划分的双向多参考熵模型替代逐空间自回归，使得在 InStereo2K / Cityscapes 上既刷新率失真性能（BD-PSNR 提升），又把编解码延迟压到 1.26s（比 SOTA 的 BiSIC 快约 62×）。

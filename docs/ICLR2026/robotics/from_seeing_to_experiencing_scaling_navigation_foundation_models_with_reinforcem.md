@@ -13,6 +13,9 @@ tags:
   - "3DGS 仿真 Benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/from_seeing_to_experiencing_scaling_navigation_foundation_models_with_reinforcem/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/from_seeing_to_experiencing_scaling_navigation_foundation_models_with_reinforcem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Seeing to Experiencing: Scaling Navigation Foundation Models with Reinforcement Learning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://vail-ucla.github.io/S2E](https://vail-ucla.github.io/S2E)（项目主页，代码待开源）  
 **领域**: 机器人 / 具身导航 / 导航基础模型  
 **关键词**: 导航基础模型, 强化学习后训练, 残差注意力, 锚点分布匹配, 3DGS 仿真 Benchmark  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/from_seeing_to_experiencing_scaling_navigation_foundation_models_with_reinforcem/](https://papernotes.org/ICLR2026/robotics/from_seeing_to_experiencing_scaling_navigation_foundation_models_with_reinforcem/)  
 
 ## 一句话总结
 S2E 提出"从看到到体验"的混合学习框架：先在 100 小时真实导航视频上用锚点引导的高斯混合分布做预训练，再用一个零初始化的残差注意力模块在仿真中做 RL 后训练，只更新交叉注意力分支即可注入避障/避人的反应式能力，让导航基础模型突破纯离线数据的 scaling 天花板，并零样本迁移到真实轮式与四足机器人。

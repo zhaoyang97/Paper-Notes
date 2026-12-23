@@ -13,13 +13,17 @@ tags:
   - "QLoRA 微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_nlp/medarabench_large-scale_arabic_medical_question_answering_dataset_and_benchmark/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_nlp/medarabench_large-scale_arabic_medical_question_answering_dataset_and_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedAraBench: Large-scale Arabic Medical Question Answering Dataset and Benchmark
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=1BXojAgNrg](https://openreview.net/forum?id=1BXojAgNrg)  
 **代码**: 待确认（作者声明随论文一同发布数据集与评测脚本）  
 **领域**: 医疗 LLM / NLP 评测  
-**关键词**: 阿拉伯语医疗 QA、多选题基准、专家质量评估、LLM-as-a-judge、QLoRA 微调
+**关键词**: 阿拉伯语医疗 QA、多选题基准、专家质量评估、LLM-as-a-judge、QLoRA 微调  
+**网页版**: [https://papernotes.org/ICLR2026/medical_nlp/medarabench_large-scale_arabic_medical_question_answering_dataset_and_benchmark/](https://papernotes.org/ICLR2026/medical_nlp/medarabench_large-scale_arabic_medical_question_answering_dataset_and_benchmark/)  
 
 ## 一句话总结
 作者把阿拉伯语地区医学院的纸质考试题手工数字化、清洗成 24,883 道带专业科室和难度标注的医学多选题，构建出大规模阿拉伯语医疗 QA 基准 MedAraBench，并用专家评审 + LLM-as-a-judge 双重质检后，对 16 个开闭源大模型做零样本评测，发现即便最强的 GPT-o3 也只有 0.765 准确率，暴露出当前模型在阿拉伯语医疗推理上的明显短板。

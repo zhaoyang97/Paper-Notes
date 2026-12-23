@@ -13,6 +13,9 @@ tags:
   - "潜空间预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/time_series/on_the_divergence_of_accuracy_and_mechanism_consistency_in_time_series_world_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/time_series/on_the_divergence_of_accuracy_and_mechanism_consistency_in_time_series_world_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Divergence of Accuracy and Mechanism Consistency in Time Series World Models
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=CU01X3V9Eo](https://openreview.net/forum?id=CU01X3V9Eo)  
 **代码**: [https://github.com/HaochenZhang717/TSWM-Official-Repo](https://github.com/HaochenZhang717/TSWM-Official-Repo)  
 **领域**: 时间序列  
-**关键词**: 时间序列世界模型, 机制一致性, 方向监督, 动作条件预测, 潜空间预测
+**关键词**: 时间序列世界模型, 机制一致性, 方向监督, 动作条件预测, 潜空间预测  
+**网页版**: [https://papernotes.org/ICLR2027/time_series/on_the_divergence_of_accuracy_and_mechanism_consistency_in_time_series_world_mod/](https://papernotes.org/ICLR2027/time_series/on_the_divergence_of_accuracy_and_mechanism_consistency_in_time_series_world_mod/)  
 
 ## 一句话总结
 本文形式化定义了时间序列世界模型（TSWM），基于 8 个含真实动作的工程与临床数据集系统评测了预测空间、计划融合与计划编码三大设计选择，揭示了预测精度与机制一致性严重背离的现象，并提出不改网络结构的方向监督损失，在几乎不损失 MAE 的前提下将机制一致性提升至 0.99 以上。

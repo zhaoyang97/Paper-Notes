@@ -13,13 +13,17 @@ tags:
   - "动态批处理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/multimodal_vlm/omnibal_towards_fast_instruction-tuning_for_vision-language_models_via_omniverse/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/omnibal_towards_fast_instruction-tuning_for_vision-language_models_via_omniverse/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniBal: Towards Fast Instruction-Tuning for Vision-Language Models via Omniverse Computation Balance
 
 **会议**: ICML 2025  
 **arXiv**: [2407.20761](https://arxiv.org/abs/2407.20761)  
 **代码**: [github.com/ModelTC/OmniBal](https://github.com/ModelTC/OmniBal)  
 **领域**: 多模态/视觉语言模型, 分布式训练, 系统优化  
-**关键词**: VLM训练加速, 3D并行, 计算平衡, Pipeline Parallelism, 动态批处理
+**关键词**: VLM训练加速, 3D并行, 计算平衡, Pipeline Parallelism, 动态批处理  
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/omnibal_towards_fast_instruction-tuning_for_vision-language_models_via_omniverse/](https://papernotes.org/ICML2025/multimodal_vlm/omnibal_towards_fast_instruction-tuning_for_vision-language_models_via_omniverse/)  
 
 ## 一句话总结
 

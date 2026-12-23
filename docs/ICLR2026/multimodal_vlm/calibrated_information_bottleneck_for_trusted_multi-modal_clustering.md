@@ -13,13 +13,17 @@ tags:
   - "可信聚类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/calibrated_information_bottleneck_for_trusted_multi-modal_clustering/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/calibrated_information_bottleneck_for_trusted_multi-modal_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Calibrated Information Bottleneck for Trusted Multi-modal Clustering
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=iedlZOdI0d](https://openreview.net/forum?id=iedlZOdI0d)  
 **代码**: https://shizhehu.github.io/  
 **领域**: 自监督 / 多模态聚类 / 表示学习  
-**关键词**: 信息瓶颈, 多模态聚类, 置信度校准, 伪标签筛选, 可信聚类
+**关键词**: 信息瓶颈, 多模态聚类, 置信度校准, 伪标签筛选, 可信聚类  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/calibrated_information_bottleneck_for_trusted_multi-modal_clustering/](https://papernotes.org/ICLR2026/multimodal_vlm/calibrated_information_bottleneck_for_trusted_multi-modal_clustering/)  
 
 ## 一句话总结
 针对信息瓶颈（IB）多模态聚类高度依赖"准确的互信息估计 + 干净伪标签"这两件做不到的事，本文提出 CLIB——用"一个主聚类头 + 多个模态校准头"的并行多头结构，让模态间互相纠偏，再配上一个基于信息冗余度的动态伪标签筛选机制，既把聚类准确率（Caltech-3V 上 ACC 77.8%）做上去，又把过自信问题（ECE 在多个数据集上腰斩）压下来。

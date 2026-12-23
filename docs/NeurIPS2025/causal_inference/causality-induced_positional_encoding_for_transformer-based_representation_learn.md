@@ -13,13 +13,17 @@ tags:
   - "multi-omics"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/causal_inference/causality-induced_positional_encoding_for_transformer-based_representation_learn/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/causal_inference/causality-induced_positional_encoding_for_transformer-based_representation_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causality-Induced Positional Encoding for Transformer-Based Representation Learning of Non-Sequential Features
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.16629](https://arxiv.org/abs/2509.16629)  
 **代码**: [https://github.com/Catchxu/CAPE](https://github.com/Catchxu/CAPE)  
 **领域**: 因果推断 / Transformer  
-**关键词**: positional encoding, causal structure learning, hyperbolic embedding, rotary position encoding, multi-omics
+**关键词**: positional encoding, causal structure learning, hyperbolic embedding, rotary position encoding, multi-omics  
+**网页版**: [https://papernotes.org/NeurIPS2025/causal_inference/causality-induced_positional_encoding_for_transformer-based_representation_learn/](https://papernotes.org/NeurIPS2025/causal_inference/causality-induced_positional_encoding_for_transformer-based_representation_learn/)  
 
 ## 一句话总结
 CAPE 通过从表格数据中学习特征间的因果DAG结构，将其嵌入双曲空间生成因果感知的旋转位置编码（RoPE），使 Transformer 能处理非序列但因果相关的特征数据，在多组学数据的下游任务上显著提升性能。

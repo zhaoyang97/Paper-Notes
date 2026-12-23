@@ -13,6 +13,9 @@ tags:
   - "提示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/fedmc_federated_manifold_calibration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/fedmc_federated_manifold_calibration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedMC: Federated Manifold Calibration
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 联邦学习 / 数据异构 / 流形学习  
 **关键词**: Federated Learning, Data Heterogeneity, Manifold Calibration, Kernel PCA, Federated Prompt Learning  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/fedmc_federated_manifold_calibration/](https://papernotes.org/ICLR2026/optimization/fedmc_federated_manifold_calibration/)  
 
 ## 一句话总结
 针对联邦学习中"用全局线性几何先验（点/椭球）做校准会把样本推出流形、生成 OOD 伪样本"这一痛点，FedMC 用客户端局部 Kernel PCA 学非线性流形几何、在服务端聚合成隐私安全的"几何字典"，让客户端按数据点查表做**贴合流形的校准**，作为即插即用模块稳定提升一众 FL/FPL 方法。

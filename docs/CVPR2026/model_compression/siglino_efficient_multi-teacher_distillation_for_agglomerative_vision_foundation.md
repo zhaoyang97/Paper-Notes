@@ -13,13 +13,17 @@ tags:
   - "MoE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/siglino_efficient_multi-teacher_distillation_for_agglomerative_vision_foundation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/siglino_efficient_multi-teacher_distillation_for_agglomerative_vision_foundation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SigLino: Efficient Multi-Teacher Distillation for Agglomerative Vision Foundation Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chaybouti_SigLino_Efficient_Multi-Teacher_Distillation_for_Agglomerative_Vision_Foundation_Models_CVPR_2026_paper.html)  
 **代码**: 项目页 sofianchay.github.io/amoe（释放 OpenLVD200M 数据集 + 5 个蒸馏 checkpoint）  
 **领域**: 模型压缩 / 多教师知识蒸馏  
-**关键词**: 多教师蒸馏, 聚合式视觉基础模型, 关系蒸馏, Token 均衡 batching, MoE
+**关键词**: 多教师蒸馏, 聚合式视觉基础模型, 关系蒸馏, Token 均衡 batching, MoE  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/siglino_efficient_multi-teacher_distillation_for_agglomerative_vision_foundation/](https://papernotes.org/CVPR2026/model_compression/siglino_efficient_multi-teacher_distillation_for_agglomerative_vision_foundation/)  
 
 ## 一句话总结
 SigLino 系统研究"把多个视觉基础模型（SigLIP2 + DINOv3）蒸馏成一个聚合式学生模型"的数据效率问题，提出非对称关系蒸馏（ARKD）、token 均衡 batching、层次聚类数据筛选三件套，只用 200M 图（约 RADIO 1/4.7 的 token 预算）就在分类/检索/分割上超过同规模 RADIOv2.5，并把学生直接拿去初始化早融合 grounding VLM 的视觉专家。

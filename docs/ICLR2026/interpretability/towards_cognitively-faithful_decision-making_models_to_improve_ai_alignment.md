@@ -13,13 +13,17 @@ tags:
   - "肾脏分配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/towards_cognitively-faithful_decision-making_models_to_improve_ai_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/towards_cognitively-faithful_decision-making_models_to_improve_ai_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Cognitively-Faithful Decision-Making Models to Improve AI Alignment
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ziP9zetlLp](https://openreview.net/forum?id=ziP9zetlLp)  
 **代码**: https://github.com/vijaykeswani/Cognitively-Faithful-Decision-Models (有)  
 **领域**: 可解释性 / 对齐RLHF / 偏好建模  
-**关键词**: 认知忠实、决策建模、公理化、偏好学习、肾脏分配
+**关键词**: 认知忠实、决策建模、公理化、偏好学习、肾脏分配  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/towards_cognitively-faithful_decision-making_models_to_improve_ai_alignment/](https://papernotes.org/ICLR2026/interpretability/towards_cognitively-faithful_decision-making_models_to_improve_ai_alignment/)  
 
 ## 一句话总结
 本文从一组「弱公理」出发，推导出一类**两阶段决策模型**（先对每个特征做可学习的编辑规则、再用固定聚合规则做支配测试），让学到的偏好模型既保持可解释性、又能忠实复现人类用启发式（阈值、计数等）做成对比较的认知过程，并在肾脏分配的道德判断数据上做到「准确率不输、可解释性更强」。

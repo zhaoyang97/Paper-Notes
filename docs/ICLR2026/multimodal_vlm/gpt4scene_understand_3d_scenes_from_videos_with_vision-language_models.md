@@ -14,6 +14,9 @@ tags:
   - "ScanNet"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/gpt4scene_understand_3d_scenes_from_videos_with_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/gpt4scene_understand_3d_scenes_from_videos_with_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GPT4Scene: Understand 3D Scenes from Videos with Vision-Language Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 多模态视觉语言模型 / 3D 场景理解  
 **关键词**: VLM, 3D 场景理解, 视觉提示, 鸟瞰图(BEV), 时空物体标记, ScanNet  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/gpt4scene_understand_3d_scenes_from_videos_with_vision-language_models/](https://papernotes.org/ICLR2026/multimodal_vlm/gpt4scene_understand_3d_scenes_from_videos_with_vision-language_models/)  
 
 ## 一句话总结
 不动 VLM 架构、不引入点云模态，仅用「视频 + 重建出的鸟瞰图 + 跨帧一致的物体 ID 标记」这套视觉提示，就把 2D 视觉语言模型补出 3D 室内场景理解能力，并在零样本与微调两种设定下都刷到 SOTA。

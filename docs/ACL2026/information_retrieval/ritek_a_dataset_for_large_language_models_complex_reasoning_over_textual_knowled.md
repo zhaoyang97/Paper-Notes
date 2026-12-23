@@ -13,13 +13,17 @@ tags:
   - "拓扑结构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/ritek_a_dataset_for_large_language_models_complex_reasoning_over_textual_knowled/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/ritek_a_dataset_for_large_language_models_complex_reasoning_over_textual_knowled/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RiTeK: A Dataset for Large Language Models Complex Reasoning over Textual Knowledge Graphs in Medicine
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2410.13987](https://arxiv.org/abs/2410.13987)  
 **代码**: [https://github.com/ToneLi/Medical-Textual-KG-Reasoning-Benchmark](https://github.com/ToneLi/Medical-Textual-KG-Reasoning-Benchmark)  
 **领域**: 医学图像  
-**关键词**: 文本知识图谱, 医学问答, 复杂推理, 检索系统, 拓扑结构
+**关键词**: 文本知识图谱, 医学问答, 复杂推理, 检索系统, 拓扑结构  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/ritek_a_dataset_for_large_language_models_complex_reasoning_over_textual_knowled/](https://papernotes.org/ACL2026/information_retrieval/ritek_a_dataset_for_large_language_models_complex_reasoning_over_textual_knowled/)  
 
 ## 一句话总结
 

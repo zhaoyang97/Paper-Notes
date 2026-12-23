@@ -13,13 +13,17 @@ tags:
   - "结构记忆"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/uncovering_graph_reasoning_in_decoder-only_transformers_with_circuit_tracing/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/uncovering_graph_reasoning_in_decoder-only_transformers_with_circuit_tracing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncovering Graph Reasoning in Decoder-only Transformers with Circuit Tracing
 
 **会议**: NeurIPS 2025 (Workshop on Efficient Reasoning)  
 **arXiv**: [2509.20336](https://arxiv.org/abs/2509.20336)  
 **代码**: 无  
 **领域**: 可解释性 / 机械解释性  
-**关键词**: 图推理, Transformer, 电路追踪, Token合并, 结构记忆
+**关键词**: 图推理, Transformer, 电路追踪, Token合并, 结构记忆  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/uncovering_graph_reasoning_in_decoder-only_transformers_with_circuit_tracing/](https://papernotes.org/NeurIPS2025/interpretability/uncovering_graph_reasoning_in_decoder-only_transformers_with_circuit_tracing/)  
 
 ## 一句话总结
 

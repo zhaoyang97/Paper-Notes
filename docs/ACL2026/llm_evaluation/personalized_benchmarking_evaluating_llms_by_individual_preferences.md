@@ -13,13 +13,17 @@ tags:
   - "话题与风格分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/personalized_benchmarking_evaluating_llms_by_individual_preferences/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/personalized_benchmarking_evaluating_llms_by_individual_preferences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Personalized Benchmarking: Evaluating LLMs by Individual Preferences
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.18943](https://arxiv.org/abs/2604.18943)  
 **代码**: 无  
 **领域**: LLM评估 / 个性化推荐  
-**关键词**: 个性化基准评估, LLM排名, 用户偏好异质性, Bradley-Terry模型, 话题与风格分析
+**关键词**: 个性化基准评估, LLM排名, 用户偏好异质性, Bradley-Terry模型, 话题与风格分析  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/personalized_benchmarking_evaluating_llms_by_individual_preferences/](https://papernotes.org/ACL2026/llm_evaluation/personalized_benchmarking_evaluating_llms_by_individual_preferences/)  
 
 ## 一句话总结
 

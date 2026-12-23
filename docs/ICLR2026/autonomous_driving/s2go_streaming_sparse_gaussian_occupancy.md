@@ -13,12 +13,16 @@ tags:
   - "去噪预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/s2go_streaming_sparse_gaussian_occupancy/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/s2go_streaming_sparse_gaussian_occupancy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # S2GO: Streaming Sparse Gaussian Occupancy
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=z8ggdMlSco](https://openreview.net/forum?id=z8ggdMlSco)  
 **领域**: 3D视觉 / 自动驾驶 / 占据预测  
-**关键词**: 3D占据预测, 稀疏查询, 语义高斯, 流式感知, 去噪预训练
+**关键词**: 3D占据预测, 稀疏查询, 语义高斯, 流式感知, 去噪预训练  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/s2go_streaming_sparse_gaussian_occupancy/](https://papernotes.org/ICLR2026/autonomous_driving/s2go_streaming_sparse_gaussian_occupancy/)  
 
 ## 一句话总结
 S2GO 用一组约 1k 个的稀疏 3D 查询在线流式地概括驾驶场景，每一帧把查询解码成稠密语义高斯再"喷溅"成体素占据，并配一个几何去噪+渲染的预训练让稀疏查询学会移动到占据区域，在 nuScenes / KITTI 上比 GaussianWorld 提升 2.7 IoU 且推理快 4.5×（单卡 4090 实时 26 FPS）。

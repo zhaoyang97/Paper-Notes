@@ -13,13 +13,17 @@ tags:
   - "多上下文融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/autonomous_driving/decoupling_scene_perception_and_ego_status_a_multi-context_fusion_approach_for_e/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/decoupling_scene_perception_and_ego_status_a_multi-context_fusion_approach_for_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaptiveAD: Decoupling Scene Perception and Ego Status for End-to-End Autonomous Driving
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.13079](https://arxiv.org/abs/2511.13079)  
 **代码**: 无  
 **领域**: 自动驾驶  
-**关键词**: 端到端自动驾驶, 因果混淆, ego-status过度依赖, 双分支架构, 多上下文融合
+**关键词**: 端到端自动驾驶, 因果混淆, ego-status过度依赖, 双分支架构, 多上下文融合  
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/decoupling_scene_perception_and_ego_status_a_multi-context_fusion_approach_for_e/](https://papernotes.org/AAAI2026/autonomous_driving/decoupling_scene_perception_and_ego_status_a_multi-context_fusion_approach_for_e/)  
 
 ## 一句话总结
 

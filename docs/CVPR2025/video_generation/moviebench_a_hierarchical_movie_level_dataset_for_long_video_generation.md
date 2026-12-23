@@ -13,13 +13,17 @@ tags:
   - "多场景叙事"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/moviebench_a_hierarchical_movie_level_dataset_for_long_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/moviebench_a_hierarchical_movie_level_dataset_for_long_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MovieBench: A Hierarchical Movie Level Dataset for Long Video Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.15262](https://arxiv.org/abs/2411.15262)  
 **代码**: [https://github.com/showlab/MovieBench](https://github.com/showlab/MovieBench)  
 **领域**: 视频生成  
-**关键词**: 长视频生成, 电影级数据集, 层次化标注, 角色一致性, 多场景叙事
+**关键词**: 长视频生成, 电影级数据集, 层次化标注, 角色一致性, 多场景叙事  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/moviebench_a_hierarchical_movie_level_dataset_for_long_video_generation/](https://papernotes.org/CVPR2025/video_generation/moviebench_a_hierarchical_movie_level_dataset_for_long_video_generation/)  
 
 ## 一句话总结
 本文提出MovieBench——首个面向电影级长视频生成的层次化数据集，提供电影-场景-镜头三级标注（含角色肖像、字幕和音频），并基于此定义了四个基准任务（文本到关键帧、身份定制长视频、关键帧条件视频、音频驱动说话人生成），揭示了现有模型在多场景叙事一致性上的重大挑战。

@@ -13,13 +13,17 @@ tags:
   - "跨被试泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/cat-net_a_cross-attention_tone_network_for_cross-subject_eeg-emg_fusion_tone_dec/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/cat-net_a_cross-attention_tone_network_for_cross-subject_eeg-emg_fusion_tone_dec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAT-Net: A Cross-Attention Tone Network for Cross-Subject EEG-EMG Fusion Tone Decoding
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.10935](https://arxiv.org/abs/2511.10935)  
 **代码**: [github.com/YifanZhuang/CAT-Net](https://github.com/YifanZhuang/CAT-Net)  
 **领域**: 其他  
-**关键词**: 脑机接口, EEG-EMG融合, 交叉注意力, 中文声调分类, 跨被试泛化
+**关键词**: 脑机接口, EEG-EMG融合, 交叉注意力, 中文声调分类, 跨被试泛化  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/cat-net_a_cross-attention_tone_network_for_cross-subject_eeg-emg_fusion_tone_dec/](https://papernotes.org/AAAI2026/medical_imaging/cat-net_a_cross-attention_tone_network_for_cross-subject_eeg-emg_fusion_tone_dec/)  
 
 ## 一句话总结
 

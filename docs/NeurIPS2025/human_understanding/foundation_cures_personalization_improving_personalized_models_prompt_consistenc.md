@@ -13,13 +13,17 @@ tags:
   - "自注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/human_understanding/foundation_cures_personalization_improving_personalized_models_prompt_consistenc/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/human_understanding/foundation_cures_personalization_improving_personalized_models_prompt_consistenc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Foundation Cures Personalization: Improving Personalized Models' Prompt Consistency via Hidden Foundation Knowledge
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2411.15277](https://arxiv.org/abs/2411.15277)  
 **代码**: [项目页](https://yiyangcai.github.io/freecure-aigc.github.io/)  
 **领域**: 人体理解  
-**关键词**: 面部个性化, 扩散模型, prompt一致性, 训练免费, 自注意力
+**关键词**: 面部个性化, 扩散模型, prompt一致性, 训练免费, 自注意力  
+**网页版**: [https://papernotes.org/NeurIPS2025/human_understanding/foundation_cures_personalization_improving_personalized_models_prompt_consistenc/](https://papernotes.org/NeurIPS2025/human_understanding/foundation_cures_personalization_improving_personalized_models_prompt_consistenc/)  
 
 ## 一句话总结
 FreeCure发现面部个性化模型的身份嵌入会覆盖但不破坏基础模型的prompt控制能力，据此提出无训练框架，通过Foundation-Aware Self-Attention（FASA）将基础模型的属性信息注入个性化生成过程，在保持身份保真度的同时大幅提升prompt一致性，可无缝集成到SD/SDXL/FLUX等主流模型。

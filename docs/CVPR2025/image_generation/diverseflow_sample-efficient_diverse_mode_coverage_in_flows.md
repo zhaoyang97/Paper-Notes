@@ -13,13 +13,17 @@ tags:
   - "模式覆盖"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/diverseflow_sample-efficient_diverse_mode_coverage_in_flows/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/diverseflow_sample-efficient_diverse_mode_coverage_in_flows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiverseFlow: Sample-Efficient Diverse Mode Coverage in Flows
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.07894](https://arxiv.org/abs/2504.07894)  
 **代码**: 无  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: Flow Matching, 多样性采样, 行列式点过程, 多义词生成, 模式覆盖
+**关键词**: Flow Matching, 多样性采样, 行列式点过程, 多义词生成, 模式覆盖  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/diverseflow_sample-efficient_diverse_mode_coverage_in_flows/](https://papernotes.org/CVPR2025/image_generation/diverseflow_sample-efficient_diverse_mode_coverage_in_flows/)  
 
 ## 一句话总结
 本文提出DiverseFlow，一种无需训练的推理时方法，通过行列式点过程（DPP）在flow模型的ODE求解过程中引入样本间耦合梯度约束，在固定采样预算下显著提高生成样本的多样性和模式覆盖率。

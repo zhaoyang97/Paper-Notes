@@ -12,13 +12,17 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_pretraining/ultrabert_beyond_the_limit_of_bert_pre-training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/ultrabert_beyond_the_limit_of_bert_pre-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UltraBERT: Beyond the Limit of BERT Pre-Training
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.15028](https://arxiv.org/abs/2610.15028)  
 **OpenReview**: [https://openreview.net/forum?id=5nZYvSLKhV](https://openreview.net/forum?id=5nZYvSLKhV)  
 **领域**: 预训练  
-**关键词**: 双向编码器, 掩码语言建模, 预训练, LM Head 解耦, 知识蒸馏
+**关键词**: 双向编码器, 掩码语言建模, 预训练, LM Head 解耦, 知识蒸馏  
+**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/ultrabert_beyond_the_limit_of_bert_pre-training/](https://papernotes.org/ICLR2027/llm_pretraining/ultrabert_beyond_the_limit_of_bert_pre-training/)  
 
 ## 一句话总结
 本文在数万亿 token 规模下重审双向编码器的预训练配方，提出单 batch 混合 5%/50% 双掩码比例并解耦 LM Head、且仅在低掩码侧实施级联剪枝与 Logit 蒸馏的 UltraBERT，首次让单个编码器在分类（GLUE 91.0）与检索（BEIR 47.7）两大任务族上同时达到 SOTA。

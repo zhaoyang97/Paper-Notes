@@ -13,13 +13,17 @@ tags:
   - "GCN"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/dual-branch_representations_with_dynamic_gated_fusion_and_triple-granularity_ali/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/dual-branch_representations_with_dynamic_gated_fusion_and_triple-granularity_ali/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-Branch Representations with Dynamic Gated Fusion and Triple-Granularity Alignment for Deep Multi-View Clustering
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=yfVwaL15uo](https://openreview.net/forum?id=yfVwaL15uo)  
 **代码**: 待确认  
 **领域**: 图学习 / 多视图聚类 / 表示学习  
-**关键词**: 多视图聚类, 双分支解耦, 门控融合, 三粒度对齐, GCN
+**关键词**: 多视图聚类, 双分支解耦, 门控融合, 三粒度对齐, GCN  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/dual-branch_representations_with_dynamic_gated_fusion_and_triple-granularity_ali/](https://papernotes.org/ICLR2026/graph_learning/dual-branch_representations_with_dynamic_gated_fusion_and_triple-granularity_ali/)  
 
 ## 一句话总结
 DREAM 把多视图聚类里被长期"偏科"对待的语义信息和结构信息，分别用 VAE 分支和 GCN 分支显式解耦成两路平行表示，再用门控融合自适应地按数据集调配两者权重，最后用"跨视图 / 样本内 / 簇间"三粒度对齐拉齐异构嵌入空间，在六个基准上全面超越八个 SOTA。

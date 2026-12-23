@@ -13,13 +13,17 @@ tags:
   - "反射分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/glossy_object_reconstruction_with_cost-effective_polarized_acquisition/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/glossy_object_reconstruction_with_cost-effective_polarized_acquisition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Glossy Object Reconstruction with Cost-effective Polarized Acquisition
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.07025](https://arxiv.org/abs/2504.07025)  
 **代码**: 无  
 **领域**: 重建与渲染  
-**关键词**: 光泽物体重建, 偏振成像, 神经隐式表面, 低成本采集, 反射分解
+**关键词**: 光泽物体重建, 偏振成像, 神经隐式表面, 低成本采集, 反射分解  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/glossy_object_reconstruction_with_cost-effective_polarized_acquisition/](https://papernotes.org/CVPR2025/3d_reconstruction/glossy_object_reconstruction_with_cost-effective_polarized_acquisition/)  
 
 ## 一句话总结
 提出一种低成本偏振辅助3D重建方法，仅需在普通RGB相机前加一块线性偏振片，每视角拍摄一张偏振图像（无需校准偏振角），通过神经隐式场端到端优化偏振渲染损失来恢复光泽物体的高保真几何和材质分解。

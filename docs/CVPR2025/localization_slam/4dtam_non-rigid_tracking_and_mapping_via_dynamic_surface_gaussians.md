@@ -13,13 +13,17 @@ tags:
   - "动态场景"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/localization_slam/4dtam_non-rigid_tracking_and_mapping_via_dynamic_surface_gaussians/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/4dtam_non-rigid_tracking_and_mapping_via_dynamic_surface_gaussians/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 4DTAM: Non-Rigid Tracking and Mapping via Dynamic Surface Gaussians
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.22859](https://arxiv.org/abs/2505.22859)  
 **代码**: [https://muskie82.github.io/4dtam/](https://muskie82.github.io/4dtam/)  
 **领域**: 几何匹配与定位  
-**关键词**: 4D SLAM, 非刚性重建, 2D高斯溅射, 变形场, 动态场景
+**关键词**: 4D SLAM, 非刚性重建, 2D高斯溅射, 变形场, 动态场景  
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/4dtam_non-rigid_tracking_and_mapping_via_dynamic_surface_gaussians/](https://papernotes.org/CVPR2025/localization_slam/4dtam_non-rigid_tracking_and_mapping_via_dynamic_surface_gaussians/)  
 
 ## 一句话总结
 本文提出了首个基于可微渲染和2D高斯表面基元的4D跟踪与建图方法（4DTAM），通过联合优化相机位姿、场景几何、外观和动态变形场，从单目RGB-D视频流实现非刚性动态场景的实时重建，并发布了全新的合成4D数据集Sim4D用于评估。

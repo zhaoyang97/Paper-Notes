@@ -13,13 +13,17 @@ tags:
   - "PPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/reevaluating_policy_gradient_methods_for_imperfect-information_games/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/reevaluating_policy_gradient_methods_for_imperfect-information_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reevaluating Policy Gradient Methods for Imperfect-Information Games
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vClBDezZUo](https://openreview.net/forum?id=vClBDezZUo)  
 **代码**: [IIG-RL-Benchmark](https://github.com/nathanlct/IIG-RL-Benchmark) / [exp-a-spiel](https://github.com/gabrfarina/exp-a-spiel)  
 **领域**: 强化学习 / 博弈论  
-**关键词**: 不完美信息博弈, 策略梯度, 可利用度, 自博弈, PPO
+**关键词**: 不完美信息博弈, 策略梯度, 可利用度, 自博弈, PPO  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/reevaluating_policy_gradient_methods_for_imperfect-information_games/](https://papernotes.org/ICLR2026/reinforcement_learning/reevaluating_policy_gradient_methods_for_imperfect-information_games/)  
 
 ## 一句话总结
 作者提出"策略梯度假说"——只要调参得当，PPO、PPG 这类通用策略梯度方法在两人零和不完美信息博弈中并不逊于（甚至优于）基于虚拟博弈/双 oracle/反事实遗憾最小化的专用博弈算法；为验证它，他们首次开源了五个大型博弈的精确可利用度计算工具，跑了史上最大规模（7000+ run）的对比实验，结果一边倒地支持该假说。

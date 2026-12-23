@@ -13,13 +13,17 @@ tags:
   - "logit调整"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/rectifying_soft-label_entangled_bias_in_long-tailed_dataset_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/rectifying_soft-label_entangled_bias_in_long-tailed_dataset_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rectifying Soft-Label Entangled Bias in Long-Tailed Dataset Distillation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.17914](https://arxiv.org/abs/2511.17914)  
 **代码**: [有](https://github.com/j-cyoung/ADSA_DD.git)  
 **领域**: 数据蒸馏 / 长尾学习  
-**关键词**: 数据集蒸馏, 长尾分布, 软标签校准, 泛化界, logit调整
+**关键词**: 数据集蒸馏, 长尾分布, 软标签校准, 泛化界, logit调整  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/rectifying_soft-label_entangled_bias_in_long-tailed_dataset_distillation/](https://papernotes.org/NeurIPS2025/model_compression/rectifying_soft-label_entangled_bias_in_long-tailed_dataset_distillation/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/model_compression/efficient_adaptation_of_pre-trained_vision_transformer_underpinned_by_approximat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/efficient_adaptation_of_pre-trained_vision_transformer_underpinned_by_approximat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Adaptation of Pre-Trained Vision Transformer Underpinned by Approximation Theory
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.13260](https://arxiv.org/abs/2507.13260)  
 **代码**: [Google Drive](https://drive.google.com/file/d/1rg3JYfkmeLGDbRWXspO22wxVspbtnthV/view?usp=drive_link)  
 **领域**: 模型压缩  
-**关键词**: parameter-efficient fine-tuning, 近似正交, LoRA, Adapter, Vision Transformer
+**关键词**: parameter-efficient fine-tuning, 近似正交, LoRA, Adapter, Vision Transformer  
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/efficient_adaptation_of_pre-trained_vision_transformer_underpinned_by_approximat/](https://papernotes.org/ICCV2025/model_compression/efficient_adaptation_of_pre-trained_vision_transformer_underpinned_by_approximat/)  
 
 ## 一句话总结
 本文发现预训练 ViT 权重矩阵的行/列向量具有近似正交性，而 LoRA/Adapter 的投影矩阵不具备此性质；提出 AOFT 策略，用单个可学习向量生成近似正交的下/上投影矩阵，使其与骨干网络性质对齐，从而降低泛化误差上界，在 FGVC 和 VTAB-1k 上用更少参数达到竞争性能。

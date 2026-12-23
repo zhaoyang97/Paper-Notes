@@ -14,6 +14,9 @@ tags:
   - "正交投影"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/label-free_mitigation_of_spurious_correlations_in_vlms_using_sparse_autoencoders/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/label-free_mitigation_of_spurious_correlations_in_vlms_using_sparse_autoencoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Label-Free Mitigation of Spurious Correlations in VLMs using Sparse Autoencoders
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/byalavar/DIAL](https://github.com/byalavar/DIAL)  
 **领域**: 多模态 VLM / 鲁棒性与去偏 / 可解释性  
 **关键词**: 虚假相关, CLIP 去偏, 稀疏自编码器, 零样本, 最差组准确率, 正交投影  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/label-free_mitigation_of_spurious_correlations_in_vlms_using_sparse_autoencoders/](https://papernotes.org/ICLR2026/multimodal_vlm/label-free_mitigation_of_spurious_correlations_in_vlms_using_sparse_autoencoders/)  
 
 ## 一句话总结
 DIAL 用一个预训练稀疏自编码器把 CLIP 图像嵌入拆成可解释的单义特征方向，零样本地识别出编码虚假属性的子空间并用正交投影把它从受影响样本中减掉，全程不需要训练、额外数据、类别标签或虚假特征标签。

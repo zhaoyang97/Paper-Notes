@@ -13,13 +13,17 @@ tags:
   - "参考视频分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/glus_global-local_reasoning_unified_into_a_single_large_language_model_for_video/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/glus_global-local_reasoning_unified_into_a_single_large_language_model_for_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GLUS: Global-Local Reasoning Unified into A Single Large Language Model for Video Segmentation
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.07962](https://arxiv.org/abs/2504.07962)  
 **代码**: [https://glus-video.github.io/](https://glus-video.github.io/) (项目页)  
 **领域**: 分割  
-**关键词**: 视频目标分割, 多模态大语言模型, 全局局部推理, 记忆库, 参考视频分割
+**关键词**: 视频目标分割, 多模态大语言模型, 全局局部推理, 记忆库, 参考视频分割  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/glus_global-local_reasoning_unified_into_a_single_large_language_model_for_video/](https://papernotes.org/CVPR2025/segmentation/glus_global-local_reasoning_unified_into_a_single_large_language_model_for_video/)  
 
 ## 一句话总结
 提出GLUS框架，通过"上下文帧（全局推理）+ 查询帧（局部追踪）"的帧划分策略，将全局理解和局部时序一致性统一到单个MLLM中，结合端到端训练的VOS记忆库模块，在MeViS上大幅超越所有MLLM-based方法（J&F 51.3%）。

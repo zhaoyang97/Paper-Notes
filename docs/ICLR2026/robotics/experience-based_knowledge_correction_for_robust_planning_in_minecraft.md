@@ -13,13 +13,17 @@ tags:
   - "self-correction failure"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/experience-based_knowledge_correction_for_robust_planning_in_minecraft/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/experience-based_knowledge_correction_for_robust_planning_in_minecraft/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Experience-based Knowledge Correction for Robust Planning in Minecraft
 
 **会议**: ICLR 2026  
 **arXiv**: [2505.24157](https://arxiv.org/abs/2505.24157)  
 **代码**: 无  
 **领域**: 机器人  
-**关键词**: LLM planning, knowledge correction, Minecraft, embodied agent, self-correction failure
+**关键词**: LLM planning, knowledge correction, Minecraft, embodied agent, self-correction failure  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/experience-based_knowledge_correction_for_robust_planning_in_minecraft/](https://papernotes.org/ICLR2026/robotics/experience-based_knowledge_correction_for_robust_planning_in_minecraft/)  
 
 ## 一句话总结
 证明 LLM 无法通过 prompting 自我纠正其错误的规划先验知识（物品依赖关系），提出 XENON——通过算法化的知识管理（自适应依赖图 ADG + 失败感知动作记忆 FAM）从二值反馈中学习，使 7B LLM 在 Minecraft 长期规划中超越使用 GPT-4V + oracle 知识的 SOTA。

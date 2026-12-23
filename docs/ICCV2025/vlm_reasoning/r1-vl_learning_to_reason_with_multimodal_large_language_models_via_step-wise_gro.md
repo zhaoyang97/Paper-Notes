@@ -7,6 +7,9 @@ tags:
   - "多模态VLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/vlm_reasoning/r1-vl_learning_to_reason_with_multimodal_large_language_models_via_step-wise_gro/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/vlm_reasoning/r1-vl_learning_to_reason_with_multimodal_large_language_models_via_step-wise_gro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R1-VL: Learning to Reason with Multimodal Large Language Models via Step-wise Group Relative Policy Optimization
 
 ## 论文信息
@@ -16,6 +19,7 @@ tags:
 - **领域**: Multimodal VLM / MLLM推理
 - **关键词**: MLLM推理, 在线强化学习, step-wise奖励, GRPO, 稀疏奖励问题
 - **作者**: Jingyi Zhang, Jiaxing Huang, Huanjin Yao, Shunyu Liu, Xikun Zhang, Shijian Lu, Dacheng Tao (NTU Singapore)
+- **网页版**: [https://papernotes.org/ICCV2025/vlm_reasoning/r1-vl_learning_to_reason_with_multimodal_large_language_models_via_step-wise_gro/](https://papernotes.org/ICCV2025/vlm_reasoning/r1-vl_learning_to_reason_with_multimodal_large_language_models_via_step-wise_gro/)
 
 ## 一句话总结
 

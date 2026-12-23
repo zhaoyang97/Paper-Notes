@@ -13,13 +13,17 @@ tags:
   - "序列建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/householder-diagonalized_linear_attention_hdla_utilizing_enhanced_decay_mechanis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/householder-diagonalized_linear_attention_hdla_utilizing_enhanced_decay_mechanis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Householder-Diagonalized Linear Attention (HDLA): Utilizing Rank-Enhanced Decay Mechanism for Efficient Sequence Modeling
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HVFjzaQeig](https://openreview.net/forum?id=HVFjzaQeig)  
 **代码**: https://github.com/Zhangjiefu777/HDLA-Impl  
 **领域**: LLM效率  
-**关键词**: 线性注意力, 衰减矩阵, Householder 变换, chunk-wise 并行, 序列建模
+**关键词**: 线性注意力, 衰减矩阵, Householder 变换, chunk-wise 并行, 序列建模  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/householder-diagonalized_linear_attention_hdla_utilizing_enhanced_decay_mechanis/](https://papernotes.org/ICLR2026/llm_efficiency/householder-diagonalized_linear_attention_hdla_utilizing_enhanced_decay_mechanis/)  
 
 ## 一句话总结
 HDLA 用广义 Householder 矩阵对线性注意力的衰减矩阵做合同对角化，把结构从主流的「对角 + 秩 1」扩展到更具表达力的「对角 + 秩 2」，并配套一个支持任意秩的 chunk-wise 并行算法；在语言建模困惑度、MQAR/RULER 检索、MAD 合成任务上以更低的计算量全面超过同类线性注意力基线。

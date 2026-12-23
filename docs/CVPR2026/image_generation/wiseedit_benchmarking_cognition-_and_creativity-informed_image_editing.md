@@ -13,13 +13,17 @@ tags:
   - "GPT-4o 评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/wiseedit_benchmarking_cognition-_and_creativity-informed_image_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/wiseedit_benchmarking_cognition-_and_creativity-informed_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WiseEdit: Benchmarking Cognition- and Creativity-Informed Image Editing
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Pan_WiseEdit_Benchmarking_Cognition-_and_Creativity-Informed_Image_Editing_CVPR_2026_paper.html)  
 **代码**: https://github.com/beepkh/WiseEdit （数据集见 HuggingFace `123123chen/WiseEdit-Benchmark`）  
 **领域**: 图像编辑 / 评测基准 / 多模态生成  
-**关键词**: 图像编辑, 认知与创造力, 知识密集型评测, 多图输入, GPT-4o 评测
+**关键词**: 图像编辑, 认知与创造力, 知识密集型评测, 多图输入, GPT-4o 评测  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/wiseedit_benchmarking_cognition-_and_creativity-informed_image_editing/](https://papernotes.org/CVPR2026/image_generation/wiseedit_benchmarking_cognition-_and_creativity-informed_image_editing/)  
 
 ## 一句话总结
 WiseEdit 把指令式图像编辑拆成「感知—解读—想象」三级认知步骤、配上「陈述性/程序性/元认知」三类知识，构建了 1,220 条中英双语、含 26% 多图输入的高难度评测集，用 GPT-4o 在五个维度（含自创的知识保真度 KF 与创造性融合 CF）打分，系统地暴露出当前 SOTA 编辑模型在知识推理与组合创作上的短板。

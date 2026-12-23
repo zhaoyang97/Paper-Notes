@@ -14,13 +14,17 @@ tags:
   - "轻量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/prompt-driven_lightweight_foundation_model_for_instance_segmentation-based_fault/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/prompt-driven_lightweight_foundation_model_for_instance_segmentation-based_fault/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prompt-Driven Lightweight Foundation Model for Instance Segmentation-Based Fault Detection in Freight Trains
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12624](https://arxiv.org/abs/2603.12624)  
 **代码**: [GitHub](https://github.com/MVME-HBUT/SAM_FTI-FDet.git)  
 **领域**: 分割 / 工业检测  
-**关键词**: SAM 适配, 自动提示生成, 货运列车故障检测, 实例分割, TinyViT, 轻量化
+**关键词**: SAM 适配, 自动提示生成, 货运列车故障检测, 实例分割, TinyViT, 轻量化  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/prompt-driven_lightweight_foundation_model_for_instance_segmentation-based_fault/](https://papernotes.org/CVPR2025/segmentation/prompt-driven_lightweight_foundation_model_for_instance_segmentation-based_fault/)  
 
 ## 一句话总结
 SAM FTI-FDet 提出基于轻量 SAM 的自动提示实例分割框架，通过 Transformer 解码器式的提示生成器自动产生任务相关提示、自适应特征分发器融合多尺度特征、TinyViT backbone 降低计算开销，在货运列车故障检测数据集上达 74.6 $AP^{box}$ / 74.2 $AP^{mask}$。

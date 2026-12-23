@@ -13,13 +13,17 @@ tags:
   - "行为密度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/position_retire_the_positive_backdoor_label_--_secret_alignment_requires_strict_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/position_retire_the_positive_backdoor_label_--_secret_alignment_requires_strict_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Retire the "Positive Backdoor" Label -- Secret Alignment Requires Strict and Systematic Evaluation
 
 **会议**: ICML2026  
 **arXiv**: [2605.28597](https://arxiv.org/abs/2605.28597)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: Secret Alignment、后门防御、私有 LLM、CIA 评估、行为密度
+**关键词**: Secret Alignment、后门防御、私有 LLM、CIA 评估、行为密度  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/position_retire_the_positive_backdoor_label_--_secret_alignment_requires_strict_/](https://papernotes.org/ICML2026/llm_safety/position_retire_the_positive_backdoor_label_--_secret_alignment_requires_strict_/)  
 
 ## 一句话总结
 本文是一篇 position paper，主张废弃"positive backdoor"这一误导性标签，将触发器激活的隐藏行为统一重命名为 Secret Alignment，并通过 SudoLM / Instructional Fingerprinting / SafeTrigger 三个代表性方案在六项标准化属性（有效性、无害性、持久性、效率、鲁棒性、可靠性）上的系统评测，揭示这类机制在机密性/完整性/可用性（CIA）方面的脆弱性，呼吁社区默认视其为"不安全"，除非有严格、标准化的证据支持。

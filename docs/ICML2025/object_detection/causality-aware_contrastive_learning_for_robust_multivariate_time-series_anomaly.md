@@ -13,13 +13,17 @@ tags:
   - "因果发现"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/object_detection/causality-aware_contrastive_learning_for_robust_multivariate_time-series_anomaly/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/object_detection/causality-aware_contrastive_learning_for_robust_multivariate_time-series_anomaly/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causality-Aware Contrastive Learning for Robust Multivariate Time-Series Anomaly Detection
 
 **会议**: ICML 2025  
 **arXiv**: [2506.03964](https://arxiv.org/abs/2506.03964)  
 **代码**: [https://github.com/kimanki/CAROTS](https://github.com/kimanki/CAROTS)  
 **领域**: 时间序列  
-**关键词**: 多变量异常检测, 因果关系, 对比学习, 数据增强, 因果发现
+**关键词**: 多变量异常检测, 因果关系, 对比学习, 数据增强, 因果发现  
+**网页版**: [https://papernotes.org/ICML2025/object_detection/causality-aware_contrastive_learning_for_robust_multivariate_time-series_anomaly/](https://papernotes.org/ICML2025/object_detection/causality-aware_contrastive_learning_for_robust_multivariate_time-series_anomaly/)  
 
 ## 一句话总结
 提出 CAROTS——将因果关系融入对比学习的多变量时间序列异常检测框架，用因果保持增强作为正样本（正常变化），因果破坏增强作为负样本（模拟异常），训练编码器基于因果结构区分正常与异常。

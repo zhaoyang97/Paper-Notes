@@ -12,13 +12,17 @@ tags:
   - "视觉语义融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/others/synergy_of_sight_and_semantics_visual_intention_understanding_with_clip/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/others/synergy_of_sight_and_semantics_visual_intention_understanding_with_clip/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synergy of Sight and Semantics: Visual Intention Understanding with CLIP
 
 **会议**: ECCV 2024  
 **PDF**: [ECVA](https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/01721.pdf) / [作者版](https://marswhu.github.io/publications/files/ECCV24_IntCLIP.pdf)
 **代码**: [https://github.com/yan9qu/IntCLIP](https://github.com/yan9qu/IntCLIP)  
 **领域**: 其他  
-**关键词**: 多标签意图理解, CLIP, 双分支架构, 层次类别整合, 视觉语义融合
+**关键词**: 多标签意图理解, CLIP, 双分支架构, 层次类别整合, 视觉语义融合  
+**网页版**: [https://papernotes.org/ECCV2024/others/synergy_of_sight_and_semantics_visual_intention_understanding_with_clip/](https://papernotes.org/ECCV2024/others/synergy_of_sight_and_semantics_visual_intention_understanding_with_clip/)  
 
 ## 一句话总结
 

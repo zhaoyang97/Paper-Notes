@@ -13,13 +13,17 @@ tags:
   - "多簇同步"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/krause_synchronization_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/krause_synchronization_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Krause Synchronization Transformers
 
 **会议**: ICML 2026  
 **arXiv**: [2602.11534](https://arxiv.org/abs/2602.11534)  
 **代码**: https://jingkun-liu.github.io/krause-sync-transformers/  
 **领域**: Transformer 架构 / 注意力机制 / 视觉与生成模型  
-**关键词**: 注意力机制, 有界置信动力学, 局部稀疏注意力, 注意力沉降, 多簇同步
+**关键词**: 注意力机制, 有界置信动力学, 局部稀疏注意力, 注意力沉降, 多簇同步  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/krause_synchronization_transformers/](https://papernotes.org/ICML2026/image_generation/krause_synchronization_transformers/)  
 
 ## 一句话总结
 作者把 Krause 有界置信共识模型搬进 Transformer，用"距离-RBF+局部窗+top-k 稀疏"替代全局 softmax 相似度，从理论上证明它鼓励多簇同步而非全局塌缩，并在 ViT / 自回归图像生成 / LLM 上同时获得更优性能和 30%+ 算力节省。

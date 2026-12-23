@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/multimodal_vlm/revision_rendering_tools_enable_spatial_fidelity_in_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/revision_rendering_tools_enable_spatial_fidelity_in_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REVISION: Rendering Tools Enable Spatial Fidelity in Vision-Language Models
 
 **会议**: ECCV 2024  
 **arXiv**: [2408.02231](https://arxiv.org/abs/2408.02231)  
 **代码**: [https://github.com/AgneetchatterjeeASU/REVISION](https://github.com/AgneetchatterjeeASU/REVISION)  
 **领域**: 多模态VLM  
-**关键词**: 空间关系推理, 文本到图像生成, 3D渲染, 多模态大语言模型, benchmark
+**关键词**: 空间关系推理, 文本到图像生成, 3D渲染, 多模态大语言模型, benchmark  
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/revision_rendering_tools_enable_spatial_fidelity_in_vision-language_models/](https://papernotes.org/ECCV2024/multimodal_vlm/revision_rendering_tools_enable_spatial_fidelity_in_vision-language_models/)  
 
 ## 一句话总结
 提出 REVISION 框架，利用 Blender 3D 渲染生成空间关系精确的合成图像，以免训练方式引导 T2I 模型生成空间一致的图像，并构建 RevQA 基准评估 MLLM 的空间推理能力。

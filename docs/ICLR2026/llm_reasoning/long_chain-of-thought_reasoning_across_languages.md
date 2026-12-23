@@ -14,6 +14,9 @@ tags:
   - "后训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/long_chain-of-thought_reasoning_across_languages/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/long_chain-of-thought_reasoning_across_languages/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Long Chain-of-Thought Reasoning Across Languages
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/Berkeley-NLP/Multilingual-Long-CoT](https://github.com/Berkeley-NLP/Multilingual-Long-CoT)  
 **领域**: LLM 推理 / 多语言推理  
 **关键词**: 长链推理, Long CoT, 多语言, 跨语言迁移, 合成数据, 后训练  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/long_chain-of-thought_reasoning_across_languages/](https://papernotes.org/ICLR2026/llm_reasoning/long_chain-of-thought_reasoning_across_languages/)  
 
 ## 一句话总结
 本文系统性地把长链思维（long CoT）推理能力的跨语言迁移拆解到「缩放、预训练、后训练、推理」四个开发阶段，发现规模放大只能补齐"理解"而补不齐"用目标语言推理"，并给出一个反直觉的实操结论：把英文推理轨迹翻译成目标语言来微调，比直接蒸馏目标语言轨迹更有效。

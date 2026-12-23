@@ -15,6 +15,9 @@ tags:
   - "表达力下界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/diffusion_language_models_are_provably_optimal_parallel_samplers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/diffusion_language_models_are_provably_optimal_parallel_samplers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Language Models are Provably Optimal Parallel Samplers
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 无（纯理论）  
 **领域**: learning theory  
 **关键词**: 扩散语言模型, 并行采样, 电路复杂度, Chain-of-Thought, remasking, revision, 表达力下界  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/diffusion_language_models_are_provably_optimal_parallel_samplers/](https://papernotes.org/ICLR2026/learning_theory/diffusion_language_models_are_provably_optimal_parallel_samplers/)  
 
 ## 一句话总结
 本文用电路复杂度的语言为"扩散语言模型（DLM）为什么能更快"建立了严格理论：证明 DLM 配上多项式长度 CoT 能用**最优的串行步数**（等于电路深度而非规模）模拟任意并行采样算法，且在加入 remasking 或 revision 后还能同时做到**最优的空间复杂度**，并给出一个 parity 采样任务证明 revision/remasking 让 DLM 的表达力**严格更强**。

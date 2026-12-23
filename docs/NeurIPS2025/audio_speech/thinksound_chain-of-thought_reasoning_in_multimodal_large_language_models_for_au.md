@@ -13,13 +13,17 @@ tags:
   - "Flow Matching"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/audio_speech/thinksound_chain-of-thought_reasoning_in_multimodal_large_language_models_for_au/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/thinksound_chain-of-thought_reasoning_in_multimodal_large_language_models_for_au/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ThinkSound: Chain-of-Thought Reasoning in Multimodal Large Language Models for Audio Generation and Editing
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.21448](https://arxiv.org/abs/2506.21448)  
 **代码**: [https://ThinkSound-Project.github.io](https://ThinkSound-Project.github.io)  
 **领域**: LLM推理  
-**关键词**: 视频转音频, Chain-of-Thought, 音频生成, 多模态推理, Flow Matching
+**关键词**: 视频转音频, Chain-of-Thought, 音频生成, 多模态推理, Flow Matching  
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/thinksound_chain-of-thought_reasoning_in_multimodal_large_language_models_for_au/](https://papernotes.org/NeurIPS2025/audio_speech/thinksound_chain-of-thought_reasoning_in_multimodal_large_language_models_for_au/)  
 
 ## 一句话总结
 提出三阶段交互式视频转音频框架 ThinkSound，通过 MLLM 生成结构化 CoT 推理来指导统一的音频生成基础模型，在 VGGSound 和 MovieGen Audio 基准上达到 SOTA，同时支持对象级精细化和自然语言指令编辑。

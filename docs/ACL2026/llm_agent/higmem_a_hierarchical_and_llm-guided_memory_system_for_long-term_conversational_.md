@@ -13,13 +13,17 @@ tags:
   - "事件-对话轮架构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/higmem_a_hierarchical_and_llm-guided_memory_system_for_long-term_conversational_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/higmem_a_hierarchical_and_llm-guided_memory_system_for_long-term_conversational_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiGMem: A Hierarchical and LLM-Guided Memory System for Long-Term Conversational Agents
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.18349](https://arxiv.org/abs/2604.18349)  
 **代码**: [https://github.com/ZeroLoss-Lab/HiGMem](https://github.com/ZeroLoss-Lab/HiGMem)  
 **领域**: LLM评测  
-**关键词**: 长期对话记忆, 层级记忆系统, LLM引导检索, 证据精简, 事件-对话轮架构
+**关键词**: 长期对话记忆, 层级记忆系统, LLM引导检索, 证据精简, 事件-对话轮架构  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/higmem_a_hierarchical_and_llm-guided_memory_system_for_long-term_conversational_/](https://papernotes.org/ACL2026/llm_agent/higmem_a_hierarchical_and_llm-guided_memory_system_for_long-term_conversational_/)  
 
 ## 一句话总结
 本文提出 HiGMem，一个两层事件-对话轮记忆系统，通过让 LLM 先浏览事件摘要再预测哪些细粒度对话轮值得读取，在 LoCoMo10 基准上以少一个数量级的检索量达到了五类问题中四类的最优 F1。

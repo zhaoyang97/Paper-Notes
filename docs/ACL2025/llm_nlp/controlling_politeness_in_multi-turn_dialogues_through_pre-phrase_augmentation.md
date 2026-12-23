@@ -13,11 +13,15 @@ tags:
   - "对话生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/controlling_politeness_in_multi-turn_dialogues_through_pre-phrase_augmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/controlling_politeness_in_multi-turn_dialogues_through_pre-phrase_augmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Controlling Politeness in Multi-Turn Dialogues Through Pre-Phrase Augmentation
 
 **会议**: ACL 2025  
 **领域**: 文本生成  
-**关键词**: 礼貌控制、多轮对话、前缀短语增强、风格控制、对话生成
+**关键词**: 礼貌控制、多轮对话、前缀短语增强、风格控制、对话生成  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/controlling_politeness_in_multi-turn_dialogues_through_pre-phrase_augmentation/](https://papernotes.org/ACL2025/llm_nlp/controlling_politeness_in_multi-turn_dialogues_through_pre-phrase_augmentation/)  
 
 ## 一句话总结
 本文提出一种基于前缀短语增强（Pre-Phrase Augmentation）的方法，通过在对话生成过程中自动添加礼貌性调控前缀，实现多轮对话中礼貌程度的细粒度控制，同时保持对话内容的连贯性和信息完整性。

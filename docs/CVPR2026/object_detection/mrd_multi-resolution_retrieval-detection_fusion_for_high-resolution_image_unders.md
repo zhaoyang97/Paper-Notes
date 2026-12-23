@@ -14,13 +14,17 @@ tags:
   - "training-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/mrd_multi-resolution_retrieval-detection_fusion_for_high-resolution_image_unders/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/mrd_multi-resolution_retrieval-detection_fusion_for_high-resolution_image_unders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MRD: Multi-resolution Retrieval-Detection Fusion for High-Resolution Image Understanding
 
 **会议**: CVPR2026  
 **arXiv**: [2512.02906](https://arxiv.org/abs/2512.02906)  
 **代码**: [yf0412/MRD](https://github.com/yf0412/MRD)  
 **领域**: 目标检测 / 高分辨率图像理解  
-**关键词**: 高分辨率图像理解, 多模态大模型, 检索增强感知, 开放词汇检测, 多分辨率融合, training-free
+**关键词**: 高分辨率图像理解, 多模态大模型, 检索增强感知, 开放词汇检测, 多分辨率融合, training-free  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/mrd_multi-resolution_retrieval-detection_fusion_for_high-resolution_image_unders/](https://papernotes.org/CVPR2026/object_detection/mrd_multi-resolution_retrieval-detection_fusion_for_high-resolution_image_unders/)  
 
 ## 一句话总结
 

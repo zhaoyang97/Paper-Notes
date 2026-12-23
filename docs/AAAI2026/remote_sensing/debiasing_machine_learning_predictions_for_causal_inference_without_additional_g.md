@@ -13,6 +13,9 @@ tags:
   - "衰减偏差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/remote_sensing/debiasing_machine_learning_predictions_for_causal_inference_without_additional_g/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/remote_sensing/debiasing_machine_learning_predictions_for_causal_inference_without_additional_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Debiasing Machine Learning Predictions for Causal Inference Without Additional Ground Truth Data
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [unshrink package](https://arxiv.org/abs/2508.01341)  
 **领域**: 遥感 / 因果推断  
 **关键词**: 预测去偏, Tweedie校正, 因果推断, 卫星贫困指数, 衰减偏差  
+**网页版**: [https://papernotes.org/AAAI2026/remote_sensing/debiasing_machine_learning_predictions_for_causal_inference_without_additional_g/](https://papernotes.org/AAAI2026/remote_sensing/debiasing_machine_learning_predictions_for_causal_inference_without_additional_g/)  
 
 ## 一句话总结
 针对ML卫星贫困预测因均值回归导致因果处理效应衰减的问题，提出两种无需新标注数据的后处理校正方法——线性校准校正(LCC)和Tweedie局部去收缩——使同一预测地图可在多个下游因果试验中复用（"一图多试"范式），Tweedie校正在模拟和DHS真实数据上实现近无偏的处理效应估计。

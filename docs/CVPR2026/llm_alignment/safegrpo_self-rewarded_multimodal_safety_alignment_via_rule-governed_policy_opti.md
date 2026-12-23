@@ -13,13 +13,17 @@ tags:
   - "组合式安全风险"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_alignment/safegrpo_self-rewarded_multimodal_safety_alignment_via_rule-governed_policy_opti/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_alignment/safegrpo_self-rewarded_multimodal_safety_alignment_via_rule-governed_policy_opti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SafeGRPO: Self-Rewarded Multimodal Safety Alignment via Rule-Governed Policy Optimization
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Rong_SafeGRPO_Self-Rewarded_Multimodal_Safety_Alignment_via_Rule-Governed_Policy_Optimization_CVPR_2026_paper.html)  
 **代码**: https://github.com/XuankunRong/SafeGRPO  
 **领域**: 对齐RLHF / 多模态VLM / AI安全  
-**关键词**: 多模态安全对齐、GRPO、规则化奖励、自奖励、组合式安全风险
+**关键词**: 多模态安全对齐、GRPO、规则化奖励、自奖励、组合式安全风险  
+**网页版**: [https://papernotes.org/CVPR2026/llm_alignment/safegrpo_self-rewarded_multimodal_safety_alignment_via_rule-governed_policy_opti/](https://papernotes.org/CVPR2026/llm_alignment/safegrpo_self-rewarded_multimodal_safety_alignment_via_rule-governed_policy_opti/)  
 
 ## 一句话总结
 SafeGRPO 把"可验证的规则化奖励"塞进 GRPO，让多模态大模型在无需人工偏好标注的情况下自奖励地学会"先按视觉/文本/组合三层逐步推理安全性、再决定回答还是拒答"，在多个安全基准上同时提升越狱防御、安全意识与稳定性，且几乎不损伤通用能力、不引入过度拒答。

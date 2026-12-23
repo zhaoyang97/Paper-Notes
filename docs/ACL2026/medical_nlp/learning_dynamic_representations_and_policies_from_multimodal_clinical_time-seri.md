@@ -13,13 +13,17 @@ tags:
   - "ICU治疗策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/medical_nlp/learning_dynamic_representations_and_policies_from_multimodal_clinical_time-seri/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/learning_dynamic_representations_and_policies_from_multimodal_clinical_time-seri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Dynamic Representations and Policies from Multimodal Clinical Time-Series with Informative Missingness
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.21235](https://arxiv.org/abs/2604.21235)  
 **代码**: [GitHub](https://github.com/CausalMLResearch/OPL-MT-MNAR)  
 **领域**: 医学NLP  
-**关键词**: 多模态临床时序, 信息性缺失, 离线强化学习, 贝叶斯滤波, ICU治疗策略
+**关键词**: 多模态临床时序, 信息性缺失, 离线强化学习, 贝叶斯滤波, ICU治疗策略  
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/learning_dynamic_representations_and_policies_from_multimodal_clinical_time-seri/](https://papernotes.org/ACL2026/medical_nlp/learning_dynamic_representations_and_policies_from_multimodal_clinical_time-seri/)  
 
 ## 一句话总结
 提出 OPL-MT-MNAR 框架，通过 MNAR 感知的多模态编码器 + 贝叶斯滤波隐状态 + 离线策略学习，从结构化数据和临床文本的"缺失模式本身携带的信息"中学习 ICU 患者动态表示，实现优于临床医生行为的脓毒症治疗策略（FQE 0.679 vs 0.528）。

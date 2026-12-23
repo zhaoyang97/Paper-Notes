@@ -13,13 +13,17 @@ tags:
   - "视觉骨干"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/mambavision_a_hybrid_mamba-transformer_vision_backbone/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/mambavision_a_hybrid_mamba-transformer_vision_backbone/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MambaVision: A Hybrid Mamba-Transformer Vision Backbone
 
 **会议**: CVPR 2025  
 **arXiv**: [2407.08083](https://arxiv.org/abs/2407.08083)  
 **代码**: [https://github.com/NVlabs/MambaVision](https://github.com/NVlabs/MambaVision)  
 **领域**: 视觉骨干网络 / 图像分类 / 目标检测 / 语义分割  
-**关键词**: Mamba, Transformer, 混合架构, SSM, 视觉骨干
+**关键词**: Mamba, Transformer, 混合架构, SSM, 视觉骨干  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/mambavision_a_hybrid_mamba-transformer_vision_backbone/](https://papernotes.org/CVPR2025/segmentation/mambavision_a_hybrid_mamba-transformer_vision_backbone/)  
 
 ## 一句话总结
 NVIDIA 提出 MambaVision——首个系统研究 Mamba 与 Transformer 混合方式的视觉骨干网络，通过重设计的 MambaVision Mixer + 在最后几层加入 self-attention 来弥补 SSM 的全局上下文不足，在 ImageNet-1K 上达到精度-吞吐量的新 Pareto 前沿，同时在检测和分割下游任务中也优于同等规模的竞争模型。

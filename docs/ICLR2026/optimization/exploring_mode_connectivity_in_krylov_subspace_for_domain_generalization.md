@@ -14,6 +14,9 @@ tags:
   - "billiard dynamics"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/exploring_mode_connectivity_in_krylov_subspace_for_domain_generalization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/exploring_mode_connectivity_in_krylov_subspace_for_domain_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Mode Connectivity in Krylov Subspace for Domain Generalization
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 优化 / 域泛化（Optimization, Domain Generalization）  
 **关键词**: mode connectivity, Krylov subspace, domain generalization, loss landscape, sharpness-aware minimization, billiard dynamics  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/exploring_mode_connectivity_in_krylov_subspace_for_domain_generalization/](https://papernotes.org/ICLR2026/optimization/exploring_mode_connectivity_in_krylov_subspace_for_domain_generalization/)  
 
 ## 一句话总结
 本文跳出"找平坦极小值"的主流思路，转而利用损失曲面的**全局几何性质——模态连通性（mode connectivity）**，提出模拟台球运动的 Billiard Optimization Algorithm (BOA)，在低维 Krylov 子空间里沿低损失隧道从一个普通极小值"走"到泛化更强的极小值，在 DomainBed 上全面超越 SAM 等锐度感知方法。

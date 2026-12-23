@@ -13,13 +13,17 @@ tags:
   - "RQ-VAE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/recommender/intent-driven_semantic_id_generation_for_grounded_conversational_news_recommenda/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/recommender/intent-driven_semantic_id_generation_for_grounded_conversational_news_recommenda/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intent-Driven Semantic ID Generation for Grounded Conversational News Recommendation
 
 **会议**: ACL 2026 Oral  
 **arXiv**: [2605.07613](https://arxiv.org/abs/2605.07613)  
 **代码**: 待确认  
 **领域**: 推荐 / 对话 / 生成式推荐 / 语义 ID  
-**关键词**: Semantic ID、对话推荐、生成式推荐、冷启动、RQ-VAE
+**关键词**: Semantic ID、对话推荐、生成式推荐、冷启动、RQ-VAE  
+**网页版**: [https://papernotes.org/ACL2026/recommender/intent-driven_semantic_id_generation_for_grounded_conversational_news_recommenda/](https://papernotes.org/ACL2026/recommender/intent-driven_semantic_id_generation_for_grounded_conversational_news_recommenda/)  
 
 ## 一句话总结
 本文提出 NewsRec-Chat，把对话式新闻推荐从"先检索再生成"反转为"先生成 SID 再模糊匹配"，靠两阶段 SID 对齐 + GPT-4 CoT 蒸馏让 7B 模型直接生成层级 Semantic ID 前缀并与当日新闻池模糊匹配，腾讯新闻平台上 152K 开放生成空间里取得 12.4% L1（4× 随机）、0% 幻觉，并通过 Profile-Aware Dual-Signal Reasoning 让 0 历史用户达到 18.0% L1（其他基线 0%）。

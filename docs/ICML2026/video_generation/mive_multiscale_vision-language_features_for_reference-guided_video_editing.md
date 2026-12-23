@@ -13,13 +13,17 @@ tags:
   - "DiT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_generation/mive_multiscale_vision-language_features_for_reference-guided_video_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/mive_multiscale_vision-language_features_for_reference-guided_video_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MiVE: Multiscale Vision-language features for reference-guided video Editing
 
 **会议**: ICML 2026  
 **arXiv**: [2605.14664](https://arxiv.org/abs/2605.14664)  
 **代码**: https://mivepaper.github.io (项目页, 代码未明确开源)  
 **领域**: 视频编辑 / 多模态VLM / 扩散模型  
-**关键词**: 参考图引导, 视频编辑, 多尺度VLM特征, 统一自注意力, DiT
+**关键词**: 参考图引导, 视频编辑, 多尺度VLM特征, 统一自注意力, DiT  
+**网页版**: [https://papernotes.org/ICML2026/video_generation/mive_multiscale_vision-language_features_for_reference-guided_video_editing/](https://papernotes.org/ICML2026/video_generation/mive_multiscale_vision-language_features_for_reference-guided_video_editing/)  
 
 ## 一句话总结
 MiVE 把 Qwen3-VL 的**首层 + 末层**隐状态同时抽出来作为多尺度条件 token, 与 VAE 视觉 latent 拼成一个长序列, 在统一的自注意力 DiT 里做参考图引导的视频编辑, 在 60 段 720P benchmark 上人类偏好和 6 个 VLM 自动评分都拿到第一, 超过开源 Wan-Animate 和商用 Kling O1.

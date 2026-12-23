@@ -13,13 +13,17 @@ tags:
   - "时间线摘要"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/tremu_towards_neuro-symbolic_temporal_reasoning_for_llm-agents_with_memory_in_mu/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/tremu_towards_neuro-symbolic_temporal_reasoning_for_llm-agents_with_memory_in_mu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TReMu: Towards Neuro-Symbolic Temporal Reasoning for LLM-Agents with Memory in Multi-Session Dialogues
 
 **会议**: ACL2025  
 **arXiv**: [2502.01630](https://arxiv.org/abs/2502.01630)  
 **代码**: 待确认  
 **领域**: LLM/NLP  
-**关键词**: 时间推理, 多轮对话, 神经符号推理, 记忆增强Agent, 时间线摘要
+**关键词**: 时间推理, 多轮对话, 神经符号推理, 记忆增强Agent, 时间线摘要  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/tremu_towards_neuro-symbolic_temporal_reasoning_for_llm-agents_with_memory_in_mu/](https://papernotes.org/ACL2025/llm_nlp/tremu_towards_neuro-symbolic_temporal_reasoning_for_llm-agents_with_memory_in_mu/)  
 
 ## 一句话总结
 提出TReMu框架，通过时间感知记忆化（时间线摘要）和神经符号时间推理（LLM生成Python代码执行时间计算），将GPT-4o在多会话对话时间推理基准上的准确率从29.83%提升到77.67%。

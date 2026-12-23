@@ -13,13 +13,17 @@ tags:
   - "通信模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/social_computing/decide_less_communicate_more_on_the_construct_validity_of_end-to-end_fact-checki/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/decide_less_communicate_more_on_the_construct_validity_of_end-to-end_fact-checki/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decide less, communicate more: On the construct validity of end-to-end fact-checking in medicine
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2506.20876](https://arxiv.org/abs/2506.20876)  
 **代码**: https://github.com/SebaJoe/decide-less-communicate-more （有）  
 **领域**: 事实核查 / 医学 NLP / 立场论文 / 人机交互  
-**关键词**: 医学 fact-checking, construct validity, RedHOT, RCT, 通信模型
+**关键词**: 医学 fact-checking, construct validity, RedHOT, RCT, 通信模型  
+**网页版**: [https://papernotes.org/ACL2026/social_computing/decide_less_communicate_more_on_the_construct_validity_of_end-to-end_fact-checki/](https://papernotes.org/ACL2026/social_computing/decide_less_communicate_more_on_the_construct_validity_of_end-to-end_fact-checki/)  
 
 ## 一句话总结
 作者用 5 位临床专家在 RedHOT（Reddit 健康讨论）社交媒体真实声明上做了一项 1,000 实例的标注研究，发现端到端医学事实核查（end-to-end fact-checking）在 construct validity 层面就站不住脚 —— 证据连接难、声明欠规约、严重程度判定主观，三大障碍即便专家也无法消除，因此提出应把医学 fact-checking 重构为「交互式医患沟通模型」而非「分类→裁决」管线。

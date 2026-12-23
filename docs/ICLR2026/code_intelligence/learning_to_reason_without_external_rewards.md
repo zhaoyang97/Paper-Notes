@@ -13,13 +13,17 @@ tags:
   - "无监督强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/learning_to_reason_without_external_rewards/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/learning_to_reason_without_external_rewards/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Reason without External Rewards
 
 **会议**: ICLR 2026  
 **arXiv**: [2505.19590](https://arxiv.org/abs/2505.19590)  
 **代码**: [https://github.com/sunblaze-ucb/Intuitor](https://github.com/sunblaze-ucb/Intuitor)  
 **领域**: 代码智能  
-**关键词**: RLIF, Self-Certainty, 内在奖励, GRPO, 无监督强化学习
+**关键词**: RLIF, Self-Certainty, 内在奖励, GRPO, 无监督强化学习  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/learning_to_reason_without_external_rewards/](https://papernotes.org/ICLR2026/code_intelligence/learning_to_reason_without_external_rewards/)  
 
 ## 一句话总结
 提出 Intuitor，一种用模型自身置信度（self-certainty，即输出分布与均匀分布的 KL 散度）替代外部可验证奖励的 RLIF 方法，在数学推理上匹配 GRPO 性能，同时在代码生成等域外任务上展现更好的泛化能力。

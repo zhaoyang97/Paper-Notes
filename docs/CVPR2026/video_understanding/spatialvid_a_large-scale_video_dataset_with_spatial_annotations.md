@@ -13,13 +13,17 @@ tags:
   - "可控视频生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/spatialvid_a_large-scale_video_dataset_with_spatial_annotations/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/spatialvid_a_large-scale_video_dataset_with_spatial_annotations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpatialVID: A Large-Scale Video Dataset with Spatial Annotations
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_SpatialVID_A_Large-Scale_Video_Dataset_with_Spatial_Annotations_CVPR_2026_paper.html)  
 **代码**: https://nju3dv.github.io/projects/SpatialVID/ （项目页）  
 **领域**: 视频理解  
-**关键词**: 视频数据集, 相机位姿, 深度标注, 世界模型, 可控视频生成
+**关键词**: 视频数据集, 相机位姿, 深度标注, 世界模型, 可控视频生成  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/spatialvid_a_large-scale_video_dataset_with_spatial_annotations/](https://papernotes.org/CVPR2026/video_understanding/spatialvid_a_large-scale_video_dataset_with_spatial_annotations/)  
 
 ## 一句话总结
 SpatialVID 从 2.1 万小时野外网络视频里，用「分层过滤 + 几何/语义标注 + 平衡采样」三段式 pipeline 蒸馏出 271 万段、共 7089 小时的动态片段，每段都带逐帧相机位姿、深度、动态掩码、结构化字幕和序列化运动指令，是目前规模最大、标注最全的"动态场景 + 显式几何"视频数据集。

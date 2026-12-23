@@ -13,13 +13,17 @@ tags:
   - "分布式训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/sparetrain_fault-tolerant_llm_training_via_low-cost_dual_modular_redundancy/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/sparetrain_fault-tolerant_llm_training_via_low-cost_dual_modular_redundancy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpareTrain: Fault-Tolerant LLM Training via Low-Cost Dual Modular Redundancy
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kDeS8jpeiZ](https://openreview.net/forum?id=kDeS8jpeiZ)  
 **代码**: 无  
 **领域**: LLM效率 / 容错训练系统  
-**关键词**: 静默数据损坏, 双模冗余, 激活检查点, GPU空闲利用, 分布式训练
+**关键词**: 静默数据损坏, 双模冗余, 激活检查点, GPU空闲利用, 分布式训练  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/sparetrain_fault-tolerant_llm_training_via_low-cost_dual_modular_redundancy/](https://papernotes.org/ICLR2026/llm_efficiency/sparetrain_fault-tolerant_llm_training_via_low-cost_dual_modular_redundancy/)  
 
 ## 一句话总结
 SpareTrain 把"检测静默数据损坏最彻底但最贵"的双模冗余（DMR）做进 LLM 训练系统：它一方面复用激活检查点反向重算天然产生的冗余、一方面把校验计算塞进 GPU 因通信而空闲的时间窗里，在不削弱检测能力的前提下，把 DMR 的训练吞吐损失从近 100% 压到相对无保护训练只有 3–14% 的开销。

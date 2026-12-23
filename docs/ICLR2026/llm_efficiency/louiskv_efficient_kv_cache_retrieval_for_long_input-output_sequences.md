@@ -13,6 +13,9 @@ tags:
   - "长输出推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/louiskv_efficient_kv_cache_retrieval_for_long_input-output_sequences/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/louiskv_efficient_kv_cache_retrieval_for_long_input-output_sequences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LouisKV: Efficient KV Cache Retrieval for Long Input-Output Sequences
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 推理加速 / KV Cache 优化  
 **关键词**: KV Cache Retrieval, 长序列推理, 时序局部性, 语义聚类, 长输出推理  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/louiskv_efficient_kv_cache_retrieval_for_long_input-output_sequences/](https://papernotes.org/ICLR2026/llm_efficiency/louiskv_efficient_kv_cache_retrieval_for_long_input-output_sequences/)  
 
 ## 一句话总结
 LouisKV 发现关键 KV 在解码时具有强时序局部性、且在输入/输出序列上分布模式截然不同，据此把"每 token 检索 + 页粒度管理"换成"语义边界触发检索 + 输入聚类/输出分段的解耦细粒度管理"，在各类长序列任务上相对 SOTA 检索方法最高提速 4.7× 且近乎无损精度。

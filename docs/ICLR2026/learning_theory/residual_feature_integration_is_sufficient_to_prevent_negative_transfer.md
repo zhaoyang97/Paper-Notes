@@ -14,13 +14,17 @@ tags:
   - "收敛率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/residual_feature_integration_is_sufficient_to_prevent_negative_transfer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/residual_feature_integration_is_sufficient_to_prevent_negative_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Residual Feature Integration is Sufficient to Prevent Negative Transfer
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=b1ITgc4J4M](https://openreview.net/forum?id=b1ITgc4J4M)  
 **代码**: 待确认  
 **领域**: 迁移学习理论 / 表示学习  
-**关键词**: 负迁移、残差连接、迁移学习、非参数回归、收敛率
+**关键词**: 负迁移、残差连接、迁移学习、非参数回归、收敛率  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/residual_feature_integration_is_sufficient_to_prevent_negative_transfer/](https://papernotes.org/ICLR2026/learning_theory/residual_feature_integration_is_sufficient_to_prevent_negative_transfer/)  
 
 ## 一句话总结
 本文提出 REFINE：把冻结的预训练源特征 $f_{rep}(x)$ 与一个在目标域上训练的残差编码器 $h(x)$ 拼接后再接一个浅层适配器，作者从非参数回归理论上证明这个极简结构**可证明地避免负迁移**——最坏情况下不差于从头训练，源特征有用时收敛率又能平滑过渡到近参数率，并在图像/文本/表格基准以及单细胞空间组学的跨模态任务上验证了它的稳健性。

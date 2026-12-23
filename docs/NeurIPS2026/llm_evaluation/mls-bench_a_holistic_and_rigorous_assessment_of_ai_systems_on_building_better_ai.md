@@ -14,6 +14,9 @@ tags:
   - "可扩展性评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_evaluation/mls-bench_a_holistic_and_rigorous_assessment_of_ai_systems_on_building_better_ai/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/mls-bench_a_holistic_and_rigorous_assessment_of_ai_systems_on_building_better_ai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MLS-Bench: A Holistic and Rigorous Assessment of AI Systems on Building Better AI
 
 **会议**: NeurIPS 2026  
@@ -21,7 +24,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=EaF7FneBfZ](https://openreview.net/forum?id=EaF7FneBfZ)  
 **代码**: [https://mls-bench.com](https://mls-bench.com)  
 **领域**: 其他  
-**关键词**: 机器学习科学, 智能体评估, 算法发明, 泛化性评测, 可扩展性评估
+**关键词**: 机器学习科学, 智能体评估, 算法发明, 泛化性评测, 可扩展性评估  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/mls-bench_a_holistic_and_rigorous_assessment_of_ai_systems_on_building_better_ai/](https://papernotes.org/NeurIPS2026/llm_evaluation/mls-bench_a_holistic_and_rigorous_assessment_of_ai_systems_on_building_better_ai/)  
 
 ## 一句话总结
 构建涵盖 12 个机器学习领域的 140 项原子化算法发现基准 MLS-Bench，通过严格限制代码编辑范围、封顶模型容量及多环境跨尺度评估，系统揭示前沿大模型智能体在从零发明通用算法与科学实验规划上的显著瓶颈。

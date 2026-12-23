@@ -13,6 +13,9 @@ tags:
   - "偏微分方程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/physics/eqgino_equivariant_geometry-informed_fourier_neural_operators_for_3d_pdes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/physics/eqgino_equivariant_geometry-informed_fourier_neural_operators_for_3d_pdes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EqGINO: Equivariant Geometry-Informed Fourier Neural Operators for 3D PDEs
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 论文中说"available at this URL"，未给出具体仓库  
 **领域**: 科学计算 / 神经算子 / 等变网络 / 3D PDE  
 **关键词**: Fourier Neural Operator, SE(3) Equivariance, Spectral Convolution, Orbit-based Weight Sharing, 3D PDE Surrogate  
+**网页版**: [https://papernotes.org/ICML2026/physics/eqgino_equivariant_geometry-informed_fourier_neural_operators_for_3d_pdes/](https://papernotes.org/ICML2026/physics/eqgino_equivariant_geometry-informed_fourier_neural_operators_for_3d_pdes/)  
 
 ## 一句话总结
 EqGINO 把 GINO 的 GNO 编码器、FNO 主干、GNO 解码器全部改造成 SE(3) 等变模块：GNO 用相对距离作为旋转不变核、FNO 用"轨道权重共享"在频域强制 $W(R\mathbf k)=W(\mathbf k)$ 的各向同性，从而在保留 FNO 全局感受野的同时让 3D PDE surrogate 对任意刚性变换鲁棒，且把谱权重参数量从 $\mathcal O(K^3)$ 降到 $\mathcal O(K)$。

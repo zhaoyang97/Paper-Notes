@@ -13,13 +13,17 @@ tags:
   - "实例分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/ram-w600_a_multi-task_wrist_dataset_and_benchmark_for_rheumatoid_arthritis/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/ram-w600_a_multi-task_wrist_dataset_and_benchmark_for_rheumatoid_arthritis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAM-W600: A Multi-Task Wrist Dataset and Benchmark for Rheumatoid Arthritis
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.05193](https://arxiv.org/abs/2507.05193)  
 **代码**: [GitHub](https://github.com/YSongxiao/RAM-W600)  
 **领域**: 医学图像  
-**关键词**: 类风湿关节炎, 腕骨分割, 骨侵蚀评分, 数据集, 实例分割
+**关键词**: 类风湿关节炎, 腕骨分割, 骨侵蚀评分, 数据集, 实例分割  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/ram-w600_a_multi-task_wrist_dataset_and_benchmark_for_rheumatoid_arthritis/](https://papernotes.org/NeurIPS2025/medical_imaging/ram-w600_a_multi-task_wrist_dataset_and_benchmark_for_rheumatoid_arthritis/)  
 
 ## 一句话总结
 

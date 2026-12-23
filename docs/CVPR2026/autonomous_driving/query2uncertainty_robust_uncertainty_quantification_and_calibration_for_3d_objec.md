@@ -13,13 +13,17 @@ tags:
   - "归一化流"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/query2uncertainty_robust_uncertainty_quantification_and_calibration_for_3d_objec/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/query2uncertainty_robust_uncertainty_quantification_and_calibration_for_3d_objec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Query2Uncertainty: Robust Uncertainty Quantification and Calibration for 3D Object Detection under Distribution Shift
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.05328](https://arxiv.org/abs/2605.05328)  
 **代码**: https://tillbeemelmanns.github.io/query2uncertainty/ (有)  
 **领域**: 自动驾驶  
-**关键词**: 3D目标检测, 后处理校准, 分布偏移, 特征密度, 归一化流
+**关键词**: 3D目标检测, 后处理校准, 分布偏移, 特征密度, 归一化流  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/query2uncertainty_robust_uncertainty_quantification_and_calibration_for_3d_objec/](https://papernotes.org/CVPR2026/autonomous_driving/query2uncertainty_robust_uncertainty_quantification_and_calibration_for_3d_objec/)  
 
 ## 一句话总结
 针对 DETR 式 3D 检测器在雨雪等分布偏移下「过度自信、校准失效」的问题，本文用归一化流估计 object query 的特征密度，并把这个密度信号注入温度缩放 / Platt / Isotonic 等后处理校准器，让校准强度随「query 离训练分布多远」自适应调整，从而同时校准分类置信度与 3D 框回归方差，在 nuScenes（同分布）和 MultiCorrupt（分布偏移）上都优于标准后处理方法。

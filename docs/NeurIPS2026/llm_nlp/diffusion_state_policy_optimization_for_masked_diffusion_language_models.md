@@ -13,13 +13,17 @@ tags:
   - "策略梯度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_nlp/diffusion_state_policy_optimization_for_masked_diffusion_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/diffusion_state_policy_optimization_for_masked_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion-State Policy Optimization for Masked Diffusion Language Models
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.06462](https://arxiv.org/abs/2602.06462)  
 **代码**: [https://github.com/dllm-reasoning/d1](https://github.com/dllm-reasoning/d1)  
 **领域**: LLM 其他  
-**关键词**: 掩码扩散语言模型, 扩散状态策略优化, 细粒度信用分配, 强化学习, 策略梯度
+**关键词**: 掩码扩散语言模型, 扩散状态策略优化, 细粒度信用分配, 强化学习, 策略梯度  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/diffusion_state_policy_optimization_for_masked_diffusion_language_models/](https://papernotes.org/NeurIPS2026/llm_nlp/diffusion_state_policy_optimization_for_masked_diffusion_language_models/)  
 
 ## 一句话总结
 针对掩码扩散语言模型仅依赖最终生成文本标量奖励导致中间去噪决策信用分配粗糙的问题，本文提出 DiSPO，通过在中间掩码状态复用 rollout 缓存 logits 进行同状态分支重采样并仅更新新填充 token，在不增加额外多步扩散 rollout 和优化步数的前提下显著提升了数学推理与规划能力。

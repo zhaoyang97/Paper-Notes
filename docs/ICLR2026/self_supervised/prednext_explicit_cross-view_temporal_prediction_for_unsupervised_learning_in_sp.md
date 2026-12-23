@@ -12,13 +12,17 @@ tags:
   - "特征一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/prednext_explicit_cross-view_temporal_prediction_for_unsupervised_learning_in_sp/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/prednext_explicit_cross-view_temporal_prediction_for_unsupervised_learning_in_sp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PredNext: Explicit Cross-View Temporal Prediction for Unsupervised Learning in Spiking Neural Networks
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LjugJFmItY](https://openreview.net/forum?id=LjugJFmItY)  
 **代码**: 待确认  
 **领域**: 自监督 / 表示学习  
-**关键词**: 脉冲神经网络, 自监督学习, 时序预测, 视频表示, 特征一致性
+**关键词**: 脉冲神经网络, 自监督学习, 时序预测, 视频表示, 特征一致性  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/prednext_explicit_cross-view_temporal_prediction_for_unsupervised_learning_in_sp/](https://papernotes.org/ICLR2026/self_supervised/prednext_explicit_cross-view_temporal_prediction_for_unsupervised_learning_in_sp/)  
 
 ## 一句话总结
 PredNext 给脉冲神经网络（SNN）的自监督视频学习加了一个即插即用的"跨视图未来预测"模块——同时预测同一视频下一时间步和下一片段的特征，从而在不强行约束的前提下提升时序特征一致性，让深层 SNN 在 UCF101 等大规模视频上学到的无监督表示逼近 ImageNet 监督预训练的水平。

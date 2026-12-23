@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/scieval_evaluating_and_benchmarking_the_faithfulness_of_scientific_image_generat/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/scieval_evaluating_and_benchmarking_the_faithfulness_of_scientific_image_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCIEval: Evaluating and Benchmarking the Faithfulness of Scientific Image Generation and Interpretation with Large Multimodal Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ye_SCIEval_Evaluating_and_Benchmarking_the_Faithfulness_of_Scientific_Image_Generation_CVPR_2026_paper.html)  
 **代码**: 项目页 https://SCIEval.github.io  
 **领域**: 扩散模型 / 图像生成评测  
-**关键词**: 科学图像、忠实度评测、CLIP 对比学习、可解释评测、benchmark
+**关键词**: 科学图像、忠实度评测、CLIP 对比学习、可解释评测、benchmark  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/scieval_evaluating_and_benchmarking_the_faithfulness_of_scientific_image_generat/](https://papernotes.org/CVPR2026/image_generation/scieval_evaluating_and_benchmarking_the_faithfulness_of_scientific_image_generat/)  
 
 ## 一句话总结
 针对"科学图像"（折线图、二叉树、分子式等带精确数值/属性的图）专门设计的忠实度评测器 SCIEval，把忠实度拆成相关性、准确性、可解释性三个维度，用 CLIP 对比学习训练两个打分子模块 + 微调一个轻量 LMM 产出错因说明，并配套 6,000 样本的人工标注 benchmark SCIEval-Bench，在和 GPT-4o 等 24 个对手的对比中与人类判断的相关性显著最高。

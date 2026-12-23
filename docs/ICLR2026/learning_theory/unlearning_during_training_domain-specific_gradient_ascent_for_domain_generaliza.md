@@ -13,12 +13,16 @@ tags:
   - "梯度上升"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/unlearning_during_training_domain-specific_gradient_ascent_for_domain_generaliza/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/unlearning_during_training_domain-specific_gradient_ascent_for_domain_generaliza/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlearning During Training: Domain-Specific Gradient Ascent for Domain Generalization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9ufS5Jl0O0](https://openreview.net/forum?id=9ufS5Jl0O0)  
 **领域**: 域泛化 / 泛化理论 / 机器遗忘  
-**关键词**: 域泛化, 机器遗忘, 影响函数, 域特异通道, 梯度上升
+**关键词**: 域泛化, 机器遗忘, 影响函数, 域特异通道, 梯度上升  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/unlearning_during_training_domain-specific_gradient_ascent_for_domain_generaliza/](https://papernotes.org/ICLR2026/learning_theory/unlearning_during_training_domain-specific_gradient_ascent_for_domain_generaliza/)  
 
 ## 一句话总结
 本文提出 Identify and Unlearn (IU)：一个模型无关的"训练中遗忘"模块，每个 epoch 结束后用影响函数挑出"徒增模型复杂度却几乎不提升泛化"的训练样本，用跨域方差 (IDV) 精确定位捕获域特异特征的通道，再对这些通道在这些样本上做梯度上升 (DSGA)，从而在保留域不变特征的前提下抹除域特异依赖，在 7 个基准、15+ 个 DG baseline 上平均涨点最高 3.0%。

@@ -13,13 +13,17 @@ tags:
   - "长文本检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/clip-fmoe_scalable_clip_via_fused_mixture-of-experts_with_enforced_specializatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/clip-fmoe_scalable_clip_via_fused_mixture-of-experts_with_enforced_specializatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLIP-FMoE: Scalable CLIP via Fused Mixture-of-Experts with Enforced Specialization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RErUA45pI9](https://openreview.net/forum?id=RErUA45pI9)  
 **代码**: 待公开  
 **领域**: 多模态VLM / CLIP扩展 / MoE  
-**关键词**: CLIP, 混合专家, 视觉语言预训练, 专家特化, 长文本检索
+**关键词**: CLIP, 混合专家, 视觉语言预训练, 专家特化, 长文本检索  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/clip-fmoe_scalable_clip_via_fused_mixture-of-experts_with_enforced_specializatio/](https://papernotes.org/ICLR2026/multimodal_vlm/clip-fmoe_scalable_clip_via_fused_mixture-of-experts_with_enforced_specializatio/)  
 
 ## 一句话总结
 CLIP-FMoE 用“两级语义聚类先训专家、再冻结专家训练路由”的 Fused MoE 流水线扩展 CLIP，并通过 Fusion Gate 在预训练 MLP 与领域专家之间逐 token 融合，使模型在提升图文检索和长文本理解的同时尽量保住原 CLIP 的零样本分类能力。

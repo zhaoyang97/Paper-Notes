@@ -13,6 +13,9 @@ tags:
   - "文生图/文生视频"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/scale-wise_distillation_of_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/scale-wise_distillation_of_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scale-wise Distillation of Diffusion Models
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [Project Page](https://yandex-research.github.io/swd)  
 **代码**: https://github.com/yandex-research/swd (项目页提供)  
 **领域**: 扩散模型 / 模型蒸馏 / 图像生成  
-**关键词**: 扩散蒸馏, 尺度递进生成, few-step采样, MMD, 文生图/文生视频
+**关键词**: 扩散蒸馏, 尺度递进生成, few-step采样, MMD, 文生图/文生视频  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/scale-wise_distillation_of_diffusion_models/](https://papernotes.org/ICLR2026/image_generation/scale-wise_distillation_of_diffusion_models/)  
 
 ## 一句话总结
 SwD 提出"按尺度蒸馏"框架，把任意预训练扩散模型蒸成一个 few-step 生成器，并让它在每个采样步上**逐级提高分辨率**——前几步在低分辨率上跑、最后才到全分辨率，从而在不增加步数的前提下又把单步算量砍掉一半；同时配套提出一个基于 MMD 的 patch 级蒸馏损失，单独用就能逼近 SOTA，让文生图提速约 2×、文生视频提速约 3× 且画质不降。

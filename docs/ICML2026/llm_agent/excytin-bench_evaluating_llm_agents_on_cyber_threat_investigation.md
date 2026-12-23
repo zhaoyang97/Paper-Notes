@@ -13,13 +13,17 @@ tags:
   - "ReAct"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/excytin-bench_evaluating_llm_agents_on_cyber_threat_investigation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/excytin-bench_evaluating_llm_agents_on_cyber_threat_investigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExCyTIn-Bench: Evaluating LLM Agents on Cyber Threat Investigation
 
 **会议**: ICML 2026  
 **arXiv**: [2507.14201](https://arxiv.org/abs/2507.14201)  
 **代码**: https://github.com/microsoft/ExCyTIn-Bench (SecRL)  
 **领域**: LLM Agent / 网络安全 / Benchmark  
-**关键词**: 威胁调查、SQL Agent、二部图问答、Azure Sentinel、ReAct
+**关键词**: 威胁调查、SQL Agent、二部图问答、Azure Sentinel、ReAct  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/excytin-bench_evaluating_llm_agents_on_cyber_threat_investigation/](https://papernotes.org/ICML2026/llm_agent/excytin-bench_evaluating_llm_agents_on_cyber_threat_investigation/)  
 
 ## 一句话总结
 本文构建了首个评测 LLM Agent 端到端做"网络威胁调查"的 benchmark ExCyTIn-Bench：从真实 Azure 租户的 57 张安全日志表里，用 alert-entity 二部图自动生成 7542 道带证据链的 SQL 问答题，并提供 MySQL 环境让 Agent 通过查询日志、多跳追踪证据来回答，目前最强模型 Claude-Opus-4.5 也只能拿 0.606 的 reward。

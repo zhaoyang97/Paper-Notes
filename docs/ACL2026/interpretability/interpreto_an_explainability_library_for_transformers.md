@@ -13,6 +13,9 @@ tags:
   - "机制解释"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/interpreto_an_explainability_library_for_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/interpreto_an_explainability_library_for_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interpreto: An Explainability Library for Transformers
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/FOR-sight-ai/interpreto  
 **领域**: 可解释性 / 工具库  
 **关键词**: Transformer 可解释性, attribution, concept-based explanation, HuggingFace, 机制解释  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/interpreto_an_explainability_library_for_transformers/](https://papernotes.org/ACL2026/interpretability/interpreto_an_explainability_library_for_transformers/)  
 
 ## 一句话总结
 Interpreto 是一个面向 HuggingFace 语言模型的开源 Python 可解释性库，把 token/word/sentence attribution 与 activation-level concept explanations 统一到一个 API 中，并提供 demo、教程、指标和端到端概念解释流水线。

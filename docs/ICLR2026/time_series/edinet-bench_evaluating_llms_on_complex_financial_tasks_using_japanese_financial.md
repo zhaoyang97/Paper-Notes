@@ -13,13 +13,17 @@ tags:
   - "Japanese NLP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/edinet-bench_evaluating_llms_on_complex_financial_tasks_using_japanese_financial/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/edinet-bench_evaluating_llms_on_complex_financial_tasks_using_japanese_financial/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EDINET-Bench: Evaluating LLMs on Complex Financial Tasks using Japanese Financial Statements
 
 **会议**: ICLR 2026  
 **arXiv**: [2506.08762](https://arxiv.org/abs/2506.08762)  
 **代码**: [GitHub](https://github.com/SakanaAI/EDINET-Bench)  
 **领域**: 时间序列  
-**关键词**: financial benchmark, LLM evaluation, fraud detection, earnings forecasting, Japanese NLP
+**关键词**: financial benchmark, LLM evaluation, fraud detection, earnings forecasting, Japanese NLP  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/edinet-bench_evaluating_llms_on_complex_financial_tasks_using_japanese_financial/](https://papernotes.org/ICLR2026/time_series/edinet-bench_evaluating_llms_on_complex_financial_tasks_using_japanese_financial/)  
 
 ## 一句话总结
 构建了基于日本 EDINET 十年年报的金融基准 EDINET-Bench，包含会计欺诈检测、盈利预测和行业分类三项专家级任务，发现即使是 SOTA LLM 也仅略优于逻辑回归。

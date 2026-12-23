@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/self_supervised/beyond_sensor_data_foundation_models_of_behavioral_data_from_wearables_improve_h/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/self_supervised/beyond_sensor_data_foundation_models_of_behavioral_data_from_wearables_improve_h/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Sensor Data: Foundation Models of Behavioral Data from Wearables Improve Health Predictions
 
 **会议**: ICML 2025  
 **arXiv**: [2507.00191](https://arxiv.org/abs/2507.00191)  
 **代码**: 无（Apple 内部研究，受知情同意限制）  
 **领域**: 自监督学习  
-**关键词**: wearable foundation model, behavioral data, health detection, Mamba-2, contrastive learning
+**关键词**: wearable foundation model, behavioral data, health detection, Mamba-2, contrastive learning  
+**网页版**: [https://papernotes.org/ICML2025/self_supervised/beyond_sensor_data_foundation_models_of_behavioral_data_from_wearables_improve_h/](https://papernotes.org/ICML2025/self_supervised/beyond_sensor_data_foundation_models_of_behavioral_data_from_wearables_improve_h/)  
 
 ## 一句话总结
 

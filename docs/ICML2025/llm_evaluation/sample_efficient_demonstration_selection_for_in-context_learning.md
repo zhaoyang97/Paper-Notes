@@ -13,13 +13,17 @@ tags:
   - "演示选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_evaluation/sample_efficient_demonstration_selection_for_in-context_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_evaluation/sample_efficient_demonstration_selection_for_in-context_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sample Efficient Demonstration Selection for In-Context Learning
 
 **会议**: ICML 2025  
 **arXiv**: [2506.08607](https://arxiv.org/abs/2506.08607)  
 **代码**: 无  
 **领域**: LLM评测  
-**关键词**: 上下文学习, 示例选择, 样本效率, ICL, 演示选择
+**关键词**: 上下文学习, 示例选择, 样本效率, ICL, 演示选择  
+**网页版**: [https://papernotes.org/ICML2025/llm_evaluation/sample_efficient_demonstration_selection_for_in-context_learning/](https://papernotes.org/ICML2025/llm_evaluation/sample_efficient_demonstration_selection_for_in-context_learning/)  
 
 ## 一句话总结
 本文提出了一种样本高效的上下文学习(ICL)示例选择方法，能够在有限的标注预算下高效地选择最佳示例组合，显著提升 LLM 的 ICL 性能，同时大幅减少所需的标注数据量。

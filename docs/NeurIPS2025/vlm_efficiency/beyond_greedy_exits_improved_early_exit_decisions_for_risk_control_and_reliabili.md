@@ -13,13 +13,17 @@ tags:
   - "自适应阈值"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/vlm_efficiency/beyond_greedy_exits_improved_early_exit_decisions_for_risk_control_and_reliabili/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_efficiency/beyond_greedy_exits_improved_early_exit_decisions_for_risk_control_and_reliabili/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Greedy Exits: Improved Early Exit Decisions for Risk Control and Reliability
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.23666](https://arxiv.org/abs/2509.23666)  
 **代码**: 待确认  
 **领域**: 多模态VLM  
-**关键词**: 早退机制, 风险控制, 多臂赌博机, 可靠性函数, 自适应阈值
+**关键词**: 早退机制, 风险控制, 多臂赌博机, 可靠性函数, 自适应阈值  
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_efficiency/beyond_greedy_exits_improved_early_exit_decisions_for_risk_control_and_reliabili/](https://papernotes.org/NeurIPS2025/vlm_efficiency/beyond_greedy_exits_improved_early_exit_decisions_for_risk_control_and_reliabili/)  
 
 ## 一句话总结
 UAT（Unsupervised Adaptive Thresholding）为早退 DNN 设计了可靠性函数来评估中间层输出质量，并用多臂赌博机（MAB）算法在推理时动态学习最优退出阈值，实现 1.7-2.1× 加速且性能损失 <2%，同时对分布偏移鲁棒。

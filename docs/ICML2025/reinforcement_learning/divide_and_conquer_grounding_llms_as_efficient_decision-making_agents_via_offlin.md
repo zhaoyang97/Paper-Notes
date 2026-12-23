@@ -13,13 +13,17 @@ tags:
   - "时间抽象"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/divide_and_conquer_grounding_llms_as_efficient_decision-making_agents_via_offlin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/divide_and_conquer_grounding_llms_as_efficient_decision-making_agents_via_offlin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Divide and Conquer: Grounding LLMs as Efficient Decision-Making Agents via Offline Hierarchical Reinforcement Learning
 
 **会议**: ICML 2025  
 **arXiv**: [2505.19761](https://arxiv.org/abs/2505.19761)  
 **代码**: [https://github.com/NJU-RL/GLIDER](https://github.com/NJU-RL/GLIDER)  
 **领域**: 强化学习 / LLM智能体  
-**关键词**: 层次化强化学习, 离线RL, LLM决策, 分治策略, 时间抽象
+**关键词**: 层次化强化学习, 离线RL, LLM决策, 分治策略, 时间抽象  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/divide_and_conquer_grounding_llms_as_efficient_decision-making_agents_via_offlin/](https://papernotes.org/ICML2025/reinforcement_learning/divide_and_conquer_grounding_llms_as_efficient_decision-making_agents_via_offlin/)  
 
 ## 一句话总结
 

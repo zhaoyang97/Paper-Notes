@@ -13,13 +13,17 @@ tags:
   - "篡改参数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/toward_real-world_text_image_forgery_localization_structured_and_interpretable_d/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/toward_real-world_text_image_forgery_localization_structured_and_interpretable_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Real-world Text Image Forgery Localization: Structured and Interpretable Data Synthesis
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.12658](https://arxiv.org/abs/2511.12658)  
 **代码**: [Project Page](https://github.com/)（论文提到有Project Page发布数据集）  
 **领域**: 可解释性  
-**关键词**: 文本图像篡改, 合成数据, 不可见分布建模, 傅里叶级数, 篡改参数
+**关键词**: 文本图像篡改, 合成数据, 不可见分布建模, 傅里叶级数, 篡改参数  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/toward_real-world_text_image_forgery_localization_structured_and_interpretable_d/](https://papernotes.org/NeurIPS2025/interpretability/toward_real-world_text_image_forgery_localization_structured_and_interpretable_d/)  
 
 ## 一句话总结
 

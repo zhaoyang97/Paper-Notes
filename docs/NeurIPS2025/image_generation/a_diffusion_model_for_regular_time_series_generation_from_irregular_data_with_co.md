@@ -14,13 +14,17 @@ tags:
   - "ImagenTime"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/a_diffusion_model_for_regular_time_series_generation_from_irregular_data_with_co/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/a_diffusion_model_for_regular_time_series_generation_from_irregular_data_with_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Diffusion Model for Regular Time Series Generation from Irregular Data with Completion and Masking
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.06699](https://arxiv.org/abs/2510.06699)  
 **代码**: [GitHub](https://github.com/azencot-group/ImagenI2R)  
 **领域**: 扩散模型 / 时间序列生成  
-**关键词**: irregular time series, diffusion model, image representation, completion, masking, ImagenTime
+**关键词**: irregular time series, diffusion model, image representation, completion, masking, ImagenTime  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/a_diffusion_model_for_regular_time_series_generation_from_irregular_data_with_co/](https://papernotes.org/NeurIPS2025/image_generation/a_diffusion_model_for_regular_time_series_generation_from_irregular_data_with_co/)  
 
 ## 一句话总结
 提出两步框架从不规则采样时序数据生成规则时序：先用 TST 自编码器补全缺失值构造"自然邻域"，再在视觉扩散模型中用 masking 策略仅在观测像素上计算损失，避免对补全值的过度依赖，在判别分数上平均改善 70%，训练速度提升 6.5 倍。

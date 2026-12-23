@@ -13,6 +13,9 @@ tags:
   - "GPU 并行"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/efficient_learned_image_compression_without_entropy_coding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/efficient_learned_image_compression_without_entropy_coding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Learned Image Compression without Entropy Coding
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 模型压缩 / 学习型图像编解码 / 生成式压缩  
 **关键词**: 学习型图像压缩, 无熵编码, 向量量化, 上下文重参数化, GPU 并行  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/efficient_learned_image_compression_without_entropy_coding/](https://papernotes.org/ICML2026/model_compression/efficient_learned_image_compression_without_entropy_coding/)  
 
 ## 一句话总结
 EF-LIC 用"无约束向量量化最大化索引熵 + 表征域上下文重参数化消除潜变量间相关性"两步替代了 learned image compression 流水线里慢且串行的熵编码模块，理论证明其 R–D 性能可逼近熵编码方案，实际在 Kodak/LPIPS 上比 MS-ILLM 省码 67.86% 且解码快 10 倍。

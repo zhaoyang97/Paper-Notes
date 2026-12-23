@@ -13,13 +13,17 @@ tags:
   - "结构感知推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/graphvlm_benchmark_vlm_graph_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/graphvlm_benchmark_vlm_graph_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GraphVLM: Benchmarking Vision Language Models for Multimodal Graph Learning
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.13370](https://arxiv.org/abs/2603.13370)  
 **代码**: [https://github.com/oamyjin/GraphVLM](https://github.com/oamyjin/GraphVLM) (开源)  
 **领域**: 多模态VLM / 图学习  
-**关键词**: 多模态图学习, VLM角色分析, 图神经网络, benchmark, 结构感知推理
+**关键词**: 多模态图学习, VLM角色分析, 图神经网络, benchmark, 结构感知推理  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/graphvlm_benchmark_vlm_graph_learning/](https://papernotes.org/CVPR2026/multimodal_vlm/graphvlm_benchmark_vlm_graph_learning/)  
 
 ## 一句话总结
 提出 GraphVLM benchmark，系统评估VLM在多模态图学习中的三种角色——VLM-as-Encoder（增强GNN特征）、VLM-as-Aligner（桥接模态用于LLM推理）、VLM-as-Predictor（直接作为图学习backbone）。在6个数据集上的实验表明，VLM-as-Predictor持续取得最佳性能，揭示了VLM作为多模态图学习新基础的巨大潜力。

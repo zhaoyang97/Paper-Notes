@@ -12,13 +12,17 @@ tags:
   - "分层稀疏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_generation/light_forcing_accelerating_autoregressive_video_diffusion_via_sparse_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/light_forcing_accelerating_autoregressive_video_diffusion_via_sparse_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Light Forcing: Accelerating Autoregressive Video Diffusion via Sparse Attention
 
 **会议**: ICML 2026  
 **arXiv**: [2602.04789](https://arxiv.org/abs/2602.04789)  
 **代码**: 待确认  
 **领域**: 视频生成 / 扩散模型 / 模型加速  
-**关键词**: 自回归视频生成, 稀疏注意力, 块感知增长, 分层稀疏
+**关键词**: 自回归视频生成, 稀疏注意力, 块感知增长, 分层稀疏  
+**网页版**: [https://papernotes.org/ICML2026/video_generation/light_forcing_accelerating_autoregressive_video_diffusion_via_sparse_attention/](https://papernotes.org/ICML2026/video_generation/light_forcing_accelerating_autoregressive_video_diffusion_via_sparse_attention/)  
 
 ## 一句话总结
 Light Forcing 是首个为自回归（AR）视频扩散模型定制的稀疏注意力方案——块感知增长（CAG）量化每个生成块的累积误差贡献来动态分配稀疏度，分层稀疏注意力（HSA）通过帧级 → 块级二级掩码选择灵活捕捉历史依赖，在 Self Forcing 上实现 1.30× 端到端 / 3.79× 注意力加速且 VBench 总分 84.5 > 密集基线 84.1。

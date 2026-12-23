@@ -13,13 +13,17 @@ tags:
   - "VLM 奖励模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/hp-edit_a_human-preference_post-training_framework_for_image_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/hp-edit_a_human-preference_post-training_framework_for_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HP-Edit: A Human-Preference Post-Training Framework for Image Editing
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_HP-Edit_A_Human-Preference_Post-Training_Framework_for_Image_Editing_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 图像生成 / 图像编辑 / 对齐RLHF  
-**关键词**: 图像编辑、人类偏好对齐、RLHF、Flow-GRPO、VLM 奖励模型
+**关键词**: 图像编辑、人类偏好对齐、RLHF、Flow-GRPO、VLM 奖励模型  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/hp-edit_a_human-preference_post-training_framework_for_image_editing/](https://papernotes.org/CVPR2026/image_generation/hp-edit_a_human-preference_post-training_framework_for_image_editing/)  
 
 ## 一句话总结
 本文提出 **HP-Edit**——一套面向图像编辑的人类偏好后训练框架：用少量人工打分数据微调一个基于 VLM 的自动评分器 **HP-Scorer**，再用它构建偏好数据集并充当奖励模型，通过 Flow-GRPO 在线后训练把预训练编辑模型（如 Qwen-Image-Edit-2509）对齐到人类偏好，同时配套发布 RealPref-50K 数据集与 RealPref-Bench 基准。

@@ -13,6 +13,9 @@ tags:
   - "plug-and-play"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/flower_a_flow-matching_solver_for_inverse_problems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/flower_a_flow-matching_solver_for_inverse_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flower: A Flow-Matching Solver for Inverse Problems
 
 **会议**: ICLR2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: https://github.com/mehrsapo/Flower  
 **领域**: 图像逆问题 / 图像复原  
 **关键词**: flow matching, 逆问题, 图像复原, posterior sampling, plug-and-play  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/flower_a_flow-matching_solver_for_inverse_problems/](https://papernotes.org/ICLR2026/image_restoration/flower_a_flow-matching_solver_for_inverse_problems/)  
 
 ## 一句话总结
 Flower 把预训练 flow-matching 生成模型改造成一个线性逆问题求解器：每个时间步先预测干净终点，再用观测算子做数据一致性近端投影，最后沿 flow 轨迹推进，从而在去噪、去模糊、超分和 inpainting 等图像复原任务上取得强于现有 flow-based solver 的结果。

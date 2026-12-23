@@ -13,6 +13,9 @@ tags:
   - "视图补全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/debiased_and_denoised_representation_learning_for_incomplete_multi-view_clusteri/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/debiased_and_denoised_representation_learning_for_incomplete_multi-view_clusteri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Debiased and Denoised Representation Learning for Incomplete Multi-view Clustering
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 自监督 / 表示学习  
 **关键词**: 不完整多视图聚类、去偏表示、去噪对比学习、共识表示、视图补全  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/debiased_and_denoised_representation_learning_for_incomplete_multi-view_clusteri/](https://papernotes.org/ICLR2026/self_supervised/debiased_and_denoised_representation_learning_for_incomplete_multi-view_clusteri/)  
 
 ## 一句话总结
 这篇论文提出 DDR-IMVC，用完整视图样本学到的无偏共识表示去校正缺失视图样本的偏置表示，再用截断 InfoNCE 形式的鲁棒对比学习压住补全噪声，在多个不完整多视图聚类数据集上取得更稳定的聚类结果。

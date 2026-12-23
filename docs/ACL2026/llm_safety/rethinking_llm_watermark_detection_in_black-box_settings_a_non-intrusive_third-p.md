@@ -13,13 +13,17 @@ tags:
   - "代理模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/rethinking_llm_watermark_detection_in_black-box_settings_a_non-intrusive_third-p/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/rethinking_llm_watermark_detection_in_black-box_settings_a_non-intrusive_third-p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking LLM Watermark Detection in Black-Box Settings: A Non-Intrusive Third-Party Framework
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2603.14968](https://arxiv.org/abs/2603.14968)  
 **代码**: 无  
 **领域**: AI安全 / 水印检测  
-**关键词**: LLM水印, 黑盒检测, 第三方审计, 假设检验, 代理模型
+**关键词**: LLM水印, 黑盒检测, 第三方审计, 假设检验, 代理模型  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/rethinking_llm_watermark_detection_in_black-box_settings_a_non-intrusive_third-p/](https://papernotes.org/ACL2026/llm_safety/rethinking_llm_watermark_detection_in_black-box_settings_a_non-intrusive_third-p/)  
 
 ## 一句话总结
 提出 TTP-Detect，首个将水印检测与注入解耦的黑盒第三方水印验证框架，通过代理模型放大水印信号并结合局部一致性、全局几何和自适应秩检验三类互补度量，在不访问密钥或内部模型状态的情况下实现跨水印方案的高精度检测。

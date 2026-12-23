@@ -13,13 +13,17 @@ tags:
   - "多目标优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/optimality_and_np-hardness_of_transformers_in_learning_markovian_dynamical_funct/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/optimality_and_np-hardness_of_transformers_in_learning_markovian_dynamical_funct/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimality and NP-Hardness of Transformers in Learning Markovian Dynamical Functions
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.18638](https://arxiv.org/abs/2510.18638)  
 **代码**: 无  
 **领域**: 理论机器学习 / Transformer 理论  
-**关键词**: 上下文学习, 马尔可夫链, 线性自注意力, NP-hard, 多目标优化
+**关键词**: 上下文学习, 马尔可夫链, 线性自注意力, NP-hard, 多目标优化  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/optimality_and_np-hardness_of_transformers_in_learning_markovian_dynamical_funct/](https://papernotes.org/NeurIPS2025/optimization/optimality_and_np-hardness_of_transformers_in_learning_markovian_dynamical_funct/)  
 
 ## 一句话总结
 

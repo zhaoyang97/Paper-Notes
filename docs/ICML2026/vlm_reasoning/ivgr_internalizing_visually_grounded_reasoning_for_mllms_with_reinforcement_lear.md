@@ -13,13 +13,17 @@ tags:
   - "一致性奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/vlm_reasoning/ivgr_internalizing_visually_grounded_reasoning_for_mllms_with_reinforcement_lear/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/ivgr_internalizing_visually_grounded_reasoning_for_mllms_with_reinforcement_lear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # iVGR: Internalizing Visually Grounded Reasoning for MLLMs with Reinforcement Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2605.31096](https://arxiv.org/abs/2605.31096)  
 **代码**: https://visual-ai.github.io/ivgr/ (项目页)  
 **领域**: 多模态VLM  
-**关键词**: 视觉推理, CoT, 强化学习, GRPO, 一致性奖励
+**关键词**: 视觉推理, CoT, 强化学习, GRPO, 一致性奖励  
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/ivgr_internalizing_visually_grounded_reasoning_for_mllms_with_reinforcement_lear/](https://papernotes.org/ICML2026/vlm_reasoning/ivgr_internalizing_visually_grounded_reasoning_for_mllms_with_reinforcement_lear/)  
 
 ## 一句话总结
 针对“显式视觉 grounding 反而拖累 CoT 推理”这一反直觉现象，作者提出 iVGR——一个双流 GRPO 训练框架，让文本 CoT 和带框 grounded CoT 同时 rollout，并用一致性奖励把高质量 grounded 轨迹的视觉定位能力“内化”进纯文本 CoT，从而在推理时不用输出坐标就能拿到 grounded 推理的收益。

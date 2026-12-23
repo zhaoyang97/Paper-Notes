@@ -13,13 +13,17 @@ tags:
   - "具身智能"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/robotics/prioritized_semantic_learning_for_zero-shot_instance_navigation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/robotics/prioritized_semantic_learning_for_zero-shot_instance_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prioritized Semantic Learning for Zero-shot Instance Navigation
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.11650](https://arxiv.org/abs/2403.11650)  
 **代码**: [https://github.com/XinyuSun/PSL-InstanceNav](https://github.com/XinyuSun/PSL-InstanceNav)  
 **领域**: 机器人（具身导航）  
-**关键词**: 零样本导航, 实例导航, 语义学习, CLIP, 具身智能
+**关键词**: 零样本导航, 实例导航, 语义学习, CLIP, 具身智能  
+**网页版**: [https://papernotes.org/ECCV2024/robotics/prioritized_semantic_learning_for_zero-shot_instance_navigation/](https://papernotes.org/ECCV2024/robotics/prioritized_semantic_learning_for_zero-shot_instance_navigation/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "Monotonic Improvement"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/trust_region_reward_optimization_and_proximal_inverse_reward_optimization_algori/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/trust_region_reward_optimization_and_proximal_inverse_reward_optimization_algori/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trust Region Reward Optimization and Proximal Inverse Reward Optimization Algorithm
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.23135](https://arxiv.org/abs/2509.23135)  
 **代码**: [有](https://github.com/PolynomialTime/PIRO)  
 **领域**: Reinforcement Learning  
-**关键词**: Inverse Reinforcement Learning, Trust Region, Reward Learning, Non-Adversarial IRL, Monotonic Improvement
+**关键词**: Inverse Reinforcement Learning, Trust Region, Reward Learning, Non-Adversarial IRL, Monotonic Improvement  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/trust_region_reward_optimization_and_proximal_inverse_reward_optimization_algori/](https://papernotes.org/NeurIPS2025/robotics/trust_region_reward_optimization_and_proximal_inverse_reward_optimization_algori/)  
 
 ## 一句话总结
 

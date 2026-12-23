@@ -13,13 +13,17 @@ tags:
   - "3D语义分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/litept_lighter_yet_stronger_point_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/litept_lighter_yet_stronger_point_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LitePT: Lighter Yet Stronger Point Transformer
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.13689](https://arxiv.org/abs/2512.13689)  
 **代码**: [GitHub](https://github.com/prs-eth/LitePT)  
 **领域**: 3D表示与场景理解  
-**关键词**: 点云Transformer, 混合架构, 位置编码, 高效推理, 3D语义分割
+**关键词**: 点云Transformer, 混合架构, 位置编码, 高效推理, 3D语义分割  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/litept_lighter_yet_stronger_point_transformer/](https://papernotes.org/CVPR2026/3d_understanding/litept_lighter_yet_stronger_point_transformer/)  
 
 ## 一句话总结
 

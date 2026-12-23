@@ -13,13 +13,17 @@ tags:
   - "AdamW"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/loft_low-rank_adaptation_that_behaves_like_full_fine-tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/loft_low-rank_adaptation_that_behaves_like_full_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoFT: Low-Rank Adaptation That Behaves Like Full Fine-Tuning
 
 **会议**: ICLR 2026  
 **arXiv**: [2505.21289](https://arxiv.org/abs/2505.21289)  
 **代码**: 无  
 **领域**: 参数高效微调 / 模型压缩  
-**关键词**: LoRA, 低秩适配, 全参微调, 优化器状态对齐, AdamW
+**关键词**: LoRA, 低秩适配, 全参微调, 优化器状态对齐, AdamW  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/loft_low-rank_adaptation_that_behaves_like_full_fine-tuning/](https://papernotes.org/ICLR2026/model_compression/loft_low-rank_adaptation_that_behaves_like_full_fine-tuning/)  
 
 ## 一句话总结
 

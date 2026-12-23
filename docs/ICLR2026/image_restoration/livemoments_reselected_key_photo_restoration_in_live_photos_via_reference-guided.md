@@ -14,6 +14,9 @@ tags:
   - "光流"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/livemoments_reselected_key_photo_restoration_in_live_photos_via_reference-guided/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/livemoments_reselected_key_photo_restoration_in_live_photos_via_reference-guided/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiveMoments: Reselected Key Photo Restoration in Live Photos via Reference-guided Diffusion
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 图像恢复 / 参考引导超分  
 **关键词**: Live Photo, 参考引导修复, 扩散模型, 双分支网络, 运动对齐, 光流  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/livemoments_reselected_key_photo_restoration_in_live_photos_via_reference-guided/](https://papernotes.org/ICLR2026/image_restoration/livemoments_reselected_key_photo_restoration_in_live_photos_via_reference-guided/)  
 
 ## 一句话总结
 针对 Live Photo 中"重选关键帧"画质骤降的真实痛点，LiveMoments 用 SD3 双分支扩散网络把原始高质量关键帧当作同序列参考，再配合"潜空间运动引导注意力 + 图像级 Patch 检索对齐"双层运动对齐，把模糊错位的重选帧修复到接近原图质量。

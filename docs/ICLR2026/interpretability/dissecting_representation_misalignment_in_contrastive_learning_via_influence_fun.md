@@ -13,13 +13,17 @@ tags:
   - "CLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/dissecting_representation_misalignment_in_contrastive_learning_via_influence_fun/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/dissecting_representation_misalignment_in_contrastive_learning_via_influence_fun/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dissecting Representation Misalignment in Contrastive Learning via Influence Function
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=uDCCSXyqBE](https://openreview.net/forum?id=uDCCSXyqBE)  
 **代码**: 待确认  
 **领域**: 可解释性 / 数据价值评估 / 对比学习  
-**关键词**: 影响函数、对比损失、数据价值评估、错位检测、CLIP
+**关键词**: 影响函数、对比损失、数据价值评估、错位检测、CLIP  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/dissecting_representation_misalignment_in_contrastive_learning_via_influence_fun/](https://papernotes.org/ICLR2026/interpretability/dissecting_representation_misalignment_in_contrastive_learning_via_influence_fun/)  
 
 ## 一句话总结
 针对经典影响函数只为逐点损失（pointwise loss）设计、无法套用到对比损失的问题，本文推导出专门面向对比学习的扩展影响函数 ECIF，把一个样本同时作为"正样本"和"负样本"的双重影响都解析地写成闭式表达，从而无需重训练就能评估 CLIP 类模型里每条图文对的贡献，并据此做错位检测与错判溯源。

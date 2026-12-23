@@ -14,12 +14,16 @@ tags:
   - "Python 过拟合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/multi-lcb_extending_livecodebench_to_multiple_programming_languages/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/multi-lcb_extending_livecodebench_to_multiple_programming_languages/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-LCB: Extending LiveCodeBench to Multiple Programming Languages
 
 **会议**: ICLR 2026  
 **代码**: [https://github.com/Multi-LCB/Multi-LCB](https://github.com/Multi-LCB/Multi-LCB)  
 **领域**: 代码智能 / 代码生成评测基准  
 **关键词**: LiveCodeBench, 多语言代码生成, 污染感知评测, Pass@1, STDIN/STDOUT, Python 过拟合  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/multi-lcb_extending_livecodebench_to_multiple_programming_languages/](https://papernotes.org/ICLR2026/code_intelligence/multi-lcb_extending_livecodebench_to_multiple_programming_languages/)  
 
 ## 一句话总结
 把只评 Python 的 LiveCodeBench 扩展到 12 种编程语言——靠一条把 LeetCode 函数式任务统一改写成 STDIN/STDOUT 的转换流水线，在不丢任务、不破坏污染控制的前提下实现同题跨语言对比，揭示出当前 LLM 普遍存在的 "Python 过拟合" 与语言特异性数据污染。

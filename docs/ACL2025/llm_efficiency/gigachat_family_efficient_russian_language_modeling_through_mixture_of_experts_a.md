@@ -13,13 +13,17 @@ tags:
   - "DPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_efficiency/gigachat_family_efficient_russian_language_modeling_through_mixture_of_experts_a/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/gigachat_family_efficient_russian_language_modeling_through_mixture_of_experts_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GigaChat Family: Efficient Russian Language Modeling Through Mixture of Experts Architecture
 
 **会议**: ACL 2025  
 **arXiv**: [2506.09440](https://arxiv.org/abs/2506.09440)  
 **代码**: [https://huggingface.co/ai-sage](https://huggingface.co/ai-sage) (有，开源模型)  
 **领域**: LLM效率  
-**关键词**: Mixture of Experts, 俄语LLM, 预训练, tokenizer优化, DPO
+**关键词**: Mixture of Experts, 俄语LLM, 预训练, tokenizer优化, DPO  
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/gigachat_family_efficient_russian_language_modeling_through_mixture_of_experts_a/](https://papernotes.org/ACL2025/llm_efficiency/gigachat_family_efficient_russian_language_modeling_through_mixture_of_experts_a/)  
 
 ## 一句话总结
 介绍 GigaChat 系列——首个从头为俄语设计并预训练的 MoE 架构 LLM 家族，包含 20B 总参数/3.3B 激活参数的基座和指令微调模型，在俄语 benchmark 上达到同规模 SOTA，训练速度是同量级 dense 模型的 2 倍，推理延迟降低 40%。

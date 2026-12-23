@@ -13,13 +13,17 @@ tags:
   - "Hermite函数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/funkan_functional_kolmogorov-arnold_network_for_medical_image_enhancement_and_se/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/funkan_functional_kolmogorov-arnold_network_for_medical_image_enhancement_and_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FunKAN: Functional Kolmogorov-Arnold Network for Medical Image Enhancement and Segmentation
 
 **会议**: AAAI 2026  
 **arXiv**: [2509.13508](https://arxiv.org/abs/2509.13508)  
 **代码**: [GitHub](https://github.com/MaksimPenkin/MedicalKAN)  
 **领域**: 医学图像分析 / 网络架构设计  
-**关键词**: Kolmogorov-Arnold Network, 医学图像增强, 医学图像分割, MRI去伪影, Hermite函数
+**关键词**: Kolmogorov-Arnold Network, 医学图像增强, 医学图像分割, MRI去伪影, Hermite函数  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/funkan_functional_kolmogorov-arnold_network_for_medical_image_enhancement_and_se/](https://papernotes.org/AAAI2026/medical_imaging/funkan_functional_kolmogorov-arnold_network_for_medical_image_enhancement_and_se/)  
 
 ## 一句话总结
 

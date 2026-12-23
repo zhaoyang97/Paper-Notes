@@ -13,13 +13,17 @@ tags:
   - "自适应分段"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/flexivideo_variation-aware_temporal_dynamics_modeling_for_efficient_video_unders/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/flexivideo_variation-aware_temporal_dynamics_modeling_for_efficient_video_unders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlexiVideo: Variation-Aware Temporal Dynamics Modeling for Efficient Video Understanding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Peng_FlexiVideo_Variation-Aware_Temporal_Dynamics_Modeling_for_Efficient_Video_Understanding_CVPR_2026_paper.html)  
 **代码**: https://github.com/AI9Stars/FlexiVideo  
 **领域**: 视频理解  
-**关键词**: 视频MLLM, 时序动态建模, 高效编码, 视觉混淆, 自适应分段
+**关键词**: 视频MLLM, 时序动态建模, 高效编码, 视觉混淆, 自适应分段  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/flexivideo_variation-aware_temporal_dynamics_modeling_for_efficient_video_unders/](https://papernotes.org/CVPR2026/video_understanding/flexivideo_variation-aware_temporal_dynamics_modeling_for_efficient_video_unders/)  
 
 ## 一句话总结
 FlexiVideo 不再对所有视频帧用固定的多帧编码窗口，而是先按帧间差分把视频切成"内部视觉变化平缓"的场景片段，再用一个可动态调整时序窗口的共享 3D 卷积核做场景级编码，从而在把视觉 token 砍掉 43.5% 的同时还能在 6 个视频基准上稳定超过 Qwen2.5-VL-3B。

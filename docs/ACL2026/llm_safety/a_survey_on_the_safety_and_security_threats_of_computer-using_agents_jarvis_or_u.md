@@ -13,13 +13,17 @@ tags:
   - "defense taxonomy"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/a_survey_on_the_safety_and_security_threats_of_computer-using_agents_jarvis_or_u/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/a_survey_on_the_safety_and_security_threats_of_computer-using_agents_jarvis_or_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Survey on the Safety and Security Threats of Computer-Using Agents: JARVIS or Ultron?
 
 **会议**: ACL 2026  
 **arXiv**: [2505.10924](https://arxiv.org/abs/2505.10924)  
 **代码**: 无  
 **领域**: 多模态 VLM (综述)  
-**关键词**: Computer-Using Agent, GUI 智能体, 安全威胁, prompt injection, defense taxonomy
+**关键词**: Computer-Using Agent, GUI 智能体, 安全威胁, prompt injection, defense taxonomy  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/a_survey_on_the_safety_and_security_threats_of_computer-using_agents_jarvis_or_u/](https://papernotes.org/ACL2026/llm_safety/a_survey_on_the_safety_and_security_threats_of_computer-using_agents_jarvis_or_u/)  
 
 ## 一句话总结
 本文给"计算机使用智能体 (CUA)"的安全研究做了第一次系统化梳理，把 124 篇相关论文整理成"内在威胁 × 外在威胁 × 防御 × 评测"四维分类框架，并指出现有 CUA 的最大缺口是 UI grounding 鲁棒性与跨平台对抗评测。

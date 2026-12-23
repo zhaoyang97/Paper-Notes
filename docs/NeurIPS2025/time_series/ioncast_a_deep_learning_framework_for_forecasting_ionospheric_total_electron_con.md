@@ -14,13 +14,17 @@ tags:
   - "空间天气"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/time_series/ioncast_a_deep_learning_framework_for_forecasting_ionospheric_total_electron_con/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/ioncast_a_deep_learning_framework_for_forecasting_ionospheric_total_electron_con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IonCast: A Deep Learning Framework for Forecasting Ionospheric Dynamics
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.15004](https://arxiv.org/abs/2511.15004)  
 **代码**: [GitHub](https://github.com/FrontierDevelopmentLab/2025-HL-Ionosphere)  
 **领域**: 时间序列 / 空间天气  
-**关键词**: 电离层预测, TEC, 图神经网络, GraphCast, 时空预测, 空间天气
+**关键词**: 电离层预测, TEC, 图神经网络, GraphCast, 时空预测, 空间天气  
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/ioncast_a_deep_learning_framework_for_forecasting_ionospheric_total_electron_con/](https://papernotes.org/NeurIPS2025/time_series/ioncast_a_deep_learning_framework_for_forecasting_ionospheric_total_electron_con/)  
 
 ## 一句话总结
 提出IonCast框架，包含基于GraphCast的GNN模型和ConvLSTM基线，融合多源异构空间天气数据（TEC图、太阳风、地磁指数、轨道力学等）进行全球电离层总电子含量（TEC）的时空预测，在地磁风暴条件下优于持续性基线和IRI经验模型。

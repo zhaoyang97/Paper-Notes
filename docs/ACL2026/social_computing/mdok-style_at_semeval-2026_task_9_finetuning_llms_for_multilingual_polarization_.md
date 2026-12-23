@@ -13,13 +13,17 @@ tags:
   - "同形字攻击"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/social_computing/mdok-style_at_semeval-2026_task_9_finetuning_llms_for_multilingual_polarization_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/mdok-style_at_semeval-2026_task_9_finetuning_llms_for_multilingual_polarization_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # mdok-style at SemEval-2026 Task 9: Finetuning LLMs for Multilingual Polarization Detection
 
 **会议**: ACL 2026 (SemEval-2026 Task 9 system paper)  
 **arXiv**: [2605.02695](https://arxiv.org/abs/2605.02695)  
 **代码**: https://github.com/kinit-sk/mdok-style-polar2026  
 **领域**: 多语言 NLP / 文本分类 / SemEval 系统论文  
-**关键词**: 极化检测, 多语言, QLoRA, 数据增强, 同形字攻击
+**关键词**: 极化检测, 多语言, QLoRA, 数据增强, 同形字攻击  
+**网页版**: [https://papernotes.org/ACL2026/social_computing/mdok-style_at_semeval-2026_task_9_finetuning_llms_for_multilingual_polarization_/](https://papernotes.org/ACL2026/social_computing/mdok-style_at_semeval-2026_task_9_finetuning_llms_for_multilingual_polarization_/)  
 
 ## 一句话总结
 将原本用于多语言机器生成文本检测的 mdok 系统（QLoRA 微调 Qwen3-32B / Gemma-3-27B）迁移到 SemEval-2026 Task 9 多语言极化检测，并叠加匿名化、大小写、同形字四种数据增强，在 22 种语言上跑出比官方 baseline 平均高 3–4% Macro-F1 的结果。

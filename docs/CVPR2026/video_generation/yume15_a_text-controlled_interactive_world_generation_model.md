@@ -13,13 +13,17 @@ tags:
   - "文本控制事件"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/yume15_a_text-controlled_interactive_world_generation_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/yume15_a_text-controlled_interactive_world_generation_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Yume1.5: A Text-Controlled Interactive World Generation Model
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mao_Yume1.5_A_Text-Controlled_Interactive_World_Generation_Model_CVPR_2026_paper.html)  
 **代码**: https://github.com/stdstu12/YUME  
 **领域**: 视频生成 / 交互式世界模型  
-**关键词**: 交互式世界生成、长视频生成、自回归扩散、键盘控制、文本控制事件
+**关键词**: 交互式世界生成、长视频生成、自回归扩散、键盘控制、文本控制事件  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/yume15_a_text-controlled_interactive_world_generation_model/](https://papernotes.org/CVPR2026/video_generation/yume15_a_text-controlled_interactive_world_generation_model/)  
 
 ## 一句话总结
 Yume1.5 把一张图或一段文字变成可用键盘自由探索的无限世界视频，靠「时空-通道联合压缩历史帧」省显存、靠「Self-Forcing 蒸馏」把推理压到 4 步 8 秒，还能用文字临时往世界里塞事件，指令跟随分数从前作 0.657 拉到 0.836。

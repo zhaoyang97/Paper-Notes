@@ -13,13 +13,17 @@ tags:
   - "text-to-image"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/conjuring_semantic_similarity/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/conjuring_semantic_similarity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conjuring Semantic Similarity
 
 **会议**: ICLR2026  
 **arXiv**: [2410.16431](https://arxiv.org/abs/2410.16431)  
 **代码**: 待确认  
 **领域**: 图像生成  
-**关键词**: semantic similarity, diffusion model, Jeffreys divergence, SDE, text-to-image
+**关键词**: semantic similarity, diffusion model, Jeffreys divergence, SDE, text-to-image  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/conjuring_semantic_similarity/](https://papernotes.org/ICLR2026/interpretability/conjuring_semantic_similarity/)  
 
 ## 一句话总结
 提出一种基于视觉想象的文本语义相似度度量——通过计算文本条件扩散模型在两个文本提示下诱导的反向 SDE 之间的 Jeffreys 散度来衡量语义距离，可用 Monte-Carlo 采样直接计算，首次量化了扩散模型学到的语义空间与人类标注的对齐程度。

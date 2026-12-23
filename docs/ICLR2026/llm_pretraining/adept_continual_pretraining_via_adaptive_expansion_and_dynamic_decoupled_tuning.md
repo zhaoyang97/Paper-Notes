@@ -13,13 +13,17 @@ tags:
   - "解耦微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/adept_continual_pretraining_via_adaptive_expansion_and_dynamic_decoupled_tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/adept_continual_pretraining_via_adaptive_expansion_and_dynamic_decoupled_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ADEPT: Continual Pretraining via Adaptive Expansion and Dynamic Decoupled Tuning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vcWDDfA4Ev](https://openreview.net/forum?id=vcWDDfA4Ev)  
 **代码**: https://github.com/PuppyKnightUniversity/ADEPT.git  
 **领域**: LLM 预训练 / 持续预训练 / 领域自适应  
-**关键词**: 持续预训练、灾难性遗忘、层扩展、功能特化、解耦微调
+**关键词**: 持续预训练、灾难性遗忘、层扩展、功能特化、解耦微调  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/adept_continual_pretraining_via_adaptive_expansion_and_dynamic_decoupled_tuning/](https://papernotes.org/ICLR2026/llm_pretraining/adept_continual_pretraining_via_adaptive_expansion_and_dynamic_decoupled_tuning/)  
 
 ## 一句话总结
 ADEPT 发现 LLM 各层、各参数单元对"通用能力"的贡献是高度不均的，于是只复制那些对通用域最不重要的层来腾出新容量，并在这些扩展层内部按单元重要性分配不对称学习率，从而在数学/医学领域持续预训练中既注入新知识又几乎不损伤通用能力——只调 15% 参数、不到 50% 训练时间，却比全参 CPT 在通用基准上高 5.76%、领域基准上高 5.58%。

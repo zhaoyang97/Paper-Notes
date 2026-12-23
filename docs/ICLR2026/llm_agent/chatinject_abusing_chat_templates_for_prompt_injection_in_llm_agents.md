@@ -12,6 +12,9 @@ tags:
   - "multi-turn attack"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/chatinject_abusing_chat_templates_for_prompt_injection_in_llm_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/chatinject_abusing_chat_templates_for_prompt_injection_in_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChatInject: Abusing Chat Templates for Prompt Injection in LLM Agents
 
 **会议**: ICLR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: [https://github.com/hwanchang00/ChatInject](https://github.com/hwanchang00/ChatInject)  
 **领域**: LLM Agent  
 **关键词**: prompt injection, chat template, LLM agent, role hierarchy, multi-turn attack  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/chatinject_abusing_chat_templates_for_prompt_injection_in_llm_agents/](https://papernotes.org/ICLR2026/llm_agent/chatinject_abusing_chat_templates_for_prompt_injection_in_llm_agents/)  
 
 ## 一句话总结
 揭示 LLM Agent 中 chat template 的结构性漏洞：通过在工具返回的数据中伪造角色标签（如 `<system>`, `<user>`），攻击者可以劫持模型的角色层级认知，将恶意指令伪装为高优先级指令，ASR 从 5-15% 提升至 32-52%。

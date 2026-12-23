@@ -13,6 +13,9 @@ tags:
   - "虚拟筛选"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/computational_biology/fast_organic_crystal_structure_prediction_with_unit_cell_flow_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/computational_biology/fast_organic_crystal_structure_prediction_with_unit_cell_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast Organic Crystal Structure Prediction with Unit Cell Flow Matching
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=KD4i8hE0Rc](https://openreview.net/forum?id=KD4i8hE0Rc)  
 **代码**: [https://github.com/aspuru-guzik-group/clari](https://github.com/aspuru-guzik-group/clari)  
 **领域**: 计算生物  
-**关键词**: 晶体结构预测, 流匹配, 晶胞建模, 对偏置注意力, 虚拟筛选
+**关键词**: 晶体结构预测, 流匹配, 晶胞建模, 对偏置注意力, 虚拟筛选  
+**网页版**: [https://papernotes.org/NeurIPS2026/computational_biology/fast_organic_crystal_structure_prediction_with_unit_cell_flow_matching/](https://papernotes.org/NeurIPS2026/computational_biology/fast_organic_crystal_structure_prediction_with_unit_cell_flow_matching/)  
 
 ## 一句话总结
 Clari 提出了一种直接在单晶胞上联合建模原子坐标与晶格矢量的流匹配模型，摒弃了昂贵的大尺度超晶胞裁剪与三角形更新层，在保持甚至超越生成质量的前提下实现了 15–30 倍采样加速，使数秒级有机晶体结构预测与大规模固态虚拟筛选成为可能。

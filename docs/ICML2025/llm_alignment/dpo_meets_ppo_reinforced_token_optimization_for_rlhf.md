@@ -13,13 +13,17 @@ tags:
   - "MDP 建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_alignment/dpo_meets_ppo_reinforced_token_optimization_for_rlhf/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_alignment/dpo_meets_ppo_reinforced_token_optimization_for_rlhf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DPO Meets PPO: Reinforced Token Optimization for RLHF
 
 **会议**: ICML 2025  
 **arXiv**: [2404.18922](https://arxiv.org/abs/2404.18922)  
 **代码**: [https://github.com/zkshan2002/RTO](https://github.com/zkshan2002/RTO)  
 **领域**: LLM对齐/RLHF  
-**关键词**: RLHF, DPO, PPO, token-level reward, MDP 建模
+**关键词**: RLHF, DPO, PPO, token-level reward, MDP 建模  
+**网页版**: [https://papernotes.org/ICML2025/llm_alignment/dpo_meets_ppo_reinforced_token_optimization_for_rlhf/](https://papernotes.org/ICML2025/llm_alignment/dpo_meets_ppo_reinforced_token_optimization_for_rlhf/)  
 
 ## 一句话总结
 本文提出 Reinforced Token Optimization (RTO)，将 RLHF 建模为 token 级别的 MDP（而非句子级 bandit），利用 DPO 隐式地提取 token-wise 奖励信号后用 PPO 进行策略优化，在 AlpacaEval 2 上比 PPO 高 7.5 分、在 Arena-Hard 上高 4.1 分，且仅需 1/8 数据量即可达到 PPO 级别性能。

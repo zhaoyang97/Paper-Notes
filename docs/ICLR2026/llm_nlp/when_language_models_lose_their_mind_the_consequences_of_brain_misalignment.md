@@ -13,6 +13,9 @@ tags:
   - "因果干预"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/when_language_models_lose_their_mind_the_consequences_of_brain_misalignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/when_language_models_lose_their_mind_the_consequences_of_brain_misalignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Language Models Lose Their Mind: The Consequences of Brain Misalignment
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 其他  
 **关键词**: 脑对齐, fMRI, 语言能力, 对抗微调, 因果干预  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/when_language_models_lose_their_mind_the_consequences_of_brain_misalignment/](https://papernotes.org/ICLR2026/llm_nlp/when_language_models_lose_their_mind_the_consequences_of_brain_misalignment/)  
 
 ## 一句话总结
 这篇论文用“脑失配”干预把 LLM 表征中可预测人脑语言区 fMRI 的信息刻意拿掉，同时尽量保持语言建模损失不变，发现这种脑对齐下降会系统性损害语义、句法等 200 多个语言探针任务，反过来提高脑对齐又能带来语言能力收益。

@@ -13,13 +13,17 @@ tags:
   - "结构-based 模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/capsul_a_comprehensive_human_protein_benchmark_for_subcellular_localization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/capsul_a_comprehensive_human_protein_benchmark_for_subcellular_localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAPSUL: A Comprehensive Human Protein Benchmark for Subcellular Localization
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=wJn4WbvSpK](https://openreview.net/forum?id=wJn4WbvSpK)  
 **代码**: 待确认（论文称完整数据与代码在附录 Supp. L 提供）  
 **领域**: 计算生物学 / 蛋白质表示学习 / 数据集与 Benchmark  
-**关键词**: 亚细胞定位、蛋白质 3D 结构、AlphaFold2、细粒度标注、结构-based 模型
+**关键词**: 亚细胞定位、蛋白质 3D 结构、AlphaFold2、细粒度标注、结构-based 模型  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/capsul_a_comprehensive_human_protein_benchmark_for_subcellular_localization/](https://papernotes.org/ICLR2026/computational_biology/capsul_a_comprehensive_human_protein_benchmark_for_subcellular_localization/)  
 
 ## 一句话总结
 CAPSUL 构建了首个同时带有蛋白质 3D 结构信息和 20 类细粒度亚细胞定位标注的人类蛋白质 benchmark（20,181 条蛋白质），把 11 个序列/结构 baseline 拉到同一套评测里，证明引入 3D 结构对亚细胞定位预测是必要的，并通过注意力可视化在高尔基体上发现了 α-螺旋这一可与实验吻合的决定性定位模式。

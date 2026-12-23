@@ -13,13 +13,17 @@ tags:
   - "安全性约束"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/vla-arena_an_open-source_framework_for_benchmarking_vision-language-action_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/vla-arena_an_open-source_framework_for_benchmarking_vision-language-action_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLA-Arena：评估视觉语言动作模型的开源框架
 
 **会议**: ICML 2026  
 **arXiv**: [2512.22539](https://arxiv.org/abs/2512.22539)  
 **代码**: https://github.com/VLA-Arena/VLA-Arena  
 **领域**: 机器人学 / 视觉语言动作模型 / Agent  
-**关键词**: 视觉语言动作模型, 基准评估, 机器人操纵, 泛化性能, 安全性约束
+**关键词**: 视觉语言动作模型, 基准评估, 机器人操纵, 泛化性能, 安全性约束  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/vla-arena_an_open-source_framework_for_benchmarking_vision-language-action_model/](https://papernotes.org/ICML2026/multimodal_vlm/vla-arena_an_open-source_framework_for_benchmarking_vision-language-action_model/)  
 
 ## 一句话总结
 VLA-Arena 提出结构化 VLA 基准——通过任务结构、语言命令和视觉观察三个正交维度系统量化难度，用 170 个任务揭示现有 VLA 模型在泛化、视觉感知和安全性上的关键缺陷。

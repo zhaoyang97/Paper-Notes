@@ -13,6 +13,9 @@ tags:
   - "可解释学生建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/others/automated_knowledge_component_generation_for_interpretable_knowledge_tracing_in_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/others/automated_knowledge_component_generation_for_interpretable_knowledge_tracing_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automated Knowledge Component Generation and Interpretable Knowledge Tracing in Coding Problems
 
 **会议**: ACL2026 Findings  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/umass-ml4ed/kcgen-kt  
 **领域**: 教育AI / 知识追踪  
 **关键词**: Knowledge Component, Knowledge Tracing, 编程教育, LLM, 可解释学生建模  
+**网页版**: [https://papernotes.org/ACL2026/others/automated_knowledge_component_generation_for_interpretable_knowledge_tracing_in_/](https://papernotes.org/ACL2026/others/automated_knowledge_component_generation_for_interpretable_knowledge_tracing_in_/)  
 
 ## 一句话总结
 这篇论文用 LLM 自动为开放式编程题生成和聚类 Knowledge Components，并提出 KCGen-KT 将学生在每个 KC 上的掌握度转成 soft token 输入 Llama 3，在 CodeWorkout 和 FalconCode 上同时提升正确率预测与学生代码生成。

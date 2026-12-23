@@ -13,12 +13,16 @@ tags:
   - "FlowEdit"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/uniedit-i_training-free_image_editing_for_unified_vlm_via_iterative_understandin/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/uniedit-i_training-free_image_editing_for_unified_vlm_via_iterative_understandin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniEdit-I: Training-free Image Editing for Unified VLM via Iterative Understanding, Editing and Verifying
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bai_UniEdit-I_Training-free_Image_Editing_for_Unified_VLM_via_Iterative_Understanding_CVPR_2026_paper.html)  
 **领域**: 图像生成 / 图像编辑  
-**关键词**: 免训练图像编辑, 统一VLM, 闭环反馈, 语义潜空间, FlowEdit
+**关键词**: 免训练图像编辑, 统一VLM, 闭环反馈, 语义潜空间, FlowEdit  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/uniedit-i_training-free_image_editing_for_unified_vlm_via_iterative_understandin/](https://papernotes.org/CVPR2026/image_generation/uniedit-i_training-free_image_editing_for_unified_vlm_via_iterative_understandin/)  
 
 ## 一句话总结
 UniEdit-I 把统一视觉-语言模型（VLM）自己的语义潜空间（CLIP 特征）当作可编辑画布，引入「理解—编辑—验证」（UEV）闭环：用 VLM 解析指令、在 CLIP 空间走 FlowEdit 轨迹、再用 VLM 实时打分动态调节编辑强度并决定早停/重试，从而**无需任何微调或改结构**就在 GEdit-Bench 上做到开源最优、逼近 GPT-4o。

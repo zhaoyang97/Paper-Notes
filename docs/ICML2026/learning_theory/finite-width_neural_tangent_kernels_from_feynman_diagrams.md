@@ -14,13 +14,17 @@ tags:
   - "临界初始化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/finite-width_neural_tangent_kernels_from_feynman_diagrams/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/finite-width_neural_tangent_kernels_from_feynman_diagrams/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Finite-Width Neural Tangent Kernels from Feynman Diagrams
 
 **会议**: ICML2026  
 **arXiv**: [2508.11522](https://arxiv.org/abs/2508.11522)  
 **代码**: https://github.com/PhilippMisofCH/ntk-unlimited  
 **领域**: 学习理论 / 神经正切核 / 有限宽度修正  
-**关键词**: 神经正切核, 有限宽度, 费曼图, 1/n 展开, 临界初始化
+**关键词**: 神经正切核, 有限宽度, 费曼图, 1/n 展开, 临界初始化  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/finite-width_neural_tangent_kernels_from_feynman_diagrams/](https://papernotes.org/ICML2026/learning_theory/finite-width_neural_tangent_kernels_from_feynman_diagrams/)  
 
 ## 一句话总结
 把量子场论里的费曼图搬到神经网络分析中，给"NTK 的有限宽度统计修正"提供一套图形化计算规则，让原本极繁琐的逐层递归推导变成"画图 + 套规则翻译"，并据此证明了 NTK 的临界稳定性、ReLU 等尺度不变激活在对角线上无有限宽度修正，数值上在宽度 $n\gtrsim 20$ 即与采样网络吻合。

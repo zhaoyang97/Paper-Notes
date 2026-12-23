@@ -14,6 +14,9 @@ tags:
   - "Edge Inference"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/neo_no-optimization_test-time_adaptation_through_latent_re-centering/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/neo_no-optimization_test-time_adaptation_through_latent_re-centering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NEO — No-Optimization Test-Time Adaptation through Latent Re-Centering
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 公开（论文声明已开源，替换 `nn.Linear` 为自定义 NEO 层）  
 **领域**: 测试时适应 / 自监督表示 / 分布偏移鲁棒性  
 **关键词**: Test-Time Adaptation, Neural Collapse, Latent Re-Centering, Distribution Shift, Vision Transformer, Edge Inference  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/neo_no-optimization_test-time_adaptation_through_latent_re-centering/](https://papernotes.org/ICLR2026/self_supervised/neo_no-optimization_test-time_adaptation_through_latent_re-centering/)  
 
 ## 一句话总结
 NEO 发现输入分布偏移会让倒数第二层 embedding 整体产生一个跨样本/跨类别共享的平移，于是只用一个全局质心向量把测试特征重新居中到原点，就能在**零优化、零超参、几乎零额外开销**下超过 7 个主流 TTA 方法。

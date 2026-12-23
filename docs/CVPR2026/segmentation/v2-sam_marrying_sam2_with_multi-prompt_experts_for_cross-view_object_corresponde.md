@@ -13,13 +13,17 @@ tags:
   - "多专家MoE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/v2-sam_marrying_sam2_with_multi-prompt_experts_for_cross-view_object_corresponde/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/v2-sam_marrying_sam2_with_multi-prompt_experts_for_cross-view_object_corresponde/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # V²-SAM: Marrying SAM2 with Multi-Prompt Experts for Cross-View Object Correspondence
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Pan_V2-SAM_Marrying_SAM2_with_Multi-Prompt_Experts_for_Cross-View_Object_Correspondence_CVPR_2026_paper.html)  
 **代码**: 待发布（论文承诺 release）  
 **领域**: 分割 / 跨视图对应  
-**关键词**: SAM2、跨视图对应、Ego-Exo、坐标提示、多专家MoE
+**关键词**: SAM2、跨视图对应、Ego-Exo、坐标提示、多专家MoE  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/v2-sam_marrying_sam2_with_multi-prompt_experts_for_cross-view_object_corresponde/](https://papernotes.org/CVPR2026/segmentation/v2-sam_marrying_sam2_with_multi-prompt_experts_for_cross-view_object_corresponde/)  
 
 ## 一句话总结
 V²-SAM 把单视图分割大模型 SAM2 改造成跨视图物体对应框架，用一个几何感知的坐标提示生成器（V2-Anchor）和一个外观感知的视觉提示生成器（V2-Visual）分别解决「目标在哪」和「目标长什么样」，再用三专家 + 循环一致性选择器（PCCS）自适应挑出最可靠的预测，在 Ego-Exo4D、DAVIS-17、HANDAL-X 三个基准上都刷新了 SOTA。

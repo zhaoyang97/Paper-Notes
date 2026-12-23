@@ -13,13 +13,17 @@ tags:
   - "协同优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/optimization/beyond_single_solution_multi-hypothesis_collaborative_deep_unfolding_network_for/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/beyond_single_solution_multi-hypothesis_collaborative_deep_unfolding_network_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Single Solution: Multi-Hypothesis Collaborative Deep Unfolding Network for Image Compressive Sensing
 
 **会议**: CVPR 2026  
 **arXiv**: [2606.03666](https://arxiv.org/abs/2606.03666)  
 **代码**: 无（论文未提供）  
 **领域**: 图像压缩感知 / 深度展开网络 / 图像重建  
-**关键词**: 压缩感知, 深度展开, 多假设, 近端梯度下降, 协同优化
+**关键词**: 压缩感知, 深度展开, 多假设, 近端梯度下降, 协同优化  
+**网页版**: [https://papernotes.org/CVPR2026/optimization/beyond_single_solution_multi-hypothesis_collaborative_deep_unfolding_network_for/](https://papernotes.org/CVPR2026/optimization/beyond_single_solution_multi-hypothesis_collaborative_deep_unfolding_network_for/)  
 
 ## 一句话总结
 针对压缩感知（CS）问题"欠定、解不唯一"的本质，本文提出 MHC-DUN：把传统深度展开网络（DUN）里"只重建一个解"的范式扩展成"同时重建 $T$ 个假设解并让它们协同优化"，在梯度下降步用 AlphaNet 给每个假设预测逐像素自适应步长、在近端映射步用 MHCB 挖掘假设间相关性融合，在 Set11/Urban100/CS-MRI 上全面超过现有 SOTA（Set11 平均 PSNR 比 USB-Net 高 0.45 dB）。

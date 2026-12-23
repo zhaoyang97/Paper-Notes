@@ -13,13 +13,17 @@ tags:
   - "Atari"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/see_symbolize_act_grounding_vlms_with_spatial_representations_for_better_gamepla/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/see_symbolize_act_grounding_vlms_with_spatial_representations_for_better_gamepla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # See, Symbolize, Act: Grounding VLMs with Spatial Representations for Better Gameplay
 
 **会议**: AAAI 2026  
 **arXiv**: [2603.11601](https://arxiv.org/abs/2603.11601)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 符号接地, VLM游戏智能体, 空间推理, 物体检测, Atari
+**关键词**: 符号接地, VLM游戏智能体, 空间推理, 物体检测, Atari  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/see_symbolize_act_grounding_vlms_with_spatial_representations_for_better_gamepla/](https://papernotes.org/AAAI2026/multimodal_vlm/see_symbolize_act_grounding_vlms_with_spatial_representations_for_better_gamepla/)  
 
 ## 一句话总结
 系统性评估了符号化空间表示（物体坐标）对VLM游戏能力的影响，发现符号信息仅在检测准确时有益，当VLM自提取符号时效果取决于模型能力和场景复杂度，视觉帧始终不可或缺。

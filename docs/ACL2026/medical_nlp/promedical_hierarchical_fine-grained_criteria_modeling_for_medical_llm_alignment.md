@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/medical_nlp/promedical_hierarchical_fine-grained_criteria_modeling_for_medical_llm_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/promedical_hierarchical_fine-grained_criteria_modeling_for_medical_llm_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProMedical: Hierarchical Fine-Grained Criteria Modeling for Medical LLM Alignment via Explicit Injection
 
 **会议**: ACL 2026  
 **arXiv**: [2604.08326](https://arxiv.org/abs/2604.08326)  
 **代码**: 论文称公开数据、奖励模型与 benchmark，缓存中未给出具体 URL  
 **领域**: 医疗NLP  
-**关键词**: 医疗 LLM 对齐, 细粒度 rubric, 安全 veto, 奖励模型, GRPO
+**关键词**: 医疗 LLM 对齐, 细粒度 rubric, 安全 veto, 奖励模型, GRPO  
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/promedical_hierarchical_fine-grained_criteria_modeling_for_medical_llm_alignment/](https://papernotes.org/ACL2026/medical_nlp/promedical_hierarchical_fine-grained_criteria_modeling_for_medical_llm_alignment/)  
 
 ## 一句话总结
 ProMedical 用医生参与构造的分层细粒度 clinical rubric 贯穿偏好数据、奖励模型和 benchmark，通过显式 criteria injection 训练多维 reward model，使 Qwen3-8B 在医学对齐中获得 22.3% overall accuracy 和 21.7% safety compliance 的提升。

@@ -13,13 +13,17 @@ tags:
   - "泛化性保持"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/mmrl_multi-modal_representation_learning_for_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/mmrl_multi-modal_representation_learning_for_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMRL: Multi-Modal Representation Learning for Vision-Language Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.08497](https://arxiv.org/abs/2503.08497)  
 **代码**: [https://github.com/yunncheng/MMRL](https://github.com/yunncheng/MMRL)  
 **领域**: 多模态VLM  
-**关键词**: CLIP迁移学习, 多模态表征, 少样本学习, prompt learning, 泛化性保持
+**关键词**: CLIP迁移学习, 多模态表征, 少样本学习, prompt learning, 泛化性保持  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/mmrl_multi-modal_representation_learning_for_vision-language_models/](https://papernotes.org/CVPR2025/multimodal_vlm/mmrl_multi-modal_representation_learning_for_vision-language_models/)  
 
 ## 一句话总结
 MMRL 提出了一个共享的、模态无关的可学习表征空间，将表征 token 投影到图像和文本编码器的高层（保留低层泛化知识），并通过解耦推理策略（基类用表征+类别特征，新类只用类别特征）在 15 个数据集上实现了 few-shot 适配与泛化的最优平衡，刷新了 base-to-novel 泛化的 SOTA。

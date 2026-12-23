@@ -13,6 +13,9 @@ tags:
   - "推理增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_reasoning/dcot_diverse_cot_refinement/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/dcot_diverse_cot_refinement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-Tuning on Diverse Reasoning Chains Drives Within-Inference CoT Refinement in LLMs
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/UKPLab/acl2025-diverse-cot](https://github.com/UKPLab/acl2025-diverse-cot)  
 **领域**: LLM推理  
 **关键词**: Chain-of-Thought, 多样性推理链, 推理时自修正, 指令微调, 推理增强  
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/dcot_diverse_cot_refinement/](https://papernotes.org/ACL2025/llm_reasoning/dcot_diverse_cot_refinement/)  
 
 ## 一句话总结
 提出 Diverse Chain of Thought (DCoT) 训练方法，通过在单次推理中生成多条串行推理链实现"推理内自修正"（within-inference refinement），在 1.3B–70B 模型上均超越标准 CoT 基线，尤其在大输出空间任务（数值/抽取型）上提升显著。

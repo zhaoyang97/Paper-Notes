@@ -13,13 +13,17 @@ tags:
   - "时空对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/videoglamm_a_large_multimodal_model_for_pixel-level_visual_grounding_in_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/videoglamm_a_large_multimodal_model_for_pixel-level_visual_grounding_in_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoGLaMM: A Large Multimodal Model for Pixel-Level Visual Grounding in Videos
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.04923](https://arxiv.org/abs/2411.04923)  
 **代码**: [https://mbzuai-oryx.github.io/VideoGLaMM](https://mbzuai-oryx.github.io/VideoGLaMM)  
 **领域**: 多模态VLM  
-**关键词**: 视觉定位, 像素级标注, 视频分割, 多模态大模型, 时空对齐
+**关键词**: 视觉定位, 像素级标注, 视频分割, 多模态大模型, 时空对齐  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/videoglamm_a_large_multimodal_model_for_pixel-level_visual_grounding_in_videos/](https://papernotes.org/CVPR2025/multimodal_vlm/videoglamm_a_large_multimodal_model_for_pixel-level_visual_grounding_in_videos/)  
 
 ## 一句话总结
 

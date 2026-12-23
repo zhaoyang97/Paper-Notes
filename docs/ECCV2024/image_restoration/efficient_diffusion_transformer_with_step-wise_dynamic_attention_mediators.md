@@ -13,13 +13,17 @@ tags:
   - "去噪冗余"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_restoration/efficient_diffusion_transformer_with_step-wise_dynamic_attention_mediators/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/efficient_diffusion_transformer_with_step-wise_dynamic_attention_mediators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Diffusion Transformer with Step-wise Dynamic Attention Mediators
 
 **会议**: ECCV 2024  
 **arXiv**: [2408.05710](https://arxiv.org/abs/2408.05710)  
 **代码**: 有 ([https://github.com/LeapLabTHU/Attention-Mediators](https://github.com/LeapLabTHU/Attention-Mediators))  
 **领域**: 图像复原  
-**关键词**: 扩散Transformer, 注意力中介者, 动态网络, 线性注意力, 去噪冗余
+**关键词**: 扩散Transformer, 注意力中介者, 动态网络, 线性注意力, 去噪冗余  
+**网页版**: [https://papernotes.org/ECCV2024/image_restoration/efficient_diffusion_transformer_with_step-wise_dynamic_attention_mediators/](https://papernotes.org/ECCV2024/image_restoration/efficient_diffusion_transformer_with_step-wise_dynamic_attention_mediators/)  
 
 ## 一句话总结
 

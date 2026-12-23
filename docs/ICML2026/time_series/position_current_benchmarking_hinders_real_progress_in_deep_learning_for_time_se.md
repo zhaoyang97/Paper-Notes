@@ -13,13 +13,17 @@ tags:
   - "评估方法论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/position_current_benchmarking_hinders_real_progress_in_deep_learning_for_time_se/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/position_current_benchmarking_hinders_real_progress_in_deep_learning_for_time_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Current Benchmarking Hinders Real Progress in Deep Learning for Time Series
 
 **会议**: ICML 2026  
 **arXiv**: [2512.22702](https://arxiv.org/abs/2512.22702)  
 **代码**: 待确认  
 **领域**: 时间序列 / 基准测试方法论  
-**关键词**: 时间序列预测, 基准测试, 设计维度, 模型对比, 评估方法论
+**关键词**: 时间序列预测, 基准测试, 设计维度, 模型对比, 评估方法论  
+**网页版**: [https://papernotes.org/ICML2026/time_series/position_current_benchmarking_hinders_real_progress_in_deep_learning_for_time_se/](https://papernotes.org/ICML2026/time_series/position_current_benchmarking_hinders_real_progress_in_deep_learning_for_time_se/)  
 
 ## 一句话总结
 这篇位置论文系统揭示了当前时间序列预测基准测试的核心问题——**设计选择的差异**（全局 / 局部参数、预处理、外源变量、时间和空间处理）往往被当作"实现细节"忽视，导致不同论文的对比不公平；通过 44 数据集 × 7 SOTA × 多个参考架构的受控实验，证明这些差异的影响（5-15%）常常**超过具体序列建模层的贡献**（1-3%）。

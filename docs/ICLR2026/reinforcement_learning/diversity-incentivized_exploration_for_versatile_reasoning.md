@@ -13,13 +13,17 @@ tags:
   - "势函数奖励塑形"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/diversity-incentivized_exploration_for_versatile_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/diversity-incentivized_exploration_for_versatile_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diversity-Incentivized Exploration for Versatile Reasoning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=9G7AbBrd27](https://openreview.net/forum?id=9G7AbBrd27)  
 **代码**: https://github.com/NJU-RL/DIVER  
 **领域**: 强化学习 / LLM 推理  
-**关键词**: RLVR, 深度探索, 序列级多样性, 内在奖励, 势函数奖励塑形
+**关键词**: RLVR, 深度探索, 序列级多样性, 内在奖励, 势函数奖励塑形  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/diversity-incentivized_exploration_for_versatile_reasoning/](https://papernotes.org/ICLR2026/reinforcement_learning/diversity-incentivized_exploration_for_versatile_reasoning/)  
 
 ## 一句话总结
 DIVER 发现「一组回答的全局序列级多样性」和 LLM 的推理能力强正相关，于是把这种多样性做成一个内在奖励、再用势函数塑形保证最优策略不变、并用条件塑形堵住奖励黑客，从而让 RLVR 在数学推理上既不丢 Pass@1、又显著抬高 Pass@k 和跨域泛化。

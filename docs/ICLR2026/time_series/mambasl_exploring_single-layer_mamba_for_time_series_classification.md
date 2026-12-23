@@ -13,6 +13,9 @@ tags:
   - "单层架构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/mambasl_exploring_single-layer_mamba_for_time_series_classification/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/mambasl_exploring_single-layer_mamba_for_time_series_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MambaSL: Exploring Single-Layer Mamba for Time Series Classification
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认（论文承诺公开全部 checkpoint）  
 **领域**: 时间序列分类 / 状态空间模型  
 **关键词**: Mamba, 选择性 SSM, 时间序列分类, UEA, 单层架构  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/mambasl_exploring_single-layer_mamba_for_time_series_classification/](https://papernotes.org/ICLR2026/time_series/mambasl_exploring_single-layer_mamba_for_time_series_classification/)  
 
 ## 一句话总结
 只用**单层 Mamba**、靠四个针对 TSC 的假设（H1–H4）对选择性 SSM 与投影层做最小改动，再在全部 30 个 UEA 数据集上重新公平评测 20 个强基线，结果取得统计显著的 SOTA。

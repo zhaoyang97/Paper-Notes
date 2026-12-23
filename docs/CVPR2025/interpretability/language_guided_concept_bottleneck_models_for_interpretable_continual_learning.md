@@ -12,13 +12,17 @@ tags:
   - "灾难性遗忘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/interpretability/language_guided_concept_bottleneck_models_for_interpretable_continual_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/interpretability/language_guided_concept_bottleneck_models_for_interpretable_continual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Guided Concept Bottleneck Models for Interpretable Continual Learning
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.23283](https://arxiv.org/abs/2503.23283)  
 **代码**: [https://github.com/FisherCats/CLG-CBM](https://github.com/FisherCats/CLG-CBM)  
 **领域**: LLM效率  
-**关键词**: 持续学习, 概念瓶颈模型, 可解释性, CLIP, 灾难性遗忘
+**关键词**: 持续学习, 概念瓶颈模型, 可解释性, CLIP, 灾难性遗忘  
+**网页版**: [https://papernotes.org/CVPR2025/interpretability/language_guided_concept_bottleneck_models_for_interpretable_continual_learning/](https://papernotes.org/CVPR2025/interpretability/language_guided_concept_bottleneck_models_for_interpretable_continual_learning/)  
 
 ## 一句话总结
 本文将语言引导的概念瓶颈模型（CBM）引入持续学习，用 ChatGPT 生成人类可理解的概念、CLIP 编码概念嵌入构建概念瓶颈层，在缓解灾难性遗忘的同时提供透明的决策解释，在 ImageNet-subset 上超越 SOTA 3.06%。

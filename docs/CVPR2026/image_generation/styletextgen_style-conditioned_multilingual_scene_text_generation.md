@@ -13,13 +13,17 @@ tags:
   - "扩散修复"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/styletextgen_style-conditioned_multilingual_scene_text_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/styletextgen_style-conditioned_multilingual_scene_text_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StyleTextGen: Style-Conditioned Multilingual Scene Text Generation
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.14708](https://arxiv.org/abs/2605.14708)  
 **代码**: 无  
 **领域**: 扩散模型 / 图像生成 / 场景文字生成  
-**关键词**: 风格条件生成, 多语言场景文字, 双分支风格编码器, 风格一致性损失, 扩散修复
+**关键词**: 风格条件生成, 多语言场景文字, 双分支风格编码器, 风格一致性损失, 扩散修复  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/styletextgen_style-conditioned_multilingual_scene_text_generation/](https://papernotes.org/CVPR2026/image_generation/styletextgen_style-conditioned_multilingual_scene_text_generation/)  
 
 ## 一句话总结
 StyleTextGen 把"按参考图风格生成场景文字"建模成 DiT 扩散修复（inpainting）任务，用**双分支风格编码器**（文字分支抠字形纹理 + 视觉分支补全局基调）提取与背景解耦的风格嵌入，再配一个**只在文字区域**算的风格一致性损失和**只在前 10 步注入参考 KV**的推理策略，在中英文单语和跨语言场景文字生成上都刷新了风格相似度与文字正确率的 SOTA。

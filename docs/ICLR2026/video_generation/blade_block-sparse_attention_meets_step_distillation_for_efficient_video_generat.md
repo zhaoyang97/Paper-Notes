@@ -13,6 +13,9 @@ tags:
   - "data-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/blade_block-sparse_attention_meets_step_distillation_for_efficient_video_generat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/blade_block-sparse_attention_meets_step_distillation_for_efficient_video_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BLADE: Block-Sparse Attention Meets Step Distillation for Efficient Video Generation
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [项目主页 ziplab.co/BLADE-Homepage](http://ziplab.co/BLADE-Homepage/)  
 **领域**: 视频生成 / 扩散模型 / 模型效率  
 **关键词**: 视频扩散, 块稀疏注意力, 步蒸馏, 轨迹分布匹配, data-free  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/blade_block-sparse_attention_meets_step_distillation_for_efficient_video_generat/](https://papernotes.org/ICLR2026/video_generation/blade_block-sparse_attention_meets_step_distillation_for_efficient_video_generat/)  
 
 ## 一句话总结
 BLADE 把"动态块稀疏注意力"和"少步蒸馏"放进同一个 data-free 联合训练框架里协同优化，在 Wan2.1-1.3B 上做到 14.10× 端到端加速、CogVideoX-5B 上 8.89×，且 VBench-2.0 质量反而比 50 步原始模型还高。

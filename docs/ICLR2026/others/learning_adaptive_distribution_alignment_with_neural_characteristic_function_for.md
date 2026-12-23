@@ -12,13 +12,17 @@ tags:
   - "minimax优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/learning_adaptive_distribution_alignment_with_neural_characteristic_function_for/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/learning_adaptive_distribution_alignment_with_neural_characteristic_function_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Adaptive Distribution Alignment with Neural Characteristic Function for Graph Domain Adaptation
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.10489](https://arxiv.org/abs/2602.10489)  
 **代码**: [https://github.com/gxingyu/ADAlign](https://github.com/gxingyu/ADAlign)  
 **领域**: 其他 / 图神经网络  
-**关键词**: 图域适应, 特征函数, 谱域对齐, 自适应频率采样, minimax优化
+**关键词**: 图域适应, 特征函数, 谱域对齐, 自适应频率采样, minimax优化  
+**网页版**: [https://papernotes.org/ICLR2026/others/learning_adaptive_distribution_alignment_with_neural_characteristic_function_for/](https://papernotes.org/ICLR2026/others/learning_adaptive_distribution_alignment_with_neural_characteristic_function_for/)  
 
 ## 一句话总结
 提出ADAlign框架，利用神经特征函数在谱域自适应对齐源/目标图分布——无需手动选择对齐标准，自动识别每个迁移场景中最显著的分布差异。在10个数据集16个迁移任务上达SOTA，同时降低内存和训练时间。

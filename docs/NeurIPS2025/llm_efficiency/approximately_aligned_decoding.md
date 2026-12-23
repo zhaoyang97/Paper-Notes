@@ -13,6 +13,9 @@ tags:
   - "lipogram"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_efficiency/approximately_aligned_decoding/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/approximately_aligned_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Approximately Aligned Decoding
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（详细实现描述在附录中）  
 **领域**: LLM效率  
 **关键词**: 受约束解码, 错误避免, 投机采样, 概率放大, lipogram  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/approximately_aligned_decoding/](https://papernotes.org/NeurIPS2025/llm_efficiency/approximately_aligned_decoding/)  
 
 ## 一句话总结
 提出 Approximately Aligned Decoding (AprAD)，一种利用投机解码（speculative decoding）中的前缀选择算法来实现LLM受约束生成的方法——在遇到约束违反时，既不像约束生成那样仅回退一步（导致极端概率放大），也不像ASAp那样完全重新采样（计算成本过高），而是通过投机采样智能选择回退位置，在输出分布失真和计算效率之间取得良好平衡。

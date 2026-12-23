@@ -13,6 +13,9 @@ tags:
   - "步级强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/evocua_evolving_computer_use_agents_via_learning_from_scalable_synthetic_experie/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/evocua_evolving_computer_use_agents_via_learning_from_scalable_synthetic_experie/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EvoCUA: Evolving Computer Use Agents via Learning from Scalable Synthetic Experience
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=MpUzZIp5jZ](https://openreview.net/forum?id=MpUzZIp5jZ)  
 **代码**: [https://github.com/meituan/EvoCUA](https://github.com/meituan/EvoCUA)  
 **领域**: LLM Agent  
-**关键词**: 计算机使用智能体, 具身交互, 可验证数据合成, 拒绝采样微调, 步级强化学习
+**关键词**: 计算机使用智能体, 具身交互, 可验证数据合成, 拒绝采样微调, 步级强化学习  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/evocua_evolving_computer_use_agents_via_learning_from_scalable_synthetic_experie/](https://papernotes.org/NeurIPS2026/llm_agent/evocua_evolving_computer_use_agents_via_learning_from_scalable_synthetic_experie/)  
 
 ## 一句话总结
 EvoCUA 针对计算机使用智能体（CUA）受限于静态数据规模与因果动力学缺失的问题，提出由可验证合成引擎、高并发交互沙箱和经验演进学习构成的闭环系统，在 OSWorld 上取得 56.7% 的开源第一成功率。

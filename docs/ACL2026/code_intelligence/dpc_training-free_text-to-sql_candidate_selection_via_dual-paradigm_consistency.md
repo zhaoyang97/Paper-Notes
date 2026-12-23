@@ -13,13 +13,17 @@ tags:
   - "对抗环境合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/code_intelligence/dpc_training-free_text-to-sql_candidate_selection_via_dual-paradigm_consistency/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/dpc_training-free_text-to-sql_candidate_selection_via_dual-paradigm_consistency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DPC: Training-Free Text-to-SQL Candidate Selection via Dual-Paradigm Consistency
 
 **会议**: ACL 2026  
 **arXiv**: [2604.15163](https://arxiv.org/abs/2604.15163)  
 **代码**: [GitHub](https://github.com/HKUSTDial/DPC)  
 **领域**: LLM推理  
-**关键词**: SQL选择, 双范式一致性, 最小区分数据库, 训练免, 对抗环境合成
+**关键词**: SQL选择, 双范式一致性, 最小区分数据库, 训练免, 对抗环境合成  
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/dpc_training-free_text-to-sql_candidate_selection_via_dual-paradigm_consistency/](https://papernotes.org/ACL2026/code_intelligence/dpc_training-free_text-to-sql_candidate_selection_via_dual-paradigm_consistency/)  
 
 ## 一句话总结
 DPC 将 Text-to-SQL 的候选选择从"在隐藏数据上猜测"转化为"在可见数据上确定性验证"：构造最小区分数据库（MDD）使冲突 SQL 产生不同结果，再用 Python/Pandas 解作为参考锚点通过跨范式一致性选择正确候选，在 BIRD 和 Spider 上超越 Self-Consistency 最高 2.2%。

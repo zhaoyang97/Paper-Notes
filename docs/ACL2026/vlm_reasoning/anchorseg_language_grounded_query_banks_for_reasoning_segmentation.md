@@ -13,13 +13,17 @@ tags:
   - "SAM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/vlm_reasoning/anchorseg_language_grounded_query_banks_for_reasoning_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/anchorseg_language_grounded_query_banks_for_reasoning_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnchorSeg: Language Grounded Query Banks for Reasoning Segmentation
 
 **会议**: ACL 2026  
 **arXiv**: [2604.18562](https://arxiv.org/abs/2604.18562)  
 **代码**: [https://github.com/rui-qian/AnchorSeg](https://github.com/rui-qian/AnchorSeg)  
 **领域**: 推理分割 / 多模态VLM  
-**关键词**: 推理分割, 语言引导查询库, 空间先验, Token-Mask一致性, SAM
+**关键词**: 推理分割, 语言引导查询库, 空间先验, Token-Mask一致性, SAM  
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/anchorseg_language_grounded_query_banks_for_reasoning_segmentation/](https://papernotes.org/ACL2026/vlm_reasoning/anchorseg_language_grounded_query_banks_for_reasoning_segmentation/)  
 
 ## 一句话总结
 

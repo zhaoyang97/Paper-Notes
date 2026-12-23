@@ -13,13 +13,17 @@ tags:
   - "长程规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/robotics/biassemble_learning_collaborative_affordance_for_bimanual_geometric_assembly/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/robotics/biassemble_learning_collaborative_affordance_for_bimanual_geometric_assembly/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BiAssemble: Learning Collaborative Affordance for Bimanual Geometric Assembly
 
 **会议**: ICML 2025  
 **arXiv**: [2506.06221](https://arxiv.org/abs/2506.06221)  
 **代码**: [https://sites.google.com/view/biassembly/](https://sites.google.com/view/biassembly/)  
 **领域**: 机器人  
-**关键词**: 双臂协作, 几何装配, 点级可供性, 碎片重组, 长程规划
+**关键词**: 双臂协作, 几何装配, 点级可供性, 碎片重组, 长程规划  
+**网页版**: [https://papernotes.org/ICML2025/robotics/biassemble_learning_collaborative_affordance_for_bimanual_geometric_assembly/](https://papernotes.org/ICML2025/robotics/biassemble_learning_collaborative_affordance_for_bimanual_geometric_assembly/)  
 
 ## 一句话总结
 提出 BiAssemble 框架，通过学习感知双臂协作的点级可供性（affordance），将几何装配任务分解为抓取→对齐→装配三步，在破碎物体重组任务上超越现有可供性和模仿学习方法，并在真实世界基准上验证。

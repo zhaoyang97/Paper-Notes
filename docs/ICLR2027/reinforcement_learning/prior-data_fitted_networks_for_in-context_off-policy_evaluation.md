@@ -13,13 +13,17 @@ tags:
   - "小样本估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/prior-data_fitted_networks_for_in-context_off-policy_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/prior-data_fitted_networks_for_in-context_off-policy_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prior-Data Fitted Networks for In-Context Off-Policy Evaluation
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.34035](https://arxiv.org/abs/2610.34035)  
 **OpenReview**: [https://openreview.net/forum?id=oCe9jXGzQE](https://openreview.net/forum?id=oCe9jXGzQE)  
 **领域**: 强化学习  
-**关键词**: 离线策略评估, 先验数据拟合网络, 上下文学习, 马尔可夫决策过程, 小样本估计
+**关键词**: 离线策略评估, 先验数据拟合网络, 上下文学习, 马尔可夫决策过程, 小样本估计  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/prior-data_fitted_networks_for_in-context_off-policy_evaluation/](https://papernotes.org/ICLR2027/reinforcement_learning/prior-data_fitted_networks_for_in-context_off-policy_evaluation/)  
 
 ## 一句话总结
 提出面向有限表格 MDP 的先验数据拟合网络 InCOPE，通过在合成离线策略评估任务先验上预训练，使冻结模型在测试时仅靠一次前向传播即可从少量行为策略数据中上下文估计目标策略期望回报，在四个领域上较最强基线降低 19.7%–67.1% 的平均绝对误差。

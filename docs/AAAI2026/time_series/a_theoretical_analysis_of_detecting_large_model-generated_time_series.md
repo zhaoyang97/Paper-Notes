@@ -13,13 +13,17 @@ tags:
   - "UCE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/time_series/a_theoretical_analysis_of_detecting_large_model-generated_time_series/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/a_theoretical_analysis_of_detecting_large_model-generated_time_series/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Theoretical Analysis of Detecting Large Model-Generated Time Series
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.07104](https://arxiv.org/abs/2511.07104)  
 **代码**: 无  
 **领域**: 时间序列 / AI生成内容检测  
-**关键词**: time series large model, generation detection, uncertainty contraction, recursive forecasting, UCE
+**关键词**: time series large model, generation detection, uncertainty contraction, recursive forecasting, UCE  
+**网页版**: [https://papernotes.org/AAAI2026/time_series/a_theoretical_analysis_of_detecting_large_model-generated_time_series/](https://papernotes.org/AAAI2026/time_series/a_theoretical_analysis_of_detecting_large_model-generated_time_series/)  
 
 ## 一句话总结
 首次提出时间序列大模型（TSLM）生成内容检测理论框架，通过收缩假说（Contraction Hypothesis）揭示TSLM生成序列在递归预测下不确定性指数级衰减的本质特征，据此设计UCE检测器，在32个数据集上In-Distribution AUROC达0.855，显著超越10种文本检测baseline。

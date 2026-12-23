@@ -12,6 +12,9 @@ tags:
   - "合成数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/tiser_timeline_self_reflection_temporal/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/tiser_timeline_self_reflection_temporal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Reason Over Time: Timeline Self-Reflection for Temporal Reasoning
 
 **会议**: ACL 2025  
@@ -19,6 +22,7 @@ tags:
 **代码**: [https://github.com/amazon-science/TISER](https://github.com/amazon-science/TISER)  
 **领域**: 其他  
 **关键词**: 时间推理, 自反思, 时间线构建, Test-Time Scaling, 合成数据  
+**网页版**: [https://papernotes.org/ACL2025/others/tiser_timeline_self_reflection_temporal/](https://papernotes.org/ACL2025/others/tiser_timeline_self_reflection_temporal/)  
 
 ## 一句话总结
 提出 TISER 框架，通过"推理→时间线构建→自反思→答案生成"四阶段管道实现LLM时间推理的test-time scaling，配合合成推理轨迹数据微调，让 7B 开源模型在多个时间推理基准上超越 GPT-4，在TGQA等任务上达到 SOTA。

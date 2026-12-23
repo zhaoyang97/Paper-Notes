@@ -13,13 +13,17 @@ tags:
   - "谱方法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/recommender/estimating_hitting_times_locally_at_scale/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/recommender/estimating_hitting_times_locally_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Estimating Hitting Times Locally At Scale
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.04343](https://arxiv.org/abs/2511.04343)  
 **代码**: [https://github.com/tkhar/hitting-time-at-scale](https://github.com/tkhar/hitting-time-at-scale)  
 **领域**: 图算法 / 随机游走  
-**关键词**: 命中时间, 局部算法, 随机游走, 亚线性复杂度, 谱方法
+**关键词**: 命中时间, 局部算法, 随机游走, 亚线性复杂度, 谱方法  
+**网页版**: [https://papernotes.org/NeurIPS2025/recommender/estimating_hitting_times_locally_at_scale/](https://papernotes.org/NeurIPS2025/recommender/estimating_hitting_times_locally_at_scale/)  
 
 ## 一句话总结
 提出两种局部（亚线性）算法估计图上的命中时间——基于相遇时间的 Algorithm 1 和基于谱截断的 Algorithm 3，无需全图访问仅通过以 $u,v$ 为中心的短随机游走完成估计，在合成和真实图上相对误差 <1.4%，并证明了游走采样的最优样本复杂度下界。

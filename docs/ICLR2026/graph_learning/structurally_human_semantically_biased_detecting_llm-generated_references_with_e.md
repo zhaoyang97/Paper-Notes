@@ -13,13 +13,17 @@ tags:
   - "学术诚信"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/structurally_human_semantically_biased_detecting_llm-generated_references_with_e/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/structurally_human_semantically_biased_detecting_llm-generated_references_with_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structurally Human, Semantically Biased: Detecting LLM-Generated References with Embeddings and GNNs
 
 **会议**: ICLR 2026  
 **arXiv**: [2601.20704](https://arxiv.org/abs/2601.20704)  
 **代码**: 无  
 **领域**: AI安全 / 图学习  
-**关键词**: LLM引用检测, 引用图, 图神经网络, 语义嵌入, 学术诚信
+**关键词**: LLM引用检测, 引用图, 图神经网络, 语义嵌入, 学术诚信  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/structurally_human_semantically_biased_detecting_llm-generated_references_with_e/](https://papernotes.org/ICLR2026/graph_learning/structurally_human_semantically_biased_detecting_llm-generated_references_with_e/)  
 
 ## 一句话总结
 通过构建 10000 篇论文的配对引用图（人类 vs GPT-4o 生成 vs 随机基线），发现 LLM 生成的参考文献在图拓扑结构上与人类几乎不可区分（RF 仅 60% 准确率），但语义嵌入可有效检测（RF 83%，GNN 93%），说明 LLM 精确模仿了引用拓扑但留下了可检测的语义指纹。

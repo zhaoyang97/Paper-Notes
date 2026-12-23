@@ -13,13 +13,17 @@ tags:
   - "图像编解码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/picd_versatile_perceptual_image_compression_with_diffusion_rendering/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/picd_versatile_perceptual_image_compression_with_diffusion_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PICD: Versatile Perceptual Image Compression with Diffusion Rendering
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.05853](https://arxiv.org/abs/2505.05853)  
 **代码**: 无  
 **领域**: 扩散模型 / 图像压缩  
-**关键词**: 感知图像压缩, 扩散模型渲染, 屏幕内容压缩, 文本精确性, 图像编解码
+**关键词**: 感知图像压缩, 扩散模型渲染, 屏幕内容压缩, 文本精确性, 图像编解码  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/picd_versatile_perceptual_image_compression_with_diffusion_rendering/](https://papernotes.org/CVPR2025/image_generation/picd_versatile_perceptual_image_compression_with_diffusion_rendering/)  
 
 ## 一句话总结
 

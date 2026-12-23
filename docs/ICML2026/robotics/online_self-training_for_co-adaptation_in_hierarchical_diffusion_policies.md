@@ -13,13 +13,17 @@ tags:
   - "语言条件操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/online_self-training_for_co-adaptation_in_hierarchical_diffusion_policies/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/online_self-training_for_co-adaptation_in_hierarchical_diffusion_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Self-Training for Co-Adaptation in Hierarchical Diffusion Policies
 
 **会议**: ICML 2026  
 **arXiv**: [2603.05291](https://arxiv.org/abs/2603.05291)  
 **代码**: https://github.com/clemgris/ORCHID.git  
 **领域**: 机器人 / 具身智能 / 分层策略 / 扩散策略  
-**关键词**: 分层策略, 扩散策略, 自训练, 在线微调, 语言条件操作
+**关键词**: 分层策略, 扩散策略, 自训练, 在线微调, 语言条件操作  
+**网页版**: [https://papernotes.org/ICML2026/robotics/online_self-training_for_co-adaptation_in_hierarchical_diffusion_policies/](https://papernotes.org/ICML2026/robotics/online_self-training_for_co-adaptation_in_hierarchical_diffusion_policies/)  
 
 ## 一句话总结
 ORCHID 用"自训练"（self-training）让分层扩散机器人策略在线自我改进：反复采样轨迹、用稀疏的环境成功信号过滤出"规划器和控制器同时成功"的轨迹，再监督蒸馏回**高层规划器**和**低层控制器**两端，从而把高层（HL）和低层（LL）双向协同对齐，让一个轻量初始很弱的模型在 CALVIN 上超过比它大一倍的 VLA。

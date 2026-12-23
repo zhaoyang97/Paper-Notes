@@ -13,13 +13,17 @@ tags:
   - "课程学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_efficiency/hierarchical_balance_packing_towards_efficient_supervised_fine-tuning_for_long-c/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/hierarchical_balance_packing_towards_efficient_supervised_fine-tuning_for_long-c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Balance Packing: Towards Efficient Supervised Fine-tuning for Long-Context LLM
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.07680](https://arxiv.org/abs/2503.07680)  
 **代码**: [https://github.com/ModelTC/HBP](https://github.com/ModelTC/HBP)  
 **领域**: LLM效率  
-**关键词**: 数据打包, 长上下文微调, 序列并行, 注意力均衡, 课程学习
+**关键词**: 数据打包, 长上下文微调, 序列并行, 注意力均衡, 课程学习  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/hierarchical_balance_packing_towards_efficient_supervised_fine-tuning_for_long-c/](https://papernotes.org/NeurIPS2025/llm_efficiency/hierarchical_balance_packing_towards_efficient_supervised_fine-tuning_for_long-c/)  
 
 ## 一句话总结
 提出层次均衡打包（HBP）方法，通过多级打包分组、均衡批处理、自适应序列并行和稳定损失归一化，解决长短上下文混合 SFT 中的注意力计算不均衡和通信浪费问题，在 DeepSeek-V2 (236B) 上实现 2.4× 训练加速且性能无损。

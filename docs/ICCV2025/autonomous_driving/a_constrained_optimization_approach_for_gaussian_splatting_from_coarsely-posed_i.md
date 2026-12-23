@@ -13,13 +13,17 @@ tags:
   - "Lidar点云"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/a_constrained_optimization_approach_for_gaussian_splatting_from_coarsely-posed_i/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/a_constrained_optimization_approach_for_gaussian_splatting_from_coarsely-posed_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Constrained Optimization Approach for Gaussian Splatting from Coarsely-posed Images and Noisy Lidar Point Clouds
 
 **会议**: ICCV 2025  
 **arXiv**: [2504.09129](https://arxiv.org/abs/2504.09129)  
 **代码**: 无（计划发布数据集）  
 **领域**: 自动驾驶 / 3D重建 / 3D Gaussian Splatting  
-**关键词**: 3D Gaussian Splatting, 相机位姿优化, 约束优化, 多相机SLAM, Lidar点云
+**关键词**: 3D Gaussian Splatting, 相机位姿优化, 约束优化, 多相机SLAM, Lidar点云  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/a_constrained_optimization_approach_for_gaussian_splatting_from_coarsely-posed_i/](https://papernotes.org/ICCV2025/autonomous_driving/a_constrained_optimization_approach_for_gaussian_splatting_from_coarsely-posed_i/)  
 
 ## 一句话总结
 

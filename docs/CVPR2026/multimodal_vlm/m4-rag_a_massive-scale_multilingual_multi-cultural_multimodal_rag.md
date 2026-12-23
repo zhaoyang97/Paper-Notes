@@ -13,13 +13,17 @@ tags:
   - "多模态检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/m4-rag_a_massive-scale_multilingual_multi-cultural_multimodal_rag/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/m4-rag_a_massive-scale_multilingual_multi-cultural_multimodal_rag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # M4-RAG: A Massive-Scale Multilingual Multi-Cultural Multimodal RAG
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.05959](https://arxiv.org/abs/2512.05959)  
 **代码**: [https://github.com/davidanugraha/M4-RAG](https://github.com/davidanugraha/M4-RAG)  
 **领域**: 信息检索  
-**关键词**: 检索增强生成, 多语言, 多文化, 视觉问答, 多模态检索
+**关键词**: 检索增强生成, 多语言, 多文化, 视觉问答, 多模态检索  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/m4-rag_a_massive-scale_multilingual_multi-cultural_multimodal_rag/](https://papernotes.org/CVPR2026/multimodal_vlm/m4-rag_a_massive-scale_multilingual_multi-cultural_multimodal_rag/)  
 
 ## 一句话总结
 

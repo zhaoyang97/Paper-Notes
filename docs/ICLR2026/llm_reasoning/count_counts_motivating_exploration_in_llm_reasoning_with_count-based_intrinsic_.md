@@ -13,13 +13,17 @@ tags:
   - "LLM 推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/count_counts_motivating_exploration_in_llm_reasoning_with_count-based_intrinsic_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/count_counts_motivating_exploration_in_llm_reasoning_with_count-based_intrinsic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Count Counts: Motivating Exploration in LLM Reasoning with Count-based Intrinsic Rewards
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=9xIBbfItGP](https://openreview.net/forum?id=9xIBbfItGP)  
 **代码**: https://github.com/dd88s87/MERCI  
 **领域**: 强化学习 / LLM 推理  
-**关键词**: 内在奖励, 基于计数的探索, 不确定性贝尔曼方程, GRPO, LLM 推理
+**关键词**: 内在奖励, 基于计数的探索, 不确定性贝尔曼方程, GRPO, LLM 推理  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/count_counts_motivating_exploration_in_llm_reasoning_with_count-based_intrinsic_/](https://papernotes.org/ICLR2026/llm_reasoning/count_counts_motivating_exploration_in_llm_reasoning_with_count-based_intrinsic_/)  
 
 ## 一句话总结
 针对 GRPO/DAPO 这类无价值函数 RL 在 LLM 推理上"探索不足、过早收敛到重复套路"的问题，MERCI 利用 LLM 生成过程"转移已知且确定"这一性质把不确定性贝尔曼方程化简成只需估计局部奖励方差，再用一个轻量"抛硬币网络"（CFN）估计状态新颖度并转成内在奖励，让策略探索更多样、更连贯的推理路径，在数学和 SQL 基准上稳定超过强基线。

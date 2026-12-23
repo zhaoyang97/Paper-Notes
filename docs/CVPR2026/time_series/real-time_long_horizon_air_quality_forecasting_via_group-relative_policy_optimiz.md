@@ -13,13 +13,17 @@ tags:
   - "课程式 rollout"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/time_series/real-time_long_horizon_air_quality_forecasting_via_group-relative_policy_optimiz/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/time_series/real-time_long_horizon_air_quality_forecasting_via_group-relative_policy_optimiz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Real-Time Long Horizon Air Quality Forecasting via Group-Relative Policy Optimization
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kang_Real-Time_Long_Horizon_Air_Quality_Forecasting_via_Group-Relative_Policy_Optimization_CVPR_2026_paper.html)  
 **代码**: https://github.com/kaist-cvml/FAKER-Air  
 **领域**: 时序预测 / 强化学习对齐  
-**关键词**: 空气质量预测、GRPO、长程时空预测、类别奖励、课程式 rollout
+**关键词**: 空气质量预测、GRPO、长程时空预测、类别奖励、课程式 rollout  
+**网页版**: [https://papernotes.org/CVPR2026/time_series/real-time_long_horizon_air_quality_forecasting_via_group-relative_policy_optimiz/](https://papernotes.org/CVPR2026/time_series/real-time_long_horizon_air_quality_forecasting_via_group-relative_policy_optimiz/)  
 
 ## 一句话总结
 本文针对东亚长程（48–120 小时）PM 浓度预测，先发布一套观测对齐的区域数据集 CMAQ–OBS，再用「带时间累积损失的 SFT + 带类别 AQI 奖励的 GRPO」两阶段训练（FAKER-Air），把 MSE 训练固有的「过预报、误报多」问题对齐到真实的运营成本上，在保持 F1 的同时把误报率（FAR）相对 SFT 基线降低 47.3%。

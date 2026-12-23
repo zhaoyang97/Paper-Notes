@@ -13,13 +13,17 @@ tags:
   - "ROM数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/robotics/cultivating_forensic_reasoning_for_generalizable_multimodal_manipulation_detecti/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/robotics/cultivating_forensic_reasoning_for_generalizable_multimodal_manipulation_detecti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cultivating Forensic Reasoning for Generalizable Multimodal Manipulation Detection
 
 **会议**: ACL2026  
 **arXiv**: [2603.01993](https://arxiv.org/abs/2603.01993)  
 **代码**: https://github.com/YcZhangSing/REFORM  
 **领域**: 多模态取证 / AIGC检测  
-**关键词**: 多模态伪造检测, 取证推理, GRPO, 伪造定位, ROM数据集
+**关键词**: 多模态伪造检测, 取证推理, GRPO, 伪造定位, ROM数据集  
+**网页版**: [https://papernotes.org/ACL2026/robotics/cultivating_forensic_reasoning_for_generalizable_multimodal_manipulation_detecti/](https://papernotes.org/ACL2026/robotics/cultivating_forensic_reasoning_for_generalizable_multimodal_manipulation_detecti/)  
 
 ## 一句话总结
 这篇论文提出 REFORM，把多模态伪造检测从“直接拟合标签”改成“学习可验证的取证推理过程”，并通过 ROM 推理标注数据集、双解码器和 GRPO 训练，在 ROM、DGM4 与 MMFakeBench 上取得更强的跨域泛化和可解释检测结果。

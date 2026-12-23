@@ -13,6 +13,9 @@ tags:
   - "推理时编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/multi-adapter_representation_interventions_via_energy_calibration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/multi-adapter_representation_interventions_via_energy_calibration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Adapter Representation Interventions via Energy Calibration
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/V1centNevwake/MARI  
 **领域**: LLM 对齐 / 表征干预  
 **关键词**: 表征干预, 多适配器路由, 能量门控, 真实性对齐, 推理时编辑  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/multi-adapter_representation_interventions_via_energy_calibration/](https://papernotes.org/ICML2026/model_compression/multi-adapter_representation_interventions_via_energy_calibration/)  
 
 ## 一句话总结
 MARI 指出现有「表征干预」方法都依赖一个线性表征假设——单条全局 steering 向量加到所有输入上——既因为最优校正方向随样本剧烈变化而不可靠，又会在良性输入上误伤通用能力；它把单 adapter 换成多个低秩 adapter 并用「竞争训练 + 熵路由」做样本自适应干预，再用一个独立训练的低秩 probe 算「传播能量」做阈值门控，决定是否启用干预，从而在 TruthfulQA/BBQ/Safety 上大幅领先 ReFT、同时在 MMLU/ARC 上不掉甚至略升。

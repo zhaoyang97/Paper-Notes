@@ -14,6 +14,9 @@ tags:
   - "Reward Model"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/lfqa-e_carefully_benchmarking_long-form_qa_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/lfqa-e_carefully_benchmarking_long-form_qa_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LFQA-E: Carefully Benchmarking Long-form QA Evaluation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/YuchenFan48/LFQA-E](https://github.com/YuchenFan48/LFQA-E)  
 **领域**: LLM 评估 / 长文问答评测 / Benchmark  
 **关键词**: Long-Form QA, 自动评估指标, 参考答案, 多语言基准, LLM-as-a-Judge, Reward Model  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/lfqa-e_carefully_benchmarking_long-form_qa_evaluation/](https://papernotes.org/ICLR2026/llm_evaluation/lfqa-e_carefully_benchmarking_long-form_qa_evaluation/)  
 
 ## 一句话总结
 作者构建了一个带专家参考答案、覆盖中英双语 15 个领域、1618 题 7323 对比较的长文问答评测基准 LFQA-E，系统性地证明现有 17 种自动评估指标无一能逼近人类判断，并剖析了它们失败的根因。

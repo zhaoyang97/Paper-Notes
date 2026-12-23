@@ -13,13 +13,17 @@ tags:
   - "模拟环境"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/cm2_reinforcement_learning_with_checklist_rewards_for_multi_turn_and_multi_step/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/cm2_reinforcement_learning_with_checklist_rewards_for_multi_turn_and_multi_step/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CM2: Reinforcement Learning with Checklist Rewards for Multi-Turn and Multi-Step Agentic Tool Use
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.12268](https://arxiv.org/abs/2602.12268)  
 **代码**: [https://github.com/namezhenzhang/CM2-RLCR-Tool-Agent](https://github.com/namezhenzhang/CM2-RLCR-Tool-Agent)  
 **领域**: LLM Agent  
-**关键词**: 强化学习, 工具调用, 清单奖励, 多轮对话, 模拟环境
+**关键词**: 强化学习, 工具调用, 清单奖励, 多轮对话, 模拟环境  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/cm2_reinforcement_learning_with_checklist_rewards_for_multi_turn_and_multi_step/](https://papernotes.org/NeurIPS2026/llm_agent/cm2_reinforcement_learning_with_checklist_rewards_for_multi_turn_and_multi_step/)  
 
 ## 一句话总结
 针对多轮多步智能体工具调用中真实可验证奖励缺失与执行环境构建困难的难题，提出 CM2 框架，采用“粗粒度分配、细粒度评估准则”的清单奖励（Checklist Rewards）与混合仿真工具环境，在无规则奖励下显著超越 SFT 基线。

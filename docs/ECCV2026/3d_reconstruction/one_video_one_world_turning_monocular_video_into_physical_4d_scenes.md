@@ -13,6 +13,9 @@ tags:
   - "训练无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/3d_reconstruction/one_video_one_world_turning_monocular_video_into_physical_4d_scenes/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_reconstruction/one_video_one_world_turning_monocular_video_into_physical_4d_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Video, One World: Turning Monocular Video into Physical 4D Scenes
 
 **会议**: ECCV 2026  
@@ -20,7 +23,8 @@ tags:
 **项目主页**: [https://OneVideoOneWorld.github.io](https://OneVideoOneWorld.github.io)  
 **代码**: 无  
 **领域**: 重建与渲染  
-**关键词**: 4D重建, 单目视频, 物理仿真, 实例级网格, 训练无关
+**关键词**: 4D重建, 单目视频, 物理仿真, 实例级网格, 训练无关  
+**网页版**: [https://papernotes.org/ECCV2026/3d_reconstruction/one_video_one_world_turning_monocular_video_into_physical_4d_scenes/](https://papernotes.org/ECCV2026/3d_reconstruction/one_video_one_world_turning_monocular_video_into_physical_4d_scenes/)  
 
 ## 一句话总结
 OVOW是首个将单目视频转为实例级、可物理仿真的4D mesh场景的训练无关系统，通过VLM引导场景分解、类别感知网格重建、迭代尺度姿态恢复和物理接地组装四阶段流水线，无需微调即可输出watertight网格实例并直接用于MuJoCo等物理仿真器。

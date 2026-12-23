@@ -13,13 +13,17 @@ tags:
   - "确定性对应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/simpc_learning_self-induced_mirror-point_consistency_for_unsupervised_point_clou/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/simpc_learning_self-induced_mirror-point_consistency_for_unsupervised_point_clou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SIMPC: Learning Self-Induced Mirror-Point Consistency for Unsupervised Point Cloud Denoising
 
 **会议**: ICML 2026  
 **arXiv**: [2605.26894](https://arxiv.org/abs/2605.26894)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 点云去噪, 无监督学习, 镜像点一致性, 几何先验, 确定性对应
+**关键词**: 点云去噪, 无监督学习, 镜像点一致性, 几何先验, 确定性对应  
+**网页版**: [https://papernotes.org/ICML2026/others/simpc_learning_self-induced_mirror-point_consistency_for_unsupervised_point_clou/](https://papernotes.org/ICML2026/others/simpc_learning_self-induced_mirror-point_consistency_for_unsupervised_point_clou/)  
 
 ## 一句话总结
 SIMPC 提出在**同一个噪声点**上沿去噪向量做"对称延伸"得到一个位于曲面另一侧的镜像点，再用 Mirror-Point Consistency Loss 强制两点的去噪目标重合，从而把无监督点云去噪从"在多份噪声变体间找统计对应"换成"在单点内部找确定性几何对应"，在 PUNet/PCNet 合成数据和 Paris-Rue-Madame / Kinect 真实扫描上全面超越无监督 SOTA，并击败若干有监督方法。

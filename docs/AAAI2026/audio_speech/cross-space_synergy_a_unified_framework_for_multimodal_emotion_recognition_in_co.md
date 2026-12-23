@@ -13,13 +13,17 @@ tags:
   - "对话情感"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/audio_speech/cross-space_synergy_a_unified_framework_for_multimodal_emotion_recognition_in_co/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/cross-space_synergy_a_unified_framework_for_multimodal_emotion_recognition_in_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Space Synergy: A Unified Framework for Multimodal Emotion Recognition in Conversation
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.03521](https://arxiv.org/abs/2512.03521)  
 **代码**: 无  
 **领域**: Audio & Speech / 多模态情感识别  
-**关键词**: 多模态情感识别, 高阶融合, 梯度冲突, Pareto优化, 对话情感
+**关键词**: 多模态情感识别, 高阶融合, 梯度冲突, Pareto优化, 对话情感  
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/cross-space_synergy_a_unified_framework_for_multimodal_emotion_recognition_in_co/](https://papernotes.org/AAAI2026/audio_speech/cross-space_synergy_a_unified_framework_for_multimodal_emotion_recognition_in_co/)  
 
 ## 一句话总结
 

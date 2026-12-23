@@ -13,6 +13,9 @@ tags:
   - "exploration calibration"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/densegrpo_from_sparse_to_dense_reward_for_flow_matching_model_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/densegrpo_from_sparse_to_dense_reward_for_flow_matching_model_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DenseGRPO: From Sparse to Dense Reward for Flow Matching Model Alignment
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 扩散模型 / RLHF 对齐  
 **关键词**: GRPO, dense reward, flow matching, human preference alignment, exploration calibration  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/densegrpo_from_sparse_to_dense_reward_for_flow_matching_model_alignment/](https://papernotes.org/ICLR2026/image_generation/densegrpo_from_sparse_to_dense_reward_for_flow_matching_model_alignment/)  
 
 ## 一句话总结
 解决 Flow Matching + GRPO 对齐中的稀疏奖励问题：通过 ODE 去噪预测中间潜变量的 step-wise 奖励增益作为密集奖励，并根据密集奖励自适应调整 SDE 采样器的逐时间步噪声注入来校准探索空间，在人类偏好对齐/组合生成/文字渲染三个任务上超越 Flow-GRPO。

@@ -13,13 +13,17 @@ tags:
   - "内镜分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/multimodal_causal-driven_representation_learning_for_generalizable_medical_image/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/multimodal_causal-driven_representation_learning_for_generalizable_medical_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Causality-Driven Representation Learning for Generalizable Medical Image Segmentation
 
 **会议**: CVPR 2026  
 **arXiv**: [2508.05008](https://arxiv.org/abs/2508.05008)  
 **代码**: 无  
 **领域**: 医学图像 / 域泛化 / 多模态VLM  
-**关键词**: 因果干预, 混杂字典, 域泛化, CLIP, 内镜分割
+**关键词**: 因果干预, 混杂字典, 域泛化, CLIP, 内镜分割  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/multimodal_causal-driven_representation_learning_for_generalizable_medical_image/](https://papernotes.org/CVPR2026/medical_imaging/multimodal_causal-driven_representation_learning_for_generalizable_medical_image/)  
 
 ## 一句话总结
 针对医学图像因设备/光照/成像方式差异造成的域漂移，本文把这些差异显式建模成"混杂因子（confounder）"，用 CLIP 文本提示构造混杂字典并通过后门调整（backdoor adjustment）做因果干预，在内镜分割上跨域平均 mDice 比最强基线再提 2.0%。

@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/trojanto_action-level_backdoor_attacks_against_trajectory_optimization_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/trojanto_action-level_backdoor_attacks_against_trajectory_optimization_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TrojanTO: Action-Level Backdoor Attacks Against Trajectory Optimization Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CNrU5kGJYG](https://openreview.net/forum?id=CNrU5kGJYG)  
 **代码**: https://github.com/AndssY/TrojanTO （有）  
 **领域**: 安全  
-**关键词**: 后门攻击, 轨迹优化模型, 离线RL, 训练后攻击, Decision Transformer
+**关键词**: 后门攻击, 轨迹优化模型, 离线RL, 训练后攻击, Decision Transformer  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/trojanto_action-level_backdoor_attacks_against_trajectory_optimization_models/](https://papernotes.org/ICLR2026/llm_safety/trojanto_action-level_backdoor_attacks_against_trajectory_optimization_models/)  
 
 ## 一句话总结
 针对 Decision Transformer 这类轨迹优化（TO）模型，提出首个动作级后门攻击 TrojanTO：作为一种"训练后"攻击，只需污染 0.3% 的轨迹、不碰奖励信号，用"轨迹过滤 + 批次投毒 + 交替训练"在预训练模型上植入触发器与目标动作的强耦合，在六个 D4RL 任务、三种 TO 架构上把综合得分 CP 从基线的 0.34 提到 0.70。

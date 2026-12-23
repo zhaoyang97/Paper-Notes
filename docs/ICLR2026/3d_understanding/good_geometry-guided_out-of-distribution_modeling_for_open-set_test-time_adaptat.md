@@ -14,6 +14,9 @@ tags:
   - "mean-teacher"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_understanding/good_geometry-guided_out-of-distribution_modeling_for_open-set_test-time_adaptat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/good_geometry-guided_out-of-distribution_modeling_for_open-set_test-time_adaptat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GOOD: Geometry-guided Out-of-Distribution Modeling for Open-set Test-time Adaptation in Point Cloud Semantic Segmentation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 3D表示与场景理解  
 **关键词**: 开放集测试时自适应, 点云语义分割, OOD 检测, 超点, 几何先验, mean-teacher  
+**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/good_geometry-guided_out-of-distribution_modeling_for_open-set_test-time_adaptat/](https://papernotes.org/ICLR2026/3d_understanding/good_geometry-guided_out-of-distribution_modeling_for_open-set_test-time_adaptat/)  
 
 ## 一句话总结
 把开放集测试时自适应（OSTTA）从「逐点」搬到「几何连通的超点」粒度上做，用超点纯度+熵的置信度配 GMM 区分 ID/OOD，再加超点 ID 原型纠错，解决 3D 点云里 ID 点压倒性多、OOD 点稀疏甚至缺席导致的严重类别失衡。

@@ -13,13 +13,17 @@ tags:
   - "跨视点一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/lf-bvn_blind-view_network_for_self-supervised_light_field_denoising/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/lf-bvn_blind-view_network_for_self-supervised_light_field_denoising/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LF-BVN: Blind-View Network for Self-Supervised Light Field Denoising
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_LF-BVN_Blind-View_Network_for_Self-Supervised_Light_Field_Denoising_CVPR_2026_paper.html)  
 **代码**: https://github.com/shuozh/LF-BVN （论文称将公开）  
 **领域**: 图像恢复 / 光场去噪 / 自监督  
-**关键词**: 光场去噪、自监督、盲视点、几何不变掩膜、跨视点一致性
+**关键词**: 光场去噪、自监督、盲视点、几何不变掩膜、跨视点一致性  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/lf-bvn_blind-view_network_for_self-supervised_light_field_denoising/](https://papernotes.org/CVPR2026/image_restoration/lf-bvn_blind-view_network_for_self-supervised_light_field_denoising/)  
 
 ## 一句话总结
 把单图去噪里的「盲点（blind-spot）」思想推广到光场的「盲视点（blind-view）」——遮住一部分视点、用其它视点的多视角一致性来重建它们，从而无需任何干净图像就能训练，并靠几何不变掩膜让一张权重共享网络去噪全部视点，在合成、真实和显微光场上都达到或超过监督方法。

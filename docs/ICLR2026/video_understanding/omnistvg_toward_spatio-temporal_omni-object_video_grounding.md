@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/omnistvg_toward_spatio-temporal_omni-object_video_grounding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/omnistvg_toward_spatio-temporal_omni-object_video_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniSTVG: Toward Spatio-Temporal Omni-Object Video Grounding
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=azcQJtcYTE](https://openreview.net/forum?id=azcQJtcYTE)  
 **代码**: https://jellyyao3000.github.io/OmniSTVG/ (项目页)  
 **领域**: 视频理解 / 多模态视频定位  
-**关键词**: 时空视频定位, 多目标定位, BOSTVG, OmniTube, Transformer
+**关键词**: 时空视频定位, 多目标定位, BOSTVG, OmniTube, Transformer  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/omnistvg_toward_spatio-temporal_omni-object_video_grounding/](https://papernotes.org/ICLR2026/video_understanding/omnistvg_toward_spatio-temporal_omni-object_video_grounding/)  
 
 ## 一句话总结
 本文把经典「时空视频定位（STVG）只定位单个目标」的任务扩展成 OmniSTVG——定位文本查询里提到的**所有**目标（含交互对象），配套提出首个万级基准 BOSTVG（10,018 视频、287 类、目标数 1~10）和一个基于 DETR 思路的方法 OmniTube，在所有指标上超过被改造适配的现有 STVG 方法。

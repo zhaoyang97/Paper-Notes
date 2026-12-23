@@ -13,13 +13,17 @@ tags:
   - "不确定性建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/localization_slam/cmmloc_advancing_text-to-pointcloud_localization_with_cauchy-mixture-model_based/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/cmmloc_advancing_text-to-pointcloud_localization_with_cauchy-mixture-model_based/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CMMLoc: Advancing Text-to-PointCloud Localization with Cauchy-Mixture-Model Based Framework
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.02593](https://arxiv.org/abs/2503.02593)  
 **代码**: [https://github.com/kevin301342/CMMLoc](https://github.com/kevin301342/CMMLoc)  
 **领域**: 几何匹配与定位  
-**关键词**: 点云定位, 文本定位, 跨模态匹配, 柯西混合模型, 不确定性建模
+**关键词**: 点云定位, 文本定位, 跨模态匹配, 柯西混合模型, 不确定性建模  
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/cmmloc_advancing_text-to-pointcloud_localization_with_cauchy-mixture-model_based/](https://papernotes.org/CVPR2025/localization_slam/cmmloc_advancing_text-to-pointcloud_localization_with_cauchy-mixture-model_based/)  
 
 ## 一句话总结
 

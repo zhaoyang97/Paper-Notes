@@ -13,13 +13,17 @@ tags:
   - "经验学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/reasoningbank_scaling_agent_self-evolving_with_reasoning_memory/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/reasoningbank_scaling_agent_self-evolving_with_reasoning_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReasoningBank: Scaling Agent Self-Evolving with Reasoning Memory
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.25140](https://arxiv.org/abs/2509.25140)  
 **代码**: [google-research/reasoning-bank](https://github.com/google-research/reasoning-bank)  
 **领域**: 代码智能  
-**关键词**: Agent记忆, 推理策略, 测试时扩展, 自进化, 经验学习
+**关键词**: Agent记忆, 推理策略, 测试时扩展, 自进化, 经验学习  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/reasoningbank_scaling_agent_self-evolving_with_reasoning_memory/](https://papernotes.org/ICLR2026/code_intelligence/reasoningbank_scaling_agent_self-evolving_with_reasoning_memory/)  
 
 ## 一句话总结
 提出 ReasoningBank 记忆框架，从 Agent 自我判断的成功和失败经验中蒸馏可泛化的推理策略存入记忆库，并提出 memory-aware test-time scaling (MaTTS) 建立记忆与测试时扩展的协同效应，在 WebArena、Mind2Web 和 SWE-Bench 上一致超越基线（最高 34.2% 相对提升），同时减少 16% 交互步数。

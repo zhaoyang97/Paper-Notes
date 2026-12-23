@@ -13,13 +13,17 @@ tags:
   - "对话结构建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/structflowbench_a_structured_flow_benchmark_for_multi-turn_instruction_following/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/structflowbench_a_structured_flow_benchmark_for_multi-turn_instruction_following/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StructFlowBench: A Structured Flow Benchmark for Multi-turn Instruction Following
 
 **会议**: ACL 2025  
 **arXiv**: [2502.14494](https://arxiv.org/abs/2502.14494)  
 **代码**: [有](https://github.com/MLGroupJLU/StructFlowBench)  
 **领域**: NLP / 对话评估 / 指令遵循  
-**关键词**: 多轮对话, 结构流, 指令遵循, benchmark, 对话结构建模
+**关键词**: 多轮对话, 结构流, 指令遵循, benchmark, 对话结构建模  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/structflowbench_a_structured_flow_benchmark_for_multi-turn_instruction_following/](https://papernotes.org/ACL2025/llm_evaluation/structflowbench_a_structured_flow_benchmark_for_multi-turn_instruction_following/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "连续预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/efficient_low-resource_language_adaptation_via_multi-source_dynamic_logit_fusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/efficient_low-resource_language_adaptation_via_multi-source_dynamic_logit_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Low-Resource Language Adaptation via Multi-Source Dynamic Logit Fusion
 
 **会议**: ACL 2026  
 **arXiv**: [2604.18106](https://arxiv.org/abs/2604.18106)  
 **代码**: https://github.com/luciusssss/TriMix  
 **领域**: 多语言 / 低资源  
-**关键词**: 低资源语言、Proxy Tuning、Logit Fusion、动态权重、连续预训练
+**关键词**: 低资源语言、Proxy Tuning、Logit Fusion、动态权重、连续预训练  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/efficient_low-resource_language_adaptation_via_multi-source_dynamic_logit_fusion/](https://papernotes.org/ACL2026/multilingual_mt/efficient_low-resource_language_adaptation_via_multi-source_dynamic_logit_fusion/)  
 
 ## 一句话总结
 TriMix 把 LRL（低资源语言）适配拆解为"语言能力 + 任务能力 + scaling 红利"三股 logit benefit vector，仅对小模型做连续预训练即可，在推理时按 perplexity 动态决定权重，于 4 个模型家族 × 8 种 LRL 上一致超越单模型 baseline 和 Proxy Tuning，且核心实证发现"应让小 CPT 模型权重高于大指令模型"——直接挑战了 Proxy Tuning 默认的"大模型主导"假设。

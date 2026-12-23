@@ -13,13 +13,17 @@ tags:
   - "开放数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/multimodal_vlm/solving_semi-supervised_few-shot_learning_from_an_auto-annotation_perspective/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/solving_semi-supervised_few-shot_learning_from_an_auto-annotation_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Solving Semi-Supervised Few-Shot Learning from an Auto-Annotation Perspective
 
 **会议**: ECCV 2026  
 **arXiv**: [2512.10244](https://arxiv.org/abs/2512.10244)  
 **代码**: [https://github.com/tian1327/SWIFT](https://github.com/tian1327/SWIFT)  
 **领域**: 多模态VLM  
-**关键词**: 半监督小样本学习, VLM微调, Temperature, 自动标注, 开放数据
+**关键词**: 半监督小样本学习, VLM微调, Temperature, 自动标注, 开放数据  
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/solving_semi-supervised_few-shot_learning_from_an_auto-annotation_perspective/](https://papernotes.org/ECCV2026/multimodal_vlm/solving_semi-supervised_few-shot_learning_from_an_auto-annotation_perspective/)  
 
 ## 一句话总结
 本文从自动标注的现实视角研究半监督小样本学习（SSFSL），发现现有SSL方法直接微调VLM时会因VLM产生"平坦"的softmax概率分布而完全失效（未标注数据利用率为零、训练监督不足），提出用两个简单的温度参数（置信度温度 $T_{conf}$ 和损失温度 $T_{loss}$）来锐化softmax输出并增强训练信号，结合三阶段分步训练与外部开放数据检索，在5个细粒度基准上超越现有方法约5个点，甚至媲美全监督学习。

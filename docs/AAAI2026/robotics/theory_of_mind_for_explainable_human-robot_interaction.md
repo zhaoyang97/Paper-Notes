@@ -13,13 +13,17 @@ tags:
   - "用户中心评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/robotics/theory_of_mind_for_explainable_human-robot_interaction/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/theory_of_mind_for_explainable_human-robot_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Theory of Mind for Explainable Human-Robot Interaction
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.23482](https://arxiv.org/abs/2512.23482)  
 **代码**: 无  
 **领域**: 机器人  
-**关键词**: 心智理论, 可解释AI, 人机交互, VXAI框架, 用户中心评估
+**关键词**: 心智理论, 可解释AI, 人机交互, VXAI框架, 用户中心评估  
+**网页版**: [https://papernotes.org/AAAI2026/robotics/theory_of_mind_for_explainable_human-robot_interaction/](https://papernotes.org/AAAI2026/robotics/theory_of_mind_for_explainable_human-robot_interaction/)  
 
 ## 一句话总结
 

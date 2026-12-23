@@ -14,6 +14,9 @@ tags:
   - "Woodbury 恒等式"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/multi-redunet_interpretable_class-wise_decomposition_of_redunet/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/multi-redunet_interpretable_class-wise_decomposition_of_redunet/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-ReduNet: Interpretable Class-Wise Decomposition of ReduNet
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 可解释性 / 白盒网络  
 **关键词**: ReduNet, MCR², 白盒网络, 类内分解, 欠采样, Woodbury 恒等式  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/multi-redunet_interpretable_class-wise_decomposition_of_redunet/](https://papernotes.org/ICLR2026/interpretability/multi-redunet_interpretable_class-wise_decomposition_of_redunet/)  
 
 ## 一句话总结
 把 ReduNet 的全局 MCR² 目标在理论上严格拆成 K 个互相独立的「逐类子问题」，配合 Woodbury 恒等式把每层矩阵求逆从 $O(d^3)$ 降到 $O(m_j^3)$，在高维欠采样（$m\ll d$）场景下同时拿到更高精度、约 2× 训练加速和约一个数量级更好的学习率鲁棒性，且保留白盒可解释性。

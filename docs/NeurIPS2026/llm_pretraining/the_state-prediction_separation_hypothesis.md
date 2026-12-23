@@ -12,6 +12,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_pretraining/the_state-prediction_separation_hypothesis/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_pretraining/the_state-prediction_separation_hypothesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The State-Prediction Separation Hypothesis
 
 **会议**: NeurIPS 2026  
@@ -19,7 +22,8 @@ date: 2026-10-30
 **OpenReview**: [https://openreview.net/forum?id=nzCLgrnrNe](https://openreview.net/forum?id=nzCLgrnrNe)  
 **代码**: [https://github.com/lil-lab/sps](https://github.com/lil-lab/sps)  
 **领域**: 其他  
-**关键词**: 状态预测解耦、自回归语言模型、KV缓存、注意力机制、预训练效率
+**关键词**: 状态预测解耦、自回归语言模型、KV缓存、注意力机制、预训练效率  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_pretraining/the_state-prediction_separation_hypothesis/](https://papernotes.org/NeurIPS2026/llm_pretraining/the_state-prediction_separation_hypothesis/)  
 
 ## 一句话总结
 论文提出状态-预测分离假设（State-Prediction Separation Hypothesis），通过在输入序列中交替插入专用的 `<predict>` 标记，将自回归 Transformer 的前向计算与表示解耦为负责持久历史存储的状态流与负责即时预测的预测流，在保持推理期 KV 缓存显存不变和仅牺牲 6% 吞吐的前提下，跨 53M 至 1.68B 参数规模一致取得 2-3 个百分点的下游任务零样本准确率提升与数倍的数据利用效率。

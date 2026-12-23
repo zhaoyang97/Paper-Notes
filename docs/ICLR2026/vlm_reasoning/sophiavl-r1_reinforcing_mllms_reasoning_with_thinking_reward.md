@@ -13,13 +13,17 @@ tags:
   - "过程监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/sophiavl-r1_reinforcing_mllms_reasoning_with_thinking_reward/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/sophiavl-r1_reinforcing_mllms_reasoning_with_thinking_reward/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SophiaVL-R1: Reinforcing MLLMs Reasoning with Thinking Reward
 
 **会议**: ICLR 2026  
 **arXiv**: [2505.17018](https://arxiv.org/abs/2505.17018)  
 **代码**: [GitHub](https://github.com/kxfan2002/SophiaVL-R1)  
 **领域**: 多模态推理/RL对齐  
-**关键词**: 思维奖励, MLLM推理, Trust-GRPO, 退火策略, 过程监督
+**关键词**: 思维奖励, MLLM推理, Trust-GRPO, 退火策略, 过程监督  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/sophiavl-r1_reinforcing_mllms_reasoning_with_thinking_reward/](https://papernotes.org/ICLR2026/vlm_reasoning/sophiavl-r1_reinforcing_mllms_reasoning_with_thinking_reward/)  
 
 ## 一句话总结
 提出SophiaVL-R1——在规则基RL训练MLLM推理时引入整体级思维过程奖励：训练Thinking Reward Model从逻辑一致性/冗余度等五维度评估推理质量→提出Trust-GRPO基于正确/错误答案组的思维奖励对比计算可信度权重$\gamma$缓解reward hacking→退火策略$e^{-\text{steps}/T}$渐减思维奖励使后期更依赖准确的规则奖励→7B模型在MathVista(71.3%)和MMMU(61.3%)等多个基准全面超越LLaVA-OneVision-72B。

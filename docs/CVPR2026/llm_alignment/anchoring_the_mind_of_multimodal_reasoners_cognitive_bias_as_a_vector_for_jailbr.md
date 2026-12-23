@@ -13,13 +13,17 @@ tags:
   - "推理链劫持"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_alignment/anchoring_the_mind_of_multimodal_reasoners_cognitive_bias_as_a_vector_for_jailbr/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_alignment/anchoring_the_mind_of_multimodal_reasoners_cognitive_bias_as_a_vector_for_jailbr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anchoring the Mind of Multimodal Reasoners: Cognitive Bias as a Vector for Jailbreak Attacks
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cong_Anchoring_the_Mind_of_Multimodal_Reasoners_Cognitive_Bias_as_a_CVPR_2026_paper.html)  
 **代码**: https://github.com/ccclh/RA-Attack  
 **领域**: 对齐RLHF / AI安全 / 多模态VLM  
-**关键词**: 越狱攻击, 锚定效应, 认知偏差, 多模态推理模型, 推理链劫持
+**关键词**: 越狱攻击, 锚定效应, 认知偏差, 多模态推理模型, 推理链劫持  
+**网页版**: [https://papernotes.org/CVPR2026/llm_alignment/anchoring_the_mind_of_multimodal_reasoners_cognitive_bias_as_a_vector_for_jailbr/](https://papernotes.org/CVPR2026/llm_alignment/anchoring_the_mind_of_multimodal_reasoners_cognitive_bias_as_a_vector_for_jailbr/)  
 
 ## 一句话总结
 本文发现多模态大推理模型（MLRM）的安全判断存在"锚定效应"——会被最先看到的信息严重带偏，据此提出 RA-Attack：先用一张"看起来安全"的结构化思维导图加教育语境文本把模型的推理链锚定到安全基调，再顺势把有害意图包装成这条推理链的自然延伸，在 7 个主流 MLRM 上把越狱成功率（ASR）刷到 92%（Gemini-2.5-Pro）、82%（GPT-4o）的 SOTA。

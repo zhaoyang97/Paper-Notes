@@ -14,13 +14,17 @@ tags:
   - "最优混合比例"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/preventing_model_collapse_under_overparametrization_optimal_mixing_ratios_for_in/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/preventing_model_collapse_under_overparametrization_optimal_mixing_ratios_for_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preventing Model Collapse Under Overparametrization: Optimal Mixing Ratios for Interpolation Learning and Ridge Regression
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9RdhTvYbX0](https://openreview.net/forum?id=9RdhTvYbX0)  
 **代码**: 待确认  
 **领域**: 学习理论 / 模型崩溃 / 高维统计  
-**关键词**: 模型崩溃、合成数据、过参数化、岭回归、最优混合比例
+**关键词**: 模型崩溃、合成数据、过参数化、岭回归、最优混合比例  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/preventing_model_collapse_under_overparametrization_optimal_mixing_ratios_for_in/](https://papernotes.org/ICLR2026/learning_theory/preventing_model_collapse_under_overparametrization_optimal_mixing_ratios_for_in/)  
 
 ## 一句话总结
 本文在过参数化线性回归（$p/n\to\gamma>1$）下，给出"每轮把新鲜真实标签和上一轮模型生成的合成标签按比例 $w$ 混合再训练"这一迭代方案的**精确泛化误差公式**，并证明最小 $\ell_2$ 范数插值器的最优真实数据占比收敛到黄金比例倒数 $\varphi^{-1}\approx0.618$、岭回归下最优比例恒 $\ge1/2$，从理论上刻画了何时能防住模型崩溃、何时崩溃不可避免。

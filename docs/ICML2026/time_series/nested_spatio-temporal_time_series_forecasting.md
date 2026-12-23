@@ -13,6 +13,9 @@ tags:
   - "自回归 rollout"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/nested_spatio-temporal_time_series_forecasting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/nested_spatio-temporal_time_series_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nested Spatio-Temporal Time Series Forecasting
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 时间序列  
 **关键词**: 时空预测、谱聚类、宏观引导、跨尺度注意力、自回归 rollout  
+**网页版**: [https://papernotes.org/ICML2026/time_series/nested_spatio-temporal_time_series_forecasting/](https://papernotes.org/ICML2026/time_series/nested_spatio-temporal_time_series_forecasting/)  
 
 ## 一句话总结
 NeST 把"未来的宏观区域趋势"作为自顶向下引导，配合谱聚类构造的语义区域和双向跨尺度 cross-attention，让节点级时空预测在大规模交通网络上同时取得精度、长程稳定性与近线性复杂度的全面提升。

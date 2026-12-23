@@ -13,6 +13,9 @@ tags:
   - "双语"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/hallucination/exposing_and_evaluating_hallucinations_for_gui_grounding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/exposing_and_evaluating_hallucinations_for_gui_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating and Easing Hallucinations for GUI Grounding
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/aibench/GUI-HalluBench  
 **领域**: 多模态VLM / GUI Agent / 幻觉评测  
 **关键词**: GUI grounding, 幻觉评测, 多模态大模型, benchmark, 双语  
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/exposing_and_evaluating_hallucinations_for_gui_grounding/](https://papernotes.org/CVPR2026/hallucination/exposing_and_evaluating_hallucinations_for_gui_grounding/)  
 
 ## 一句话总结
 本文首次系统研究 GUI grounding 中的幻觉问题，把它拆成"认错相似元素"的混淆幻觉和"凭空捏造坐标"的虚构幻觉，构建了双语、双子集的 GUI-HalluBench 来诊断幻觉与 parsing 能力的关联，并给出一个免训练的"先解析后定位"提示（PGP）和一个基于幻觉数据微调（HFT）的缓解方案，实验证明 parsing 越强幻觉越少、HFT 最高带来约 7% 的绝对提升。

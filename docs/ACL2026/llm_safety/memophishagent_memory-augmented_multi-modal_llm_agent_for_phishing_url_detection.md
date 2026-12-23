@@ -13,13 +13,17 @@ tags:
   - "工具调用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/memophishagent_memory-augmented_multi-modal_llm_agent_for_phishing_url_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/memophishagent_memory-augmented_multi-modal_llm_agent_for_phishing_url_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MemoPhishAgent: Memory-Augmented Multi-Modal LLM Agent for Phishing URL Detection
 
 **会议**: ACL 2026  
 **arXiv**: [2602.21394](https://arxiv.org/abs/2602.21394)  
 **代码**: [GitHub](https://github.com/XuanChen-xc/MemoPhishAgent)  
 **领域**: 安全AI  
-**关键词**: 钓鱼检测, LLM智能体, 情景记忆, 多模态推理, 工具调用
+**关键词**: 钓鱼检测, LLM智能体, 情景记忆, 多模态推理, 工具调用  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/memophishagent_memory-augmented_multi-modal_llm_agent_for_phishing_url_detection/](https://papernotes.org/ACL2026/llm_safety/memophishagent_memory-augmented_multi-modal_llm_agent_for_phishing_url_detection/)  
 
 ## 一句话总结
 

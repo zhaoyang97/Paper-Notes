@@ -13,13 +13,17 @@ tags:
   - "采样效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/aigc_detection/reasoning_compiler_llm-guided_optimizations_for_efficient_model_serving/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/aigc_detection/reasoning_compiler_llm-guided_optimizations_for_efficient_model_serving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning Compiler: LLM-Guided Optimizations for Efficient Model Serving
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.01374](https://arxiv.org/abs/2506.01374)  
 **代码**: [https://github.com/he-actlab/REASONING_COMPILER](https://github.com/he-actlab/REASONING_COMPILER)  
 **领域**: AIGC检测  
-**关键词**: LLM引导编译, MCTS, 程序优化, 神经编译器, 采样效率
+**关键词**: LLM引导编译, MCTS, 程序优化, 神经编译器, 采样效率  
+**网页版**: [https://papernotes.org/NeurIPS2025/aigc_detection/reasoning_compiler_llm-guided_optimizations_for_efficient_model_serving/](https://papernotes.org/NeurIPS2025/aigc_detection/reasoning_compiler_llm-guided_optimizations_for_efficient_model_serving/)  
 
 ## 一句话总结
 提出 Reasoning Compiler，将编译器优化建模为序列决策过程，用 LLM 作为上下文感知提案引擎 + MCTS 平衡探索/利用，在 5 个代表性 benchmark 和 5 个硬件平台上实现平均 5.0× 加速且采样效率比 TVM 进化搜索提升 10.8×。

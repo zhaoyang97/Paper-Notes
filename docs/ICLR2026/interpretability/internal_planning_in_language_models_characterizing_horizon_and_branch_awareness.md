@@ -13,13 +13,17 @@ tags:
   - "分支意识"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/internal_planning_in_language_models_characterizing_horizon_and_branch_awareness/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/internal_planning_in_language_models_characterizing_horizon_and_branch_awareness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Internal Planning in Language Models: Characterizing Horizon and Branch Awareness
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.25260](https://arxiv.org/abs/2509.25260)  
 **代码**: 有（附补充材料）  
 **领域**: 可解释性  
-**关键词**: 语言模型规划, 互信息, VQ-VAE, 前瞻性, 分支意识
+**关键词**: 语言模型规划, 互信息, VQ-VAE, 前瞻性, 分支意识  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/internal_planning_in_language_models_characterizing_horizon_and_branch_awareness/](https://papernotes.org/ICLR2026/interpretability/internal_planning_in_language_models_characterizing_horizon_and_branch_awareness/)  
 
 ## 一句话总结
 提出基于VQ-VAE的信息论框架来分析语言模型内部的规划行为，发现规划视野是任务依赖的、模型隐式保留未选择的正确路径信息、下一token决策主要依赖最近的计算。

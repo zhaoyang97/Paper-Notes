@@ -13,13 +13,17 @@ tags:
   - "GPU CFD"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/plug-and-play_benchmarking_of_reinforcement_learning_algorithms_for_large-scale_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/plug-and-play_benchmarking_of_reinforcement_learning_algorithms_for_large-scale_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Plug-and-Play Benchmarking of Reinforcement Learning Algorithms for Large-Scale Flow Control
 
 **会议**: ICML 2026  
 **arXiv**: [2601.15015](https://arxiv.org/abs/2601.15015)  
 **代码**: https://github.com/safe-autonomous-systems/fluidgym  
 **领域**: 强化学习 / 基准测试 / 主动流控 / 可微仿真  
-**关键词**: 主动流控, RL 基准, 可微仿真, 多智能体 RL, GPU CFD
+**关键词**: 主动流控, RL 基准, 可微仿真, 多智能体 RL, GPU CFD  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/plug-and-play_benchmarking_of_reinforcement_learning_algorithms_for_large-scale_/](https://papernotes.org/ICML2026/reinforcement_learning/plug-and-play_benchmarking_of_reinforcement_learning_algorithms_for_large-scale_/)  
 
 ## 一句话总结
 本文提出 FluidGym——首个完全用 PyTorch 实现、无外部 CFD 求解器依赖、端到端可微、原生支持多智能体与 3D 流场的 RL 主动流控基准，用 PPO/SAC/TD-MPC/DPC 在 13 个 2D/3D 环境上跑出 25k+ GPU 小时的标准化结果。

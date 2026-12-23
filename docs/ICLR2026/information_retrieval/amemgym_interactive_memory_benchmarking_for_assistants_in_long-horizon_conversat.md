@@ -13,6 +13,9 @@ tags:
   - "模拟用户"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/amemgym_interactive_memory_benchmarking_for_assistants_in_long-horizon_conversat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/amemgym_interactive_memory_benchmarking_for_assistants_in_long-horizon_conversat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AMemGym: Interactive Memory Benchmarking for Assistants in Long-Horizon Conversations
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://agi-eval-official.github.io/amemgym/](https://agi-eval-official.github.io/amemgym/)  
 **领域**: 信息检索  
 **关键词**: 对话记忆评测, on-policy评估, 用户状态追踪, 记忆诊断, 模拟用户  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/amemgym_interactive_memory_benchmarking_for_assistants_in_long-horizon_conversat/](https://papernotes.org/ICLR2026/information_retrieval/amemgym_interactive_memory_benchmarking_for_assistants_in_long-horizon_conversat/)  
 
 ## 一句话总结
 提出AMemGym——首个支持on-policy交互式评估的长程对话记忆基准环境，通过结构化数据采样（用户画像→状态演化→个性化问答）驱动LLM模拟用户进行角色扮演，揭示了off-policy评估的排名偏差问题，并系统诊断了RAG/长上下文/Agent记忆系统的write/read/utilization三阶段失败模式。

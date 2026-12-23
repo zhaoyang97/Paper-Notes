@@ -13,13 +13,17 @@ tags:
   - "MLLM诊断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/vcu-bridge_hierarchical_visual_connotation_understanding_via_semantic_bridging/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/vcu-bridge_hierarchical_visual_connotation_understanding_via_semantic_bridging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VCU-Bridge: Hierarchical Visual Connotation Understanding via Semantic Bridging
 
 **会议**: CVPR 2026  
 **代码**: [vcu-bridge.github.io](https://vcu-bridge.github.io)  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhong_VCU-Bridge_Hierarchical_Visual_Connotation_Understanding_via_Semantic_Bridging_CVPR_2026_paper.html)  
 **领域**: 多模态VLM / 评测基准 / 指令微调  
-**关键词**: 分层视觉理解, 语义桥接, 视觉隐含义, MCTS数据生成, MLLM诊断
+**关键词**: 分层视觉理解, 语义桥接, 视觉隐含义, MCTS数据生成, MLLM诊断  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/vcu-bridge_hierarchical_visual_connotation_understanding_via_semantic_bridging/](https://papernotes.org/CVPR2026/multimodal_vlm/vcu-bridge_hierarchical_visual_connotation_understanding_via_semantic_bridging/)  
 
 ## 一句话总结
 VCU-Bridge 提出「基础感知 → 语义桥接 → 抽象隐含义」三层递进的视觉隐含义理解框架，配套可逐层诊断的 HVCU-Bench，发现 MLLM 随推理层级升高性能持续下滑，并用 MCTS 引导的指令微调数据强化底层感知，不仅在本基准提升、还在通用基准平均涨 +2.53%（MMStar +7.26%）。

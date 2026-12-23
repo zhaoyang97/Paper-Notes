@@ -13,13 +13,17 @@ tags:
   - "机器人操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/forcevla_enhancing_vla_models_with_a_force-aware_moe_for_contact-rich_manipulati/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/forcevla_enhancing_vla_models_with_a_force-aware_moe_for_contact-rich_manipulati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ForceVLA: Enhancing VLA Models with a Force-aware MoE for Contact-rich Manipulation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.22159](https://arxiv.org/abs/2505.22159)  
 **代码**: 待开源  
 **领域**: 多模态VLM  
-**关键词**: VLA, 力反馈, MoE, 接触密集操作, 机器人操作
+**关键词**: VLA, 力反馈, MoE, 接触密集操作, 机器人操作  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/forcevla_enhancing_vla_models_with_a_force-aware_moe_for_contact-rich_manipulati/](https://papernotes.org/NeurIPS2025/multimodal_vlm/forcevla_enhancing_vla_models_with_a_force-aware_moe_for_contact-rich_manipulati/)  
 
 ## 一句话总结
 提出 ForceVLA，在 VLA 框架中将 6 轴力/力矩传感引入为一等模态，通过 FVLMoE（力感知混合专家）模块在动作解码阶段动态融合视觉-语言嵌入与实时力反馈，在 5 项接触密集操作任务上平均成功率提升 23.2%，个别任务达 80%。

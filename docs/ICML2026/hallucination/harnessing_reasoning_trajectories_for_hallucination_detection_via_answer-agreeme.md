@@ -12,13 +12,17 @@ tags:
   - "对比表示塑形"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/hallucination/harnessing_reasoning_trajectories_for_hallucination_detection_via_answer-agreeme/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/hallucination/harnessing_reasoning_trajectories_for_hallucination_detection_via_answer-agreeme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Harnessing Reasoning Trajectories for Hallucination Detection via Answer-agreement Representation Shaping
 
 **会议**: ICML 2026  
 **arXiv**: [2601.17467](https://arxiv.org/abs/2601.17467)  
 **代码**: https://github.com/radiolab-ntu/ars_icml2026 (有)  
 **领域**: 幻觉检测  
-**关键词**: 大推理模型, 幻觉检测, 潜空间扰动, 反事实答案, 对比表示塑形
+**关键词**: 大推理模型, 幻觉检测, 潜空间扰动, 反事实答案, 对比表示塑形  
+**网页版**: [https://papernotes.org/ICML2026/hallucination/harnessing_reasoning_trajectories_for_hallucination_detection_via_answer-agreeme/](https://papernotes.org/ICML2026/hallucination/harnessing_reasoning_trajectories_for_hallucination_detection_via_answer-agreeme/)  
 
 ## 一句话总结
 本文针对大推理模型（LRM）的幻觉检测提出 ARS：不在文本层扰动 reasoning trace，而是**直接在 trace 末端的潜表示上施加小扰动并续解码**得到反事实答案，再用"答案是否一致"作为标签训一个轻量 contrastive 头来塑形 trace-conditioned answer embedding，使后续 embedding-based detector 把幻觉与真实回答分得更开（TruthfulQA 上 AUROC $66.85\to 86.64$）。

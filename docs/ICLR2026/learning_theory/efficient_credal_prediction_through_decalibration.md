@@ -15,13 +15,17 @@ tags:
   - "post-hoc"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/efficient_credal_prediction_through_decalibration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/efficient_credal_prediction_through_decalibration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Credal Prediction through Decalibration
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=BqOmsYIe7M](https://openreview.net/forum?id=BqOmsYIe7M)  
 **代码**: https://github.com/pwhofman/efficient-credal-prediction  
 **领域**: 不确定性量化 / 信度集预测 / 概率方法  
-**关键词**: credal set, 认知不确定性, 相对似然, 去校准, post-hoc
+**关键词**: credal set, 认知不确定性, 相对似然, 去校准, post-hoc  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/efficient_credal_prediction_through_decalibration/](https://papernotes.org/ICLR2026/learning_theory/efficient_credal_prediction_through_decalibration/)  
 
 ## 一句话总结
 本文提出 **decalibration（去校准）**：从一个已训练好的单模型出发，仅靠对 logits 加一个全局偏置向量、在"相对似然预算"约束内反向扰动概率，就能为每个类别算出一段"合理概率区间"，从而无需重训/集成地构造出表达认知不确定性的信度集（credal set），并首次把信度预测用到了 TabPFN、CLIP 这类无法重训的大模型上。

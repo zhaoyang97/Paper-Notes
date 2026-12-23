@@ -13,12 +13,16 @@ tags:
   - "词法分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/segmentation/bert-like_models_for_slavic_morpheme_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/segmentation/bert-like_models_for_slavic_morpheme_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BERT-like Models for Slavic Morpheme Segmentation
 
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 分词/形态分析  
-**关键词**: 形态素分割、斯拉夫语、BERT、子词模型、词法分析
+**关键词**: 形态素分割、斯拉夫语、BERT、子词模型、词法分析  
+**网页版**: [https://papernotes.org/ACL2025/segmentation/bert-like_models_for_slavic_morpheme_segmentation/](https://papernotes.org/ACL2025/segmentation/bert-like_models_for_slavic_morpheme_segmentation/)  
 
 ## 一句话总结
 本文探索使用 BERT 类预训练语言模型来完成斯拉夫语系语言的形态素分割任务，通过将形态素分割建模为序列标注问题，在多个斯拉夫语言上取得了优于传统方法的结果。

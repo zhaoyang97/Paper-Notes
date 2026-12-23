@@ -13,13 +13,17 @@ tags:
   - "VLM零样本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/optimization/scope_semantic_coreset_with_orthogonal_projection_embeddings_for_federated_learn/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/optimization/scope_semantic_coreset_with_orthogonal_projection_embeddings_for_federated_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCOPE: Semantic Coreset with Orthogonal Projection Embeddings for Federated Learning
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12976](https://arxiv.org/abs/2603.12976)  
 **代码**: 待确认  
 **领域**: 优化 / 联邦学习  
-**关键词**: 联邦学习, Coreset选择, 数据剪枝, 长尾分布, VLM零样本
+**关键词**: 联邦学习, Coreset选择, 数据剪枝, 长尾分布, VLM零样本  
+**网页版**: [https://papernotes.org/CVPR2025/optimization/scope_semantic_coreset_with_orthogonal_projection_embeddings_for_federated_learn/](https://papernotes.org/CVPR2025/optimization/scope_semantic_coreset_with_orthogonal_projection_embeddings_for_federated_learn/)  
 
 ## 一句话总结
 SCOPE 提出了一种面向联邦学习的语义 coreset 选择框架，利用 VLM（MobileCLIP-S2）零样本提取三种标量指标（表示分数、多样性分数、边界接近度），通过服务器聚合全局共识后指导客户端进行两阶段剪枝（异常过滤+冗余消除），在 128-512× 上行带宽减少和 7.72× 加速的同时保持竞争精度。

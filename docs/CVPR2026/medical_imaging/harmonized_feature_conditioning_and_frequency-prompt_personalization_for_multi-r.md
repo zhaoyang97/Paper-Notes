@@ -13,13 +13,17 @@ tags:
   - "不确定性校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/harmonized_feature_conditioning_and_frequency-prompt_personalization_for_multi-r/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/harmonized_feature_conditioning_and_frequency-prompt_personalization_for_multi-r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Harmonized Feature Conditioning and Frequency-Prompt Personalization for Multi-Rater Medical Segmentation
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.08210](https://arxiv.org/abs/2605.08210)  
 **代码**: GitHub（原文提及，链接未给出）  
 **领域**: 医学图像 / 概率分割 / 多标注者建模  
-**关键词**: 多标注者分割、设备伪影解耦、频域个性化、GED 正则、不确定性校准
+**关键词**: 多标注者分割、设备伪影解耦、频域个性化、GED 正则、不确定性校准  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/harmonized_feature_conditioning_and_frequency-prompt_personalization_for_multi-r/](https://papernotes.org/CVPR2026/medical_imaging/harmonized_feature_conditioning_and_frequency-prompt_personalization_for_multi-r/)  
 
 ## 一句话总结
 针对"多个医生对同一病灶画的轮廓不一样"这件事，本文用一个轻量 Harmonizer 网络先把扫描设备噪声/伪影从特征里"洗掉"，再用高频提示模块在小波频域里捕捉每位医生的风格偏好，并用 GED 正则把模型预测分布对齐到真实标注分布，从而在 LIDC-IDRI 和 NPC-170 上同时拿到更好的群体级多样性与个性化分割（GED 0.105 vs. D-Persona 0.136）。

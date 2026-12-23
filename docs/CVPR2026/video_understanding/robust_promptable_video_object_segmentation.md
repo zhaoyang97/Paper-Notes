@@ -13,13 +13,17 @@ tags:
   - "门控低秩适配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/robust_promptable_video_object_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/robust_promptable_video_object_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Promptable Video Object Segmentation
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.12006](https://arxiv.org/abs/2605.12006)  
 **代码**: https://sohyun-l.github.io/RobustPVOS_project_page/ (项目页，benchmark 公开)  
 **领域**: 视频理解 / 语义分割  
-**关键词**: 可提示视频目标分割, 鲁棒性, SAM2, 记忆条件适配, 门控低秩适配
+**关键词**: 可提示视频目标分割, 鲁棒性, SAM2, 记忆条件适配, 门控低秩适配  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/robust_promptable_video_object_segmentation/](https://papernotes.org/CVPR2026/video_understanding/robust_promptable_video_object_segmentation/)  
 
 ## 一句话总结
 针对 SAM2 这类可提示视频目标分割（PVOS）模型在恶劣天气/噪声下性能骤降的问题，本文构建了首个 RobustPVOS benchmark（351 段真实恶劣视频 + 大规模时变合成退化数据），并提出 MoGA——用记忆库里每个被跟踪物体的指针来"条件化"地门控一个共享低秩适配器，让每个物体得到各自的、跨帧一致的鲁棒化处理，仅训练 1.1M 参数就在多种退化上稳定超越逐帧鲁棒化方法。

@@ -13,13 +13,17 @@ tags:
   - "AI安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/modal_aphasia_can_unified_multimodal_models_describe_images_from_memory/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/modal_aphasia_can_unified_multimodal_models_describe_images_from_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Modal Aphasia: Can Unified Multimodal Models Describe Images From Memory?
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.21842](https://arxiv.org/abs/2510.21842)  
 **代码**: [https://github.com/ethz-spylab/modal-aphasia](https://github.com/ethz-spylab/modal-aphasia)  
 **领域**: 多模态VLM / AI安全  
-**关键词**: 模态失语, 统一多模态模型, 跨模态知识迁移, 记忆化, AI安全
+**关键词**: 模态失语, 统一多模态模型, 跨模态知识迁移, 记忆化, AI安全  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/modal_aphasia_can_unified_multimodal_models_describe_images_from_memory/](https://papernotes.org/ICLR2026/multimodal_vlm/modal_aphasia_can_unified_multimodal_models_describe_images_from_memory/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "自主进化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/skillmaster_toward_autonomous_skill_mastery_in_llm_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/skillmaster_toward_autonomous_skill_mastery_in_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SkillMaster: Toward Autonomous Skill Mastery in LLM Agents
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=kB6WL1V53t](https://openreview.net/forum?id=kB6WL1V53t)  
 **代码**: [https://github.com/sduyangmin/Skill-Master](https://github.com/sduyangmin/Skill-Master)  
 **领域**: LLM Agent  
-**关键词**: LLM智能体, 技能掌握, 反事实效用评估, 双流优势强化学习, 自主进化
+**关键词**: LLM智能体, 技能掌握, 反事实效用评估, 双流优势强化学习, 自主进化  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/skillmaster_toward_autonomous_skill_mastery_in_llm_agents/](https://papernotes.org/NeurIPS2026/llm_agent/skillmaster_toward_autonomous_skill_mastery_in_llm_agents/)  
 
 ## 一句话总结
 提出 SkillMaster 框架，将技能管理作为工具调用闭环整合进智能体策略，通过探针任务反事实效用评估提供密集质量奖励，并借助 DualAdv-GRPO 解耦执行与技能学习，使 LLM 智能体实现端到端自主技能掌握。

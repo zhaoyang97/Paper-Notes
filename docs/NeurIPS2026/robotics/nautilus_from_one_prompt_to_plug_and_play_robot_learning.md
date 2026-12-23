@@ -13,13 +13,17 @@ tags:
   - "统一接口"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/nautilus_from_one_prompt_to_plug_and_play_robot_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/nautilus_from_one_prompt_to_plug_and_play_robot_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nautilus: From One Prompt to Plug-and-Play Robot Learning
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.11665](https://arxiv.org/abs/2605.11665)  
 **代码**: [https://yufengjin.github.io/nautilus/](https://yufengjin.github.io/nautilus/)  
 **领域**: 机器人  
-**关键词**: 机器人学习, 评测基准, 智能体支架, 跨策略评测, 统一接口
+**关键词**: 机器人学习, 评测基准, 智能体支架, 跨策略评测, 统一接口  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/nautilus_from_one_prompt_to_plug_and_play_robot_learning/](https://papernotes.org/NeurIPS2026/robotics/nautilus_from_one_prompt_to_plug_and_play_robot_learning/)  
 
 ## 一句话总结
 Nautilus 提出了面向机器人学习研究的专用 Harness（支架系统），通过类型化接口契约、隔离舱式执行和统一通信传输底座，结合 Guides、Sensors 与状态注册表，将自然语言需求自动转化为跨策略、跨基准与跨真机本体的即插即用复现与评测工作流。

@@ -13,13 +13,17 @@ tags:
   - "可审计性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/accurate_legal_reasoning_at_scale_neuro-symbolic_offloading_and_structural_audit/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/accurate_legal_reasoning_at_scale_neuro-symbolic_offloading_and_structural_audit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accurate Legal Reasoning at Scale: Neuro-Symbolic Offloading and Structural Auditability for Robust Legal Adjudication
 
 **会议**: ACL 2026  
 **arXiv**: [2605.02472](https://arxiv.org/abs/2605.02472)  
 **代码**: 无（工业部署系统）  
 **领域**: LLM 推理 / 神经符号  
-**关键词**: 神经符号, 法律推理, DACL, amortized intelligence, 可审计性
+**关键词**: 神经符号, 法律推理, DACL, amortized intelligence, 可审计性  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/accurate_legal_reasoning_at_scale_neuro-symbolic_offloading_and_structural_audit/](https://papernotes.org/ACL2026/llm_reasoning/accurate_legal_reasoning_at_scale_neuro-symbolic_offloading_and_structural_audit/)  
 
 ## 一句话总结
 本文提出 Amortized Intelligence 范式：把 LLM 当作"一次性编译器"将法律合同编译成名为 DACL 的确定性有向无环图中间表示，运行时由轻量 agent 调度符号引擎执行，在 400 个真实合同事件上达到 99.5% 准确率，相比 GPT-5.2/Claude/Gemini 等推理大模型在复杂合同上准确率从 22-46% 直接跳到 98%，且 token 消耗降低 9.9 倍。

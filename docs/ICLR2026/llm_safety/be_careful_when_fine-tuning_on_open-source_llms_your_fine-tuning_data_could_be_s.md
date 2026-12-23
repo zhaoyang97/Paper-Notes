@@ -13,13 +13,17 @@ tags:
   - "隐私泄露"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/be_careful_when_fine-tuning_on_open-source_llms_your_fine-tuning_data_could_be_s/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/be_careful_when_fine-tuning_on_open-source_llms_your_fine-tuning_data_could_be_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Be Careful When Fine-tuning On Open-Source LLMs: Your Fine-tuning Data Could Be Secretly Stolen!
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=HhXOVhO3ia](https://openreview.net/forum?id=HhXOVhO3ia)  
 **代码**: https://github.com/thu-coai/Backdoor-Data-Extraction  
 **领域**: LLM 安全 / 后门攻击 / 训练数据提取  
-**关键词**: 后门攻击, 微调数据窃取, 黑盒提取, 开源 LLM, 隐私泄露
+**关键词**: 后门攻击, 微调数据窃取, 黑盒提取, 开源 LLM, 隐私泄露  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/be_careful_when_fine-tuning_on_open-source_llms_your_fine-tuning_data_could_be_s/](https://papernotes.org/ICLR2026/llm_safety/be_careful_when_fine-tuning_on_open-source_llms_your_fine-tuning_data_could_be_s/)  
 
 ## 一句话总结
 本文揭示了"开源 LLM + 私有数据微调"这一标准范式下的一个新风险：开源模型的发布者可以在模型释放前植入一个后门，等下游开发者在私有数据上微调并部署后，仅凭**黑盒访问**就能用一句后门指令把下游私有微调 query 大段大段地"逐字偷出来"——实测在现实设置下能完美还原 5000 条样本中 76.3% 的 query，理想设置下高达 94.9%，而且现有几种防御都拦不住。

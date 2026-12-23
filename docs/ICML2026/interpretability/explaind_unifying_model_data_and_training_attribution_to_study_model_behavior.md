@@ -13,13 +13,17 @@ tags:
   - "影响分数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/explaind_unifying_model_data_and_training_attribution_to_study_model_behavior/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/explaind_unifying_model_data_and_training_attribution_to_study_model_behavior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExPLAIND: Unifying Model, Data, and Training Attribution to Study Model Behavior
 
 **会议**: ICML2026  
 **arXiv**: [2505.20076](https://arxiv.org/abs/2505.20076)  
 **代码**: https://github.com/mainlp/explaind  
 **领域**: 可解释性  
-**关键词**: 路径核、归因、训练动力学、Grokking、影响分数
+**关键词**: 路径核、归因、训练动力学、Grokking、影响分数  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/explaind_unifying_model_data_and_training_attribution_to_study_model_behavior/](https://papernotes.org/ICML2026/interpretability/explaind_unifying_model_data_and_training_attribution_to_study_model_behavior/)  
 
 ## 一句话总结
 ExPLAIND 把"模型组件归因、数据归因、训练轨迹归因"这三条平时各做各的可解释性路线统一进一个理论框架：它把用 AdamW 训练的模型严格重写成核机器（精确路径核 EPK 的扩展），由此导出可加的、按参数/样本/训练步索引的影响分数，再沿任意维度累加就能在任意粒度上解释模型行为，并用它重新刻画了 Grokking 的学习阶段和 EuroLLM 预训练的两阶段动态。

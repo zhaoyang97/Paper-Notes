@@ -13,13 +13,17 @@ tags:
   - "训练免"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/mccd_multi-agent_collaboration-based_compositional_diffusion_for_complex_text-to/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/mccd_multi-agent_collaboration-based_compositional_diffusion_for_complex_text-to/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MCCD: Multi-Agent Collaboration-based Compositional Diffusion for Complex Text-to-Image Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.02648](https://arxiv.org/abs/2505.02648)  
 **代码**: 无  
 **领域**: 目标检测  
-**关键词**: 组合式扩散, 多智能体协作, 复杂场景生成, 文本到图像, 训练免
+**关键词**: 组合式扩散, 多智能体协作, 复杂场景生成, 文本到图像, 训练免  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/mccd_multi-agent_collaboration-based_compositional_diffusion_for_complex_text-to/](https://papernotes.org/CVPR2025/image_generation/mccd_multi-agent_collaboration-based_compositional_diffusion_for_complex_text-to/)  
 
 ## 一句话总结
 MCCD提出基于多智能体协作的组合式扩散方法，利用MLLM驱动的多智能体系统进行复杂场景解析，并通过层次化组合扩散（高斯mask和区域增强）实现多目标复杂场景的准确高保真生成，且无需训练。

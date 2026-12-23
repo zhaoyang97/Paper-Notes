@@ -13,6 +13,9 @@ tags:
   - "无创筛查"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/abdctbench_learning_clinical_biomarker_representations_from_abdominal_surface_ge/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/abdctbench_learning_clinical_biomarker_representations_from_abdominal_surface_ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AbdCTBench: Learning Clinical Biomarker Representations from Abdominal Surface Geometry
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [项目主页](https://stair-lab.github.io/AbdCTBench/)  
 **代码**: https://stair-lab.github.io/AbdCTBench/ (有)  
 **领域**: 医学图像  
-**关键词**: 体成分分析, 表面几何, 临床生物标志物, 数据集 benchmark, 无创筛查
+**关键词**: 体成分分析, 表面几何, 临床生物标志物, 数据集 benchmark, 无创筛查  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/abdctbench_learning_clinical_biomarker_representations_from_abdominal_surface_ge/](https://papernotes.org/ICLR2026/medical_imaging/abdctbench_learning_clinical_biomarker_representations_from_abdominal_surface_ge/)  
 
 ## 一句话总结
 作者从 18,719 名患者的 23,506 例腹部 CT 中提取出 2D 体表网格图像、配上 16 个 CT 生物标志物与上百个疾病/共病标签，构建了首个、也是规模最大的「体表几何 → 内部体成分」数据集 AbdCTBench，并用 7 个主流视觉架构系统证明：仅凭外部腹部表面几何就能预测年龄（MAE 6.22 岁）、死亡率（AUROC 0.839）、伴慢性并发症的糖尿病（AUROC 0.801）等临床相关指标，为无辐射、低成本的消费级健康筛查铺路。

@@ -13,13 +13,17 @@ tags:
   - "生成式工具检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/toolweaver_weaving_collaborative_semantics_for_scalable_tool_use_in_large_langua/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/toolweaver_weaving_collaborative_semantics_for_scalable_tool_use_in_large_langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ToolWeaver: Weaving Collaborative Semantics for Scalable Tool Use in Large Language Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2601.21947](https://arxiv.org/abs/2601.21947)  
 **代码**: 有  
 **领域**: LLM Agent  
-**关键词**: 工具使用, 向量量化, 协作语义, 词表扩展, 生成式工具检索
+**关键词**: 工具使用, 向量量化, 协作语义, 词表扩展, 生成式工具检索  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/toolweaver_weaving_collaborative_semantics_for_scalable_tool_use_in_large_langua/](https://papernotes.org/ICLR2026/llm_agent/toolweaver_weaving_collaborative_semantics_for_scalable_tool_use_in_large_langua/)  
 
 ## 一句话总结
 提出ToolWeaver，通过协作感知向量量化将每个工具表示为层级离散编码序列（而非单一token），实现词表对数级扩展（47000+工具仅需~512个新token），在ToolBench上全面超越ToolGen基线，同时将语言模型困惑度退化从16.5倍降至4倍。
